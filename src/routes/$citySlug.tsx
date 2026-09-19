@@ -10,8 +10,8 @@ import { SiteFooter } from "@/components/SiteFooter";
 import { getDestinationPicksSync } from "@/services/hotelService";
 
 interface DestinationSearchParams {
-  checkIn?: string;
-  checkOut?: string;
+  checkIn?: string | undefined;
+  checkOut?: string | undefined;
 }
 
 const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/;
@@ -21,8 +21,8 @@ const asDate = (value: unknown): string | undefined =>
 
 export const Route = createFileRoute("/$citySlug")({
   validateSearch: (search: Record<string, unknown>): DestinationSearchParams => ({
-    checkIn: asDate(search.checkIn),
-    checkOut: asDate(search.checkOut),
+    checkIn: asDate(search['checkIn']),
+    checkOut: asDate(search['checkOut']),
   }),
   loader: ({ params }) => {
     const picks = getDestinationPicksSync(params.citySlug);

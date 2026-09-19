@@ -74,8 +74,8 @@ export interface DestinationPicks {
 
 /** Optional stay window. Absent on first load; refines pricing when provided. */
 export interface StayDates {
-  checkIn?: string;
-  checkOut?: string;
+  checkIn?: string | undefined;
+  checkOut?: string | undefined;
 }
 
 /**
