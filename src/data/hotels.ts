@@ -645,9 +645,8 @@ const seeds: Seed[] = [
     neighborhood: "Sathorn",
     shortReason:
       "Rooftop pool, BTS on the doorstep and river access — an unusually complete four-star for under $100.",
-    antributesPlaceholder: undefined,
     attributes: ["Rooftop pool", "BTS 2 min", "River ferry access"],
-  } as Seed,
+  },
   {
     id: "hotel_bangkok_luxury",
     cityId: "city_bangkok",
@@ -741,7 +740,7 @@ function buildAffiliateUrl(slug: string): string {
 export const HOTELS: Hotel[] = seeds.map((seed) => ({
   ...seed,
   bookingId: seed.bookingId ?? null,
-  affiliateUrl: buildAffiliateUrl(seed.name ?? seed.slug),
+  affiliateUrl: buildAffiliateUrl(seed.name),
   lastChecked: LAST_CHECKED,
   active: true,
 }));
