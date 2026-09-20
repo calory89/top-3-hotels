@@ -2,7 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { useEffect } from "react";
 
 export const Route = createFileRoute("/")({
-  head: () => ({ meta: [{ title: "Top3Hotels — 1 city. 3 hotels. Done." }, { name: "description", content: "Compare three hotel picks in 585 cities. Reference prices and dated guest ratings." }] }),
+  head: () => ({ meta: [{ title: "Top3Hotels — 1 city. 3 hotels. Done." }, { name: "description", content: "Compare three hotel picks in 1,000 cities. Reference prices and dated guest ratings." }] }),
   component: HomePage,
 });
 function HomePage() {
