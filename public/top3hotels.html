@@ -185,7 +185,8 @@ renderCity=async function(id,announce=true){
     await loadCatalogueCity(city);
     if(request!==catalogueSelection)return;
     renderLoadedCity(id,announce);$('catalogue-status').hidden=true;
-  }catch{
+  }catch(error){
+    console.warn("Catalogue load failed",error.name,error.message);
     if(request!==catalogueSelection)return;
     retryCity=id;$('catalogue-retry').hidden=false;
     $('catalogue-status').textContent='Could not load '+city.city+'. Your current hotels and trip are still here. Check your connection and try again.';
