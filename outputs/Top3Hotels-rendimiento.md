@@ -31,3 +31,7 @@ verify-fast-inline.cjs confirma igualdad íntegra de todos los datos antes/despu
 www.top3hotels.com responde en Lovable. El dominio sin www sigue mostrando una página Coming Soon de otro alojamiento; continúa pendiente corregir su DNS. No se ha cambiado el registro A: el valor observado era 91.134.186.54 y Lovable pedía 185.158.133.1. Falta identificar el proveedor del dominio.
 
 Generar con work/build-catalogue-ui.py y work/build-fast-inline.py; verificar con las pruebas indicadas; publicar outputs/hosted/top3hotels.html como public/top3hotels.html mediante GitHub → Lovable Publish. Esta versión sí funciona como HTML independiente. Los archivos de datos del experimento previo ya no se solicitan.
+
+## Publicación comprobada
+
+Commit 0373a629076b33be3217e05ec471d0bcc08d285c, deployment 9f9b6ada-df3b-4ba3-a360-943e13e3737d. Se comprobó en producción el marcador inline-lazy-2026-09-20, redirección sin portada intermedia, carga de los tres hoteles de Bali, comparación y modal de disponibilidad con 2 adultos y 1 habitación. Descarga comprimida observada: 712.121 bytes; esta medición corresponde al archivo completo, no al instante en que se muestra la primera pantalla.

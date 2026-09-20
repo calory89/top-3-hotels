@@ -22,3 +22,16 @@ assert(el('comparison-content').innerHTML.includes('Suka Beach Inn'));
 vm.runInContext("$('trip-rooms').value='2';$('trip-rooms').listeners.change();openHotel(0)",ctx);
 assert.equal(new URL(el('booking-link').href).searchParams.get('group_adults'),'4');
 console.log('PASS: lossless equality of all '+Object.keys(original).length+' destinations; only three startup hotels; no catalogue network requests; favorites; comparison; guests and booking.');
+
+// Exercise selections made while the streamed catalogue has not arrived yet.
+const loadingEvents=[];const realGet=ctx.document.getElementById;
+vm.runInContext("delete HOTELS['bali-indonesia']",ctx);
+ctx.document.getElementById=id=>id==='catalogue-bali-indonesia'?null:realGet(id);
+ctx.document.addEventListener=(name,fn)=>loadingEvents.push(fn);
+vm.runInContext("renderCity('bali-indonesia');renderCity('rome')",ctx);
+ctx.document.getElementById=realGet;loadingEvents.forEach(fn=>fn());
+assert.equal(vm.runInContext('currentCity',ctx),'rome','Late catalogue must not override the latest city');
+loadingEvents.length=0;ctx.document.getElementById=id=>id==='catalogue-bali-indonesia'?null:realGet(id);
+vm.runInContext("renderCity('bali-indonesia')",ctx);ctx.document.getElementById=realGet;loadingEvents.forEach(fn=>fn());
+assert.equal(vm.runInContext('currentCity',ctx),'bali-indonesia');
+console.log('PASS: selection during streaming and stale-selection protection.');
