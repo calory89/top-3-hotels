@@ -1,35 +1,33 @@
 # Top3Hotels — carga rápida · 20 septiembre 2026
 
-La portada provisional se eliminó mediante una redirección HTTP previa al arranque de React. Conserva los parámetros del enlace y no devuelve contenido intermedio. Commit: e4d6f0ccf64c6c3df3081c3573c416824d064bfc.
+La portada provisional se eliminó mediante una redirección HTTP antes del arranque de React. Conserva los parámetros del enlace y no devuelve contenido intermedio. Commit e4d6f0ccf64c6c3df3081c3573c416824d064bfc.
 
-La publicación optimizada es c14aad883148dbef14f9853b37848f7dfb160918. El archivo web incorpora Roma, el buscador de todos los destinos y un índice ligero de favoritos. Los detalles restantes están en 64 archivos JSON estáticos con nombres derivados del contenido. Se descargan por grupo solo al elegir otro destino. Las visitas repetidas usan la memoria de la página y la caché HTTP disponible. No hay backend nuevo ni llamadas a la IA de Lovable.
+## Arquitectura final
 
-El HTML independiente conserva todo el catálogo y sigue funcionando localmente. No sustituirlo por outputs/hosted/top3hotels.html para uso sin servidor: esa variante necesita sus archivos /data.
+Una sola página HTML autónoma. Roma se muestra antes de leer el catálogo restante. Las demás fichas se guardan en bloques JSON inertes con un diccionario y esquemas compartidos, sin ejecutar miles de registros al inicio. Solo el destino elegido se convierte en objetos de hotel; las siguientes visitas reutilizan esos objetos. El buscador y los favoritos usan un índice ligero. No requiere descargas adicionales del catálogo, backend, IA de Lovable ni una API de pago.
 
-## Tamaños
+Se probó una variante de archivos externos que reducía la descarga inicial a 128 KB, pero falló en la comprobación real del navegador. Esa variante se sustituyó: no atribuir a la versión final la reducción del 64 % de aquella prueba.
 
-- HTML independiente actualizado: 9.459.327 bytes.
-- Entrada web optimizada: 498.194 bytes; gzip local: 127.691 bytes.
-- Archivo de grupo más grande: 17.779 bytes con gzip local.
-- Anterior entrada pública: 3.877.105 bytes; descarga observada con compresión: 356.194 bytes.
-- No equivalen a una puntuación Lighthouse ni garantizan el mismo tiempo en todos los dispositivos.
+## Tamaños y límites de las mediciones
 
-Verificación pública: descarga inicial comprimida de 127.718 bytes frente a 356.194 bytes anteriores (64,1 % menos). Se comprobó la redirección de www y el marcador de la versión rápida en producción. El dominio sin www continúa mostrando «Coming Soon» y «under construction».
+- Fuente completa con toda la información: 9.459.327 bytes.
+- Página autónoma optimizada: 5.054.469 bytes, 710.502 bytes con gzip local.
+- Contenido antes del primer render de hoteles: 440.867 bytes sin compresión.
+- Registros de hotel procesados al arrancar: 3 en lugar de 3.849.
+- Peticiones adicionales para consultar el catálogo: cero.
 
-## Cobertura y límites
+La reducción de tamaño es del 46,6 % frente a la misma información sin compactar. La publicación anterior tenía menos destinos y menos información: no es una comparación equivalente. Estas medidas no son tiempos de carga ni una puntuación Lighthouse; red, dispositivo e imágenes siguen influyendo.
 
-1.283 destinos y 3.849 hoteles distintos. Incluye Bali y 283 destinos adicionales respecto de la publicación anterior. Sigue pendiente completar los 1.500 destinos adicionales pedidos (objetivo 2.500); no se anuncia como completo. Puntuaciones y precios siguen siendo referencias fechadas, no cotizaciones en vivo. Solo 18 hoteles disponen de galerías integradas; los demás enlazan a sus fotos en Booking.com.
+## Cobertura
 
-## Validación
+1.283 destinos y 3.849 hoteles distintos, incluidos Bali y 283 destinos adicionales frente a la publicación anterior. Queda pendiente completar los 1.500 destinos adicionales solicitados (objetivo 2.500). Precios y puntuaciones son referencias fechadas, no información en vivo. Solo 18 hoteles tienen galerías integradas; los demás enlazan a sus fotos en Booking.com.
 
-- verify-catalogue.cjs: los 1.283 destinos, tres hoteles y tres pines, precios, enlaces, huéspedes, fechas, favoritos persistentes, comparador.
-- verify-fast.cjs: todos los destinos cargan desde los archivos publicados; cero peticiones al catálogo para Roma; caché; selección rápida sin respuestas obsoletas; recuperación ante fallo de red y reintento; favoritos.
-- verify-root-redirect.mjs: GET/HEAD, parámetros conservados y cuerpo vacío.
+## Pruebas
 
-## Dominio
+verify-fast-inline.cjs confirma igualdad íntegra de todos los datos antes/después de compactar para los 1.283 destinos, tres tarjetas por ciudad, procesamiento inicial de solo Roma, favoritos, comparador, huéspedes y enlaces de reserva. verify-catalogue.cjs valida la fuente completa y verify-root-redirect.mjs valida GET/HEAD sin portada intermedia y conservando parámetros.
 
-www.top3hotels.com responde en Lovable. El dominio sin www tenía el registro A 91.134.186.54 y requería cambiarlo a 185.158.133.1, según la configuración comprobada de Lovable. No se ha modificado el DNS ni se dispone del proveedor del dominio. No atribuir esta portada de otro alojamiento a caché sin comprobar DNS.
+## Dominio y publicación
 
-## Reproducción
+www.top3hotels.com responde en Lovable. El dominio sin www sigue mostrando una página Coming Soon de otro alojamiento; continúa pendiente corregir su DNS. No se ha cambiado el registro A: el valor observado era 91.134.186.54 y Lovable pedía 185.158.133.1. Falta identificar el proveedor del dominio.
 
-Ejecutar work/release-2500.py, work/build-catalogue-ui.py, work/build-fast-hosted.py y las tres pruebas. Publicar outputs/hosted/top3hotels.html en public/top3hotels.html y todos los archivos de outputs/hosted/data en public/data. Conservar los archivos antiguos con nombres de contenido para que pestañas abiertas antes de una actualización sigan funcionando. Subir por GitHub y usar exclusivamente Publish en Lovable.
+Generar con work/build-catalogue-ui.py y work/build-fast-inline.py; verificar con las pruebas indicadas; publicar outputs/hosted/top3hotels.html como public/top3hotels.html mediante GitHub → Lovable Publish. Esta versión sí funciona como HTML independiente. Los archivos de datos del experimento previo ya no se solicitan.
