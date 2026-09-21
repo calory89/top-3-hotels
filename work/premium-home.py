@@ -13,6 +13,8 @@ def enhance(s):
     s=s.replace(marker,'</div>'+guest+'</div>\n<div id="date-error"',1)
     s=re.sub(r'<p class="snapshot-badge">.*?</p>','<p class="snapshot-badge"><strong>1,283 destinations. Three real hotels in each.</strong><span class="trust-item">Sources included</span><span class="trust-item">No account needed</span><span>Reference rates · Confirm your dates</span></p>',s,count=1)
     s=s.replace('Budget, balance or a little luxury.','Three ways to stay. One easy comparison.')
+    map_link=re.search(r'<a class="map-link".*?</a>',s).group()
+    s=s.replace(map_link,'',1).replace('<div class="decision-actions">','<div class="decision-actions">'+map_link,1)
     s=s.replace('<div class="cards" id="cards">','<div class="mobile-overview"><p>Reference prices / night · Tap a stay for details</p><nav id="mobile-shortlist" aria-label="The three stays at a glance"></nav></div><div class="cards" id="cards">')
     overview='''const renderWithOverview=renderDecisionTools;
 renderDecisionTools=function(){renderWithOverview();const city=HOTELS[currentCity];$('mobile-shortlist').innerHTML=city.hotels.map((h,i)=>`<a href="#hotel-${i}"><span>${escapeHTML(h.category)}</span><strong>${escapeHTML(h.name)}</strong><b>€${Math.round(h.offer.nightly).toLocaleString('en-US')}</b><small>${h.booking.score.toFixed(1)}/10 · reference rating</small></a>`).join('');};
