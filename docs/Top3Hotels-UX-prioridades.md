@@ -29,7 +29,7 @@ Una puntuación 100/100 no se puede demostrar por apariencia. La calidad se comp
 
 La raíz / sirve la página directamente con HTTP 200; /top3hotels.html pasa a ser una ruta antigua que redirige hacia /. Se preservan los parámetros. Canonical en https://www.top3hotels.com/.
 
-Home renovada: titular editorial, azul y coral consistentes, búsqueda con destino/fechas/huéspedes agrupados, fotos mayores, tarjetas más legibles, precio destacado y explicación desplegable. Se conservan 1.283 destinos, 3.849 hoteles y las funciones existentes.
+Home renovada: titular editorial, azul y coral consistentes, búsqueda con destino/fechas/huéspedes agrupados, fotos mayores, tarjetas más legibles, precio destacado y explicación desplegable. Se conservan 1.283 destinos, 3.849 hoteles y las funciones existentes. En móvil se añade un resumen simultáneo de los tres hoteles, precio de referencia y puntuación, con acceso a cada ficha.
 
 Los puntos 1–7 necesitan información real del proveedor y verificación de condiciones. No se han activado APIs de pago, backend ni IA de Lovable. No presentar los precios de referencia como actuales ni el catálogo como revisión editorial presencial.
 
@@ -38,3 +38,7 @@ Los puntos 1–7 necesitan información real del proveedor y verificación de co
 - Vite permite importar HTML como texto mediante ?raw: https://vite.dev/guide/assets.html#importing-asset-as-string
 - Métricas de experiencia: https://web.dev/articles/vitals
 - Tamaño de controles y excepciones en WCAG 2.2: https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html
+
+## Validación realizada
+
+La raíz devuelve HTTP 200 sin Location. La ruta antigua devuelve HTTP 301 hacia / y conserva los parámetros. Se probaron 1.283 destinos contra la fuente completa, sin pérdida de datos. En el navegador se verificaron la carga de Bali, el resumen móvil de los tres hoteles y el cambio de 2 habitaciones a 4 adultos. En la vista móvil probada no hubo desbordamiento horizontal (375 píxeles de contenido y de anchura). El ajuste final elimina la animación de entrada para que las tarjetas aparezcan sin desvanecimiento.
