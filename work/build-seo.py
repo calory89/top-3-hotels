@@ -144,6 +144,10 @@ home = home[:i] + init + home[i + len("renderCity('rome',false);"):]
 # 4b2. Enter picks the top suggestion straight away (1-second promise)
 sub("else if(matches.length===1)renderCity(matches[0].id);","else if(matches.length)renderCity(matches[0].id);")
 
+# 4b3. accessible names that start with the visible text
+sub('aria-label="Find ${escapeHTML(h.name)} on Google Maps; opens in a new tab"','aria-label="${escapeHTML(h.name)}, ${escapeHTML(h.area)} · ${escapeHTML(data.city)}: open in Google Maps (new tab)"')
+sub('aria-label="${escapeHTML(h.name)} on Google Maps"','aria-label="${i+1} ${escapeHTML(h.name)} on Google Maps"')
+
 # 4c. head: title, description, social cards, structured data
 TITLE = 'Top3Hotels — The best hotel in every city, picked in 1 second'
 DESC = 'Skip the endless lists. 1,283 cities, 3 hotels each: one Budget, one Best Value, one Luxury. Real hotels, sourced guest scores and reference prices. Choose in 1 second.'
@@ -208,6 +212,12 @@ css = '''
 .dir-countries{columns:3 260px;column-gap:28px;font-size:13px;line-height:1.7}
 .dir-countries>div{break-inside:avoid;margin:0 0 14px}.dir-countries h3{font:600 14px/1.3 system-ui,sans-serif;margin:0 0 2px}
 .dir-countries a{color:#3d5169}.dir-more a{font-weight:600;font-size:14px}
+/* readable, WCAG AA contrast for the small print */
+.hero>.eyebrow,.eyebrow,.kicker,.popular>span,.snapshot-badge span,.snapshot-badge .trust-item,.decision-toolbar p,#listing-note,.disclosure,.card .category span,.hotel-stars span,.price-context,.price-note,.location-link small,footer span,footer a,.hero-foot{color:#4a5a6e!important}
+.hero>.eyebrow,.kicker,.snapshot-badge span,.card .category span,.price-context,.price-note,#listing-note,.location-link small{font-size:11px!important}
+.hotel-stars span,footer span,footer a{font-size:11px!important}
+#cards:empty{min-height:600px}
+@media (max-width:900px){#cards:empty{min-height:1400px}}
 @media (max-width:700px){.hero h1{font-size:34px!important;max-width:none!important}.hero>p{display:none!important}.snapshot-badge{display:none!important}.popular{flex-wrap:nowrap!important;overflow-x:auto;scrollbar-width:none}.popular>span{display:none}.city-chip{flex:0 0 auto}}
 '''
 i = home.rindex('</style>', 0, home.index('</head>'))

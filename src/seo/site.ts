@@ -177,7 +177,7 @@ const routeLink = (hs: Hotel[], city: IndexCity) => {
 
 /* ───────────────────────── layout ───────────────────────── */
 
-const CSS = `:root{--paper:#f7f8fa;--ink:#142d4e;--muted:#5e6e81;--blue:#164982;--coral:#d83b51;--line:#e2e7ed;--card:#fff;--soft:#eef3f9}
+const CSS = `:root{--paper:#f7f8fa;--ink:#142d4e;--muted:#4a5a6e;--blue:#164982;--coral:#d83b51;--line:#e2e7ed;--card:#fff;--soft:#eef3f9}
 *{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 a{color:var(--blue)}a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
 .wrap{width:min(1180px,calc(100% - 32px));margin:0 auto}
@@ -189,7 +189,7 @@ h1,h2{font-family:Georgia,"Times New Roman",serif;font-weight:400;letter-spacing
 h1{font-size:clamp(34px,5vw,54px);margin:10px 0 10px}h1 em{color:var(--coral)}
 h2{font-size:clamp(26px,3.2vw,36px);margin:0 0 14px}
 .lead{max-width:720px;color:var(--muted);font-size:16px;margin:0}
-.eyebrow{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#65748a;display:flex;align-items:center;gap:8px}.eyebrow:before{content:"";width:6px;height:6px;border-radius:50%;background:var(--coral)}
+.eyebrow{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#4a5a6e;display:flex;align-items:center;gap:8px}.eyebrow:before{content:"";width:6px;height:6px;border-radius:50%;background:var(--coral)}
 .plan{display:flex;flex-wrap:wrap;gap:10px;align-items:end;margin:22px 0 0;background:#fff;border:1px solid #d7e0e9;border-radius:14px;padding:12px 14px}
 .plan label{display:flex;flex-direction:column;font-size:11px;font-weight:600;color:#526478;gap:4px}
 .plan input{font:inherit;border:1px solid var(--line);border-radius:10px;padding:9px 10px;min-height:44px;color:var(--ink)}
@@ -202,7 +202,7 @@ h2{font-size:clamp(26px,3.2vw,36px);margin:0 0 14px}
 .card.best .head{background:#fff4f5;color:var(--coral)}.card .head small{letter-spacing:0;text-transform:none;font-weight:400;color:var(--muted)}
 .card img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;display:block;background:var(--soft)}
 .card .body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:10px;flex:1}
-.card h3{font:600 21px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:-.4px;margin:0}
+.card .hname{font:600 21px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:-.4px;margin:0}
 .meta{font-size:13px;color:var(--muted)}.stars{color:#b87737;letter-spacing:1px}
 .score{display:flex;gap:10px;align-items:center;font-size:13px}.score b{background:var(--blue);color:#fff;border-radius:8px 8px 8px 2px;padding:6px 8px;font-size:15px}
 .why{margin:0;font-size:14px}.chips{display:flex;flex-wrap:wrap;gap:6px;padding:0;margin:0;list-style:none}.chips li{font-size:12px;background:var(--soft);border-radius:6px;padding:3px 8px;color:#3d5169}
@@ -219,7 +219,7 @@ th,td{padding:11px 12px;border-bottom:1px solid var(--line);text-align:left;vert
 .faq dt{font-weight:700;margin:16px 0 4px}.faq dd{margin:0;color:#34465c}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:8px 18px;padding:0;margin:0;list-style:none}
 .grid a{display:flex;justify-content:space-between;gap:8px;padding:9px 0;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}.grid a span{color:var(--muted);font-size:13px}
-.countries h3{font:600 15px/1.3 system-ui,sans-serif;margin:22px 0 6px}
+.countries h2{font:600 15px/1.3 system-ui,sans-serif;margin:22px 0 6px}
 footer{border-top:1px solid var(--line);margin-top:56px;padding:26px 0 40px;font-size:13px;color:var(--muted);display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between}
 footer a{color:var(--muted)}
 @media (max-width:900px){.cards{grid-template-columns:1fr}.top nav a.hide-sm{display:none}}`;
@@ -267,8 +267,8 @@ function card(h: Hotel, city: IndexCity, i: number) {
   const chips = (h.evidence?.highlights ?? h.attributes ?? []).slice(0, 4);
   return `<article class="card${i === 1 ? " best" : ""}" id="${esc(h.category.toLowerCase().replace(/\s+/g, "-"))}">
 <div class="head"><span>${esc(label(h))}</span><small>${esc(tagline[h.category] ?? "")}</small></div>
-${img ? `<img src="${esc(img)}" alt="${esc(h.name)}, ${esc(city.city)}" loading="${i === 0 ? "eager" : "lazy"}" width="640" height="400" referrerpolicy="no-referrer" onerror="this.remove()">` : ""}
-<div class="body"><h3>${esc(h.name)}</h3>
+${img ? `<img src="${esc(img)}" alt="${esc(h.name)}, ${esc(city.city)}" loading="${i === 0 ? "eager" : "lazy"}"${i === 0 ? ' fetchpriority="high"' : ""} width="640" height="400" referrerpolicy="no-referrer" onerror="this.remove()">` : ""}
+<div class="body"><h2 class="hname">${esc(h.name)}</h2>
 <div class="meta">${esc(h.area ?? "")}${h.area ? " · " : ""}${esc(city.city)}${b.stars ? ` · <span class="stars" aria-label="${b.stars} stars">${"★".repeat(b.stars)}</span>` : ""}</div>
 ${b.score ? `<div class="score"><b>${b.score.toFixed(1)}</b><span>${fmtInt(b.count)} Booking.com reviews<br><small class="meta">Checked ${esc(b.checked ?? "")}</small></span></div>` : ""}
 <p class="why">${esc(h.evidence?.shortReason ?? h.reason ?? "")}</p>
@@ -463,7 +463,7 @@ async function destinationsPage() {
 <section class="countries">${countries
     .map(
       ([cs, list]) =>
-        `<h3><a href="/country/${esc(cs)}">${esc(list[0]!.country)}</a> <small class="meta">${list.length}</small></h3><ul class="grid">${list.map((c) => `<li><a href="/${esc(c.slug)}">${esc(c.city)}</a></li>`).join("")}</ul>`,
+        `<h2><a href="/country/${esc(cs)}">${esc(list[0]!.country)}</a> <small class="meta">${list.length}</small></h2><ul class="grid">${list.map((c) => `<li><a href="/${esc(c.slug)}">${esc(c.city)}</a></li>`).join("")}</ul>`,
     )
     .join("")}</section>`;
   return page({
