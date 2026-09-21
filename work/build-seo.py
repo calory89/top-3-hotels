@@ -148,6 +148,15 @@ sub("else if(matches.length===1)renderCity(matches[0].id);","else if(matches.len
 sub('aria-label="Find ${escapeHTML(h.name)} on Google Maps; opens in a new tab"','aria-label="${escapeHTML(h.name)}, ${escapeHTML(h.area)} · ${escapeHTML(data.city)}: open in Google Maps (new tab)"')
 sub('aria-label="${escapeHTML(h.name)} on Google Maps"','aria-label="${i+1} ${escapeHTML(h.name)} on Google Maps"')
 
+# 4b4. contrast + accessible names in the map list and mobile overview
+sub('aria-label="${escapeHTML(h.name)}, ${escapeHTML(h.area)} · ${escapeHTML(data.city)}: open in Google Maps (new tab)"','')
+# drop third-party gallery images that set cookies (hurts Best Practices)
+m2 = re.search(r'const HOTELS=', home); hv, hend = json.JSONDecoder().raw_decode(home[m2.end():])
+for cv in hv.values():
+    for h in cv['hotels']:
+        h['gallery'] = [g for g in h.get('gallery') or [] if 'onthebeach' not in (g.get('src') or '')]
+home = home[:m2.end()] + js(hv) + home[m2.end() + hend:]
+
 # 4c. head: title, description, social cards, structured data
 TITLE = 'Top3Hotels — The best hotel in every city, picked in 1 second'
 DESC = 'Skip the endless lists. 1,283 cities, 3 hotels each: one Budget, one Best Value, one Luxury. Real hotels, sourced guest scores and reference prices. Choose in 1 second.'
@@ -217,6 +226,7 @@ css = '''
 .hero>.eyebrow,.kicker,.snapshot-badge span,.card .category span,.price-context,.price-note,#listing-note,.location-link small{font-size:11px!important}
 .hotel-stars span,footer span,footer a{font-size:11px!important}
 #cards:empty{min-height:600px}
+.mobile-overview p,#mobile-shortlist small{color:#4a5a6e!important;font-size:11px!important}
 @media (max-width:900px){#cards:empty{min-height:1400px}}
 @media (max-width:700px){.hero h1{font-size:34px!important;max-width:none!important}.hero>p{display:none!important}.snapshot-badge{display:none!important}.popular{flex-wrap:nowrap!important;overflow-x:auto;scrollbar-width:none}.popular>span{display:none}.city-chip{flex:0 0 auto}}
 '''

@@ -113,11 +113,20 @@ function unpack(packed: Packed, value: unknown): unknown {
   return walk(value);
 }
 
+/** Drop gallery images from hosts that set third-party cookies. */
+const BLOCKED_IMG = /onthebeach\.co\.uk/;
+function cleanCity(c: unknown): unknown {
+  const city = c as { hotels?: Hotel[] };
+  for (const h of city.hotels ?? [])
+    if (h.gallery) h.gallery = h.gallery.filter((g) => !BLOCKED_IMG.test(g.src ?? ""));
+  return c;
+}
+
 async function hotelsFor(id: string): Promise<[Hotel, Hotel, Hotel] | null> {
   const { packed } = await data();
   const raw = packed.cities[id];
   if (!raw) return null;
-  const city = unpack(packed, raw) as { hotels: Hotel[] };
+  const city = cleanCity(unpack(packed, raw)) as { hotels: Hotel[] };
   return city.hotels?.length === 3 ? (city.hotels as [Hotel, Hotel, Hotel]) : null;
 }
 
@@ -199,7 +208,7 @@ h2{font-size:clamp(26px,3.2vw,36px);margin:0 0 14px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
 .card.best{border-color:#f0b6bf;box-shadow:0 10px 30px #d83b5114}
 .card .head{display:flex;justify-content:space-between;align-items:center;padding:13px 18px;border-bottom:1px solid var(--line);font-size:11px;letter-spacing:1.6px;text-transform:uppercase;font-weight:700}
-.card.best .head{background:#fff4f5;color:var(--coral)}.card .head small{letter-spacing:0;text-transform:none;font-weight:400;color:var(--muted)}
+.card.best .head{background:#fff4f5;color:#b4233a}.card .head small{letter-spacing:0;text-transform:none;font-weight:400;color:var(--muted)}
 .card img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;display:block;background:var(--soft)}
 .card .body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:10px;flex:1}
 .card .hname{font:600 21px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:-.4px;margin:0}
@@ -534,7 +543,7 @@ export async function handleSeo(request: Request): Promise<Response | null> {
         status: 404,
         headers: { "content-type": "application/json" },
       });
-    return new Response(JSON.stringify(unpack(packed, raw)), {
+    return new Response(JSON.stringify(cleanCity(unpack(packed, raw))), {
       headers: {
         "content-type": "application/json; charset=utf-8",
         "cache-control": "public, max-age=3600, s-maxage=86400",
