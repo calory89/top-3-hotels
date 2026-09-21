@@ -48,9 +48,20 @@ export default {
   async fetch(request: Request, env: unknown, ctx: unknown) {
     try {
       const url = new URL(request.url);
-      if (url.pathname === '/' && (request.method === 'GET' || request.method === 'HEAD')) {
-        const target = new URL('/top3hotels.html' + url.search, url);
-        return Response.redirect(target.href, 302);
+      const readRequest = request.method === 'GET' || request.method === 'HEAD';
+      if (url.pathname === '/top3hotels.html' && readRequest) {
+        return Response.redirect(new URL('/' + url.search, url).href, 301);
+      }
+      if (url.pathname === '/' && readRequest) {
+        // Import the same self-contained document at build time, with no internal HTTP hop.
+        const html = request.method === 'HEAD' ? null : (await import('./generated/home.html?raw')).default;
+        return new Response(html, {
+          status: 200,
+          headers: {
+            'content-type': 'text/html; charset=utf-8',
+            'cache-control': 'public, max-age=0, must-revalidate',
+          },
+        });
       }
       const handler = await getServerEntry();
       const response = await handler.fetch(request, env, ctx);
@@ -64,3 +75,4 @@ export default {
     }
   },
 };
+

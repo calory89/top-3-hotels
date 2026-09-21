@@ -3,6 +3,8 @@ from pathlib import Path
 import json,re,hashlib,gzip,collections
 ROOT=Path(__file__).resolve().parent; OUT=ROOT.parent/'outputs'
 s=(OUT/'top3hotels-index.html').read_text()
+from importlib.machinery import SourceFileLoader
+s=SourceFileLoader('premium_home',str(ROOT/'premium-home.py')).load_module().enhance(s)
 def js(v):return json.dumps(v,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
 def read(name):
  m=re.search(r'const '+name+r'\s*=\s*',s);value,end=json.JSONDecoder().raw_decode(s[m.end():]);return value,m.start(),m.end()+end
