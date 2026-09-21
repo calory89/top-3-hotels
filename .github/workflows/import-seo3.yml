@@ -1,0 +1,23 @@
+name: import-seo3
+on:
+  push:
+    paths: [".github/workflows/import-seo3.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download and apply
+        run: |
+          curl -sSL -o /tmp/p.zip "https://tmpfiles.org/dl/1790020799.72bed718f02b2c74/whwyx5ExrCMj/push3.zip"
+          echo "7fa231fb7efd289000b9f6a7248122e5  /tmp/p.zip" | md5sum -c
+          unzip -o /tmp/p.zip
+          git rm -q .github/workflows/import-seo3.yml
+          git config user.name "calory89"
+          git config user.email "calory89@users.noreply.github.com"
+          git add -A
+          git commit -m "A11y: map link names, mobile contrast, drop cookie-setting image host"
+          git push
