@@ -1,0 +1,23 @@
+name: import-seo2
+on:
+  push:
+    paths: [".github/workflows/import-seo2.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download and apply
+        run: |
+          curl -sSL -o /tmp/p.zip "https://tmpfiles.org/dl/1790015520.e3f1e7aa462085a4/w3wdxlxWcJkP/push2.zip"
+          echo "a95f7f63b110e45dc76a5ac64138e683  /tmp/p.zip" | md5sum -c
+          unzip -o /tmp/p.zip
+          git rm -q .github/workflows/import-seo2.yml
+          git config user.name "calory89"
+          git config user.email "calory89@users.noreply.github.com"
+          git add -A
+          git commit -m "A11y contrast, heading order, CLS reservation, LCP priority"
+          git push
