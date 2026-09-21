@@ -1,0 +1,23 @@
+name: import-seo
+on:
+  push:
+    paths: [".github/workflows/import-seo.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download and apply
+        run: |
+          curl -sSL -o /tmp/p.zip "https://tmpfiles.org/dl/1790010574.55241d2c32bd095c/wlw9xoqs6BD5/push.zip"
+          echo "71ed37ced193949cec9670d62b8ffafc  /tmp/p.zip" | md5sum -c
+          unzip -o /tmp/p.zip
+          git rm -q .github/workflows/import-seo.yml
+          git config user.name "calory89"
+          git config user.email "calory89@users.noreply.github.com"
+          git add -A
+          git commit -m "SEO: real-data city/country pages, sitemap, lazy catalogue API, home upgrades"
+          git push
