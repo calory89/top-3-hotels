@@ -1,0 +1,27 @@
+name: city-extras
+on:
+  push:
+    paths: [".github/workflows/city-extras.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  enrich:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - name: Enrich
+        run: |
+          curl -sSL -o work/city_extras.py "https://tmpfiles.org/dl/1790108183.f6964b3fd7a0d132/wHwa8I9HoBps/city_extras.py"
+          echo "2968abfadccb20ae10925fffcf6d63fb  work/city_extras.py" | md5sum -c
+          python3 work/city_extras.py
+      - name: Commit
+        run: |
+          git rm -q .github/workflows/city-extras.yml
+          git config user.name "calory89"
+          git config user.email "calory89@users.noreply.github.com"
+          git add -A
+          git commit -m "Data: city hero photos (Wikimedia) and top sights for walking distances"
+          git pull --rebase
+          git push
