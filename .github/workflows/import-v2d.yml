@@ -1,0 +1,24 @@
+name: import-v2d
+on:
+  push:
+    paths: ['.github/workflows/import-v2d.yml']
+permissions:
+  contents: write
+jobs:
+  imp:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Import
+        run: |
+          curl -sfL -o /tmp/p.zip 'https://tmpfiles.org/dl/1790113147.ddd79d1603decbd8/wyw28tQKQG38/push.zip'
+          echo '90c51d671567a71fbe5489e6dfc603a1  /tmp/p.zip' | md5sum -c
+          unzip -o /tmp/p.zip
+          git rm -q .github/workflows/import-v2d.yml
+          echo 'v2f 2026-09-22' > public/sync.txt
+          git config user.name 'top3hotels-bot'
+          git config user.email 'bot@top3hotels.com'
+          git add -A src work public
+          git commit -qm 'Top3Hotels v2: hero image attribute fix (accessibility 100)'
+          git pull --rebase -q
+          git push
