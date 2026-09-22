@@ -57,7 +57,7 @@ sub1("function galleryHTML(h,i){if(!h.gallery.length)return ",
 
 # 4. hero banner + trip filters
 sub1('<section class="results" id="results" aria-labelledby="city-title">',
-     '<section class="results" id="results" aria-labelledby="city-title"><div class="v2-hero" id="v2-hero"' + (' hidden><img alt="" decoding="async">' if not cx.get('rome', {}).get('hero') else '><img class="loaded" data-city="rome" alt="Rome" fetchpriority="high" src="/api/img/rome/mid" srcset="/api/img/rome/small 500w, /api/img/rome/mid 960w, /api/img/rome/big 1280w" sizes="(max-width: 900px) 100vw, 1180px">') + '<small></small></div>', 'results')
+     '<section class="results" id="results" aria-labelledby="city-title"><div class="v2-hero" id="v2-hero"' + (' hidden><img alt="" decoding="async">' if not cx.get('rome', {}).get('hero') else '><img class="loaded" data-hero="rome" alt="Rome" fetchpriority="high" src="/api/img/rome/mid" srcset="/api/img/rome/small 500w, /api/img/rome/mid 960w, /api/img/rome/big 1280w" sizes="(max-width: 900px) 100vw, 1180px">') + '<small></small></div>', 'results')
 sub1('<div class="mobile-overview">', '<div class="v2-filters" id="v2-filters"></div><p id="v2-filter-note" role="status"></p><div class="mobile-overview">', 'mobile-overview')
 
 # 5. logo mark: three bars in the category colours
