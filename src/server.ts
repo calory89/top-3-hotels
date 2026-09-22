@@ -49,23 +49,24 @@ export default {
   async fetch(request: Request, env: unknown, ctx: unknown) {
     try {
       const url = new URL(request.url);
-      const readRequest = request.method === 'GET' || request.method === 'HEAD';
-      if (url.pathname === '/top3hotels.html' && readRequest) {
-        return Response.redirect(new URL('/' + url.search, url).href, 301);
+      const readRequest = request.method === "GET" || request.method === "HEAD";
+      if (url.pathname === "/top3hotels.html" && readRequest) {
+        return Response.redirect(new URL("/" + url.search, url).href, 301);
       }
-      if (url.pathname === '/' && readRequest) {
+      if (url.pathname === "/" && readRequest) {
         // Import the same self-contained document at build time, with no internal HTTP hop.
-        const html = request.method === 'HEAD' ? null : (await import('./generated/home.html?raw')).default;
+        const html =
+          request.method === "HEAD" ? null : (await import("./generated/home.html?raw")).default;
         return new Response(html, {
           status: 200,
           headers: {
-            'content-type': 'text/html; charset=utf-8',
-            'cache-control': 'public, max-age=0, must-revalidate',
+            "content-type": "text/html; charset=utf-8",
+            "cache-control": "public, max-age=0, must-revalidate",
           },
         });
       }
       // Real-data city, country and directory pages, sitemap, robots and the lazy catalogue API.
-      const seo = await handleSeo(request);
+      const seo = await handleSeo(request, env as Record<string, unknown> | undefined);
       if (seo) return seo;
       const handler = await getServerEntry();
       const response = await handler.fetch(request, env, ctx);
@@ -79,4 +80,3 @@ export default {
     }
   },
 };
-

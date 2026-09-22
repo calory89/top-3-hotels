@@ -1,0 +1,80 @@
+"""Home v2 patch (run after build-seo.py and build-extras.py).
+
+Injects work/home-v2.css + work/home-v2.js into src/generated/home.html and swaps the
+card template, logo, search options and comparison table for the v2 versions.
+Idempotent: exits if the v2 marker is already present.
+"""
+import json, re, sys
+from pathlib import Path
+ROOT = Path(__file__).resolve().parent.parent
+GEN = ROOT / 'src' / 'generated'
+H = GEN / 'home.html'
+s = H.read_text()
+MARK = 'home-v2-2026-09-22'
+if MARK in s:
+    print('already v2'); sys.exit(0)
+
+def sub1(old, new, label):
+    global s
+    n = s.count(old)
+    if n != 1: raise SystemExit(f'anchor {label}: found {n}')
+    s = s.replace(old, new)
+
+css = (ROOT / 'work' / 'home-v2.css').read_text()
+js = (ROOT / 'work' / 'home-v2.js').read_text()
+seo = json.loads((GEN / 'seo-data.json').read_text())
+cities = seo['cities'] if isinstance(seo, dict) else seo
+cc = {}
+for c in cities:
+    if c.get('cc') and c.get('country'): cc[c['country']] = c['cc']
+js = js.replace('__CC__', json.dumps(cc, ensure_ascii=False, separators=(',', ':')))
+
+# enrich the inline Rome record (other cities come enriched from /api/catalogue)
+hx = json.loads((GEN / 'hotel-extras.json').read_text()) if (GEN / 'hotel-extras.json').exists() else {}
+cx = json.loads((GEN / 'city-extras.json').read_text()) if (GEN / 'city-extras.json').exists() else {}
+k = s.find('const HOTELS=')
+inline, _ = json.JSONDecoder().raw_decode(s[k + len('const HOTELS='):])
+enrich = {}
+for cid, d in inline.items():
+    hs = [hx.get(re.sub(r'^https://www\.booking\.com', '', (h.get('booking') or {}).get('url', '').split('?')[0])) for h in d['hotels']]
+    enrich[cid] = {'c': cx.get(cid, {}), 'h': hs}
+js = js.replace('// Trip filters', "(()=>{const X=%s;for(const id in X){const d=HOTELS[id];if(!d)continue;d.extras=X[id].c;d.hotels.forEach((h,i)=>{if(X[id].h[i])h.extras=X[id].h[i];});}})();\n// Trip filters" % json.dumps(enrich, ensure_ascii=False, separators=(',', ':')), 1)
+
+# 1. CSS + JS
+sub1('</style>', f'/* {MARK} */\n{css}</style>', 'style')
+sub1("(function(){\n  let q;try{q=new URLSearchParams", js + "\n(function(){\n  let q;try{q=new URLSearchParams", 'init')
+
+# 2. photo-first card template
+i = s.find("$('cards').innerHTML=data.hotels.map((h,i)=>`<article class=\"card ")
+j = s.find("</article>`).join('');", i)
+if i < 0 or j < 0: raise SystemExit('anchor cards')
+s = s[:i] + "$('cards').innerHTML=data.hotels.map((h,i)=>cardHTML(h,i,data)).join('');" + s[j + len("</article>`).join('');"):]
+
+# 3. gallery fallback: city photo when the hotel has no photos yet
+sub1("function galleryHTML(h,i){if(!h.gallery.length)return ",
+     "function galleryHTML(h,i){const _cd=HOTELS[currentCity],_hero=_cd&&_cd.extras&&_cd.extras.hero;if(!h.gallery.length&&_hero&&_hero.img)return `<a class=\"photo gallery\" href=\"${escapeHTML(h.booking.url)}\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"See photos of ${escapeHTML(h.name)} on Booking.com\"><div class=\"gallery-track\"><div class=\"gallery-slide\"><img src=\"${escapeHTML(_hero.thumb||_hero.img)}\" alt=\"${escapeHTML(_cd.city)}\" loading=\"lazy\" decoding=\"async\"></div></div><span class=\"v2-cityphoto\">City photo · hotel photos on Booking.com ↗</span></a>`;if(!h.gallery.length)return ",
+     'gallery')
+
+# 4. hero banner + trip filters
+sub1('<section class="results" id="results" aria-labelledby="city-title">',
+     '<section class="results" id="results" aria-labelledby="city-title"><div class="v2-hero" id="v2-hero" hidden><img alt="" decoding="async"><small></small></div>', 'results')
+sub1('<div class="mobile-overview">', '<div class="v2-filters" id="v2-filters"></div><p id="v2-filter-note" role="status"></p><div class="mobile-overview">', 'mobile-overview')
+
+# 5. logo mark: three bars in the category colours
+sub1('<span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>',
+     '<svg width="22" height="20" viewBox="0 0 22 20" aria-hidden="true"><rect x="0" y="8" width="6" height="12" rx="2" fill="#1f7a5a"/><rect x="8" y="0" width="6" height="20" rx="2" fill="#d83b51"/><rect x="16" y="4" width="6" height="16" rx="2" fill="#b8860b"/></svg>', 'logo')
+
+# 6. search options with photo thumbnails + flags
+sub1("`<div class=\"option\" role=\"option\" id=\"city-option-${i}\" data-option=\"${i}\" aria-selected=\"false\"><span>${escapeHTML(c.city)}</span><small>${escapeHTML(c.country)} · ${c.curated?'3 picks':'3 picks'}</small></div>`",
+     "`<div class=\"option\" role=\"option\" id=\"city-option-${i}\" data-option=\"${i}\" aria-selected=\"false\"><img class=\"v2-thumb\" src=\"/api/thumb/${encodeURIComponent(c.id)}\" loading=\"lazy\" alt=\"\" onerror=\"this.style.visibility='hidden'\"><span>${escapeHTML(c.city)}</span><small>${flag(CC[c.country])} ${escapeHTML(c.country)} · 3 picks</small></div>`",
+     'options')
+
+# 7. visual comparison table: location, walk time and facilities
+yes = lambda t: f"h=>tagsOf(h).includes('{t}')?'<span aria-label=\"yes\">✓</span>':'<span aria-label=\"not listed\">—</span>'"
+sub1("['Amenities',h=>h.attributes.map(escapeHTML).join(' · ')||'See property details']];",
+     "['Location score',h=>h.extras&&h.extras.loc?String(h.extras.loc)+' / 10':'—'],['Walk to sights',h=>escapeHTML(walkText(h,c))||'—']," +
+     ",".join(f"['{l}',{yes(t)}]" for t, l in [('breakfast', '🍳 Breakfast'), ('pool', '🏊 Pool'), ('parking', '🅿️ Free parking'), ('pets', '🐾 Pets'), ('family', '👨‍👩‍👧 Family rooms'), ('spa', '💆 Spa')]) +
+     ",['Amenities',h=>h.attributes.map(escapeHTML).join(' · ')||'See property details']];", 'decision')
+
+H.write_text(s)
+print('home v2 ok', len(s), 'bytes; countries', len(cc))

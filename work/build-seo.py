@@ -15,12 +15,12 @@ home = (GEN / 'home.html').read_text()
 
 # ---------- 1. catalogue (packed) ----------
 blocks = re.findall(r'<script type="application/json" id="catalogue-([^"]+)">(.*?)</script>', home, re.S)
-if blocks:
+if blocks and not (GEN / 'catalogue-packed.json').exists():
     d = dict(blocks)
     packed = {'dictionary': json.loads(d.pop('dictionary')), 'cities': {k: json.loads(v) for k, v in d.items()}}
     # Rome is also kept decoded in the page (const HOTELS) for the instant first paint; keep a packed copy too.
     (GEN / 'catalogue-packed.json').write_text(json.dumps(packed, ensure_ascii=False, separators=(',', ':')))
-else:
+if (GEN / 'catalogue-packed.json').exists():
     packed = json.loads((GEN / 'catalogue-packed.json').read_text())
 strings, schemas = packed['dictionary']
 
