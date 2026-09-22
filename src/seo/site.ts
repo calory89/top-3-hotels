@@ -565,7 +565,7 @@ async function cityPage(city: IndexCity, L: Lang) {
     },
   ];
   const body = `<p class="crumbs"><a href="${P(L, "/")}">${esc(t.home)}</a> › <a href="${P(L, `/country/${city.cslug}`)}">${esc(cname)}</a> › ${esc(city.city)}</p>
-<div class="hero${hero?.img ? "" : " noimg"}">${hero?.img ? `<img src="/api/img/${esc(city.id)}/big" srcset="/api/img/${esc(city.id)}/mid 960w, /api/img/${esc(city.id)}/big 1280w" sizes="(max-width: 960px) 100vw, 1180px" alt="${esc(city.city)}" fetchpriority="high" onerror="this.onerror=null;this.src='/api/img/${esc(city.id)}/orig'">` : ""}
+<div class="hero${hero?.img ? "" : " noimg"}">${hero?.img ? `<img src="/api/img/${esc(city.id)}/big" srcset="/api/img/${esc(city.id)}/small 500w, /api/img/${esc(city.id)}/mid 960w, /api/img/${esc(city.id)}/big 1280w" sizes="(max-width: 960px) 100vw, 1180px" alt="${esc(city.city)}" fetchpriority="high" onerror="this.onerror=null;this.src='/api/img/${esc(city.id)}/orig'">` : ""}
 <div class="in"><p class="eyebrow">${esc(cname)} · 3 · ${esc(t.ourPick)}</p><h1>${esc(t.h1(city.city))}<em>.</em></h1><p class="lead">${esc(t.lead(sample))}</p></div>${hero?.page ? `<small>${esc(t.photo)}: <a href="${esc(hero.page)}" rel="nofollow noopener" target="_blank">Wikimedia Commons</a></small>` : ""}</div>
 <form class="plan" action="/" method="get"><input type="hidden" name="city" value="${esc(city.slug)}"><label>${esc(t.checkIn)}<input type="date" name="checkin"></label><label>${esc(t.checkOut)}<input type="date" name="checkout"></label><button class="btn" type="submit" data-t="dates_submit" data-city="${esc(city.slug)}">${esc(t.seeDates)}</button></form>
 <div class="cards">${hs.map((h, i) => card(h, city, i, L, sights, hero?.img ? `/api/img/${city.id}/big` : undefined)).join("")}</div>
@@ -958,7 +958,7 @@ export async function handleSeo(request: Request, env?: Env): Promise<Response |
     });
 
   // City photos are proxied so the page sets no third-party (Wikimedia) cookies and gets long cache lifetimes.
-  const im = p.match(/^\/api\/(?:thumb\/([^/]+)|img\/([^/]+)\/(big|mid|thumb|orig))$/);
+  const im = p.match(/^\/api\/(?:thumb\/([^/]+)|img\/([^/]+)\/(big|mid|small|thumb|orig))$/);
   if (im) {
     const { cx } = await data();
     const id = decodeURIComponent((im[1] ?? im[2])!);
@@ -969,8 +969,8 @@ export async function handleSeo(request: Request, env?: Env): Promise<Response |
         ? h.thumb
         : size === "orig"
           ? (h.orig ?? h.img)
-          : size === "mid"
-            ? h.img.replace("/1280px-", "/960px-")
+          : size === "mid" || size === "small"
+            ? h.img.replace("/1280px-", size === "mid" ? "/960px-" : "/500px-")
             : h.img
       : undefined;
     const up = src

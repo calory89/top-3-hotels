@@ -29,7 +29,7 @@
 .v2-chips{display:flex;flex-wrap:wrap;gap:6px;padding:0;margin:0;list-style:none}.v2-chips li{font-size:12px;background:#eef3f9;border-radius:999px;padding:4px 10px;color:#142d4e}
 .card.v2 .availability{background:var(--c)!important;border-color:var(--c)!important;color:#fff!important;border-radius:12px!important;min-height:48px}
 .card.v2.v2-dim{opacity:.42;filter:saturate(.4)}.card.v2.v2-fit{box-shadow:0 0 0 3px var(--c),0 18px 40px #142d4e22!important}
-.v2-filters{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:4px 0 10px;font-size:12px;color:#46566a}
+.v2-filters{min-height:38px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:4px 0 10px;font-size:12px;color:#46566a}
 .v2-filters button{font:inherit;font-size:12.5px;border:1px solid #d7e0e9;background:#fff;color:#142d4e;border-radius:999px;padding:7px 12px;min-height:36px;cursor:pointer}
 .v2-filters button[aria-pressed="true"]{background:#142d4e;color:#fff;border-color:#142d4e}
 #v2-filter-note{font-size:12px;color:#46566a;margin:0 0 8px;min-height:1em}
