@@ -40,6 +40,9 @@ for cid, d in inline.items():
     enrich[cid] = {'c': cx.get(cid, {}), 'h': hs}
 js = js.replace('// Trip filters', "(()=>{const X=%s;for(const id in X){const d=HOTELS[id];if(!d)continue;d.extras=X[id].c;d.hotels.forEach((h,i)=>{if(X[id].h[i])h.extras=X[id].h[i];});}})();\n// Trip filters" % json.dumps(enrich, ensure_ascii=False, separators=(',', ':')), 1)
 
+# 0. Travelpayouts (Drive link monetisation, marker 576921), loaded after the page is idle
+TP = '<script data-noptimize="1" data-cfasync="false" data-no-defer="1" data-cmp-ab="2">(function(){function tp(){var s=document.createElement("script");s.async=1;s.setAttribute("data-cmp-ab","2");s.src="https://tp-em.com/NTc2OTIx.js?t=576921";document.head.appendChild(s);}function go(){(window.requestIdleCallback||function(f){setTimeout(f,1500)})(tp);}if(document.readyState==="complete")go();else addEventListener("load",go);})();</script>'
+sub1('</head>', TP + '</head>', 'head')
 # 1. CSS + JS
 sub1('</style>', f'/* {MARK} */\n{css}</style>', 'style')
 sub1("(function(){\n  let q;try{q=new URLSearchParams", js + "\n(function(){\n  let q;try{q=new URLSearchParams", 'init')

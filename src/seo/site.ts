@@ -401,7 +401,7 @@ ${o.noindex ? '<meta name="robots" content="noindex,follow">' : `<link rel="cano
 <style>${CSS}</style>
 ${(o.ld ?? []).map((x) => `<script type="application/ld+json">${json(x)}</script>`).join("")}
 <script>window.t3track=function(e,p){try{(window.dataLayer=window.dataLayer||[]).push(Object.assign({event:e},p||{}));if(window.gtag)gtag('event',e,p||{});if(window.plausible)plausible(e,{props:p||{}})}catch(_){}};document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('[data-t]');if(a)t3track(a.dataset.t,{city:a.dataset.city,category:a.dataset.cat,provider:a.dataset.p})});</script>
-</head><body><div class="wrap">
+<script data-noptimize="1" data-cfasync="false" data-no-defer="1" data-cmp-ab="2">(function(){function tp(){var s=document.createElement("script");s.async=1;s.setAttribute("data-cmp-ab","2");s.src="https://tp-em.com/NTc2OTIx.js?t=576921";document.head.appendChild(s);}function go(){(window.requestIdleCallback||function(f){setTimeout(f,1500)})(tp);}if(document.readyState==="complete")go();else addEventListener("load",go);})();</script></head><body><div class="wrap">
 <header class="top"><a class="logo" href="${P(o.L, "/")}">${LOGO}top3hotels<em>.</em></a><nav aria-label="Main"><a href="${P(o.L, "/destinations")}">${t.allDest}</a><a class="hide-sm" href="${P(o.L, "/lists")}">${t.lists}</a><a class="hide-sm" href="/#how">${t.how}</a>${langSel}</nav></header>
 <main>${o.body}</main>
 <footer><span><a class="logo" href="${P(o.L, "/")}" style="font-size:18px">${LOGO}top3hotels<em>.</em></a> ${t.footer}</span><span><a href="${P(o.L, "/destinations")}">${t.allDest}</a> · <a href="${P(o.L, "/lists")}">${t.lists}</a> · <a href="/sitemap.xml">Sitemap</a></span><span>${t.disclaimer}</span></footer>
