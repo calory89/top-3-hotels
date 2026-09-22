@@ -52,7 +52,7 @@ s = s[:i] + "$('cards').innerHTML=data.hotels.map((h,i)=>cardHTML(h,i,data)).joi
 
 # 3. gallery fallback: city photo when the hotel has no photos yet
 sub1("function galleryHTML(h,i){if(!h.gallery.length)return ",
-     "function galleryHTML(h,i){const _cd=HOTELS[currentCity],_hero=_cd&&_cd.extras&&_cd.extras.hero;if(!h.gallery.length&&_hero&&_hero.img)return `<a class=\"photo gallery\" href=\"${escapeHTML(h.booking.url)}\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"See photos of ${escapeHTML(h.name)} on Booking.com\"><div class=\"gallery-track\"><div class=\"gallery-slide\"><img src=\"${escapeHTML(_hero.thumb||_hero.img)}\" alt=\"${escapeHTML(_cd.city)}\" loading=\"lazy\" decoding=\"async\"></div></div><span class=\"v2-cityphoto\">City photo · hotel photos on Booking.com ↗</span></a>`;if(!h.gallery.length)return ",
+     "function galleryHTML(h,i){const _cd=HOTELS[currentCity],_hero=_cd&&_cd.extras&&_cd.extras.hero;if(!h.gallery.length&&_hero&&_hero.img)return `<a class=\"photo gallery\" href=\"${escapeHTML(h.booking.url)}\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"See photos of ${escapeHTML(h.name)} on Booking.com\"><div class=\"gallery-track\"><div class=\"gallery-slide\"><img src=\"/api/img/${encodeURIComponent(currentCity)}/big\" alt=\"${escapeHTML(_cd.city)}\" loading=\"lazy\" decoding=\"async\"></div></div><span class=\"v2-cityphoto\">City photo · hotel photos on Booking.com ↗</span></a>`;if(!h.gallery.length)return ",
      'gallery')
 
 # 4. hero banner + trip filters

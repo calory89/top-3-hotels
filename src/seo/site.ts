@@ -565,10 +565,10 @@ async function cityPage(city: IndexCity, L: Lang) {
     },
   ];
   const body = `<p class="crumbs"><a href="${P(L, "/")}">${esc(t.home)}</a> › <a href="${P(L, `/country/${city.cslug}`)}">${esc(cname)}</a> › ${esc(city.city)}</p>
-<div class="hero${hero?.img ? "" : " noimg"}">${hero?.img ? `<img src="${esc(hero.img)}" alt="${esc(city.city)}" fetchpriority="high" onerror="this.onerror=null;this.src='${esc(hero.orig ?? hero.thumb ?? hero.img)}'">` : ""}
+<div class="hero${hero?.img ? "" : " noimg"}">${hero?.img ? `<img src="/api/img/${esc(city.id)}/big" srcset="/api/img/${esc(city.id)}/mid 960w, /api/img/${esc(city.id)}/big 1280w" sizes="(max-width: 960px) 100vw, 1180px" alt="${esc(city.city)}" fetchpriority="high" onerror="this.onerror=null;this.src='/api/img/${esc(city.id)}/orig'">` : ""}
 <div class="in"><p class="eyebrow">${esc(cname)} · 3 · ${esc(t.ourPick)}</p><h1>${esc(t.h1(city.city))}<em>.</em></h1><p class="lead">${esc(t.lead(sample))}</p></div>${hero?.page ? `<small>${esc(t.photo)}: <a href="${esc(hero.page)}" rel="nofollow noopener" target="_blank">Wikimedia Commons</a></small>` : ""}</div>
 <form class="plan" action="/" method="get"><input type="hidden" name="city" value="${esc(city.slug)}"><label>${esc(t.checkIn)}<input type="date" name="checkin"></label><label>${esc(t.checkOut)}<input type="date" name="checkout"></label><button class="btn" type="submit" data-t="dates_submit" data-city="${esc(city.slug)}">${esc(t.seeDates)}</button></form>
-<div class="cards">${hs.map((h, i) => card(h, city, i, L, sights, hero?.thumb ?? hero?.img)).join("")}</div>
+<div class="cards">${hs.map((h, i) => card(h, city, i, L, sights, hero?.img ? `/api/img/${city.id}/big` : undefined)).join("")}</div>
 <p class="note">${esc(t.refRate)}: ${esc(dates)}, 2 adults, 1 room · Booking.com · ${esc(checked)}.</p>
 <section aria-labelledby="maph"><h2 id="maph">${esc(t.map)}</h2><div id="map" role="img" aria-label="${esc(t.mapHint)}"></div><div class="legend"><span><i style="background:#1f7a5a"></i>${esc(t.cat.Budget)}</span><span><i style="background:#d83b51"></i>${esc(t.cat["Best Value"])}</span><span><i style="background:#b8860b"></i>${esc(label(lux, L))}</span>${sights?.length ? `<span><i style="background:#46566a"></i>${esc(sights.map((s) => s.name).join(" · "))}</span>` : ""}</div></section>
 <section aria-labelledby="cmp"><h2 id="cmp">${esc(t.compared(city.city))}</h2><div class="tablewrap"><table><thead><tr>${t.cols.map((c) => `<th>${esc(c)}</th>`).join("")}</tr></thead><tbody>
@@ -839,7 +839,7 @@ async function eventPage(slug: string, L: Lang) {
   const title = `Best hotels for ${ev.name} (2026): the 3 to book | Top3Hotels`;
   const tiles = await Promise.all(d.hotels.map((h) => tileFor(c, h, L)));
   const body = `<p class="crumbs"><a href="${P(L, "/")}">${esc(t.home)}</a> › <a href="${P(L, "/lists")}">${esc(t.lists)}</a> › ${esc(ev.name)}</p>
-<div class="hero${d.extras?.hero?.img ? "" : " noimg"}">${d.extras?.hero?.img ? `<img src="${esc(d.extras.hero.img)}" alt="${esc(c.city)}">` : ""}<div class="in"><p class="eyebrow">${esc(ev.when)}</p><h1>Best hotels for ${esc(ev.name)}<em>.</em></h1><p class="lead">Three hotels in ${esc(c.city)}: one Budget, one Best Value, one Luxury. Book early: prices rise fast around ${esc(ev.name)}.</p></div></div>
+<div class="hero${d.extras?.hero?.img ? "" : " noimg"}">${d.extras?.hero?.img ? `<img src="/api/img/${esc(c.id)}/big" alt="${esc(c.city)}">` : ""}<div class="in"><p class="eyebrow">${esc(ev.when)}</p><h1>Best hotels for ${esc(ev.name)}<em>.</em></h1><p class="lead">Three hotels in ${esc(c.city)}: one Budget, one Best Value, one Luxury. Book early: prices rise fast around ${esc(ev.name)}.</p></div></div>
 <div class="tiles">${tiles.join("")}</div><p style="margin-top:22px"><a class="btn" href="${P(L, "/" + c.slug)}">${esc(t.h1(c.city))} →</a></p>`;
   return page({
     L,
@@ -957,21 +957,44 @@ export async function handleSeo(request: Request, env?: Env): Promise<Response |
       },
     });
 
-  const th = p.match(/^\/api\/thumb\/([^/]+)$/);
-  if (th) {
+  // City photos are proxied so the page sets no third-party (Wikimedia) cookies and gets long cache lifetimes.
+  const im = p.match(/^\/api\/(?:thumb\/([^/]+)|img\/([^/]+)\/(big|mid|thumb|orig))$/);
+  if (im) {
     const { cx } = await data();
-    const t = cx[decodeURIComponent(th[1]!)]?.hero?.thumb;
-    return t
-      ? new Response(null, {
-          status: 302,
-          headers: { location: t, "cache-control": "public, max-age=604800" },
-        })
-      : new Response(
-          '<svg xmlns="http://www.w3.org/2000/svg" width="40" height="30"><rect width="40" height="30" rx="6" fill="#dfe8f2"/><path d="M8 24l8-9 6 6 4-4 6 7z" fill="#9fb3c8"/></svg>',
-          {
-            headers: { "content-type": "image/svg+xml", "cache-control": "public, max-age=86400" },
-          },
-        );
+    const id = decodeURIComponent((im[1] ?? im[2])!);
+    const size = im[1] ? "thumb" : im[3]!;
+    const h = cx[id]?.hero;
+    const src = h
+      ? size === "thumb"
+        ? h.thumb
+        : size === "orig"
+          ? (h.orig ?? h.img)
+          : size === "mid"
+            ? h.img.replace("/1280px-", "/960px-")
+            : h.img
+      : undefined;
+    const up = src
+      ? await fetch(src, {
+          headers: { "user-agent": "Top3HotelsBot/1.1 (https://www.top3hotels.com)" },
+          cf: { cacheEverything: true, cacheTtl: 2592000 },
+        } as RequestInit).catch(() => null)
+      : null;
+    if (up && up.ok && (up.headers.get("content-type") ?? "").startsWith("image/"))
+      return new Response(up.body, {
+        headers: {
+          "content-type": up.headers.get("content-type")!,
+          "cache-control": "public, max-age=2592000, immutable",
+        },
+      });
+    if (size === "thumb")
+      return new Response(
+        '<svg xmlns="http://www.w3.org/2000/svg" width="40" height="30"><rect width="40" height="30" rx="6" fill="#dfe8f2"/><path d="M8 24l8-9 6 6 4-4 6 7z" fill="#9fb3c8"/></svg>',
+        { headers: { "content-type": "image/svg+xml", "cache-control": "public, max-age=86400" } },
+      );
+    return new Response(null, {
+      status: 404,
+      headers: { "cache-control": "public, max-age=3600" },
+    });
   }
   if (p.startsWith("/api/catalogue/")) {
     const id = decodeURIComponent(p.slice("/api/catalogue/".length));
