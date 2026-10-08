@@ -20,6 +20,7 @@ type IndexCity = {
   lat: number;
   lng: number;
   near: string[];
+  alias?: string; // previous slug, 301-redirected
 };
 type Sight = { name: string; lat: number; lng: number };
 type CityExtra = {
@@ -1173,7 +1174,7 @@ export async function handleSeo(request: Request, env?: Env): Promise<Response |
   if (city && (raw !== slug || p.endsWith("/")))
     return Response.redirect(`${SITE}${P(L, "/" + slug)}${url.search}`, 301);
   if (!city) {
-    const legacy = byId.get(slug);
+    const legacy = byId.get(slug) ?? (await data()).index.find((c) => c.alias === slug);
     if (legacy) return Response.redirect(`${SITE}${P(L, "/" + legacy.slug)}${url.search}`, 301);
     return html(notFoundPage(p, L), 404, "no-store");
   }

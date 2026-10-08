@@ -42,9 +42,11 @@ m = re.search(r'const DESTINATIONS=', home); dest, _ = json.JSONDecoder().raw_de
 assert len(cat) == len(dest), (len(cat), len(dest))
 
 # ---------- 2. clean slugs ----------
-def slugify(s):
+TRANSLIT = str.maketrans({'ø': 'o', 'Ø': 'O', 'æ': 'ae', 'Æ': 'Ae', 'ł': 'l', 'Ł': 'L', 'ß': 'ss', 'đ': 'd', 'Đ': 'D', 'ı': 'i', 'þ': 'th', 'ð': 'd'})
+def slugify_v1(s):  # first version (dropped ø, ł, ı …); kept to redirect old URLs
     s = unicodedata.normalize('NFKD', s).encode('ascii', 'ignore').decode().lower()
     return re.sub(r'[^a-z0-9]+', '-', s).strip('-')
+def slugify(s): return slugify_v1(s.translate(TRANSLIT))
 
 groups = collections.defaultdict(list)
 for c in dest: groups[slugify(c['city'])].append(c)
@@ -76,6 +78,8 @@ for c in dest:
                    'cslug': slugify(v['country']),
                    'lat': round(centres[k][0], 4), 'lng': round(centres[k][1], 4),
                    'near': [slug_of[x] for x in near]})
+    v1 = slugify_v1(v['city']) if slug_of[k] == slugify(v['city']) else None
+    if v1 and v1 != slug_of[k]: cities[-1]['alias'] = v1
 (GEN / 'seo-data.json').write_text(json.dumps({'cities': cities}, ensure_ascii=False, separators=(',', ':')))
 print('seo cities', len(cities), 'bytes', (GEN / 'seo-data.json').stat().st_size)
 json.dump(slug_of, open('/tmp/slug_of.json', 'w'))
