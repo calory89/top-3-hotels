@@ -39,10 +39,10 @@ TAGS = [('free parking', 'Free parking'), ('family rooms', 'Family rooms'), ('sw
 def items(ds):
     out, off = [], 0
     while True:
-        cache = Path('/tmp') / f'apify-{ds}-{off}.json'
+        cache = Path('/tmp') / f'apify-c2-{ds}-{off}.json'
         if cache.exists(): xs = json.loads(cache.read_text())
         else:
-            xs = json.load(urllib.request.urlopen(f'https://api.apify.com/v2/datasets/{ds}/items?offset={off}&limit=300&clean=1&fields=startUrlOrQuery,hotelId,name,url,price,rating,reviews,stars,type,address,location,images,facilities,breakfast,categoryReviews', timeout=120))
+            xs = json.load(urllib.request.urlopen(f'https://api.apify.com/v2/datasets/{ds}/items?offset={off}&limit=300&clean=1&fields=startUrlOrQuery,hotelId,name,url,price,rating,reviews,stars,type,address,location,images,facilities,breakfast,categoryReviews,breadcrumbs', timeout=120))
             cache.write_text(json.dumps(xs))
         if not xs: break
         out += xs; off += len(xs)
@@ -102,7 +102,13 @@ def build(query, xs):
     n = len(cands); checked_long, checked_short = '8 October 2026', '8 Oct 2026'
     def hotel(c, cat):
         x = c['x']; addr = (x.get('address') or {}).get('full') or ''
-        area = addr.split(',')[0].strip() or cname
+        parts = [x.strip() for x in addr.split(',') if x.strip()]
+        cityn = ((x.get('address') or {}).get('city') or cname).lower()
+        cand_area = [x2 for x2 in parts[1:] if not re.search(r'\d', x2) and x2.lower() not in (cityn, cname.lower(), country.lower()) and len(x2) < 40]
+        crumbs = [b.get('name') or '' for b in (x.get('breadcrumbs') or [])][2:-1]
+        district = crumbs[-1] if len(crumbs) >= 4 and crumbs[-1].lower() not in (cityn, cname.lower(), country.lower()) else ''
+        area = district or (cand_area[0] if cand_area else (parts[0] if parts and not re.search(r'\d', parts[0]) else cname))
+        area = area.replace(' Borough', '')
         pct = round(abs(c['nightly'] - med) / med * 100) if med else 0
         rel = f"{pct}% {'below' if c['nightly'] < med else 'above'} the median" if pct else 'at the median'
         hl = c['fac'][:5]

@@ -1,5 +1,5 @@
 /** UI strings for server-rendered pages. Hotel names, reviews and guest quotes stay in their source language. */
-export const LANGS = ["en", "es", "de", "fr", "it", "pt"] as const;
+export const LANGS = ["en", "es", "de", "fr", "it", "pt", "da"] as const;
 export type Lang = (typeof LANGS)[number];
 
 type Dict = {
@@ -917,5 +917,146 @@ const pt: Dict = {
   mapHint: "Os três hotéis e os locais mais conhecidos da cidade.",
 };
 
-export const T: Record<Lang, Dict> = { en, es, de, fr, it, pt };
+const da: Dict = {
+  ...en,
+  htmlLang: "da",
+  name: "Dansk",
+  home: "Forside",
+  search: "Søg",
+  allDest: "Alle destinationer",
+  how: "Sådan vælger vi",
+  lists: "Toplister",
+  cat: {
+    Budget: "Budget",
+    "Best Value": "Mest for pengene",
+    Luxury: "Luksus",
+    Upscale: "Eksklusivt alternativ",
+  },
+  tag: {
+    Budget: "Bruges klogt",
+    "Best Value": "Det balancerede valg",
+    Luxury: "Gør det til noget særligt",
+  },
+  ourPick: "Vores valg",
+  cityPhoto: "Byfoto · hotelfotos på Booking.com",
+  fromNav: "Direkte fly fra Danmark",
+  fromTitle: (a) => `Direkte fly fra ${a}: de 3 bedste hoteller på hver destination | Top3Hotels`,
+  fromH1: (a) => `Flyv direkte fra ${a}`,
+  fromLead: (a, n) =>
+    `${n} destinationer med direkte fly fra ${a} Lufthavn. For hver: ét budgethotel, ét med mest for pengene og ét luksushotel. Vælg på 1 sekund.`,
+  popular: "Populære destinationer",
+  homeH1: "Det bedste hotel. Den rigtige pris. På 1 sekund",
+  title: (c) =>
+    `De 3 bedste hoteller i ${c} (2026): budget, mest for pengene og luksus | Top3Hotels`,
+  desc: (c, co, b, v, l) =>
+    `De 3 bedste hoteller i ${c}, ${co}: ${b} (budget), ${v} (mest for pengene) og ${l} (luksus). Valgt på 1 sekund.`,
+  h1: (c) => `De 3 bedste hoteller i ${c}`,
+  lead: (n) =>
+    `Ét budgethotel, ét med mest for pengene og ét luksushotel${n ? ` – valgt blandt ${n} hoteller, som Booking.com viste for samme ophold` : ""}. Ingen endeløs liste: vælg din stil og book.`,
+  checkIn: "Indtjekning",
+  checkOut: "Udtjekning",
+  seeDates: "Se de 3 på mine datoer",
+  perNight: "/ nat",
+  refRate: "Referencepris",
+  reviews: "anmeldelser",
+  location: "Beliggenhed",
+  checkPrice: "Se pris og ledighed",
+  compare: "Sammenlign priser",
+  map: "Kort",
+  why: (l) => `Hvorfor dette valg (${l})`,
+  guestsSay: "Gæsterne siger",
+  checked: (d) =>
+    d <= 0
+      ? "Pris tjekket i dag"
+      : d === 1
+        ? "Pris tjekket i går"
+        : `Pris tjekket for ${d} dage siden`,
+  walk: (m, p) => `≈ ${m} min. gang til ${p}`,
+  km: (k, p) => `${k} km til ${p}`,
+  compared: (c) => `Hoteller i ${c} sammenlignet`,
+  cols: ["Kategori", "Hotel", "Område", "Stjerner", "Gæstescore", "Ref.-pris / nat"],
+  faqTitle: (c) => `Spørgsmål om hoteller i ${c}`,
+  faq: {
+    budget: (c) => `Hvad er det bedste budgethotel i ${c}?`,
+    value: (c) => `Hvilket hotel i ${c} giver mest for pengene?`,
+    lux: (c) => `Hvad er det bedste luksushotel i ${c}?`,
+    where: (c) => `Hvor skal man bo i ${c}?`,
+    live: "Er priserne live?",
+    whereA: (a) =>
+      `Vores tre hoteller ligger i ${a}. Åbn hvert hotel på kortet for at se området, før du booker.`,
+    liveA: (d, ch) =>
+      `Nej. Det er referencepriser for ${d}, 2 voksne og 1 værelse, tjekket på Booking.com ${ch}. Bookinglinket viser den aktuelle pris for dine datoer.`,
+  },
+  howTitle: "Sådan vælger vi de tre",
+  howText:
+    "Budget er den laveste godkendte referencepris. Mest for pengene balancerer pris og gæstescore. Luksus prioriterer femstjernede hoteller; hvis ingen kvalificerer sig, vises et firestjernet hotel med 8,5+ som eksklusivt alternativ. Hvert valg viser kilde, antal anmeldelser og hvornår vi tjekkede det. Ingen betalte placeringer.",
+  near: (c) => `Nær ${c}`,
+  moreIn: (c) => `Mere i ${c}`,
+  allIn: (c) => `Alle destinationer i ${c} →`,
+  footer: "Det bedste hotel i hver by, valgt på 1 sekund.",
+  disclaimer:
+    "Uafhængig guide. Bookinglinks kan give os en provision uden ekstra omkostning for dig. Referencepriser, ikke live-tilbud.",
+  countryTitle: (c, n) => `De bedste hoteller i ${c}: ${n} byer, 3 valg i hver | Top3Hotels`,
+  countryH1: (c) => `De bedste hoteller i ${c}`,
+  countryLead: (n) => `${n} destinationer. Tre valg i hver: budget, mest for pengene og luksus.`,
+  destTitle: (n) => `Alle ${n} destinationer — de bedste hoteller efter by | Top3Hotels`,
+  destH1: (n) => `Alle ${n} destinationer`,
+  destLead: (n) =>
+    `Hver by har præcis tre hoteller: budget, mest for pengene og luksus. ${n} lande.`,
+  notFound: "Den by har vi ikke endnu",
+  tags: {
+    pool: "Pool",
+    beach: "Ved stranden",
+    pets: "Kæledyr tilladt",
+    family: "Familieværelser",
+    spa: "Spa",
+    parking: "Gratis parkering",
+    breakfast: "God morgenmad",
+    ac: "Aircondition",
+    gym: "Fitness",
+  },
+  themes: {
+    beach: {
+      title: "De bedste strandhoteller",
+      h1: "De bedste hoteller ved stranden",
+      lead: "Hvert hotel er et af vores tre valg i sin by og har ifølge Booking.com adgang til stranden.",
+    },
+    pool: {
+      title: "De bedste hoteller med pool",
+      h1: "De bedste hoteller med pool",
+      lead: "Vores valg med pool, sorteret efter gæstescore.",
+    },
+    pets: {
+      title: "De bedste hoteller, hvor hunden må komme med",
+      h1: "De bedste kæledyrsvenlige hoteller",
+      lead: "Vores valg, der tillader kæledyr. Tjek altid gebyrer med hotellet.",
+    },
+    family: {
+      title: "De bedste familiehoteller",
+      h1: "De bedste hoteller for familier",
+      lead: "Vores valg med familieværelser, sorteret efter gæstescore.",
+    },
+    spa: {
+      title: "De bedste spahoteller",
+      h1: "De bedste hoteller med spa",
+      lead: "Vores valg med spa eller wellness, sorteret efter gæstescore.",
+    },
+    budget: {
+      title: "De bedste budgethoteller",
+      h1: "De bedste budgethoteller",
+      lead: "Budgetvalget i hver by, sorteret efter gæstescore og pris.",
+    },
+    luxury: {
+      title: "De bedste luksushoteller",
+      h1: "De bedste luksushoteller",
+      lead: "Luksusvalget i hver by, sorteret efter gæstescore.",
+    },
+  },
+  listsTitle: "Hotel-toplister",
+  listsLead: "Tematiske lister bygget på vores tre valg i hver by.",
+  photo: "Foto",
+  mapHint: "De tre hoteller og byens mest kendte seværdigheder.",
+};
+
+export const T: Record<Lang, Dict> = { en, es, de, fr, it, pt, da };
 export const isLang = (s: string): s is Lang => (LANGS as readonly string[]).includes(s);

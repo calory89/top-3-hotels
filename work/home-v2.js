@@ -18,6 +18,7 @@ return `<article class="card v2 cat-${c.k} ${i===1?'featured':''} enter" data-ta
 <div class="v2-over"><span class="v2-score" title="Booking.com guest score">${h.booking.score.toFixed(1)}</span><span class="v2-price">€${Math.round(h.offer.nightly).toLocaleString('en-US')}<small> /night</small></span></div>${saveButton(h)}</div>
 <div class="content"><h3 class="hotel-title" id="hotel-${i}">${escapeHTML(h.name)}</h3>
 <div class="v2-meta"><span class="v2-stars" aria-label="${h.booking.stars} stars">${'★'.repeat(h.booking.stars)}</span><span>${escapeHTML(h.area)}</span>${walk?`<span>${escapeHTML(walk)}</span>`:''}</div>
+<p class="v2-bestfor"><b>Best for</b>${escapeHTML(v3BestFor(h,i,data))}</p>
 <div class="v2-trust"><span><b>${h.booking.count.toLocaleString('en-US')}</b> Booking.com reviews</span>${ex.loc?`<span>Location <b>${ex.loc}</b></span>`:''}<span>${fresh(h)}</span></div>
 ${ex.pros&&ex.pros.length?`<ul class="v2-pc"><li class="pro"><small>Guests say</small>${escapeHTML(ex.pros[0])}</li>${ex.cons&&ex.cons[0]?`<li class="con">${escapeHTML(ex.cons[0])}</li>`:''}</ul>`:`<p class="reason">${escapeHTML(h.evidence.shortReason)}</p>`}
 ${tagsHTML(tagsOf(h))}${evidenceHTML(h)}${priceHTML(h)}

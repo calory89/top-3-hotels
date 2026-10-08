@@ -20,8 +20,8 @@ def sub1(old, new, label):
     if n != 1: raise SystemExit(f'anchor {label}: found {n}')
     s = s.replace(old, new)
 
-css = (ROOT / 'work' / 'home-v2.css').read_text()
-js = (ROOT / 'work' / 'home-v2.js').read_text()
+css = (ROOT / 'work' / 'home-v2.css').read_text() + '\n' + (ROOT / 'work' / 'home-v3.css').read_text()
+js = (ROOT / 'work' / 'home-v2.js').read_text() + '\n' + (ROOT / 'work' / 'home-v3.js').read_text()
 seo = json.loads((GEN / 'seo-data.json').read_text())
 cities = seo['cities'] if isinstance(seo, dict) else seo
 cc = {}
@@ -95,5 +95,28 @@ sub1("['Amenities',h=>h.attributes.map(escapeHTML).join(' · ')||'See property d
 m8 = re.search(r'const DESTINATIONS=', s); dl, _ = json.JSONDecoder().raw_decode(s[m8.end():])
 s = s.replace('1,283 destinations', f'{len(dl):,} destinations').replace('1,283 DESTINATIONS', f'{len(dl):,} DESTINATIONS')
 sub1('<p class="dir-more">', '<p class="dir-more">Direct flights from Denmark: <a href="/from/billund">Billund</a> · <a href="/from/aalborg">Aalborg</a> · <a href="/from/aarhus">Aarhus</a></p><p class="dir-more">', 'dir-more')
+# 9. v3 redesign: header, magazine hero, quick dates, chips, byline, rich footer, lighter page
+N = f'{len(dl):,}'
+s, n9 = re.subn(r'<nav aria-label="Main navigation">.*?</nav>', '<nav aria-label="Main navigation"><a href="/how-we-choose">How we choose</a><a href="/destinations" class="v3-keep">Destinations</a><a href="/lists">Best-of lists</a><a class="v3-cta" href="/partners">For hotels</a><label class="sr-only" for="v3-lang-sel">Language</label><select id="v3-lang-sel" aria-label="Language" onchange="if(this.value)location.href=this.value"><option value="" selected>English</option><option value="/es">Español</option><option value="/de">Deutsch</option><option value="/fr">Français</option><option value="/it">Italiano</option><option value="/pt">Português</option><option value="/da">Dansk</option></select></nav>', s, count=1, flags=re.S)
+assert n9 == 1, 'nav'
+s = s.replace('</svg>top3hotels<em>.</em></a>', '</svg><span>top3hotels<em>.</em></span></a>', 1)
+s = s.replace('<rect x="0" y="8" width="6" height="12" rx="2" fill="#1f7a5a"/><rect x="8" y="0" width="6" height="20" rx="2" fill="#d83b51"/><rect x="16" y="4" width="6" height="16" rx="2" fill="#b8860b"/>', '<rect x="0" y="9" width="6" height="11" rx="1.8" fill="#1f7a5a"/><rect x="8" y="0" width="6" height="20" rx="1.8" fill="#d83b51"/><rect x="16" y="4.5" width="6" height="15.5" rx="1.8" fill="#c9971c"/>', 1)
+sub1('<section class="hero" aria-labelledby="headline">', '<section class="hero" aria-labelledby="headline"><div class="v3-bg" id="v3-bg" aria-hidden="true"></div><span class="v3-credit" id="v3-credit" aria-hidden="true"></span>', 'hero')
+sub1('<div id="date-error" class="error" role="alert"></div>', '<div class="v3-quick"><span>Quick dates:</span><button type="button" data-v3q="-1">This weekend</button><button type="button" data-v3q="-2">Next weekend</button><button type="button" data-v3q="30">In a month</button></div><div id="date-error" class="error" role="alert"></div>', 'date-error')
+s, n9 = re.subn(r'(<div class="popular" aria-label="Popular destinations"><span>Some favourites:</span>).*?(</div>)', r'\1' + ''.join(f'<button class="city-chip" data-city="{i}">{c}</button>' for i, c in [('london', 'London'), ('paris', 'Paris'), ('amsterdam-netherlands', 'Amsterdam'), ('rome', 'Rome'), ('barcelona', 'Barcelona'), ('copenhagen-denmark', 'Copenhagen'), ('billund-denmark', 'Billund'), ('tokyo', 'Tokyo')]) + r'\2', s, count=1, flags=re.S)
+assert n9 == 1, 'popular'
+s = re.sub(r'\d[\d,]* destinations with three picks', f'{N} destinations with three picks', s, count=1)
+s, n9 = re.subn(r'(<a id="city-page-link"[^>]*>.*?</a>)', r'\1<p class="v3-byline"><span>Selected with the Top3Hotels method · Updated 8 October 2026</span><span>Independent</span><span>No paid rankings</span></p>', s, count=1, flags=re.S)
+assert n9 == 1, 'byline'
+s, n9 = re.subn(r'<details class="dir-all">.*?</details>', '', s, count=1, flags=re.S)
+assert n9 == 1, 'dir-all'
+FOOT = ('<footer class="v3"><div class="cols"><div><a class="logo" href="/"><span>top3hotels<em>.</em></span></a><p style="max-width:340px;margin:12px 0 0">The best hotel in every city, picked in 1 second. Independent · No paid rankings.</p></div>'
+        '<div><h3>Explore</h3><ul><li><a href="/destinations">All destinations</a></li><li><a href="/lists">Best-of lists</a></li><li><a href="/from/billund">✈ Billund</a></li><li><a href="/from/aalborg">✈ Aalborg</a></li><li><a href="/from/aarhus">✈ Aarhus</a></li></ul></div>'
+        '<div><h3>Company</h3><ul><li><a href="/about">About us</a></li><li><a href="/how-we-choose">How we choose</a></li><li><a href="/partners">For hotels</a></li><li><a href="/contact">Contact</a></li></ul></div>'
+        '<div><h3>Legal</h3><ul><li><a href="/privacy">Privacy</a></li><li><a href="/cookies">Cookies</a></li><li><a href="/terms">Terms</a></li><li><a href="/imprint">Imprint</a></li><li><a href="/sitemap.xml">Sitemap</a></li></ul></div></div>'
+        '<div class="fine"><span>© 2026 Top3Hotels · Equinox Investment Group LLC (Wyoming, United States)</span><span>Booking links may earn us a commission at no cost to you. Reference prices, not live quotes.</span></div></footer>')
+s, n9 = re.subn(r'<footer>.*?</footer>', FOOT, s, count=1, flags=re.S)
+assert n9 == 1, 'footer'
+sub1('</head>', '<link rel="icon" href="/icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="preload" href="/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" as="image" href="/api/img/london/mid" media="(min-width: 700px)"><link rel="preload" as="image" href="/api/img/london/small" media="(max-width: 699px)"></head>', 'head2')
 H.write_text(s)
 print('home v2 ok', len(s), 'bytes; countries', len(cc))

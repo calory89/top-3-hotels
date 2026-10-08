@@ -8,6 +8,7 @@
  * No framework: plain HTML + inline CSS, a few lines of JS for the map.
  */
 import { LANGS, T, isLang, type Lang } from "./i18n";
+import { X } from "./i18n-extra";
 
 type Packed = { dictionary: [string[], string[][]]; cities: Record<string, unknown> };
 type IndexCity = {
@@ -61,7 +62,22 @@ export interface Hotel {
 }
 
 export const SITE = "https://www.top3hotels.com";
-const SNAPSHOT_DATE = "2026-09-22";
+const SNAPSHOT_DATE = "2026-10-08";
+export const BRAND = {
+  entity: "Equinox Investment Group LLC",
+  place: "Wyoming, United States",
+  email: "carlos@equinoxinvestmentgroup.com",
+  founder: "Carlos de Ory",
+};
+const fmtDate = (iso: string, L: Lang) => {
+  try {
+    return new Intl.DateTimeFormat(L, { day: "numeric", month: "long", year: "numeric" }).format(
+      new Date(iso),
+    );
+  } catch {
+    return iso;
+  }
+};
 
 /* ───────────────────────── data ───────────────────────── */
 
@@ -222,6 +238,21 @@ function walkText(h: Hotel, sights: Sight[] | undefined, L: Lang) {
   if (walkKm <= 3) return T[L].walk(Math.max(1, Math.round((walkKm / 4.8) * 60)), best.s.name);
   return T[L].km(best.d.toFixed(1), best.s.name);
 }
+function walkMinutes(h: Hotel, sights: Sight[] | undefined) {
+  if (!h.coordinates || !sights?.length) return null;
+  const pos = { lat: h.coordinates.latitude, lng: h.coordinates.longitude };
+  const best = sights.map((s) => ({ s, d: km(pos, s) })).sort((a, b) => a.d - b.d)[0]!;
+  return { name: best.s.name, min: Math.max(1, Math.round(((best.d * 1.25) / 4.8) * 60)) };
+}
+function bestFor(h: Hotel, i: number, L: Lang, sights: Sight[] | undefined) {
+  const f = X[L].forTypes;
+  const tags = h.extras?.tags ?? [];
+  const out = [f[["budget", "value", "lux"][i]!]!];
+  for (const k of ["family", "spa", "beach", "pool", "pets"]) if (tags.includes(k)) out.push(f[k]!);
+  const w = walkMinutes(h, sights);
+  if (w && w.min <= 15) out.push(f["central"]!);
+  return [...new Set(out)].slice(0, 3);
+}
 const countryName = (c: IndexCity, L: Lang) => {
   if (L === "en" || !c.cc) return c.country;
   try {
@@ -288,86 +319,119 @@ const mapLink = (h: Hotel, city: IndexCity) =>
 
 /* ───────────────────────── layout ───────────────────────── */
 
-const LOGO = `<svg width="26" height="22" viewBox="0 0 26 22" aria-hidden="true"><rect x="0" y="10" width="7" height="12" rx="1.5" fill="#1f7a5a"/><rect x="9.5" y="0" width="7" height="22" rx="1.5" fill="#d83b51"/><rect x="19" y="5" width="7" height="17" rx="1.5" fill="#b8860b"/></svg>`;
+const LOGO = `<svg width="28" height="24" viewBox="0 0 28 24" aria-hidden="true"><rect x="0" y="11" width="7.5" height="13" rx="2.2" fill="#1f7a5a"/><rect x="10.25" y="0" width="7.5" height="24" rx="2.2" fill="#d83b51"/><rect x="20.5" y="5.5" width="7.5" height="18.5" rx="2.2" fill="#c9971c"/></svg>`;
 
-const CSS = `:root{--paper:#f7f8fa;--ink:#142d4e;--muted:#46566a;--blue:#164982;--coral:#d83b51;--line:#e2e7ed;--card:#fff;--soft:#eef3f9;--budget:#1f7a5a;--value:#d83b51;--lux:#9a6b00;--shadow:0 12px 34px #142d4e14}
-@media (prefers-color-scheme:dark){:root{--paper:#0e1520;--ink:#e7eef7;--muted:#a9b6c6;--blue:#7fb2ff;--line:#243244;--card:#141d2a;--soft:#1b2636;--shadow:0 12px 34px #0006;--lux:#e0b441}}
-*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-a{color:var(--blue)}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+const CSS = `@font-face{font-family:Fraunces;font-style:normal;font-weight:300 700;font-display:swap;src:url(/fonts/fraunces-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Fraunces;font-style:normal;font-weight:300 700;font-display:swap;src:url(/fonts/fraunces-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:Inter;font-style:normal;font-weight:400 700;font-display:swap;src:url(/fonts/inter-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Inter;font-style:normal;font-weight:400 700;font-display:swap;src:url(/fonts/inter-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+:root{--paper:#faf8f4;--ink:#10213a;--muted:#525d6b;--blue:#13417a;--coral:#d83b51;--line:#e6e1d8;--card:#fff;--soft:#f2eee7;--budget:#1f7a5a;--value:#d83b51;--lux:#9a6b00;--shadow:0 1px 2px #10213a0d,0 14px 40px #10213a12;--serif:Fraunces,"Iowan Old Style",Georgia,serif;--sans:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+@media (prefers-color-scheme:dark){.card.lux .btn,.card.lux .badge span:first-child,.tile.lux:before{color:#10213a}}
+@media (prefers-color-scheme:dark){:root{--paper:#0c121b;--ink:#ecf1f7;--muted:#a8b3c1;--blue:#8db8ff;--line:#233041;--card:#131b27;--soft:#1a2432;--shadow:0 14px 40px #0008;--lux:#e0b441}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0;background:var(--paper);color:var(--ink);font:15.5px/1.62 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:var(--blue)}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
 .wrap{width:min(1180px,calc(100% - 32px));margin:0 auto}
-.top{display:flex;align-items:center;justify-content:space-between;gap:12px;height:64px;border-bottom:1px solid var(--line)}
-.logo{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:22px;letter-spacing:-1px;color:var(--ink);text-decoration:none}.logo em{color:var(--coral);font-style:normal}
-.top nav{display:flex;gap:16px;font-size:13px;align-items:center;min-width:0}
-.find{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin:18px 0 8px}.find label{display:flex;flex-direction:column;gap:4px;font-size:12px;font-weight:600;color:var(--muted);flex:1 1 260px}.find input{font:inherit;font-size:16px;min-height:48px;border:1px solid var(--line);border-radius:10px;padding:0 12px;background:var(--paper);color:var(--ink)}.find .btn{min-height:48px}
-@media (max-width:480px){.top{gap:8px}.top .logo{font-size:19px}.top nav{gap:10px}.top nav>a:first-child{max-width:96px;line-height:1.15}.lang select{max-width:92px;padding:6px 4px}}.top nav a{color:var(--ink);text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
-.lang select{font:inherit;font-size:13px;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:6px 8px;min-height:36px}
-.crumbs{font-size:12px;color:var(--muted);margin:16px 0 0}.crumbs a{color:var(--muted)}
-h1,h2{font-family:Georgia,"Times New Roman",serif;font-weight:400;letter-spacing:-.03em;line-height:1.08}
-h1{font-size:clamp(34px,5vw,56px);margin:8px 0 10px}h1 em{color:var(--coral)}
-h2{font-size:clamp(26px,3.2vw,36px);margin:0 0 14px}
-.lead{max-width:720px;color:var(--muted);font-size:16px;margin:0}
-.eyebrow{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--muted);display:flex;align-items:center;gap:8px}.eyebrow:before{content:"";width:6px;height:6px;border-radius:50%;background:var(--coral)}
-.hero{position:relative;margin:14px 0 0;border-radius:22px;overflow:hidden;min-height:250px;display:flex;align-items:flex-end;background:#142d4e}
-.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0000 20%,#0b1422d9)}
-.hero .in{position:relative;z-index:1;padding:26px 28px;color:#fff;width:100%}.hero .in .eyebrow{color:#e5ecf5}.hero .in .lead{color:#e5ecf5}
-.hero h1{color:#fff}.hero small{position:absolute;right:12px;bottom:8px;z-index:1;font-size:10px;color:#dfe7f1}.hero small a{color:#dfe7f1}
-.noimg{background:linear-gradient(120deg,#164982,#142d4e)}
-.plan{display:flex;flex-wrap:wrap;gap:10px;align-items:end;margin:18px 0 0;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.top{position:sticky;top:0;z-index:40;display:flex;align-items:center;justify-content:space-between;gap:12px;height:66px;border-bottom:1px solid var(--line);background:color-mix(in srgb,var(--paper) 88%,transparent);backdrop-filter:saturate(1.4) blur(12px);-webkit-backdrop-filter:saturate(1.4) blur(12px);margin:0 -16px;padding:0 16px}
+.logo{display:inline-flex;align-items:center;gap:9px;font:600 23px/1 var(--serif);letter-spacing:-.6px;color:var(--ink);text-decoration:none}.logo em{color:var(--coral);font-style:normal}
+.top nav{display:flex;gap:18px;font-size:13.5px;align-items:center;min-width:0}
+.top nav a{color:var(--ink);text-decoration:none;min-height:44px;display:inline-flex;align-items:center}.top nav a:hover{color:var(--coral)}
+.top nav a.cta{border:1px solid var(--line);border-radius:999px;padding:0 14px;min-height:38px;background:var(--card);font-weight:600}
+.lang select{font:inherit;font-size:13px;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:6px 10px;min-height:38px}
+@media (max-width:480px){.top{gap:8px}.top .logo{font-size:20px}.top nav{gap:10px}.top nav>a:first-child{max-width:96px;line-height:1.15}.lang select{max-width:92px;padding:6px 4px}.top nav a.cta{display:none}}
+.find{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px;margin:18px 0 8px;box-shadow:var(--shadow)}.find label{display:flex;flex-direction:column;gap:4px;font-size:12px;font-weight:600;color:var(--muted);flex:1 1 260px}.find input{font:inherit;font-size:16px;min-height:50px;border:1px solid var(--line);border-radius:12px;padding:0 14px;background:var(--paper);color:var(--ink)}.find .btn{min-height:50px}
+.crumbs{font-size:12px;color:var(--muted);margin:18px 0 0}.crumbs a{color:var(--muted)}
+h1,h2,h3.serif{font-family:var(--serif);font-weight:500;letter-spacing:-.025em;line-height:1.06;font-optical-sizing:auto}
+h1{font-size:clamp(36px,5.4vw,62px);margin:8px 0 12px}h1 em{color:var(--coral);font-style:normal}
+h2{font-size:clamp(26px,3.2vw,38px);margin:0 0 14px}
+.lead{max-width:720px;color:var(--muted);font-size:17px;margin:0}
+.eyebrow{font-size:11px;font-weight:600;letter-spacing:2.2px;text-transform:uppercase;color:var(--muted);display:flex;align-items:center;gap:8px;margin:0}.eyebrow:before{content:"";width:6px;height:6px;border-radius:50%;background:var(--coral)}
+.hero{position:relative;margin:16px 0 0;border-radius:26px;overflow:hidden;min-height:clamp(300px,42vw,440px);display:flex;align-items:flex-end;background:#10213a;box-shadow:var(--shadow)}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:kb 18s ease-out both}
+@keyframes kb{from{transform:scale(1.06)}to{transform:scale(1)}}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0000 25%,#08111ecc 100%)}
+.hero .in{position:relative;z-index:1;padding:30px 32px;color:#fff;width:100%}.hero .in .eyebrow{color:#e8eef6}.hero .in .lead{color:#e8eef6}
+.hero h1{color:#fff;text-shadow:0 2px 24px #0006}.hero small{position:absolute;right:14px;bottom:10px;z-index:1;font-size:10px;color:#dfe7f1}.hero small a{color:#dfe7f1}
+.noimg{background:linear-gradient(120deg,#13417a,#10213a)}
+.byline{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin:14px 2px 0;font-size:12.5px;color:var(--muted)}
+.byline .ok{display:inline-flex;align-items:center;gap:6px}.byline .ok:before{content:"✓";display:inline-grid;place-items:center;width:16px;height:16px;border-radius:50%;background:#1f7a5a;color:#fff;font-size:10px;font-weight:700}
+.plan{display:flex;flex-wrap:wrap;gap:10px;align-items:end;margin:18px 0 0;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 16px;box-shadow:var(--shadow)}
 .plan label{display:flex;flex-direction:column;font-size:11px;font-weight:600;color:var(--muted);gap:4px}
-.plan input{font:inherit;border:1px solid var(--line);border-radius:10px;padding:9px 10px;min-height:44px;color:var(--ink);background:var(--paper)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 18px;border-radius:12px;background:var(--blue);color:#fff;text-decoration:none;border:0;font:inherit;font-weight:650;cursor:pointer}
-@media (prefers-color-scheme:dark){.btn{background:#2b6cd1}}
-.btn.coral{background:var(--coral)}.btn.ghost{background:var(--card);color:var(--ink);border:1px solid var(--line)}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin:26px 0 8px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow);border-top:5px solid var(--c)}
+.plan input{font:inherit;border:1px solid var(--line);border-radius:12px;padding:9px 10px;min-height:46px;color:var(--ink);background:var(--paper)}
+.quick{display:flex;flex-wrap:wrap;gap:6px;align-items:center;width:100%;font-size:12px;color:var(--muted)}
+.quick button{font:inherit;font-size:12.5px;border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:999px;padding:6px 12px;min-height:34px;cursor:pointer}.quick button:hover{border-color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 20px;border-radius:12px;background:var(--ink);color:var(--paper);text-decoration:none;border:0;font:inherit;font-weight:600;cursor:pointer;transition:transform .15s ease,filter .15s ease}.btn:hover{filter:brightness(1.12);transform:translateY(-1px)}
+.btn.coral{background:var(--coral);color:#fff}.btn.ghost{background:var(--card);color:var(--ink);border:1px solid var(--line)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin:26px 0 8px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow);transition:transform .25s ease,box-shadow .25s ease;position:relative}
+.card:before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:var(--c);z-index:2}
+.card:hover{transform:translateY(-3px);box-shadow:0 2px 4px #10213a12,0 24px 50px #10213a1f}
 .card.budget{--c:var(--budget)}.card.value{--c:var(--value)}.card.lux{--c:var(--lux)}
-.media{position:relative;aspect-ratio:4/3;background:var(--soft)}
-.media img{width:100%;height:100%;object-fit:cover;display:block;animation:fade .5s ease both}
+.media{position:relative;aspect-ratio:3/2;background:var(--soft);cursor:zoom-in;overflow:hidden}
+.media img{width:100%;height:100%;object-fit:cover;display:block;animation:fade .6s ease both;transition:transform .6s ease}.card:hover .media img{transform:scale(1.03)}
 @keyframes fade{from{opacity:0}to{opacity:1}}
-.badge{position:absolute;left:12px;top:12px;display:flex;gap:6px;flex-wrap:wrap}
-.badge span{font-size:11px;font-weight:750;letter-spacing:.6px;text-transform:uppercase;padding:6px 10px;border-radius:999px;background:var(--c);color:#fff}
+.badge{position:absolute;left:12px;top:14px;display:flex;gap:6px;flex-wrap:wrap;z-index:2}
+.badge span{font-size:10.5px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;padding:6px 10px;border-radius:999px;background:var(--c);color:#fff;box-shadow:0 2px 10px #0003}
 .badge .pick{background:#fff;color:var(--value)}
-.over{position:absolute;left:12px;right:12px;bottom:12px;display:flex;justify-content:space-between;align-items:flex-end}
-.score{background:#164982;color:#fff;font-weight:750;font-size:16px;border-radius:10px 10px 10px 3px;padding:7px 10px;box-shadow:0 4px 14px #0004}
-.pricetag{background:#fffffff2;color:#142d4e;border-radius:12px;padding:6px 12px;font:750 22px/1 system-ui,sans-serif;letter-spacing:-.5px;box-shadow:0 4px 14px #0003}.pricetag small{font-size:12px;font-weight:500;color:#46566a}
-.cityphoto{position:absolute;right:10px;top:12px;z-index:2;font-size:10px;background:#000a;color:#fff;border-radius:6px;padding:3px 6px}
-.nophoto{display:flex;align-items:center;justify-content:center;height:100%;font:400 30px Georgia,serif;color:var(--muted)}
-.body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:10px;flex:1}
-.hname{font:650 20px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:-.4px;margin:0}
+.over{position:absolute;left:12px;right:12px;bottom:12px;display:flex;justify-content:space-between;align-items:flex-end;z-index:2;pointer-events:none}
+.score{background:#13417a;color:#fff;font-weight:700;font-size:16px;border-radius:10px 10px 10px 3px;padding:7px 10px;box-shadow:0 4px 14px #0004}
+.pricetag{background:#fffffff2;color:#10213a;border-radius:12px;padding:7px 12px;font:600 22px/1 var(--serif);letter-spacing:-.3px;box-shadow:0 4px 14px #0003}.pricetag small{font:500 12px var(--sans);color:#525d6b}
+.cityphoto{position:absolute;right:10px;top:14px;z-index:2;font-size:10px;background:#000a;color:#fff;border-radius:6px;padding:3px 6px}
+.nophoto{display:flex;align-items:center;justify-content:center;height:100%;font:400 34px var(--serif);color:var(--muted)}
+.body{padding:18px 20px 20px;display:flex;flex-direction:column;gap:10px;flex:1}
+.hname{font:600 21px/1.2 var(--serif);letter-spacing:-.3px;margin:0}
 .meta{font-size:13px;color:var(--muted);display:flex;flex-wrap:wrap;gap:4px 10px}.stars{color:#b87737;letter-spacing:1px}
 .trust{font-size:12px;color:var(--muted);display:flex;flex-wrap:wrap;gap:4px 12px}.trust b{color:var(--ink)}
+.bestfor{font-size:13px;margin:0;color:var(--ink)}.bestfor b{font-size:10.5px;letter-spacing:.8px;text-transform:uppercase;color:var(--muted);margin-right:6px}
 .pc{list-style:none;padding:0;margin:0;display:grid;gap:6px;font-size:13.5px}
 .pc li{padding-left:22px;position:relative}.pc li:before{position:absolute;left:0;top:0;font-weight:800}
 .pc .pro:before{content:"+";color:var(--budget)}.pc .con:before{content:"–";color:var(--coral)}
-.pc small{display:block;color:var(--muted);font-size:11px;letter-spacing:.3px;text-transform:uppercase;margin-bottom:2px}
+.pc small{display:block;color:var(--muted);font-size:10.5px;letter-spacing:.8px;text-transform:uppercase;margin-bottom:2px}
 .chips{display:flex;flex-wrap:wrap;gap:6px;padding:0;margin:0;list-style:none}.chips li{font-size:12px;background:var(--soft);border-radius:999px;padding:4px 10px;color:var(--ink)}
 .price{display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid var(--line);padding-top:12px;margin-top:auto;font-size:12px;color:var(--muted)}
-.card .btn{width:100%;background:var(--c)}
+.card .btn{width:100%;background:var(--c);color:#fff}
 .cmp{display:flex;flex-wrap:wrap;gap:6px 10px;font-size:12.5px}.cmp span{color:var(--muted)}
 details{border-top:1px solid var(--line);padding-top:8px;font-size:13px}summary{cursor:pointer;font-weight:600;min-height:32px}
 details ul{padding-left:18px;color:var(--muted);margin:6px 0 0}
 .note{font-size:12px;color:var(--muted);margin:6px 0 0}
-section{margin:44px 0}
-#map{height:380px;border-radius:18px;border:1px solid var(--line);background:var(--soft)}
+section{margin:52px 0}
+.sharebar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:18px 0 0;font-size:13px;color:var(--muted)}
+.sharebar a,.sharebar button{font:inherit;font-size:13px;display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:7px 14px;min-height:38px;text-decoration:none;cursor:pointer}
+.areas{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.area{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;border-left:4px solid var(--c)}.area h3{font:600 19px/1.2 var(--serif);margin:4px 0 6px}.area p{margin:0;font-size:13.5px;color:var(--muted)}
+.area.budget{--c:var(--budget)}.area.value{--c:var(--value)}.area.lux{--c:var(--lux)}
+.sources{font-size:12.5px;color:var(--muted);border:1px dashed var(--line);border-radius:14px;padding:14px 16px}
+.forhotels{background:var(--soft);border-radius:18px;padding:18px 20px}.forhotels code{display:block;white-space:pre-wrap;word-break:break-all;font-size:11.5px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px;margin:8px 0 14px;color:var(--ink)}
+#map{height:400px;border-radius:20px;border:1px solid var(--line);background:var(--soft)}
 .legend{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--muted);margin-top:8px}.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:-1px}
-table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:14px}
-th,td{padding:11px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{background:var(--soft);font-size:12px;letter-spacing:.3px}
-.tablewrap{overflow-x:auto}
-.faq dt{font-weight:700;margin:16px 0 4px}.faq dd{margin:0;color:var(--muted)}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;font-size:14px}
+th,td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{background:var(--soft);font-size:11.5px;letter-spacing:.6px;text-transform:uppercase}
+.tablewrap{overflow-x:auto;border-radius:16px}
+.faq dt{font-weight:600;margin:18px 0 4px;font-family:var(--serif);font-size:18px}.faq dd{margin:0;color:var(--muted)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:8px 18px;padding:0;margin:0;list-style:none}
-.grid a{display:flex;justify-content:space-between;gap:8px;padding:9px 0;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}.grid a span{color:var(--muted);font-size:13px}
-.countries h2{font:600 15px/1.3 system-ui,sans-serif;margin:22px 0 6px;letter-spacing:0}
-.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px;margin-top:20px}
-.tile{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;text-decoration:none;color:var(--ink);border-top:4px solid var(--c)}
+.grid a{display:flex;justify-content:space-between;gap:8px;padding:10px 0;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}.grid a:hover{color:var(--coral)}.grid a span{color:var(--muted);font-size:13px}
+.countries h2{font:600 15px/1.3 var(--sans);margin:22px 0 6px;letter-spacing:0}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px;margin-top:20px}
+.tile{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;text-decoration:none;color:var(--ink);position:relative;box-shadow:var(--shadow);transition:transform .25s ease}.tile:hover{transform:translateY(-3px)}
+.tile:before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:var(--c)}
 .tile.budget{--c:var(--budget)}.tile.value{--c:var(--value)}.tile.lux{--c:var(--lux)}
-.tile img{width:100%;aspect-ratio:16/10;object-fit:cover;background:var(--soft)}.tile div{padding:12px 14px;font-size:13px;color:var(--muted)}.tile strong{display:block;color:var(--ink);font-size:15px;margin-bottom:2px}
-footer{border-top:1px solid var(--line);margin-top:56px;padding:26px 0 40px;font-size:13px;color:var(--muted);display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between}
-footer a{color:var(--muted)}
+.tile img{width:100%;aspect-ratio:16/10;object-fit:cover;background:var(--soft)}.tile div{padding:13px 15px;font-size:13px;color:var(--muted)}.tile strong{display:block;color:var(--ink);font:600 17px/1.25 var(--serif);margin-bottom:3px}
+.prose{max-width:760px}.prose h2{font-size:28px;margin:34px 0 10px}.prose p,.prose li{color:var(--ink);font-size:16px}.prose .muted{color:var(--muted)}
+.pillars{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:24px 0}.pillar{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:var(--shadow)}.pillar b{display:block;font:600 30px/1 var(--serif);color:var(--coral);margin-bottom:6px}.pillar span{font-size:14px;color:var(--muted)}
+footer{border-top:1px solid var(--line);margin-top:64px;padding:34px 0 44px;font-size:13px;color:var(--muted)}
+footer .cols{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:24px}footer h3{font:600 12px/1 var(--sans);letter-spacing:1.2px;text-transform:uppercase;color:var(--ink);margin:4px 0 12px}footer ul{list-style:none;padding:0;margin:0;display:grid;gap:7px}
+footer a{color:var(--muted);text-decoration:none}footer a:hover{color:var(--coral)}footer .fine{margin-top:26px;padding-top:16px;border-top:1px solid var(--line);font-size:12px;display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between}
+@media (max-width:760px){footer .cols{grid-template-columns:1fr 1fr}footer .cols>div:first-child{grid-column:1/-1}.areas{grid-template-columns:1fr}}
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .7s ease,transform .7s ease}.reveal.in{opacity:1;transform:none}
+.lb{position:fixed;inset:0;z-index:100;background:#05090fe6;display:flex;align-items:center;justify-content:center;padding:20px;cursor:zoom-out}.lb img{max-width:100%;max-height:100%;border-radius:12px;box-shadow:0 20px 60px #000}
 .sticky{display:none}
 @media (max-width:900px){.cards{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;padding-bottom:6px;margin-right:-16px;scrollbar-width:none}.cards::-webkit-scrollbar{display:none}.card{flex:0 0 86%;scroll-snap-align:start}.top nav a.hide-sm{display:none}
-.sticky{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:50;gap:8px}.sticky a{flex:1;min-height:48px;font-size:14px;border-radius:14px;box-shadow:0 8px 24px #0004}}
-@media (prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}`;
+.sticky{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:50;gap:8px}.sticky a{flex:1;min-height:50px;font-size:14px;border-radius:14px;box-shadow:0 8px 24px #0004}.hero .in{padding:22px 20px}}
+@media print{.top,.sticky,.sharebar,footer,.plan{display:none!important}body{background:#fff;color:#000}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important;transition:none!important}.reveal{opacity:1;transform:none}}`;
+
+const GLOBAL_JS = `(function(){var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'}):null;document.querySelectorAll('main>section,.tiles,.areas').forEach(function(el){if(io){el.classList.add('reveal');io.observe(el)}});
+document.addEventListener('click',function(ev){var m=ev.target.closest&&ev.target.closest('.media img');if(m){ev.preventDefault();var d=document.createElement('div');d.className='lb';d.setAttribute('role','dialog');d.setAttribute('aria-label',m.alt||'Photo');var im=new Image();im.src=m.currentSrc||m.src;im.alt=m.alt||'';d.appendChild(im);d.addEventListener('click',function(){d.remove()});document.addEventListener('keydown',function k(e){if(e.key==='Escape'){d.remove();document.removeEventListener('keydown',k)}});document.body.appendChild(d);return}
+var c=ev.target.closest&&ev.target.closest('[data-copy]');if(c){ev.preventDefault();var u=c.getAttribute('data-copy');(navigator.share&&matchMedia('(pointer:coarse)').matches?navigator.share({url:u,title:document.title}).catch(function(){}):navigator.clipboard.writeText(u).then(function(){c.textContent=c.getAttribute('data-done')}))}
+var q=ev.target.closest&&ev.target.closest('[data-quick]');if(q){ev.preventDefault();var f=q.closest('form'),n=+q.getAttribute('data-quick'),d0=new Date(),a,b;if(n<0){var add=(5-d0.getDay()+7)%7+(n===-2?7:0);a=new Date(d0.getTime()+add*864e5);b=new Date(a.getTime()+2*864e5)}else{a=new Date(d0.getTime()+n*864e5);b=new Date(a.getTime()+2*864e5)}var iso=function(x){return x.toISOString().slice(0,10)};f.querySelector('[name=checkin]').value=iso(a);f.querySelector('[name=checkout]').value=iso(b)}})})();`;
 
 function page(o: {
   L: Lang;
@@ -400,15 +464,19 @@ function page(o: {
 ${o.noindex ? '<meta name="robots" content="noindex,follow">' : `<link rel="canonical" href="${esc(url)}"><meta name="robots" content="index,follow,max-image-preview:large">`}${alt}
 <meta property="og:site_name" content="Top3Hotels"><meta property="og:type" content="website"><meta property="og:url" content="${esc(url)}"><meta property="og:title" content="${esc(o.title)}"><meta property="og:description" content="${esc(o.description)}"><meta property="og:image" content="${esc(image)}"><meta property="og:locale" content="${t.htmlLang}">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(o.title)}"><meta name="twitter:description" content="${esc(o.description)}"><meta name="twitter:image" content="${esc(image)}">
-<meta name="theme-color" content="#f7f8fa" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0e1520" media="(prefers-color-scheme: dark)"><meta name="color-scheme" content="light dark"><link rel="icon" href="/favicon.ico">
+<meta name="theme-color" content="#f7f8fa" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0e1520" media="(prefers-color-scheme: dark)"><meta name="color-scheme" content="light dark"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="preload" href="/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <style>${CSS}</style>
 ${(o.ld ?? []).map((x) => `<script type="application/ld+json">${json(x)}</script>`).join("")}
 <script>window.t3track=function(e,p){try{(window.dataLayer=window.dataLayer||[]).push(Object.assign({event:e},p||{}));if(window.gtag)gtag('event',e,p||{});if(window.plausible)plausible(e,{props:p||{}})}catch(_){}};document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('[data-t]');if(a)t3track(a.dataset.t,{city:a.dataset.city,category:a.dataset.cat,provider:a.dataset.p})});</script>
 <script data-noptimize="1" data-cfasync="false" data-no-defer="1" data-cmp-ab="2">(function(){function tp(){var s=document.createElement("script");s.async=1;s.setAttribute("data-cmp-ab","2");s.src="https://tp-em.com/NTc2OTIx.js?t=576921";document.head.appendChild(s);}function go(){(window.requestIdleCallback||function(f){setTimeout(f,1500)})(tp);}if(document.readyState==="complete")go();else addEventListener("load",go);})();</script></head><body><div class="wrap">
-<header class="top"><a class="logo" href="${P(o.L, "/")}">${LOGO}top3hotels<em>.</em></a><nav aria-label="Main"><a href="${P(o.L, "/destinations")}">${t.allDest}</a><a class="hide-sm" href="${P(o.L, "/lists")}">${t.lists}</a><a class="hide-sm" href="/#how">${t.how}</a>${langSel}</nav></header>
+<header class="top"><a class="logo" href="${P(o.L, "/")}">${LOGO}<span>top3hotels<em>.</em></span></a><nav aria-label="Main"><a href="${P(o.L, "/destinations")}">${t.allDest}</a><a class="hide-sm" href="${P(o.L, "/lists")}">${t.lists}</a><a class="hide-sm" href="/how-we-choose">${t.how}</a><a class="cta" href="/partners">${X[o.L].forHotels}</a>${langSel}</nav></header>
 <main>${o.body}</main>
-<footer><span><a class="logo" href="${P(o.L, "/")}" style="font-size:18px">${LOGO}top3hotels<em>.</em></a> ${t.footer}</span><span><a href="${P(o.L, "/destinations")}">${t.allDest}</a> · <a href="${P(o.L, "/lists")}">${t.lists}</a> · <a href="${P(o.L, "/from/billund")}">Billund</a> · <a href="${P(o.L, "/from/aalborg")}">Aalborg</a> · <a href="${P(o.L, "/from/aarhus")}">Aarhus</a> · <a href="/sitemap.xml">Sitemap</a></span><span>${t.disclaimer}</span></footer>
-</div>${o.scripts ?? ""}</body></html>`;
+<footer><div class="cols"><div><a class="logo" href="${P(o.L, "/")}" style="font-size:20px">${LOGO}<span>top3hotels<em>.</em></span></a><p style="max-width:340px;margin:12px 0 0">${t.footer} ${X[o.L].independent} · ${X[o.L].noPaid}.</p></div>
+<div><h3>${X[o.L].explore}</h3><ul><li><a href="${P(o.L, "/destinations")}">${t.allDest}</a></li><li><a href="${P(o.L, "/lists")}">${t.lists}</a></li><li><a href="${P(o.L, "/from/billund")}">✈ Billund</a></li><li><a href="${P(o.L, "/from/aalborg")}">✈ Aalborg</a></li><li><a href="${P(o.L, "/from/aarhus")}">✈ Aarhus</a></li></ul></div>
+<div><h3>${X[o.L].company}</h3><ul><li><a href="/about">${X[o.L].about}</a></li><li><a href="/how-we-choose">${t.how}</a></li><li><a href="/partners">${X[o.L].forHotels}</a></li><li><a href="/contact">${X[o.L].contact}</a></li></ul></div>
+<div><h3>${X[o.L].legal}</h3><ul><li><a href="/privacy">${X[o.L].privacy}</a></li><li><a href="/cookies">${X[o.L].cookies}</a></li><li><a href="/terms">${X[o.L].terms}</a></li><li><a href="/imprint">${X[o.L].imprint}</a></li><li><a href="/sitemap.xml">Sitemap</a></li></ul></div></div>
+<div class="fine"><span>© 2026 Top3Hotels · ${BRAND.entity} (${BRAND.place})</span><span>${t.disclaimer}</span></div></footer>
+</div>${o.scripts ?? ""}<script>${GLOBAL_JS}</script></body></html>`;
 }
 
 const html = (body: string, status = 200, cache = "public, max-age=600, s-maxage=86400") =>
@@ -443,6 +511,7 @@ function card(
 <div class="over">${b.score ? `<span class="score" title="Booking.com">${b.score.toFixed(1)}</span>` : "<span></span>"}<span class="pricetag">${money(o.nightly)}<small> ${esc(t.perNight)}</small></span></div></div>
 <div class="body"><h2 class="hname">${esc(h.name)}</h2>
 <div class="meta">${b.stars ? `<span class="stars" aria-label="${b.stars} stars">${"★".repeat(b.stars)}</span>` : ""}<span>${esc(h.area ?? city.city)}</span>${walk ? `<span>${esc(walk)}</span>` : ""}</div>
+<p class="bestfor"><b>${esc(X[L].bestFor)}</b>${esc(bestFor(h, i, L, sights).join(" · "))}</p>
 <div class="trust"><span><b>${fmtInt(b.count)}</b> Booking.com ${esc(t.reviews)}</span>${ex.loc ? `<span>${esc(t.location)} <b>${ex.loc}</b></span>` : ""}<span>${esc(t.checked(daysSince(b.checked)))}</span></div>
 ${ex.pros?.length ? `<ul class="pc"><li class="pro"><small>${esc(t.guestsSay)}</small>${esc(ex.pros[0])}</li>${ex.cons?.[0] ? `<li class="con">${esc(ex.cons[0])}</li>` : ""}</ul>` : `<p style="margin:0;font-size:14px">${esc(h.evidence?.shortReason ?? h.reason ?? "")}</p>`}
 ${tags.length ? `<ul class="chips">${tags.map((x) => `<li>${esc(t.tags[x] ?? x)}</li>`).join("")}</ul>` : ""}
@@ -501,6 +570,15 @@ async function cityPage(city: IndexCity, L: Lang) {
     [t.faq.where(city.city), t.faq.whereA(areas || city.city)],
     [t.faq.live, t.faq.liveA(dates, checked)],
   ];
+  const xt = X[L];
+  const updated = fmtDate(SNAPSHOT_DATE, L);
+  const areaBlock = `<section aria-labelledby="where"><h2 id="where">${esc(xt.whereStay(city.city))}</h2><p class="lead" style="margin-bottom:18px">${esc(new Set(hs.map((h) => h.area)).size === 1 && hs[0]!.area ? xt.whereSame(hs[0]!.area) : xt.whereLead)}</p><div class="areas">${hs
+    .map((h, i) => {
+      const w = walkMinutes(h, sights);
+      const wt = walkText(h, sights, L);
+      return `<div class="area ${catKey(h)}"><p class="eyebrow">${esc(label(h, L))}</p><h3>${esc(h.area || city.city)}</h3><p><a href="#${catKey(h)}">${esc(h.name)}</a>${wt ? ` · ${esc(wt)}` : ""}</p><p style="margin-top:6px">${esc(xt.bestFor)}: ${esc(bestFor(h, i, L, sights).join(", "))}${w ? "" : ""}</p></div>`;
+    })
+    .join("")}</div></section>`;
   const near = city.near.map((s) => bySlug.get(s)).filter(Boolean) as IndexCity[];
   const same = (byCountry.get(city.cslug) ?? []).filter((c) => c.slug !== city.slug).slice(0, 24);
   const path = `/${city.slug}`;
@@ -524,6 +602,8 @@ async function cityPage(city: IndexCity, L: Lang) {
       "@context": "https://schema.org",
       "@type": "ItemList",
       name: t.h1(city.city),
+      dateModified: SNAPSHOT_DATE,
+      author: { "@type": "Organization", name: "Top3Hotels", url: SITE },
       numberOfItems: 3,
       itemListElement: hs.map((h, i) => ({
         "@type": "ListItem",
@@ -570,15 +650,20 @@ async function cityPage(city: IndexCity, L: Lang) {
   const body = `<p class="crumbs"><a href="${P(L, "/")}">${esc(t.home)}</a> › <a href="${P(L, `/country/${city.cslug}`)}">${esc(cname)}</a> › ${esc(city.city)}</p>
 <div class="hero${hero?.img ? "" : " noimg"}">${hero?.img ? `<img src="/api/img/${esc(city.id)}/big" srcset="/api/img/${esc(city.id)}/small 500w, /api/img/${esc(city.id)}/mid 960w, /api/img/${esc(city.id)}/big 1280w" sizes="(max-width: 960px) 100vw, 1180px" alt="${esc(city.city)}" fetchpriority="high" onerror="this.onerror=null;this.src='/api/img/${esc(city.id)}/orig'">` : ""}
 <div class="in"><p class="eyebrow">${esc(cname)} · 3 · ${esc(t.ourPick)}</p><h1>${esc(t.h1(city.city))}<em>.</em></h1><p class="lead">${esc(t.lead(sample))}</p></div>${hero?.page ? `<small>${esc(t.photo)}: <a href="${esc(hero.page)}" rel="nofollow noopener" target="_blank">Wikimedia Commons</a></small>` : ""}</div>
-<form class="plan" action="/" method="get"><input type="hidden" name="city" value="${esc(city.slug)}"><label>${esc(t.checkIn)}<input type="date" name="checkin"></label><label>${esc(t.checkOut)}<input type="date" name="checkout"></label><button class="btn" type="submit" data-t="dates_submit" data-city="${esc(city.slug)}">${esc(t.seeDates)}</button></form>
+<p class="byline"><span class="ok">${esc(xt.reviewed(updated))}</span><span class="ok">${esc(xt.independent)}</span><span class="ok">${esc(xt.noPaid)}</span></p>
+<form class="plan" action="/" method="get"><input type="hidden" name="city" value="${esc(city.slug)}"><label>${esc(t.checkIn)}<input type="date" name="checkin"></label><label>${esc(t.checkOut)}<input type="date" name="checkout"></label><button class="btn" type="submit" data-t="dates_submit" data-city="${esc(city.slug)}">${esc(t.seeDates)}</button><div class="quick"><span>${esc(xt.quick)}:</span><button type="button" data-quick="-1">${esc(xt.thisWeekend)}</button><button type="button" data-quick="-2">${esc(xt.nextWeekend)}</button><button type="button" data-quick="30">${esc(xt.inAMonth)}</button></div></form>
 <div class="cards">${hs.map((h, i) => card(h, city, i, L, sights, hero?.img ? `/api/img/${city.id}/big` : undefined)).join("")}</div>
 <p class="note">${esc(t.refRate)}: ${esc(dates)}, 2 adults, 1 room · Booking.com · ${esc(checked)}.</p>
+<div class="sharebar"><span>${esc(xt.share)}:</span><a href="https://wa.me/?text=${encodeURIComponent(t.h1(city.city) + " " + SITE + P(L, path))}" target="_blank" rel="noopener" data-t="share" data-p="whatsapp">WhatsApp</a><a href="https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(SITE + P(L, path))}" target="_blank" rel="noopener" data-t="share" data-p="facebook">Facebook</a><a href="https://x.com/intent/post?url=${encodeURIComponent(SITE + P(L, path))}&amp;text=${encodeURIComponent(t.h1(city.city))}" target="_blank" rel="noopener" data-t="share" data-p="x">X</a><button type="button" data-copy="${esc(SITE + P(L, path))}" data-done="${esc(xt.copied)}">${esc(xt.copyLink)}</button><a href="mailto:?subject=${encodeURIComponent(t.h1(city.city))}&amp;body=${encodeURIComponent(hs.map((h) => `${label(h, L)}: ${h.name} (${h.booking?.score?.toFixed(1) ?? "–"}/10, ${money(h.offer?.nightly)} ${t.perNight})`).join("\n") + "\n\n" + SITE + P(L, path))}" data-t="share" data-p="email">✉ ${esc(xt.emailMe)}</a></div>
+${areaBlock}
 <section aria-labelledby="maph"><h2 id="maph">${esc(t.map)}</h2><div id="map" role="img" aria-label="${esc(t.mapHint)}"></div><div class="legend"><span><i style="background:#1f7a5a"></i>${esc(t.cat.Budget)}</span><span><i style="background:#d83b51"></i>${esc(t.cat["Best Value"])}</span><span><i style="background:#b8860b"></i>${esc(label(lux, L))}</span>${sights?.length ? `<span><i style="background:#46566a"></i>${esc(sights.map((s) => s.name).join(" · "))}</span>` : ""}</div></section>
 <section aria-labelledby="cmp"><h2 id="cmp">${esc(t.compared(city.city))}</h2><div class="tablewrap"><table><thead><tr>${t.cols.map((c) => `<th>${esc(c)}</th>`).join("")}</tr></thead><tbody>
 ${hs.map((h) => `<tr><td>${esc(label(h, L))}</td><td>${esc(h.name)}</td><td>${esc(h.area ?? "")}</td><td>${h.booking?.stars ?? "–"}</td><td>${h.booking?.score?.toFixed(1) ?? "–"} (${fmtInt(h.booking?.count)})</td><td>${money(h.offer?.nightly)}</td></tr>`).join("")}
 </tbody></table></div></section>
 <section aria-labelledby="faq"><h2 id="faq">${esc(t.faqTitle(city.city))}</h2><dl class="faq">${faq.map(([q, a]) => `<dt>${esc(q)}</dt><dd>${esc(a)}</dd>`).join("")}</dl></section>
-<section aria-labelledby="how"><h2 id="how">${esc(t.howTitle)}</h2><p class="lead">${esc(t.howText)}</p></section>
+<section aria-labelledby="how"><h2 id="how">${esc(t.howTitle)}</h2><p class="lead">${esc(t.howText)} <a href="/how-we-choose">${esc(t.how)} →</a></p></section>
+<section aria-labelledby="src"><h2 id="src">${esc(xt.sources)}</h2><p class="sources">${esc(xt.sourcesText)} ${esc(t.checked(daysSince(budget.booking?.checked)))}.</p>
+<div class="forhotels"><h3 class="serif" style="font-size:22px;margin:0 0 6px">${esc(xt.badgeQ)}</h3><p style="margin:0;font-size:14px;color:var(--muted)">${esc(xt.badgeHow)}</p>${hs.map((h) => `<p style="margin:12px 0 0;font-weight:600">${esc(h.name)}</p><code>${esc(`<a href="${SITE}/${city.slug}" target="_blank" rel="noopener" title="Top3Hotels ${label(h, "en")} pick in ${city.city}"><img src="${SITE}/badge/${city.slug}/${catKey(h)}.svg" width="180" height="60" alt="Top 3 ${label(h, "en")} pick in ${city.city} 2026 · Top3Hotels"></a>`)}</code>`).join("")}<p style="margin:0;font-size:13px"><a href="/partners">${esc(xt.forHotels)} →</a></p></div></section>
 ${near.length ? `<section aria-labelledby="near"><h2 id="near">${esc(t.near(city.city))}</h2><ul class="grid">${near.map((c) => `<li><a href="${P(L, "/" + c.slug)}">${esc(c.city)} <span>${esc(countryName(c, L))}</span></a></li>`).join("")}</ul></section>` : ""}
 ${same.length ? `<section aria-labelledby="more"><h2 id="more">${esc(t.moreIn(cname))}</h2><ul class="grid">${same.map((c) => `<li><a href="${P(L, "/" + c.slug)}">${esc(c.city)}</a></li>`).join("")}</ul><p class="note"><a href="${P(L, `/country/${city.cslug}`)}">${esc(t.allIn(cname))}</a></p></section>` : ""}
 <div class="sticky">${bookingLink(value) ? `<a class="btn coral" href="${esc(bookingLink(value)!)}" rel="sponsored nofollow noopener" target="_blank" data-t="check_availability" data-city="${esc(city.slug)}" data-cat="value" data-p="booking-sticky">★ ${esc(t.checkPrice)}</a>` : ""}</div>`;
@@ -767,6 +852,27 @@ const EVENTS: { slug: string; city: string; name: string; when: string }[] = [
     name: "Salzburg Festival",
     when: "late July – August",
   },
+  { slug: "legoland-billund", city: "billund", name: "LEGOLAND season", when: "April – October" },
+  {
+    slug: "tivoli-christmas",
+    city: "copenhagen",
+    name: "Christmas at Tivoli",
+    when: "mid-November – December",
+  },
+  {
+    slug: "aarhus-festuge",
+    city: "aarhus",
+    name: "Aarhus Festuge",
+    when: "late August – early September",
+  },
+  { slug: "aalborg-carnival", city: "aalborg", name: "Aalborg Carnival", when: "late May" },
+  {
+    slug: "northern-lights-tromso",
+    city: "tromso",
+    name: "Northern lights season",
+    when: "October – March",
+  },
+  { slug: "ski-salen", city: "salen", name: "Ski season in Sälen", when: "December – April" },
 ];
 
 async function themeRows(theme: Theme) {
@@ -868,6 +974,212 @@ function notFoundPage(path: string, L: Lang) {
     noindex: true,
     body: `<h1 style="margin-top:48px">${esc(t.notFound)}<em>.</em></h1><p style="display:flex;gap:10px;flex-wrap:wrap;margin-top:22px"><a class="btn" href="/">${esc(t.search)}</a><a class="btn ghost" href="${P(L, "/destinations")}">${esc(t.allDest)}</a></p>`,
   });
+}
+
+/* ───────────────────────── company, trust & legal pages (English) ───────────────────────── */
+
+async function stats() {
+  const { index, byCountry } = await data();
+  return {
+    cities: index.length,
+    hotels: index.length * 3,
+    countries: byCountry.size,
+    langs: LANGS.length,
+  };
+}
+const pillars = (n: Awaited<ReturnType<typeof stats>>) =>
+  `<div class="pillars"><div class="pillar"><b>${n.cities.toLocaleString("en-US")}</b><span>destinations, three hotels each</span></div><div class="pillar"><b>${n.hotels.toLocaleString("en-US")}</b><span>picks — Budget, Best Value, Luxury — chosen by public rules</span></div><div class="pillar"><b>${n.countries}</b><span>countries</span></div><div class="pillar"><b>${n.langs}</b><span>languages: EN · ES · DE · FR · IT · PT · DA</span></div></div>`;
+const mail = (subject: string, text = BRAND.email) =>
+  `<a href="mailto:${BRAND.email}?subject=${encodeURIComponent(subject)}">${esc(text)}</a>`;
+const crumbsEn = (name: string) => `<p class="crumbs"><a href="/">Home</a> › ${esc(name)}</p>`;
+
+async function aboutPage() {
+  const n = await stats();
+  const body = `${crumbsEn("About us")}<h1>The best hotel. The right price. In 1 second<em>.</em></h1>
+<p class="lead">Top3Hotels replaces endless hotel lists with three clear choices per city: one Budget, one Best Value and one Luxury hotel. Every pick shows where its data comes from and when we checked it.</p>
+${pillars(n)}
+<div class="prose">
+<h2>Why we exist</h2><p>Booking a hotel should not take an evening. Big booking sites show hundreds of options, sponsored placements and filters. We do the shortlisting for you, with the same rules in every city, so you can decide in seconds and book with confidence.</p>
+<h2>What makes us different</h2><ul><li><b>Three picks, not three hundred.</b> One per budget level, always in the same order.</li><li><b>No paid rankings.</b> A hotel cannot pay to be included, moved up or kept in a list.</li><li><b>Sourced and dated.</b> Guest scores, review counts and reference prices come from Booking.com and show the date we checked them.</li><li><b>Useful context.</b> Walking time to the best-known sights, what guests praise and what they criticise, and who each hotel suits best.</li></ul>
+<h2>Who is behind Top3Hotels</h2><p>Top3Hotels is an independent project of ${esc(BRAND.entity)} (${esc(BRAND.place)}), founded by ${esc(BRAND.founder)}, a growth and travel-tech entrepreneur based between Denmark and Spain. The editorial rules are public on <a href="/how-we-choose">How we choose</a>.</p>
+<h2>How we make money</h2><p>When you book through some of our links we may earn a commission from the booking site, at no extra cost to you. Commissions never influence which hotels we pick.</p>
+<p><a class="btn" href="/how-we-choose">How we choose</a> <a class="btn ghost" href="/partners">For hotels &amp; partners</a></p></div>`;
+  return page({
+    L: "en",
+    title: "About Top3Hotels — the best hotel in every city, picked in 1 second",
+    description:
+      "Who we are, why we show only three hotels per city, and how Top3Hotels stays independent.",
+    path: "/about",
+    body,
+    ld: [orgLd()],
+  });
+}
+
+async function methodPage() {
+  const body = `${crumbsEn("How we choose")}<h1>How we choose the three<em>.</em></h1>
+<p class="lead">The same transparent rules in every city. No hotel can pay to be included.</p>
+<div class="prose">
+<h2>1. The sample</h2><p>For each destination we take the hotels Booking.com returns for the same reference stay: two adults, one room, two mid-week nights in November 2026. For major destinations we use up to 40 hotels closest to the centre, so every pick is well located.</p>
+<h2>2. Eligibility</h2><p>A hotel needs a real track record: at least 15 guest reviews and a guest score of 7.0 or more (8.0 for large samples). When a city has enough proper hotels, private apartments are left out.</p>
+<h2>3. The three picks</h2><ul><li><b>Budget</b> — the lowest eligible reference price.</li><li><b>Best Value</b> — the strongest review-confidence score at or near the sample's median price. Review confidence weighs the score by the number of reviews, so a 9.4 from 4,000 guests beats a 9.8 from 12.</li><li><b>Luxury</b> — the best-reviewed five-star hotel. If no five-star qualifies, a four-star rated 8.5+ is shown and clearly labelled as an upscale alternative.</li></ul>
+<h2>4. What we show for each hotel</h2><p>Guest score and review count, reference price, star classification, location score, what guests praise and criticise, facilities, walking time to the best-known sights (straight-line estimate) and who the hotel suits best.</p>
+<h2>5. Freshness and corrections</h2><p>Every page shows when prices were checked. Prices are reference rates, not live quotes; the booking link always shows the current price for your dates. Spotted something wrong? ${mail("Correction request")}. We aim to review corrections within a few working days.</p>
+<h2>6. Independence</h2><p>Some links earn us a commission. That never changes the selection, the order or the text. Hotels cannot buy placement, badges or reviews.</p>
+<h2>Sources</h2><p class="muted">Booking.com (scores, reviews, prices, hotel photos) · Wikimedia Commons (city photos) · Wikipedia (sights) · OpenStreetMap / OpenFreeMap (maps).</p></div>`;
+  return page({
+    L: "en",
+    title: "How we choose the three hotels — Top3Hotels methodology",
+    description:
+      "The transparent rules behind every Budget, Best Value and Luxury pick on Top3Hotels.",
+    path: "/how-we-choose",
+    body,
+  });
+}
+
+async function partnersPage() {
+  const n = await stats();
+  const body = `${crumbsEn("For hotels & partners")}<h1>Work with Top3Hotels<em>.</em></h1>
+<p class="lead">We help travellers choose in one second. Hotels, destinations and travel brands work with us on content that travellers trust, because our picks can't be bought.</p>
+${pillars(n)}
+<div class="prose">
+<h2>For selected hotels</h2><ul><li><b>The official Top 3 badge</b>, free, for your website and social channels. Find your code at the bottom of your city page.</li><li><b>Your hotel, correctly presented.</b> Send us better photos, facility updates or corrections.</li><li><b>On request:</b> a “Top 3 pick 2026” certificate for your reception and press materials.</li></ul>
+<h2>For destinations, airports and airlines</h2><ul><li>Route pages like <a href="/from/billund">Direct flights from Billund</a>, <a href="/from/aalborg">Aalborg</a> and <a href="/from/aarhus">Aarhus</a>: the three best hotels in every destination you fly to.</li><li>Event and season guides (Christmas markets, LEGOLAND season, festivals) in seven languages.</li></ul>
+<h2>For travel brands and creators</h2><ul><li>Co-branded city guides, newsletters and social content built on our shortlists.</li><li>On request: embeddable “3 best hotels” blocks for your city or event page.</li></ul>
+<h2>Our principles</h2><p>Selection is editorial and rule-based (<a href="/how-we-choose">see how we choose</a>). Partnerships never change which hotels appear or their order. Sponsored content is always labelled.</p>
+<p><a class="btn coral" href="mailto:${BRAND.email}?subject=${encodeURIComponent("Partnership with Top3Hotels")}">Contact partnerships</a> <a class="btn ghost" href="/top3hotels-media-kit.pdf" download>Download media kit (PDF)</a> <a class="btn ghost" href="/partners/media-kit">View media kit</a></p></div>`;
+  return page({
+    L: "en",
+    title: "For hotels & partners — Top3Hotels",
+    description:
+      "Badges for selected hotels, destination and route guides, co-branded content. Independent picks that travellers trust.",
+    path: "/partners",
+    body,
+    ld: [orgLd()],
+  });
+}
+
+async function mediaKitPage() {
+  const n = await stats();
+  const body = `<p class="eyebrow" style="margin-top:28px">Media kit · ${fmtDate(SNAPSHOT_DATE, "en")}</p><h1>Top3Hotels<em>.</em></h1>
+<p class="lead">The best hotel in every city, picked in 1 second. One Budget, one Best Value and one Luxury hotel per destination, with sourced scores and reference prices.</p>
+${pillars(n)}
+<div class="prose"><h2>The product</h2><ul><li>${n.cities.toLocaleString("en-US")} destination pages in ${n.langs} languages, each with three hotels, map, walking times to sights and guest feedback.</li><li>Country pages, themed lists (beach, pool, pets, family, spa, budget, luxury) and event guides.</li><li>Route pages for direct flights from Billund, Aalborg and Aarhus.</li></ul>
+<h2>Why travellers trust it</h2><ul><li>Rule-based, public methodology. No paid rankings.</li><li>Every number shows its source and the date it was checked.</li><li>Fast and accessible: Lighthouse 100 for accessibility, best practices and SEO.</li></ul>
+<h2>Partnership formats</h2><ul><li>Top 3 badge for selected hotels (free); certificate on request.</li><li>Destination, airport and airline route guides.</li><li>Co-branded city and event content, newsletters, social.</li></ul>
+<h2>Company</h2><p>${esc(BRAND.entity)} · ${esc(BRAND.place)} · Founder: ${esc(BRAND.founder)} · ${mail("Top3Hotels media kit")} · www.top3hotels.com</p></div>`;
+  return page({
+    L: "en",
+    title: "Top3Hotels media kit",
+    description: "Top3Hotels in numbers, product, principles and partnership formats.",
+    path: "/partners/media-kit",
+    body,
+    noindex: true,
+  });
+}
+
+async function contactPage() {
+  const body = `${crumbsEn("Contact")}<h1>Contact us<em>.</em></h1><p class="lead">We usually reply within two working days.</p>
+<div class="pillars"><div class="pillar"><b>Partners</b><span>Hotels, destinations, travel brands.<br>${mail("Partnership with Top3Hotels", "Write to partnerships")}</span></div><div class="pillar"><b>Corrections</b><span>Wrong photo, price or detail?<br>${mail("Correction request", "Send a correction")}</span></div><div class="pillar"><b>Press</b><span>Interviews, data and quotes.<br>${mail("Press enquiry", "Press enquiries")}</span></div></div>
+<div class="prose"><p>${esc(BRAND.entity)}<br>${esc(BRAND.place)}<br>${mail("Hello Top3Hotels")}</p></div>`;
+  return page({
+    L: "en",
+    title: "Contact — Top3Hotels",
+    description: "Contact Top3Hotels for partnerships, corrections and press.",
+    path: "/contact",
+    body,
+  });
+}
+
+function legalPage(kind: "privacy" | "cookies" | "terms" | "imprint") {
+  const upd = fmtDate(SNAPSHOT_DATE, "en");
+  const who = `${esc(BRAND.entity)}, ${esc(BRAND.place)} (“Top3Hotels”, “we”). Contact: ${mail("Data protection")}`;
+  const C: Record<typeof kind, [string, string]> = {
+    privacy: [
+      "Privacy policy",
+      `<p class="muted">Last updated ${upd}</p><h2>Who is responsible</h2><p>${who}.</p>
+<h2>What we collect</h2><ul><li><b>No account, no sign-up.</b> You can use Top3Hotels without giving us any personal data.</li><li><b>Technical data.</b> Our hosting provider processes IP address, browser and requested pages to deliver and secure the site (server logs, kept for a short period).</li><li><b>Price alerts (optional).</b> If you ask for a price alert we store your email address, city, category and price limit with our email provider (Resend) only to send that alert. Unsubscribe at any time.</li><li><b>Saved hotels.</b> Hotels you save are stored only in your own browser (local storage), not on our servers.</li></ul>
+<h2>Links to booking sites and affiliate partners</h2><p>When you click a booking link (for example Booking.com, Expedia or Agoda) you leave our site; that site's privacy policy applies. Our affiliate partner Travelpayouts may process technical data to attribute bookings to us.</p>
+<h2>Maps, images and fonts</h2><p>Maps are loaded from OpenFreeMap (OpenStreetMap data). Hotel photos are served by Booking.com's image servers. City photos are served from our own domain. Fonts are self-hosted.</p>
+<h2>Legal basis and your rights</h2><p>We process data on the basis of legitimate interest (running a secure website) or your consent (price alerts). Under the GDPR and similar laws you can ask for access, correction, deletion, restriction or portability, and object to processing: ${mail("Privacy request")}. You can also complain to your data protection authority.</p>
+<h2>International transfers</h2><p>Our providers may process data outside your country, including in the United States, under appropriate safeguards such as standard contractual clauses.</p>`,
+    ],
+    cookies: [
+      "Cookie policy",
+      `<p class="muted">Last updated ${upd}</p><h2>Our own cookies</h2><p>Top3Hotels does not set its own tracking or advertising cookies. We use your browser's local storage only to remember hotels you save and your language choice.</p>
+<h2>Third parties</h2><ul><li><b>Travelpayouts</b> (affiliate attribution) may use cookies or similar technology when you click an affiliate link.</li><li><b>Booking sites</b> such as Booking.com set their own cookies after you leave our site.</li><li><b>Analytics</b>: if we enable privacy-friendly analytics, we will list the provider here before doing so.</li></ul>
+<h2>Your choices</h2><p>You can block or delete cookies and local storage in your browser settings. The site keeps working without them.</p>`,
+    ],
+    terms: [
+      "Terms of use",
+      `<p class="muted">Last updated ${upd}</p><h2>What Top3Hotels is</h2><p>Top3Hotels is an independent information service operated by ${who}. We are not a travel agency and do not sell or book hotel rooms.</p>
+<h2>Prices and information</h2><p>Prices are reference rates for a stated stay and date of checking. They are not offers. Availability, prices, taxes and conditions are set by the booking site and the hotel and can change at any time. Always check the final details before you book.</p>
+<h2>Bookings</h2><p>Any booking is a contract between you and the booking site or hotel, under their terms. We are not a party to it.</p>
+<h2>Affiliate links</h2><p>Some links are affiliate links. We may earn a commission at no extra cost to you. This never affects our selection.</p>
+<h2>Intellectual property</h2><p>Texts, selections, design and logo belong to ${esc(BRAND.entity)}. Hotel photos belong to their owners and Booking.com; city photos come from Wikimedia Commons under their licences, credited on each page. Selected hotels may use the Top 3 badge as provided.</p>
+<h2>Liability</h2><p>We take care to keep information accurate, but we provide it “as is”. To the extent permitted by law we are not liable for decisions made on the basis of the information on this site.</p>
+<h2>Law</h2><p>These terms are governed by the laws of the State of Wyoming, United States, without prejudice to mandatory consumer protection in your country of residence.</p>`,
+    ],
+    imprint: [
+      "Imprint",
+      `<h2>Operator</h2><p>${esc(BRAND.entity)}<br>${esc(BRAND.place)}</p><h2>Responsible for content</h2><p>${esc(BRAND.founder)}, Founder</p><h2>Contact</h2><p>${mail("Top3Hotels")}<br>Website: www.top3hotels.com</p><h2>Editorial independence</h2><p>Hotel selections follow our <a href="/how-we-choose">public methodology</a>. Rankings cannot be bought.</p>`,
+    ],
+  };
+  const [title, html2] = C[kind];
+  const path = `/${kind}`;
+  return page({
+    L: "en",
+    title: `${title} — Top3Hotels`,
+    description: `${title} of Top3Hotels (${BRAND.entity}).`,
+    path,
+    body: `${crumbsEn(title)}<h1>${esc(title)}<em>.</em></h1><div class="prose">${html2}</div>`,
+  });
+}
+
+function orgLd() {
+  return {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    name: "Top3Hotels",
+    url: SITE,
+    logo: `${SITE}/icon-512.png`,
+    email: BRAND.email,
+    parentOrganization: { "@type": "Organization", name: BRAND.entity, address: BRAND.place },
+    founder: { "@type": "Person", name: BRAND.founder },
+  };
+}
+
+/* Official “Top 3 pick” badge for selected hotels: /badge/<city-slug>/<budget|value|lux>.svg */
+async function badgeSvg(slug: string, cat: string) {
+  const { bySlug } = await data();
+  const c = bySlug.get(slug);
+  if (!c || !["budget", "value", "lux"].includes(cat)) return null;
+  const lab = { budget: "Budget", value: "Best Value", lux: "Luxury" }[cat as "budget"]!;
+  const col = { budget: "#1f7a5a", value: "#d83b51", lux: "#9a6b00" }[cat as "budget"]!;
+  const city = c.city.length > 18 ? c.city.slice(0, 17) + "…" : c.city;
+  const e = (x: string) => x.replace(/&/g, "&amp;").replace(/</g, "&lt;");
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="180" height="60" viewBox="0 0 180 60" role="img" aria-label="Top 3 ${e(lab)} pick in ${e(c.city)} 2026, Top3Hotels"><rect x=".5" y=".5" width="179" height="59" rx="12" fill="#fff" stroke="#e6e1d8"/><rect x="0" y="0" width="6" height="60" rx="3" fill="${col}"/><g transform="translate(16 16)"><rect x="0" y="11" width="7" height="13" rx="2" fill="#1f7a5a"/><rect x="9.5" y="0" width="7" height="24" rx="2" fill="#d83b51"/><rect x="19" y="5.5" width="7" height="18.5" rx="2" fill="#c9971c"/></g><text x="54" y="22" font-family="Georgia,serif" font-size="10" letter-spacing="1.2" fill="#525d6b">TOP 3 PICK · 2026</text><text x="54" y="38" font-family="Georgia,serif" font-size="15" font-weight="600" fill="${col}">${e(lab)}</text><text x="54" y="51" font-family="Arial,sans-serif" font-size="10" fill="#10213a">${e(city)} · top3hotels.com</text></svg>`;
+}
+
+/* Nearby destinations for the visitor (Cloudflare geo), used by the homepage “Near you” chips. */
+async function geo(request: Request) {
+  const { index } = await data();
+  const cf =
+    (request as unknown as { cf?: { latitude?: string; longitude?: string; country?: string } })
+      .cf ?? {};
+  const country = cf.country ?? request.headers.get("cf-ipcountry") ?? "";
+  const lat = Number(cf.latitude),
+    lng = Number(cf.longitude);
+  let near: IndexCity[];
+  if (Number.isFinite(lat) && Number.isFinite(lng) && (lat || lng))
+    near = [...index].sort((a, b) => km({ lat, lng }, a) - km({ lat, lng }, b)).slice(0, 6);
+  else near = index.filter((c) => c.cc === country).slice(0, 6);
+  return new Response(
+    JSON.stringify({
+      country,
+      near: near.map((c) => ({ id: c.id, slug: c.slug, city: c.city, country: c.country })),
+    }),
+    { headers: { "content-type": "application/json", "cache-control": "private, max-age=3600" } },
+  );
 }
 
 /* ───────────────────────── airports & landing ───────────────────────── */
@@ -998,12 +1310,27 @@ async function sitemapFor(L: Lang) {
     ...[...byCountry.keys()].map((c) => `/country/${c}`),
     ...index.map((c) => `/${c.slug}`),
   ];
+  const extra =
+    L === "en"
+      ? [
+          "/about",
+          "/how-we-choose",
+          "/partners",
+          "/contact",
+          "/privacy",
+          "/cookies",
+          "/terms",
+          "/imprint",
+        ]
+          .map((p) => `<url><loc>${SITE}${p}</loc><lastmod>${SNAPSHOT_DATE}</lastmod></url>`)
+          .join("\n") + "\n"
+      : "";
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${paths
     .map(
       (p) =>
         `<url><loc>${SITE}${P(L, p)}</loc><lastmod>${SNAPSHOT_DATE}</lastmod>${LANGS.map((l) => `<xhtml:link rel="alternate" hreflang="${l}" href="${SITE}${P(l, p)}"/>`).join("")}</url>`,
     )
-    .join("\n")}\n</urlset>\n`;
+    .join("\n")}\n${extra}</urlset>\n`;
 }
 const sitemapIndex = () =>
   `<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${LANGS.map((l) => `<sitemap><loc>${SITE}/sitemap-${l}.xml</loc><lastmod>${SNAPSHOT_DATE}</lastmod></sitemap>`).join("\n")}\n</sitemapindex>\n`;
@@ -1117,6 +1444,20 @@ export async function handleSeo(request: Request, env?: Env): Promise<Response |
       headers: { "cache-control": "public, max-age=3600" },
     });
   }
+  if (p === "/api/geo") return geo(request);
+  const bd = p.match(/^\/badge\/([a-z0-9-]+)\/(budget|value|lux)\.svg$/);
+  if (bd) {
+    const svg = await badgeSvg(bd[1]!, bd[2]!);
+    return svg
+      ? new Response(svg, {
+          headers: {
+            "content-type": "image/svg+xml; charset=utf-8",
+            "cache-control": "public, max-age=86400",
+            "access-control-allow-origin": "*",
+          },
+        })
+      : new Response("not found", { status: 404 });
+  }
   if (p.startsWith("/api/catalogue/")) {
     const id = decodeURIComponent(p.slice("/api/catalogue/".length));
     const d = await cityData(id);
@@ -1135,13 +1476,30 @@ export async function handleSeo(request: Request, env?: Env): Promise<Response |
 
   // Language prefix
   let L: Lang = "en";
-  const lm = p.match(/^\/(es|de|fr|it|pt)(\/.*)?$/);
+  const lm = p.match(/^\/(es|de|fr|it|pt|da)(\/.*)?$/);
   if (lm) {
     L = lm[1] as Lang;
     p = lm[2] || "/";
     if (p === "/") return html(await landingPage(L));
   }
 
+  const EN_PAGES: Record<string, () => Promise<string> | string> = {
+    "/about": aboutPage,
+    "/how-we-choose": methodPage,
+    "/partners": partnersPage,
+    "/partners/media-kit": mediaKitPage,
+    "/contact": contactPage,
+    "/privacy": () => legalPage("privacy"),
+    "/cookies": () => legalPage("cookies"),
+    "/terms": () => legalPage("terms"),
+    "/imprint": () => legalPage("imprint"),
+  };
+  const enp = EN_PAGES[p.replace(/\/$/, "") || "/"];
+  if (enp) {
+    if (L !== "en" || (p.endsWith("/") && p !== "/"))
+      return Response.redirect(SITE + p.replace(/\/$/, ""), 301);
+    return html(await enp());
+  }
   if (p === "/destinations" || p === "/destinations/") {
     if (p.endsWith("/")) return Response.redirect(SITE + P(L, "/destinations"), 301);
     return html(await destinationsPage(L));
