@@ -77,7 +77,7 @@ for c in dest:
     cities.append({'id': k, 'slug': slug_of[k], 'city': v['city'], 'country': v['country'],
                    'cslug': slugify(v['country']),
                    'lat': round(centres[k][0], 4), 'lng': round(centres[k][1], 4),
-                   'near': [slug_of[x] for x in near]})
+                   'near': [slug_of[x] for x in near], 'pop': sum(int((h.get('booking') or {}).get('count') or 0) for h in v['hotels'])})
     v1 = slugify_v1(v['city']) if slug_of[k] == slugify(v['city']) else None
     if v1 and v1 != slug_of[k]: cities[-1]['alias'] = v1
 (GEN / 'seo-data.json').write_text(json.dumps({'cities': cities}, ensure_ascii=False, separators=(',', ':')))

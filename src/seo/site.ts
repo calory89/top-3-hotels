@@ -22,6 +22,7 @@ type IndexCity = {
   lng: number;
   near: string[];
   alias?: string; // previous slug, 301-redirected
+  pop?: number; // sum of review counts: popularity proxy
 };
 type Sight = { name: string; lat: number; lng: number };
 type CityExtra = {
@@ -1172,7 +1173,65 @@ async function geo(request: Request) {
   let near: IndexCity[];
   if (Number.isFinite(lat) && Number.isFinite(lng) && (lat || lng))
     near = [...index].sort((a, b) => km({ lat, lng }, a) - km({ lat, lng }, b)).slice(0, 6);
-  else near = index.filter((c) => c.cc === country).slice(0, 6);
+  else {
+    const TOP = [
+      "london",
+      "manchester",
+      "edinburgh",
+      "madrid",
+      "barcelona",
+      "seville",
+      "malaga",
+      "valencia",
+      "paris",
+      "nice",
+      "lyon",
+      "rome",
+      "milan",
+      "venice",
+      "florence",
+      "naples",
+      "berlin",
+      "munich",
+      "hamburg",
+      "amsterdam",
+      "copenhagen",
+      "aarhus",
+      "aalborg",
+      "billund",
+      "stockholm",
+      "oslo",
+      "helsinki",
+      "new-york",
+      "los-angeles",
+      "chicago",
+      "san-francisco",
+      "miami",
+      "las-vegas",
+      "lisbon",
+      "porto",
+      "athens",
+      "vienna",
+      "prague",
+      "budapest",
+      "dublin",
+      "brussels",
+      "zurich",
+      "istanbul",
+      "dubai",
+      "tokyo",
+      "bangkok",
+      "singapore",
+      "sydney",
+      "toronto",
+      "mexico-city",
+    ];
+    const rank = (c: IndexCity) => (TOP.includes(c.slug) ? TOP.indexOf(c.slug) : 999);
+    near = index
+      .filter((c) => c.cc === country)
+      .sort((a, b) => rank(a) - rank(b) || (b.pop ?? 0) - (a.pop ?? 0))
+      .slice(0, 6);
+  }
   return new Response(
     JSON.stringify({
       country,
