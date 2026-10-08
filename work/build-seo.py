@@ -159,7 +159,8 @@ home = home[:m2.end()] + js(hv) + home[m2.end() + hend:]
 
 # 4c. head: title, description, social cards, structured data
 TITLE = 'Top3Hotels — The best hotel in every city, picked in 1 second'
-DESC = 'Skip the endless lists. 1,283 cities, 3 hotels each: one Budget, one Best Value, one Luxury. Real hotels, sourced guest scores and reference prices. Choose in 1 second.'
+NCITY = f'{len(cities):,}'
+DESC = f'Skip the endless lists. {NCITY} cities, 3 hotels each: one Budget, one Best Value, one Luxury. Real hotels, sourced guest scores and reference prices. Choose in 1 second.'
 home = re.sub(r'<title>.*?</title>', '<title>' + TITLE + '</title>', home, count=1, flags=re.S)
 home = re.sub(r'<meta name="description" content="[^"]*">', '<meta name="description" content="' + DESC + '">', home, count=1)
 home = re.sub(r'<meta (property|name)="(og|twitter):image" content="[^"]*">', '', home)
@@ -182,7 +183,7 @@ sub('</head>', headx + '</head>')
 # 4d. copy: the promise in one line
 sub('<div class="eyebrow">A SHORTLIST. NOT AN ENDLESS LIST.</div><h1 id="headline">1 city. 3 hotels. <em>Done.</em></h1><p>Three considered stays for your next trip. Budget, Best Value or Luxury.</p>',
     '<div class="eyebrow">1 CITY. 3 HOTELS. DONE.</div><h1 id="headline">The best hotel. The right price. <em>In 1 second.</em></h1><p>Skip the 500 listings. Every city gets one Budget, one Best Value and one Luxury pick, with the source, the guest score and a reference price.</p>')
-sub('<span class="edition-badge">1,000 DESTINATIONS</span>', '<a href="/destinations">All destinations</a><span class="edition-badge">1,283 DESTINATIONS</span>')
+sub('<span class="edition-badge">1,000 DESTINATIONS</span>', f'<a href="/destinations">All destinations</a><span class="edition-badge">{NCITY} DESTINATIONS</span>')
 home = home.replace('<a class="logo" href="#"', '<a class="logo" href="/"')
 sub('<p id="result-subtitle">Three real stays. See why each made the shortlist.</p>',
     '<p id="result-subtitle">Three real stays. See why each made the shortlist.</p><a id="city-page-link" class="city-page-link" href="/rome">Open the Rome guide ↗</a>')
@@ -198,9 +199,9 @@ groups = collections.defaultdict(list)
 for c in cities: groups[(c['country'], c['cslug'])].append(c)
 esc = lambda s: s.replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;').replace('"', '&quot;')
 dir_html = ('<section class="directory" id="destinations" aria-labelledby="dir-title"><div class="kicker">Every destination</div>'
-            '<h2 id="dir-title">1,283 cities. Three hotels in each.</h2>'
+            f'<h2 id="dir-title">{NCITY} cities. Three hotels in each.</h2>'
             '<ul class="dir-popular">' + ''.join(f'<li><a href="/{c["slug"]}">Best hotels in {esc(c["city"])}</a></li>' for c in pop) + '</ul>'
-            '<details class="dir-all"><summary>Browse all 1,283 destinations by country</summary><div class="dir-countries">'
+            f'<details class="dir-all"><summary>Browse all {NCITY} destinations by country</summary><div class="dir-countries">'
             + ''.join(f'<div><h3><a href="/country/{cs}">{esc(cn)}</a></h3><p>' + ' · '.join(f'<a href="/{c["slug"]}">{esc(c["city"])}</a>' for c in sorted(v, key=lambda x: x['city'])) + '</p></div>'
                       for (cn, cs), v in sorted(groups.items()))
             + '</div></details><p class="dir-more"><a href="/destinations">See every destination →</a></p></section>')

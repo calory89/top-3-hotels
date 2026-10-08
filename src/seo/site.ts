@@ -296,7 +296,9 @@ a{color:var(--blue)}a:focus-visible,button:focus-visible,input:focus-visible,sel
 .wrap{width:min(1180px,calc(100% - 32px));margin:0 auto}
 .top{display:flex;align-items:center;justify-content:space-between;gap:12px;height:64px;border-bottom:1px solid var(--line)}
 .logo{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:22px;letter-spacing:-1px;color:var(--ink);text-decoration:none}.logo em{color:var(--coral);font-style:normal}
-.top nav{display:flex;gap:16px;font-size:13px;align-items:center}.top nav a{color:var(--ink);text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+.top nav{display:flex;gap:16px;font-size:13px;align-items:center;min-width:0}
+.find{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin:18px 0 8px}.find label{display:flex;flex-direction:column;gap:4px;font-size:12px;font-weight:600;color:var(--muted);flex:1 1 260px}.find input{font:inherit;font-size:16px;min-height:48px;border:1px solid var(--line);border-radius:10px;padding:0 12px;background:var(--paper);color:var(--ink)}.find .btn{min-height:48px}
+@media (max-width:480px){.top{gap:8px}.top .logo{font-size:19px}.top nav{gap:10px}.top nav>a:first-child{max-width:96px;line-height:1.15}.lang select{max-width:92px;padding:6px 4px}}.top nav a{color:var(--ink);text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
 .lang select{font:inherit;font-size:13px;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:6px 8px;min-height:36px}
 .crumbs{font-size:12px;color:var(--muted);margin:16px 0 0}.crumbs a{color:var(--muted)}
 h1,h2{font-family:Georgia,"Times New Roman",serif;font-weight:400;letter-spacing:-.03em;line-height:1.08}
@@ -404,7 +406,7 @@ ${(o.ld ?? []).map((x) => `<script type="application/ld+json">${json(x)}</script
 <script data-noptimize="1" data-cfasync="false" data-no-defer="1" data-cmp-ab="2">(function(){function tp(){var s=document.createElement("script");s.async=1;s.setAttribute("data-cmp-ab","2");s.src="https://tp-em.com/NTc2OTIx.js?t=576921";document.head.appendChild(s);}function go(){(window.requestIdleCallback||function(f){setTimeout(f,1500)})(tp);}if(document.readyState==="complete")go();else addEventListener("load",go);})();</script></head><body><div class="wrap">
 <header class="top"><a class="logo" href="${P(o.L, "/")}">${LOGO}top3hotels<em>.</em></a><nav aria-label="Main"><a href="${P(o.L, "/destinations")}">${t.allDest}</a><a class="hide-sm" href="${P(o.L, "/lists")}">${t.lists}</a><a class="hide-sm" href="/#how">${t.how}</a>${langSel}</nav></header>
 <main>${o.body}</main>
-<footer><span><a class="logo" href="${P(o.L, "/")}" style="font-size:18px">${LOGO}top3hotels<em>.</em></a> ${t.footer}</span><span><a href="${P(o.L, "/destinations")}">${t.allDest}</a> · <a href="${P(o.L, "/lists")}">${t.lists}</a> · <a href="/sitemap.xml">Sitemap</a></span><span>${t.disclaimer}</span></footer>
+<footer><span><a class="logo" href="${P(o.L, "/")}" style="font-size:18px">${LOGO}top3hotels<em>.</em></a> ${t.footer}</span><span><a href="${P(o.L, "/destinations")}">${t.allDest}</a> · <a href="${P(o.L, "/lists")}">${t.lists}</a> · <a href="${P(o.L, "/from/billund")}">Billund</a> · <a href="${P(o.L, "/from/aalborg")}">Aalborg</a> · <a href="${P(o.L, "/from/aarhus")}">Aarhus</a> · <a href="/sitemap.xml">Sitemap</a></span><span>${t.disclaimer}</span></footer>
 </div>${o.scripts ?? ""}</body></html>`;
 }
 
@@ -595,7 +597,10 @@ ${same.length ? `<section aria-labelledby="more"><h2 id="more">${esc(t.moreIn(cn
 /* ───────────────────────── hubs ───────────────────────── */
 
 async function tileFor(c: IndexCity, h: Hotel, L: Lang, extra = "") {
-  const img = h.gallery?.find((g) => g.src)?.src;
+  const { cx } = await data();
+  const img =
+    h.gallery?.find((g) => g.src)?.src ??
+    (cx[c.id]?.hero?.img ? `/api/img/${c.id}/small` : undefined);
   return `<a class="tile ${catKey(h)}" href="${P(L, "/" + c.slug)}">${img ? `<img src="${esc(img)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : ""}<div><strong>${esc(h.name)}</strong>${esc(c.city)}, ${esc(countryName(c, L))} · ${esc(label(h, L))} · ${h.booking?.score?.toFixed(1) ?? "–"}/10 · ${money(h.offer?.nightly)}${extra}</div></a>`;
 }
 
@@ -783,7 +788,7 @@ async function listsIndex(L: Lang) {
   const t = T[L];
   const body = `<p class="crumbs"><a href="${P(L, "/")}">${esc(t.home)}</a> › ${esc(t.lists)}</p><h1>${esc(t.listsTitle)}<em>.</em></h1><p class="lead">${esc(t.listsLead)}</p>
 <section><ul class="grid">${THEMES.map((th) => `<li><a href="${P(L, `/lists/${th}`)}">${esc(t.themes[th]!.title)}</a></li>`).join("")}</ul></section>
-<section><h2>Events</h2><ul class="grid">${EVENTS.map((e) => `<li><a href="${P(L, `/lists/${e.slug}`)}">${esc(e.name)} <span>${esc(e.when)}</span></a></li>`).join("")}</ul></section>`;
+<section><h2>${esc(t.fromNav)}</h2><ul class="grid">${["billund", "aalborg", "aarhus"].map((k) => `<li><a href="${P(L, `/from/${k}`)}">${esc(t.fromH1(k[0]!.toUpperCase() + k.slice(1)))}</a></li>`).join("")}</ul></section><section><h2>Events</h2><ul class="grid">${EVENTS.map((e) => `<li><a href="${P(L, `/lists/${e.slug}`)}">${esc(e.name)} <span>${esc(e.when)}</span></a></li>`).join("")}</ul></section>`;
   return page({
     L,
     title: `${t.listsTitle} | Top3Hotels`,
@@ -864,6 +869,120 @@ function notFoundPage(path: string, L: Lang) {
   });
 }
 
+/* ───────────────────────── airports & landing ───────────────────────── */
+
+type Airport = { name: string; iata: string; dest: [string, string][] };
+async function airports() {
+  return ((await import("../generated/airports.json")).default ?? {}) as unknown as Record<
+    string,
+    Airport
+  >;
+}
+
+async function fromPage(key: string, L: Lang) {
+  const ap = (await airports())[key];
+  if (!ap) return null;
+  const { byId } = await data();
+  const t = T[L];
+  const rows = (
+    await Promise.all(
+      ap.dest.map(async ([id, code]) => {
+        const c = byId.get(id);
+        const d = c ? await cityData(id) : null;
+        return c && d ? { c, d, code } : null;
+      }),
+    )
+  ).filter(
+    (
+      r,
+    ): r is { c: IndexCity; d: NonNullable<Awaited<ReturnType<typeof cityData>>>; code: string } =>
+      Boolean(r),
+  );
+  const tiles = await Promise.all(
+    rows
+      .slice(0, 12)
+      .map(({ c, d, code }) => tileFor(c, d.hotels[1]!, L, ` · ✈ ${esc(ap.iata)}–${esc(code)}`)),
+  );
+  const path = `/from/${key}`;
+  const others = Object.entries(await airports()).filter(([k]) => k !== key);
+  const body = `<p class="crumbs"><a href="${P(L, "/")}">${esc(t.home)}</a> › ${esc(t.fromNav)} › ${esc(ap.name)}</p>
+<h1>${esc(t.fromH1(ap.name))} <small style="font-size:.45em;color:var(--muted)">${esc(ap.iata)}</small><em>.</em></h1><p class="lead">${esc(t.fromLead(ap.name, rows.length))}</p>
+<div class="tiles">${tiles.join("")}</div>
+<section><div class="tablewrap"><table><thead><tr><th>${esc(t.allDest)}</th><th>${esc(t.cat.Budget)}</th><th>${esc(t.cat["Best Value"])}</th><th>${esc(t.cat.Luxury)}</th></tr></thead><tbody>
+${rows
+  .map(
+    ({ c, d, code }) =>
+      `<tr><td><a href="${P(L, "/" + c.slug)}"><strong>${esc(c.city)}</strong></a><br><small>${esc(countryName(c, L))} · ✈ ${esc(code)}</small></td>${d.hotels.map((h) => `<td>${esc(h.name)}<br><small>${h.booking?.score?.toFixed(1) ?? "–"}/10 · ${money(h.offer?.nightly)}</small></td>`).join("")}</tr>`,
+  )
+  .join("")}
+</tbody></table></div></section>
+<section><h2>${esc(t.fromNav)}</h2><ul class="grid">${others.map(([k, a]) => `<li><a href="${P(L, `/from/${k}`)}">${esc(t.fromH1(a.name))} <span>${esc(a.iata)}</span></a></li>`).join("")}</ul></section>`;
+  const ld = [
+    {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      name: t.fromH1(ap.name),
+      itemListElement: rows.map(({ c }, i) => ({
+        "@type": "ListItem",
+        position: i + 1,
+        name: t.h1(c.city),
+        url: `${SITE}${P(L, "/" + c.slug)}`,
+      })),
+    },
+  ];
+  const img = rows.find((r) => r.d.extras?.hero?.img)?.d.extras?.hero?.img;
+  return page({
+    L,
+    title: t.fromTitle(ap.name),
+    description: t.fromLead(ap.name, rows.length),
+    path,
+    body,
+    ld,
+    langs: true,
+    ...(img ? { image: img } : {}),
+  });
+}
+
+const POPULAR = [
+  "london",
+  "paris",
+  "rome",
+  "barcelona",
+  "amsterdam",
+  "new-york",
+  "lisbon",
+  "copenhagen",
+  "dubai",
+  "tokyo",
+  "malaga",
+  "prague",
+];
+async function landingPage(L: Lang) {
+  const { bySlug, byCountry } = await data();
+  const t = T[L];
+  const tiles = await Promise.all(
+    POPULAR.map(async (s) => {
+      const c = bySlug.get(s);
+      const d = c ? await cityData(c.id) : null;
+      return c && d ? tileFor(c, d.hotels[1]!, L) : "";
+    }),
+  );
+  const aps = Object.entries(await airports());
+  const body = `<h1 style="margin-top:28px">${esc(t.homeH1)}<em>.</em></h1><p class="lead">${esc(t.lead())}</p>
+<form class="find" action="/" method="get" role="search"><label><span>${esc(t.search)}</span><input name="city" required autocomplete="off" placeholder="London, Paris, Billund…"></label><button class="btn" type="submit">${esc(t.seeDates)}</button></form>
+<section><h2>${esc(t.popular)}</h2><div class="tiles">${tiles.join("")}</div></section>
+<section><h2>${esc(t.fromNav)}</h2><ul class="grid">${aps.map(([k, a]) => `<li><a href="${P(L, `/from/${k}`)}">${esc(t.fromH1(a.name))} <span>${esc(a.iata)}</span></a></li>`).join("")}</ul></section>
+<section><h2>${esc(t.lists)}</h2><ul class="grid">${THEMES.map((th) => `<li><a href="${P(L, `/lists/${th}`)}">${esc(t.themes[th]!.title)}</a></li>`).join("")}</ul><p class="note"><a href="${P(L, "/destinations")}">${esc(t.destH1(byCountry.size))} →</a></p></section>`;
+  return page({
+    L,
+    title: `Top3Hotels — ${t.footer}`,
+    description: t.lead(),
+    path: "/",
+    body,
+    langs: true,
+  });
+}
+
 /* ───────────────────────── sitemaps ───────────────────────── */
 
 async function sitemapFor(L: Lang) {
@@ -872,15 +991,16 @@ async function sitemapFor(L: Lang) {
     "/",
     "/destinations",
     "/lists",
+    ...Object.keys(await airports()).map((k) => `/from/${k}`),
     ...THEMES.map((t) => `/lists/${t}`),
     ...EVENTS.map((e) => `/lists/${e.slug}`),
     ...[...byCountry.keys()].map((c) => `/country/${c}`),
     ...index.map((c) => `/${c.slug}`),
-  ].filter((p) => !(L !== "en" && p === "/"));
+  ];
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${paths
     .map(
       (p) =>
-        `<url><loc>${SITE}${P(L, p)}</loc><lastmod>${SNAPSHOT_DATE}</lastmod>${p === "/" ? "" : LANGS.map((l) => `<xhtml:link rel="alternate" hreflang="${l}" href="${SITE}${P(l, p)}"/>`).join("")}</url>`,
+        `<url><loc>${SITE}${P(L, p)}</loc><lastmod>${SNAPSHOT_DATE}</lastmod>${LANGS.map((l) => `<xhtml:link rel="alternate" hreflang="${l}" href="${SITE}${P(l, p)}"/>`).join("")}</url>`,
     )
     .join("\n")}\n</urlset>\n`;
 }
@@ -1018,7 +1138,7 @@ export async function handleSeo(request: Request, env?: Env): Promise<Response |
   if (lm) {
     L = lm[1] as Lang;
     p = lm[2] || "/";
-    if (p === "/") return Response.redirect(`${SITE}/?lang=${L}`, 302);
+    if (p === "/") return html(await landingPage(L));
   }
 
   if (p === "/destinations" || p === "/destinations/") {
@@ -1026,6 +1146,11 @@ export async function handleSeo(request: Request, env?: Env): Promise<Response |
     return html(await destinationsPage(L));
   }
   if (p === "/lists" || p === "/lists/") return html(await listsIndex(L));
+  const fr = p.match(/^\/from\/([a-z]+)\/?$/);
+  if (fr) {
+    const out = await fromPage(fr[1]!, L);
+    return out ? html(out) : html(notFoundPage(p, L), 404, "no-store");
+  }
   const lst = p.match(/^\/lists\/([a-z0-9-]+)\/?$/);
   if (lst) {
     const k = lst[1]!;

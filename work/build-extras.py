@@ -21,12 +21,12 @@ photos = {}
 for ds in sys.argv[1:]:
     off = 0
     while True:
-        cache = Path('/tmp') / f'apify-{ds}-{off}.json'
+        cache = Path('/tmp') / f'apify-x-{ds}-{off}.json'
         if cache.exists(): items = json.loads(cache.read_text())
         else:
             for attempt in range(5):
                 try:
-                    items = json.load(urllib.request.urlopen(f"https://api.apify.com/v2/datasets/{ds}/items?offset={off}&limit=300&fields=startUrlOrQuery,reviewSummary,facilities,breakfast,categoryReviews,images&clean=1", timeout=60)); break
+                    items = json.load(urllib.request.urlopen(f"https://api.apify.com/v2/datasets/{ds}/items?offset={off}&limit=300&fields=startUrlOrQuery,url,reviewSummary,facilities,breakfast,categoryReviews,images&clean=1", timeout=60)); break
                 except Exception:
                     if attempt == 4: raise
             cache.write_text(json.dumps(items))
@@ -34,6 +34,9 @@ for ds in sys.argv[1:]:
         off += len(items)
         for x in items:
             u = (x.get('startUrlOrQuery') or '').split('?')[0]
+            if '/hotel/' not in u:  # search result: key by the property URL
+                mm = re.match(r'https://www\.booking\.com(/hotel/[a-z]{2}/[^.?]+)', x.get('url') or '')
+                u = f'https://www.booking.com{mm[1]}.html' if mm else ''
             k = u.replace('https://www.booking.com', '')
             if not k: continue
             imgs = [i for i in (x.get('images') or []) if 'bstatic.com' in i][:5]
@@ -57,7 +60,9 @@ for cid, city in P['cities'].items():
     for hi, h in enumerate(hotels):
         k = SC[h[1]]; gi = 2 + k.index('gallery'); b = h[2 + k.index('booking')]
         url = (unref(b[2 + SC[b[1]].index('url')]) or '').split('?')[0]
-        if not (isinstance(h[gi], list) and len(h[gi]) > 1) and url in photos:
+        cur = h[gi] if isinstance(h[gi], list) else []
+        has_booking = any(isinstance(g, list) and any(isinstance(v, str) and 'bstatic.com' in v for v in g) for g in cur[1:])
+        if url in photos and (len(cur) <= 1 or not has_booking):  # no photos, or only third-party photos (often hotlink-blocked)
             h[gi] = [-1] + [[-2, gs, im, url, 'www.booking.com', im, 'Booking.com property photo'] for im in photos[url]]; added += 1
         total += 1; withp += isinstance(h[gi], list) and len(h[gi]) > 1
         score = unref(b[2 + SC[b[1]].index('score')]); count = unref(b[2 + SC[b[1]].index('count')])
@@ -93,6 +98,10 @@ print(json.dumps({'photos_added': added, 'hotels': total, 'with_photos': withp, 
 # normalise Wikimedia hero URLs: no tracking query, standard 1280px thumbnail as `img`, original kept as `orig`
 cxp = GEN / 'city-extras.json'
 cx = json.loads(cxp.read_text())
+newcx = GEN.parent.parent / 'work' / 'city-extras-new.json'
+if newcx.exists():
+    for k, v in json.loads(newcx.read_text()).items():
+        if not (cx.get(k) or {}).get('hero') or not (cx.get(k) or {}).get('sights'): cx[k] = v
 SIGHT_BAD = re.compile(r'\b(institute|agency|ministry|office|headquarters|council|committee|court|consulate|embassy|bank|company|corporation|authority|police|prison|barracks|hospital|school|university|college|archive|cemetery|station|airport|hotel|building|federation|association|party|olympics|championships?|games|cup|tournament|television|studios?|centre for|center for|café|cafe|restaurant|sciences po|chongryon|district|ward|neighbourhood|neighborhood|fire|attack|bombing|riot|disaster|crash|day in|siege|massacre|shooting)\b', re.I)
 def big(u):
     m = re.match(r'(https://[^/]+/wikipedia/commons)/thumb/(./../[^/]+)/\d+px-([^/]+)$', u)

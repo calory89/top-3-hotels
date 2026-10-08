@@ -14,6 +14,12 @@ type Dict = {
   tag: { Budget: string; "Best Value": string; Luxury: string };
   ourPick: string;
   cityPhoto: string;
+  fromNav: string;
+  fromTitle: (a: string) => string;
+  fromH1: (a: string) => string;
+  fromLead: (a: string, n: number) => string;
+  popular: string;
+  homeH1: string;
   title: (city: string) => string;
   desc: (city: string, country: string, b: string, v: string, l: string) => string;
   h1: (city: string) => string;
@@ -88,6 +94,13 @@ const en: Dict = {
   },
   ourPick: "Our pick",
   cityPhoto: "City photo · hotel photos on Booking.com",
+  fromNav: "Direct flights from Denmark",
+  fromTitle: (a) => `Direct flights from ${a}: the 3 best hotels in every destination | Top3Hotels`,
+  fromH1: (a) => `Fly direct from ${a}`,
+  fromLead: (a, n) =>
+    `${n} destinations with direct flights from ${a} Airport. For each one: one Budget, one Best Value and one Luxury hotel. Pick in 1 second.`,
+  popular: "Popular destinations",
+  homeH1: "The best hotel. The right price. In 1 second",
   title: (c) => `Best Hotels in ${c} (2026): Budget, Best Value & Luxury | Top3Hotels`,
   desc: (c, co, b, v, l) =>
     `The 3 best hotels in ${c}, ${co}: ${b} (budget), ${v} (best value) and ${l} (luxury). Picked in 1 second.`,
@@ -221,6 +234,14 @@ const es: Dict = {
   },
   ourPick: "Nuestra elección",
   cityPhoto: "Foto de la ciudad · fotos del hotel en Booking.com",
+  fromNav: "Vuelos directos desde Dinamarca",
+  fromTitle: (a) =>
+    `Vuelos directos desde ${a}: los 3 mejores hoteles de cada destino | Top3Hotels`,
+  fromH1: (a) => `Vuela directo desde ${a}`,
+  fromLead: (a, n) =>
+    `${n} destinos con vuelo directo desde el aeropuerto de ${a}. En cada uno: un hotel económico, uno calidad-precio y uno de lujo. Elige en 1 segundo.`,
+  popular: "Destinos populares",
+  homeH1: "El mejor hotel. Al mejor precio. En 1 segundo",
   title: (c) =>
     `Los 3 mejores hoteles de ${c} (2026): económico, calidad-precio y lujo | Top3Hotels`,
   desc: (c, co, b, v, l) =>
@@ -356,6 +377,13 @@ const de: Dict = {
   },
   ourPick: "Unsere Wahl",
   cityPhoto: "Stadtfoto · Hotelfotos auf Booking.com",
+  fromNav: "Direktflüge ab Dänemark",
+  fromTitle: (a) => `Direktflüge ab ${a}: die 3 besten Hotels an jedem Ziel | Top3Hotels`,
+  fromH1: (a) => `Direkt ab ${a}`,
+  fromLead: (a, n) =>
+    `${n} Ziele mit Direktflug ab Flughafen ${a}. Für jedes: ein günstiges Hotel, eines mit bestem Preis-Leistungs-Verhältnis und ein Luxushotel.`,
+  popular: "Beliebte Reiseziele",
+  homeH1: "Das beste Hotel. Der richtige Preis. In 1 Sekunde",
   title: (c) => `Die besten Hotels in ${c} (2026): günstig, Preis-Leistung & Luxus | Top3Hotels`,
   desc: (c, co, b, v, l) =>
     `Die 3 besten Hotels in ${c}, ${co}: ${b} (günstig), ${v} (Preis-Leistung) und ${l} (Luxus). In 1 Sekunde gewählt.`,
@@ -489,6 +517,14 @@ const fr: Dict = {
   },
   ourPick: "Notre choix",
   cityPhoto: "Photo de la ville · photos de l’hôtel sur Booking.com",
+  fromNav: "Vols directs depuis le Danemark",
+  fromTitle: (a) =>
+    `Vols directs depuis ${a} : les 3 meilleurs hôtels de chaque destination | Top3Hotels`,
+  fromH1: (a) => `Vols directs depuis ${a}`,
+  fromLead: (a, n) =>
+    `${n} destinations en vol direct depuis l'aéroport de ${a}. Pour chacune : un hôtel petit budget, un qualité-prix et un luxe.`,
+  popular: "Destinations populaires",
+  homeH1: "Le meilleur hôtel. Au bon prix. En 1 seconde",
   title: (c) => `Meilleurs hôtels à ${c} (2026) : petit budget, qualité-prix et luxe | Top3Hotels`,
   desc: (c, co, b, v, l) =>
     `Les 3 meilleurs hôtels à ${c}, ${co} : ${b} (petit budget), ${v} (qualité-prix) et ${l} (luxe). Choisis en 1 seconde.`,
@@ -623,6 +659,13 @@ const it: Dict = {
   },
   ourPick: "La nostra scelta",
   cityPhoto: "Foto della città · foto dell’hotel su Booking.com",
+  fromNav: "Voli diretti dalla Danimarca",
+  fromTitle: (a) => `Voli diretti da ${a}: i 3 migliori hotel di ogni destinazione | Top3Hotels`,
+  fromH1: (a) => `Voli diretti da ${a}`,
+  fromLead: (a, n) =>
+    `${n} destinazioni con volo diretto dall'aeroporto di ${a}. Per ognuna: un hotel economico, uno qualità-prezzo e uno di lusso.`,
+  popular: "Destinazioni popolari",
+  homeH1: "Il miglior hotel. Al prezzo giusto. In 1 secondo",
   title: (c) => `I migliori hotel a ${c} (2026): economico, qualità-prezzo e lusso | Top3Hotels`,
   desc: (c, co, b, v, l) =>
     `I 3 migliori hotel a ${c}, ${co}: ${b} (economico), ${v} (qualità-prezzo) e ${l} (lusso). Scelti in 1 secondo.`,
@@ -756,6 +799,13 @@ const pt: Dict = {
   },
   ourPick: "A nossa escolha",
   cityPhoto: "Foto da cidade · fotos do hotel no Booking.com",
+  fromNav: "Voos diretos da Dinamarca",
+  fromTitle: (a) => `Voos diretos de ${a}: os 3 melhores hotéis de cada destino | Top3Hotels`,
+  fromH1: (a) => `Voe direto de ${a}`,
+  fromLead: (a, n) =>
+    `${n} destinos com voo direto do aeroporto de ${a}. Em cada um: um hotel económico, um de qualidade-preço e um de luxo.`,
+  popular: "Destinos populares",
+  homeH1: "O melhor hotel. Ao preço certo. Em 1 segundo",
   title: (c) => `Os melhores hotéis em ${c} (2026): económico, qualidade-preço e luxo | Top3Hotels`,
   desc: (c, co, b, v, l) =>
     `Os 3 melhores hotéis em ${c}, ${co}: ${b} (económico), ${v} (qualidade-preço) e ${l} (luxo). Escolhidos em 1 segundo.`,

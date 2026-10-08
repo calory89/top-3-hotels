@@ -38,7 +38,19 @@ enrich = {}
 for cid, d in inline.items():
     hs = [hx.get(re.sub(r'^https://www\.booking\.com', '', (h.get('booking') or {}).get('url', '').split('?')[0])) for h in d['hotels']]
     enrich[cid] = {'c': cx.get(cid, {}), 'h': hs}
-js = js.replace('// Trip filters', "(()=>{const X=%s;for(const id in X){const d=HOTELS[id];if(!d)continue;d.extras=X[id].c;d.hotels.forEach((h,i)=>{if(X[id].h[i])h.extras=X[id].h[i];});}})();\n// Trip filters" % json.dumps(enrich, ensure_ascii=False, separators=(',', ':')), 1)
+    # galleries: use the (checked, Booking.com) photos from the packed catalogue
+    pk = json.loads((GEN / 'catalogue-packed.json').read_text()); PS, PSC = pk['dictionary']
+    def un(v):
+        if isinstance(v, dict) and set(v) == {'s'}: return PS[v['s']]
+        if isinstance(v, list):
+            if v and v[0] == -1: return [un(x) for x in v[1:]]
+            if v and v[0] == -2: return {kk: un(x) for kk, x in zip(PSC[v[1]], v[2:])}
+            return [un(x) for x in v]
+        return v
+    if cid in pk['cities']:
+        pc = un(pk['cities'][cid])
+        enrich[cid]['g'] = [[g for g in (ph.get('gallery') or []) if 'onthebeach' not in (g.get('src') or '')] for ph in pc['hotels']]
+js = js.replace('// Trip filters', "(()=>{const X=%s;for(const id in X){const d=HOTELS[id];if(!d)continue;d.extras=X[id].c;d.hotels.forEach((h,i)=>{if(X[id].h[i])h.extras=X[id].h[i];if(X[id].g&&X[id].g[i]&&X[id].g[i].length)h.gallery=X[id].g[i];});}})();\n// Trip filters" % json.dumps(enrich, ensure_ascii=False, separators=(',', ':')), 1)
 
 # 0. Travelpayouts (Drive link monetisation, marker 576921), loaded after the page is idle
 TP = '<script data-noptimize="1" data-cfasync="false" data-no-defer="1" data-cmp-ab="2">(function(){function tp(){var s=document.createElement("script");s.async=1;s.setAttribute("data-cmp-ab","2");s.src="https://tp-em.com/NTc2OTIx.js?t=576921";document.head.appendChild(s);}function go(){(window.requestIdleCallback||function(f){setTimeout(f,1500)})(tp);}if(document.readyState==="complete")go();else addEventListener("load",go);})();</script>'
@@ -79,5 +91,9 @@ sub1("['Amenities',h=>h.attributes.map(escapeHTML).join(' · ')||'See property d
      ",".join(f"['{l}',{yes(t)}]" for t, l in [('breakfast', '🍳 Breakfast'), ('pool', '🏊 Pool'), ('parking', '🅿️ Free parking'), ('pets', '🐾 Pets'), ('family', '👨‍👩‍👧 Family rooms'), ('spa', '💆 Spa')]) +
      ",['Amenities',h=>h.attributes.map(escapeHTML).join(' · ')||'See property details']];", 'decision')
 
+# 8. live destination count + direct-flight hubs for the Danish airports
+m8 = re.search(r'const DESTINATIONS=', s); dl, _ = json.JSONDecoder().raw_decode(s[m8.end():])
+s = s.replace('1,283 destinations', f'{len(dl):,} destinations').replace('1,283 DESTINATIONS', f'{len(dl):,} DESTINATIONS')
+sub1('<p class="dir-more">', '<p class="dir-more">Direct flights from Denmark: <a href="/from/billund">Billund</a> · <a href="/from/aalborg">Aalborg</a> · <a href="/from/aarhus">Aarhus</a></p><p class="dir-more">', 'dir-more')
 H.write_text(s)
 print('home v2 ok', len(s), 'bytes; countries', len(cc))
