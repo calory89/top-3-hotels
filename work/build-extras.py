@@ -109,6 +109,11 @@ def big(u):
     m = re.match(r'(https://[^/]+/wikipedia/commons)/(./..)/([^/]+)$', u)
     if m and not u.lower().endswith(('.svg', '.tif', '.tiff')): return f'{m[1]}/thumb/{m[2]}/{m[3]}/1280px-{m[3]}', u
     return u, None
+hov = GEN.parent.parent / 'work' / 'hero-overrides.json'
+if hov.exists():  # PNG heroes are too heavy: hand-picked JPEG replacements (None = no hero)
+    for k, h in json.loads(hov.read_text()).items():
+        if h is None: cx.setdefault(k, {}).pop('hero', None)
+        else: cx.setdefault(k, {})['hero'] = h
 CITYN = {c['id']: c['city'].lower() for c in sd['cities']}
 for cid, v in cx.items():
     h = v.get('hero')
