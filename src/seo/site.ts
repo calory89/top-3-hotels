@@ -9,7 +9,8 @@
  */
 import { LANGS, T, isLang, type Lang } from "./i18n";
 import { X } from "./i18n-extra";
-import { Y, CSS_PLUS, JS_PLUS } from "./plus";
+import { Y, CSS_PLUS, JS_PLUS, Z, CSS_TRUST, consentScript } from "./plus";
+import GUIDES from "../generated/guides.json";
 
 type Packed = { dictionary: [string[], string[][]]; cities: Record<string, unknown> };
 type IndexCity = {
@@ -469,16 +470,17 @@ ${o.noindex ? '<meta name="robots" content="noindex,follow">' : `<link rel="cano
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(o.title)}"><meta name="twitter:description" content="${esc(o.description)}"><meta name="twitter:image" content="${esc(image)}">
 <meta name="theme-color" content="#f7f8fa" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0e1520" media="(prefers-color-scheme: dark)"><meta name="color-scheme" content="light dark"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <style>${CSS}
-${CSS_PLUS}</style>
+${CSS_PLUS}
+${CSS_TRUST}</style>
 ${(o.ld ?? []).map((x) => `<script type="application/ld+json">${json(x)}</script>`).join("")}
 <script>window.t3track=function(e,p){try{(window.dataLayer=window.dataLayer||[]).push(Object.assign({event:e},p||{}));if(window.gtag)gtag('event',e,p||{});if(window.plausible)plausible(e,{props:p||{}})}catch(_){}};document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('[data-t]');if(a)t3track(a.dataset.t,{city:a.dataset.city,category:a.dataset.cat,provider:a.dataset.p})});</script>
-<script data-noptimize="1" data-cfasync="false" data-no-defer="1" data-cmp-ab="2">(function(){function tp(){var s=document.createElement("script");s.async=1;s.setAttribute("data-cmp-ab","2");s.src="https://tp-em.com/NTc2OTIx.js?t=576921";document.head.appendChild(s);}function go(){(window.requestIdleCallback||function(f){setTimeout(f,1500)})(tp);}if(document.readyState==="complete")go();else addEventListener("load",go);})();</script></head><body><div class="wrap">
+${consentScript(Z[o.L])}</head><body><div class="wrap">
 <header class="top"><a class="logo" href="${P(o.L, "/")}">${LOGO}<span>top3hotels<em>.</em></span></a><nav aria-label="Main"><a href="${P(o.L, "/destinations")}">${t.allDest}</a><a class="hide-sm" href="${P(o.L, "/lists")}">${t.lists}</a><a class="hide-sm" href="/how-we-choose">${t.how}</a><a class="cta" href="/partners">${X[o.L].forHotels}</a><button type="button" class="tbtn" data-pal aria-label="${esc(Y[o.L].js["search"]!)}">🔍 <span class="lbl">${esc(Y[o.L].js["search"]!)}</span> <kbd>/</kbd></button><a class="tbtn" href="${P(o.L, "/saved")}" aria-label="${esc(Y[o.L].js["saved"]!)}">♡<span class="n" data-savedn hidden></span></a>${langSel}</nav></header>
 <main>${o.body}</main>
 <footer><div class="cols"><div><a class="logo" href="${P(o.L, "/")}" style="font-size:20px">${LOGO}<span>top3hotels<em>.</em></span></a><p style="max-width:340px;margin:12px 0 0">${t.footer} ${X[o.L].independent} · ${X[o.L].noPaid}.</p></div>
 <div><h3>${X[o.L].explore}</h3><ul><li><a href="${P(o.L, "/destinations")}">${t.allDest}</a></li><li><a href="${P(o.L, "/lists")}">${t.lists}</a></li><li><a href="${P(o.L, "/from/billund")}">✈ Billund</a></li><li><a href="${P(o.L, "/from/aalborg")}">✈ Aalborg</a></li><li><a href="${P(o.L, "/from/aarhus")}">✈ Aarhus</a></li><li><a href="${P(o.L, "/cheap-cities")}">${esc(Y[o.L].cheapNav)}</a></li><li><a href="/random">🎲 ${esc(Y[o.L].js["surprise"]!)}</a></li></ul></div>
 <div><h3>${X[o.L].company}</h3><ul><li><a href="/about">${X[o.L].about}</a></li><li><a href="/how-we-choose">${t.how}</a></li><li><a href="/partners">${X[o.L].forHotels}</a></li><li><a href="/contact">${X[o.L].contact}</a></li></ul></div>
-<div><h3>${X[o.L].legal}</h3><ul><li><a href="/privacy">${X[o.L].privacy}</a></li><li><a href="/cookies">${X[o.L].cookies}</a></li><li><a href="/terms">${X[o.L].terms}</a></li><li><a href="/imprint">${X[o.L].imprint}</a></li><li><a href="/sitemap.xml">Sitemap</a></li></ul></div></div>
+<div><h3>${X[o.L].legal}</h3><ul><li><a href="/privacy">${X[o.L].privacy}</a></li><li><a href="/cookies">${X[o.L].cookies}</a></li><li><a href="/terms">${X[o.L].terms}</a></li><li><a href="/imprint">${X[o.L].imprint}</a></li><li><a href="/affiliate-disclosure">Affiliate disclosure</a></li><li><a href="/sitemap.xml">Sitemap</a></li></ul></div></div>
 <div class="fine"><span>© 2026 Top3Hotels · ${BRAND.entity} (${BRAND.place})</span><span>${t.disclaimer}</span></div></footer>
 </div>${o.scripts ?? ""}<script>window.T3L=${json(o.L)};window.T3S=${json(Y[o.L].js)};${GLOBAL_JS}
 ${JS_PLUS}</script></body></html>`;
@@ -539,7 +541,7 @@ ${why.length ? `<ul class="why">${why.map((w) => `<li>${esc(w)}</li>`).join("")}
 ${ex.pros?.length ? `<ul class="pc"><li class="pro"><small>${esc(t.guestsSay)}</small>${esc(ex.pros[0])}</li>${ex.cons?.[0] ? `<li class="con">${esc(ex.cons[0])}</li>` : ""}</ul>` : `<p style="margin:0;font-size:14px">${esc(h.evidence?.shortReason ?? h.reason ?? "")}</p>`}
 ${tags.length ? `<ul class="chips">${tags.map((x) => `<li>${esc(t.tags[x] ?? x)}</li>`).join("")}</ul>` : ""}
 <div class="price"><span>${esc(t.refRate)} · ${esc(range(o.checkin, o.checkout))} · 2 adults</span><span class="total" data-total="${o.nightly ?? ""}" hidden></span></div>
-${link ? `<a class="btn" href="${esc(link)}" rel="sponsored nofollow noopener" target="_blank" data-t="check_availability" data-city="${esc(city.slug)}" data-cat="${k}" data-p="booking">${esc(t.checkPrice)} ↗</a>` : ""}
+${link ? `<a class="btn" href="${esc(link)}" rel="sponsored nofollow noopener" target="_blank" data-t="check_availability" data-city="${esc(city.slug)}" data-cat="${k}" data-p="booking">${esc(t.checkPrice)} ↗</a><p class="disc">${esc(Z[L].disc)}</p>` : ""}
 <div class="cmp"><span>${esc(t.compare)}:</span>${cmp.map(([n, u]) => `<a href="${esc(u)}" rel="nofollow noopener" target="_blank" data-t="compare_click" data-city="${esc(city.slug)}" data-cat="${k}" data-p="${esc(n)}">${esc(n)}</a>`).join("")}<a href="${esc(mapLink(h, city))}" rel="noopener nofollow" target="_blank">${esc(t.map)} ↗</a></div>
 ${
   h.evidence?.reasons?.length
@@ -688,6 +690,8 @@ async function cityPage(city: IndexCity, L: Lang) {
 <div class="cards" id="hotels">${hs.map((h, i) => card(h, city, i, L, sights, hero?.img ? `/api/img/${city.id}/big` : undefined)).join("")}</div>
 <p class="note">${esc(t.refRate)}: ${esc(dates)}, 2 adults, 1 room · Booking.com · ${esc(checked)}.</p>
 <div class="sharebar"><span>${esc(xt.share)}:</span><a href="https://wa.me/?text=${encodeURIComponent(t.h1(city.city) + " " + SITE + P(L, path))}" target="_blank" rel="noopener" data-t="share" data-p="whatsapp">WhatsApp</a><a href="https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(SITE + P(L, path))}" target="_blank" rel="noopener" data-t="share" data-p="facebook">Facebook</a><a href="https://x.com/intent/post?url=${encodeURIComponent(SITE + P(L, path))}&amp;text=${encodeURIComponent(t.h1(city.city))}" target="_blank" rel="noopener" data-t="share" data-p="x">X</a><button type="button" data-copy="${esc(SITE + P(L, path))}" data-done="${esc(xt.copied)}">${esc(xt.copyLink)}</button><a href="mailto:?subject=${encodeURIComponent(t.h1(city.city))}&amp;body=${encodeURIComponent(hs.map((h) => `${label(h, L)}: ${h.name} (${h.booking?.score?.toFixed(1) ?? "–"}/10, ${money(h.offer?.nightly)} ${t.perNight})`).join("\n") + "\n\n" + SITE + P(L, path))}" data-t="share" data-p="email">✉ ${esc(xt.emailMe)}</a></div>
+${filmingBlock(city, L)}
+${guideBlock(city, L)}
 ${areaBlock}
 <section aria-labelledby="maph"><h2 id="maph">${esc(t.map)}</h2><div id="map" role="img" aria-label="${esc(t.mapHint)}"></div><div class="legend"><span><i style="background:#1f7a5a"></i>${esc(t.cat.Budget)}</span><span><i style="background:#d83b51"></i>${esc(t.cat["Best Value"])}</span><span><i style="background:#b8860b"></i>${esc(label(lux, L))}</span>${sights?.length ? `<span><i style="background:#46566a"></i>${esc(sights.map((s) => s.name).join(" · "))}</span>` : ""}</div></section>
 <section aria-labelledby="cmp"><h2 id="cmp">${esc(t.compared(city.city))}</h2><div class="tablewrap"><table><thead><tr>${t.cols.map((c) => `<th>${esc(c)}</th>`).join("")}</tr></thead><tbody>
@@ -697,7 +701,8 @@ ${hs.map((h) => `<tr><td>${esc(label(h, L))}</td><td>${esc(h.name)}</td><td>${es
 <section aria-labelledby="how"><h2 id="how">${esc(t.howTitle)}</h2><p class="lead">${esc(t.howText)} <a href="/how-we-choose">${esc(t.how)} →</a></p></section>
 <section aria-labelledby="src"><h2 id="src">${esc(xt.sources)}</h2><p class="sources">${esc(xt.sourcesText)} ${esc(t.checked(daysSince(budget.booking?.checked)))}.</p>
 <div class="forhotels"><h3 class="serif" style="font-size:22px;margin:0 0 6px">${esc(xt.badgeQ)}</h3><p style="margin:0;font-size:14px;color:var(--muted)">${esc(xt.badgeHow)}</p>${hs.map((h) => `<p style="margin:12px 0 0;font-weight:600">${esc(h.name)}</p><code>${esc(`<a href="${SITE}/${city.slug}" target="_blank" rel="noopener" title="Top3Hotels ${label(h, "en")} pick in ${city.city}"><img src="${SITE}/badge/${city.slug}/${catKey(h)}.svg" width="180" height="60" alt="Top 3 ${label(h, "en")} pick in ${city.city} 2026 · Top3Hotels"></a>`)}</code>`).join("")}<p style="margin:0;font-size:13px"><a href="/partners">${esc(xt.forHotels)} →</a></p><h3 class="serif" style="font-size:22px;margin:22px 0 6px">${esc(y.embedTitle)}</h3><p style="margin:0;font-size:14px;color:var(--muted)">${esc(y.embedHow)} <a href="/embed/${esc(city.slug)}" target="_blank" rel="noopener">Preview ↗</a></p><code>${esc(embed)}</code></div></section>
-${near.length ? `<section aria-labelledby="near"><h2 id="near">${esc(t.near(city.city))}</h2><ul class="grid">${near.map((c) => `<li><a href="${P(L, "/" + c.slug)}">${esc(c.city)} <span>${esc(countryName(c, L))}</span></a></li>`).join("")}</ul><p class="note" style="margin-top:14px">${esc(y.compareWith(city.city))}: ${near.slice(0, 5).map((c) => `<a href="${P(L, `/compare/${city.slug}/${c.slug}`)}" rel="nofollow">${esc(c.city)}</a>`).join(" · ")}</p></section>` : ""}
+${near.length ? `<section aria-labelledby="near"><h2 id="near">${esc(t.near(city.city))}</h2><ul class="grid">${near.map((c) => `<li><a href="${P(L, "/" + c.slug)}">${esc(c.city)} <span>${esc(countryName(c, L))}</span></a></li>`).join("")}</ul><p class="note" style="margin-top:14px">${esc(y.compareWith(city.city))}: ${POPULAR.filter((s) => s !== city.slug).slice(0, 6).map((s) => bySlug.get(s)).filter((c): c is IndexCity => Boolean(c)).map((c) => `<a href="${P(L, `/compare/${city.slug}/${c.slug}`)}" rel="nofollow">${esc(c.city)}</a>`).join(" · ")}</p></section>` : ""}
+${hotelsBlock(city, L)}
 <section hidden data-recent><h2>${esc(y.js["recent"]!)}</h2><div class="chipsrow"></div></section>
 ${newsBlock(L)}
 ${same.length ? `<section aria-labelledby="more"><h2 id="more">${esc(t.moreIn(cname))}</h2><ul class="grid">${same.map((c) => `<li><a href="${P(L, "/" + c.slug)}">${esc(c.city)}</a></li>`).join("")}</ul><p class="note"><a href="${P(L, `/country/${city.cslug}`)}">${esc(t.allIn(cname))}</a></p></section>` : ""}
@@ -1052,14 +1057,14 @@ ${pillars(n)}
 
 async function methodPage() {
   const body = `${crumbsEn("How we choose")}<h1>How we choose the three<em>.</em></h1>
-<p class="lead">The same transparent rules in every city. No hotel can pay to be included.</p>
+<p class="lead">The same transparent rules in every city. No hotel can pay to be one of the three picks.</p>
 <div class="prose">
 <h2>1. The sample</h2><p>For each destination we take the hotels Booking.com returns for the same reference stay: two adults, one room, two mid-week nights in November 2026. For major destinations we use up to 40 hotels closest to the centre, so every pick is well located.</p>
 <h2>2. Eligibility</h2><p>A hotel needs a real track record: at least 15 guest reviews and a guest score of 7.0 or more (8.0 for large samples). When a city has enough proper hotels, private apartments are left out.</p>
 <h2>3. The three picks</h2><ul><li><b>Budget</b> — the lowest eligible reference price.</li><li><b>Best Value</b> — the strongest review-confidence score at or near the sample's median price. Review confidence weighs the score by the number of reviews, so a 9.4 from 4,000 guests beats a 9.8 from 12.</li><li><b>Luxury</b> — the best-reviewed five-star hotel. If no five-star qualifies, a four-star rated 8.5+ is shown and clearly labelled as an upscale alternative.</li></ul>
 <h2>4. What we show for each hotel</h2><p>Guest score and review count, reference price, star classification, location score, what guests praise and criticise, facilities, walking time to the best-known sights (straight-line estimate) and who the hotel suits best.</p>
 <h2>5. Freshness and corrections</h2><p>Every page shows when prices were checked. Prices are reference rates, not live quotes; the booking link always shows the current price for your dates. Spotted something wrong? ${mail("Correction request")}. We aim to review corrections within a few working days.</p>
-<h2>6. Independence</h2><p>Some links earn us a commission. That never changes the selection, the order or the text. Hotels cannot buy placement, badges or reviews.</p>
+<h2>6. Independence</h2><p>Some links earn us a commission. That never changes the selection, the order or the text. Hotels cannot buy a place in the three picks, our scores or reviews. A hotel can appear as a clearly labelled <em>Featured partner</em> (for example after a filmed stay); those features are always marked and kept separate from the picks. Read our <a href="/affiliate-disclosure">affiliate disclosure</a>.</p>
 <h2>Sources</h2><p class="muted">Booking.com (scores, reviews, prices, hotel photos) · Wikimedia Commons (city photos) · Wikipedia (sights) · OpenStreetMap / OpenFreeMap (maps).</p></div>`;
   return page({
     L: "en",
@@ -1115,7 +1120,8 @@ ${pillars(n)}
 async function contactPage() {
   const body = `${crumbsEn("Contact")}<h1>Contact us<em>.</em></h1><p class="lead">We usually reply within two working days.</p>
 <div class="pillars"><div class="pillar"><b>Partners</b><span>Hotels, destinations, travel brands.<br>${mail("Partnership with Top3Hotels", "Write to partnerships")}</span></div><div class="pillar"><b>Corrections</b><span>Wrong photo, price or detail?<br>${mail("Correction request", "Send a correction")}</span></div><div class="pillar"><b>Press</b><span>Interviews, data and quotes.<br>${mail("Press enquiry", "Press enquiries")}</span></div></div>
-<div class="prose"><p>${esc(BRAND.entity)}<br>${esc(BRAND.place)}<br>${mail("Hello Top3Hotels")}</p></div>`;
+<section aria-labelledby="cform"><h2 id="cform">Write to us</h2><form class="plan" style="max-width:720px;flex-direction:column;align-items:stretch" onsubmit="event.preventDefault();var f=this;location.href='mailto:${BRAND.email}?subject='+encodeURIComponent('['+f.topic.value+'] '+f.name.value)+'&body='+encodeURIComponent(f.msg.value+'\n\n'+f.name.value+' · '+f.email.value)"><label>Your name<input name="name" required autocomplete="name"></label><label>Your email<input name="email" type="email" required autocomplete="email"></label><label>Topic<select name="topic"><option>Hotel partnership</option><option>Correction</option><option>Press</option><option>Other</option></select></label><label>Message<textarea name="msg" rows="5" required style="font:inherit;border:1px solid var(--line);border-radius:12px;padding:10px;background:var(--paper);color:var(--ink)"></textarea></label><button class="btn" type="submit">Send message</button></form></section>
+<div class="prose"><h2>Company</h2><p><strong>${esc(BRAND.entity)}</strong><br>30 N Gould St, Ste N<br>Sheridan, WY 82801<br>United States<br>${mail("Hello Top3Hotels")}</p><p class="muted">Top3Hotels is operated by ${esc(BRAND.entity)}, founded by ${esc(BRAND.founder)}. We reply within two working days.</p></div>`;
   return page({
     L: "en",
     title: "Contact — Top3Hotels",
@@ -1390,6 +1396,45 @@ async function landingPage(L: Lang) {
 }
 
 
+
+type Guide = {
+  title: string; intro: string; areasTitle: string; areas: [string, string, string][];
+  airTitle: string; air: [string, string][]; whenTitle: string; when: string;
+  aroundTitle: string; around: string; tipsTitle: string; tips: string[];
+};
+function guideBlock(city: IndexCity, L: Lang) {
+  const g = (GUIDES as unknown as Record<string, Record<string, Guide | boolean>>)[city.slug];
+  const d = g?.[L] as Guide | undefined;
+  if (!d || typeof d !== "object") return "";
+  return `<section aria-labelledby="guide"><h2 id="guide">${esc(d.title)}</h2><p class="lead" style="margin-bottom:18px">${esc(d.intro)}</p>
+<div class="guide"><div><h3 class="serif" style="font-size:21px;margin:0 0 10px">${esc(d.areasTitle)}</h3><div class="hoods">${d.areas.map(([n, s, t]) => `<div class="hood"><b>${esc(n)}</b><small>${esc(s)}</small><p>${esc(t)}</p></div>`).join("")}</div></div>
+<div style="display:grid;gap:14px"><div class="box"><h3>✈ ${esc(d.airTitle)}</h3><dl>${d.air.map(([a, b]) => `<div><dt>${esc(a)}</dt><dd>${esc(b)}</dd></div>`).join("")}</dl></div>
+<div class="box"><h3>☀ ${esc(d.whenTitle)}</h3><p>${esc(d.when)}</p><h3>🚇 ${esc(d.aroundTitle)}</h3><p>${esc(d.around)}</p></div>
+<div class="box"><h3>💡 ${esc(d.tipsTitle)}</h3><ul>${d.tips.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div></div></div></section>`;
+}
+function filmingBlock(city: IndexCity, L: Lang) {
+  const z = Z[L];
+  const g = (GUIDES as unknown as Record<string, { filming?: boolean }>)[city.slug];
+  if (!g?.filming) return "";
+  return `<section><div class="collab"><div><h2>🎬 ${esc(z.filming(city.city))}</h2><p>${esc(z.filmingLead)}</p></div><a class="btn" href="mailto:${BRAND.email}?subject=${encodeURIComponent(`Top3Hotels ${city.city} filming — partnership`)}" data-t="collab_cta" data-city="${esc(city.slug)}">${esc(z.hotelsCta)} →</a></div></section>`;
+}
+function hotelsBlock(city: IndexCity, L: Lang) {
+  const z = Z[L];
+  return `<section><div class="forh"><div><h3>${esc(z.hotelsTitle(city.city))}</h3><p>${esc(z.hotelsLead)}</p></div><a class="btn ghost" href="/partners" data-t="collab_cta" data-city="${esc(city.slug)}">${esc(z.hotelsCta)} →</a></div></section>`;
+}
+
+function disclosurePage() {
+  const body = `${crumbsEn("Affiliate disclosure")}<h1>Affiliate disclosure<em>.</em></h1><div class="prose">
+<p>Top3Hotels is free to use. We earn money in three transparent ways:</p>
+<ul><li><strong>Booking links.</strong> When you book through a link on our site (for example Booking.com, Hotels.com, Expedia, Agoda or Trip.com), we may receive a commission from that partner. You pay the same price.</li>
+<li><strong>Labelled partner features.</strong> Hotels can pay or offer stays to be filmed and shown as a <em>Featured partner</em>. These features are always labelled and kept separate from our three picks.</li>
+<li><strong>Badges and widgets.</strong> Hotels and blogs can embed our free badge or widget; this never affects the picks.</li></ul>
+<h2>What never changes</h2><p>Our Budget, Best Value and Luxury picks are chosen by public rules: verified guest scores, number of reviews, location and reference price. No hotel can pay to become one of the three picks, and commissions have no influence on which hotel we choose. See <a href="/how-we-choose">how we choose</a>.</p>
+<h2>Prices</h2><p>Prices shown are reference rates for 2 adults, 1 room, checked on the date shown on each page. They are not live quotes; always confirm the final price with the booking partner.</p>
+<p class="muted">Operated by ${esc(BRAND.entity)} (${esc(BRAND.place)}). Questions: ${mail("Affiliate disclosure question")}.</p></div>`;
+  return page({ L: "en", title: "Affiliate disclosure — Top3Hotels", description: "How Top3Hotels earns money: booking-partner commissions and labelled partner features. Our picks are never for sale.", path: "/affiliate-disclosure", body });
+}
+
 /* ───────────────────────── top-100 pass: extra pages ───────────────────────── */
 
 function newsBlock(L: Lang) {
@@ -1559,6 +1604,7 @@ async function sitemapFor(L: Lang) {
           "/cookies",
           "/terms",
           "/imprint",
+          "/affiliate-disclosure",
         ]
           .map((p) => `<url><loc>${SITE}${p}</loc><lastmod>${SNAPSHOT_DATE}</lastmod></url>`)
           .join("\n") + "\n"
@@ -1756,6 +1802,7 @@ export async function handleSeo(request: Request, env?: Env): Promise<Response |
     "/cookies": () => legalPage("cookies"),
     "/terms": () => legalPage("terms"),
     "/imprint": () => legalPage("imprint"),
+    "/affiliate-disclosure": disclosurePage,
   };
   const enp = EN_PAGES[p.replace(/\/$/, "") || "/"];
   if (enp) {

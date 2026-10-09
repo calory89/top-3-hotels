@@ -570,3 +570,127 @@ var nf=document.querySelector('[data-news]');if(nf){fetch('/api/alerts').then(fu
 document.querySelectorAll('[data-max]').forEach(function(b){b.addEventListener('click',function(){var mx=+b.getAttribute('data-max');document.querySelectorAll('[data-max]').forEach(function(x){x.setAttribute('aria-pressed',x===b)});document.querySelectorAll('tr[data-price]').forEach(function(tr){tr.hidden=mx>0&&+tr.getAttribute('data-price')>mx})})});
 })();`;
 
+
+/** Trust pass for affiliate approval and hotel partnerships (Oct 2026). */
+export type Trust = {
+  disc: string;
+  consent: string;
+  accept: string;
+  reject: string;
+  more: string;
+  filming: (c: string) => string;
+  filmingLead: string;
+  hotelsTitle: (c: string) => string;
+  hotelsLead: string;
+  hotelsCta: string;
+};
+export const Z: Record<Lang, Trust> = {
+  en: {
+    disc: "We may earn a commission if you book. It never changes our picks.",
+    consent: "We use cookies for booking-partner tracking and basic statistics. Essential cookies are always on.",
+    accept: "Accept",
+    reject: "Reject",
+    more: "Cookie policy",
+    filming: (c) => `Hotels in ${c}: we're filming our ${c} picks in late October 2026`,
+    filmingLead: "Want your hotel in our videos and featured as a labelled partner on this page? Tell us now, we confirm one hotel per category.",
+    hotelsTitle: (c) => `Run a hotel in ${c}?`,
+    hotelsLead: "Get a free badge for your website, see how travellers find you, or apply for a labelled partner feature with photos and video.",
+    hotelsCta: "Work with us",
+  },
+  es: {
+    disc: "Podemos ganar una comisión si reservas. Nunca cambia nuestra elección.",
+    consent: "Usamos cookies para el seguimiento de los socios de reserva y estadísticas básicas. Las esenciales están siempre activas.",
+    accept: "Aceptar",
+    reject: "Rechazar",
+    more: "Política de cookies",
+    filming: (c) => `Hoteles de ${c}: grabamos nuestra selección de ${c} a finales de octubre de 2026`,
+    filmingLead: "¿Quieres tu hotel en nuestros vídeos y destacado como partner (siempre etiquetado) en esta página? Escríbenos ya, confirmamos un hotel por categoría.",
+    hotelsTitle: (c) => `¿Tienes un hotel en ${c}?`,
+    hotelsLead: "Consigue un sello gratis para tu web, descubre cómo te encuentran los viajeros o solicita aparecer como partner etiquetado con fotos y vídeo.",
+    hotelsCta: "Colabora con nosotros",
+  },
+  de: {
+    disc: "Wir erhalten ggf. eine Provision, wenn du buchst. Unsere Auswahl ändert das nie.",
+    consent: "Wir nutzen Cookies für das Tracking unserer Buchungspartner und einfache Statistiken. Notwendige Cookies sind immer aktiv.",
+    accept: "Akzeptieren",
+    reject: "Ablehnen",
+    more: "Cookie-Richtlinie",
+    filming: (c) => `Hotels in ${c}: Ende Oktober 2026 filmen wir unsere Auswahl in ${c}`,
+    filmingLead: "Möchtest du dein Hotel in unseren Videos und als gekennzeichneten Partner auf dieser Seite? Melde dich jetzt, wir bestätigen ein Hotel pro Kategorie.",
+    hotelsTitle: (c) => `Du führst ein Hotel in ${c}?`,
+    hotelsLead: "Hol dir ein kostenloses Siegel für deine Website oder bewirb dich als gekennzeichneter Partner mit Fotos und Video.",
+    hotelsCta: "Mit uns arbeiten",
+  },
+  fr: {
+    disc: "Nous pouvons toucher une commission si vous réservez. Cela ne change jamais nos choix.",
+    consent: "Nous utilisons des cookies pour le suivi de nos partenaires de réservation et des statistiques simples. Les cookies essentiels sont toujours actifs.",
+    accept: "Accepter",
+    reject: "Refuser",
+    more: "Politique cookies",
+    filming: (c) => `Hôtels à ${c} : nous filmons notre sélection à ${c} fin octobre 2026`,
+    filmingLead: "Votre hôtel dans nos vidéos et mis en avant comme partenaire (toujours signalé) sur cette page ? Écrivez-nous, nous confirmons un hôtel par catégorie.",
+    hotelsTitle: (c) => `Vous gérez un hôtel à ${c} ?`,
+    hotelsLead: "Obtenez un badge gratuit pour votre site ou proposez-vous comme partenaire signalé, avec photos et vidéo.",
+    hotelsCta: "Travailler avec nous",
+  },
+  it: {
+    disc: "Potremmo ricevere una commissione se prenoti. Non cambia mai le nostre scelte.",
+    consent: "Usiamo cookie per il tracciamento dei partner di prenotazione e statistiche di base. I cookie essenziali sono sempre attivi.",
+    accept: "Accetta",
+    reject: "Rifiuta",
+    more: "Cookie policy",
+    filming: (c) => `Hotel a ${c}: a fine ottobre 2026 filmiamo la nostra selezione di ${c}`,
+    filmingLead: "Vuoi il tuo hotel nei nostri video e in evidenza come partner (sempre indicato) su questa pagina? Scrivici, confermiamo un hotel per categoria.",
+    hotelsTitle: (c) => `Gestisci un hotel a ${c}?`,
+    hotelsLead: "Ottieni un badge gratuito per il tuo sito o candidati come partner indicato, con foto e video.",
+    hotelsCta: "Collabora con noi",
+  },
+  pt: {
+    disc: "Podemos receber uma comissão se reservar. Isso nunca muda as nossas escolhas.",
+    consent: "Usamos cookies para o acompanhamento dos parceiros de reserva e estatísticas básicas. Os essenciais estão sempre ativos.",
+    accept: "Aceitar",
+    reject: "Rejeitar",
+    more: "Política de cookies",
+    filming: (c) => `Hotéis em ${c}: vamos filmar a nossa seleção de ${c} no final de outubro de 2026`,
+    filmingLead: "Quer o seu hotel nos nossos vídeos e em destaque como parceiro (sempre identificado) nesta página? Fale connosco, confirmamos um hotel por categoria.",
+    hotelsTitle: (c) => `Tem um hotel em ${c}?`,
+    hotelsLead: "Obtenha um selo gratuito para o seu site ou candidate-se a parceiro identificado, com fotos e vídeo.",
+    hotelsCta: "Trabalhe connosco",
+  },
+  da: {
+    disc: "Vi kan få provision, hvis du booker. Det ændrer aldrig vores valg.",
+    consent: "Vi bruger cookies til sporing for vores bookingpartnere og enkel statistik. Nødvendige cookies er altid slået til.",
+    accept: "Accepter",
+    reject: "Afvis",
+    more: "Cookiepolitik",
+    filming: (c) => `Hoteller i ${c}: vi filmer vores udvalg i ${c} i slutningen af oktober 2026`,
+    filmingLead: "Vil du have dit hotel med i vores videoer og fremhævet som (altid markeret) partner på denne side? Skriv nu, vi bekræfter ét hotel pr. kategori.",
+    hotelsTitle: (c) => `Driver du et hotel i ${c}?`,
+    hotelsLead: "Få et gratis badge til din hjemmeside, eller søg om at blive markeret partner med billeder og video.",
+    hotelsCta: "Samarbejd med os",
+  },
+};
+
+export const CSS_TRUST = `.disc{font-size:11.5px;color:var(--muted);margin:-4px 0 0;text-align:center}
+.cbar{position:fixed;left:16px;right:16px;bottom:16px;z-index:90;max-width:720px;margin:0 auto;display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:16px;box-shadow:0 18px 50px #0004;padding:14px 16px;font-size:13.5px}
+.cbar p{margin:0;flex:1 1 280px}.cbar a{color:var(--muted)}.cbar .btn{min-height:42px;padding:0 16px}
+@media (max-width:900px){.cbar{bottom:76px}}
+.guide{display:grid;grid-template-columns:1.4fr 1fr;gap:22px;align-items:start}
+.guide .box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 20px;box-shadow:var(--shadow)}
+.guide h3{font:600 19px/1.2 var(--serif);margin:0 0 10px}.guide p{margin:0 0 10px;font-size:14.5px}
+.guide dl{margin:0;display:grid;gap:10px}.guide dt{font-weight:700;font-size:13.5px}.guide dd{margin:2px 0 0;color:var(--muted);font-size:13.5px}
+.guide ul{margin:0;padding-left:18px;display:grid;gap:8px;font-size:14px}
+.hoods{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:6px}
+.hood{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;position:relative;overflow:hidden}
+.hood:before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:linear-gradient(var(--budget),var(--value),var(--lux))}
+.hood b{display:block;font:600 18px/1.2 var(--serif)}.hood small{display:block;color:var(--coral);font-size:11.5px;font-weight:600;letter-spacing:.3px;margin:4px 0 6px}.hood p{margin:0;font-size:13.5px;color:var(--muted)}
+@media (max-width:860px){.guide{grid-template-columns:1fr}.hoods{grid-template-columns:1fr 1fr}}@media (max-width:520px){.hoods{grid-template-columns:1fr}}
+.collab{display:flex;flex-wrap:wrap;gap:16px 24px;align-items:center;justify-content:space-between;border-radius:22px;padding:22px 26px;background:linear-gradient(120deg,#9a6b00,#c9971c 55%,#e3c26a);color:#10213a}
+.collab h2{margin:0 0 6px;color:#10213a;font-size:clamp(22px,2.6vw,30px)}.collab h2:before{display:none}.collab p{margin:0;max-width:640px;font-size:14.5px}
+.collab .btn{background:#10213a;color:#fff}
+.forh{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;justify-content:space-between;border:1px dashed var(--line);border-radius:18px;padding:18px 20px}
+.forh h3{font:600 20px/1.2 var(--serif);margin:0 0 4px}.forh p{margin:0;color:var(--muted);font-size:14px;max-width:640px}`;
+
+/** Cookie consent: Travelpayouts (and any analytics) only load after "Accept". */
+export const consentScript = (z: Trust) =>
+  `<script>(function(){var K='t3-consent',v=null;try{v=localStorage.getItem(K)}catch(_){}function tp(){var s=document.createElement('script');s.async=1;s.setAttribute('data-cmp-ab','2');s.src='https://tp-em.com/NTc2OTIx.js?t=576921';document.head.appendChild(s)}function go(){(window.requestIdleCallback||function(f){setTimeout(f,1500)})(tp)}if(v==='yes'){if(document.readyState==='complete')go();else addEventListener('load',go);return}if(v==='no')return;addEventListener('DOMContentLoaded',function(){var b=document.createElement('div');b.className='cbar';b.setAttribute('role','dialog');b.setAttribute('aria-label','Cookies');b.innerHTML='<p>${z.consent.replace(/'/g, "\\'")} <a href="/cookies">${z.more}</a></p><button type="button" class="btn ghost" data-c="no">${z.reject}</button><button type="button" class="btn" data-c="yes">${z.accept}</button>';b.addEventListener('click',function(e){var c=e.target.getAttribute&&e.target.getAttribute('data-c');if(!c)return;try{localStorage.setItem(K,c)}catch(_){}b.remove();if(c==='yes')go()});document.body.appendChild(b)})})();</script>`;
