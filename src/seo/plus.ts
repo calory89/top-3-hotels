@@ -675,7 +675,7 @@ export const CSS_TRUST = `.disc{font-size:11.5px;color:var(--muted);margin:-4px 
 .cbar{position:fixed;left:16px;right:16px;bottom:16px;z-index:90;max-width:720px;margin:0 auto;display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:16px;box-shadow:0 18px 50px #0004;padding:14px 16px;font-size:13.5px}
 .cbar p{margin:0;flex:1 1 280px}.cbar a{color:var(--muted)}.cbar .btn{min-height:42px;padding:0 16px}
 @media (max-width:900px){.cbar{bottom:76px}}
-.guide{display:grid;grid-template-columns:1.4fr 1fr;gap:22px;align-items:start}
+.guide{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:stretch;margin-top:16px}
 .guide .box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 20px;box-shadow:var(--shadow)}
 .guide h3{font:600 19px/1.2 var(--serif);margin:0 0 10px}.guide p{margin:0 0 10px;font-size:14.5px}
 .guide dl{margin:0;display:grid;gap:10px}.guide dt{font-weight:700;font-size:13.5px}.guide dd{margin:2px 0 0;color:var(--muted);font-size:13.5px}
@@ -684,7 +684,7 @@ export const CSS_TRUST = `.disc{font-size:11.5px;color:var(--muted);margin:-4px 
 .hood{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;position:relative;overflow:hidden}
 .hood:before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:linear-gradient(var(--budget),var(--value),var(--lux))}
 .hood b{display:block;font:600 18px/1.2 var(--serif)}.hood small{display:block;color:var(--coral);font-size:11.5px;font-weight:600;letter-spacing:.3px;margin:4px 0 6px}.hood p{margin:0;font-size:13.5px;color:var(--muted)}
-@media (max-width:860px){.guide{grid-template-columns:1fr}.hoods{grid-template-columns:1fr 1fr}}@media (max-width:520px){.hoods{grid-template-columns:1fr}}
+@media (max-width:960px){.guide{grid-template-columns:1fr}}@media (max-width:860px){.hoods{grid-template-columns:1fr 1fr}}@media (max-width:520px){.hoods{grid-template-columns:1fr}}
 .collab{display:flex;flex-wrap:wrap;gap:16px 24px;align-items:center;justify-content:space-between;border-radius:22px;padding:22px 26px;background:linear-gradient(120deg,#9a6b00,#c9971c 55%,#e3c26a);color:#10213a}
 .collab h2{margin:0 0 6px;color:#10213a;font-size:clamp(22px,2.6vw,30px)}.collab h2:before{display:none}.collab p{margin:0;max-width:640px;font-size:14.5px}
 .collab .btn{background:#10213a;color:#fff}

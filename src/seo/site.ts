@@ -566,7 +566,7 @@ function mapScript(hs: Hotel[], sights: Sight[] | undefined) {
     }));
   const ss = (sights ?? []).map((s) => ({ name: s.name, lat: s.lat, lng: s.lng }));
   return `<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.css" media="print" onload="this.media='all'">
-<script>(function(){var P=${json(pts)},S=${json(ss)},el=document.getElementById('map');if(!el)return;var go=function(){var s=document.createElement('script');s.src='https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.js';s.onload=function(){var dark=matchMedia('(prefers-color-scheme: dark)').matches;var m=new maplibregl.Map({container:el,style:'https://tiles.openfreemap.org/styles/'+(dark?'dark':'positron'),center:[P[0].lng,P[0].lat],zoom:12,attributionControl:{compact:true},cooperativeGestures:true});m.addControl(new maplibregl.NavigationControl({showCompass:false}));var b=new maplibregl.LngLatBounds();P.forEach(function(p){var d=document.createElement('div');d.style.cssText='width:30px;height:30px;border-radius:50%;background:'+p.c+';color:#fff;font:700 14px system-ui;display:flex;align-items:center;justify-content:center;border:3px solid #fff;box-shadow:0 3px 10px #0005';d.textContent=p.n;new maplibregl.Marker({element:d}).setLngLat([p.lng,p.lat]).setPopup(new maplibregl.Popup({offset:18}).setText(p.name)).addTo(m);b.extend([p.lng,p.lat])});S.forEach(function(p){var d=document.createElement('div');d.style.cssText='width:12px;height:12px;border-radius:50%;background:#46566a;border:2px solid #fff';new maplibregl.Marker({element:d}).setLngLat([p.lng,p.lat]).setPopup(new maplibregl.Popup({offset:10}).setText(p.name)).addTo(m);b.extend([p.lng,p.lat])});m.fitBounds(b,{padding:50,maxZoom:15,duration:0})};document.head.appendChild(s)};if('IntersectionObserver' in window){var io=new IntersectionObserver(function(e){if(e[0].isIntersecting){io.disconnect();go()}},{rootMargin:'300px'});io.observe(el)}else go()})();</script>`;
+<script>(function(){var P=${json(pts)},S=${json(ss)},el=document.getElementById('map');if(!el)return;var go=function(){var s=document.createElement('script');s.src='https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.js';s.onload=function(){var dark=matchMedia('(prefers-color-scheme: dark)').matches;var m=new maplibregl.Map({container:el,style:'https://tiles.openfreemap.org/styles/'+(dark?'dark':'positron'),center:[P[0].lng,P[0].lat],zoom:12,attributionControl:{compact:true},cooperativeGestures:true});m.addControl(new maplibregl.NavigationControl({showCompass:false}));var b=new maplibregl.LngLatBounds();P.forEach(function(p){var d=document.createElement('div');d.style.cssText='width:30px;height:30px;border-radius:50%;background:'+p.c+';color:#fff;font:700 14px system-ui;display:flex;align-items:center;justify-content:center;border:3px solid #fff;box-shadow:0 3px 10px #0005';d.textContent=p.n;new maplibregl.Marker({element:d}).setLngLat([p.lng,p.lat]).setPopup(new maplibregl.Popup({offset:18}).setText(p.name)).addTo(m);b.extend([p.lng,p.lat])});var cx=P.reduce(function(t,p){return t+p.lng},0)/P.length,cy=P.reduce(function(t,p){return t+p.lat},0)/P.length;S.forEach(function(p){var d=document.createElement('div');d.style.cssText='width:12px;height:12px;border-radius:50%;background:#46566a;border:2px solid #fff';new maplibregl.Marker({element:d}).setLngLat([p.lng,p.lat]).setPopup(new maplibregl.Popup({offset:10}).setText(p.name)).addTo(m);var dk=Math.hypot((p.lng-cx)*Math.cos(cy*Math.PI/180),p.lat-cy)*111;if(dk<=3)b.extend([p.lng,p.lat])});m.fitBounds(b,{padding:50,maxZoom:15,duration:0})};document.head.appendChild(s)};if('IntersectionObserver' in window){var io=new IntersectionObserver(function(e){if(e[0].isIntersecting){io.disconnect();go()}},{rootMargin:'300px'});io.observe(el)}else go()})();</script>`;
 }
 
 async function cityPage(city: IndexCity, L: Lang) {
@@ -593,7 +593,7 @@ async function cityPage(city: IndexCity, L: Lang) {
     [t.faq.value(city.city), ans(value)],
     [t.faq.lux(city.city), ans(lux)],
     [t.faq.where(city.city), t.faq.whereA(areas || city.city)],
-    [t.faq.live, t.faq.liveA(dates, checked)],
+    [t.faq.live, t.faq.liveA(dates, `${({ en: "on", es: "el", de: "am", fr: "le", it: "il", pt: "em", da: "den" } as Record<Lang, string>)[L]} ${fmtDate(budget.booking?.checked || SNAPSHOT_DATE, L)}`)],
   ];
   const xt = X[L];
   const updated = fmtDate(SNAPSHOT_DATE, L);
@@ -1407,10 +1407,10 @@ function guideBlock(city: IndexCity, L: Lang) {
   const d = g?.[L] as Guide | undefined;
   if (!d || typeof d !== "object") return "";
   return `<section aria-labelledby="guide"><h2 id="guide">${esc(d.title)}</h2><p class="lead" style="margin-bottom:18px">${esc(d.intro)}</p>
-<div class="guide"><div><h3 class="serif" style="font-size:21px;margin:0 0 10px">${esc(d.areasTitle)}</h3><div class="hoods">${d.areas.map(([n, s, t]) => `<div class="hood"><b>${esc(n)}</b><small>${esc(s)}</small><p>${esc(t)}</p></div>`).join("")}</div></div>
-<div style="display:grid;gap:14px"><div class="box"><h3>✈ ${esc(d.airTitle)}</h3><dl>${d.air.map(([a, b]) => `<div><dt>${esc(a)}</dt><dd>${esc(b)}</dd></div>`).join("")}</dl></div>
+<div><h3 class="serif" style="font-size:21px;margin:0 0 10px">${esc(d.areasTitle)}</h3><div class="hoods">${d.areas.map(([n, s, t]) => `<div class="hood"><b>${esc(n)}</b><small>${esc(s)}</small><p>${esc(t)}</p></div>`).join("")}</div></div>
+<div class="guide"><div class="box"><h3>✈ ${esc(d.airTitle)}</h3><dl>${d.air.map(([a, b]) => `<div><dt>${esc(a)}</dt><dd>${esc(b)}</dd></div>`).join("")}</dl></div>
 <div class="box"><h3>☀ ${esc(d.whenTitle)}</h3><p>${esc(d.when)}</p><h3>🚇 ${esc(d.aroundTitle)}</h3><p>${esc(d.around)}</p></div>
-<div class="box"><h3>💡 ${esc(d.tipsTitle)}</h3><ul>${d.tips.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div></div></div></section>`;
+<div class="box"><h3>💡 ${esc(d.tipsTitle)}</h3><ul>${d.tips.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div></div></section>`;
 }
 function filmingBlock(city: IndexCity, L: Lang) {
   const z = Z[L];

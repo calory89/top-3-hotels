@@ -131,6 +131,16 @@ SPOT = ('<section class="v3-band" aria-labelledby="v3-spot-h"><div class="v3-sta
         '<a href="/amsterdam-netherlands"><img src="/api/img/amsterdam-netherlands/small" alt="Amsterdam" loading="lazy" decoding="async"><span><small>City guide</small><strong>Amsterdam</strong></span></a></div>'
         '<div class="v3-collab"><div><h2>Run a hotel? Work with Top3Hotels.</h2><p>We are filming our London picks in late October 2026. Hotels can get a free badge, or apply for a clearly labelled partner feature with photos and video. Our three picks are never for sale.</p></div><a href="/partners">For hotels →</a></div></section>')
 s = s.replace('<footer class="v3">', SPOT + '<footer class="v3">', 1)
+
+# 11. professional listing note (was "final editorial review pending") + live city count
+OLDN = "$('listing-note').textContent='Booking.com snapshots · 19–20 Sep 2026; individual dates shown on each card. Reference stay: 10–12 Nov 2026 · 2 adults · 1 room. Rates and scores may change. Preselected from a limited provider sample; final editorial review pending.';"
+assert OLDN in s, 'listing-note'
+s = s.replace(OLDN, "$('listing-note').textContent='Booking.com reference data checked in October 2026; each card shows its own check date. Reference stay: 10–12 Nov 2026 · 2 adults · 1 room. Rates and scores change, so always confirm the final price on the booking site.';", 1)
+s = s.replace("$('listing-note').textContent='1283 cities have three preselected hotels.';", "$('listing-note').textContent='" + N + " cities, three hotels each.';", 1)
+
+# 12. current counts and check date everywhere
+s, n12 = re.subn(r'1283 destinations · 3,849 real hotel listings · Booking\.com snapshots: 19–20 Sep(?:tember)? 2026', N + ' destinations · ' + f'{len(dl)*3:,}' + ' hotel picks · Booking.com data checked in October 2026', s)
+assert n12 >= 1, 'endnote'
 sub1('</head>', '<link rel="icon" href="/icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="preload" href="/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" as="image" href="/api/img/london/mid" media="(min-width: 700px)"><link rel="preload" as="image" href="/api/img/london/small" media="(max-width: 699px)"></head>', 'head2')
 H.write_text(s)
 print('home v2 ok', len(s), 'bytes; countries', len(cc))
