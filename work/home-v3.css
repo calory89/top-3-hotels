@@ -48,3 +48,5 @@ footer.v3 .fine{margin-top:26px;padding-top:16px;border-top:1px solid var(--line
 .card.v2{border-radius:22px!important}.card.v2:hover{transform:translateY(-4px)}
 @media (prefers-color-scheme:dark){:root{--paper:#0c121b;--ink:#ecf1f7;--muted:#a8b3c1;--line:#233041}header{background:color-mix(in srgb,#0c121b 88%,transparent)!important}header nav a.v3-cta,header nav select{background:#131b27;color:#ecf1f7;border-color:#233041}.logo{color:#ecf1f7!important}.v2-bestfor{color:#ecf1f7}}
 @media (prefers-reduced-motion:reduce){.v3-bg img.on{animation:none}}
+@view-transition{navigation:auto}
+.v2-price,.price{font-variant-numeric:tabular-nums lining-nums}

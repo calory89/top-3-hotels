@@ -23,3 +23,11 @@
 // "Best for" line on each card
 function v3BestFor(h,i,data){const ex=h.extras||{};const tags=typeof tagsOf==='function'?tagsOf(h):(ex.tags||[]);const out=[['Smart-budget trips','Most travellers','Special occasions'][i]];const M={family:'Families',spa:'Wellness breaks',beach:'Beach holidays',pool:'Pool days',pets:'Travelling with a dog'};
   for(const k in M)if(tags.includes(k))out.push(M[k]);const w=typeof walkText==='function'?walkText(h,data):'';const m=/≈ (\d+) min/.exec(w);if(m&&+m[1]<=15)out.push('Sightseeing on foot');return [...new Set(out)].slice(0,3).join(' · ');}
+// "/" focuses the search; surprise chip; recently viewed cities (shared with the city pages)
+(function(){
+  document.addEventListener('keydown',function(e){var t=e.target;if(t&&(t.tagName==='INPUT'||t.tagName==='TEXTAREA'||t.tagName==='SELECT'))return;if(e.key==='/'||((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==='k')){var i=document.getElementById('destination');if(i){e.preventDefault();i.focus();i.select&&i.select()}}});
+  var box=document.querySelector('.hero .popular');if(!box)return;
+  var a=document.createElement('a');a.className='city-chip';a.href='/random';a.textContent='🎲 Surprise me';a.style.textDecoration='none';box.appendChild(a);
+  var r=[];try{r=JSON.parse(localStorage.getItem('t3-recent')||'[]')}catch(_){}
+  if(r.length){var s=document.createElement('span');s.className='v3-near';s.innerHTML='<span>Recently viewed:</span>'+r.slice(0,4).map(function(x){return '<a class="city-chip" style="text-decoration:none" href="/'+encodeURIComponent(x.s)+'">'+escapeHTML(x.c)+'</a>'}).join('');box.appendChild(s)}
+})();

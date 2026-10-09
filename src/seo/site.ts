@@ -9,6 +9,7 @@
  */
 import { LANGS, T, isLang, type Lang } from "./i18n";
 import { X } from "./i18n-extra";
+import { Y, CSS_PLUS, JS_PLUS } from "./plus";
 
 type Packed = { dictionary: [string[], string[][]]; cities: Record<string, unknown> };
 type IndexCity = {
@@ -430,7 +431,7 @@ footer a{color:var(--muted);text-decoration:none}footer a:hover{color:var(--cora
 @media (prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important;transition:none!important}.reveal{opacity:1;transform:none}}`;
 
 const GLOBAL_JS = `(function(){var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'}):null;document.querySelectorAll('main>section,.tiles,.areas').forEach(function(el){if(io){el.classList.add('reveal');io.observe(el)}});
-document.addEventListener('click',function(ev){var m=ev.target.closest&&ev.target.closest('.media img');if(m){ev.preventDefault();var d=document.createElement('div');d.className='lb';d.setAttribute('role','dialog');d.setAttribute('aria-label',m.alt||'Photo');var im=new Image();im.src=m.currentSrc||m.src;im.alt=m.alt||'';d.appendChild(im);d.addEventListener('click',function(){d.remove()});document.addEventListener('keydown',function k(e){if(e.key==='Escape'){d.remove();document.removeEventListener('keydown',k)}});document.body.appendChild(d);return}
+document.addEventListener('click',function(ev){
 var c=ev.target.closest&&ev.target.closest('[data-copy]');if(c){ev.preventDefault();var u=c.getAttribute('data-copy');(navigator.share&&matchMedia('(pointer:coarse)').matches?navigator.share({url:u,title:document.title}).catch(function(){}):navigator.clipboard.writeText(u).then(function(){c.textContent=c.getAttribute('data-done')}))}
 var q=ev.target.closest&&ev.target.closest('[data-quick]');if(q){ev.preventDefault();var f=q.closest('form'),n=+q.getAttribute('data-quick'),d0=new Date(),a,b;if(n<0){var add=(5-d0.getDay()+7)%7+(n===-2?7:0);a=new Date(d0.getTime()+add*864e5);b=new Date(a.getTime()+2*864e5)}else{a=new Date(d0.getTime()+n*864e5);b=new Date(a.getTime()+2*864e5)}var iso=function(x){return x.toISOString().slice(0,10)};f.querySelector('[name=checkin]').value=iso(a);f.querySelector('[name=checkout]').value=iso(b)}})})();`;
 
@@ -466,18 +467,20 @@ ${o.noindex ? '<meta name="robots" content="noindex,follow">' : `<link rel="cano
 <meta property="og:site_name" content="Top3Hotels"><meta property="og:type" content="website"><meta property="og:url" content="${esc(url)}"><meta property="og:title" content="${esc(o.title)}"><meta property="og:description" content="${esc(o.description)}"><meta property="og:image" content="${esc(image)}"><meta property="og:locale" content="${t.htmlLang}">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(o.title)}"><meta name="twitter:description" content="${esc(o.description)}"><meta name="twitter:image" content="${esc(image)}">
 <meta name="theme-color" content="#f7f8fa" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0e1520" media="(prefers-color-scheme: dark)"><meta name="color-scheme" content="light dark"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<style>${CSS}</style>
+<style>${CSS}
+${CSS_PLUS}</style>
 ${(o.ld ?? []).map((x) => `<script type="application/ld+json">${json(x)}</script>`).join("")}
 <script>window.t3track=function(e,p){try{(window.dataLayer=window.dataLayer||[]).push(Object.assign({event:e},p||{}));if(window.gtag)gtag('event',e,p||{});if(window.plausible)plausible(e,{props:p||{}})}catch(_){}};document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('[data-t]');if(a)t3track(a.dataset.t,{city:a.dataset.city,category:a.dataset.cat,provider:a.dataset.p})});</script>
 <script data-noptimize="1" data-cfasync="false" data-no-defer="1" data-cmp-ab="2">(function(){function tp(){var s=document.createElement("script");s.async=1;s.setAttribute("data-cmp-ab","2");s.src="https://tp-em.com/NTc2OTIx.js?t=576921";document.head.appendChild(s);}function go(){(window.requestIdleCallback||function(f){setTimeout(f,1500)})(tp);}if(document.readyState==="complete")go();else addEventListener("load",go);})();</script></head><body><div class="wrap">
-<header class="top"><a class="logo" href="${P(o.L, "/")}">${LOGO}<span>top3hotels<em>.</em></span></a><nav aria-label="Main"><a href="${P(o.L, "/destinations")}">${t.allDest}</a><a class="hide-sm" href="${P(o.L, "/lists")}">${t.lists}</a><a class="hide-sm" href="/how-we-choose">${t.how}</a><a class="cta" href="/partners">${X[o.L].forHotels}</a>${langSel}</nav></header>
+<header class="top"><a class="logo" href="${P(o.L, "/")}">${LOGO}<span>top3hotels<em>.</em></span></a><nav aria-label="Main"><a href="${P(o.L, "/destinations")}">${t.allDest}</a><a class="hide-sm" href="${P(o.L, "/lists")}">${t.lists}</a><a class="hide-sm" href="/how-we-choose">${t.how}</a><a class="cta" href="/partners">${X[o.L].forHotels}</a><button type="button" class="tbtn" data-pal aria-label="${esc(Y[o.L].js["search"]!)}">🔍 <span class="lbl">${esc(Y[o.L].js["search"]!)}</span> <kbd>/</kbd></button><a class="tbtn" href="${P(o.L, "/saved")}" aria-label="${esc(Y[o.L].js["saved"]!)}">♡<span class="n" data-savedn hidden></span></a>${langSel}</nav></header>
 <main>${o.body}</main>
 <footer><div class="cols"><div><a class="logo" href="${P(o.L, "/")}" style="font-size:20px">${LOGO}<span>top3hotels<em>.</em></span></a><p style="max-width:340px;margin:12px 0 0">${t.footer} ${X[o.L].independent} · ${X[o.L].noPaid}.</p></div>
-<div><h3>${X[o.L].explore}</h3><ul><li><a href="${P(o.L, "/destinations")}">${t.allDest}</a></li><li><a href="${P(o.L, "/lists")}">${t.lists}</a></li><li><a href="${P(o.L, "/from/billund")}">✈ Billund</a></li><li><a href="${P(o.L, "/from/aalborg")}">✈ Aalborg</a></li><li><a href="${P(o.L, "/from/aarhus")}">✈ Aarhus</a></li></ul></div>
+<div><h3>${X[o.L].explore}</h3><ul><li><a href="${P(o.L, "/destinations")}">${t.allDest}</a></li><li><a href="${P(o.L, "/lists")}">${t.lists}</a></li><li><a href="${P(o.L, "/from/billund")}">✈ Billund</a></li><li><a href="${P(o.L, "/from/aalborg")}">✈ Aalborg</a></li><li><a href="${P(o.L, "/from/aarhus")}">✈ Aarhus</a></li><li><a href="${P(o.L, "/cheap-cities")}">${esc(Y[o.L].cheapNav)}</a></li><li><a href="/random">🎲 ${esc(Y[o.L].js["surprise"]!)}</a></li></ul></div>
 <div><h3>${X[o.L].company}</h3><ul><li><a href="/about">${X[o.L].about}</a></li><li><a href="/how-we-choose">${t.how}</a></li><li><a href="/partners">${X[o.L].forHotels}</a></li><li><a href="/contact">${X[o.L].contact}</a></li></ul></div>
 <div><h3>${X[o.L].legal}</h3><ul><li><a href="/privacy">${X[o.L].privacy}</a></li><li><a href="/cookies">${X[o.L].cookies}</a></li><li><a href="/terms">${X[o.L].terms}</a></li><li><a href="/imprint">${X[o.L].imprint}</a></li><li><a href="/sitemap.xml">Sitemap</a></li></ul></div></div>
 <div class="fine"><span>© 2026 Top3Hotels · ${BRAND.entity} (${BRAND.place})</span><span>${t.disclaimer}</span></div></footer>
-</div>${o.scripts ?? ""}<script>${GLOBAL_JS}</script></body></html>`;
+</div>${o.scripts ?? ""}<script>window.T3L=${json(o.L)};window.T3S=${json(Y[o.L].js)};${GLOBAL_JS}
+${JS_PLUS}</script></body></html>`;
 }
 
 const html = (body: string, status = 200, cache = "public, max-age=600, s-maxage=86400") =>
@@ -506,17 +509,35 @@ function card(
   const walk = walkText(h, sights, L);
   const tags = (ex.tags ?? []).filter((x) => x !== "ac" && x !== "gym").slice(0, 5);
   const cmp = compareLinks(h, city).slice(1);
+  const gal = (h.gallery ?? []).map((g) => g.src).filter(Boolean).slice(0, 10);
+  const fav = {
+    k: `${city.slug}/${k}`,
+    s: city.slug,
+    c: city.city,
+    cat: k,
+    n: h.name,
+    lbl: label(h, L),
+    img: img ?? "",
+    p: `${b.score ? b.score.toFixed(1) + "/10 · " : ""}${money(o.nightly)} ${t.perNight}`,
+  };
+  const y = Y[L];
+  const why = [
+    b.score && b.count ? y.whyScore(b.score.toFixed(1), fmtInt(b.count)) : "",
+    walk,
+    h.candidateCount ? y.whyFrom(h.candidateCount) : "",
+  ].filter(Boolean);
   return `<article class="card ${k}" id="${k}">
-<div class="media">${img ? `<img src="${esc(img)}" alt="${esc(h.name)}, ${esc(city.city)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">` : cityImg ? `<img src="${esc(cityImg)}" alt="${esc(city.city)}" loading="lazy"><span class="cityphoto">${esc(t.cityPhoto)}</span>` : `<div class="nophoto">${esc(h.name.slice(0, 1))}</div>`}
+<div class="media"${gal.length ? ` data-gallery="${esc(JSON.stringify(gal))}"` : ""}><div class="acts"><button type="button" data-fav="${esc(JSON.stringify(fav))}" aria-pressed="false" aria-label="${esc(y.js["save"]!)}">♡</button><button type="button" data-sharecard="${esc(`${SITE}${P(L, "/" + city.slug)}#${k}`)}" data-title="${esc(`${label(h, L)}: ${h.name} · ${city.city}`)}" aria-label="${esc(y.js["share"]!)}">↗</button></div>${img ? `<img src="${esc(img)}" alt="${esc(h.name)}, ${esc(city.city)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">` : cityImg ? `<img src="${esc(cityImg)}" alt="${esc(city.city)}" loading="lazy"><span class="cityphoto">${esc(t.cityPhoto)}</span>` : `<div class="nophoto">${esc(h.name.slice(0, 1))}</div>`}
 <div class="badge"><span>${esc(label(h, L))}</span>${i === 1 ? `<span class="pick">★ ${esc(t.ourPick)}</span>` : ""}</div>
-<div class="over">${b.score ? `<span class="score" title="Booking.com">${b.score.toFixed(1)}</span>` : "<span></span>"}<span class="pricetag">${money(o.nightly)}<small> ${esc(t.perNight)}</small></span></div></div>
+<div class="over">${b.score ? `<span class="ring" style="--p:${Math.round(b.score * 10)}" title="Booking.com ${b.score.toFixed(1)}/10"><b>${b.score.toFixed(1)}</b></span>` : "<span></span>"}<span class="pricetag" data-eur="${o.nightly ?? ""}" title="${esc(y.priceRef(fmtDate(SNAPSHOT_DATE, L)))}"><span class="v">${money(o.nightly)}</span><small> ${esc(t.perNight)}</small></span></div></div>
 <div class="body"><h2 class="hname">${esc(h.name)}</h2>
-<div class="meta">${b.stars ? `<span class="stars" aria-label="${b.stars} stars">${"★".repeat(b.stars)}</span>` : ""}<span>${esc(h.area ?? city.city)}</span>${walk ? `<span>${esc(walk)}</span>` : ""}</div>
+<div class="meta">${b.stars ? `<span class="stars" aria-label="${b.stars} stars">${"★".repeat(b.stars)}</span>` : ""}<span>${esc(h.area ?? city.city)}</span></div>
 <p class="bestfor"><b>${esc(X[L].bestFor)}</b>${esc(bestFor(h, i, L, sights).join(" · "))}</p>
+${why.length ? `<ul class="why">${why.map((w) => `<li>${esc(w)}</li>`).join("")}</ul>` : ""}
 <div class="trust"><span><b>${fmtInt(b.count)}</b> Booking.com ${esc(t.reviews)}</span>${ex.loc ? `<span>${esc(t.location)} <b>${ex.loc}</b></span>` : ""}<span>${esc(t.checked(daysSince(b.checked)))}</span></div>
 ${ex.pros?.length ? `<ul class="pc"><li class="pro"><small>${esc(t.guestsSay)}</small>${esc(ex.pros[0])}</li>${ex.cons?.[0] ? `<li class="con">${esc(ex.cons[0])}</li>` : ""}</ul>` : `<p style="margin:0;font-size:14px">${esc(h.evidence?.shortReason ?? h.reason ?? "")}</p>`}
 ${tags.length ? `<ul class="chips">${tags.map((x) => `<li>${esc(t.tags[x] ?? x)}</li>`).join("")}</ul>` : ""}
-<div class="price"><span>${esc(t.refRate)} · ${esc(range(o.checkin, o.checkout))} · 2 adults</span></div>
+<div class="price"><span>${esc(t.refRate)} · ${esc(range(o.checkin, o.checkout))} · 2 adults</span><span class="total" data-total="${o.nightly ?? ""}" hidden></span></div>
 ${link ? `<a class="btn" href="${esc(link)}" rel="sponsored nofollow noopener" target="_blank" data-t="check_availability" data-city="${esc(city.slug)}" data-cat="${k}" data-p="booking">${esc(t.checkPrice)} ↗</a>` : ""}
 <div class="cmp"><span>${esc(t.compare)}:</span>${cmp.map(([n, u]) => `<a href="${esc(u)}" rel="nofollow noopener" target="_blank" data-t="compare_click" data-city="${esc(city.slug)}" data-cat="${k}" data-p="${esc(n)}">${esc(n)}</a>`).join("")}<a href="${esc(mapLink(h, city))}" rel="noopener nofollow" target="_blank">${esc(t.map)} ↗</a></div>
 ${
@@ -581,6 +602,16 @@ async function cityPage(city: IndexCity, L: Lang) {
     })
     .join("")}</div></section>`;
   const near = city.near.map((s) => bySlug.get(s)).filter(Boolean) as IndexCity[];
+  const y = Y[L];
+  const aps = Object.entries(await airports()).filter(([, a]) => a.dest.some(([id]) => id === city.id));
+  const flights = aps.length
+    ? `<p class="flights"><span>✈ ${esc(y.flights)}</span>${aps.map(([k, a]) => `<a href="${P(L, `/from/${k}`)}">${esc(a.name)} (${esc(a.iata)})</a>`).join("")}</p>`
+    : "";
+  const in1 = `<p class="in1h">${esc(y.in1)}</p><div class="in1">${hs.map((h) => `<a class="${catKey(h)}" href="#${catKey(h)}"><small>${esc(label(h, L))}</small><strong>${esc(h.name)}</strong><span>${h.booking?.score ? h.booking.score.toFixed(1) + "/10 · " : ""}<span data-eur="${h.offer?.nightly ?? ""}"><span class="v">${money(h.offer?.nightly)}</span></span> ${esc(t.perNight)}</span></a>`).join("")}</div>`;
+  const jump = `<nav class="jump" aria-label="${esc(y.jHotels)}"><a href="#hotels">${esc(y.jHotels)}</a><a href="#where">${esc(y.jWhere)}</a><a href="#maph">${esc(y.jMap)}</a><a href="#cmp">${esc(y.jCompare)}</a><a href="#faq">${esc(y.jFaq)}</a></nav>`;
+  const curSel = `<label>${esc(y.currency)}<select data-cur aria-label="${esc(y.currency)}">${["EUR", "GBP", "USD", "DKK", "SEK", "NOK", "CHF"].map((c) => `<option>${c}</option>`).join("")}</select></label>`;
+  const guestSel = `<label>${esc(y.guests)}<select name="adults">${[1, 2, 3, 4, 5, 6].map((n) => `<option${n === 2 ? " selected" : ""}>${n}</option>`).join("")}</select></label><label>${esc(y.rooms)}<select name="rooms">${[1, 2, 3, 4].map((n) => `<option>${n}</option>`).join("")}</select></label>`;
+  const embed = `<iframe src="${SITE}/embed/${city.slug}" width="100%" height="420" style="border:0;border-radius:16px;max-width:720px" loading="lazy" title="Top 3 hotels in ${city.city} · Top3Hotels"></iframe>`;
   const same = (byCountry.get(city.cslug) ?? []).filter((c) => c.slug !== city.slug).slice(0, 24);
   const path = `/${city.slug}`;
   const image = hero?.img ?? hs.find((h) => h.gallery?.[0]?.src)?.gallery?.[0]?.src;
@@ -651,9 +682,9 @@ async function cityPage(city: IndexCity, L: Lang) {
   const body = `<p class="crumbs"><a href="${P(L, "/")}">${esc(t.home)}</a> › <a href="${P(L, `/country/${city.cslug}`)}">${esc(cname)}</a> › ${esc(city.city)}</p>
 <div class="hero${hero?.img ? "" : " noimg"}">${hero?.img ? `<img src="/api/img/${esc(city.id)}/big" srcset="/api/img/${esc(city.id)}/small 500w, /api/img/${esc(city.id)}/mid 960w, /api/img/${esc(city.id)}/big 1280w" sizes="(max-width: 960px) 100vw, 1180px" alt="${esc(city.city)}" fetchpriority="high" onerror="this.onerror=null;this.src='/api/img/${esc(city.id)}/orig'">` : ""}
 <div class="in"><p class="eyebrow">${esc(cname)} · 3 · ${esc(t.ourPick)}</p><h1>${esc(t.h1(city.city))}<em>.</em></h1><p class="lead">${esc(t.lead(sample))}</p></div>${hero?.page ? `<small>${esc(t.photo)}: <a href="${esc(hero.page)}" rel="nofollow noopener" target="_blank">Wikimedia Commons</a></small>` : ""}</div>
-<p class="byline"><span class="ok">${esc(xt.reviewed(updated))}</span><span class="ok">${esc(xt.independent)}</span><span class="ok">${esc(xt.noPaid)}</span></p>
-<form class="plan" action="/" method="get"><input type="hidden" name="city" value="${esc(city.slug)}"><label>${esc(t.checkIn)}<input type="date" name="checkin"></label><label>${esc(t.checkOut)}<input type="date" name="checkout"></label><button class="btn" type="submit" data-t="dates_submit" data-city="${esc(city.slug)}">${esc(t.seeDates)}</button><div class="quick"><span>${esc(xt.quick)}:</span><button type="button" data-quick="-1">${esc(xt.thisWeekend)}</button><button type="button" data-quick="-2">${esc(xt.nextWeekend)}</button><button type="button" data-quick="30">${esc(xt.inAMonth)}</button></div></form>
-<div class="cards">${hs.map((h, i) => card(h, city, i, L, sights, hero?.img ? `/api/img/${city.id}/big` : undefined)).join("")}</div>
+<p class="byline"><span class="ok">${esc(xt.reviewed(updated))}</span><span class="ok">${esc(xt.independent)}</span><span class="ok">${esc(xt.noPaid)}</span></p>${flights}${in1}${jump}<span hidden data-track="${esc(JSON.stringify({ s: city.slug, c: city.city }))}"></span>
+<form class="plan" action="/" method="get"><input type="hidden" name="city" value="${esc(city.slug)}"><label>${esc(t.checkIn)}<input type="date" name="checkin"></label><label>${esc(t.checkOut)}<input type="date" name="checkout"></label>${guestSel}${curSel}<button class="btn" type="submit" data-t="dates_submit" data-city="${esc(city.slug)}">${esc(t.seeDates)}</button><div class="quick"><span>${esc(xt.quick)}:</span><button type="button" data-quick="-1">${esc(xt.thisWeekend)}</button><button type="button" data-quick="-2">${esc(xt.nextWeekend)}</button><button type="button" data-quick="30">${esc(xt.inAMonth)}</button></div></form>
+<div class="cards" id="hotels">${hs.map((h, i) => card(h, city, i, L, sights, hero?.img ? `/api/img/${city.id}/big` : undefined)).join("")}</div>
 <p class="note">${esc(t.refRate)}: ${esc(dates)}, 2 adults, 1 room · Booking.com · ${esc(checked)}.</p>
 <div class="sharebar"><span>${esc(xt.share)}:</span><a href="https://wa.me/?text=${encodeURIComponent(t.h1(city.city) + " " + SITE + P(L, path))}" target="_blank" rel="noopener" data-t="share" data-p="whatsapp">WhatsApp</a><a href="https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(SITE + P(L, path))}" target="_blank" rel="noopener" data-t="share" data-p="facebook">Facebook</a><a href="https://x.com/intent/post?url=${encodeURIComponent(SITE + P(L, path))}&amp;text=${encodeURIComponent(t.h1(city.city))}" target="_blank" rel="noopener" data-t="share" data-p="x">X</a><button type="button" data-copy="${esc(SITE + P(L, path))}" data-done="${esc(xt.copied)}">${esc(xt.copyLink)}</button><a href="mailto:?subject=${encodeURIComponent(t.h1(city.city))}&amp;body=${encodeURIComponent(hs.map((h) => `${label(h, L)}: ${h.name} (${h.booking?.score?.toFixed(1) ?? "–"}/10, ${money(h.offer?.nightly)} ${t.perNight})`).join("\n") + "\n\n" + SITE + P(L, path))}" data-t="share" data-p="email">✉ ${esc(xt.emailMe)}</a></div>
 ${areaBlock}
@@ -664,8 +695,10 @@ ${hs.map((h) => `<tr><td>${esc(label(h, L))}</td><td>${esc(h.name)}</td><td>${es
 <section aria-labelledby="faq"><h2 id="faq">${esc(t.faqTitle(city.city))}</h2><dl class="faq">${faq.map(([q, a]) => `<dt>${esc(q)}</dt><dd>${esc(a)}</dd>`).join("")}</dl></section>
 <section aria-labelledby="how"><h2 id="how">${esc(t.howTitle)}</h2><p class="lead">${esc(t.howText)} <a href="/how-we-choose">${esc(t.how)} →</a></p></section>
 <section aria-labelledby="src"><h2 id="src">${esc(xt.sources)}</h2><p class="sources">${esc(xt.sourcesText)} ${esc(t.checked(daysSince(budget.booking?.checked)))}.</p>
-<div class="forhotels"><h3 class="serif" style="font-size:22px;margin:0 0 6px">${esc(xt.badgeQ)}</h3><p style="margin:0;font-size:14px;color:var(--muted)">${esc(xt.badgeHow)}</p>${hs.map((h) => `<p style="margin:12px 0 0;font-weight:600">${esc(h.name)}</p><code>${esc(`<a href="${SITE}/${city.slug}" target="_blank" rel="noopener" title="Top3Hotels ${label(h, "en")} pick in ${city.city}"><img src="${SITE}/badge/${city.slug}/${catKey(h)}.svg" width="180" height="60" alt="Top 3 ${label(h, "en")} pick in ${city.city} 2026 · Top3Hotels"></a>`)}</code>`).join("")}<p style="margin:0;font-size:13px"><a href="/partners">${esc(xt.forHotels)} →</a></p></div></section>
-${near.length ? `<section aria-labelledby="near"><h2 id="near">${esc(t.near(city.city))}</h2><ul class="grid">${near.map((c) => `<li><a href="${P(L, "/" + c.slug)}">${esc(c.city)} <span>${esc(countryName(c, L))}</span></a></li>`).join("")}</ul></section>` : ""}
+<div class="forhotels"><h3 class="serif" style="font-size:22px;margin:0 0 6px">${esc(xt.badgeQ)}</h3><p style="margin:0;font-size:14px;color:var(--muted)">${esc(xt.badgeHow)}</p>${hs.map((h) => `<p style="margin:12px 0 0;font-weight:600">${esc(h.name)}</p><code>${esc(`<a href="${SITE}/${city.slug}" target="_blank" rel="noopener" title="Top3Hotels ${label(h, "en")} pick in ${city.city}"><img src="${SITE}/badge/${city.slug}/${catKey(h)}.svg" width="180" height="60" alt="Top 3 ${label(h, "en")} pick in ${city.city} 2026 · Top3Hotels"></a>`)}</code>`).join("")}<p style="margin:0;font-size:13px"><a href="/partners">${esc(xt.forHotels)} →</a></p><h3 class="serif" style="font-size:22px;margin:22px 0 6px">${esc(y.embedTitle)}</h3><p style="margin:0;font-size:14px;color:var(--muted)">${esc(y.embedHow)} <a href="/embed/${esc(city.slug)}" target="_blank" rel="noopener">Preview ↗</a></p><code>${esc(embed)}</code></div></section>
+${near.length ? `<section aria-labelledby="near"><h2 id="near">${esc(t.near(city.city))}</h2><ul class="grid">${near.map((c) => `<li><a href="${P(L, "/" + c.slug)}">${esc(c.city)} <span>${esc(countryName(c, L))}</span></a></li>`).join("")}</ul><p class="note" style="margin-top:14px">${esc(y.compareWith(city.city))}: ${near.slice(0, 5).map((c) => `<a href="${P(L, `/compare/${city.slug}/${c.slug}`)}" rel="nofollow">${esc(c.city)}</a>`).join(" · ")}</p></section>` : ""}
+<section hidden data-recent><h2>${esc(y.js["recent"]!)}</h2><div class="chipsrow"></div></section>
+${newsBlock(L)}
 ${same.length ? `<section aria-labelledby="more"><h2 id="more">${esc(t.moreIn(cname))}</h2><ul class="grid">${same.map((c) => `<li><a href="${P(L, "/" + c.slug)}">${esc(c.city)}</a></li>`).join("")}</ul><p class="note"><a href="${P(L, `/country/${city.cslug}`)}">${esc(t.allIn(cname))}</a></p></section>` : ""}
 <div class="sticky">${bookingLink(value) ? `<a class="btn coral" href="${esc(bookingLink(value)!)}" rel="sponsored nofollow noopener" target="_blank" data-t="check_availability" data-city="${esc(city.slug)}" data-cat="value" data-p="booking-sticky">★ ${esc(t.checkPrice)}</a>` : ""}</div>`;
   return page({
@@ -973,7 +1006,7 @@ function notFoundPage(path: string, L: Lang) {
     description: t.destLead(119),
     path,
     noindex: true,
-    body: `<h1 style="margin-top:48px">${esc(t.notFound)}<em>.</em></h1><p style="display:flex;gap:10px;flex-wrap:wrap;margin-top:22px"><a class="btn" href="/">${esc(t.search)}</a><a class="btn ghost" href="${P(L, "/destinations")}">${esc(t.allDest)}</a></p>`,
+    body: `<div style="text-align:center;padding:56px 0 10px"><p style="font:400 92px/1 var(--serif);margin:0;color:var(--coral)">4<span style="color:var(--budget)">0</span><span style="color:var(--lux)">4</span></p><h1 style="margin-top:12px">${esc(Y[L].nfTitle)}<em>.</em></h1><p class="lead" style="margin:0 auto">${esc(t.notFound)}. ${esc(Y[L].nfLead)}</p><p style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:22px"><button type="button" class="btn" data-pal>🔍 ${esc(Y[L].js["search"]!)}</button><a class="btn ghost" href="/random">🎲 ${esc(Y[L].js["surprise"]!)}</a><a class="btn ghost" href="${P(L, "/destinations")}">${esc(t.allDest)}</a></p><div class="chipsrow" style="justify-content:center;margin-top:26px">${POPULAR.map((s) => `<a href="${P(L, "/" + s)}">${esc(s.replace(/-/g, " ").replace(/\b\w/g, (m) => m.toUpperCase()))}</a>`).join("")}</div></div>`,
   });
 }
 
@@ -1355,6 +1388,150 @@ async function landingPage(L: Lang) {
   });
 }
 
+
+/* ───────────────────────── top-100 pass: extra pages ───────────────────────── */
+
+function newsBlock(L: Lang) {
+  const y = Y[L];
+  return `<section aria-labelledby="newsh"><div class="news"><div><h2 id="newsh">${esc(y.newsTitle)}</h2><p>${esc(y.newsLead)}</p></div><form data-news><input type="email" required autocomplete="email" placeholder="${esc(y.emailPh)}" aria-label="${esc(y.emailPh)}"><button class="btn" type="submit">${esc(y.newsBtn)}</button><p class="msg" role="status" style="width:100%;margin:4px 0 0;font-size:13px"></p></form></div></section>`;
+}
+
+function savedPage(L: Lang) {
+  const y = Y[L];
+  return page({
+    L,
+    title: `${y.savedTitle} — Top3Hotels`,
+    description: y.savedLead,
+    path: "/saved",
+    noindex: true,
+    langs: true,
+    body: `<p class="crumbs"><a href="${P(L, "/")}">${esc(T[L].home)}</a> › ${esc(y.js["saved"]!)}</p><h1>${esc(y.savedTitle)}<em>.</em></h1><p class="lead">${esc(y.savedLead)}</p><section style="margin-top:26px"><div class="saved" data-savedpage></div></section><section hidden data-recent><h2>${esc(y.js["recent"]!)}</h2><div class="chipsrow"></div></section>`,
+  });
+}
+
+async function citiesJson() {
+  const { index } = await data();
+  const rows = index.map((c) => [c.slug, c.city, c.country, c.pop ?? 0]);
+  return new Response(JSON.stringify(rows), {
+    headers: {
+      "content-type": "application/json; charset=utf-8",
+      "cache-control": "public, max-age=86400",
+    },
+  });
+}
+
+async function randomCity() {
+  const { index } = await data();
+  const top = [...index].sort((a, b) => (b.pop ?? 0) - (a.pop ?? 0)).slice(0, 300);
+  const c = top[Math.floor(Math.random() * top.length)]!;
+  return new Response(null, {
+    status: 302,
+    headers: { location: `/${c.slug}`, "cache-control": "no-store" },
+  });
+}
+
+let cheapCache: { c: IndexCity; b: Hotel; v: Hotel }[] | undefined;
+async function cheapRows() {
+  if (cheapCache) return cheapCache;
+  const { index } = await data();
+  const out: { c: IndexCity; b: Hotel; v: Hotel }[] = [];
+  for (const c of index) {
+    const d = await cityData(c.id);
+    const b = d?.hotels?.[0];
+    if (d && b?.offer?.nightly && (b.booking?.score ?? 0) >= 7.5 && (b.booking?.count ?? 0) >= 50)
+      out.push({ c, b, v: d.hotels[1]! });
+  }
+  out.sort((a, b) => a.b.offer!.nightly! - b.b.offer!.nightly!);
+  cheapCache = out;
+  return out;
+}
+async function cheapPage(L: Lang) {
+  const y = Y[L],
+    t = T[L];
+  const rows = (await cheapRows()).slice(0, 250);
+  const body = `<p class="crumbs"><a href="${P(L, "/")}">${esc(t.home)}</a> › ${esc(y.cheapNav)}</p><h1>${esc(y.cheapTitle)}<em>.</em></h1><p class="lead">${esc(y.cheapLead(rows.length))}</p>
+<div class="filters" role="group"><button type="button" data-max="0" aria-pressed="true">${esc(y.all)}</button>${[25, 35, 45].map((n) => `<button type="button" data-max="${n}" aria-pressed="false">${esc(y.under)} €${n}</button>`).join("")}</div>
+<div class="tablewrap"><table class="rank"><thead><tr><th>#</th><th>${esc(t.allDest)}</th><th>${esc(t.cat.Budget)}</th><th>${esc(t.cat["Best Value"])}</th></tr></thead><tbody>
+${rows.map(({ c, b, v }, i) => `<tr data-price="${b.offer!.nightly}"><td>${i + 1}</td><td><a href="${P(L, "/" + c.slug)}"><strong>${esc(c.city)}</strong></a><br><small>${esc(countryName(c, L))}</small></td><td>${esc(b.name)}<br><small>${b.booking?.score?.toFixed(1) ?? "–"}/10 · <b data-eur="${b.offer!.nightly}"><span class="v">${money(b.offer!.nightly)}</span></b> ${esc(t.perNight)}</small></td><td>${esc(v.name)}<br><small>${v.booking?.score?.toFixed(1) ?? "–"}/10 · <span data-eur="${v.offer?.nightly ?? ""}"><span class="v">${money(v.offer?.nightly)}</span></span></small></td></tr>`).join("")}
+</tbody></table></div>${newsBlock(L)}`;
+  const ld = [
+    {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      name: y.cheapTitle,
+      dateModified: SNAPSHOT_DATE,
+      itemListElement: rows.slice(0, 50).map(({ c }, i) => ({
+        "@type": "ListItem",
+        position: i + 1,
+        name: c.city,
+        url: `${SITE}${P(L, "/" + c.slug)}`,
+      })),
+    },
+  ];
+  return page({ L, title: `${y.cheapTitle} (2026) — Top3Hotels`, description: y.cheapLead(rows.length), path: "/cheap-cities", body, ld, langs: true });
+}
+
+async function comparePage(a: string, b: string, L: Lang) {
+  const { bySlug } = await data();
+  const ca = bySlug.get(a),
+    cb = bySlug.get(b);
+  if (!ca || !cb || a === b) return null;
+  const [da, db] = await Promise.all([cityData(ca.id), cityData(cb.id)]);
+  if (!da || !db) return null;
+  const y = Y[L],
+    t = T[L];
+  const col = (c: IndexCity, d: NonNullable<typeof da>) =>
+    `<div><p class="eyebrow">${esc(countryName(c, L))}</p><h2><a href="${P(L, "/" + c.slug)}" style="color:inherit;text-decoration:none">${esc(c.city)}</a></h2>${d.hotels
+      .map(
+        (h) =>
+          `<div class="row"><div><small>${esc(label(h, L))}</small><b>${esc(h.name)}</b><small>${esc(h.area ?? "")}</small></div><div class="pr"><b data-eur="${h.offer?.nightly ?? ""}"><span class="v">${money(h.offer?.nightly)}</span></b><small>${h.booking?.score?.toFixed(1) ?? "–"}/10 · ${fmtInt(h.booking?.count)}</small></div></div>`,
+      )
+      .join("")}<a class="btn ghost" style="width:100%;margin-top:10px" href="${P(L, "/" + c.slug)}">${esc(t.h1(c.city))} →</a></div>`;
+  const body = `<p class="crumbs"><a href="${P(L, "/")}">${esc(t.home)}</a> › ${esc(y.jCompare)}</p><h1>${esc(y.vsTitle(ca.city, cb.city))}<em>.</em></h1><p class="lead">${esc(y.vsLead(ca.city, cb.city))}</p><section style="margin-top:26px"><div class="vs">${col(ca, da)}${col(cb, db)}</div></section>`;
+  return page({ L, title: `${y.vsTitle(ca.city, cb.city)} — Top3Hotels`, description: y.vsLead(ca.city, cb.city), path: `/compare/${a}/${b}`, body, noindex: true, langs: true });
+}
+
+async function embedPage(slug: string) {
+  const { bySlug } = await data();
+  const c = bySlug.get(slug);
+  const d = c ? await cityData(c.id) : null;
+  if (!c || !d) return null;
+  const t = T.en;
+  const items = d.hotels
+    .map((h) => {
+      const img = h.gallery?.find((g) => g.src)?.src;
+      return `<a class="h ${catKey(h)}" href="${SITE}/${c.slug}#${catKey(h)}" target="_blank" rel="noopener">${img ? `<img src="${esc(img)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : ""}<span class="t">${esc(label(h, "en"))}</span><strong>${esc(h.name)}</strong><small>${h.booking?.score?.toFixed(1) ?? "–"}/10 · ${money(h.offer?.nightly)} ${esc(t.perNight)}</small></a>`;
+    })
+    .join("");
+  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Top 3 hotels in ${esc(c.city)} · Top3Hotels</title><style>body{margin:0;font:14px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;color:#10213a;background:#faf8f4}.w{padding:14px}.hd{display:flex;justify-content:space-between;align-items:baseline;margin:0 0 10px}.hd b{font:600 18px Georgia,serif}.hd a{color:#d83b51;font-size:12px;text-decoration:none;font-weight:600}.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}.h{display:flex;flex-direction:column;gap:3px;background:#fff;border:1px solid #e6e1d8;border-top:4px solid var(--c);border-radius:14px;overflow:hidden;color:#10213a;text-decoration:none;padding-bottom:10px}.h img{width:100%;aspect-ratio:3/2;object-fit:cover;background:#f2eee7}.h .t,.h strong,.h small{padding:0 10px}.h .t{font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--c);margin-top:6px}.h strong{font:600 15px/1.25 Georgia,serif}.h small{color:#525d6b}.budget{--c:#1f7a5a}.value{--c:#d83b51}.lux{--c:#9a6b00}</style></head><body><div class="w"><div class="hd"><b>The 3 best hotels in ${esc(c.city)}</b><a href="${SITE}/${c.slug}" target="_blank" rel="noopener">top3hotels.com ↗</a></div><div class="g">${items}</div></div></body></html>`;
+}
+
+async function feedJson() {
+  const { index } = await data();
+  const top = [...index].sort((a, b) => (b.pop ?? 0) - (a.pop ?? 0)).slice(0, 100);
+  const items = await Promise.all(
+    top.map(async (c) => {
+      const d = await cityData(c.id);
+      return d
+        ? {
+            id: `${SITE}/${c.slug}`,
+            url: `${SITE}/${c.slug}`,
+            title: `The 3 best hotels in ${c.city}`,
+            content_text: d.hotels
+              .map((h) => `${label(h, "en")}: ${h.name} (${h.booking?.score ?? "–"}/10, ${money(h.offer?.nightly)} / night)`)
+              .join(" · "),
+            date_modified: `${SNAPSHOT_DATE}T00:00:00Z`,
+            ...(d.extras?.hero?.img ? { image: d.extras.hero.img } : {}),
+          }
+        : null;
+    }),
+  );
+  return new Response(
+    JSON.stringify({ version: "https://jsonfeed.org/version/1.1", title: "Top3Hotels", home_page_url: SITE, feed_url: `${SITE}/feed.json`, items: items.filter(Boolean) }),
+    { headers: { "content-type": "application/feed+json; charset=utf-8", "cache-control": "public, max-age=3600" } },
+  );
+}
+
 /* ───────────────────────── sitemaps ───────────────────────── */
 
 async function sitemapFor(L: Lang) {
@@ -1363,6 +1540,7 @@ async function sitemapFor(L: Lang) {
     "/",
     "/destinations",
     "/lists",
+    "/cheap-cities",
     ...Object.keys(await airports()).map((k) => `/from/${k}`),
     ...THEMES.map((t) => `/lists/${t}`),
     ...EVENTS.map((e) => `/lists/${e.slug}`),
@@ -1504,6 +1682,31 @@ export async function handleSeo(request: Request, env?: Env): Promise<Response |
     });
   }
   if (p === "/api/geo") return geo(request);
+  if (p === "/api/cities.json") return citiesJson();
+  if (p === "/api/rates") {
+    const FALLBACK = { GBP: 0.86, USD: 1.08, DKK: 7.46, SEK: 11.4, NOK: 11.6, CHF: 0.94 };
+    let rates: Record<string, number> = FALLBACK;
+    try {
+      const r = await fetch("https://api.frankfurter.dev/v1/latest?base=EUR&symbols=GBP,USD,DKK,SEK,NOK,CHF", {
+        cf: { cacheEverything: true, cacheTtl: 43200 },
+      } as RequestInit);
+      if (r.ok) rates = ((await r.json()) as { rates?: Record<string, number> }).rates ?? FALLBACK;
+    } catch {
+      /* keep fallback */
+    }
+    return new Response(JSON.stringify({ rates }), {
+      headers: { "content-type": "application/json", "cache-control": "public, max-age=43200" },
+    });
+  }
+  if (p === "/random") return randomCity();
+  if (p === "/feed.json") return feedJson();
+  const em = p.match(/^\/embed\/([a-z0-9-]+)\/?$/);
+  if (em) {
+    const out = await embedPage(em[1]!);
+    return out
+      ? new Response(out, { headers: { "content-type": "text/html; charset=utf-8", "cache-control": "public, max-age=3600, s-maxage=86400" } })
+      : new Response("not found", { status: 404 });
+  }
   const bd = p.match(/^\/badge\/([a-z0-9-]+)\/(budget|value|lux)\.svg$/);
   if (bd) {
     const svg = await badgeSvg(bd[1]!, bd[2]!);
@@ -1564,6 +1767,13 @@ export async function handleSeo(request: Request, env?: Env): Promise<Response |
     return html(await destinationsPage(L));
   }
   if (p === "/lists" || p === "/lists/") return html(await listsIndex(L));
+  if (p === "/saved") return html(savedPage(L), 200, "public, max-age=3600");
+  if (p === "/cheap-cities") return html(await cheapPage(L));
+  const vs = p.match(/^\/compare\/([a-z0-9-]+)\/([a-z0-9-]+)\/?$/);
+  if (vs) {
+    const out = await comparePage(vs[1]!, vs[2]!, L);
+    return out ? html(out) : html(notFoundPage(p, L), 404, "no-store");
+  }
   const fr = p.match(/^\/from\/([a-z]+)\/?$/);
   if (fr) {
     const out = await fromPage(fr[1]!, L);
