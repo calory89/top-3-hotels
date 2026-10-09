@@ -3,14 +3,14 @@
 @font-face{font-family:Fraunces;font-style:normal;font-weight:300 700;font-display:swap;src:url(/fonts/fraunces-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
 @font-face{font-family:Inter;font-style:normal;font-weight:400 700;font-display:swap;src:url(/fonts/inter-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 @font-face{font-family:Inter;font-style:normal;font-weight:400 700;font-display:swap;src:url(/fonts/inter-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
-@font-face{font-family:"Inter Fallback";src:local("Arial"),local("Helvetica Neue"),local("Helvetica");ascent-override:90.44%;descent-override:22.52%;line-gap-override:0%;size-adjust:107.12%}
+@font-face{font-family:"Inter Fallback";src:local("Arial"),local("Liberation Sans"),local("Arimo"),local("Helvetica");ascent-override:90.8%;descent-override:22.61%;line-gap-override:0%;size-adjust:106.69%}@font-face{font-family:"Fraunces Fallback";src:local("Times New Roman"),local("Liberation Serif"),local("Tinos"),local("Times");ascent-override:83.81%;descent-override:21.85%;line-gap-override:0%;size-adjust:116.69%}
 :root{--paper:#faf8f4;--ink:#10213a;--muted:#525d6b;--line:#e6e1d8;--coral:#d83b51;--blue:#13417a;--green:#13417a}
 body{font-family:Inter,"Inter Fallback",system-ui,-apple-system,"Segoe UI",sans-serif!important;background:var(--paper)!important;-webkit-font-smoothing:antialiased}
-h1,h2,#city-title,.result-heading h2,.how h2,.directory h2,.map-section h2,dialog h2{font-family:Fraunces,"Iowan Old Style",Georgia,serif!important;font-weight:500!important;letter-spacing:-.025em!important}
-.card.v2 .hotel-title{font-family:Fraunces,Georgia,serif!important;font-weight:600!important;letter-spacing:-.3px!important}
-.v2-price{font-family:Fraunces,Georgia,serif!important;font-weight:600!important}
+h1,h2,#city-title,.result-heading h2,.how h2,.directory h2,.map-section h2,dialog h2{font-family:Fraunces,"Fraunces Fallback",Georgia,serif!important;font-weight:500!important;letter-spacing:-.025em!important}
+.card.v2 .hotel-title{font-family:Fraunces,"Fraunces Fallback",Georgia,serif!important;font-weight:600!important;letter-spacing:-.3px!important}
+.v2-price{font-family:Fraunces,"Fraunces Fallback",Georgia,serif!important;font-weight:600!important}
 header{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--paper) 88%,transparent);backdrop-filter:saturate(1.4) blur(12px);-webkit-backdrop-filter:saturate(1.4) blur(12px);height:70px!important}
-.logo{font-family:Fraunces,Georgia,serif!important;font-weight:600!important;letter-spacing:-.6px!important;font-size:23px!important;color:var(--ink)!important;gap:9px!important}.logo em{color:var(--coral)!important;font-style:normal}
+.logo{font-family:Fraunces,"Fraunces Fallback",Georgia,serif!important;font-weight:600!important;letter-spacing:-.6px!important;font-size:23px!important;color:var(--ink)!important;gap:9px!important}.logo em{color:var(--coral)!important;font-style:normal}
 header nav{display:flex;align-items:center;gap:20px}header nav a{display:inline-flex!important;align-items:center;min-height:44px;color:var(--ink)!important;text-decoration:none;font-size:13.5px}header nav a:hover{color:var(--coral)!important}
 header nav a.v3-cta{border:1px solid var(--line);border-radius:999px;padding:0 15px;min-height:38px;background:#fff;font-weight:600}
 header nav select{font:inherit;font-size:13px;border:1px solid var(--line);border-radius:999px;padding:6px 10px;min-height:38px;background:#fff;color:var(--ink)}
