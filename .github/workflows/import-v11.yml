@@ -1,0 +1,24 @@
+name: import-v11
+on:
+  push:
+    paths: ['.github/workflows/import-v11.yml']
+permissions:
+  contents: write
+jobs:
+  imp:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Import
+        run: |
+          curl -sfL -o /tmp/p.zip 'https://tmpfiles.org/dl/1792006263.6fc20574caa075f9/wHAeZ1lCRakt/push17.zip'
+          echo 'baaf9078f43dbf390d505f14b0ac979b  /tmp/p.zip' | md5sum -c
+          unzip -o /tmp/p.zip
+          git rm -q .github/workflows/import-v11.yml
+          echo 'v11a 2026-10-14' > public/sync.txt
+          git config user.name 'top3hotels-bot'
+          git config user.email 'bot@top3hotels.com'
+          git add -A src work public
+          git commit -qm 'Home funnel: city mode shows the 3 hotels straight away, fixed Save, visible search names, 3-button mobile bar, foreign-name search'
+          git pull --rebase -q
+          git push
