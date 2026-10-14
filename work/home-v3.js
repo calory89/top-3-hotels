@@ -31,3 +31,5 @@ function v3BestFor(h,i,data){const ex=h.extras||{};const tags=typeof tagsOf==='f
   var r=[];try{r=JSON.parse(localStorage.getItem('t3-recent')||'[]')}catch(_){}
   if(r.length){var s=document.createElement('span');s.className='v3-near';s.innerHTML='<span>Recently viewed:</span>'+r.slice(0,4).map(function(x){return '<a class="city-chip" style="text-decoration:none" href="/'+encodeURIComponent(x.s)+'">'+escapeHTML(x.c)+'</a>'}).join('');box.appendChild(s)}
 })();
+
+function t3cj(e){var a=e.target&&e.target.closest?e.target.closest('a[href]'):null;if(!a)return;try{var u=new URL(a.href);if(!/(^|\.)booking\.com$/.test(u.hostname))return;u.searchParams.delete('aid');u.searchParams.delete('label');a.href='https://www.anrdoezrs.net/click-101900239-17293132?sid=t3web&url='+encodeURIComponent(u.toString())}catch(_){}}['mousedown','touchstart','keydown','click'].forEach(function(t){document.addEventListener(t,t3cj,true)});

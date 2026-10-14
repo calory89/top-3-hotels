@@ -11,6 +11,7 @@ import { LANGS, T, isLang, type Lang } from "./i18n";
 import { X } from "./i18n-extra";
 import { Y, CSS_PLUS, JS_PLUS, Z, CSS_TRUST, consentScript } from "./plus";
 import GUIDES from "../generated/guides.json";
+import LIVE from "../generated/live-prices.json";
 
 type Packed = { dictionary: [string[], string[][]]; cities: Record<string, unknown> };
 type IndexCity = {
@@ -187,12 +188,37 @@ export async function cityData(id: string) {
     if (h.gallery) h.gallery = h.gallery.filter((g) => !BLOCKED_IMG.test(g.src ?? ""));
     const e = hx[hotelKey(h)];
     if (e) h.extras = e;
+    const lv = (LIVE as Record<string, { checked: string; hotels: Record<string, { total?: number; score?: number | null; count?: number | null; stars?: number | null }> }>)[id];
+    const p = lv?.hotels[hotelKey(h).replace(/\.html$/, "")];
+    if (lv && p?.total) {
+      h.offer = { ...(h.offer ?? {}), total: p.total, nightly: Math.round((p.total / 2) * 100) / 100, currency: "EUR", checkin: "2026-11-10", checkout: "2026-11-12", adults: 2 };
+      h.booking = { ...(h.booking ?? {}), checked: fmtLive(lv.checked) };
+      if (p.score) h.booking.score = p.score;
+      if (p.count) h.booking.count = p.count;
+      if (p.stars) h.booking.stars = p.stars;
+    }
   }
   const extra = cx[id];
   city.extras = extra ?? {};
   city.slug = byId.get(id)?.slug ?? id;
   return city;
 }
+
+const fmtLive = (d: string) => {
+  const x = new Date(d + "T12:00:00Z");
+  return `${x.getUTCDate()} ${["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"][x.getUTCMonth()]} ${x.getUTCFullYear()}`;
+};
+/** Booking.com links go through our CJ affiliate deep link (Booking.com North America program). */
+export const CJ_BOOKING = (u: string, sid = "t3") => {
+  try {
+    const x = new URL(u);
+    x.searchParams.delete("aid");
+    x.searchParams.delete("label");
+    return `https://www.anrdoezrs.net/click-101900239-17293132?sid=${encodeURIComponent(sid)}&url=${encodeURIComponent(x.toString())}`;
+  } catch {
+    return u;
+  }
+};
 
 /* ───────────────────────── helpers ───────────────────────── */
 
@@ -281,8 +307,7 @@ function bookingLink(h: Hotel, ci?: string, co?: string) {
     u.searchParams.delete("checkout");
     u.searchParams.set("group_adults", "2");
     u.searchParams.set("no_rooms", "1");
-    u.searchParams.set("label", "top3hotels-seo");
-    return withDates(u, ci, co).toString();
+    return CJ_BOOKING(withDates(u, ci, co).toString(), "t3seo");
   } catch {
     return null;
   }

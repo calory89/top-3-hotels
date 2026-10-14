@@ -142,5 +142,23 @@ s = s.replace("$('listing-note').textContent='1283 cities have three preselected
 s, n12 = re.subn(r'1283 destinations · 3,849 real hotel listings · Booking\.com snapshots: 19–20 Sep(?:tember)? 2026', N + ' destinations · ' + f'{len(dl)*3:,}' + ' hotel picks · Booking.com data checked in October 2026', s)
 assert n12 >= 1, 'endnote'
 sub1('</head>', '<link rel="icon" href="/icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="preload" href="/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" as="image" href="/api/img/london/mid" media="(min-width: 700px)"><link rel="preload" as="image" href="/api/img/london/small" media="(max-width: 699px)"></head>', 'head2')
+
+# 13. CJ affiliate: drop the old Booking aid (links are wrapped into the CJ deep link on click) + live prices on the inline record
+s = s.replace('aid=2438770&', '').replace('?aid=2438770', '?')
+LIVE = json.loads((GEN / 'live-prices.json').read_text()) if (GEN / 'live-prices.json').exists() else {}
+k = s.find('const HOTELS=')
+inl, end = json.JSONDecoder().raw_decode(s[k + len('const HOTELS='):])
+for cid, d in inl.items():
+    lv = LIVE.get(cid)
+    if not lv: continue
+    for h in d['hotels']:
+        pth = re.sub(r'^https://www\.booking\.com', '', ((h.get('booking') or {}).get('url') or '').split('?')[0]).replace('.html', '')
+        p = lv['hotels'].get(pth)
+        if not p or not p.get('total'): continue
+        h.setdefault('offer', {}).update({'total': p['total'], 'nightly': round(p['total'] / 2, 2), 'currency': 'EUR', 'checkin': '2026-11-10', 'checkout': '2026-11-12'})
+        b = h.setdefault('booking', {}); b['checked'] = '14 Oct 2026'
+        for kk in ('score', 'count', 'stars'):
+            if p.get(kk): b[kk] = p[kk]
+s = s[:k + len('const HOTELS=')] + json.dumps(inl, ensure_ascii=False, separators=(',', ':')) + s[k + len('const HOTELS=') + end:]
 H.write_text(s)
 print('home v2 ok', len(s), 'bytes; countries', len(cc))
