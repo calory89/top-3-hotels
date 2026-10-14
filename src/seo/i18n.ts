@@ -100,7 +100,7 @@ const en: Dict = {
   fromLead: (a, n) =>
     `${n} destinations with direct flights from ${a} Airport. For each one: one Budget, one Best Value and one Luxury hotel. Pick in 1 second.`,
   popular: "Popular destinations",
-  homeH1: "The best hotel. The right price. In 1 second",
+  homeH1: "Top 3 hotels in every city",
   title: (c) => `Best Hotels in ${c} (2026): Budget, Best Value & Luxury | Top3Hotels`,
   desc: (c, co, b, v, l) =>
     `The 3 best hotels in ${c}, ${co}: ${b} (budget), ${v} (best value) and ${l} (luxury). Picked in 1 second.`,
@@ -241,7 +241,7 @@ const es: Dict = {
   fromLead: (a, n) =>
     `${n} destinos con vuelo directo desde el aeropuerto de ${a}. En cada uno: un hotel económico, uno calidad-precio y uno de lujo. Elige en 1 segundo.`,
   popular: "Destinos populares",
-  homeH1: "El mejor hotel. Al mejor precio. En 1 segundo",
+  homeH1: "Los 3 mejores hoteles de cada ciudad",
   title: (c) =>
     `Los 3 mejores hoteles de ${c} (2026): económico, calidad-precio y lujo | Top3Hotels`,
   desc: (c, co, b, v, l) =>
@@ -383,7 +383,7 @@ const de: Dict = {
   fromLead: (a, n) =>
     `${n} Ziele mit Direktflug ab Flughafen ${a}. Für jedes: ein günstiges Hotel, eines mit bestem Preis-Leistungs-Verhältnis und ein Luxushotel.`,
   popular: "Beliebte Reiseziele",
-  homeH1: "Das beste Hotel. Der richtige Preis. In 1 Sekunde",
+  homeH1: "Die 3 besten Hotels jeder Stadt",
   title: (c) => `Die besten Hotels in ${c} (2026): günstig, Preis-Leistung & Luxus | Top3Hotels`,
   desc: (c, co, b, v, l) =>
     `Die 3 besten Hotels in ${c}, ${co}: ${b} (günstig), ${v} (Preis-Leistung) und ${l} (Luxus). In 1 Sekunde gewählt.`,
@@ -524,7 +524,7 @@ const fr: Dict = {
   fromLead: (a, n) =>
     `${n} destinations en vol direct depuis l'aéroport de ${a}. Pour chacune : un hôtel petit budget, un qualité-prix et un luxe.`,
   popular: "Destinations populaires",
-  homeH1: "Le meilleur hôtel. Au bon prix. En 1 seconde",
+  homeH1: "Les 3 meilleurs hôtels de chaque ville",
   title: (c) => `Meilleurs hôtels à ${c} (2026) : petit budget, qualité-prix et luxe | Top3Hotels`,
   desc: (c, co, b, v, l) =>
     `Les 3 meilleurs hôtels à ${c}, ${co} : ${b} (petit budget), ${v} (qualité-prix) et ${l} (luxe). Choisis en 1 seconde.`,
@@ -665,7 +665,7 @@ const it: Dict = {
   fromLead: (a, n) =>
     `${n} destinazioni con volo diretto dall'aeroporto di ${a}. Per ognuna: un hotel economico, uno qualità-prezzo e uno di lusso.`,
   popular: "Destinazioni popolari",
-  homeH1: "Il miglior hotel. Al prezzo giusto. In 1 secondo",
+  homeH1: "I 3 migliori hotel di ogni città",
   title: (c) => `I migliori hotel a ${c} (2026): economico, qualità-prezzo e lusso | Top3Hotels`,
   desc: (c, co, b, v, l) =>
     `I 3 migliori hotel a ${c}, ${co}: ${b} (economico), ${v} (qualità-prezzo) e ${l} (lusso). Scelti in 1 secondo.`,
@@ -805,7 +805,7 @@ const pt: Dict = {
   fromLead: (a, n) =>
     `${n} destinos com voo direto do aeroporto de ${a}. Em cada um: um hotel económico, um de qualidade-preço e um de luxo.`,
   popular: "Destinos populares",
-  homeH1: "O melhor hotel. Ao preço certo. Em 1 segundo",
+  homeH1: "Os 3 melhores hotéis de cada cidade",
   title: (c) => `Os melhores hotéis em ${c} (2026): económico, qualidade-preço e luxo | Top3Hotels`,
   desc: (c, co, b, v, l) =>
     `Os 3 melhores hotéis em ${c}, ${co}: ${b} (económico), ${v} (qualidade-preço) e ${l} (luxo). Escolhidos em 1 segundo.`,
@@ -945,7 +945,7 @@ const da: Dict = {
   fromLead: (a, n) =>
     `${n} destinationer med direkte fly fra ${a} Lufthavn. For hver: ét budgethotel, ét med mest for pengene og ét luksushotel. Vælg på 1 sekund.`,
   popular: "Populære destinationer",
-  homeH1: "Det bedste hotel. Den rigtige pris. På 1 sekund",
+  homeH1: "De 3 bedste hoteller i hver by",
   title: (c) =>
     `De 3 bedste hoteller i ${c} (2026): budget, mest for pengene og luksus | Top3Hotels`,
   desc: (c, co, b, v, l) =>

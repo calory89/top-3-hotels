@@ -160,5 +160,8 @@ for cid, d in inl.items():
         for kk in ('score', 'count', 'stars'):
             if p.get(kk): b[kk] = p[kk]
 s = s[:k + len('const HOTELS=')] + json.dumps(inl, ensure_ascii=False, separators=(',', ':')) + s[k + len('const HOTELS=') + end:]
+
+# 14. "Luxury for less" when the luxury pick is cheaper than the best-value pick
+s = s.replace("${i===1?'<span class=\"v2-pick\">★ Our pick</span>':''}</div>", "${i===1?'<span class=\"v2-pick\">★ Our pick</span>':''}${i===2&&data&&data.hotels&&data.hotels[1]&&data.hotels[1].offer&&h.offer&&data.hotels[1].offer.nightly>h.offer.nightly?'<span class=\"v2-pick v2-deal\">🔥 Luxury for less</span>':''}</div>", 1)
 H.write_text(s)
 print('home v2 ok', len(s), 'bytes; countries', len(cc))

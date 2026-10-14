@@ -15,6 +15,7 @@ export type More = {
   from: string;
   open: string;
   how: string;
+  deal: string;
 };
 
 export const M: Record<Lang, More> = {
@@ -32,6 +33,7 @@ export const M: Record<Lang, More> = {
     from: "from",
     open: "See the 3 hotels",
     how: "How we choose",
+    deal: "Luxury for less: cheaper than our best-value pick right now",
   },
   es: {
     live: (d) => `Precio comprobado en Booking.com · ${d}`,
@@ -47,6 +49,7 @@ export const M: Record<Lang, More> = {
     from: "desde",
     open: "Ver los 3 hoteles",
     how: "Cómo elegimos",
+    deal: "Lujo por menos: ahora más barato que el best value",
   },
   de: {
     live: (d) => `Preis auf Booking.com geprüft · ${d}`,
@@ -62,6 +65,7 @@ export const M: Record<Lang, More> = {
     from: "ab",
     open: "Die 3 Hotels ansehen",
     how: "So wählen wir",
+    deal: "Luxus für weniger: gerade günstiger als unser Preis-Leistungs-Tipp",
   },
   fr: {
     live: (d) => `Prix vérifié sur Booking.com · ${d}`,
@@ -77,6 +81,7 @@ export const M: Record<Lang, More> = {
     from: "dès",
     open: "Voir les 3 hôtels",
     how: "Notre méthode",
+    deal: "Le luxe pour moins : moins cher que notre meilleur rapport qualité-prix",
   },
   it: {
     live: (d) => `Prezzo verificato su Booking.com · ${d}`,
@@ -92,6 +97,7 @@ export const M: Record<Lang, More> = {
     from: "da",
     open: "Vedi i 3 hotel",
     how: "Come scegliamo",
+    deal: "Lusso per meno: ora costa meno della scelta qualità-prezzo",
   },
   pt: {
     live: (d) => `Preço verificado no Booking.com · ${d}`,
@@ -107,6 +113,7 @@ export const M: Record<Lang, More> = {
     from: "desde",
     open: "Ver os 3 hotéis",
     how: "Como escolhemos",
+    deal: "Luxo por menos: agora mais barato que a melhor relação qualidade-preço",
   },
   da: {
     live: (d) => `Pris tjekket på Booking.com · ${d}`,
@@ -122,11 +129,13 @@ export const M: Record<Lang, More> = {
     from: "fra",
     open: "Se de 3 hoteller",
     how: "Sådan vælger vi",
+    deal: "Luksus for mindre: lige nu billigere end vores bedste værdi",
   },
 };
 
 export const CSS_MORE = `
 .live{color:#167a4a;font-weight:600}.live:before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:#1fa463;margin-right:6px;box-shadow:0 0 0 3px #1fa46333;vertical-align:1px}
+.pick.deal{background:#fff3e0;color:#9a4a00}
 .report{font-size:12px;color:var(--muted);text-decoration:underline}
 .ico{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;background:#fff3;margin-right:6px;font-size:12px;line-height:1}
 .curator{display:flex;gap:16px;align-items:center;border:1px solid var(--line);border-radius:18px;padding:18px 20px;background:var(--card,#fff);margin:22px 0}

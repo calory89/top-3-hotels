@@ -62,12 +62,7 @@ afterCity=function(id,announce){v2AfterCity(id,announce);v2After(id);};
 // Compare prices across sites + price alert in the availability dialog
 const v2Open=openHotel;
 openHotel=function(i){v2Open(i);const d=HOTELS[currentCity];if(!d)return;const h=d.hotels[i];const a=$('checkin').value,b=$('checkout').value;const q=h.name+', '+d.city;
-const ex=new URL('https://www.expedia.com/Hotel-Search');ex.searchParams.set('destination',q);ex.searchParams.set('adults','2');if(a&&b){ex.searchParams.set('startDate',a);ex.searchParams.set('endDate',b);}
-const ag=new URL('https://www.agoda.com/search');ag.searchParams.set('textToSearch',q);ag.searchParams.set('adults','2');ag.searchParams.set('rooms','1');if(a&&b){ag.searchParams.set('checkIn',a);ag.searchParams.set('los',String(Math.max(1,Math.round((Date.parse(b)-Date.parse(a))/864e5))));}
-const links=[['Expedia',ex.toString()],['Agoda',ag.toString()],['Google Hotels','https://www.google.com/travel/search?q='+encodeURIComponent(q)]];
-let box=$('v2-compare');if(!box){box=document.createElement('div');box.id='v2-compare';$('official-link').after(box);}
-box.innerHTML=`<p>Compare live prices for your dates</p><div>${links.map(([n,u])=>`<a href="${escapeHTML(u)}" target="_blank" rel="noopener nofollow" data-compare="${n}">${n} ↗</a>`).join('')}</div>`;
-alertForm(h,d);t3track('open_hotel',{city:currentCity,category:h.category});};
+const _q=q;alertForm(h,d);t3track('open_hotel',{city:currentCity,category:h.category});};
 document.addEventListener('click',e=>{const a=e.target.closest('#booking-link');if(a)t3track('check_availability',{city:currentCity,provider:'booking'});const c=e.target.closest('[data-compare]');if(c)t3track('compare_click',{city:currentCity,provider:c.dataset.compare});});
 let alertsEnabled=null;
 fetch('/api/alerts').then(r=>r.json()).then(j=>{alertsEnabled=Boolean(j.enabled);}).catch(()=>{alertsEnabled=false;});

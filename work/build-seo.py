@@ -162,7 +162,7 @@ for cv in hv.values():
 home = home[:m2.end()] + js(hv) + home[m2.end() + hend:]
 
 # 4c. head: title, description, social cards, structured data
-TITLE = 'Top3Hotels — The best hotel in every city, picked in 1 second'
+TITLE = 'Top3Hotels — Top 3 hotels in every city: budget, best value and luxury'
 NCITY = f'{len(cities):,}'
 DESC = f'Skip the endless lists. {NCITY} cities, 3 hotels each: one Budget, one Best Value, one Luxury. Real hotels, sourced guest scores and reference prices. Choose in 1 second.'
 home = re.sub(r'<title>.*?</title>', '<title>' + TITLE + '</title>', home, count=1, flags=re.S)
@@ -186,7 +186,7 @@ sub('</head>', headx + '</head>')
 
 # 4d. copy: the promise in one line
 sub('<div class="eyebrow">A SHORTLIST. NOT AN ENDLESS LIST.</div><h1 id="headline">1 city. 3 hotels. <em>Done.</em></h1><p>Three considered stays for your next trip. Budget, Best Value or Luxury.</p>',
-    '<div class="eyebrow">1 CITY. 3 HOTELS. DONE.</div><h1 id="headline">The best hotel. The right price. <em>In 1 second.</em></h1><p>Skip the 500 listings. Every city gets one Budget, one Best Value and one Luxury pick, with the source, the guest score and a reference price.</p>')
+    '<div class="eyebrow">1 CITY · 3 HOTELS · DONE</div><h1 id="headline">Top 3 hotels <em>in every city.</em></h1><p>Budget, best value or luxury: we pick the best of each, so you can choose in seconds instead of scrolling 500 listings.</p>')
 sub('<span class="edition-badge">1,000 DESTINATIONS</span>', f'<a href="/destinations">All destinations</a><span class="edition-badge">{NCITY} DESTINATIONS</span>')
 home = home.replace('<a class="logo" href="#"', '<a class="logo" href="/"')
 sub('<p id="result-subtitle">Three real stays. See why each made the shortlist.</p>',

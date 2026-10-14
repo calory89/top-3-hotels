@@ -13,6 +13,7 @@ import { Y, CSS_PLUS, JS_PLUS, Z, CSS_TRUST, consentScript, ALIASES } from "./pl
 import GUIDES from "../generated/guides.json";
 import LIVE from "../generated/live-prices.json";
 import MINP from "../generated/minprice.json";
+import OVR from "../generated/overrides.json";
 import { M, CSS_MORE, JS_MORE, SW_JS, MANIFEST } from "./more";
 
 type Packed = { dictionary: [string[], string[][]]; cities: Record<string, unknown> };
@@ -44,6 +45,7 @@ type HotelExtra = {
 
 export interface Hotel {
   live?: boolean;
+  deal?: boolean;
   id: number;
   name: string;
   category: "Budget" | "Best Value" | "Luxury";
@@ -187,6 +189,26 @@ export async function cityData(id: string) {
     extras?: CityExtra;
     slug?: string;
   };
+  const ov = (OVR as Record<string, Record<string, { id: number; name: string; area: string; address: string; lat: number; lng: number; url: string; score: number; count: number; stars: number; total: number; reason: string }>>)[id];
+  if (ov)
+    city.hotels = city.hotels.map((h) => {
+      const o = ov[h.category];
+      if (!o) return h;
+      return {
+        id: o.id, name: o.name, category: h.category, area: o.area, address: o.address, url: null,
+        coordinates: { latitude: o.lat, longitude: o.lng }, gallery: [],
+        booking: { score: o.score, count: o.count, stars: o.stars, url: o.url, checked: "14 Oct 2026" },
+        offer: { total: o.total, nightly: Math.round((o.total / 2) * 100) / 100, currency: "EUR", checkin: "2026-11-10", checkout: "2026-11-12", adults: 2 },
+        reason: o.reason, live: true, attributes: [], candidateCount: h.candidateCount,
+        evidence: {
+          shortReason: o.reason,
+          reasons: [o.reason, `Guest score ${o.score.toFixed(1)}/10 from ${o.count.toLocaleString("en-US")} Booking.com reviews.`],
+          highlights: [],
+          tradeoffs: ["Rates change by date: confirm the final price for your dates on Booking.com."],
+        },
+        tag: (h as unknown as { tag?: string }).tag,
+      } as unknown as Hotel;
+    });
   for (const h of city.hotels ?? []) {
     if (h.gallery) h.gallery = h.gallery.filter((g) => !BLOCKED_IMG.test(g.src ?? ""));
     const e = hx[hotelKey(h)];
@@ -577,7 +599,7 @@ function card(
   const link = bookingLink(h);
   const walk = walkText(h, sights, L);
   const tags = (ex.tags ?? []).filter((x) => x !== "ac" && x !== "gym").slice(0, 5);
-  const cmp = compareLinks(h, city).slice(1);
+  const cmp: [string, string][] = []; // Booking.com only: competitor links lose the commission
   const gal = (h.gallery ?? []).map((g) => g.src).filter(Boolean).slice(0, 10);
   const fav = {
     k: `${city.slug}/${k}`,
@@ -597,7 +619,7 @@ function card(
   ].filter(Boolean);
   return `<article class="card ${k}" id="${k}">
 <div class="media"${gal.length ? ` data-gallery="${esc(JSON.stringify(gal))}"` : ""}><div class="acts"><button type="button" data-fav="${esc(JSON.stringify(fav))}" aria-pressed="false" aria-label="${esc(y.js["save"]!)}">♡</button><button type="button" data-sharecard="${esc(`${SITE}${P(L, "/" + city.slug)}#${k}`)}" data-title="${esc(`${label(h, L)}: ${h.name} · ${city.city}`)}" aria-label="${esc(y.js["share"]!)}">↗</button></div>${img ? `<img src="${esc(img)}" alt="${esc(h.name)}, ${esc(city.city)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">` : cityImg ? `<img src="${esc(cityImg)}" alt="${esc(city.city)}" loading="lazy"><span class="cityphoto">${esc(t.cityPhoto)}</span>` : `<div class="nophoto">${esc(h.name.slice(0, 1))}</div>`}
-<div class="badge"><span><i class="ico" aria-hidden="true">${k === "budget" ? "€" : k === "value" ? "★" : "♛"}</i>${esc(label(h, L))}</span>${i === 1 ? `<span class="pick">★ ${esc(t.ourPick)}</span>` : ""}</div>
+<div class="badge"><span><i class="ico" aria-hidden="true">${k === "budget" ? "€" : k === "value" ? "★" : "♛"}</i>${esc(label(h, L))}</span>${i === 1 ? `<span class="pick">★ ${esc(t.ourPick)}</span>` : ""}${h.deal ? `<span class="pick deal">🔥 ${esc(M[L].deal)}</span>` : ""}</div>
 <div class="over">${b.score ? `<span class="ring" style="--p:${Math.round(b.score * 10)}" title="Booking.com ${b.score.toFixed(1)}/10"><b>${b.score.toFixed(1)}</b></span>` : "<span></span>"}<span class="pricetag" data-eur="${o.nightly ?? ""}" title="${esc(y.priceRef(fmtDate(SNAPSHOT_DATE, L)))}"><span class="v">${money(o.nightly)}</span><small> ${esc(t.perNight)}</small></span></div></div>
 <div class="body"><h2 class="hname">${esc(h.name)}</h2>
 <div class="meta">${b.stars ? `<span class="stars" aria-label="${b.stars} stars">${"★".repeat(b.stars)}</span>` : ""}<span>${esc(h.area ?? city.city)}</span></div>
@@ -608,7 +630,7 @@ ${ex.pros?.length ? `<ul class="pc"><li class="pro"><small>${esc(t.guestsSay)}</
 ${tags.length ? `<ul class="chips">${tags.map((x) => `<li>${esc(t.tags[x] ?? x)}</li>`).join("")}</ul>` : ""}
 <div class="price"><span>${esc(t.refRate)} · ${esc(range(o.checkin, o.checkout))} · 2 adults</span><span class="total" data-total="${o.nightly ?? ""}" hidden></span></div>
 ${link ? `<a class="btn" href="${esc(link)}" rel="sponsored nofollow noopener" target="_blank" data-t="check_availability" data-city="${esc(city.slug)}" data-cat="${k}" data-p="booking">${esc(t.checkPrice)} ↗</a><p class="disc">${esc(Z[L].disc)}</p>` : ""}
-<div class="cmp"><span>${esc(t.compare)}:</span>${cmp.map(([n, u]) => `<a href="${esc(u)}" rel="nofollow noopener" target="_blank" data-t="compare_click" data-city="${esc(city.slug)}" data-cat="${k}" data-p="${esc(n)}">${esc(n)}</a>`).join("")}<a href="${esc(mapLink(h, city))}" rel="noopener nofollow" target="_blank">${esc(t.map)} ↗</a><a class="report" href="mailto:${BRAND.email}?subject=${encodeURIComponent(`Correction: ${h.name} (${city.city})`)}">${esc(M[L].report)}</a></div>
+<div class="cmp">${cmp.map(([n, u]) => `<a href="${esc(u)}" rel="nofollow noopener" target="_blank" data-t="compare_click" data-city="${esc(city.slug)}" data-cat="${k}" data-p="${esc(n)}">${esc(n)}</a>`).join("")}<a href="${esc(mapLink(h, city))}" rel="noopener nofollow" target="_blank">${esc(t.map)} ↗</a><a class="report" href="mailto:${BRAND.email}?subject=${encodeURIComponent(`Correction: ${h.name} (${city.city})`)}">${esc(M[L].report)}</a></div>
 ${
   h.evidence?.reasons?.length
     ? `<details><summary>${esc(t.why(label(h, L)))}</summary><ul>${h.evidence.reasons
@@ -641,6 +663,7 @@ async function cityPage(city: IndexCity, L: Lang) {
   const t = T[L];
   const hs = cd.hotels as [Hotel, Hotel, Hotel];
   const [budget, value, lux] = hs;
+  if ((value.offer?.nightly ?? 0) > (lux.offer?.nightly ?? Infinity)) lux.deal = true;
   const sights = cd.extras?.sights;
   const hero = cd.extras?.hero;
   const { bySlug, byCountry } = await data();
@@ -1103,7 +1126,7 @@ const crumbsEn = (name: string) => `<p class="crumbs"><a href="/">Home</a> › $
 
 async function aboutPage() {
   const n = await stats();
-  const body = `${crumbsEn("About us")}<h1>The best hotel. The right price. In 1 second<em>.</em></h1>
+  const body = `${crumbsEn("About us")}<h1>Top 3 hotels in every city<em>.</em></h1>
 <p class="lead">Top3Hotels replaces endless hotel lists with three clear choices per city: one Budget, one Best Value and one Luxury hotel. Every pick shows where its data comes from and when we checked it.</p>
 ${pillars(n)}
 <div class="prose">
