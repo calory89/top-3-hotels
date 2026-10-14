@@ -141,7 +141,7 @@ s = s.replace("$('listing-note').textContent='1283 cities have three preselected
 # 12. current counts and check date everywhere
 s, n12 = re.subn(r'1283 destinations · 3,849 real hotel listings · Booking\.com snapshots: 19–20 Sep(?:tember)? 2026', N + ' destinations · ' + f'{len(dl)*3:,}' + ' hotel picks · Booking.com data checked in October 2026', s)
 assert n12 >= 1, 'endnote'
-sub1('</head>', '<link rel="icon" href="/icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="preload" href="/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" as="image" href="/api/img/london/mid" media="(min-width: 700px)"><link rel="preload" as="image" href="/api/img/london/small" media="(max-width: 699px)"></head>', 'head2')
+sub1('</head>', '<link rel="manifest" href="/manifest.webmanifest"><link rel="icon" href="/icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="preload" href="/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" as="image" href="/api/img/london/mid" media="(min-width: 700px)"><link rel="preload" as="image" href="/api/img/london/small" media="(max-width: 699px)"></head>', 'head2')
 
 # 13. CJ affiliate: drop the old Booking aid (links are wrapped into the CJ deep link on click) + live prices on the inline record
 s = s.replace('aid=2438770&', '').replace('?aid=2438770', '?')

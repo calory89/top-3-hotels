@@ -7,4 +7,5 @@ python3 work/build-cities.py tl1oUodefnTenaD3t jN5pyVxfijEbEtFqC MuOQkBFB4AhDjw2
 python3 work/build-seo.py | tail -1
 python3 work/build-extras.py JMzlZEov9csVptfi9 BePGcgQWpHZtFxoKD tl1oUodefnTenaD3t jN5pyVxfijEbEtFqC dH1HLzIPG8I37xqkV mpUs0uaDbRyJI2zIw MuOQkBFB4AhDjw2yM S1CJ7cdqIjiT1Yq8P | tail -2
 python3 work/fix-images.py
+python3 work/build-more.py
 python3 work/build-home-v2.py

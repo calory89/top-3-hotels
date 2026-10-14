@@ -33,3 +33,15 @@ function v3BestFor(h,i,data){const ex=h.extras||{};const tags=typeof tagsOf==='f
 })();
 
 function t3cj(e){var a=e.target&&e.target.closest?e.target.closest('a[href]'):null;if(!a)return;try{var u=new URL(a.href);if(!/(^|\.)booking\.com$/.test(u.hostname))return;u.searchParams.delete('aid');u.searchParams.delete('label');a.href='https://www.anrdoezrs.net/click-101900239-17293132?sid=t3web&url='+encodeURIComponent(u.toString())}catch(_){}}['mousedown','touchstart','keydown','click'].forEach(function(t){document.addEventListener(t,t3cj,true)});
+/* UX pass: quick filters, remembered dates, installable app */
+(function(){
+  function ls(k,v){try{if(v===undefined)return JSON.parse(localStorage.getItem(k)||'null');localStorage.setItem(k,JSON.stringify(v))}catch(_){return null}}
+  var chips=document.querySelector('a.city-chip[href="/random"]');
+  if(chips&&chips.parentNode){var box=chips.parentNode;[['🏖 Beach','/lists/beach'],['🏊 Pool','/lists/pool'],['🐾 Pets','/lists/pets'],['👨‍👩‍👧 Family','/lists/family'],['💆 Spa','/lists/spa'],['🗺 Map','/map']].forEach(function(x){var a=document.createElement('a');a.className='city-chip';a.href=x[1];a.textContent=x[0];a.style.textDecoration='none';box.appendChild(a)});
+    if(/^da/i.test(navigator.language||'')){[['✈ Fra Billund','/da/from/billund'],['✈ Fra Aalborg','/da/from/aalborg'],['✈ Fra Aarhus','/da/from/aarhus']].forEach(function(x){var a=document.createElement('a');a.className='city-chip';a.href=x[1];a.textContent=x[0];a.style.textDecoration='none';box.appendChild(a)})}}
+  var ci=document.getElementById('checkin'),co=document.getElementById('checkout');
+  if(ci&&co){var sv=ls('t3-plan'),today=new Date().toISOString().slice(0,10);
+    if(sv&&sv.ci>=today&&sv.co>sv.ci&&!ci.value){ci.value=sv.ci;co.value=sv.co;ci.dispatchEvent(new Event('change',{bubbles:true}));co.dispatchEvent(new Event('change',{bubbles:true}))}
+    var save=function(){if(ci.value&&co.value&&co.value>ci.value)ls('t3-plan',Object.assign(ls('t3-plan')||{},{ci:ci.value,co:co.value}))};ci.addEventListener('change',save);co.addEventListener('change',save)}
+  if('serviceWorker' in navigator&&location.protocol==='https:')addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})});
+})();
