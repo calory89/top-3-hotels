@@ -102,3 +102,12 @@ body.t3-city .t3-citybar{flex-wrap:wrap}
 .t3-citybar .d input{border:0;padding:0;font:500 14px Inter,system-ui,sans-serif;color:#10213a;background:transparent;min-height:24px;cursor:pointer}
 input[type=date]{cursor:pointer}
 @media (max-width:760px){body.t3-city .t3-citybar{top:64px;padding:10px}.t3-citybar .d{order:3;width:100%;margin:0}.t3-citybar .d label{flex:1}.t3-citybar button{padding:0 12px}}
+
+.t3-citybar .t{position:relative;flex:1;min-width:220px}
+.t3-citybar .cityq{border:0;background:transparent;padding:2px 0;margin:0;width:100%;font:600 22px Fraunces,Georgia,serif;color:#10213a;cursor:text;border-bottom:2px dashed transparent;border-radius:0}
+.t3-citybar .cityq:hover{border-bottom-color:#c9d4e2}.t3-citybar .cityq:focus{outline:0;border-bottom-color:#d83b51}
+.t3-citybar .cityq::placeholder{color:#8a99a8}
+.t3-sug{position:absolute;left:-8px;top:100%;margin:8px 0 0;padding:6px;list-style:none;min-width:300px;background:#fff;border:1px solid #e3e8ee;border-radius:14px;box-shadow:0 16px 40px #0f203526;z-index:80}
+.t3-sug li{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:10px 12px;border-radius:10px;cursor:pointer;color:#10213a}
+.t3-sug li b{font:600 15px Inter,system-ui,sans-serif}.t3-sug li small{color:#5a6b7b;font-size:12px}
+.t3-sug li:hover,.t3-sug li[aria-selected=true]{background:#f2f5f9}

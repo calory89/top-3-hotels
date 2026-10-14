@@ -49,14 +49,25 @@ function t3cj(e){var a=e.target&&e.target.closest?e.target.closest('a[href]'):nu
 /* Funnel: after choosing a city, show the three hotels straight away */
 (function(){
   var res=document.getElementById('results');if(!res)return;
-  var bar=document.createElement('div');bar.className='t3-citybar';bar.innerHTML='<span class="t"><small>Top 3 hotels in</small><b></b></span><span class="d"><label><small>Check in</small><input type="date" data-sync="checkin"></label><label><small>Check out</small><input type="date" data-sync="checkout"></label></span><button type="button">Change city</button>';res.insertBefore(bar,res.firstChild);
+  var bar=document.createElement('div');bar.className='t3-citybar';bar.innerHTML='<span class="t"><small>Top 3 hotels in</small><input class="cityq" type="text" autocomplete="off" spellcheck="false" aria-label="Search another city" placeholder="Search a city" role="combobox" aria-expanded="false" aria-controls="t3-sug"><ul class="t3-sug" id="t3-sug" role="listbox" hidden></ul></span><span class="d"><label><small>Check in</small><input type="date" data-sync="checkin"></label><label><small>Check out</small><input type="date" data-sync="checkout"></label></span>';res.insertBefore(bar,res.firstChild);
   var today=new Date().toISOString().slice(0,10);
   bar.querySelectorAll('[data-sync]').forEach(function(x){var src=document.getElementById(x.dataset.sync);x.min=today;if(src)x.value=src.value;
     x.addEventListener('change',function(){var s=document.getElementById(x.dataset.sync);if(!s)return;s.value=x.value;s.dispatchEvent(new Event('input',{bubbles:true}));s.dispatchEvent(new Event('change',{bubbles:true}));
       if(x.dataset.sync==='checkin'){var co=bar.querySelector('[data-sync=checkout]');co.min=x.value;if(!co.value||co.value<=x.value){var d=new Date(x.value+'T12:00:00Z');d.setUTCDate(d.getUTCDate()+2);co.value=d.toISOString().slice(0,10);co.dispatchEvent(new Event('change'))}try{co.showPicker()}catch(_){}}})});
   ['checkin','checkout'].forEach(function(id){var s=document.getElementById(id);if(s)s.addEventListener('change',function(){var t=bar.querySelector('[data-sync='+id+']');if(t)t.value=s.value;if(id==='checkout'&&s.value&&new URLSearchParams(location.search).get('city'))enter(true)})});
-  bar.querySelector('button').addEventListener('click',function(){document.body.classList.remove('t3-city');window.scrollTo({top:0,behavior:'smooth'});setTimeout(function(){var i=document.getElementById('destination');if(i){i.focus();i.select&&i.select()}},350)});
-  function enter(scroll){var q=new URLSearchParams(location.search).get('city');if(!q)return;var d=(typeof HOTELS!=='undefined'&&typeof currentCity!=='undefined')?HOTELS[currentCity]:null;bar.querySelector('b').textContent=d?d.city:'';document.body.classList.add('t3-city');
+  /* the city name is the search box: click it and type another city */
+  var cq=bar.querySelector('.cityq'),sug=bar.querySelector('.t3-sug'),hits=[],act=-1;
+  function nrm(x){return String(x||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim()}
+  function rank(q){if(typeof DESTINATIONS==='undefined')return[];q=nrm(q);if(!q)return[];return DESTINATIONS.filter(function(c){return nrm(c.city+' '+c.country+' '+(c.aliases||[]).join(' ')).indexOf(q)>=0}).sort(function(a,b){var r=function(c){var n=nrm(c.city);return(n===q?4:n.indexOf(q)===0?2:0)+((c.aliases||[]).indexOf(q)>=0?3:0)};return r(b)-r(a)||(b.p||0)-(a.p||0)}).slice(0,8)}
+  function draw(){sug.innerHTML=hits.map(function(c,i){return '<li role="option" data-id="'+c.id+'" aria-selected="'+(i===act)+'"><b></b><small></small></li>'}).join('');[].forEach.call(sug.children,function(li,i){li.querySelector('b').textContent=hits[i].city;li.querySelector('small').textContent=hits[i].country});sug.hidden=!hits.length;cq.setAttribute('aria-expanded',String(!!hits.length))}
+  function choose(id){sug.hidden=true;cq.blur();if(typeof renderCity==='function')renderCity(id);setTimeout(function(){enter(true)},350)}
+  cq.addEventListener('focus',function(){cq.select()});
+  cq.addEventListener('input',function(){hits=rank(cq.value);act=hits.length?0:-1;draw()});
+  cq.addEventListener('keydown',function(e){if(e.key==='ArrowDown'){act=Math.min(act+1,hits.length-1);draw();e.preventDefault()}else if(e.key==='ArrowUp'){act=Math.max(act-1,0);draw();e.preventDefault()}else if(e.key==='Enter'){if(hits[act])choose(hits[act].id);e.preventDefault()}else if(e.key==='Escape'){sug.hidden=true;var d=(typeof HOTELS!=='undefined')?HOTELS[currentCity]:null;cq.value=d?d.city:cq.value;cq.blur()}});
+  cq.addEventListener('blur',function(){setTimeout(function(){if(!sug.hidden)return;var d=(typeof HOTELS!=='undefined'&&typeof currentCity!=='undefined')?HOTELS[currentCity]:null;if(d&&document.activeElement!==cq)cq.value=d.city},200)});
+  sug.addEventListener('mousedown',function(e){var li=e.target.closest('li[data-id]');if(li){e.preventDefault();choose(li.dataset.id)}});
+  document.addEventListener('click',function(e){if(!bar.contains(e.target)){sug.hidden=true}});
+  function enter(scroll){var q=new URLSearchParams(location.search).get('city');if(!q)return;var d=(typeof HOTELS!=='undefined'&&typeof currentCity!=='undefined')?HOTELS[currentCity]:null;if(document.activeElement!==cq)cq.value=d?d.city:'';document.body.classList.add('t3-city');
     if(scroll){var y=res.getBoundingClientRect().top+scrollY-74;window.scrollTo({top:Math.max(0,y),behavior:'smooth'})}}
   if(typeof afterCity==='function'){var prev=afterCity;afterCity=function(id,a){prev(id,a);enter(true)}}
   document.addEventListener('click',function(e){if(e.target.closest('#city-options .option')||e.target.closest('.hero .popular .city-chip:not([href])'))setTimeout(function(){enter(true)},400)});
