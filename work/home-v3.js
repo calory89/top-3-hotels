@@ -49,11 +49,18 @@ function t3cj(e){var a=e.target&&e.target.closest?e.target.closest('a[href]'):nu
 /* Funnel: after choosing a city, show the three hotels straight away */
 (function(){
   var res=document.getElementById('results');if(!res)return;
-  var bar=document.createElement('div');bar.className='t3-citybar';bar.innerHTML='<span class="t"><small>Top 3 hotels in</small><b></b></span><button type="button">Change city</button>';res.insertBefore(bar,res.firstChild);
+  var bar=document.createElement('div');bar.className='t3-citybar';bar.innerHTML='<span class="t"><small>Top 3 hotels in</small><b></b></span><span class="d"><label><small>Check in</small><input type="date" data-sync="checkin"></label><label><small>Check out</small><input type="date" data-sync="checkout"></label></span><button type="button">Change city</button>';res.insertBefore(bar,res.firstChild);
+  var today=new Date().toISOString().slice(0,10);
+  bar.querySelectorAll('[data-sync]').forEach(function(x){var src=document.getElementById(x.dataset.sync);x.min=today;if(src)x.value=src.value;
+    x.addEventListener('change',function(){var s=document.getElementById(x.dataset.sync);if(!s)return;s.value=x.value;s.dispatchEvent(new Event('input',{bubbles:true}));s.dispatchEvent(new Event('change',{bubbles:true}));
+      if(x.dataset.sync==='checkin'){var co=bar.querySelector('[data-sync=checkout]');co.min=x.value;if(!co.value||co.value<=x.value){var d=new Date(x.value+'T12:00:00Z');d.setUTCDate(d.getUTCDate()+2);co.value=d.toISOString().slice(0,10);co.dispatchEvent(new Event('change'))}try{co.showPicker()}catch(_){}}})});
+  ['checkin','checkout'].forEach(function(id){var s=document.getElementById(id);if(s)s.addEventListener('change',function(){var t=bar.querySelector('[data-sync='+id+']');if(t)t.value=s.value;if(id==='checkout'&&s.value&&new URLSearchParams(location.search).get('city'))enter(true)})});
   bar.querySelector('button').addEventListener('click',function(){document.body.classList.remove('t3-city');window.scrollTo({top:0,behavior:'smooth'});setTimeout(function(){var i=document.getElementById('destination');if(i){i.focus();i.select&&i.select()}},350)});
   function enter(scroll){var q=new URLSearchParams(location.search).get('city');if(!q)return;var d=(typeof HOTELS!=='undefined'&&typeof currentCity!=='undefined')?HOTELS[currentCity]:null;bar.querySelector('b').textContent=d?d.city:'';document.body.classList.add('t3-city');
     if(scroll){var y=res.getBoundingClientRect().top+scrollY-74;window.scrollTo({top:Math.max(0,y),behavior:'smooth'})}}
   if(typeof afterCity==='function'){var prev=afterCity;afterCity=function(id,a){prev(id,a);enter(true)}}
+  document.addEventListener('click',function(e){if(e.target.closest('#city-options .option')||e.target.closest('.hero .popular .city-chip:not([href])'))setTimeout(function(){enter(true)},400)});
+  var dst=document.getElementById('destination');if(dst)dst.addEventListener('keydown',function(e){if(e.key==='Enter')setTimeout(function(){enter(true)},400)});
   enter(true);
   /* save feedback */
   var toast=document.createElement('div');toast.className='t3-toast';toast.setAttribute('role','status');document.body.appendChild(toast);var tt;
@@ -63,3 +70,7 @@ function t3cj(e){var a=e.target&&e.target.closest?e.target.closest('a[href]'):nu
 /* Save: register the current city's hotels before toggling (ids can change after a refresh) */
 (function(){if(typeof toggleSaved!=='function'||typeof hotelIndex==='undefined')return;var _ts=toggleSaved;
 toggleSaved=function(k){if(!hotelIndex.has(k)&&typeof HOTELS!=='undefined'){var d=HOTELS[currentCity];if(d)d.hotels.forEach(function(h){hotelIndex.set(currentCity+':'+h.id,{cityId:currentCity,city:d.city,hotel:{id:h.id,name:h.name,category:h.category}})})}return _ts(k)}})();
+
+/* Date fields: open the calendar on click/focus instead of typing */
+(function(){function op(e){var t=e.target;if(!t||t.type!=='date'||!t.showPicker)return;try{t.showPicker()}catch(_){}}
+document.addEventListener('click',op,true);document.addEventListener('focusin',function(e){if(e.target&&e.target.type==='date'&&matchMedia('(pointer:fine)').matches)op(e)},true)})();

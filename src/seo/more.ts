@@ -174,6 +174,8 @@ var col={budget:'#1f7a5a',value:'#d83b51',lux:'#b8860b'};d.h.forEach(function(h,
 x.fillStyle=col[h.k]||'#fff';x.font='600 28px Inter, Arial, sans-serif';x.fillText(h.l.toUpperCase(),116,y+56);x.fillStyle='#fff';x.font='600 46px Inter, Arial, sans-serif';var n=h.n.length>30?h.n.slice(0,29)+'…':h.n;x.fillText(n,116,y+122);x.font='400 32px Inter, Arial, sans-serif';x.fillStyle='#c9d4e2';x.fillText(h.s,116,y+180)});
 x.fillStyle='#fff';x.font='600 32px Inter, Arial, sans-serif';x.fillText(d.url,72,H-80);
 c.toBlob(function(bl){var file=new File([bl],'top3hotels-'+d.slug+'.png',{type:'image/png'});if(navigator.canShare&&navigator.canShare({files:[file]})){navigator.share({files:[file],title:d.t1+' '+d.city,text:d.url}).catch(function(){})}else{var a=document.createElement('a');a.href=URL.createObjectURL(bl);a.download=file.name;document.body.appendChild(a);a.click();a.remove()}if(window.t3track)t3track('share_image',{c:d.slug})},'image/png')});
+/* 3b. date fields open the calendar */
+document.addEventListener('click',function(e){var t=e.target;if(t&&t.type==='date'&&t.showPicker){try{t.showPicker()}catch(_){}}},true);
 /* 4. installable app */
 if('serviceWorker' in navigator&&location.protocol==='https:')addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})});
 })();`;
