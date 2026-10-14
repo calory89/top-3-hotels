@@ -163,5 +163,43 @@ s = s[:k + len('const HOTELS=')] + json.dumps(inl, ensure_ascii=False, separator
 
 # 14. "Luxury for less" when the luxury pick is cheaper than the best-value pick
 s = s.replace("${i===1?'<span class=\"v2-pick\">★ Our pick</span>':''}</div>", "${i===1?'<span class=\"v2-pick\">★ Our pick</span>':''}${i===2&&data&&data.hotels&&data.hotels[1]&&data.hotels[1].offer&&h.offer&&data.hotels[1].offer.nightly>h.offer.nightly?'<span class=\"v2-pick v2-deal\">🔥 Luxury for less</span>':''}</div>", 1)
+
+# 15. search box: rank exact and starts-with matches first, then by popularity
+_sd = json.loads((GEN / 'seo-data.json').read_text())['cities']; _pop = {c['id']: c.get('pop', 0) for c in _sd}
+m15 = re.search(r'const DESTINATIONS=', s); _dl, _end = json.JSONDecoder().raw_decode(s[m15.end():])
+_slug2id = {c['slug']: c['id'] for c in _sd}
+_al = {}
+for _k, _v in re.findall(r'^\s+"?([a-z0-9 \'-]+)"?:\s*"([a-z0-9-]+)",', (ROOT / 'src' / 'seo' / 'plus.ts').read_text(), re.M):
+    _al.setdefault(_slug2id.get(_v, _v), []).append(_k)
+for _c in _dl:
+    _c['p'] = _pop.get(_c['id'], 0)
+    if _al.get(_c['id']): _c['aliases'] = sorted(set((_c.get('aliases') or []) + _al[_c['id']]))
+s = s[:m15.end()] + json.dumps(_dl, ensure_ascii=False, separators=(',', ':')) + s[m15.end() + _end:]
+_old = '.sort((a,b)=>Number(b.curated)-Number(a.curated))'
+assert _old in s, 'search sort'
+s = s.replace(_old, '.sort((a,b)=>{const r=c=>{const n=normalize(c.city);return (n===q?4:n.startsWith(q)?2:0)+(c.curated?1:0)};return r(b)-r(a)||(b.p||0)-(a.p||0)})', 1)
+
+# 16. saved-hotels index from the current catalogue (+ overrides), so Save works in every city
+_pk = json.loads((GEN / 'catalogue-packed.json').read_text()); _S, _K = _pk['dictionary']
+def _w(v):
+    if isinstance(v, list):
+        if v and v[0] == -1: return [_w(x) for x in v[1:]]
+        if v and v[0] == -2: return {k: _w(v[i + 2]) for i, k in enumerate(_K[v[1]])}
+        return [_w(x) for x in v]
+    if isinstance(v, dict):
+        if list(v) == ['s']: return _S[v['s']]
+        return {k: _w(x) for k, x in v.items()}
+    return v
+_ov = json.loads((GEN / 'overrides.json').read_text()) if (GEN / 'overrides.json').exists() else {}
+_rows = []
+for _cid, _raw in _pk['cities'].items():
+    _c = _w(_raw); _hs = []
+    for _h in _c['hotels']:
+        _o = (_ov.get(_cid) or {}).get(_h['category'])
+        _hs.append([_o['id'], _o['name'], _h['category']] if _o else [_h['id'], _h['name'], _h['category']])
+    _rows.append([_cid, _c['city'], _hs])
+_i = s.find('const hotelIndex=new Map('); _j = s.find('].flatMap(', _i)
+assert _i > 0 and _j > _i, 'hotelIndex'
+s = s[:_i] + 'const hotelIndex=new Map(' + json.dumps(_rows, ensure_ascii=False, separators=(',', ':'))[:-1] + s[_j:]
 H.write_text(s)
 print('home v2 ok', len(s), 'bytes; countries', len(cc))

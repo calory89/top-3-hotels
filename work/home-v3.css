@@ -74,3 +74,23 @@ footer.v3 .fine{margin-top:26px;padding-top:16px;border-top:1px solid var(--line
 @media (max-width:430px){header nav a.v3-keep{display:none!important}}
 @media (max-width:700px){.v3-lang{bottom:92px}}
 .v2-deal{background:#fff3e0!important;color:#9a4a00!important}
+
+/* Funnel pass (Oct 2026) */
+.suggestions .option,.suggestions .option span{color:#10213a!important}.suggestions .option small{color:#5a6b7b!important}
+#v2-hero{display:none!important}
+.decision-actions .map-link{display:none!important}
+body.t3-city .hero,body.t3-city .snapshot-badge{display:none!important}
+.t3-citybar{display:none}
+body.t3-city .t3-citybar{display:flex;align-items:center;justify-content:space-between;gap:12px;position:sticky;top:72px;z-index:45;background:#fffffff5;backdrop-filter:blur(8px);border:1px solid #e3e8ee;border-radius:16px;padding:10px 12px 10px 18px;margin:16px 0 18px;box-shadow:0 8px 24px #0f203514}
+.t3-citybar .t{display:flex;flex-direction:column;line-height:1.2}.t3-citybar .t small{font-size:12px;color:#5a6b7b;letter-spacing:.02em}.t3-citybar .t b{font:600 20px Fraunces,Georgia,serif;color:#10213a}
+.t3-citybar button{min-height:44px;border:0;border-radius:12px;background:#10213a;color:#fff;font:600 14px Inter,system-ui,sans-serif;padding:0 16px;cursor:pointer;white-space:nowrap}
+.gallery-arrow{opacity:0;transition:opacity .2s}.card.v2:hover .gallery-arrow,.gallery-arrow:focus-visible{opacity:1}
+@media (hover:none){.gallery-arrow{display:none!important}}
+.gallery-count{top:auto!important;bottom:12px!important;left:50%!important;right:auto!important;transform:translateX(-50%)}
+@media (max-width:760px){#v2-sticky{display:flex!important;gap:6px;padding:6px;border-radius:18px;background:#fffffff2;box-shadow:0 10px 30px #0003}
+#v2-sticky button{flex:1;min-height:52px!important;border:0;border-radius:13px!important;background:var(--c)!important;color:#fff;display:flex!important;flex-direction:column!important;justify-content:center!important;align-items:center!important;padding:0 4px!important;font:600 12px/1.15 Inter,system-ui,sans-serif!important;box-shadow:none!important}
+#v2-sticky button b{font-size:15px}}
+.t3-toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%) translateY(20px);opacity:0;z-index:90;background:#10213a;color:#fff;border-radius:14px;padding:12px 14px 12px 18px;display:flex;gap:14px;align-items:center;box-shadow:0 12px 30px #0004;transition:all .25s;font:500 14px Inter,system-ui,sans-serif;max-width:92vw}
+.t3-toast.on{opacity:1;transform:translateX(-50%)}.t3-toast button{border:0;background:#fff;color:#10213a;border-radius:10px;min-height:36px;padding:0 12px;font:600 13px Inter,system-ui,sans-serif;cursor:pointer}
+body.t3-city .result-heading h2{display:none}body.t3-city .result-heading{margin-top:0}
+@media (max-width:760px){body:has(.cbar) #v2-sticky,body:has(.cbar) .sticky3{bottom:170px}}
