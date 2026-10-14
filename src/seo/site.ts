@@ -9,7 +9,7 @@
  */
 import { LANGS, T, isLang, type Lang } from "./i18n";
 import { X } from "./i18n-extra";
-import { Y, CSS_PLUS, JS_PLUS, Z, CSS_TRUST, consentScript } from "./plus";
+import { Y, CSS_PLUS, JS_PLUS, Z, CSS_TRUST, consentScript, ALIASES } from "./plus";
 import GUIDES from "../generated/guides.json";
 import LIVE from "../generated/live-prices.json";
 
@@ -1874,7 +1874,8 @@ export async function handleSeo(request: Request, env?: Env): Promise<Response |
   if (city && (raw !== slug || p.endsWith("/")))
     return Response.redirect(`${SITE}${P(L, "/" + slug)}${url.search}`, 301);
   if (!city) {
-    const legacy = byId.get(slug) ?? (await data()).index.find((c) => c.alias === slug);
+    const ex = ALIASES[slug.normalize("NFD").replace(/[\u0300-\u036f]/g, "")];
+    const legacy = byId.get(slug) ?? (ex ? bySlug.get(ex) ?? byId.get(ex) : undefined) ?? (await data()).index.find((c) => c.alias === slug);
     if (legacy) return Response.redirect(`${SITE}${P(L, "/" + legacy.slug)}${url.search}`, 301);
     return html(notFoundPage(p, L), 404, "no-store");
   }
