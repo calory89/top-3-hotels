@@ -14,6 +14,7 @@ import GUIDES from "../generated/guides.json";
 import LIVE from "../generated/live-prices.json";
 import MINP from "../generated/minprice.json";
 import OVR from "../generated/overrides.json";
+import BLOG from "../generated/blog.json";
 import { M, CSS_MORE, JS_MORE, SW_JS, MANIFEST } from "./more";
 
 type Packed = { dictionary: [string[], string[][]]; cities: Record<string, unknown> };
@@ -279,6 +280,50 @@ async function pressPage() {
 <section><h2>The 10 most expensive cities for a budget hotel</h2><table><thead><tr><th>#</th><th>City</th><th>Country</th><th>Per night</th></tr></thead><tbody>${dear.map(row).join("")}</tbody></table></section>
 <section><h2>Media kit and contact</h2><p><a class="btn" href="/top3hotels-media-kit.pdf">Download the media kit (PDF)</a> <a class="btn ghost" href="mailto:${BRAND.email}?subject=Press%20enquiry">Press enquiries</a></p><p class="note">Methodology: <a href="/how-we-choose">how we choose</a> · Commercial relationships: <a href="/affiliate-disclosure">affiliate disclosure</a>.</p></section>`;
   return page({ L: "en", title: "Press & data — Top3Hotels", description: "Hotel price data and rankings from Top3Hotels: the cheapest and most expensive cities for a good hotel, free to quote.", path: "/press", body });
+}
+
+
+/* ───────────────────────── guides (long-form) ───────────────────────── */
+type Post = { slug: string; city: string | null; title: string; description: string; h1: string; dek: string; tags: string[]; body: string; date: string; updated: string; author: string; words: number; mins: number };
+const POSTS = BLOG as unknown as Post[];
+export const GSC_TOKEN = "";
+const CSS_BLOG = `.post{max-width:760px;margin:0 auto}.post .crumbs{font-size:13px;opacity:.7;margin:8px 0 18px}.post .crumbs a{color:inherit}
+.post h1{font-size:clamp(30px,5vw,46px);line-height:1.08;margin:0 0 12px}.post .dek{font-size:19px;line-height:1.5;opacity:.85;margin:0 0 14px}
+.post .by{font-size:14px;opacity:.7;margin:0 0 26px}.post h2{font-size:26px;margin:38px 0 12px}.post h3{font-size:19px;margin:24px 0 6px}
+.post p,.post li{font-size:17px;line-height:1.65}.post ul,.post ol{padding-left:22px}.post li{margin:4px 0}
+.post .method{border-left:3px solid #d83b51;background:rgba(216,59,81,.06);padding:12px 16px;border-radius:8px;font-size:15px;line-height:1.55;margin:22px 0}
+.pick{border:1px solid rgba(127,127,127,.25);border-radius:14px;padding:18px 20px;margin:18px 0}.pick-h{display:flex;flex-direction:column;gap:6px}
+.pick h3{margin:0;font-size:22px}.pick .chip{align-self:flex-start;font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:4px 10px;border-radius:99px;background:rgba(127,127,127,.12)}
+.pick-budget .chip{color:#1f7a5a}.pick-value .chip{color:#d83b51}.pick-lux .chip{color:#b8860b}
+.pick .facts{list-style:none;padding:0;margin:10px 0;display:flex;flex-wrap:wrap;gap:6px 16px}.pick .facts li{font-size:14px;margin:0;opacity:.9}
+.pick .catch{font-size:15px;opacity:.9}.pick .ctas{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 0}
+.tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch}.post table{width:100%;border-collapse:collapse;font-size:15px}.post th,.post td{text-align:left;padding:8px 10px;border-bottom:1px solid rgba(127,127,127,.2);vertical-align:top}
+.post td small{opacity:.65}@media(max-width:560px){.post td:nth-child(4),.post th:nth-child(4){display:none}.post th,.post td{padding:8px 6px}}.post .notes li{margin:8px 0}.post .more{margin:40px 0 0;padding:18px 0 0;border-top:1px solid rgba(127,127,127,.25)}
+.glist{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));margin:24px 0}.glist a{display:block;border:1px solid rgba(127,127,127,.25);border-radius:14px;padding:18px;color:inherit;text-decoration:none}
+.glist a:hover{border-color:#d83b51}.glist h2{font-size:20px;margin:6px 0 8px;line-height:1.25}.glist p{margin:0;font-size:15px;opacity:.8;line-height:1.5}.glist small{font-size:12px;text-transform:uppercase;letter-spacing:.05em;opacity:.6}`;
+const fmtPostDate = (d: string) => new Date(d + "T12:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
+const postBody = (b: string) => b.replace(/\{\{bk:([^}]+)\}\}/g, (_m, u: string) => esc(CJ_BOOKING(u, "t3guide")));
+export const guideFor = (slug: string) => POSTS.find((p) => p.city === slug);
+function guidesIndex() {
+  const body = `<style>${CSS_BLOG}</style><div class="post" style="max-width:1000px"><h1>Hotel guides<em>.</em></h1><p class="dek">Where to stay, which area to pick and where luxury is cheap. Written by people, with real prices checked on the same dates.</p>
+<div class="glist">${POSTS.map((p) => `<a href="/guides/${p.slug}"><small>${esc(p.tags.join(" · "))} · ${p.mins} min read</small><h2>${esc(p.h1)}</h2><p>${esc(p.dek)}</p></a>`).join("")}</div></div>`;
+  return page({ L: "en", title: "Hotel guides: where to stay and how to choose — Top3Hotels", description: "Long-form hotel guides from Top3Hotels: where to stay in Odense, Hamburg and Copenhagen, the cheapest five-star hotels in Europe and how to choose a hotel in five minutes.", path: "/guides", body,
+    ld: [{ "@context": "https://schema.org", "@type": "CollectionPage", name: "Top3Hotels guides", url: `${SITE}/guides`, hasPart: POSTS.map((p) => ({ "@type": "Article", headline: p.title, url: `${SITE}/guides/${p.slug}` })) }] });
+}
+function guidePage(slug: string) {
+  const p = POSTS.find((x) => x.slug === slug);
+  if (!p) return null;
+  const others = POSTS.filter((x) => x.slug !== slug).slice(0, 4);
+  const body = `<style>${CSS_BLOG}</style><article class="post"><nav class="crumbs"><a href="/">Top3Hotels</a> › <a href="/guides">Guides</a></nav>
+<h1>${esc(p.h1)}</h1><p class="dek">${esc(p.dek)}</p><p class="by">By ${esc(p.author)} · Updated ${fmtPostDate(p.updated)} · ${p.mins} min read</p>
+${postBody(p.body)}
+<p class="note" style="font-size:13px;opacity:.7;margin-top:28px">Booking links are affiliate links: if you book, we may earn a commission at no extra cost to you. It never decides which hotels we pick. <a href="/affiliate-disclosure">How we make money</a>.</p>
+<div class="more"><h2 style="margin-top:0">More guides</h2><ul>${others.map((o) => `<li><a href="/guides/${o.slug}">${esc(o.h1)}</a></li>`).join("")}</ul></div></article>`;
+  return page({ L: "en", title: `${p.title} | Top3Hotels`, description: p.description, path: `/guides/${p.slug}`, body,
+    ld: [
+      { "@context": "https://schema.org", "@type": "Article", headline: p.title, description: p.description, datePublished: p.date, dateModified: p.updated, author: { "@type": "Person", name: p.author, url: `${SITE}/about` }, publisher: { "@type": "Organization", name: "Top3Hotels", url: SITE, logo: { "@type": "ImageObject", url: `${SITE}/icon-512.png` } }, mainEntityOfPage: `${SITE}/guides/${p.slug}`, image: `${SITE}/og.png` },
+      { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Top3Hotels", item: `${SITE}/` }, { "@type": "ListItem", position: 2, name: "Guides", item: `${SITE}/guides` }, { "@type": "ListItem", position: 3, name: p.h1, item: `${SITE}/guides/${p.slug}` }] },
+    ] });
 }
 
 /* ───────────────────────── helpers ───────────────────────── */
@@ -554,7 +599,7 @@ function page(o: {
 ${o.noindex ? '<meta name="robots" content="noindex,follow">' : `<link rel="canonical" href="${esc(url)}"><meta name="robots" content="index,follow,max-image-preview:large">`}${alt}
 <meta property="og:site_name" content="Top3Hotels"><meta property="og:type" content="website"><meta property="og:url" content="${esc(url)}"><meta property="og:title" content="${esc(o.title)}"><meta property="og:description" content="${esc(o.description)}"><meta property="og:image" content="${esc(image)}"><meta property="og:locale" content="${t.htmlLang}">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(o.title)}"><meta name="twitter:description" content="${esc(o.description)}"><meta name="twitter:image" content="${esc(image)}">
-<meta name="theme-color" content="#f7f8fa" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0e1520" media="(prefers-color-scheme: dark)"><meta name="color-scheme" content="light dark"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+${GSC_TOKEN ? `<meta name="google-site-verification" content="${GSC_TOKEN}">` : ""}<meta name="theme-color" content="#f7f8fa" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0e1520" media="(prefers-color-scheme: dark)"><meta name="color-scheme" content="light dark"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <style>${CSS}
 ${CSS_PLUS}
 ${CSS_TRUST}
@@ -562,10 +607,10 @@ ${CSS_MORE}</style><link rel="manifest" href="/manifest.webmanifest">
 ${(o.ld ?? []).map((x) => `<script type="application/ld+json">${json(x)}</script>`).join("")}
 <script>window.t3track=function(e,p){try{(window.dataLayer=window.dataLayer||[]).push(Object.assign({event:e},p||{}));if(window.gtag)gtag('event',e,p||{});if(window.plausible)plausible(e,{props:p||{}})}catch(_){}};document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('[data-t]');if(a)t3track(a.dataset.t,{city:a.dataset.city,category:a.dataset.cat,provider:a.dataset.p})});</script>
 ${consentScript(Z[o.L])}</head><body><div class="wrap">
-<header class="top"><a class="logo" href="${P(o.L, "/")}">${LOGO}<span>top3hotels<em>.</em></span></a><nav aria-label="Main"><a href="${P(o.L, "/destinations")}">${t.allDest}</a><a class="hide-sm" href="${P(o.L, "/lists")}">${t.lists}</a><a class="hide-sm" href="/how-we-choose">${t.how}</a><a class="hide-sm" href="${P(o.L, "/map")}">🗺 ${esc(M[o.L].map)}</a><a class="hide-sm" href="/affiliate-disclosure">${esc(M[o.L].money)}</a><a class="cta" href="/partners">${X[o.L].forHotels}</a><button type="button" class="tbtn" data-pal aria-label="${esc(Y[o.L].js["search"]!)}">🔍 <span class="lbl">${esc(Y[o.L].js["search"]!)}</span> <kbd>/</kbd></button><a class="tbtn" href="${P(o.L, "/saved")}" aria-label="${esc(Y[o.L].js["saved"]!)}">♡<span class="n" data-savedn hidden></span></a>${langSel}</nav></header>
+<header class="top"><a class="logo" href="${P(o.L, "/")}">${LOGO}<span>top3hotels<em>.</em></span></a><nav aria-label="Main"><a href="${P(o.L, "/destinations")}">${t.allDest}</a><a class="hide-sm" href="${P(o.L, "/lists")}">${t.lists}</a><a class="hide-sm" href="/guides">Guides</a><a class="hide-sm" href="/how-we-choose">${t.how}</a><a class="hide-sm" href="${P(o.L, "/map")}">🗺 ${esc(M[o.L].map)}</a><a class="hide-sm" href="/affiliate-disclosure">${esc(M[o.L].money)}</a><a class="cta" href="/partners">${X[o.L].forHotels}</a><button type="button" class="tbtn" data-pal aria-label="${esc(Y[o.L].js["search"]!)}">🔍 <span class="lbl">${esc(Y[o.L].js["search"]!)}</span> <kbd>/</kbd></button><a class="tbtn" href="${P(o.L, "/saved")}" aria-label="${esc(Y[o.L].js["saved"]!)}">♡<span class="n" data-savedn hidden></span></a>${langSel}</nav></header>
 <main>${o.body}</main>
 <footer><div class="cols"><div><a class="logo" href="${P(o.L, "/")}" style="font-size:20px">${LOGO}<span>top3hotels<em>.</em></span></a><p style="max-width:340px;margin:12px 0 0">${t.footer} ${X[o.L].independent} · ${X[o.L].noPaid}.</p></div>
-<div><h3>${X[o.L].explore}</h3><ul><li><a href="${P(o.L, "/destinations")}">${t.allDest}</a></li><li><a href="${P(o.L, "/lists")}">${t.lists}</a></li><li><a href="${P(o.L, "/from/billund")}">✈ Billund</a></li><li><a href="${P(o.L, "/from/aalborg")}">✈ Aalborg</a></li><li><a href="${P(o.L, "/from/aarhus")}">✈ Aarhus</a></li><li><a href="${P(o.L, "/cheap-cities")}">${esc(Y[o.L].cheapNav)}</a></li><li><a href="${P(o.L, "/map")}">🗺 ${esc(M[o.L].map)}</a></li><li><a href="/random">🎲 ${esc(Y[o.L].js["surprise"]!)}</a></li><li><a href="/press">Press &amp; data</a></li></ul></div>
+<div><h3>${X[o.L].explore}</h3><ul><li><a href="${P(o.L, "/destinations")}">${t.allDest}</a></li><li><a href="${P(o.L, "/lists")}">${t.lists}</a></li><li><a href="${P(o.L, "/from/billund")}">✈ Billund</a></li><li><a href="${P(o.L, "/from/aalborg")}">✈ Aalborg</a></li><li><a href="${P(o.L, "/from/aarhus")}">✈ Aarhus</a></li><li><a href="${P(o.L, "/cheap-cities")}">${esc(Y[o.L].cheapNav)}</a></li><li><a href="${P(o.L, "/map")}">🗺 ${esc(M[o.L].map)}</a></li><li><a href="/random">🎲 ${esc(Y[o.L].js["surprise"]!)}</a></li><li><a href="/press">Press &amp; data</a></li><li><a href="/guides">Guides</a></li></ul></div>
 <div><h3>${X[o.L].company}</h3><ul><li><a href="/about">${X[o.L].about}</a></li><li><a href="/how-we-choose">${t.how}</a></li><li><a href="/partners">${X[o.L].forHotels}</a></li><li><a href="/contact">${X[o.L].contact}</a></li></ul></div>
 <div><h3>${X[o.L].legal}</h3><ul><li><a href="/privacy">${X[o.L].privacy}</a></li><li><a href="/cookies">${X[o.L].cookies}</a></li><li><a href="/terms">${X[o.L].terms}</a></li><li><a href="/imprint">${X[o.L].imprint}</a></li><li><a href="/affiliate-disclosure">Affiliate disclosure</a></li><li><a href="/sitemap.xml">Sitemap</a></li></ul></div></div>
 <div class="fine"><span>© 2026 Top3Hotels · ${BRAND.entity} (${BRAND.place})</span><span>${t.disclaimer}</span></div></footer>
@@ -777,7 +822,7 @@ async function cityPage(city: IndexCity, L: Lang) {
 <p class="byline"><span class="ok">${esc(xt.reviewed(updated))}</span><span class="ok">${esc(xt.independent)}</span><span class="ok">${esc(xt.noPaid)}</span></p>${flights}${in1}${jump}<span hidden data-track="${esc(JSON.stringify({ s: city.slug, c: city.city }))}"></span>
 <form class="plan" action="/" method="get"><input type="hidden" name="city" value="${esc(city.slug)}"><label>${esc(t.checkIn)}<input type="date" name="checkin"></label><label>${esc(t.checkOut)}<input type="date" name="checkout"></label>${guestSel}${curSel}<button class="btn" type="submit" data-t="dates_submit" data-city="${esc(city.slug)}">${esc(t.seeDates)}</button><div class="quick"><span>${esc(xt.quick)}:</span><button type="button" data-quick="-1">${esc(xt.thisWeekend)}</button><button type="button" data-quick="-2">${esc(xt.nextWeekend)}</button><button type="button" data-quick="30">${esc(xt.inAMonth)}</button></div></form>
 <div class="cards" id="hotels">${hs.map((h, i) => card(h, city, i, L, sights, hero?.img ? `/api/img/${city.id}/big` : undefined)).join("")}</div>
-<aside class="curator"><span class="av" aria-hidden="true">CO</span><div><h3>${esc(M[L].curatorT)}</h3><p>${esc(M[L].curatorB)}</p><p style="margin-top:6px"><a href="/how-we-choose">${esc(M[L].how)} →</a><a href="/affiliate-disclosure">${esc(M[L].money)} →</a></p></div></aside>
+<aside class="curator"><span class="av" aria-hidden="true">CO</span><div><h3>${esc(M[L].curatorT)}</h3><p>${esc(M[L].curatorB)}</p><p style="margin-top:6px"><a href="/how-we-choose">${esc(M[L].how)} →</a><a href="/affiliate-disclosure">${esc(M[L].money)} →</a></p></div></aside>${guideFor(city.slug) ? `<p class="note" style="margin:14px 0"><a href="/guides/${guideFor(city.slug)!.slug}">📖 ${esc(guideFor(city.slug)!.h1)}: areas, tips and our three picks →</a></p>` : ""}
 <p class="note">${esc(t.refRate)}: ${esc(dates)}, 2 adults, 1 room · Booking.com · ${esc(checked)}.</p>
 <div class="sharebar"><span>${esc(xt.share)}:</span><button type="button" data-shareimg="${esc(JSON.stringify({ slug: city.slug, city: city.city, t1: "Top 3 hotels in", url: `top3hotels.com/${city.slug}`, h: hs.map((h) => ({ k: catKey(h), l: label(h, "en"), n: h.name, s: `${h.booking?.score ? h.booking.score.toFixed(1) + "/10 · " : ""}${money(h.offer?.nightly)} / night` })) }))}">📸 ${esc(M[L].shareImg)}</button><a href="https://wa.me/?text=${encodeURIComponent(t.h1(city.city) + " " + SITE + P(L, path))}" target="_blank" rel="noopener" data-t="share" data-p="whatsapp">WhatsApp</a><a href="https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(SITE + P(L, path))}" target="_blank" rel="noopener" data-t="share" data-p="facebook">Facebook</a><a href="https://x.com/intent/post?url=${encodeURIComponent(SITE + P(L, path))}&amp;text=${encodeURIComponent(t.h1(city.city))}" target="_blank" rel="noopener" data-t="share" data-p="x">X</a><button type="button" data-copy="${esc(SITE + P(L, path))}" data-done="${esc(xt.copied)}">${esc(xt.copyLink)}</button><a href="mailto:?subject=${encodeURIComponent(t.h1(city.city))}&amp;body=${encodeURIComponent(hs.map((h) => `${label(h, L)}: ${h.name} (${h.booking?.score?.toFixed(1) ?? "–"}/10, ${money(h.offer?.nightly)} ${t.perNight})`).join("\n") + "\n\n" + SITE + P(L, path))}" data-t="share" data-p="email">✉ ${esc(xt.emailMe)}</a></div>
 ${filmingBlock(city, L)}
@@ -1698,6 +1743,8 @@ async function sitemapFor(L: Lang) {
           "/terms",
           "/imprint",
           "/affiliate-disclosure",
+          "/guides",
+          ...POSTS.map((x) => `/guides/${x.slug}`),
         ]
           .map((p) => `<url><loc>${SITE}${p}</loc><lastmod>${SNAPSHOT_DATE}</lastmod></url>`)
           .join("\n") + "\n"
@@ -1843,6 +1890,10 @@ export async function handleSeo(request: Request, env?: Env): Promise<Response |
   if (p === "/manifest.webmanifest") return new Response(MANIFEST, { headers: { "content-type": "application/manifest+json", "cache-control": "public, max-age=86400" } });
   if (p === "/sw.js") return new Response(SW_JS, { headers: { "content-type": "text/javascript; charset=utf-8", "cache-control": "no-cache" } });
   if (p === "/press") return html(await pressPage());
+  if (p === "/32dc9044fbd94643bf577cc240a9a384.txt") return new Response("32dc9044fbd94643bf577cc240a9a384", { headers: { "content-type": "text/plain; charset=utf-8" } });
+  if (p === "/guides") return html(guidesIndex());
+  const gd = p.match(/^\/guides\/([a-z0-9-]+)$/);
+  if (gd) { const out = guidePage(gd[1]!); return out ? html(out) : null; }
   const sl = p.match(/^\/l(?:\/([^/]*))?\/?$/);
   if (sl) return Response.redirect(`${SITE}/${sl[1] ? encodeURIComponent(sl[1].toLowerCase()) : ""}`, 301);
   if (p === "/feed.json") return feedJson();
