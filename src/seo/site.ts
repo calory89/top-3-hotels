@@ -16,6 +16,7 @@ import MINP from "../generated/minprice.json";
 import OVR from "../generated/overrides.json";
 import BLOG from "../generated/blog.json";
 import { M, CSS_MORE, JS_MORE, SW_JS, MANIFEST } from "./more";
+import { CSS_DP, JS_DP } from "./ux";
 
 type Packed = { dictionary: [string[], string[][]]; cities: Record<string, unknown> };
 type IndexCity = {
@@ -618,7 +619,8 @@ ${GSC_TOKEN ? `<meta name="google-site-verification" content="${GSC_TOKEN}">` : 
 ${CSS_PLUS}
 ${CSS_TRUST}
 ${CSS_MORE}
-${CSS_SOCIAL}</style><link rel="manifest" href="/manifest.webmanifest">
+${CSS_SOCIAL}
+${CSS_DP}</style><link rel="manifest" href="/manifest.webmanifest">
 ${(o.ld ?? []).map((x) => `<script type="application/ld+json">${json(x)}</script>`).join("")}
 <script>window.t3track=function(e,p){try{(window.dataLayer=window.dataLayer||[]).push(Object.assign({event:e},p||{}));if(window.gtag)gtag('event',e,p||{});if(window.plausible)plausible(e,{props:p||{}})}catch(_){}};document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('[data-t]');if(a)t3track(a.dataset.t,{city:a.dataset.city,category:a.dataset.cat,provider:a.dataset.p})});</script>
 ${consentScript(Z[o.L])}</head><body><div class="wrap">
@@ -631,7 +633,7 @@ ${socialPill(o.L)}<main>${o.body}</main>
 <div class="fine"><span>© 2026 Top3Hotels · ${BRAND.entity} (${BRAND.place})</span><span>${t.disclaimer}</span></div></footer>
 </div>${o.scripts ?? ""}<script>window.T3L=${json(o.L)};window.T3S=${json(Y[o.L].js)};${GLOBAL_JS}
 ${JS_PLUS}
-window.T3V=${json(M[o.L].voice)};${JS_MORE}</script></body></html>`;
+window.T3V=${json(M[o.L].voice)};${JS_MORE}</script><script>${JS_DP}</script></body></html>`;
 }
 
 const html = (body: string, status = 200, cache = "public, max-age=600, s-maxage=86400") =>

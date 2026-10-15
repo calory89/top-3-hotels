@@ -53,7 +53,7 @@ function t3cj(e){var a=e.target&&e.target.closest?e.target.closest('a[href]'):nu
   var today=new Date().toISOString().slice(0,10);
   bar.querySelectorAll('[data-sync]').forEach(function(x){var src=document.getElementById(x.dataset.sync);x.min=today;if(src)x.value=src.value;
     x.addEventListener('change',function(){var s=document.getElementById(x.dataset.sync);if(!s)return;s.value=x.value;s.dispatchEvent(new Event('input',{bubbles:true}));s.dispatchEvent(new Event('change',{bubbles:true}));
-      if(x.dataset.sync==='checkin'){var co=bar.querySelector('[data-sync=checkout]');co.min=x.value;if(!co.value||co.value<=x.value){var d=new Date(x.value+'T12:00:00Z');d.setUTCDate(d.getUTCDate()+2);co.value=d.toISOString().slice(0,10);co.dispatchEvent(new Event('change'))}try{co.showPicker()}catch(_){}}})});
+      if(x.dataset.sync==='checkin'){var co=bar.querySelector('[data-sync=checkout]');co.min=x.value;if(!co.value||co.value<=x.value){var d=new Date(x.value+'T12:00:00Z');d.setUTCDate(d.getUTCDate()+2);co.value=d.toISOString().slice(0,10);co.dispatchEvent(new Event('change'))}}})});
   ['checkin','checkout'].forEach(function(id){var s=document.getElementById(id);if(s)s.addEventListener('change',function(){var t=bar.querySelector('[data-sync='+id+']');if(t)t.value=s.value;if(id==='checkout'&&s.value&&new URLSearchParams(location.search).get('city'))enter(true)})});
   /* the city name is the search box: click it and type another city */
   var cq=bar.querySelector('.cityq'),sug=bar.querySelector('.t3-sug'),hits=[],act=-1;
@@ -82,6 +82,4 @@ function t3cj(e){var a=e.target&&e.target.closest?e.target.closest('a[href]'):nu
 (function(){if(typeof toggleSaved!=='function'||typeof hotelIndex==='undefined')return;var _ts=toggleSaved;
 toggleSaved=function(k){if(!hotelIndex.has(k)&&typeof HOTELS!=='undefined'){var d=HOTELS[currentCity];if(d)d.hotels.forEach(function(h){hotelIndex.set(currentCity+':'+h.id,{cityId:currentCity,city:d.city,hotel:{id:h.id,name:h.name,category:h.category}})})}return _ts(k)}})();
 
-/* Date fields: open the calendar on click/focus instead of typing */
-(function(){function op(e){var t=e.target;if(!t||t.type!=='date'||!t.showPicker)return;try{t.showPicker()}catch(_){}}
-document.addEventListener('click',op,true);document.addEventListener('focusin',function(e){if(e.target&&e.target.type==='date'&&matchMedia('(pointer:fine)').matches)op(e)},true)})();
+
