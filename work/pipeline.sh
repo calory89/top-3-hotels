@@ -10,3 +10,4 @@ python3 work/fix-images.py
 python3 work/build-more.py
 python3 work/build-blog.py | tail -1
 python3 work/build-home-v2.py
+python3 work/build-social.py
