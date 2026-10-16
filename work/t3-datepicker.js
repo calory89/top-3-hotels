@@ -94,6 +94,7 @@
     ci.value = iso(st.a); fire(ci);
     co.value = iso(st.b); fire(co);
     sync(st.pair);
+    try { document.dispatchEvent(new CustomEvent('t3:dates', { detail: { root: st.pair.root, ci: ci.value, co: co.value } })); } catch (_) {}
     if (andClose) close();
   }
   function open(pair, phase) {
@@ -117,7 +118,7 @@
   function attach(root) {
     var ci = q(root, 'checkin'), co = q(root, 'checkout');
     if (!ci || !co || ci.dataset.t3dp || ci.type !== 'date') return;
-    var pair = { ci: ci, co: co };
+    var pair = { ci: ci, co: co, root: root }; root.__t3pair = pair;
     [ci, co].forEach(function (inp, k) {
       inp.dataset.t3dp = '1'; inp.classList.add('t3dp-real'); inp.style.display = 'none'; inp.tabIndex = -1; inp.setAttribute('aria-hidden', 'true');
       var b = document.createElement('button'); b.type = 'button'; b.className = 't3dp-btn';
@@ -133,7 +134,7 @@
     setInterval(function () { sync(pair); }, 1500);
   }
   function scan() { document.querySelectorAll('.search,.t3-citybar,form').forEach(attach); }
-  window.T3DP = { scan: scan, open: open };
+  window.T3DP = { scan: scan, open: open, openFor: function (root, ph) { scan(); if (root && root.__t3pair) open(root.__t3pair, ph || 0); } };
   var hero = document.querySelector('.hero');
   if (hero && document.querySelector('.hero .search') && 'IntersectionObserver' in window) new IntersectionObserver(function (es) { document.body.classList.toggle('t3-herovis', es[0].isIntersecting); }, { threshold: 0.15 }).observe(hero);
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', scan); else scan();

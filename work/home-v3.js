@@ -69,10 +69,25 @@ function t3cj(e){var a=e.target&&e.target.closest?e.target.closest('a[href]'):nu
   document.addEventListener('click',function(e){if(!bar.contains(e.target)){sug.hidden=true}});
   function enter(scroll){var q=new URLSearchParams(location.search).get('city');if(!q)return;var d=(typeof HOTELS!=='undefined'&&typeof currentCity!=='undefined')?HOTELS[currentCity]:null;if(document.activeElement!==cq)cq.value=d?d.city:'';document.body.classList.add('t3-city');
     if(scroll){var y=res.getBoundingClientRect().top+scrollY-74;window.scrollTo({top:Math.max(0,y),behavior:'smooth'})}}
-  if(typeof afterCity==='function'){var prev=afterCity;afterCity=function(id,a){prev(id,a);enter(true)}}
-  document.addEventListener('click',function(e){if(e.target.closest('#city-options .option')||e.target.closest('.hero .popular .city-chip:not([href])'))setTimeout(function(){enter(true)},400)});
-  var dst=document.getElementById('destination');if(dst)dst.addEventListener('keydown',function(e){if(e.key==='Enter')setTimeout(function(){enter(true)},400)});
+  /* picked a city in the hero: if there are no dates yet, open the calendar first; the hotels load right after */
+  var pick=false;function heroNext(){if(!pick)return;pick=false;var a=document.getElementById('checkin'),b=document.getElementById('checkout');
+    if(a&&b&&!(a.value&&b.value&&b.value>a.value)&&window.T3DP&&T3DP.openFor){T3DP.openFor(document.querySelector('.hero .search'),0)}else enter(true)}
+  if(typeof afterCity==='function'){var prev=afterCity;afterCity=function(id,a){prev(id,a);if(pick)heroNext();else enter(true)}}
+  document.addEventListener('click',function(e){if(e.target.closest('#city-options .option')||e.target.closest('.hero .popular .city-chip:not([href])')){pick=true;setTimeout(heroNext,450)}});
+  var dst=document.getElementById('destination');if(dst){dst.addEventListener('keydown',function(e){if(e.key==='Enter'){pick=true;setTimeout(heroNext,450)}});
+    var typed='';dst.addEventListener('input',function(){typed=dst.value});dst.addEventListener('focus',function(){typed=''});
+    dst.addEventListener('blur',function(){var v=(typed||'').trim();typed='';var _x=0,cur=(typeof currentCity!=='undefined')?currentCity:null,c=(cur&&typeof destinationById==='function')?destinationById(cur):null;
+      if(v&&c&&nrm(v)!==nrm(c.city+', '+c.country)&&nrm(v)!==nrm(c.city)){var h=rank(v.split(',')[0]);if(h[0]&&nrm(h[0].city).indexOf(nrm(v.split(',')[0]))===0&&typeof renderCity==='function'){setTimeout(function(){if(currentCity!==h[0].id){pick=true;renderCity(h[0].id);setTimeout(heroNext,450)}},180)}}
+      setTimeout(function(){var o=document.getElementById('city-options');if(o&&document.activeElement!==dst){o.hidden=true;dst.setAttribute('aria-expanded','false')}},250)})}
   enter(true);
+  /* dates chosen in the hero search: load the typed/selected city and jump to the three hotels */
+  document.addEventListener('t3:dates',function(e){var r=e.detail&&e.detail.root;if(!r||!r.closest||!r.closest('.hero'))return;
+    var dv=((document.getElementById('destination')||{}).value||'').trim(),cur=(typeof currentCity!=='undefined')?currentCity:null,
+        c=(cur&&typeof destinationById==='function')?destinationById(cur):null,name=c?c.city+', '+c.country:'',id=cur;
+    if(dv&&nrm(dv)!==nrm(name)&&nrm(dv)!==nrm(c?c.city:'')){var h=rank(dv.split(',')[0]);if(h[0])id=h[0].id}
+    if(!id)return;
+    if(id!==cur&&typeof renderCity==='function'){renderCity(id);setTimeout(function(){enter(true)},600)}
+    else{try{var u=new URL(location.href);u.searchParams.set('city',typeof citySlug==='function'?citySlug(id):id);history.replaceState(null,'',u.pathname+u.search+u.hash)}catch(_){}setTimeout(function(){enter(true)},60)}});
   /* save feedback */
   var toast=document.createElement('div');toast.className='t3-toast';toast.setAttribute('role','status');document.body.appendChild(toast);var tt;
   document.addEventListener('click',function(e){var b=e.target.closest('[data-save]');if(!b)return;setTimeout(function(){var on=b.getAttribute('aria-pressed')==='true';toast.innerHTML=on?'<span>♥ Saved on this device</span><button type="button">View saved</button>':'<span>Removed from saved</span>';var v=toast.querySelector('button');if(v)v.onclick=function(){var s=document.getElementById('saved-toggle');if(s){s.click();s.scrollIntoView({behavior:'smooth',block:'center'})}toast.classList.remove('on')};toast.classList.add('on');clearTimeout(tt);tt=setTimeout(function(){toast.classList.remove('on')},3500)},30)});
