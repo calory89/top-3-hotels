@@ -83,3 +83,4 @@
  #v2-map{border-color:#243244;background:#141d2a}
 }
 @media (prefers-reduced-motion:reduce){.card.v2,.v2-media .gallery-slide img,.v2-hero img{transition:none!important;animation:none!important}}
+.v3-alt{display:block;margin:9px 0 0;font-size:12.5px;text-align:center;color:var(--muted);text-decoration:underline;text-underline-offset:3px}.v3-alt:hover{color:inherit}
