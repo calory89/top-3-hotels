@@ -191,7 +191,7 @@ export async function cityData(id: string) {
     extras?: CityExtra;
     slug?: string;
   };
-  const ov = (OVR as Record<string, Record<string, { id: number; name: string; area: string; address: string; lat: number; lng: number; url: string; score: number; count: number; stars: number; total: number; reason: string }>>)[id];
+  const ov = (OVR as Record<string, Record<string, { id: number; name: string; area: string; address: string; lat: number; lng: number; url: string; score: number; count: number; stars: number; total: number; reason: string; checked?: string }>>)[id];
   if (ov)
     city.hotels = city.hotels.map((h) => {
       const o = ov[h.category];
@@ -199,7 +199,7 @@ export async function cityData(id: string) {
       return {
         id: o.id, name: o.name, category: h.category, area: o.area, address: o.address, url: null,
         coordinates: { latitude: o.lat, longitude: o.lng }, gallery: [],
-        booking: { score: o.score, count: o.count, stars: o.stars, url: o.url, checked: "14 Oct 2026" },
+        booking: { score: o.score, count: o.count, stars: o.stars, url: o.url, checked: o.checked ?? "14 Oct 2026" },
         offer: { total: o.total, nightly: Math.round((o.total / 2) * 100) / 100, currency: "EUR", checkin: "2026-11-10", checkout: "2026-11-12", adults: 2 },
         reason: o.reason, live: true, attributes: [], candidateCount: h.candidateCount,
         evidence: {
