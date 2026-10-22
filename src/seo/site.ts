@@ -226,6 +226,7 @@ export async function cityData(id: string) {
       if (p.stars) h.booking.stars = p.stars;
     }
   }
+  for (const h of city.hotels ?? []) if (typeof h.name === "string") h.name = h.name.replace(/\s+FREE PARKING[\s\S]*$/i, "").trim();
   const extra = cx[id];
   city.extras = extra ?? {};
   city.slug = byId.get(id)?.slug ?? id;
