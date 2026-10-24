@@ -319,8 +319,15 @@ async function pressPage() {
 
 
 /* ───────────────────────── guides (long-form) ───────────────────────── */
-type Post = { slug: string; city: string | null; title: string; description: string; h1: string; dek: string; tags: string[]; body: string; date: string; updated: string; author: string; words: number; mins: number };
-const POSTS = BLOG as unknown as Post[];
+type Post = { lang?: "en" | "es"; alt?: string; slug: string; city: string | null; title: string; description: string; h1: string; dek: string; tags: string[]; body: string; date: string; updated: string; author: string; words: number; mins: number };
+const ALLPOSTS = BLOG as unknown as Post[];
+const POSTS = ALLPOSTS.filter((p) => (p.lang ?? "en") === "en");
+const POSTS_ES = ALLPOSTS.filter((p) => p.lang === "es");
+const postsOf = (L: Lang) => (L === "es" ? POSTS_ES : POSTS);
+const GT = {
+  en: { h1: "Hotel guides", dek: "Where to stay, which area to pick and where luxury is cheap. Built on our own price and review data, checked on the same dates.", title: "Hotel guides: where to stay and how to choose", read: "min read", by: "By", upd: "Updated", more: "More guides", guides: "Guides", aff: "Booking links are affiliate links: if you book, we may earn a commission at no extra cost to you. It never decides which hotels we pick.", how: "How we make money" },
+  es: { h1: "Guías de hoteles", dek: "Dónde dormir, qué zona elegir y dónde el lujo sale barato. Hechas con nuestros propios datos de precios y reseñas, comprobados en las mismas fechas.", title: "Guías de hoteles: dónde dormir y cómo elegir", read: "min de lectura", by: "Por", upd: "Actualizado", more: "Más guías", guides: "Guías", aff: "Los enlaces a Booking son de afiliado: si reservas, podemos ganar una comisión sin coste extra para ti. Nunca decide qué hoteles elegimos.", how: "Cómo ganamos dinero" },
+};
 export const GSC_TOKEN = "";
 const CSS_BLOG = `.post{max-width:760px;margin:0 auto}.post .crumbs{font-size:13px;opacity:.7;margin:8px 0 18px}.post .crumbs a{color:inherit}
 .post h1{font-size:clamp(30px,5vw,46px);line-height:1.08;margin:0 0 12px}.post .dek{font-size:19px;line-height:1.5;opacity:.85;margin:0 0 14px}
@@ -339,25 +346,30 @@ const CSS_BLOG = `.post{max-width:760px;margin:0 auto}.post .crumbs{font-size:13
 const fmtPostDate = (d: string) => new Date(d + "T12:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
 const postBody = (b: string) => b.replace(/\{\{bk:([^}]+)\}\}/g, (_m, u: string) => esc(CJ_BOOKING(u, "t3guide")));
 export const guideFor = (slug: string) => POSTS.find((p) => p.city === slug);
-function guidesIndex() {
-  const body = `<style>${CSS_BLOG}</style><div class="post" style="max-width:1000px"><h1>Hotel guides<em>.</em></h1><p class="dek">Where to stay, which area to pick and where luxury is cheap. Written by people, with real prices checked on the same dates.</p>
-<div class="glist">${POSTS.map((p) => `<a href="/guides/${p.slug}"><small>${esc(p.tags.join(" · "))} · ${p.mins} min read</small><h2>${esc(p.h1)}</h2><p>${esc(p.dek)}</p></a>`).join("")}</div></div>`;
-  return page({ L: "en", title: "Hotel guides: where to stay and how to choose | Top3Hotels", description: "Long-form hotel guides from Top3Hotels: where to stay in Odense, Hamburg and Copenhagen, the cheapest five-star hotels in Europe and how to choose a hotel in five minutes.", path: "/guides", body,
-    ld: [{ "@context": "https://schema.org", "@type": "CollectionPage", name: "Top3Hotels guides", url: `${SITE}/guides`, hasPart: POSTS.map((p) => ({ "@type": "Article", headline: p.title, url: `${SITE}/guides/${p.slug}` })) }] });
+function guidesIndex(L: Lang = "en") {
+  const g = GT[L === "es" ? "es" : "en"], list = postsOf(L);
+  const body = `<style>${CSS_BLOG}</style><div class="post" style="max-width:1000px"><h1>${esc(g.h1)}<em>.</em></h1><p class="dek">${esc(g.dek)}</p>
+<div class="glist">${list.map((p) => `<a href="${P(L, `/guides/${p.slug}`)}"><small>${esc(p.tags.join(" · "))} · ${p.mins} ${esc(g.read)}</small><h2>${esc(p.h1)}</h2><p>${esc(p.dek)}</p></a>`).join("")}</div></div>`;
+  return page({ L, title: `${g.title} | Top3Hotels`, description: g.dek, path: "/guides", body, alts: ["en", "es"],
+    ld: [{ "@context": "https://schema.org", "@type": "CollectionPage", name: g.h1, url: `${SITE}${P(L, "/guides")}`, hasPart: list.map((p) => ({ "@type": "Article", headline: p.title, url: `${SITE}${P(L, `/guides/${p.slug}`)}` })) }] });
 }
-function guidePage(slug: string) {
-  const p = POSTS.find((x) => x.slug === slug);
+function guidePage(slug: string, L: Lang = "en") {
+  const g = GT[L === "es" ? "es" : "en"], list = postsOf(L);
+  const p = list.find((x) => x.slug === slug);
   if (!p) return null;
-  const others = POSTS.filter((x) => x.slug !== slug).slice(0, 4);
-  const body = `<style>${CSS_BLOG}</style><article class="post"><nav class="crumbs"><a href="/">Top3Hotels</a> › <a href="/guides">Guides</a></nav>
-<h1>${esc(p.h1)}</h1><p class="dek">${esc(p.dek)}</p><p class="by">By ${esc(p.author)} · Updated ${fmtPostDate(p.updated)} · ${p.mins} min read</p>
+  const others = list.filter((x) => x.slug !== slug).slice(0, 4);
+  const path = `/guides/${p.slug}`;
+  const altLang: Lang = L === "es" ? "en" : "es";
+  const altLink = p.alt ? `<link rel="alternate" hreflang="${L}" href="${SITE}${P(L, path)}"><link rel="alternate" hreflang="${altLang}" href="${SITE}${P(altLang, `/guides/${p.alt}`)}">` : "";
+  const body = `<style>${CSS_BLOG}</style>${altLink}<article class="post"><nav class="crumbs"><a href="${P(L, "/")}">Top3Hotels</a> › <a href="${P(L, "/guides")}">${esc(g.guides)}</a></nav>
+<h1>${esc(p.h1)}</h1><p class="dek">${esc(p.dek)}</p><p class="by">${esc(g.by)} ${esc(p.author)} · ${esc(g.upd)} ${fmtDate(p.updated, L)} · ${p.mins} ${esc(g.read)}</p>
 ${postBody(p.body)}
-<p class="note" style="font-size:13px;opacity:.7;margin-top:28px">Booking links are affiliate links: if you book, we may earn a commission at no extra cost to you. It never decides which hotels we pick. <a href="/affiliate-disclosure">How we make money</a>.</p>
-<div class="more"><h2 style="margin-top:0">More guides</h2><ul>${others.map((o) => `<li><a href="/guides/${o.slug}">${esc(o.h1)}</a></li>`).join("")}</ul></div></article>`;
-  return page({ L: "en", title: `${p.title} | Top3Hotels`, description: p.description, path: `/guides/${p.slug}`, body,
+<p class="note" style="font-size:13px;opacity:.7;margin-top:28px">${esc(g.aff)} <a href="/affiliate-disclosure">${esc(g.how)}</a>.</p>
+<div class="more"><h2 style="margin-top:0">${esc(g.more)}</h2><ul>${others.map((o) => `<li><a href="${P(L, `/guides/${o.slug}`)}">${esc(o.h1)}</a></li>`).join("")}</ul></div></article>`;
+  return page({ L, title: `${p.title} | Top3Hotels`, description: p.description, path, body, alts: [L],
     ld: [
-      { "@context": "https://schema.org", "@type": "Article", headline: p.title, description: p.description, datePublished: p.date, dateModified: p.updated, author: { "@type": "Person", name: p.author, url: `${SITE}/about` }, publisher: { "@type": "Organization", name: "Top3Hotels", url: SITE, logo: { "@type": "ImageObject", url: `${SITE}/icon-512.png` } }, mainEntityOfPage: `${SITE}/guides/${p.slug}`, image: `${SITE}/og.png` },
-      { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Top3Hotels", item: `${SITE}/` }, { "@type": "ListItem", position: 2, name: "Guides", item: `${SITE}/guides` }, { "@type": "ListItem", position: 3, name: p.h1, item: `${SITE}/guides/${p.slug}` }] },
+      { "@context": "https://schema.org", "@type": "Article", headline: p.title, description: p.description, inLanguage: L, datePublished: p.date, dateModified: p.updated, author: { "@type": "Person", name: p.author, url: `${SITE}/about` }, publisher: { "@type": "Organization", name: "Top3Hotels", url: SITE, logo: { "@type": "ImageObject", url: `${SITE}/icon-512.png` } }, mainEntityOfPage: `${SITE}${P(L, path)}` },
+      { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Top3Hotels", item: `${SITE}${P(L, "/")}` }, { "@type": "ListItem", position: 2, name: g.guides, item: `${SITE}${P(L, "/guides")}` }, { "@type": "ListItem", position: 3, name: p.h1, item: `${SITE}${P(L, path)}` }] },
     ] });
 }
 
@@ -665,10 +677,10 @@ ${CSS_DP}</style><link rel="manifest" href="/manifest.webmanifest">
 ${(o.ld ?? []).map((x) => `<script type="application/ld+json">${json(x)}</script>`).join("")}
 <script>window.t3track=function(e,p){try{(window.dataLayer=window.dataLayer||[]).push(Object.assign({event:e},p||{}));if(window.gtag)gtag('event',e,p||{});if(window.plausible)plausible(e,{props:p||{}})}catch(_){}};document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('[data-t]');if(a)t3track(a.dataset.t,{city:a.dataset.city,category:a.dataset.cat,provider:a.dataset.p})});</script>
 ${consentScript(Z[o.L])}</head><body><div class="wrap">
-<header class="top"><a class="logo" href="${P(o.L, "/")}">${LOGO}<span>top3hotels<em>.</em></span></a><nav aria-label="Main"><a href="${P(o.L, "/destinations")}">${t.allDest}</a><a class="hide-sm" href="${P(o.L, "/lists")}">${t.lists}</a><a class="hide-sm" href="/guides">Guides</a><a class="hide-sm" href="/how-we-choose">${t.how}</a><a class="hide-sm hide-md" href="${P(o.L, "/map")}">🗺 ${esc(M[o.L].map)}</a><a class="hide-sm hide-md" href="/affiliate-disclosure">${esc(M[o.L].money)}</a><a class="cta" href="/partners">${X[o.L].forHotels}</a><button type="button" class="tbtn" data-pal aria-label="${esc(Y[o.L].js["search"]!)}">🔍 <span class="lbl">${esc(Y[o.L].js["search"]!)}</span> <kbd>/</kbd></button><a class="tbtn" href="${P(o.L, "/saved")}" aria-label="${esc(Y[o.L].js["saved"]!)}">♡<span class="n" data-savedn hidden></span></a>${langSel}</nav></header>
+<header class="top"><a class="logo" href="${P(o.L, "/")}">${LOGO}<span>top3hotels<em>.</em></span></a><nav aria-label="Main"><a href="${P(o.L, "/destinations")}">${t.allDest}</a><a class="hide-sm" href="${P(o.L, "/lists")}">${t.lists}</a><a class="hide-sm" href="${o.L === "es" ? "/es/guides" : "/guides"}">${o.L === "es" ? "Guías" : "Guides"}</a><a class="hide-sm" href="/how-we-choose">${t.how}</a><a class="hide-sm hide-md" href="${P(o.L, "/map")}">🗺 ${esc(M[o.L].map)}</a><a class="hide-sm hide-md" href="/affiliate-disclosure">${esc(M[o.L].money)}</a><a class="cta" href="/partners">${X[o.L].forHotels}</a><button type="button" class="tbtn" data-pal aria-label="${esc(Y[o.L].js["search"]!)}">🔍 <span class="lbl">${esc(Y[o.L].js["search"]!)}</span> <kbd>/</kbd></button><a class="tbtn" href="${P(o.L, "/saved")}" aria-label="${esc(Y[o.L].js["saved"]!)}">♡<span class="n" data-savedn hidden></span></a>${langSel}</nav></header>
 ${socialPill(o.L)}<main>${o.body}</main>
 <footer><div class="cols"><div><a class="logo" href="${P(o.L, "/")}" style="font-size:20px">${LOGO}<span>top3hotels<em>.</em></span></a><p style="max-width:340px;margin:12px 0 0">${t.footer} ${X[o.L].independent} · ${X[o.L].noPaid}.</p></div>
-<div><h3>${X[o.L].explore}</h3><ul><li><a href="${P(o.L, "/destinations")}">${t.allDest}</a></li><li><a href="${P(o.L, "/lists")}">${t.lists}</a></li>${o.L === "da" ? `<li><a href="${P(o.L, "/from/billund")}">✈ Billund</a></li><li><a href="${P(o.L, "/from/aalborg")}">✈ Aalborg</a></li><li><a href="${P(o.L, "/from/aarhus")}">✈ Aarhus</a></li>` : ""}<li><a href="${P(o.L, "/cheap-cities")}">${esc(Y[o.L].cheapNav)}</a></li><li><a href="${P(o.L, "/map")}">🗺 ${esc(M[o.L].map)}</a></li><li><a href="/random">🎲 ${esc(Y[o.L].js["surprise"]!)}</a></li><li><a href="/press">Press &amp; data</a></li><li><a href="/guides">Guides</a></li></ul></div>
+<div><h3>${X[o.L].explore}</h3><ul><li><a href="${P(o.L, "/destinations")}">${t.allDest}</a></li><li><a href="${P(o.L, "/lists")}">${t.lists}</a></li>${o.L === "da" ? `<li><a href="${P(o.L, "/from/billund")}">✈ Billund</a></li><li><a href="${P(o.L, "/from/aalborg")}">✈ Aalborg</a></li><li><a href="${P(o.L, "/from/aarhus")}">✈ Aarhus</a></li>` : ""}<li><a href="${P(o.L, "/cheap-cities")}">${esc(Y[o.L].cheapNav)}</a></li><li><a href="${P(o.L, "/map")}">🗺 ${esc(M[o.L].map)}</a></li><li><a href="/random">🎲 ${esc(Y[o.L].js["surprise"]!)}</a></li><li><a href="/press">Press &amp; data</a></li><li><a href="${o.L === "es" ? "/es/guides" : "/guides"}">${o.L === "es" ? "Guías" : "Guides"}</a></li></ul></div>
 <div><h3>${X[o.L].company}</h3><ul><li><a href="/about">${X[o.L].about}</a></li><li><a href="/how-we-choose">${t.how}</a></li><li><a href="/partners">${X[o.L].forHotels}</a></li><li><a href="/contact">${X[o.L].contact}</a></li></ul></div>
 <div><h3>${X[o.L].legal}</h3><ul><li><a href="/privacy">${X[o.L].privacy}</a></li><li><a href="/cookies">${X[o.L].cookies}</a></li><li><a href="/terms">${X[o.L].terms}</a></li><li><a href="/imprint">${X[o.L].imprint}</a></li><li><a href="/affiliate-disclosure">Affiliate disclosure</a></li><li><a href="/sitemap.xml">Sitemap</a></li></ul></div></div>
 <div class="fine"><span>© 2026 Top3Hotels · ${BRAND.entity} (${BRAND.place})</span><span>${t.disclaimer}</span></div></footer>
@@ -1980,7 +1992,9 @@ async function sitemapFor(L: Lang) {
         ]
           .map((p) => `<url><loc>${SITE}${p}</loc><lastmod>${SNAPSHOT_DATE}</lastmod></url>`)
           .join("\n") + "\n"
-      : "";
+      : L === "es"
+        ? ["/guides", ...POSTS_ES.map((x) => `/guides/${x.slug}`)].map((x) => `<url><loc>${SITE}/es${x}</loc><lastmod>${SNAPSHOT_DATE}</lastmod></url>`).join("\n") + "\n"
+        : "";
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${paths
     .map(
       (p) =>
@@ -2176,6 +2190,9 @@ export async function handleSeo(request: Request, env?: Env): Promise<Response |
     L = lm[1] as Lang;
     p = lm[2] || "/";
     if (p === "/") return html(await landingPage(L));
+    if (L === "es" && p === "/guides") return html(guidesIndex("es"));
+    const gde = p.match(/^\/guides\/([a-z0-9-]+)$/);
+    if (L === "es" && gde) { const out = guidePage(gde[1]!, "es"); return out ? html(out) : null; }
   }
 
   const EN_PAGES: Record<string, () => Promise<string> | string> = {
