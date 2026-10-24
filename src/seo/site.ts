@@ -228,11 +228,21 @@ export async function cityData(id: string) {
     tidyReasons(h);
   }
   for (const h of city.hotels ?? []) if (typeof h.name === "string") h.name = h.name.replace(/\s+FREE PARKING[\s\S]*$/i, "").trim();
+  for (const h of city.hotels ?? []) {
+    // a few snapshot rows came back without a name or address; fill them from the property's own listing
+    const fix = NAME_FIX[(h.gallery?.[0]?.source ?? "").replace(/^https?:\/\/[^/]+/, "")];
+    if (fix && !h.name) Object.assign(h, { name: fix.name, address: h.address || fix.address, area: h.area || fix.area });
+  }
   const extra = cx[id];
   city.extras = extra ?? {};
   city.slug = byId.get(id)?.slug ?? id;
   return city;
 }
+
+const NAME_FIX: Record<string, { name: string; address: string; area: string }> = {
+  // Cape Coral luxury pick: the Booking.com snapshot had an empty name and address (checked on marriott.com, 24 Oct 2026)
+  "/hotel/us/resort-at-marina-village.html": { name: "The Westin Cape Coral Resort at Marina Village", address: "5951 Silver King Boulevard", area: "Cape Harbour" },
+};
 
 /** Reasons were written at the first snapshot; rewrite numbers so they match what the card shows. */
 function tidyReasons(h: Hotel) {
