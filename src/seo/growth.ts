@@ -373,3 +373,41 @@ export async function seoPaths() {
   }
   return out;
 }
+
+/* ---------- near me, the 100 best value hotels, vote widget ---------- */
+const TF = {
+  en: { nm_t: "Best hotels near me", nm_d: "Find the three best hotels in the city closest to you, using your location (it never leaves your browser).", nm_h: "The three best hotels near you", nm_lead: "Tap the button. Your browser tells us roughly where you are, we open the closest city we cover. Your location is not stored or sent to us.", nm_btn: "Use my location", nm_err: "Location not available. Pick a city instead:",
+    b100_t: "The 100 best value hotels in the world (2026)", b100_d: "Our 100 best value hotels worldwide: the highest guest scores for the lowest reference prices, from our picks in 1,295 cities.", b100_h: "The 100 best value hotels in the world, 2026", b100_lead: "Ranked by guest score adjusted for the number of reviews, divided by the reference price. Every hotel here is one of our three picks in its city.",
+    vote_q: "Do you agree with our three picks?", yes: "Yes", no: "Not really", thanks: "Thanks, noted." },
+  es: { nm_t: "Los mejores hoteles cerca de mí", nm_d: "Encuentra los tres mejores hoteles de la ciudad más cercana usando tu ubicación (no sale de tu navegador).", nm_h: "Los tres mejores hoteles cerca de ti", nm_lead: "Pulsa el botón. Tu navegador nos dice más o menos dónde estás y abrimos la ciudad más cercana que cubrimos. Tu ubicación no se guarda ni se nos envía.", nm_btn: "Usar mi ubicación", nm_err: "Ubicación no disponible. Elige una ciudad:",
+    b100_t: "Los 100 hoteles con mejor relación calidad-precio del mundo (2026)", b100_d: "Nuestros 100 hoteles con mejor calidad-precio del mundo: las mejores notas por los precios de referencia más bajos, de nuestras elecciones en 1.295 ciudades.", b100_h: "Los 100 hoteles con mejor calidad-precio del mundo, 2026", b100_lead: "Ordenados por la nota de huéspedes ajustada por número de reseñas, dividida entre el precio de referencia. Todos son uno de nuestros tres hoteles en su ciudad.",
+    vote_q: "¿Estás de acuerdo con nuestros tres hoteles?", yes: "Sí", no: "No mucho", thanks: "Gracias, lo tenemos en cuenta." },
+};
+type TFL = (typeof TF)["en"];
+const tf = (L: Lang): TFL => (TF as Record<string, TFL>)[L] ?? TF.en;
+
+export function nearMePage(L: Lang) {
+  const t = tf(L);
+  const body = `${CSS}<main class="gw" style="text-align:center"><h1>${t.nm_h}</h1><p class="lead" style="margin:0 auto 18px">${esc(t.nm_lead)}</p><button class="dl" id="nmb" type="button">${t.nm_btn}</button><p id="nme" class="note" hidden>${esc(t.nm_err)} <a href="${P(L, "/destinations")}">→</a></p>
+<script>(function(){var b=document.getElementById('nmb');b.onclick=function(){if(!navigator.geolocation){document.getElementById('nme').hidden=false;return}b.disabled=true;navigator.geolocation.getCurrentPosition(function(pos){fetch('/api/cities.json').then(function(r){return r.json()}).then(function(cs){var la=pos.coords.latitude,lo=pos.coords.longitude,best=null,bd=1e9;cs.forEach(function(c){var x=c.lat,y=c.lng;if(x==null)return;var d=(x-la)*(x-la)+((y-lo)*Math.cos(la*Math.PI/180))*((y-lo)*Math.cos(la*Math.PI/180));if(d<bd){bd=d;best=c}});if(best){try{t3track('near_me',{city:best.slug})}catch(_){}location.href=${JSON.stringify(L === "en" ? "" : "/" + L)}+'/'+best.slug}else{document.getElementById('nme').hidden=false;b.disabled=false}})},function(){document.getElementById('nme').hidden=false;b.disabled=false},{maximumAge:600000,timeout:10000})}})();</script></main>`;
+  return page({ L, title: `${t.nm_t} | Top3Hotels`, description: t.nm_d, path: "/near-me", body, alts: GROWTH_LANGS });
+}
+
+export async function best100Page(L: Lang) {
+  const t = tf(L);
+  const adj = (r: Pick) => ((r.score ?? 0) * (r.reviews ?? 0) + 8 * 100) / ((r.reviews ?? 0) + 100);
+  const rows = (await allPicks()).filter((r) => r.nightly && (r.score ?? 0) >= 8.5 && (r.reviews ?? 0) >= 200)
+    .map((r) => ({ r, v: adj(r) / Math.log(r.nightly! + 20) })).sort((a, b) => b.v - a.v).slice(0, 100).map((x) => x.r);
+  const body = `${CSS}<main class="gw"><h1>${t.b100_h}</h1><p class="lead">${esc(t.b100_lead)}</p>
+<div style="overflow-x:auto"><table class="ix"><thead><tr><th>#</th><th>Hotel</th><th>${tx(L).city}</th><th>${tx(L).score}</th><th>${tx(L).night}</th></tr></thead><tbody>${rows
+    .map((r, i) => `<tr><td>${i + 1}</td><td><b>${esc(r.name)}</b> <small>${esc(CATL(L, r.cat))}${r.stars ? ` · ${r.stars}★` : ""}</small></td><td><a href="${P(L, "/" + r.slug)}">${esc(r.city)}</a> <small>${esc(r.country)}</small></td><td>${sc(r.score)} <small>${(r.reviews ?? 0).toLocaleString("en-GB")}</small></td><td><b>${fmt(r.nightly)}</b></td></tr>`)
+    .join("")}</tbody></table></div><p class="note">${esc(tx(L).od_p3)}</p><p class="note">${esc(tx(L).cite)}</p></main>`;
+  const ld = [{ "@context": "https://schema.org", "@type": "ItemList", name: t.b100_h, itemListElement: rows.map((r, i) => ({ "@type": "ListItem", position: i + 1, name: `${r.name}, ${r.city}`, url: `${SITE}${P(L, "/" + r.slug)}` })) }];
+  return page({ L, title: `${t.b100_t} | Top3Hotels`, description: t.b100_d, path: "/best-value-hotels-2026", body, ld, alts: GROWTH_LANGS });
+}
+
+/* Vote widget for city pages: insert-only Supabase table top3_votes (anon key is public by design). */
+export function voteWidget(L: Lang, slug: string) {
+  const t = tf(L);
+  return `<div class="vote" data-vote="${esc(slug)}" style="margin:18px 0;padding:14px 16px;border:1px solid rgba(127,127,127,.25);border-radius:14px;display:flex;gap:10px;align-items:center;flex-wrap:wrap"><b style="margin-right:6px">${esc(t.vote_q)}</b><button type="button" class="btn ghost" data-v="1">👍 ${t.yes}</button><button type="button" class="btn ghost" data-v="-1">👎 ${t.no}</button><span class="vmsg" data-ok="${esc(t.thanks)}" role="status"></span></div>`;
+}
