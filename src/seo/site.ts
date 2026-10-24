@@ -2054,6 +2054,9 @@ export async function handleSeo(request: Request, env?: Env): Promise<Response |
   let p = url.pathname;
   if (p === "/api/alerts") return alerts(request, env);
   if (request.method !== "GET" && request.method !== "HEAD") return null;
+  // English lives at the root: /en and /en/... are common guesses and old links, send them home instead of a 404
+  const enx = p.match(/^\/en(\/.*)?$/i);
+  if (enx) return Response.redirect(`${SITE}${enx[1] && enx[1] !== "/" ? enx[1] : "/"}${url.search}`, 301);
 
   if (p === "/sitemap.xml")
     return new Response(sitemapIndex(), {
