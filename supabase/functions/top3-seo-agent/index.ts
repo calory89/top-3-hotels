@@ -157,8 +157,16 @@ Deno.serve(async (req) => {
     return json(data, 200, { "cache-control": "public, max-age=3600" });
   }
   if (action === "list") {
-    const { data } = await sb.from("top3_seo_pages").select("slug,city_slug,cat,published_at").eq("status", "published").order("published_at", { ascending: true }).limit(10000);
-    return json(data ?? [], 200, { "cache-control": "public, max-age=3600" });
+    // PostgREST returns at most 1000 rows per request, so page through all published rows.
+    const rows: unknown[] = [];
+    for (let from = 0; from < 100000; from += 1000) {
+      const { data, error } = await sb.from("top3_seo_pages").select("slug,city_slug,cat,published_at").eq("status", "published")
+        .order("published_at", { ascending: true }).order("slug", { ascending: true }).range(from, from + 999);
+      if (error) return json({ error: error.message }, 500);
+      rows.push(...(data ?? []));
+      if (!data || data.length < 1000) break;
+    }
+    return json(rows, 200, { "cache-control": "public, max-age=1800" });
   }
   if (!authed) return json({ error: "unauthorized" }, 401);
 
