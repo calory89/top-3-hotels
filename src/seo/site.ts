@@ -433,7 +433,10 @@ function bestFor(h: Hotel, i: number, L: Lang, sights: Sight[] | undefined) {
   const f = X[L].forTypes;
   const tags = h.extras?.tags ?? [];
   const out = [f[["budget", "value", "lux"][i]!]!];
-  for (const k of ["family", "spa", "beach", "pool"]) if (tags.includes(k)) out.push(f[k]!);
+  // "Family rooms" is listed by most properties; only call it family-friendly when guests say so.
+  const guestText = [...(h.extras?.pros ?? []), ...(h.extras?.cons ?? [])].join(" ");
+  const famOk = /famil|kid|child|niñ|enfant|kinder|bambin|crian|børn/i.test(guestText);
+  for (const k of ["family", "spa", "beach", "pool"]) if (tags.includes(k) && (k !== "family" || famOk)) out.push(f[k]!);
   const w = walkMinutes(h, sights);
   if (w && w.min <= 15) out.push(f["central"]!);
   return [...new Set(out)].slice(0, 3);
