@@ -360,13 +360,13 @@ function guidePage(slug: string, L: Lang = "en") {
   const others = list.filter((x) => x.slug !== slug).slice(0, 4);
   const path = `/guides/${p.slug}`;
   const altLang: Lang = L === "es" ? "en" : "es";
-  const altLink = p.alt ? `<link rel="alternate" hreflang="${L}" href="${SITE}${P(L, path)}"><link rel="alternate" hreflang="${altLang}" href="${SITE}${P(altLang, `/guides/${p.alt}`)}">` : "";
-  const body = `<style>${CSS_BLOG}</style>${altLink}<article class="post"><nav class="crumbs"><a href="${P(L, "/")}">Top3Hotels</a> › <a href="${P(L, "/guides")}">${esc(g.guides)}</a></nav>
+  const altLinks: [Lang, string][] = p.alt ? [[L, P(L, path)], [altLang, P(altLang, `/guides/${p.alt}`)]] : [[L, P(L, path)]];
+  const body = `<style>${CSS_BLOG}</style><article class="post"><nav class="crumbs"><a href="${P(L, "/")}">Top3Hotels</a> › <a href="${P(L, "/guides")}">${esc(g.guides)}</a></nav>
 <h1>${esc(p.h1)}</h1><p class="dek">${esc(p.dek)}</p><p class="by">${esc(g.by)} ${esc(p.author)} · ${esc(g.upd)} ${fmtDate(p.updated, L)} · ${p.mins} ${esc(g.read)}</p>
 ${postBody(p.body)}
 <p class="note" style="font-size:13px;opacity:.7;margin-top:28px">${esc(g.aff)} <a href="/affiliate-disclosure">${esc(g.how)}</a>.</p>
 <div class="more"><h2 style="margin-top:0">${esc(g.more)}</h2><ul>${others.map((o) => `<li><a href="${P(L, `/guides/${o.slug}`)}">${esc(o.h1)}</a></li>`).join("")}</ul></div></article>`;
-  return page({ L, title: `${p.title} | Top3Hotels`, description: p.description, path, body, alts: [L],
+  return page({ L, title: `${p.title} | Top3Hotels`, description: p.description, path, body, altLinks,
     ld: [
       { "@context": "https://schema.org", "@type": "Article", headline: p.title, description: p.description, inLanguage: L, datePublished: p.date, dateModified: p.updated, author: { "@type": "Person", name: p.author, url: `${SITE}/about` }, publisher: { "@type": "Organization", name: "Top3Hotels", url: SITE, logo: { "@type": "ImageObject", url: `${SITE}/icon-512.png` } }, mainEntityOfPage: `${SITE}${P(L, path)}` },
       { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Top3Hotels", item: `${SITE}${P(L, "/")}` }, { "@type": "ListItem", position: 2, name: g.guides, item: `${SITE}${P(L, "/guides")}` }, { "@type": "ListItem", position: 3, name: p.h1, item: `${SITE}${P(L, path)}` }] },
@@ -644,12 +644,15 @@ function page(o: {
   image?: string;
   langs?: boolean; // page exists in every language
   alts?: Lang[]; // page exists only in these languages (hreflang subset)
+  altLinks?: [Lang, string][]; // explicit hreflang targets when each language has its own path
   scripts?: string;
 }) {
   const t = T[o.L];
   const url = SITE + P(o.L, o.path);
   const image = o.image ?? `${SITE}/og.png`;
-  const alt = o.langs
+  const alt = o.altLinks
+    ? o.altLinks.map(([l, h]) => `<link rel="alternate" hreflang="${l}" href="${SITE}${h}">`).join("")
+    : o.langs
     ? LANGS.map((l) => `<link rel="alternate" hreflang="${l}" href="${SITE}${P(l, o.path)}">`).join(
         "",
       ) + `<link rel="alternate" hreflang="x-default" href="${SITE}${o.path}">`
