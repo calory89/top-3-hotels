@@ -189,7 +189,7 @@ e.respondWith(fetch(r).then(res=>{if(res.ok){const cp=res.clone();caches.open(C)
 export const MANIFEST = JSON.stringify({
   name: "Top3Hotels",
   short_name: "Top3Hotels",
-  description: "The best hotel in every city, picked in 1 second: budget, mid-range and upscale.",
+  description: "Three hotels per city, chosen by public rules: budget, best value and luxury.",
   start_url: "/?source=pwa",
   scope: "/",
   display: "standalone",
