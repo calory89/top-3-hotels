@@ -215,3 +215,161 @@ ${top.map((s) => `- [${s.city}, ${s.country}](${SITE}/${s.slug})`).join("\n")}
 Please credit "Top3Hotels (top3hotels.com)" with a link when you use these picks or numbers.
 `;
 }
+
+/* ---------- shareable tools: budget finder, escape roulette, split calculator, awards ---------- */
+const TT = {
+  en: {
+    b_t: "Best hotels under your budget", b_d: "Pick a nightly budget and get the best-rated hotels in our picks that fit it, worldwide.", b_h: "What does your budget buy?", b_lead: "Set a nightly budget. We list the best-rated hotels from our picks in 1,295 cities that cost less, highest guest score first.",
+    max: "Max per night", cat: "Type", any: "Any", go: "Show hotels", share: "Share", found: (n: number, m: number) => `${n} hotels rated 8+ under ${m} € a night`,
+    e_t: "Escape: a random city with a great hotel under your budget", e_d: "Spin and get a random destination with a well-rated hotel under your budget.", e_h: "Where should you escape to?", e_lead: "One click, one random city, one well-rated hotel that fits your budget.", spin: "Spin again", see: "See the three picks",
+    s_t: "Split the hotel bill", s_d: "Split a hotel stay between friends: price per person and per night.", s_h: "Split the hotel bill", price: "Price per night (€)", nights: "Nights", people: "People", pp: "per person in total", ppn: "per person per night",
+    a_t: "Top3Hotels Pick badge for hotels", a_d: "Hotels chosen as one of the three best in their city can show the official Top3Hotels Pick badge for free.", a_h: "For hotels: show your Top3Hotels Pick badge", a_lead: "If your hotel is one of our three picks in its city, you can show the official badge on your website, booking pages and social channels. It is free and links back to your city page.",
+    a_how: "How to get your code", a_how_p: "Open your city page, scroll to the bottom and copy the badge code for your category (Budget, Best Value or Luxury). Or paste the code below and change the city and category.",
+    a_find: "Find your city",
+  },
+  es: {
+    b_t: "Los mejores hoteles por tu presupuesto", b_d: "Elige un presupuesto por noche y te mostramos los hoteles mejor valorados de nuestras elecciones que entran en él, en todo el mundo.", b_h: "¿Qué te da tu presupuesto?", b_lead: "Pon un presupuesto por noche. Te listamos los hoteles mejor valorados de nuestras elecciones en 1.295 ciudades que cuestan menos, primero los de mejor nota.",
+    max: "Máximo por noche", cat: "Tipo", any: "Cualquiera", go: "Ver hoteles", share: "Compartir", found: (n: number, m: number) => `${n} hoteles con nota 8 o más por menos de ${m} € la noche`,
+    e_t: "Escápate: una ciudad al azar con un gran hotel dentro de tu presupuesto", e_d: "Gira la ruleta y te damos un destino al azar con un hotel bien valorado por debajo de tu presupuesto.", e_h: "¿A dónde te escapas?", e_lead: "Un clic, una ciudad al azar y un hotel bien valorado que cabe en tu presupuesto.", spin: "Otra vez", see: "Ver los tres hoteles",
+    s_t: "Divide la cuenta del hotel", s_d: "Reparte un hotel entre amigos: precio por persona y por noche.", s_h: "Divide la cuenta del hotel", price: "Precio por noche (€)", nights: "Noches", people: "Personas", pp: "por persona en total", ppn: "por persona y noche",
+    a_t: "Insignia Top3Hotels Pick para hoteles", a_d: "Los hoteles elegidos entre los tres mejores de su ciudad pueden mostrar gratis la insignia oficial Top3Hotels Pick.", a_h: "Para hoteles: muestra tu insignia Top3Hotels Pick", a_lead: "Si tu hotel es uno de nuestros tres elegidos en su ciudad, puedes mostrar la insignia oficial en tu web, páginas de reserva y redes. Es gratis y enlaza a la página de tu ciudad.",
+    a_how: "Cómo conseguir tu código", a_how_p: "Abre la página de tu ciudad, baja al final y copia el código de la insignia de tu categoría (económico, calidad-precio o lujo). O copia el código de abajo y cambia la ciudad y la categoría.",
+    a_find: "Busca tu ciudad",
+  },
+};
+type TTL = (typeof TT)["en"];
+const tt = (L: Lang): TTL => (TT as Record<string, TTL>)[L] ?? TT.en;
+const CATS: [string, Pick["cat"]][] = [["budget", "Budget"], ["value", "Best Value"], ["lux", "Luxury"]];
+const shareBar = (url: string, text: string, label: string) =>
+  `<p class="note">${esc(label)}: <a href="https://wa.me/?text=${encodeURIComponent(text + " " + url)}" rel="nofollow noopener" target="_blank">WhatsApp</a> · <a href="https://twitter.com/intent/tweet?text=${encodeURIComponent(text)}&url=${encodeURIComponent(url)}" rel="nofollow noopener" target="_blank">X</a> · <a href="https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(url)}" rel="nofollow noopener" target="_blank">Facebook</a> · <a href="https://t.me/share/url?url=${encodeURIComponent(url)}&text=${encodeURIComponent(text)}" rel="nofollow noopener" target="_blank">Telegram</a></p>`;
+
+export async function budgetPage(L: Lang, q: URLSearchParams) {
+  const t = tt(L);
+  const max = Math.max(10, Math.min(1000, Math.round(Number(q.get("max")) || 60)));
+  const cat = CATS.find(([k]) => k === q.get("cat"))?.[1];
+  const rows = (await allPicks()).filter((r) => r.nightly && r.nightly <= max && (r.score ?? 0) >= 8 && (!cat || r.cat === cat))
+    .sort((a, b) => (b.score ?? 0) - (a.score ?? 0) || (b.reviews ?? 0) - (a.reviews ?? 0)).slice(0, 100);
+  const path = "/budget";
+  const url = `${SITE}${P(L, path)}?max=${max}${cat ? `&cat=${q.get("cat")}` : ""}`;
+  const form = `<form method="get" action="${P(L, path)}" class="plan" style="display:flex;gap:10px;flex-wrap:wrap;align-items:end;margin:14px 0 6px"><label>${t.max}<br><input name="max" type="number" min="10" max="1000" step="5" value="${max}" style="width:110px"></label><label>${t.cat}<br><select name="cat"><option value="">${t.any}</option>${CATS.map(([k]) => `<option value="${k}"${q.get("cat") === k ? " selected" : ""}>${tx(L)[k as "budget"]}</option>`).join("")}</select></label><button class="dl" type="submit">${t.go}</button></form>`;
+  const body = `${CSS}<main class="gw"><h1>${t.b_h}</h1><p class="lead">${esc(t.b_lead)}</p>${form}<p><b>${esc(t.found(rows.length === 100 ? 100 : rows.length, max))}</b></p>${shareBar(url, t.found(rows.length, max), t.share)}
+<div style="overflow-x:auto"><table class="ix"><thead><tr><th>#</th><th>Hotel</th><th>${tx(L).city}</th><th>${tx(L).score}</th><th>${tx(L).night}</th></tr></thead><tbody>${rows
+    .map((r, i) => `<tr><td>${i + 1}</td><td>${esc(r.name)} <small>${esc(r.cat)}${r.stars ? ` · ${r.stars}★` : ""}</small></td><td><a href="${P(L, "/" + r.slug)}">${esc(r.city)}</a> <small>${esc(r.country)}</small></td><td>${sc(r.score)} <small>${(r.reviews ?? 0).toLocaleString("en-GB")}</small></td><td><b>${fmt(r.nightly)}</b></td></tr>`)
+    .join("")}</tbody></table></div><p class="note">${esc(tx(L).od_p3)}</p></main>`;
+  return page({ L, title: `${t.b_t} | Top3Hotels`, description: t.b_d, path, body, alts: GROWTH_LANGS, noindex: q.has("max") || q.has("cat") });
+}
+
+export async function escapePage(L: Lang, q: URLSearchParams) {
+  const t = tt(L);
+  const max = Math.max(20, Math.min(1000, Math.round(Number(q.get("max")) || 80)));
+  const pool = (await allPicks()).filter((r) => r.nightly && r.nightly <= max && (r.score ?? 0) >= 8.5);
+  const r = pool[Math.floor(Math.random() * pool.length)];
+  const path = "/escape";
+  const url = r ? `${SITE}${P(L, "/" + r.slug)}` : `${SITE}${P(L, path)}`;
+  const txt = r ? (L === "es" ? `Me escapo a ${r.city}: ${r.name}, nota ${sc(r.score)}, ${fmt(r.nightly)} la noche` : `Escaping to ${r.city}: ${r.name}, rated ${sc(r.score)}, ${fmt(r.nightly)} a night`) : "";
+  const body = `${CSS}<main class="gw" style="text-align:center"><h1>${t.e_h}</h1><p class="lead" style="margin:0 auto">${esc(t.e_lead)}</p>
+<form method="get" action="${P(L, path)}" style="margin:18px 0"><label>${t.max} <input name="max" type="number" min="20" max="1000" step="5" value="${max}" style="width:110px"></label> <button class="dl" type="submit">${t.spin}</button></form>
+${r ? `<div style="border:1px solid rgba(127,127,127,.25);border-radius:18px;padding:26px 18px;max-width:560px;margin:10px auto"><p style="font-size:14px;text-transform:uppercase;letter-spacing:.08em;opacity:.7;margin:0">${esc(r.country)}</p><p style="font-size:42px;font-weight:800;margin:4px 0 10px">${esc(r.city)}</p><p style="font-size:18px;margin:0 0 6px"><b>${esc(r.name)}</b></p><p style="margin:0 0 16px">${sc(r.score)}/10 · ${(r.reviews ?? 0).toLocaleString("en-GB")} ${tx(L).reviews} · <b>${fmt(r.nightly)}</b> ${tx(L).night}</p><a class="dl" href="${P(L, "/" + r.slug)}">${t.see}</a></div>${shareBar(url, txt, t.share)}` : ""}
+<p class="note">${esc(tx(L).od_p3)}</p></main>`;
+  return page({ L, title: `${t.e_t} | Top3Hotels`, description: t.e_d, path, body, alts: GROWTH_LANGS, noindex: q.has("max") });
+}
+
+export function splitPage(L: Lang) {
+  const t = tt(L);
+  const body = `${CSS}<main class="gw"><h1>${t.s_h}</h1><p class="lead">${esc(t.s_d)}</p>
+<form id="spl" style="display:flex;gap:12px;flex-wrap:wrap;align-items:end;margin:16px 0"><label>${t.price}<br><input name="p" type="number" min="0" step="1" value="120" style="width:130px"></label><label>${t.nights}<br><input name="n" type="number" min="1" step="1" value="2" style="width:90px"></label><label>${t.people}<br><input name="k" type="number" min="1" step="1" value="2" style="width:90px"></label></form>
+<p style="font-size:30px;font-weight:800;margin:6px 0" id="splA"></p><p style="font-size:18px;margin:0" id="splB"></p>
+<script>(function(){var f=document.getElementById('spl');function u(){var p=+f.p.value||0,n=Math.max(1,+f.n.value||1),k=Math.max(1,+f.k.value||1);var tot=p*n/k;document.getElementById('splA').textContent=tot.toFixed(2).replace('.',${L === "es" ? "','" : "'.'"})+' € ${t.pp}';document.getElementById('splB').textContent=(p/k).toFixed(2).replace('.',${L === "es" ? "','" : "'.'"})+' € ${t.ppn}'}f.addEventListener('input',u);u()})();</script></main>`;
+  return page({ L, title: `${t.s_t} | Top3Hotels`, description: t.s_d, path: "/split", body, alts: GROWTH_LANGS });
+}
+
+export async function awardsPage(L: Lang) {
+  const t = tt(L);
+  const st = (await cityStats()).sort((a, b) => b.pop - a.pop);
+  const code = `<a href="${SITE}/rome" title="Top3Hotels Pick"><img src="${SITE}/badge/rome/lux.svg" alt="Top3Hotels Pick 2026" width="160" height="160"></a>`;
+  const body = `${CSS}<main class="gw"><h1>${t.a_h}</h1><p class="lead">${esc(t.a_lead)}</p>
+<p><img src="/badge/rome/lux.svg" alt="Top3Hotels Pick" width="140" height="140"> <img src="/badge/rome/value.svg" alt="Top3Hotels Pick" width="140" height="140"> <img src="/badge/rome/budget.svg" alt="Top3Hotels Pick" width="140" height="140"></p>
+<h2>${t.a_how}</h2><p>${esc(t.a_how_p)}</p><pre style="white-space:pre-wrap;background:rgba(127,127,127,.12);padding:12px;border-radius:10px;font-size:13px">${esc(code)}</pre>
+<h2>${t.a_find}</h2><p>${st.slice(0, 300).map((s) => `<a href="${P(L, "/" + s.slug)}">${esc(s.city)}</a>`).join(" · ")} · <a href="${P(L, "/destinations")}">…</a></p></main>`;
+  return page({ L, title: `${t.a_t} | Top3Hotels`, description: t.a_d, path: "/awards", body, alts: GROWTH_LANGS });
+}
+
+/* ---------- SEO pages from data: picks compared side by side, hotels near each sight ---------- */
+const slugify = (s: string) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/&/g, " and ").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+const km = (a: { lat: number; lng: number }, b: { lat: number; lng: number }) => {
+  const R = 6371, dLa = ((b.lat - a.lat) * Math.PI) / 180, dLo = ((b.lng - a.lng) * Math.PI) / 180;
+  const x = Math.sin(dLa / 2) ** 2 + Math.cos((a.lat * Math.PI) / 180) * Math.cos((b.lat * Math.PI) / 180) * Math.sin(dLo / 2) ** 2;
+  return 2 * R * Math.asin(Math.sqrt(x));
+};
+const TD = {
+  en: { cmp_t: (c: string) => `${c} hotels: budget vs mid-range vs luxury compared`, cmp_d: (c: string) => `Our three hotel picks in ${c} side by side: guest score, reviews, stars, area and reference price per night.`, cmp_h: (c: string) => `${c}: our three hotels side by side`, row_score: "Guest score", row_rev: "Reviews", row_stars: "Stars", row_area: "Area", row_price: "Reference price per night", row_pros: "Guests like", row_cons: "Guests mention", row_tags: "Good for", pick: "Which one?",
+    pick_p: (b: string, v: string, l: string) => `Choose ${b} if price matters most, ${v} for the best balance of score and price, and ${l} if you want the best-reviewed upscale stay.`,
+    near_t: (s: string, c: string) => `Hotels near ${s}, ${c}: our picks and distances`, near_d: (s: string, c: string) => `How far our three hotel picks in ${c} are from ${s}, with straight-line distance and an estimated walk.`, near_h: (s: string) => `Hotels near ${s}`, near_lead: (s: string, c: string) => `Our three picks in ${c}, sorted by distance to ${s}. Distances are straight-line from map coordinates; real walking routes are longer.`, dist: "Distance", walk: "Walk (estimate)", min: "min", closest: "Closest of our picks", far: "Far on foot: plan public transport or a taxi.", nearby: "Other sights", all: "See all three picks" },
+  es: { cmp_t: (c: string) => `Hoteles en ${c}: económico, calidad-precio y lujo comparados`, cmp_d: (c: string) => `Nuestros tres hoteles en ${c} uno al lado del otro: nota de huéspedes, reseñas, estrellas, zona y precio de referencia por noche.`, cmp_h: (c: string) => `${c}: nuestros tres hoteles comparados`, row_score: "Nota de huéspedes", row_rev: "Reseñas", row_stars: "Estrellas", row_area: "Zona", row_price: "Precio de referencia por noche", row_pros: "A los huéspedes les gusta", row_cons: "Los huéspedes comentan", row_tags: "Bueno para", pick: "¿Cuál elegir?",
+    pick_p: (b: string, v: string, l: string) => `Elige ${b} si lo que más importa es el precio, ${v} para el mejor equilibrio entre nota y precio, y ${l} si quieres la estancia superior mejor valorada.`,
+    near_t: (s: string, c: string) => `Hoteles cerca de ${s}, ${c}: nuestras elecciones y distancias`, near_d: (s: string, c: string) => `A qué distancia están nuestros tres hoteles de ${c} de ${s}, en línea recta y con un paseo estimado.`, near_h: (s: string) => `Hoteles cerca de ${s}`, near_lead: (s: string, c: string) => `Nuestros tres hoteles en ${c}, ordenados por distancia a ${s}. Las distancias son en línea recta según coordenadas; a pie el camino real es más largo.`, dist: "Distancia", walk: "A pie (estimado)", min: "min", closest: "El más cercano de nuestros hoteles", far: "Lejos a pie: mejor transporte público o taxi.", nearby: "Otros lugares", all: "Ver los tres hoteles" },
+};
+type TDL = (typeof TD)["en"];
+const td = (L: Lang): TDL => (TD as Record<string, TDL>)[L] ?? TD.en;
+const CATL = (L: Lang, c: string) => (L === "es" ? ({ Budget: "Económico", "Best Value": "Calidad-precio", Luxury: "Lujo" } as Record<string, string>)[c] ?? c : c);
+
+async function cityFull(slug: string) {
+  const { bySlug } = await data();
+  const ix = bySlug.get(slug);
+  if (!ix) return null;
+  const cd: any = await cityData(ix.id);
+  if (!cd) return null;
+  return { ix, cd, hotels: (cd.hotels as Hotel[]).filter((h) => h.name) };
+}
+
+export async function comparePicksPage(L: Lang, slug: string) {
+  const f = await cityFull(slug);
+  if (!f || f.hotels.length < 3) return null;
+  const t = td(L); const c = f.ix.city;
+  const hs = f.hotels;
+  const row = (label: string, fn: (h: Hotel) => string) => `<tr><th scope="row">${label}</th>${hs.map((h) => `<td>${fn(h)}</td>`).join("")}</tr>`;
+  const list = (a?: string[]) => (a?.length ? `<ul style="margin:0;padding-left:18px">${a.slice(0, 3).map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : "");
+  const body = `${CSS}<main class="gw"><h1>${esc(t.cmp_h(c))}</h1><p class="lead">${esc(t.cmp_d(c))}</p>
+<div style="overflow-x:auto"><table class="ix"><thead><tr><th></th>${hs.map((h) => `<th>${esc(CATL(L, h.category))}<br><span style="text-transform:none;font-size:15px;opacity:1"><b>${esc(h.name)}</b></span></th>`).join("")}</tr></thead><tbody>
+${row(t.row_score, (h) => (h.booking?.score ? `<b>${sc(h.booking.score)}</b>/10` : ""))}
+${row(t.row_rev, (h) => (h.booking?.count ?? 0).toLocaleString("en-GB"))}
+${row(t.row_stars, (h) => (h.booking?.stars ? "★".repeat(h.booking.stars) : ""))}
+${row(t.row_area, (h) => esc(h.area ?? ""))}
+${row(t.row_price, (h) => (h.offer?.nightly ? `<b>${fmt(h.offer.nightly)}</b>` : ""))}
+${row(t.row_pros, (h) => list(h.extras?.pros))}
+${row(t.row_cons, (h) => list(h.extras?.cons))}
+${row(t.row_tags, (h) => esc((h.extras?.tags ?? []).join(", ")))}
+</tbody></table></div><h2>${t.pick}</h2><p>${esc(t.pick_p(hs.find((h) => h.category === "Budget")?.name ?? "", hs.find((h) => h.category === "Best Value")?.name ?? "", hs.find((h) => h.category === "Luxury")?.name ?? ""))}</p>
+<p><a class="dl" href="${P(L, "/" + slug)}">${t.all}</a></p><p class="note">${esc(tx(L).od_p3)}</p></main>`;
+  return page({ L, title: `${t.cmp_t(c)} | Top3Hotels`, description: t.cmp_d(c), path: `/compare-picks/${slug}`, body, alts: GROWTH_LANGS });
+}
+
+export async function nearPage(L: Lang, slug: string, sight: string) {
+  const f = await cityFull(slug);
+  if (!f) return null;
+  const sights = (f.cd.extras?.sights ?? []) as { name: string; lat: number; lng: number }[];
+  const s = sights.find((x) => slugify(x.name) === sight);
+  if (!s) return null;
+  const t = td(L); const c = f.ix.city;
+  const rows = f.hotels.filter((h) => h.coordinates).map((h) => ({ h, d: km(s, { lat: h.coordinates!.latitude, lng: h.coordinates!.longitude }) })).sort((a, b) => a.d - b.d);
+  if (!rows.length) return null;
+  const walk = (d: number) => Math.round((d * 1.3 * 60) / 4.8);
+  const body = `${CSS}<main class="gw"><h1>${esc(t.near_h(s.name))}</h1><p class="lead">${esc(t.near_lead(s.name, c))}</p>
+<div style="overflow-x:auto"><table class="ix"><thead><tr><th>Hotel</th><th>${t.dist}</th><th>${t.walk}</th><th>${tx(L).score}</th><th>${tx(L).night}</th></tr></thead><tbody>${rows
+    .map(({ h, d }) => `<tr><td><b>${esc(h.name)}</b> <small>${esc(CATL(L, h.category))}</small></td><td>${d < 1 ? Math.round(d * 1000) + " m" : d.toFixed(1).replace(".", L === "es" ? "," : ".") + " km"}</td><td>${walk(d) > 45 ? `<small>${t.far}</small>` : `${walk(d)} ${t.min}`}</td><td>${h.booking?.score ? sc(h.booking.score) : ""}</td><td>${h.offer?.nightly ? `<b>${fmt(h.offer.nightly)}</b>` : ""}</td></tr>`)
+    .join("")}</tbody></table></div>
+<p>${t.closest}: <b>${esc(rows[0]!.h.name)}</b>.</p>
+<h2>${t.nearby}</h2><p>${sights.filter((x) => x !== s).map((x) => `<a href="${P(L, `/near/${slug}/${slugify(x.name)}`)}">${esc(x.name)}</a>`).join(" · ")}</p>
+<p><a class="dl" href="${P(L, "/" + slug)}">${t.all}</a> <a class="dl" href="${P(L, "/compare-picks/" + slug)}">${td(L).cmp_h(c)}</a></p><p class="note">${esc(tx(L).od_p3)}</p></main>`;
+  return page({ L, title: `${t.near_t(s.name, c)} | Top3Hotels`, description: t.near_d(s.name, c), path: `/near/${slug}/${sight}`, body, alts: GROWTH_LANGS });
+}
+
+export async function seoPaths() {
+  const { index, cx } = await data();
+  const out: string[] = [];
+  for (const c of index) {
+    out.push(`/compare-picks/${c.slug}`);
+    for (const s of (cx[c.id]?.sights ?? []) as { name: string }[]) out.push(`/near/${c.slug}/${slugify(s.name)}`);
+  }
+  return out;
+}

@@ -14,7 +14,7 @@ import GUIDES from "../generated/guides.json";
 import LIVE from "../generated/live-prices.json";
 import MINP from "../generated/minprice.json";
 import OVR from "../generated/overrides.json";
-import { datasetCsv, datasetJson, openDataPage, priceIndexPage, ninePage, countryValuePage, countryValueSlugs, llmsTxt, GROWTH_LANGS } from "./growth";
+import { datasetCsv, datasetJson, openDataPage, priceIndexPage, ninePage, countryValuePage, countryValueSlugs, llmsTxt, GROWTH_LANGS, budgetPage, escapePage, splitPage, awardsPage, comparePicksPage, nearPage, seoPaths } from "./growth";
 import BLOG from "../generated/blog.json";
 import { M, CSS_MORE, JS_MORE, SW_JS, MANIFEST } from "./more";
 import { CSS_DP, JS_DP } from "./ux";
@@ -980,6 +980,7 @@ async function cityPage(city: IndexCity, L: Lang) {
 <p class="byline"><span class="ok">${esc(xt.reviewed(updated))}</span><span class="ok">${esc(xt.independent)}</span><span class="ok">${esc(xt.noPaid)}</span></p>${flights}${in1}${jump}<span hidden data-track="${esc(JSON.stringify({ s: city.slug, c: city.city }))}"></span>
 <form class="plan" action="/" method="get"><input type="hidden" name="city" value="${esc(city.slug)}"><label>${esc(t.checkIn)}<input type="date" name="checkin"></label><label>${esc(t.checkOut)}<input type="date" name="checkout"></label>${guestSel}${curSel}<button class="btn" type="submit" data-t="dates_submit" data-city="${esc(city.slug)}">${esc(t.seeDates)}</button><div class="quick"><span>${esc(xt.quick)}:</span><button type="button" data-quick="-1">${esc(xt.thisWeekend)}</button><button type="button" data-quick="-2">${esc(xt.nextWeekend)}</button><button type="button" data-quick="30">${esc(xt.inAMonth)}</button></div></form>
 <div class="cards" id="hotels">${hs.map((h, i) => card(h, city, i, L, sights, hero?.img ? `/api/img/${city.id}/big` : undefined, hpLive.has(hotelSlug(h.name, city.slug)) ? P(hpL.get(hotelSlug(h.name, city.slug))?.includes(L) ? L : "en", `/hotel/${hotelSlug(h.name, city.slug)}`) : undefined)).join("")}</div>
+<p class="more-links" style="margin:14px 0 4px;font-size:15px"><a href="${P(GROWTH_LANGS.includes(L) ? L : "en", `/compare-picks/${city.slug}`)}">${L === "es" ? "Comparar los tres hoteles" : "Compare the three hotels side by side"}</a>${(sights ?? []).length ? ` · ${L === "es" ? "Hoteles cerca de" : "Hotels near"}: ${(sights ?? []).slice(0, 6).map((x: { name: string }) => `<a href="${P(GROWTH_LANGS.includes(L) ? L : "en", `/near/${city.slug}/${x.name.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/&/g, " and ").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")}`)}">${esc(x.name)}</a>`).join(", ")}` : ""}</p>
 <aside class="curator"><span class="av" aria-hidden="true">CO</span><div><h3>${esc(M[L].curatorT)}</h3><p>${esc(M[L].curatorB)}</p><p style="margin-top:6px"><a href="/how-we-choose">${esc(M[L].how)} →</a><a href="/affiliate-disclosure">${esc(M[L].money)} →</a></p></div></aside>${guideFor(city.slug) ? `<p class="note" style="margin:14px 0"><a href="/guides/${guideFor(city.slug)!.slug}">📖 ${esc(guideFor(city.slug)!.h1)}: areas, tips and our three picks →</a></p>` : ""}
 <p class="note">${esc(t.refRate)}: ${esc(dates)}, 2 adults, 1 room · ${esc(checkedText)}.</p>
 <div class="sharebar"><span>${esc(xt.share)}:</span><button type="button" data-shareimg="${esc(JSON.stringify({ slug: city.slug, city: city.city, t1: "Top 3 hotels in", url: `top3hotels.com/${city.slug}`, h: hs.map((h) => ({ k: catKey(h), l: label(h, "en"), n: h.name, s: `${h.booking?.score ? h.booking.score.toFixed(1) + "/10 · " : ""}${money(h.offer?.nightly)} / night` })) }))}">📸 ${esc(M[L].shareImg)}</button><a href="https://wa.me/?text=${encodeURIComponent(t.h1(city.city) + " " + SITE + P(L, path))}" target="_blank" rel="noopener" data-t="share" data-p="whatsapp">WhatsApp</a><a href="https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(SITE + P(L, path))}" target="_blank" rel="noopener" data-t="share" data-p="facebook">Facebook</a><a href="https://x.com/intent/post?url=${encodeURIComponent(SITE + P(L, path))}&amp;text=${encodeURIComponent(t.h1(city.city))}" target="_blank" rel="noopener" data-t="share" data-p="x">X</a><button type="button" data-copy="${esc(SITE + P(L, path))}" data-done="${esc(xt.copied)}">${esc(xt.copyLink)}</button><a href="mailto:?subject=${encodeURIComponent(t.h1(city.city))}&amp;body=${encodeURIComponent(hs.map((h) => `${label(h, L)}: ${h.name} (${h.booking?.score?.toFixed(1) ?? "–"}/10, ${money(h.offer?.nightly)} ${t.perNight})`).join("\n") + "\n\n" + SITE + P(L, path))}" data-t="share" data-p="email">✉ ${esc(xt.emailMe)}</a></div>
@@ -2020,7 +2021,7 @@ async function sitemapFor(L: Lang) {
         ? ["/guides", ...POSTS_ES.map((x) => `/guides/${x.slug}`)].map((x) => `<url><loc>${SITE}/es${x}</loc><lastmod>${SNAPSHOT_DATE}</lastmod></url>`).join("\n") + "\n"
         : "";
   const growth = GROWTH_LANGS.includes(L)
-    ? ["/open-data", "/hotel-price-index", "/rated-9-under-60", ...(await countryValueSlugs()).map((c) => `/best-value/${c}`)]
+    ? ["/open-data", "/hotel-price-index", "/rated-9-under-60", "/budget", "/escape", "/split", "/awards", ...(await seoPaths()), ...(await countryValueSlugs()).map((c) => `/best-value/${c}`)]
         .map((x) => `<url><loc>${SITE}${P(L, x)}</loc><lastmod>${SNAPSHOT_DATE}</lastmod>${GROWTH_LANGS.map((l) => `<xhtml:link rel="alternate" hreflang="${l}" href="${SITE}${P(l, x)}"/>`).join("")}</url>`)
         .join("\n") + "\n"
     : "";
@@ -2241,12 +2242,21 @@ export async function handleSeo(request: Request, env?: Env): Promise<Response |
   }
 
   {
-    const gp = p === "/open-data" ? "od" : p === "/hotel-price-index" ? "idx" : p === "/rated-9-under-60" ? "nine" : p.startsWith("/best-value/") ? "bv" : "";
+    const gp = p === "/open-data" ? "od" : p === "/hotel-price-index" ? "idx" : p === "/rated-9-under-60" ? "nine" : p.startsWith("/best-value/") ? "bv" : p === "/budget" ? "bud" : p === "/escape" ? "esc" : p === "/split" ? "spl" : p === "/awards" ? "aw" : /^\/compare-picks\/[a-z0-9-]+\/?$/.test(p) ? "cmp" : /^\/near\/[a-z0-9-]+\/[a-z0-9-]+\/?$/.test(p) ? "near" : "";
     if (gp) {
       if (!GROWTH_LANGS.includes(L)) return Response.redirect(`${SITE}${p}`, 302);
       if (gp === "od") return html(await openDataPage(L));
       if (gp === "idx") return html(await priceIndexPage(L));
       if (gp === "nine") return html(await ninePage(L));
+      if (gp === "bud") return html(await budgetPage(L, url.searchParams), 200, url.search ? "public, max-age=300" : undefined);
+      if (gp === "esc") return html(await escapePage(L, url.searchParams), 200, "no-store");
+      if (gp === "spl") return html(splitPage(L));
+      if (gp === "aw") return html(await awardsPage(L));
+      if (gp === "cmp" || gp === "near") {
+        const seg = p.split("/").filter(Boolean);
+        const out = gp === "cmp" ? await comparePicksPage(L, seg[1] ?? "") : await nearPage(L, seg[1] ?? "", seg[2] ?? "");
+        return out ? html(out) : html(notFoundPage(p, L), 404, "no-store");
+      }
       const out = await countryValuePage(L, p.slice("/best-value/".length).replace(/\/$/, ""));
       return out ? html(out) : html(notFoundPage(p, L), 404, "no-store");
     }
