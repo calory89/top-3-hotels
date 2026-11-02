@@ -1,0 +1,94 @@
+{
+  "slug": "portimao-portugal",
+  "city": "Portimão",
+  "country": "Portugal",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "67 m2 gym with barbells, kettlebells, TRX and an outdoor CrossFit rack, free for guests.",
+  "bestReason_es": "Gimnasio de 67 m2 con barras, kettlebells, TRX y rack exterior de CrossFit, gratuito para huéspedes.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Bela Vista Hotel & Spa - Relais & Chateaux",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pt/bela-vista.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Gym described as well equipped for a complete workout. No size, equipment list or hours are published.",
+      "summary_es": "Gimnasio descrito como bien equipado para un entrenamiento completo. No se publican tamaño, lista de equipos ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Portimao/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Jupiter Marina Hotel - Couples & Spa",
+      "stars": 4,
+      "area": "Marina / Praia da Rocha",
+      "bookingUrl": "https://www.booking.com/hotel/pt/jupiter-marina.html",
+      "website": null,
+      "gym": {
+        "sizeM2": 67,
+        "hours": null,
+        "equipment": [
+          "Treadmills",
+          "Exercise bikes",
+          "Rowing machines",
+          "Ellipticals",
+          "Multi-station machines",
+          "Benches",
+          "Dumbbells",
+          "Barbells",
+          "Kettlebells",
+          "TRX",
+          "Outdoor CrossFit rack"
+        ],
+        "extras": [],
+        "access": "Free for guests"
+      },
+      "summary_en": "67 m2 gym with treadmills, bikes, rowers, ellipticals, machines, benches, dumbbells, barbells, kettlebells, TRX and an outdoor CrossFit rack. Free for guests.",
+      "summary_es": "Gimnasio de 67 m2 con cintas, bicicletas, remos, elípticas, máquinas, bancos, mancuernas, barras, kettlebells, TRX y rack exterior de CrossFit. Gratuito para huéspedes.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Portimao/Hotels/gym",
+        "https://www.travelmyth.co.uk/Portimao/Hotels/gym-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "RR Club Amarilis",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pt/club-amarilis.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Heated indoor pool",
+          "Sauna",
+          "Turkish bath"
+        ],
+        "access": "Extra charge"
+      },
+      "summary_en": "Aparthotel whose health club gym is described as one of the largest and most complete in the Algarve, with heated indoor pool, sauna and Turkish bath. Gym and indoor pool cost extra.",
+      "summary_es": "Aparthotel con un club de salud cuyo gimnasio se describe como uno de los más grandes y completos del Algarve, con piscina cubierta climatizada, sauna y baño turco. El gimnasio y la piscina cubierta se pagan aparte.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Portimao/Hotels/gym",
+        "https://www.travelmyth.co.uk/Portimao/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

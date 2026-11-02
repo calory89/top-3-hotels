@@ -1,0 +1,59 @@
+{
+  "slug": "nazare-portugal",
+  "city": "Nazaré",
+  "country": "Portugal",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Fifth-floor gym with sea views, the only hotel gym in town with published hours.",
+  "bestReason_es": "Gimnasio en la quinta planta con vistas, el único de hotel en la ciudad con horario publicado.",
+  "luxuryNote": "No 5-star hotel with a gym found in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Praia",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pt/praia.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "10:00-20:30 (approx.)",
+        "equipment": [],
+        "extras": [
+          "Fifth-floor views"
+        ],
+        "access": null
+      },
+      "summary_en": "Small gym on the fifth floor with a pleasant view, open roughly 10:00 to 20:30. Reviews say some equipment is old and the air conditioning does not always work.",
+      "summary_es": "Gimnasio pequeño en la quinta planta con buenas vistas, abierto aproximadamente de 10:00 a 20:30. Las opiniones dicen que parte del equipo es antiguo y que el aire acondicionado no siempre funciona.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Nazare/Hotels/gym",
+        "https://www.hotelgyms.com/hotels/pt/nazare/hotel-praia/49081"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Ohai Nazaré Outdoor Resort",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pt/ohai-nazare-outdoor-resort.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Resort with a basic fitness centre that covers the essentials for a workout. Reviews say the machines are outdated and need better maintenance.",
+      "summary_es": "Complejo con un gimnasio básico que cubre lo esencial para entrenar. Las opiniones dicen que las máquinas están anticuadas y necesitan mejor mantenimiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Nazare/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

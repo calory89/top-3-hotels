@@ -1,0 +1,88 @@
+{
+  "slug": "chania-greece",
+  "city": "Chania",
+  "country": "Greece",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Gym with modern equipment, free weights and views over the old harbour, praised by guests for cleanliness.",
+  "bestReason_es": "Gimnasio con equipos modernos, peso libre y vistas al puerto viejo, que los huéspedes elogian por su limpieza.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Chania Flair Boutique Hotel, Tapestry Collection by Hilton",
+      "stars": 5,
+      "area": "Chania Town",
+      "bookingUrl": "https://www.booking.com/hotel/gr/chania-flair-boutique-hotel-tapestry-collection-by-hilton.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Modern equipment",
+          "Free weights"
+        ],
+        "extras": [
+          "Old harbour views",
+          "Spa",
+          "Heated pool and sauna"
+        ],
+        "access": "Reservation required"
+      },
+      "summary_en": "Guests describe an impressive gym area with modern equipment, free weights and views of the old harbour. Hours are limited and sessions need a reservation.",
+      "summary_es": "Los huéspedes describen una zona de gimnasio con equipos modernos, peso libre y vistas al puerto viejo. El horario es limitado y hay que reservar.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Chania/Hotels/gym",
+        "https://www.expedia.com/h44508671.Hotel-Information"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hyperion City Hotel & Spa",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/gr/hyperion-city.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "City hotel with a spa that is listed with a fitness centre. No size, hours or equipment are published.",
+      "summary_es": "Hotel urbano con spa que figura con gimnasio. No se publican tamaño, horario ni equipamiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Chania/Hotels/gym-four_star",
+        "https://www.travelmyth.co.uk/Chania/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Kriti Hotel",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/gr/kritihotel.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "City hotel whose description lists a gym alongside free wifi and a TV room. No size, hours or equipment are published.",
+      "summary_es": "Hotel urbano cuya descripción incluye un gimnasio junto con wifi gratis y sala de televisión. No se publican tamaño, horario ni equipamiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Chania/Hotels/gym-three_star",
+        "https://www.booking.com/threestars/city/gr/chania-town.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

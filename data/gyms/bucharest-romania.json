@@ -1,0 +1,91 @@
+{
+  "slug": "bucharest-romania",
+  "city": "Bucharest",
+  "country": "Romania",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "A full World Class health club with a 22 m indoor pool, free for guests.",
+  "bestReason_es": "Un club World Class completo con piscina cubierta de 22 m, gratuito para huéspedes.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Radisson Blu Hotel Bucharest",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/ro/radisson-sas-bucharest.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Modern gym equipment"
+        ],
+        "extras": [
+          "World Class health club",
+          "22 m indoor pool",
+          "Whirlpool"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Fitness and wellness centre run by World Class, Romania's largest health club chain, with a 22 m indoor pool and whirlpool. Access is free for guests.",
+      "summary_es": "Centro de fitness y bienestar gestionado por World Class, la mayor cadena de gimnasios de Rumanía, con piscina cubierta de 22 m e hidromasaje. El acceso es gratuito para los huéspedes.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bucharest/Hotels/gym",
+        "https://www.booking.com/fivestars/city/ro/bucharest.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Caro Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/ro/hotel-caro.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Powerlifting-capable equipment"
+        ],
+        "extras": [
+          "Sauna",
+          "Swimming pool",
+          "Spa"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Reviews describe a spacious, well equipped gym suitable for powerlifting, with free access, an adjoining sauna and pool, and a spa shared with a gym franchise.",
+      "summary_es": "Las opiniones describen un gimnasio amplio y bien equipado, apto para powerlifting, con acceso gratuito, sauna y piscina contiguas y un spa compartido con una cadena de gimnasios.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bucharest/Hotels/gym",
+        "https://www.priceline.com/hotel-deals/en-us/P5000061389/H20207305/caro-hotel.ssp"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Moxy Bucharest Old Town",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/ro/moxy-bucharest-old-town.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Small, modern gym open 24 hours with regularly serviced equipment. Some reviews say it lacks items such as dumbbells.",
+      "summary_es": "Gimnasio pequeño y moderno abierto las 24 horas, con equipos revisados con regularidad. Algunas opiniones echan en falta material como mancuernas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bucharest/Hotels/gym",
+        "https://www.travelmyth.co.uk/Bucharest/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

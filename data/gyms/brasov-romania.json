@@ -1,0 +1,64 @@
+{
+  "slug": "brasov-romania",
+  "city": "Brașov",
+  "country": "Romania",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Spacious gym with high quality equipment that guests call the best in the area.",
+  "bestReason_es": "Gimnasio amplio con equipos de calidad que los huéspedes consideran el mejor de la zona.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Aro Palace",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/ro/aro-palace.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "High quality equipment"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Spacious, clean gym with high quality equipment that many guests call the best in the area. Some reviews mention crowding and older machines.",
+      "summary_es": "Gimnasio amplio y limpio con equipos de calidad que muchos huéspedes consideran el mejor de la zona. Algunas opiniones mencionan aglomeraciones y máquinas antiguas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Brasov/Hotels/gym",
+        "https://www.booking.com/fivestars/city/ro/brasov.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Kronwell Brasov Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/ro/kronwell-brasov.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio machines",
+          "Weight machines",
+          "Free weights"
+        ],
+        "extras": [],
+        "access": "Separate fee"
+      },
+      "summary_en": "Well equipped gym with cardio machines, workout machines and weights that guests rate very highly. Some guests note that gym access is not included and costs extra.",
+      "summary_es": "Gimnasio bien equipado con máquinas de cardio, de musculación y pesas, muy valorado por los huéspedes. Algunos señalan que el acceso no está incluido y se paga aparte.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Brasov/Hotels/gym",
+        "https://www.priceline.com/hotel-deals/en-us/P5000485857/H21309505/kronwell-brasov-hotel.ssp"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "slug": "porto-moniz-portugal",
+  "city": "Porto Moniz",
+  "country": "Portugal",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": null,
+  "bestReason_en": null,
+  "bestReason_es": null,
+  "luxuryNote": "No 5-star hotel with a gym found in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Aqua Natura Bay",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pt/aquanaturabay.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a gym, but no size, equipment or hours are published.",
+      "summary_es": "Figura con gimnasio, pero no se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Porto-Moniz/Hotels/gym",
+        "https://www.booking.com/fourstars/city/pt/ponta-delgada.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Aqua Natura Madeira",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pt/aqua-natura-madeira.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Sauna",
+          "Hot tub",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "HotelGyms rates the gym as Poor; the hotel also has a sauna, hot tub and spa. No equipment or hours are published.",
+      "summary_es": "HotelGyms califica el gimnasio como pobre; el hotel tiene además sauna, bañera de hidromasaje y spa. No se publican equipos ni horario.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/pt/porto-moniz/aqua-natura-madeira/848495",
+        "https://www.travelmyth.co.uk/Porto-Moniz/Hotels/gym",
+        "https://www.booking.com/fourstars/city/pt/ponta-delgada.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

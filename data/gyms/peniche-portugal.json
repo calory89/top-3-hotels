@@ -1,0 +1,69 @@
+{
+  "slug": "peniche-portugal",
+  "city": "Peniche",
+  "country": "Portugal",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Large, versatile fitness space with a professional instructor and sauna.",
+  "bestReason_es": "Espacio de fitness amplio y versátil con instructor profesional y sauna.",
+  "luxuryNote": "No 5-star hotel with a gym found in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "RIDE Surf Resort & Spa Peniche",
+      "stars": 4,
+      "area": "Baleal",
+      "bookingUrl": "https://www.booking.com/hotel/pt/ride-action-resort-amp-spa.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Variety of training material"
+        ],
+        "extras": [
+          "Professional instructor",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre described as a large, versatile space with a variety of training material and a professional instructor, plus a sauna. Reviews call it well equipped and spacious.",
+      "summary_es": "Gimnasio descrito como un espacio amplio y versátil con material de entrenamiento variado e instructor profesional, además de sauna. Las opiniones lo consideran bien equipado y espacioso.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Peniche/Hotels/gym",
+        "https://www.travelmyth.co.uk/Peniche/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "MH Peniche",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pt/mh-peniche.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool",
+          "Outdoor pool",
+          "Sauna",
+          "Turkish bath",
+          "Tennis court"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre alongside indoor and outdoor pools, sauna, Turkish bath and a tennis court. Reviews call it nicely equipped, but some machines are basic or not working well.",
+      "summary_es": "Gimnasio junto a piscinas interior y exterior, sauna, baño turco y pista de tenis. Las opiniones lo ven bien equipado, aunque algunas máquinas son básicas o no funcionan bien.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Peniche/Hotels/gym",
+        "https://www.travelmyth.co.uk/Peniche/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

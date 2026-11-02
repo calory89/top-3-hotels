@@ -1,0 +1,66 @@
+{
+  "slug": "sesimbra-portugal",
+  "city": "Sesimbra",
+  "country": "Portugal",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Two fitness rooms, one open 24 hours, that guests call modern and well equipped.",
+  "bestReason_es": "Dos salas de fitness, una abierta 24 horas, que los huéspedes describen como modernas y bien equipadas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Sesimbra Oceanfront Hotel - Preferred Hotels and Resorts",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pt/sesimbra-spa-luxo.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool (16+)",
+          "Sauna",
+          "Turkish bath",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre with up-to-date equipment next to a spa with indoor pool, sauna and Turkish bath. HotelGyms rates the gym as Poor.",
+      "summary_es": "Gimnasio con equipos actuales junto a un spa con piscina cubierta, sauna y baño turco. HotelGyms califica el gimnasio como pobre.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Sesimbra/Hotels/gym",
+        "https://www.hotelgyms.com/hotels/pt/sesimbra/sesimbra-oceanfront-hotel/39085"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Four Points by Sheraton Sesimbra",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pt/oceansesimbra.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h (one of two fitness rooms)",
+        "equipment": [],
+        "extras": [
+          "Second fitness room",
+          "Seasonal outdoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Two fitness rooms, one open 24 hours. Guests call the gym modern and well equipped with the essentials, though on the small side.",
+      "summary_es": "Dos salas de fitness, una abierta 24 horas. Los huéspedes lo describen como moderno y bien equipado con lo esencial, aunque algo pequeño.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Sesimbra/Hotels/gym",
+        "https://www.travelmyth.co.uk/Sesimbra/Hotels/gym-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

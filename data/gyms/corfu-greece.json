@@ -1,0 +1,62 @@
+{
+  "slug": "corfu-greece",
+  "city": "Corfu",
+  "country": "Greece",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Described with a wide range of cardio machines, workout equipment and heavier weights.",
+  "bestReason_es": "Se describe con una amplia gama de máquinas de cardio, equipos de entrenamiento y pesos más pesados.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Corfu Holiday Palace",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/gr/corfu-holiday-palace.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio machines",
+          "Workout equipment",
+          "Heavier weights"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Gym described with a wide range of cardio machines, workout equipment and heavier weights. No size or hours are published.",
+      "summary_es": "Gimnasio descrito con una amplia gama de máquinas de cardio, equipos de entrenamiento y pesos más pesados. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Corfu/Hotels/gym",
+        "https://www.booking.com/fivestars/city/gr/corfu.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Divani Corfu Palace",
+      "stars": 4,
+      "area": "Kanoni",
+      "bookingUrl": "https://www.booking.com/hotel/gr/divani-corfu-palace.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Hotel on Kanoni hill described with a newly equipped fitness club. No size, hours or equipment list are published.",
+      "summary_es": "Hotel en la colina de Kanoni descrito con un club de fitness recién equipado. No se publican tamaño, horario ni lista de equipos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Corfu/Hotels/gym",
+        "https://www.booking.com/fourstars/city/gr/corfu.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

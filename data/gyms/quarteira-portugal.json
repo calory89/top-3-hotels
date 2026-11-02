@@ -1,0 +1,42 @@
+{
+  "slug": "quarteira-portugal",
+  "city": "Quarteira",
+  "country": "Portugal",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "The only hotel in Quarteira town with a confirmed fitness centre and indoor pool.",
+  "bestReason_es": "El único hotel del casco de Quarteira con gimnasio y piscina cubierta confirmados.",
+  "luxuryNote": "No 5-star hotel with a gym found in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Aquashow Park Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pt/aquashow-park.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool",
+          "Outdoor pool",
+          "Hot tub",
+          "Massage services"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre with indoor and outdoor pools, hot tub and massage services. No size, equipment or hours are published.",
+      "summary_es": "Gimnasio con piscinas interior y exterior, bañera de hidromasaje y masajes. No se publican tamaño, equipos ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Quarteira/Hotels/gym",
+        "https://www.travelmyth.co.uk/Quarteira/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

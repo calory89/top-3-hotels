@@ -1,0 +1,65 @@
+{
+  "slug": "ioannina-greece",
+  "city": "Ioannina",
+  "country": "Greece",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Fitness centre equipped for aerobic and strength training, plus a wellness area with jacuzzi, sauna and steam room.",
+  "bestReason_es": "Gimnasio equipado para cardio y fuerza, con zona de bienestar con jacuzzi, sauna y baño de vapor.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Lake Hotel",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/gr/the-lake.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a fitness centre. No size, hours or equipment are published.",
+      "summary_es": "Figura con gimnasio. No se publican tamaño, horario ni equipamiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ioannina/Hotels/gym",
+        "https://www.booking.com/fivestars/city/gr/ioannina.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "La Suite Boutique Hotel & Spa",
+      "stars": 4,
+      "area": "Amfithea",
+      "bookingUrl": "https://www.booking.com/hotel/gr/la-suite-boutique-amp-spa.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Aerobic training equipment",
+          "Strength training equipment"
+        ],
+        "extras": [
+          "Jacuzzi",
+          "Sauna",
+          "Steam room"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre equipped for aerobic and strength training, next to a wellness area with jacuzzi, sauna and steam room. No size or hours are published.",
+      "summary_es": "Gimnasio equipado para cardio y fuerza, junto a una zona de bienestar con jacuzzi, sauna y baño de vapor. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ioannina/Hotels/gym",
+        "https://www.booking.com/fourstars/city/gr/ioannina.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}
