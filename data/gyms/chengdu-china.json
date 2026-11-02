@@ -1,0 +1,69 @@
+{
+  "slug": "chengdu-china",
+  "city": "Chengdu",
+  "country": "China",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "A 24-hour gym plus an indoor pool on the 48th floor.",
+  "bestReason_es": "Un gimnasio abierto 24 horas y una piscina interior en la planta 48.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Waldorf Astoria Chengdu",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/cn/waldorf-astoria-chengdu.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Indoor pool on the 48th floor",
+          "Spa with 6 private suites"
+        ],
+        "access": null
+      },
+      "summary_en": "A 24-hour fitness centre, with an indoor pool on the 48th floor and a spa. Size and equipment are not published.",
+      "summary_es": "Un gimnasio abierto 24 horas, con piscina interior en la planta 48 y spa. No se publican tamaño ni equipamiento.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/cn/chengdu/waldorf-astoria-chengdu/2056690",
+        "https://za.hotels.com/ho616707/waldorf-astoria-chengdu-chengdu-china"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/483796068.jpg?k=bf55975cf45d4343fb5968b6837f69687f6c8cd5a90d06a9245e6c60963743bc&o=",
+        "gym": true
+      }
+    },
+    "standard": {
+      "hotel": "Dorsett Chengdu",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": "https://www.dorsetthotels.com/dorsett-chengdu/hotel-amenities/",
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Cardio and fitness equipment",
+          "Weights"
+        ],
+        "extras": [
+          "Gym on the 4th floor"
+        ],
+        "access": "Room keycard"
+      },
+      "summary_en": "A 24-hour gym on the 4th floor with cardio equipment and weights, opened with the room keycard. Size is not published.",
+      "summary_es": "Un gimnasio abierto 24 horas en la planta 4 con equipos de cardio y pesas, al que se accede con la tarjeta de la habitación. No se publica el tamaño.",
+      "sources": [
+        "https://www.dorsetthotels.com/dorsett-chengdu/hotel-amenities/",
+        "https://momondo.ie/hotels/chengdu/Dorsett-Chengdu.mhd483764.ksp"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

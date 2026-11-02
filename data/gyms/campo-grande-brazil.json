@@ -18,8 +18,13 @@
       "gym": {
         "sizeM2": null,
         "hours": null,
-        "equipment": ["Treadmills", "Weight machines"],
-        "extras": ["Pool"],
+        "equipment": [
+          "Treadmills",
+          "Weight machines"
+        ],
+        "extras": [
+          "Pool"
+        ],
         "access": "Guests"
       },
       "summary_en": "Fitness centre with treadmills and weight machines, plus a pool. Size and hours are not published. Hotels.com lists the hotel at 4.5 stars.",
@@ -29,7 +34,10 @@
         "https://www.hotelgyms.com/hotels/br/campo-grande/deville-prime-campo-grande/1285515"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/893421498.jpg?k=b1f14b5c3855db47c74f6900ad7aa85c1f98328544338df984aab4541ef74fb9&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Novotel Campo Grande",
@@ -40,8 +48,12 @@
       "gym": {
         "sizeM2": null,
         "hours": null,
-        "equipment": ["Gym"],
-        "extras": ["Outdoor pool (8:00-20:00)"],
+        "equipment": [
+          "Gym"
+        ],
+        "extras": [
+          "Outdoor pool (8:00-20:00)"
+        ],
         "access": "Guests"
       },
       "summary_en": "Gym listed among the amenities, with an outdoor pool open 8:00 to 20:00. No spa, and equipment and hours are not published.",
@@ -62,7 +74,11 @@
       "gym": {
         "sizeM2": null,
         "hours": null,
-        "equipment": ["Treadmills", "Elliptical machines", "Weight equipment"],
+        "equipment": [
+          "Treadmills",
+          "Elliptical machines",
+          "Weight equipment"
+        ],
         "extras": [],
         "access": "Guests"
       },
@@ -72,7 +88,10 @@
         "https://au.hotels.com/de1634659-am2/gym-hotels-campo-grande-brazil"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/727963843.jpg?k=24da1d769eea81c349409fc76bf20dbb3566aa1de39cf6660e5691bce8317f8d&o=",
+        "gym": true
+      }
     }
   }
 }

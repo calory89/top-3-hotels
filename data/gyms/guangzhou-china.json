@@ -1,0 +1,48 @@
+{
+  "slug": "guangzhou-china",
+  "city": "Guangzhou",
+  "country": "China",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "24-hour access for guests, free weights and cardio, with sauna, steam room and personal training.",
+  "bestReason_es": "Acceso 24 horas para huéspedes, peso libre y cardio, con sauna, baño de vapor y entrenamiento personal.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Langham Place, Guangzhou",
+      "stars": 5,
+      "area": "Haizhu District",
+      "bookingUrl": "https://www.booking.com/hotel/cn/langhamplacehotel-guangzhou.html",
+      "website": "https://LanghamHotels.com/en/the-langham/guangzhou/wellness/fitness-and-wellness/",
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h for in-house guests; 7am to 10pm for outside guests",
+        "equipment": [
+          "Cardio machines with audiovisual systems",
+          "Free weights"
+        ],
+        "extras": [
+          "Steam room and sauna",
+          "Personal training (30 min RMB 350, 60 min RMB 480)",
+          "Indoor pool"
+        ],
+        "access": "In-house guests"
+      },
+      "summary_en": "Fitness studio on the 4th floor with cardio machines and free weights, open 24 hours to in-house guests. Changing rooms have a sauna and steam room. Size is not published.",
+      "summary_es": "Estudio de fitness en la planta 4 con máquinas de cardio y peso libre, abierto 24 horas para huéspedes. Los vestuarios tienen sauna y baño de vapor. No se publica el tamaño.",
+      "sources": [
+        "https://LanghamHotels.com/en/the-langham/guangzhou/wellness/fitness-and-wellness/",
+        "https://uk.hotels.com/de189799-am2/gym-hotels-guangzhou-china",
+        "https://www.hotels.com/ho456442"
+      ],
+      "confidence": "medium",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/52529691.jpg?k=7003e18d59ddb2efb9094ec69e32451b981ec0d85020166c4178585fb349d223&o=",
+        "gym": true
+      }
+    },
+    "standard": null,
+    "budget": null
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "slug": "aalborg-denmark",
+  "city": "Aalborg",
+  "country": "Denmark",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Two 4-star city hotels list 24-hour gyms; no equipment or size details are published for either.",
+  "bestReason_es": "Dos hoteles de 4 estrellas del centro indican gimnasios abiertos 24 horas; no se publican detalles de equipos ni tamaño.",
+  "luxuryNote": "No 5-star hotel with a confirmed gym found in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Scandic Aalborg City",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/dk/scandicaalborgscity.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a 24-hour health club. Size and equipment are not published.",
+      "summary_es": "Indica un health club abierto las 24 horas. No se publican tamaño ni equipos.",
+      "sources": [
+        "https://www.expedia.co.uk/Aalborg-Hotels-Hotel-With-Gym.0-0-d6023934-thotelwithgym.Travel-Guide-Filter-Hotels"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/689388860.jpg?k=c155609f25b79eba9bcb13870e88d30bf5508dc339754b99d31ea557aa1c01ea&o=",
+        "gym": true
+      }
+    },
+    "standard": {
+      "hotel": "Mortens Kro Boutique Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/dk/mortens-kro-city-deluxe.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a 24-hour fitness facility. Size and equipment are not published.",
+      "summary_es": "Indica una instalación de fitness abierta las 24 horas. No se publican tamaño ni equipos.",
+      "sources": [
+        "https://www.expedia.co.uk/Aalborg-Hotels-Hotel-With-Gym.0-0-d6023934-thotelwithgym.Travel-Guide-Filter-Hotels"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/787648899.jpg?k=3a2fd1b9ae189468a3d9fa29d5f4f74dd846024c6948c9b83910d4ff86ab7943&o=",
+        "gym": false
+      }
+    },
+    "budget": null
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "slug": "arcachon-france",
+  "city": "Arcachon",
+  "country": "France",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Only hotels with gym confirmed are a 5-star, a 4-star spa hotel and a 24h 3-star.",
+  "bestReason_es": "Los únicos hoteles con gimnasio confirmado son un 5 estrellas, un 4 estrellas con spa y un 3 estrellas 24h.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Les Vagues Hôtel & Spa",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/fr/les-vagues-amp-spa.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Gym"
+        ],
+        "extras": [
+          "Spa",
+          "Private outdoor hot tubs in some rooms"
+        ],
+        "access": null
+      },
+      "summary_en": "Has a gym and a spa. Size, equipment and hours are not published.",
+      "summary_es": "Tiene gimnasio y spa. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.expedia.co.uk/Arcachon-Hotels-Hotel-With-Gym.0-0-d4730-thotelwithgym.Travel-Guide-Filter-Hotels"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/585049126.jpg?k=b7adc3519c5812776e728c5f6c01a5ee7e395d4462344e7480e2b66d66cacc48&o=",
+        "gym": false
+      }
+    },
+    "standard": {
+      "hotel": "Hôtel & Spa - Thalazur Arcachon",
+      "stars": 4,
+      "area": "Plage des Abatilles",
+      "bookingUrl": "https://www.booking.com/hotel/fr/arcachon.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Fitness centre"
+        ],
+        "extras": [
+          "Thalassotherapy spa",
+          "Indoor pool",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre alongside a thalassotherapy spa, indoor pool and sauna. GymFactor rates the gym Poor; size and hours are not published.",
+      "summary_es": "Centro de fitness junto a un spa de talasoterapia, piscina cubierta y sauna. GymFactor valora el gimnasio como Pobre; no se publican tamaño ni horario.",
+      "sources": [
+        "https://www.expedia.co.uk/Arcachon-Hotels-Hotel-With-Gym.0-0-d4730-thotelwithgym.Travel-Guide-Filter-Hotels",
+        "https://www.hotelgyms.com/hotels/fr/arcachon/thalazur-arcachon-hotel-and-spa/57335",
+        "https://www.expedia.ie/Arcachon-Hotels-Hotel-Spa-Les-Bains-DArguin-By-Thalazur.h788284.Hotel-Information"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/69585045.jpg?k=ad8fa051c3fa6b36f03081074966beee437b750f280ee304e76f465e3c623bd3&o=",
+        "gym": true
+      }
+    },
+    "budget": {
+      "hotel": "Arcanse by Inwood Hotels",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/fr/de-la-plage-arcachon.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Fitness facilities"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Fitness facilities listed as open 24 hours. Size and equipment are not published.",
+      "summary_es": "Instalaciones de fitness indicadas como abiertas 24 horas. No se publican tamaño ni equipamiento.",
+      "sources": [
+        "https://www.expedia.co.uk/Arcachon-Hotels-Hotel-With-Gym.0-0-d4730-thotelwithgym.Travel-Guide-Filter-Hotels"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/888235391.jpg?k=08d81a8d6a6d8c4292df3da1c3738ba28a42e6be7820d86fb1b3feb769581b3e&o=",
+        "gym": false
+      }
+    }
+  }
+}

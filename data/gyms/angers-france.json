@@ -1,0 +1,42 @@
+{
+  "slug": "angers-france",
+  "city": "Angers",
+  "country": "France",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Only hotel with a described fitness centre; a guest calls it functional.",
+  "bestReason_es": "El único hotel con un centro de fitness descrito; un huésped lo califica de funcional.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Novotel Angers Centre Gare",
+      "stars": 4,
+      "area": "Centre Gare",
+      "bookingUrl": "https://www.booking.com/hotel/fr/novotel-angers-centre-gare.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Fitness centre"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Described as a well-equipped fitness centre; one reviewer calls it functional but not the best. Size and hours are not published.",
+      "summary_es": "Descrito como un centro de fitness bien equipado; un huésped lo llama funcional pero no el mejor. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.expedia.co.uk/Angers-Hotels-Hotel-With-Gym.0-0-d6128-thotelwithgym.Travel-Guide-Filter-Hotels",
+        "https://www.expedia.ie/Angers-Hotels-Novotel-Angers-Centre-Gare.h48435769.Hotel-Information"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/907396068.jpg?k=8c8147455207ded749eb7cc66bd28b4a9b866cf562f42669e4ba7d114b9935fc&o=",
+        "gym": false
+      }
+    },
+    "standard": null,
+    "budget": null
+  }
+}

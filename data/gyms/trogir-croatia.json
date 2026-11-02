@@ -1,0 +1,46 @@
+{
+  "slug": "trogir-croatia",
+  "city": "Trogir",
+  "country": "Croatia",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Only hotel with a confirmed gym; free for guests with sauna and indoor hot tub.",
+  "bestReason_es": "Único hotel con gimnasio confirmado; gratis para huéspedes con sauna y jacuzzi interior.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": null,
+    "standard": {
+      "hotel": "Hotel Brown Beach House & Spa",
+      "stars": 4,
+      "area": "Put Gradine",
+      "bookingUrl": "https://www.booking.com/hotel/hr/brown-beach-house.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Sauna",
+          "Indoor hot tub",
+          "Relaxation area",
+          "Personal trainer services",
+          "Spa centre"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "An internal gym, free for guests, with sauna, indoor hot tub and a relaxation area. Gym size, equipment and hours are not published.",
+      "summary_es": "Un gimnasio interno, gratis para huéspedes, con sauna, jacuzzi interior y zona de relax. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/hr/trogir/hotel-brown-beach-house-and-spa/1852402",
+        "https://www.priceline.com/hotel-deals/en-us/P5000304924/H44975603/hotel-brown-beach-house-spa.ssp"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/240780441.jpg?k=cc360028f65e8bd2daf101a71ac2206da9a3857013eb7d27b26dfea6de7f4651&o=",
+        "gym": true
+      }
+    },
+    "budget": null
+  }
+}

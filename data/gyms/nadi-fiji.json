@@ -1,0 +1,76 @@
+{
+  "slug": "nadi-fiji",
+  "city": "Nadi",
+  "country": "Fiji",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Life Fitness cardio, free weights, free daily classes and personal training.",
+  "bestReason_es": "Cardio Life Fitness, peso libre, clases diarias gratuitas y entrenamiento personal.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Sofitel Fiji Resort & Spa",
+      "stars": 5,
+      "area": "Denarau Island",
+      "bookingUrl": "https://www.booking.com/hotel/fj/fiji-resort-and-spa.html",
+      "website": "https://www.sofitel-fiji.com/",
+      "gym": {
+        "sizeM2": null,
+        "hours": "06:00-20:00",
+        "equipment": [
+          "Life Fitness cardio machines",
+          "Free weights",
+          "Training bench, dumbbells, barbells, kettlebells"
+        ],
+        "extras": [
+          "Complimentary group fitness classes",
+          "Personal training",
+          "Lockers, towels, water station"
+        ],
+        "access": "Free for guests aged 15+"
+      },
+      "summary_en": "Life Fitness cardio plus free weights, open 06:00 to 20:00. Free group classes run through the week and personal training is offered. Size is not published.",
+      "summary_es": "Cardio Life Fitness y peso libre, abierto de 06:00 a 20:00. Hay clases grupales gratuitas durante la semana y entrenamiento personal. No se publica el tamaño.",
+      "sources": [
+        "https://www.sofitel-fiji.com/wellness/fitness-center/",
+        "https://www.sofitel-fiji.com/",
+        "https://www.travelmyth.co.uk/Fiji/Hotels/gym"
+      ],
+      "confidence": "medium",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/763900741.jpg?k=b60465db1d7dc91f062856d941d618a7198c5139c4190ad73af420aef588ff06&o=",
+        "gym": false
+      }
+    },
+    "standard": {
+      "hotel": "Tanoa International Hotel",
+      "stars": null,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/fj/tanoa-international.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Treadmills",
+          "Weights",
+          "Machines"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "A 24-hour gym with treadmills, weights and machines. Some reviewers call it small. Official stars were not confirmed.",
+      "summary_es": "Gimnasio abierto 24 horas con cintas, pesas y máquinas. Algunos huéspedes lo consideran pequeño. No se confirmaron las estrellas oficiales.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Fiji/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/223840258.jpg?k=70ca6ceb49dc95d3a755d05678a2bafc0cbb56c0edfd63884304060bb9e0e3a1&o=",
+        "gym": true
+      }
+    },
+    "budget": null
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "slug": "suva-fiji",
+  "city": "Suva",
+  "country": "Fiji",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "The only Suva hotel found with a confirmable gym.",
+  "bestReason_es": "El único hotel de Suva encontrado con un gimnasio confirmable.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Grand Pacific Hotel",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/fj/grand-pacific.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Gym described by guests as small but adequate"
+        ],
+        "extras": [
+          "Fitness studio",
+          "Outdoor pool",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Listed as a 5-star property. Guests call the gym small but adequate. Size, equipment and hours are not published.",
+      "summary_es": "Figura como propiedad de 5 estrellas. Los huéspedes describen el gimnasio como pequeño pero suficiente. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.expedia.co.uk/Fiji-Hotels-Grand-Pacific-Hotel.h8838401.Hotel-Information"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/476844821.jpg?k=b02a955676589317de2515d05c0b8fd56961fae4f064e9a7cb02415f8df5eea6&o=",
+        "gym": true
+      }
+    },
+    "standard": null,
+    "budget": null
+  }
+}

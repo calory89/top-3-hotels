@@ -1,0 +1,93 @@
+{
+  "slug": "oulu-finland",
+  "city": "Oulu",
+  "country": "Finland",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "A 24-hour gym and sauna, the best confirmed option in a city with little published gym detail.",
+  "bestReason_es": "Gimnasio abierto 24 horas y sauna, la mejor opción confirmada en una ciudad con poca información publicada.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Scandic Oulu City",
+      "stars": 4,
+      "area": "City Centre",
+      "bookingUrl": "https://www.booking.com/hotel/fi/scandic-oulu.html",
+      "website": "https://www.scandichotels.com/hotels/finland/oulu/scandic-oulu-city",
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Sauna (17:00-22:00)"
+        ],
+        "access": null
+      },
+      "summary_en": "A gym open at all times plus a gender-separated sauna open 17:00 to 22:00. Equipment and size are not published.",
+      "summary_es": "Gimnasio abierto a todas horas y sauna separada por sexos de 17:00 a 22:00. No se publican equipamiento ni tamaño.",
+      "sources": [
+        "https://www.scandichotels.com/hotels/finland/oulu/scandic-oulu-city",
+        "https://www.kayak.com/Oulu-Hotels-Scandic-Oulu-City.160931.ksp",
+        "https://www.expedia.com/Destinations-In-Oulu-Hotels-With-Fitness-Center.0-0-d6056249-tHotelswithFitnessCenter.Hotel-Filter-Destinations"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/328714094.jpg?k=caaeb0b974c5131c920b19417e43b9aa5eb64cbfc22e1e287be36a2df917ca78&o=",
+        "gym": false
+      }
+    },
+    "standard": {
+      "hotel": "Original Sokos Hotel Arina",
+      "stars": null,
+      "area": "City Centre",
+      "bookingUrl": "https://www.booking.com/hotel/fi/sokos-arina.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "A 24-hour gym and sauna are listed. Official stars were not confirmed (one listing shows 4.5).",
+      "summary_es": "Se indican gimnasio 24 horas y sauna. No se confirmaron las estrellas oficiales (un listado muestra 4,5).",
+      "sources": [
+        "https://www.orbitz.com/Oulu-Hotels-Hotels-With-Fitness-Center.0-0-d2717-tHotelswithFitnessCenter.Travel-Guide-Filter-Hotels",
+        "https://www.expedia.com/Destinations-In-Oulu-Hotels-With-Fitness-Center.0-0-d6056249-tHotelswithFitnessCenter.Hotel-Filter-Destinations"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/298797146.jpg?k=a07b578acf8e6b83a96a1b594b87724b7b2a3cf7d68d552c3f4b1ed7d8f333f6&o=",
+        "gym": true
+      }
+    },
+    "budget": {
+      "hotel": "Hotel Lasaretti",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/fi/lasaretti.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "A 24-hour gym is listed. No equipment or size details are published.",
+      "summary_es": "Se indica un gimnasio abierto 24 horas. No se publican detalles de equipamiento ni tamaño.",
+      "sources": [
+        "https://www.orbitz.com/Oulu-Hotels-Hotels-With-Fitness-Center.0-0-d2717-tHotelswithFitnessCenter.Travel-Guide-Filter-Hotels",
+        "https://www.expedia.com/Destinations-In-Oulu-Hotels-With-Fitness-Center.0-0-d6056249-tHotelswithFitnessCenter.Hotel-Filter-Destinations"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/191517657.jpg?k=37a69fb60dee254ff9248dc809607a1e1bf52216d4e67ac03758fd52d83634df&o=",
+        "gym": false
+      }
+    }
+  }
+}

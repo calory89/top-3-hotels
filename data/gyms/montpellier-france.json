@@ -1,0 +1,76 @@
+{
+  "slug": "montpellier-france",
+  "city": "Montpellier",
+  "country": "France",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "A 400 m2 gym with group classes and personal programmes, inside a 2,150 m2 spa estate.",
+  "bestReason_es": "Un gimnasio de 400 m2 con clases colectivas y programas personales, dentro de un spa de 2.150 m2.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Domaine de Verchant & Spa - Relais & Châteaux",
+      "stars": 5,
+      "area": "Castelnau-le-Lez",
+      "bookingUrl": "https://www.booking.com/hotel/fr/domaine-de-verchant.html",
+      "website": "https://www.domainedeverchant.com/en/",
+      "gym": {
+        "sizeM2": 400,
+        "hours": null,
+        "equipment": [
+          "Latest-technology fitness equipment (not itemised)"
+        ],
+        "extras": [
+          "Group classes",
+          "Personal fitness programmes",
+          "2,150 m2 spa and wellness area",
+          "Outdoor pool"
+        ],
+        "access": "Guests"
+      },
+      "summary_en": "A 400 m2 fitness club with group classes and personal programmes. The hotel is in Castelnau-le-Lez, next to Montpellier.",
+      "summary_es": "Un club de fitness de 400 m2 con clases colectivas y programas personales. El hotel está en Castelnau-le-Lez, junto a Montpellier.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Languedoc-Roussillon/Hotels/gym",
+        "https://www.domainedeverchant.com/en/",
+        "https://hotels.com/de1748167-am2/gym-hotels-montpellier-and-vicinity-france"
+      ],
+      "confidence": "medium",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/65799965.jpg?k=1fc0069fb8a81702d0086215ec68c70a921b73c9b51b499a422ea724163aa31c&o=",
+        "gym": true
+      }
+    },
+    "standard": {
+      "hotel": "Radisson Blu Hotel, Montpellier",
+      "stars": 4,
+      "area": "Le Corum",
+      "bookingUrl": "https://www.booking.com/hotel/fr/http-www-booking-com-fr-crowneplaza-montpellier-html.html",
+      "website": "https://www.radissonhotels.com/en-us/hotels/radisson-blu-montpellier/fitness",
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Cardio equipment",
+          "Weights",
+          "Strength training machines"
+        ],
+        "extras": [],
+        "access": "Free for guests"
+      },
+      "summary_en": "A fitness room with cardio, weights and strength machines, open 24 hours and free for guests. Size is not published.",
+      "summary_es": "Una sala de fitness con cardio, pesas y máquinas de fuerza, abierta 24 horas y gratuita para huéspedes. No se publica el tamaño.",
+      "sources": [
+        "https://www.radissonhotels.com/en-us/hotels/radisson-blu-montpellier/fitness",
+        "https://hotels.com/de1748167-am2/gym-hotels-montpellier-and-vicinity-france"
+      ],
+      "confidence": "medium",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/807674560.jpg?k=979c8439278362b9ae741245292e2edd000c4e7e461961d5ed5ceb42c18bb433&o=",
+        "gym": true
+      }
+    },
+    "budget": null
+  }
+}

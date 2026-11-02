@@ -1,0 +1,46 @@
+{
+  "slug": "nice-france",
+  "city": "Nice",
+  "country": "France",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "A 24/7 fitness centre with Life Fitness equipment, a yoga studio and personal training.",
+  "bestReason_es": "Un centro de fitness 24/7 con equipos Life Fitness, estudio de yoga y entrenamiento personal.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Le Meridien Nice",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/fr/lemeridiennice.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24/7",
+        "equipment": [
+          "Life Fitness equipment",
+          "Cardio and weight machines",
+          "Free weights"
+        ],
+        "extras": [
+          "Yoga studio",
+          "Personal training"
+        ],
+        "access": null
+      },
+      "summary_en": "A fitness centre open 24/7 with Life Fitness machines, free weights and a yoga studio. Personal training is available. Size is not published.",
+      "summary_es": "Un centro de fitness abierto 24/7 con máquinas Life Fitness, peso libre y estudio de yoga. Hay entrenamiento personal. No se publica el tamaño.",
+      "sources": [
+        "https://eurovistatrips.com/best-5-star-hotels-nice-gym/"
+      ],
+      "confidence": "medium",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/554201579.jpg?k=89cb10336db69e55624b045e1d01b786066eb5805bb196d2d0825f15c914002b&o=",
+        "gym": false
+      }
+    },
+    "standard": null,
+    "budget": null
+  }
+}

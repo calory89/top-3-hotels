@@ -1,0 +1,74 @@
+{
+  "slug": "split-croatia",
+  "city": "Split",
+  "country": "Croatia",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Open 24 hours with Matrix equipment on the 17th floor, plus a wellness area with indoor pool.",
+  "bestReason_es": "Abierto 24 horas con equipamiento Matrix en la planta 17, más una zona wellness con piscina interior.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Ambasador",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/hr/ambasador-split1.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "Opens at 8 am (per guest reviews)",
+        "equipment": [
+          "Minimal equipment, no weights under 6 kg (per guest review)"
+        ],
+        "extras": [
+          "Spa with steam room and sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "A fitness centre and a separate fitness room are listed, with a spa. Guests describe the gym as small and busy at peak times.",
+      "summary_es": "Se indica un centro de fitness y una sala de fitness aparte, además de un spa. Los huéspedes lo describen como pequeño y concurrido en horas punta.",
+      "sources": [
+        "https://www.priceline.com/hotel-deals/en-us/P5000195219/H126812405/hotel-ambasador.ssp",
+        "https://www.travelmyth.ie/Split/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/409372182.jpg?k=0a9106f9b8c7a4255f1c8500f5ef9b5952981f113ed9b7ac49b04ec1526eec01&o=",
+        "gym": true
+      }
+    },
+    "standard": {
+      "hotel": "AC Hotel by Marriott Split",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/hr/ac-by-marriott-split.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Matrix equipment",
+          "Treadmills with views"
+        ],
+        "extras": [
+          "Indoor pool, whirlpool, steam bath and Finnish sauna (guests 16+)"
+        ],
+        "access": null
+      },
+      "summary_en": "A fitness centre on the 17th floor with Matrix equipment, open around the clock. A wellness area with indoor pool and sauna is also available.",
+      "summary_es": "Un centro de fitness en la planta 17 con equipamiento Matrix, abierto las 24 horas. También hay una zona wellness con piscina interior y sauna.",
+      "sources": [
+        "https://www.britishairways.com/en-gb/destinations/hotel-information/Split/AC-Hotel-by-Marriott-Split/HR-SPU-1226600",
+        "https://www.soccatours.com/football-training-camp/croatia/dalmatia/ac-marriott-hotel-split",
+        "https://www.travelmyth.ie/Split/Hotels/gym"
+      ],
+      "confidence": "medium",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/643810463.jpg?k=afc282b5fb857cf669287ca0c8065ea16ba0c6118bae93d87a833260afbbc4d6&o=",
+        "gym": false
+      }
+    },
+    "budget": null
+  }
+}

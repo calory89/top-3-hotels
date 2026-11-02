@@ -1,0 +1,47 @@
+{
+  "slug": "chongqing-china",
+  "city": "Chongqing",
+  "country": "China",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "A 24-hour gym with LifeFitness equipment, a yoga room and a pool with city views.",
+  "bestReason_es": "Un gimnasio 24 horas con equipos LifeFitness, sala de yoga y piscina con vistas a la ciudad.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Conrad Chongqing",
+      "stars": null,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/cn/conrad-chongqing.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "LifeFitness equipment",
+          "Separate strength and cardio areas"
+        ],
+        "extras": [
+          "Yoga room",
+          "Indoor pool in a floating acrylic enclosure",
+          "Spa on the 55th floor"
+        ],
+        "access": null
+      },
+      "summary_en": "A 24-hour gym with LifeFitness machines, separate strength and cardio areas and a yoga room. Size is not published.",
+      "summary_es": "Un gimnasio 24 horas con máquinas LifeFitness, zonas separadas de fuerza y cardio y sala de yoga. No se publica el tamaño.",
+      "sources": [
+        "https://www.hilton.com/en/hotels/ckgcici-conrad-chongqing/hotel-info/",
+        "https://www.hotels.com/ho3277363520/conrad-chongqing-chongqing-china"
+      ],
+      "confidence": "medium",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/555557434.jpg?k=1044008ade85b49089997f87c479e067a7bad2cb9042a23f64cf8a15bb76c7f3&o=",
+        "gym": false
+      }
+    },
+    "standard": null,
+    "budget": null
+  }
+}

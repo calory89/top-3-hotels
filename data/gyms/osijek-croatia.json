@@ -1,0 +1,45 @@
+{
+  "slug": "osijek-croatia",
+  "city": "Osijek",
+  "country": "Croatia",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Only hotel found with a confirmed gym, plus sauna, steam room and hot tub.",
+  "bestReason_es": "El único hotel con gimnasio confirmado, además de sauna, baño de vapor y jacuzzi.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": null,
+    "standard": {
+      "hotel": "Hotel Osijek",
+      "stars": 4,
+      "area": "Riverside",
+      "bookingUrl": "https://www.booking.com/hotel/hr/osijek.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Sauna",
+          "Steam room",
+          "Hot tub",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre with a sauna, steam room and hot tub. GymFactor rates the gym Poor and gives no size, hours or equipment.",
+      "summary_es": "Centro de fitness con sauna, baño de vapor y jacuzzi. GymFactor valora el gimnasio como Poor y no indica tamaño, horario ni equipamiento.",
+      "sources": [
+        "https://hotels.com/ho364951/hotel-osijek-osijek-croatia",
+        "https://www.hotelgyms.com/hotels/hr/osijek/hotel-osijek/174277"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/826523248.jpg?k=2ad03bfb865fadb10aa581213903e2cea2e020c686b2c7c9b334fea35d45d04b&o=",
+        "gym": true
+      }
+    },
+    "budget": null
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "slug": "aswan-egypt",
+  "city": "Aswan",
+  "country": "Egypt",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Round-the-clock gym access plus steam room and indoor and outdoor pools.",
+  "bestReason_es": "Acceso al gimnasio a cualquier hora, además de baño de vapor y piscinas interior y exterior.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Old Cataract, Aswan",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/eg/old-cataract-aswan-operated-by-mandarin-oriental.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Steam room",
+          "Indoor pool",
+          "Outdoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Expedia lists round-the-clock gym access, a steam room and indoor and outdoor pools. Size and equipment are not published.",
+      "summary_es": "Expedia indica acceso al gimnasio a cualquier hora, baño de vapor y piscinas interior y exterior. No se publican tamaño ni equipamiento.",
+      "sources": [
+        "https://www.expedia.co.uk/Aswan-Hotels-Hotel-With-Gym.0-0-d434-thotelwithgym.Travel-Guide-Filter-Hotels"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/863044695.jpg?k=d81b2e6ed65f97eafbe7a4b94466f95896f53ed31d7b6254e8496df94f2ed9eb&o=",
+        "gym": false
+      }
+    },
+    "standard": {
+      "hotel": "Obelisk Nile Hotel Aswan",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/eg/pyramisa-isis-corniche-aswan-resort.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Expedia lists a well-equipped fitness centre. Size, equipment and hours are not published.",
+      "summary_es": "Expedia indica un centro de fitness bien equipado. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.expedia.co.uk/Aswan-Hotels-Hotel-With-Gym.0-0-d434-thotelwithgym.Travel-Guide-Filter-Hotels",
+        "https://www.booking.com/fourstars/city/eg/aswan.html"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/183993208.jpg?k=045ccb03e8cf95d139610c1ee617e48848fe39e6bfc2a7cd342791d34bd41c84&o=",
+        "gym": false
+      }
+    },
+    "budget": null
+  }
+}

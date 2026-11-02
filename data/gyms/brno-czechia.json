@@ -1,0 +1,109 @@
+{
+  "slug": "brno-czechia",
+  "city": "Brno",
+  "country": "Czechia",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "A club gym with dumbbells, a cross workout cage and cardio zone, open 7:00 to 22:00, at a 3-star hotel.",
+  "bestReason_es": "Un gimnasio tipo club con mancuernas, jaula de cross workout y zona de cardio, abierto de 7:00 a 22:00, en un hotel de 3 estrellas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Grand Palace Brno",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/cz/barcelo-brno-palace-brno.html",
+      "website": "https://grandpalace.cz/en/",
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Treadmill",
+          "Exercise bikes",
+          "Rowing machine",
+          "Weight bench"
+        ],
+        "extras": [
+          "Finnish sauna (24h)",
+          "Bio sauna",
+          "Steam bath",
+          "Massage"
+        ],
+        "access": "Free for hotel guests"
+      },
+      "summary_en": "A small basement gym open 24 hours with cardio machines and a weight bench, next to a sauna area. Size is not published.",
+      "summary_es": "Un gimnasio pequeño en la planta -1 abierto 24 horas con máquinas de cardio y un banco de pesas, junto a una zona de sauna. No se publica el tamaño.",
+      "sources": [
+        "https://grandpalace.cz/en/",
+        "https://www.expedia.com/Brno-Hotels-Barcelo-Brno-Palace.h2851241.Hotel-Information"
+      ],
+      "confidence": "medium",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/671662462.jpg?k=ff0e9469b03d95135ac4adb293cbf51e2e777d101c82fc85f88156f8041f262e&o=",
+        "gym": true
+      }
+    },
+    "standard": {
+      "hotel": "Courtyard by Marriott Brno",
+      "stars": 4,
+      "area": "Holandska",
+      "bookingUrl": "https://www.booking.com/hotel/cz/courtyard-marriot-brno.html",
+      "website": "https://www.marriott.com/en-us/hotels/brqcy-courtyard-brno/overview/",
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Top-floor location with city views"
+        ],
+        "access": "Complimentary"
+      },
+      "summary_en": "A complimentary fitness centre on the top floor with city views, listed as open 24 hours. Size and equipment are not published.",
+      "summary_es": "Un centro de fitness gratuito en la última planta con vistas a la ciudad, indicado como abierto las 24 horas. No se publican tamaño ni equipos.",
+      "sources": [
+        "https://www.marriott.com/en-us/hotels/brqcy-courtyard-brno/overview/",
+        "https://www.expedia.co.uk/Brno-Hotels-Hotel-With-Gym.0-0-d686-thotelwithgym.Travel-Guide-Filter-Hotels"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/644783710.jpg?k=b617f2706693b81701db9fa4df591bbaf92a2c3c961301d80f0c0cbf3f1ffe80&o=",
+        "gym": false
+      }
+    },
+    "budget": {
+      "hotel": "eFi Palace Hotel",
+      "stars": 3,
+      "area": "Bratislavska",
+      "bookingUrl": "https://www.booking.com/hotel/cz/efi-brno.html",
+      "website": "https://www.efipalace.cz/en/fitness",
+      "gym": {
+        "sizeM2": null,
+        "hours": "Mon-Sat 7:00-22:00, Sun and holidays 7:00-20:00",
+        "equipment": [
+          "Multi-functional weight equipment",
+          "Dumbbells",
+          "Cross Workout cage",
+          "Cardio zone"
+        ],
+        "extras": [
+          "Sauna and wellness",
+          "Outdoor pool for guests in summer",
+          "Free indoor parking"
+        ],
+        "access": "Hotel guests and public (130-150 CZK per 2 hours)"
+      },
+      "summary_en": "An intimate club gym with weight machines, dumbbells, a Cross Workout cage and a cardio zone. Open 7:00 to 22:00 Monday to Saturday.",
+      "summary_es": "Un gimnasio tipo club con máquinas de pesas, mancuernas, jaula de Cross Workout y zona de cardio. Abierto de 7:00 a 22:00 de lunes a sábado.",
+      "sources": [
+        "https://www.efipalace.cz/en/fitness",
+        "https://www.efipalace.cz/en/"
+      ],
+      "confidence": "medium",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/372251429.jpg?k=864a522ed714edd066807f5160a34483d8fb8914927488e24ee4d888a0e1a387&o=",
+        "gym": true
+      }
+    }
+  }
+}

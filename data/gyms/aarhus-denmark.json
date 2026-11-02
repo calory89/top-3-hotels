@@ -1,0 +1,74 @@
+{
+  "slug": "aarhus-denmark",
+  "city": "Aarhus",
+  "country": "Denmark",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "A 3-star hotel gym with weights, machines and a squat rack, free for all guests, with CrossFit-style training.",
+  "bestReason_es": "Un gimnasio de hotel de 3 estrellas con pesas, máquinas y rack de sentadillas, gratis para todos los huéspedes, con entrenamiento tipo CrossFit.",
+  "luxuryNote": "No 5-star hotel with a confirmed gym found in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Comwell Aarhus Dolce by Wyndham",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/dk/comwell-aarhus.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Fitness center",
+          "Separate fitness room"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Two fitness areas, a fitness center and a fitness room, described by guests as well-equipped and clean. Size and hours are not published.",
+      "summary_es": "Dos zonas de fitness, un centro y una sala, descritas por los huéspedes como bien equipadas y limpias. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.ie/Aarhus/Hotels/gym",
+        "https://www.priceline.com/hotel-deals/en-us/P5000428776/H45514305/comwell-aarhus-dolce-by-wyndham.ssp"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/222604914.jpg?k=0bd2a288033b40a10dd58c4bcf37cfed9121838d6f43dd9fbf2af80e8a9d128f&o=",
+        "gym": true
+      }
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Hotel Oasia Aarhus City",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/dk/city-oasia.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Weights",
+          "Machines",
+          "Squat rack"
+        ],
+        "extras": [
+          "Conditioning, CrossFit and strength training",
+          "Exit to outdoor courtyard"
+        ],
+        "access": "Free for all guests"
+      },
+      "summary_en": "A bright lower-floor gym with weights, machines and a squat rack, free for guests. It is set up for conditioning, CrossFit and strength training.",
+      "summary_es": "Un gimnasio luminoso en la planta baja con pesas, máquinas y rack de sentadillas, gratis para los huéspedes. Está preparado para acondicionamiento, CrossFit y fuerza.",
+      "sources": [
+        "https://www.travelmyth.ie/Aarhus/Hotels/gym",
+        "https://www.priceline.com/hotel-deals/en-us/P5000428776/H14289704/hotel-oasia-aarhus-city.ssp"
+      ],
+      "confidence": "medium",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/307605019.jpg?k=ed38d075c9bbcd1744bc21e40535aad6e87bee21d5573150d74b1bf4690351e0&o=",
+        "gym": true
+      }
+    }
+  }
+}

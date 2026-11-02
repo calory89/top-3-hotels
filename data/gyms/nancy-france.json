@@ -1,0 +1,98 @@
+{
+  "slug": "nancy-france",
+  "city": "Nancy",
+  "country": "France",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "A free 24-hour gym plus a spa with sauna, steam room and an indoor heated pool.",
+  "bestReason_es": "Un gimnasio gratuito 24 horas, además de spa con sauna, hammam y piscina interior climatizada.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Mercure Nancy Centre Gare",
+      "stars": 4,
+      "area": "Gare",
+      "bookingUrl": "https://www.booking.com/hotel/fr/park-inn.html",
+      "website": "https://all.accor.com/hotel/A038/index.en.shtml",
+      "gym": {
+        "sizeM2": null,
+        "hours": "24/7",
+        "equipment": [
+          "Treadmill",
+          "Weight bench",
+          "Elliptical trainer"
+        ],
+        "extras": [],
+        "access": "Guests"
+      },
+      "summary_en": "A 24/7 fitness centre with a treadmill, weight bench and elliptical trainer. Size is not published.",
+      "summary_es": "Un centro de fitness 24/7 con cinta, banco de pesas y elíptica. No se publica el tamaño.",
+      "sources": [
+        "https://all.accor.com/hotel/A038/index.en.shtml",
+        "https://uk.hotels.com/de533402-am2/gym-hotels-nancy-france"
+      ],
+      "confidence": "medium",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/914573192.jpg?k=18d888360fc13150b4d5a90da2e6ef1e5e0a8b63249f6b7abed33a6c8f15ae30&o=",
+        "gym": false
+      }
+    },
+    "standard": {
+      "hotel": "Best Western Plus Crystal, Hotel & Spa",
+      "stars": 4,
+      "area": "Rue Chanzy",
+      "bookingUrl": "https://www.booking.com/hotel/fr/crystal.html",
+      "website": "https://book.bestwestern.it/EN/hotel_in_Nancy_93449.aspx",
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Spa with sauna and steam room (50 min per guest per night)",
+          "Indoor heated pool, 8:00 to 22:00"
+        ],
+        "access": "Complimentary"
+      },
+      "summary_en": "A complimentary gym open 24 hours, with a spa (sauna, steam room) and an indoor heated pool. Equipment and size are not published.",
+      "summary_es": "Un gimnasio gratuito abierto 24 horas, con spa (sauna, hammam) y piscina interior climatizada. No se publican equipos ni tamaño.",
+      "sources": [
+        "https://book.bestwestern.it/EN/hotel_in_Nancy_93449.aspx",
+        "https://uk.hotels.com/de533402-am2/gym-hotels-nancy-france"
+      ],
+      "confidence": "medium",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/775886977.jpg?k=035430bd8f78e9ecb82e5ecd050728c5f9a755bf39a91378182011a9aeb6eadb&o=",
+        "gym": true
+      }
+    },
+    "budget": {
+      "hotel": "Nemea Appart Hotel Home Suite Nancy Centre",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/fr/nemea-nancy-appart.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Treadmills",
+          "Stationary bikes",
+          "Weight machines"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "A gym with treadmills, stationary bikes and weight machines, shown in the listing photos. Size and hours are not published.",
+      "summary_es": "Un gimnasio con cintas, bicicletas estáticas y máquinas de pesas, según las fotos del anuncio. No se publican tamaño ni horario.",
+      "sources": [
+        "https://uk.hotels.com/de533402-am2/gym-hotels-nancy-france"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/565920273.jpg?k=3b1c02157fadfdd17173712987196ecb7af512ccca0cc0749574feb705eb8544&o=",
+        "gym": true
+      }
+    }
+  }
+}

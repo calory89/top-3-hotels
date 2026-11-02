@@ -1,0 +1,76 @@
+{
+  "slug": "limassol-cyprus",
+  "city": "Limassol",
+  "country": "Cyprus",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Technogym equipment with tailor-made programmes from qualified trainers, next to a spa with indoor pool.",
+  "bestReason_es": "Equipamiento Technogym con programas a medida de entrenadores cualificados, junto a un spa con piscina interior.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Four Seasons Hotel",
+      "stars": 5,
+      "area": "Amathountos Avenue",
+      "bookingUrl": "https://www.booking.com/hotel/cy/four-seasons-limassol.html",
+      "website": "https://fourseasons.com.cy/le-club-actif",
+      "gym": {
+        "sizeM2": null,
+        "hours": "Mon-Fri 07:00-21:00, weekends and holidays 07:00-20:00",
+        "equipment": [
+          "Full range of Technogym equipment",
+          "Functional exercise studio"
+        ],
+        "extras": [
+          "Qualified trainers for tailor-made programmes on request",
+          "Spa with indoor heated pool, sauna, two steam rooms, ice room",
+          "Tennis and padel courts"
+        ],
+        "access": "Guests over 16"
+      },
+      "summary_en": "Le Club Actif has Technogym equipment and a functional exercise studio, with trainers on request. It is on the lower ground level next to the spa.",
+      "summary_es": "Le Club Actif tiene equipamiento Technogym y un estudio de ejercicio funcional, con entrenadores bajo petición. Está en la planta baja inferior junto al spa.",
+      "sources": [
+        "https://fourseasons.com.cy/le-club-actif",
+        "https://www.priceline.com/hotel-deals/en-us/P5000013114/H3166405/four-seasons-hotel.ssp",
+        "https://www.expedia.co.uk/Limassol-Hotels-Hotel-With-Gym.0-0-d5192-thotelwithgym.Travel-Guide-Filter-Hotels"
+      ],
+      "confidence": "medium",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/682321422.jpg?k=389087093b46c385e08195789f3636aeb96cdf74d6029ae96b87775a031ce6f7&o=",
+        "gym": false
+      }
+    },
+    "standard": {
+      "hotel": "NYX Hotel Limassol by Leonardo Hotels",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/cy/nyx-limassol-by-leonardo-hotels-limassol.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Cardio machines",
+          "Cross trainers",
+          "Free weights"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "A 24-hour gym with cardio machines, cross trainers and free weights. Guests describe it as compact and sometimes very hot.",
+      "summary_es": "Un gimnasio abierto 24 horas con máquinas de cardio, elípticas y peso libre. Los huéspedes lo describen como compacto y a veces muy caluroso.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Limassol-Cyprus/Hotels/gym",
+        "https://www.expedia.co.uk/Limassol-Hotels-Hotel-With-Gym.0-0-d5192-thotelwithgym.Travel-Guide-Filter-Hotels"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/474873032.jpg?k=7a02fabea041ea616a38277b14c2d93ac00eeda7e6af196bb20bcd639c4074f5&o=",
+        "gym": true
+      }
+    },
+    "budget": null
+  }
+}

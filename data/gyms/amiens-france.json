@@ -1,0 +1,93 @@
+{
+  "slug": "amiens-france",
+  "city": "Amiens",
+  "country": "France",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Only a fitness room confirmed in most hotels; the Kyriad Prestige adds a spa with steam room.",
+  "bestReason_es": "Casi todos los hoteles solo confirman una sala de fitness; el Kyriad Prestige añade un spa con baño de vapor.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "You Hotel Amiens - Handwritten Collection",
+      "stars": 4,
+      "area": "Near Amiens station",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Fitness room"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Has a fitness room described as fully equipped. Size, equipment and hours are not published.",
+      "summary_es": "Tiene una sala de fitness descrita como totalmente equipada. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.dayuse.com/hotels/france/you-hotel-amiens-handwritten-collection-janvier-2026",
+        "https://www.travelocity.ca/Amiens-Hotels-You-Hotel-Amiens-Handwritten-Collection.h123989463.Hotel-Information",
+        "https://www.expedia.co.uk/Amiens-Hotels-Hotel-With-Gym.0-0-d4726-thotelwithgym.Travel-Guide-Filter-Hotels"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Kyriad Prestige Hôtel and Spa, Amiens Nord",
+      "stars": 4,
+      "area": "Poulainville (about 8 km north of the centre)",
+      "bookingUrl": "https://www.booking.com/hotel/fr/kyriad-prestige-amiens-poulainville-hotel-and-spa.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Fitness centre"
+        ],
+        "extras": [
+          "Spa with steam room",
+          "Indoor hot tubs"
+        ],
+        "access": null
+      },
+      "summary_en": "Has a fitness centre plus a spa with steam room. Equipment and hours are not published; it is in Poulainville, outside the city centre.",
+      "summary_es": "Tiene un centro de fitness y un spa con baño de vapor. No se publican equipamiento ni horario; está en Poulainville, fuera del centro.",
+      "sources": [
+        "https://www.expedia.co.id/Poulainville-Hotels-Kyriad-Prestige-Amiens-Poulainville-Hotel-And-SPA.h30444622.Hotel-Information"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/185813969.jpg?k=9246eb3624423f4d082228ec985ed40c655c817df8e9de008d3f086a64a13821&o=",
+        "gym": true
+      }
+    },
+    "budget": {
+      "hotel": "Holiday Inn Express Amiens",
+      "stars": 3,
+      "area": "Boulevard d'Alsace Lorraine, near the station",
+      "bookingUrl": "https://www.booking.com/hotel/fr/express-by-holiday-inn.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Fitness centre"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Lists a fitness centre. Size, equipment and hours are not published.",
+      "summary_es": "Indica un centro de fitness. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.kayak.fr/Amiens-Hotels-Holiday-Inn-Express-Amiens.5389.ksp"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/512678076.jpg?k=8b26ef11c83388369116e96caf2d011fd89a436be4a739659436fed68c5a7fe8&o=",
+        "gym": true
+      }
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "slug": "concepcion-chile",
+  "city": "Concepcion",
+  "country": "Chile",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Only a listed fitness room is confirmed; no size or equipment is published.",
+  "bestReason_es": "Solo se confirma una sala de fitness; no se publican tamaño ni equipamiento.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": null,
+    "standard": {
+      "hotel": "Hotel Costanera Concepcion",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": "Guests"
+      },
+      "summary_en": "A 4-star hotel with a fitness room listed among its amenities. Size, equipment and hours are not published.",
+      "summary_es": "Un hotel de 4 estrellas con sala de fitness entre sus servicios. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.es.momondo.com/hoteles/concepcion/Mercure-Concepcion.mhd2611448.ksp",
+        "https://www.hotelgyms.com/hotels/cl/concepcion/mercure-concepcion/1628686"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

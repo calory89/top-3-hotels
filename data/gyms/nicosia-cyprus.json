@@ -1,0 +1,79 @@
+{
+  "slug": "nicosia-cyprus",
+  "city": "Nicosia",
+  "country": "Cyprus",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "The only Nicosia hotel with a branded gym and spa club offering more than 25 classes a week.",
+  "bestReason_es": "El único hotel de Nicosia con un club de gimnasio y spa propio que ofrece más de 25 clases a la semana.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hilton Park Nicosia",
+      "stars": 5,
+      "area": "Engomi",
+      "bookingUrl": "https://www.booking.com/hotel/cy/hilton-park-nicosia.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Fully-equipped fitness centre (Sana Hiltonia Gym and Spa)"
+        ],
+        "extras": [
+          "More than 25 classes per week (aerobics, yoga, pilates)",
+          "Trainers and instructors",
+          "Indoor and outdoor pools",
+          "Sauna and steam room",
+          "Whirlpool"
+        ],
+        "access": null
+      },
+      "summary_en": "The in-house Sana Hiltonia Gym and Spa runs more than 25 classes a week with trainers on hand. Size, hours and equipment list are not published.",
+      "summary_es": "El Sana Hiltonia Gym and Spa del hotel ofrece más de 25 clases a la semana con entrenadores. No se publican tamaño, horario ni lista de equipos.",
+      "sources": [
+        "https://medium.com/holidays-in-paphos-cyprus/hilton-park-nicosia-an-overview-b6f2b2b1aa32",
+        "https://www.priceline.com/hotel-deals/en-us/P5000056360/H1702204/hilton-park-nicosia.ssp",
+        "https://www.hotelgyms.com/hotels/cy/sort/hilton-nicosia/17193"
+      ],
+      "confidence": "medium",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/484069612.jpg?k=79caca0a614e9fee19e8f6c069b4ff0a7de3267caaa016b2ce842bdc3e0cc0ea&o=",
+        "gym": true
+      }
+    },
+    "standard": {
+      "hotel": "Cleopatra Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/cy/cleopatra.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Fully equipped gym"
+        ],
+        "extras": [
+          "Steam bath",
+          "Sauna",
+          "Seasonal outdoor pool (roughly May to October)"
+        ],
+        "access": null
+      },
+      "summary_en": "A fully equipped gym with steam bath and sauna available when the gym is open. No size, hours or equipment details are published.",
+      "summary_es": "Un gimnasio completamente equipado con baño de vapor y sauna disponibles cuando el gimnasio está abierto. No se publican tamaño, horario ni equipos.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/cy/nicosia/cleopatra-hotel/341532",
+        "https://www.priceline.com/hotel-deals/en-us/P5000056360/H3164505/cleopatra-hotel.ssp"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/474267843.jpg?k=ae44da1c2335217f13b5cf06403ec5d8759d6705415173a173a6d521cfb735ce&o=",
+        "gym": true
+      }
+    },
+    "budget": null
+  }
+}

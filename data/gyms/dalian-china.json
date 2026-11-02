@@ -1,0 +1,72 @@
+{
+  "slug": "dalian-china",
+  "city": "Dalian",
+  "country": "China",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Fully equipped gym with personal trainers, plus a 25 m indoor pool, sauna and steam room.",
+  "bestReason_es": "Gimnasio completo con entrenadores personales, además de piscina interior de 25 m, sauna y baño de vapor.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Conrad Dalian",
+      "stars": 5,
+      "area": "Zhongshan District",
+      "bookingUrl": "https://www.booking.com/hotel/cn/conrad-dalian.html",
+      "website": "https://www.hilton.com/en/hotels/dlczdci-conrad-dalian/amenities",
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Weights and cardio machines"
+        ],
+        "extras": [
+          "25 m indoor pool",
+          "Sauna and steam room",
+          "Personal fitness instructors"
+        ],
+        "access": null
+      },
+      "summary_en": "Fully equipped fitness centre with weights and cardio machines, next to a 25 m indoor pool, sauna and steam room. Size and hours are not published.",
+      "summary_es": "Centro de fitness completo con pesas y máquinas de cardio, junto a una piscina interior de 25 m, sauna y baño de vapor. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.hilton.com/en/hotels/dlczdci-conrad-dalian/amenities",
+        "https://au.hotels.com/de211605-am2/gym-hotels-dalian-china",
+        "https://www.hotels.com/ho395681"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/490806062.jpg?k=fd2991650600cf2104d8ae55cee303c4bc35054eeff5cf4cf43c1383f3efbd81&o=",
+        "gym": true
+      }
+    },
+    "standard": {
+      "hotel": "Hotel Nikko Dalian",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/cn/nikko-dalian.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Treadmills"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed among Dalian hotels with a gym, with treadmills shown in the listing photo. No size, hours or further equipment found.",
+      "summary_es": "Aparece entre los hoteles de Dalian con gimnasio, con cintas de correr en la foto del anuncio. No se encontraron tamaño, horario ni más equipamiento.",
+      "sources": [
+        "https://au.hotels.com/de211605-am2/gym-hotels-dalian-china"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/181798128.jpg?k=51454ddcfe007e5753d5ff49ff2ffbf7319af75089361ca974606e33f3dcaf62&o=",
+        "gym": false
+      }
+    },
+    "budget": null
+  }
+}

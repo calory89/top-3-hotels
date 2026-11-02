@@ -1,0 +1,95 @@
+{
+  "slug": "cuenca-ecuador",
+  "city": "Cuenca",
+  "country": "Ecuador",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "The only Cuenca hotel found with a gym plus heated pool, sauna and steam room.",
+  "bestReason_es": "El único hotel de Cuenca con gimnasio más piscina climatizada, sauna y baño de vapor entre los encontrados.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Oro Verde Cuenca",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/ec/oro-verde-cuenca.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio equipment",
+          "Weights"
+        ],
+        "extras": [
+          "Heated outdoor pool",
+          "Sauna",
+          "Steam room"
+        ],
+        "access": null
+      },
+      "summary_en": "Travelmyth lists cardio and lifting equipment, with a heated outdoor pool, sauna and steam room. Size and hours are not published.",
+      "summary_es": "Travelmyth indica equipos de cardio y pesas, con piscina exterior climatizada, sauna y baño de vapor. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cuenca-Azuay/Hotels/gym",
+        "https://www.booking.com/fivestars/city/ec/cuenca.html"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/911966762.jpg?k=6c9171b3fb4faf78d522a0faa600059e3fb0b53af9f4decedcfc4434f9f8e939&o=",
+        "gym": false
+      }
+    },
+    "standard": {
+      "hotel": "TRYP by Wyndham Cuenca Zahir",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/ec/zahir-360.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a fitness room. No size, equipment or hours are published.",
+      "summary_es": "Figura con sala de fitness. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://ca.trip.com/hotels/gym/city/ec/cuenca.html",
+        "https://www.booking.com/fourstars/city/ec/cuenca.html"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/694068857.jpg?k=07c29e3d69016d7b26bf1814b8b5bbaf363742b06541d6a7570119db286d7d2f&o=",
+        "gym": true
+      }
+    },
+    "budget": {
+      "hotel": "Hotel Santiago de Compostella Suites",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/ec/santiago-de-compostella-suite.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with fitness facilities. No size, equipment or hours are published.",
+      "summary_es": "Figura con instalaciones de fitness. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cuenca-Azuay/Hotels/gym",
+        "https://www.booking.com/threestars/city/ec/cuenca.html"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/808251956.jpg?k=a8a9cdf2385114bc14797ed018221e5f18432992091f0b865431c09a30de7b67&o=",
+        "gym": true
+      }
+    }
+  }
+}

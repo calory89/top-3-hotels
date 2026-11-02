@@ -1,0 +1,71 @@
+{
+  "slug": "arles-france",
+  "city": "Arles",
+  "country": "France",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Technogym room of about 24 m2 with free weights, plus a 250 m2 spa.",
+  "bestReason_es": "Sala Technogym de unos 24 m2 con peso libre, más un spa de 250 m2.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Jules César Hotel & Spa Arles - MGallery Collection",
+      "stars": 5,
+      "area": "Boulevard des Lices",
+      "bookingUrl": "https://www.booking.com/hotel/fr/jules-cesar.html",
+      "website": "https://all.accor.com/hotel/9736/index.en.shtml",
+      "gym": {
+        "sizeM2": 24,
+        "hours": null,
+        "equipment": [
+          "Technogym treadmill, exercise bike, elliptical trainer",
+          "Weight bench and free weights"
+        ],
+        "extras": [
+          "250 m2 CINQ MONDES spa with sauna, hammam, jacuzzi",
+          "Seasonal heated outdoor pool"
+        ],
+        "access": "Spa access EUR 20 for 2 hours for hotel guests"
+      },
+      "summary_en": "Fitness room of about 24 m2 with Technogym cardio, a bench and free weights. Hours are not published.",
+      "summary_es": "Sala de fitness de unos 24 m2 con cardio Technogym, banco y peso libre. No se publica el horario.",
+      "sources": [
+        "https://all.accor.com/hotel/9736/index.en.shtml"
+      ],
+      "confidence": "medium",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/933336929.jpg?k=abcd50c93f051c044fab169a5341d2996fdbcc8433b7e3d566ffdb1c3ce17e9d&o=",
+        "gym": true
+      }
+    },
+    "standard": {
+      "hotel": "Hôtel Arles Plaza",
+      "stars": 4,
+      "area": "Avenue Sadi Carnot",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Fitness room (sources disagree)"
+        ],
+        "extras": [
+          "Heated pool",
+          "Hammam and jacuzzi"
+        ],
+        "access": null
+      },
+      "summary_en": "One listing mentions a fitness room for guests, another says guests get free use of a nearby fitness centre. Treat as unconfirmed.",
+      "summary_es": "Un listado menciona una sala de fitness para huéspedes y otro indica uso gratuito de un gimnasio cercano. Sin confirmar.",
+      "sources": [
+        "https://www.myprovence.fr/les-guides/hebergements/hotels/arles/arles-plaza",
+        "https://uk.hotels.com/de1748506-am2/gym-hotels-arles-and-vicinity-france"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

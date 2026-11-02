@@ -1,0 +1,74 @@
+{
+  "slug": "beijing-china",
+  "city": "Beijing",
+  "country": "China",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "A 3,500 m2 fitness club with a 25 m indoor pool, five class studios and an MMA ring.",
+  "bestReason_es": "Un club de fitness de 3.500 m2 con piscina interior de 25 m, cinco salas de clases y un ring de MMA.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "JEN Beijing by Shangri-La",
+      "stars": 5,
+      "area": "Guomao, CBD",
+      "bookingUrl": "https://www.booking.com/hotel/cn/xin-guo-mao-fan-dian.html",
+      "website": null,
+      "gym": {
+        "sizeM2": 3500,
+        "hours": null,
+        "equipment": [
+          "Personal training areas"
+        ],
+        "extras": [
+          "25 m indoor pool with skylight",
+          "MMA boxing ring",
+          "Five group-class studios",
+          "Steam room, sauna and whirlpool"
+        ],
+        "access": null
+      },
+      "summary_en": "The Trainyard fitness centre covers about 3,500 m2 over two levels. It has a 25 m indoor pool, an MMA ring, five class studios and personal training areas.",
+      "summary_es": "El centro Trainyard ocupa unos 3.500 m2 en dos plantas. Tiene piscina interior de 25 m, un ring de MMA, cinco salas de clases y zonas de entrenamiento personal.",
+      "sources": [
+        "https://www.bluebiz.com/en/bluebook/bluebook/a-new-hotel-for-fitness-fans-in-beijing/",
+        "https://fivestaralliance.com/4star-hotels/beijing/hotel-jen-beijing",
+        "https://www.ca.kayak.com/Beijing-Hotels-Hotel-Jen-Beijing-by-Shangri-La.2659702.ksp"
+      ],
+      "confidence": "medium",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/295690156.jpg?k=9bab9fe68825d5949cc4cf9bd207e2def8462dafb2566a4d9d933fc4c3607cca&o=",
+        "gym": true
+      }
+    },
+    "standard": {
+      "hotel": "Park Plaza Beijing Wangfujing",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/cn/park-plaza-beijing-wangfujing.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Exercise and cardio machines",
+          "Free weights"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "A fitness centre open 24 hours with cardio machines and free weights. Size is not published.",
+      "summary_es": "Un gimnasio abierto 24 horas con máquinas de cardio y peso libre. No se publica el tamaño.",
+      "sources": [
+        "https://www.distantjourneys.co.uk/hotels/park-plaza-hotel-beijing/"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/806503094.jpg?k=67237d3a99151abf33c0d82453e415f235990b62981f188d2477db7999aa8ac1&o=",
+        "gym": true
+      }
+    },
+    "budget": null
+  }
+}

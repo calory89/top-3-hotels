@@ -12,3 +12,4 @@ python3 work/build-blog.py | tail -1
 python3 work/build-home-v2.py
 python3 work/build-social.py
 python3 work/build-ux.py
+python3 work/build-home-v4.py

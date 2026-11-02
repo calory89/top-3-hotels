@@ -1,0 +1,21 @@
+/* home-v4 (2-nov-2026): cleaner city view. No dates on screen, no floating bars, cards only as tall as their content */
+.t3-citybar .d{display:none!important}
+#results .price-context,#results .price-note,#results .quote-change,#results .v3-alt{display:none!important}
+#cards{align-items:flex-start!important}
+#cards article{height:auto!important}
+.v3-lang{display:none!important}
+@media (max-width:760px){
+  body.t3-city .t3-citybar{position:static!important;top:auto!important;box-shadow:none!important;margin:8px 0 10px!important;padding:10px 12px!important}
+  .t3-citybar .t small{font-size:12px}
+  #v2-sticky{display:none!important}
+  #results .result-heading{margin:4px 0 8px}
+  #v2-filter-note:empty{display:none}
+}
+#listing-note{display:none!important}
+.t3-pricenote{font-size:12px;color:#6b7280;margin:6px 0 14px;line-height:1.45}
+@media (max-width:760px){
+  .cbar{padding:10px 12px!important;gap:8px!important;display:flex!important;flex-wrap:wrap;align-items:center;left:8px!important;right:8px!important;bottom:8px!important}
+  .cbar p{font-size:12px!important;line-height:1.35!important;margin:0!important;flex:1 1 100%}
+  .cbar button{padding:7px 14px!important;font-size:13px!important;min-height:0!important}
+}
+@media (max-width:760px){#cards{transition:height .25s ease;overflow-y:hidden}}

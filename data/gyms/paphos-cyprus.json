@@ -1,0 +1,78 @@
+{
+  "slug": "paphos-cyprus",
+  "city": "Paphos",
+  "country": "Cyprus",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "The only Paphos hotel found with a documented health club: cardio, weights, classes, indoor pool, sauna and steam bath.",
+  "bestReason_es": "El único hotel de Paphos con un health club documentado: cardio, pesas, clases, piscina cubierta, sauna y baño de vapor.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Elysium",
+      "stars": 5,
+      "area": "Queen Verenikis Street",
+      "bookingUrl": "https://www.booking.com/hotel/cy/elysium-paphos.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Opium Health Spa",
+          "Sauna",
+          "Multi-level outdoor pool",
+          "2 tennis courts"
+        ],
+        "access": null
+      },
+      "summary_en": "Listed as a 5-star beachfront hotel with a gym described as well-equipped. No size, hours or equipment details are published.",
+      "summary_es": "Hotel de 5 estrellas frente al mar con un gimnasio descrito como bien equipado. No se publican tamaño, horario ni equipos.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/cy/paphos/elysium/43917",
+        "https://www.travelmyth.co.uk/Cyprus/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/867001452.jpg?k=5b410d91788aea27a01fc41c3f04877acaf652476ad457874f95584b5325bd4b&o=",
+        "gym": false
+      }
+    },
+    "standard": {
+      "hotel": "Alexander The Great Beach Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/cy/alexander-the-great-beach.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio machines",
+          "Weights"
+        ],
+        "extras": [
+          "Fitness classes",
+          "Indoor pool",
+          "Sauna",
+          "Steam bath",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "A health club with cardio machines and weights, fitness classes, an indoor pool, sauna and steam bath. Size and hours are not published.",
+      "summary_es": "Un health club con máquinas de cardio y pesas, clases de fitness, piscina cubierta, sauna y baño de vapor. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cyprus/Hotels/gym",
+        "https://www.frommers.com/destinations/paphos/hotels/alexander-the-great-beach-hotel"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/338583149.jpg?k=d7a3e0c72b5f52756deb8cedebaa5370fdce24bab21ba6d16c159b6174660c54&o=",
+        "gym": true
+      }
+    },
+    "budget": null
+  }
+}

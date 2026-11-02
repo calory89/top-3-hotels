@@ -1,0 +1,71 @@
+{
+  "slug": "larnaca-cyprus",
+  "city": "Larnaca",
+  "country": "Cyprus",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Fully equipped fitness centre plus spa at a 5-star beach resort.",
+  "bestReason_es": "Centro de fitness totalmente equipado y spa en un resort de playa de 5 estrellas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Golden Bay Beach Hotel",
+      "stars": 5,
+      "area": "Larnaca-Dhekelia Road",
+      "bookingUrl": "https://www.booking.com/hotel/cy/golden-bay-beach.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Fully equipped fitness centre (details not listed)"
+        ],
+        "extras": [
+          "Spa with massage and beauty treatments",
+          "Heated indoor pool and outdoor pool",
+          "Sauna and steam bath"
+        ],
+        "access": null
+      },
+      "summary_en": "An internal fully equipped fitness centre with a spa, sauna and steam bath. Size, equipment list and hours are not published.",
+      "summary_es": "Un centro de fitness interno totalmente equipado con spa, sauna y baño de vapor. No se publican tamaño, lista de equipos ni horario.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/cy/larnaka/golden-bay-beach-hotel/17229",
+        "https://www.onthebeach.ie/hotels/cyprus/larnaca/golden-bay-beach-hotel"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/266007214.jpg?k=dbbc154442b1fc429eff9469a7503acfbf52a35d130a80cc1e7631794ef0a54c&o=",
+        "gym": true
+      }
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Rise Urban Art Hotel",
+      "stars": null,
+      "area": "Kimonos Avenue",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": 60,
+        "hours": "24h",
+        "equipment": [
+          "2 cardio machines",
+          "1 multi-station"
+        ],
+        "extras": [],
+        "access": "Free for guests"
+      },
+      "summary_en": "A gym of about 60 m2 with 2 cardio machines and a multi-station, free for guests. The hotel lists a 24-hour fitness center.",
+      "summary_es": "Un gimnasio de unos 60 m2 con 2 máquinas de cardio y una multiestación, gratis para huéspedes. El hotel indica un centro de fitness abierto 24 horas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Larnaca-Cyprus/Hotels/gym",
+        "https://www.lastminute.com/hotels/cyprus/larnaca/rise-street-art-hotel_hid-180238",
+        "https://www.priceline.com/hotel-deals/en-us/P5000013091/H17318205/rise-hotel.ssp"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

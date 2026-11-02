@@ -1,0 +1,43 @@
+{
+  "slug": "sibenik-croatia",
+  "city": "Šibenik",
+  "country": "Croatia",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Gym within a spa area with indoor pool complex and sauna.",
+  "bestReason_es": "Gimnasio dentro de una zona de spa con complejo de piscinas interiores y sauna.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": null,
+    "standard": {
+      "hotel": "Amadria Park Hotel Ivan",
+      "stars": 4,
+      "area": "Solaris resort",
+      "bookingUrl": "https://www.booking.com/hotel/hr/ivan.html",
+      "website": "https://www.amadriapark.com/en/hotels/hotel-ivan",
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Mediterranean Garden Spa and Wellness",
+          "Indoor pool complex",
+          "Sauna"
+        ],
+        "access": "Listed as a paid amenity"
+      },
+      "summary_en": "A gym inside the Mediterranean Garden Spa and Wellness area, which has an indoor pool complex and sauna. The hotel lists the fitness centre as a paid amenity; size and hours are not published.",
+      "summary_es": "Un gimnasio dentro del Mediterranean Garden Spa and Wellness, con complejo de piscinas interiores y sauna. El hotel indica el centro de fitness como servicio de pago; no se publican tamaño ni horario.",
+      "sources": [
+        "https://www.amadriapark.com/en/hotels/hotel-ivan"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/849266008.jpg?k=e779fe19d3b16d80eae333e1caff835874808f6f430b315636dd4c2f277b72e2&o=",
+        "gym": false
+      }
+    },
+    "budget": null
+  }
+}

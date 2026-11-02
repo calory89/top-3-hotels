@@ -1,0 +1,46 @@
+{
+  "slug": "vodice-croatia",
+  "city": "Vodice",
+  "country": "Croatia",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Gym included in the rate, with four pools, tennis courts and a spa on site.",
+  "bestReason_es": "Gimnasio incluido en la tarifa, con cuatro piscinas, pistas de tenis y spa en el hotel.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": null,
+    "standard": {
+      "hotel": "Hotel Olympia",
+      "stars": 4,
+      "area": "Ljudevita Gaja",
+      "bookingUrl": "https://www.booking.com/hotel/hr/olympia.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Sauna",
+          "Four pools (three outdoor, one indoor)",
+          "Tennis courts",
+          "Spa and wellness centre"
+        ],
+        "access": "Included in the price"
+      },
+      "summary_en": "A wellness and fitness centre with sauna, rated a good gym by HotelGyms. Size, equipment and hours are not published.",
+      "summary_es": "Un centro de wellness y fitness con sauna, valorado como buen gimnasio por HotelGyms. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/hr/vodice/hotel-olympia/19972",
+        "https://www.hrvaska.net/en/hotels/vodice/hotel-olympia.htm",
+        "https://traveleon.ai/hotels/hotel-olympia-9726375"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/599206699.jpg?k=330f8650c5defcaaae26c341d101b91e3acba406283ad7a47f8fabd0e169ce52&o=",
+        "gym": false
+      }
+    },
+    "budget": null
+  }
+}

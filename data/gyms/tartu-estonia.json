@@ -1,0 +1,70 @@
+{
+  "slug": "tartu-estonia",
+  "city": "Tartu",
+  "country": "Estonia",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "The only Tartu hotel found with a described fitness club plus saunas.",
+  "bestReason_es": "El único hotel de Tartu encontrado con un club de fitness descrito y saunas.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Lydia Hotel",
+      "stars": 4,
+      "area": "Old Town",
+      "bookingUrl": "https://www.booking.com/hotel/ee/lydia.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Fitness club with a variety of exercise options"
+        ],
+        "extras": [
+          "Spa lounge with saunas"
+        ],
+        "access": null
+      },
+      "summary_en": "Described as a 4-star superior hotel in the Old Town with a well-equipped fitness club and a spa lounge with saunas. Size and hours are not published in the source.",
+      "summary_es": "Descrito como hotel superior de 4 estrellas en el casco antiguo, con un club de fitness bien equipado y un spa con saunas. La fuente no indica tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.ie/Tartu-Estonia/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/756240519.jpg?k=1594de330619d109da1828a67e212a9ec38ad749368181f9553ab9a9f5fa1feb&o=",
+        "gym": false
+      }
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Hestia Hotel Hugo",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/ee/hugo-stay.html",
+      "website": "https://www.hestiahotels.com/hugo/en/",
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Treadmills",
+          "Exercise bikes"
+        ],
+        "extras": [],
+        "access": "Free, included in the stay"
+      },
+      "summary_en": "Apartment hotel with a free gym. Reviewers mention treadmills and exercise bikes but also few machines and no windows.",
+      "summary_es": "Apart-hotel con gimnasio gratuito. Los huéspedes mencionan cintas y bicicletas, pero también pocas máquinas y ninguna ventana.",
+      "sources": [
+        "https://www.travelmyth.ie/Tartu-Estonia/Hotels/gym",
+        "https://www.priceline.com/hotel-deals/en-us/P5000440761/H340105004/hestia-hotel-hugo.ssp"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/917240435.jpg?k=696d7e047771f3dbb250fb973e1e6ce42ffd8620027000c265f34d8b7404f884&o=",
+        "gym": true
+      }
+    }
+  }
+}

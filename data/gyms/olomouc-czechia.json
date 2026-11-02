@@ -1,0 +1,75 @@
+{
+  "slug": "olomouc-czechia",
+  "city": "Olomouc",
+  "country": "Czechia",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "A large gym at the neighbouring sports centre, free for guests, with cardio, weights, hot yoga and personal training.",
+  "bestReason_es": "Un gimnasio grande en el centro deportivo contiguo, gratis para los huéspedes, con cardio, pesas, hot yoga y entrenamiento personal.",
+  "luxuryNote": "No 5-star hotel with a confirmed gym found in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Nutrend World",
+      "stars": null,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/cz/nutrend-world.html",
+      "website": "https://nutrendworld.cz/en/fitness",
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Fitness centre"
+        ],
+        "extras": [
+          "Health club",
+          "Yoga and fitness classes on site"
+        ],
+        "access": "Unlimited fitness entry for hotel guests"
+      },
+      "summary_en": "Hotel guests get unlimited fitness entry, and the property lists a health club with yoga and fitness classes. Size, hours and equipment are not published. Expedia shows 4.5 stars.",
+      "summary_es": "Los huéspedes tienen entrada ilimitada al fitness y el alojamiento cuenta con un health club con clases de yoga y fitness. No se publican tamaño, horario ni equipos. Expedia muestra 4,5 estrellas.",
+      "sources": [
+        "https://www.expedia.co.uk/Olomouc-Hotels-Hotel-With-Gym.0-0-d9208-thotelwithgym.Travel-Guide-Filter-Hotels",
+        "https://www.nutrendworld.cz/en/"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/560467979.jpg?k=91b2607bc6939dd1c5e80ee3c5005d7e15d4a6e2e705a955639b625d02c40b3f&o=",
+        "gym": true
+      }
+    },
+    "standard": {
+      "hotel": "NH Collection Olomouc Congress",
+      "stars": null,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/cz/olomouc-congress.html",
+      "website": "https://www.nh-hotels.com/en/hotel/nh-collection-olomouc-congress/services",
+      "gym": {
+        "sizeM2": null,
+        "hours": "Mon-Fri 6:00-22:00, Sat-Sun 7:00-22:00",
+        "equipment": [
+          "Treadmills, cross trainers and exercise bikes",
+          "Weights"
+        ],
+        "extras": [
+          "Milon circle, hot pilates and hot yoga classes",
+          "Personal training available"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "A large gym at the neighbouring sports centre with cardio machines and weights, free for guests. Hot pilates and hot yoga classes and personal training are offered. Expedia shows 4.5 stars.",
+      "summary_es": "Un gimnasio grande en el centro deportivo vecino con máquinas de cardio y pesas, gratis para los huéspedes. Ofrece clases de hot pilates y hot yoga y entrenamiento personal. Expedia muestra 4,5 estrellas.",
+      "sources": [
+        "https://www.nh-hotels.com/en/hotel/nh-collection-olomouc-congress/services",
+        "https://www.expedia.co.uk/Olomouc-Hotels-Hotel-With-Gym.0-0-d9208-thotelwithgym.Travel-Guide-Filter-Hotels"
+      ],
+      "confidence": "medium",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/652459490.jpg?k=7e2a275c6695399d3549df1e9f2617eedd829620e3e3be4c83e40a1e906fb548&o=",
+        "gym": true
+      }
+    },
+    "budget": null
+  }
+}

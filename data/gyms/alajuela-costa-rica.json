@@ -1,0 +1,68 @@
+{
+  "slug": "alajuela-costa-rica",
+  "city": "Alajuela",
+  "country": "Costa Rica",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "24-hour gym with Technogym machines, cardio and weights.",
+  "bestReason_es": "Gimnasio 24 horas con máquinas Technogym, cardio y pesas.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Residence Inn by Marriott San Jose Alajuela el Coyol",
+      "stars": 4,
+      "area": "El Coyol",
+      "bookingUrl": null,
+      "website": "https://www.marriott.com/en-us/hotels/sjoac-ac-hotel-heredia-belen/overview/",
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Technogym machine",
+          "Cardio machines",
+          "Weights"
+        ],
+        "extras": [],
+        "access": "Complimentary"
+      },
+      "summary_en": "Fitness centre with Technogym equipment, cardio machines and weights, listed as a 24-hour gym and free for guests. Size is not published.",
+      "summary_es": "Centro de fitness con equipamiento Technogym, máquinas de cardio y pesas, indicado como gimnasio 24 horas y gratuito para huéspedes. No se publica el tamaño.",
+      "sources": [
+        "https://www.marriott.com/en-us/hotels/sjoac-ac-hotel-heredia-belen/overview/",
+        "https://www.travelocity.com/4Star-Alajuela-Hotels.s40-0-d11901.Travel-Guide-Filter-Hotels"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Courtyard by Marriott San Jose Airport Alajuela",
+      "stars": 3,
+      "area": "Airport area",
+      "bookingUrl": "https://www.booking.com/hotel/cr/courtyard-by-marriott-san-jose-airport-alajuela.html",
+      "website": "https://www.marriott.com/hotels/travel/sjoap/",
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Treadmills",
+          "Ellipticals"
+        ],
+        "extras": [],
+        "access": "Complimentary"
+      },
+      "summary_en": "A 24-hour fitness centre with treadmills and ellipticals, free for guests. Guests describe it as clean and functional. Size is not published.",
+      "summary_es": "Centro de fitness 24 horas con cintas y elípticas, gratuito para huéspedes. Los huéspedes lo describen como limpio y funcional. No se publica el tamaño.",
+      "sources": [
+        "https://www.marriott.com/hotels/travel/sjoap/",
+        "https://www.travelmyth.co.uk/Alajuela-Costa-Rica/Hotels/gym-accessible"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/515672594.jpg?k=66c6240ef03dc234481fb485b2d0b3f299e887913ff2ce438b22ea7955fba9c0&o=",
+        "gym": true
+      }
+    }
+  }
+}

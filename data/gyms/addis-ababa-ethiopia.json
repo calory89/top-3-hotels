@@ -1,0 +1,102 @@
+{
+  "slug": "addis-ababa-ethiopia",
+  "city": "Addis Ababa",
+  "country": "Ethiopia",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "A 235 m2 gym with a 24-hour health club, the largest measured gym found in the city.",
+  "bestReason_es": "Un gimnasio de 235 m2 con club de salud 24 horas, el mayor gimnasio medido que se encontró en la ciudad.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hyatt Regency Addis Ababa",
+      "stars": 5,
+      "area": "Kirkos",
+      "bookingUrl": "https://www.booking.com/hotel/et/hyatt-regency-addis-ababa.html",
+      "website": null,
+      "gym": {
+        "sizeM2": 235,
+        "hours": "24h",
+        "equipment": [
+          "Cardio and weight-training equipment"
+        ],
+        "extras": [
+          "Spa"
+        ],
+        "access": "Complimentary for guests"
+      },
+      "summary_en": "A 235 m2 gym with cardio and weight equipment, free for guests. A 24-hour health club is listed.",
+      "summary_es": "Gimnasio de 235 m2 con equipo de cardio y pesas, gratis para huéspedes. Se indica un club de salud abierto 24 horas.",
+      "sources": [
+        "https://www.expedia.co.uk/Addis-Ababa-Hotels-Hotel-With-Gym.0-0-d289-thotelwithgym.Travel-Guide-Filter-Hotels",
+        "https://www.travelmyth.co.uk/Addis-Ababa/Hotels/gym"
+      ],
+      "confidence": "medium",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/931843212.jpg?k=5150db18a2808aeea0277f83fde42823f9f3c370567d1dd04729cfeed2ab9ee1&o=",
+        "gym": false
+      }
+    },
+    "standard": {
+      "hotel": "Best Western Plus Addis Ababa",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/et/bestwestern-plus-bole.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Fitness centre"
+        ],
+        "extras": [
+          "Health club",
+          "Steam room"
+        ],
+        "access": null
+      },
+      "summary_en": "A 24-hour fitness centre with a health club and steam room is listed. Size and equipment are not published.",
+      "summary_es": "Se indica un centro de fitness abierto 24 horas, con club de salud y baño de vapor. No se publican tamaño ni equipamiento.",
+      "sources": [
+        "https://www.expedia.co.uk/Addis-Ababa-Hotels-Hotel-With-Gym.0-0-d289-thotelwithgym.Travel-Guide-Filter-Hotels"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/698398937.jpg?k=ff5343099cfb4c563b87cb8320d66801958100679f35796a4c7dfbfc322700bf&o=",
+        "gym": false
+      }
+    },
+    "budget": {
+      "hotel": "Hotel Lobelia",
+      "stars": null,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/et/lobelia.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Weights",
+          "Machines",
+          "Treadmill"
+        ],
+        "extras": [
+          "Steam room"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym and steam room. Reviews mention weights, machines and a working treadmill, with some equipment issues.",
+      "summary_es": "Gimnasio y baño de vapor. Las reseñas mencionan pesas, máquinas y una cinta que funciona, con algunos problemas de equipamiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Addis-Ababa/Hotels/gym",
+        "https://www.expedia.co.uk/Addis-Ababa-Hotels-Hotel-With-Gym.0-0-d289-thotelwithgym.Travel-Guide-Filter-Hotels"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/616368467.jpg?k=488876e4f92435839e4b2baabd97d36923c28638b646023c227389c3b04ad849&o=",
+        "gym": false
+      }
+    }
+  }
+}

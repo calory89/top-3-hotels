@@ -1,0 +1,76 @@
+{
+  "slug": "pula-croatia",
+  "city": "Pula",
+  "country": "Croatia",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Gym inside a 550 m2 wellness area with a sea-water indoor pool, Turkish bath and saunas.",
+  "bestReason_es": "Gimnasio dentro de un área wellness de 550 m2 con piscina interior de agua de mar, baño turco y saunas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Grand Hotel Brioni Pula, A Radisson Collection Hotel",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/hr/brioni.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Two-level spa and wellness centre (Gemma Di Brioni)",
+          "Swimming pool"
+        ],
+        "access": null
+      },
+      "summary_en": "A fitness centre is listed among the facilities, plus a two-level spa and a pool. Gym size, equipment and hours are not published.",
+      "summary_es": "Figura un centro de fitness entre las instalaciones, además de un spa de dos niveles y una piscina. No se publican tamaño, equipamiento ni horario del gimnasio.",
+      "sources": [
+        "https://ie.secretescapes.com/grand-hotel-brioni-pula-a-radisson-collection-hotel-pula-istria-croatia/sale-hotel",
+        "https://ca.trip.com/hotels/gym/city/hr/pula.html"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/574953706.jpg?k=98e37a2352419b95cf6b0aa34e0c5f92e250f3c643aefb5a79727cbf9d95c504&o=",
+        "gym": false
+      }
+    },
+    "standard": {
+      "hotel": "Park Plaza Histria Pula",
+      "stars": 4,
+      "area": "Verudela",
+      "bookingUrl": "https://www.booking.com/hotel/hr/park-plaza-histria-pula.html",
+      "website": "https://www.arenahotels.com/en/hotel/park-plaza-histria/facilities",
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Fully equipped gym (details not listed)"
+        ],
+        "extras": [
+          "550 m2 wellness and spa area",
+          "Indoor sea-water pool (12.5 x 25 m)",
+          "Outdoor sea-water pool",
+          "Finnish sauna, Turkish bath, ice bath",
+          "Fitness classes (yoga, Pilates, HIIT, Aqua Gym)"
+        ],
+        "access": null
+      },
+      "summary_en": "A fully equipped gym sits within a 550 m2 wellness area with an indoor sea-water pool, saunas and a Turkish bath. Gym size and hours are not published.",
+      "summary_es": "Un gimnasio totalmente equipado dentro de un área wellness de 550 m2 con piscina interior de agua de mar, saunas y baño turco. No se publican tamaño ni horario del gimnasio.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/hr/pula/park-plaza-histria-pula/372783",
+        "https://www.arenahotels.com/en/hotel/park-plaza-histria/facilities",
+        "https://tophotels.com/hotel/croatia/park-plaza-histria-hotel-pula"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/647704084.jpg?k=6f000b07c93a2db4e1b0193bc3223a1f66110013553e7a68ff3030e3a8071641&o=",
+        "gym": false
+      }
+    },
+    "budget": null
+  }
+}

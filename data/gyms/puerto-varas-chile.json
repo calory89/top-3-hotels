@@ -1,0 +1,46 @@
+{
+  "slug": "puerto-varas-chile",
+  "city": "Puerto Varas",
+  "country": "Chile",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "A gym with an indoor pool, sauna and spa; size and equipment are not published.",
+  "bestReason_es": "Un gimnasio con piscina interior, sauna y spa; no se publican tamaño ni equipamiento.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Wyndham Puerto Varas Pettra",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/cl/cumbres-puerto-varas.html",
+      "website": "https://wyndhamhotels.com/wyndham/puerto-varas-chile/wyndham-puerto-varas-pettra/overview",
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Modern gym"
+        ],
+        "extras": [
+          "Indoor pool",
+          "Sauna",
+          "Spa with facial treatments and massage"
+        ],
+        "access": "Guests"
+      },
+      "summary_en": "A modern gym next to an indoor pool, sauna and spa. Size, equipment and hours are not published.",
+      "summary_es": "Un gimnasio moderno junto a una piscina interior, sauna y spa. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.es.momondo.com/hoteles/puerto-varas/Hotel-Cumbres-Puerto-Varas.mhd331929.ksp",
+        "https://www.hotelgyms.com/hotels/cl/puerto-varas/hotel-cumbres-puerto-varas/270411"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/874470486.jpg?k=8306d46882cf45df41fe7760af28188b1a02087617d9f12e99400400f042d508&o=",
+        "gym": true
+      }
+    },
+    "standard": null,
+    "budget": null
+  }
+}

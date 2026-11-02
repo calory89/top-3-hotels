@@ -1,0 +1,69 @@
+{
+  "slug": "guilin-china",
+  "city": "Guilin",
+  "country": "China",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Cardio and strength equipment plus an outdoor pool and water massage pool.",
+  "bestReason_es": "Equipos de cardio y fuerza, además de piscina exterior y piscina de hidromasaje.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Sheraton Guilin Hotel",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/cn/sheraton-guilin.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio equipment",
+          "Strength training equipment"
+        ],
+        "extras": [
+          "Outdoor pool",
+          "Water massage pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre with cardio and strength equipment, next to an outdoor pool and a water massage pool. Size and hours are not published.",
+      "summary_es": "Centro de fitness con equipos de cardio y fuerza, junto a una piscina exterior y otra de hidromasaje. No se publican tamaño ni horario.",
+      "sources": [
+        "https://lotustours.net/french/hotel/GX-GL-SGH.html",
+        "https://uk.hotels.com/de229835-am2/gym-hotels-guilin-china"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/891636079.jpg?k=57495a9fd92500bc90389632cccf6f919a9d412085d728df603663f544f4e6b6&o=",
+        "gym": true
+      }
+    },
+    "standard": {
+      "hotel": "Four Points By Sheraton Guilin, Lingui",
+      "stars": 4,
+      "area": "Lingui",
+      "bookingUrl": "https://www.booking.com/hotel/cn/gui-lin-lin-gui-hua-yang-nian-fu-peng-xi-lai-deng-jiu-dian.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed among Guilin hotels with a gym. No size, hours or equipment details found.",
+      "summary_es": "Aparece entre los hoteles de Guilin con gimnasio. No se encontraron tamaño, horario ni equipamiento.",
+      "sources": [
+        "https://uk.hotels.com/de229835-am2/gym-hotels-guilin-china"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/725564804.jpg?k=b4657b3db55785b1f9a97131551e3437cb2acb63a640b4b92cfd6033f415588e&o=",
+        "gym": true
+      }
+    },
+    "budget": null
+  }
+}

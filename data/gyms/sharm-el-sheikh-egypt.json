@@ -1,0 +1,72 @@
+{
+  "slug": "sharm-el-sheikh-egypt",
+  "city": "Sharm El Sheikh",
+  "country": "Egypt",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "24-hour gym in its own two-storey building with classes and personal trainers.",
+  "bestReason_es": "Gimnasio abierto las 24 horas en un edificio propio de dos plantas, con clases y entrenadores personales.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Four Seasons Resort Sharm El Sheikh",
+      "stars": null,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/eg/four-seasons-sharm-el-sheikh.html",
+      "website": "https://www.fourseasons.com/sharmelsheikh/spa/",
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Cardiovascular machines",
+          "Weight-training machines"
+        ],
+        "extras": [
+          "Fitness classes",
+          "Yoga studio",
+          "Personal trainers",
+          "Four outdoor tennis courts"
+        ],
+        "access": null
+      },
+      "summary_en": "The fitness centre sits in a two-storey building, open 24 hours, with cardio and weight machines, a class schedule and personal trainers. Size is not published.",
+      "summary_es": "El centro de fitness ocupa un edificio de dos plantas, abierto las 24 horas, con máquinas de cardio y pesas, horario de clases y entrenadores personales. No se publica el tamaño.",
+      "sources": [
+        "https://www.fourseasons.com/sharmelsheikh/spa/",
+        "https://www.expedia.com.sg/h885065.Hotel-Information"
+      ],
+      "confidence": "medium",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/222478078.jpg?k=accf58c766c9f3163f537f5e6f06f13d413f14ced457d9bed8f4aa76267defea&o=",
+        "gym": true
+      }
+    },
+    "standard": {
+      "hotel": "DoubleTree by Hilton Sharm El Sheikh Sharm Bay",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/eg/hilton-sharks-bay-resort.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Travelmyth review summaries describe the gym as well-staffed. Size, equipment and hours are not published.",
+      "summary_es": "Los resúmenes de reseñas de Travelmyth describen el gimnasio como bien atendido. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Sharm-El-Sheikh/Hotels/gym-four_star",
+        "https://www.booking.com/fourstars/city/eg/sharm-el-sheikh.html"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/654427202.jpg?k=258460edd00345a97eb3b9c9fe3d4e850eb9b8c0df7d2c9ee91d5e3ee865e0f0&o=",
+        "gym": false
+      }
+    },
+    "budget": null
+  }
+}

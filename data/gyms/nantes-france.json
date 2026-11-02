@@ -1,0 +1,71 @@
+{
+  "slug": "nantes-france",
+  "city": "Nantes",
+  "country": "France",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "A gym with modern machines and a sauna in a free wellness area, though guests call it small.",
+  "bestReason_es": "Un gimnasio con máquinas modernas y sauna en una zona wellness gratuita, aunque los huéspedes lo consideran pequeño.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "OKKO Hotels Nantes Centre Ville",
+      "stars": 4,
+      "area": "Centre",
+      "bookingUrl": "https://www.booking.com/hotel/fr/okko-hotels-nantes-chac-teau.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Sport machines"
+        ],
+        "extras": [
+          "Sauna",
+          "Free wellness area in the Club"
+        ],
+        "access": "Free wellness area"
+      },
+      "summary_en": "Sport machines and a sauna sit in a free wellness area. Reviewers say the equipment is modern and well maintained but the gym is small.",
+      "summary_es": "Máquinas deportivas y sauna en una zona wellness gratuita. Los usuarios indican que el equipo es moderno y está bien cuidado, pero el gimnasio es pequeño.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/fr/nantes/okko-hotels-nantes-chateau/832317",
+        "https://www.travelmyth.co.uk/Loire-Atlantique/Hotels/gym-four_star",
+        "https://uk.hotels.com/de1747837-am2/gym-hotels-nantes-and-vicinity-france"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/26253726.jpg?k=218bd342270b30b7345355fac5a369c01faa59576eaf6c0170b92f47900d650c&o=",
+        "gym": true
+      }
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Citadines Confluent Nantes",
+      "stars": null,
+      "area": "Confluent",
+      "bookingUrl": "https://www.booking.com/hotel/fr/citadines-confluent-nantes.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Pool"
+        ],
+        "access": null
+      },
+      "summary_en": "An aparthotel with a gym and pool, which reviewers describe as clean and well maintained. No size or equipment list is published. Star rating not found in the sources.",
+      "summary_es": "Un aparthotel con gimnasio y piscina, que los usuarios describen como limpios y bien cuidados. No se publica tamaño ni equipamiento. No se encontró la categoría en las fuentes.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Loire-Atlantique/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/222297703.jpg?k=ed11f20e89807ee0dd22ea365c1af7d3482514f8b5f238233629fbd947d31cce&o=",
+        "gym": false
+      }
+    }
+  }
+}

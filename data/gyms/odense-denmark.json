@@ -1,0 +1,87 @@
+{
+  "slug": "odense-denmark",
+  "city": "Odense",
+  "country": "Denmark",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Open 24 hours and free for guests, the only Odense gym with confirmed round-the-clock free access.",
+  "bestReason_es": "Abierto las 24 horas y gratis para huéspedes, el único gimnasio de Odense con acceso gratuito confirmado a cualquier hora.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Scandic Odense",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/dk/scandic-odense.html",
+      "website": "https://www.scandichotels.com/hotels/denmark/odense/scandic-odense",
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [],
+        "access": "Free of charge for guests"
+      },
+      "summary_en": "The hotel describes a modern gym open every day around the clock, free for guests. Size and equipment are not published.",
+      "summary_es": "El hotel describe un gimnasio moderno abierto todos los días a cualquier hora y gratis para huéspedes. No se publican tamaño ni equipamiento.",
+      "sources": [
+        "https://www.scandichotels.com/hotels/denmark/odense/scandic-odense",
+        "https://www.expedia.co.uk/Odense-Hotels-Hotel-With-Gym.0-0-d2638-thotelwithgym.Travel-Guide-Filter-Hotels"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/654337653.jpg?k=488c69e46ece7c739718cb8df7c6d836bf84016404f173a0e1bf012322786e4d&o=",
+        "gym": true
+      }
+    },
+    "standard": {
+      "hotel": "First Hotel Grand",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/dk/first-grand.html",
+      "website": "https://www.firsthotels.com/hotels/denmark/odense/first-hotel-grand/",
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Expedia lists 24-hour fitness facilities. Guest reviews call the gym clean and adequately equipped.",
+      "summary_es": "Expedia indica instalaciones de fitness abiertas las 24 horas. Los huéspedes describen el gimnasio como limpio y con equipamiento adecuado.",
+      "sources": [
+        "https://www.expedia.co.uk/Odense-Hotels-Hotel-With-Gym.0-0-d2638-thotelwithgym.Travel-Guide-Filter-Hotels",
+        "https://www.travelmyth.co.uk/Funen/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/56824977.jpg?k=158397b5bb1e6922ce1b3b944fc11cc6208958a981fa499eda5e38bc1d85464a&o=",
+        "gym": true
+      }
+    },
+    "budget": {
+      "hotel": "Aiden by Best Western Odense",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/dk/aiden-by-best-western-odense.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a fitness room. No size, equipment or hours are published.",
+      "summary_es": "Figura con sala de fitness. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://ca.trip.com/hotels/gym/city/dk/odense.html"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/832643392.jpg?k=eacd5cf109a9f5f4c9d0bcba4bbfe54f6066d1c9acf84b506584fa6cbaee64b6&o=",
+        "gym": true
+      }
+    }
+  }
+}

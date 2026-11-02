@@ -1,0 +1,93 @@
+{
+  "slug": "annecy-france",
+  "city": "Annecy",
+  "country": "France",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Technogym fitness room plus a 600 m2 spa on the lake shore.",
+  "bestReason_es": "Sala de fitness Technogym más un spa de 600 m2 junto al lago.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "L'Impérial Palace",
+      "stars": 4,
+      "area": "Lake Annecy shore",
+      "bookingUrl": "https://www.booking.com/hotel/fr/imperial-palace.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Technogym equipment"
+        ],
+        "extras": [
+          "Cristal Spa 600 m2 with pool, sauna, steam room",
+          "Health club"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness room with Technogym equipment, plus a 600 m2 Cristal Spa with pool, sauna and hammam. Size and hours of the gym are not published.",
+      "summary_es": "Sala de fitness con equipos Technogym y un spa Cristal de 600 m2 con piscina, sauna y hammam. No se publican tamaño ni horario del gimnasio.",
+      "sources": [
+        "https://www.media.france.fr/en/node/1863",
+        "https://www.luxe-magazine.com/en/article/8232-limperial_palace.html",
+        "https://www.expedia.co.uk/Annecy-Hotels-Hotel-With-Gym.0-0-d2532-thotelwithgym.Travel-Guide-Filter-Hotels"
+      ],
+      "confidence": "medium",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/34380351.jpg?k=471b97ac3a61fc61c74e1a25df9b3e1c4fb2c3b76b7f1e3bfcf2603152d0a5e7&o=",
+        "gym": false
+      }
+    },
+    "standard": {
+      "hotel": "Splendid Hotel Lac d'Annecy - Handwritten Collection",
+      "stars": 4,
+      "area": "Lake Annecy",
+      "bookingUrl": "https://www.booking.com/hotel/fr/splendid-hotel-annecy.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Fitness facilities"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Fitness facilities listed as open 24 hours. Size and equipment are not published.",
+      "summary_es": "Instalaciones de fitness indicadas como abiertas 24 horas. No se publican tamaño ni equipamiento.",
+      "sources": [
+        "https://www.expedia.co.uk/Annecy-Hotels-Hotel-With-Gym.0-0-d2532-thotelwithgym.Travel-Guide-Filter-Hotels"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/934242636.jpg?k=26c5e81ae02177f503c8c66979120bc18b8a6a1cffe1c6777a0201e0d303b61a&o=",
+        "gym": true
+      }
+    },
+    "budget": {
+      "hotel": "ROYAL Annecy Apparthôtel",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Fitness facilities"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Fitness facilities listed as open 24 hours. Size and equipment are not published.",
+      "summary_es": "Instalaciones de fitness indicadas como abiertas 24 horas. No se publican tamaño ni equipamiento.",
+      "sources": [
+        "https://www.expedia.co.uk/Annecy-Hotels-Hotel-With-Gym.0-0-d2532-thotelwithgym.Travel-Guide-Filter-Hotels"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

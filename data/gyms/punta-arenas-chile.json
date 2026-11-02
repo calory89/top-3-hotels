@@ -1,0 +1,43 @@
+{
+  "slug": "punta-arenas-chile",
+  "city": "Punta Arenas",
+  "country": "Chile",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "A 4-star hotel with a gym and a spa with sauna and steam bath; no size or equipment published.",
+  "bestReason_es": "Un hotel de 4 estrellas con gimnasio y spa con sauna y baño de vapor; no se publican tamaño ni equipamiento.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": null,
+    "standard": {
+      "hotel": "Hotel Cabo de Hornos",
+      "stars": 4,
+      "area": "Plaza Muñoz Gamero",
+      "bookingUrl": "https://www.booking.com/hotel/cl/cabo-de-hornos.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Spa with massages",
+          "Sauna",
+          "Steam bath"
+        ],
+        "access": null
+      },
+      "summary_en": "A 4-star hotel in Plaza Muñoz Gamero with a gym and a spa with sauna and steam bath. Size, equipment and hours are not published.",
+      "summary_es": "Un hotel de 4 estrellas en la Plaza Muñoz Gamero con gimnasio y spa con sauna y baño de vapor. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.es.momondo.com/hoteles/punta-arenas/Hotel-Cabo-De-Hornos.mhd49357.ksp"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/687321588.jpg?k=dfddb74aed42b6afc2f40cdef686ee86179828a6322566f6c60b05dcc13e7e86&o=",
+        "gym": false
+      }
+    },
+    "budget": null
+  }
+}

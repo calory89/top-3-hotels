@@ -1,0 +1,69 @@
+{
+  "slug": "santiago-chile",
+  "city": "Santiago",
+  "country": "Chile",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "A 24-hour Technogym gym with free weights up to 22 kg, verified by HotelGyms.com.",
+  "bestReason_es": "Un gimnasio Technogym abierto 24 horas con peso libre de hasta 22 kg, verificado por HotelGyms.com.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Ritz-Carlton, Santiago",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/cl/ritz-carlton-santiago.html",
+      "website": "https://www.ritzcarlton.com/en/hotels/sclrz-the-ritz-carlton-santiago/",
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Technogym equipment",
+          "5-9 cardio machines",
+          "1-4 strength machines",
+          "Dumbbells up to 22 kg"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "A 24-hour Technogym gym with a few treadmills and bikes and free weights up to 22 kg. HotelGyms.com rates it as basic and gives no size.",
+      "summary_es": "Un gimnasio Technogym abierto 24 horas con algunas cintas y bicicletas y peso libre de hasta 22 kg. HotelGyms.com lo califica de básico y no indica el tamaño.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/cl/santiago/the-ritz-carlton-santiago/h864"
+      ],
+      "confidence": "medium",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/797650403.jpg?k=80e58a15bb9e45b5437d9e7ad9e3d630390f0bf00627bcd21b25f2ff9ba4cee6&o=",
+        "gym": true
+      }
+    },
+    "standard": {
+      "hotel": "Pullman Santiago El Bosque",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/cl/pullman-el-bosque.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Swimming pool on the 18th floor"
+        ],
+        "access": null
+      },
+      "summary_en": "A fitness centre and swimming pool on the 18th floor with city views. Size, equipment and hours are not published.",
+      "summary_es": "Un gimnasio y una piscina en la planta 18 con vistas a la ciudad. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/cl/santiago/hotel-pullman-santiago-el-bosque-ex-atton/248858"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/914890423.jpg?k=a871bba49b169f71c856da9303560faf2e73c0498c07cd0e21fc59f5ff71bf6b&o=",
+        "gym": true
+      }
+    },
+    "budget": null
+  }
+}

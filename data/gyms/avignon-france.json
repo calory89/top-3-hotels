@@ -1,0 +1,98 @@
+{
+  "slug": "avignon-france",
+  "city": "Avignon",
+  "country": "France",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Two fitness centres plus a spa with indoor pool, rated well equipped by guests.",
+  "bestReason_es": "Dos gimnasios más un spa con piscina interior, valorados por los huéspedes como bien equipados.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel d'Europe",
+      "stars": 5,
+      "area": "City Centre",
+      "bookingUrl": "https://www.booking.com/hotel/fr/d-europe.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a fitness room and massage room. No size, equipment or hours are published in the sources found.",
+      "summary_es": "Figura con sala de fitness y sala de masajes. En las fuentes consultadas no hay tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Avignon/Hotels/gym",
+        "https://sg.trip.com/hotels/gym/city/fr/avignon.html",
+        "https://uk.hotels.com/de542925-am2/gym-hotels-avignon-france"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/77447329.jpg?k=223dbc16c318eb57d2d4d72d69c8a9bebe899226fbbf1587b43b972abacdf58c&o=",
+        "gym": false
+      }
+    },
+    "standard": {
+      "hotel": "Mercure Avignon TGV Hotel and Spa",
+      "stars": 4,
+      "area": "Quartier Ouest",
+      "bookingUrl": "https://www.booking.com/hotel/fr/expresshiavignon.html",
+      "website": "https://all.accor.com/hotel/B6F6/index.en.shtml",
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Modern and varied cardio and fitness equipment",
+          "Two fitness centres"
+        ],
+        "extras": [
+          "Spa with indoor pool and sauna (guests over 15)",
+          "Outdoor heated pool, April to September"
+        ],
+        "access": "Guests"
+      },
+      "summary_en": "Two fitness centres with modern equipment, plus a spa with indoor pool and sauna. Guests call it well equipped for cardio but on the smaller side.",
+      "summary_es": "Dos gimnasios con equipamiento moderno, además de un spa con piscina interior y sauna. Los huéspedes lo describen como bien equipado para cardio pero algo pequeño.",
+      "sources": [
+        "https://all.accor.com/hotel/B6F6/index.en.shtml",
+        "https://www.travelmyth.co.uk/Avignon/Hotels/gym",
+        "https://uk.hotels.com/de542925-am2/gym-hotels-avignon-france"
+      ],
+      "confidence": "medium",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/766142631.jpg?k=531b611c17f3c3ac8ad1a88b5e18a981a8c0a3af26ab2a5b7d7cdacf1ee207af&o=",
+        "gym": true
+      }
+    },
+    "budget": {
+      "hotel": "ApartHotel Sainte-Marthe",
+      "stars": null,
+      "area": "Quartier Nord",
+      "bookingUrl": "https://www.booking.com/hotel/fr/ra-c-sidence-sainte-marthe.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Small ground-floor gym with basic equipment"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "A small, simple ground-floor gym, described by guests as adequate for basic workouts. Some guests say the equipment needs maintenance.",
+      "summary_es": "Un gimnasio pequeño y sencillo en la planta baja, adecuado para entrenamientos básicos según los huéspedes. Algunos indican que el equipo necesita mantenimiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Avignon/Hotels/gym",
+        "https://sg.trip.com/hotels/gym/city/fr/avignon.html"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/792947433.jpg?k=cf5a8fa4f4c0884007d5bb28b8b4f21bc68b4b59fa3b467031e91b5ba23d66b8&o=",
+        "gym": true
+      }
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "slug": "mulhouse-france",
+  "city": "Mulhouse",
+  "country": "France",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "A 24/7 fitness room with weight machines, free weights and cardio, plus a 24/7 sauna.",
+  "bestReason_es": "Una sala de fitness abierta 24/7 con máquinas de pesas, peso libre y cardio, además de sauna 24/7.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Mercure Mulhouse Centre",
+      "stars": 4,
+      "area": "Place du Général de Gaulle",
+      "bookingUrl": "https://www.booking.com/hotel/fr/mercure-mulhouse-centre.html",
+      "website": "https://all.accor.com/hotel/1264/index.en.shtml",
+      "gym": {
+        "sizeM2": null,
+        "hours": "24/7",
+        "equipment": [
+          "Weight machines",
+          "Weight bench",
+          "Treadmill",
+          "Rowing machine",
+          "Exercise bike",
+          "Cross-trainer"
+        ],
+        "extras": [
+          "Sauna and relaxation room, 24/7"
+        ],
+        "access": "Guests"
+      },
+      "summary_en": "A fitness room open 24/7 with weight machines, a bench, treadmill, rower, bike and cross-trainer. A sauna and relaxation room are available around the clock. Size is not published.",
+      "summary_es": "Una sala de fitness abierta 24/7 con máquinas de pesas, banco, cinta, remo, bici y elíptica. Hay sauna y sala de relax a cualquier hora. No se publica el tamaño.",
+      "sources": [
+        "https://all.accor.com/hotel/1264/index.en.shtml",
+        "https://www.travelmyth.co.uk/Lutterbach/Hotels/gym"
+      ],
+      "confidence": "medium",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/933201722.jpg?k=98eea803965f0400914620edcad4f31adbebc9126881ab452325cced16e67e29&o=",
+        "gym": true
+      }
+    },
+    "standard": {
+      "hotel": "Hotel du Parc - Centre Ville",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/fr/du-parc.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a fitness centre. No size, equipment or hours are published in the sources found.",
+      "summary_es": "Figura con centro de fitness. En las fuentes consultadas no hay tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://ie.hotels.com/de507550-am2/gym-hotels-mulhouse-france"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/22389382.jpg?k=be64a1fca78bbda6c6087e6312433fa5063126ac95459e8833b93fe896964d14&o=",
+        "gym": false
+      }
+    },
+    "budget": {
+      "hotel": "Best Western Mulhouse Salvator Centre",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/fr/interhotelsalvator.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "Open every day",
+        "equipment": [
+          "Top-floor gym"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "A gym on the top floor, open every day. No size or equipment list is published.",
+      "summary_es": "Un gimnasio en la planta superior, abierto todos los días. No se publica tamaño ni lista de equipos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Lutterbach/Hotels/gym",
+        "https://ie.hotels.com/de507550-am2/gym-hotels-mulhouse-france"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/472880080.jpg?k=7a96575e56312e494bcb6baa1bddb9de412f4f0194ee890c9a87eba83f322486&o=",
+        "gym": false
+      }
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "slug": "rovaniemi-finland",
+  "city": "Rovaniemi",
+  "country": "Finland",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Santasport adds a health club with classes and an indoor pool to the hotel gym.",
+  "bestReason_es": "Santasport suma un health club con clases y piscina cubierta al gimnasio del hotel.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Scandic Pohjanhovi",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/fi/scandic-pohjanhovi.html",
+      "website": "https://www.scandichotels.com/hotels/finland/rovaniemi/scandic-pohjanhovi",
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Several machines, cardio and weights (reviews)"
+        ],
+        "extras": [
+          "Indoor pool 07:00-22:00",
+          "Sauna 17:00-22:00"
+        ],
+        "access": null
+      },
+      "summary_en": "A 24-hour gym described by reviewers as big with several machines, plus an indoor pool and sauna. Size is not published.",
+      "summary_es": "Gimnasio 24 horas que los huéspedes describen como grande y con varias máquinas, además de piscina cubierta y sauna. No se publica el tamaño.",
+      "sources": [
+        "https://www.expedia.co.uk/Rovaniemi-Hotels-Scandic-Pohjanhovi.h53384.Hotel-Information",
+        "https://www.scandichotels.com/hotels/finland/rovaniemi/scandic-pohjanhovi"
+      ],
+      "confidence": "medium",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/914808898.jpg?k=cdd11764ea8674bfe6883e3d4a4ce881ac9ad33dd4d78ee396f83caa013cd0b3&o=",
+        "gym": true
+      }
+    },
+    "standard": {
+      "hotel": "Santasport Apartment Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/fi/santasport-apartment.html",
+      "website": "https://www.santasport.fi/en/accommodation/",
+      "gym": {
+        "sizeM2": null,
+        "hours": "Free guest day gym 06:00-16:00 (seasonal)",
+        "equipment": [],
+        "extras": [
+          "Health club with fitness classes including yoga",
+          "Indoor pool",
+          "Spa"
+        ],
+        "access": "Free day gym for guests"
+      },
+      "summary_en": "Listed with an extensive health club, fitness classes including yoga and an indoor pool. Guests get a free day gym between 06:00 and 16:00, seasonal.",
+      "summary_es": "Figura con un amplio health club, clases de fitness incluido yoga y piscina cubierta. Los huéspedes tienen gimnasio diurno gratis de 06:00 a 16:00, según temporada.",
+      "sources": [
+        "https://www.expedia.co.uk/Rovaniemi-Hotels-Hotel-With-Gym.0-0-d3059-thotelwithgym.Travel-Guide-Filter-Hotels",
+        "https://www.santasport.fi/en/accommodation/"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/905468950.jpg?k=f2bb01eec978a7bee5dc6b41190e74ffc9270906e1fcec6371859d9c3c0410ef&o=",
+        "gym": true
+      }
+    },
+    "budget": null
+  }
+}

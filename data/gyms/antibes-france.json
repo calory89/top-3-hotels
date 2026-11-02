@@ -1,0 +1,73 @@
+{
+  "slug": "antibes-france",
+  "city": "Antibes",
+  "country": "France",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Technogym fitness room plus a spa with sauna, jacuzzi and hammam.",
+  "bestReason_es": "Sala de fitness Technogym más un spa con sauna, jacuzzi y hammam.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Royal Antibes",
+      "stars": 4,
+      "area": "Juan-les-Pins",
+      "bookingUrl": "https://www.booking.com/hotel/fr/residence-royal.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Technogym fitness room"
+        ],
+        "extras": [
+          "Royal Spa with sauna, jacuzzi, hammam (on reservation)",
+          "Private beach in season"
+        ],
+        "access": null
+      },
+      "summary_en": "Technogym fitness room and a spa with sauna, jacuzzi and hammam. Size and hours are not published.",
+      "summary_es": "Sala de fitness Technogym y un spa con sauna, jacuzzi y hammam. No se publican tamaño ni horario.",
+      "sources": [
+        "https://cotedazurfrance.com/offers/hotel-royal-antibes-antibes-en-2828156/",
+        "https://www.expedia.com.sg/Antibes-Hotels-Royal-Antibes.h1223368.Hotel-Information"
+      ],
+      "confidence": "medium",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/86293345.jpg?k=abe41b8b3f34659c141a0e272c77d13836317f00f774701f939e447469b4bbcf&o=",
+        "gym": true
+      }
+    },
+    "standard": {
+      "hotel": "The 1932 Hotel & Spa Cap d'Antibes - MGallery",
+      "stars": null,
+      "area": "Juan-les-Pins",
+      "bookingUrl": "https://www.booking.com/hotel/fr/legrandpavois.html",
+      "website": "https://mgallery.accor.com/en/hotels/B9Q4/wellness-fitness.html",
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Bike",
+          "Rowing machine",
+          "Weight-training machines"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Gym open 24 hours with a bike, rowing machine and weight machines. One guest review calls it disappointing; star rating not found in a source.",
+      "summary_es": "Gimnasio abierto 24 horas con bicicleta, remo y máquinas de pesas. Una reseña lo califica de decepcionante; no se encontró la categoría en ninguna fuente.",
+      "sources": [
+        "https://mgallery.accor.com/en/hotels/B9Q4/wellness-fitness.html",
+        "https://www.expedia.com.au/Cannes-Hotels-Hotel-Le-Grand-Pavois-Antibes-Juan-Les-Pins.h880003.Hotel-Information"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/933143547.jpg?k=aab29c3faf06cea3d7caf2b16cc8372525ac43a7085868870ed9c10924c60c66&o=",
+        "gym": true
+      }
+    },
+    "budget": null
+  }
+}
