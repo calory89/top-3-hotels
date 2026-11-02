@@ -1,0 +1,43 @@
+{
+  "slug": "pescara-italy",
+  "city": "Pescara",
+  "country": "Italy",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "In-house gym with a small wellness centre offering sauna and steam bath.",
+  "bestReason_es": "Gimnasio propio con un pequeño centro wellness con sauna y baño de vapor.",
+  "luxuryNote": "No 5-star hotel with a confirmed gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Victoria Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/victoria-pescara.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Sauna",
+          "Steam bath",
+          "Massages"
+        ],
+        "access": null
+      },
+      "summary_en": "In-house gym and a small wellness centre with sauna, steam bath and massages. HotelGyms rates the gym as poor and lists no equipment.",
+      "summary_es": "Gimnasio propio y un pequeño centro wellness con sauna, baño de vapor y masajes. HotelGyms califica el gimnasio como pobre y no detalla equipamiento.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/it/pescara/victoria-hotel/88584",
+        "https://www.travelmyth.co.uk/Pescara/Hotels/gym",
+        "https://www.booking.com/fourstars/city/it/pescara.html",
+        "https://www.booking.com/fivestars/city/it/pescara.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

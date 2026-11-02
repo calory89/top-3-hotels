@@ -1,0 +1,85 @@
+{
+  "slug": "palermo-italy",
+  "city": "Palermo",
+  "country": "Italy",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Gym with the latest Technogym cardio equipment, part of the Irene Forte Spa.",
+  "bestReason_es": "Gimnasio con los equipos de cardio Technogym más recientes, dentro del Irene Forte Spa.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Rocco Forte Villa Igiea",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/grandhotelvillaigieapalermo.html",
+      "website": "https://www.roccofortehotels.com/hotels-and-resorts/villa-igiea/",
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Technogym cardio equipment"
+        ],
+        "extras": [
+          "Irene Forte Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym with the latest Technogym cardio equipment, part of the Irene Forte Spa. Travelmyth describes it as a well-equipped fitness centre.",
+      "summary_es": "Gimnasio con los equipos de cardio Technogym más recientes, dentro del Irene Forte Spa. Travelmyth lo describe como un centro de fitness bien equipado.",
+      "sources": [
+        "https://www.roccofortehotels.com/hotels-and-resorts/villa-igiea/irene-forte-spa/fitness/",
+        "https://www.travelmyth.co.uk/Palermo/Hotels/gym",
+        "https://www.booking.com/fivestars/city/it/palermo.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "NH Palermo",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/jolly-palermo.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Essential equipment for a basic workout"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Fitness area with essential equipment for a basic workout. No size or hours are published.",
+      "summary_es": "Zona de fitness con el equipamiento básico para entrenar. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Palermo/Hotels/gym",
+        "https://www.booking.com/fourstars/city/it/palermo.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Camplus Palermo Normanni",
+      "stars": null,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/camplus-guest-palermo.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": "Book in advance"
+      },
+      "summary_en": "Guest reviews describe the gym as well equipped. It must be booked in advance.",
+      "summary_es": "Las opiniones describen el gimnasio como bien equipado. Hay que reservarlo con antelación.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Palermo/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

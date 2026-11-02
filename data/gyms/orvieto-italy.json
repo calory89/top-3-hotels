@@ -1,0 +1,59 @@
+{
+  "slug": "orvieto-italy",
+  "city": "Orvieto",
+  "country": "Italy",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": null,
+  "bestReason_en": null,
+  "bestReason_es": null,
+  "luxuryNote": "No 5-star hotel with a confirmed gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Emme Palace Hotel & Spa",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/aquila-bianca.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed as having a gym. No size, equipment or hours are published.",
+      "summary_es": "Figura con gimnasio. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Orvieto/Hotels/gym",
+        "https://www.booking.com/fourstars/city/it/orvieto.html",
+        "https://www.booking.com/fivestars/city/it/orvieto.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Palazzo Piccolomini",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/palazzo-piccolomini.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Historic-centre hotel near the Duomo listed as having a gym. No gym details are published.",
+      "summary_es": "Hotel del centro histórico, cerca del Duomo, que figura con gimnasio. No se publican detalles del gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Orvieto/Hotels/gym",
+        "https://www.booking.com/fourstars/city/it/orvieto.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

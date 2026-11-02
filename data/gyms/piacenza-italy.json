@@ -1,0 +1,65 @@
+{
+  "slug": "piacenza-italy",
+  "city": "Piacenza",
+  "country": "Italy",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Fitness centre open 24/7 with treadmills and weight machines.",
+  "bestReason_es": "Gimnasio abierto 24 horas con cintas de correr y máquinas de peso.",
+  "luxuryNote": "No 5-star hotel with a confirmed gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "MH Hotel Piacenza Fiera",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/classhotel-piacenza-fiera.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Treadmills",
+          "Weight machines"
+        ],
+        "extras": [
+          "Wellness centre"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre open 24/7 with treadmills and weight machines, plus a wellness centre on site.",
+      "summary_es": "Gimnasio abierto 24 horas con cintas de correr y máquinas de peso, además de un centro wellness.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Piacenza/Hotels/gym",
+        "https://www.booking.com/fourstars/city/it/piacenza.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Best Western Park Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/parkhotelpiacenza.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre and sauna, with free use of bicycles. No equipment list or hours are published.",
+      "summary_es": "Centro de fitness y sauna, con bicicletas gratuitas. No se publican equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Piacenza/Hotels/gym",
+        "https://www.booking.com/fourstars/city/it/piacenza.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

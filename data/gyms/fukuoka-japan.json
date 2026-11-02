@@ -1,0 +1,98 @@
+{
+  "slug": "fukuoka-japan",
+  "city": "Fukuoka",
+  "country": "Japan",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Club Olympus is a full health club with cardio and weight machines, heavier weights, an indoor pool and a sauna.",
+  "bestReason_es": "Club Olympus es un club de salud completo con máquinas de cardio y fuerza, pesos más pesados, piscina cubierta y sauna.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Grand Hyatt Fukuoka",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/jp/grand-hyatt-fukuoka.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio machines",
+          "Weight machines",
+          "Heavier free weights"
+        ],
+        "extras": [
+          "Indoor pool",
+          "Jacuzzi",
+          "Sauna"
+        ],
+        "access": "Club Olympus health club"
+      },
+      "summary_en": "Guests use Club Olympus, a health club with a gymnasium, cardio and weight machines and heavier weights. It also has an indoor pool, jacuzzi and sauna.",
+      "summary_es": "Los huéspedes usan Club Olympus, un club de salud con gimnasio, máquinas de cardio y fuerza y pesos más pesados. También tiene piscina cubierta, jacuzzi y sauna.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Fukuoka/Hotels/gym",
+        "https://www.travelmyth.co.uk/Fukuoka/Hotels/gym-five_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hilton Fukuoka Sea Hawk",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/jp/hilton-fukuoka-sea-hawk.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Cardio machines",
+          "Weight machines",
+          "Dumbbells"
+        ],
+        "extras": [
+          "Large pool",
+          "Spa",
+          "Sauna",
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "24-hour fitness center with cardio machines, weight machines and dumbbells. There is a large pool, spa and sauna, and extra charges may apply for the indoor pool and spa.",
+      "summary_es": "Gimnasio abierto 24 horas con máquinas de cardio, máquinas de fuerza y mancuernas. Hay piscina grande, spa y sauna, y la piscina cubierta y el spa pueden tener coste extra.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Fukuoka/Hotels/gym",
+        "https://www.travelmyth.co.uk/Fukuoka/Hotels/gym-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Oriental Express Fukuoka Nakasu Kawabata",
+      "stars": 3,
+      "area": "Nakasu Kawabata",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": 28.65,
+        "hours": "24h",
+        "equipment": [
+          "Modern machines"
+        ],
+        "extras": [],
+        "access": "Free for guests"
+      },
+      "summary_en": "Small 28.65 m2 gym with modern machines, open 24 hours at no charge. Reviews call it basic and say it can get crowded.",
+      "summary_es": "Gimnasio pequeño de 28,65 m2 con máquinas modernas, abierto 24 horas y gratuito. Las opiniones lo describen como básico y a veces lleno.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Fukuoka/Hotels/gym",
+        "https://www.travelmyth.co.uk/Fukuoka/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

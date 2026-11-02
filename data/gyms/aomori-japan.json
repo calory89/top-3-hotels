@@ -1,0 +1,67 @@
+{
+  "slug": "aomori-japan",
+  "city": "Aomori",
+  "country": "Japan",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Fully equipped gym with exercise programs designed by physiotherapists, plus yoga and hot spring baths.",
+  "bestReason_es": "Gimnasio completo con programas de ejercicio diseñados por fisioterapeutas, además de yoga y baños termales.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": null,
+    "standard": {
+      "hotel": "Daiwa Roynet Hotel Aomori",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/jp/daiwa-roynet-hotel-aomori.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio equipment",
+          "Strength training equipment"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Fitness center with modern cardio and strength equipment, large windows and city views. No size or hours are published.",
+      "summary_es": "Gimnasio con equipos modernos de cardio y fuerza, grandes ventanales y vistas a la ciudad. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Aomori/Hotels/gym",
+        "https://www.travelmyth.co.uk/Aomori/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "ReLabo -Medical Spa & Stay-",
+      "stars": 3,
+      "area": "Aomori Station",
+      "bookingUrl": "https://www.booking.com/hotel/jp/relabo.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Yoga",
+          "Hot spring baths",
+          "Massage",
+          "Physiotherapist-designed exercise programs"
+        ],
+        "access": null
+      },
+      "summary_en": "Wellness hotel at Aomori Station with a fully equipped gym, yoga, massage and hot spring baths, plus exercise programs designed by physiotherapists. No size or hours are published.",
+      "summary_es": "Hotel de bienestar junto a la estación de Aomori con gimnasio completo, yoga, masajes y baños termales, y programas de ejercicio diseñados por fisioterapeutas. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Aomori/Hotels/gym",
+        "https://www.travelmyth.co.uk/Aomori/Hotels/gym-three_star",
+        "https://www.japanstation.com/new-wellness-hotel-relabo-opens-at-aomori-station/"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

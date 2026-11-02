@@ -1,0 +1,65 @@
+{
+  "slug": "pesaro-italy",
+  "city": "Pesaro",
+  "country": "Italy",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Fitness centre within a beachfront spa with relaxation pool, hammam and sauna.",
+  "bestReason_es": "Centro de fitness dentro de un spa frente al mar con piscina de relajación, hammam y sauna.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Excelsior Hotel, SPA & Lido - Preferred Hotels & Resorts",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/excelsior-pesaro.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Spa",
+          "Relaxation pool",
+          "Hammam",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Beachfront hotel with a fitness centre, spa, relaxation pool, hammam and sauna. No equipment list or hours are published.",
+      "summary_es": "Hotel frente al mar con centro de fitness, spa, piscina de relajación, hammam y sauna. No se publican equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Pesaro/Hotels/gym",
+        "https://www.booking.com/fivestars/city/it/pesaro.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Alexander Museum Palace",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/alexander-museum-palace.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Infinity pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Listed as having a gym, plus a sun terrace with an infinity pool. No gym details are published.",
+      "summary_es": "Figura con gimnasio, además de terraza con piscina infinita. No se publican detalles del gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Pesaro/Hotels/gym",
+        "https://www.booking.com/fourstars/city/it/pesaro.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

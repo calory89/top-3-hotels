@@ -1,0 +1,39 @@
+{
+  "slug": "hakone-japan",
+  "city": "Hakone",
+  "country": "Japan",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Well-equipped 24-hour fitness studio linked to a public spa with a sauna.",
+  "bestReason_es": "Estudio de fitness bien equipado abierto 24 horas y conectado a un spa con sauna.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Indigo Hakone Gora by IHG",
+      "stars": 5,
+      "area": "Gora",
+      "bookingUrl": "https://www.booking.com/hotel/jp/indigo-hakone-gora.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Spa with sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Guests describe a well-equipped 24-hour fitness studio, quite complete for a remote location. It connects to a tattoo-friendly spa with a sauna.",
+      "summary_es": "Los huéspedes describen un estudio de fitness bien equipado y abierto 24 horas, bastante completo para un lugar apartado. Conecta con un spa con sauna que admite tatuajes.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Hakone/Hotels/gym",
+        "https://www.travelmyth.co.uk/Hakone/Hotels/gym-five_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

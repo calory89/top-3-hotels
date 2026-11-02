@@ -1,0 +1,60 @@
+{
+  "slug": "pisa-italy",
+  "city": "Pisa",
+  "country": "Italy",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Fitness room with Technogym equipment that guests call good and adequate.",
+  "bestReason_es": "Sala de fitness con equipos Technogym que los huéspedes consideran buena y suficiente.",
+  "luxuryNote": "No 5-star hotel with a confirmed gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "AC Hotel by Marriott Pisa",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/ac-pisa.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Technogym equipment"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Fitness area with Technogym equipment and free water. Guests call it small but adequate, with little cardio equipment.",
+      "summary_es": "Zona de fitness con equipos Technogym y agua gratuita. Los huéspedes la ven pequeña pero suficiente, con poco equipo de cardio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Pisa/Hotels/gym",
+        "https://www.booking.com/fourstars/city/it/pisa.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "NH Pisa",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/cavalieripisa.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed as having a gym. No size, equipment or hours are published.",
+      "summary_es": "Figura con gimnasio. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Pisa/Hotels/gym",
+        "https://www.booking.com/fourstars/city/it/pisa.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

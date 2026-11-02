@@ -1,0 +1,71 @@
+{
+  "slug": "perugia-italy",
+  "city": "Perugia",
+  "country": "Italy",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "24/7 Technogym gym that reviewers call spacious, plus a 25 m pool, sauna and Turkish bath.",
+  "bestReason_es": "Gimnasio Technogym abierto 24 horas que las opiniones describen como amplio, con piscina de 25 m, sauna y baño turco.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Sina Brufani",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/brufani-palace.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool",
+          "Sauna",
+          "Steam bath",
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Well-equipped gym with sauna, steam bath, hot tub and indoor pool. Reviewers praise the space but say some equipment may need upgrades.",
+      "summary_es": "Gimnasio bien equipado con sauna, baño de vapor, jacuzzi y piscina cubierta. Las opiniones elogian el espacio, aunque dicen que algunos equipos necesitan renovarse.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Perugia/Hotels/gym",
+        "https://www.booking.com/fivestars/city/it/perugia.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Perugia Park Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/parkhotelperugia.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Technogym machines",
+          "Ellipticals",
+          "Treadmills"
+        ],
+        "extras": [
+          "25 m pool",
+          "Sauna",
+          "Turkish bath"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness area open 24/7 with Technogym ellipticals and treadmills, and a wellness centre with a 25 m pool, sauna and Turkish bath. Reviewers call the gym spacious and modern.",
+      "summary_es": "Zona de fitness abierta 24 horas con elípticas y cintas Technogym, y centro wellness con piscina de 25 m, sauna y baño turco. Las opiniones lo describen como amplio y moderno.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Perugia/Hotels/gym",
+        "https://www.booking.com/fourstars/city/it/perugia.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}
