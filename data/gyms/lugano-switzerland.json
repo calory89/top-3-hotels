@@ -1,0 +1,88 @@
+{
+  "slug": "lugano-switzerland",
+  "city": "Lugano",
+  "country": "Switzerland",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Very large modern gym with a wide range of machines, plus aquacycling and aquagym classes.",
+  "bestReason_es": "Gimnasio moderno y muy amplio con gran variedad de máquinas, además de clases de aquacycling y aquagym.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Grand Hotel Villa Castagnola",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/ch/grand-villa-castagnola-au-lac.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Spa",
+          "Indoor pool",
+          "Sauna",
+          "Tennis court"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym within a wellness area with spa, indoor pool, sauna and tennis court. No equipment details are published.",
+      "summary_es": "Gimnasio dentro de una zona de bienestar con spa, piscina cubierta, sauna y pista de tenis. No se publica el equipamiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Lugano/Hotels/gym",
+        "https://www.booking.com/fivestars/city/ch/lugano.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Villa Sassa",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/ch/villa-sassa-residence-spa.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Wide range of machines"
+        ],
+        "extras": [
+          "Aquacycling classes",
+          "Aquagym classes"
+        ],
+        "access": null
+      },
+      "summary_en": "Reviews describe a modern, very large gym with a wide range of machines and praise its layout, plus aquacycling and aquagym classes.",
+      "summary_es": "Las opiniones describen un gimnasio moderno y muy amplio, con gran variedad de máquinas y buena distribución, además de clases de aquacycling y aquagym.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Lugano/Hotels/gym",
+        "https://www.booking.com/fourstars/city/ch/lugano.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Acquarello Swiss Quality Hotel",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/ch/hotelacquarallolugano.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed as having a gym. No size, equipment or hours are published.",
+      "summary_es": "Figura con gimnasio. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Lugano/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

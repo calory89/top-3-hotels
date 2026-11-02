@@ -1,0 +1,65 @@
+{
+  "slug": "side-turkiye",
+  "city": "Side",
+  "country": "Türkiye",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Fitness First studio for weights and cardio with fitness classes.",
+  "bestReason_es": "Estudio Fitness First de pesas y cardio con clases de fitness.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Ali Bey Resort Sorgun",
+      "stars": 5,
+      "area": "Sorgun",
+      "bookingUrl": "https://www.booking.com/hotel/tr/alibey-resort-side.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Weights",
+          "Cardio equipment"
+        ],
+        "extras": [
+          "Fitness First studio",
+          "Fitness classes"
+        ],
+        "access": "Charged (per 2018 and 2019 reviews)"
+      },
+      "summary_en": "Fitness First studio with weights, cardio and fitness classes. Guest reviews from 2018 and 2019 say gym use was charged.",
+      "summary_es": "Estudio Fitness First con pesas, cardio y clases de fitness. Opiniones de 2018 y 2019 indican que el uso del gimnasio se cobraba.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Side/Hotels/gym",
+        "https://www.expedia.com/Side-Hotels-Ali-Bey-Resort-Sorgun-All-Inclusive.h4513329.Hotel-Information",
+        "https://hotels.easyjet.com/hotel/tr/alibey-resort-side.en-gb.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "ROBINSON PAMFILYA - All Inclusive",
+      "stars": 4,
+      "area": "Sorgun",
+      "bookingUrl": "https://www.booking.com/hotel/tr/robinson-pamfilya.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Described as having well-equipped gym facilities. No size, equipment list or hours are published.",
+      "summary_es": "Se describe con un gimnasio bien equipado. No se publican tamaño, lista de equipos ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Side/Hotels/gym",
+        "https://www.booking.com/fourstars/city/tr/side.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

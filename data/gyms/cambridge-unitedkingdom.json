@@ -1,0 +1,92 @@
+{
+  "slug": "cambridge-unitedkingdom",
+  "city": "Cambridge",
+  "country": "United Kingdom",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "The only Cambridge hotel gym listed alongside a pool and sauna, with reviews praising the standard of the machines.",
+  "bestReason_es": "El único gimnasio de hotel en Cambridge con piscina y sauna, y opiniones que destacan la calidad de las máquinas.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Novotel Cambridge North",
+      "stars": 4,
+      "area": "Cambridge North",
+      "bookingUrl": "https://www.booking.com/hotel/gb/novotel-cambridge-north.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Modern exercise machines"
+        ],
+        "extras": [
+          "Pool",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Leisure facilities with a gym, pool and sauna; reviews praise the standard and selection of machines. Drawbacks mentioned are a single treadmill and a gym that is hard to find.",
+      "summary_es": "Zona de ocio con gimnasio, piscina y sauna; las opiniones elogian la calidad y variedad de las máquinas. Como pegas se mencionan una sola cinta de correr y un gimnasio difícil de encontrar.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cambridge/Hotels/gym",
+        "https://www.booking.com/fourstars/city/gb/cambridge.html",
+        "https://www.booking.com/fivestars/city/gb/cambridge.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hyatt Centric Cambridge",
+      "stars": 4,
+      "area": "Eddington",
+      "bookingUrl": "https://www.booking.com/hotel/gb/hyatt-centric-cambridge.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Treadmill",
+          "CrossFit bike",
+          "Rowing machine",
+          "Free weights",
+          "Kettlebells",
+          "Slam balls"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "24-hour fitness centre with a treadmill, bike, rower, free weights, kettlebells and slam balls. Reviews call it small but well equipped.",
+      "summary_es": "Gimnasio 24 horas con cinta, bicicleta, remo, peso libre, kettlebells y slam balls. Las opiniones lo describen como pequeño pero bien equipado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cambridge/Hotels/gym",
+        "https://www.booking.com/fourstars/city/gb/cambridge.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Lensfield Hotel",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/lensfield.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed as a 3-star hotel with a fitness centre with standard equipment. No size or hours are published.",
+      "summary_es": "Figura como hotel de 3 estrellas con gimnasio de equipamiento estándar. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cambridge/Hotels/gym",
+        "https://www.travelmyth.co.uk/Cambridge/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

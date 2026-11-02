@@ -1,0 +1,67 @@
+{
+  "slug": "montreux-switzerland",
+  "city": "Montreux",
+  "country": "Switzerland",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Fitness centre with a spa and fitness classes.",
+  "bestReason_es": "Gimnasio con spa y clases de fitness.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Fairmont Le Montreux Palace",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/ch/montreuxpalace.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Spa",
+          "Fitness classes"
+        ],
+        "access": null
+      },
+      "summary_en": "Described as a well-equipped fitness centre with a spa and fitness classes. No size or hours are published.",
+      "summary_es": "Se describe como un gimnasio bien equipado con spa y clases de fitness. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Montreux/Hotels/gym",
+        "https://www.booking.com/fivestars/city/ch/montreux.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Mona",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/ch/best-western-eurotel-montreux.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Modern equipment"
+        ],
+        "extras": [
+          "Sauna",
+          "Steam room",
+          "Free bikes"
+        ],
+        "access": null
+      },
+      "summary_en": "Compact gym on the lower floor with modern, well-maintained equipment, a sauna, steam room and free bikes. Reviews note there is no air conditioning.",
+      "summary_es": "Gimnasio compacto en la planta baja con equipos modernos y bien cuidados, sauna, baño de vapor y bicicletas gratuitas. Las opiniones señalan que no tiene aire acondicionado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Montreux/Hotels/gym",
+        "https://www.booking.com/fourstars/city/ch/montreux.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

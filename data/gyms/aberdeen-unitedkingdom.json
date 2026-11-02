@@ -1,0 +1,89 @@
+{
+  "slug": "aberdeen-unitedkingdom",
+  "city": "Aberdeen",
+  "country": "United Kingdom",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Large gym floor with plenty of equipment, attached to a leisure club with an indoor pool and spa.",
+  "bestReason_es": "Sala amplia con mucho equipamiento, dentro de un club con piscina cubierta y spa.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Village Hotel Aberdeen",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/village-urban-resort-aberdeen.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool (extra charge)",
+          "Spa (extra charge)"
+        ],
+        "access": null
+      },
+      "summary_en": "Well-equipped gym with a good-sized floor in a leisure club shared with members; the indoor pool and spa cost extra. Reviews say it gets busy and early gym noise can reach nearby rooms.",
+      "summary_es": "Gimnasio bien equipado y con sala amplia, en un club compartido con socios; la piscina cubierta y el spa se pagan aparte. Las opiniones dicen que se llena y que el ruido temprano llega a las habitaciones cercanas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Aberdeen/Hotels/gym",
+        "https://www.travelmyth.co.uk/Aberdeen/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "The Aberdeen Altens Hotel",
+      "stars": 4,
+      "area": "Altens",
+      "bookingUrl": "https://www.booking.com/hotel/gb/the-aberdeen-altens-hotel.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Pool",
+          "Sauna",
+          "Steam room"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Health club with gym, pool, sauna and steam room, free for guests. Reviews say the gym has everything needed for a workout; some find the pool small.",
+      "summary_es": "Club de salud con gimnasio, piscina, sauna y baño de vapor, gratuito para huéspedes. Las opiniones dicen que el gimnasio tiene todo lo necesario; a algunos la piscina les parece pequeña.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Aberdeen/Hotels/gym",
+        "https://www.travelmyth.co.uk/Aberdeen/Hotels/gym-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Aloft by Marriott Aberdeen TECA",
+      "stars": 3,
+      "area": "TECA",
+      "bookingUrl": "https://www.booking.com/hotel/gb/aloft-aberdeen-teca.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Cardio machines",
+          "Free weights"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "24/7 gym with cardio machines and free weights. Reviews call it modern and clean.",
+      "summary_es": "Gimnasio 24 horas con máquinas de cardio y peso libre. Las opiniones lo describen como moderno y limpio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Aberdeen/Hotels/gym",
+        "https://www.travelmyth.co.uk/Aberdeen/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

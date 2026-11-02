@@ -1,0 +1,65 @@
+{
+  "slug": "vevey-switzerland",
+  "city": "Vevey",
+  "country": "Switzerland",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Well-equipped fitness room with a 24 m pool, jacuzzi, sauna and hammam.",
+  "bestReason_es": "Sala de fitness bien equipada con piscina de 24 m, jacuzzi, sauna y hammam.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hôtel Des Trois Couronnes & Spa",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/ch/des-trois-couronnes.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "24 m pool",
+          "Jacuzzi",
+          "Sauna",
+          "Hammam"
+        ],
+        "access": null
+      },
+      "summary_en": "Well-equipped fitness room plus a 24 m pool, jacuzzi, sauna and hammam. No size or hours are published.",
+      "summary_es": "Sala de fitness bien equipada, además de piscina de 24 m, jacuzzi, sauna y hammam. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Montreux/Hotels/gym",
+        "https://www.booking.com/fivestars/city/ch/vevey.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Modern Times Hotel, Vevey, A Tribute Portfolio Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/ch/modern-times-vevey.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Good variety of equipment"
+        ],
+        "extras": [],
+        "access": "Extra charge"
+      },
+      "summary_en": "New, clean gym, smaller in size but with good equipment variety. Access costs extra, and a fitness card allows early-morning training.",
+      "summary_es": "Gimnasio nuevo y limpio, algo pequeño pero con buena variedad de equipos. El acceso se paga aparte y una tarjeta permite entrenar a primera hora.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Montreux/Hotels/gym",
+        "https://www.booking.com/fourstars/city/ch/montreux.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

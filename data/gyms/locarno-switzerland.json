@@ -1,0 +1,62 @@
+{
+  "slug": "locarno-switzerland",
+  "city": "Locarno",
+  "country": "Switzerland",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Large fitness centre with a panoramic room and group classes in the OASI BELVEDERE Spa.",
+  "bestReason_es": "Gran centro de fitness con sala panorámica y clases en grupo en el spa OASI BELVEDERE.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Belvedere Locarno",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/ch/belvedere-locarno-sa.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "OASI BELVEDERE Spa",
+          "Panoramic fitness room",
+          "Individual and group classes"
+        ],
+        "access": null
+      },
+      "summary_en": "Large fitness centre in the new OASI BELVEDERE Spa, with a panoramic fitness room and individual and group classes.",
+      "summary_es": "Amplio centro de fitness en el nuevo spa OASI BELVEDERE, con sala de entrenamiento panorámica y clases individuales y en grupo.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Locarno/Hotels/gym",
+        "https://www.booking.com/fourstars/city/ch/locarno.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Arcadia Locarno, a Trademark Collection by Wyndham",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/ch/h4-hotel-arcadia-locarno.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Gym and fitness centre listed. No size or equipment details are published.",
+      "summary_es": "Figura con gimnasio. No se publican tamaño ni equipamiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Locarno/Hotels/gym",
+        "https://www.booking.com/fourstars/city/ch/locarno.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

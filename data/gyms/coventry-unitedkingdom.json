@@ -1,0 +1,105 @@
+{
+  "slug": "coventry-unitedkingdom",
+  "city": "Coventry",
+  "country": "United Kingdom",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Spacious gym with cardio, resistance and functional training kit, classes, a large pool, sauna and steam room.",
+  "bestReason_es": "Gimnasio amplio con cardio, máquinas de fuerza y entrenamiento funcional, clases, piscina grande, sauna y baño de vapor.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Village Hotel Coventry",
+      "stars": 4,
+      "area": "Coventry Business Park",
+      "bookingUrl": "https://www.booking.com/hotel/gb/villagehotelcoventry.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio equipment",
+          "Resistance equipment",
+          "Functional training equipment"
+        ],
+        "extras": [
+          "Fitness classes",
+          "Heated indoor pool",
+          "Whirlpool",
+          "Steam room",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Spacious gym with cardio, resistance and functional training equipment, fitness classes, a large heated indoor pool, whirlpool, steam room and sauna. Guests praise the open layout.",
+      "summary_es": "Gimnasio amplio con cardio, fuerza y entrenamiento funcional, clases, gran piscina cubierta climatizada, hidromasaje, baño de vapor y sauna. Los huéspedes destacan su espacio abierto.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Coventry/Hotels/gym",
+        "https://www.booking.com/fourstars/city/gb/coventry.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Windmill Village Hotel, Golf Club & Spa, BW Signature Collection",
+      "stars": 4,
+      "area": "Birmingham Road, Allesley",
+      "bookingUrl": "https://www.booking.com/hotel/gb/windmill-village.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Variety of machines",
+          "Free weights"
+        ],
+        "extras": [
+          "Pool",
+          "Sauna",
+          "Steam room",
+          "Spa",
+          "Golf course"
+        ],
+        "access": null
+      },
+      "summary_en": "Large gym with a variety of machines and free weights, plus pool, sauna, steam room and spa. Some guests report machines that do not work properly.",
+      "summary_es": "Gimnasio grande con variedad de máquinas y peso libre, además de piscina, sauna, baño de vapor y spa. Algunos huéspedes señalan máquinas que no funcionan bien.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Coventry/Hotels/gym",
+        "https://www.booking.com/fourstars/city/gb/coventry.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Royal Court Hotel",
+      "stars": 3,
+      "area": "Tamworth Road",
+      "bookingUrl": "https://www.booking.com/hotel/gb/britannia-royalcourt.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio equipment",
+          "Strength equipment"
+        ],
+        "extras": [
+          "Heated indoor pool",
+          "Sauna",
+          "Steam room"
+        ],
+        "access": null
+      },
+      "summary_en": "Fully equipped gym with cardio and strength equipment, a heated indoor pool, sauna and steam room. No guest reviews of the gym were found.",
+      "summary_es": "Gimnasio completo con cardio y fuerza, piscina cubierta climatizada, sauna y baño de vapor. No hay opiniones sobre el gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Coventry/Hotels/gym",
+        "https://www.booking.com/threestars/city/gb/coventry.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

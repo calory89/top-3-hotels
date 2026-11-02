@@ -1,0 +1,66 @@
+{
+  "slug": "lucerne-switzerland",
+  "city": "Lucerne",
+  "country": "Switzerland",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "164 m2 gym with new Technogym equipment, sauna and steam bath, open 05:00 to 23:00.",
+  "bestReason_es": "Gimnasio de 164 m2 con equipos Technogym nuevos, sauna y baño de vapor, abierto de 05:00 a 23:00.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Mandarin Oriental Palace, Luzern",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/ch/mandarin-oriental-palace-luzern.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Sauna",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "24-hour fitness centre with a sauna and a spa offering massages. No equipment or size details are published.",
+      "summary_es": "Gimnasio abierto 24 horas con sauna y un spa con masajes. No se publican equipamiento ni tamaño.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Lucerne/Hotels/gym-five_star",
+        "https://uk.hotels.com/ho206734/palace-luzern-lucerne-switzerland/"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Radisson Blu Hotel, Lucerne",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/ch/radisson-sas-lucerne.html",
+      "website": null,
+      "gym": {
+        "sizeM2": 164,
+        "hours": "05:00-23:00",
+        "equipment": [
+          "Technogym equipment"
+        ],
+        "extras": [
+          "Finnish sauna",
+          "Steam bath"
+        ],
+        "access": null
+      },
+      "summary_en": "164 m2 gym and relaxation area with the newest Technogym equipment, Finnish sauna and steam bath, open 05:00 to 23:00. Reviews call it small but new.",
+      "summary_es": "Gimnasio y zona de relax de 164 m2 con los equipos Technogym más nuevos, sauna finlandesa y baño de vapor, abierto de 05:00 a 23:00. Las opiniones dicen que es pequeño pero nuevo.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Lucerne/Hotels/gym",
+        "https://www.travelmyth.co.uk/Lucerne/Hotels/gym-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "slug": "zurich-switzerland",
+  "city": "Zurich",
+  "country": "Switzerland",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Fitness facilities inside a 4,000 m2 spa, a full spa resort rather than a hotel fitness room.",
+  "bestReason_es": "Gimnasio dentro de un spa de 4.000 m2, un complejo de spa completo y no una simple sala de fitness.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Dolder Grand",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/ch/the-dolder-grand.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "4,000 m2 spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness facilities are part of a 4,000 m2 spa. No equipment list or hours are published.",
+      "summary_es": "El gimnasio forma parte de un spa de 4.000 m2. No se publican equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Zurich/Hotels/gym",
+        "https://www.booking.com/fivestars/city/ch/zurich.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Crowne Plaza Zürich by IHG",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/ch/crowne-plaza-zurich.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Pool",
+          "Sauna",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym with pool, sauna and spa. Reviews call it one of the best hotel fitness centres, though some mention temporary closures.",
+      "summary_es": "Gimnasio con piscina, sauna y spa. Las opiniones lo sitúan entre los mejores gimnasios de hotel, aunque algunas mencionan cierres temporales.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Zurich/Hotels/gym",
+        "https://www.booking.com/fourstars/city/ch/zurich.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Swiss Night by Fassbind",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/ch/tiefenau.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Compact, modern gym open 24/7. Reviews describe it as well equipped.",
+      "summary_es": "Gimnasio compacto y moderno abierto 24/7. Las opiniones dicen que está bien equipado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Zurich/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

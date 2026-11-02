@@ -1,0 +1,68 @@
+{
+  "slug": "kaohsiung-taiwan",
+  "city": "Kaohsiung",
+  "country": "Taiwan",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Cardio and weight machines, dumbbells up to 23 kg, indoor pool and sauna.",
+  "bestReason_es": "Máquinas de cardio y de peso, mancuernas de hasta 23 kg, piscina cubierta y sauna.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Kaohsiung Marriott Hotel",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/tw/kaohsiung-marriott.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "06:00-22:30",
+        "equipment": [
+          "Cardio machines",
+          "Weight machines",
+          "Dumbbells up to 23 kg"
+        ],
+        "extras": [
+          "Indoor pool",
+          "Sauna"
+        ],
+        "access": "In-house guests and members"
+      },
+      "summary_en": "Fitness centre with cardio and weight machines and dumbbells up to 23 kg, plus an indoor pool and sauna. Open 06:00 to 22:30 for in-house guests and members.",
+      "summary_es": "Gimnasio con máquinas de cardio y de peso y mancuernas de hasta 23 kg, además de piscina cubierta y sauna. Abre de 06:00 a 22:30 para huéspedes y socios.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Kaohsiung/Hotels/gym",
+        "https://www.travelmyth.co.uk/Kaohsiung/Hotels/gym-five_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "JÒHŌ HOTEL Kaohsiung",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/tw/joho.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "City view",
+          "Reservation system"
+        ],
+        "access": null
+      },
+      "summary_en": "Top-floor gym with basic equipment and a good view. Reviews call it small but well equipped and clean, with a reservation system so it is disinfected before each use.",
+      "summary_es": "Gimnasio en la última planta con equipamiento básico y buenas vistas. Las opiniones lo describen pequeño pero bien equipado y limpio, con reserva previa para desinfectarlo antes de cada uso.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Kaohsiung/Hotels/gym",
+        "https://www.travelmyth.co.uk/Kaohsiung/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

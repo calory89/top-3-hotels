@@ -1,0 +1,63 @@
+{
+  "slug": "pontresina-switzerland",
+  "city": "Pontresina",
+  "country": "Switzerland",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Modern fitness room with panoramic views and fitness classes.",
+  "bestReason_es": "Sala de fitness moderna con vistas panorámicas y clases.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Grand Hotel Kronenhof",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/ch/grand-kronenhof.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Panoramic views"
+        ],
+        "access": null
+      },
+      "summary_en": "Described as a well-equipped fitness centre with panoramic views. No size, equipment list or hours are published.",
+      "summary_es": "Se describe como un gimnasio bien equipado con vistas panorámicas. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Pontresina/Hotels/gym",
+        "https://www.booking.com/fivestars/city/ch/pontresina.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Saratz Pontresina St Moritz Mountain Resort and Spa",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/ch/saratz.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Panoramic views",
+          "Fitness classes"
+        ],
+        "access": null
+      },
+      "summary_en": "Described as a modern fitness room with panoramic views and up-to-date equipment, with fitness classes. No size or hours are published.",
+      "summary_es": "Se describe como una sala de fitness moderna con vistas panorámicas y equipos actuales, con clases. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Pontresina/Hotels/gym",
+        "https://www.booking.com/fourstars/city/ch/pontresina.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

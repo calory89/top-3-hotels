@@ -1,0 +1,86 @@
+{
+  "slug": "chiang-rai-thailand",
+  "city": "Chiang Rai",
+  "country": "Thailand",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Spacious gym with a lot of equipment, open 24 hours.",
+  "bestReason_es": "Gimnasio amplio con mucho equipamiento y abierto las 24 horas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Heritage Chiang Rai Hotel and Convention",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/th/the-heritage-chiang-rai.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Top-tier treadmills"
+        ],
+        "extras": [
+          "Pool",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Reviews describe a fully equipped, well-maintained gym with top-tier treadmills. The hotel also has a pool and spa.",
+      "summary_es": "Las opiniones describen un gimnasio completo y bien mantenido con cintas de correr de gama alta. El hotel tiene también piscina y spa.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Chiang-Rai/Hotels/gym",
+        "https://www.booking.com/fivestars/city/th/chiang-rai.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Nak Nakara Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/th/nak-nakara.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Seasonal outdoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Reviews describe a spacious, clean gym with a lot of equipment, open 24 hours. Some say it lacks a few pieces and is not the newest.",
+      "summary_es": "Las opiniones describen un gimnasio amplio y limpio con mucho equipamiento, abierto las 24 horas. Algunos dicen que faltan algunas máquinas y que no es el más nuevo.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Chiang-Rai/Hotels/gym",
+        "https://www.booking.com/fourstars/city/th/chiang-rai.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Chayadol Resort - SHA Extra Plus",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "The resort lists a gym. No size, hours or equipment details are published.",
+      "summary_es": "El resort indica que tiene gimnasio. No se publican tamaño, horario ni equipamiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Chiang-Rai/Hotels/gym",
+        "https://www.travelmyth.co.uk/Chiang-Rai/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

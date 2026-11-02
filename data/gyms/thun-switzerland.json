@@ -1,0 +1,65 @@
+{
+  "slug": "thun-switzerland",
+  "city": "Thun",
+  "country": "Switzerland",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Fitness room alongside pools and sauna areas at a wellness resort.",
+  "bestReason_es": "Sala de fitness junto a piscinas y zonas de sauna en un resort de bienestar.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Deltapark Vitalresort",
+      "stars": 4,
+      "area": "Gwatt",
+      "bookingUrl": "https://www.booking.com/hotel/ch/deltapark.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Pools",
+          "Sauna areas"
+        ],
+        "access": null
+      },
+      "summary_en": "Guests mention pools, sauna areas and a fitness room. No size, equipment or hours are published.",
+      "summary_es": "Los huéspedes mencionan piscinas, zonas de sauna y una sala de fitness. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Thun/Hotels/gym",
+        "https://www.booking.com/fourstars/city/ch/thun.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Seepark Thun",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/ch/seepark-thun.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Sauna",
+          "Hammam",
+          "Jacuzzi"
+        ],
+        "access": null
+      },
+      "summary_en": "Listed as having a gym, with a spa that has a sauna, hammam and jacuzzi. No gym details are published.",
+      "summary_es": "Figura con gimnasio y un spa con sauna, hammam y jacuzzi. No se publican detalles del gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Thun/Hotels/gym",
+        "https://www.booking.com/fourstars/city/ch/thun.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

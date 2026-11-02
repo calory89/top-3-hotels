@@ -1,0 +1,64 @@
+{
+  "slug": "kusadas-turkiye",
+  "city": "Kuşadası",
+  "country": "Türkiye",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "A 600 m2 gym with sea views, free for guests.",
+  "bestReason_es": "Gimnasio de 600 m2 con vistas al mar, gratuito para huéspedes.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Charisma De Luxe Hotel",
+      "stars": 5,
+      "area": "Akyar",
+      "bookingUrl": "https://www.booking.com/hotel/tr/charisma-de-luxe.html",
+      "website": null,
+      "gym": {
+        "sizeM2": 600,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Sea views"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Gym of 600 m2 with panoramic sea views, free for guests. No list of specific machines or hours is published.",
+      "summary_es": "Gimnasio de 600 m2 con vistas panorámicas al mar, gratuito para huéspedes. No se publica la lista de máquinas ni el horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Kusadasi/Hotels/gym",
+        "https://www.booking.com/fivestars/city/tr/kusadasi.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Ilayda Avantgarde Hotel",
+      "stars": 4,
+      "area": "Atatürk Bulvarı",
+      "bookingUrl": "https://www.booking.com/hotel/tr/ilayda-avantgarde-hotel.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Technogym cardio machines",
+          "Strength training stations",
+          "Free weights"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "24-hour gym with Technogym cardio machines, strength stations and free weights. Guests praise the round-the-clock access, though some find the options limited.",
+      "summary_es": "Gimnasio 24 horas con máquinas de cardio Technogym, estaciones de fuerza y peso libre. Los huéspedes valoran el acceso a cualquier hora, aunque a algunos les parece limitado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Kusadasi/Hotels/gym",
+        "https://www.booking.com/fourstars/city/tr/kusadasi.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

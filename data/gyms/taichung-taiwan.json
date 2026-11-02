@@ -1,0 +1,88 @@
+{
+  "slug": "taichung-taiwan",
+  "city": "Taichung",
+  "country": "Taiwan",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Cardio and weight machines, weights up to 35 kg, yoga classes and personal trainers.",
+  "bestReason_es": "Máquinas de cardio y de fuerza, pesos de hasta 35 kg, clases de yoga y entrenadores personales.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Windsor Hotel Taichung",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/tw/windsor-hotel-taichung.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio machines",
+          "Workout machines",
+          "Weights up to 35 kg"
+        ],
+        "extras": [
+          "Yoga classes",
+          "Personal trainers",
+          "Indoor and outdoor pools",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym with a wide range of cardio and workout machines and weights up to 35 kg, plus yoga classes and personal trainers. The hotel also has indoor and outdoor pools and a spa.",
+      "summary_es": "Gimnasio con amplia gama de máquinas de cardio y de fuerza y pesos de hasta 35 kg, además de clases de yoga y entrenadores personales. El hotel tiene piscinas interior y exterior y spa.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Taichung/Hotels/gym",
+        "https://www.travelmyth.co.uk/Taichung/Hotels/gym-five_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "The Carlton Taichung",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Gym open 24 hours. Some guests mention low ceilings and outdated equipment.",
+      "summary_es": "Gimnasio abierto las 24 horas. Algunos huéspedes señalan techos bajos y equipos anticuados.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Taichung/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "凝萃文旅 台中車站店 NCH-Business Hotel",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Basic exercise machines"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Reviews describe a small but functional gym with basic exercise machines.",
+      "summary_es": "Las opiniones describen un gimnasio pequeño pero funcional con máquinas básicas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Taichung/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

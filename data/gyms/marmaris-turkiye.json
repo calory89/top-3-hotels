@@ -1,0 +1,67 @@
+{
+  "slug": "marmaris-turkiye",
+  "city": "Marmaris",
+  "country": "Türkiye",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Life Athletic Club with cardio, Kinesis, Pilates, Power Plate and personal training.",
+  "bestReason_es": "Life Athletic Club con cardio, Kinesis, pilates, Power Plate y entrenamiento personal.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Elegance Hotels International Marmaris",
+      "stars": 5,
+      "area": "Uzunyalı",
+      "bookingUrl": "https://www.booking.com/hotel/tr/elegance-hotels-international-marmaris.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio equipment",
+          "Kinesis",
+          "Power Plate",
+          "Body fat and muscle analysis"
+        ],
+        "extras": [
+          "Life Athletic Club",
+          "Pilates",
+          "Personal training"
+        ],
+        "access": null
+      },
+      "summary_en": "Life Athletic Club with cardio equipment, Kinesis, Pilates, Power Plate and personal training. No size or hours are published.",
+      "summary_es": "Life Athletic Club con equipos de cardio, Kinesis, pilates, Power Plate y entrenamiento personal. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Marmaris/Hotels/gym",
+        "https://www.booking.com/fivestars/city/tr/marmaris.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Elite World Marmaris - Adult Only",
+      "stars": 4,
+      "area": "İçmeler",
+      "bookingUrl": "https://www.booking.com/hotel/tr/elite-world-marmaris.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Adults-only hotel listed with a fitness centre. No size, equipment or hours are published.",
+      "summary_es": "Hotel solo para adultos que figura con gimnasio. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Marmaris/Hotels/gym",
+        "https://www.booking.com/fourstars/city/tr/marmaris.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

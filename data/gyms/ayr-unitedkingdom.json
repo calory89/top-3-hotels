@@ -1,0 +1,60 @@
+{
+  "slug": "ayr-unitedkingdom",
+  "city": "Ayr",
+  "country": "United Kingdom",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Only hotel in Ayr with a gym listed together with an indoor heated pool and leisure facilities.",
+  "bestReason_es": "Único hotel de Ayr con gimnasio junto a piscina cubierta climatizada e instalaciones de ocio.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Fairfield House Hotel",
+      "stars": 4,
+      "area": "Seafront",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Heated indoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Listed with a gym and leisure facilities including a heated indoor pool. No gym equipment or hours are published.",
+      "summary_es": "Figura con gimnasio e instalaciones de ocio con piscina cubierta climatizada. No se publican equipamiento ni horario del gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ayr/Hotels/gym",
+        "https://www.travelmyth.co.uk/Ayr/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Mercure Ayr Hotel",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/ramadajarvisayr.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "Closes 18:30 on Saturdays",
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Health club with a gym that closes at 18:30 on Saturdays. Reviews are mixed, some calling the fitness room poorly kept.",
+      "summary_es": "Club de salud con gimnasio que cierra a las 18:30 los sábados. Las opiniones son dispares y algunas dicen que la sala está descuidada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ayr/Hotels/gym",
+        "https://uk.hotels.com/ho237071/mercure-ayr-hotel-ayr-united-kingdom"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "slug": "taipei-taiwan",
+  "city": "Taipei",
+  "country": "Taiwan",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "HotelGyms gives it its top GymFactor label, with a health club, rooftop pool and sauna.",
+  "bestReason_es": "HotelGyms le da su mejor etiqueta GymFactor, con club de salud, piscina en la azotea y sauna.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Shangri-La Far Eastern, Taipei",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/tw/shangri-la-s-far-eastern-plaza-taipei.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Health club with exercise sessions",
+          "Rooftop pool",
+          "Sauna",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "HotelGyms rates the gym \"Amazing\" on its GymFactor scale. The hotel has a health club with exercise sessions, a rooftop pool, sauna and spa; no size or equipment list is published.",
+      "summary_es": "HotelGyms califica el gimnasio de \"Amazing\" en su escala GymFactor. El hotel tiene club de salud con sesiones de ejercicio, piscina en la azotea, sauna y spa; no se publican tamaño ni equipamiento.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/tw/taipei/shangri-la-far-eastern-taipei/382029",
+        "https://www.travelmyth.co.uk/Taipei/Hotels/gym-five_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "ILLUME Taipei",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/tw/sunworld-dynasty-taipei.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Professional-grade equipment"
+        ],
+        "extras": [
+          "Pool"
+        ],
+        "access": "Fee may apply"
+      },
+      "summary_en": "Reviews describe a spacious, modern gym with professional-grade equipment. Some guests mention an occasional access fee.",
+      "summary_es": "Las opiniones describen un gimnasio amplio y moderno con equipamiento profesional. Algunos huéspedes mencionan que a veces se cobra el acceso.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Taipei/Hotels/gym-four_star",
+        "https://www.hotelgyms.com/hotels/tw/taipei/illume-taipei/329246"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hub Hotel - Songshan Airport Branch",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Basic fitness equipment"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Small top-floor gym with basic fitness equipment and views, according to reviews.",
+      "summary_es": "Gimnasio pequeño en la última planta con equipamiento básico y vistas, según las opiniones.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Taipei/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

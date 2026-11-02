@@ -1,0 +1,60 @@
+{
+  "slug": "trabzon-turkiye",
+  "city": "Trabzon",
+  "country": "Türkiye",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Large gym that reviews describe as having some of the best equipment for sports enthusiasts.",
+  "bestReason_es": "Gimnasio amplio que las opiniones describen con algunos de los mejores equipos para deportistas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Ramada Plaza Hotel & Spa Trabzon",
+      "stars": 5,
+      "area": "Yalıncak",
+      "bookingUrl": "https://www.booking.com/hotel/tr/ramada-plaza-amp-spa.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Reviews describe a large gym with some of the best equipment for sports enthusiasts. Some guests note old, dusty equipment.",
+      "summary_es": "Las opiniones describen un gimnasio amplio con algunos de los mejores equipos para deportistas. Algunos huéspedes señalan equipos viejos y con polvo.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Trabzon/Hotels/gym",
+        "https://www.booking.com/fivestars/city/tr/trabzon.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Usta Park Hotel",
+      "stars": 4,
+      "area": "Merkez",
+      "bookingUrl": "https://www.booking.com/hotel/tr/usta-park.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Central hotel described as having a modern gym. No size, equipment or hours are published.",
+      "summary_es": "Hotel céntrico que se describe con un gimnasio moderno. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Trabzon/Hotels/gym",
+        "https://www.booking.com/fourstars/city/tr/trabzon.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "slug": "colchester-united-kingdom",
+  "city": "Colchester",
+  "country": "United Kingdom",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Gym with a swimming pool and sauna that guests rate well.",
+  "bestReason_es": "Gimnasio con piscina y sauna que los huéspedes valoran bien.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Holiday Inn Colchester by IHG",
+      "stars": 4,
+      "area": "Eight Ash Green",
+      "bookingUrl": "https://www.booking.com/hotel/gb/holiday-inn-colchester.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Swimming pool",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym with a swimming pool and sauna; guests rate the gym well, though some say it looks a little dated.",
+      "summary_es": "Gimnasio con piscina y sauna; los huéspedes lo valoran bien, aunque algunos dicen que se ve algo anticuado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Colchester/Hotels/gym",
+        "https://www.booking.com/fourstars/city/gb/colchester.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Delta Hotels by Marriott Colchester",
+      "stars": 4,
+      "area": "Marks Tey",
+      "bookingUrl": "https://www.booking.com/hotel/gb/themarksteyhotel.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Gym with fitness and spa areas. Reviews are mixed: some call it functional and air conditioned, others small, outdated and with short opening hours.",
+      "summary_es": "Gimnasio con zona de fitness y spa. Opiniones divididas: unos lo ven funcional y climatizado, otros pequeño, anticuado y con horario corto.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Colchester/Hotels/gym",
+        "https://www.booking.com/fourstars/city/gb/colchester.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

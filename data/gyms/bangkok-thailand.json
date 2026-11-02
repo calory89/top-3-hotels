@@ -1,0 +1,96 @@
+{
+  "slug": "bangkok-thailand",
+  "city": "Bangkok",
+  "country": "Thailand",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "The Olympic Club is a full health club with a large gym, yoga studio, classes and an Olympic-size rooftop pool.",
+  "bestReason_es": "El Olympic Club es un club de salud completo con gimnasio grande, sala de yoga, clases y piscina olímpica en la azotea.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Pathumwan Princess Hotel",
+      "stars": 5,
+      "area": "Pathum Wan",
+      "bookingUrl": "https://www.booking.com/hotel/th/pathumwan-princess.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Wide range of modern equipment",
+          "Professional-grade machines"
+        ],
+        "extras": [
+          "Olympic-size rooftop pool",
+          "Jacuzzi",
+          "Yoga studio",
+          "Fitness, yoga and spinning classes",
+          "Personal trainers",
+          "Indoor running track",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "The Olympic Club is a large health club with a wide range of modern equipment, a yoga studio, spinning and fitness classes and personal trainers. It links to an Olympic-size rooftop pool, and reviewers call it one of the largest hotel gyms.",
+      "summary_es": "El Olympic Club es un club de salud grande con mucho equipamiento moderno, sala de yoga, clases de spinning y fitness y entrenadores personales. Conecta con una piscina olímpica en la azotea y los huéspedes lo consideran de los gimnasios de hotel más grandes.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bangkok/Hotels/Pathumwan-Princess-Hotel_tmid248902",
+        "https://www.travelmyth.co.uk/Bangkok/Hotels/gym-five_star",
+        "https://www.booking.com/fivestars/city/th/bangkok.html",
+        "https://www.oyster.com/bangkok/hotels/pathumwan-princess-hotel/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Chatrium Sathon Bangkok",
+      "stars": 4,
+      "area": "Sathon",
+      "bookingUrl": "https://www.booking.com/hotel/th/chatrium-sathorn-residence.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Modern equipment"
+        ],
+        "extras": [
+          "Large lagoon pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Reviews describe a spacious, clean gym with modern equipment. The hotel also has a large lagoon pool.",
+      "summary_es": "Las opiniones describen un gimnasio amplio y limpio con equipamiento moderno. El hotel tiene además una gran piscina tipo laguna.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bangkok/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Amber Sukhumvit 85",
+      "stars": 3,
+      "area": "Sukhumvit",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Reviews call the gym clean and well equipped, a satisfactory place to work out. A sauna is also available.",
+      "summary_es": "Las opiniones describen el gimnasio como limpio y bien equipado, adecuado para entrenar. También hay sauna.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bangkok/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

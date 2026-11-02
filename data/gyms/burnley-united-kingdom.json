@@ -1,0 +1,43 @@
+{
+  "slug": "burnley-united-kingdom",
+  "city": "Burnley",
+  "country": "United Kingdom",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Health club with fitness and yoga classes, squash courts and an indoor pool; a guest called the gym one of the best attached to a hotel.",
+  "bestReason_es": "Club de salud con clases de fitness y yoga, pistas de squash y piscina cubierta; un huésped dijo que el gimnasio es de los mejores que ha visto en un hotel.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Crow Wood Hotel & Spa Resort",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/crow-wood.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Health club",
+          "Fitness and yoga classes",
+          "Racquetball/squash",
+          "Indoor pool",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Spa resort with a health club offering fitness and yoga classes, squash and an indoor pool. A guest review says the gym was one of the best they had seen attached to a hotel.",
+      "summary_es": "Resort con spa y club de salud que ofrece clases de fitness y yoga, squash y piscina cubierta. Un huésped comenta que el gimnasio es de los mejores que ha visto en un hotel.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Burnley/Hotels/gym",
+        "https://www.expedia.com/Burnley-Hotels-Crow-Wood-Hotel-Spa-Resort.h38222710.Hotel-Information"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

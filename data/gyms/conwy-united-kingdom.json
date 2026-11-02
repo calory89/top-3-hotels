@@ -1,0 +1,40 @@
+{
+  "slug": "conwy-united-kingdom",
+  "city": "Conwy",
+  "country": "United Kingdom",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Well equipped gym with an indoor pool and spa.",
+  "bestReason_es": "Gimnasio bien equipado con piscina cubierta y spa.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "The Quay Hotel and Spa",
+      "stars": 4,
+      "area": "Deganwy",
+      "bookingUrl": "https://www.booking.com/hotel/gb/thequayhotel.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Waterfront spa hotel with a well equipped gym, indoor pool and spa treatments. No size, equipment list or hours are published.",
+      "summary_es": "Hotel spa junto al agua con gimnasio bien equipado, piscina cubierta y tratamientos de spa. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Conwy/Hotels/gym",
+        "https://www.travelmyth.co.uk/Conwy/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}
