@@ -1,0 +1,63 @@
+{
+  "slug": "ludwigsburg-germany",
+  "city": "Ludwigsburg",
+  "country": "Germany",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Modern gym next to a large wellness area.",
+  "bestReason_es": "Gimnasio moderno junto a una amplia zona de bienestar.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel & Restaurant Goldener Pflug",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/goldener.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Large wellness area",
+          "Sauna",
+          "Steam room"
+        ],
+        "access": null
+      },
+      "summary_en": "Modern gym described as a 24-hour health club, next to a large wellness area. Guests mention the sauna and steam room.",
+      "summary_es": "Gimnasio moderno descrito como club de salud abierto 24 horas, junto a una amplia zona de bienestar. Los huéspedes mencionan la sauna y el baño de vapor.",
+      "sources": [
+        "https://www.booking.com/fourstars/city/de/ludwigsburg.html",
+        "https://www.travelmyth.co.uk/Ludwigsburg/Hotels/gym",
+        "https://uk.hotels.com/ho461037"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "nestor Hotel Stuttgart-Ludwigsburg",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/nestor-stuttgart-ludwigsburg.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a gym. No size, equipment or hours are published.",
+      "summary_es": "Figura con gimnasio. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ludwigsburg/Hotels/gym",
+        "https://www.booking.com/fourstars/city/de/ludwigsburg.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

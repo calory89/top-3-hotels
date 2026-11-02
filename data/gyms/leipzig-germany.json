@@ -1,0 +1,89 @@
+{
+  "slug": "leipzig-germany",
+  "city": "Leipzig",
+  "country": "Germany",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Fitness centre of over 300 m2 open 24 hours, with spa and sauna.",
+  "bestReason_es": "Gimnasio de más de 300 m2 abierto 24 horas, con spa y sauna.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "HYPERION Hotel Leipzig",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/hyperion-leipzig.html",
+      "website": null,
+      "gym": {
+        "sizeM2": 300,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Spa",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre of more than 300 m2, listed as a 24-hour gym, with spa and sauna facilities. Guests praise the sauna area.",
+      "summary_es": "Gimnasio de más de 300 m2, anunciado como abierto 24 horas, con spa y sauna. Los huéspedes elogian la zona de sauna.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Leipzig/Hotels/gym",
+        "https://www.booking.com/fivestars/city/de/leipzig.html",
+        "https://www.expedia.ie/Leipzig-Hotels-Hyperion-Hotel-Leipzig.h38211094.Hotel-Information"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Pentahotel Leipzig",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/pentahotel-leipzig.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Pool",
+          "Sauna",
+          "Whirlpool"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre with pool, sauna and whirlpool. Reviews describe 24-hour access and a well-equipped gym.",
+      "summary_es": "Gimnasio con piscina, sauna y jacuzzi. Las opiniones hablan de acceso 24 horas y un gimnasio bien equipado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Leipzig/Hotels/gym",
+        "https://www.booking.com/fourstars/city/de/leipzig.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "LOGINN Hotel Leipzig",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/loginn-by-achat-leipzig.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Free drinks and extra towels"
+        ],
+        "access": null
+      },
+      "summary_en": "Guests describe a modern, spacious gym with a good range of equipment, plus free drinks and towels.",
+      "summary_es": "Los huéspedes describen un gimnasio moderno y amplio con buena variedad de equipos, además de bebidas y toallas gratis.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Leipzig/Hotels/gym",
+        "https://www.booking.com/threestars/city/de/leipzig.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

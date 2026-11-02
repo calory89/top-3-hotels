@@ -1,0 +1,66 @@
+{
+  "slug": "mannheim-germany",
+  "city": "Mannheim",
+  "country": "Germany",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Well-equipped fitness and wellness area with free drinks and towels.",
+  "bestReason_es": "Zona de fitness y bienestar bien equipada con bebidas y toallas gratis.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Radisson Blu Hotel, Mannheim",
+      "stars": 4,
+      "area": "City centre",
+      "bookingUrl": "https://www.booking.com/hotel/de/radisson-blu-mannheim.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Wellness facilities",
+          "Free drinks and towels"
+        ],
+        "access": null
+      },
+      "summary_en": "Well-equipped fitness and wellness facilities. Guests describe it as clean and well maintained, with free drinks and towels.",
+      "summary_es": "Instalaciones de fitness y bienestar bien equipadas. Los huéspedes la describen limpia y bien cuidada, con bebidas y toallas gratis.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Mannheim/Hotels/gym",
+        "https://www.booking.com/fourstars/city/de/ludwigshafen-am-rhein.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "NH Mannheim",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/nh-mannheim.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Technogym machines",
+          "Dumbbells (limited)"
+        ],
+        "extras": [
+          "Fresh drinks"
+        ],
+        "access": null
+      },
+      "summary_en": "Fully equipped gym with Technogym machines and a limited set of dumbbells, no barbell. Guests find it clean.",
+      "summary_es": "Gimnasio completo con máquinas Technogym y pocas mancuernas, sin barra. Los huéspedes lo encuentran limpio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Mannheim/Hotels/gym",
+        "https://www.booking.com/fourstars/city/de/ludwigshafen-am-rhein.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

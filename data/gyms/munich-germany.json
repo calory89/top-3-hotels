@@ -1,0 +1,91 @@
+{
+  "slug": "munich-germany",
+  "city": "Munich",
+  "country": "Germany",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "24-hour Technogym gym with dumbbells up to 20 kg, indoor pool and steam room.",
+  "bestReason_es": "Gimnasio Technogym abierto 24 horas con mancuernas hasta 20 kg, piscina cubierta y baño de vapor.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Rocco Forte The Charles Hotel",
+      "stars": 5,
+      "area": "Maxvorstadt",
+      "bookingUrl": "https://www.booking.com/hotel/de/rocco-forte-the-charles.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Technogym cardio and strength machines",
+          "Dumbbells up to 20 kg"
+        ],
+        "extras": [
+          "Indoor pool",
+          "Steam room",
+          "Yoga and fitness classes"
+        ],
+        "access": null
+      },
+      "summary_en": "24-hour gym with mostly Technogym equipment and dumbbells up to 20 kg. The spa has an indoor pool and steam room, and yoga and fitness classes are offered.",
+      "summary_es": "Gimnasio abierto 24 horas con equipos sobre todo Technogym y mancuernas hasta 20 kg. El spa tiene piscina cubierta y baño de vapor, y se ofrecen clases de yoga y fitness.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/de/munich/rocco-forte-the-charles-hotel/h9298",
+        "https://www.expedia.co.uk/Munich-Hotels-Hotel-With-Gym.0-0-d179896-thotelwithgym.Travel-Guide-Filter-Hotels",
+        "https://www.booking.com/fivestars/city/de/munich.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Platzl Hotel - Superior",
+      "stars": 4,
+      "area": "Altstadt-Lehel",
+      "bookingUrl": "https://www.booking.com/hotel/de/platzlmunich.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Sauna",
+          "Steam room",
+          "Personal trainers (Bi PHiT programme)"
+        ],
+        "access": null
+      },
+      "summary_en": "Health club with a Bi PHiT programme with personal trainers, plus a renovated sauna and steam room. Some guests find the gym small.",
+      "summary_es": "Club de salud con programa Bi PHiT y entrenadores personales, además de sauna y baño de vapor renovados. Algunos huéspedes ven el gimnasio pequeño.",
+      "sources": [
+        "https://www.expedia.co.uk/Munich-Hotels-Hotel-With-Gym.0-0-d179896-thotelwithgym.Travel-Guide-Filter-Hotels",
+        "https://www.travelmyth.co.uk/Munich/Hotels/gym",
+        "https://expedia.com/Altstadt-Lehel-hotels-Platzl-Hotel.h17741.Hotel-information"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "The Base Munich",
+      "stars": 3,
+      "area": "Feldmoching-Hasenbergl",
+      "bookingUrl": "https://www.booking.com/hotel/de/the-base-munich.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a fitness centre. No size, equipment or hours are published.",
+      "summary_es": "Figura con gimnasio. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.booking.com/threestars/city/de/munich.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

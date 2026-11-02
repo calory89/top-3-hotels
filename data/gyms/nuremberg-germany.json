@@ -1,0 +1,96 @@
+{
+  "slug": "nuremberg-germany",
+  "city": "Nuremberg",
+  "country": "Germany",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Large modern gym with Peloton bikes, rowers, weights and a yoga room, plus pool and sauna.",
+  "bestReason_es": "Gimnasio grande y moderno con bicis Peloton, remos, pesas y sala de yoga, además de piscina y sauna.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Sheraton Carlton Nuernberg",
+      "stars": 5,
+      "area": "Mitte",
+      "bookingUrl": "https://www.booking.com/hotel/de/carltonnuernberg.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Top-floor indoor pool",
+          "Sauna",
+          "Steam room",
+          "Hot tub",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Health club with a top-floor spa, indoor pool, sauna and steam room. A guest called the gym and pool very good, but HotelGyms rates the gym poor.",
+      "summary_es": "Club de salud con spa en la última planta, piscina cubierta, sauna y baño de vapor. Un huésped calificó el gimnasio y la piscina de muy buenos, aunque HotelGyms lo puntúa bajo.",
+      "sources": [
+        "https://www.booking.com/fivestars/city/de/nurnberg.html",
+        "https://ca.hotels.com/ho197521/sheraton-carlton-hotel-nuernberg-nuremberg-germany",
+        "https://www.hotelgyms.com/hotels/de/nurnberg/sheraton-carlton-nuernberg/61944"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Scandic Nürnberg Central",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/scandic-nuernberg.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Treadmills",
+          "Peloton bikes",
+          "Rowing machines",
+          "Weights"
+        ],
+        "extras": [
+          "Yoga and stretching room",
+          "Indoor pool",
+          "Sauna",
+          "City views"
+        ],
+        "access": null
+      },
+      "summary_en": "Large, modern gym with treadmills, Peloton bikes, rowing machines and weights, plus a yoga room. A small wellness area adds an indoor pool and sauna.",
+      "summary_es": "Gimnasio grande y moderno con cintas, bicis Peloton, remos y pesas, además de sala de yoga. Una pequeña zona de bienestar suma piscina cubierta y sauna.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Nuremberg/Hotels/gym",
+        "https://www.booking.com/fourstars/city/de/nurnberg.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hampton by Hilton Nürnberg City Center",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/hampton-by-hilton-na1-4rnberg-city-centre.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a fitness facility. No size, equipment or hours are published.",
+      "summary_es": "Figura con sala de fitness. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Nuremberg/Hotels/gym",
+        "https://www.booking.com/threestars/city/de/nurnberg.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

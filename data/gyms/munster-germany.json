@@ -1,0 +1,65 @@
+{
+  "slug": "munster-germany",
+  "city": "Münster",
+  "country": "Germany",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Free use of the full fitness club next door, plus saunas and steam baths.",
+  "bestReason_es": "Uso gratuito del club de fitness completo contiguo, además de saunas y baños de vapor.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Factory Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/factory.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Fitness First Platinum Club next door",
+          "Saunas",
+          "Steam baths"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Guests get free use of the fitness club next door, described as a Fitness First Platinum Club. The hotel also has a wellness area with saunas and steam baths.",
+      "summary_es": "Los huéspedes usan gratis el club de fitness contiguo, descrito como un Fitness First Platinum Club. El hotel tiene además zona de bienestar con saunas y baños de vapor.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/de/munster/factory-hotel/79626",
+        "https://www.travelmyth.co.uk/Munster/Hotels/gym",
+        "https://www.booking.com/fourstars/city/de/munster.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Novotel Münster City",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/novotel-novotel-munster-city.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym open 24/7. Guests describe high-quality equipment in a well-equipped room, and a sauna is included.",
+      "summary_es": "Gimnasio abierto 24/7. Los huéspedes destacan equipos de alta calidad en una sala bien equipada, y la sauna está incluida.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Munster/Hotels/gym",
+        "https://www.booking.com/fourstars/city/de/munster.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "slug": "lubeck-germany",
+  "city": "Lübeck",
+  "country": "Germany",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Fitness room with free access plus pool and sauna.",
+  "bestReason_es": "Sala de fitness de acceso gratuito con piscina y sauna.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "ATLANTIC Grand Hotel Travemünde",
+      "stars": 5,
+      "area": "Travemünde",
+      "bookingUrl": "https://www.booking.com/hotel/de/columbia-casino-travemunde.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Spa"
+        ],
+        "access": "Included with the free spa"
+      },
+      "summary_en": "In the Travemünde district of Lübeck. Its listing includes a gym with the free spa. No size or equipment is published.",
+      "summary_es": "En el distrito de Travemünde, en Lübeck. Su ficha incluye gimnasio con el spa gratuito. No se publican tamaño ni equipamiento.",
+      "sources": [
+        "https://www.booking.com/fivestars/city/de/lubeck.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Holiday Inn Lübeck by IHG",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/holiday-inn-luebeck.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Ellipticals",
+          "Treadmills"
+        ],
+        "extras": [
+          "Pool",
+          "Sauna"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Fitness room with mostly ellipticals and treadmills, plus free access to the pool and sauna. Some guests find it small and want weights.",
+      "summary_es": "Sala de fitness con sobre todo elípticas y cintas, y acceso gratuito a piscina y sauna. Algunos huéspedes la ven pequeña y echan de menos pesas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Lubeck/Hotels/gym",
+        "https://www.booking.com/fourstars/city/de/lubeck.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

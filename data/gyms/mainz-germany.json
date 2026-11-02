@@ -1,0 +1,69 @@
+{
+  "slug": "mainz-germany",
+  "city": "Mainz",
+  "country": "Germany",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Spacious gym with many machines and a sauna, which guests call large for a hotel.",
+  "bestReason_es": "Gimnasio amplio con muchas máquinas y sauna, que los huéspedes consideran grande para un hotel.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hyatt Regency Mainz",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/hyatt-regency-mainz.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Indoor pool",
+          "Sauna",
+          "Steam room",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "24-hour gym in a spa area with indoor pool, sauna and steam room. Guests praise the spa and fitness area.",
+      "summary_es": "Gimnasio abierto 24 horas en una zona de spa con piscina cubierta, sauna y baño de vapor. Los huéspedes elogian el spa y el gimnasio.",
+      "sources": [
+        "https://www.booking.com/fivestars/city/de/mainz.html",
+        "https://www.travelmyth.co.uk/Mainz/Hotels/gym",
+        "https://hotels.com/ho133627/hyatt-regency-mainz-mainz-germany"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Me and All Hotel Mainz, by Hyatt",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/me-and-all-mainz-mainz.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Many machines"
+        ],
+        "extras": [
+          "Sauna",
+          "View"
+        ],
+        "access": null
+      },
+      "summary_en": "Spacious gym and sauna with good equipment, many machines and a view. Guests find it large for a hotel.",
+      "summary_es": "Gimnasio y sauna amplios con buen equipamiento, muchas máquinas y vistas. Los huéspedes lo ven grande para un hotel.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Mainz/Hotels/gym",
+        "https://www.booking.com/fourstars/city/de/mainz.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

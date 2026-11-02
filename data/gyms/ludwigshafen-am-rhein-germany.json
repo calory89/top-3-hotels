@@ -1,0 +1,40 @@
+{
+  "slug": "ludwigshafen-am-rhein-germany",
+  "city": "Ludwigshafen am Rhein",
+  "country": "Germany",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "The only hotel in the city with a confirmed fitness room, a small basement gym with towels.",
+  "bestReason_es": "El único hotel de la ciudad con sala de fitness confirmada, un pequeño gimnasio en el sótano con toallas.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "René Bohn",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/business-rena-c-bohn.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Wellness facilities",
+          "Towels provided"
+        ],
+        "access": null
+      },
+      "summary_en": "Small fitness room in the basement with adequate equipment and towels. Some guests found it closed at times.",
+      "summary_es": "Pequeña sala de fitness en el sótano con equipamiento suficiente y toallas. Algunos huéspedes la encontraron cerrada en ocasiones.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ludwigshafen/Hotels/gym",
+        "https://www.booking.com/fourstars/city/de/ludwigshafen-am-rhein.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}
