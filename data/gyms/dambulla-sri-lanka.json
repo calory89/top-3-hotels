@@ -1,0 +1,37 @@
+{
+  "slug": "dambulla-sri-lanka",
+  "city": "Dambulla",
+  "country": "Sri Lanka",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Only hotel in Dambulla with a described gym with modern equipment, plus a pool and spa.",
+  "bestReason_es": "Único hotel de Dambulla con un gimnasio descrito con equipos modernos, además de piscina y spa.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Jetwing Lake",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/lk/jetwing-lake.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": ["Modern equipment"],
+        "extras": ["Pool", "Suwa Arana Spa"],
+        "access": null
+      },
+      "summary_en": "Gym described as having modern equipment, alongside a pool and the Suwa Arana Spa. No size, hours or guest comments on the gym are published.",
+      "summary_es": "Gimnasio descrito con equipos modernos, junto a piscina y el Suwa Arana Spa. No se publican tamaño, horario ni opiniones sobre el gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Dambulla/Hotels/gym",
+        "https://www.travelmyth.co.uk/Dambulla/Hotels/gym-five_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}
