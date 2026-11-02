@@ -1,0 +1,68 @@
+{
+  "slug": "bremerhaven-germany",
+  "city": "Bremerhaven",
+  "country": "Germany",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Fitness room plus a spa area with sauna and rooftop terrace.",
+  "bestReason_es": "Sala de fitness más una zona de spa con sauna y terraza en la azotea.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "THE LIBERTY Hotel Bremerhaven BW Signature Collection",
+      "stars": 4,
+      "area": "Havenwelten",
+      "bookingUrl": "https://www.booking.com/hotel/de/the-liberty.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Fitness room"
+        ],
+        "extras": [
+          "Sauna",
+          "Rooftop terrace"
+        ],
+        "access": null
+      },
+      "summary_en": "Has a fitness room and a spa area with sauna and rooftop terrace. Gym size, equipment and hours are not published.",
+      "summary_es": "Tiene sala de fitness y zona de spa con sauna y terraza en la azotea. No se publican tamaño, equipamiento ni horario del gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bremerhaven/Hotels/gym",
+        "https://www.travelmyth.co.uk/Bremerhaven/Hotels/gym-four_star",
+        "https://www.schlemmer-atlas.de/hotels/deutschland/bremerhaven/the-liberty-hotel-bremerhaven/"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "ATLANTIC Hotel Sail City",
+      "stars": 4,
+      "area": "Havenwelten",
+      "bookingUrl": "https://www.booking.com/hotel/de/atlantic-sail-city.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Fitness room"
+        ],
+        "extras": [
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Has a fitness room and sauna. Size, equipment and hours are not published.",
+      "summary_es": "Tiene sala de fitness y sauna. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bremerhaven/Hotels/gym-four_star",
+        "https://www.schlemmer-atlas.de/hotels/deutschland/bremerhaven/atlantic-hotel-sail-city/"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

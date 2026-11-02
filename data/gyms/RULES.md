@@ -70,3 +70,7 @@ WebSearch / WebFetch: hotel official site (fitness/spa page), HotelGyms.com (Gym
 }
 ```
 `status`: `ok` (at least one tier) or `no_data`. `best`: tier key of the overall best gym, or `null`. `photo` stays `null` (filled later from Booking).
+
+## Round 4 tip (2-nov-2026): save searches
+- Booking star-category pages can be fetched with WebFetch: `https://www.booking.com/fivestars/city/<cc>/<city>.html` (also `fourstars`, `threestars`; cc = 2-letter country code, city slug as Booking writes it, e.g. `frankfurt-am-main`). They give the official star class AND the `booking.com/hotel/...html` URL for each hotel. Use them first; then you only need WebSearch for hotels missing there. List the page in `sources`.
+- Travelmyth gym pages filtered by stars are also fetchable and free.

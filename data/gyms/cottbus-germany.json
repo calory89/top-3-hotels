@@ -1,0 +1,69 @@
+{
+  "slug": "cottbus-germany",
+  "city": "Cottbus",
+  "country": "Germany",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Fitness lounge plus a spa with pool, whirlpool, several saunas and a salt room.",
+  "bestReason_es": "Zona de fitness más un spa con piscina, jacuzzi, varias saunas y sala de sal.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Best Western Plus Parkhotel & Spa Cottbus",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/best-western-plus-parkhotel-spa-cottbus.html",
+      "website": "https://www.bestwestern.at/en/hotels/Cottbus/Best-Western-Plus-Parkhotel-und-Spa",
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Swimming pool",
+          "Whirlpool",
+          "Finnish and steam saunas",
+          "Salt room"
+        ],
+        "access": null
+      },
+      "summary_en": "Vital Balance fitness lounge next to a spa with swimming pool, whirlpool, Finnish and steam saunas and a salt room. Gym size, equipment and hours are not published.",
+      "summary_es": "Zona de fitness Vital Balance junto a un spa con piscina, jacuzzi, saunas finlandesa y de vapor y sala de sal. No se publican tamaño, equipamiento ni horario del gimnasio.",
+      "sources": [
+        "https://www.bestwestern.at/en/hotels/Cottbus/Best-Western-Plus-Parkhotel-und-Spa/hotel",
+        "https://www.travelmyth.co.uk/Cottbus/Hotels/gym-four_star",
+        "https://www.travelmyth.co.uk/Cottbus/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Radisson Blu Hotel, Cottbus",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "A few machines"
+        ],
+        "extras": [
+          "Pool",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Small fitness room with a few machines; guests report no dumbbells or bench and some worn equipment. The spa area has a pool and sauna.",
+      "summary_es": "Sala de fitness pequeña con pocas máquinas; los huéspedes indican que no hay mancuernas ni banco y que parte del equipo está gastado. El spa tiene piscina y sauna.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cottbus/Hotels/gym",
+        "https://www.travelmyth.co.uk/Cottbus/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

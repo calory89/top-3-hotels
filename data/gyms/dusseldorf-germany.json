@@ -1,0 +1,87 @@
+{
+  "slug": "dusseldorf-germany",
+  "city": "Düsseldorf",
+  "country": "Germany",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "24-hour Technogym fitness area plus pool, sauna and spa.",
+  "bestReason_es": "Zona de fitness Technogym abierta 24 horas más piscina, sauna y spa.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Breidenbacher Hof",
+      "stars": 5,
+      "area": "Königsallee",
+      "bookingUrl": "https://www.booking.com/hotel/de/breidenbacher-hof.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Technogym equipment"
+        ],
+        "extras": [
+          "Pool",
+          "Sauna",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "24-hour fitness area with Technogym equipment, plus pool, sauna and spa. HotelGyms rates the gym as okay.",
+      "summary_es": "Zona de fitness abierta 24 horas con equipos Technogym, además de piscina, sauna y spa. HotelGyms califica el gimnasio como correcto.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/de/dusseldorf/breidenbacher-hof/71558",
+        "https://www.frommers.com/destinations/dusseldorf/hotels/breidenbacher-hof-a-capella-hotel",
+        "https://www.travelmyth.co.uk/Dusseldorf/Hotels/gym-five_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Holiday Inn Düsseldorf City Toulouser Allee by IHG",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/holliday-inn-dusseldorf.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Guests describe the gym as spacious, quiet and well-equipped. Size, equipment list and hours are not published.",
+      "summary_es": "Los huéspedes describen el gimnasio como amplio, tranquilo y bien equipado. No se publican tamaño, lista de equipos ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Dusseldorf/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hampton by Hilton Düsseldorf City Centre",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/hampton-by-hilton-dusseldorf-nw.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Modern machines"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Gym open 24/7 with modern machines and good variety, according to guests. Some would like more space.",
+      "summary_es": "Gimnasio abierto 24/7 con máquinas modernas y buena variedad, según los huéspedes. Algunos echan en falta más espacio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Dusseldorf/Hotels/gym-three_star",
+        "https://www.priceline.com/hotel-deals/en-us/P3000035878/H164784704/hampton-by-hilton-dusseldorf-city-centre.ssp"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "roscoff-france",
+  "city": "Roscoff",
+  "country": "France",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "The only Roscoff hotel with a confirmed gym, beside a thalasso spa with a seawater pool.",
+  "bestReason_es": "El único hotel de Roscoff con gimnasio confirmado, junto a un spa de talasoterapia con piscina de agua de mar.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hôtel Valdys Thalasso & Spa - Beau Rivage",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/fr/thalasstonic-roscoff.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Basic weights"
+        ],
+        "extras": [
+          "Fitness classes",
+          "Heated seawater pool",
+          "Sauna",
+          "Hammam",
+          "Whirlpool baths"
+        ],
+        "access": null
+      },
+      "summary_en": "Sea-view gym next to the thalasso area, with fitness classes included in the stay. Reviews mention basic weights, limited equipment and short opening hours.",
+      "summary_es": "Gimnasio con vistas al mar junto a la zona de talasoterapia, con clases de fitness incluidas en la estancia. Las opiniones citan pesas básicas, poco equipamiento y horario reducido.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Roscoff/Hotels/gym",
+        "https://www.travelmyth.co.uk/Roscoff/Hotels/gym-four_star",
+        "https://www.tourismebretagne.com/offres/hotel-spa-valdys-beau-rivage-roscoff-fr-2077075"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

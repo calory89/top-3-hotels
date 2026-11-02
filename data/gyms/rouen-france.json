@@ -1,0 +1,97 @@
+{
+  "slug": "rouen-france",
+  "city": "Rouen",
+  "country": "France",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "24/7 gym with a free weight area, fitness wall, water rower and motor-less treadmill.",
+  "bestReason_es": "Gimnasio 24/7 con zona de peso libre, pared de entrenamiento funcional, remo de agua y cinta sin motor.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hôtel de Bourgtheroulde, Autograph Collection",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/fr/de-bourgtheroulde.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Pool",
+          "Sauna",
+          "Hammam",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym with modern equipment, plus a spa with pool, sauna and hammam. Reviews say the gym is small, lacks air conditioning and is limited for strength training.",
+      "summary_es": "Gimnasio con equipamiento moderno, más spa con piscina, sauna y hammam. Las opiniones dicen que el gimnasio es pequeño, sin aire acondicionado adecuado y limitado para fuerza.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Rouen/Hotels/gym",
+        "https://www.travelmyth.co.uk/Rouen/Hotels/gym-five_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Radisson Blu Hotel, Rouen Centre",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/fr/radisson-blu-rouen-centre.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Fitness wall",
+          "Water-resistance rowing machine",
+          "Motor-less treadmill",
+          "Cardio bike",
+          "Free weight area"
+        ],
+        "extras": [
+          "Sauna",
+          "Steam room",
+          "Hammam"
+        ],
+        "access": "Included with stay"
+      },
+      "summary_en": "Fitness centre open 24/7 with a fitness wall, water-resistance rower, motor-less treadmill, cardio bike and a free weight area. Sauna and hammam are included; it can fill up at peak times.",
+      "summary_es": "Gimnasio abierto 24/7 con pared de entrenamiento, remo de resistencia de agua, cinta sin motor, bicicleta y zona de peso libre. Sauna y hammam incluidos; se llena en horas punta.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Rouen/Hotels/gym",
+        "https://www.travelmyth.co.uk/Rouen/Hotels/gym-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "ibis Rouen Centre Champ de Mars",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/fr/ibis-rouen-champ-de-mars.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Sauna",
+          "Hammam"
+        ],
+        "access": "Shared with Mercure Rouen Centre Champ de Mars"
+      },
+      "summary_en": "Shares the gym, sauna and hammam of the Mercure hotel in the same building. Reviews call the exercise room small but functional.",
+      "summary_es": "Comparte el gimnasio, la sauna y el hammam del Mercure del mismo edificio. Las opiniones describen la sala como pequeña pero funcional.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Rouen/Hotels/gym",
+        "https://www.travelmyth.co.uk/Rouen/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

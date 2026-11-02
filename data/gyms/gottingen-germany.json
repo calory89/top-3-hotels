@@ -1,0 +1,100 @@
+{
+  "slug": "gottingen-germany",
+  "city": "Göttingen",
+  "country": "Germany",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Sports complex with an 11,000 m2 spa, about 70 classes a week and two squash courts.",
+  "bestReason_es": "Complejo deportivo con spa de 11.000 m2, unas 70 clases a la semana y dos pistas de squash.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel FREIZEIT IN",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/freizeit-in.html",
+      "website": "https://www.freizeit-in.de/",
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Modern fitness machines",
+          "Functional training area",
+          "Free weights"
+        ],
+        "extras": [
+          "VITAL SPA of about 11,000 m2",
+          "About 70 classes per week",
+          "2 squash courts",
+          "Tennis and badminton halls",
+          "Pool",
+          "Saunas"
+        ],
+        "access": "Free gym access with cardio and free weights; electronic resistance machines need a membership card"
+      },
+      "summary_en": "The hotel's VITAL SPA covers about 11,000 m2 with a gym, functional training area, pool, saunas and about 70 classes a week, plus squash and tennis courts. Reviewers say cardio and free weights are free, while electronic machines need a membership card.",
+      "summary_es": "El VITAL SPA del hotel ocupa unos 11.000 m2 con gimnasio, zona de entrenamiento funcional, piscina, saunas y unas 70 clases semanales, además de pistas de squash y tenis. Según los huéspedes, el cardio y el peso libre son gratis y las máquinas electrónicas requieren tarjeta de socio.",
+      "sources": [
+        "https://www.freizeit-in.de/",
+        "https://www.travelmyth.co.uk/Gottingen/Hotels/gym",
+        "https://www.booking.com/fourstars/city/de/gottingen.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "FREIgeist Göttingen Nordstadt, A Member of Design Hotels",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/freigeist-gottingen-nordstadt.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Peloton bike",
+          "Treadmills, ellipticals, rowers",
+          "Free weights",
+          "Weight machines"
+        ],
+        "extras": [
+          "Yoga room",
+          "Sauna"
+        ],
+        "access": "Complimentary for guests"
+      },
+      "summary_en": "24-hour gym with Peloton, cardio machines, free weights and weight machines, plus a yoga room and sauna, free for guests. Several reviewers call it the best hotel gym they have used.",
+      "summary_es": "Gimnasio 24 horas con Peloton, máquinas de cardio, peso libre y máquinas de fuerza, además de sala de yoga y sauna, gratis para huéspedes. Varios huéspedes lo consideran el mejor gimnasio de hotel que han usado.",
+      "sources": [
+        "https://www.marriott.com/en-us/hotels/hajgn-freigeist-gottingen-nordstadt-a-member-of-design-hotels/experiences",
+        "https://www.travelmyth.co.uk/Gottingen/Hotels/gym",
+        "https://www.booking.com/fourstars/city/de/gottingen.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "GDA Hotel Göttingen",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/gda-wohnstift-gapttingen.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a gym. No size, equipment or hours are published.",
+      "summary_es": "Figura con gimnasio. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Gottingen/Hotels/gym",
+        "https://www.booking.com/threestars/city/de/gottingen.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "slug": "royan-france",
+  "city": "Royan",
+  "country": "France",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "The only Royan hotel listed with a gym, attached to a thalasso spa.",
+  "bestReason_es": "El único hotel de Royan con gimnasio, unido a un spa de talasoterapia.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Thalazur Royan - Hôtel & Spa",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/fr/royan.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Thalasso spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Listed with a fitness room alongside a thalasso spa. No size, equipment or hours are published.",
+      "summary_es": "Figura con sala de fitness junto a un spa de talasoterapia. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Royan/Hotels/gym",
+        "https://www.travelmyth.co.uk/Royan/Hotels/gym-four_star",
+        "https://au.trip.com/hotels/gym/city/fr/charente-maritime.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

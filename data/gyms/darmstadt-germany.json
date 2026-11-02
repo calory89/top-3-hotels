@@ -1,0 +1,86 @@
+{
+  "slug": "darmstadt-germany",
+  "city": "Darmstadt",
+  "country": "Germany",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Fitness room in a rooftop wellness area with indoor pool, sauna and steam room, free for guests.",
+  "bestReason_es": "Sala de fitness en una zona de bienestar en la azotea con piscina cubierta, sauna y baño de vapor, gratis para huéspedes.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "PLAZA Premium Darmstadt",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": "https://plazahotels.de/en/hotel-darmstadt/",
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool",
+          "Sauna",
+          "Steam room"
+        ],
+        "access": "Free for hotel guests"
+      },
+      "summary_en": "Modern fitness room in a wellness area with city views, indoor pool, sauna and steam room, free for hotel guests. Gym size, equipment and hours are not published.",
+      "summary_es": "Sala de fitness moderna en una zona de bienestar con vistas a la ciudad, piscina cubierta, sauna y baño de vapor, gratis para huéspedes. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://plazahotels.de/en/hotel-darmstadt/?tabid=3",
+        "https://www.travelmyth.co.uk/Darmstadt/Hotels/gym-four_star",
+        "https://www.travelmyth.co.uk/Darmstadt/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Welcome Hotel Darmstadt City Center",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/welcome-darmstadt.html",
+      "website": "https://www.welcome-hotels.com/en/hotels/darmstadt/",
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Listed with a fitness centre and spa with sauna. No size, equipment or hours are published.",
+      "summary_es": "Figura con gimnasio y spa con sauna. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Darmstadt/Hotels/gym",
+        "https://www.travelmyth.co.uk/Darmstadt/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Moxy Darmstadt",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/moxy-darmstadt.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Small fitness studio open 24/7. Guests praise its cleanliness and equipment quality and say it covers basic needs.",
+      "summary_es": "Pequeño estudio de fitness abierto 24/7. Los huéspedes destacan la limpieza y la calidad del equipo, suficiente para lo básico.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Darmstadt/Hotels/gym",
+        "https://www.travelmyth.co.uk/Darmstadt/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

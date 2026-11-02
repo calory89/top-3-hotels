@@ -1,0 +1,64 @@
+{
+  "slug": "bielefeld-germany",
+  "city": "Bielefeld",
+  "country": "Germany",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Fitness room with sauna, the only Bielefeld hotel gym with any published detail.",
+  "bestReason_es": "Sala de fitness con sauna, el único gimnasio de hotel de Bielefeld con algún detalle publicado.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "LÉGÈRE HOTEL Bielefeld",
+      "stars": 4,
+      "area": "Sennestadt",
+      "bookingUrl": "https://www.booking.com/hotel/de/legere-bielefeld.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Sauna",
+          "Relaxation area"
+        ],
+        "access": "Daily access to the fitness area"
+      },
+      "summary_en": "Has a fitness room plus sauna and relaxation area. Reviews call the room compact and functional with basic equipment, and some report machines out of order.",
+      "summary_es": "Tiene sala de fitness, sauna y zona de descanso. Las reseñas la describen como compacta y funcional con equipamiento básico, y algunas mencionan máquinas averiadas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bielefeld/Hotels/gym",
+        "https://www.travelmyth.co.uk/Bielefeld/Hotels/gym-four_star",
+        "https://www.hotelspecials.de/legere-hotel-bielefeld",
+        "https://de.trip.com/hotels/gym/city/de/bielefeld.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Steigenberger Hotel Bielefelder Hof",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/bielefelder-hof.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a fitness room. No size, equipment or hours are published.",
+      "summary_es": "Figura con sala de fitness. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bielefeld/Hotels/gym-four_star",
+        "https://de.trip.com/hotels/gym/city/de/bielefeld.html",
+        "https://www.expedia.co.uk/Bielefeld-Hotels-Hotel-With-Gym.0-0-d6341-thotelwithgym.Travel-Guide-Filter-Hotels"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

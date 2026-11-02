@@ -1,0 +1,71 @@
+{
+  "slug": "binz-germany",
+  "city": "Binz",
+  "country": "Germany",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Fitness room plus indoor pool with counter-current swimming and yoga classes.",
+  "bestReason_es": "Sala de fitness más piscina cubierta con nado contracorriente y clases de yoga.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Grand Hotel Binz",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/grand-binz-ostseebad-binz.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Fitness room"
+        ],
+        "extras": [
+          "Indoor pool with counter-current",
+          "Bali Thai Spa",
+          "Yoga classes"
+        ],
+        "access": null
+      },
+      "summary_en": "Has a fitness room, an indoor pool with counter-current swimming, a spa and yoga classes. Gym size and equipment are not published.",
+      "summary_es": "Tiene sala de fitness, piscina cubierta con nado contracorriente, spa y clases de yoga. No se publican tamaño ni equipamiento del gimnasio.",
+      "sources": [
+        "https://theluxuryeditor.com/best-luxury-hotels-in-binz/",
+        "https://www.expedia.com/Binz-Hotels-Hotel-With-Gym.0-0-d602194-thotelwithgym.Travel-Guide-Filter-Hotels",
+        "https://sg.trip.com/hotels/gym/city/de/binz.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel AM MEER & Spa",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/hotelammeer.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Fitness studio"
+        ],
+        "extras": [
+          "Meerspa 600 m2",
+          "Three saunas",
+          "Infrared cabin",
+          "Pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness studio next to a 600 m2 spa with three saunas, an infrared cabin and a pool. Gym size and equipment are not published.",
+      "summary_es": "Estudio de fitness junto a un spa de 600 m2 con tres saunas, cabina de infrarrojos y piscina. No se publican tamaño ni equipamiento del gimnasio.",
+      "sources": [
+        "https://theluxuryeditor.com/best-luxury-hotels-in-binz/"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

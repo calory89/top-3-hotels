@@ -1,0 +1,71 @@
+{
+  "slug": "fulda-germany",
+  "city": "Fulda",
+  "country": "Germany",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Large fitness area inside a 4,000 m2 spa with sports pool, sauna and brine landscape.",
+  "bestReason_es": "Amplia zona de fitness dentro de un spa de 4.000 m2 con piscina deportiva, sauna y zona de salmuera.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel ESPERANTO Kongress- und Kulturzentrum Fulda",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/esperanto-kongress-und-kulturzentrum-fulda.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Treadmills",
+          "Cross trainers",
+          "Steppers"
+        ],
+        "extras": [
+          "4,000 m2 spa",
+          "Sports pool",
+          "Sauna landscape",
+          "Brine landscape"
+        ],
+        "access": null
+      },
+      "summary_en": "Large fitness area with treadmills, cross trainers and steppers in the hotel's 4,000 m2 spa, which also has a sports pool, sauna and brine landscape.",
+      "summary_es": "Amplia zona de fitness con cintas, elípticas y steppers en el spa de 4.000 m2 del hotel, que también tiene piscina deportiva, sauna y zona de salmuera.",
+      "sources": [
+        "https://www.hotel-esperanto.de/",
+        "https://www.travelmyth.co.uk/Fulda/Hotels/gym",
+        "https://www.booking.com/fourstars/city/de/fulda.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Platzhirsch",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/platzhirsch.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio equipment",
+          "Weight equipment"
+        ],
+        "extras": [],
+        "access": "Free for overnight guests"
+      },
+      "summary_en": "Gym with cardio and weight equipment, free for overnight guests. No size or hours are published.",
+      "summary_es": "Gimnasio con equipos de cardio y pesas, gratis para huéspedes alojados. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Fulda/Hotels/gym",
+        "https://www.booking.com/fourstars/city/de/fulda.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

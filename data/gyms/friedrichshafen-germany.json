@@ -1,0 +1,79 @@
+{
+  "slug": "friedrichshafen-germany",
+  "city": "Friedrichshafen",
+  "country": "Germany",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Gym with barbell bench, dumbbells and TRX next to a wellness area of over 1,500 m2 with indoor pool.",
+  "bestReason_es": "Gimnasio con banco de barra, mancuernas y TRX junto a una zona de bienestar de más de 1.500 m2 con piscina cubierta.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Traube am See",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/hoteltraubeamsee.html",
+      "website": "https://www.traubeamsee.de/",
+      "gym": {
+        "sizeM2": null,
+        "hours": "Until 21:00",
+        "equipment": [
+          "Cardio machines",
+          "Barbell bench",
+          "Dumbbells",
+          "TRX",
+          "Trampoline"
+        ],
+        "extras": [
+          "Wellness area over 1,500 m2",
+          "Indoor pool",
+          "Sauna landscape"
+        ],
+        "access": null
+      },
+      "summary_en": "Reviewers describe a spacious, clean gym with cardio machines, a barbell bench, dumbbells and TRX, open until 9 PM. The hotel has a wellness area of over 1,500 m2 with indoor pool and saunas.",
+      "summary_es": "Los huéspedes describen un gimnasio amplio y limpio con máquinas de cardio, banco de barra, mancuernas y TRX, abierto hasta las 21:00. El hotel tiene una zona de bienestar de más de 1.500 m2 con piscina cubierta y saunas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Friedrichshafen/Hotels/gym",
+        "https://www.traubeamsee.de/",
+        "https://www.booking.com/fourstars/city/de/friedrichshafen.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Gerbe",
+      "stars": 4,
+      "area": "Ailingen",
+      "bookingUrl": "https://www.booking.com/hotel/de/flair-gerbe.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Water rowing machine",
+          "Exercise bike",
+          "G4 strength station",
+          "Cross trainer",
+          "Treadmill",
+          "Small equipment"
+        ],
+        "extras": [
+          "Yoga"
+        ],
+        "access": "All hotel guests"
+      },
+      "summary_en": "Small fitness room with a water rowing machine, exercise bike, G4 strength station, cross trainer and treadmill, open to all guests. Yoga is offered.",
+      "summary_es": "Sala de fitness pequeña con remo de agua, bicicleta estática, estación de fuerza G4, elíptica y cinta de correr, abierta a todos los huéspedes. Se ofrece yoga.",
+      "sources": [
+        "https://www.hotel-gerbe.de/bewegung/fitness",
+        "https://www.travelmyth.co.uk/Friedrichshafen/Hotels/gym",
+        "https://www.booking.com/fourstars/city/de/friedrichshafen.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

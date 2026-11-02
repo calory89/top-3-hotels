@@ -1,0 +1,96 @@
+{
+  "slug": "chemnitz-germany",
+  "city": "Chemnitz",
+  "country": "Germany",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Guests describe a large gym with a wide range of equipment, plus indoor pool and indoor tennis courts.",
+  "bestReason_es": "Los huéspedes describen un gimnasio grande con mucho equipamiento, además de piscina cubierta y pistas de tenis cubiertas.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Seaside Residenz Hotel Chemnitz",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/seachemnitzsideresi.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Modern equipment"
+        ],
+        "extras": [
+          "Rooftop location on the 15th floor",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop gym and sauna on the 15th floor with city views and modern equipment. Size and hours are not published.",
+      "summary_es": "Gimnasio y sauna en la planta 15 con vistas a la ciudad y equipamiento moderno. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Chemnitz/Hotels/gym",
+        "https://www.travelmyth.co.uk/Chemnitz/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel an der Oper",
+      "stars": 4,
+      "area": "Theaterplatz",
+      "bookingUrl": "https://www.booking.com/hotel/de/an-der-oper-chemnitz.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Sauna",
+          "Relaxation room"
+        ],
+        "access": null
+      },
+      "summary_en": "Reviews describe a smaller but sufficient, well-maintained fitness room with a newly added sauna and relaxation room.",
+      "summary_es": "Las reseñas describen una sala de fitness pequeña pero suficiente y bien cuidada, con una sauna y sala de descanso recién añadidas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Chemnitz/Hotels/gym",
+        "https://www.travelmyth.co.uk/Chemnitz/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Feel Good Hotel",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/sport-am-stadtpark.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Large gym with a wide range of equipment"
+        ],
+        "extras": [
+          "Indoor pool",
+          "Sauna",
+          "2 indoor tennis courts",
+          "Bowling",
+          "Classes and personal training"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Guests describe a large, modern gym with a wide range of equipment, free access and classes, plus indoor pool and indoor tennis courts. A July 2026 review reported the wellness area closed for renovation.",
+      "summary_es": "Los huéspedes describen un gimnasio grande y moderno con mucho equipamiento, acceso gratuito y clases, además de piscina cubierta y pistas de tenis cubiertas. Una reseña de julio de 2026 indicó que la zona de bienestar estaba cerrada por reformas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Chemnitz/Hotels/gym",
+        "https://www.travelmyth.co.uk/Chemnitz/Hotels/gym-three_star",
+        "https://www.hotels.com/ho68518752/feel-good-hotel-chemnitz-germany"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

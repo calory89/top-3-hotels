@@ -1,0 +1,67 @@
+{
+  "slug": "duisburg-germany",
+  "city": "Duisburg",
+  "country": "Germany",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Fitness room with the essential equipment plus sauna, the stronger of the two confirmed Duisburg hotel gyms.",
+  "bestReason_es": "Sala de fitness con el equipo básico más sauna, la mejor de los dos gimnasios de hotel confirmados en Duisburgo.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Landhaus Milser",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/landhaus-hilser.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Essential equipment"
+        ],
+        "extras": [
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Guests describe the fitness centre as a bit sparse but with the essential equipment. A sauna is available.",
+      "summary_es": "Los huéspedes describen el gimnasio como algo escaso pero con el equipo esencial. Hay sauna.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Duisburg/Hotels/gym",
+        "https://www.travelmyth.co.uk/Duisburg/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Wyndham Duisburger Hof",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Three treadmills",
+          "Yoga mat"
+        ],
+        "extras": [
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Small gym with three treadmills and a yoga mat according to guests, who also report machines out of order and a sauna that is often closed.",
+      "summary_es": "Gimnasio pequeño con tres cintas de correr y una esterilla según los huéspedes, que también señalan máquinas averiadas y una sauna a menudo cerrada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Duisburg/Hotels/gym",
+        "https://www.travelmyth.co.uk/Duisburg/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

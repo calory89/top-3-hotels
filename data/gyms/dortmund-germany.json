@@ -1,0 +1,96 @@
+{
+  "slug": "dortmund-germany",
+  "city": "Dortmund",
+  "country": "Germany",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Two gyms on the 5th and 6th floors plus a yoga room, praised by guests for modern equipment.",
+  "bestReason_es": "Dos gimnasios en las plantas 5 y 6 más una sala de yoga, con equipos modernos según los huéspedes.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Radisson Blu Hotel Dortmund",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/hotel-dortmund.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Machines",
+          "Weights"
+        ],
+        "extras": [
+          "Indoor pool",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym open 24/7 with a range of machines and weights, plus indoor pool and sauna. Some guests find it small or in need of maintenance.",
+      "summary_es": "Gimnasio abierto 24/7 con variedad de máquinas y pesas, además de piscina cubierta y sauna. Algunos huéspedes lo ven pequeño o necesitado de mantenimiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Dortmund/Hotels/gym",
+        "https://www.travelmyth.co.uk/Dortmund/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "l'Arrivée Hotel & Spa",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/arriva-c-e.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "From 9:00",
+        "equipment": [
+          "Cardio machines",
+          "Small dumbbells"
+        ],
+        "extras": [
+          "Pool",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Simple gym with mainly cardio machines and small dumbbells, open from 9 am, plus a spa with pool and sauna.",
+      "summary_es": "Gimnasio sencillo con sobre todo máquinas de cardio y mancuernas pequeñas, abierto desde las 9, además de un spa con piscina y sauna.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Dortmund/Hotels/gym",
+        "https://www.travelmyth.co.uk/Dortmund/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Basecamp Hotel Dortmund",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/basecamp-dortmund.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Modern machines",
+          "Dumbbells"
+        ],
+        "extras": [
+          "Yoga room"
+        ],
+        "access": null
+      },
+      "summary_en": "Two gyms on the 5th and 6th floors plus fitness rooms and a yoga room. Guests praise the modern equipment; some ask for larger dumbbells.",
+      "summary_es": "Dos gimnasios en las plantas 5 y 6, además de salas de fitness y una sala de yoga. Los huéspedes valoran el equipo moderno; algunos piden mancuernas más pesadas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Dortmund/Hotels/gym",
+        "https://www.travelmyth.co.uk/Dortmund/Hotels/gym-three_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

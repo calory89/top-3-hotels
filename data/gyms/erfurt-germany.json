@@ -1,0 +1,86 @@
+{
+  "slug": "erfurt-germany",
+  "city": "Erfurt",
+  "country": "Germany",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "24-hour fitness centre plus a spa and sauna that guests single out in reviews.",
+  "bestReason_es": "Gimnasio abierto 24 horas, con spa y sauna que los huéspedes destacan en sus opiniones.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "LEGERE HOTEL Erfurt",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/legere-erfurt.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Spa",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Hotels.com lists a 24-hour fitness centre and a full-service spa with sauna. Reviewers call the spa area with sauna and fitness facilities a highlight.",
+      "summary_es": "Hotels.com indica un gimnasio abierto 24 horas y un spa completo con sauna. Los huéspedes destacan la zona de spa con sauna y fitness.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Erfurt/Hotels/gym",
+        "https://www.travelmyth.co.uk/Erfurt/Hotels/gym-four_star",
+        "https://uk.hotels.com/ho2353923424/legere-hotel-erfurt-erfurt-germany",
+        "https://www.booking.com/fourstars/city/de/erfurt.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Dorint Hotel am Dom Erfurt",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/grandhoteldomerfurt.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Wellness area"
+        ],
+        "access": "Some guests report a 10 EUR daily fee"
+      },
+      "summary_en": "Guests describe a modern gym with TVs, though several call it small and some mention a 10 EUR daily fee.",
+      "summary_es": "Los huéspedes describen un gimnasio moderno con televisores, aunque varios lo consideran pequeño y algunos mencionan un cargo de 10 EUR al día.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Erfurt/Hotels/gym",
+        "https://www.booking.com/fourstars/city/de/erfurt.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Wilna",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/wilna.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a gym. No size, equipment or hours are published.",
+      "summary_es": "Figura con gimnasio. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Erfurt/Hotels/gym",
+        "https://www.booking.com/threestars/city/de/erfurt.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

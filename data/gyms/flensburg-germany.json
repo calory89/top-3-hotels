@@ -1,0 +1,92 @@
+{
+  "slug": "flensburg-germany",
+  "city": "Flensburg",
+  "country": "Germany",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Fitness centre with classes and personal trainer inside a three-level wellness area with pools and 4 saunas.",
+  "bestReason_es": "Gimnasio con clases y entrenador personal dentro de una zona de bienestar de tres plantas con piscinas y 4 saunas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Das James",
+      "stars": 5,
+      "area": "Fördepromenade",
+      "bookingUrl": "https://www.booking.com/hotel/de/das-james.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Fitness and yoga classes",
+          "Personal trainer",
+          "Indoor and outdoor pools",
+          "4 saunas",
+          "Steam room"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre with fitness and yoga classes and a personal trainer, inside a wellness area over three levels with indoor and outdoor pools and four saunas. Gym size and equipment are not published.",
+      "summary_es": "Gimnasio con clases de fitness y yoga y entrenador personal, dentro de una zona de bienestar de tres plantas con piscinas interior y exterior y cuatro saunas. No se publican tamaño ni equipamiento del gimnasio.",
+      "sources": [
+        "https://www.myboutiquehotel.com/en/boutique-hotels-flensburg/das-james.html",
+        "https://www.travelmyth.co.uk/Flensburg/Hotels/gym",
+        "https://www.booking.com/fivestars/city/de/flensburg.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Hafen Flensburg",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/hotel-hafen-flensburg.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Three exercise bikes",
+          "Cross trainer"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Small gym in a passageway with three exercise bikes and a cross trainer. Reviewers note there are no weights or bench.",
+      "summary_es": "Gimnasio pequeño en un pasillo con tres bicicletas estáticas y una elíptica. Los huéspedes señalan que no hay pesas ni banco.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Flensburg/Hotels/gym",
+        "https://www.booking.com/fourstars/city/de/flensburg.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Alte Post Flensburg",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/alte-post-flensburg.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio machines",
+          "Strength machines"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Gym with cardio and strength machines that reviewers call well equipped and clean.",
+      "summary_es": "Gimnasio con máquinas de cardio y de fuerza que los huéspedes describen como bien equipado y limpio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Flensburg/Hotels/gym",
+        "https://www.booking.com/threestars/city/de/flensburg.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

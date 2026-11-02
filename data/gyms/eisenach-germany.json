@@ -1,0 +1,85 @@
+{
+  "slug": "eisenach-germany",
+  "city": "Eisenach",
+  "country": "Germany",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Top-floor fitness and wellness area that guests call roomier than similar hotels, with sauna.",
+  "bestReason_es": "Zona de fitness y bienestar en la última planta, más amplia que en hoteles similares según los huéspedes, con sauna.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Vienna House by Wyndham Thüringer Hof Eisenach",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Machines"
+        ],
+        "extras": [
+          "Sauna (5 EUR, booking required)"
+        ],
+        "access": null
+      },
+      "summary_en": "Top-floor fitness and wellness area, described as relatively small but roomier than in similar hotels. Guests note good machines but missing weights and mats. Sauna costs 5 EUR with prior booking.",
+      "summary_es": "Zona de fitness y bienestar en la última planta, relativamente pequeña pero más amplia que en hoteles similares. Los huéspedes valoran las máquinas pero echan en falta pesas y esterillas. La sauna cuesta 5 EUR con reserva previa.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Eisenach/Hotels/gym",
+        "https://www.travelmyth.co.uk/Eisenach/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Göbel's Sophien Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/sophieneisenach.html",
+      "website": "https://www.goebel-hotels.com/en/eisenach/sophienhotel",
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Listed with a gym; guests mention a clean sauna. No size, equipment or hours are published.",
+      "summary_es": "Figura con gimnasio; los huéspedes mencionan una sauna limpia. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Eisenach/Hotels/gym",
+        "https://www.travelmyth.co.uk/Eisenach/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Haus Hainstein",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/haus-hainstein.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a gym. No size, equipment or hours are published.",
+      "summary_es": "Figura con gimnasio. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Eisenach/Hotels/gym",
+        "https://www.priceline.com/hotel-deals/en-us/P5000367578/H4017105/haus-hainstein.ssp"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

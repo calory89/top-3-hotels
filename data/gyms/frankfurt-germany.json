@@ -1,0 +1,96 @@
+{
+  "slug": "frankfurt-germany",
+  "city": "Frankfurt",
+  "country": "Germany",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Fitness First club with a 20 m pool and over 60 classes a week, with complimentary access for guests.",
+  "bestReason_es": "Club Fitness First con piscina de 20 m y más de 60 clases a la semana, con acceso gratuito para huéspedes.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "JW Marriott Hotel Frankfurt",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/jwmarriott-hotel-frankfurt.html",
+      "website": "https://www.marriott.com/FRAJW",
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Extensive range of gym equipment"
+        ],
+        "extras": [
+          "Fitness First club on the 6th floor",
+          "20 m indoor pool",
+          "Over 60 classes per week (HYROX, Les Mills, yoga)",
+          "Harmony Spa with saunas"
+        ],
+        "access": "Complimentary direct access for guests"
+      },
+      "summary_en": "A Fitness First club on the sixth floor with a 20 m indoor pool and more than 60 classes a week, including HYROX and Les Mills. Guests get complimentary access.",
+      "summary_es": "Club Fitness First en la sexta planta con piscina cubierta de 20 m y más de 60 clases semanales, entre ellas HYROX y Les Mills. Los huéspedes tienen acceso gratuito.",
+      "sources": [
+        "https://www.marriott.com/FRAJW",
+        "https://www.expedia.co.uk/Frankfurt-Hotels-Hotel-With-Gym.0-0-d179894-thotelwithgym.Travel-Guide-Filter-Hotels",
+        "https://www.booking.com/fivestars/city/de/frankfurt-am-main.html"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Radisson Blu Hotel Frankfurt",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/radisson-sas-frankfurt.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio equipment",
+          "Strength equipment"
+        ],
+        "extras": [
+          "Skyline views from the 18th floor",
+          "Steam room",
+          "Pool",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre on the 18th floor with cardio and strength equipment, steam room and skyline views. Guests mention free access to the spa and pool, though some find it small.",
+      "summary_es": "Gimnasio en la planta 18 con equipos de cardio y fuerza, baño de vapor y vistas al skyline. Los huéspedes mencionan acceso gratuito al spa y la piscina, aunque a algunos les parece pequeño.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Frankfurt/Hotels/gym",
+        "https://www.booking.com/fourstars/city/de/frankfurt-am-main.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Lindner Hotel Frankfurt Sportpark, part of JdV by Hyatt",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/lindner-sports-academy.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Described as having a well-equipped gym and links to sports academies and fitness activities. No size or hours are published.",
+      "summary_es": "Se describe con un gimnasio bien equipado y vinculado a academias deportivas y actividades de fitness. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Frankfurt/Hotels/gym",
+        "https://www.expedia.co.uk/Frankfurt-Hotels-Hotel-With-Gym.0-0-d179894-thotelwithgym.Travel-Guide-Filter-Hotels",
+        "https://www.booking.com/threestars/city/de/frankfurt-am-main.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "slug": "dresden-germany",
+  "city": "Dresden",
+  "country": "Germany",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Fitness suite plus a spa with a 5 x 11 m indoor pool and two Finnish saunas, free for guests.",
+  "bestReason_es": "Sala de fitness más un spa con piscina cubierta de 5 x 11 m y dos saunas finlandesas, gratis para huéspedes.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Taschenbergpalais Kempinski",
+      "stars": 5,
+      "area": "Altstadt",
+      "bookingUrl": "https://www.booking.com/hotel/de/hoteltaschenbergpalaiskempinski.html",
+      "website": "https://www.kempinski.com/en/hotel-taschenbergpalais",
+      "gym": {
+        "sizeM2": null,
+        "hours": "07:00-22:00",
+        "equipment": [
+          "Modern equipment"
+        ],
+        "extras": [
+          "Heated indoor pool 5 x 11 m",
+          "Two Finnish saunas",
+          "Steam bath",
+          "Infrared cabin"
+        ],
+        "access": "Free for hotel guests (16+)"
+      },
+      "summary_en": "Fitness suite with modern equipment, open daily 07:00 to 22:00. The spa has a 5 x 11 m heated indoor pool, two Finnish saunas, steam bath and infrared cabin, free for hotel guests.",
+      "summary_es": "Sala de fitness con equipos modernos, abierta a diario de 07:00 a 22:00. El spa tiene piscina cubierta climatizada de 5 x 11 m, dos saunas finlandesas, baño de vapor y cabina de infrarrojos, gratis para huéspedes.",
+      "sources": [
+        "https://www.kempinski.com/en/hotel-taschenbergpalais/taschenbergpalais-spa",
+        "https://www.kempinski.com/en/hotel-taschenbergpalais/wellness",
+        "https://www.travelmyth.co.uk/Dresden/Hotels/gym-five_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "NH Collection Dresden Altmarkt",
+      "stars": 4,
+      "area": "Altmarkt",
+      "bookingUrl": "https://www.booking.com/hotel/de/nh-dresden-altmarkt.html",
+      "website": "https://www.nh-hotels.com/en/hotel/nh-collection-dresden-altmarkt",
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Sauna",
+          "Steam bath"
+        ],
+        "access": null
+      },
+      "summary_en": "Guests describe a large fitness area; the hotel also has a sauna and steam bath. Size, equipment and hours are not published.",
+      "summary_es": "Los huéspedes describen una zona de fitness amplia; el hotel tiene también sauna y baño de vapor. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.nh-collection.com/en/hotel/nh-collection-dresden-altmarkt",
+        "https://www.travelmyth.co.uk/Dresden/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Akademiehotel Dresden",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/akademiehotel-dresden.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Small but well-equipped fitness room according to guest reviews, plus a sauna area.",
+      "summary_es": "Sala de fitness pequeña pero bien equipada según los huéspedes, además de una zona de sauna.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Dresden/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

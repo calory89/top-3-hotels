@@ -1,0 +1,93 @@
+{
+  "slug": "essen-germany",
+  "city": "Essen",
+  "country": "Germany",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "450 m2 wellness area with an 18 x 7 m indoor pool, saunas and a gym, free for guests.",
+  "bestReason_es": "Zona de bienestar de 450 m2 con piscina cubierta de 18 x 7 m, saunas y gimnasio, gratis para huéspedes.",
+  "luxuryNote": "No 5-star hotel with a confirmed gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Bredeney",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/scandichotelessen.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "06:30-21:30",
+        "equipment": [
+          "Treadmill",
+          "Stepper",
+          "Ergometer",
+          "Kinesis wall with video instructions"
+        ],
+        "extras": [
+          "18 x 7 m indoor pool",
+          "Finnish sauna",
+          "Steam sauna",
+          "450 m2 wellness area"
+        ],
+        "access": "Free for hotel guests"
+      },
+      "summary_en": "Air-conditioned gym with cardio machines and a Kinesis wall inside a 450 m2 wellness area with an 18 x 7 m pool and two saunas. Open daily 06:30 to 21:30, free for guests.",
+      "summary_es": "Gimnasio climatizado con máquinas de cardio y pared Kinesis, dentro de una zona de bienestar de 450 m2 con piscina de 18 x 7 m y dos saunas. Abre a diario de 06:30 a 21:30 y es gratis para huéspedes.",
+      "sources": [
+        "https://www.hotel-bredeney.de/wellness/",
+        "https://www.hotel-bredeney.de/",
+        "https://www.travelmyth.co.uk/Essen/Hotels/gym",
+        "https://www.booking.com/fourstars/city/de/essen.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Residence Inn by Marriott Essen City",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/residence-inn-by-marriott-essen-city.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "24-hour fitness centre with a sauna. Guest reviews call it big and well equipped.",
+      "summary_es": "Gimnasio abierto 24 horas con sauna. Los huéspedes lo describen como grande y bien equipado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Essen/Hotels/gym",
+        "https://www.booking.com/fourstars/city/de/essen.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Moxy Essen City",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/moxy-essen-city.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "24-hour gym that reviewers describe as compact but well equipped. Some report access problems and machines not always working.",
+      "summary_es": "Gimnasio abierto 24 horas que los huéspedes describen como compacto pero bien equipado. Algunos señalan problemas de acceso y máquinas que no siempre funcionan.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Essen/Hotels/gym",
+        "https://www.booking.com/threestars/city/de/essen.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

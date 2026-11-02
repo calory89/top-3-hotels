@@ -1,0 +1,88 @@
+{
+  "slug": "bonn-germany",
+  "city": "Bonn",
+  "country": "Germany",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "730 m2 wellness and fitness area with a cardio and strength gym and an outdoor infinity pool on the Rhine.",
+  "bestReason_es": "Zona de bienestar y fitness de 730 m2 con gimnasio de cardio y fuerza y piscina infinita exterior junto al Rin.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Kameha Grand Bonn",
+      "stars": 5,
+      "area": "Rhine bank",
+      "bookingUrl": "https://www.booking.com/hotel/de/kameha-grand-bonn.html",
+      "website": "https://www.kamehabonn.de/en/",
+      "gym": {
+        "sizeM2": null,
+        "hours": "09:00-21:00",
+        "equipment": [
+          "Cardio and strength equipment"
+        ],
+        "extras": [
+          "Wellness and fitness area 730 m2",
+          "Heated outdoor infinity pool",
+          "Sauna",
+          "Steam bath"
+        ],
+        "access": "Hotel guests; Friday, Saturday and holidays reserved for hotel guests"
+      },
+      "summary_en": "The Spa Power House covers 730 m2 including a cardio and power fitness room open 09:00 to 21:00, a heated outdoor infinity pool, sauna and steam bath. Gym size and brands are not published.",
+      "summary_es": "El Spa Power House ocupa 730 m2 e incluye una sala de cardio y fuerza abierta de 09:00 a 21:00, piscina infinita exterior climatizada, sauna y baño de vapor. No se publican tamaño del gimnasio ni marcas.",
+      "sources": [
+        "https://www.kamehabonn.de/en/spa-powerhouse2/",
+        "https://www.travelmyth.co.uk/Bonn/Hotels/gym-five_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Dorint Hotel Bonn",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Sauna",
+          "Pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Reviews describe a well-equipped, well-maintained gym open 24/7, sometimes small, with sauna and pool also available.",
+      "summary_es": "Las reseñas describen un gimnasio bien equipado y cuidado, abierto 24/7 y a veces pequeño, con sauna y piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bonn/Hotels/gym",
+        "https://www.travelmyth.co.uk/Bonn/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Gustav-Stresemann-Institut",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a gym. No size, equipment or hours are published.",
+      "summary_es": "Figura con gimnasio. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bonn/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

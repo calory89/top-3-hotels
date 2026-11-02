@@ -1,0 +1,97 @@
+{
+  "slug": "bremen-germany",
+  "city": "Bremen",
+  "country": "Germany",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Gym inside a spa of over 1,200 m2 with a heated outdoor pool open all year.",
+  "bestReason_es": "Gimnasio dentro de un spa de más de 1.200 m2 con piscina exterior climatizada abierta todo el año.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Parkhotel Bremen – ein Mitglied der Hommage Luxury Hotels Collection",
+      "stars": 5,
+      "area": "Bürgerpark",
+      "bookingUrl": "https://www.booking.com/hotel/de/bremenparkhotel.html",
+      "website": "https://parkhotel-bremen.hommage-hotels.com/en/",
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Modern gym"
+        ],
+        "extras": [
+          "Spa over 1,200 m2",
+          "Heated outdoor pool, all year",
+          "Several saunas",
+          "Yoga"
+        ],
+        "access": null
+      },
+      "summary_en": "The hotel describes an up-to-date gym within a spa of over 1,200 m2 with a year-round heated outdoor pool and several saunas. Gym size, equipment and hours are not published.",
+      "summary_es": "El hotel describe un gimnasio actualizado dentro de un spa de más de 1.200 m2 con piscina exterior climatizada todo el año y varias saunas. No se publican tamaño, equipamiento ni horario del gimnasio.",
+      "sources": [
+        "https://parkhotel-bremen.hommage-hotels.com/en/",
+        "https://www.travelmyth.co.uk/Bremen/Hotels/gym-five_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "ATLANTIC Grand Hotel Bremen",
+      "stars": 4,
+      "area": "Altstadt",
+      "bookingUrl": "https://www.booking.com/hotel/de/atlantic-grand-bremen.html",
+      "website": null,
+      "gym": {
+        "sizeM2": 100,
+        "hours": null,
+        "equipment": [
+          "Technogym equipment",
+          "Technogym Vario Excite 1000 cross trainers",
+          "Technogym Excite Bike 1000",
+          "Technogym Plurima Wall",
+          "Screen on each machine"
+        ],
+        "extras": [
+          "Finnish sauna",
+          "Steam sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "About 100 m2 gym with Technogym cross trainers, bikes and a Plurima multi-station wall, plus Finnish and steam saunas.",
+      "summary_es": "Gimnasio de unos 100 m2 con elípticas, bicicletas y una estación multifunción Plurima de Technogym, además de sauna finlandesa y de vapor.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bremen/Hotels/gym",
+        "https://www.travelmyth.co.uk/Bremen/Hotels/gym-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Moxy Bremen",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/moxy-bremen.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Technogym equipment"
+        ],
+        "extras": [],
+        "access": "Included in the stay"
+      },
+      "summary_en": "Reviews describe a compact, clean gym with modern Technogym equipment, included in the stay.",
+      "summary_es": "Las reseñas describen un gimnasio compacto y limpio con equipos modernos de Technogym, incluido en la estancia.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bremen/Hotels/gym",
+        "https://www.travelmyth.co.uk/Bremen/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

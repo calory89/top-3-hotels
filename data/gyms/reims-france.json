@@ -1,0 +1,74 @@
+{
+  "slug": "reims-france",
+  "city": "Reims",
+  "country": "France",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "24-hour gym with cardio and weight machines plus an indoor pool and sauna, in the city centre.",
+  "bestReason_es": "Gimnasio 24 horas con máquinas de cardio y de pesas, además de piscina cubierta y sauna, en el centro.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "La Caserne Chanzy Hotel & Spa, Autograph Collection",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/fr/la-caserne-chanzy-spa-autograph-collection.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool",
+          "Sauna",
+          "Hot tub",
+          "Steam room",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness room that guests describe as small but adequate, plus a spa with indoor pool, sauna and hot tub. No size, equipment list or hours are published.",
+      "summary_es": "Sala de fitness que los huéspedes describen como pequeña pero suficiente, más un spa con piscina cubierta, sauna y jacuzzi. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Reims/Hotels/gym",
+        "https://www.travelmyth.co.uk/Reims/Hotels/gym-five_star",
+        "https://www.expedia.com.au/Reims-Hotels-La-Caserne-Chanzy-Hotel-Spa.h38506438.Hotel-Information"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Best Western Premier Hotel de la Paix",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/fr/best-western-de-la-paix.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Treadmill",
+          "Weight machines",
+          "Exercise bike",
+          "Cross trainer"
+        ],
+        "extras": [
+          "Indoor pool",
+          "Sauna"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "24-hour gym with treadmill, weight machines, bike and cross trainer, free for guests, next to an indoor pool and sauna. Reviews call it small and somewhat dated.",
+      "summary_es": "Gimnasio abierto 24 horas con cinta, máquinas de pesas, bicicleta y elíptica, gratis para huéspedes, junto a piscina cubierta y sauna. Las opiniones lo describen como pequeño y algo anticuado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Reims/Hotels/gym",
+        "https://www.travelmyth.co.uk/Reims/Hotels/gym-four_star",
+        "https://www.expedia.co.uk/Reims-Hotels-Best-Western-Premier-Hotel-De-La-Paix.h24469.Hotel-Information"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

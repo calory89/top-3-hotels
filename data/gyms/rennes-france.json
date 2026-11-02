@@ -1,0 +1,72 @@
+{
+  "slug": "rennes-france",
+  "city": "Rennes",
+  "country": "France",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "24-hour gym plus a sensory pool area with counter-current swimming and a NUXE spa.",
+  "bestReason_es": "Gimnasio 24 horas más una zona de agua con nado contracorriente y un spa NUXE.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Balthazar Hôtel & Spa Rennes - MGallery Hotel Collection",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/fr/balthazar-amp-spa.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Pool with counter-current swimming",
+          "Whirlpool",
+          "NUXE Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "24-hour gym described as having modern equipment, plus a pool with hydromassage jets and counter-current swimming, a whirlpool and a NUXE spa. Size and equipment list are not published.",
+      "summary_es": "Gimnasio 24 horas con equipamiento moderno, más piscina con chorros de hidromasaje y nado contracorriente, jacuzzi y spa NUXE. No se publican tamaño ni lista de equipos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Rennes/Hotels/gym",
+        "https://www.travelmyth.co.uk/Rennes/Hotels/gym-five_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Mama Shelter Rennes",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/fr/mama-shelter-rennes.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "08:00-20:00",
+        "equipment": [
+          "Treadmills",
+          "Bikes",
+          "Dumbbells",
+          "Yoga mats"
+        ],
+        "extras": [
+          "Indoor pool",
+          "Sauna",
+          "Hammam",
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym with treadmills, bikes, dumbbells and yoga mats, open 8:00 to 20:00, plus an indoor pool, sauna, hammam and hot tub.",
+      "summary_es": "Gimnasio con cintas, bicicletas, mancuernas y esterillas de yoga, abierto de 8:00 a 20:00, más piscina cubierta, sauna, hammam y jacuzzi.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Rennes/Hotels/gym",
+        "https://www.travelmyth.co.uk/Rennes/Hotels/gym-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}
