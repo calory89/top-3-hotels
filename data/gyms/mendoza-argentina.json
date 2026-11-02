@@ -5,36 +5,32 @@
   "checked": "2026-11-02",
   "status": "ok",
   "best": "luxury",
-  "bestReason_en": "Full range of cardio equipment and free weights with an indoor lap pool and spa.",
-  "bestReason_es": "Gama completa de cardio y peso libre, con piscina cubierta para largos y spa.",
+  "bestReason_en": "Five-star hotel in the city centre with a fitness centre, a pool and a spa listed on Booking.com.",
+  "bestReason_es": "Hotel de cinco estrellas en el centro con gimnasio, piscina y spa según Booking.com.",
   "luxuryNote": null,
   "tiers": {
     "luxury": {
-      "hotel": "InterContinental Mendoza",
+      "hotel": "Park Hyatt Mendoza Hotel, Casino & Spa",
       "stars": 5,
-      "area": "Mendoza city",
-      "bookingUrl": null,
+      "area": "Mendoza City Center",
+      "bookingUrl": "https://www.booking.com/hotel/ar/park-hyatt-mendoza-casino-spa.html",
       "website": null,
       "gym": {
         "sizeM2": null,
         "hours": null,
-        "equipment": [
-          "Full range of cardio equipment",
-          "Free weights"
-        ],
+        "equipment": [],
         "extras": [
-          "Indoor lap pool",
+          "Pool",
           "Spa"
         ],
-        "access": "Guests"
+        "access": null
       },
-      "summary_en": "A fully equipped fitness center with cardio equipment and free weights, plus an indoor lap pool and spa. Size and hours are not published.",
-      "summary_es": "Un centro de fitness completo con cardio y peso libre, además de piscina cubierta para largos y spa. No se publican tamaño ni horario.",
+      "summary_en": "Booking.com lists a fitness centre, a pool and a spa. Size, equipment and hours are not published.",
+      "summary_es": "Booking.com indica gimnasio, piscina y spa. No se publican tamaño, equipamiento ni horario.",
       "sources": [
-        "https://www.friendlyplanet.com/hotels/intercontinental-mendoza.html",
-        "https://www.frommers.com/destinations/mendoza/hotels/intercontinental-mendoza"
+        "https://www.booking.com/hotel/ar/park-hyatt-mendoza-casino-spa.html"
       ],
-      "confidence": "medium",
+      "confidence": "low",
       "photo": null
     },
     "standard": {

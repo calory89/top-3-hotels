@@ -46,8 +46,8 @@
     "budget": {
       "hotel": "Hommam",
       "stars": null,
-      "area": null,
-      "bookingUrl": null,
+      "area": "Centro Histórico",
+      "bookingUrl": "https://www.booking.com/hotel/pe/homman-hostel-boutique.html",
       "website": null,
       "gym": {
         "sizeM2": null,
@@ -62,10 +62,14 @@
       "summary_es": "Pequeño gimnasio de hostal con equipamiento básico como un stepper, valorado positivamente en las opiniones.",
       "sources": [
         "https://www.travelmyth.co.uk/Cusco/Hotels/gym",
-        "https://www.expedia.ie/Cusco-Hotels-Hommam-House.h83364070.Hotel-Information"
+        "https://www.expedia.ie/Cusco-Hotels-Hommam-House.h83364070.Hotel-Information",
+        "https://www.booking.com/hotel/pe/homman-hostel-boutique.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/329688754.jpg?k=b8c0eb3c38f97025110f51f098a194ea927d7f5ad18bd54e84d774d27db144e2&o=",
+        "gym": false
+      }
     }
   }
 }

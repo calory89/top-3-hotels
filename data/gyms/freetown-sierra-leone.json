@@ -7,13 +7,13 @@
   "best": "standard",
   "bestReason_en": "Health club with an outdoor pool and two tennis courts; guests call the gym pretty decent.",
   "bestReason_es": "Club de salud con piscina exterior y dos pistas de tenis; los huéspedes dicen que el gimnasio está bastante bien.",
-  "luxuryNote": null,
+  "luxuryNote": "No 5-star hotel with a gym bookable on Booking.com in the city",
   "tiers": {
     "luxury": {
-      "hotel": "Richcastle Hotel",
-      "stars": 5,
-      "area": null,
-      "bookingUrl": null,
+      "hotel": "The Lead Hotel",
+      "stars": 4,
+      "area": "Cape Road",
+      "bookingUrl": "https://www.booking.com/hotel/sl/the-lead.html",
       "website": null,
       "gym": {
         "sizeM2": null,
@@ -22,11 +22,10 @@
         "extras": [],
         "access": null
       },
-      "summary_en": "Listed with a gym, but no size, equipment or hours are published.",
-      "summary_es": "Figura con gimnasio, pero no se publican tamaño, equipamiento ni horario.",
+      "summary_en": "Booking.com lists a fitness centre. Size, equipment and hours are not published.",
+      "summary_es": "Booking.com indica gimnasio. No se publican tamaño, equipamiento ni horario.",
       "sources": [
-        "https://www.travelmyth.co.uk/Freetown/Hotels/gym",
-        "https://www.travelmyth.co.uk/Freetown/Hotels/gym-five_star"
+        "https://www.booking.com/hotel/sl/the-lead.html"
       ],
       "confidence": "low",
       "photo": null
