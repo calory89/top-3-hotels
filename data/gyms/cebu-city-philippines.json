@@ -29,7 +29,10 @@
         "https://www.booking.com/fivestars/city/ph/cebu-city.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/875800236.jpg?k=0c659f09c5ce061b463b43be3557603c44ccbd69b8d85ee3be415333b537e503&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Waterfront Cebu City Hotel & Casino",
@@ -57,7 +60,10 @@
         "https://www.booking.com/fourstars/city/ph/cebu-city.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/584388572.jpg?k=0c43d969edc73790512dc3f111cbd3fac1254661f9ae0948bcad2a356d4fca88&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "Cebu Parklane International Hotel",
@@ -79,7 +85,10 @@
         "https://www.booking.com/threestars/city/ph/cebu-city.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/28278664.jpg?k=3efdfc7d30686a6e4e775913c81d4d7f953bb7d589d3ecada93c5f222195b505&o=",
+        "gym": true
+      }
     }
   }
 }

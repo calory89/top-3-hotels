@@ -40,7 +40,10 @@
         "https://www.booking.com/fivestars/city/nz/auckland.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/764601900.jpg?k=8c01a4591e975d5c773fee62e315199debcfd5deb9b7ed59814594563fcea00a&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Crowne Plaza Auckland by IHG",
@@ -69,7 +72,10 @@
         "https://www.booking.com/fourstars/city/nz/auckland.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/875944601.jpg?k=c0ddb55f1291ab8695c04b7e2fba4a3e907855b20e6ae637194f465f823179b4&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "New Haven Motel",
@@ -91,7 +97,10 @@
         "https://www.travelmyth.co.uk/Auckland/Hotels/gym-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/196705603.jpg?k=0530536bbfbc9ce7995afe50f9e70e095acec1ecaa59d5c19c3bd0c5090de74f&o=",
+        "gym": true
+      }
     }
   }
 }

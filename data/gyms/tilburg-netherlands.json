@@ -33,7 +33,10 @@
         "https://www.booking.com/fourstars/city/nl/tilburg.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/933201639.jpg?k=7d3d4f697a59e91b1ac44102909059fbab981c78d3d0aaac68ec7c0f89f2a36b&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Van der Valk Hotel Tilburg",
@@ -57,7 +60,10 @@
         "https://www.booking.com/fourstars/city/nl/tilburg.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/177631040.jpg?k=0c07d9430017cf628b07b3fc84ee31ac56abb509d5e159d0f6d8a198f308da57&o=",
+        "gym": false
+      }
     },
     "budget": null
   }

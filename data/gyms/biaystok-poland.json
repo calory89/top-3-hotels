@@ -34,7 +34,10 @@
         "https://www.booking.com/fivestars/city/pl/bialystok.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/813734774.jpg?k=11f632ba388701e97d7ba4b86072abb15b35a900fd50092d9339781aebf4672c&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Hotel Gołębiewski Białystok",
@@ -56,7 +59,10 @@
         "https://www.booking.com/fourstars/city/pl/bialystok.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/266951189.jpg?k=7d842a27bd3668eb71e70610d69a7d5337c9f5a18364931fa3ea8f96575fc4c4&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Hampton By Hilton Bialystok",
@@ -80,7 +86,10 @@
         "https://www.booking.com/threestars/city/pl/bialystok.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/490863761.jpg?k=8a51328d7cf91f0e66209dc5e0ce81d8d246c3738162dc19f9d7d62b6b2e9f7f&o=",
+        "gym": true
+      }
     }
   }
 }

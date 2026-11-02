@@ -32,7 +32,10 @@
         "https://www.booking.com/fivestars/city/pl/gdansk.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/588953761.jpg?k=3902d17deb7f9a2c6d92eb9b280fbdd1a7e05d2a65af2b9c06673cc8cc4578d3&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Hotel Arkon Park Gdańsk - Destigo Hotels",
@@ -59,7 +62,10 @@
         "https://www.booking.com/fourstars/city/pl/gdansk.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/576025315.jpg?k=34e324886394cf455a5c693422e1b1fe420aae625738e06cf902fb372a7661ca&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Novotel Gdańsk Marina",
@@ -85,7 +91,10 @@
         "https://www.booking.com/threestars/city/pl/gdansk.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/883251026.jpg?k=33fa891299bf0733071b993f3d3d512730e9d28f9341042bc7b3518d8c6e6d82&o=",
+        "gym": false
+      }
     }
   }
 }

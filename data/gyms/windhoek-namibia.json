@@ -32,7 +32,10 @@
         "https://www.booking.com/fivestars/city/na/windhoek.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/934233634.jpg?k=1410a2d011bca0f8c59595301b17cab573aa2be79cee97b3639d6c858d3f59a3&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Hilton Garden Inn Windhoek",
@@ -54,7 +57,10 @@
         "https://www.booking.com/fourstars/city/na/windhoek.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/540652860.jpg?k=6893b6b895dda6b8ea84acf984b09dd3a401221b31fc885bca47871f4d2b0937&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "Na’ankusê @ Utopia",
@@ -75,7 +81,10 @@
         "https://www.travelmyth.co.uk/Windhoek/Hotels/gym"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/252374680.jpg?k=35079396761a6f7e969467aab8f7206bf31803740602befdd8877419dccfaf82&o=",
+        "gym": false
+      }
     }
   }
 }

@@ -34,7 +34,10 @@
         "https://www.booking.com/fivestars/city/mk/skopje.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/629971052.jpg?k=f59303923c4dd9f3b68ddd7c77b0a2951120b1a90d535d78ff9f56eb09ae5e2e&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Hotel Macedonia Square",
@@ -58,7 +61,10 @@
         "https://www.booking.com/fourstars/city/mk/skopje.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/448924460.jpg?k=fdba8b50ded7acf6bca34700d8423a3c17b4c02cfeda879e656c3a14ef585750&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "Hotel Centar",
@@ -80,7 +86,10 @@
         "https://www.booking.com/threestars/city/mk/skopje.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/78089170.jpg?k=9fc7d7ba29f3382a5d95b60cb23f9a2f833be83368ec293df8ea1d7050e30411&o=",
+        "gym": false
+      }
     }
   }
 }

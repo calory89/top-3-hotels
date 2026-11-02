@@ -34,7 +34,10 @@
         "https://www.booking.com/fivestars/city/pl/krakow.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/470360651.jpg?k=cc32b8324399ad6201baa3405316a07e4c252eb1893d0c9b6208abe60f9f13f2&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "DoubleTree by Hilton Krakow Hotel & Convention Center",
@@ -64,7 +67,10 @@
         "https://www.booking.com/fourstars/city/pl/krakow.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/928032276.jpg?k=4b33c53add069f807f4afce3ce0b254b74dd8df4a7e50d0c80a9d2d3b76cb7d7&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "Hampton by Hilton Krakow",
@@ -88,7 +94,10 @@
         "https://www.booking.com/threestars/city/pl/krakow.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/915277850.jpg?k=16b20ea7263d9e4ec5823eb00acaac849f0ad5ab0201bc1dfbc81d9498a57975&o=",
+        "gym": true
+      }
     }
   }
 }

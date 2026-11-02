@@ -31,7 +31,10 @@
         "https://www.booking.com/fourstars/city/pl/bydgoszcz.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/113354339.jpg?k=f164620cc195aa326e15098f55b05cf1871b3beaafde7e52917f4eb74317cab1&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "City Hotel",
@@ -58,7 +61,10 @@
         "https://www.booking.com/fourstars/city/pl/bydgoszcz.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/27043735.jpg?k=9ca1bcde1bf927cac6aca36f838cf4b05a794b22903ba8c1a1ecc62c898cd19d&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Hotel IKAR",

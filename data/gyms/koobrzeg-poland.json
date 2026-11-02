@@ -33,7 +33,10 @@
         "https://www.booking.com/fivestars/city/pl/kolobrzeg.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/45212244.jpg?k=b26418893f32e3a7e32cdc4a4586f2e8f4a9e0dc4bdb650be4b8754b42b8aa48&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Seaside Park Hotel",
@@ -60,7 +63,10 @@
         "https://www.booking.com/fourstars/city/pl/kolobrzeg.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/223125382.jpg?k=9a66fe9c333f9cd26d88aa30e548dcbb0e582ad1c359939943faab7eac9c7b88&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Hotel New Skanpol",
@@ -87,7 +93,10 @@
         "https://www.booking.com/threestars/city/pl/kolobrzeg.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/44698345.jpg?k=4cd673f6625f3d0f3edfb3aa89ec9de0c0b294f61e5df951cce727f369f4e7f3&o=",
+        "gym": false
+      }
     }
   }
 }

@@ -32,7 +32,10 @@
         "https://www.booking.com/fivestars/city/pa/panama.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/523750842.jpg?k=f51c5247d43c2648670bca9fe047f0a5b57f06e4f2897d14124666e3bee49036&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "The Executive Hotel",
@@ -60,7 +63,10 @@
         "https://www.booking.com/fourstars/city/pa/panama.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/112689568.jpg?k=14dc43d314bb7834dc8c73560872b83bdaf580a68b727307eb317fb5d79ae860&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Best Western El Dorado Panama Hotel",
@@ -82,7 +88,10 @@
         "https://www.travelmyth.co.uk/Panama-City/Hotels/gym"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/831829732.jpg?k=fadfc62e55b2fe4699f146af57bbb2212c7c1e117ead667ae7485a501ca18ffa&o=",
+        "gym": true
+      }
     }
   }
 }

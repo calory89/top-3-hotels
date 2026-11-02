@@ -32,7 +32,10 @@
         "https://www.travelmyth.co.uk/Ikeja/Hotels/gym-five_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/928397176.jpg?k=5e48dfb08d09f981f6541748640703b2ce8e7d54fba2b6ba4133e6b6862e3e48&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Ivy Hotel Emerald",
@@ -56,7 +59,10 @@
         "https://www.travelmyth.co.uk/Ikeja/Hotels/gym-four_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/443285661.jpg?k=5c45df137ff4869663ffaba850c6d11a4a545124ed4ecfbff3feb9647f3c16f5&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "Presken Hotel Alade, Ikeja",
@@ -79,7 +85,10 @@
         "https://www.travelmyth.co.uk/Ikeja/Hotels/gym"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/902923417.jpg?k=a6e41b36eda26e6ce226c4f3f405a4f4c895d74407411bc038f11459ee364c9e&o=",
+        "gym": false
+      }
     }
   }
 }

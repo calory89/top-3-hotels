@@ -34,7 +34,10 @@
         "https://www.booking.com/fourstars/city/no/alesund.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/657320772.jpg?k=6c3a06c8d2b16413793d877335f72a952dd6c5a03e518bb5378884eca7f19839&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Hotel Noreg",
@@ -58,7 +61,10 @@
         "https://www.booking.com/fourstars/city/no/alesund.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/440114212.jpg?k=dbecb7dfb5bb3e602309928901bc3941bdc0a617b414d661afd34b6994ef149d&o=",
+        "gym": true
+      }
     },
     "budget": null
   }

@@ -29,7 +29,10 @@
         "https://www.booking.com/fourstars/city/pl/bielsko-biala.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/256329530.jpg?k=6302ae70674af57d1f536892d4a34e44b7d0d1226f31ad47e4d472fc967a9878&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Hotel President",
@@ -51,7 +54,10 @@
         "https://www.booking.com/fourstars/city/pl/bielsko-biala.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/887495150.jpg?k=e2eeca0cbd113f0abae89ef5320afe17fa93355bae707b5c7be6e3e49fe4317a&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "Hotel Na Błoniach",
@@ -73,7 +79,10 @@
         "https://www.expedia.com/Bielsko-Biala-Hotels-Hotel-Na-Bloniach.h120430019.Hotel-Information"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/752433967.jpg?k=3d8452a15b893ecfce80fbe69e61e9ffdf170427c9c61e53135f57d0dc32f37b&o=",
+        "gym": true
+      }
     }
   }
 }

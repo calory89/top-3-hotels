@@ -34,7 +34,10 @@
         "https://www.booking.com/fivestars/city/pe/lima.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/434380117.jpg?k=f6ee0d34b3b6053b1fd940acbebdbf125dd92b25d2e08dd0e4d9347cd2acd6af&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "INNSiDE by Meliá Lima Miraflores",
@@ -63,7 +66,10 @@
         "https://www.booking.com/fourstars/city/pe/lima.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/925504222.jpg?k=849a686c0519ad2e01a40be395e54c9826f999aaf49347487d2d6dcb2f4b8607&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Swan Hotel",
@@ -85,7 +91,10 @@
         "https://www.booking.com/threestars/city/pe/lima.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/234158124.jpg?k=13a40a4101ef428da0448fa766d39ded20f3b17f2ff8139f33068dff742635c1&o=",
+        "gym": true
+      }
     }
   }
 }

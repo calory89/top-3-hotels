@@ -35,7 +35,10 @@
         "https://www.booking.com/fivestars/city/nl/amstelveen.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/665699766.jpg?k=75f05ab8f84a7aad37c348d1183cb06c7f6a1227157565855599b9cdaa9a7fbf&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Best Western Plus Amstelveen - Amsterdam",
@@ -57,7 +60,10 @@
         "https://www.booking.com/fourstars/city/nl/amstelveen.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/188024739.jpg?k=3b8374535b0f59b7dc2f4742cffc3811e1d18cfa91f3880c362fbe715ea012dd&o=",
+        "gym": true
+      }
     },
     "budget": null
   }

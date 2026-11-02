@@ -29,7 +29,10 @@
         "https://www.booking.com/fivestars/city/no/oslo.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/267715172.jpg?k=c8e1eca8bc4a7792e5e25ea8a0aea0c0a996e10678ae0fda5c2e65a68d5b6b14&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Amerikalinjen",
@@ -54,7 +57,10 @@
         "https://www.booking.com/hotel/no/amerikalinjen.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/196071825.jpg?k=2d5324c710aca5528cfa10d627e92b5249761986bfdd13fc75ccc9c94ab82368&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Comfort Hotel Børsparken",
@@ -76,7 +82,10 @@
         "https://www.booking.com/hotel/no/comfort-borsparken.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/355978662.jpg?k=6d7fbcfe70e6bbc433c95f2ebdf45b10e0426f71840fa5246b40af703ed50dae&o=",
+        "gym": true
+      }
     }
   }
 }

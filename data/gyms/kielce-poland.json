@@ -33,7 +33,10 @@
         "https://www.booking.com/fivestars/city/pl/kielce.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/592294180.jpg?k=4ba5dfe297e1ad785a69c81a2bcb24db9bc01e907e0fdb46284b704f6bdae211&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Hotel Binkowski",
@@ -61,7 +64,10 @@
         "https://www.booking.com/fourstars/city/pl/kielce.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/350633204.jpg?k=f055ac586f7167c7ff190201c190c36fec08c7a05d8c0e94bfad6d117228b4e0&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "Hotel La Mar",
@@ -86,7 +92,10 @@
         "https://www.booking.com/threestars/city/pl/kielce.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/160451261.jpg?k=b8ff88dc889549dc7c43743ed7539e80b0015d0f60bf6b827133ccfee40f9fd4&o=",
+        "gym": true
+      }
     }
   }
 }

@@ -35,7 +35,10 @@
         "https://www.booking.com/fivestars/city/mm/yangon.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/183769834.jpg?k=ab291ba95cffce6e70529e4348f7096fca0151de201ef0ec5103ca77de65724c&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Hotel G Yangon",
@@ -60,7 +63,10 @@
         "https://www.travelmyth.co.uk/Yangon/Hotels/gym-four_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/112378391.jpg?k=21ab3030ffd646837128d390183a3be9aa67ff7a535febf6c9fcecfb9b4fd192&o=",
+        "gym": true
+      }
     },
     "budget": null
   }

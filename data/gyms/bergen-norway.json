@@ -29,7 +29,10 @@
         "https://www.booking.com/fivestars/city/no/bergen.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/544338465.jpg?k=900ca882fb408bc89837ecad48352147d58964348f72b79582cdbec6daeb6951&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Zander K Hotel",
@@ -51,7 +54,10 @@
         "https://www.booking.com/fourstars/city/no/bergen.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/279742122.jpg?k=8082dffd5353fbac993d651c1cea7bde5735e73ce53e1479a24fec701237d779&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "Comfort Hotel Bergen",
@@ -80,7 +86,10 @@
         "https://www.booking.com/threestars/city/no/bergen.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/763394246.jpg?k=c930e9ece03292d869cd2195b9898e948c8d0a8149b3ecb31249031cfa780978&o=",
+        "gym": true
+      }
     }
   }
 }
