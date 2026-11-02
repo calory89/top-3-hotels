@@ -4,7 +4,7 @@
  * One hotel per tier (luxury = 5 stars, standard = 4 stars, budget = 3 stars or less), judged on the gym only.
  */
 import GYMS from "../generated/gyms.json";
-import { CJ_BOOKING, cityData, data, esc, money, P, page, SITE, bkPath, fbAttr, gymPhotos, hotelPhotos, isDeadImg } from "./site";
+import { CJ_BOOKING, cityData, data, esc, money, P, page, SITE, bkPath, bsSet, fbAttr, gymPhotos, hotelPhotos, isDeadImg } from "./site";
 import { Y } from "./plus";
 import type { Lang } from "./i18n";
 
@@ -202,7 +202,7 @@ function card(t: Tier, p: GymPick | null, city: GymCity, L: "en" | "es", cityImg
   const tag = price
     ? `<span class="pricetag gprice" data-eur="${price.nightly}" title="${esc(Y[L].priceRef(isoOf(price.checked) || "2026"))}"><span class="v">${money(price.nightly)}</span><small> ${esc(x.perNight)}</small></span>`
     : "";
-  return `<article class="gcard ${t}" id="${t}"><div class="ph">${chips}${tag}${img ? `<img src="${ESC_URL(img)}" alt="${esc(`${p.hotel}, ${city.city}`)}" width="640" height="480" loading="lazy" referrerpolicy="no-referrer"${fbAttr([...phs.slice(1), cityImg])}><small>${esc(credit)}</small>` : ""}</div>
+  return `<article class="gcard ${t}" id="${t}"><div class="ph">${chips}${tag}${img ? `<img src="${ESC_URL(img)}"${bsSet(img)} alt="${esc(`${p.hotel}, ${city.city}`)}" width="640" height="480" loading="lazy" referrerpolicy="no-referrer"${fbAttr([...phs.slice(1), cityImg])}><small>${esc(credit)}</small>` : ""}</div>
 <div class="bd"><h2>${esc(p.hotel)}</h2><div class="meta">${stars}${esc(p.area ?? city.city)}</div><p>${esc(L === "es" ? p.summary_es : p.summary_en)}</p>${rows.length ? `<dl>${rows.join("")}</dl>` : ""}${p.confidence === "low" ? `<p class="warn">${esc(x.low)}</p>` : ""}
 ${ctasFor(p, x, slug, t)}
 <div class="src">${esc(x.sources)}: ${p.sources.map((s) => srcLink(s)).join("")}</div></div></article>`;
