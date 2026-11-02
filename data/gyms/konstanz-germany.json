@@ -1,0 +1,85 @@
+{
+  "slug": "konstanz-germany",
+  "city": "Konstanz",
+  "country": "Germany",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Gym at a 5-star superior lakeside hotel with an outdoor pool and full-service spa.",
+  "bestReason_es": "Gimnasio en un hotel de 5 estrellas superior junto al lago, con piscina exterior y spa completo.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "RIVA - Das Hotel am Bodensee",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/riva.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Outdoor pool",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Listed with a gym, an outdoor pool and a full-service spa. No size, equipment or hours are published.",
+      "summary_es": "Figura con gimnasio, piscina exterior y spa completo. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.expedia.com/Konstanz-Hotels-RIVA-Das-Hotel-Am-Bodensee.h117894859.Hotel-Information",
+        "https://www.booking.com/fivestars/city/de/konstanz.html",
+        "https://www.travelmyth.co.uk/Konstanz/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel 47°",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/47deg.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Spa and wellness centre"
+        ],
+        "access": null
+      },
+      "summary_en": "Listed with a gym and a spa and wellness centre. No size, equipment or hours are published.",
+      "summary_es": "Figura con gimnasio y centro de spa y bienestar. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Konstanz/Hotels/gym",
+        "https://www.booking.com/fourstars/city/de/konstanz.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hampton by Hilton Konstanz",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/hampton-by-hilton-konstanz.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a fitness room. No size, equipment or hours are published. It is in an industrial area outside the centre.",
+      "summary_es": "Figura con sala de fitness. No se publican tamaño, equipamiento ni horario. Está en una zona industrial fuera del centro.",
+      "sources": [
+        "https://www.booking.com/threestars/city/de/konstanz.html",
+        "https://www.travelmyth.co.uk/Konstanz/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

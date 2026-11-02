@@ -1,0 +1,87 @@
+{
+  "slug": "karlsruhe-germany",
+  "city": "Karlsruhe",
+  "country": "Germany",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "In-house gym plus free access for guests to the partner club Fit-In Durlach.",
+  "bestReason_es": "Gimnasio propio y acceso gratuito para huéspedes al club asociado Fit-In Durlach.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Novotel Karlsruhe City",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/karlsruhe-kongress.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Sauna",
+          "Steam room"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym with sufficient equipment plus a sauna and steam room. Reviews say the gym and sauna have been closed at times.",
+      "summary_es": "Gimnasio con equipamiento suficiente, sauna y baño de vapor. Las opiniones indican que el gimnasio y la sauna han estado cerrados en ocasiones.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Karlsruhe/Hotels/gym",
+        "https://www.booking.com/fourstars/city/de/karlsruhe.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Der Blaue Reiter Design- & Tagungshotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/der-blaue-reiter.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Free access to partner club Fit-In Durlach",
+          "Bike rental"
+        ],
+        "access": "Free partner club access"
+      },
+      "summary_en": "On-site gym and bike rental. Guests can also use the partner club Fit-In Durlach free of charge.",
+      "summary_es": "Gimnasio propio y alquiler de bicicletas. Los huéspedes pueden usar gratis el club asociado Fit-In Durlach.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Karlsruhe/Hotels/gym",
+        "https://www.booking.com/fourstars/city/de/karlsruhe.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Moxy Karlsruhe",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/moxy-karlsruhe.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "New equipment"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "On-site fitness centre described as well-equipped with new equipment.",
+      "summary_es": "Gimnasio propio descrito como bien equipado y con aparatos nuevos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Karlsruhe/Hotels/gym",
+        "https://www.booking.com/threestars/city/de/karlsruhe.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

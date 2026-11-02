@@ -1,0 +1,91 @@
+{
+  "slug": "heilbronn-germany",
+  "city": "Heilbronn",
+  "country": "Germany",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Clean, well-equipped room with a range of cardio machines and free weights, next to a sauna.",
+  "bestReason_es": "Sala limpia y bien equipada con varias máquinas de cardio y peso libre, junto a una sauna.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Parkhotel Heilbronn",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/parkhotel-heilbronn.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio machines (Technogym)",
+          "Free weights"
+        ],
+        "extras": [
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "First-floor gym with a range of cardio machines and free weights, next to a sauna. Guests call it clean and well-equipped but small, and cardio machines need registration in the Technogym app.",
+      "summary_es": "Gimnasio en la primera planta con varias máquinas de cardio y peso libre, junto a una sauna. Los huéspedes lo ven limpio y bien equipado pero pequeño, y las máquinas de cardio requieren registrarse en la app de Technogym.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Heilbronn/Hotels/gym",
+        "https://www.booking.com/fourstars/city/de/heilbronn.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Insel-Hotel Heilbronn",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/insel-heilbronn.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Spa",
+          "Sauna",
+          "Steam bath"
+        ],
+        "access": null
+      },
+      "summary_en": "Small basement gym that many guests find well-equipped for a workout. The hotel also has a spa with sauna and steam bath.",
+      "summary_es": "Pequeño gimnasio en el sótano que muchos huéspedes consideran bien equipado para entrenar. El hotel tiene además un spa con sauna y baño de vapor.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Heilbronn/Hotels/gym",
+        "https://www.booking.com/fourstars/city/de/heilbronn.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "HARBR Hotel Heilbronn",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/harbr-heilbronn.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Outdoor gym",
+          "Sauna open 24h"
+        ],
+        "access": null
+      },
+      "summary_en": "Reviewers mention good equipment and cleanliness, plus an outdoor gym and a sauna open 24 hours. Some guests found the fitness room closed.",
+      "summary_es": "Los huéspedes destacan el buen equipamiento y la limpieza, además de un gimnasio exterior y una sauna abierta 24 horas. Algunos encontraron la sala de fitness cerrada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Heilbronn/Hotels/gym",
+        "https://www.booking.com/threestars/city/de/heilbronn.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

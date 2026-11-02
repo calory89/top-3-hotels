@@ -1,0 +1,89 @@
+{
+  "slug": "heidelberg-germany",
+  "city": "Heidelberg",
+  "country": "Germany",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Reviewers call the gym impressive, with modern equipment and a connected sauna area.",
+  "bestReason_es": "Los huéspedes califican el gimnasio de impresionante, con equipos modernos y zona de sauna conectada.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Europäischer Hof Heidelberg",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/der-europaische-hof-europa.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool",
+          "Panorama Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Listed with a fitness centre alongside the Panorama Spa and an indoor pool. No size, equipment or hours are published.",
+      "summary_es": "Figura con gimnasio junto al Panorama Spa y una piscina cubierta. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Heidelberg/Hotels/gym",
+        "https://www.expedia.com/Heidelberg-Hotels-Hotel-Europaischer-Hof-Heidelberg.h4793.Hotel-Information",
+        "https://www.booking.com/fivestars/city/de/heidelberg.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "ATLANTIC Hotel Heidelberg",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/atlantic-heidelberg.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Modern equipment"
+        ],
+        "extras": [
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Reviewers describe an impressive gym with modern facilities and good equipment, connected to a wellness area with a sauna. Some find it small.",
+      "summary_es": "Los huéspedes describen un gimnasio impresionante con instalaciones modernas y buen equipamiento, conectado a una zona de bienestar con sauna. A algunos les parece pequeño.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Heidelberg/Hotels/gym",
+        "https://www.booking.com/fourstars/city/de/heidelberg.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel ISG Heidelberg",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/isg-heidelberg.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Guests mention a spa with a sauna and a fitness room. No size, equipment or hours are published.",
+      "summary_es": "Los huéspedes mencionan un spa con sauna y una sala de fitness. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Heidelberg/Hotels/gym-three_star",
+        "https://www.priceline.com/hotel-deals/en-us/P5000234525/H8352505/hotel-isg-heidelberg.ssp"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

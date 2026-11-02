@@ -1,0 +1,62 @@
+{
+  "slug": "koblenz-germany",
+  "city": "Koblenz",
+  "country": "Germany",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Fitness centre with sauna, spa and indoor pool at the city's only 5-star hotel.",
+  "bestReason_es": "Gimnasio con sauna, spa y piscina cubierta en el único hotel de 5 estrellas de la ciudad.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "FÄHRHAUS Koblenz",
+      "stars": 5,
+      "area": "Metternich",
+      "bookingUrl": "https://www.booking.com/hotel/de/fahrhaus-koblenz.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool",
+          "Sauna",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre alongside spa facilities, a sauna and an indoor pool. No size, equipment or hours are published.",
+      "summary_es": "Gimnasio junto a instalaciones de spa, sauna y piscina cubierta. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.booking.com/fivestars/city/de/koblenz.html",
+        "https://www.travelmyth.co.uk/Koblenz/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "CONTEL Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/contel-koblenz.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a gym. No size, equipment or hours are published.",
+      "summary_es": "Figura con gimnasio. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Koblenz/Hotels/gym",
+        "https://www.booking.com/fourstars/city/de/koblenz.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

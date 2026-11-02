@@ -1,0 +1,83 @@
+{
+  "slug": "kaiserslautern-germany",
+  "city": "Kaiserslautern",
+  "country": "Germany",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Gym open around the clock that reviewers call spacious and clean, with a sauna area.",
+  "bestReason_es": "Gimnasio abierto las 24 horas que los huéspedes describen como amplio y limpio, con zona de sauna.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "SAKS Urban Design Hotel Kaiserslautern",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/saks-urban-design.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Rooftop sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Listed with a gym and a rooftop sauna. No size, equipment or hours are published.",
+      "summary_es": "Figura con gimnasio y sauna en la azotea. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Kaiserslautern/Hotels/gym",
+        "https://www.booking.com/fourstars/city/de/kaiserslautern.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel-Restaurant Barbarossahof",
+      "stars": 4,
+      "area": "Eselsfürth",
+      "bookingUrl": "https://www.booking.com/hotel/de/restaurant-barbarossahof.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a gym. No size, equipment or hours are published. It is on the edge of the city, near the Autobahn.",
+      "summary_es": "Figura con gimnasio. No se publican tamaño, equipamiento ni horario. Está en las afueras de la ciudad, cerca de la autopista.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Kaiserslautern/Hotels/gym",
+        "https://www.booking.com/fourstars/city/de/kaiserslautern.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Best Western Hotel Kaiserslautern",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/kaiserslau.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Sauna area"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym available around the clock that reviewers call spacious and clean, with a sauna area. Some want better equipment.",
+      "summary_es": "Gimnasio disponible las 24 horas que los huéspedes describen como amplio y limpio, con zona de sauna. Algunos echan en falta mejor equipamiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Kaiserslautern/Hotels/gym",
+        "https://www.booking.com/threestars/city/de/kaiserslautern.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

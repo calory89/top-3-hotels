@@ -1,0 +1,97 @@
+{
+  "slug": "hamburg-germany",
+  "city": "Hamburg",
+  "country": "Germany",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Modern studio with harbour views, group classes and sessions with certified trainers, next to the Heavenly Spa.",
+  "bestReason_es": "Estudio moderno con vistas al puerto, clases colectivas y sesiones con entrenadores certificados, junto al Heavenly Spa.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Westin Hamburg Elbphilharmonie",
+      "stars": 5,
+      "area": "HafenCity",
+      "bookingUrl": "https://www.booking.com/hotel/de/the-westin-hamburg.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Up-to-date cardio and strength equipment"
+        ],
+        "extras": [
+          "Harbour views",
+          "Group classes",
+          "Certified trainer sessions",
+          "Heavenly Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Modern fitness studio with up-to-date equipment and harbour views. Group classes and sessions with certified trainers are offered, and the Heavenly Spa is on site.",
+      "summary_es": "Gimnasio moderno con equipos actuales y vistas al puerto. Ofrece clases colectivas y sesiones con entrenadores certificados, y cuenta con el Heavenly Spa.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Hamburg/Hotels/gym",
+        "https://www.travelmyth.co.uk/Hamburg/Hotels/gym-five_star",
+        "https://www.booking.com/fivestars/city/de/hamburg.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Holiday Inn Hamburg HafenCity by IHG",
+      "stars": 4,
+      "area": "HafenCity",
+      "bookingUrl": "https://www.booking.com/hotel/de/holiday-inn-hamburg-hafencity.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Port view",
+          "Punching bags"
+        ],
+        "access": null
+      },
+      "summary_en": "Guests describe the gym as modern, clean and spacious, with well-maintained equipment and a port view. Some mention a sparse layout and poorly placed punching bags.",
+      "summary_es": "Los huéspedes describen el gimnasio como moderno, limpio y amplio, con equipos bien cuidados y vistas al puerto. Algunos mencionan una distribución pobre y sacos de boxeo mal colocados.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Hamburg/Hotels/gym",
+        "https://www.travelmyth.co.uk/Hamburg/Hotels/gym-four_star",
+        "https://www.booking.com/fourstars/city/de/hamburg.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Sporthotel Racket Inn",
+      "stars": 3,
+      "area": "Eimsbüttel",
+      "bookingUrl": "https://www.booking.com/hotel/de/sporthotel-racket-inn.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Sauna",
+          "Seasonal outdoor pool",
+          "4 indoor tennis courts",
+          "Squash"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Sports hotel with large fitness areas, a sauna, a seasonal outdoor pool and four indoor tennis courts. Reviewers say the gym, sauna and pool are free of charge.",
+      "summary_es": "Hotel deportivo con amplias zonas de fitness, sauna, piscina exterior de temporada y cuatro pistas de tenis cubiertas. Según las opiniones, el gimnasio, la sauna y la piscina son gratuitos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Hamburg/Hotels/gym-three_star",
+        "https://www.expedia.de/en/Hamburg-Hotels-Racket-Inn-Sporthotel.h39772028.Hotel-Information",
+        "https://www.priceline.com/hotel-deals/en-us/P3000035918/H6981303/sporthotel-racket-inn.ssp"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

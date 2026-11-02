@@ -1,0 +1,88 @@
+{
+  "slug": "ingolstadt-germany",
+  "city": "Ingolstadt",
+  "country": "Germany",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "New, stylish gym inside a wellness area with a pool.",
+  "bestReason_es": "Gimnasio nuevo y moderno dentro de una zona de bienestar con piscina.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Maritim Hotel Ingolstadt",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/maritim-ingolstadt.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Pool",
+          "Wellness area"
+        ],
+        "access": null
+      },
+      "summary_en": "New, stylish gym in a wellness area with a pool. Reviews say it is on the small side and mention occasional closures.",
+      "summary_es": "Gimnasio nuevo y moderno en una zona de bienestar con piscina. Las opiniones dicen que es algo pequeño y mencionan cierres puntuales.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ingolstadt/Hotels/gym",
+        "https://www.booking.com/fourstars/city/de/ingolstadt.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "BLOCK Hotel & Living",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/ingolstadt_ammerland.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Technogym equipment"
+        ],
+        "extras": [
+          "Small spa area"
+        ],
+        "access": null
+      },
+      "summary_en": "Small gym with Technogym equipment that guests call new and functional. There is also a small spa area.",
+      "summary_es": "Gimnasio pequeño con equipos Technogym que los huéspedes describen como nuevo y funcional. Hay también una pequeña zona de spa.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ingolstadt/Hotels/gym",
+        "https://www.booking.com/fourstars/city/de/ingolstadt.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Adler",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/adler-ingolstadt.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Free sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness room with a free sauna. Reviews are mixed: some find it functional, others small and in need of updating.",
+      "summary_es": "Sala de fitness con sauna gratuita. Las opiniones son dispares: algunos la ven funcional y otros pequeña y anticuada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ingolstadt/Hotels/gym",
+        "https://www.booking.com/threestars/city/de/ingolstadt.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}
