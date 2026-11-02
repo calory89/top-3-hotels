@@ -34,7 +34,10 @@
         "https://www.booking.com/fivestars/city/es/bilbao.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/342863504.jpg?k=6a489b4eb17d6cb5b96754ac2bf38d292d40abaa156f8230fce81efaa70a4083&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Occidental Bilbao",
@@ -60,7 +63,10 @@
         "https://www.travelmyth.co.uk/Bilbao/Hotels/gym-four_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/822365093.jpg?k=3b216559b3b1e97286c973f7578575ff17b3c6de5517b61ad204245d8769350d&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "voco Bilbao - City by IHG",
@@ -82,7 +88,10 @@
         "https://www.travelmyth.co.uk/Bilbao/Hotels/gym-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/758940493.jpg?k=e20c3a968bcfc02116c3067144534e2db433032b27cf0b2b3ec2a44bb75446a4&o=",
+        "gym": true
+      }
     }
   }
 }

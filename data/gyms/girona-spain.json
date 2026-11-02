@@ -34,7 +34,10 @@
         "https://www.travelmyth.co.uk/Girona/Hotels/gym-five_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/204860035.jpg?k=1edb845256cb3c21e66b4f32ad166c30b4cc87eddde7bbc34d2b2b9b535e2a0d&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Best Western Premier CMC Girona",
@@ -62,7 +65,10 @@
         "https://www.booking.com/fourstars/city/es/girona.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/440834022.jpg?k=bac6e5a84fd629105b3c3fd7729818b5596e8cc964bcb40c3a8142e57d9e7a57&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "Hotel Costabella",
@@ -91,7 +97,10 @@
         "https://www.booking.com/threestars/city/es/girona.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/528069207.jpg?k=204fa8b129101770dfe2072f9540f39a1022c2f43eba7603989e0cb565d2a11e&o=",
+        "gym": true
+      }
     }
   }
 }

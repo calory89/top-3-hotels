@@ -34,7 +34,10 @@
         "https://www.booking.com/city/kr/suwon.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/751044397.jpg?k=a4f022179b86cf821a317c402889452d05cd1e0b0fe8ced26ccf94fd24860227&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Courtyard by Marriott Suwon",
@@ -59,7 +62,10 @@
         "https://www.booking.com/city/kr/suwon.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/545439069.jpg?k=28eae9f35a65bf067754bc654eb8fdf9783b3adb89b34e979fddc906fcf0f0a5&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "Ibis Ambassador Suwon",
@@ -81,7 +87,10 @@
         "https://www.travelmyth.co.uk/Suwon/Hotels/gym-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/873290062.jpg?k=be685cad1e5ab586b6106b849b068cbbad746b8f90c797046a2d561f5f4e286f&o=",
+        "gym": true
+      }
     }
   }
 }

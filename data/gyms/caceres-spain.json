@@ -35,7 +35,10 @@
         "https://www.booking.com/fivestars/city/es/caceres.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/739148795.jpg?k=689aed9d60caeea57f11784e20a30fdd2039075ab1364804c65472738937893f&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Gran Hotel Don Manuel",
@@ -62,7 +65,10 @@
         "https://www.booking.com/fourstars/city/es/caceres.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/355405655.jpg?k=c3fc122f27d504426c13f47bfedacce8ae4191623abd590ee4dc767abeea082f&o=",
+        "gym": true
+      }
     },
     "budget": null
   }

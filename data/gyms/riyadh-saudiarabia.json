@@ -34,7 +34,10 @@
         "https://www.hotels.com/de1634169-am2/gym-hotels-riyadh-saudi-arabia"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/643508141.jpg?k=0c116e3c09bd8f65f2af1bcddfd2fd8425ad99ed8824f7cad8862b49304680bc&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Fraser Suites Riyadh",
@@ -60,7 +63,10 @@
         "https://www.hotels.com/ho638055264"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/125743273.jpg?k=1c08661200db37bb3aa454f8f601e68b37fd5740a3e97879bfd6ae6c4ed06eaf&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Gloria Inn Riyadh",
@@ -83,7 +89,10 @@
         "https://www.travelmyth.co.uk/Riyadh/Hotels/gym-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/189555082.jpg?k=aac6dd287b24cc7946378a08eccb5b1f9de1aac31a2615b51ca341271c3056ef&o=",
+        "gym": true
+      }
     }
   }
 }

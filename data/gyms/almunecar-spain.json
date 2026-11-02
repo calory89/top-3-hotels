@@ -35,7 +35,10 @@
         "https://www.booking.com/city/es/almunecar.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/259426858.jpg?k=5b6f811a420be0c9877f0268122e2686ac52ffc8ee0a3aa8f6a2e89872b49cac&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Hotel Victoria Playa",
@@ -60,7 +63,10 @@
         "https://www.travelmyth.co.uk/Almunecar/Hotels/gym-four_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/21296594.jpg?k=4c8e28869ae85d873f7839c1bef7e893bba5b8492b1b06f9c6327d2cfeafa087&o=",
+        "gym": true
+      }
     },
     "budget": null
   }

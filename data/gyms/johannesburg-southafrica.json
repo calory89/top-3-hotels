@@ -34,7 +34,10 @@
         "https://www.booking.com/fivestars/city/za/johannesburg.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/783868949.jpg?k=d92c9a5b63f78854141a0385d7daf0e047cfcd68e7a1151763cf3e7f70ddd08d&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Southern Sun Rosebank, Johannesburg",
@@ -58,7 +61,10 @@
         "https://www.booking.com/fourstars/city/za/johannesburg.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/738540074.jpg?k=e4e9ba814e053512cc98c265cf89bea6f1425b85e7a1d8a6f075eb94c1fd91c9&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "Garden Court Sandton City",
@@ -81,7 +87,10 @@
         "https://www.travelmyth.co.uk/Johannesburg/Hotels/gym-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/891681035.jpg?k=e2a0f275ac49e5837f1c7113b3ab177451b11fb0eed71a26f9497cb0416e98ba&o=",
+        "gym": true
+      }
     }
   }
 }

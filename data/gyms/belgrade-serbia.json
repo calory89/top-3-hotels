@@ -37,7 +37,10 @@
         "https://www.booking.com/fivestars/city/rs/belgrade.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/788751906.jpg?k=e348d1e1b46545e79cc4177dce14b8cb876bf053a24d740cf586d378db43163b&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "IN Hotel Beograd",
@@ -65,7 +68,10 @@
         "https://www.booking.com/fourstars/city/rs/belgrade.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/38843164.jpg?k=1f4b3949ff78302c2d3543be6f0a4a27056315ff8ebd15fbef5ca75cceb70120&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Putnik Inn Belgrade",
@@ -90,7 +96,10 @@
         "https://www.booking.com/threestars/city/rs/belgrade.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/41404161.jpg?k=6578a83ef66794fde90d644de65c6abc61209c5c0e9cdd6058d838fc4fb0b19f&o=",
+        "gym": true
+      }
     }
   }
 }

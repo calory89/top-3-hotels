@@ -37,7 +37,10 @@
         "https://www.travelmyth.co.uk/Bled/Hotels/gym-five_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/70075523.jpg?k=a40400e4b96d006e6b13581f6bc77b0617477311c8c271c06775c96016e2a2c1&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Hotel Park - Sava Hotels & Resorts",
@@ -64,7 +67,10 @@
         "https://www.booking.com/fourstars/city/si/bled.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/323464177.jpg?k=e88a7d6e9fde88e45b62a3595a67e3ffb28c1984cb3f1258900e6b482092c3b1&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "Hotel Astoria Superior",
@@ -88,7 +94,10 @@
         "https://www.booking.com/threestars/city/si/bled.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/19353283.jpg?k=209b14e0015c5ad5212636d923e015c8f3d21c159d88b627c75669bff829249f&o=",
+        "gym": true
+      }
     }
   }
 }

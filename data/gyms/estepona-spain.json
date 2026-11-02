@@ -33,7 +33,10 @@
         "https://www.booking.com/fivestars/city/es/estepona.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/576477401.jpg?k=330a6a15e31e939d97b6c8275d24c1fb4abe8fe1a02ac51900f25479b6c56e98&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "H10 Estepona Palace",
@@ -57,7 +60,10 @@
         "https://www.booking.com/fourstars/city/es/estepona.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/17705578.jpg?k=b107a0bf49d53a5717897d7894a99860d5a165082c85cbee9bd45671824ceaab&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Estepona Holiday Hills",
@@ -84,7 +90,10 @@
         "https://www.travelmyth.co.uk/Estepona/Hotels/gym"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/201350035.jpg?k=b6e5e506123861e2a52c11fda89d29d0cc492f8e54e970c3db6c7c19e12fc677&o=",
+        "gym": false
+      }
     }
   }
 }

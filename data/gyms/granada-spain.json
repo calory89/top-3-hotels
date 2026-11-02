@@ -35,7 +35,10 @@
         "https://www.booking.com/fivestars/city/es/granada.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/933629617.jpg?k=1546204e91024d8d476e6276d67a5edc6d35514f0eee1eb4825808e4a1c8095c&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Eurostars Puerta Real",
@@ -60,7 +63,10 @@
         "https://www.booking.com/fourstars/city/es/granada.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/174013824.jpg?k=d7c9c9b751ea049bef2958655ff2916f79f9818bcafde1cd1889d94fa240cc41&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Hotel Maciá Granada Five Senses Rooms & Suites",
@@ -86,7 +92,10 @@
         "https://www.booking.com/threestars/city/es/granada.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/443908644.jpg?k=22d93bb2ab4a9ae02a19cd510d85b77a2700df8f9046d41c5809b9c2a7c05032&o=",
+        "gym": false
+      }
     }
   }
 }

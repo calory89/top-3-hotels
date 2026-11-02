@@ -1,0 +1,80 @@
+{
+  "slug": "gothenburg-sweden",
+  "city": "Gothenburg",
+  "country": "Sweden",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Hotel sports club with Eleiko and Technogym equipment, rigs and free weights, open 24/7 with group and personal training.",
+  "bestReason_es": "Club deportivo del hotel con equipamiento Eleiko y Technogym, racks y peso libre, abierto 24/7 con clases y entrenamiento personal.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Jacy'z Hotel & Resort",
+      "stars": 4,
+      "area": "Centrum",
+      "bookingUrl": "https://www.booking.com/hotel/se/jimmy-z.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24/7",
+        "equipment": ["Eleiko machines", "Technogym machines", "Rigs", "Weights", "Kettlebells", "Dumbbells", "Cardio machines"],
+        "extras": ["Jacyz Sports Club", "Group training", "Personal training", "Panoramic windows"],
+        "access": null
+      },
+      "summary_en": "Jacyz Sports Club has Eleiko and Technogym machines, rigs, kettlebells and dumbbells, open 24/7 with group and personal training. Some guests wish gym access were included in the price.",
+      "summary_es": "El Jacyz Sports Club tiene máquinas Eleiko y Technogym, racks, kettlebells y mancuernas, abierto 24/7 con clases y entrenamiento personal. Algunos huéspedes querrían que el acceso estuviera incluido en el precio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Gothenburg/Hotels/gym",
+        "https://www.travelmyth.co.uk/Gothenburg/Hotels/gym-five_star",
+        "https://www.booking.com/fourstars/city/se/goteborg.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Gothia Towers & Upper House",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/se/hotelgothiatowers.html",
+      "website": null,
+      "gym": {
+        "sizeM2": 200,
+        "hours": null,
+        "equipment": ["New machines", "Life Fitness machines (Upper House gym)"],
+        "extras": ["Upper House gym on the 19th floor with city views", "Yoga classes", "Personal trainers"],
+        "access": "Free for hotel guests"
+      },
+      "summary_en": "A 200 m2 gym free for guests, plus a premium Upper House gym on the 19th floor with Life Fitness machines. Some guests call it small with a low ceiling and missing weight plates.",
+      "summary_es": "Gimnasio de 200 m2 gratuito para huéspedes y un gimnasio premium de Upper House en la planta 19 con máquinas Life Fitness. Algunos huéspedes lo ven pequeño, con techo bajo y sin suficientes discos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Gothenburg/Hotels/gym",
+        "https://www.booking.com/fourstars/city/se/goteborg.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Spar Hotel Majorna",
+      "stars": 3,
+      "area": "Majorna",
+      "bookingUrl": "https://www.booking.com/hotel/se/spar-majorna.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": ["Basic machines"],
+        "extras": ["Dry sauna inside the gym", "Eighth-floor views"],
+        "access": "Included at no extra cost"
+      },
+      "summary_en": "Small eighth-floor gym with basic machines and a dry sauna, included at no extra cost. Guests mention outdated machines and a broken treadmill.",
+      "summary_es": "Gimnasio pequeño en la octava planta con máquinas básicas y sauna seca, incluido sin coste extra. Los huéspedes mencionan máquinas anticuadas y una cinta rota.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Gothenburg/Hotels/gym",
+        "https://www.travelmyth.co.uk/Gothenburg/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

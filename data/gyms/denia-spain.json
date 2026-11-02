@@ -31,7 +31,10 @@
         "https://www.booking.com/fivestars/city/es/denia.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/639877502.jpg?k=442878695832a7bea705491ea9928da03b92758cb9f6b13dec156989b86fc6e8&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Hotel Los Ángeles Denia",
@@ -56,7 +59,10 @@
         "https://www.booking.com/fourstars/city/es/denia.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/809343890.jpg?k=8467c29ef3e4cb70cbeb6bdf76ae18ea9a670a14bb2ebda05445f41ff35232bb&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Ona Ogisaka Garden",
@@ -78,7 +84,10 @@
         "https://www.booking.com/hotel/es/ogisaka-garden.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/204499332.jpg?k=249e25991299175fe4b4cdf6f6287505bdb7432b949aa2224f6e4d8a880d0d02&o=",
+        "gym": true
+      }
     }
   }
 }

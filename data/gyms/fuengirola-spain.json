@@ -36,7 +36,10 @@
         "https://www.travelmyth.co.uk/Fuengirola/Hotels/gym-five_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/833713841.jpg?k=1e1670ebf1ade7b2bde5d18ca2b8112899797c36c45d61177dd125a706e62264&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Occidental Fuengirola",
@@ -60,7 +63,10 @@
         "https://www.booking.com/fourstars/city/es/fuengirola.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/539701638.jpg?k=c87b59b52c3eadb8fcccf9dc292785643670fbc487ea9377021265c7ca46c419&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "Fuengirola Beach Apartamentos Turísticos",
@@ -86,7 +92,10 @@
         "https://www.travelmyth.co.uk/Fuengirola/Hotels/gym-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/515580491.jpg?k=30f670339767d5bd0d8a06d4f4de67316f35cb0c63a8223f137643d98cd53c93&o=",
+        "gym": true
+      }
     }
   }
 }

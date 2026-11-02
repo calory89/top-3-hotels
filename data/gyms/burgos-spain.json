@@ -32,7 +32,10 @@
         "https://www.booking.com/fivestars/city/es/burgos.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/51158397.jpg?k=1c16d60db20484db33598652256a7766da2ae29bf666908c99676d8aadea2e5a&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Abba Burgos",
@@ -58,7 +61,10 @@
         "https://www.travelmyth.co.uk/Burgos/Hotels/gym-four_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/925555111.jpg?k=872aca783e62e532da8a896ab875d1d0ed8ad26139604eff64c0c2d218769bbe&o=",
+        "gym": true
+      }
     },
     "budget": null
   }

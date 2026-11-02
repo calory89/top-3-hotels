@@ -30,7 +30,10 @@
         "https://www.hotels.com/de448718-am2/gym-accommodation-cordoba-spain"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/826934583.jpg?k=395f9b294e068694e026af796f74bd34fc865741938833c73be423b6538d3add&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "AC Hotel Córdoba by Marriott",
@@ -56,7 +59,10 @@
         "https://www.hotels.com/de448718-am2/gym-accommodation-cordoba-spain"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/439518098.jpg?k=074d9d0067bababfbb7c5903f1b1b2d56b30c2c99781fb0c3448bf53744788c6&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Hotel Selu",
@@ -83,7 +89,10 @@
         "https://www.hotels.com/de448718-am2/gym-accommodation-cordoba-spain"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/199883511.jpg?k=20c1e844412d065b096a79aab5f26310dbeadd730b4f518c4be9871463f9534c&o=",
+        "gym": true
+      }
     }
   }
 }

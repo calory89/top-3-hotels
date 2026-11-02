@@ -35,7 +35,10 @@
         "https://www.travelmyth.co.uk/A-Coruna/Hotels/gym-five_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/765655105.jpg?k=49988454e5788ea9a155c1e19fbfdf7da51c63bd55e03e1954bf5b97d2aaef0d&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Exe Coruña",
@@ -59,7 +62,10 @@
         "https://www.travelmyth.co.uk/A-Coruna/Hotels/gym-four_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/237692219.jpg?k=63e6d6fb6ec9db3b90b1399de7f4abc50774d6124a090b3138e84363c23cbfe1&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Hotel Avenida",
@@ -83,7 +89,10 @@
         "https://www.travelmyth.co.uk/A-Coruna/Hotels/gym-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/916891982.jpg?k=02de39efdd5af746e712c81c859d62c557ebea1961c717a3b688338a0644de3b&o=",
+        "gym": false
+      }
     }
   }
 }

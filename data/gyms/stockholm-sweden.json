@@ -1,0 +1,79 @@
+{
+  "slug": "stockholm-sweden",
+  "city": "Stockholm",
+  "country": "Sweden",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Large, well-equipped gym open 24 hours with a sauna; several guests call it the best gym they have used while travelling.",
+  "bestReason_es": "Gimnasio grande y bien equipado, abierto las 24 horas y con sauna; varios huéspedes dicen que es el mejor que han usado de viaje.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "At Six",
+      "stars": 5,
+      "area": "Norrmalm",
+      "bookingUrl": "https://www.booking.com/hotel/se/at-six.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": ["Sauna"],
+        "access": null
+      },
+      "summary_en": "Large, well-equipped gym open 24 hours, with a sauna. It is below ground and reached by a lift some guests find awkward.",
+      "summary_es": "Gimnasio grande y bien equipado, abierto las 24 horas y con sauna. Está bajo tierra y se llega por un ascensor que a algunos huéspedes les resulta incómodo.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Stockholm/Hotels/gym",
+        "https://www.booking.com/fivestars/city/se/stockholm.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Courtyard by Marriott Stockholm Kungsholmen",
+      "stars": 4,
+      "area": "Kungsholmen",
+      "bookingUrl": "https://www.booking.com/hotel/se/courtyard-stockholm.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": ["Cardio equipment", "Weight equipment"],
+        "extras": ["Sauna"],
+        "access": null
+      },
+      "summary_en": "Large gym with cardio and weight equipment plus a sauna. Guests describe it as huge and well equipped.",
+      "summary_es": "Gimnasio amplio con equipos de cardio y pesas, además de sauna. Los huéspedes lo describen como enorme y bien equipado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Stockholm/Hotels/gym",
+        "https://www.booking.com/fourstars/city/se/stockholm.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Best Western Kom Hotel Stockholm",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/se/komhotel.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": ["Machines", "Cross-trainers", "Dumbbells", "Free weights", "Spin bikes"],
+        "extras": ["Sauna"],
+        "access": "Included in the room price"
+      },
+      "summary_en": "Newly renovated gym on two floors with machines, cross-trainers, free weights and spin bikes, plus a sauna, included in the room price. Guests call the gym and sauna impressive.",
+      "summary_es": "Gimnasio recién renovado en dos plantas con máquinas, elípticas, peso libre y bicis de spinning, además de sauna, incluido en el precio. Los huéspedes califican el gimnasio y la sauna de impresionantes.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Stockholm/Hotels/gym",
+        "https://www.travelmyth.co.uk/Stockholm/Hotels/gym-three_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

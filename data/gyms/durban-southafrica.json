@@ -36,7 +36,10 @@
         "https://www.booking.com/fivestars/city/za/durban.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/627025687.jpg?k=c5762fc17cb693162a61c9c4036bf284726665be132c31d8df2fa617ef5fcc1c&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Coastlands Umhlanga Hotel and Convention Centre",
@@ -69,7 +72,10 @@
         "https://www.hotels.com/ho421331/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/57821700.jpg?k=124d33d374442622e5543b68e4a15f2bff55b8e78b6f529f88a42cf7a530b098&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "Holiday Inn Express Durban - Umhlanga by IHG",
@@ -91,7 +97,10 @@
         "https://www.booking.com/threestars/city/za/durban.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/268628186.jpg?k=57c5842a8d42073b9243977dbe0b2aa3326c8bed26f3e8b3c385a6f1e847e0ee&o=",
+        "gym": true
+      }
     }
   }
 }

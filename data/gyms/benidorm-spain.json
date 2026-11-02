@@ -39,7 +39,10 @@
         "https://www.booking.com/fivestars/city/es/benidorm.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/894924273.jpg?k=94505da10acc48a04e5f34865bade0108f147ba5aa1df97974cfbcc034c38af2&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Helios Benidorm",
@@ -67,7 +70,10 @@
         "https://www.travelmyth.co.uk/Benidorm/Hotels/gym-four_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/642556480.jpg?k=b8daf0a5b09123c0bcef971901405c03eafbc00c6fb6c11f77f20dca17752dce&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "Prince Park",
@@ -91,7 +97,10 @@
         "https://www.travelmyth.co.uk/Benidorm/Hotels/gym-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/308454036.jpg?k=9ebd3acba4432b1b058a33128401021b1f8ebc00dd2173fd17768adde2518ce0&o=",
+        "gym": true
+      }
     }
   }
 }

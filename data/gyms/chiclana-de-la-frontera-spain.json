@@ -31,7 +31,10 @@
         "https://www.booking.com/fivestars/city/es/chiclana-de-la-frontera.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/934249213.jpg?k=33e8a7886ccacade94d5912cc8cd4c8338ed7ce107458fbc3a77eea07a467782&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Valentin Sancti Petri",
@@ -58,7 +61,10 @@
         "https://www.travelmyth.co.uk/Chiclana-de-la-Frontera/Hotels/gym-four_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/385678042.jpg?k=9f791c569cdda16d7e7cef588994cc9094c7cc13f9c26c0bb891f9930680e7c1&o=",
+        "gym": false
+      }
     },
     "budget": null
   }

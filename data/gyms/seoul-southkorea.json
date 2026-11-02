@@ -42,7 +42,10 @@
         "https://www.booking.com/fivestars/city/kr/seoul.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/495235854.jpg?k=edcdb51d7a9e8da4621eb20aa9ea775888708f516c840e83ba33bf1fa6115ad7&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "RYSE, Autograph Collection",
@@ -64,7 +67,10 @@
         "https://www.booking.com/fourstars/city/kr/seoul.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/426598388.jpg?k=9533aa15e6f40040cc64108c9d42b0c8953764de4990f8fcb83610a7495cbcc4&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "Crown Park Hotel Seoul Myeongdong",
@@ -86,7 +92,10 @@
         "https://www.booking.com/threestars/city/kr/seoul.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/825844247.jpg?k=359a3588b566b5c14a8ba05e66a42bcb89abb507e6237a6b1f0581574b9e5a97&o=",
+        "gym": true
+      }
     }
   }
 }

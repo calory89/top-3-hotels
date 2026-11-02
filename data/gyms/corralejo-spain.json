@@ -35,7 +35,10 @@
         "https://www.booking.com/fivestars/city/es/corralejo.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/520013452.jpg?k=c2a0133b764b496bab4a249cf34d09ac0f81830d56ffc7aac2bfc03b4dda2f2f&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Barceló Corralejo Bay - Adults Only",
@@ -61,7 +64,10 @@
         "https://www.booking.com/fourstars/city/es/corralejo.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/772385359.jpg?k=6e499c5d665fbb4a7407ac681e44c852e424000c903daaa15cd181eb8e96812f&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "Dunas Club - Hotel & Apartamentos",
@@ -87,7 +93,10 @@
         "https://www.booking.com/threestars/city/es/corralejo.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/447380593.jpg?k=70feb63bc477b3aaaeda58b3b21c5bf478b0eeebe22da9d28cce564fd9c76306&o=",
+        "gym": true
+      }
     }
   }
 }

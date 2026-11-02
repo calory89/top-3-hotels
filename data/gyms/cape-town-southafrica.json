@@ -32,7 +32,10 @@
         "https://www.travelmyth.co.uk/Cape-Town/Hotels/gym-five_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/731112689.jpg?k=69126e35c870813e822887fc6ca33e02ee1778ada18233258d34441c06fffcbd&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Vineyard Hotel",
@@ -57,7 +60,10 @@
         "https://www.travelmyth.co.uk/Cape-Town/Hotels/gym-four_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/12803394.jpg?k=8735b8b6cb2e1d01c0ec076a8dd4b9cf60eba72abef25c956ee3129571bf2a79&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "CampusKey Cape Town",

@@ -32,7 +32,10 @@
         "https://www.booking.com/fivestars/city/es/calpe.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/237472757.jpg?k=6adb895573c95d454768767f4740e84af1f02e0f3795b5efcf66e8258f4ac602&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "AR Diamante Beach & SPA Hotel 4 SUP",
@@ -56,7 +59,10 @@
         "https://www.travelmyth.co.uk/Calpe/Hotels/gym-four_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/806196666.jpg?k=d9d3ce8c82314e5a3518e4397d0b5bf92c3cfea190eca0415c79682c8e6cb488&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "Hotel Porto Calpe",
@@ -81,7 +87,10 @@
         "https://www.travelmyth.co.uk/Calpe/Hotels/gym-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/820654921.jpg?k=1bd91745c951164dde2806d6e4f4308cdeb7be54eeba61a6d120d745df2d2038&o=",
+        "gym": true
+      }
     }
   }
 }

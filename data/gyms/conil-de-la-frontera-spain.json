@@ -36,7 +36,10 @@
         "https://www.booking.com/fivestars/city/es/conil-de-la-frontera.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/814393945.jpg?k=a04aaf911a29d08aaf036a536361c88b2749346165b45e1a28015a732784d86c&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Hipotels Gran Conil & Spa",
@@ -65,7 +68,10 @@
         "https://www.travelmyth.co.uk/Conil-de-la-Frontera/Hotels/gym-four_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/139678075.jpg?k=6dd6ec4492f2bd4344377b4f85ab266d777aa55bd6149e959c45bffd5703a137&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Hotel Andalussia",
@@ -90,7 +96,10 @@
         "https://www.travelmyth.co.uk/Conil-de-la-Frontera/Hotels/gym-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/61381469.jpg?k=d1f535ce70423b1efc754514500d0c733682842c77ad0a93c8df5ed06dd573e6&o=",
+        "gym": true
+      }
     }
   }
 }
