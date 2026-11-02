@@ -1,0 +1,60 @@
+{
+  "slug": "san-miguel-de-allende-mexico",
+  "city": "San Miguel de Allende",
+  "country": "Mexico",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "The only listed hotel gym with published hours: open 24 hours, with yoga classes.",
+  "bestReason_es": "El único gimnasio de hotel con horario publicado: abierto 24 horas y con clases de yoga.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Live Aqua San Miguel de Allende",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Yoga classes"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness center open 24 hours, with yoga classes. No size or equipment list is published.",
+      "summary_es": "Gimnasio abierto 24 horas, con clases de yoga. No se publican tamaño ni equipamiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/San-Miguel-de-Allende/Hotels/gym",
+        "https://www.travelmyth.co.uk/San-Miguel-de-Allende/Hotels/gym-five_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel MX más San Miguel de Allende",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/mx/mx-san-miguel-de-allende.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a basic fitness center. No size, equipment or hours are published.",
+      "summary_es": "Figura con un gimnasio básico. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/San-Miguel-de-Allende/Hotels/gym",
+        "https://www.travelmyth.co.uk/San-Miguel-de-Allende/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

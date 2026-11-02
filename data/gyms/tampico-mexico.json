@@ -1,0 +1,87 @@
+{
+  "slug": "tampico-mexico",
+  "city": "Tampico",
+  "country": "Mexico",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "The only Tampico hotel gym with a published equipment list: treadmill, stair climber, bike and a multi-exercise machine.",
+  "bestReason_es": "El único gimnasio de hotel en Tampico con equipamiento publicado: cinta, escaladora, bicicleta y una máquina multiejercicio.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "HS HOTSSON Hotel Tampico",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/mx/camino-real-tampico.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a gym for full workouts. No size, equipment or hours are published.",
+      "summary_es": "Figura con gimnasio para entrenamientos completos. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Tampico/Hotels/gym",
+        "https://www.travelmyth.co.uk/Tampico/Hotels/gym-five_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Gamma Tampico",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/mx/gamma-tampico.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Treadmill",
+          "Stair climber",
+          "Exercise bike",
+          "Multi-exercise machine"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Small gym with a treadmill, a stair climber, an exercise bike and a multi-exercise machine.",
+      "summary_es": "Gimnasio pequeño con cinta de correr, escaladora, bicicleta estática y una máquina multiejercicio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Tampico/Hotels/gym",
+        "https://www.travelmyth.co.uk/Tampico/Hotels/gym-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hampton Inn Tampico Zona Dorada",
+      "stars": 3,
+      "area": "Zona Dorada",
+      "bookingUrl": "https://www.booking.com/hotel/mx/hampton-inn-tampico-zona-dorada.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Various machines"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Fitness center with various machines. No size or hours are published.",
+      "summary_es": "Gimnasio con varias máquinas. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Tampico/Hotels/gym",
+        "https://www.travelmyth.co.uk/Tampico/Hotels/gym-three_star",
+        "https://www.priceline.com/hotel-deals/en-us/P3000061975/H3435603/hampton-inn-by-hilton-tampico-zona-dorada.ssp"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

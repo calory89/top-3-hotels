@@ -1,0 +1,93 @@
+{
+  "slug": "ulaanbaatar-mongolia",
+  "city": "Ulaanbaatar",
+  "country": "Mongolia",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "A sports club of over 7,000 m2 with a fitness zone, a 25 m indoor pool and studios for spin, pilates and yoga.",
+  "bestReason_es": "Un club deportivo de más de 7.000 m2 con zona de fitness, piscina cubierta de 25 m y salas de spinning, pilates y yoga.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Shangri-La Ulaanbaatar",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/mn/shangri-la-ulaanbaatar.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Sports club over 7,000 m2",
+          "25 m heated indoor pool",
+          "Spin, pilates and yoga studios",
+          "Certified trainers",
+          "Jacuzzi",
+          "Sauna",
+          "Steam room"
+        ],
+        "access": null
+      },
+      "summary_en": "The hotel sports club covers over 7,000 m2, with a fitness zone, a 25 m heated indoor pool and spin, pilates and yoga studios. Certified trainers, sauna, steam room and jacuzzi are available.",
+      "summary_es": "El club deportivo del hotel ocupa más de 7.000 m2, con zona de fitness, piscina cubierta climatizada de 25 m y salas de spinning, pilates y yoga. Hay entrenadores certificados, sauna, baño de vapor y jacuzzi.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ulaanbaatar/Hotels/gym",
+        "https://www.booking.com/fivestars/city/mn/ulaanbaatar.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Bayangol Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/mn/bayangol-ulaanbaatar.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio equipment",
+          "Resistance equipment"
+        ],
+        "extras": [
+          "3-lane pool, 2 m deep",
+          "Jacuzzi"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym with cardio and resistance equipment, plus a three-lane pool 2 m deep and a jacuzzi.",
+      "summary_es": "Gimnasio con equipos de cardio y fuerza, además de una piscina de tres calles y 2 m de profundidad y jacuzzi.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ulaanbaatar/Hotels/gym",
+        "https://www.booking.com/fourstars/city/mn/ulaanbaatar.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Springs Hotel Ulaanbaatar",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/mn/springs-in-ulaanbaatar.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a fitness center. No details on size, equipment or hours are published.",
+      "summary_es": "Figura con gimnasio. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ulaanbaatar/Hotels/gym",
+        "https://www.booking.com/threestars/city/mn/ulaanbaatar.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

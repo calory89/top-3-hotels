@@ -1,0 +1,93 @@
+{
+  "slug": "budva-montenegro",
+  "city": "Budva",
+  "country": "Montenegro",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Well-equipped fitness center inside a resort with a large spa and several pools.",
+  "bestReason_es": "Gimnasio bien equipado dentro de un resort con un gran spa y varias piscinas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Splendid Conference & Spa Resort",
+      "stars": 5,
+      "area": "Bečići",
+      "bookingUrl": "https://www.booking.com/hotel/me/splendid-confetence-spa-resort.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Large spa",
+          "Multiple pools",
+          "Private beach"
+        ],
+        "access": null
+      },
+      "summary_en": "Resort with a fitness center described as well equipped, a large spa and several pools. No size or equipment list is published.",
+      "summary_es": "Resort con un gimnasio descrito como bien equipado, un gran spa y varias piscinas. No se publican tamaño ni equipamiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Budva/Hotels/gym",
+        "https://www.booking.com/fivestars/city/me/budva.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Avala Resort & Villas",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/me/avala-resort-villas.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool",
+          "Two outdoor pools",
+          "Large spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness center with an indoor pool, two outdoor pools and a large spa. No gym size or equipment list is published.",
+      "summary_es": "Gimnasio con piscina cubierta, dos piscinas exteriores y un gran spa. No se publican tamaño ni equipamiento del gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Budva/Hotels/gym",
+        "https://www.booking.com/fourstars/city/me/budva.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Sunny Side Wellness Resort & Spa",
+      "stars": null,
+      "area": "Bečići",
+      "bookingUrl": "https://www.booking.com/hotel/me/sunny-side-resort-spa.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "A fair number of machines"
+        ],
+        "extras": [
+          "Pool",
+          "Sauna",
+          "Hammam"
+        ],
+        "access": null
+      },
+      "summary_en": "Aparthotel gym that reviews call well equipped and well maintained, with a fair number of machines and mountain views. There is a pool, sauna and hammam.",
+      "summary_es": "Gimnasio de aparthotel que las opiniones describen como bien equipado y cuidado, con bastantes máquinas y vistas a la montaña. Hay piscina, sauna y hammam.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Budva/Hotels/gym",
+        "https://www.booking.com/hotel/me/sunny-side-resort-spa.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

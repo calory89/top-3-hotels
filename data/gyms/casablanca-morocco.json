@@ -1,0 +1,97 @@
+{
+  "slug": "casablanca-morocco",
+  "city": "Casablanca",
+  "country": "Morocco",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Full fitness center with a wide range of cardio and strength equipment, trainers on request and a spa with yoga and Pilates.",
+  "bestReason_es": "Gimnasio completo con mucho equipo de cardio y fuerza, entrenadores a petición y spa con yoga y pilates.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Four Seasons Hotel Casablanca",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/ma/four-seasons-casablanca-casablanca.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio equipment",
+          "Strength equipment"
+        ],
+        "extras": [
+          "Trainers on request",
+          "Spa",
+          "Yoga and Pilates",
+          "Saunas",
+          "Jetted tubs"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness center with a wide range of cardio and strength equipment and trainers on request. The spa offers yoga, Pilates, saunas and jetted tubs.",
+      "summary_es": "Gimnasio con una amplia gama de equipos de cardio y fuerza y entrenadores a petición. El spa ofrece yoga, pilates, saunas y bañeras de hidromasaje.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Casablanca/Hotels/gym",
+        "https://www.booking.com/fivestars/city/ma/casablanca.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Idou Anfa Hôtel & Spa",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/ma/idou-anfa.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Free weights",
+          "Machines",
+          "Cardio equipment"
+        ],
+        "extras": [
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness center with free weights, machines and cardio equipment, plus a spa. Reviews call it clean and of adequate size, though the equipment could be updated.",
+      "summary_es": "Gimnasio con peso libre, máquinas y cardio, además de spa. Las opiniones lo describen como limpio y de tamaño adecuado, aunque el equipo podría renovarse.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Casablanca/Hotels/gym",
+        "https://www.booking.com/fourstars/city/ma/casablanca.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Courtyard by Marriott Casablanca Downtown",
+      "stars": 3,
+      "area": "Downtown",
+      "bookingUrl": "https://www.booking.com/hotel/ma/courtyard-by-marriott-casablanca-downtown.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio equipment",
+          "Free weights"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Fitness center with cardio equipment and free weights. No size or hours are published.",
+      "summary_es": "Gimnasio con equipos de cardio y peso libre. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Casablanca/Hotels/gym",
+        "https://www.priceline.com/hotel-deals/en-us/P5000463368/H256268504/courtyard-by-marriott-casablanca-downtown.ssp"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

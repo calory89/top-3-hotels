@@ -1,0 +1,70 @@
+{
+  "slug": "kotor-montenegro",
+  "city": "Kotor",
+  "country": "Montenegro",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "A 100 m2 gym with cardio machines, free weights and kettlebells, free for guests.",
+  "bestReason_es": "Un gimnasio de 100 m2 con máquinas de cardio, peso libre y kettlebells, gratuito para huéspedes.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hyatt Regency Kotor Bay Resort",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/me/blue-kotor-bay-premium-amp-gourmet-resort.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio equipment"
+        ],
+        "extras": [
+          "Aquagym",
+          "Pilates"
+        ],
+        "access": null
+      },
+      "summary_en": "Beachfront resort with a new, well-equipped cardio and fitness room, plus aquagym and pilates. Guests would like longer opening hours.",
+      "summary_es": "Resort frente al mar con una sala de fitness y cardio nueva y bien equipada, además de aquagym y pilates. Los huéspedes piden un horario más amplio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Kotor/Hotels/gym",
+        "https://www.booking.com/fivestars/city/me/kotor.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Historic Boutique Hotel Cattaro",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/me/hotel-cattaro.html",
+      "website": null,
+      "gym": {
+        "sizeM2": 100,
+        "hours": null,
+        "equipment": [
+          "Cardio machines",
+          "Exercise machines",
+          "Free weights",
+          "Kettlebells",
+          "Resistance bands",
+          "Balance trainers"
+        ],
+        "extras": [],
+        "access": "Free for guests"
+      },
+      "summary_en": "Gym of 100 m2 with cardio machines, exercise machines, free weights, kettlebells and resistance bands. It is free for guests.",
+      "summary_es": "Gimnasio de 100 m2 con máquinas de cardio y de fuerza, peso libre, kettlebells y bandas elásticas. Es gratuito para los huéspedes.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Kotor/Hotels/gym",
+        "https://www.priceline.com/hotel-deals/en-us/P5000137272/H11954005/historic-boutique-hotel-cattaro.ssp"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

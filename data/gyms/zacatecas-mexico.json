@@ -1,0 +1,85 @@
+{
+  "slug": "zacatecas-mexico",
+  "city": "Zacatecas",
+  "country": "Mexico",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Described as a state-of-the-art gym inside a hotel with its own spa.",
+  "bestReason_es": "Descrito como un gimnasio moderno dentro de un hotel con spa propio.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel & Spa Hacienda Baruk",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Hotel with a gym described as state of the art and a spa. No size, equipment or hours are published.",
+      "summary_es": "Hotel con un gimnasio descrito como moderno y spa. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Zacatecas/Hotels/gym",
+        "https://www.travelmyth.co.uk/Zacatecas/Hotels/gym-five_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Don Miguel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Listed with a gym and an indoor pool. No gym details are published.",
+      "summary_es": "Figura con gimnasio y piscina cubierta. No se publican detalles del gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Zacatecas/Hotels/gym",
+        "https://www.travelmyth.co.uk/Zacatecas/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hampton Inn Zacatecas",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/mx/hampton-inn-zacatecas.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Modern exercise machines"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Fitness center with modern exercise machines. No size or hours are published.",
+      "summary_es": "Gimnasio con máquinas modernas. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Zacatecas/Hotels/gym",
+        "https://www.travelmyth.co.uk/Zacatecas/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

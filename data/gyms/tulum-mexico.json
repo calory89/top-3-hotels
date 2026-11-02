@@ -1,0 +1,88 @@
+{
+  "slug": "tulum-mexico",
+  "city": "Tulum",
+  "country": "Mexico",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Guests describe the Motto gym as very large, new and well equipped with cardio and strength machines.",
+  "bestReason_es": "Los huéspedes describen el gimnasio del Motto como muy grande, nuevo y bien equipado con máquinas de cardio y fuerza.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Conrad Tulum Riviera Maya",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/mx/conrad-tulum.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Fitness classes",
+          "Personal trainers"
+        ],
+        "access": null
+      },
+      "summary_en": "Resort with a modern fitness center, fitness classes and personal trainers. No size or equipment list is published.",
+      "summary_es": "Resort con gimnasio moderno, clases y entrenadores personales. No se publican tamaño ni equipamiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Tulum/Hotels/gym",
+        "https://www.travelmyth.co.uk/Tulum/Hotels/gym-five_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Motto By Hilton Tulum",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/mx/motto-by-hilton-tulum.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio machines",
+          "Strength machines"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Guests describe the gym as very large, spacious and new, with cardio and strength machines and good views.",
+      "summary_es": "Los huéspedes describen el gimnasio como muy grande, amplio y nuevo, con máquinas de cardio y fuerza y buenas vistas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Tulum/Hotels/gym",
+        "https://www.travelmyth.co.uk/Tulum/Hotels/gym-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Mistiq Tulum",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "Until 20:00",
+        "equipment": [
+          "Cardio machines",
+          "Strength machines"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Aparthotel gym that reviews call modern, clean and spacious, with cardio and strength machines. It closes at 20:00.",
+      "summary_es": "Gimnasio de aparthotel que las opiniones describen como moderno, limpio y amplio, con cardio y fuerza. Cierra a las 20:00.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Tulum/Hotels/gym",
+        "https://www.travelmyth.co.uk/Tulum/Hotels/gym-three_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}
