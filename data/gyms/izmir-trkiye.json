@@ -1,0 +1,63 @@
+{
+  "slug": "izmir-trkiye",
+  "city": "Izmir",
+  "country": "Türkiye",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Rated a Good gym by HotelGyms, with an indoor pool, sauna and Turkish bath.",
+  "bestReason_es": "HotelGyms califica su gimnasio como bueno, con piscina cubierta, sauna y baño turco.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Renaissance Izmir Hotel",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/tr/renaissance-izmir.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool",
+          "Sauna",
+          "Turkish bath"
+        ],
+        "access": null
+      },
+      "summary_en": "Internal gym rated Good by HotelGyms, with an indoor pool, sauna and Turkish bath. No size, equipment or hours are published.",
+      "summary_es": "Gimnasio propio calificado como bueno por HotelGyms, con piscina cubierta, sauna y baño turco. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/tr/izmir/renaissance-izmir-hotel/488404",
+        "https://www.travelmyth.co.uk/Izmir/Hotels/gym-five_star",
+        "https://www.booking.com/fivestars/city/tr/izmir.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hilton Garden Inn Izmir Bayrakli",
+      "stars": 4,
+      "area": "Bayraklı",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Fitness centre on the first floor described as well equipped, though HotelGyms rates it Poor. No size or hours are published.",
+      "summary_es": "Gimnasio en la primera planta descrito como bien equipado, aunque HotelGyms lo califica como pobre. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/tr/izmir/hilton-garden-inn-izmir-bayrakli/1442848",
+        "https://www.travelmyth.co.uk/Izmir/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

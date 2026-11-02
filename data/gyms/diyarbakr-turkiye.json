@@ -1,0 +1,60 @@
+{
+  "slug": "diyarbakr-turkiye",
+  "city": "Diyarbakır",
+  "country": "Türkiye",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": null,
+  "bestReason_en": null,
+  "bestReason_es": null,
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Radisson Blu Hotel, Diyarbakir",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/tr/radisson-blu-diyarbakir.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Travelmyth lists a gym. No size, equipment or hours are published.",
+      "summary_es": "Travelmyth indica que tiene gimnasio. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Diyarbakir/Hotels/gym-five_star",
+        "https://www.booking.com/fivestars/city/tr/diyarbakir.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Mitannia Regency Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/tr/mitannia-regency.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Travelmyth lists a gym and a spa. No size, equipment or hours are published.",
+      "summary_es": "Travelmyth indica gimnasio y spa. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Diyarbakir/Hotels/gym-four_star",
+        "https://www.booking.com/fourstars/city/tr/diyarbakir.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

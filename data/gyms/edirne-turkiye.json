@@ -1,0 +1,38 @@
+{
+  "slug": "edirne-turkiye",
+  "city": "Edirne",
+  "country": "Türkiye",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": null,
+  "bestReason_en": null,
+  "bestReason_es": null,
+  "luxuryNote": "No 5-star hotel with a confirmed gym found in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "RYS Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/tr/rys.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Travelmyth lists a gym. No size, equipment or hours are published.",
+      "summary_es": "Travelmyth indica que tiene gimnasio. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Edirne/Hotels/gym",
+        "https://www.travelmyth.co.uk/Edirne/Hotels/gym-four_star",
+        "https://www.booking.com/fourstars/city/tr/edirne.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

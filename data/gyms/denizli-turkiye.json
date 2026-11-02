@@ -1,0 +1,60 @@
+{
+  "slug": "denizli-turkiye",
+  "city": "Denizli",
+  "country": "Türkiye",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": null,
+  "bestReason_en": null,
+  "bestReason_es": null,
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Anemon Grand Denizli Otel",
+      "stars": 5,
+      "area": "Merkezefendi",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Travelmyth lists a gym. No size, equipment or hours are published.",
+      "summary_es": "Travelmyth indica que tiene gimnasio. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Denizli/Hotels/gym-five_star",
+        "https://www.hotels.com/de1338925-am2/gym-hotels-denizli-turkey"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Angel's Park Hotel",
+      "stars": 4,
+      "area": "Merkezefendi",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Hammam"
+        ],
+        "access": null
+      },
+      "summary_en": "Listed with a fitness area and a hammam. No size, equipment or hours are published.",
+      "summary_es": "Figura con zona de fitness y hammam. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Denizli/Hotels/gym-four_star",
+        "https://www.hotels.com/de1338925-am2/gym-hotels-denizli-turkey"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}
