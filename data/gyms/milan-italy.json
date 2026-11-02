@@ -37,7 +37,10 @@
         "https://www.hotels.com/de712492-am2/gym-hotels-milan-italy"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/495376402.jpg?k=69f8007d25c69ba0ece0679e5990aae91ebeaac484c98d0ce1d01a455e4d7e3f&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Sheraton Milan San Siro",
@@ -64,7 +67,10 @@
         "https://www.travelmyth.co.uk/Milan/Hotels/gym-four_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/696508362.jpg?k=8c4414ed1e2dbb21f15651678cbad5ae0db4d8b273f53b5048a39b8d4335eed4&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "21 House of Stories Città Studi",
@@ -88,7 +94,10 @@
         "https://www.hotels.com/de712492-am2/gym-hotels-milan-italy"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/878379757.jpg?k=a1b834034f867bbd4106b6bd560679ecc1b2d2218c908f971418cc38924c058a&o=",
+        "gym": false
+      }
     }
   }
 }

@@ -29,7 +29,10 @@
         "https://www.booking.com/fivestars/city/it/parma.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/545267398.jpg?k=c71ef43161fdb9775ae47543948e94ca29cf7313339997ce4d1a6d09181bdcbc&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Novotel Parma Centro",
@@ -56,7 +59,10 @@
         "https://www.booking.com/fourstars/city/it/parma.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/933099302.jpg?k=2bd2b4f174bb9208ad85a9dc2b86c73c763b7fa86a30b144772264667c816da3&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Hotel Tre Ville",
@@ -80,7 +86,10 @@
         "https://www.booking.com/threestars/city/it/parma.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/119633112.jpg?k=7ecabbc5d33b9cc5b2d3ec9493a03b9ef9d2a4da00737d6dadf5f2adf8bad7f0&o=",
+        "gym": true
+      }
     }
   }
 }

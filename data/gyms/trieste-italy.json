@@ -34,7 +34,10 @@
         "https://www.travelmyth.co.uk/Trieste/Hotels/gym-five_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/835107798.jpg?k=118f7ac98eba83ecd4dd5a0760505bd205f4972339242836c3b524fae8a28f4d&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "DoubleTree By Hilton Trieste",
@@ -63,7 +66,10 @@
         "https://www.travelmyth.co.uk/Trieste/Hotels/gym-four_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/484100034.jpg?k=9b19c1b9a21c32e234d13f56add72122626bf2d7196927a5c43c7f494826f04c&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "CX Trieste Giulia",
@@ -85,7 +91,10 @@
         "https://www.travelmyth.co.uk/Trieste/Hotels/gym-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/598906320.jpg?k=985e35e857c37c10d953753a0daeec37e81af283875cd5b79d999d2703c00d5f&o=",
+        "gym": true
+      }
     }
   }
 }

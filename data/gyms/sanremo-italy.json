@@ -33,7 +33,10 @@
         "https://www.booking.com/fivestars/city/it/sanremo.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/15421203.jpg?k=26ad63abb0ebcaf5ce5ebd27e927a0e2a5d54877c7b880dced091ac8b4877646&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Best Western Hotel Nazionale",
@@ -57,7 +60,10 @@
         "https://www.booking.com/fourstars/city/it/sanremo.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/708104310.jpg?k=32bdd51649f2f509d57640f0cbe9a5393a262d6ef7e9310ec57ddc7408541d0c&o=",
+        "gym": false
+      }
     },
     "budget": null
   }

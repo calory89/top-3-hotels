@@ -33,7 +33,10 @@
         "https://www.travelmyth.co.uk/Kagoshima/Hotels/gym-five_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/462402014.jpg?k=4eab222452eb711f1d4083b24c9fb1cf40a14102d342f3eb2e6f8a271b96e58b&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "SHIROYAMA HOTEL kagoshima",
@@ -55,7 +58,10 @@
         "https://www.travelmyth.co.uk/Kagoshima/Hotels/gym-four_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/284839323.jpg?k=6f5dfe96809d86ddf416abb50a4bc083c09dd277247c95750d021ac397827bd7&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Hotel Oriental Express Kagoshima Tenmonkan",
@@ -77,7 +83,10 @@
         "https://www.travelmyth.co.uk/Kagoshima/Hotels/gym-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/686910271.jpg?k=8140f6c43e9513c2714501be1e48f1a6dec32709d5ce693c0d05ade0d6393844&o=",
+        "gym": true
+      }
     }
   }
 }

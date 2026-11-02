@@ -33,7 +33,10 @@
         "https://www.booking.com/fivestars/city/it/riva-del-garda.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/515053499.jpg?k=95b8d7cffe704b45d9329c836fde90e0e562405abd24ac18cb1f82c257b10d03&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Garda Sporting Club Hotel",
@@ -63,7 +66,10 @@
         "https://www.booking.com/fourstars/city/it/riva-del-garda.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/330182301.jpg?k=b0556d4d4b87c4691cc7d6b69d409cf879bbac689a0c3a1fa93dce204f7d336d&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Hotel Campagnola",
@@ -87,7 +93,10 @@
         "https://www.booking.com/threestars/city/it/riva-del-garda.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/332208345.jpg?k=2245f35c56a5093480681fe106c6c00d6461fd64d2f7d8795ea7b85ed05b25a9&o=",
+        "gym": true
+      }
     }
   }
 }

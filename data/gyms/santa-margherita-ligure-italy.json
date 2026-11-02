@@ -32,7 +32,10 @@
         "https://www.booking.com/fivestars/city/it/santa-margherita-ligure.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/508324011.jpg?k=3e9dac174027900daa042bd378cbbdc8796ebef009d7ad7070408485ca8a4f6d&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Hotel Continental",
@@ -57,7 +60,10 @@
         "https://www.booking.com/fourstars/city/it/santa-margherita-ligure.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/71719391.jpg?k=b3d253ab15fc9dbce648664bee965723954d6ba0a8830eb713afb4d2ea28965e&o=",
+        "gym": true
+      }
     },
     "budget": null
   }

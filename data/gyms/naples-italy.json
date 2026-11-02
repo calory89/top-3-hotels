@@ -36,7 +36,10 @@
         "https://www.booking.com/fivestars/city/it/naples.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/434314012.jpg?k=8bd834405779afd39e0e12e0f4c55ac4d54e23faded9b34db2203478235d79b4&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Gold Tower Lifestyle Hotel",
@@ -64,7 +67,10 @@
         "https://www.booking.com/fourstars/city/it/naples.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/350572847.jpg?k=683b554545c2c9bb350f59c709ab3bb41d3319bf00b3da30961d2d75fc86a1f8&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "Ecumano Space",
@@ -85,7 +91,10 @@
         "https://www.travelmyth.co.uk/Napoli/Hotels/gym-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/140563220.jpg?k=1c6f25e09b2038de77537e17c5da4f23a62d823a40f1672f6e01dd398026712c&o=",
+        "gym": true
+      }
     }
   }
 }

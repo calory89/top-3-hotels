@@ -34,7 +34,10 @@
         "https://www.booking.com/fivestars/city/it/palermo.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/397209172.jpg?k=4b033c115ef4ced34f28f64f493bdaa8bc85d73660df6257ae29c1d7d1968ad4&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "NH Palermo",
@@ -58,7 +61,10 @@
         "https://www.booking.com/fourstars/city/it/palermo.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/279308450.jpg?k=dddbe2c1f15c5e83ff53ef0ae5302d79b7c97dc6cc411498c0275eb95b1c4646&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "Camplus Palermo Normanni",
@@ -79,7 +85,10 @@
         "https://www.travelmyth.co.uk/Palermo/Hotels/gym"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/83097376.jpg?k=8f74e0c8d9657916fd8cf606f6e2e5ef4d32457415ca488276be308b7e8905a8&o=",
+        "gym": true
+      }
     }
   }
 }

@@ -1,0 +1,87 @@
+{
+  "slug": "cancun-mexico",
+  "city": "Cancún",
+  "country": "Mexico",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Kempinski Hotel Cancun lists the widest equipment range found, including barbells, kettlebells and a Smith machine.",
+  "bestReason_es": "Kempinski Hotel Cancun publica el equipamiento más amplio encontrado, con barras, kettlebells y máquina Smith.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Kempinski Hotel Cancun",
+      "stars": 5,
+      "area": "Hotel Zone",
+      "bookingUrl": "https://www.booking.com/hotel/mx/the-grand-hotel-cancun-managed-by-kempinski.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "06:00-21:00",
+        "equipment": [
+          "Treadmills",
+          "Bikes",
+          "Rowers",
+          "Ellipticals",
+          "Benches",
+          "Dumbbells",
+          "Barbells",
+          "Kettlebells",
+          "Smith machine"
+        ],
+        "extras": [],
+        "access": "Free for guests"
+      },
+      "summary_en": "Gym with treadmills, bikes, rowers, ellipticals, benches, dumbbells, barbells, kettlebells and a Smith machine. Free for guests, open 06:00 to 21:00.",
+      "summary_es": "Gimnasio con cintas, bicicletas, remos, elípticas, bancos, mancuernas, barras, kettlebells y máquina Smith. Gratis para huéspedes, de 06:00 a 21:00.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cancun/Hotels/gym",
+        "https://www.travelmyth.co.uk/Cancun/Hotels/gym-five_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Grand Oasis Palm",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Guests describe the gym as well equipped, spacious and more advanced than a typical hotel gym. Some mention minor maintenance issues and towel shortages.",
+      "summary_es": "Los huéspedes describen el gimnasio como bien equipado, amplio y mejor que el típico de hotel. Algunos mencionan pequeños fallos de mantenimiento y falta de toallas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cancun/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Residence Inn by Marriott Cancun Hotel Zone",
+      "stars": 3,
+      "area": "Hotel Zone",
+      "bookingUrl": "https://www.booking.com/hotel/mx/residence-inn-by-marriott-cancun-zone.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Guest reviews describe a small but well-equipped gym. No size or equipment list is published.",
+      "summary_es": "Las opiniones hablan de un gimnasio pequeño pero bien equipado. No se publican tamaño ni lista de equipos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cancun/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

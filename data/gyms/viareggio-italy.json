@@ -34,7 +34,10 @@
         "https://www.booking.com/fivestars/city/it/viareggio.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/597767290.jpg?k=7233e82b6d0151b62aab809108c102848666070b47bb94d483e0f164a6a84c6f&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Hotel Sina Astor",
@@ -61,7 +64,10 @@
         "https://www.booking.com/fourstars/city/it/viareggio.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/872442006.jpg?k=dbc8018d68fb40b3467dd6e0865614c1c81fe9d9aaf0d57efd3316d3f4b03665&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Vi Suites",
@@ -85,7 +91,10 @@
         "https://hotels.flytap.com/hotel/it/vi-suites.da.html?aid=304142"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/478513206.jpg?k=18e44d3847bfd94d32f2109746df6c89ce005252d6668d7f8adfd48aee8aca4e&o=",
+        "gym": true
+      }
     }
   }
 }

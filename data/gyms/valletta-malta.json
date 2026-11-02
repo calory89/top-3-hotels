@@ -1,0 +1,86 @@
+{
+  "slug": "valletta-malta",
+  "city": "Valletta",
+  "country": "Malta",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "The most complete gym described in Valletta: fully equipped with a range of machines and weights, open 05:00 to 23:00.",
+  "bestReason_es": "El gimnasio más completo descrito en La Valeta: totalmente equipado con máquinas y pesas variadas, abierto de 05:00 a 23:00.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Grand Hotel Excelsior",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/mt/excelsior-grand-malta.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "05:00-23:00",
+        "equipment": [
+          "Variety of equipment",
+          "Weights"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Fully equipped gym with a variety of equipment and weights, open daily from 05:00 to 23:00.",
+      "summary_es": "Gimnasio totalmente equipado con equipos variados y pesas, abierto todos los días de 05:00 a 23:00.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Valletta/Hotels/gym",
+        "https://www.travelmyth.co.uk/Valletta/Hotels/gym-five_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "The Gomerino Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/mt/the-gomerino.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Guests mostly describe the gym as well maintained and modern. Some reviews say it is small, with minimal equipment and some broken items.",
+      "summary_es": "La mayoría de huéspedes describe el gimnasio como moderno y bien cuidado. Algunas opiniones dicen que es pequeño, con poco equipo y alguna máquina rota.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Valletta/Hotels/gym",
+        "https://www.booking.com/fourstars/city/mt/valletta.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Osborne Hotel",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/mt/osborne.html",
+      "website": null,
+      "gym": {
+        "sizeM2": 35,
+        "hours": null,
+        "equipment": [
+          "1 treadmill",
+          "1 elliptical",
+          "2 exercise machines"
+        ],
+        "extras": [],
+        "access": "Free for guests"
+      },
+      "summary_en": "Small 35 m2 gym with a treadmill, an elliptical and two exercise machines, free for guests. Reviews call it clean but basic and in need of renovation.",
+      "summary_es": "Gimnasio pequeño de 35 m2 con una cinta, una elíptica y dos máquinas, gratis para huéspedes. Las opiniones lo ven limpio pero básico y necesitado de reforma.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Valletta/Hotels/gym",
+        "https://www.booking.com/threestars/city/mt/valletta.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

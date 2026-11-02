@@ -29,7 +29,10 @@
         "https://www.travelmyth.co.uk/Kanazawa/Hotels/gym-five_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/462097612.jpg?k=67d4b9edce1acd91e60289e354185b02d177a4a418755fe7a4a9f796e07a8992&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "HOTEL AMANEK Kanazawa",
@@ -54,7 +57,10 @@
         "https://www.travelmyth.co.uk/Kanazawa/Hotels/gym-four_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/469251962.jpg?k=631112f46907a519bac2a4673fba5b6272713b52d6d7b026d7010a4e8d2ca1ad&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "LINNAS Kanazawa",
@@ -75,7 +81,10 @@
         "https://www.travelmyth.co.uk/Kanazawa/Hotels/gym"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/369448977.jpg?k=8f2be4a2991fac3a79339b5acdd39766138ccac8b30213c6eec92e5bcdca1645&o=",
+        "gym": false
+      }
     }
   }
 }

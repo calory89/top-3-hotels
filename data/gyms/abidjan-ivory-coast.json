@@ -34,7 +34,10 @@
         "https://www.booking.com/fivestars/city/ci/abidjan.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/914545664.jpg?k=17c6e06d33efb60975b126ca79b5d430113bfa7d6416639a2e7fd21276241664&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Azalaï Hôtel Abidjan",
@@ -58,7 +61,10 @@
         "https://www.booking.com/fourstars/city/ci/abidjan.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/670437066.jpg?k=f53055528aa9479b810e8f770c2c4379f27a2fbcdccc619787fc682e57563b29&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "HOTEL ASTRAL",

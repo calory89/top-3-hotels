@@ -31,7 +31,10 @@
         "https://www.travelmyth.co.uk/Turin/Hotels/gym-five_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/222353298.jpg?k=5cf483311874b533f0db45b781858cbe0d4d67ca4a0dc2cd85f569a6895a4b8d&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "NH Torino Lingotto Congress",
@@ -60,7 +63,10 @@
         "https://www.travelmyth.co.uk/Turin/Hotels/gym-four_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/768617596.jpg?k=ad2da39d5a40f3334116a0a155cf042f9e3dddfe9e6aed7269987016b568f7de&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Parco Hotel Sassi",
@@ -84,7 +90,10 @@
         "https://www.travelmyth.co.uk/Turin/Hotels/gym-three_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/687492575.jpg?k=aca6d0473b86d77db9375fde8c61164c156e793dd7dae7807ab93676bda95612&o=",
+        "gym": false
+      }
     }
   }
 }

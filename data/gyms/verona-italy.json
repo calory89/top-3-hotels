@@ -34,7 +34,10 @@
         "https://www.booking.com/fivestars/city/it/verona.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/361553271.jpg?k=bc2ca5635b43d8af271c0386a541905dcc884c82bc4eff47fb69f09f182ceef2&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Hotel San Marco Fitness Pool & Spa",
@@ -61,7 +64,10 @@
         "https://www.booking.com/hotel/it/san-marco-city-resort-spa.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/305998563.jpg?k=3159077ecb8c849ea8571ba488d2e01e99b479f36ed7509cc55b195133b079cc&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Hotel Piccolo",
@@ -83,7 +89,10 @@
         "https://www.booking.com/threestars/city/it/verona.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/153251781.jpg?k=9873fffa1cef1d29f9db8bbaf4a437e00fde538aba32782bdb4f65c288c16e4a&o=",
+        "gym": true
+      }
     }
   }
 }

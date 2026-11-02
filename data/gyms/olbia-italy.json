@@ -34,7 +34,10 @@
         "https://www.booking.com/fivestars/city/it/olbia.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/914531934.jpg?k=c512a7603ecea60367ddc55876d70eec85f486d02b15b32ccde51daff97205ba&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Hotel Panorama",
@@ -61,7 +64,10 @@
         "https://www.booking.com/fourstars/city/it/olbia.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/58222140.jpg?k=d9b0394c967f15f74b7529686696eac797fef65f52ca50f478244eea23cb0ab2&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Suites Del Borgo",
@@ -83,7 +89,10 @@
         "https://www.booking.com/threestars/city/it/olbia.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/844308534.jpg?k=dafdb15ba453eabb780acc981ecbbcd97cc662796fea33429f50e7666f84b1b9&o=",
+        "gym": false
+      }
     }
   }
 }

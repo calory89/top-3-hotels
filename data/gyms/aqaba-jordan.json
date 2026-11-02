@@ -1,0 +1,63 @@
+{
+  "slug": "aqaba-jordan",
+  "city": "Aqaba",
+  "country": "Jordan",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "The only Aqaba hotel gym listed as open 24 hours, with recent fitness machines and sea views.",
+  "bestReason_es": "El único gimnasio de hotel de Aqaba que figura abierto 24 horas, con máquinas recientes y vistas al mar.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Kempinski Hotel Aqaba",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": null,
+      "website": "https://www.kempinski.com/hotel-aqaba/overview",
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Recent fitness machines"
+        ],
+        "extras": [
+          "Outdoor pool",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre open 24 hours with recent fitness machines and sea views while training. The resort also has an outdoor pool and a spa.",
+      "summary_es": "Gimnasio abierto 24 horas con máquinas recientes y vistas al mar mientras entrenas. El resort tiene además piscina exterior y spa.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Aqaba/Hotels/gym",
+        "https://www.hotels.com/ho308255/kempinski-hotel-aqaba-red-sea-aqaba-jordan"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Lacosta Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/jo/lacosta.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Reviews mention an ample selection of equipment in the fitness centre. Some guests would like it to open beyond 10 pm.",
+      "summary_es": "Las opiniones destacan una buena variedad de equipamiento en el gimnasio. Algunos huéspedes querrían que abriera más allá de las 22:00.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Aqaba/Hotels/gym",
+        "https://www.booking.com/fourstars/city/jo/aqaba.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

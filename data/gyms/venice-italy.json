@@ -33,7 +33,10 @@
         "https://www.booking.com/fivestars/city/it/venice.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/428581409.jpg?k=d35e9cdb5a67e2e540a9c0b43cbcd706e7f59bee87fe868031decf7d52f51363&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Hotel Saturnia & International",
@@ -63,7 +66,10 @@
         "https://www.booking.com/fourstars/city/it/venice.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/206208940.jpg?k=37596d49a7c6c8945986804e7758a8c37a32555a3bd3c5a6ba81fb81ab5e30c3&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Combo Venezia",
@@ -85,7 +91,10 @@
         "https://sp.booking.com/hotel/it/we-crociferi.en-gb.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/827156560.jpg?k=99baadfccdb1673f08ea763f296999933447e0dc270150f7e25c404e53eaa1ee&o=",
+        "gym": false
+      }
     }
   }
 }
