@@ -1,0 +1,63 @@
+{
+  "slug": "pakse-laos",
+  "city": "Pakse",
+  "country": "Laos",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "The only Pakse hotel with a confirmed fitness centre plus a large outdoor pool and a spa.",
+  "bestReason_es": "El único hotel de Pakse con gimnasio confirmado, además de una gran piscina exterior y spa.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Champasak Grand Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/la/champasak-grand.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Outdoor pool",
+          "Spa tub",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "4-star hotel with a fitness centre, an outdoor pool that guests describe as huge, a spa tub and a spa. No gym size, equipment or hours are published.",
+      "summary_es": "Hotel de 4 estrellas con gimnasio, una piscina exterior que los huéspedes describen como enorme, bañera de hidromasaje y spa. No se publican tamaño, equipamiento ni horario del gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Pakse/Hotels/gym",
+        "https://www.hotels.com/ho506020/champasak-grand-hotel-pakse-laos",
+        "https://www.priceline.com/hotel-deals/en-us/P5000494762/H22668706/champasak-grand-hotel.ssp",
+        "https://sp.booking.com/hotel/la/champasak-grand.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Pakse hotel & Restaurant",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "3-star hotel listed with a gym. No size, equipment or hours are published.",
+      "summary_es": "Hotel de 3 estrellas que figura con gimnasio. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Pakse/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

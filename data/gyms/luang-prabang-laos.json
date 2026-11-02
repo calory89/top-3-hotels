@@ -1,0 +1,87 @@
+{
+  "slug": "luang-prabang-laos",
+  "city": "Luang Prabang",
+  "country": "Laos",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "The only Luang Prabang hotel gym described with cardio machines, strength equipment and free weights, plus a pool.",
+  "bestReason_es": "El único gimnasio de hotel de Luang Prabang descrito con cardio, máquinas de fuerza y pesos libres, además de piscina.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Pullman Luang Prabang",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": null,
+      "website": "https://pullman.accor.com/en/hotels/luang-prabang/9112.html",
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio machines",
+          "Strength equipment",
+          "Free weights"
+        ],
+        "extras": [
+          "Swimming pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Modern fitness centre with cardio machines, strength equipment and free weights, plus a swimming pool. No size or hours are published.",
+      "summary_es": "Gimnasio moderno con máquinas de cardio, equipos de fuerza y pesos libres, además de piscina. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Luang-Prabang/Hotels/gym",
+        "https://www.travelmyth.co.uk/Luang-Prabang/Hotels/gym-five_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Madilao Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/la/madilao-luangprabang.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Guests describe the gym as spacious, pleasant and well maintained, though some would like more variety of equipment. The hotel also has a pool.",
+      "summary_es": "Los huéspedes describen el gimnasio como amplio, agradable y bien cuidado, aunque algunos querrían más variedad de equipos. El hotel tiene también piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Luang-Prabang/Hotels/gym",
+        "https://www.travelmyth.co.uk/Luang-Prabang/Hotels/gym-four_star",
+        "https://sp.booking.com/hotel/la/madilao-luangprabang.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Aurora Backpackers Hostel",
+      "stars": null,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Hostel listed with a gym. No size, equipment or hours are published.",
+      "summary_es": "Hostel que figura con gimnasio. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Luang-Prabang/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

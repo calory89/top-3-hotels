@@ -1,0 +1,91 @@
+{
+  "slug": "vientiane-laos",
+  "city": "Vientiane",
+  "country": "Laos",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "The only Vientiane hotel gym listed as open 24 hours, with an outdoor pool and a sauna.",
+  "bestReason_es": "El único gimnasio de hotel de Vientián que figura abierto 24 horas, con piscina exterior y sauna.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Crowne Plaza Vientiane by IHG",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/la/vientiane-vientiane.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Outdoor pool",
+          "Sauna",
+          "Spa nearby"
+        ],
+        "access": null
+      },
+      "summary_en": "24-hour fitness centre with an outdoor pool and a sauna, and a full-service spa nearby. No equipment list is published.",
+      "summary_es": "Gimnasio abierto 24 horas con piscina exterior y sauna, y un spa completo cerca. No se publica la lista de equipamiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Vientiane/Hotels/gym",
+        "https://www.booking.com/fivestars/city/la/vientiane.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Eastin Hotel Vientiane",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/la/eastin-vientiane-laos.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "New equipment, numerous machines"
+        ],
+        "extras": [
+          "Pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym with a wide range of new equipment that reviewers praise, along with the pool. Some mention climate control and machine calibration issues.",
+      "summary_es": "Gimnasio con mucho equipamiento nuevo que los huéspedes elogian, igual que la piscina. Algunos mencionan problemas de climatización y de calibración de máquinas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Vientiane/Hotels/gym",
+        "https://www.booking.com/fourstars/city/la/vientiane.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Le Charme Vientiane Hotel",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/la/best-western-vientiane.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Bench press",
+          "Dumbbells"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Reviews describe a fully functional gym of decent size with a bench press and dumbbells. Some guests say it runs too hot.",
+      "summary_es": "Las opiniones describen un gimnasio funcional de buen tamaño con press de banca y mancuernas. Algunos huéspedes dicen que hace demasiado calor.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Vientiane/Hotels/gym",
+        "https://www.travelmyth.co.uk/Vientiane/Hotels/gym-three_star",
+        "https://sp.booking.com/hotel/la/best-western-vientiane.en-gb.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

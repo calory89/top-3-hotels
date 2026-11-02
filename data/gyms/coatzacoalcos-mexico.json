@@ -4,17 +4,16 @@
   "country": "Mexico",
   "checked": "2026-11-02",
   "status": "ok",
-  "best": "standard",
+  "best": "luxury",
   "bestReason_en": "Extended Suites Coatzacoalcos Forum is the only hotel in the city whose guests mention the gym, alongside the pool.",
   "bestReason_es": "Extended Suites Coatzacoalcos Forum es el único hotel de la ciudad cuyos huéspedes mencionan el gimnasio, junto a la piscina.",
-  "luxuryNote": null,
+  "luxuryNote": "No 5-star hotel with a confirmed gym found in the city",
   "tiers": {
-    "luxury": null,
-    "standard": {
+    "luxury": {
       "hotel": "Extended Suites Coatzacoalcos Forum",
       "stars": 4,
       "area": "Forum",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/mx/extended-suites-coatzacoalcos.html",
       "website": null,
       "gym": {
         "sizeM2": null,
@@ -27,6 +26,30 @@
       },
       "summary_en": "Aparthotel next to the Quadrum shopping center with a gym and an outdoor pool. Guests mention the gym as an added amenity, with no details on equipment.",
       "summary_es": "Aparthotel junto al centro comercial Quadrum con gimnasio y piscina exterior. Los huéspedes mencionan el gimnasio como un extra, sin detalles del equipo.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Coatzacoalcos/Hotels/gym",
+        "https://www.travelmyth.co.uk/Coatzacoalcos/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Fiesta Inn Coatzacoalcos",
+      "stars": 4,
+      "area": "Beachfront",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Outdoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Beachfront hotel listed with a gym and an outdoor pool. No gym size, equipment or reviews are published.",
+      "summary_es": "Hotel frente a la playa con gimnasio y piscina exterior en su ficha. No se publican tamaño, equipamiento ni opiniones del gimnasio.",
       "sources": [
         "https://www.travelmyth.co.uk/Coatzacoalcos/Hotels/gym",
         "https://www.travelmyth.co.uk/Coatzacoalcos/Hotels/gym-four_star"

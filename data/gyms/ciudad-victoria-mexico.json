@@ -1,0 +1,85 @@
+{
+  "slug": "ciudad-victoria-mexico",
+  "city": "Ciudad Victoria",
+  "country": "Mexico",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Hampton Inn by Hilton Ciudad Victoria has the only gym in the city that reviews describe as adequately equipped.",
+  "bestReason_es": "El Hampton Inn by Hilton Ciudad Victoria tiene el único gimnasio de la ciudad que las opiniones describen como bien equipado.",
+  "luxuryNote": "No 5-star hotel with a confirmed gym found in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Everest Ciudad Victoria",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/mx/everest-ciudad-victoria.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Machines"
+        ],
+        "extras": [
+          "Air conditioning"
+        ],
+        "access": "Room key card access"
+      },
+      "summary_en": "Hotel gym with machines and air conditioning, opened with the room key card. Reviews report maintenance issues: the air conditioning sometimes failed and some machines looked neglected.",
+      "summary_es": "Gimnasio con máquinas y aire acondicionado, con acceso con la tarjeta de la habitación. Las opiniones señalan fallos de mantenimiento: el aire a veces no funcionaba y algunas máquinas parecían descuidadas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ciudad-Victoria/Hotels/gym",
+        "https://www.travelmyth.co.uk/Ciudad-Victoria/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "iStay Hotel Ciudad Victoria",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/mx/holiday-inn-express-cuidad-victoria.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Hotel listed with a gym and a small indoor pool. No gym size, equipment or reviews are published.",
+      "summary_es": "Hotel con gimnasio y una pequeña piscina cubierta en su ficha. No se publican tamaño, equipamiento ni opiniones del gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ciudad-Victoria/Hotels/gym",
+        "https://www.travelmyth.co.uk/Ciudad-Victoria/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hampton Inn by Hilton Ciudad Victoria",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "A review summary describes the on-site gym as adequately equipped. No size or equipment list is published.",
+      "summary_es": "Un resumen de opiniones describe el gimnasio como adecuadamente equipado. No se publican tamaño ni lista de equipos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ciudad-Victoria/Hotels/gym",
+        "https://www.travelmyth.co.uk/Ciudad-Victoria/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}
