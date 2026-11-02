@@ -19,3 +19,17 @@
   document.addEventListener('click',function(e){if(e.target.closest('#city-options .option')||e.target.closest('.hero .popular .city-chip:not([href])'))setTimeout(toResults,700)});
   dst.addEventListener('keydown',function(e){if(e.key==='Enter')setTimeout(toResults,700)});
 })();
+/* the whole hotel card (and its button) goes straight to the hotel on Booking.com, no in-between window */
+(function(){var cards=document.getElementById('cards');if(!cards)return;
+  cards.addEventListener('click',function(e){
+    var art=e.target.closest('article');if(!art)return;
+    var btn=e.target.closest('button,a,summary,details,input,select,label');
+    if(btn&&!btn.matches('button.availability'))return;
+    try{if(String(getSelection()).length>2)return}catch(_){}
+    var a=art.querySelector('button.availability[data-hotel]');if(!a||typeof openHotel!=='function')return;
+    e.preventDefault();e.stopImmediatePropagation();
+    openHotel(Number(a.dataset.hotel));
+    var bl=document.getElementById('booking-link'),dlg=document.getElementById('hotel-dialog');
+    if(bl&&!bl.hidden&&bl.href){bl.click();if(dlg&&dlg.open)dlg.close()}
+  },true);
+})();

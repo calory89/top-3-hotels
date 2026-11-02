@@ -147,6 +147,9 @@ function card(t: Tier, p: GymPick | null, city: GymCity, L: "en" | "es", cityImg
 <div class="src">${esc(x.sources)}: ${p.sources.map((s) => `<a href="${esc(s)}" rel="nofollow noopener" target="_blank">${esc(host(s))}</a>`).join("")}</div></div></article>`;
 }
 
+/** Whole hotel card opens Booking (city cards and gym cards); buttons, links and toggles keep their own action. */
+export const CARD_CLICK = `<style>article.card,article.gcard:not(.empty){cursor:pointer}</style><script>document.addEventListener('click',function(e){var c=e.target.closest&&e.target.closest('article.card,article.gcard');if(!c||e.defaultPrevented)return;if(e.target.closest('a,button,summary,details,input,select,label,textarea'))return;try{if(String(getSelection()).length>2)return}catch(_){}var b=c.querySelector('a.btn');if(b)b.click()});</script>`;
+
 export async function gymCityPage(urlSlug: string, Lx: Lang) {
   const { pub, toId, byId } = await slugs();
   const id = toId(urlSlug);
@@ -189,6 +192,7 @@ ${ic ? `<p><a href="${P(L, `/${slug}`)}">${esc(x.hotels(city.city))} →</a></p>
     description: x.desc(city.city, names),
     path,
     body,
+    scripts: CARD_CLICK,
     alts: GYM_LANGS,
     ...((bestPick?.photo?.url ?? cityImg) ? { image: bestPick?.photo?.url ?? `${SITE}${cityImg}` } : {}),
     ld: [
