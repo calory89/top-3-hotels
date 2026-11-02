@@ -1,0 +1,62 @@
+{
+  "slug": "bekasi-indonesia",
+  "city": "Bekasi",
+  "country": "Indonesia",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Gym with exercise machines and trainers, plus an indoor pool.",
+  "bestReason_es": "Gimnasio con máquinas y entrenadores, además de piscina cubierta.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": null,
+    "standard": {
+      "hotel": "Hotel Horison Ultima Bekasi",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/id/horison-bekasi.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Exercise machines"
+        ],
+        "extras": [
+          "Indoor pool",
+          "Trainers"
+        ],
+        "access": null
+      },
+      "summary_en": "Described with recent exercise machines and trainers on hand, plus an indoor pool. No size or hours are published.",
+      "summary_es": "Se describe con máquinas recientes y entrenadores disponibles, además de piscina cubierta. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bekasi/Hotels/gym",
+        "https://www.booking.com/fourstars/city/id/bekasi.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Santika Mega City Bekasi",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Described by Booking as a 3-star hotel with a fitness centre. No size, equipment or hours are published.",
+      "summary_es": "Booking lo describe como hotel de 3 estrellas con gimnasio. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.booking.com/fourstars/city/id/bekasi.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

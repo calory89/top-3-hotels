@@ -1,0 +1,86 @@
+{
+  "slug": "varanasi-india",
+  "city": "Varanasi",
+  "country": "India",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Fitness centre with cardio, strength and stretching space.",
+  "bestReason_es": "Gimnasio con zona de cardio, fuerza y estiramientos.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Taj Ganges Varanasi",
+      "stars": 5,
+      "area": "Nadesar",
+      "bookingUrl": "https://www.booking.com/hotel/in/taj-ganges-varanasi.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio equipment",
+          "Strength equipment"
+        ],
+        "extras": [
+          "Space for stretching"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre with cardio and strength equipment and space for stretching. No size or hours are published.",
+      "summary_es": "Gimnasio con equipos de cardio y fuerza y espacio para estiramientos. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Varanasi/Hotels/gym",
+        "https://www.travelmyth.co.uk/Varanasi/Hotels/gym-five_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Hindusthan International, Varanasi",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/in/hindusthan-international-varanasi.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Listed with a gym and a spa. No size, equipment or hours are published.",
+      "summary_es": "Figura con gimnasio y spa. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Varanasi/Hotels/gym",
+        "https://www.travelmyth.co.uk/Varanasi/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "PRIME LAND",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a gym with essential facilities. No size, equipment or hours are published.",
+      "summary_es": "Figura con un gimnasio con lo básico. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Varanasi/Hotels/gym",
+        "https://www.travelmyth.co.uk/Varanasi/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

@@ -77,3 +77,5 @@ WebSearch / WebFetch: hotel official site (fitness/spa page), HotelGyms.com (Gym
 
 ## No permission prompts (2-nov-2026, from Carlos)
 - Use only WebSearch and WebFetch on sources that already work (booking.com star pages, travelmyth, expedia, hotels.com, hotelgyms.com, priceline, trip.com, official hotel pages that load). If a fetch or tool would need an approval, skip that source; never ask for access.
+- Helper scripts in the shared scratchpad must have a unique name (prefix with your batch, e.g. `r6_03_gen.py`); other agents run at the same time.
+- WebFetch has an hourly limit shared by all agents. Fetch only the pages you need (one Booking star page per tier, one Travelmyth gym page per city).

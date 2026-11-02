@@ -1,0 +1,93 @@
+{
+  "slug": "cattolica-italy",
+  "city": "Cattolica",
+  "country": "Italy",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "24-hour gym with a fitness room, sauna room and Turkish bath, plus an outdoor pool with hot tub.",
+  "bestReason_es": "Gimnasio 24 horas con sala de fitness, sauna y baño turco, además de piscina exterior con jacuzzi.",
+  "luxuryNote": "No 5-star hotel with a confirmed gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Waldorf Palace Hotel",
+      "stars": 4,
+      "area": "Lungomare",
+      "bookingUrl": "https://www.booking.com/hotel/it/waldorfpalacecattolica.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Sauna room",
+          "Turkish bath",
+          "Outdoor pool with hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Seafront hotel with a 24-hour gym, sauna room and Turkish bath. Guests call it well equipped and clean, though some find it small and poorly ventilated.",
+      "summary_es": "Hotel frente al mar con gimnasio 24 horas, sauna y baño turco. Los huéspedes lo ven bien equipado y limpio, aunque algunos lo encuentran pequeño y poco ventilado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cattolica/Hotels/gym",
+        "https://www.booking.com/fourstars/city/it/cattolica.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Victoria Palace Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/victoria-palace-cattolica.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Technogym cardio machines",
+          "Technogym functional machines",
+          "Free-body area"
+        ],
+        "extras": [
+          "Core stability and yoga sessions",
+          "Personal trainer",
+          "Nutritionist"
+        ],
+        "access": null
+      },
+      "summary_en": "Technogym cardio and functional machines with a free-body area, plus core stability and yoga sessions. A personal trainer and nutritionist are available.",
+      "summary_es": "Máquinas Technogym de cardio y funcional con zona de peso corporal, además de sesiones de core y yoga. Hay entrenador personal y nutricionista.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cattolica/Hotels/gym",
+        "https://www.booking.com/fourstars/city/it/cattolica.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Residence Le Vele",
+      "stars": null,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/residence-le-vele.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Solarium",
+          "Outdoor pool with whirlpool"
+        ],
+        "access": null
+      },
+      "summary_en": "Aparthotel with a fitness room and solarium, plus an outdoor pool with whirlpool.",
+      "summary_es": "Aparthotel con sala de fitness y solárium, además de piscina exterior con hidromasaje.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cattolica/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "cesena-italy",
+  "city": "Cesena",
+  "country": "Italy",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Only Cesena hotel gym with guest comments, described as well maintained, next to a spa.",
+  "bestReason_es": "El único gimnasio de hotel en Cesena con comentarios de huéspedes, descrito como bien cuidado y junto a un spa.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Casali",
+      "stars": 4,
+      "area": "Centro",
+      "bookingUrl": "https://www.booking.com/hotel/it/hotelcasalicesena.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Spa (extra charge)"
+        ],
+        "access": null
+      },
+      "summary_en": "Guests describe the gym as well maintained. The spa is well equipped but costs extra.",
+      "summary_es": "Los huéspedes describen el gimnasio como bien cuidado. El spa está bien equipado pero se paga aparte.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cesena/Hotels/gym",
+        "https://www.booking.com/fourstars/city/it/cesena.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "UNA HOTELS Cesena Nord",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/unaway-cesena-nord.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Gym listed near the Cesena Nord motorway exit. No further details published.",
+      "summary_es": "Gimnasio indicado, cerca de la salida Cesena Nord de la autopista. Sin más detalles publicados.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cesena/Hotels/gym",
+        "https://www.booking.com/fourstars/city/it/cesena.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

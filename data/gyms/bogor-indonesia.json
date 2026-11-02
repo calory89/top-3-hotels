@@ -1,0 +1,59 @@
+{
+  "slug": "bogor-indonesia",
+  "city": "Bogor",
+  "country": "Indonesia",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Fitness centre with a steam room in the city.",
+  "bestReason_es": "Gimnasio con baño de vapor en la ciudad.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": null,
+    "standard": {
+      "hotel": "Swiss-Belcourt Bogor",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Steam room"
+        ],
+        "access": null
+      },
+      "summary_en": "Listed with a fitness centre and a steam room. No size, equipment or hours are published.",
+      "summary_es": "Figura con gimnasio y baño de vapor. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bogor/Hotels/gym",
+        "https://www.travelmyth.co.uk/Bogor/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "ibis Styles Bogor Pajajaran",
+      "stars": 3,
+      "area": "Pajajaran",
+      "bookingUrl": "https://www.booking.com/hotel/id/ibis-styles-bogor-pajajaran.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a gym. No size, equipment or hours are published.",
+      "summary_es": "Figura con gimnasio. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bogor/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

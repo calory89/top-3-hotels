@@ -1,0 +1,90 @@
+{
+  "slug": "cesenatico-italy",
+  "city": "Cesenatico",
+  "country": "Italy",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Beachfront gym with treadmills, bikes, rowers, ellipticals and a multi-station, free for guests, plus a heated pool.",
+  "bestReason_es": "Gimnasio frente a la playa con cintas, bicicletas, remos, elípticas y multiestación, gratis para huéspedes, además de piscina climatizada.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Lungomare",
+      "stars": 4,
+      "area": "Viale Carducci",
+      "bookingUrl": "https://www.booking.com/hotel/it/lungomare.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "08:00-21:00",
+        "equipment": [
+          "Treadmills",
+          "Stationary bikes",
+          "Rowing machines",
+          "Ellipticals",
+          "Multi-station"
+        ],
+        "extras": [
+          "Outdoor heated pool",
+          "Hot tub",
+          "Wellness centre"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Beachfront gym with treadmills, stationary bikes, rowing machines, ellipticals and a multi-station, open 08:00 to 21:00 and free for guests. Outdoor heated pool, hot tub and wellness centre.",
+      "summary_es": "Gimnasio frente a la playa con cintas, bicicletas estáticas, remos, elípticas y multiestación, abierto de 08:00 a 21:00 y gratis para huéspedes. Piscina exterior climatizada, jacuzzi y centro de bienestar.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cesenatico/Hotels/gym",
+        "https://www.booking.com/fourstars/city/it/cesenatico.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Vista Mare & Spa - Aperto tutto l'anno",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/vista-mare-amp-spa.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym listed in a year-round hotel with a spa. No size, equipment or hours are published.",
+      "summary_es": "Gimnasio indicado en un hotel abierto todo el año con spa. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cesenatico/Hotels/gym",
+        "https://www.booking.com/fourstars/city/it/cesenatico.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Giamaika",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/giamaika.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Gym listed as an amenity, with no further details published.",
+      "summary_es": "Gimnasio indicado entre los servicios, sin más detalles publicados.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cesenatico/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

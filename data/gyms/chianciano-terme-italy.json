@@ -1,0 +1,63 @@
+{
+  "slug": "chianciano-terme-italy",
+  "city": "Chianciano Terme",
+  "country": "Italy",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Gym plus an extensive indoor and outdoor pool area with saunas and hot tubs next to the Theia thermal baths.",
+  "bestReason_es": "Gimnasio y una amplia zona de piscinas interiores y exteriores con saunas y jacuzzis junto a las termas Theia.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Grand Hotel Terme & SPA - Chianciano",
+      "stars": 4,
+      "area": "Centro",
+      "bookingUrl": "https://www.booking.com/hotel/it/termesiena.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor and outdoor pools",
+          "Saunas",
+          "Hydromassage",
+          "Hot tubs"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym listed, with an extensive indoor and outdoor pool area, saunas, hydromassage and hot tubs. No gym details are published.",
+      "summary_es": "Gimnasio indicado, con amplia zona de piscinas interiores y exteriores, saunas, hidromasaje y jacuzzis. No se publican detalles del gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Chianciano-Terme/Hotels/gym",
+        "https://www.booking.com/fourstars/city/it/chianciano-terme.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Grand Hotel Admiral Palace",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/grand-admiral-palace.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Gym or fitness centre listed. No further details published.",
+      "summary_es": "Gimnasio indicado. Sin más detalles publicados.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Chianciano-Terme/Hotels/gym",
+        "https://www.booking.com/fourstars/city/it/chianciano-terme.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}
