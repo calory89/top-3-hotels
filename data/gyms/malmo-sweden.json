@@ -18,8 +18,13 @@
       "gym": {
         "sizeM2": null,
         "hours": null,
-        "equipment": ["Extensive selection of equipment"],
-        "extras": ["Sauna", "Personal trainers on site"],
+        "equipment": [
+          "Extensive selection of equipment"
+        ],
+        "extras": [
+          "Sauna",
+          "Personal trainers on site"
+        ],
         "access": null
       },
       "summary_en": "Spacious, well-equipped gym with a sauna and personal trainers on site. Guests find it clean, though it can feel cramped when busy.",
@@ -30,7 +35,10 @@
         "https://www.booking.com/fourstars/city/se/malmo.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/825868031.jpg?k=358fc5372e3affa38512c7ac717a3289e77f19f22455ebbdc3799e8b23ea5fde&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Scandic Triangeln",
@@ -42,7 +50,11 @@
         "sizeM2": null,
         "hours": "24/7",
         "equipment": [],
-        "extras": ["20th-floor city views", "Sauna", "Relaxation area"],
+        "extras": [
+          "20th-floor city views",
+          "Sauna",
+          "Relaxation area"
+        ],
         "access": "Free for guests, with timeslots"
       },
       "summary_en": "Free gym on the 20th floor with city views, open 24/7 with timeslots, next to a sauna and relaxation area. Guests would like more free weights and kettlebells.",
@@ -52,7 +64,10 @@
         "https://www.booking.com/fourstars/city/se/malmo.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/328716310.jpg?k=fc2fa776c9b5153681f9216fbe3c3c83f1f79161dbefb8501f9f6d36070010a6&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "Comfort Hotel Malmö",
@@ -63,7 +78,10 @@
       "gym": {
         "sizeM2": null,
         "hours": "24/7",
-        "equipment": ["Cardio equipment", "Strength equipment"],
+        "equipment": [
+          "Cardio equipment",
+          "Strength equipment"
+        ],
         "extras": [],
         "access": null
       },
@@ -74,7 +92,10 @@
         "https://www.travelmyth.co.uk/Malmo/Hotels/gym-three_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/868323557.jpg?k=6968a4fd78887a1e902a943f9a01a6b566672b0c94ac9e3797b5167e83f77d75&o=",
+        "gym": true
+      }
     }
   }
 }

@@ -34,7 +34,10 @@
         "https://www.booking.com/fivestars/city/es/marbella.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/374467286.jpg?k=5895febf7f6adbca7e04f752197c5a4b60f59ebc37779aa66eb8c5f6521671e3&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Barceló Marbella",
@@ -58,7 +61,10 @@
         "https://www.booking.com/fourstars/city/es/marbella.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/325420234.jpg?k=2f59ef19f0c981fdc44a48316d07f27490a9d62110eb9cb694a30cb1f17f81c8&o=",
+        "gym": true
+      }
     },
     "budget": null
   }

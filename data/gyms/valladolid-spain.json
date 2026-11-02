@@ -31,7 +31,10 @@
         "https://www.booking.com/fivestars/city/es/valladolid.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/626153987.jpg?k=3876ac66824dc18badabfe7e84394d7bf30cbd8e10a4d78902afdc23c33cfe42&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Hotel Lasa Sport",
@@ -57,7 +60,10 @@
         "https://www.booking.com/fourstars/city/es/valladolid.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/20480516.jpg?k=e57292b0fd3b9ec3f8f3e3e155132afaccc2484d676db819d84debfbde8849ef&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "Hotel Río Hortega",
@@ -81,7 +87,10 @@
         "https://www.booking.com/threestars/city/es/valladolid.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/162041201.jpg?k=a3220e9dbec9159dc98b76c68bd157938cc98275cea540a324e3ef3ced1c02b2&o=",
+        "gym": true
+      }
     }
   }
 }

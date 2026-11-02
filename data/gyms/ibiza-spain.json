@@ -30,7 +30,10 @@
         "https://www.booking.com/fivestars/city/es/ibiza.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/457086387.jpg?k=6172f24b2f73e02a57f780c03495ab14df487a26775274a2db311d45eeca6779&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Sud Ibiza Suites",
@@ -57,7 +60,10 @@
         "https://www.booking.com/fourstars/city/es/ibiza.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/556272324.jpg?k=4f558eecbd37377d4c3986d1323239653eb502acaf617917afd9cedf04b3c518&o=",
+        "gym": true
+      }
     },
     "budget": null
   }

@@ -35,7 +35,10 @@
         "https://sp.booking.com/hotel/es/mediterraneo-park.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/118019425.jpg?k=366f1622cc37976904ec0f7ce6d751cfe6d2f392fe0a3b6ad0370d2fa7fab684&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Hotel & Spa Terraza 4 Sup",
@@ -61,7 +64,10 @@
         "https://m.booking.com/hotel/es/terraza.en-gb.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/310923424.jpg?k=74f2874a57a2d17a6e418a3751bdac7eb6bd282b3ecd8948e7e03fba5d13598e&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Prestige Victoria",
@@ -86,7 +92,10 @@
         "https://www.booking.com/hotel/es/prestigevictoria.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/575028489.jpg?k=cc8652bc6c653ca66deb67ff41530e148b4b4f732359fad862fe1572a1624398&o=",
+        "gym": true
+      }
     }
   }
 }

@@ -29,7 +29,10 @@
         "https://www.booking.com/fivestars/city/ch/basel.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/719748219.jpg?k=502986f1a235c27a0c9c28ada0dbf256ad3315066fcbb23467265f32390ac6a3&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Basel Marriott Hotel",
@@ -57,7 +60,10 @@
         "https://www.travelmyth.co.uk/Basel/Hotels/gym"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/434732684.jpg?k=2e08cc1b888903ef1db135f5d4bdf2cab5172a98d5286e080331883648898344&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "Airport Hotel Basel - Convenient & Friendly",
@@ -79,7 +85,10 @@
         "https://www.booking.com/threestars/city/ch/basel.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/894997193.jpg?k=f00292e8107919025b55410d7a9fcf9acac109ff73386a7206162c0c94c0a9ab&o=",
+        "gym": true
+      }
     }
   }
 }

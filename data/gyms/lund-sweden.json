@@ -18,8 +18,14 @@
       "gym": {
         "sizeM2": null,
         "hours": null,
-        "equipment": ["Wide range of equipment"],
-        "extras": ["Spa area", "Pool area", "Views"],
+        "equipment": [
+          "Wide range of equipment"
+        ],
+        "extras": [
+          "Spa area",
+          "Pool area",
+          "Views"
+        ],
         "access": null
       },
       "summary_en": "Guests describe the gym as fully stocked, clean and spacious, with a wide range of equipment and views. The hotel also has spa and pool areas.",
@@ -29,7 +35,10 @@
         "https://www.booking.com/fourstars/city/se/lund.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/496504159.jpg?k=50b8f4a0f7a0ab045c3ca6c98b794800fd11e54380c42f756f2dd332e61ebcd5&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Best Western Plus Park City Lund",
@@ -41,7 +50,10 @@
         "sizeM2": null,
         "hours": null,
         "equipment": [],
-        "extras": ["Studio", "Sauna"],
+        "extras": [
+          "Studio",
+          "Sauna"
+        ],
         "access": "Open to all guests"
       },
       "summary_en": "Modern, well-equipped fitness centre with a studio and sauna, open to all guests. Some guests find it small with limited options.",
@@ -51,7 +63,10 @@
         "https://www.booking.com/fourstars/city/se/lund.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/523326182.jpg?k=f44bfd83c0f0c1b96a285cb459250c623d89ac0d98fcd1914a79c8536640b72f&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Motel L Lund",
@@ -62,7 +77,10 @@
       "gym": {
         "sizeM2": null,
         "hours": null,
-        "equipment": ["Squat rack", "Barbell"],
+        "equipment": [
+          "Squat rack",
+          "Barbell"
+        ],
         "extras": [],
         "access": null
       },
@@ -73,7 +91,10 @@
         "https://www.booking.com/threestars/city/se/lund.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/319107059.jpg?k=387371e7934080fb5c1b1c73efed49632ac0eaa6108430f8b83afe4a839ecd77&o=",
+        "gym": true
+      }
     }
   }
 }

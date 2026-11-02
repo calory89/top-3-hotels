@@ -18,8 +18,21 @@
       "gym": {
         "sizeM2": null,
         "hours": "24/7",
-        "equipment": ["Eleiko machines", "Technogym machines", "Rigs", "Weights", "Kettlebells", "Dumbbells", "Cardio machines"],
-        "extras": ["Jacyz Sports Club", "Group training", "Personal training", "Panoramic windows"],
+        "equipment": [
+          "Eleiko machines",
+          "Technogym machines",
+          "Rigs",
+          "Weights",
+          "Kettlebells",
+          "Dumbbells",
+          "Cardio machines"
+        ],
+        "extras": [
+          "Jacyz Sports Club",
+          "Group training",
+          "Personal training",
+          "Panoramic windows"
+        ],
         "access": null
       },
       "summary_en": "Jacyz Sports Club has Eleiko and Technogym machines, rigs, kettlebells and dumbbells, open 24/7 with group and personal training. Some guests wish gym access were included in the price.",
@@ -30,7 +43,10 @@
         "https://www.booking.com/fourstars/city/se/goteborg.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/524717453.jpg?k=baa62013b3ac4c4c95eb66a90c9b7569cc6b9d289b05a3c3183c36908f4c53aa&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Gothia Towers & Upper House",
@@ -41,8 +57,15 @@
       "gym": {
         "sizeM2": 200,
         "hours": null,
-        "equipment": ["New machines", "Life Fitness machines (Upper House gym)"],
-        "extras": ["Upper House gym on the 19th floor with city views", "Yoga classes", "Personal trainers"],
+        "equipment": [
+          "New machines",
+          "Life Fitness machines (Upper House gym)"
+        ],
+        "extras": [
+          "Upper House gym on the 19th floor with city views",
+          "Yoga classes",
+          "Personal trainers"
+        ],
         "access": "Free for hotel guests"
       },
       "summary_en": "A 200 m2 gym free for guests, plus a premium Upper House gym on the 19th floor with Life Fitness machines. Some guests call it small with a low ceiling and missing weight plates.",
@@ -52,7 +75,10 @@
         "https://www.booking.com/fourstars/city/se/goteborg.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/184131099.jpg?k=a53929368fb3e5aa079e41f59d95e9ef3ceba38d8b0188c230950c7b51b361e5&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "Spar Hotel Majorna",
@@ -63,8 +89,13 @@
       "gym": {
         "sizeM2": null,
         "hours": null,
-        "equipment": ["Basic machines"],
-        "extras": ["Dry sauna inside the gym", "Eighth-floor views"],
+        "equipment": [
+          "Basic machines"
+        ],
+        "extras": [
+          "Dry sauna inside the gym",
+          "Eighth-floor views"
+        ],
         "access": "Included at no extra cost"
       },
       "summary_en": "Small eighth-floor gym with basic machines and a dry sauna, included at no extra cost. Guests mention outdated machines and a broken treadmill.",
@@ -74,7 +105,10 @@
         "https://www.travelmyth.co.uk/Gothenburg/Hotels/gym-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/589561471.jpg?k=bebb9e0b74a4ec3583d47288736a167ddc29d928114667676f68d97c2e8cbc28&o=",
+        "gym": true
+      }
     }
   }
 }

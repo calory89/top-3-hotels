@@ -29,7 +29,10 @@
         "https://www.booking.com/fivestars/city/es/salamanca.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/366159604.jpg?k=4d11d900d13d1c31753345dfeaa94ce91a4ff619bbabd5322e6dfd3ee26e0fcb&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Abba Fonseca",
@@ -54,7 +57,10 @@
         "https://www.booking.com/fourstars/city/es/salamanca.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/777745209.jpg?k=86602431e57c66c3bc1a78478f394e33941b190566ab76ccfe5c92d377ebe4b1&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "Silken Rona Dalba",
@@ -76,7 +82,10 @@
         "https://www.booking.com/threestars/city/es/salamanca.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/644641166.jpg?k=c4653e7d8376cfc046bd3bc321ea1c0d3b450d930c0280e3b5d282b03b9ef6e9&o=",
+        "gym": false
+      }
     }
   }
 }

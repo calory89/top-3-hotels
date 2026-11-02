@@ -1,0 +1,97 @@
+{
+  "slug": "ajman-united-arab-emirates",
+  "city": "Ajman",
+  "country": "United Arab Emirates",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Shapes Health Club with free weights, stretch areas, personal training, an indoor pool, sauna, steam room and hammam.",
+  "bestReason_es": "Club Shapes con peso libre, zona de estiramientos, entrenador personal, piscina cubierta, sauna, baño de vapor y hammam.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Bahi Ajman Palace Hotel",
+      "stars": 5,
+      "area": "Ajman Corniche",
+      "bookingUrl": "https://www.booking.com/hotel/ae/bahi-ajman-palace-hotel.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Machines",
+          "Weights"
+        ],
+        "extras": [
+          "Sauna",
+          "Steam room",
+          "Jacuzzi"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Fitness centre with a wide range of machines and weights, free for guests, plus sauna, steam room and jacuzzi. Reviews call it spacious with attentive staff; some mention maintenance needs.",
+      "summary_es": "Gimnasio con amplia variedad de máquinas y pesas, gratuito para huéspedes, además de sauna, baño de vapor y jacuzzi. Las opiniones lo describen como amplio y con personal atento; algunas señalan falta de mantenimiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ajman/Hotels/gym",
+        "https://www.travelmyth.co.uk/Ajman/Hotels/gym-five_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Ramada Hotel & Suites by Wyndham Ajman",
+      "stars": 4,
+      "area": "Central Ajman",
+      "bookingUrl": "https://www.booking.com/hotel/ae/ramada-suites-ajman.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio machines",
+          "Resistance machines",
+          "Free weights",
+          "Stretch areas"
+        ],
+        "extras": [
+          "Personal training",
+          "Indoor pool",
+          "Sauna",
+          "Steam room",
+          "Hammam"
+        ],
+        "access": null
+      },
+      "summary_en": "Shapes Health Club with cardio and resistance machines, free weights, stretch areas and personal training, plus sauna, steam room, hammam and a temperature-controlled indoor pool. Some reviews mention a fee for gym use.",
+      "summary_es": "Club Shapes con máquinas de cardio y de fuerza, peso libre, zona de estiramientos y entrenador personal, además de sauna, baño de vapor, hammam y piscina cubierta climatizada. Algunas opiniones mencionan que el gimnasio se cobra aparte.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ajman/Hotels/gym",
+        "https://www.travelmyth.co.uk/Ajman/Hotels/gym-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Ajman Beach Hotel",
+      "stars": 3,
+      "area": "Beachfront",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a gym, but no details on size or equipment are published.",
+      "summary_es": "Figura con gimnasio, pero no se publican datos de tamaño ni equipamiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ajman/Hotels/gym",
+        "https://www.travelmyth.co.uk/Ajman/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

@@ -18,8 +18,13 @@
       "gym": {
         "sizeM2": null,
         "hours": null,
-        "equipment": ["Modern equipment"],
-        "extras": ["Pool", "Suwa Arana Spa"],
+        "equipment": [
+          "Modern equipment"
+        ],
+        "extras": [
+          "Pool",
+          "Suwa Arana Spa"
+        ],
         "access": null
       },
       "summary_en": "Gym described as having modern equipment, alongside a pool and the Suwa Arana Spa. No size, hours or guest comments on the gym are published.",
@@ -29,7 +34,10 @@
         "https://www.travelmyth.co.uk/Dambulla/Hotels/gym-five_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/86474290.jpg?k=d9ad15f6d06d6be9c69f2245191ed0e1c45ce3bdd245db378df5ba7c7fbf5159&o=",
+        "gym": true
+      }
     },
     "standard": null,
     "budget": null

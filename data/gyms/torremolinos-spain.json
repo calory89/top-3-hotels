@@ -36,7 +36,10 @@
         "https://www.booking.com/fivestars/city/es/torremolinos.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/929412330.jpg?k=b800d43be6c67b1df552fa61f0a767b2a3101c7df62ba8e6cc28a98f07b7fe96&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Hotel Riu Costa del Sol - All Inclusive",
@@ -62,7 +65,10 @@
         "https://www.booking.com/fourstars/city/es/torremolinos.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/301118291.jpg?k=165a17228d11f8f6659fb18c9688390edd8c84e30ad699ceea81e7ab5a4b2a65&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Hotel Sireno Ritual Torremolinos - Adults Only",
@@ -86,7 +92,10 @@
         "https://www.booking.com/threestars/city/es/torremolinos.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/408030386.jpg?k=cb7c526ccc21ad1a3f7297a712587a587cabcec5c4f38711c1758e136bb27cc7&o=",
+        "gym": false
+      }
     }
   }
 }

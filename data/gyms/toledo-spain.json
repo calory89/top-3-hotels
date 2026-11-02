@@ -29,7 +29,10 @@
         "https://www.booking.com/fivestars/city/es/toledo.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/250617648.jpg?k=946da977bc26e2c97e6500d66407ef542fe070938ead1997602e6f2dd87e4204&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Beatriz Toledo Auditorium & Spa",
@@ -55,7 +58,10 @@
         "https://www.booking.com/fourstars/city/es/toledo.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/400031697.jpg?k=951daabf5b84c3565d2431f8789c3a0076f50cddac959f1e6194f7fba13a3cb8&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "Hotel Zentral Mayoral",
@@ -77,7 +83,10 @@
         "https://www.booking.com/threestars/city/es/toledo.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/253237681.jpg?k=d75fe89f13520bf463ba67af007e8ab0cdd7d614495e9f476e4535be469d15ff&o=",
+        "gym": false
+      }
     }
   }
 }

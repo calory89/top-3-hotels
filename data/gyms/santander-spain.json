@@ -32,7 +32,10 @@
         "https://www.booking.com/fivestars/city/es/santander.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/151815986.jpg?k=adf8299e66f223ab1778d986fcbfa96f45109e37686e3c0464159d55c987b524&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Dorma Sardinero",
@@ -54,7 +57,10 @@
         "https://www.booking.com/fourstars/city/es/santander.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/769015577.jpg?k=abd4ba61d069f276fc4f80ba042c57cb69714a3ae793c1f2344e77297804ed9b&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Hotel San Millán",
@@ -76,7 +82,10 @@
         "https://www.travelmyth.co.uk/Santander/Hotels/gym-three_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/117919015.jpg?k=00bd8ac955a5c74df2e90ae912354bb583b418b43c02d55d59fca2ed0e84b3cf&o=",
+        "gym": false
+      }
     }
   }
 }

@@ -19,7 +19,9 @@
         "sizeM2": null,
         "hours": null,
         "equipment": [],
-        "extras": ["Seasonal outdoor pool"],
+        "extras": [
+          "Seasonal outdoor pool"
+        ],
         "access": null
       },
       "summary_en": "Hotel with an in-house gym rated as an okay gym by HotelGyms, plus a seasonal outdoor pool. No equipment, size or hours are published.",
@@ -28,7 +30,10 @@
         "https://www.hotelgyms.com/hotels/es/ubeda/rl-ciudad-de-ubeda/26967"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/744649101.jpg?k=90b3acdbc1540a182511ba575ec66c4911b63917a9004321988bf8bffec3747e&o=",
+        "gym": false
+      }
     },
     "standard": null,
     "budget": null

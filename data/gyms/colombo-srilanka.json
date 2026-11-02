@@ -18,8 +18,14 @@
       "gym": {
         "sizeM2": null,
         "hours": null,
-        "equipment": ["Modern cardio equipment", "Weight equipment"],
-        "extras": ["Swimming pool", "Tennis courts"],
+        "equipment": [
+          "Modern cardio equipment",
+          "Weight equipment"
+        ],
+        "extras": [
+          "Swimming pool",
+          "Tennis courts"
+        ],
         "access": null
       },
       "summary_en": "Gym with modern cardio and weight equipment, plus a pool and tennis courts. Reviews call it well equipped and among the best hotel gyms, with helpful staff; one guest would like longer hours.",
@@ -30,7 +36,10 @@
         "https://www.booking.com/fivestars/city/lk/colombo.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/32900441.jpg?k=f100bbcf92fe79545bb9d24896b947f27e6a8b466986d0262d17a8df38f22c7d&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Granbell Hotel Colombo",
@@ -41,8 +50,15 @@
       "gym": {
         "sizeM2": null,
         "hours": null,
-        "equipment": ["Separate weight room", "Separate cardio room"],
-        "extras": ["Dance studio with sea view", "Steam room", "Sauna"],
+        "equipment": [
+          "Separate weight room",
+          "Separate cardio room"
+        ],
+        "extras": [
+          "Dance studio with sea view",
+          "Steam room",
+          "Sauna"
+        ],
         "access": null
       },
       "summary_en": "Separate weight and cardio rooms with new, well-maintained equipment, plus a sea-view dance studio, steam room and sauna. Some guests find it a bit small.",
@@ -52,7 +68,10 @@
         "https://www.booking.com/fourstars/city/lk/colombo.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/348890300.jpg?k=e73bf1e88f2688cd740dc8df23432fd96df5d5ee79cbfb3bb04d5364b0218ed0&o=",
+        "gym": true
+      }
     },
     "budget": null
   }

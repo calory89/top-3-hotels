@@ -29,7 +29,10 @@
         "https://www.booking.com/fourstars/city/es/nerja.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/262047215.jpg?k=8e2d0aa5b0827bcf47fd219c2c28407a35d3b024bb2a61c983e4ed84bdc522fd&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Hotel Balcón de Europa",
@@ -54,7 +57,10 @@
         "https://www.booking.com/fourstars/city/es/nerja.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/727867978.jpg?k=28c4f3aed9d20b4cb5662064cc07247f5248dd5b8b6a3ad9f0e5722bfb89be37&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "Beneste Villa Flamenca Hotel",
@@ -84,7 +90,10 @@
         "https://www.booking.com/threestars/city/es/nerja.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/787198726.jpg?k=b884fcfd99fdda3bb66a36624b15531dfbb691269ed839c93a084e3d29c44c54&o=",
+        "gym": true
+      }
     }
   }
 }

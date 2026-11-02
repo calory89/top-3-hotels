@@ -35,7 +35,10 @@
         "https://www.booking.com/fivestars/city/es/malaga.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/703413310.jpg?k=acc348d74414eba2d1c57be15672779ce2d967edd7578b6c411766c5cedaa488&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Sercotel Rosaleda Málaga",
@@ -66,7 +69,10 @@
         "https://www.booking.com/fourstars/city/es/malaga.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/920554425.jpg?k=8d0f838a4a20bd2c5a1d51e22f4d417b0288f4bfe166dca04d549ca0f48c44a6&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Hotel Romerito",
@@ -98,7 +104,10 @@
         "https://booking.com/hotel/es/el-romerito.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/89575271.jpg?k=87475c055b6cb9d52753c3d3bb54066de5466748e3bac0dec9296db9ed68acbc&o=",
+        "gym": true
+      }
     }
   }
 }

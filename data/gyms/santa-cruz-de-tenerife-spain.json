@@ -33,7 +33,10 @@
         "https://www.booking.com/fivestars/city/es/santa-cruz-de-tenerife.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/6421394.jpg?k=ea13f8ed5a14c9aa6724a395e83c27678ee2ef06b8d72cf94a08bc043dd20566&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Urban Anaga Hotel",
@@ -58,7 +61,10 @@
         "https://www.booking.com/fourstars/city/es/santa-cruz-de-tenerife.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/273917305.jpg?k=bbdc9cf994cf75ac4a49140bbd5b5e927cf14fabf72053516c2c2bfe1f2081da&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "NH Tenerife",
@@ -80,7 +86,10 @@
         "https://www.booking.com/threestars/city/es/santa-cruz-de-tenerife.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/716428347.jpg?k=ebbee99017d7b18e7c1179a1076c607640194283e48743dba09b1e2bc9f7e0ca&o=",
+        "gym": false
+      }
     }
   }
 }

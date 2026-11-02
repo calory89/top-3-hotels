@@ -32,7 +32,10 @@
         "https://www.booking.com/fivestars/city/es/maspalomas.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/316922846.jpg?k=59770ef221c0ba565cf1c43690f0d8575ed2f28efa9d192da0f1dc31427c8f31&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Club Maspalomas Suites & Spa - Adults Only",
@@ -64,7 +67,10 @@
         "https://www.hotels.com/ho234659/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/173207618.jpg?k=d68a8b21bbec86b70f4f3aa8ba3335d473f64a213fc5261fab8f5ec6940e7d19&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Palm Oasis Maspalomas",
@@ -88,7 +94,10 @@
         "https://www.booking.com/threestars/city/es/maspalomas.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/530385552.jpg?k=7161f274b5c35ec13ca482fe78f19a8d8f58cff8e48782c4fc5082c9baeca72e&o=",
+        "gym": true
+      }
     }
   }
 }

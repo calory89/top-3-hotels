@@ -31,7 +31,10 @@
         "https://www.booking.com/fivestars/city/es/palma-de-mallorca.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/428495137.jpg?k=6dbe704c0e6cafe30672d795394afd829b06a58d9f721a86acab01e63b80446c&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "INNSiDE by Meliá Palma Bosque",
@@ -60,7 +63,10 @@
         "https://www.booking.com/fourstars/city/es/palma-de-mallorca.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/934247874.jpg?k=0db083f42ac1d5e762611912b6ef9c67f6a46c4ae003e9da9f261175e0855bc9&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Hotel Amic Horizonte",
@@ -93,7 +99,10 @@
         "https://www.hotels.com/ho228534"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/713211914.jpg?k=7aadbced4b785f719ad70c35423e4acb298764d00c0cf506a498a2012c886607&o=",
+        "gym": false
+      }
     }
   }
 }

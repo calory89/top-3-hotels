@@ -34,7 +34,10 @@
         "https://www.booking.com/fivestars/city/ch/lausanne.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/373948836.jpg?k=69f3d71109ab034dc1469e1fd0277ae0aed077396dfdb3ab794aef65d8b4beae&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Mövenpick Hotel Lausanne",
@@ -61,7 +64,10 @@
         "https://www.booking.com/fourstars/city/ch/lausanne.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/914931737.jpg?k=4279ad473377aa3e72232e3c9d1e173a728504867fb7131954dd294c5958b382&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Moxy Lausanne City",
@@ -89,7 +95,10 @@
         "https://www.booking.com/threestars/city/ch/lausanne.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/630164461.jpg?k=957c930ace0a59c36fb99b6cf60d74428d0faa7d7b8433682fb8887adafbbcf8&o=",
+        "gym": true
+      }
     }
   }
 }

@@ -29,7 +29,10 @@
         "https://www.booking.com/fivestars/city/es/murcia.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/923496855.jpg?k=f6a37f2a4081c9eae6f4deb8b2ebf6d831d33b11c6724d217220f79f6e14043c&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Barceló Murcia Siete Coronas",
@@ -62,7 +65,10 @@
         "https://www.booking.com/fourstars/city/es/murcia.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/530922056.jpg?k=0fab93eabc2d32c5517f84a24dd967dc780bcf50306d523abc1fd0d22ab99427&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Pacoche Murcia",
@@ -87,7 +93,10 @@
         "https://www.booking.com/threestars/city/es/murcia.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/710664277.jpg?k=3c18e4c4428b7cd9757cf93e4114ffb576b7f68b82f94b91c7dc789632f3628f&o=",
+        "gym": true
+      }
     }
   }
 }

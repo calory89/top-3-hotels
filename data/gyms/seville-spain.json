@@ -31,7 +31,10 @@
         "https://www.booking.com/fivestars/city/es/sevilla.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/309379334.jpg?k=d5618daf6b1c6cb5da5fac1b419881f77b764295cb1f95df6d55753791a6c9d5&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Hotel Giralda Center",
@@ -55,7 +58,10 @@
         "https://www.booking.com/fourstars/city/es/sevilla.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/876003419.jpg?k=4500546577140239eae764dcb0e0cfaaf320e285a0575aae28e57689b34f62c3&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "Ibis Styles Sevilla City Santa Justa",
@@ -79,7 +85,10 @@
         "https://www.travelmyth.co.uk/Seville/Hotels/gym-three_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/847418884.jpg?k=85a99a73f4bb8d8829f38de2e93fa7f1712e82d90f5f59c5230a7e4b2808fbd1&o=",
+        "gym": true
+      }
     }
   }
 }

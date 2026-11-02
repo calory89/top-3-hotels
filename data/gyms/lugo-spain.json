@@ -38,7 +38,10 @@
         "https://www.booking.com/fivestars/city/es/lugo.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/284135269.jpg?k=6adceaa808f8e7da30fc2f536404b0e89e885bf8b610e25c8879f851523a0af9&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Eurostars Gran Hotel Lugo",
@@ -60,7 +63,10 @@
         "https://www.booking.com/fourstars/city/es/lugo.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/152522778.jpg?k=5e37b86c3b07bfdd052f09cc629e7a30d280d617529fd2c640f00b3e533f8754&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "Hotel Forum Ceao",
@@ -90,7 +96,10 @@
         "https://www.booking.com/threestars/city/es/lugo.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/265253616.jpg?k=f3333e287009a773bed81eb52dcf40edd6f17ee637dc8bf52157dda1463454f2&o=",
+        "gym": true
+      }
     }
   }
 }

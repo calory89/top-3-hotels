@@ -18,8 +18,19 @@
       "gym": {
         "sizeM2": null,
         "hours": "06:00-20:00",
-        "equipment": ["Cardio machines", "Machines", "Benches", "Free weights", "Kettlebells", "Resistance bands", "Balance trainers"],
-        "extras": ["Ayu Spa", "Rooftop pool"],
+        "equipment": [
+          "Cardio machines",
+          "Machines",
+          "Benches",
+          "Free weights",
+          "Kettlebells",
+          "Resistance bands",
+          "Balance trainers"
+        ],
+        "extras": [
+          "Ayu Spa",
+          "Rooftop pool"
+        ],
         "access": "Free for guests"
       },
       "summary_en": "Gym with cardio, machines, benches, free weights and kettlebells, free for guests from 06:00 to 20:00. The hotel also has the Ayu Spa and a rooftop pool.",
@@ -29,7 +40,10 @@
         "https://www.booking.com/fivestars/city/lk/kandy.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/84970575.jpg?k=c5a681ee5b669deb37947d141802ef6bbc9dde1ed2a92312e95c0bf08ca9f448&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Radisson Hotel Kandy",
@@ -40,8 +54,13 @@
       "gym": {
         "sizeM2": null,
         "hours": null,
-        "equipment": ["Cardio equipment", "Strength equipment"],
-        "extras": ["Hill views"],
+        "equipment": [
+          "Cardio equipment",
+          "Strength equipment"
+        ],
+        "extras": [
+          "Hill views"
+        ],
         "access": null
       },
       "summary_en": "Gym with cardio and strength equipment and hill views. No size, hours or cost are published.",
@@ -51,7 +70,10 @@
         "https://www.booking.com/fourstars/city/lk/kandy.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/441992654.jpg?k=1f9b0041dedb1adbf7278760a8d01845be9ef194e6aa9e9bd12da32239d01e94&o=",
+        "gym": true
+      }
     },
     "budget": null
   }

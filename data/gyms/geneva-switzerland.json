@@ -36,7 +36,10 @@
         "https://www.booking.com/fivestars/city/ch/geneva.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/405965355.jpg?k=ce031638a7b0d21ef871ca24280b9a412b0606ce1289f2be230c5249ecd50040&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Novotel Genève Centre",
@@ -60,7 +63,10 @@
         "https://www.booking.com/fourstars/city/ch/geneva.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/914461780.jpg?k=988c3a4365a89e0fe2fa5664ecbab400b1695d2f5bd6e2931c2b8b7f4243ea25&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Hotel Eden",
@@ -82,7 +88,10 @@
         "https://www.booking.com/threestars/city/ch/geneva.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/148996706.jpg?k=d8d74a851338625da5258f9299b1f13e3fea740ce5390b3df2e2ed9781a0b701&o=",
+        "gym": true
+      }
     }
   }
 }

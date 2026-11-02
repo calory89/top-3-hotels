@@ -21,7 +21,9 @@
         "sizeM2": null,
         "hours": null,
         "equipment": [],
-        "extras": ["Pulse spa with treatments"],
+        "extras": [
+          "Pulse spa with treatments"
+        ],
         "access": null
       },
       "summary_en": "Mountain hotel with a gym and the Pulse spa. A March 2026 guest review calls the fitness centre nice; no equipment or hours are published.",
@@ -31,7 +33,10 @@
         "https://www.travelmyth.co.uk/Salen/Hotels/gym"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/37725338.jpg?k=4ab5fbb79f913159ea9ad2440c7286007bb0cda434a8f903109397007ed683c9&o=",
+        "gym": true
+      }
     }
   }
 }

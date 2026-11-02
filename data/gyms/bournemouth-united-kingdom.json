@@ -1,0 +1,98 @@
+{
+  "slug": "bournemouth-united-kingdom",
+  "city": "Bournemouth",
+  "country": "United Kingdom",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Full-service gym with cardio, resistance kit, a spacious free-weights area and a 25 m heated pool.",
+  "bestReason_es": "Gimnasio completo con cardio, máquinas de resistencia, amplia zona de peso libre y piscina climatizada de 25 m.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "THE NICI Bournemouth",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/the-savoy-bournemouth.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Described as a well-appointed, modern fitness suite. No equipment, size or hours are published.",
+      "summary_es": "Se describe como una sala de fitness moderna y bien equipada. No se publican equipamiento, tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bournemouth/Hotels/gym",
+        "https://www.booking.com/fivestars/city/gb/bournemouth.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Village Hotel Bournemouth",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/villagehotelbournemouth.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio equipment",
+          "Resistance equipment",
+          "Spacious free-weights area",
+          "Stretching areas"
+        ],
+        "extras": [
+          "25 m heated pool",
+          "Sauna",
+          "Steam room",
+          "Spa pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Full-service gym with cardio and resistance equipment, a spacious free-weights area and stretching zones, plus a 25 m heated pool, sauna and steam room. A guest review says it had everything you could need but was busy.",
+      "summary_es": "Gimnasio completo con cardio, máquinas de resistencia, amplia zona de peso libre y zonas de estiramiento, además de piscina climatizada de 25 m, sauna y baño de vapor. Un huésped dice que tenía todo lo necesario, aunque estaba concurrido.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bournemouth/Hotels/gym",
+        "https://www.booking.com/fourstars/city/gb/bournemouth.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Bournemouth West Cliff Hotel & Spa",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/hallmark-west-cliff.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Matrix cardio machines",
+          "Large free-weights area",
+          "Full range of resistance stations"
+        ],
+        "extras": [
+          "Two indoor pools",
+          "Hot tub",
+          "Sauna",
+          "Steam room"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym with Matrix cardio machines, a large free-weights area and a full range of resistance stations, next to a glass-roofed pool. Expedia lists a spa facilities fee of GBP 15 per person per night.",
+      "summary_es": "Gimnasio con máquinas de cardio Matrix, amplia zona de peso libre y una gama completa de estaciones de resistencia, junto a una piscina con techo de cristal. Expedia indica una tasa de spa de 15 GBP por persona y noche.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bournemouth/Hotels/gym",
+        "https://www.expedia.com/Bournemouth-Hotels-Bournemouth-West-Cliff-Hotel.h19693.Hotel-Information"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

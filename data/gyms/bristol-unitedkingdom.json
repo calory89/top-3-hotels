@@ -1,0 +1,82 @@
+{
+  "slug": "bristol-unitedkingdom",
+  "city": "Bristol",
+  "country": "United Kingdom",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Large health club gym with serious equipment, a pool and a timetable of instructor-led classes.",
+  "bestReason_es": "Gimnasio grande tipo club con equipamiento serio, piscina y un horario de clases dirigidas por monitores.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Village Hotel Bristol Filton",
+      "stars": 4,
+      "area": "Filton",
+      "bookingUrl": "https://www.booking.com/hotel/gb/village-bristol.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Pool",
+          "Fitness classes with qualified staff"
+        ],
+        "access": null
+      },
+      "summary_en": "Large gym with serious equipment, a pool and a timetable of classes led by qualified staff; one guest calls it a fantastic gym. Other reviews mention limited weekend hours, extra charges for gym access and noise from the gym.",
+      "summary_es": "Gimnasio grande con equipamiento serio, piscina y clases dirigidas por personal cualificado; un huésped lo llama fantástico. Otras opiniones mencionan horarios limitados el fin de semana, cargos extra por el acceso y ruido del gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bristol/Hotels/gym",
+        "https://www.booking.com/fourstars/city/gb/bristol.html",
+        "https://www.booking.com/fivestars/city/gb/bristol.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Delta Hotels by Marriott Bristol City Centre",
+      "stars": 4,
+      "area": "City Centre",
+      "bookingUrl": "https://www.booking.com/hotel/gb/bristol-marriott-city-centre.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Gym open 24/7 with an impressive range of equipment; reviews call it spacious and clean, though some machines are dated and noise carries upstairs.",
+      "summary_es": "Gimnasio abierto 24/7 con una amplia gama de equipos; las opiniones lo describen como amplio y limpio, aunque algunas máquinas están anticuadas y el ruido llega a las plantas superiores.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bristol/Hotels/gym",
+        "https://www.booking.com/fourstars/city/gb/bristol.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hampton by Hilton Bristol City Centre",
+      "stars": 3,
+      "area": "City Centre",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed as a 3-star hotel with a gym. No equipment, size or hours are published.",
+      "summary_es": "Figura como hotel de 3 estrellas con gimnasio. No se publican equipamiento, tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bristol/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

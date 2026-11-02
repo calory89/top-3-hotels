@@ -19,7 +19,9 @@
         "sizeM2": null,
         "hours": "24h",
         "equipment": [],
-        "extras": ["Sauna"],
+        "extras": [
+          "Sauna"
+        ],
         "access": null
       },
       "summary_en": "Large, well-equipped gym open 24 hours, with a sauna. It is below ground and reached by a lift some guests find awkward.",
@@ -29,7 +31,10 @@
         "https://www.booking.com/fivestars/city/se/stockholm.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/199425007.jpg?k=95d1d0f44d5b39b7d0799ad675b72d6bd4d2a69a0a214c3880dc7e5b44c6064d&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Courtyard by Marriott Stockholm Kungsholmen",
@@ -40,8 +45,13 @@
       "gym": {
         "sizeM2": null,
         "hours": null,
-        "equipment": ["Cardio equipment", "Weight equipment"],
-        "extras": ["Sauna"],
+        "equipment": [
+          "Cardio equipment",
+          "Weight equipment"
+        ],
+        "extras": [
+          "Sauna"
+        ],
         "access": null
       },
       "summary_en": "Large gym with cardio and weight equipment plus a sauna. Guests describe it as huge and well equipped.",
@@ -51,7 +61,10 @@
         "https://www.booking.com/fourstars/city/se/stockholm.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/627578750.jpg?k=f4f87dce19386fdd19fd2b5074ce8878fda30cf5c4624570cd610a6becb9b4a2&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Best Western Kom Hotel Stockholm",
@@ -62,8 +75,16 @@
       "gym": {
         "sizeM2": null,
         "hours": null,
-        "equipment": ["Machines", "Cross-trainers", "Dumbbells", "Free weights", "Spin bikes"],
-        "extras": ["Sauna"],
+        "equipment": [
+          "Machines",
+          "Cross-trainers",
+          "Dumbbells",
+          "Free weights",
+          "Spin bikes"
+        ],
+        "extras": [
+          "Sauna"
+        ],
         "access": "Included in the room price"
       },
       "summary_en": "Newly renovated gym on two floors with machines, cross-trainers, free weights and spin bikes, plus a sauna, included in the room price. Guests call the gym and sauna impressive.",
@@ -73,7 +94,10 @@
         "https://www.travelmyth.co.uk/Stockholm/Hotels/gym-three_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/405582753.jpg?k=17318ae51f6a471aeb4f7454693eb36355ed1ec255c2ac1e6f124d1a98325e6b&o=",
+        "gym": true
+      }
     }
   }
 }
