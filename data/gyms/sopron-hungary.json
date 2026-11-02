@@ -1,0 +1,95 @@
+{
+  "slug": "sopron-hungary",
+  "city": "Sopron",
+  "country": "Hungary",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Gym with cardio machines and weights inside a spa hotel, the most complete setup listed in Sopron.",
+  "bestReason_es": "Gimnasio con máquinas de cardio y pesas dentro de un hotel spa, la oferta más completa de Sopron.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Fagus Hotel Conference & Spa",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/hu/fagus.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio machines",
+          "Weights",
+          "Fitness accessories"
+        ],
+        "extras": [
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Described as a well-equipped gym with cardio machines, weights and fitness accessories, in a hotel known mainly for its spa. No size or hours are published.",
+      "summary_es": "Se describe como un gimnasio bien equipado con máquinas de cardio, pesas y accesorios, en un hotel conocido sobre todo por su spa. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Sopron/Hotels/gym",
+        "https://www.booking.com/fourstars/city/hu/sopron.html",
+        "https://www.booking.com/fivestars/city/hu/sopron.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Sopron",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/hu/sopron.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio equipment",
+          "Strength equipment"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a functional gym with cardio and strength equipment. No size, hours or guest comments on the gym are published.",
+      "summary_es": "Figura con un gimnasio funcional con equipos de cardio y fuerza. No se publican tamaño, horario ni opiniones sobre el gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Sopron/Hotels/gym",
+        "https://www.booking.com/fourstars/city/hu/sopron.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Lövér Sopron",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/hu/lover.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Basic exercise machines",
+          "Free weights"
+        ],
+        "extras": [
+          "Pool",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Basic exercise machines and free weights, plus a pool and sauna. Guest reviews are mixed: some found it fully equipped, others report broken treadmills and a crowded sauna.",
+      "summary_es": "Máquinas básicas y peso libre, además de piscina y sauna. Las opiniones son variadas: unos lo ven completo y otros mencionan cintas averiadas y una sauna saturada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Sopron/Hotels/gym",
+        "https://www.booking.com/threestars/city/hu/sopron.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "slug": "zalaegerszeg-hungary",
+  "city": "Zalaegerszeg",
+  "country": "Hungary",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "The only hotel in the city with a confirmed star rating that is listed with a gym.",
+  "bestReason_es": "El único hotel de la ciudad con categoría confirmada que figura con gimnasio.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": null,
+    "standard": null,
+    "budget": {
+      "hotel": "Arany Bárány Hotel",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/hu/arany-ba-ra-ny.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a gym. No size, equipment, hours or guest comments on the gym are published.",
+      "summary_es": "Figura con gimnasio. No se publican tamaño, equipamiento, horario ni opiniones sobre el gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Zalaegerszeg/Hotels/gym",
+        "https://www.booking.com/threestars/city/hu/zalaegerszeg.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "slug": "reykjavik-iceland",
+  "city": "Reykjavík",
+  "country": "Iceland",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Gym rated Good by HotelGyms, free for guests, with bookable classes and a spa next door.",
+  "bestReason_es": "Gimnasio valorado como Bueno por HotelGyms, gratuito para huéspedes, con clases y spa al lado.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Reykjavik EDITION",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/is/the-reykjavik-edition.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Matrix equipment",
+          "Free weights",
+          "Yoga mats",
+          "Exercise balls"
+        ],
+        "extras": [
+          "Thermal plunge pool",
+          "Hammam",
+          "Steam room",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "24-hour gym with Matrix equipment, free weights, yoga mats and exercise balls. The spa has a thermal plunge pool, hammam, steam room and sauna; HotelGyms rates the gym Poor.",
+      "summary_es": "Gimnasio 24 horas con equipos Matrix, peso libre, esterillas y fitballs. El spa tiene piscina termal de inmersión, hammam, baño de vapor y sauna; HotelGyms califica el gimnasio como Pobre.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Reykjavik/Hotels/gym",
+        "https://www.hotelgyms.com/hotels/is/reykjavik/the-reykjavik-edition/7838468",
+        "https://www.booking.com/fivestars/city/is/reykjavik.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hilton Reykjavik",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/is/icelandair-nordica.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Machines",
+          "Free weights"
+        ],
+        "extras": [
+          "Exercise and yoga classes",
+          "Outdoor hot tub",
+          "Relaxation pool",
+          "2 aroma steam rooms",
+          "Sauna"
+        ],
+        "access": "Gym free for guests; spa for a fee"
+      },
+      "summary_en": "Spacious gym with machines and free weights, free for guests and rated Good by HotelGyms, with bookable exercise and yoga classes. The spa has hot tubs, steam rooms and a sauna for a fee; some guests report closures.",
+      "summary_es": "Gimnasio amplio con máquinas y peso libre, gratuito para huéspedes y valorado como Bueno por HotelGyms, con clases de ejercicio y yoga. El spa tiene jacuzzis, baños de vapor y sauna con coste; algunos huéspedes mencionan cierres.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Reykjavik/Hotels/gym",
+        "https://www.hotelgyms.com/hotels/is/reykjavik/hilton-reykjavik-nordica/98171",
+        "https://www.booking.com/fourstars/city/is/reykjavik.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Local 101",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/is/cityhoteliceland.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a fitness centre, rated Poor by HotelGyms. No equipment, size or hours are published.",
+      "summary_es": "Figura con gimnasio, valorado como Pobre por HotelGyms. No se publican equipamiento, tamaño ni horario.",
+      "sources": [
+        "https://hotelgyms.com/hotels/is/reykjavik/hotel-local-101/221329",
+        "https://www.booking.com/threestars/city/is/reykjavik.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

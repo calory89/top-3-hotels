@@ -1,0 +1,71 @@
+{
+  "slug": "chandigarh-india",
+  "city": "Chandigarh",
+  "country": "India",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "24-hour gym with free weights, dual adjustable pulleys, Smith machines, personal trainers and classes.",
+  "bestReason_es": "Gimnasio 24 horas con peso libre, poleas dobles ajustables, máquinas Smith, entrenadores personales y clases.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "JW Marriott Hotel Chandigarh",
+      "stars": 5,
+      "area": "Sector 35",
+      "bookingUrl": "https://www.booking.com/hotel/in/jw-marriott-chandigarh.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Cardio machines",
+          "Free weights",
+          "Dual adjustable pulleys",
+          "Smith machines"
+        ],
+        "extras": [
+          "Personal trainers",
+          "Classes"
+        ],
+        "access": null
+      },
+      "summary_en": "24-hour fitness centre on the fifth floor with cardio, free weights, dual adjustable pulleys and Smith machines, plus personal trainers and classes. Guests call it well equipped.",
+      "summary_es": "Gimnasio 24 horas en la quinta planta con cardio, peso libre, poleas dobles ajustables y máquinas Smith, además de entrenadores personales y clases. Los huéspedes lo consideran bien equipado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Chandigarh/Hotels/gym",
+        "https://www.booking.com/fivestars/city/in/chandigarh.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Lemon Tree Hotel Chandigarh",
+      "stars": 4,
+      "area": "Industrial Area Phase 1",
+      "bookingUrl": "https://www.booking.com/hotel/in/lemon-tree-chandigarh.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Life Fitness equipment"
+        ],
+        "extras": [
+          "Rooftop pool",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym with Life Fitness equipment, a rooftop swimming pool and a spa. No size, hours or guest comments on the gym are published.",
+      "summary_es": "Gimnasio con equipos Life Fitness, piscina en la azotea y spa. No se publican tamaño, horario ni opiniones sobre el gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Chandigarh/Hotels/gym",
+        "https://www.booking.com/fourstars/city/in/chandigarh.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

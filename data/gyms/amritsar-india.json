@@ -1,0 +1,68 @@
+{
+  "slug": "amritsar-india",
+  "city": "Amritsar",
+  "country": "India",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Radisson Fit gym with cardio and strength equipment that guests praise, plus steam rooms and a pool.",
+  "bestReason_es": "Gimnasio Radisson Fit con equipos de cardio y fuerza bien valorados por los huéspedes, además de baños de vapor y piscina.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Radisson Blu Hotel Amritsar",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/in/radisson-blu-amritsar.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio equipment",
+          "Strength equipment"
+        ],
+        "extras": [
+          "Steam rooms",
+          "Pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Radisson Fit gym with cardio and strength equipment, plus steam rooms and a pool. Guest reviews praise the equipment and the clean, modern design.",
+      "summary_es": "Gimnasio Radisson Fit con equipos de cardio y fuerza, además de baños de vapor y piscina. Los huéspedes destacan el equipamiento y el diseño limpio y moderno.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Amritsar/Hotels/gym",
+        "https://www.booking.com/fivestars/city/in/amritsar.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Ramada By Wyndham Amritsar",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/in/ramada-amritsar.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Standard exercise machines"
+        ],
+        "extras": [
+          "Rooftop pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Small gym with standard exercise machines and a rooftop pool. Guest reviews are mixed: fine for a quick workout, but some mention limited equipment and worn gear.",
+      "summary_es": "Gimnasio pequeño con máquinas estándar y piscina en la azotea. Las opiniones son variadas: sirve para un entrenamiento rápido, pero algunos mencionan poco equipo y material desgastado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Amritsar/Hotels/gym",
+        "https://www.booking.com/fourstars/city/in/amritsar.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}
