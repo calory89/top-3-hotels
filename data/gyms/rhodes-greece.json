@@ -1,0 +1,66 @@
+{
+  "slug": "rhodes-greece",
+  "city": "Rhodes",
+  "country": "Greece",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Fully equipped private gym with Star Trac equipment, plus sauna and hot tub in the spa.",
+  "bestReason_es": "Gimnasio privado y completo con equipos Star Trac, además de sauna y bañera de hidromasaje en el spa.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Rodos Park Suites & Spa",
+      "stars": 5,
+      "area": "City centre, near the Old Town",
+      "bookingUrl": "https://www.booking.com/hotel/gr/rodos-park-suites.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Star Trac equipment"
+        ],
+        "extras": [
+          "Bio sauna",
+          "Hot tub",
+          "Spa",
+          "Seasonal outdoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Private, fully equipped gym with Star Trac equipment in the city centre. The spa adds a bio sauna and hot tub, and there is a seasonal outdoor pool.",
+      "summary_es": "Gimnasio privado y completo con equipos Star Trac en el centro de la ciudad. El spa suma sauna bio y bañera de hidromasaje, y hay piscina exterior de temporada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Rhodes/Hotels/gym",
+        "https://www.hotelgyms.com/hotels/gr/rhodes-town/rodos-park/13398",
+        "https://www.expedia.com/Rhodes-hotels-Rodos-Park.h562577.Hotel-information"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Blue Sky City Beach Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/gr/blue-sky-beach.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a gym in the City of Rhodes. No size, equipment or hours are published.",
+      "summary_es": "Figura con gimnasio en la ciudad de Rodas. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Rhodes/Hotels/four_star-gym",
+        "https://www.priceline.com/hotel-deals/en-us/P5000022108/H11497903/blue-sky-city-beach-hotel-adults-only.ssp"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

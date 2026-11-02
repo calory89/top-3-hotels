@@ -1,0 +1,91 @@
+{
+  "slug": "debrecen-hungary",
+  "city": "Debrecen",
+  "country": "Hungary",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Only 5-star hotel in Debrecen, with a fitness centre, sauna, hot tub and Turkish bath.",
+  "bestReason_es": "Único hotel de 5 estrellas de Debrecen, con gimnasio, sauna, bañera de hidromasaje y baño turco.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Divinus",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/hu/divinus.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Sauna",
+          "Hot tub",
+          "Turkish bath"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre alongside a sauna, hot tub and Turkish bath. No size, equipment or hours are published.",
+      "summary_es": "Gimnasio junto a sauna, bañera de hidromasaje y baño turco. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Debrecen/Hotels/gym",
+        "https://www.booking.com/fivestars/city/hu/debrecen.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Erdőspuszta Club Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/hu/erdospuszta-club-fenyves.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Sauna",
+          "Indoor pool",
+          "Outdoor pool",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre with a spa and wellness area that includes a sauna, an indoor pool and an outdoor pool. No equipment details are published.",
+      "summary_es": "Gimnasio con spa y zona de bienestar que incluye sauna, piscina cubierta y piscina exterior. No se publican detalles del equipamiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Debrecen/Hotels/gym",
+        "https://www.booking.com/fourstars/city/hu/debrecen.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Sport Hotel",
+      "stars": 3,
+      "area": "Nagyerdő",
+      "bookingUrl": "https://www.booking.com/hotel/hu/sport-debrecen.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Sauna",
+          "Bicycle rental"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre with sauna and bicycle rental, near the Great Forest Park and Nagyerdei Stadium. No equipment details are published.",
+      "summary_es": "Gimnasio con sauna y alquiler de bicicletas, cerca del Gran Bosque y del estadio Nagyerdei. No se publican detalles del equipamiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Debrecen/Hotels/gym",
+        "https://www.booking.com/threestars/city/hu/debrecen.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

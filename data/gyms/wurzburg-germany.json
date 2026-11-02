@@ -1,0 +1,87 @@
+{
+  "slug": "wurzburg-germany",
+  "city": "Würzburg",
+  "country": "Germany",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Large, newly renovated 24-hour gym that guests call very well equipped.",
+  "bestReason_es": "Gimnasio grande, recién renovado y abierto 24 horas, que los huéspedes consideran muy bien equipado.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "AC Hotel by Marriott Wuerzburg",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/ac-hotels-by-marriott-wuerzburg.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Guests describe a big, well-equipped 24-hour gym with newly renovated facilities. One guest called it an excellent, nicely equipped gym.",
+      "summary_es": "Los huéspedes describen un gimnasio grande, bien equipado, abierto 24 horas y recién renovado. Un huésped lo calificó de excelente y bien equipado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Wurzburg/Hotels/gym",
+        "https://www.hotels.com/ho2221865152",
+        "https://www.booking.com/fourstars/city/de/wurzburg.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Melchior Park",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/melchiorpark.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Spa",
+          "Sauna",
+          "Indoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Listed with a fitness centre, spa, sauna and indoor pool. Guests describe the spa and pool as clean and modern; no gym details are published.",
+      "summary_es": "Figura con gimnasio, spa, sauna y piscina cubierta. Los huéspedes describen el spa y la piscina como limpios y modernos; no se publican detalles del gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Wurzburg/Hotels/gym",
+        "https://www.booking.com/fourstars/city/de/wurzburg.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Moxy Wuerzburg",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/moxy-wuerzburg.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Modern equipment",
+          "Punching bag"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Well-equipped gym with modern equipment, a punching bag and natural light. During past renovations guests were sent to a fitness studio in a neighbouring building.",
+      "summary_es": "Gimnasio bien equipado con máquinas modernas, saco de boxeo y luz natural. Durante reformas anteriores se enviaba a los huéspedes a un gimnasio en un edificio vecino.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Wurzburg/Hotels/gym",
+        "https://www.booking.com/threestars/city/de/wurzburg.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "slug": "wiesbaden-germany",
+  "city": "Wiesbaden",
+  "country": "Germany",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "24-hour health club next to a 1500 m2 spa and rooftop thermal water pool.",
+  "bestReason_es": "Club de salud 24 horas junto a un spa de 1500 m2 y una piscina de agua termal en la azotea.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Nassauer Hof",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/wiesbaden_nassauerhof.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Multi-functional machines",
+          "Dumbbells"
+        ],
+        "extras": [
+          "1500 m2 spa",
+          "Rooftop thermal water pool",
+          "Spa treatments"
+        ],
+        "access": null
+      },
+      "summary_en": "24-hour health club with multi-functional machines and dumbbells, described as basic. It is paired with a 1500 m2 spa and a rooftop pool fed by thermal water.",
+      "summary_es": "Club de salud abierto 24 horas con máquinas multifunción y mancuernas, descrito como básico. Se complementa con un spa de 1500 m2 y una piscina de agua termal en la azotea.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Wiesbaden/Hotels/gym",
+        "https://www.hotels.com/ho171074",
+        "https://www.priceline.com/hotel-deals/en-us/P5000340826/H5455305/hotel-nassauer-hof.ssp"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Courtyard by Marriott Wiesbaden-Nordenstadt",
+      "stars": 4,
+      "area": "Nordenstadt",
+      "bookingUrl": "https://www.booking.com/hotel/de/courtyard-wiesbaden-nordenstadt.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Fitness centre described by guests as well equipped. No size or hours are published.",
+      "summary_es": "Gimnasio que los huéspedes describen como bien equipado. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Wiesbaden/Hotels/gym",
+        "https://www.booking.com/fourstars/city/de/wiesbaden.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Best Western Hotel Wiesbaden",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/best-western-wiesbaden.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "TRX"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Ground-floor fitness room that reviewers call small but well equipped, including TRX equipment.",
+      "summary_es": "Sala de fitness en la planta baja que los huéspedes describen como pequeña pero bien equipada, con material TRX.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Wiesbaden/Hotels/gym",
+        "https://www.booking.com/threestars/city/de/wiesbaden.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

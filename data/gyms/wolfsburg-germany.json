@@ -1,0 +1,102 @@
+{
+  "slug": "wolfsburg-germany",
+  "city": "Wolfsburg",
+  "country": "Germany",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Kraftwerk fitness area with cardio, free weights and strength equipment, plus saunas and a 40 m outdoor pool.",
+  "bestReason_es": "Zona de fitness Kraftwerk con cardio, peso libre y máquinas de fuerza, además de saunas y piscina exterior de 40 m.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Ritz-Carlton, Wolfsburg",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/the-ritz-carlton.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio machines",
+          "Free weights",
+          "Strength equipment"
+        ],
+        "extras": [
+          "Kraftwerk spa",
+          "Saunas",
+          "Steam rooms",
+          "40 m outdoor pool",
+          "Floating harbour pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness area in the Kraftwerk spa with cardio machines, free weights and strength equipment, plus saunas and steam rooms. The hotel also has a 40 m outdoor pool and a floating pool in the harbour.",
+      "summary_es": "Zona de fitness en el spa Kraftwerk con máquinas de cardio, peso libre y equipos de fuerza, además de saunas y baños de vapor. El hotel tiene también una piscina exterior de 40 m y una piscina flotante en el puerto.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Wolfsburg/Hotels/gym",
+        "https://www.hotelgyms.com/hotels/de/wolfsburg/the-ritz-carlton-wolfsburg/h6552",
+        "https://www.booking.com/fivestars/city/de/wolfsburg.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "INNSiDE by Meliá Wolfsburg",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/innside-by-melia-wolfsburg.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "TechnoGym equipment"
+        ],
+        "extras": [
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre with TechnoGym equipment, a sauna and a view over the VW factory. Guests say the setup is minimal, with no treadmill or mats, and mention occasional closures.",
+      "summary_es": "Gimnasio con equipos TechnoGym, sauna y vistas a la fábrica de VW. Los huéspedes dicen que es básico, sin cinta ni esterillas, y mencionan cierres puntuales.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Wolfsburg/Hotels/gym",
+        "https://www.booking.com/fourstars/city/de/wolfsburg.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Boutique Hotel Wolfsburg",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/landhaus-detmerode.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Treadmills",
+          "Rowing machines",
+          "Cross trainers"
+        ],
+        "extras": [
+          "Finnish sauna",
+          "Hot tub",
+          "Solarium"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness room with treadmills, rowing machines and cross trainers, plus a wellness area with Finnish sauna, hot tub and solarium.",
+      "summary_es": "Sala de fitness con cintas de correr, remos y elípticas, además de zona de bienestar con sauna finlandesa, jacuzzi y solárium.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Wolfsburg/Hotels/gym",
+        "https://www.booking.com/threestars/city/de/wolfsburg.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

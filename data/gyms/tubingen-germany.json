@@ -1,0 +1,46 @@
+{
+  "slug": "tubingen-germany",
+  "city": "Tübingen",
+  "country": "Germany",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Fitness room with treadmill, cross-trainer and strength station next to a wellness area with sauna and infrared cabin.",
+  "bestReason_es": "Sala de fitness con cinta, elíptica y estación de fuerza junto a una zona de bienestar con sauna y cabina de infrarrojos.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Krone ****S",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/krone-tubingen.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Treadmill",
+          "Cross-trainer",
+          "Strength training station"
+        ],
+        "extras": [
+          "Finnish sauna",
+          "Infrared cabin",
+          "Kneipp facilities",
+          "Relaxation room"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness room with a treadmill, cross-trainer and strength training station. It sits next to a wellness area with Finnish sauna, infrared cabin and Kneipp facilities.",
+      "summary_es": "Sala de fitness con cinta de correr, elíptica y estación de fuerza. Está junto a una zona de bienestar con sauna finlandesa, cabina de infrarrojos y circuito Kneipp.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Tubingen/Hotels/gym",
+        "https://www.booking.com/fourstars/city/de/tubingen.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

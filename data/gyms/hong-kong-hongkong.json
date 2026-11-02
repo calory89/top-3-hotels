@@ -1,0 +1,90 @@
+{
+  "slug": "hong-kong-hongkong",
+  "city": "Hong Kong",
+  "country": "Hong Kong",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "24-hour harbour-facing gym with Technogym cardio and weights and personal trainers, praised in guest reviews.",
+  "bestReason_es": "Gimnasio 24 horas frente al puerto con cardio y pesas Technogym y entrenadores personales, elogiado por los huéspedes.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel ICON",
+      "stars": 5,
+      "area": "Tsim Sha Tsui East",
+      "bookingUrl": "https://www.booking.com/hotel/hk/icon-hong-kong.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Technogym cardio machines",
+          "Technogym weights"
+        ],
+        "extras": [
+          "Personal trainers",
+          "Heated outdoor pool",
+          "Harbour views"
+        ],
+        "access": null
+      },
+      "summary_en": "24-hour gym facing the harbour with Technogym cardio and weights and personal trainers. Reviews praise the views, equipment and round-the-clock access.",
+      "summary_es": "Gimnasio 24 horas frente al puerto con cardio y pesas Technogym y entrenadores personales. Las reseñas destacan las vistas, el equipamiento y el acceso a cualquier hora.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Hong-Kong/Hotels/gym",
+        "https://www.booking.com/fivestars/city/hk/hong-kong.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hyatt Centric Victoria Harbour",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/hk/vic.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Rooftop pool",
+          "Sauna",
+          "Steam room",
+          "Hammam"
+        ],
+        "access": null
+      },
+      "summary_en": "24-hour rooftop gym with harbour views, sauna, steam room and hammam, next to a rooftop pool. Reviews call it small but clean and well equipped.",
+      "summary_es": "Gimnasio en la azotea abierto 24 horas con vistas al puerto, sauna, baño de vapor y hammam, junto a una piscina en la azotea. Las reseñas lo describen pequeño pero limpio y bien equipado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Hong-Kong/Hotels/gym",
+        "https://www.booking.com/fourstars/city/hk/hong-kong.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "ibis Hong Kong Central & Sheung Wan",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/hk/ibis-hong-kong-central.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": "Reservation system"
+      },
+      "summary_en": "Small, basic gym that works on a reservation system, so slots can be hard to get at peak times.",
+      "summary_es": "Gimnasio pequeño y básico con sistema de reservas, por lo que en horas punta cuesta conseguir turno.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Hong-Kong/Hotels/three_star-gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

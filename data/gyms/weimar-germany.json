@@ -1,0 +1,64 @@
+{
+  "slug": "weimar-germany",
+  "city": "Weimar",
+  "country": "Germany",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Fitness centre and sauna at Weimar's only 5-star hotel in the city.",
+  "bestReason_es": "Gimnasio y sauna en el único hotel de 5 estrellas de la ciudad de Weimar.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Elephant Weimar, Autograph Collection",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/elephantweimarhotel.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Listed with a fitness centre and a sauna. Guests note there is no spa or pool, and no gym details are published.",
+      "summary_es": "Figura con gimnasio y sauna. Los huéspedes señalan que no hay spa ni piscina, y no se publican detalles del gimnasio.",
+      "sources": [
+        "https://www.hotels.com/ho179637",
+        "https://www.travelmyth.co.uk/Weimar/Hotels/gym",
+        "https://www.booking.com/fivestars/city/de/weimar.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Dorint Am Goethepark Weimar",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/goetherpark-weimar.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "500 m2 Ginkgo SPA"
+        ],
+        "access": null
+      },
+      "summary_en": "Listed with a gym and the 500 m2 Ginkgo SPA. No gym size, equipment or hours are published.",
+      "summary_es": "Figura con gimnasio y el Ginkgo SPA de 500 m2. No se publican tamaño, equipamiento ni horario del gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Weimar/Hotels/gym",
+        "https://www.expedia.com/Weimar-Hotels-Dorint-Am-Goethepark-Weimar.h83312.Hotel-Information",
+        "https://www.booking.com/fourstars/city/de/weimar.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

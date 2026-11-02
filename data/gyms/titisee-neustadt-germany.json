@@ -1,0 +1,64 @@
+{
+  "slug": "titisee-neustadt-germany",
+  "city": "Titisee-Neustadt",
+  "country": "Germany",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Gym plus a spa with two heated pools at a 4-star lakeside hotel.",
+  "bestReason_es": "Gimnasio y spa con dos piscinas climatizadas en un hotel de 4 estrellas junto al lago.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Treschers Schwarzwald Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/treschers-schwarzwald.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Spa",
+          "Two heated pools"
+        ],
+        "access": null
+      },
+      "summary_en": "Listed with a gym and a spa with two heated pools. No gym size, equipment or hours are published.",
+      "summary_es": "Figura con gimnasio y un spa con dos piscinas climatizadas. No se publican tamaño, equipamiento ni horario del gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Titisee-Neustadt/Hotels/gym",
+        "https://www.booking.com/fourstars/city/de/titisee-neustadt.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "BRUGGER'S Hotelpark am See",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/brugger-am-see-kg.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Listed with a gym and a wellness area with indoor pool and sauna. No gym details are published.",
+      "summary_es": "Figura con gimnasio y una zona de bienestar con piscina cubierta y sauna. No se publican detalles del gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Titisee-Neustadt/Hotels/gym",
+        "https://www.booking.com/fourstars/city/de/titisee-neustadt.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

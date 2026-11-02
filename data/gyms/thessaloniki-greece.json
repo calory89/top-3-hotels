@@ -1,0 +1,60 @@
+{
+  "slug": "thessaloniki-greece",
+  "city": "Thessaloniki",
+  "country": "Greece",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Spacious gym with recent equipment, open 24/7, in the city centre.",
+  "bestReason_es": "Gimnasio amplio con equipos recientes, abierto 24/7, en el centro de la ciudad.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "MonAsty, Thessaloniki, Autograph Collection",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/gr/monasty-thessaloniki-autograph-collection.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24/7",
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Described as a spacious gym with the latest equipment, open 24/7. Details come from a short listing, with no size or equipment list published.",
+      "summary_es": "Se describe como un gimnasio amplio con equipos de última generación, abierto 24/7. Los datos vienen de una ficha breve, sin tamaño ni lista de equipos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Thessaloniki/Hotels/gym",
+        "https://www.booking.com/fivestars/city/gr/thessaloniki.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Anatolia Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/gr/anatolia.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "All Senses Fitness and Health Club"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym branded All Senses Fitness and Health Club. No size, equipment or hours are published.",
+      "summary_es": "Gimnasio con el nombre All Senses Fitness and Health Club. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Thessaloniki/Hotels/four_star-gym",
+        "https://www.booking.com/fourstars/city/gr/thessaloniki.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

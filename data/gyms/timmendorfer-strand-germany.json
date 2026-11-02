@@ -1,0 +1,71 @@
+{
+  "slug": "timmendorfer-strand-germany",
+  "city": "Timmendorfer Strand",
+  "country": "Germany",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Health club and fitness centre in a 5-star spa hotel with indoor and outdoor pools.",
+  "bestReason_es": "Club de salud y gimnasio en un hotel spa de 5 estrellas con piscinas interior y exterior.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Grand Hotel Seeschlösschen Sea Retreat & SPA",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/seeschlosschen.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool",
+          "Outdoor pool",
+          "Whirlpool",
+          "Sauna",
+          "Spa treatments"
+        ],
+        "access": null
+      },
+      "summary_en": "Listed with a health club and fitness centre, plus indoor and outdoor pools and a sauna in the wellness area. No equipment list or hours are published.",
+      "summary_es": "Figura con club de salud y gimnasio, además de piscinas interior y exterior y sauna en la zona de bienestar. No se publican equipamiento ni horario.",
+      "sources": [
+        "https://www.hotels.com/ho408770",
+        "https://www.travelmyth.co.uk/Timmendorfer-Strand/Hotels/gym",
+        "https://www.booking.com/fivestars/city/de/timmendorfer-strand.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Maritim Seehotel Timmendorfer Strand",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/maritim-seehotel-timmendorfer-strand.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "3000 m2 spa",
+          "Indoor and outdoor saltwater pools",
+          "Saunas",
+          "Steam rooms",
+          "Water gymnastics classes"
+        ],
+        "access": null
+      },
+      "summary_en": "Described with a modern fitness centre and water gymnastics classes, next to a 3000 m2 spa with indoor and outdoor saltwater pools, saunas and steam rooms.",
+      "summary_es": "Se describe con un gimnasio moderno y clases de gimnasia acuática, junto a un spa de 3000 m2 con piscinas de agua salada interior y exterior, saunas y baños de vapor.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Timmendorfer-Strand/Hotels/gym",
+        "https://www.booking.com/fourstars/city/de/timmendorfer-strand.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

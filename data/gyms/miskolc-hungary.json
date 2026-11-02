@@ -1,0 +1,66 @@
+{
+  "slug": "miskolc-hungary",
+  "city": "Miskolc",
+  "country": "Hungary",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Only 5-star hotel in Miskolc, with a modern gym and spa in Miskolctapolca.",
+  "bestReason_es": "Único hotel de 5 estrellas de Miskolc, con gimnasio moderno y spa en Miskolctapolca.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Avalon Resort & SPA",
+      "stars": 5,
+      "area": "Miskolctapolca",
+      "bookingUrl": "https://www.booking.com/hotel/hu/avalon-resort-amp-spa.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Described as having a modern gym with spa facilities for recovery. No size, equipment or hours are published.",
+      "summary_es": "Se describe con un gimnasio moderno y spa para recuperarse. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Miskolc/Hotels/gym",
+        "https://www.booking.com/fivestars/city/hu/miskolc.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Bástya Konferencia és Wellness Hotel",
+      "stars": 4,
+      "area": "Miskolctapolca",
+      "bookingUrl": "https://www.booking.com/hotel/hu/ba-stia-wellness.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Finnish sauna",
+          "Infrared sauna",
+          "Salt sauna",
+          "Jacuzzi",
+          "Salt room"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym with Finnish, infrared and salt saunas, a jacuzzi and a salt room. Guests describe the gym as outdated and crowded, with some machines not working.",
+      "summary_es": "Gimnasio con saunas finlandesa, de infrarrojos y de sal, jacuzzi y sala de sal. Los huéspedes lo describen anticuado y concurrido, con algunas máquinas averiadas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Miskolc/Hotels/gym",
+        "https://www.booking.com/fourstars/city/hu/miskolc.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "slug": "volos-greece",
+  "city": "Volos",
+  "country": "Greece",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Fully equipped gym with staff who help build workouts, plus an indoor pool and spa.",
+  "bestReason_es": "Gimnasio completo con personal que ayuda a preparar rutinas, además de piscina cubierta y spa.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Domotel Xenia Volos",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/gr/xenia-volou-domotel.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool",
+          "Spa",
+          "Staff help with personalised workouts"
+        ],
+        "access": null
+      },
+      "summary_en": "Bright, fully equipped gym where staff can help plan personalised workouts. The hotel also has an indoor pool and a spa.",
+      "summary_es": "Gimnasio luminoso y completo donde el personal puede ayudar a planificar entrenamientos personalizados. El hotel tiene también piscina cubierta y spa.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Volos/Hotels/gym",
+        "https://www.booking.com/fivestars/city/gr/volos.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Magnes Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/gr/magnes.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio equipment",
+          "Strength equipment",
+          "Functional equipment"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a gym with cardio, strength and functional equipment. No size or hours are published.",
+      "summary_es": "Figura con gimnasio con equipos de cardio, fuerza y funcional. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Volos/Hotels/gym",
+        "https://www.booking.com/fourstars/city/gr/volos.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}
