@@ -1,0 +1,92 @@
+{
+  "slug": "roses-spain",
+  "city": "Roses",
+  "country": "Spain",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Modern fitness room with cardio equipment and daily water aerobics.",
+  "bestReason_es": "Sala de fitness moderna con equipos de cardio y aquagym diario.",
+  "luxuryNote": "No 5-star hotel with a confirmed gym found in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Spa Mediterráneo Park",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/mediterraneo-park.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "From 09:00",
+        "equipment": [
+          "Cardio equipment"
+        ],
+        "extras": [
+          "Daily water aerobics",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness room described as modern and well equipped for cardio, with daily water aerobics. Complaints mention a small room, a 9 am opening and limited equipment.",
+      "summary_es": "Sala de fitness descrita como moderna y bien equipada para cardio, con aquagym diario. Las quejas citan una sala pequeña, apertura a las 9 y poco equipamiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Roses/Hotels/gym",
+        "https://www.travelmyth.co.uk/Roses/Hotels/gym-four_star",
+        "https://sp.booking.com/hotel/es/mediterraneo-park.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel & Spa Terraza 4 Sup",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/terraza.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Spa",
+          "Rooftop pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Beachfront hotel listed with a gym, a spa and a rooftop pool. No gym details are published.",
+      "summary_es": "Hotel en primera línea de playa con gimnasio, spa y piscina en la azotea. No se publican detalles del gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Roses/Hotels/gym",
+        "https://www.travelmyth.co.uk/Roses/Hotels/gym-four_star",
+        "https://m.booking.com/hotel/es/terraza.en-gb.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Prestige Victoria",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/prestigevictoria.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "From 10:00",
+        "equipment": [],
+        "extras": [
+          "Massages"
+        ],
+        "access": "Time slot booking required"
+      },
+      "summary_en": "Beachfront hotel with a small gym that opens at 10 am and must be booked by time slot. Reviews mention few dumbbells and some rusty machines; massages are offered.",
+      "summary_es": "Hotel en primera línea con un gimnasio pequeño que abre a las 10 y se reserva por turnos. Las opiniones mencionan pocas mancuernas y algunas máquinas oxidadas; se ofrecen masajes.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Roses/Hotels/gym",
+        "https://www.travelmyth.co.uk/Roses/Hotels/gym-three_star",
+        "https://www.booking.com/hotel/es/prestigevictoria.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

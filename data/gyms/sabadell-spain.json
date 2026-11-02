@@ -1,0 +1,82 @@
+{
+  "slug": "sabadell-spain",
+  "city": "Sabadell",
+  "country": "Spain",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Fitness centre plus a seasonal outdoor pool, the most documented hotel gym in Sabadell.",
+  "bestReason_es": "Gimnasio y piscina exterior de temporada, el gimnasio de hotel con más información en Sabadell.",
+  "luxuryNote": "No 5-star hotel with a confirmed gym found in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Catalonia Gran Hotel Verdi",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/granhotelverdi.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Seasonal outdoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Has a fitness centre and a seasonal outdoor pool. No hours, equipment or size are published.",
+      "summary_es": "Tiene gimnasio y piscina exterior de temporada. No se publican horario, equipamiento ni tamaño.",
+      "sources": [
+        "https://www.hotels.com/ho285464/catalonia-gran-hotel-verdi-sabadell-spain/",
+        "https://www.travelmyth.co.uk/Sabadell/Hotels/gym",
+        "https://www.booking.com/fourstars/city/es/sabadell.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Catalonia Sabadell",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/cataloniasabadell.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a gym. No details on size or equipment are published.",
+      "summary_es": "Figura con gimnasio. No se publican detalles de tamaño ni equipamiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Sabadell/Hotels/gym",
+        "https://www.booking.com/fourstars/city/es/sabadell.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Sercotel Arrahona Sabadell",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/arrahona.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a gym. No details on size or equipment are published.",
+      "summary_es": "Figura con gimnasio. No se publican detalles de tamaño ni equipamiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Sabadell/Hotels/gym",
+        "https://www.booking.com/threestars/city/es/sabadell.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

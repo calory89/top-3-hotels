@@ -1,0 +1,95 @@
+{
+  "slug": "san-sebastian-spain",
+  "city": "San Sebastián",
+  "country": "Spain",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "24-hour gym with modern equipment plus a spa with sauna, Turkish bath, jacuzzi and heated pool.",
+  "bestReason_es": "Gimnasio 24 horas con equipos modernos y spa con sauna, baño turco, jacuzzi y piscina climatizada.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Nobu Hotel San Sebastián",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/nobu-san-sebastian-donostia.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Technogym equipment",
+          "Weight training equipment"
+        ],
+        "extras": [
+          "Rooftop infinity pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre with Technogym and weight training equipment, plus a rooftop infinity pool. No size or hours are published.",
+      "summary_es": "Gimnasio con equipos Technogym y de musculación, además de piscina infinita en la azotea. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/San-Sebastian/Hotels/gym",
+        "https://www.travelmyth.co.uk/San-Sebastian/Hotels/gym-five_star",
+        "https://www.booking.com/fivestars/city/es/san-sebastian.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Axel Hotel San Sebastián - Adults Only",
+      "stars": 4,
+      "area": "Centro",
+      "bookingUrl": "https://www.booking.com/hotel/es/axel-san-sebastian-adults-only-san-sebastian.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Sauna",
+          "Turkish bath",
+          "Jacuzzi",
+          "Heated pool",
+          "Massage"
+        ],
+        "access": "Included in room rate"
+      },
+      "summary_en": "Modern 24-hour gym, small but well kept, included in the room rate. The wellness area has a sauna, Turkish bath, jacuzzi and heated pool.",
+      "summary_es": "Gimnasio moderno 24 horas, pequeño pero bien cuidado, incluido en la tarifa. La zona wellness tiene sauna, baño turco, jacuzzi y piscina climatizada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/San-Sebastian/Hotels/gym",
+        "https://www.travelmyth.co.uk/San-Sebastian/Hotels/gym-four_star",
+        "https://www.booking.com/fourstars/city/es/san-sebastian.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Leonardo Hotel San Sebastián",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/bed4u-san-sebastian.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Seasonal outdoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Small 24-hour gym with modern equipment and a seasonal outdoor pool. Guests would like more bars and weights.",
+      "summary_es": "Gimnasio pequeño de 24 horas con equipos modernos y piscina exterior de temporada. Los huéspedes piden más barras y pesas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/San-Sebastian/Hotels/gym",
+        "https://www.travelmyth.co.uk/San-Sebastian/Hotels/gym-three_star",
+        "https://www.booking.com/threestars/city/es/san-sebastian.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

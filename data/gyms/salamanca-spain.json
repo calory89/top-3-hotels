@@ -1,0 +1,82 @@
+{
+  "slug": "salamanca-spain",
+  "city": "Salamanca",
+  "country": "Spain",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Top-floor wellness area with gym, jacuzzi and sauna.",
+  "bestReason_es": "Zona wellness en la última planta con gimnasio, jacuzzi y sauna.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Rector",
+      "stars": 5,
+      "area": "Casco histórico",
+      "bookingUrl": "https://www.booking.com/hotel/es/rector.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Historic-centre hotel listed with a gym. No details on size or equipment are published.",
+      "summary_es": "Hotel del casco histórico que figura con gimnasio. No se publican detalles de tamaño ni equipamiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Salamanca/Hotels/gym",
+        "https://www.booking.com/fivestars/city/es/salamanca.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Abba Fonseca",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/abbafonseca.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Jacuzzi",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym with basic equipment in a top-floor wellness area with jacuzzi and sauna. Reviewers call it clean and well equipped, though some find it basic.",
+      "summary_es": "Gimnasio con equipamiento básico en una zona wellness de la última planta con jacuzzi y sauna. Los huéspedes lo ven limpio y bien equipado, aunque a algunos les parece básico.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Salamanca/Hotels/gym",
+        "https://www.booking.com/fourstars/city/es/salamanca.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Silken Rona Dalba",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/ronadalba.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a gym, a short walk from Plaza Mayor. No details on size or equipment are published.",
+      "summary_es": "Figura con gimnasio, a poca distancia de la Plaza Mayor. No se publican detalles de tamaño ni equipamiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Salamanca/Hotels/gym",
+        "https://www.booking.com/threestars/city/es/salamanca.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

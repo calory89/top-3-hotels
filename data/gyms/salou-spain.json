@@ -1,0 +1,89 @@
+{
+  "slug": "salou-spain",
+  "city": "Salou",
+  "country": "Spain",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Described as a complete gym with free entry, plus a spa and outdoor sports court.",
+  "bestReason_es": "Descrito como un gimnasio completo con entrada gratuita, además de spa y pista deportiva exterior.",
+  "luxuryNote": "No 5-star hotel with a confirmed gym found in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Golden Port Salou & Spa",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/golden-port-salou-spa.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Spa",
+          "Outdoor sports court"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Reviews describe a complete gym with free entry for guests, alongside a spa and an outdoor sports court.",
+      "summary_es": "Las opiniones describen un gimnasio completo con entrada gratuita para huéspedes, junto a un spa y una pista deportiva exterior.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Salou/Hotels/gym",
+        "https://www.booking.com/fourstars/city/es/salou.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Alannia Salou",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/alannia-salou.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Locker rooms with showers"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym with well-maintained equipment in organised workout areas and locker rooms with showers. Some guests would like more space.",
+      "summary_es": "Gimnasio con equipos bien mantenidos en zonas de trabajo organizadas y vestuarios con duchas. Algunos huéspedes piden más espacio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Salou/Hotels/gym",
+        "https://www.booking.com/fourstars/city/es/salou.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Best Cap Salou",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/cap-salou.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Multi-function machines",
+          "Dumbbells"
+        ],
+        "extras": [
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre with multi-function machines and dumbbells, rated Okay by HotelGyms. The hotel also has a spa.",
+      "summary_es": "Gimnasio con máquinas multifunción y mancuernas, con valoración Okay en HotelGyms. El hotel tiene también spa.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Salou/Hotels/gym",
+        "https://www.booking.com/threestars/city/es/salou.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

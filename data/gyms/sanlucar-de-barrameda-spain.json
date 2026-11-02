@@ -1,0 +1,38 @@
+{
+  "slug": "sanlucar-de-barrameda-spain",
+  "city": "Sanlúcar de Barrameda",
+  "country": "Spain",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "The only hotel in the city with a confirmed gym.",
+  "bestReason_es": "El único hotel de la ciudad con gimnasio confirmado.",
+  "luxuryNote": "No 5-star hotel with a confirmed gym found in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Guadalquivir",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/guadalquivirlucarbarrameda.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Has a fitness centre. No hours, equipment or size are published.",
+      "summary_es": "Tiene gimnasio. No se publican horario, equipamiento ni tamaño.",
+      "sources": [
+        "https://www.hotels.com/ho287754/",
+        "https://www.travelmyth.co.uk/Sanlucar-de-Barrameda/Hotels/gym",
+        "https://hotel.routard.com/hotel/es/guadalquivirlucarbarrameda.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}
