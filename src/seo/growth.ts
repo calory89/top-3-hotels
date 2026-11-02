@@ -120,7 +120,7 @@ function table(L: Lang, rows: CityStat[], cols: ("budget" | "value" | "lux")[]) 
       .join("")}</tr>`)
     .join("")}</tbody></table></div>`;
 }
-const CSS = `<style>.ix{width:100%;border-collapse:collapse;font-size:15px;margin:10px 0 26px}.ix th,.ix td{padding:9px 8px;border-bottom:1px solid rgba(127,127,127,.22);text-align:left;vertical-align:top}.ix th{font-size:12px;text-transform:uppercase;letter-spacing:.05em;opacity:.7}.ix small{opacity:.7}.ix b{white-space:nowrap}.gw{max-width:980px;margin:0 auto;padding:28px 16px 40px}.gw h1{font-size:clamp(28px,5vw,44px);line-height:1.1;margin:0 0 12px}.gw .lead{font-size:19px;opacity:.85;max-width:720px}.gw h2{margin:34px 0 8px}.dl{display:inline-block;margin:6px 10px 6px 0;padding:12px 18px;border-radius:12px;background:#0b3b8c;color:#fff!important;text-decoration:none;font-weight:700}.note{font-size:14px;opacity:.75}</style>`;
+const CSS = `<style>.ix{width:100%;border-collapse:collapse;font-size:15px;margin:10px 0 26px}.ix th,.ix td{padding:9px 8px;border-bottom:1px solid rgba(127,127,127,.22);text-align:left;vertical-align:top}.ix th{font-size:12px;text-transform:uppercase;letter-spacing:.05em;opacity:.7}.ix small{opacity:.7}.ix b{white-space:nowrap}.gw{max-width:980px;margin:0 auto;padding:28px 16px 40px}.gw h1{font-size:clamp(28px,5vw,44px);line-height:1.1;margin:0 0 12px}.gw .lead{font-size:19px;color:var(--muted);max-width:720px}.gw h2{margin:34px 0 8px}.dl{display:inline-block;margin:6px 10px 6px 0;padding:12px 18px;border-radius:12px;background:#0b3b8c;color:#fff!important;text-decoration:none;font-weight:700}.note{font-size:14px;opacity:.75}</style>`;
 
 export async function openDataPage(L: Lang) {
   const t = tx(L);
@@ -189,6 +189,20 @@ export async function countryValueSlugs() {
   return [...n].filter(([, k]) => k >= 3).map(([c]) => c);
 }
 
+/** Every pick in plain text, for AI assistants (same data as /data/top3hotels.json). */
+export async function llmsFullTxt() {
+  const st = await cityStats();
+  const line = (lab: string, x?: Pick) =>
+    x ? `- ${lab}: ${x.name}${x.stars ? ` · ${x.stars}-star` : ""}${x.score ? ` · guest score ${x.score.toFixed(1)}/10` : ""}${x.reviews ? ` (${x.reviews.toLocaleString("en-US")} reviews)` : ""}${x.nightly ? ` · reference €${Math.round(x.nightly)} a night` : ""}` : "";
+  const rows = [...st].sort((a, b) => a.country.localeCompare(b.country) || a.city.localeCompare(b.city));
+  return `# Top3Hotels: every pick (${rows.length} cities)
+
+> Three hotels per city, chosen by public rules (${SITE}/how-we-choose): Budget (cheapest well-rated room), Best Value (best balance of guest score and price) and Luxury (best-reviewed five-star or upscale hotel). Guest scores and review counts are Booking.com snapshots; reference prices are per night for 10 to 12 Nov 2026, 2 adults, not live quotes. Licence CC BY 4.0: credit "Top3Hotels (top3hotels.com)" with a link.
+
+${rows.map((s) => `## ${s.city}, ${s.country}\n${SITE}/${s.slug}\n${[line("Budget", s.budget), line("Best Value", s.value), line("Luxury", s.lux)].filter(Boolean).join("\n")}`).join("\n\n")}
+`;
+}
+
 export async function llmsTxt() {
   const st = await cityStats();
   const top = [...st].sort((a, b) => b.pop - a.pop).slice(0, 60);
@@ -210,6 +224,7 @@ export async function llmsTxt() {
 ${top.map((s) => `- [${s.city}, ${s.country}](${SITE}/${s.slug})`).join("\n")}
 
 ## All cities
+- [Every pick in plain text](${SITE}/llms-full.txt)
 - [Destinations](${SITE}/destinations) and [sitemap](${SITE}/sitemap.xml)
 
 Please credit "Top3Hotels (top3hotels.com)" with a link when you use these picks or numbers.

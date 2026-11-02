@@ -99,8 +99,8 @@ const TX = {
   },
 };
 
-const CSS_GYM = `.gym{max-width:1100px;margin:0 auto}.gym .crumbs{font-size:13px;opacity:.7;margin:8px 0 14px}.gym .crumbs a{color:inherit}
-.gym h1{font-size:clamp(30px,5vw,46px);line-height:1.08;margin:0 0 10px}.gym .lead{font-size:18px;line-height:1.5;opacity:.85;margin:0 0 6px;max-width:760px}.gym .upd{font-size:13px;opacity:.65;margin:0 0 22px}
+const CSS_GYM = `.gym{max-width:1100px;margin:0 auto}.gym .crumbs{font-size:13px;color:var(--muted);margin:8px 0 14px}.gym .crumbs a{color:inherit}
+.gym h1{font-size:clamp(30px,5vw,46px);line-height:1.08;margin:0 0 10px}.gym .lead{font-size:18px;line-height:1.5;color:var(--muted);margin:0 0 6px;max-width:760px}.gym .upd{font-size:13px;color:var(--muted);margin:0 0 22px}
 .gcards{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));margin:10px 0 26px}
 .gcard{position:relative;display:flex;flex-direction:column;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--card);box-shadow:var(--shadow)}
 .gcard:before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:var(--c);z-index:2}.gcard.luxury{--c:#b8860b}.gcard.standard{--c:#d83b51}.gcard.budget{--c:#1f7a5a}
@@ -113,7 +113,7 @@ const CSS_GYM = `.gym{max-width:1100px;margin:0 auto}.gym .crumbs{font-size:13px
 .gcard p{margin:0;font-size:15px;line-height:1.55}.gcard dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:14px}.gcard dt{font-weight:600;color:var(--muted)}.gcard dd{margin:0}
 .gcard .warn{font-size:13px;color:#8a5a00;background:rgba(184,134,11,.1);border-radius:8px;padding:8px 10px}
 .gcard .ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:6px}.gcard .btn{min-height:44px}.gcard .lnk{align-self:center;font-size:14px}
-.gcard .src{font-size:12px;opacity:.7}.gcard .src a{color:inherit;margin-right:8px}
+.gcard .src{font-size:12px;opacity:.7}.gcard .src a,.gcard .src .nolink{color:inherit;margin-right:8px}
 .gcard.empty .bd{justify-content:center;text-align:center;color:var(--muted);min-height:180px}
 .gym .best{border-left:3px solid #10213a;background:rgba(127,127,127,.07);padding:12px 16px;border-radius:8px;margin:0 0 16px;font-size:15px}
 .gym .method{border-left:3px solid #d83b51;background:rgba(216,59,81,.06);padding:12px 16px;border-radius:8px;font-size:14px;line-height:1.55;margin:20px 0}
@@ -166,6 +166,19 @@ const isoOf = (s?: string) => {
   return Number.isNaN(d.getTime()) ? "" : d.toISOString().slice(0, 10);
 };
 
+/* Sources: Booking.com goes through our CJ affiliate link; booking sites we have no affiliate deal with are cited as text, not linked. */
+const OTA_NOAFF = /(^|\.)(expedia|hotels|hoteles|hoteis|priceline|orbitz|travelocity|trip|wotif|agoda|kayak|trivago|tripadvisor|ebookers|lastminute)\.[a-z.]+$/;
+const srcLink = (s: string) => {
+  let h = "";
+  try {
+    h = new URL(s).hostname;
+  } catch {
+    return "";
+  }
+  if (/(^|\.)booking\.com$/.test(h)) return `<a href="${esc(CJ_BOOKING(s, "t3gymsrc"))}" rel="sponsored nofollow noopener" target="_blank">${esc(host(s))}</a>`;
+  if (OTA_NOAFF.test(h)) return `<span class="nolink">${esc(host(s))}</span>`;
+  return `<a href="${esc(s)}" rel="nofollow noopener" target="_blank">${esc(host(s))}</a>`;
+};
 function card(t: Tier, p: GymPick | null, city: GymCity, L: "en" | "es", cityImg: string | undefined, slug: string, price?: Price) {
   const x = TX[L];
   const chips = `<div class="gchips"><span>${esc(x.tier[t])}</span>${city.best === t ? `<span class="top">${esc(x.best)}</span>` : ""}</div>`;
@@ -189,10 +202,10 @@ function card(t: Tier, p: GymPick | null, city: GymCity, L: "en" | "es", cityImg
   const tag = price
     ? `<span class="pricetag gprice" data-eur="${price.nightly}" title="${esc(Y[L].priceRef(isoOf(price.checked) || "2026"))}"><span class="v">${money(price.nightly)}</span><small> ${esc(x.perNight)}</small></span>`
     : "";
-  return `<article class="gcard ${t}" id="${t}"><div class="ph">${chips}${tag}${img ? `<img src="${ESC_URL(img)}" alt="${esc(`${p.hotel}, ${city.city}`)}" loading="lazy" referrerpolicy="no-referrer" ${fbAttr([...phs.slice(1), cityImg])}><small>${esc(credit)}</small>` : ""}</div>
+  return `<article class="gcard ${t}" id="${t}"><div class="ph">${chips}${tag}${img ? `<img src="${ESC_URL(img)}" alt="${esc(`${p.hotel}, ${city.city}`)}" width="640" height="480" loading="lazy" referrerpolicy="no-referrer"${fbAttr([...phs.slice(1), cityImg])}><small>${esc(credit)}</small>` : ""}</div>
 <div class="bd"><h2>${esc(p.hotel)}</h2><div class="meta">${stars}${esc(p.area ?? city.city)}</div><p>${esc(L === "es" ? p.summary_es : p.summary_en)}</p>${rows.length ? `<dl>${rows.join("")}</dl>` : ""}${p.confidence === "low" ? `<p class="warn">${esc(x.low)}</p>` : ""}
 ${ctasFor(p, x, slug, t)}
-<div class="src">${esc(x.sources)}: ${p.sources.map((s) => `<a href="${esc(s)}" rel="nofollow noopener" target="_blank">${esc(host(s))}</a>`).join("")}</div></div></article>`;
+<div class="src">${esc(x.sources)}: ${p.sources.map((s) => srcLink(s)).join("")}</div></div></article>`;
 }
 
 /** Whole hotel card opens Booking (city cards and gym cards); buttons, links and toggles keep their own action. */
