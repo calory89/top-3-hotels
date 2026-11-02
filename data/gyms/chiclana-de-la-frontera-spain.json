@@ -1,0 +1,65 @@
+{
+  "slug": "chiclana-de-la-frontera-spain",
+  "city": "Chiclana de la Frontera",
+  "country": "Spain",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Well-equipped, well-maintained gym next to the beach with a personal trainer that guests praise.",
+  "bestReason_es": "Gimnasio bien equipado y cuidado junto a la playa, con un entrenador personal muy valorado por los huéspedes.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Palacio de Sancti Petri, a Gran Meliá Hotel",
+      "stars": 5,
+      "area": "Novo Sancti Petri",
+      "bookingUrl": "https://www.booking.com/hotel/es/gran-melia-sancti-petri.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Personal trainer"
+        ],
+        "access": null
+      },
+      "summary_en": "Reviews describe a well-equipped and well-maintained gym with a personal trainer praised by guests. No negative comments about the gym appear.",
+      "summary_es": "Las opiniones describen un gimnasio bien equipado y cuidado, con un entrenador personal muy elogiado. No hay comentarios negativos sobre el gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Chiclana-de-la-Frontera/Hotels/gym",
+        "https://www.booking.com/fivestars/city/es/chiclana-de-la-frontera.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Valentin Sancti Petri",
+      "stars": 4,
+      "area": "Novo Sancti Petri",
+      "bookingUrl": "https://www.booking.com/hotel/es/valentinsanctipetri.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Specialised equipment"
+        ],
+        "extras": [
+          "Yoga facilities",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Reviews call the gym very complete, with specialised equipment and yoga facilities. Criticisms include its small size, rusty machines and maintenance problems.",
+      "summary_es": "Las opiniones lo describen como muy completo, con equipos especializados y espacio para yoga. Las críticas: es pequeño, con máquinas oxidadas y problemas de mantenimiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Chiclana-de-la-Frontera/Hotels/gym",
+        "https://www.travelmyth.co.uk/Chiclana-de-la-Frontera/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

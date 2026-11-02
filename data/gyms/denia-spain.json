@@ -1,0 +1,84 @@
+{
+  "slug": "denia-spain",
+  "city": "Dénia",
+  "country": "Spain",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "24-hour gym with varied machines, free for guests.",
+  "bestReason_es": "Gimnasio 24 horas con máquinas variadas, gratuito para huéspedes.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Denia Marriott La Sella Golf Resort & Spa",
+      "stars": 5,
+      "area": "La Sella Golf",
+      "bookingUrl": "https://www.booking.com/hotel/es/denia-la-sella-golf-resort-spa.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Specialised machines"
+        ],
+        "extras": [],
+        "access": "Free for guests"
+      },
+      "summary_en": "Gym open 24 hours and free for guests, with a range of specialised machines. Some equipment is described as slightly dated and guests would like more weights.",
+      "summary_es": "Gimnasio abierto 24 horas y gratuito para huéspedes, con varias máquinas específicas. Parte del equipo se describe algo anticuado y se piden más pesas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Denia/Hotels/gym",
+        "https://www.booking.com/fivestars/city/es/denia.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Los Ángeles Denia",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/los-angeles.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Cycling centre",
+          "Tennis courts"
+        ],
+        "access": null
+      },
+      "summary_en": "Compact gym that guests call modern, clean and well equipped. The hotel also has a cycling centre and tennis courts.",
+      "summary_es": "Gimnasio compacto que los huéspedes describen como moderno, limpio y bien equipado. El hotel tiene además centro de ciclismo y pistas de tenis.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Denia/Hotels/gym",
+        "https://www.booking.com/fourstars/city/es/denia.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Ona Ogisaka Garden",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/ogisaka-garden.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Aparthotel listed with a gym. No equipment, size or hours are published.",
+      "summary_es": "Aparthotel que figura con gimnasio. No se publican equipamiento, tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Denia/Hotels/gym",
+        "https://www.booking.com/hotel/es/ogisaka-garden.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "slug": "ciudad-real-spain",
+  "city": "Ciudad Real",
+  "country": "Spain",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Complete gym with a weight room, latest equipment and guided activities, free for guests, plus sauna and health club.",
+  "bestReason_es": "Gimnasio completo con sala de pesas, equipos recientes y actividades guiadas, gratuito para huéspedes, además de sauna y club de salud.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Sercotel Guadiana",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/guadiana-sercotel.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool",
+          "Outdoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre with a decent variety of machines that many guests find clean and rarely crowded, plus indoor and outdoor pools. Others call it basic, with some broken or outdated equipment.",
+      "summary_es": "Gimnasio con variedad razonable de máquinas, que muchos huéspedes ven limpio y poco concurrido, además de piscina cubierta y exterior. Otros lo ven básico, con algún aparato roto o anticuado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ciudad-Real/Hotels/gym",
+        "https://www.travelmyth.co.uk/Ciudad-Real/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Exe Doña Carlota",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/exe-dona-carlota.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "08:00-22:00",
+        "equipment": [
+          "New machines"
+        ],
+        "extras": [],
+        "access": "Included in room price"
+      },
+      "summary_en": "Small but well-equipped gym with new machines, open 08:00 to 22:00 and included in the room price. Guests ask for longer hours, especially on Sunday mornings.",
+      "summary_es": "Gimnasio pequeño pero bien equipado, con máquinas nuevas, abierto de 08:00 a 22:00 e incluido en el precio. Los huéspedes piden más horario, sobre todo el domingo por la mañana.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ciudad-Real/Hotels/gym",
+        "https://www.travelmyth.co.uk/Ciudad-Real/Hotels/gym-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Cumbria Spa Hotel 3* Sup",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/cumbria.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Latest equipment",
+          "Weight room"
+        ],
+        "extras": [
+          "Guided activities",
+          "Spa with sauna",
+          "Seasonal outdoor pool",
+          "Padel court"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Complete gym with the latest equipment, a weight room and guided activities, free for guests, plus a spa with sauna and a seasonal outdoor pool. Some guests say it gets very hot and a few machines are broken.",
+      "summary_es": "Gimnasio completo con equipos recientes, sala de pesas y actividades guiadas, gratuito para huéspedes, además de spa con sauna y piscina exterior de temporada. Algunos dicen que hace mucho calor y que hay máquinas rotas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ciudad-Real/Hotels/gym"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

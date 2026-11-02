@@ -1,0 +1,89 @@
+{
+  "slug": "cordoba-spain",
+  "city": "Córdoba",
+  "country": "Spain",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Small but complete gym with a cage, multiple grips and enough weights for most users.",
+  "bestReason_es": "Gimnasio pequeño pero completo, con jaula, varios agarres y peso suficiente para la mayoría.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "NH Collection Palacio de Córdoba",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/nhcollectionamistadcordoba.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Small gym that guests find well equipped and useful. Some call it tiny and say it needs expanding.",
+      "summary_es": "Gimnasio pequeño que los huéspedes consideran bien equipado y útil. Algunos lo ven diminuto y piden ampliarlo.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cordoba-Andalucia/Hotels/gym",
+        "https://www.booking.com/fivestars/city/es/cordoba.html",
+        "https://www.hotels.com/de448718-am2/gym-accommodation-cordoba-spain"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "AC Hotel Córdoba by Marriott",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/achotelscordoba.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio machines",
+          "Free weights"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Modern gym with cardio machines, free weights and a mirrored wall. Reviews are mixed, with some citing outdated or poorly maintained equipment.",
+      "summary_es": "Gimnasio moderno con cardio, peso libre y pared de espejos. Las opiniones son mixtas y algunas señalan equipos anticuados o mal mantenidos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cordoba-Andalucia/Hotels/gym",
+        "https://www.booking.com/fourstars/city/es/cordoba.html",
+        "https://www.hotels.com/de448718-am2/gym-accommodation-cordoba-spain"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Selu",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/selu.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cage",
+          "Multiple grips",
+          "Weights"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Small but well-equipped and clean gym with a cage, multiple grips and enough weights for most users.",
+      "summary_es": "Gimnasio pequeño pero bien equipado y limpio, con jaula, varios agarres y peso suficiente para la mayoría.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cordoba-Andalucia/Hotels/gym",
+        "https://www.booking.com/threestars/city/es/cordoba.html",
+        "https://www.hotels.com/de448718-am2/gym-accommodation-cordoba-spain"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

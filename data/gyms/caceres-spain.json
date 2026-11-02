@@ -1,0 +1,69 @@
+{
+  "slug": "caceres-spain",
+  "city": "Cáceres",
+  "country": "Spain",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "24-hour gym that a guest calls small but well stocked, with a spa and indoor pool.",
+  "bestReason_es": "Gimnasio 24 horas que un huésped describe como pequeño pero bien surtido, con spa y piscina cubierta.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Palacio De Godoy Caceres, Curio Collection By Hilton",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/palacio-de-godoy-caceres-curio-collection-by-hilton.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Indoor pool",
+          "Sauna",
+          "Steam room",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "24-hour fitness centre that a 2026 guest calls small but well stocked. The hotel also has a spa with sauna and steam room and an indoor pool.",
+      "summary_es": "Gimnasio abierto 24 horas que un huésped en 2026 describe como pequeño pero bien surtido. El hotel tiene además spa con sauna y baño de vapor y piscina cubierta.",
+      "sources": [
+        "https://www.hotels.com/ho3614918528",
+        "https://www.travelmyth.co.uk/Caceres/Hotels/gym",
+        "https://www.booking.com/fivestars/city/es/caceres.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Gran Hotel Don Manuel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/gran-don-manuel.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Rowing machine",
+          "Elliptical",
+          "Treadmill",
+          "Exercise bike"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Small, basic but functional gym with a rowing machine, elliptical, treadmill and exercise bike. Some guests want more machines and better upkeep.",
+      "summary_es": "Gimnasio pequeño y básico pero funcional, con remo, elíptica, cinta y bici. Algunos huéspedes piden más máquinas y mejor mantenimiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Caceres/Hotels/gym",
+        "https://www.booking.com/fourstars/city/es/caceres.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

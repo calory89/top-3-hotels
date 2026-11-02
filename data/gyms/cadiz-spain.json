@@ -1,0 +1,88 @@
+{
+  "slug": "cadiz-spain",
+  "city": "Cádiz",
+  "country": "Spain",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Cardio machines and a full set of free weights, open 07:00 to 23:00 for guests.",
+  "bestReason_es": "Máquinas de cardio y un juego completo de peso libre, abierto de 07:00 a 23:00 para huéspedes.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Casa Alameda 1760, member of Meliá Collection",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/casa-alameda-1760-member-of-melia-collection.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Five-star hotel in the historic centre listed with a gym. No equipment, size or hours are published.",
+      "summary_es": "Hotel de cinco estrellas en el casco histórico que figura con gimnasio. No se publican equipamiento, tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cadiz/Hotels/gym",
+        "https://www.booking.com/fivestars/city/es/cadiz.html",
+        "https://www.melia.com/es/hoteles/spain/cadiz/hotel-casa-alameda-1119"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Monte Puertatierra",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/puertatierra.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "07:00-23:00",
+        "equipment": [
+          "Treadmill",
+          "Stationary bike",
+          "Elliptical",
+          "Full set of free weights"
+        ],
+        "extras": [],
+        "access": "Guests only"
+      },
+      "summary_en": "Gym with treadmill, bike, elliptical and a full set of free weights, open 07:00 to 23:00 for guests only. Guests like the equipment but note it is in the basement and lacks towels and water.",
+      "summary_es": "Gimnasio con cinta, bici, elíptica y un juego completo de peso libre, abierto de 07:00 a 23:00 solo para huéspedes. Gusta el equipo, aunque está en el sótano y faltan toallas y agua.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cadiz/Hotels/gym",
+        "https://www.booking.com/fourstars/city/es/cadiz.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Aparthotel Luz de Gades - Suites Spa Gym - Adults Only",
+      "stars": null,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/luz-de-gades.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Spa",
+          "Seasonal outdoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Adults-only aparthotel with a fitness room, spa and seasonal outdoor pool. No equipment or hours are published.",
+      "summary_es": "Aparthotel solo para adultos con sala de fitness, spa y piscina exterior de temporada. No se publican equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cadiz/Hotels/gym",
+        "https://www.booking.com/fourstars/city/es/cadiz.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

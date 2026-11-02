@@ -1,0 +1,60 @@
+{
+  "slug": "elche-spain",
+  "city": "Elche",
+  "country": "Spain",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Modern, well-kept equipment and a sauna, open to all guests.",
+  "bestReason_es": "Equipamiento moderno y bien cuidado y sauna, abierto a todos los huéspedes.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Port Elche",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/port-elche.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Sauna"
+        ],
+        "access": "Open to all guests"
+      },
+      "summary_en": "Gym open to all guests with modern, well-kept equipment and a sauna. The space is narrow, and some find the weights insufficient and miss air conditioning.",
+      "summary_es": "Gimnasio abierto a todos los huéspedes con equipo moderno y bien cuidado y sauna. El espacio es estrecho y algunos echan en falta más pesas y aire acondicionado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Elche/Hotels/gym",
+        "https://www.booking.com/fourstars/city/es/elche.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Huerto del Cura",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/huertodelcura.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Relatively small gym. Some guests call it well equipped, others say it lacks material.",
+      "summary_es": "Gimnasio relativamente pequeño. Algunos huéspedes lo ven bien equipado y otros dicen que le falta material.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Elche/Hotels/gym",
+        "https://www.booking.com/fourstars/city/es/elche.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

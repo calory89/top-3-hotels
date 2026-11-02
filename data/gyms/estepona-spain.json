@@ -1,0 +1,90 @@
+{
+  "slug": "estepona-spain",
+  "city": "Estepona",
+  "country": "Spain",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Technogym equipment in a clean gym with towels, water and fruit provided.",
+  "bestReason_es": "Equipamiento Technogym en un gimnasio limpio con toallas, agua y fruta.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "METT Marbella Estepona",
+      "stars": 5,
+      "area": "Costalita",
+      "bookingUrl": "https://www.booking.com/hotel/es/mett-hotel-beach-resort-marbella-estepona.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Technogym equipment"
+        ],
+        "extras": [
+          "Towels, water and fruit provided"
+        ],
+        "access": null
+      },
+      "summary_en": "Small but well-stocked gym with Technogym equipment, kept clean, with towels, water and apples provided.",
+      "summary_es": "Gimnasio pequeño pero bien surtido con equipamiento Technogym, limpio y con toallas, agua y manzanas a disposición.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Estepona/Hotels/gym",
+        "https://www.booking.com/fivestars/city/es/estepona.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "H10 Estepona Palace",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/h10esteponapalace.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Despacio Spa Centre"
+        ],
+        "access": null
+      },
+      "summary_en": "Beachfront hotel with a gym inside its Despacio Spa Centre. No equipment, size or hours are published.",
+      "summary_es": "Hotel en primera línea de playa con gimnasio dentro de su Despacio Spa Centre. No se publican equipamiento, tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Estepona/Hotels/gym",
+        "https://www.booking.com/fourstars/city/es/estepona.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Estepona Holiday Hills",
+      "stars": null,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/mirador-de-estepona-estepona.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Spinning bikes",
+          "Outdoor exercise equipment"
+        ],
+        "extras": [
+          "Paddle tennis",
+          "Table tennis"
+        ],
+        "access": "5 EUR per day"
+      },
+      "summary_en": "Aparthotel with an indoor and outdoor gym that guests call spacious, clean and well equipped, with spinning bikes and outdoor gear. It costs 5 EUR a day and guests report it closes at weekends.",
+      "summary_es": "Aparthotel con gimnasio interior y exterior que los huéspedes describen como amplio, limpio y bien equipado, con bicis de spinning y aparatos al aire libre. Cuesta 5 EUR al día y, según los huéspedes, cierra los fines de semana.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Estepona/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

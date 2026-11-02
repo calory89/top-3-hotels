@@ -1,0 +1,84 @@
+{
+  "slug": "cuenca-spain",
+  "city": "Cuenca",
+  "country": "Spain",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": null,
+  "bestReason_en": null,
+  "bestReason_es": null,
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Parador de Cuenca",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/parador-de-cuenca.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a gym. No equipment, size or hours are published.",
+      "summary_es": "Figura con gimnasio. No se publican equipamiento, tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cuenca-Castilla-La-Mancha/Hotels/gym",
+        "https://www.booking.com/fourstars/city/es/cuenca.html",
+        "https://www.expedia.com/es/Cuenca-Hoteles-Hoteles-Con-Gimnasio.0-0-d5127-tHotelescongimnasio.Guia-Viajes-Filter-Hoteles"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "NH Ciudad de Cuenca",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/nhciudaddecuenca.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a gym. No equipment, size or hours are published.",
+      "summary_es": "Figura con gimnasio. No se publican equipamiento, tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cuenca-Castilla-La-Mancha/Hotels/gym",
+        "https://www.booking.com/fourstars/city/es/cuenca.html",
+        "https://www.expedia.com/es/Cuenca-Hoteles-Hoteles-Con-Gimnasio.0-0-d5127-tHotelescongimnasio.Guia-Viajes-Filter-Hoteles"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Leonor de Aquitania",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/hote-leonor-de-aquitania.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Old Town hotel with a spa, listed with a gym. No equipment, size or hours are published.",
+      "summary_es": "Hotel del casco antiguo con spa que figura con gimnasio. No se publican equipamiento, tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cuenca-Castilla-La-Mancha/Hotels/gym",
+        "https://www.booking.com/threestars/city/es/cuenca.html",
+        "https://www.expedia.com/es/Cuenca-Hoteles-Hoteles-Con-Gimnasio.0-0-d5127-tHotelescongimnasio.Guia-Viajes-Filter-Hoteles"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

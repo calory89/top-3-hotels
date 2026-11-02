@@ -1,0 +1,60 @@
+{
+  "slug": "cullera-spain",
+  "city": "Cullera",
+  "country": "Spain",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Range of machines plus a sauna, though guests disagree on how well equipped it is.",
+  "bestReason_es": "Variedad de máquinas y sauna, aunque los huéspedes no coinciden en lo bien equipado que está.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Cullera Holiday",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/cullera-holiday.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym with a range of machines and a sauna. Some guests call it modern and well equipped, others say it is small, with limited machines and restricted hours.",
+      "summary_es": "Gimnasio con varias máquinas y sauna. Unos huéspedes lo ven moderno y bien equipado; otros dicen que es pequeño, con pocas máquinas y horario restringido.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cullera/Hotels/gym",
+        "https://www.booking.com/fourstars/city/es/cullera.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Santamarta",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/santamarta.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Beachside hotel listed with a gym. No equipment, size or hours are published.",
+      "summary_es": "Hotel junto a la playa que figura con gimnasio. No se publican equipamiento, tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cullera/Hotels/gym",
+        "https://www.booking.com/fourstars/city/es/cullera.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

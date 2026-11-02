@@ -1,0 +1,93 @@
+{
+  "slug": "corralejo-spain",
+  "city": "Corralejo",
+  "country": "Spain",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Guests call it one of the best hotel gyms, with free weights, cable machines and cardio.",
+  "bestReason_es": "Los huéspedes lo sitúan entre los mejores gimnasios de hotel, con peso libre, máquinas de poleas y cardio.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Secrets Bahía Real Resort & Spa - Adults only - Hyatt Inclusive Collection",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/secrets-bahia-real.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Free weights",
+          "Cable machines",
+          "Cardio machines"
+        ],
+        "extras": [
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Well-equipped gym with free weights, cable machines and cardio. Guests rate it among the best hotel gyms but note limited opening hours.",
+      "summary_es": "Gimnasio bien equipado con peso libre, máquinas de poleas y cardio. Los huéspedes lo valoran entre los mejores de hotel, aunque señalan un horario limitado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Corralejo/Hotels/gym",
+        "https://www.booking.com/fivestars/city/es/corralejo.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Barceló Corralejo Bay - Adults Only",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/atlantispalace.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "07:00-21:00",
+        "equipment": [],
+        "extras": [
+          "Sauna",
+          "Massages",
+          "Tennis courts"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym open from 07:00 to 21:00 as part of a spa and wellness area with sauna and massages. Tennis courts on site.",
+      "summary_es": "Gimnasio abierto de 07:00 a 21:00 dentro de una zona de spa y bienestar con sauna y masajes. Tiene pistas de tenis.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Corralejo/Hotels/gym",
+        "https://www.booking.com/fourstars/city/es/corralejo.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Dunas Club - Hotel & Apartamentos",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/apartamentos-dunas-club.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Free weights"
+        ],
+        "extras": [
+          "Squash court"
+        ],
+        "access": null
+      },
+      "summary_en": "Guests describe a new, well-equipped gym with free weights and good accessories, plus a squash court.",
+      "summary_es": "Los huéspedes describen un gimnasio nuevo y bien equipado, con peso libre y buenos accesorios, además de pista de squash.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Corralejo/Hotels/gym",
+        "https://www.booking.com/threestars/city/es/corralejo.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}
