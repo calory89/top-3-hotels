@@ -1,0 +1,93 @@
+{
+  "slug": "bern-switzerland",
+  "city": "Bern",
+  "country": "Switzerland",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Modern gym with Excite+ cardio and Element+ weight machines, a gym bar and personal trainers.",
+  "bestReason_es": "Gimnasio moderno con máquinas de cardio Excite+ y de fuerza Element+, bar del gimnasio y entrenadores personales.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Bellevue Palace Bern",
+      "stars": 5,
+      "area": "Old City",
+      "bookingUrl": "https://www.booking.com/hotel/ch/bellevue-palace-bern.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Excite+ cardio machines",
+          "Element+ weight machines"
+        ],
+        "extras": [
+          "Gym bar lounge",
+          "Personal trainers"
+        ],
+        "access": null
+      },
+      "summary_en": "Modern gym with Excite+ cardio machines and Element+ weight machines, a lounge with a gym bar and personal trainers.",
+      "summary_es": "Gimnasio moderno con máquinas de cardio Excite+ y de fuerza Element+, zona lounge con bar del gimnasio y entrenadores personales.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bern/Hotels/gym",
+        "https://www.booking.com/fivestars/city/ch/bern.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Swissôtel Kursaal Bern",
+      "stars": 4,
+      "area": "Breitenrain-Lorraine",
+      "bookingUrl": "https://www.booking.com/hotel/ch/allegro.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Swimming pool",
+          "Air conditioning"
+        ],
+        "access": null
+      },
+      "summary_en": "Modern gym open 24/7 with a broad range of equipment and air conditioning, part of a wellness area with a swimming pool.",
+      "summary_es": "Gimnasio moderno abierto 24/7 con amplia variedad de equipos y aire acondicionado, dentro de una zona de bienestar con piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bern/Hotels/gym",
+        "https://www.booking.com/fourstars/city/ch/bern.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Kreuz Bern Modern City Hotel",
+      "stars": 3,
+      "area": "Old City",
+      "bookingUrl": "https://www.booking.com/hotel/ch/kreuz.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Dumbbells"
+        ],
+        "extras": [
+          "Sauna",
+          "Rooftop terrace nearby"
+        ],
+        "access": null
+      },
+      "summary_en": "Small fitness room on the 5th floor with a sauna, called clean and well equipped for its size. Guests mention no air conditioning, a low ceiling and too few dumbbells.",
+      "summary_es": "Pequeña sala de fitness en la quinta planta con sauna, descrita como limpia y bien equipada para su tamaño. Los huéspedes señalan que no hay aire acondicionado, el techo es bajo y faltan mancuernas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bern/Hotels/gym",
+        "https://www.booking.com/threestars/city/ch/bern.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

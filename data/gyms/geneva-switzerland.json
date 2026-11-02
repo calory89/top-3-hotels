@@ -1,0 +1,88 @@
+{
+  "slug": "geneva-switzerland",
+  "city": "Geneva",
+  "country": "Switzerland",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "24-hour gym with an indoor pool, steam room and hammam in the hotel spa.",
+  "bestReason_es": "Gimnasio 24 horas con piscina cubierta, baño de vapor y hammam en el spa del hotel.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Four Seasons Hotel des Bergues Geneva",
+      "stars": 5,
+      "area": "Saint-Gervais",
+      "bookingUrl": "https://www.booking.com/hotel/ch/four-seasons-geneva.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Indoor infinity-edge pool",
+          "Steam room",
+          "Hammam",
+          "Personal trainers on request"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness room open 24 hours inside the spa, next to an indoor infinity-edge pool, with steam room and hammam. Personal trainers and yoga instructors on request.",
+      "summary_es": "Sala de fitness abierta 24 horas dentro del spa, junto a una piscina cubierta infinita, con baño de vapor y hammam. Entrenadores personales e instructores de yoga bajo petición.",
+      "sources": [
+        "https://www.hotels.com/ho1152736",
+        "https://www.hotelgyms.com/hotels/ch/geneva/four-seasons-hotel-des-bergues-geneva/544441",
+        "https://www.travelmyth.co.uk/Geneva/Hotels/gym",
+        "https://www.booking.com/fivestars/city/ch/geneva.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Novotel Genève Centre",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/ch/geneve-centre.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Treadmills"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Guests mostly describe the fitness room as spacious, clean and modern, with well-kept equipment including treadmills. Some find it small.",
+      "summary_es": "Los huéspedes describen la sala de fitness como amplia, limpia y moderna, con equipos bien cuidados, entre ellos cintas de correr. A algunos les parece pequeña.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Geneva/Hotels/gym",
+        "https://www.booking.com/fourstars/city/ch/geneva.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Eden",
+      "stars": 3,
+      "area": "Rue de Lausanne",
+      "bookingUrl": "https://www.booking.com/hotel/ch/hoteledengeneva.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Reviews mention access to a well-equipped gym. No size, equipment list or hours are published.",
+      "summary_es": "Las opiniones mencionan acceso a un gimnasio bien equipado. No se publican tamaño, equipos ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Geneva/Hotels/gym-three_star",
+        "https://www.booking.com/threestars/city/ch/geneva.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

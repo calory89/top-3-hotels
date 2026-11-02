@@ -1,0 +1,91 @@
+{
+  "slug": "zaragoza-spain",
+  "city": "Zaragoza",
+  "country": "Spain",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "24-hour gym with Technogym machines, described as spacious and clean.",
+  "bestReason_es": "Gimnasio 24 horas con máquinas Technogym, descrito como amplio y limpio.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Palafox",
+      "stars": 5,
+      "area": "Old Town",
+      "bookingUrl": "https://www.booking.com/hotel/es/palafox.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Good variety of equipment"
+        ],
+        "extras": [
+          "Pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Guests describe the gym as modern and well maintained with a good variety of equipment, though small. The hotel also has a pool.",
+      "summary_es": "Los huéspedes describen el gimnasio como moderno y bien cuidado, con buena variedad de equipos, aunque pequeño. El hotel tiene además piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Zaragoza/Hotels/gym",
+        "https://www.booking.com/fivestars/city/es/zaragoza.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "INNSiDE by Meliá Zaragoza",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/innside-by-melia-zaragoza.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Technogym machines"
+        ],
+        "extras": [
+          "Pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym open 24/7 with Technogym machines and a spacious, clean layout. Some guests mention maintenance issues. The hotel has a pool.",
+      "summary_es": "Gimnasio abierto 24 horas con máquinas Technogym, amplio y limpio. Algunos huéspedes mencionan problemas de mantenimiento. El hotel tiene piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Zaragoza/Hotels/gym",
+        "https://www.booking.com/fourstars/city/es/zaragoza.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Aparthotel Los Girasoles",
+      "stars": null,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/hotellosgirasoleszaragoza.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Sauna",
+          "Steam room",
+          "Seasonal outdoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Aparthotel near Plaza de España. Guests describe the gym as small, clean and modern with a full range of equipment, though some say machines are outdated.",
+      "summary_es": "Aparthotel cerca de la Plaza de España. Los huéspedes describen el gimnasio como pequeño, limpio y moderno, con equipamiento completo, aunque algunos dicen que las máquinas están anticuadas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Zaragoza/Hotels/gym",
+        "https://www.hotels.com/ho293608"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

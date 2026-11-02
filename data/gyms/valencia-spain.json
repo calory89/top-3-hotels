@@ -1,0 +1,92 @@
+{
+  "slug": "valencia-spain",
+  "city": "Valencia",
+  "country": "Spain",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "24-hour gym that guests call a real gym, with a wide range of equipment and a spa with pool.",
+  "bestReason_es": "Gimnasio 24 horas que los huéspedes describen como un gimnasio de verdad, con mucho equipamiento y spa con piscina.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Westin Valencia",
+      "stars": 5,
+      "area": "El Pla del Real",
+      "bookingUrl": "https://www.booking.com/hotel/es/the-westin-alameda-valencia.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Extensive range of equipment",
+          "Free weights",
+          "Modern machines"
+        ],
+        "extras": [
+          "Spa with pool",
+          "Personal training"
+        ],
+        "access": null
+      },
+      "summary_en": "Open 24 hours, and reviews say it is a real gym with an extensive range of equipment and no complaints. The hotel also has a spa with a pool and offers personal training.",
+      "summary_es": "Abierto 24 horas; las opiniones dicen que es un gimnasio de verdad, con mucho equipamiento y sin quejas. El hotel tiene además spa con piscina y entrenamiento personal.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Valencia/Hotels/gym",
+        "https://www.booking.com/fivestars/city/es/valencia.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Sercotel Sorolla Palace",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/sorolla-palace.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "Until 23:00",
+        "equipment": [],
+        "extras": [
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym with a sauna, open until 23:00. Reviews praise its cleanliness, size, ventilation and equipment, though some note broken or basic machines.",
+      "summary_es": "Gimnasio con sauna, abierto hasta las 23:00. Las opiniones destacan limpieza, tamaño, ventilación y equipamiento, aunque algunos mencionan máquinas averiadas o básicas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Valencia/Hotels/gym",
+        "https://www.booking.com/fourstars/city/es/valencia.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Ilunion Valencia 3",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/confortel-valencia-3.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Modern equipment"
+        ],
+        "extras": [
+          "Pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Guests describe a small gym with modern equipment and good cleanliness. The hotel also has a pool.",
+      "summary_es": "Los huéspedes lo describen como un gimnasio pequeño, con equipos modernos y limpio. El hotel tiene además piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Valencia/Hotels/gym-three_star",
+        "https://www.booking.com/threestars/city/es/valencia.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "slug": "torremolinos-spain",
+  "city": "Torremolinos",
+  "country": "Spain",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Small but well equipped gym with dumbbells up to 25 kg.",
+  "bestReason_es": "Gimnasio pequeño pero bien equipado, con mancuernas de hasta 25 kg.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Meliá Costa del Sol",
+      "stars": 4,
+      "area": "Playa del Bajondillo",
+      "bookingUrl": "https://www.booking.com/hotel/es/melia-costa-del-sol.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Modern gym equipment"
+        ],
+        "extras": [
+          "Spa",
+          "Several pools",
+          "Rooftop terrace with sea views"
+        ],
+        "access": "Guests over 16"
+      },
+      "summary_en": "Beachfront hotel with modern gym equipment for guests over 16, plus a spa and several pools. No size or hours are published.",
+      "summary_es": "Hotel en primera línea con equipos de gimnasio modernos para mayores de 16 años, además de spa y varias piscinas. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Torremolinos/Hotels/gym",
+        "https://www.booking.com/fourstars/city/es/torremolinos.html",
+        "https://www.booking.com/fivestars/city/es/torremolinos.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Riu Costa del Sol - All Inclusive",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/riu-costa-del-sol-all-inclusive.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Spa",
+          "Steam room",
+          "3 outdoor pools"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym listed alongside a full-service spa with steam room and three outdoor pools. No gym equipment, size or hours are published.",
+      "summary_es": "Gimnasio junto a un spa completo con baño de vapor y tres piscinas exteriores. No se publican equipamiento, tamaño ni horario del gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Torremolinos/Hotels/gym",
+        "https://www.booking.com/fourstars/city/es/torremolinos.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Sireno Ritual Torremolinos - Adults Only",
+      "stars": 3,
+      "area": "City Centre",
+      "bookingUrl": "https://www.booking.com/hotel/es/sireno.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Dumbbells up to 25 kg"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Adults-only hotel. Reviews describe the gym as small but clean and well equipped, with dumbbells up to 25 kg, sharing space with a lounge.",
+      "summary_es": "Hotel solo para adultos. Las opiniones describen el gimnasio como pequeño pero limpio y bien equipado, con mancuernas de hasta 25 kg, compartiendo espacio con un salón.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Torremolinos/Hotels/gym",
+        "https://www.booking.com/threestars/city/es/torremolinos.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

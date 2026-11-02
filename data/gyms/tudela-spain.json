@@ -1,0 +1,64 @@
+{
+  "slug": "tudela-spain",
+  "city": "Tudela",
+  "country": "Spain",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Small gym with TRX, kettlebells and weights next to an outdoor terrace.",
+  "bestReason_es": "Gimnasio pequeño con TRX, kettlebells y pesas junto a una terraza exterior.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "AC Hotel Ciudad de Tudela by Marriott",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/acciudaddetudela.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a gym, but no size, equipment or hours are published.",
+      "summary_es": "Figura con gimnasio, pero no se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Tudela/Hotels/gym",
+        "https://www.booking.com/fourstars/city/es/tudela.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Hotel Bed4U Tudela",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/n-tudela-momentos-de-navarra.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "TRX",
+          "Kettlebells",
+          "Weights"
+        ],
+        "extras": [
+          "Outdoor terrace"
+        ],
+        "access": null
+      },
+      "summary_en": "Guests say the gym is well equipped for its small size, with TRX, kettlebells and weights. Some want longer opening hours.",
+      "summary_es": "Los huéspedes dicen que el gimnasio está bien equipado para su pequeño tamaño, con TRX, kettlebells y pesas. Algunos piden un horario más amplio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Tudela/Hotels/gym",
+        "https://www.booking.com/threestars/city/es/tudela.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

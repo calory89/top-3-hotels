@@ -1,0 +1,93 @@
+{
+  "slug": "interlaken-switzerland",
+  "city": "Interlaken",
+  "country": "Switzerland",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Fitness club with 36 Technogym, Life Fitness and Sensopro machines, group classes and indoor tennis.",
+  "bestReason_es": "Club de fitness con 36 máquinas Technogym, Life Fitness y Sensopro, clases dirigidas y tenis cubierto.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Victoria Jungfrau Grand Hotel & Spa",
+      "stars": 5,
+      "area": "Central Interlaken",
+      "bookingUrl": "https://www.booking.com/hotel/ch/victoria-jungfrau-grand-spa.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "36 Technogym, Life Fitness and Sensopro machines"
+        ],
+        "extras": [
+          "Group classes (Step, Bootcamp, HIIT)",
+          "Personal training",
+          "Body composition analysis",
+          "Two indoor tennis courts"
+        ],
+        "access": null
+      },
+      "summary_en": "Spa Nescens fitness club with 36 Technogym, Life Fitness and Sensopro machines, group classes such as HIIT and bootcamp, personal training and two indoor tennis courts.",
+      "summary_es": "Club de fitness Spa Nescens con 36 máquinas Technogym, Life Fitness y Sensopro, clases como HIIT y bootcamp, entrenamiento personal y dos pistas de tenis cubiertas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Interlaken/Hotels/gym",
+        "https://www.booking.com/fivestars/city/ch/interlaken.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Metropole Interlaken",
+      "stars": 4,
+      "area": "Central Interlaken",
+      "bookingUrl": "https://www.booking.com/hotel/ch/swissqmetropole.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "10 cardio and weight training machines"
+        ],
+        "extras": [
+          "Jungfrau views"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness room with 10 cardio and weight training machines, open 24 hours, with views of the Jungfrau.",
+      "summary_es": "Sala de fitness con 10 máquinas de cardio y fuerza, abierta 24 horas, con vistas al Jungfrau.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Interlaken/Hotels/gym",
+        "https://www.booking.com/fourstars/city/ch/interlaken.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Artos Interlaken",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/ch/artos-interlaken.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Steam bath",
+          "Infrared cabin"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre next to the SPArtos wellness area with steam bath and infrared cabin. No gym equipment details are published.",
+      "summary_es": "Gimnasio junto a la zona de bienestar SPArtos, con baño de vapor y cabina de infrarrojos. No se publican detalles del equipamiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Interlaken/Hotels/gym-three_star",
+        "https://www.travelmyth.co.uk/Interlaken/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

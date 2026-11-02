@@ -1,0 +1,89 @@
+{
+  "slug": "uppsala-sweden",
+  "city": "Uppsala",
+  "country": "Sweden",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Top-floor gym with city views, a wide range of equipment and a sauna.",
+  "bestReason_es": "Gimnasio en la última planta con vistas a la ciudad, amplia variedad de equipos y sauna.",
+  "luxuryNote": "No 5-star hotel with a confirmed gym found in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Radisson Blu Hotel Uppsala",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/se/radisson-blu-uppsala.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Machines",
+          "Weights"
+        ],
+        "extras": [
+          "Sauna",
+          "City views"
+        ],
+        "access": null
+      },
+      "summary_en": "Top-floor gym with city views, a wide range of machines and weights, and a sauna. Some guests find it small and busy at times.",
+      "summary_es": "Gimnasio en la última planta con vistas a la ciudad, variedad de máquinas y pesas, y sauna. Algunos huéspedes lo encuentran pequeño y a veces concurrido.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Uppsala/Hotels/gym-four_star",
+        "https://www.travelmyth.co.uk/Uppsala/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Elite Hotel Academia",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/se/elite-academia.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Clean, well-equipped gym with a variety of workout options and a sauna, according to guest reviews.",
+      "summary_es": "Gimnasio limpio y bien equipado con variedad de opciones de entrenamiento y sauna, según las opiniones de huéspedes.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Uppsala/Hotels/gym-four_star",
+        "https://www.travelmyth.co.uk/Uppsala/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Home Hotel Uppsala",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/se/sverige-uppsala-home-hotel-uppsala.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Sauna"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Recently renovated, compact gym with free access and a sauna. Some guests found the gym and sauna closed for repairs.",
+      "summary_es": "Gimnasio compacto y recién renovado, de acceso gratuito y con sauna. Algunos huéspedes lo encontraron cerrado por reparaciones.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Uppsala/Hotels/gym-three_star",
+        "https://www.travelmyth.co.uk/Uppsala/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "slug": "umea-sweden",
+  "city": "Umeå",
+  "country": "Sweden",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Top-floor gym with river views, part of a spa with pool and sauna.",
+  "bestReason_es": "Gimnasio en la última planta con vistas al río, dentro de un spa con piscina y sauna.",
+  "luxuryNote": "No 5-star hotel with a confirmed gym found in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Clarion Hotel Umeå",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/se/clarion-umea.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "Until 20:00",
+        "equipment": [],
+        "extras": [
+          "Elements SPA",
+          "Pool",
+          "Sauna",
+          "River views"
+        ],
+        "access": null
+      },
+      "summary_en": "Well-equipped gym on the top floor with views of the Ume River, part of the Elements SPA with pool and sauna. Guests mention it can be crowded and closes at 20:00.",
+      "summary_es": "Gimnasio bien equipado en la última planta con vistas al río Ume, dentro del Elements SPA con piscina y sauna. Los huéspedes comentan que puede llenarse y cierra a las 20:00.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Umea/Hotels/gym-four_star",
+        "https://www.travelmyth.co.uk/Umea/Hotels/gym"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Scandic Umeå Syd",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/se/scandic-umea-syd.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Strength training machines"
+        ],
+        "extras": [
+          "Indoor pool",
+          "Sauna"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Fully equipped gym with strength training machines, free and open 24/7, plus an indoor pool and sauna.",
+      "summary_es": "Gimnasio completo con máquinas de fuerza, gratuito y abierto 24/7, además de piscina cubierta y sauna.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Umea/Hotels/gym-four_star",
+        "https://www.travelmyth.co.uk/Umea/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

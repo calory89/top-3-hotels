@@ -1,0 +1,58 @@
+{
+  "slug": "vitoria-gasteiz-spain",
+  "city": "Vitoria-Gasteiz",
+  "country": "Spain",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Free gym that some guests find complete enough for a basic routine.",
+  "bestReason_es": "Gimnasio gratuito que algunos huéspedes consideran completo para una rutina básica.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Sercotel Boulevard Vitoria-Gasteiz",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/boulevard-vitoria-gasteiz.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": "Free for guests"
+      },
+      "summary_en": "Free gym with mixed reviews: some guests find it complete for a basic routine, others call it poorly equipped.",
+      "summary_es": "Gimnasio gratuito con opiniones divididas: algunos lo ven completo para una rutina básica y otros lo consideran mal equipado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Vitoria-Gasteiz/Hotels/gym",
+        "https://www.booking.com/fourstars/city/es/vitoria-gasteiz.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Jardines de Uleta Suites",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/jardines-de-uleta.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a gym, but no size, equipment or hours are published.",
+      "summary_es": "Figura con gimnasio, pero no se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Vitoria-Gasteiz/Hotels/gym",
+        "https://www.booking.com/fourstars/city/es/vitoria-gasteiz.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

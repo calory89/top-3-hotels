@@ -1,0 +1,66 @@
+{
+  "slug": "ascona-switzerland",
+  "city": "Ascona",
+  "country": "Switzerland",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "150 m2 Technogym gym overlooking the park, inside a 600 m2 fitness and wellness centre.",
+  "bestReason_es": "Gimnasio Technogym de 150 m2 con vistas al parque, dentro de un centro de fitness y bienestar de 600 m2.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Giardino Ascona",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/ch/giardino.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "More than 20 cardio machines",
+          "Dumbbells up to 35 kg"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Gym with more than 20 cardio machines and dumbbells up to 35 kg, rated Good on GymFactor.",
+      "summary_es": "Gimnasio con más de 20 máquinas de cardio y mancuernas de hasta 35 kg, valorado como Bueno en GymFactor.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ascona/Hotels/gym",
+        "https://www.booking.com/fivestars/city/ch/ascona.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Parkhotel Delta, Wellbeing Resort",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/ch/parkhoteldelta.html",
+      "website": null,
+      "gym": {
+        "sizeM2": 150,
+        "hours": null,
+        "equipment": [
+          "Technogym equipment"
+        ],
+        "extras": [
+          "600 m2 fitness and wellness centre",
+          "Sauna"
+        ],
+        "access": "Wellness area for guests over 16"
+      },
+      "summary_en": "150 m2 gym overlooking the park with Technogym equipment, part of a 600 m2 fitness and wellness centre on three levels. Reviews call it spacious, clean and well equipped.",
+      "summary_es": "Gimnasio de 150 m2 con vistas al parque y equipos Technogym, dentro de un centro de fitness y bienestar de 600 m2 en tres plantas. Las opiniones lo describen como amplio, limpio y bien equipado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ascona/Hotels/gym",
+        "https://www.booking.com/fourstars/city/ch/ascona.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

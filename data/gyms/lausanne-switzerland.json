@@ -1,0 +1,95 @@
+{
+  "slug": "lausanne-switzerland",
+  "city": "Lausanne",
+  "country": "Switzerland",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "140 m2 daylight gym with Technogym machines and sauna.",
+  "bestReason_es": "Gimnasio de 140 m2 con luz natural, máquinas Technogym y sauna.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Beau-Rivage Palace",
+      "stars": 5,
+      "area": "Ouchy",
+      "bookingUrl": "https://www.booking.com/hotel/ch/beaurivagepalace.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool",
+          "Outdoor pool",
+          "Class studio",
+          "Personal training"
+        ],
+        "access": null
+      },
+      "summary_en": "Bright fitness room and a small class studio, with indoor and outdoor pools and personal training sessions with an in-house coaching team.",
+      "summary_es": "Sala de fitness luminosa y pequeña sala de clases, con piscinas interior y exterior y sesiones de entrenamiento personal con el equipo de coaches del hotel.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Lausanne/Hotels/gym",
+        "https://www.booking.com/fivestars/city/ch/lausanne.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Mövenpick Hotel Lausanne",
+      "stars": 4,
+      "area": "Ouchy",
+      "bookingUrl": "https://www.booking.com/hotel/ch/movenpick-lausanne.html",
+      "website": null,
+      "gym": {
+        "sizeM2": 140,
+        "hours": "06:00-22:00",
+        "equipment": [
+          "Technogym machines"
+        ],
+        "extras": [
+          "Sauna",
+          "Natural daylight"
+        ],
+        "access": null
+      },
+      "summary_en": "140 m2 fitness room with natural daylight and Technogym machines, open 06:00 to 22:00, with a sauna. Guests call it spacious and well maintained.",
+      "summary_es": "Sala de fitness de 140 m2 con luz natural y máquinas Technogym, abierta de 06:00 a 22:00, con sauna. Los huéspedes la describen como amplia y bien cuidada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Lausanne/Hotels/gym",
+        "https://www.booking.com/fourstars/city/ch/lausanne.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Moxy Lausanne City",
+      "stars": 3,
+      "area": "City centre",
+      "bookingUrl": "https://www.booking.com/hotel/ch/moxy-lausanne-city.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Free weights",
+          "Dumbbells",
+          "Cardio equipment",
+          "Punching bag",
+          "Bike"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "On-site gym with free weights, dumbbells, cardio equipment, a punching bag and a bike. Guests call it modern and well maintained, though sometimes small.",
+      "summary_es": "Gimnasio propio con peso libre, mancuernas, cardio, saco de boxeo y bicicleta. Los huéspedes lo ven moderno y bien cuidado, aunque a veces pequeño.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Lausanne/Hotels/gym",
+        "https://www.booking.com/threestars/city/ch/lausanne.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

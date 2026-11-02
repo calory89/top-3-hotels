@@ -1,0 +1,40 @@
+{
+  "slug": "zamora-spain",
+  "city": "Zamora",
+  "country": "Spain",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "The only hotel in the city with a confirmed internal gym.",
+  "bestReason_es": "El único hotel de la ciudad con gimnasio propio confirmado.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "AC Hotel Zamora by Marriott",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/achotelszamora.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Turkish bath"
+        ],
+        "access": null
+      },
+      "summary_en": "Internal fitness centre with a Turkish bath. HotelGyms rates it as a poor gym and no equipment details are published.",
+      "summary_es": "Gimnasio interno con baño turco. HotelGyms lo califica como un gimnasio pobre y no se publican detalles del equipamiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Zamora/Hotels/gym",
+        "https://www.hotelgyms.com/hotels/es/zamora/ac-hotel-zamora/91432",
+        "https://www.booking.com/fourstars/city/es/zamora.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

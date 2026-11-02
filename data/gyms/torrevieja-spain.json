@@ -1,0 +1,92 @@
+{
+  "slug": "torrevieja-spain",
+  "city": "Torrevieja",
+  "country": "Spain",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Gym with cardio machines and weights, plus a spa and rooftop pool.",
+  "bestReason_es": "Gimnasio con máquinas de cardio y pesas, además de spa y piscina en la azotea.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Dña Monse Hotel Spa & Golf",
+      "stars": 4,
+      "area": "Los Balcones",
+      "bookingUrl": "https://www.booking.com/hotel/es/doa-a-monse.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio machines",
+          "Treadmill",
+          "Weights"
+        ],
+        "extras": [
+          "Spa",
+          "Rooftop pool"
+        ],
+        "access": "Extra charge"
+      },
+      "summary_en": "Reviews describe a well equipped gym with cardio machines, a treadmill and weights, at an extra charge. Some mention broken or outdated machines and no air conditioning.",
+      "summary_es": "Las opiniones describen un gimnasio bien equipado con cardio, cinta y pesas, con coste adicional. Algunos mencionan máquinas averiadas o anticuadas y falta de aire acondicionado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Torrevieja/Hotels/gym",
+        "https://www.booking.com/fourstars/city/es/torrevieja.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel La Laguna Spa & Golf",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/lagunaspangolf.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Spinning classes",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Reviewers call the gym clean and well maintained, with spinning classes. Others say equipment is very limited, with no treadmill and no air conditioning.",
+      "summary_es": "Los huéspedes dicen que el gimnasio está limpio y bien cuidado, con clases de spinning. Otros señalan que el equipamiento es muy limitado, sin cinta ni aire acondicionado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Torrevieja/Hotels/gym",
+        "https://www.booking.com/fourstars/city/es/torrevieja.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Fontana Plaza",
+      "stars": 3,
+      "area": "Centre",
+      "bookingUrl": "https://www.booking.com/hotel/es/fontana-plaza.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Gym instructor",
+          "Pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Reviews call the gym a decent standard facility with a well-liked instructor, though it can be cramped and hot and some equipment is outdated.",
+      "summary_es": "Las opiniones lo describen como un gimnasio correcto con un monitor muy valorado, aunque puede estar abarrotado y caluroso y parte del equipo está anticuado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Torrevieja/Hotels/gym",
+        "https://www.booking.com/threestars/city/es/torrevieja.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

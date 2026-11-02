@@ -1,0 +1,37 @@
+{
+  "slug": "fribourg-switzerland",
+  "city": "Fribourg",
+  "country": "Switzerland",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "The only hotel in the city of Fribourg with a gym listed.",
+  "bestReason_es": "El único hotel de la ciudad de Friburgo con gimnasio registrado.",
+  "luxuryNote": "No 5-star hotel in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Mercure Fribourg Centre Remparts",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/ch/ha-tel-aux-remparts-fribourg.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a gym, with historic sites within walking distance. No size, equipment or hours are published.",
+      "summary_es": "Figura con gimnasio, con lugares históricos a poca distancia a pie. No se publican tamaño, equipos ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Fribourg/Hotels/gym",
+        "https://www.booking.com/fourstars/city/ch/fribourg.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

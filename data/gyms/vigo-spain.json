@@ -1,0 +1,89 @@
+{
+  "slug": "vigo-spain",
+  "city": "Vigo",
+  "country": "Spain",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Guests call it complete and well equipped, with a good variety of equipment and optional personal training.",
+  "bestReason_es": "Los huéspedes lo consideran completo y bien equipado, con buena variedad de máquinas y entrenamiento personal opcional.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Gran Hotel Nagari Boutique & Spa",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/gran-nagari-boutique-spa.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Good equipment"
+        ],
+        "extras": [
+          "Spa",
+          "Hot tub",
+          "Turkish bath"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Free gym that guests call well equipped but small, inside a spa with hot tub and Turkish bath.",
+      "summary_es": "Gimnasio gratuito que los huéspedes describen como bien equipado pero pequeño, dentro de un spa con jacuzzi y baño turco.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Vigo/Hotels/gym",
+        "https://www.booking.com/fivestars/city/es/vigo.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Attica21 Vigo 4 Superior",
+      "stars": 4,
+      "area": "Samil",
+      "bookingUrl": "https://www.booking.com/hotel/es/attica21-vigo-vigo.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Good variety of equipment"
+        ],
+        "extras": [
+          "Optional personal training"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Guests praise the gym as complete and well equipped with a good variety of equipment, free for guests. Personal training is available.",
+      "summary_es": "Los huéspedes destacan un gimnasio completo y bien equipado, con buena variedad de máquinas y gratuito. Hay entrenamiento personal disponible.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Vigo/Hotels/gym",
+        "https://www.booking.com/fourstars/city/es/vigo.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Junquera",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/junquera.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": "Free, book in advance"
+      },
+      "summary_en": "Has a fitness centre with free access for guests, who must book in advance. No size, equipment or hours are published.",
+      "summary_es": "Tiene gimnasio de acceso gratuito para huéspedes, con reserva previa. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Vigo/Hotels/gym",
+        "https://www.booking.com/threestars/city/es/vigo.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

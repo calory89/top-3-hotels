@@ -1,0 +1,83 @@
+{
+  "slug": "toledo-spain",
+  "city": "Toledo",
+  "country": "Spain",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Gym inside a hotel that also has a spa, a health club and a tennis court.",
+  "bestReason_es": "Gimnasio en un hotel que además tiene spa, club de salud y pista de tenis.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Eurostars Palacio Buenavista",
+      "stars": 5,
+      "area": "Buenavista",
+      "bookingUrl": "https://www.booking.com/hotel/es/eurostars-buenavista.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Fitness centre in a 16th-century palace hotel in the Buenavista area. No size, equipment or hours are published.",
+      "summary_es": "Gimnasio en un hotel palacio del siglo XVI en la zona de Buenavista. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Toledo/Hotels/gym",
+        "https://www.booking.com/fivestars/city/es/toledo.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Beatriz Toledo Auditorium & Spa",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/hotelbeatriztoledo.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Spa",
+          "Health club",
+          "Outdoor tennis court"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym listed together with a spa, a health club and an outdoor tennis court. No size, equipment or hours are published.",
+      "summary_es": "Gimnasio junto a spa, club de salud y pista de tenis exterior. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Toledo/Hotels/gym",
+        "https://www.booking.com/fourstars/city/es/toledo.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Zentral Mayoral",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/mayoral.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Has a fitness centre, near the Toledo Congress Centre. No size, equipment or hours are published.",
+      "summary_es": "Tiene gimnasio, cerca del Palacio de Congresos de Toledo. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Toledo/Hotels/gym",
+        "https://www.booking.com/threestars/city/es/toledo.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}
