@@ -1,0 +1,36 @@
+{
+  "slug": "ubeda-spain",
+  "city": "Úbeda",
+  "country": "Spain",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Only hotel in Úbeda with a confirmed in-house gym, plus a seasonal outdoor pool.",
+  "bestReason_es": "Único hotel de Úbeda con gimnasio propio confirmado, además de piscina exterior de temporada.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "RL Ciudad de Úbeda",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/rl-ciudad-de-ubeda.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": ["Seasonal outdoor pool"],
+        "access": null
+      },
+      "summary_en": "Hotel with an in-house gym rated as an okay gym by HotelGyms, plus a seasonal outdoor pool. No equipment, size or hours are published.",
+      "summary_es": "Hotel con gimnasio propio que HotelGyms califica como aceptable, además de piscina exterior de temporada. No se publican equipos, tamaño ni horario.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/es/ubeda/rl-ciudad-de-ubeda/26967"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

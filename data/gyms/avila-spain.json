@@ -1,0 +1,37 @@
+{
+  "slug": "avila-spain",
+  "city": "Ávila",
+  "country": "Spain",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Only hotel in Ávila city where a fitness centre is confirmed, with an outdoor pool.",
+  "bestReason_es": "Único hotel de la ciudad de Ávila con gimnasio confirmado, y con piscina exterior.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Ávila Golf",
+      "stars": 4,
+      "area": "Carretera Antigua Cebreros",
+      "bookingUrl": "https://www.booking.com/hotel/es/avilagolfhotel.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": ["Outdoor pool"],
+        "access": null
+      },
+      "summary_en": "Golf hotel on the edge of the city with a fitness centre and an outdoor pool. No equipment, size or hours are published.",
+      "summary_es": "Hotel de golf a las afueras de la ciudad con gimnasio y piscina exterior. No se publican equipos, tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Avila/Hotels/gym",
+        "https://www.booking.com/fourstars/city/es/avila.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}
