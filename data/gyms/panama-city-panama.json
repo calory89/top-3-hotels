@@ -1,0 +1,88 @@
+{
+  "slug": "panama-city-panama",
+  "city": "Panama City",
+  "country": "Panama",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Wide cardio range and heavier weights in a spacious, modern gym.",
+  "bestReason_es": "Amplia gama de cardio y pesos más pesados en un gimnasio amplio y moderno.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "W Panama",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pa/w-panama.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Wide range of cardio machines",
+          "Heavier free weights"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Gym with a wide range of cardio machines and heavier weights. Reviews describe it as spacious, modern and well maintained, with a view.",
+      "summary_es": "Gimnasio con amplia variedad de máquinas de cardio y pesos más pesados. Las opiniones lo describen como amplio, moderno y bien mantenido, con vistas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Panama-City/Hotels/gym",
+        "https://www.booking.com/fivestars/city/pa/panama.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "The Executive Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pa/the-executive.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Smith machine",
+          "Modern equipment"
+        ],
+        "extras": [
+          "Pool",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym with a Smith machine and other modern equipment, plus a pool and sauna. Reviews call it clean and new, small but never crowded.",
+      "summary_es": "Gimnasio con máquina Smith y otros equipos modernos, además de piscina y sauna. Las opiniones lo describen limpio y nuevo, pequeño pero nunca lleno.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Panama-City/Hotels/gym",
+        "https://www.booking.com/fourstars/city/pa/panama.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Best Western El Dorado Panama Hotel",
+      "stars": 3,
+      "area": "El Dorado",
+      "bookingUrl": "https://www.booking.com/hotel/pa/country-inn-amp-suites-panama-city.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Reviews describe the gym as well equipped and clean, though small. No equipment list or hours are published.",
+      "summary_es": "Las opiniones describen el gimnasio como bien equipado y limpio, aunque pequeño. No se publican equipos ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Panama-City/Hotels/gym-three_star",
+        "https://www.travelmyth.co.uk/Panama-City/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

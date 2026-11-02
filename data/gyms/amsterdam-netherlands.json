@@ -1,0 +1,95 @@
+{
+  "slug": "amsterdam-netherlands",
+  "city": "Amsterdam",
+  "country": "Netherlands",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Gym of over 150 m2 with Life Fitness equipment and personal trainers.",
+  "bestReason_es": "Gimnasio de más de 150 m2 con equipamiento Life Fitness y entrenadores personales.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Mandarin Oriental Conservatorium, Amsterdam",
+      "stars": 5,
+      "area": "Museum Quarter",
+      "bookingUrl": "https://www.booking.com/hotel/nl/conservatorium-amsterdam.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Life Fitness equipment"
+        ],
+        "extras": [
+          "Personal trainers"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym of over 150 m2 with Life Fitness equipment, and personal trainers are available for advice. No hours are published.",
+      "summary_es": "Gimnasio de más de 150 m2 con equipamiento Life Fitness y entrenadores personales disponibles para asesorar. No se publica el horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Amsterdam/Hotels/gym",
+        "https://www.booking.com/fivestars/city/nl/amsterdam.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "art'otel amsterdam",
+      "stars": 4,
+      "area": "Centraal Station",
+      "bookingUrl": "https://www.booking.com/hotel/nl/art-otel-amsterdam.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Treadmills",
+          "Stationary bikes",
+          "Resistance machines",
+          "Free weights",
+          "Yoga mats",
+          "Punching bag"
+        ],
+        "extras": [
+          "Large pool",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym with new treadmills, bikes, resistance machines, free weights, yoga mats and a punching bag, plus a large pool and sauna. Some guests call it the best hotel gym they have seen.",
+      "summary_es": "Gimnasio con cintas nuevas, bicicletas, máquinas de resistencia, peso libre, esterillas de yoga y saco de boxeo, además de piscina grande y sauna. Algunos huéspedes dicen que es el mejor gimnasio de hotel que han visto.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Amsterdam/Hotels/gym",
+        "https://www.travelmyth.co.uk/Amsterdam/Hotels/gym-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "The Social Hub Amsterdam West",
+      "stars": 3,
+      "area": "West",
+      "bookingUrl": "https://www.booking.com/hotel/nl/the-social-hub-amsterdam-west-3.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Ping pong",
+          "Basketball"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym open 24 hours that reviews describe as well equipped with the essentials. Few other details are published.",
+      "summary_es": "Gimnasio abierto 24 horas que las opiniones describen como bien equipado con lo esencial. Hay pocos detalles más publicados.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Amsterdam/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

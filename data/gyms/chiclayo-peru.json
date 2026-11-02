@@ -1,0 +1,65 @@
+{
+  "slug": "chiclayo-peru",
+  "city": "Chiclayo",
+  "country": "Peru",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Variety of well-kept machines and a sauna; reviewers rate it above other hotel gyms in Peru.",
+  "bestReason_es": "Variedad de máquinas bien cuidadas y sauna; los huéspedes lo sitúan por encima de otros gimnasios de hotel en Perú.",
+  "luxuryNote": "No 5-star hotel with a confirmed gym found in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Casa Andina Select Chiclayo",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pe/gran-chiclayo-by-casa-andina.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Variety of machines"
+        ],
+        "extras": [
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Well-maintained gym with a variety of machines in good condition and a sauna. Reviews say it closes at 8 pm and ask for longer hours.",
+      "summary_es": "Gimnasio bien mantenido con variedad de máquinas en buen estado y sauna. Las opiniones indican que cierra a las 20:00 y piden un horario más amplio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Chiclayo/Hotels/gym",
+        "https://www.booking.com/fourstars/city/pe/chiclayo.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Wyndham Costa del Sol Chiclayo",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pe/costa-del-sol-wyndham-chiclayo.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Pool",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Basic gym with a limited number of machines that reviews say need maintenance. The hotel has a pool and sauna.",
+      "summary_es": "Gimnasio básico con pocas máquinas que, según las opiniones, necesitan mantenimiento. El hotel tiene piscina y sauna.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Chiclayo/Hotels/gym",
+        "https://www.booking.com/fourstars/city/pe/chiclayo.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

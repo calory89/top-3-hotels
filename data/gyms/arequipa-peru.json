@@ -1,0 +1,65 @@
+{
+  "slug": "arequipa-peru",
+  "city": "Arequipa",
+  "country": "Peru",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "The only Arequipa hotel gym with published equipment: machines, dumbbells and cardio, plus pool and sauna.",
+  "bestReason_es": "El único gimnasio de hotel en Arequipa con equipamiento publicado: máquinas, mancuernas y cardio, además de piscina y sauna.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Wyndham Costa del Sol Arequipa",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pe/wyndham-costa-del-sol-arequipa.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Multi-functional machines",
+          "Dumbbells",
+          "Cardio equipment"
+        ],
+        "extras": [
+          "Pool",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym with multi-functional machines, dumbbells and cardio equipment, rated Okay on GymFactor. The hotel also has a pool and sauna.",
+      "summary_es": "Gimnasio con máquinas multifunción, mancuernas y equipos de cardio, con calificación GymFactor correcta. El hotel tiene además piscina y sauna.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Arequipa/Hotels/gym",
+        "https://www.priceline.com/hotel-deals/en-us/P5000458293/H124926804/wyndham-costa-del-sol-arequipa.ssp"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Casa Andina Select Arequipa Plaza",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pe/casa-andina-select-arequipa-plaza.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a gym. No equipment, size or hours are published.",
+      "summary_es": "Figura con gimnasio. No se publican equipos, tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Arequipa/Hotels/gym",
+        "https://www.booking.com/fourstars/city/pe/arequipa.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

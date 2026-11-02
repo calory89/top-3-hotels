@@ -1,0 +1,64 @@
+{
+  "slug": "apeldoorn-netherlands",
+  "city": "Apeldoorn",
+  "country": "Netherlands",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Recently renovated fitness room with a rooftop indoor pool, sauna and steam cabin, praised in reviews.",
+  "bestReason_es": "Sala de fitness renovada recientemente con piscina cubierta en la azotea, sauna y baño de vapor, elogiada en las opiniones.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Gastronomique de Echoput",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/nl/gastronomique-de-echoput.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre described as state of the art, with an indoor pool. No size, equipment list or hours are published.",
+      "summary_es": "Centro de fitness descrito como moderno, con piscina cubierta. No se publican tamaño, lista de equipos ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Apeldoorn/Hotels/gym",
+        "https://www.booking.com/fivestars/city/nl/apeldoorn.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Bilderberg Hotel De Keizerskroon",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/nl/keizerskroon.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Rooftop indoor pool",
+          "Sauna",
+          "Steam cabin"
+        ],
+        "access": null
+      },
+      "summary_en": "Recently renovated fitness room on the 3rd floor, with an indoor pool on the roof, sauna and steam cabin. Guests call the gym the icing on the cake.",
+      "summary_es": "Sala de fitness renovada hace poco en la 3.ª planta, con piscina cubierta en la azotea, sauna y baño de vapor. Los huéspedes dicen que el gimnasio es la guinda del pastel.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Apeldoorn/Hotels/gym",
+        "https://www.booking.com/fourstars/city/nl/apeldoorn.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

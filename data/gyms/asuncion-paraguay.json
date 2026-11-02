@@ -1,0 +1,64 @@
+{
+  "slug": "asuncion-paraguay",
+  "city": "Asuncion",
+  "country": "Paraguay",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Variety of machines plus free weights, the most complete gym description among Asuncion hotels.",
+  "bestReason_es": "Variedad de máquinas y peso libre, la descripción de gimnasio más completa entre los hoteles de Asunción.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Sheraton Asuncion Hotel",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/py/sheraton-asuncion.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Variety of machines",
+          "Free weights"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Gym described as well equipped with a variety of machines and free weights. No size or hours are published.",
+      "summary_es": "Gimnasio descrito como bien equipado, con variedad de máquinas y peso libre. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Asuncion/Hotels/gym",
+        "https://www.booking.com/fivestars/city/py/asuncion.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Esplendor by Wyndham Asuncion",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/py/esplendor-by-wyndham-asuncion.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio equipment",
+          "Weights"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Modern gym with cardio equipment and weights. No size or hours are published.",
+      "summary_es": "Gimnasio moderno con equipos de cardio y pesas. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Asuncion/Hotels/gym",
+        "https://www.booking.com/fourstars/city/py/asuncion.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

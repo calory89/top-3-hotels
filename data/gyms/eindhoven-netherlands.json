@@ -1,0 +1,63 @@
+{
+  "slug": "eindhoven-netherlands",
+  "city": "Eindhoven",
+  "country": "Netherlands",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Large, modern fitness room open 24/7 with a pool and sauna.",
+  "bestReason_es": "Sala de fitness grande y moderna abierta 24/7 con piscina y sauna.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": null,
+    "standard": {
+      "hotel": "Van der Valk Hotel Eindhoven",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/nl/vandervalkeindhoven.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Swimming pool",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Large, modern and updated fitness room open 24/7, with a pool and sauna. Some guests would like more equipment.",
+      "summary_es": "Sala de fitness grande, moderna y renovada, abierta 24/7, con piscina y sauna. Algunos huéspedes echan en falta más equipos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Eindhoven/Hotels/gym",
+        "https://www.booking.com/fourstars/city/nl/eindhoven.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Tulip Inn Eindhoven Airport",
+      "stars": 3,
+      "area": "Airport",
+      "bookingUrl": "https://www.booking.com/hotel/nl/tulip-inn-eindhoven-airport.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Free fitness classes"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Gym open 24 hours and free for guests, who can also join free fitness classes. No size or equipment list is published.",
+      "summary_es": "Gimnasio abierto 24 horas y gratuito para los huéspedes, que también pueden apuntarse a clases de fitness gratis. No se publican tamaño ni lista de equipos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Eindhoven/Hotels/gym",
+        "https://www.travelmyth.co.uk/Eindhoven/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}
