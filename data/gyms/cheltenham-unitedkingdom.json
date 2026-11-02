@@ -1,0 +1,73 @@
+{
+  "slug": "cheltenham-unitedkingdom",
+  "city": "Cheltenham",
+  "country": "United Kingdom",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Free health club with free weights, resistance machines, cardio and a heated indoor pool, sauna and steam room.",
+  "bestReason_es": "Club de salud gratuito con peso libre, máquinas de resistencia, cardio y piscina cubierta climatizada, sauna y baño de vapor.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Leonardo Hotel Cheltenham",
+      "stars": 4,
+      "area": "Gloucester Road",
+      "bookingUrl": "https://www.booking.com/hotel/gb/leonardo-hotel-cheltenham.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Free weights",
+          "Dumbbells",
+          "Resistance machines",
+          "Treadmills",
+          "Exercise bikes",
+          "Steppers"
+        ],
+        "extras": [
+          "Heated indoor pool",
+          "Hot tub",
+          "Sauna",
+          "Steam room"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Health club with free weights, resistance machines and cardio, plus a heated indoor pool, hot tub, sauna and steam room. Guests call the gym well equipped, clean and free to use; one says it could use updating.",
+      "summary_es": "Club de salud con peso libre, máquinas de resistencia y cardio, además de piscina cubierta climatizada, jacuzzi, sauna y baño de vapor. Los huéspedes dicen que el gimnasio está bien equipado, limpio y es gratuito; uno opina que necesita renovarse.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cheltenham/Hotels/gym",
+        "https://www.booking.com/fourstars/city/gb/cheltenham.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "DoubleTree by Hilton Cheltenham-Cotswolds",
+      "stars": 4,
+      "area": "Charlton Kings",
+      "bookingUrl": "https://www.booking.com/hotel/gb/cheltenhampark.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Pool",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Reviews describe the gym as a good size with lots of options and surprisingly well equipped, with a pool and sauna. Some guests found it unclean.",
+      "summary_es": "Las opiniones describen el gimnasio como de buen tamaño, con muchas opciones y sorprendentemente bien equipado, con piscina y sauna. Algunos huéspedes lo encontraron poco limpio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cheltenham/Hotels/gym",
+        "https://www.booking.com/fourstars/city/gb/cheltenham.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "slug": "carlisle-united-kingdom",
+  "city": "Carlisle",
+  "country": "United Kingdom",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "The only hotel in central Carlisle with a confirmed gym, though no details are published.",
+  "bestReason_es": "El único hotel del centro de Carlisle con gimnasio confirmado, aunque no se publican detalles.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "The Halston",
+      "stars": 4,
+      "area": "City Centre",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Upscale aparthotel near the station that lists a gym among its amenities. No equipment, size or hours are published.",
+      "summary_es": "Aparthotel de categoría cerca de la estación que incluye gimnasio entre sus servicios. No se publican equipamiento, tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Carlisle/Hotels/gym",
+        "https://www.expedia.com/Carlisle-Hotels-The-Halston.h35127212.Hotel-Information"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}
