@@ -40,7 +40,10 @@
         "https://www.tripexpert.com/berlin/hotels/grand-hyatt-berlin/fitness-center"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/752445172.jpg?k=6fb244247f0b8aaed936ffc839ca3d546a7efe1c8b5a25854f3bfa9d4b12e48b&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Leonardo Royal Hotel Berlin Alexanderplatz",
@@ -61,7 +64,10 @@
         "https://www.travelmyth.co.uk/Berlin/Hotels/gym-four_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/816775290.jpg?k=5be6fb62087bc5ec9a46ce6a8d7249e5fffe3938b7e4984ea5599b4208d8c49d&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "MOXY Berlin Humboldthain Park",
@@ -82,7 +88,10 @@
         "https://www.travelmyth.co.uk/Berlin/Hotels/gym-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/465552944.jpg?k=b7519131a796397473a324e70c8ec339f5a5b63e19eca9113de5da4c8cb8cec4&o=",
+        "gym": true
+      }
     }
   }
 }

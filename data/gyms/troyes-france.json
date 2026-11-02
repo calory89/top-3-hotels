@@ -38,7 +38,10 @@
         "https://www.booking.com/fivestars/city/fr/troyes.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/878568033.jpg?k=0fd2c910a0175f10291b1d3caf18e23b6f3ac709ede1056aac38890d47a84670&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "OKKO Hotels Troyes Centre",
@@ -62,7 +65,10 @@
         "https://www.booking.com/fourstars/city/fr/troyes.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/696610189.jpg?k=2e1c31f36ccf899743dd464667758340f0b598f2aa8dcbf4a56ecf8a52745199&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Holiday Inn Express Troyes Gare by IHG",
@@ -84,7 +90,10 @@
         "https://www.booking.com/threestars/city/fr/troyes.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/907064596.jpg?k=c42ddc20ca4324c67f92aba4e4a1cb5512a21e0504461e2a0ae67c5de5173326&o=",
+        "gym": false
+      }
     }
   }
 }

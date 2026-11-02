@@ -41,7 +41,10 @@
         "https://www.booking.com/fourstars/city/de/gottingen.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/569280582.jpg?k=cbca7d8997838784070075cfeafc75a07ba0916cb0bedd08c330ea5d1b0c993d&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "FREIgeist Göttingen Nordstadt, A Member of Design Hotels",
@@ -72,7 +75,10 @@
         "https://www.booking.com/fourstars/city/de/gottingen.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/371306887.jpg?k=5d10b7b895c095df6b2e829481f7b989cddbf915044db264bdd758a42b9db9ae&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "GDA Hotel Göttingen",
@@ -94,7 +100,10 @@
         "https://www.booking.com/threestars/city/de/gottingen.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/878381061.jpg?k=4d5c7a0876ba31d0b0703949d559e539ffc34b8ce3d9bae006e4c09dd189d2fa&o=",
+        "gym": true
+      }
     }
   }
 }

@@ -36,7 +36,10 @@
         "https://www.travelmyth.co.uk/Bremen/Hotels/gym-five_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/499419644.jpg?k=d3c015261a777943b41c70bd4c5b242dd0eb63264fd075753ff6c6798537e4e1&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "ATLANTIC Grand Hotel Bremen",
@@ -67,7 +70,10 @@
         "https://www.travelmyth.co.uk/Bremen/Hotels/gym-four_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/465209731.jpg?k=15d0e5aebe88d44cc353885b82f7c0217ed4712fb136c83d656495eeb9d5b526&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "Moxy Bremen",
@@ -91,7 +97,10 @@
         "https://www.travelmyth.co.uk/Bremen/Hotels/gym-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/630124216.jpg?k=07cae923e04a76befba579063af27ee83a028f21e547a59615aa5799f43e49c7&o=",
+        "gym": false
+      }
     }
   }
 }

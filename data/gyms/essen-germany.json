@@ -41,7 +41,10 @@
         "https://www.booking.com/fourstars/city/de/essen.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/437166409.jpg?k=3f4a72d96c1284212d38afd7ce935f3912d6b7b01108e7fe557c354226846f0c&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Residence Inn by Marriott Essen City",
@@ -65,7 +68,10 @@
         "https://www.booking.com/fourstars/city/de/essen.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/751331798.jpg?k=898e0afa648e3e22d2ff4eaec3c60d73bf63b2c647c186168c48acb7898e9142&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Moxy Essen City",
@@ -87,7 +93,10 @@
         "https://www.booking.com/threestars/city/de/essen.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/483528163.jpg?k=653ab47ab36c0c3c687c8612f7c1f73222854ed3a0df13c14ac249ee2a8c1e4f&o=",
+        "gym": false
+      }
     }
   }
 }

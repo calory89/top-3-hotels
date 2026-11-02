@@ -34,7 +34,10 @@
         "https://www.travelmyth.com/Augsburg/Hotels/gym-five_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/890434180.jpg?k=d139185ff0c183ddb597ef7262cc870178db73b166bdca0b0acef9b1ee2a9722&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Arthotel ANA Style Augsburg",
@@ -63,7 +66,10 @@
         "https://www.travelmyth.com/Augsburg/Hotels/gym-four_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/24791035.jpg?k=2c89bec732f02b460d1c964e87ff5d80b2cfcc952d5d019c3df4e5f3a7f2f01b&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Dom Hotel",
@@ -87,7 +93,10 @@
         "https://www.travelmyth.com/Augsburg/Hotels/gym-three_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/72763724.jpg?k=22c856e0b56283658c1ecceda8b16a2c687e5835a73d52a667e5e196213f5245&o=",
+        "gym": false
+      }
     }
   }
 }

@@ -1,0 +1,107 @@
+{
+  "slug": "strasbourg-france",
+  "city": "Strasbourg",
+  "country": "France",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Technogym gym open 24 hours plus a spa with sensory pool, saunas and hammam.",
+  "bestReason_es": "Gimnasio Technogym abierto 24 horas y un spa con piscina sensorial, saunas y hammam.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hôtel & Spa Régent Petite France By Stay Collection",
+      "stars": 5,
+      "area": "Petite France",
+      "bookingUrl": "https://www.booking.com/hotel/fr/regentpetitefrance.html",
+      "website": "https://regent-petite-france.com/spa-fitness",
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Multi-function weight bench",
+          "Treadmill",
+          "Exercise bike",
+          "Elliptical trainer"
+        ],
+        "extras": [
+          "Sauna",
+          "Hammam",
+          "Outdoor whirlpool bath",
+          "Massages"
+        ],
+        "access": "Over 18 only"
+      },
+      "summary_en": "Fitness room with a multi-function weight bench, treadmill, bike and elliptical, inside a spa with sauna, hammam and outdoor whirlpool. Access is for adults only.",
+      "summary_es": "Sala de fitness con banco de musculación multifunción, cinta, bicicleta y elíptica, dentro de un spa con sauna, hammam y bañera de hidromasaje exterior. Solo para mayores de edad.",
+      "sources": [
+        "https://regent-petite-france.com/spa-fitness",
+        "https://www.travelmyth.co.uk/Strasbourg/Hotels/gym-five_star",
+        "https://uk.hotels.com/de1745048-am2/gym-hotels-strasbourg-and-vicinity-france"
+      ],
+      "confidence": "medium",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/161447910.jpg?k=16d0934d5bd60d3964e549497971de4d6d71f024f2479234715bd73401411fb8&o=",
+        "gym": true
+      }
+    },
+    "standard": {
+      "hotel": "Hôtel Athena Spa",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/fr/athena-spa.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Technogym equipment",
+          "Cardio machines"
+        ],
+        "extras": [
+          "Sensory pool with hydromassage jets",
+          "Hammam",
+          "Finnish and tropical saunas",
+          "Relaxation area"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym with Technogym equipment open 24 hours, plus a spa with a sensory pool, Finnish and tropical saunas and a hammam. Guests say it suits cardio but has few free weights.",
+      "summary_es": "Gimnasio con equipos Technogym abierto 24 horas y un spa con piscina sensorial, saunas finlandesa y tropical y hammam. Los huéspedes dicen que va bien para cardio pero tiene pocas pesas libres.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/fr/strasbourg/hotel-athena-spa/1121228",
+        "https://www.travelmyth.co.uk/Strasbourg/Hotels/gym",
+        "https://www.travelmyth.co.uk/Strasbourg/Hotels/gym-four_star"
+      ],
+      "confidence": "medium",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/171636251.jpg?k=c97bea187fb11b970e5fb2d5b3ca197cacd63f201d25d4943f09d4b0dfe57f93&o=",
+        "gym": true
+      }
+    },
+    "budget": {
+      "hotel": "ibis Styles Strasbourg Stade de la Meinau",
+      "stars": 3,
+      "area": "Meinau",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "Until 22:00",
+        "equipment": [
+          "Basic equipment"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Small gym with basic equipment, open until 10 pm according to the listing. Some guests report broken machines and crowding.",
+      "summary_es": "Gimnasio pequeño con equipamiento básico, abierto hasta las 22:00 según el anuncio. Algunos huéspedes mencionan máquinas averiadas y poco espacio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Strasbourg/Hotels/gym",
+        "https://www.travelmyth.co.uk/Strasbourg/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

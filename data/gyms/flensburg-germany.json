@@ -36,7 +36,10 @@
         "https://www.booking.com/fivestars/city/de/flensburg.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/266201844.jpg?k=1e94066f2ad71f6eeadae3d15e1cf68d29381aae5998636022ade195f1203330&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Hotel Hafen Flensburg",
@@ -61,7 +64,10 @@
         "https://www.booking.com/fourstars/city/de/flensburg.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/170963898.jpg?k=3c8f871ab908bd326148904f318ac0e1d91b28da600e930b5851c0bdaf870843&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "Hotel Alte Post Flensburg",
@@ -86,7 +92,10 @@
         "https://www.booking.com/threestars/city/de/flensburg.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/320420461.jpg?k=2188bbf00dd896755381491402c1a2538e191dc894918ea6b47ce0d73ea1258c&o=",
+        "gym": true
+      }
     }
   }
 }

@@ -38,7 +38,10 @@
         "https://ca.trip.com/hotels/gym/city/fr/nimes.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/895886786.jpg?k=541b9ece55b8a0b310cfcf326099b384bc764847ceaa012759ae6bedae32c242&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Hôtel & Spa Vatel",
@@ -69,7 +72,10 @@
         "https://www.travelmyth.co.uk/Nimes/Hotels/gym-four_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/31935564.jpg?k=5892fa9e16196563085f090d85a67bb08021f5fdecd9613157977a211fa8100a&o=",
+        "gym": true
+      }
     },
     "budget": null
   }

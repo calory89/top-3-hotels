@@ -1,0 +1,70 @@
+{
+  "slug": "toulon-france",
+  "city": "Toulon",
+  "country": "France",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Fitness area and sauna included in the room price.",
+  "bestReason_es": "Espacio de fitness y sauna incluidos en el precio de la habitación.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "OKKO Hotels Toulon Centre",
+      "stars": 4,
+      "area": "City centre",
+      "bookingUrl": "https://www.booking.com/hotel/fr/okko-hotels-toulon-centre.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Sauna"
+        ],
+        "access": "Included in the room price"
+      },
+      "summary_en": "Fitness area and sauna included in the room price. Size, equipment and hours are not published.",
+      "summary_es": "Espacio de fitness y sauna incluidos en el precio de la habitación. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.okkohotels.com/en/hotels/toulon-centre",
+        "https://uk.trip.com/hotels/gym/city/fr/toulon.html"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/249506527.jpg?k=23dacb5546847057c84b2ae9f63939e7d95f0eb9a0119860508e85b40f74b0b0&o=",
+        "gym": true
+      }
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Grand Hôtel Dauphiné, Boutique Hôtel & Suites",
+      "stars": 3,
+      "area": "City centre",
+      "bookingUrl": "https://www.booking.com/hotel/fr/grandhoteldauphine.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Sauna",
+          "Spa with massages"
+        ],
+        "access": "Extra fee (15 euros per guest reviews)"
+      },
+      "summary_en": "Small fitness room with a sauna and spa. Guests say access costs an extra 15 euros and the gym lacks weights.",
+      "summary_es": "Sala de fitness pequeña con sauna y spa. Los huéspedes dicen que el acceso cuesta 15 euros extra y que faltan pesas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Toulon/Hotels/gym",
+        "https://www.travelmyth.co.uk/Toulon/Hotels/gym-three_star",
+        "https://uk.trip.com/hotels/gym/city/fr/toulon.html"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/376332917.jpg?k=f6b8be60ba4eb5362ce844cdafee70d73fe0d1d23e04b2740a45317fe10e6f2b&o=",
+        "gym": true
+      }
+    }
+  }
+}

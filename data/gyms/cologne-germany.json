@@ -35,7 +35,10 @@
         "https://www.travelmyth.co.uk/Cologne/Hotels/gym-five_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/130850281.jpg?k=f5a1eb9cf17e348d2835e69625d2d210d6b5265ea5447d55b4df6168995733e8&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Adina Apartment Hotel Cologne",
@@ -60,7 +63,10 @@
         "https://www.travelmyth.co.uk/Cologne/Hotels/gym-four_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/450299028.jpg?k=b0b9c39dfca3e195d6a045d0f3feb0428d6875a55570d2af35fd3ddf9e2fa13d&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Hotel im LESKANPark",
@@ -85,7 +91,10 @@
         "https://www.travelmyth.co.uk/Cologne/Hotels/gym-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/243726923.jpg?k=58c55d241438c50cf1182b03bdbc4d99009ccaa41bf4117a9f73a74aae41da5a&o=",
+        "gym": true
+      }
     }
   }
 }

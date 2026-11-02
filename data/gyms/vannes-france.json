@@ -41,7 +41,10 @@
         "https://www.booking.com/fourstars/city/fr/vannes.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/915046105.jpg?k=e83aee2e41194dd2c9c8dfedb1e691536c4bb036d4adf57bdf94da2154c06d88&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Best Western Plus Hôtel Vannes Centre Ville",
@@ -66,7 +69,10 @@
         "https://www.booking.com/fourstars/city/fr/vannes.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/710728928.jpg?k=b335a0fbef7a6713e4ffb005cb81e9de5f65204f97f14606de329b08cfaa0c37&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Ibis Styles Vannes Pte Golfe",
@@ -88,7 +94,10 @@
         "https://www.booking.com/threestars/city/fr/vannes.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/909530605.jpg?k=8dda9c5c2484fb37d98f40cd1b6735b71452298bf8122b96ae1e16d7ab5743e3&o=",
+        "gym": false
+      }
     }
   }
 }

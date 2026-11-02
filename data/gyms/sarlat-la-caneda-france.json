@@ -1,0 +1,64 @@
+{
+  "slug": "sarlat-la-caneda-france",
+  "city": "Sarlat-la-Canéda",
+  "country": "France",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Fitness room plus two heated pools and a sauna and steam room.",
+  "bestReason_es": "Sala de fitness, dos piscinas climatizadas y sauna con baño de vapor.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Résidence Odalys Domaine des Côteaux de Sarlat",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Two heated pools",
+          "Sauna and steam room (extra charge)"
+        ],
+        "access": null
+      },
+      "summary_en": "Aparthotel with a fitness room, two heated pools and a sauna and steam room at extra cost. It opens seasonally, from May to October in 2026.",
+      "summary_es": "Aparthotel con sala de fitness, dos piscinas climatizadas y sauna con baño de vapor de pago. Abre por temporada, de mayo a octubre en 2026.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Sarlat-la-Caneda/Hotels/Residence-Odalys-Domaine-des-Coteaux-de-Sarlat_tmid75680",
+        "https://www.visit-dordogne-valley.co.uk/offers/domaine-des-coteaux-de-sarlat-residence-odalys-sarlat-la-caneda-sarlat-la-caneda-en-6151901/"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Hôtel Le Madrigal",
+      "stars": 2,
+      "area": "Town centre",
+      "bookingUrl": "https://www.booking.com/hotel/fr/le-madrigal-sarlat.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Town-centre hotel with an exercise room. No equipment or hours are published.",
+      "summary_es": "Hotel en el centro con sala de ejercicio. No se publican equipamiento ni horario.",
+      "sources": [
+        "https://en.sarlat-tourisme.com/offers/hotel-le-madrigal-sarlat-la-caneda-en-1941535",
+        "https://uk.trip.com/hotels/gym/city/fr/sarlat-la-caneda.html"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/192953501.jpg?k=48cdb0aaf5b03aa5efb24122135a1ba925d19f3be71e1c79bcf05e881dc4159f&o=",
+        "gym": true
+      }
+    }
+  }
+}

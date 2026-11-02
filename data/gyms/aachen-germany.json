@@ -35,7 +35,10 @@
         "https://www.travelmyth.com/Aachen/Hotels/gym-five_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/613866030.jpg?k=38551f4bd5082d88eaff22d379fb6c5f226b79faed1e4688d0e5d219faadf4fa&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "INNSiDE by Meliá Aachen",
@@ -62,7 +65,10 @@
         "https://www.travelmyth.com/Aachen/Hotels/gym-four_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/932110157.jpg?k=72383fc63f019823b93013a5d5844d854805971d8ab6aa7ed748e8da1202088a&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Hampton By Hilton Aachen Tivoli",
@@ -84,7 +90,10 @@
         "https://www.travelmyth.com/Aachen/Hotels/gym-three_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/484107442.jpg?k=811e2b725c3e803d01164ca4555e9ef8caa2e62b0074d3b090177d7fe82375bd&o=",
+        "gym": true
+      }
     }
   }
 }

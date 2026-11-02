@@ -1,0 +1,73 @@
+{
+  "slug": "saint-tropez-france",
+  "city": "Saint-Tropez",
+  "country": "France",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "350 m2 studio open 24 hours with Technogym cardio and Artis strength machines.",
+  "bestReason_es": "Estudio de 350 m2 abierto 24 horas con cardio Technogym y máquinas de fuerza Artis.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Airelles Château de la Messardière",
+      "stars": 5,
+      "area": "Route de Tahiti",
+      "bookingUrl": "https://www.booking.com/hotel/fr/chateau-de-la-messardiere.html",
+      "website": "https://airelles.com/en/destination/chateau-de-la-messardiere-hotel/experiences/saint-tropez-fitness",
+      "gym": {
+        "sizeM2": 350,
+        "hours": "24h (supervised 7:00 to 20:00)",
+        "equipment": [
+          "Technogym treadmills, rowers, ellipticals and bikes",
+          "Technogym Artis leg press, chest press and lat machine",
+          "Balanced Body Pilates Reformer",
+          "Resistance bands and skipping ropes"
+        ],
+        "extras": [
+          "Personal training",
+          "Spa",
+          "Hammam",
+          "Sauna",
+          "Heated pool",
+          "Lap pool"
+        ],
+        "access": null
+      },
+      "summary_en": "350 m2 fitness studio open 24 hours, supervised 7:00 to 20:00, with Technogym cardio, Artis strength machines and a Pilates Reformer. The spa adds a hammam, sauna and heated pools.",
+      "summary_es": "Estudio de fitness de 350 m2 abierto 24 horas, con supervisión de 7:00 a 20:00, cardio Technogym, máquinas de fuerza Artis y un Reformer de pilates. El spa suma hammam, sauna y piscinas climatizadas.",
+      "sources": [
+        "https://airelles.com/en/destination/chateau-de-la-messardiere-hotel/experiences/saint-tropez-fitness",
+        "https://www.sainttropeztourisme.com/en/fiche/airelles-saint-tropez-chateau-de-la-messardiere-4167620/"
+      ],
+      "confidence": "high",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/587758627.jpg?k=2852a0f5354824f9f9eafdfa0de2cbeb58331ecc3bdbdf11704b249a9070d99e&o=",
+        "gym": false
+      }
+    },
+    "standard": {
+      "hotel": "Hotel Ventura Saint-Tropez, Tapestry Collection by Hilton",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Expedia lists fitness facilities open 24 hours. Size and equipment are not published.",
+      "summary_es": "Expedia indica instalaciones de fitness abiertas las 24 horas. No se publican tamaño ni equipamiento.",
+      "sources": [
+        "https://www.expedia.co.uk/Saint-Tropez-Hotels-Hotel-With-Gym.0-0-d500127-thotelwithgym.Travel-Guide-Filter-Hotels",
+        "https://www.sainttropeztourisme.com/en/fiche/ventura-saint-tropez-tapestry-collection-by-hilton-7732417/"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

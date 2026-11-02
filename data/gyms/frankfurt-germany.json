@@ -37,7 +37,10 @@
         "https://www.booking.com/fivestars/city/de/frankfurt-am-main.html"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/643109775.jpg?k=99892582e08574351052e5058089ec2bfe079153e27bd6cf008aff354bceb3db&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Radisson Blu Hotel Frankfurt",
@@ -67,7 +70,10 @@
         "https://www.booking.com/fourstars/city/de/frankfurt-am-main.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/326824289.jpg?k=e7cbe5e9432d3e9d7da4cc312bec047bbc8295ce429364d1da0aa44bc95085cd&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "Lindner Hotel Frankfurt Sportpark, part of JdV by Hyatt",
@@ -90,7 +96,10 @@
         "https://www.booking.com/threestars/city/de/frankfurt-am-main.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/930646966.jpg?k=20198fdf1dc213a927f2395e65e35f5c4b66fdbd60e85643ea6177d2b35467a0&o=",
+        "gym": true
+      }
     }
   }
 }

@@ -1,0 +1,77 @@
+{
+  "slug": "saint-raphael-france",
+  "city": "Saint-Raphaël",
+  "country": "France",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Fitness club with named cardio machines, certified instructors and a sauna.",
+  "bestReason_es": "Club de fitness con máquinas de cardio, monitores titulados y sauna.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "La Villa Mauresque",
+      "stars": 5,
+      "area": "Corniche de l'Estérel",
+      "bookingUrl": null,
+      "website": "https://www.villa-mauresque.com/spa",
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Yoga and fitness trainer on request",
+          "Two outdoor pools including an infinity pool",
+          "Outdoor jacuzzi",
+          "Massages"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness room with a yoga and fitness trainer on request, plus two sea-view pools and a jacuzzi. The hotel is seasonal and reopens in late March.",
+      "summary_es": "Sala de fitness con entrenador de yoga y fitness bajo reserva, dos piscinas con vistas al mar y jacuzzi. El hotel es de temporada y reabre a finales de marzo.",
+      "sources": [
+        "https://www.villa-mauresque.com/spa",
+        "https://provence-alpes-cotedazur.com/en/plan-your-stay/accommodation/all-accommodation/hotels/la-villa-mauresque-saint-raphael-en-2863652/",
+        "https://www.travelmyth.co.uk/Saint-Raphael/Hotels/gym-five_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Best Western Plus Hotel La Marina",
+      "stars": 4,
+      "area": "Port Santa Lucia",
+      "bookingUrl": "https://www.booking.com/hotel/fr/marinastraphael.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "9:00 to 16:00",
+        "equipment": [
+          "Rowing machine",
+          "Stair stepper",
+          "Stationary bike"
+        ],
+        "extras": [
+          "Sauna",
+          "Outdoor pool",
+          "Certified instructors",
+          "Beauty and massage area"
+        ],
+        "access": "Free for guests, shared with the public"
+      },
+      "summary_en": "Fitness club with a rowing machine, stair stepper and bike, open 9:00 to 16:00, plus a sauna and outdoor pool. Guests note it is shared with the public and some equipment is dated.",
+      "summary_es": "Club de fitness con remo, escaladora y bicicleta, abierto de 9:00 a 16:00, además de sauna y piscina exterior. Los huéspedes indican que se comparte con el público y que parte del equipo es antiguo.",
+      "sources": [
+        "https://bestwestern.ch/en/hotels/France/Saint-Raphael/Best-Western-Plus-Hotel-La-Marina/93520",
+        "https://provence-alpes-cotedazur.com/en/plan-your-stay/accommodation/all-accommodation/hotels/best-western-plus-hotel-la-marina-saint-raphael-en-2889762",
+        "https://www.travelmyth.co.uk/Saint-Raphael/Hotels/gym"
+      ],
+      "confidence": "medium",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/167332893.jpg?k=928a91eb8796bde6f23e16e776607b130dff57dee22521092fd11b3ec8bf51b6&o=",
+        "gym": true
+      }
+    },
+    "budget": null
+  }
+}

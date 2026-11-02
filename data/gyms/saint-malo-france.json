@@ -1,0 +1,110 @@
+{
+  "slug": "saint-malo-france",
+  "city": "Saint-Malo",
+  "country": "France",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Direct access to a thalasso fitness area with weight room, cardio zone, seawater pool and classes.",
+  "bestReason_es": "Acceso directo a un centro de talasoterapia con sala de musculación, zona de cardio, piscina de agua de mar y clases.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Grand Hôtel Des Thermes",
+      "stars": 5,
+      "area": "Sillon beach",
+      "bookingUrl": "https://www.booking.com/hotel/fr/desthermessaintmalo.html",
+      "website": "https://www.thalasso-saintmalo.com/fr/club-forme/",
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Weight room",
+          "Cardio area"
+        ],
+        "extras": [
+          "Seawater pool",
+          "Aquatonic circuit",
+          "Hammam",
+          "Pilates, stretching and aquagym classes",
+          "Thalassotherapy centre"
+        ],
+        "access": null
+      },
+      "summary_en": "The hotel connects to the Thermes Marins fitness area, with a weight room, cardio zone and seawater pool. Classes include Pilates, stretching and aquagym.",
+      "summary_es": "El hotel conecta con el espacio fitness de los Thermes Marins, con sala de musculación, zona de cardio y piscina de agua de mar. Hay clases de pilates, estiramientos y aquagym.",
+      "sources": [
+        "https://www.thalasso-saintmalo.com/fr/club-forme/",
+        "https://www.thalasso-saintmalo.com/",
+        "https://www.travelmyth.co.uk/Saint-Malo/Hotels/gym-five_star"
+      ],
+      "confidence": "medium",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/400023219.jpg?k=c0a0291eacdb228b1f9e733ba3a40fbf4edbddb808b77a0e2c0a716732c5054b&o=",
+        "gym": false
+      }
+    },
+    "standard": {
+      "hotel": "Oceania Saint Malo",
+      "stars": 4,
+      "area": "Sillon beach",
+      "bookingUrl": "https://www.booking.com/hotel/fr/oceaniasaintmalo.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Exercise bike",
+          "Treadmill"
+        ],
+        "extras": [
+          "Pool",
+          "Hammam"
+        ],
+        "access": null
+      },
+      "summary_en": "Small fitness room with an exercise bike and treadmill, plus a pool and hammam. Reviews call it minimal but value the late access.",
+      "summary_es": "Sala de fitness pequeña con bicicleta estática y cinta, además de piscina y hammam. Las opiniones la ven básica pero valoran poder usarla hasta tarde.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Saint-Malo/Hotels/gym",
+        "https://www.travelmyth.co.uk/Saint-Malo/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/565657437.jpg?k=ecdc3355a072f25b654608f7926739c1cc32af0e44b6b5dd51388ab057bfe586&o=",
+        "gym": false
+      }
+    },
+    "budget": {
+      "hotel": "Hotel Kyriad Saint Malo Centre Plage",
+      "stars": 3,
+      "area": "Sillon beach",
+      "bookingUrl": "https://www.booking.com/hotel/fr/bleumarinesaintmalo.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "Daily",
+        "equipment": [
+          "Technogym exercise bike",
+          "NordicTrack elliptical",
+          "NordicTrack Vault",
+          "Motomed trainer",
+          "Stepper"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Gym open daily with a Technogym bike, NordicTrack elliptical and Vault, a stepper and a Motomed trainer.",
+      "summary_es": "Gimnasio abierto todos los días con bicicleta Technogym, elíptica y Vault de NordicTrack, stepper y un entrenador Motomed.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Saint-Malo/Hotels/gym",
+        "https://www.travelmyth.co.uk/Saint-Malo/Hotels/gym-three_star"
+      ],
+      "confidence": "medium",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/353042699.jpg?k=c2eb43bddeec5aad240edfc34fd467f5b81fc242f48add3227c5eac236fe4ee4&o=",
+        "gym": true
+      }
+    }
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "slug": "toulouse-france",
+  "city": "Toulouse",
+  "country": "France",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "24-hour gym that guests call well equipped, plus a rooftop pool.",
+  "bestReason_es": "Gimnasio 24 horas que los huéspedes describen como bien equipado, más una piscina en la azotea.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "La Cour des Consuls Hotel & Spa Toulouse - MGallery Collection",
+      "stars": 5,
+      "area": "Old town",
+      "bookingUrl": "https://www.booking.com/hotel/fr/la-cour-des-consuls-and-spa-toulouse.html",
+      "website": "https://mgallery.accor.com/en/hotels/A086/wellness.html",
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Treadmill",
+          "Exercise bike",
+          "Cross-trainer"
+        ],
+        "extras": [
+          "Spa with hammam",
+          "Four treatment rooms"
+        ],
+        "access": null
+      },
+      "summary_en": "Small cardio room with a treadmill, bike and cross-trainer, open 24 hours. The spa adds a hammam and four treatment rooms.",
+      "summary_es": "Sala de cardio pequeña con cinta, bicicleta y elíptica, abierta 24 horas. El spa suma un hammam y cuatro cabinas de tratamiento.",
+      "sources": [
+        "https://mgallery.accor.com/en/hotels/A086/wellness.html",
+        "https://www.travelmyth.co.uk/Toulouse/Hotels/gym-five_star",
+        "https://www.hotels.com/ho542443"
+      ],
+      "confidence": "medium",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/914574308.jpg?k=0491b4c47e2921f627ee99da02b557a4453df513a07ae309aa6ff1cffa3fcea3&o=",
+        "gym": true
+      }
+    },
+    "standard": {
+      "hotel": "The Social Hub Toulouse",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/fr/the-social-hub-toulouse.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Rooftop pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym open 24 hours and a rooftop pool. Guests describe the gym as well maintained and well equipped.",
+      "summary_es": "Gimnasio abierto 24 horas y piscina en la azotea. Los huéspedes lo describen como bien cuidado y bien equipado.",
+      "sources": [
+        "https://www.tourisme-occitanie.com/fr/fiche/hotellerie/the-social-hub-toulouse_TFOHOTMID031V50QK9N/",
+        "https://www.myboutiquehotel.com/fr/boutique-hotels-toulouse/the-social-hub-toulouse.html",
+        "https://www.travelmyth.co.uk/Toulouse/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/841616429.jpg?k=8d21cc1c7063e9461f8c4fb04e72a15e5d00bb87ee55c35688301bcd0db8ae99&o=",
+        "gym": true
+      }
+    },
+    "budget": {
+      "hotel": "Residhome Toulouse Tolosa",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/fr/residhome-toulouse-tolosa.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Treadmills"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Aparthotel fitness room with treadmills, suited to basic cardio. Reviewers note it has no air conditioning and needs more cleaning.",
+      "summary_es": "Sala de fitness de aparthotel con cintas, válida para cardio básico. Los huéspedes señalan que no tiene aire acondicionado y le falta limpieza.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Toulouse/Hotels/gym-three_star",
+        "https://www.travelmyth.co.uk/Toulouse/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/790464889.jpg?k=a567be977a4c2b839fe4d42146ca49e047f1650498e0c352fcfdbb5833c0b990&o=",
+        "gym": true
+      }
+    }
+  }
+}

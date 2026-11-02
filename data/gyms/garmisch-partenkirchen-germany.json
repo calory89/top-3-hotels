@@ -35,7 +35,10 @@
         "https://www.booking.com/fivestars/city/de/garmisch-partenkirchen.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/325652830.jpg?k=13131042b154be011867dee592b63e3647b6d9e4395e9e2a705394bd91ff8503&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Dorint Sporthotel Garmisch-Partenkirchen",
@@ -65,7 +68,10 @@
         "https://www.booking.com/fourstars/city/de/garmisch-partenkirchen.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/905740886.jpg?k=971aeee4719ee3f72804c785223b1add77a15834d24f0927b86d9e068113da4c&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Hotel Roter Hahn - Bed & Breakfast",
@@ -89,7 +95,10 @@
         "https://www.booking.com/threestars/city/de/garmisch-partenkirchen.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/215398628.jpg?k=6bd3993ccb7cb1b967b1f702f5857a197f9c7fd84539650342efbd3a90d7051b&o=",
+        "gym": true
+      }
     }
   }
 }

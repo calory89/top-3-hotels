@@ -1,0 +1,97 @@
+{
+  "slug": "tours-france",
+  "city": "Tours",
+  "country": "France",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Fitness room plus a vaulted spa with heated indoor pool, sauna and hammam.",
+  "bestReason_es": "Sala de fitness y un spa abovedado con piscina interior climatizada, sauna y hammam.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Les Trésorières",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/fr/les-tresorieres.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Heated indoor pool (30°C)",
+          "Sauna",
+          "Hammam"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness room alongside a vaulted spa with a heated indoor pool at 30°C, sauna and hammam. Gym size and equipment are not published.",
+      "summary_es": "Sala de fitness junto a un spa abovedado con piscina interior a 30°C, sauna y hammam. No se publican tamaño ni equipamiento del gimnasio.",
+      "sources": [
+        "https://www.myboutiquehotel.com/fr/boutique-hotels-tours/les-tresorieres.html",
+        "https://www.staycation.co/en/hotels/les-tresorieres-1708",
+        "https://www.travelmyth.co.uk/Tours/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/529808700.jpg?k=f4516c5dd018fce93b7ffd2bb94f95e6039dc6ee6089f79ee3750a2a352ce4b6&o=",
+        "gym": true
+      }
+    },
+    "standard": {
+      "hotel": "Hilton Garden Inn Tours Centre",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/fr/hilton-garden-inn-tours-france.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Fitness room that guests describe as small but well equipped and functional. A few reviews mention broken equipment.",
+      "summary_es": "Sala de fitness que los huéspedes describen como pequeña pero bien equipada y funcional. Algunas opiniones mencionan aparatos averiados.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Tours/Hotels/gym-four_star",
+        "https://www.travelmyth.co.uk/Tours/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/490863444.jpg?k=9b895749f5f5719a46da3385d161ce230f9c6d6c7bc5658d57e98d5d3c2d88f7&o=",
+        "gym": false
+      }
+    },
+    "budget": {
+      "hotel": "Nemea Appart Hotel Quai Victor Tours Centre",
+      "stars": 3,
+      "area": "Near the train station",
+      "bookingUrl": "https://www.booking.com/hotel/fr/nemea-appart-39-residence-le-quai-victor.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool",
+          "Massage room"
+        ],
+        "access": null
+      },
+      "summary_en": "Aparthotel gym with modern equipment and wide opening hours, plus an indoor pool. Some guests would like more machines and better upkeep.",
+      "summary_es": "Gimnasio de aparthotel con equipos modernos y horario amplio, además de piscina interior. Algunos huéspedes piden más máquinas y mejor mantenimiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Tours/Hotels/gym",
+        "https://www.travelmyth.co.uk/Tours/Hotels/gym-three_star",
+        "https://uk.trip.com/hotels/gym/city/fr/tours.html"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/757575525.jpg?k=eeab45ef1bdc5ddfedce0da1c67d9cdc9e57c236bcd52d0f394a705e4cfc6a83&o=",
+        "gym": true
+      }
+    }
+  }
+}

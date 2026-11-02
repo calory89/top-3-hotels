@@ -34,7 +34,10 @@
         "https://www.booking.com/fourstars/city/de/erfurt.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/370210247.jpg?k=97905383d128301573091800e88d115774fd5d6cc364e0973d63ad82024a8143&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Dorint Hotel am Dom Erfurt",
@@ -58,7 +61,10 @@
         "https://www.booking.com/fourstars/city/de/erfurt.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/501516852.jpg?k=2967d370d635c547d895478bf7ebcf2de7a17afd2485219149be29809c4dcf29&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Hotel Wilna",
@@ -80,7 +86,10 @@
         "https://www.booking.com/threestars/city/de/erfurt.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/562702024.jpg?k=4e795c5e9db3ace3f5034d73b00153c54848c6496338d7516b441ef0dc2d0ad4&o=",
+        "gym": false
+      }
     }
   }
 }

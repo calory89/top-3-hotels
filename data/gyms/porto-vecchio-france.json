@@ -38,7 +38,10 @@
         "https://www.travelmyth.co.uk/Porto-Vecchio/Hotels/gym-five_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/227073541.jpg?k=a9e2119e11c23139a1dd92b0e1bc91cad94c2120ecc30a4f9e219bd70ea860cd&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Golden Tulip Porto-Vecchio",
@@ -65,7 +68,10 @@
         "https://www.travelmyth.co.uk/Porto-Vecchio/Hotels/gym-four_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/313532519.jpg?k=b19351bdfa3b62ae78ef0300c9d99f6a71e76306b46938e42d04b0104ecb3812&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Hôtel Holzer II",
@@ -89,7 +95,10 @@
         "https://www.travelmyth.co.uk/Porto-Vecchio/Hotels/gym-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/898240004.jpg?k=677a3f10ff9fda8025cafe2f1fa8e2603543b357100b56c3e815b9fb820f74ad&o=",
+        "gym": true
+      }
     }
   }
 }

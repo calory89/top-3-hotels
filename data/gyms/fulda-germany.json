@@ -39,7 +39,10 @@
         "https://www.booking.com/fourstars/city/de/fulda.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/37947113.jpg?k=39d9a8322eb51322dda627d795f444ef2da52d5d61bfe498232d09a1fc6b9644&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Hotel Platzhirsch",
@@ -64,7 +67,10 @@
         "https://www.booking.com/fourstars/city/de/fulda.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/124367547.jpg?k=6693c6f39e3e4ff8b5c29aa538259d195100b50c400b66cc80a7ad9aba6fb473&o=",
+        "gym": false
+      }
     },
     "budget": null
   }

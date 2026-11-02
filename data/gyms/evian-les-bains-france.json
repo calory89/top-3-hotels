@@ -43,7 +43,10 @@
         "https://www.booking.com/fivestars/city/fr/evian-les-bains.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/469380410.jpg?k=b9caf2393cf65b78c0eb9231a91e00a4c03eddc5045644eb820e24be492027d1&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Hotel Évian-les-Bains by Leonardo Hotels",
@@ -71,7 +74,10 @@
         "https://www.booking.com/fourstars/city/fr/evian-les-bains.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/907277502.jpg?k=7ce1e03b4d26d875fbcbb70470d15536407cd0d82d154d2373cd66b7c58a264c&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Les Cygnes",
@@ -93,7 +99,10 @@
         "https://www.booking.com/threestars/city/fr/evian-les-bains.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/910161788.jpg?k=4416158010d1fce7554e23550c1493f7702974af5786d2826891ec6f64d476ab&o=",
+        "gym": true
+      }
     }
   }
 }
