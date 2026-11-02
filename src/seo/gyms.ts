@@ -128,8 +128,19 @@ const host = (u: string) => {
     return u;
   }
 };
-const bookingFor = (p: GymPick, city: GymCity) =>
-  CJ_BOOKING(p.bookingUrl ?? `https://www.booking.com/searchresults.html?ss=${encodeURIComponent(`${p.hotel}, ${city.city}`)}`, "t3gym");
+/** Booking.com no longer resolves free-text searches (searchresults.html?ss=... bounces to the home page),
+ *  so only a real hotel page gets a Booking button. Without one we fall back to the hotel's own website,
+ *  or show no button at all; never a search link. */
+const BK_HOTEL = /^https:\/\/www\.booking\.com\/hotel\/[a-z]{2}\/[^/?#]+\.html/;
+const bookingFor = (p: GymPick) => (p.bookingUrl && BK_HOTEL.test(p.bookingUrl) ? CJ_BOOKING(p.bookingUrl.split("?")[0], "t3gym") : null);
+function ctasFor(p: GymPick, x: (typeof TX)["en" | "es"], slug: string, t: Tier) {
+  const bk = bookingFor(p);
+  if (bk)
+    return `<div class="ctas"><a class="btn" href="${esc(bk)}" rel="sponsored nofollow noopener" target="_blank" data-t="gym_booking" data-city="${esc(slug)}" data-cat="${t}" data-p="booking">${esc(x.book)}</a>${p.website ? `<a class="lnk" href="${esc(p.website)}" rel="nofollow noopener" target="_blank">${esc(x.site)} →</a>` : ""}</div>`;
+  if (p.website)
+    return `<div class="ctas"><a class="btn" href="${esc(p.website)}" rel="nofollow noopener" target="_blank" data-t="gym_site" data-city="${esc(slug)}" data-cat="${t}" data-p="website">${esc(x.site)} →</a></div>`;
+  return "";
+}
 
 /** Reference price per night (Booking.com, 2 adults, 10-12 Nov 2026), the same figure the city page shows.
  *  Only hotels that are also in the city's catalogue have one; the rest get no price (never invented). */
@@ -174,7 +185,7 @@ function card(t: Tier, p: GymPick | null, city: GymCity, L: "en" | "es", cityImg
     : "";
   return `<article class="gcard ${t}" id="${t}"><div class="ph">${chips}${tag}${img ? `<img src="${ESC_URL(img)}" alt="${esc(`${p.hotel}, ${city.city}`)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='${esc(cityImg ?? "")}'"><small>${esc(credit)}</small>` : ""}</div>
 <div class="bd"><h2>${esc(p.hotel)}</h2><div class="meta">${stars}${esc(p.area ?? city.city)}</div><p>${esc(L === "es" ? p.summary_es : p.summary_en)}</p>${rows.length ? `<dl>${rows.join("")}</dl>` : ""}${p.confidence === "low" ? `<p class="warn">${esc(x.low)}</p>` : ""}
-<div class="ctas"><a class="btn" href="${esc(bookingFor(p, city))}" rel="sponsored nofollow noopener" target="_blank" data-t="gym_booking" data-city="${esc(slug)}" data-cat="${t}" data-p="booking">${esc(x.book)}</a>${p.website ? `<a class="lnk" href="${esc(p.website)}" rel="nofollow noopener" target="_blank">${esc(x.site)} →</a>` : ""}</div>
+${ctasFor(p, x, slug, t)}
 <div class="src">${esc(x.sources)}: ${p.sources.map((s) => `<a href="${esc(s)}" rel="nofollow noopener" target="_blank">${esc(host(s))}</a>`).join("")}</div></div></article>`;
 }
 
