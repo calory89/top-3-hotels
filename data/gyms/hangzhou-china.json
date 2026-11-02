@@ -1,0 +1,34 @@
+{
+  "slug": "hangzhou-china",
+  "city": "Hangzhou",
+  "country": "China",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Open 24 hours with Power Plate and TRX, plus an indoor heated pool and sauna.",
+  "bestReason_es": "Abierto 24 horas con Power Plate y TRX, además de piscina cubierta climatizada y sauna.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Grand Hyatt Hangzhou",
+      "stars": 5,
+      "area": "West Lake",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": ["Cardio machines", "Strength training machines", "Power Plate platforms", "TRX trainers"],
+        "extras": ["Indoor heated pool", "Sauna", "Massage"],
+        "access": null
+      },
+      "summary_en": "Gym open 24 hours with cardio and strength machines, Power Plate platforms and TRX trainers. The hotel has a year-round indoor heated pool and a sauna.",
+      "summary_es": "Gimnasio abierto 24 horas con máquinas de cardio y fuerza, plataformas Power Plate y TRX. El hotel tiene piscina cubierta climatizada todo el año y sauna.",
+      "sources": ["https://www.hotelgyms.com/hotels/cn/hangzhou/grand-hyatt-hangzhou/399800"],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

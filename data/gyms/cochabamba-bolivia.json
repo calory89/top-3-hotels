@@ -1,0 +1,41 @@
+{
+  "slug": "cochabamba-bolivia",
+  "city": "Cochabamba",
+  "country": "Bolivia",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "The only Cochabamba option with a gym and pool both listed.",
+  "bestReason_es": "La única opción de Cochabamba con gimnasio y piscina en la lista.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": null,
+    "standard": null,
+    "budget": {
+      "hotel": "Apartasuites By Gran Hotel Cochabamba",
+      "stars": null,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Fitness center"
+        ],
+        "extras": [
+          "Pool",
+          "Waterslide"
+        ],
+        "access": "Fitness center at the aparthotel"
+      },
+      "summary_en": "Listed with a fitness center, a pool and a waterslide. No details on equipment or hours could be confirmed.",
+      "summary_es": "Figura con centro de fitness, piscina y tobogán. No se pudo confirmar información sobre equipamiento ni horario.",
+      "sources": [
+        "https://hotels.com/de1636303-am2/gym-hotels-cochabamba-bolivia"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

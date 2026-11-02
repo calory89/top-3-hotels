@@ -1,0 +1,36 @@
+{
+  "slug": "dax-france",
+  "city": "Dax",
+  "country": "France",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "A 4-star hotel with an internal gym and a 1,800 m2 spa with a thermal pool.",
+  "bestReason_es": "Un hotel de 4 estrellas con gimnasio propio y un spa de 1.800 m2 con piscina termal.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": null,
+    "standard": {
+      "hotel": "Hotel & Spa Vacances Bleues Le Splendid",
+      "stars": 4,
+      "area": "Cours de Verdun",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": ["Internal gym (equipment not detailed)"],
+        "extras": ["Spa of about 1,800 m2", "Thermal pool"],
+        "access": "For guests"
+      },
+      "summary_en": "A 4-star hotel with an internal gym and a spa of about 1,800 m2 with a thermal pool. The gym itself is rated poor on HotelGyms, so the draw here is the spa.",
+      "summary_es": "Un hotel de 4 estrellas con gimnasio propio y un spa de unos 1.800 m2 con piscina termal. HotelGyms valora el gimnasio como pobre, así que el atractivo es el spa.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/fr/dax/hotel-and-spa-vacances-bleues-le-splendid/57250"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

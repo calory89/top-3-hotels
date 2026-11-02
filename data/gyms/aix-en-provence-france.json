@@ -1,0 +1,37 @@
+{
+  "slug": "aix-en-provence-france",
+  "city": "Aix-en-Provence",
+  "country": "France",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Only Aix-en-Provence hotel with gym equipment confirmed on its official page: treadmill, bike and weight bench.",
+  "bestReason_es": "El único hotel de Aix-en-Provence con equipamiento confirmado en su página oficial: cinta, bicicleta y banco de pesas.",
+  "luxuryNote": "No 5-star hotel with a gym confirmed in the city",
+  "tiers": {
+    "luxury": null,
+    "standard": {
+      "hotel": "Grand Hôtel Roi René Aix-en-Provence Centre - MGallery Collection",
+      "stars": null,
+      "area": "Centre (5 min walk from Cours Mirabeau)",
+      "bookingUrl": null,
+      "website": "https://mgallery.accor.com/en/hotels/1169/wellness-fitness.html",
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": ["Treadmill", "Exercise bike", "Weight training bench"],
+        "extras": ["Outdoor pool", "Heated pool"],
+        "access": null
+      },
+      "summary_en": "A small fitness room with a treadmill, a bike and a weight training bench, with natural light. The hotel also has an outdoor pool.",
+      "summary_es": "Una pequeña sala de fitness con cinta de correr, bicicleta y banco de pesas, con luz natural. El hotel también tiene piscina exterior.",
+      "sources": [
+        "https://mgallery.accor.com/en/hotels/1169/wellness-fitness.html",
+        "https://all.accor.com/a/en/destination/city/hotels-aix-en-provence-v0043/fitness.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

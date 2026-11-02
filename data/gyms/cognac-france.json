@@ -1,0 +1,37 @@
+{
+  "slug": "cognac-france",
+  "city": "Cognac",
+  "country": "France",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "A 5-star hotel with a confirmed fitness centre, plus indoor and outdoor pools and a spa.",
+  "bestReason_es": "Un hotel de 5 estrellas con centro de fitness confirmado, además de piscinas interior y exterior y spa.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Chais Monnet & Spa",
+      "stars": 5,
+      "area": "Avenue Paul Martell",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": ["Fitness centre (equipment not detailed)"],
+        "extras": ["Indoor pool", "Outdoor pool", "Spa", "Jacuzzi", "Hammam", "Sauna"],
+        "access": "For guests"
+      },
+      "summary_en": "A 5-star hotel with a fitness centre and a spa with indoor and outdoor pools, jacuzzi, hammam and sauna. Gym size, equipment and hours are not published.",
+      "summary_es": "Un hotel de 5 estrellas con centro de fitness y un spa con piscinas interior y exterior, jacuzzi, hammam y sauna. No se publican el tamaño del gimnasio, el equipamiento ni el horario.",
+      "sources": [
+        "https://www.hotels.com/ho876037952/hotel-chais-monnet-spa-cognac-france",
+        "https://theluxuryeditor.com/accommodation/hotel-chais-monnet-spa/"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

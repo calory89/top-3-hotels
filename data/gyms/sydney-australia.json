@@ -1,0 +1,41 @@
+{
+  "slug": "sydney-australia",
+  "city": "Sydney",
+  "country": "Australia",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Open 24 hours with free weights, an assault treadmill and strength machines.",
+  "bestReason_es": "Abierto 24 horas, con peso libre, cinta assault y máquinas de fuerza.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Fullerton Hotel Sydney",
+      "stars": 5,
+      "area": "CBD (financial district)",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Cardiovascular equipment",
+          "Free weights",
+          "Assault treadmill",
+          "Strength machines"
+        ],
+        "extras": [],
+        "access": "Fitness centre on the 6th floor"
+      },
+      "summary_en": "Sixth-floor fitness centre open 24 hours, 7 days a week, with cardio equipment, free weights, an assault treadmill and strength machines.",
+      "summary_es": "Centro de fitness en la planta 6 abierto las 24 horas, los 7 días de la semana, con cardio, peso libre, cinta assault y máquinas de fuerza.",
+      "sources": [
+        "https://www.hotelgyms.com/blog/find-the-best-hotel-gyms-in-sydney"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

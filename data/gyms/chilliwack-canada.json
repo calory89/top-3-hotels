@@ -1,0 +1,34 @@
+{
+  "slug": "chilliwack-canada",
+  "city": "Chilliwack",
+  "country": "Canada",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "A confirmed fitness centre with an indoor pool, but only basic and rated Poor on GymFactor.",
+  "bestReason_es": "Un gimnasio confirmado con piscina cubierta, pero básico y valorado como Poor en GymFactor.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": null,
+    "standard": null,
+    "budget": {
+      "hotel": "Hampton Inn by Hilton Chilliwack",
+      "stars": null,
+      "area": "Chilliwack",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": ["Fitness centre"],
+        "extras": ["Indoor pool"],
+        "access": null
+      },
+      "summary_en": "A fitness centre with an indoor pool, rated Poor on GymFactor. Size, hours and equipment are not published.",
+      "summary_es": "Un gimnasio con piscina cubierta, valorado como Poor en GymFactor. No se publican tamaño, horario ni equipamiento.",
+      "sources": ["https://www.hotelgyms.com/hotels/ca/chilliwack/hampton-inn-by-hilton-chilliwack/788752"],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "slug": "yerevan-armenia",
+  "city": "Yerevan",
+  "country": "Armenia",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Full cardio, free weights and strength machines, with a seasonal outdoor pool and a weekly aqua aerobics class.",
+  "bestReason_es": "Cardio completo, peso libre y máquinas de fuerza, con piscina exterior de temporada y una clase semanal de aquagym.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Armenia Marriott Hotel Yerevan",
+      "stars": 5,
+      "area": "Republic Square",
+      "bookingUrl": null,
+      "website": "https://www.marriott.com/hotels/travel/evnmc-armenia-marriott-hotel-yerevan/",
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Treadmills",
+          "Ellipticals",
+          "Exercise bikes",
+          "Stair climbers",
+          "Rowing machines",
+          "Free weights",
+          "Weight machines"
+        ],
+        "extras": [
+          "Seasonal outdoor pool",
+          "Weekly aqua aerobics class (Saturday mornings)"
+        ],
+        "access": "Complimentary for guests"
+      },
+      "summary_en": "A complimentary fitness centre with a full range of cardio machines, free weights and weight machines. Seasonal outdoor pool and a free aqua aerobics class on Saturday mornings.",
+      "summary_es": "Gimnasio gratuito para huéspedes con una gama completa de cardio, peso libre y máquinas de pesas. Piscina exterior de temporada y clase gratuita de aquagym los sábados por la mañana.",
+      "sources": [
+        "https://www.marriott.com/ru/hotels/evnmc-armenia-marriott-hotel-yerevan/experiences/",
+        "https://www.marriott.com/en-us/destinations/armenia/fitness-center-hotels.mi"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Courtyard by Marriott Yerevan",
+      "stars": 4,
+      "area": "Yerevan",
+      "bookingUrl": null,
+      "website": "https://www.marriott.com/hotels/travel/evncy/",
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": "Fitness centre listed by Marriott"
+      },
+      "summary_en": "Marriott lists a fitness centre at this hotel, but no size, equipment or hours are published.",
+      "summary_es": "Marriott indica un centro de fitness en este hotel, pero no se publica tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.marriott.com/en-us/destinations/armenia/fitness-center-hotels.mi"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "slug": "brest-france",
+  "city": "Brest",
+  "country": "France",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Only confirmed hotel gym in Brest, with cardio machines, an indoor pool and a sauna.",
+  "bestReason_es": "El único gimnasio de hotel confirmado en Brest, con máquinas de cardio, piscina cubierta y sauna.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": null,
+    "standard": {
+      "hotel": "Oceania Le Conti Brest",
+      "stars": 4,
+      "area": "Centre (Rue Emile Zola)",
+      "bookingUrl": null,
+      "website": "https://oceaniahotels.com/en/oceania-le-conti-brest",
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Elliptical trainer",
+          "Treadmill",
+          "Rowing machine"
+        ],
+        "extras": [
+          "Heated indoor pool",
+          "Sauna"
+        ],
+        "access": "Free for guests during their stay"
+      },
+      "summary_en": "A small fitness room with an elliptical trainer, a treadmill and a rowing machine, free for guests. The hotel also has a heated indoor pool and a sauna.",
+      "summary_es": "Una sala de fitness pequeña con elíptica, cinta de correr y remo, gratuita para los huéspedes. El hotel también tiene piscina cubierta climatizada y sauna.",
+      "sources": [
+        "https://oceaniahotels.com/en/oceania-le-conti-brest",
+        "https://oceaniahotels.com/en/oceania-le-conti-brest/wellness-spa"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

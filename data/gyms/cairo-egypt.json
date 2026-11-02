@@ -1,0 +1,42 @@
+{
+  "slug": "cairo-egypt",
+  "city": "Cairo",
+  "country": "Egypt",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Only confirmed option: a 24-hour health club with sauna and steam room.",
+  "bestReason_es": "Única opción confirmada: club de salud abierto 24 horas con sauna y baño de vapor.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Conrad Cairo",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Modern fitness equipment"
+        ],
+        "extras": [
+          "Sauna",
+          "Steam room",
+          "Massage rooms"
+        ],
+        "access": "Health club for hotel guests"
+      },
+      "summary_en": "Open 24 hours with modern fitness equipment, plus sauna, steam room and massage rooms. GymFactor rating is Good; no size or equipment list found.",
+      "summary_es": "Abierto 24 horas con equipamiento moderno, además de sauna, baño de vapor y salas de masaje. Valoración GymFactor: buena; no se encontró tamaño ni lista de equipos.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/eg/cairo/conrad-cairo/47685"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

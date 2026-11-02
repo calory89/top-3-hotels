@@ -1,0 +1,36 @@
+{
+  "slug": "dinan-france",
+  "city": "Dinan",
+  "country": "France",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "A 4-star hotel with a fitness room listing cardio machines, plus a heated seasonal outdoor pool and jacuzzi.",
+  "bestReason_es": "Un hotel de 4 estrellas con sala de fitness y máquinas de cardio, además de piscina exterior climatizada de temporada y jacuzzi.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": null,
+    "standard": {
+      "hotel": "Mercure Dinan Port Le Jerzual",
+      "stars": 4,
+      "area": "Port",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": ["Treadmill", "Recumbent exercise bike", "Rowing machine", "Elliptical trainer"],
+        "extras": ["Heated outdoor pool (seasonal)", "8-person jacuzzi"],
+        "access": "For guests"
+      },
+      "summary_en": "A fitness room with a treadmill, recumbent bike, rowing machine and elliptical trainer. It has a heated seasonal outdoor pool and an 8-person jacuzzi.",
+      "summary_es": "Una sala de fitness con cinta de correr, bicicleta reclinada, remo y elíptica. Tiene piscina exterior climatizada de temporada y jacuzzi para 8 personas.",
+      "sources": [
+        "https://destinia.com/en/h/h156131-hotel-mercure-dinan-port-le-jerzual"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

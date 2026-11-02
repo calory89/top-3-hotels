@@ -1,0 +1,37 @@
+{
+  "slug": "le-touquet-paris-plage-france",
+  "city": "Le Touquet-Paris-Plage",
+  "country": "France",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "A 5-star hotel with a fitness centre of cardio and weight equipment, open daily 7:00 to 22:00.",
+  "bestReason_es": "Un hotel de 5 estrellas con centro de fitness con cardio y pesas, abierto cada día de 7:00 a 22:00.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hôtel Barrière Le Westminster",
+      "stars": 5,
+      "area": "Centre",
+      "bookingUrl": "https://booking.com/hotel/fr/westminsterhotel.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "7:00 to 22:00 daily",
+        "equipment": ["Cross trainers", "Treadmills", "Weight lifting equipment"],
+        "extras": ["Spa Shiseido (separate)"],
+        "access": null
+      },
+      "summary_en": "Fitness centre with cross trainers, treadmills and weight equipment, open daily from 7:00 to 22:00. No pool is mentioned for the gym; Spa Shiseido is listed separately.",
+      "summary_es": "Centro de fitness con elípticas, cintas de correr y equipos de pesas, abierto cada día de 7:00 a 22:00. No se menciona piscina; el Spa Shiseido figura aparte.",
+      "sources": [
+        "https://www.hotelsbarriere.com/en/le-touquet-paris-plage/le-westminster/experiences/espace-fitness",
+        "https://www.hotelsbarriere.com/en/la-baule/activities/le-royal-health-club.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "slug": "london",
+  "city": "London",
+  "country": "United Kingdom",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "A 620 m2 club gym with three studios, over 40 classes a week and a resident physiotherapist.",
+  "bestReason_es": "Un gimnasio de club de 620 m2 con tres estudios, más de 40 clases a la semana y fisioterapeuta residente.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Ned",
+      "stars": 5,
+      "area": "City of London, near St Paul's Cathedral",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": 620,
+        "hours": null,
+        "equipment": [
+          "Cardio, strength and training equipment across three studios"
+        ],
+        "extras": [
+          "40+ classes a week",
+          "Personal trainers",
+          "Resident physiotherapist",
+          "Sports masseuse"
+        ],
+        "access": "Part of the Club Gym and Spa"
+      },
+      "summary_en": "About 620 m2 across three studios, part of the Club Gym and Spa. It offers over 40 classes a week, personal trainers and a resident physiotherapist.",
+      "summary_es": "Unos 620 m2 repartidos en tres estudios, dentro del Club Gym and Spa. Ofrece más de 40 clases a la semana, entrenadores personales y fisioterapeuta residente.",
+      "sources": [
+        "https://www.hotelgyms.com/blog/find-the-best-hotel-gyms-in-london"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "K West Hotel & Spa",
+      "stars": 4,
+      "area": "Shepherd's Bush",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Cardio and resistance machines",
+          "Free weights and barbell",
+          "Mats and Swiss balls"
+        ],
+        "extras": [
+          "Spa",
+          "Herbal steam room",
+          "Hydrotherapy pool",
+          "Spin classes"
+        ],
+        "access": "Open 24 hours for hotel guests"
+      },
+      "summary_en": "Open 24 hours for guests, with cardio and resistance machines, a barbell and spin classes. The K Spa includes a hydrotherapy pool and steam room.",
+      "summary_es": "Abierto 24 horas para huéspedes, con máquinas de cardio y resistencia, barra y clases de spinning. El K Spa incluye piscina de hidroterapia y sala de vapor.",
+      "sources": [
+        "https://www.hotelgyms.com/blog/find-the-best-hotel-gyms-in-london",
+        "https://barbellsabroad.com/hotel-gyms/hotel-gyms-london/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "slug": "perth-australia",
+  "city": "Perth",
+  "country": "Australia",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "A 24-hour fitness centre with an outdoor pool; no further gym details are published.",
+  "bestReason_es": "Un centro de fitness 24 horas con piscina exterior; no hay más datos publicados del gimnasio.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Pan Pacific Perth",
+      "stars": 5,
+      "area": "Perth CBD",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Outdoor swimming pool"
+        ],
+        "access": null
+      },
+      "summary_en": "A fitness centre open 24 hours, with an outdoor pool. Size and equipment are not published.",
+      "summary_es": "Centro de fitness abierto 24 horas, con piscina exterior. No se publican tamaño ni equipamiento.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/au/perth/pan-pacific-perth/282161"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

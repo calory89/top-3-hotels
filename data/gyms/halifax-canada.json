@@ -1,0 +1,38 @@
+{
+  "slug": "halifax-canada",
+  "city": "Halifax",
+  "country": "Canada",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Only a fitness centre and an indoor heated pool could be confirmed.",
+  "bestReason_es": "Solo se pudo confirmar un gimnasio y una piscina cubierta climatizada.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": null,
+    "standard": {
+      "hotel": "The Westin Nova Scotian",
+      "stars": null,
+      "area": "Downtown",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor heated pool"
+        ],
+        "access": null
+      },
+      "summary_en": "The hotel lists a fitness centre and an indoor heated pool. No size, equipment or hours found.",
+      "summary_es": "El hotel indica un gimnasio y una piscina cubierta climatizada. No se encontraron tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/ca/halifax/westin-nova-scotian/76429"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "slug": "melbourne-australia",
+  "city": "Melbourne",
+  "country": "Australia",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Gym and exercise studio with group classes and personal trainers, next to a pool, spa and saunas.",
+  "bestReason_es": "Gimnasio y estudio de ejercicio con clases grupales y entrenadores personales, junto a piscina, spa y saunas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Langham, Melbourne",
+      "stars": 5,
+      "area": "Southbank",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cross trainers",
+          "Bikes and treadmills with internet-enabled touch screens"
+        ],
+        "extras": [
+          "Group classes (meditation, yoga, Pilates, boxing)",
+          "Personal trainers",
+          "Indoor heated pool",
+          "Spa, steam rooms and saunas"
+        ],
+        "access": "Chuan Health Club, classes at $20 per session"
+      },
+      "summary_en": "Gym and exercise studio on the 10th floor, above a pool, spa, steam rooms and saunas. Group classes cost $20 and personal trainers can be booked.",
+      "summary_es": "Gimnasio y estudio de ejercicio en la planta 10, sobre la piscina, el spa, los baños de vapor y las saunas. Las clases grupales cuestan 20 dólares y se puede reservar entrenador personal.",
+      "sources": [
+        "https://qantas.com/travelinsider/en/experiences/stay-fit-and-relax/the-best-hotel-gyms-in-australia.html",
+        "https://www.tripexpert.com/melbourne/hotels/the-langham-melbourne/fitness-center"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

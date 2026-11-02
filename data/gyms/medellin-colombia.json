@@ -1,0 +1,72 @@
+{
+  "slug": "medellin-colombia",
+  "city": "Medellín",
+  "country": "Colombia",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": null,
+  "bestReason_en": "Evidence is thin; no hotel stands out on size or free weights.",
+  "bestReason_es": "La información es escasa; ningún hotel destaca por tamaño o peso libre.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "InterContinental Medellín",
+      "stars": null,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Treadmill",
+          "Elliptical machines",
+          "Free weights",
+          "Stationary bike"
+        ],
+        "extras": [
+          "Heated outdoor pool",
+          "Spa"
+        ],
+        "access": "Gym listed as a hotel feature, access rules not stated"
+      },
+      "summary_en": "Gym with treadmill, elliptical machines, free weights and a stationary bike, plus a heated outdoor pool and spa. Size and hours are not published.",
+      "summary_es": "Gimnasio con cinta, elípticas, peso libre y bicicleta estática, además de piscina exterior climatizada y spa. No se publican el tamaño ni el horario.",
+      "sources": [
+        "https://qap.www.ihg.com/intercontinental/hotels/us/en/medellin/mdeha/hoteldetail/amenities",
+        "https://www.hotelgyms.com/hotels/co/medellin/hotel-intercontinental-medellin/263474"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Four Points by Sheraton Medellín",
+      "stars": null,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "06:00-22:00",
+        "equipment": [
+          "Treadmills",
+          "Elliptical machines",
+          "Exercise bikes",
+          "Free weights",
+          "Weight machines",
+          "Multi-exercise machine"
+        ],
+        "extras": [],
+        "access": "Free for hotel guests"
+      },
+      "summary_en": "Fitness room open 06:00 to 22:00 with cardio machines, free weights and weight machines. Free for guests; size not published.",
+      "summary_es": "Sala de fitness abierta de 6:00 a 22:00 con máquinas de cardio, peso libre y máquinas de musculación. Gratis para huéspedes; no se publica el tamaño.",
+      "sources": [
+        "https://www.marriott.com/hotels/hotel-information/fitness-spa-services/mdefp-four-points-medellin"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "slug": "whistler-canada",
+  "city": "Whistler",
+  "country": "Canada",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Peloton bikes, TRX and a gear-lending program, with heated indoor and outdoor pools.",
+  "bestReason_es": "Bicicletas Peloton, TRX y préstamo de material, con piscinas climatizadas interior y exterior.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Fairmont Chateau Whistler",
+      "stars": 5,
+      "area": "Blackcomb Mountain base",
+      "bookingUrl": null,
+      "website": "https://www.fairmont.com/whistler/",
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio machines",
+          "Strength machines",
+          "Dumbbells"
+        ],
+        "extras": [
+          "Heated outdoor pools",
+          "Hot tubs",
+          "Cedar saunas",
+          "Full-service spa"
+        ],
+        "access": "Guest access, details not confirmed"
+      },
+      "summary_en": "A modest fitness room with cardio and strength machines, backed by a Health Club with heated outdoor pools, hot tubs and cedar saunas. Hotelgyms.com rates the gym 2 out of 5.",
+      "summary_es": "Una sala de fitness modesta con máquinas de cardio y fuerza, apoyada por un Health Club con piscinas exteriores climatizadas, jacuzzis y saunas de cedro. Hotelgyms.com valora el gimnasio con 2 de 5.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/ca/whistler/fairmont-chateau-whistler/h541"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "The Westin Resort & Spa, Whistler",
+      "stars": null,
+      "area": "Whistler Village",
+      "bookingUrl": null,
+      "website": "https://www.marriott.com/en-us/hotels/ysewi-the-westin-resort-and-spa-whistler/overview/",
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio and weight machines",
+          "TRX functional training",
+          "Peloton bikes"
+        ],
+        "extras": [
+          "Sauna and steam rooms",
+          "Heated indoor and outdoor pools with hot tubs",
+          "Gear lending (Hyperice, Bala)",
+          "Spa"
+        ],
+        "access": "Complimentary for guests"
+      },
+      "summary_en": "WestinWORKOUT studio with cardio and weight machines, TRX and Peloton bikes. Guests can borrow recovery and strength gear, and use sauna, steam rooms and heated pools.",
+      "summary_es": "Estudio WestinWORKOUT con máquinas de cardio y pesas, TRX y bicicletas Peloton. Los huéspedes pueden pedir prestado material de recuperación y fuerza, y usar sauna, baño de vapor y piscinas climatizadas.",
+      "sources": [
+        "https://www.marriott.com/en-us/hotels/ysewi-the-westin-resort-and-spa-whistler/overview/",
+        "https://tripexpert.com/whistler/hotels/the-westin-resort-and-spa-whistler/fitness-center"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

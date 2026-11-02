@@ -1,0 +1,96 @@
+{
+  "slug": "madrid-spain",
+  "city": "Madrid",
+  "country": "Spain",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "The strongest free-weight section of any Madrid hotel gym, plus an indoor pool and spa.",
+  "bestReason_es": "La mejor zona de peso libre de los gimnasios de hotel de Madrid, con piscina cubierta y spa.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Four Seasons Hotel Madrid",
+      "stars": 5,
+      "area": "Centro",
+      "bookingUrl": null,
+      "website": "https://www.fourseasons.com/madrid/",
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Dumbbells up to 50 kg",
+          "Several bench press stations",
+          "Strength machines"
+        ],
+        "extras": [
+          "Indoor pool",
+          "Spa",
+          "Personal training"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Widely rated the best hotel gym in Madrid, with dumbbells up to 50 kg and several bench press stations. Open 24 hours, with an indoor pool and spa.",
+      "summary_es": "Considerado el mejor gimnasio de hotel de Madrid, con mancuernas de hasta 50 kg y varios bancos de press. Abierto 24 horas, con piscina cubierta y spa.",
+      "sources": [
+        "https://eurovistatrips.com/best-gym-madrid-hotels/",
+        "https://eurovistatrips.com/best-gym-facilities-5-star-hotels-madrid/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Claridge Madrid",
+      "stars": 4,
+      "area": "Retiro (Conde de Casal)",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": 1500,
+        "hours": "24h",
+        "equipment": [
+          "200+ training spots",
+          "Nearly 30 Life Fitness cardio machines",
+          "Wide range of weight training equipment"
+        ],
+        "extras": [
+          "Certified trainers",
+          "Group classes",
+          "Seasonal outdoor pool"
+        ],
+        "access": "Altafit gym club inside the hotel, free for guests"
+      },
+      "summary_en": "A 1,500 m2 Altafit club inside the hotel with more than 200 training spots and nearly 30 Life Fitness cardio machines, open 24 hours with trainers.",
+      "summary_es": "Un club Altafit de 1.500 m2 dentro del hotel, con más de 200 puestos de entrenamiento y casi 30 máquinas de cardio Life Fitness, abierto 24 horas y con entrenadores.",
+      "sources": [
+        "https://www.hotelgyms.com/blog/find-the-best-hotel-gyms-in-madrid",
+        "https://hotelcentro.org/es/claridge/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "B&B Hotel Madrid Centro",
+      "stars": null,
+      "area": "Centro (Calle de la Montera)",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Basic equipment"
+        ],
+        "extras": [],
+        "access": "Compact fitness room for guests"
+      },
+      "summary_en": "A compact fitness room with basic equipment, near Gran Via. Fine for a short session, not for heavy lifting.",
+      "summary_es": "Una sala de fitness compacta con equipamiento básico, cerca de Gran Vía. Sirve para una sesión corta, no para levantar mucho peso.",
+      "sources": [
+        "https://eurovistatrips.com/affordable-hotels-madrid-fitness-center/"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

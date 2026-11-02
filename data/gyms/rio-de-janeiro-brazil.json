@@ -1,0 +1,34 @@
+{
+  "slug": "rio-de-janeiro-brazil",
+  "city": "Rio de Janeiro",
+  "country": "Brazil",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "A 5-star Copacabana hotel with gym classes, pool, sauna and a full spa.",
+  "bestReason_es": "Hotel de 5 estrellas en Copacabana con clases en el gimnasio, piscina, sauna y spa completo.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Fairmont Rio de Janeiro Copacabana",
+      "stars": 5,
+      "area": "Copacabana",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": ["Gym classes", "Swimming pool", "Sauna", "Willow Stream Spa"],
+        "access": "Free for guests"
+      },
+      "summary_en": "A 5-star hotel on Copacabana Beach where guests can use the fitness centre and gym classes, plus pool, sauna and spa. HotelGyms rates the gym as Poor and gives no size or equipment.",
+      "summary_es": "Hotel de 5 estrellas en la playa de Copacabana donde los huéspedes pueden usar el gimnasio y sus clases, además de piscina, sauna y spa. HotelGyms valora el gimnasio como pobre y no indica tamaño ni equipamiento.",
+      "sources": ["https://www.hotelgyms.com/hotels/br/rio-de-janeiro/fairmont-rio-de-janeiro-copacabana/11825"],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

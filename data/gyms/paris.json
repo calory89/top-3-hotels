@@ -1,0 +1,72 @@
+{
+  "slug": "paris",
+  "city": "Paris",
+  "country": "France",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "24-hour gym with free weights up to 50 kg, an indoor pool and personal trainers.",
+  "bestReason_es": "Gimnasio 24 horas con peso libre de hasta 50 kg, piscina cubierta y entrenadores personales.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Four Seasons Hotel George V Paris",
+      "stars": null,
+      "area": "8th arrondissement, near the Champs-Elysees",
+      "bookingUrl": null,
+      "website": "https://www.fourseasons.com/paris/",
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Life Fitness machines",
+          "Treadmills and ellipticals",
+          "Free weights up to 50 kg",
+          "Stretching area"
+        ],
+        "extras": [
+          "17 m indoor pool",
+          "Steam rooms",
+          "Personal trainers",
+          "Spa yoga"
+        ],
+        "access": "Hotel guests and Spa members only"
+      },
+      "summary_en": "Open 24 hours with Life Fitness machines and free weights up to 50 kg. It has a 17 m indoor pool, steam rooms and personal trainers.",
+      "summary_es": "Abierto 24 horas, con máquinas Life Fitness y peso libre de hasta 50 kg. Tiene piscina cubierta de 17 m, baños de vapor y entrenadores personales.",
+      "sources": [
+        "https://eurovistatrips.com/best-hotels-paris-fitness-center/",
+        "https://www.fourseasons.com/paris/spa/fitness/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Novotel Paris Centre Tour Eiffel",
+      "stars": null,
+      "area": "15th arrondissement, near the Eiffel Tower",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Treadmills",
+          "Bikes",
+          "Ellipticals",
+          "Free weights up to 20 kg"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "A small gym open 24 hours with treadmills, bikes, ellipticals and free weights up to 20 kg.",
+      "summary_es": "Un gimnasio pequeño abierto 24 horas con cintas de correr, bicicletas, elípticas y peso libre de hasta 20 kg.",
+      "sources": [
+        "https://eurovistatrips.com/best-hotels-paris-fitness-center/"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

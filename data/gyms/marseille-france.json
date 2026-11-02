@@ -1,0 +1,37 @@
+{
+  "slug": "marseille-france",
+  "city": "Marseille",
+  "country": "France",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Technogym machines, free weights and a yoga studio, open 24 hours, with a spa and indoor pool.",
+  "bestReason_es": "Máquinas Technogym, peso libre y estudio de yoga, abierto 24 horas, con spa y piscina cubierta.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "InterContinental Marseille - Hotel Dieu",
+      "stars": 5,
+      "area": "Old Port (historic quarter)",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h (per one travel blog)",
+        "equipment": ["Technogym machines", "Free weights"],
+        "extras": ["Yoga studio", "Spa with hammam and sauna", "Indoor pool", "Personal training (paid)"],
+        "access": null
+      },
+      "summary_en": "Reported to have Technogym machines, free weights and a separate yoga studio, open 24 hours. The hotel also has a Clarins spa with hammam, sauna and indoor pool (spa access is extra for guests).",
+      "summary_es": "Según las fuentes, tiene máquinas Technogym, peso libre y un estudio de yoga aparte, abierto 24 horas. El hotel también tiene spa Clarins con hammam, sauna y piscina cubierta (acceso al spa de pago para huéspedes).",
+      "sources": [
+        "https://eurovistatrips.com/best-gym-facilities-5-star-hotels-marseille/",
+        "https://www.hotelgyms.com/hotels/fr/marseille/intercontinental-marseille-hotel-dieu/443299"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

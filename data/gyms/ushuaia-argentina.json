@@ -1,0 +1,39 @@
+{
+  "slug": "ushuaia-argentina",
+  "city": "Ushuaia",
+  "country": "Argentina",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "A modern fitness centre with sauna and spa; no further gym details are published.",
+  "bestReason_es": "Un centro de fitness moderno con sauna y spa; no hay más datos publicados del gimnasio.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Arakur Ushuaia Resort & Spa",
+      "stars": 5,
+      "area": "Ushuaia",
+      "bookingUrl": "https://www.booking.com/hotel/ar/arakur-ushuaia.en-gb.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Sauna",
+          "Spa"
+        ],
+        "access": "Massage treatments available for an extra fee"
+      },
+      "summary_en": "A modern fitness centre with a sauna and a spa on site. Size, equipment and hours are not published.",
+      "summary_es": "Centro de fitness moderno con sauna y spa en el hotel. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/ar/ushuaia/arakur-ushuaia-resort-and-spa/1066887"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

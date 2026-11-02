@@ -1,0 +1,34 @@
+{
+  "slug": "barranquilla-colombia",
+  "city": "Barranquilla",
+  "country": "Colombia",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Internal gym with a pool and spa facilities; no equipment details are published.",
+  "bestReason_es": "Gimnasio interno con piscina y spa; no se publican detalles del equipamiento.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Dann Carlton Barranquilla",
+      "stars": null,
+      "area": "Buenavista",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": ["Swimming pool", "Spa"],
+        "access": null
+      },
+      "summary_en": "Has an internal gym, a swimming pool and spa facilities. Size, equipment and hours are not published.",
+      "summary_es": "Tiene gimnasio interno, piscina y spa. No se publican tamaño, equipamiento ni horario.",
+      "sources": ["https://www.hotelgyms.com/hotels/co/barranquilla/hotel-dann-carlton-barranquilla/316644"],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

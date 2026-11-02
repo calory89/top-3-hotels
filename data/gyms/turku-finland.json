@@ -1,0 +1,37 @@
+{
+  "slug": "turku-finland",
+  "city": "Turku",
+  "country": "Finland",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "A 9th-floor fitness room plus free access to a 24/7 Technogym club with free weights and a cycling hall 500 m away.",
+  "bestReason_es": "Sala de fitness en la planta 9 y acceso gratuito a un club Technogym 24 h con peso libre y sala de ciclismo a 500 m.",
+  "luxuryNote": "No 5-star hotel with a gym confirmed in the city",
+  "tiers": {
+    "luxury": null,
+    "standard": null,
+    "budget": {
+      "hotel": "Original Sokos Hotel Kupittaa",
+      "stars": null,
+      "area": "Kupittaa",
+      "bookingUrl": null,
+      "website": "https://www.sokoshotels.fi/en/hotels/turku/original-sokos-hotel-kupittaa",
+      "gym": {
+        "sizeM2": null,
+        "hours": "24/7 (M&M Kuntotalo Kupittaa)",
+        "equipment": ["Technogym equipment", "Free weight area", "Cardio loft", "Stretching room"],
+        "extras": ["Large indoor cycling hall", "Group exercise classes", "Saunas", "Bookable massages"],
+        "access": "Free for guests: 9th-floor hotel fitness room and M&M Kuntotalo Kupittaa, about 500 m away"
+      },
+      "summary_en": "The hotel has a fitness room on the 9th floor. Guests also get free access to M&M Kuntotalo Kupittaa, about 500 m away, open 24/7 with Technogym equipment, a free weight area and a large cycling hall.",
+      "summary_es": "El hotel tiene una sala de fitness en la planta 9. Los huéspedes también tienen acceso gratuito a M&M Kuntotalo Kupittaa, a unos 500 m, abierto 24/7 con equipos Technogym, zona de peso libre y una gran sala de ciclismo.",
+      "sources": [
+        "https://www.sokoshotels.fi/en/hotels/turku/original-sokos-hotel-kupittaa/gym",
+        "https://www.sokoshotels.fi/en/hotels/turku/original-sokos-hotel-kupittaa"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

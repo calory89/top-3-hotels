@@ -1,0 +1,34 @@
+{
+  "slug": "boucherville-canada",
+  "city": "Boucherville",
+  "country": "Canada",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "A fitness room plus indoor pool and sauna, the only gym hotel confirmed in Boucherville.",
+  "bestReason_es": "Sala de fitness con piscina cubierta y sauna, el único hotel con gimnasio confirmado en Boucherville.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": null,
+    "standard": null,
+    "budget": {
+      "hotel": "Imperia Hotel & Suites Boucherville",
+      "stars": null,
+      "area": "Boulevard de Montarville",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": ["Fitness room"],
+        "extras": ["Indoor pool", "Sauna"],
+        "access": null
+      },
+      "summary_en": "Lists a fitness room, an indoor pool and a sauna. No size, hours or equipment details are published.",
+      "summary_es": "Cuenta con sala de fitness, piscina cubierta y sauna. No se publican tamaño, horario ni equipamiento.",
+      "sources": ["https://www.quebecvacances.com/fr/hebergement/imperia-hotel-et-suites-boucherville"],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

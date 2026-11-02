@@ -1,0 +1,58 @@
+{
+  "slug": "lille-france",
+  "city": "Lille",
+  "country": "France",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "A 5-star hotel with a spa and fitness centre free for guests; reported open 24 hours.",
+  "bestReason_es": "Un hotel de 5 estrellas con spa y centro de fitness gratis para huéspedes; según las fuentes, abierto 24 horas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hôtel Barrière Lille",
+      "stars": 5,
+      "area": "Near Lille-Europe station",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h (per one travel blog)",
+        "equipment": ["Treadmill", "Stationary bike", "Multi-gym", "Dumbbells"],
+        "extras": ["Indoor pool", "Spa", "Sauna"],
+        "access": "Free spa and fitness access for guests"
+      },
+      "summary_en": "Described as a compact but well-kept gym with cardio, a multi-gym and dumbbells, reported open 24 hours. Guests get free access to the spa and fitness centre.",
+      "summary_es": "Descrito como un gimnasio compacto pero cuidado, con cardio, multiestación y mancuernas, abierto 24 horas según un blog. Los huéspedes acceden gratis al spa y al centro de fitness.",
+      "sources": [
+        "https://eurovistatrips.com/5-star-hotels-lille-24-hour-gym/",
+        "https://www.hotelgyms.com/hotels/fr/lille/hotel-barriere-lille/177301"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Crowne Plaza Lille",
+      "stars": 4,
+      "area": "Euralille",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h (per one travel blog)",
+        "equipment": ["Treadmill", "Elliptical", "Free weights"],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "A 4-star hotel in Euralille with a gym reported to have a treadmill, elliptical and free weights, open 24 hours. Size is not published.",
+      "summary_es": "Un hotel de 4 estrellas en Euralille con gimnasio con cinta, elíptica y pesas libres, abierto 24 horas según un blog. No se publica el tamaño.",
+      "sources": [
+        "https://eurovistatrips.com/5-star-hotels-lille-24-hour-gym/",
+        "https://www.hotelgyms.com/hotels/fr/euralille/crowne-plaza-euralille/51471"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

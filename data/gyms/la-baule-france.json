@@ -1,0 +1,37 @@
+{
+  "slug": "la-baule-france",
+  "city": "La Baule",
+  "country": "France",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "A 5-star resort hotel with a fitness centre, pool, sauna and spa; the only tier confirmed.",
+  "bestReason_es": "Un hotel resort de 5 estrellas con centro de fitness, piscina, sauna y spa; es el único nivel confirmado.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hôtel Barrière Le Royal La Baule",
+      "stars": 5,
+      "area": "Avenue Pierre Loti",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": ["Swimming pool", "Sauna", "Spa"],
+        "access": null
+      },
+      "summary_en": "A 5-star hotel that lists a fitness centre alongside a pool, sauna and spa. Gym size, equipment and hours are not published in the sources found.",
+      "summary_es": "Un hotel de 5 estrellas con centro de fitness, además de piscina, sauna y spa. Los tamaños, equipamiento y horarios del gimnasio no constan en las fuentes encontradas.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/fr/la-baule/hotel-barriere-le-royal-la-baule/53386",
+        "https://www.hotelsbarriere.com/en/la-baule/activities/le-royal-health-club.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

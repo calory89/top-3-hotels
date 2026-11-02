@@ -1,0 +1,37 @@
+{
+  "slug": "chalon-sur-saone-france",
+  "city": "Chalon-sur-Saône",
+  "country": "France",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "A hotel with a confirmed gym, plus a spa with steam room.",
+  "bestReason_es": "Un hotel con gimnasio confirmado, además de spa con baño de vapor.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": null,
+    "standard": null,
+    "budget": {
+      "hotel": "Le Saint-Georges Hotel & Spa",
+      "stars": null,
+      "area": "City centre (Avenue Jean Jaurès, by the station)",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": ["Gym (equipment not detailed)"],
+        "extras": ["Spa", "Steam room", "Sauna (mentioned in guest reviews)"],
+        "access": "For guests"
+      },
+      "summary_en": "A gym is listed among the amenities, with an on-site spa and a steam room. Size, equipment and hours are not published.",
+      "summary_es": "El hotel indica un gimnasio entre sus servicios, con spa y baño de vapor. No se publican el tamaño, el equipamiento ni el horario.",
+      "sources": [
+        "https://www.expedia.co.nz/Chalon-Sur-Saone-Hotels-Le-Saint-Georges.h894896.Hotel-Information",
+        "https://france-hotel-guide.com/en/24228-saint-georges-hotel-spa-chalon-sur-saone-en.php"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

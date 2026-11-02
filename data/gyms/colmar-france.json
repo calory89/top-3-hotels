@@ -1,0 +1,56 @@
+{
+  "slug": "colmar-france",
+  "city": "Colmar",
+  "country": "France",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "A 24-hour gym with an indoor pool and a Clarins spa.",
+  "bestReason_es": "Gimnasio abierto 24 horas con piscina cubierta y spa Clarins.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "L'Esquisse Hotel & Spa Colmar - MGallery Collection",
+      "stars": 5,
+      "area": "Centre ville (near Parc du Champ de Mars)",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": ["Gym (equipment not detailed)"],
+        "extras": ["Indoor pool (8:00 to 20:00)", "Clarins spa", "Hot tub"],
+        "access": "For guests"
+      },
+      "summary_en": "A 5-star hotel with a gym open 24 hours, an indoor pool and a Clarins spa. Equipment and size are not published.",
+      "summary_es": "Un hotel de 5 estrellas con gimnasio abierto 24 horas, piscina cubierta y spa Clarins. No se publican el equipamiento ni el tamaño.",
+      "sources": [
+        "https://www.expedia.com/Colmar-Hotels-LEsquisse-Hotel-Spa-Colmar-MGallery.h174835.Hotel-Information"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Novotel Suites Colmar Centre",
+      "stars": 4,
+      "area": "Centre (Rue Bartholdi)",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": ["Fitness centre (equipment not detailed)"],
+        "extras": ["Spa"],
+        "access": "For guests"
+      },
+      "summary_en": "A 4-star hotel with a fitness centre and a spa, a few minutes' walk from Little Venice. Gym size, equipment and hours are not published.",
+      "summary_es": "Un hotel de 4 estrellas con centro de fitness y spa, a pocos minutos a pie de la Petite Venise. No se publican el tamaño del gimnasio, el equipamiento ni el horario.",
+      "sources": [
+        "https://www.orbitz.com/Colmar-Hotels-Novotel-Suites-Colmar-Centre.h22870113.Hotel-Information"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

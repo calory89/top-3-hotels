@@ -1,0 +1,34 @@
+{
+  "slug": "hyeres-france",
+  "city": "Hyères",
+  "country": "France",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "The only Hyères hotel with a gym confirmed in this research; details are limited.",
+  "bestReason_es": "El único hotel de Hyères con gimnasio confirmado en esta investigación; los datos son limitados.",
+  "luxuryNote": "No 5-star hotel with a gym confirmed in the city",
+  "tiers": {
+    "luxury": null,
+    "standard": {
+      "hotel": "Mercure Hyères Centre Côte d'Azur",
+      "stars": 4,
+      "area": "Centre (Avenue Ambroise Thomas)",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": ["Swimming pool", "Terrace", "Garden"],
+        "access": null
+      },
+      "summary_en": "A 4-star city-centre hotel that lists a fitness centre. Size, equipment and hours are not published.",
+      "summary_es": "Un hotel de 4 estrellas en el centro que cuenta con centro de fitness. No se publican tamaño, equipamiento ni horario.",
+      "sources": ["https://www.hotelgyms.com/hotels/fr/hyeres/mercure-hyeres-centre-cote-dazur/57062"],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

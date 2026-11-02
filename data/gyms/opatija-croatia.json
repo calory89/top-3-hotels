@@ -1,0 +1,40 @@
+{
+  "slug": "opatija-croatia",
+  "city": "Opatija",
+  "country": "Croatia",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Only tier confirmed; fitness area with free access inside a wellness and spa centre.",
+  "bestReason_es": "Única categoría confirmada; zona de fitness con acceso gratuito dentro de un centro wellness y spa.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Ambasador",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Swimming pool",
+          "Sauna",
+          "Spa"
+        ],
+        "access": "Free for guests (Wellness & Spa Centre with fitness area)"
+      },
+      "summary_en": "Fitness area inside the Wellness & Spa Centre, free for guests, with pools and a spa relaxation zone. Equipment, size and hours are not confirmed.",
+      "summary_es": "Zona de fitness dentro del centro Wellness & Spa, gratuita para huéspedes, con piscinas y zona de relax. No se confirman equipos, tamaño ni horario.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/hr/opatija/hotel-ambasador-liburnia/20795"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

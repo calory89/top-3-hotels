@@ -1,0 +1,34 @@
+{
+  "slug": "burnaby-canada",
+  "city": "Burnaby",
+  "country": "Canada",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "A complimentary fitness centre, but only basic equipment is confirmed.",
+  "bestReason_es": "Un gimnasio gratuito, pero solo se confirma equipamiento básico.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": null,
+    "standard": null,
+    "budget": {
+      "hotel": "Element Vancouver Metrotown",
+      "stars": null,
+      "area": "Metrotown",
+      "bookingUrl": null,
+      "website": "https://www.marriott.com/en-us/hotels/yvrel-element-vancouver-metrotown/overview",
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": ["Treadmill", "Exercise bike"],
+        "extras": [],
+        "access": "Complimentary"
+      },
+      "summary_en": "A complimentary fitness centre called Motion, with a treadmill and bike shown in photos. Size and hours are not published.",
+      "summary_es": "Un gimnasio gratuito llamado Motion, con cinta de correr y bicicleta en las fotos. No se publican tamaño ni horario.",
+      "sources": ["https://www.marriott.com/en-us/hotels/yvrel-element-vancouver-metrotown/overview"],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

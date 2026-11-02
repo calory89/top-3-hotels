@@ -1,0 +1,41 @@
+{
+  "slug": "dubrovnik-croatia",
+  "city": "Dubrovnik",
+  "country": "Croatia",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Only tier confirmed; a seven-station gym with a fitness coach and indoor pool.",
+  "bestReason_es": "Única categoría confirmada; gimnasio de siete estaciones con entrenador y piscina cubierta.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Excelsior Dubrovnik",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Seven-station gym"
+        ],
+        "extras": [
+          "Fitness coach",
+          "Indoor pool"
+        ],
+        "access": "Not stated"
+      },
+      "summary_en": "A seven-station gym with a fitness coach who gives advice, and an indoor pool. Size and hours are not published.",
+      "summary_es": "Gimnasio de siete estaciones con un entrenador que asesora, y piscina cubierta. No se publican el tamaño ni el horario.",
+      "sources": [
+        "https://www.tripexpert.com/dubrovnik/hotels/hotel-excelsior-dubrovnik/fitness-center"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

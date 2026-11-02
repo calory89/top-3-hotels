@@ -1,0 +1,60 @@
+{
+  "slug": "gaborone-botswana",
+  "city": "Gaborone",
+  "country": "Botswana",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "The only Gaborone hotel described with a 24-hour gym.",
+  "bestReason_es": "El único hotel de Gaborone descrito con gimnasio de 24 horas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": null,
+    "standard": {
+      "hotel": "Avani Gaborone Resort & Casino",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [],
+        "access": "Gym at the resort"
+      },
+      "summary_en": "Described as having a 24-hour gym. No details on size or equipment could be confirmed.",
+      "summary_es": "Descrito con gimnasio de 24 horas. No se pudo confirmar el tamaño ni el equipamiento.",
+      "sources": [
+        "https://www.orbitz.com/Gaborone-Hotels-Hotels-With-Fitness-Center.0-0-d1284-tHotelswithFitnessCenter.Travel-Guide-Filter-Hotels"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Cresta President",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Weights",
+          "Exercise bike",
+          "Treadmill"
+        ],
+        "extras": [],
+        "access": "Gym at the hotel"
+      },
+      "summary_en": "A guest describes a small gym with weights, a bike and a treadmill. Hours are not published.",
+      "summary_es": "Un huésped describe un gimnasio pequeño con pesas, una bicicleta y una cinta de correr. No se publica el horario.",
+      "sources": [
+        "https://www.orbitz.com/Gaborone-Hotels-Hotels-With-Fitness-Center.0-0-d1284-tHotelswithFitnessCenter.Travel-Guide-Filter-Hotels"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

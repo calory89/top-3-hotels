@@ -1,0 +1,34 @@
+{
+  "slug": "cali-colombia",
+  "city": "Cali",
+  "country": "Colombia",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Fitness center with a pool, sauna and spa on site.",
+  "bestReason_es": "Gimnasio con piscina, sauna y spa en el hotel.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "InterContinental Cali",
+      "stars": null,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": ["Swimming pool", "Sauna", "Spa"],
+        "access": null
+      },
+      "summary_en": "Has a fitness center rated Okay on HotelGyms, with a pool, sauna and spa. Size, equipment and hours are not published.",
+      "summary_es": "Tiene un gimnasio valorado como Aceptable en HotelGyms, con piscina, sauna y spa. No se publican tamaño, equipamiento ni horario.",
+      "sources": ["https://www.hotelgyms.com/hotels/co/cali/hotel-intercontinental-cali/294162"],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

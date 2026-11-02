@@ -1,0 +1,39 @@
+{
+  "slug": "calgary-canada",
+  "city": "Calgary",
+  "country": "Canada",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Life Fitness cardio with touch screens and a free weights area, with guest-only access.",
+  "bestReason_es": "Cardio Life Fitness con pantallas táctiles y zona de peso libre, con acceso solo para huéspedes.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": null,
+    "standard": {
+      "hotel": "Calgary Marriott Downtown Hotel",
+      "stars": null,
+      "area": "Downtown",
+      "bookingUrl": null,
+      "website": "https://www.marriott.com/en-us/hotels/yycdt-calgary-marriott-downtown-hotel/experiences/fitness/",
+      "gym": {
+        "sizeM2": null,
+        "hours": "Page lists both 24h and 5:00 to 23:00",
+        "equipment": [
+          "Life Fitness Elevation Series Discover cardio machines with 19 inch touch screens",
+          "Treadmills, ellipticals, recumbent bikes",
+          "Free weights",
+          "Strength training equipment"
+        ],
+        "extras": ["Free towels, water and headphones"],
+        "access": "Hotel guests only"
+      },
+      "summary_en": "Life Fitness cardio machines with touch screens, free weights and strength equipment. Hours are shown inconsistently on the hotel page.",
+      "summary_es": "Máquinas de cardio Life Fitness con pantalla táctil, peso libre y equipos de fuerza. El horario aparece de forma incoherente en la web del hotel.",
+      "sources": ["https://www.marriott.com/en-us/hotels/yycdt-calgary-marriott-downtown-hotel/experiences/fitness/"],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

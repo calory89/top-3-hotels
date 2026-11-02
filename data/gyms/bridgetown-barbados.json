@@ -1,0 +1,46 @@
+{
+  "slug": "bridgetown-barbados",
+  "city": "Bridgetown",
+  "country": "Barbados",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Open 24/7 with weights, cardio, classes and personal trainers, plus sauna and hot tub.",
+  "bestReason_es": "Abierto 24/7 con pesas, cardio, clases y entrenadores personales, además de sauna y jacuzzi.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": null,
+    "standard": {
+      "hotel": "Hilton Barbados Resort",
+      "stars": null,
+      "area": "Needham's Point",
+      "bookingUrl": null,
+      "website": "https://www.hilton.com/en/hotels/bgihihh-hilton-barbados-resort/",
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Weights",
+          "Cardio machines"
+        ],
+        "extras": [
+          "Wellness classes",
+          "Personal trainers",
+          "Sauna",
+          "Hot tub",
+          "Spa"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "A fitness centre with weights and cardio machines, open 24/7, with wellness classes and personal trainers. Guests can also use a sauna and hot tub.",
+      "summary_es": "Un gimnasio con pesas y máquinas de cardio, abierto 24/7, con clases de bienestar y entrenadores personales. Los huéspedes también pueden usar sauna y jacuzzi.",
+      "sources": [
+        "https://www.hilton.com/en/hotels/bgihihh-hilton-barbados-resort/things-to-do",
+        "https://www.hotelgyms.com/hotels/bb/bridgetown/hilton-barbados-resort/325745"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

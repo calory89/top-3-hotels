@@ -1,0 +1,40 @@
+{
+  "slug": "fredericton-canada",
+  "city": "Fredericton",
+  "country": "Canada",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "A 24-hour gym with a steam room and both indoor and outdoor pools.",
+  "bestReason_es": "Gimnasio abierto 24 horas con sauna de vapor y piscinas interior y exterior.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": null,
+    "standard": {
+      "hotel": "Delta Hotels by Marriott Fredericton",
+      "stars": null,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Steam room",
+          "Indoor pool",
+          "Outdoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "A 24-hour gym with a steam room, plus an indoor and an outdoor pool. No equipment details found.",
+      "summary_es": "Gimnasio abierto 24 horas con sauna de vapor, además de piscina interior y exterior. No se encontraron datos del equipamiento.",
+      "sources": [
+        "https://www.wotif.com/Evansdale-Hotels-Delta-Hotels-By-Marriott-Fredericton.h25236.Hotel-Information"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

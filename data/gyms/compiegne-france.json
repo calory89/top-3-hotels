@@ -1,0 +1,36 @@
+{
+  "slug": "compiegne-france",
+  "city": "Compiègne",
+  "country": "France",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "A 4-star hotel with a gym open 24 hours and a full spa.",
+  "bestReason_es": "Un hotel de 4 estrellas con gimnasio abierto 24 horas y spa completo.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": null,
+    "standard": {
+      "hotel": "Kyriad Prestige Compiègne Hotel & Spa",
+      "stars": 4,
+      "area": "Avenue Marcelin Berthelot",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": ["Gym (equipment not detailed)"],
+        "extras": ["Spa"],
+        "access": "For guests"
+      },
+      "summary_en": "A 4-star hotel with a gym open 24 hours and a full spa. Size and equipment are not published.",
+      "summary_es": "Un hotel de 4 estrellas con gimnasio abierto 24 horas y spa completo. No se publican el tamaño ni el equipamiento.",
+      "sources": [
+        "https://es.hoteles.com/en/ho272398/kyriad-compiegne-compiegne-france/"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

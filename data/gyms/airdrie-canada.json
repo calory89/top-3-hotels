@@ -1,0 +1,34 @@
+{
+  "slug": "airdrie-canada",
+  "city": "Airdrie",
+  "country": "Canada",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "A confirmed fitness centre, but only a basic one rated Poor on GymFactor.",
+  "bestReason_es": "Un gimnasio confirmado, pero básico y valorado como Poor en GymFactor.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": null,
+    "standard": null,
+    "budget": {
+      "hotel": "Wingate by Wyndham Airdrie",
+      "stars": null,
+      "area": "Airdrie",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": ["Fitness center"],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Has a fitness center rated Poor on GymFactor. Size, hours and equipment are not published.",
+      "summary_es": "Tiene un gimnasio valorado como Poor en GymFactor. No se publican tamaño, horario ni equipamiento.",
+      "sources": ["https://www.hotelgyms.com/hotels/ca/airdrie/wingate-by-wyndham-airdrie/1795002"],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

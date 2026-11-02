@@ -1,0 +1,41 @@
+{
+  "slug": "gold-coast-australia",
+  "city": "Gold Coast",
+  "country": "Australia",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Spacious Technogym gym with capped membership, paid classes and a spa with plunge pool.",
+  "bestReason_es": "Gimnasio amplio con equipos Technogym, aforo limitado, clases de pago y spa con piscina de inmersión.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Palazzo Versace, Gold Coast",
+      "stars": 5,
+      "area": "Main Beach",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Technogym equipment"
+        ],
+        "extras": [
+          "Classes at $20 (yoga, Pilates, boxing, circuit training, metabolic conditioning)",
+          "Aurora Spa with plunge pool"
+        ],
+        "access": "Membership numbers are capped"
+      },
+      "summary_en": "A spacious gym with Technogym equipment, timber floors and glass doors onto a private garden. Membership is capped and classes cost $20.",
+      "summary_es": "Gimnasio amplio con equipos Technogym, suelos de madera y puertas de cristal a un jardín privado. El aforo es limitado y las clases cuestan 20 dólares.",
+      "sources": [
+        "https://qantas.com/travelinsider/en/experiences/stay-fit-and-relax/the-best-hotel-gyms-in-australia.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

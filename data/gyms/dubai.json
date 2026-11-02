@@ -1,0 +1,74 @@
+{
+  "slug": "dubai",
+  "city": "Dubai",
+  "country": "United Arab Emirates",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "A 1,000 sqm Technogym studio with a Smith machine, classes, personal training, pool and spa.",
+  "bestReason_es": "Un estudio Technogym de 1.000 m2 con máquina Smith, clases, entrenamiento personal, piscina y spa.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Fairmont Dubai",
+      "stars": 5,
+      "area": "Business Bay",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": 1000,
+        "hours": null,
+        "equipment": [
+          "Technogym",
+          "Smith machine",
+          "Isolation leg machines",
+          "Barbell plates up to 120 kg",
+          "Dumbbells up to 20 kg"
+        ],
+        "extras": [
+          "Kickboxing and spin classes",
+          "Personal training",
+          "Pool",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "A 1,000 sqm studio with Technogym equipment, a Smith machine, plates up to 120 kg and dumbbells up to 20 kg. Offers kickboxing and spin classes and personal training.",
+      "summary_es": "Un estudio de 1.000 m2 con equipos Technogym, máquina Smith, discos de hasta 120 kg y mancuernas de hasta 20 kg. Ofrece clases de kickboxing y spinning y entrenamiento personal.",
+      "sources": [
+        "https://barbellsabroad.com/hotel-gyms/hotel-gyms-dubai/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Radisson Blu Hotel, Dubai Media City",
+      "stars": 4,
+      "area": "Dubai Media City",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Smith machine",
+          "Dumbbells and weight plates",
+          "Multi-station cardio"
+        ],
+        "extras": [
+          "Yoga and Zumba classes",
+          "Mobility space"
+        ],
+        "access": null
+      },
+      "summary_en": "A Smith machine, dumbbells, plates and yoga and Zumba classes. One review calls the gym a little dated and cramped.",
+      "summary_es": "Máquina Smith, mancuernas, discos y clases de yoga y Zumba. Una reseña describe el gimnasio como algo anticuado y estrecho.",
+      "sources": [
+        "https://barbellsabroad.com/hotel-gyms/hotel-gyms-dubai/"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "slug": "liege-belgium",
+  "city": "Liège",
+  "country": "Belgium",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "The only Liège hotel with a gym, pool and sauna combination that could be confirmed, with coaches on site.",
+  "bestReason_es": "El único hotel de Lieja con gimnasio, piscina y sauna que se pudo confirmar, con entrenadores en el hotel.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": null,
+    "standard": {
+      "hotel": "Van der Valk Sélys Liège Hotel & Spa",
+      "stars": 4,
+      "area": "Mont Saint-Martin",
+      "bookingUrl": "https://www.booking.com/hotel/be/van-der-valk-selys-liege.html",
+      "website": "https://www.vandervalkhotelgroup.com/en/hotels/hotel-selys-liege",
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio and strength equipment"
+        ],
+        "extras": [
+          "Sports coaches on site",
+          "Indoor pool",
+          "Sauna",
+          "Osmose spa"
+        ],
+        "access": "Osmose Fitness at the hotel"
+      },
+      "summary_en": "Osmose Fitness has modern cardio and strength equipment, with sports coaches on site. The hotel also has a pool, a sauna and a spa.",
+      "summary_es": "Osmose Fitness cuenta con equipos modernos de cardio y fuerza, con entrenadores en el hotel. También hay piscina, sauna y spa.",
+      "sources": [
+        "https://www.vandervalkhotelgroup.com/en/hotels/hotel-selys-liege",
+        "https://www.voyage-prive.com/ppl/voyage-belgique-liege-van-der-valk-hotel-selys/67471"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

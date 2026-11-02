@@ -1,0 +1,74 @@
+{
+  "slug": "tokyo",
+  "city": "Tokyo",
+  "country": "Japan",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "The only Tokyo hotel gym reviewed with a power rack and weight plates, plus Technogym and Hammer Strength.",
+  "bestReason_es": "El único gimnasio de hotel de Tokio revisado con rack de potencia y discos, además de Technogym y Hammer Strength.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Shangri-La Hotel Tokyo",
+      "stars": null,
+      "area": "Marunouchi",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Dumbbells up to 30 kg",
+          "Smith machine",
+          "Cardio and strength machines"
+        ],
+        "extras": [
+          "Aerobics studio",
+          "Yoga studio",
+          "Pool",
+          "Jacuzzi",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Open 24 hours with dumbbells up to 30 kg and a Smith machine, but no free barbell. Separate aerobics and yoga studios, a pool and a sauna.",
+      "summary_es": "Abierto 24 horas, con mancuernas de hasta 30 kg y máquina Smith, pero sin barra libre. Tiene estudios de aeróbic y yoga, piscina y sauna.",
+      "sources": [
+        "https://barbellsabroad.com/hotel-gyms/best-hotel-gyms-in-tokyo/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "The Prince Sakura Tower Tokyo",
+      "stars": null,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "06:00-22:00",
+        "equipment": [
+          "Dumbbells up to 30 kg",
+          "Power rack with weight plates",
+          "Technogym",
+          "Skillmill",
+          "Hammer Strength"
+        ],
+        "extras": [
+          "Yoga, pilates and martial arts classes"
+        ],
+        "access": null
+      },
+      "summary_en": "Open 6am to 10pm with a power rack and plates, dumbbells up to 30 kg, Technogym and Hammer Strength. Yoga, pilates and martial arts classes.",
+      "summary_es": "Abierto de 6:00 a 22:00 con rack de potencia y discos, mancuernas de hasta 30 kg, Technogym y Hammer Strength. Clases de yoga, pilates y artes marciales.",
+      "sources": [
+        "https://barbellsabroad.com/hotel-gyms/best-hotel-gyms-in-tokyo/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

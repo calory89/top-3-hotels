@@ -1,0 +1,44 @@
+{
+  "slug": "brisbane-australia",
+  "city": "Brisbane",
+  "country": "Australia",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Open 24 hours with free weights and Technogym machines, plus a heated pool and spa.",
+  "bestReason_es": "Abierto 24 horas, con peso libre y máquinas Technogym, además de piscina climatizada y spa.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Stamford Plaza Brisbane",
+      "stars": 5,
+      "area": "CBD (Edward Street)",
+      "bookingUrl": null,
+      "website": "https://stamford.com.au/hotels/stamford-plaza-brisbane-hotel/hotel-features/",
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Free weights",
+          "Technogym treadmills, steppers and rowing machines",
+          "Stretch and yoga area"
+        ],
+        "extras": [
+          "Heated pool",
+          "Spa",
+          "Outdoor sundeck"
+        ],
+        "access": "Free for hotel guests"
+      },
+      "summary_en": "A 24-hour gym on level 3 with free weights, Technogym treadmills, steppers and rowers, and a stretch area. Free for guests, with a heated pool and spa.",
+      "summary_es": "Gimnasio 24 horas en la planta 3 con peso libre, cintas, steppers y remos Technogym y zona de estiramientos. Gratis para huéspedes, con piscina climatizada y spa.",
+      "sources": [
+        "https://stamford.com.au/hotels/stamford-plaza-brisbane-hotel/hotel-features/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

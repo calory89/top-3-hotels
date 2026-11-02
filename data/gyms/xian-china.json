@@ -1,0 +1,34 @@
+{
+  "slug": "xian-china",
+  "city": "Xi’an",
+  "country": "China",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Gym open 24 hours with an indoor heated pool and spa.",
+  "bestReason_es": "Gimnasio abierto 24 horas con piscina cubierta climatizada y spa.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Shangri-La Xi'an",
+      "stars": null,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": ["Indoor heated pool", "Spa"],
+        "access": null
+      },
+      "summary_en": "Gym open 24 hours, rated Okay on HotelGyms, with an indoor heated pool and spa massages. Size and equipment are not published.",
+      "summary_es": "Gimnasio abierto 24 horas, valorado como Aceptable en HotelGyms, con piscina cubierta climatizada y masajes en el spa. No se publican tamaño ni equipamiento.",
+      "sources": ["https://www.hotelgyms.com/hotels/cn/xian/shangri-la-xian/358333"],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

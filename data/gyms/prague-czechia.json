@@ -1,0 +1,69 @@
+{
+  "slug": "prague-czechia",
+  "city": "Prague",
+  "country": "Czechia",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Dedicated 200 m2 Technogym gym open 24 hours.",
+  "bestReason_es": "Gimnasio Technogym de 200 m2 abierto las 24 horas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Four Seasons Hotel Prague",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio machines with TV monitors",
+          "Free weights"
+        ],
+        "extras": [
+          "Saunas",
+          "Massage rooms"
+        ],
+        "access": "For guests"
+      },
+      "summary_en": "A small gym with cardio machines and free weights, with separate saunas for men and women. Reviewers note it has no natural light.",
+      "summary_es": "Un gimnasio pequeño con máquinas de cardio y peso libre, y saunas separadas para hombres y mujeres. Los comentarios señalan que no tiene luz natural.",
+      "sources": [
+        "https://tripexpert.com/prague/hotels/four-seasons-hotel-prague/fitness-center"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Radisson Blu Hotel, Prague",
+      "stars": null,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": 200,
+        "hours": "24h",
+        "equipment": [
+          "Technogym treadmills and ellipticals",
+          "Free weights",
+          "Strength machines"
+        ],
+        "extras": [
+          "Yoga and stretching area",
+          "Air conditioning"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "A 200 m2 Technogym gym open 24 hours, with free weights, strength machines and a yoga area.",
+      "summary_es": "Un gimnasio Technogym de 200 m2 abierto 24 horas, con peso libre, máquinas de fuerza y zona de yoga.",
+      "sources": [
+        "https://www.radissonhotels.com/en-us/hotels/radisson-blu-prague/fitness-wellness"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

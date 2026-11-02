@@ -1,0 +1,71 @@
+{
+  "slug": "victoria-canada",
+  "city": "Victoria",
+  "country": "Canada",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Open 24 hours with free weights, a multi-gym and two saunas, plus an indoor pool.",
+  "bestReason_es": "Abierto 24 horas, con peso libre, multiestación y dos saunas, además de piscina cubierta.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Fairmont Empress",
+      "stars": null,
+      "area": "Inner Harbour",
+      "bookingUrl": null,
+      "website": "https://www.fairmont-empress.com/",
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Free weights",
+          "Multi-gym",
+          "Rowing machine",
+          "Stair climbers",
+          "Treadmills, ellipticals and stationary bikes"
+        ],
+        "extras": [
+          "Two saunas",
+          "Indoor heated pool and whirlpool",
+          "Willow Stream spa"
+        ],
+        "access": "Free for registered guests, 16+ only"
+      },
+      "summary_en": "Open 24 hours with free weights, a multi-gym, rowing machine, stair climbers and cardio machines. Two saunas and an indoor pool are on site.",
+      "summary_es": "Abierto 24 horas, con peso libre, multiestación, remo, escaladoras y máquinas de cardio. Hay dos saunas y piscina cubierta.",
+      "sources": [
+        "https://www.fairmont-empress.com/play/pool-fitness"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Victoria Marriott Inner Harbour",
+      "stars": null,
+      "area": "Downtown (Humboldt Street)",
+      "bookingUrl": null,
+      "website": "https://www.marriott.com/en-us/hotels/yyjmc-victoria-marriott-inner-harbour/overview",
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Fully equipped fitness centre (equipment not itemized)"
+        ],
+        "extras": [
+          "Indoor pool",
+          "Outdoor terrace"
+        ],
+        "access": "Complimentary"
+      },
+      "summary_en": "A 24-hour fitness centre that the hotel calls fully equipped, next to an indoor pool and an outdoor terrace. Equipment is not itemized.",
+      "summary_es": "Centro de fitness abierto 24 horas que el hotel describe como totalmente equipado, junto a una piscina cubierta y una terraza exterior. No detalla el equipamiento.",
+      "sources": [
+        "https://www.marriott.com/en-us/hotels/yyjmc-victoria-marriott-inner-harbour/overview"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

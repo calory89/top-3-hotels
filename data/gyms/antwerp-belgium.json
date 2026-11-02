@@ -1,0 +1,43 @@
+{
+  "slug": "antwerp-belgium",
+  "city": "Antwerp",
+  "country": "Belgium",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Only Antwerp hotel gym with confirmed hours and equipment, though it is compact.",
+  "bestReason_es": "El único gimnasio de hotel de Amberes con horario y equipamiento confirmados, aunque es compacto.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": null,
+    "standard": {
+      "hotel": "NH Collection Antwerp Centre",
+      "stars": null,
+      "area": "Centre",
+      "bookingUrl": null,
+      "website": "https://nh-hotels.com/en/hotel/nh-collection-antwerp-centre",
+      "gym": {
+        "sizeM2": null,
+        "hours": "06:00-23:00",
+        "equipment": [
+          "Treadmill",
+          "Stationary bike",
+          "Nordic walking machine",
+          "Loose weights"
+        ],
+        "extras": [
+          "Towels and water provided"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "A compact gym on the lobby floor, open 06:00 to 23:00, with a treadmill, stationary bike, Nordic walking machine and loose weights. Towels and water are provided.",
+      "summary_es": "Un gimnasio compacto en la planta del vestíbulo, abierto de 06:00 a 23:00, con cinta de correr, bicicleta estática, máquina de marcha nórdica y pesas sueltas. Incluye toallas y agua.",
+      "sources": [
+        "https://nh-hotels.com/en/hotel/nh-collection-antwerp-centre/services"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "slug": "tallinn-estonia",
+  "city": "Tallinn",
+  "country": "Estonia",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Club 26 on the 26th floor has a gym with free weights plus a 16 m pool and two saunas.",
+  "bestReason_es": "El Club 26, en la planta 26, tiene gimnasio con peso libre, piscina de 16 m y dos saunas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Swissotel Tallinn",
+      "stars": 5,
+      "area": "City centre (Tornimäe)",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool",
+          "Saunas",
+          "Spa"
+        ],
+        "access": "For hotel guests"
+      },
+      "summary_en": "Has a fitness and spa area with an indoor pool and several saunas. GymFactor rating is Good; no equipment details found.",
+      "summary_es": "Tiene zona de fitness y spa con piscina cubierta y varias saunas. Valoración GymFactor: buena; no se encontraron detalles del equipamiento.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/ee/tallinn/swissotel-tallinn/24585"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Radisson Blu Hotel Olümpia",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio equipment",
+          "Toning equipment",
+          "Free weights"
+        ],
+        "extras": [
+          "16 m pool with in-pool treadmills",
+          "Finnish sauna",
+          "Sanarium",
+          "26th floor relaxation area"
+        ],
+        "access": "Club 26 on the 26th floor"
+      },
+      "summary_en": "Club 26 on the 26th floor has a gym with cardio, toning equipment and free weights. It also has a 16 m pool, a Finnish sauna and a sanarium.",
+      "summary_es": "El Club 26, en la planta 26, tiene gimnasio con cardio, máquinas de tonificación y peso libre. También tiene piscina de 16 m, sauna finlandesa y sanarium.",
+      "sources": [
+        "https://www.radissonhotels.com/en-us/hotels/radisson-blu-tallinn-olumpia/spa"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

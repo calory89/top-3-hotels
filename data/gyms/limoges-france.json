@@ -1,0 +1,34 @@
+{
+  "slug": "limoges-france",
+  "city": "Limoges",
+  "country": "France",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "The only Limoges hotel with a gym confirmed in this research; details are limited.",
+  "bestReason_es": "El único hotel de Limoges con gimnasio confirmado en esta investigación; los datos son limitados.",
+  "luxuryNote": "No 5-star hotel with a gym confirmed in the city",
+  "tiers": {
+    "luxury": null,
+    "standard": {
+      "hotel": "Novotel Limoges Le Lac",
+      "stars": 4,
+      "area": "Lac d'Uzurat",
+      "bookingUrl": null,
+      "website": "https://www.destination-limoges.com/en/hotels/hotel-novotel-limoges-le-lac/",
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": ["Outdoor swimming pool"],
+        "access": null
+      },
+      "summary_en": "A 4-star hotel with a fitness room and an outdoor pool. Size, equipment and hours are not published.",
+      "summary_es": "Un hotel de 4 estrellas con sala de fitness y piscina exterior. No se publican tamaño, equipamiento ni horario.",
+      "sources": ["https://www.destination-limoges.com/en/hotels/hotel-novotel-limoges-le-lac/"],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

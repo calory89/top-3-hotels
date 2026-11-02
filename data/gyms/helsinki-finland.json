@@ -1,0 +1,72 @@
+{
+  "slug": "helsinki-finland",
+  "city": "Helsinki",
+  "country": "Finland",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "A health club of over 2,000 m2 attached to the hotel, far larger than any hotel fitness room.",
+  "bestReason_es": "Un club de salud de más de 2.000 m2 junto al hotel, mucho mayor que cualquier sala de fitness de hotel.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Kämp",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": null,
+      "website": "https://hotelkamp.com/",
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h for hotel guests",
+        "equipment": [
+          "Technogym equipment"
+        ],
+        "extras": [
+          "Kämp Spa",
+          "Sauna"
+        ],
+        "access": "Guests use their room key; minimum age 16"
+      },
+      "summary_en": "Technogym equipment in the Kämp Spa Gym, open around the clock to hotel guests. Sauna and spa on site.",
+      "summary_es": "Equipamiento Technogym en el gimnasio del Kämp Spa, abierto las 24 horas para huéspedes. Sauna y spa en el hotel.",
+      "sources": [
+        "https://hotelkamp.com/en/kamp-wellness/gym-and-membership"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Crowne Plaza Helsinki - Hesperia",
+      "stars": 4,
+      "area": "Töölö (Mannerheimintie)",
+      "bookingUrl": null,
+      "website": "https://finland.ihg.com/crowne-plaza-helsinki-hesperia/en",
+      "gym": {
+        "sizeM2": 2000,
+        "hours": null,
+        "equipment": [
+          "Star Trac",
+          "Techno Gym",
+          "Life Fitness",
+          "Gym80"
+        ],
+        "extras": [
+          "Renovated indoor pool",
+          "Finnish sauna",
+          "Free group classes for guests (subject to availability)",
+          "Fitness testing"
+        ],
+        "access": "Forever Töölö Fitness Club, gym and pool included in room rate"
+      },
+      "summary_en": "Forever Töölö Fitness Club, over 2,000 m2 on the ground floor, with Star Trac, Techno Gym, Life Fitness and Gym80 equipment. Pool, sauna and group classes are included for guests.",
+      "summary_es": "Forever Töölö Fitness Club, de más de 2.000 m2 en la planta baja, con equipos Star Trac, Techno Gym, Life Fitness y Gym80. Piscina, sauna y clases en grupo incluidas para huéspedes.",
+      "sources": [
+        "https://finland.ihg.com/en/hotels/crowne-plaza-helsinki-hesperia/wellness",
+        "https://visitfinland.com/en/product/a4bccd79-73e2-4ec6-9209-c4e2d0f51990/crowne-plaza-helsinki-hesperia"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

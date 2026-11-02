@@ -1,0 +1,39 @@
+{
+  "slug": "beziers-france",
+  "city": "Béziers",
+  "country": "France",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Only confirmed hotel gym in Béziers, with a sauna and hammam.",
+  "bestReason_es": "El único gimnasio de hotel confirmado en Béziers, con sauna y hammam.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": null,
+    "standard": {
+      "hotel": "Hôtel In Situ",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Sauna",
+          "Hammam"
+        ],
+        "access": "Sauna and hammam free for guests by reservation, daily 08:00 to 21:00"
+      },
+      "summary_en": "A fitness centre is listed, but equipment and hours are not published. The sauna and hammam are free for guests by reservation.",
+      "summary_es": "Se indica un centro de fitness, pero no se publican equipos ni horarios. La sauna y el hammam son gratuitos para los huéspedes con reserva.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/fr/beziers/hotel-in-situ/1400155"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

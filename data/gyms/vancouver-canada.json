@@ -1,0 +1,66 @@
+{
+  "slug": "vancouver-canada",
+  "city": "Vancouver",
+  "country": "Canada",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Technogym equipment reopened in February 2026, next to a spa with a pool.",
+  "bestReason_es": "Equipamiento Technogym reabierto en febrero de 2026, junto a un spa con piscina.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Fairmont Pacific Rim",
+      "stars": 5,
+      "area": "Coal Harbour",
+      "bookingUrl": null,
+      "website": "https://fairmont.com/pacific-rim-vancouver/",
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Technogym equipment"
+        ],
+        "extras": [
+          "Adjoining Willow Stream Spa with pool and steam",
+          "Personal training"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym reopened in February 2026 with the latest Technogym equipment. It adjoins the Willow Stream Spa, which has a pool and steam room.",
+      "summary_es": "Gimnasio reabierto en febrero de 2026 con equipos Technogym de última generación. Está junto al spa Willow Stream, que tiene piscina y sauna de vapor.",
+      "sources": [
+        "https://www.hotelgyms.com/blog/?p=5064",
+        "https://www.travelmyth.ie/Canada/Hotels/gym"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Sheraton Vancouver Wall Centre",
+      "stars": 4,
+      "area": "Downtown",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "Daily 6am-11pm",
+        "equipment": [
+          "Newer Cybex machines",
+          "Older Life Fitness units",
+          "Separate rooms by equipment type"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "A spacious gym with separate rooms by equipment type, newer Cybex machines and older Life Fitness units. Open daily from 6 am to 11 pm.",
+      "summary_es": "Un gimnasio amplio con salas separadas por tipo de equipo, máquinas Cybex nuevas y unidades Life Fitness más antiguas. Abierto a diario de 6:00 a 23:00.",
+      "sources": [
+        "https://www.hotelgyms.com/blog/?p=5064"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

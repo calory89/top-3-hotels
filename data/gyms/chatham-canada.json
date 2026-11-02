@@ -1,0 +1,34 @@
+{
+  "slug": "chatham-canada",
+  "city": "Chatham",
+  "country": "Canada",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Only a gym listed as an amenity, with no further detail.",
+  "bestReason_es": "Solo figura un gimnasio como servicio, sin más detalles.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": null,
+    "standard": null,
+    "budget": {
+      "hotel": "Comfort Inn Chatham",
+      "stars": 2.5,
+      "area": "Richmond Street",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": ["Gym"],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Lists a gym among its amenities, with no hours, equipment or size published.",
+      "summary_es": "Figura un gimnasio entre sus servicios, sin horario, equipamiento ni tamaño publicados.",
+      "sources": ["https://expedia.com/Ontario-hotels-Comfort-Inn-Chatham.h2079.Hotel-information"],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

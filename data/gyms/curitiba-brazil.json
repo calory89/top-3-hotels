@@ -1,0 +1,52 @@
+{
+  "slug": "curitiba-brazil",
+  "city": "Curitiba",
+  "country": "Brazil",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "The only Curitiba hotel found with a confirmed 5-star rating, a gym, sauna and indoor pool.",
+  "bestReason_es": "El único hotel de Curitiba encontrado con 5 estrellas confirmadas, gimnasio, sauna y piscina cubierta.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Radisson Hotel Curitiba",
+      "stars": 5,
+      "area": "Batel",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": ["Equipped gym (equipment not itemized)"],
+        "extras": ["Small indoor pool", "Sauna", "Massage"],
+        "access": "Internal hotel gym"
+      },
+      "summary_en": "A 5-star hotel in Batel with an equipped internal gym, a small indoor pool and a sauna. Size, hours and equipment are not published in the sources found.",
+      "summary_es": "Hotel de 5 estrellas en Batel con gimnasio interno equipado, piscina cubierta pequeña y sauna. Los datos de tamaño, horario y equipamiento no constan en las fuentes encontradas.",
+      "sources": ["https://www.hotelgyms.com/hotels/br/curitiba/radisson-hotel-curitiba/250414"],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Hotel Centro Europeu",
+      "stars": 3,
+      "area": "Centro (Praça General Osório)",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": "Fitness centre listed among hotel amenities"
+      },
+      "summary_en": "A 3-star downtown hotel with a fitness centre listed. HotelGyms rates its gym as Poor.",
+      "summary_es": "Hotel de 3 estrellas en el centro con gimnasio indicado. HotelGyms valora su gimnasio como pobre.",
+      "sources": ["https://www.hotelgyms.com/hotels/br/curitiba/hotel-centro-europeu/13689"],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

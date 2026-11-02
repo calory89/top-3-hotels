@@ -1,0 +1,37 @@
+{
+  "slug": "banff-canada",
+  "city": "Banff",
+  "country": "Canada",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "24-hour fitness centre with classes and personal trainers, plus lap and heated outdoor pools.",
+  "bestReason_es": "Gimnasio abierto 24 horas con clases y entrenadores personales, además de piscina de largos y piscina exterior climatizada.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Fairmont Banff Springs",
+      "stars": null,
+      "area": "Banff",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": ["Fitness centre"],
+        "extras": ["Fitness and yoga classes", "Personal trainers", "32 m lap pool", "20 m heated outdoor pool", "Sauna", "Spa"],
+        "access": null
+      },
+      "summary_en": "A fitness centre open 24 hours, with fitness and yoga classes and certified personal trainers. Rated Good on GymFactor.",
+      "summary_es": "Un gimnasio abierto 24 horas, con clases de fitness y yoga y entrenadores personales certificados. Valorado como Good en GymFactor.",
+      "sources": [
+        "https://www.banff-springs-hotel.com/wp-content/uploads/2021/12/Fairmont-Banff-Springs-Fitness-Schedule.pdf",
+        "https://www.hotelgyms.com/hotels/ca/banff/fairmont-banff-springs/294554"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

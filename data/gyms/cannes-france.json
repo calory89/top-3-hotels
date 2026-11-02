@@ -1,0 +1,41 @@
+{
+  "slug": "cannes-france",
+  "city": "Cannes",
+  "country": "France",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Only Cannes hotel with a confirmed 24/7 renovated fitness centre and a terrace.",
+  "bestReason_es": "El único hotel de Cannes con un centro de fitness renovado confirmado, abierto 24 horas y con terraza.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hôtel Barrière Le Majestic Cannes",
+      "stars": 5,
+      "area": "La Croisette",
+      "bookingUrl": null,
+      "website": "https://hotelsbarriere.com/en/cannes/le-majestic",
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Cardio training area"
+        ],
+        "extras": [
+          "Personal training room",
+          "Outdoor terrace of about 40 m2"
+        ],
+        "access": null
+      },
+      "summary_en": "A renovated fitness centre open every day 24/7, with a cardio area and a personal training room. A moving platform opens onto a terrace of about 40 m2.",
+      "summary_es": "Un centro de fitness renovado, abierto todos los días las 24 horas, con zona de cardio y sala de entrenamiento personal. Una plataforma móvil da acceso a una terraza de unos 40 m2.",
+      "sources": [
+        "https://hotelsbarriere.com/en/cannes/le-majestic/experiences/fitness-center"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

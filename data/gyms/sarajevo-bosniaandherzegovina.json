@@ -1,0 +1,41 @@
+{
+  "slug": "sarajevo-bosniaandherzegovina",
+  "city": "Sarajevo",
+  "country": "Bosnia and Herzegovina",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "A 5-star with a confirmed fitness centre, sauna and spa.",
+  "bestReason_es": "Un 5 estrellas con centro de fitness, sauna y spa confirmados.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Radon Plaza",
+      "stars": 5,
+      "area": "Džemala Bijedića",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Fitness center"
+        ],
+        "extras": [
+          "Sauna",
+          "Spa"
+        ],
+        "access": "Fitness center at the hotel"
+      },
+      "summary_en": "A fitness center with a sauna and spa. Size, equipment and hours are not published, and the gym is rated poor on GymFactor.",
+      "summary_es": "Un centro de fitness con sauna y spa. No se publican el tamaño, el equipamiento ni el horario, y el gimnasio tiene una valoración baja en GymFactor.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/ba/sarajevo/radon-plaza/98259"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

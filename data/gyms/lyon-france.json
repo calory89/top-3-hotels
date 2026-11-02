@@ -1,0 +1,52 @@
+{
+  "slug": "lyon-france",
+  "city": "Lyon",
+  "country": "France",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "A 2,500 m2 wellness area with fitness centre, indoor and outdoor pools, free for guests.",
+  "bestReason_es": "Una zona de bienestar de 2.500 m2 con centro de fitness y piscinas interior y exterior, gratis para huéspedes.",
+  "luxuryNote": "No 5-star hotel with a gym confirmed in the city",
+  "tiers": {
+    "luxury": null,
+    "standard": {
+      "hotel": "Hôtel Lyon Métropole",
+      "stars": 4,
+      "area": "Quai Joseph Gillet (north, 3 km from centre)",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": ["Fitness centre"],
+        "extras": ["Indoor pool", "Seasonal outdoor pool", "Hammam", "Saunas", "Hot tub", "4 tennis courts"],
+        "access": "Free for guests (well-being area)"
+      },
+      "summary_en": "A 4-star hotel with a 2,500 m2 well-being area that includes the fitness centre, indoor and seasonal outdoor pools, hammam and saunas. Guests use it free; the gym itself is not described in detail.",
+      "summary_es": "Un hotel de 4 estrellas con una zona de bienestar de 2.500 m2 que incluye el centro de fitness, piscinas interior y exterior de temporada, hammam y saunas. Los huéspedes la usan gratis; el gimnasio no se describe en detalle.",
+      "sources": ["https://www.hotelgyms.com/hotels/fr/lyon/hotel-lyon-metropole/53418"],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Lyon-Ouest",
+      "stars": 3,
+      "area": "Banks of the Saône",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "A 3-star hotel on the Saône with an on-site fitness room. No size, equipment or hours are published.",
+      "summary_es": "Un hotel de 3 estrellas junto al Saona con sala de fitness. No se publican tamaño, equipamiento ni horario.",
+      "sources": ["https://www.hotelgyms.com/hotels/fr/lyon/hotel-lyon-ouest/400054"],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

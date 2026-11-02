@@ -1,0 +1,34 @@
+{
+  "slug": "sao-paulo-brazil",
+  "city": "São Paulo",
+  "country": "Brazil",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "A 5-star hotel with a 24-hour fitness centre, rated Perfect by HotelGyms.",
+  "bestReason_es": "Hotel de 5 estrellas con gimnasio abierto 24 horas, valorado como perfecto por HotelGyms.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "InterContinental São Paulo",
+      "stars": 5,
+      "area": "Jardins (near Avenida Paulista)",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": ["Outdoor pool"],
+        "access": "Hotel fitness centre"
+      },
+      "summary_en": "A 5-star hotel about a block from Avenida Paulista with a 24-hour fitness centre and an outdoor pool. HotelGyms gives its gym a Perfect rating; size and equipment are not published.",
+      "summary_es": "Hotel de 5 estrellas a una manzana de la Avenida Paulista con gimnasio abierto 24 horas y piscina exterior. HotelGyms le da valoración perfecta; no constan tamaño ni equipamiento.",
+      "sources": ["https://www.hotelgyms.com/hotels/br/sao-paulo/intercontinental-sao-paulo/255344"],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

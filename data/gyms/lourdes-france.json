@@ -1,0 +1,34 @@
+{
+  "slug": "lourdes-france",
+  "city": "Lourdes",
+  "country": "France",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "A 5-star hotel listing a fitness centre plus a spa with heated indoor pool and saunas.",
+  "bestReason_es": "Un hotel de 5 estrellas con centro de fitness, además de spa con piscina cubierta climatizada y saunas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Belfry & Spa by Ligne St Barth",
+      "stars": 5,
+      "area": "Historic centre (Rue de la Grotte)",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": ["Spa", "Heated indoor pool", "Jacuzzis", "Saunas"],
+        "access": null
+      },
+      "summary_en": "A 5-star hotel in a private park that lists a fitness centre, with a spa, heated indoor pool, jacuzzis and saunas. Gym size, equipment and hours are not published.",
+      "summary_es": "Un hotel de 5 estrellas en un parque privado con centro de fitness, spa, piscina cubierta climatizada, jacuzzis y saunas. No se publican tamaño, equipamiento ni horario del gimnasio.",
+      "sources": ["https://www.hotelgyms.com/hotels/fr/lourdes/belfry-and-spa-by-ligne-st-barth/209796"],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

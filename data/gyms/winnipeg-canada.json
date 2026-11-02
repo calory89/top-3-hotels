@@ -1,0 +1,44 @@
+{
+  "slug": "winnipeg-canada",
+  "city": "Winnipeg",
+  "country": "Canada",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "24-hour gym on the 21st floor with Technogym equipment, a saltwater pool and sauna.",
+  "bestReason_es": "Gimnasio 24 horas en la planta 21 con equipos Technogym, piscina de agua salada y sauna.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Fairmont Winnipeg",
+      "stars": 5,
+      "area": "Downtown",
+      "bookingUrl": null,
+      "website": "https://www.fairmont.com/winnipeg/",
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Technogym treadmills, ellipticals and bikes",
+          "Strength machines",
+          "Free weights"
+        ],
+        "extras": [
+          "Indoor saltwater pool (12 m)",
+          "Dry sauna"
+        ],
+        "access": "Free for hotel guests"
+      },
+      "summary_en": "A 24-hour fitness centre on the 21st floor with Technogym cardio, strength machines and free weights. It has a 12 m indoor saltwater pool and a dry sauna.",
+      "summary_es": "Centro de fitness 24 horas en la planta 21 con cardio Technogym, máquinas de fuerza y peso libre. Tiene piscina cubierta de agua salada de 12 m y sauna seca.",
+      "sources": [
+        "https://www.fairmont.com/ar/hotels/winnipeg/fairmont-winnipeg/wellness.html",
+        "https://www.hotelgyms.com/hotels/ca/winnipeg/fairmont-winnipeg/h42303"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

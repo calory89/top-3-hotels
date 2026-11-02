@@ -1,0 +1,72 @@
+{
+  "slug": "baku-azerbaijan",
+  "city": "Baku",
+  "country": "Azerbaijan",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Technogym and free-weight equipment, personal trainers, a group studio and a 3,500 m2 two-floor spa.",
+  "bestReason_es": "Equipamiento Technogym y peso libre, entrenadores personales, sala de clases y un spa de 3.500 m2 en dos plantas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Fairmont Baku, Flame Towers",
+      "stars": 5,
+      "area": "Flame Towers",
+      "bookingUrl": null,
+      "website": "https://www.fairmont.com/baku/",
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Technogym machines",
+          "Free weights",
+          "Kinesis equipment",
+          "Cardio machines",
+          "Power Plates"
+        ],
+        "extras": [
+          "Indoor heated pool",
+          "Outdoor pool (seasonal)",
+          "Spa (3,500 m2)",
+          "Personal trainers",
+          "Group exercise studio"
+        ],
+        "access": "Hotel gym; pool and spa access listed separately"
+      },
+      "summary_en": "Technogym machines, free weights, Kinesis equipment and Power Plates, with certified personal trainers and a group exercise studio. The spa covers 3,500 m2 over two floors and includes an indoor pool.",
+      "summary_es": "Máquinas Technogym, peso libre, equipos Kinesis y Power Plate, con entrenadores personales certificados y sala de clases colectivas. El spa ocupa 3.500 m2 en dos plantas e incluye piscina cubierta.",
+      "sources": [
+        "https://www.fairmont.com/de/hotels/baku/fairmont-baku-flame-towers/wellness.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Radisson Hotel Baku",
+      "stars": null,
+      "area": "Baku",
+      "bookingUrl": null,
+      "website": "https://www.radissonhotels.com/en-us/hotels/radisson-hotel-baku",
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Cardio machines",
+          "Free weights",
+          "Resistance equipment"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Open 24 hours with cardio machines, free weights and resistance equipment. No size or other details are published.",
+      "summary_es": "Abierto 24 horas, con máquinas de cardio, peso libre y equipos de resistencia. No se publican el tamaño ni otros detalles.",
+      "sources": [
+        "https://www.radissonhotels.com/en-us/hotels/radisson-hotel-baku/fitness-wellness"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "slug": "tampere-finland",
+  "city": "Tampere",
+  "country": "Finland",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "The only Tampere hotel found with a gym described as part of a full gym and spa complex.",
+  "bestReason_es": "El único hotel de Tampere encontrado con un gimnasio descrito como parte de un complejo completo de gimnasio y spa.",
+  "luxuryNote": "No 5-star hotel with a gym confirmed in the city",
+  "tiers": {
+    "luxury": null,
+    "standard": {
+      "hotel": "Holiday Club Tampere Spa",
+      "stars": null,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": ["Saunas", "Hot tubs", "Pools", "Massages on request"],
+        "access": "On-site fitness centre for guests"
+      },
+      "summary_en": "An on-site fitness centre inside a modern gym and spa complex with saunas, hot tubs and pools. Size, equipment and hours are not listed in the source.",
+      "summary_es": "Un centro de fitness en el propio hotel dentro de un complejo moderno de gimnasio y spa con saunas, jacuzzis y piscinas. El tamaño, el equipamiento y el horario no constan en la fuente.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/fi/tampere/holiday-club-tampere-spa/289168"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

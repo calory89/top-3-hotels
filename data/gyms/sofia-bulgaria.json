@@ -1,0 +1,34 @@
+{
+  "slug": "sofia-bulgaria",
+  "city": "Sofia",
+  "country": "Bulgaria",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "A 5-star hotel with a 24/7 Technogym fitness centre and a full wellness area.",
+  "bestReason_es": "Hotel de 5 estrellas con gimnasio Technogym abierto 24/7 y zona de bienestar completa.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hyatt Regency Sofia",
+      "stars": 5,
+      "area": "Centre (Vasil Levski Square)",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": ["Technogym equipment"],
+        "extras": ["Indoor hydrotherapy pool", "Steam room", "Salt therapy room", "Hammam", "Saunas"],
+        "access": "Hotel fitness centre"
+      },
+      "summary_en": "A 5-star hotel on Vasil Levski Square with a 24/7 fitness centre using Technogym equipment. The hotel wellness area has an indoor hydrotherapy pool, steam room, hammam and saunas.",
+      "summary_es": "Hotel de 5 estrellas en la plaza Vasil Levski con gimnasio abierto 24/7 y equipos Technogym. La zona de bienestar del hotel tiene piscina de hidroterapia cubierta, baño de vapor, hammam y saunas.",
+      "sources": ["https://www.hotelgyms.com/hotels/bg/sofia/hyatt-regency-sofia/6202941"],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

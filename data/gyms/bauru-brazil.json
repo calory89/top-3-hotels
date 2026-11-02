@@ -1,0 +1,36 @@
+{
+  "slug": "bauru-brazil",
+  "city": "Bauru",
+  "country": "Brazil",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Only a basic fitness centre could be confirmed.",
+  "bestReason_es": "Solo se pudo confirmar un gimnasio básico.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": null,
+    "standard": null,
+    "budget": {
+      "hotel": "Ibis Styles Bauru",
+      "stars": null,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "HotelGyms lists a fitness centre and rates it Poor. No size, equipment or hours were found.",
+      "summary_es": "HotelGyms indica un gimnasio y lo valora como pobre. No se encontraron datos de tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/br/bauru/ibis-styles-bauru/427810"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

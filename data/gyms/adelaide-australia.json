@@ -1,0 +1,40 @@
+{
+  "slug": "adelaide-australia",
+  "city": "Adelaide",
+  "country": "Australia",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Open 24 hours with cardio, strength machines and a wide selection of free weights.",
+  "bestReason_es": "Abierto las 24 horas, con cardio, máquinas de fuerza y una amplia selección de peso libre.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Playford Hotel Adelaide - MGallery Collection",
+      "stars": 5,
+      "area": "North Terrace",
+      "bookingUrl": null,
+      "website": "https://mgallery.accor.com/en/hotels/8789/wellness/wellness-fitness.html",
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Cardio equipment",
+          "Strength-training machines",
+          "Wide selection of free weights"
+        ],
+        "extras": [],
+        "access": "Exclusively for hotel guests"
+      },
+      "summary_en": "The Playford Fitness Centre is open 24 hours and has cardio equipment, strength machines and a wide selection of free weights. Guests only.",
+      "summary_es": "El Playford Fitness Centre abre las 24 horas y tiene cardio, máquinas de fuerza y una amplia selección de peso libre. Solo para huéspedes.",
+      "sources": [
+        "https://mgallery.accor.com/en/hotels/8789/wellness/wellness-fitness.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "charlottetown-canada",
+  "city": "Charlottetown",
+  "country": "Canada",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "A downtown fitness centre with city views, plus an indoor pool and whirlpool.",
+  "bestReason_es": "Un gimnasio en el centro con vistas a la ciudad, además de piscina cubierta y jacuzzi.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": null,
+    "standard": {
+      "hotel": "Delta Hotels Prince Edward",
+      "stars": null,
+      "area": "Downtown (Queen Street)",
+      "bookingUrl": null,
+      "website": "https://www.marriott.com/hotels/travel/yygdp-delta-prince-edward",
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": ["Fitness centre with floor-to-ceiling windows"],
+        "extras": ["Indoor pool", "Whirlpool"],
+        "access": null
+      },
+      "summary_en": "A fitness centre with floor-to-ceiling windows over downtown, next to an indoor pool and whirlpool. Size, hours and equipment are not published.",
+      "summary_es": "Un gimnasio con ventanales sobre el centro, junto a piscina cubierta y jacuzzi. No se publican tamaño, horario ni equipamiento.",
+      "sources": ["https://www.marriott.com/hotels/travel/yygdp-delta-prince-edward"],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

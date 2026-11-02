@@ -1,0 +1,38 @@
+{
+  "slug": "besancon-france",
+  "city": "Besançon",
+  "country": "France",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Only hotel with a listed fitness facility found in Besançon, plus a sauna.",
+  "bestReason_es": "El único hotel con instalación de fitness indicada que se encontró en Besançon, además de sauna.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": null,
+    "standard": null,
+    "budget": {
+      "hotel": "All Suites Besançon",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "A fitness facility and a sauna are listed. Size, equipment and hours are not published.",
+      "summary_es": "Se indican una instalación de fitness y una sauna. No se publican tamaño, equipos ni horarios.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/fr/besancon/all-suites-besancon/272531"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

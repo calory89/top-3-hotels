@@ -1,0 +1,41 @@
+{
+  "slug": "quebec-city-canada",
+  "city": "Quebec City",
+  "country": "Canada",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Gym open 24/7 with a pool, whirlpool, steam bath and dry sauna.",
+  "bestReason_es": "Gimnasio abierto 24 horas con piscina, jacuzzi, baño de vapor y sauna seca.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": null,
+    "standard": {
+      "hotel": "Fairmont Le Château Frontenac",
+      "stars": null,
+      "area": "Old Quebec",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Pool",
+          "Whirlpool",
+          "Steam bath",
+          "Dry sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym open 24/7, with a pool, whirlpool, steam bath and dry sauna. No equipment details found.",
+      "summary_es": "Gimnasio abierto 24 horas, con piscina, jacuzzi, baño de vapor y sauna seca. No se encontraron datos del equipamiento.",
+      "sources": [
+        "https://www.travelmyth.ie/Canada/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

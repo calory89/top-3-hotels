@@ -1,0 +1,69 @@
+{
+  "slug": "rome",
+  "city": "Rome",
+  "country": "Italy",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "A full spa and fitness complex with a heated indoor pool, the largest wellness area among the Rome hotels reviewed.",
+  "bestReason_es": "Un complejo completo de spa y fitness con piscina climatizada cubierta, la mayor zona de bienestar de los hoteles de Roma revisados.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Rome Cavalieri, A Waldorf Astoria Hotel",
+      "stars": 5,
+      "area": "Hilltop location overlooking Mediterranean pines",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio machines",
+          "Free weights"
+        ],
+        "extras": [
+          "Heated indoor pool",
+          "Yoga classes",
+          "Spa (2,000 m2 spa and fitness area combined)"
+        ],
+        "access": null
+      },
+      "summary_en": "A 2,000 m2 spa and fitness center (figure covers both) with cardio machines, free weights and yoga classes. It also has a heated indoor pool.",
+      "summary_es": "Un centro de spa y fitness de 2.000 m2 (la cifra incluye ambos) con máquinas de cardio, peso libre y clases de yoga. También tiene piscina climatizada cubierta.",
+      "sources": [
+        "https://eurovistatrips.com/top-hotels-in-rome-with-fitness-center/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Locarno",
+      "stars": 4,
+      "area": "Near Piazza del Popolo",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Treadmills",
+          "Stationary bikes",
+          "Free weights"
+        ],
+        "extras": [
+          "Complimentary bicycles"
+        ],
+        "access": null
+      },
+      "summary_en": "A small but functional fitness room with treadmills, stationary bikes and free weights. Free bicycles are available to guests.",
+      "summary_es": "Una sala de fitness pequeña pero funcional con cintas de correr, bicicletas estáticas y peso libre. Los huéspedes tienen bicicletas gratuitas.",
+      "sources": [
+        "https://eurovistatrips.com/top-hotels-in-rome-with-fitness-center/"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

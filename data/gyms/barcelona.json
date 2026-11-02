@@ -1,0 +1,71 @@
+{
+  "slug": "barcelona",
+  "city": "Barcelona",
+  "country": "Spain",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "A 300 m2 gym open 24 hours for guests, with custom fitness programs.",
+  "bestReason_es": "Un gimnasio de 300 m2 abierto 24 horas para huéspedes, con programas de fitness a medida.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "W Barcelona",
+      "stars": null,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": 300,
+        "hours": "24h",
+        "equipment": [
+          "Machines with audiovisual features for music or TV"
+        ],
+        "extras": [
+          "Custom fitness programs",
+          "Pilates and yoga on SUP boards",
+          "Nike running sessions",
+          "Bliss Spa"
+        ],
+        "access": "For hotel guests"
+      },
+      "summary_en": "A 300 m2 gym open 24 hours for hotel guests, with custom fitness programs. Extras include SUP yoga, Nike running sessions and a spa.",
+      "summary_es": "Un gimnasio de 300 m2 abierto 24 horas para huéspedes, con programas de fitness a medida. Ofrece yoga en tablas SUP, sesiones de running con Nike y spa.",
+      "sources": [
+        "https://www.foreverbarcelona.com/?p=17517"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel SB Diagonal Zero Barcelona",
+      "stars": null,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Life Fitness machines",
+          "17 inch screens on cardio equipment"
+        ],
+        "extras": [
+          "Spa with warm indoor pool",
+          "Jacuzzi",
+          "Sauna",
+          "Turkish bath"
+        ],
+        "access": null
+      },
+      "summary_en": "A 700 m2 wellness center with Life Fitness machines and screens on the cardio equipment. It has a warm indoor pool, sauna and Turkish bath.",
+      "summary_es": "Un centro de bienestar de 700 m2 con máquinas Life Fitness y pantallas en los equipos de cardio. Tiene piscina cubierta templada, sauna y baño turco.",
+      "sources": [
+        "https://www.foreverbarcelona.com/?p=17517"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

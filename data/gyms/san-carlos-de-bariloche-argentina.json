@@ -1,0 +1,69 @@
+{
+  "slug": "san-carlos-de-bariloche-argentina",
+  "city": "San Carlos de Bariloche",
+  "country": "Argentina",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Gym with cardio, weights and Pilates and spinning classes, plus indoor and outdoor pools and a full spa.",
+  "bestReason_es": "Gimnasio con cardio, pesas y clases de Pilates y spinning, además de piscinas cubierta y exterior y spa completo.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Llao Llao Hotel & Resort, Golf-Spa",
+      "stars": 5,
+      "area": "Llao Llao",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio equipment",
+          "Weight equipment",
+          "Treadmills facing the golf course"
+        ],
+        "extras": [
+          "Pilates and spinning classes",
+          "Indoor heated pool",
+          "Outdoor infinity pool",
+          "Full-service spa"
+        ],
+        "access": "For hotel guests"
+      },
+      "summary_en": "A modern gym with cardio and weight equipment, with treadmills facing the golf course. Pilates and spinning classes, heated indoor pool, outdoor infinity pool and a full spa.",
+      "summary_es": "Gimnasio moderno con equipos de cardio y pesas, y cintas con vistas al campo de golf. Clases de Pilates y spinning, piscina cubierta climatizada, piscina infinita exterior y spa completo.",
+      "sources": [
+        "https://www.oyster.com/es/argentina/hotels/llao-llao-hotel-and-resort-golf-spa/"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Cacique Inacayal Lake Hotel & Spa",
+      "stars": 4,
+      "area": "Bariloche",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Spa with pool",
+          "Hot tub",
+          "Saunas"
+        ],
+        "access": "Fitness centre listed among hotel amenities"
+      },
+      "summary_en": "Lists a fitness centre, but no equipment, size or hours are published. The separate spa has a pool, hot tub and saunas.",
+      "summary_es": "Indica un centro de fitness, pero no hay datos publicados de equipamiento, tamaño ni horario. El spa independiente tiene piscina, jacuzzi y saunas.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/ar/san-carlos-de-bariloche/cacique-inacayal-lake-hotel-and-spa/186038"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

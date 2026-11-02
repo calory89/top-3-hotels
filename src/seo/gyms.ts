@@ -1,0 +1,229 @@
+/**
+ * "Best hotel gyms" pages: /gyms (index) and /gyms/<city-slug>, in English and Spanish (/es/...).
+ * Data: src/generated/gyms.json, built from data/gyms/<slug>.json by tools/gyms/build.py.
+ * One hotel per tier (luxury = 5 stars, standard = 4 stars, budget = 3 stars or less), judged on the gym only.
+ */
+import GYMS from "../generated/gyms.json";
+import { CJ_BOOKING, data, esc, P, page, SITE } from "./site";
+import type { Lang } from "./i18n";
+
+type Tier = "luxury" | "standard" | "budget";
+type GymPick = {
+  hotel: string;
+  stars?: number | null;
+  area?: string | null;
+  bookingUrl?: string | null;
+  website?: string | null;
+  gym: { sizeM2?: number | null; hours?: string | null; equipment?: string[]; extras?: string[]; access?: string | null };
+  summary_en: string;
+  summary_es: string;
+  sources: string[];
+  confidence: "high" | "medium" | "low";
+  photo?: { url: string; gym?: boolean } | null;
+};
+type GymCity = {
+  city: string;
+  country: string;
+  checked?: string;
+  best?: Tier | null;
+  bestReason_en?: string | null;
+  bestReason_es?: string | null;
+  luxuryNote?: string | null;
+  tiers: Record<Tier, GymPick | null>;
+};
+
+const G = GYMS as unknown as Record<string, GymCity>;
+const TIERS: Tier[] = ["luxury", "standard", "budget"];
+export const GYM_LANGS: Lang[] = ["en", "es"];
+/** Gym data is keyed by catalogue id ("madrid-spain"); public URLs use the city slug ("madrid"). */
+async function slugs() {
+  const { byId, bySlug } = await data();
+  const pub = (id: string) => byId.get(id)?.slug ?? id;
+  const toId = (s: string) => (G[s] ? s : bySlug.get(s)?.id);
+  return { pub, toId, byId };
+}
+export const gymPaths = async () => {
+  const { pub } = await slugs();
+  return ["/gyms", ...Object.keys(G).map((id) => `/gyms/${pub(id)}`)];
+};
+
+const TX = {
+  en: {
+    tier: { luxury: "Luxury", standard: "Mid-range", budget: "Budget" } as Record<Tier, string>,
+    tierNote: { luxury: "5-star hotels", standard: "4-star hotels", budget: "3 stars or less" } as Record<Tier, string>,
+    h1: (c: string) => `The best hotel gyms in ${c}`,
+    title: (c: string) => `Best hotel gyms in ${c}: luxury, mid-range and budget | Top3Hotels`,
+    desc: (c: string, n: string[]) => `The hotel with the best gym in ${c} at every budget: ${n.join(", ")}. Judged on the gym only: size, equipment, hours and extras.`,
+    lead: "One hotel per budget, picked for its gym, not its lobby. Size, equipment, opening hours and extras, with sources.",
+    best: "Best gym in the city",
+    size: "Size", hours: "Hours", h24: "Open 24 hours", equip: "Equipment", extras: "Extras", access: "Access",
+    book: "See prices on Booking", site: "Hotel website", sources: "Sources",
+    low: "Limited information: confirm the gym with the hotel before booking.",
+    none: "We could not confirm a hotel gym in this category.",
+    photoGym: "Gym photo: Booking.com", photoHotel: "Hotel photo: Booking.com", photoCity: "City photo",
+    how: "How we choose",
+    howBody: "We look only at the gym: size, free weights and machines, opening hours, extras like a pool or sauna, and what guests say about it. Categories follow the official star rating. Every fact comes from a public source listed under each hotel. Links to Booking.com are affiliate links: if you book, we may earn a commission at no cost to you.",
+    checked: "Checked",
+    crumbs: "Hotel gyms",
+    hotels: (c: string) => `The 3 best hotels in ${c}`,
+    idxTitle: "Best hotel gyms, city by city | Top3Hotels",
+    idxH1: "The best hotel gyms, city by city",
+    idxDesc: "The hotel with the best gym in every city we cover, at three budgets: luxury, mid-range and budget.",
+    cities: "cities",
+  },
+  es: {
+    tier: { luxury: "Lujo", standard: "Estándar", budget: "Económico" } as Record<Tier, string>,
+    tierNote: { luxury: "Hoteles de 5 estrellas", standard: "Hoteles de 4 estrellas", budget: "3 estrellas o menos" } as Record<Tier, string>,
+    h1: (c: string) => `Los mejores gimnasios de hotel en ${c}`,
+    title: (c: string) => `Mejores gimnasios de hotel en ${c}: lujo, estándar y económico | Top3Hotels`,
+    desc: (c: string, n: string[]) => `El hotel con el mejor gimnasio de ${c} en cada presupuesto: ${n.join(", ")}. Valoramos solo el gimnasio: tamaño, equipamiento, horario y extras.`,
+    lead: "Un hotel por presupuesto, elegido por su gimnasio, no por su recepción. Tamaño, equipamiento, horario y extras, con fuentes.",
+    best: "El mejor gimnasio de la ciudad",
+    size: "Tamaño", hours: "Horario", h24: "Abierto 24 horas", equip: "Equipamiento", extras: "Extras", access: "Acceso",
+    book: "Ver precios en Booking", site: "Web del hotel", sources: "Fuentes",
+    low: "Información limitada: confirma el gimnasio con el hotel antes de reservar.",
+    none: "No hemos podido confirmar un gimnasio de hotel en esta categoría.",
+    photoGym: "Foto del gimnasio: Booking.com", photoHotel: "Foto del hotel: Booking.com", photoCity: "Foto de la ciudad",
+    how: "Cómo elegimos",
+    howBody: "Miramos solo el gimnasio: tamaño, peso libre y máquinas, horario, extras como piscina o sauna, y lo que dicen los huéspedes. Las categorías siguen la clasificación oficial de estrellas. Cada dato sale de una fuente pública que enlazamos bajo cada hotel. Los enlaces a Booking.com son de afiliado: si reservas, podemos ganar una comisión sin coste para ti.",
+    checked: "Revisado",
+    crumbs: "Gimnasios de hotel",
+    hotels: (c: string) => `Los 3 mejores hoteles de ${c}`,
+    idxTitle: "Mejores gimnasios de hotel, ciudad por ciudad | Top3Hotels",
+    idxH1: "Los mejores gimnasios de hotel, ciudad por ciudad",
+    idxDesc: "El hotel con el mejor gimnasio de cada ciudad que cubrimos, en tres presupuestos: lujo, estándar y económico.",
+    cities: "ciudades",
+  },
+};
+
+const CSS_GYM = `.gym{max-width:1100px;margin:0 auto}.gym .crumbs{font-size:13px;opacity:.7;margin:8px 0 14px}.gym .crumbs a{color:inherit}
+.gym h1{font-size:clamp(30px,5vw,46px);line-height:1.08;margin:0 0 10px}.gym .lead{font-size:18px;line-height:1.5;opacity:.85;margin:0 0 6px;max-width:760px}.gym .upd{font-size:13px;opacity:.65;margin:0 0 22px}
+.gcards{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));margin:10px 0 26px}
+.gcard{position:relative;display:flex;flex-direction:column;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--card);box-shadow:var(--shadow)}
+.gcard:before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:var(--c);z-index:2}.gcard.luxury{--c:#b8860b}.gcard.standard{--c:#d83b51}.gcard.budget{--c:#1f7a5a}
+.gcard .ph{position:relative;aspect-ratio:4/3;background:#dfe8f2;overflow:hidden}.gcard .ph img{width:100%;height:100%;object-fit:cover;display:block}
+.gcard .ph small{position:absolute;right:8px;bottom:8px;font-size:10px;background:#000a;color:#fff;border-radius:6px;padding:3px 6px}
+.gcard .gchips{position:absolute;left:12px;top:14px;display:flex;gap:6px;flex-wrap:wrap;z-index:2}.gcard .gchips span{font-size:12px;font-weight:700;letter-spacing:.03em;text-transform:uppercase;padding:5px 10px;border-radius:99px;background:#fff;color:#10213a}
+.gcard .gchips .top{background:#10213a;color:#fff}
+.gcard .bd{padding:16px 18px 18px;display:flex;flex-direction:column;gap:10px;flex:1}.gcard h2{font-size:22px;line-height:1.2;margin:0}.gcard .meta{font-size:14px;color:var(--muted)}
+.gcard p{margin:0;font-size:15px;line-height:1.55}.gcard dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:14px}.gcard dt{font-weight:600;color:var(--muted)}.gcard dd{margin:0}
+.gcard .warn{font-size:13px;color:#8a5a00;background:rgba(184,134,11,.1);border-radius:8px;padding:8px 10px}
+.gcard .ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:6px}.gcard .btn{min-height:44px}.gcard .lnk{align-self:center;font-size:14px}
+.gcard .src{font-size:12px;opacity:.7}.gcard .src a{color:inherit;margin-right:8px}
+.gcard.empty .bd{justify-content:center;text-align:center;color:var(--muted);min-height:180px}
+.gym .best{border-left:3px solid #10213a;background:rgba(127,127,127,.07);padding:12px 16px;border-radius:8px;margin:0 0 16px;font-size:15px}
+.gym .method{border-left:3px solid #d83b51;background:rgba(216,59,81,.06);padding:12px 16px;border-radius:8px;font-size:14px;line-height:1.55;margin:20px 0}
+.gym .clist{columns:3 220px;padding:0;list-style:none}.gym .clist li{margin:3px 0;break-inside:avoid}.gym .clist h2{font-size:18px;margin:16px 0 4px}
+@media(prefers-color-scheme:dark){.gcard .gchips span{background:#e8eef6}.gcard .warn{color:#f0c36b}}`;
+
+const ESC_URL = (u: string) => esc(u);
+const host = (u: string) => {
+  try {
+    return new URL(u).hostname.replace(/^www\./, "");
+  } catch {
+    return u;
+  }
+};
+const bookingFor = (p: GymPick, city: GymCity) =>
+  CJ_BOOKING(p.bookingUrl ?? `https://www.booking.com/searchresults.html?ss=${encodeURIComponent(`${p.hotel}, ${city.city}`)}`, "t3gym");
+
+function card(t: Tier, p: GymPick | null, city: GymCity, L: "en" | "es", cityImg: string | undefined, slug: string) {
+  const x = TX[L];
+  const chips = `<div class="gchips"><span>${esc(x.tier[t])}</span>${city.best === t ? `<span class="top">${esc(x.best)}</span>` : ""}</div>`;
+  if (!p) return `<article class="gcard ${t} empty"><div class="bd">${chips.replace('class="gchips"', 'class="gchips" style="position:static"')}<p>${esc(x.none)}</p><small>${esc(x.tierNote[t])}</small></div></article>`;
+  const g = p.gym ?? {};
+  const img = p.photo?.url ?? cityImg;
+  const credit = p.photo?.url ? (p.photo.gym ? x.photoGym : x.photoHotel) : x.photoCity;
+  const rows: string[] = [];
+  if (g.sizeM2) rows.push(`<dt>${esc(x.size)}</dt><dd>${g.sizeM2.toLocaleString(L === "es" ? "es-ES" : "en-GB")} m²</dd>`);
+  if (g.hours) rows.push(`<dt>${esc(x.hours)}</dt><dd>${esc(/^24/.test(g.hours) ? x.h24 : g.hours)}</dd>`);
+  if (g.equipment?.length) rows.push(`<dt>${esc(x.equip)}</dt><dd>${esc(g.equipment.join(" · "))}</dd>`);
+  if (g.extras?.length) rows.push(`<dt>${esc(x.extras)}</dt><dd>${esc(g.extras.join(" · "))}</dd>`);
+  if (g.access) rows.push(`<dt>${esc(x.access)}</dt><dd>${esc(g.access)}</dd>`);
+  const stars = p.stars ? `${"★".repeat(p.stars)} · ` : "";
+  return `<article class="gcard ${t}" id="${t}"><div class="ph">${chips}${img ? `<img src="${ESC_URL(img)}" alt="${esc(`${p.hotel}, ${city.city}`)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='${esc(cityImg ?? "")}'"><small>${esc(credit)}</small>` : ""}</div>
+<div class="bd"><h2>${esc(p.hotel)}</h2><div class="meta">${stars}${esc(p.area ?? city.city)}</div><p>${esc(L === "es" ? p.summary_es : p.summary_en)}</p>${rows.length ? `<dl>${rows.join("")}</dl>` : ""}${p.confidence === "low" ? `<p class="warn">${esc(x.low)}</p>` : ""}
+<div class="ctas"><a class="btn" href="${esc(bookingFor(p, city))}" rel="sponsored nofollow noopener" target="_blank" data-t="gym_booking" data-city="${esc(slug)}" data-cat="${t}" data-p="booking">${esc(x.book)}</a>${p.website ? `<a class="lnk" href="${esc(p.website)}" rel="nofollow noopener" target="_blank">${esc(x.site)} →</a>` : ""}</div>
+<div class="src">${esc(x.sources)}: ${p.sources.map((s) => `<a href="${esc(s)}" rel="nofollow noopener" target="_blank">${esc(host(s))}</a>`).join("")}</div></div></article>`;
+}
+
+export async function gymCityPage(urlSlug: string, Lx: Lang) {
+  const { pub, toId, byId } = await slugs();
+  const id = toId(urlSlug);
+  const city = id ? G[id] : undefined;
+  if (!id || !city) return null;
+  const slug = pub(id);
+  if (slug !== urlSlug) return Response.redirect(`${SITE}${P(Lx === "es" ? "es" : "en", `/gyms/${slug}`)}`, 301);
+  const L: "en" | "es" = Lx === "es" ? "es" : "en";
+  const x = TX[L];
+  const ic = byId.get(id);
+  const cityImg = ic ? `/api/img/${encodeURIComponent(ic.id)}/mid` : undefined;
+  const path = `/gyms/${slug}`;
+  const picks = TIERS.map((t) => [t, city.tiers[t]] as const);
+  const names = picks.filter(([, p]) => p).map(([t, p]) => `${p!.hotel} (${x.tier[t].toLowerCase()})`);
+  const bestReason = L === "es" ? city.bestReason_es : city.bestReason_en;
+  const bestPick = city.best ? city.tiers[city.best] : null;
+  const body = `<style>${CSS_GYM}</style><div class="gym"><nav class="crumbs"><a href="${P(L, "/")}">Top3Hotels</a> › <a href="${P(L, "/gyms")}">${esc(x.crumbs)}</a> › ${esc(city.city)}</nav>
+<h1>${esc(x.h1(city.city))}<em>.</em></h1><p class="lead">${esc(x.lead)}</p>${city.checked ? `<p class="upd">${esc(x.checked)}: ${esc(city.checked)}</p>` : ""}
+${bestPick && bestReason ? `<p class="best"><b>${esc(x.best)}:</b> ${esc(bestPick.hotel)}. ${esc(bestReason)}</p>` : ""}
+<div class="gcards">${picks.map(([t, p]) => card(t, p, city, L, cityImg, slug)).join("")}</div>
+<div class="method"><b>${esc(x.how)}.</b> ${esc(x.howBody)}</div>
+${ic ? `<p><a href="${P(L, `/${slug}`)}">${esc(x.hotels(city.city))} →</a></p>` : ""}</div>`;
+  const items = picks.filter(([, p]) => p).map(([t, p], i) => ({
+    "@type": "ListItem",
+    position: i + 1,
+    item: {
+      "@type": "Hotel",
+      name: p!.hotel,
+      ...(p!.stars ? { starRating: { "@type": "Rating", ratingValue: p!.stars } } : {}),
+      address: { "@type": "PostalAddress", addressLocality: city.city, addressCountry: city.country },
+      amenityFeature: [{ "@type": "LocationFeatureSpecification", name: "Fitness center", value: true }],
+      description: L === "es" ? p!.summary_es : p!.summary_en,
+      ...(p!.photo?.url ? { image: p!.photo.url } : {}),
+      additionalProperty: { "@type": "PropertyValue", name: "category", value: x.tier[t] },
+    },
+  }));
+  return page({
+    L,
+    title: x.title(city.city),
+    description: x.desc(city.city, names),
+    path,
+    body,
+    alts: GYM_LANGS,
+    ...((bestPick?.photo?.url ?? cityImg) ? { image: bestPick?.photo?.url ?? `${SITE}${cityImg}` } : {}),
+    ld: [
+      { "@context": "https://schema.org", "@type": "ItemList", name: x.h1(city.city), url: `${SITE}${P(L, path)}`, itemListElement: items },
+      { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Top3Hotels", item: `${SITE}${P(L, "/")}` }, { "@type": "ListItem", position: 2, name: x.crumbs, item: `${SITE}${P(L, "/gyms")}` }, { "@type": "ListItem", position: 3, name: city.city, item: `${SITE}${P(L, path)}` }] },
+    ],
+  });
+}
+
+export async function gymIndexPage(Lx: Lang) {
+  const { pub } = await slugs();
+  const L: "en" | "es" = Lx === "es" ? "es" : "en";
+  const x = TX[L];
+  const byCountry = new Map<string, [string, GymCity][]>();
+  for (const [slug, c] of Object.entries(G)) {
+    const list = byCountry.get(c.country) ?? [];
+    list.push([slug, c]);
+    byCountry.set(c.country, list);
+  }
+  const countries = [...byCountry.keys()].sort((a, b) => a.localeCompare(b));
+  const body = `<style>${CSS_GYM}</style><div class="gym"><nav class="crumbs"><a href="${P(L, "/")}">Top3Hotels</a> › ${esc(x.crumbs)}</nav>
+<h1>${esc(x.idxH1)}<em>.</em></h1><p class="lead">${esc(x.idxDesc)}</p><p class="upd">${Object.keys(G).length} ${esc(x.cities)}</p>
+${countries.map((c) => `<h2 style="font-size:20px;margin:22px 0 6px">${esc(c)}</h2><ul class="clist">${byCountry.get(c)!.sort((a, b) => a[1].city.localeCompare(b[1].city)).map(([s, ci]) => `<li><a href="${P(L, `/gyms/${pub(s)}`)}">${esc(ci.city)}</a></li>`).join("")}</ul>`).join("")}
+<div class="method"><b>${esc(x.how)}.</b> ${esc(x.howBody)}</div></div>`;
+  return page({
+    L,
+    title: x.idxTitle,
+    description: x.idxDesc,
+    path: "/gyms",
+    body,
+    alts: GYM_LANGS,
+    ld: [{ "@context": "https://schema.org", "@type": "CollectionPage", name: x.idxH1, url: `${SITE}${P(L, "/gyms")}` }],
+  });
+}
+
+/** Small link for the city page. */
+export const gymLink = (id: string, slug: string, L: Lang) =>
+  G[id] ? `<p class="note" style="margin:10px 0"><a href="${P(L === "es" ? "es" : "en", `/gyms/${slug}`)}" data-t="gym_link" data-city="${esc(slug)}">🏋️ ${esc(TX[L === "es" ? "es" : "en"].h1(G[id]!.city))} →</a></p>` : "";

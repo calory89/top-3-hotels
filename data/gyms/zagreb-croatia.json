@@ -1,0 +1,74 @@
+{
+  "slug": "zagreb-croatia",
+  "city": "Zagreb",
+  "country": "Croatia",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Large fitness area with a pool and saunas, free for guests.",
+  "bestReason_es": "Zona de fitness amplia con piscina y saunas, gratis para huéspedes.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Westin Zagreb",
+      "stars": 5,
+      "area": "Kršnjavoga 1",
+      "bookingUrl": null,
+      "website": "https://marriott.com/en-us/hotels/zagwi-the-westin-zagreb/experiences",
+      "gym": {
+        "sizeM2": 1500,
+        "hours": "6:30-22:30",
+        "equipment": [
+          "Free weights",
+          "Cardio machines",
+          "Strength machines",
+          "Rowing machines"
+        ],
+        "extras": [
+          "17 m indoor pool",
+          "Finnish and Turkish saunas",
+          "Spa"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "A 1,500 m2 fitness area is listed, open 6:30 to 22:30 with free weights and cardio and strength machines. It has a heated indoor pool and saunas. Sources disagree on whether the size covers the gym alone.",
+      "summary_es": "Se indica una zona de fitness de 1.500 m2, abierta de 6:30 a 22:30, con peso libre y máquinas de cardio y fuerza. Tiene piscina cubierta climatizada y saunas. Las fuentes no aclaran si la superficie es solo del gimnasio.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/hr/zagreb/the-westin-zagreb/19713",
+        "https://marriott.com/en-us/hotels/zagwi-the-westin-zagreb/experiences"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "DoubleTree by Hilton Zagreb",
+      "stars": null,
+      "area": "Business district (Grada Vukovara 269a)",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio and weight equipment"
+        ],
+        "extras": [
+          "Indoor pool",
+          "Turkish bath",
+          "Finnish sauna",
+          "Spa"
+        ],
+        "access": "Included in room rate"
+      },
+      "summary_en": "A large top-floor gym with city views, rated Perfect GymFactor by HotelGyms. It has an indoor pool, Turkish bath and sauna.",
+      "summary_es": "Un gimnasio amplio en la última planta con vistas a la ciudad, valorado Perfect GymFactor por HotelGyms. Tiene piscina cubierta, baño turco y sauna.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/hr/zagreb/doubletree-by-hilton-zagreb/404076",
+        "https://www.tripexpert.com/zagreb/hotels/doubletree-by-hilton-zagreb/fitness-center"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

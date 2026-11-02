@@ -1,0 +1,76 @@
+{
+  "slug": "toronto-canada",
+  "city": "Toronto",
+  "country": "Canada",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "A 6,500 sq ft fitness centre inside the 90,000 sq ft 10XTO athletic centre, open 24/7 and free for guests.",
+  "bestReason_es": "Un gimnasio de 6.500 sq ft dentro del centro atlético 10XTO de 90.000 sq ft, abierto 24 horas y gratis para huéspedes.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Four Seasons Hotel Toronto",
+      "stars": 5,
+      "area": "Yorkville",
+      "bookingUrl": null,
+      "website": "https://www.fourseasons.com/toronto/",
+      "gym": {
+        "sizeM2": 325,
+        "hours": "24h",
+        "equipment": [
+          "Life Fitness cardio equipment",
+          "HOIST and Atlantis strength equipment",
+          "Expanded dumbbell selection",
+          "Multiple cable systems",
+          "Kettlebells",
+          "Turf zone with sled"
+        ],
+        "extras": [
+          "Private movement studio"
+        ],
+        "access": "In-house guests and private residents"
+      },
+      "summary_en": "A 3,500 sq ft (325 m2) fitness centre on the eighth floor, newly renovated, with Life Fitness cardio, HOIST and Atlantis strength gear and a turf zone. Open 24 hours, with staff on site from 6 am to 9 pm.",
+      "summary_es": "Un gimnasio de 325 m2 (3.500 sq ft) en la planta ocho, recién renovado, con cardio Life Fitness, equipos de fuerza HOIST y Atlantis y una zona de césped. Abierto 24 horas, con personal de 6:00 a 21:00.",
+      "sources": [
+        "https://press.fourseasons.com/toronto/hotel-news/2026/renovated-fitness-centre"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel X Toronto",
+      "stars": null,
+      "area": "Exhibition Place",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": 604,
+        "hours": "24h",
+        "equipment": [
+          "Treadmills, ellipticals and stationary bikes",
+          "Stairmaster",
+          "Weight machines",
+          "Barbells and dumbbells",
+          "Kettlebells and medicine balls",
+          "TRX, rings and pull-up bars"
+        ],
+        "extras": [
+          "Part of the 90,000 sq ft 10XTO athletic centre",
+          "Group classes for a fee"
+        ],
+        "access": "Free for hotel guests"
+      },
+      "summary_en": "A 6,500 sq ft (about 604 m2) fitness centre within the 90,000 sq ft 10XTO athletic centre, open 24/7 and free for hotel guests. Group classes are paid.",
+      "summary_es": "Un gimnasio de 6.500 sq ft (unos 604 m2) dentro del centro atlético 10XTO de 90.000 sq ft, abierto 24 horas y gratis para huéspedes. Las clases en grupo son de pago.",
+      "sources": [
+        "https://chris-castellano-1jby.squarespace.com/blog/2019/12/27/best-hotel-gyms-in-toronto",
+        "https://www.travelmyth.ie/Canada/Hotels/gym"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

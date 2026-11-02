@@ -1,0 +1,38 @@
+{
+  "slug": "caen-france",
+  "city": "Caen",
+  "country": "France",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Only confirmed hotel gym in Caen, with a spa that has a Finnish sauna and hammam.",
+  "bestReason_es": "El único gimnasio de hotel confirmado en Caen, con un spa con sauna finlandesa y hammam.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": null,
+    "standard": {
+      "hotel": "Hôtel Restaurant Le Dauphin et le Spa du Prieuré",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Spa with Finnish sauna and hammam"
+        ],
+        "access": "Spa available for an extra charge, by reservation"
+      },
+      "summary_en": "A fitness centre is listed, with no details on equipment or hours. The spa has a Finnish sauna and hammam, available for an extra charge.",
+      "summary_es": "Se indica un centro de fitness, sin detalles de equipos ni horarios. El spa tiene sauna finlandesa y hammam, con coste adicional.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/fr/caen/hotel-restaurant-le-dauphin-et-le-spa-du-prieure/78804"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

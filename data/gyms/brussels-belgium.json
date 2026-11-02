@@ -1,0 +1,74 @@
+{
+  "slug": "brussels-belgium",
+  "city": "Brussels",
+  "country": "Belgium",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "A full club with 16 fitness zones, classes, pools and tennis courts, far larger than a hotel fitness room.",
+  "bestReason_es": "Un club completo con 16 zonas de fitness, clases, piscinas y pistas de tenis, mucho más grande que una sala de fitness de hotel.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Steigenberger Icon Wiltcher's",
+      "stars": 5,
+      "area": "Avenue Louise",
+      "bookingUrl": null,
+      "website": "https://hrewards.com/en/steigenberger-icon-wiltchers-bruessel",
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Treadmills",
+          "Stationary bikes",
+          "Climbers",
+          "Arm and leg machines",
+          "Weight station with kettlebells"
+        ],
+        "extras": [
+          "Complimentary towels and water",
+          "Aspria Spa below the hotel (paid)"
+        ],
+        "access": "Free for guests with keycard"
+      },
+      "summary_en": "A first-floor fitness centre open 24 hours with cardio machines, a weight station and kettlebells. The Aspria Spa below the hotel costs 45 EUR extra.",
+      "summary_es": "Un gimnasio en la primera planta abierto 24 horas, con máquinas de cardio, estación de pesas y kettlebells. El spa Aspria bajo el hotel cuesta 45 EUR aparte.",
+      "sources": [
+        "https://hrewards.com/en/steigenberger-icon-wiltchers-bruessel/wellness-spa"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Aspria Royal La Rasante Hotel & Spa",
+      "stars": null,
+      "area": "Rue Sombre 56",
+      "bookingUrl": null,
+      "website": "https://www.aspria.com/",
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "16 fitness zones"
+        ],
+        "extras": [
+          "Group classes",
+          "Swimming pools",
+          "Sauna",
+          "Turkish bath",
+          "Hot tub",
+          "Tennis courts"
+        ],
+        "access": "Aspria club"
+      },
+      "summary_en": "An Aspria health club with 16 fitness zones, group classes, pools, sauna, Turkish bath and tennis courts. Hours and equipment details are not published.",
+      "summary_es": "Un club de salud Aspria con 16 zonas de fitness, clases colectivas, piscinas, sauna, baño turco y pistas de tenis. No se publican horario ni detalle del equipamiento.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/be/brussel/aspria-royal-la-rasante-hotel-and-spa/287257"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

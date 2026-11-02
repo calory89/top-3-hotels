@@ -1,0 +1,57 @@
+{
+  "slug": "grenoble-france",
+  "city": "Grenoble",
+  "country": "France",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Fitness machines in a wellness room with a steam bath.",
+  "bestReason_es": "Máquinas de fitness en una sala de bienestar con baño de vapor.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": null,
+    "standard": {
+      "hotel": "Park Hôtel Grenoble - MGallery",
+      "stars": 4,
+      "area": "Place Paul Mistral",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": ["Fitness machines"],
+        "extras": ["Steam bath", "Experience shower"],
+        "access": "For guests"
+      },
+      "summary_en": "Fitness machines in a wellness room that also has a steam bath and an experience shower. HotelGyms rates the gym as poor, and size and hours are not published.",
+      "summary_es": "Máquinas de fitness en una sala de bienestar que también tiene baño de vapor y ducha de sensaciones. HotelGyms valora el gimnasio como pobre y no se publican el tamaño ni el horario.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/fr/grenoble/park-hotel-grenoble-mgallery/235594",
+        "https://www.thehotelguru.com/en-gb/hotel/park-hotel-grenoble-grenoble"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hipark by Adagio Grenoble",
+      "stars": 3,
+      "area": "Rue Auguste Genin",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": ["Fitness room (equipment not detailed)"],
+        "extras": [],
+        "access": "For guests"
+      },
+      "summary_en": "An aparthotel with a fitness room. HotelGyms rates the gym as poor and gives no size, equipment or hours.",
+      "summary_es": "Un aparthotel con sala de fitness. HotelGyms valora el gimnasio como pobre y no indica tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/fr/grenoble/hipark-by-adagio-grenoble/236314"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

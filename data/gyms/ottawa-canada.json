@@ -1,0 +1,69 @@
+{
+  "slug": "ottawa-canada",
+  "city": "Ottawa",
+  "country": "Canada",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Technogym machines and free weights, with an Art Deco indoor pool in the same health club.",
+  "bestReason_es": "Máquinas Technogym y peso libre, con una piscina cubierta Art Deco en el mismo club.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": null,
+    "standard": {
+      "hotel": "Fairmont Château Laurier",
+      "stars": null,
+      "area": "Downtown",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Technogym machines",
+          "Treadmills and ellipticals",
+          "Schwinn Pro Spin Bike",
+          "Concept 2 rower",
+          "Leg press and chest press",
+          "Free weights"
+        ],
+        "extras": [
+          "Art Deco indoor pool",
+          "Registered massage therapy"
+        ],
+        "access": "Free for hotel guests; paid memberships for Ottawa residents"
+      },
+      "summary_en": "A health club with Technogym machines, a Concept 2 rower and free weights, plus an Art Deco indoor pool. Free for guests; locals can buy memberships.",
+      "summary_es": "Un club de salud con máquinas Technogym, remo Concept 2 y peso libre, además de una piscina cubierta Art Deco. Gratis para huéspedes; los residentes pueden comprar membresías.",
+      "sources": [
+        "https://www.fairmont.com/de/hotels/ottawa/fairmont-chateau-laurier/wellness.html",
+        "https://www.travelmyth.ie/Ottawa/Hotels/gym"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Homewood Suites By Hilton Ottawa Downtown",
+      "stars": null,
+      "area": "Downtown",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Modern, well-maintained equipment"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "A recently renovated gym with modern equipment and 24-hour access, according to guest reviews.",
+      "summary_es": "Un gimnasio renovado hace poco con equipamiento moderno y acceso 24 horas, según las opiniones de huéspedes.",
+      "sources": [
+        "https://www.travelmyth.ie/Ottawa/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

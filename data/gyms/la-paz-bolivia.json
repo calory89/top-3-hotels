@@ -1,0 +1,43 @@
+{
+  "slug": "la-paz-bolivia",
+  "city": "La Paz",
+  "country": "Bolivia",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "A confirmed fitness centre with locker rooms, plus a spa and sauna.",
+  "bestReason_es": "Un centro de fitness confirmado con vestuarios, además de spa y sauna.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": null,
+    "standard": {
+      "hotel": "Stannum Boutique Hotel & Spa",
+      "stars": 4,
+      "area": "Downtown (Avenida Arce)",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Fitness centre"
+        ],
+        "extras": [
+          "Spa and wellness centre",
+          "Sauna",
+          "Locker rooms"
+        ],
+        "access": "Fitness centre at the hotel"
+      },
+      "summary_en": "A fitness centre with locker rooms, next to a spa and sauna. Size, equipment and hours are not published.",
+      "summary_es": "Un centro de fitness con vestuarios, junto a un spa y una sauna. No se publican el tamaño, el equipamiento ni el horario.",
+      "sources": [
+        "https://www.myboutiquehotel.com/en/boutique-hotels-la-paz/stannum-boutique-hotel-spa.html",
+        "https://www.expedia.com/Destinations-In-La-Paz-Hotels-With-Fitness-Center.0-0-d6297090-tHotelswithFitnessCenter.Hotel-Filter-Destinations"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

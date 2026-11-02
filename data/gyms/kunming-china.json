@@ -1,0 +1,34 @@
+{
+  "slug": "kunming-china",
+  "city": "Kunming",
+  "country": "China",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "The only Kunming hotel with a confirmed fitness centre, plus an indoor heated pool.",
+  "bestReason_es": "El único hotel de Kunming con gimnasio confirmado, además de piscina cubierta climatizada.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Sofitel Kunming",
+      "stars": null,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": ["Indoor heated pool", "Spa"],
+        "access": null
+      },
+      "summary_en": "Has a fitness centre rated Okay on HotelGyms and an indoor heated pool. Size, equipment and hours are not published.",
+      "summary_es": "Tiene un gimnasio valorado como Aceptable en HotelGyms y una piscina cubierta climatizada. No se publican tamaño, equipamiento ni horario.",
+      "sources": ["https://www.hotelgyms.com/hotels/cn/kunming/sofitel-kunming/1635837"],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "slug": "vienna-austria",
+  "city": "Vienna",
+  "country": "Austria",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Open 24 hours and part of a hotel health club with indoor pool, sauna and steam bath.",
+  "bestReason_es": "Abierto 24 horas y dentro de un health club con piscina cubierta, sauna y baño de vapor.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Vienna Marriott Hotel",
+      "stars": 5,
+      "area": "Innere Stadt (Ringstrasse, Parkring)",
+      "bookingUrl": "https://booking.com/hotel/at/vienna-marriott.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Fully equipped gym"
+        ],
+        "extras": [
+          "Indoor pool",
+          "Spa area",
+          "Sauna",
+          "Steam bath"
+        ],
+        "access": "Health club for guests"
+      },
+      "summary_en": "A fully equipped gym open 24 hours, with a heated indoor pool, spa area, sauna and steam bath. Equipment details are not published in the sources found.",
+      "summary_es": "Gimnasio completo abierto 24 horas, con piscina cubierta climatizada, spa, sauna y baño de vapor. Las fuentes consultadas no detallan el equipamiento.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/at/wien/vienna-marriott-hotel/74602",
+        "https://www.britishairways.com/en-gb/destinations/hotel-information/Viena/Vienna-Marriott-Hotel/AT-VIE-1515180"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Novotel Wien Hauptbahnhof",
+      "stars": 4,
+      "area": "Favoriten (10th District, next to main station)",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Cardio machines",
+          "Strength-training machines"
+        ],
+        "extras": [
+          "Pool",
+          "Sauna"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "24-hour gym with cardio and strength-training machines, plus a pool and sauna. Size is not stated.",
+      "summary_es": "Gimnasio abierto 24 horas con máquinas de cardio y de fuerza, además de piscina y sauna. No se indica el tamaño.",
+      "sources": [
+        "https://eurovistatrips.com/4-star-hotels-vienna-24-hour-gym/"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

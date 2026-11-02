@@ -1,0 +1,67 @@
+# Top3Hotels · Best hotel gyms per city (research rules)
+
+Goal: for each city, the hotel with the BEST GYM in three tiers. One JSON file per city:
+`data/gyms/<slug>.json` (slug from `_cities.json`). Judge the GYM, not the hotel.
+
+## Tiers (official star rating)
+- `luxury`: 5-star hotels. If the city has no 5-star with a gym, use the best 4-star and set `luxuryNote` ("No 5-star hotel with a gym in the city").
+- `standard`: 4-star hotels.
+- `budget`: 3-star or lower, hostels, aparthotels.
+A hotel can appear in one tier only. If no hotel in a tier has a gym you can confirm, set that tier to `null`. Never fill a tier just to have three.
+
+## How to judge the gym (in this order)
+1. Size (m2), equipment (free weights, max dumbbell, racks, brands), hours (24h?), extras (pool, sauna, classes, trainers).
+2. A full health club inside or attached (e.g. a club with its own brand) beats a small fitness room.
+3. Guest reviews that talk about the gym specifically.
+4. Only "has a fitness centre" and nothing else = `confidence: "low"`.
+
+## Sources (free only)
+WebSearch / WebFetch: hotel official site (fitness/spa page), HotelGyms.com (GymFactor), Hotels.com / Expedia / Trip.com "hotels with gym" pages, Fodor's, Oyster, Condé Nast, Business Traveller, travel blogs, gym club websites. Booking.com cannot be fetched: search the Booking URL instead (query: `"<hotel name>" site:booking.com`) and copy the URL from results.
+
+## Hard rules
+- NO invented facts. Every number or claim must come from a source in `sources`. If unsure, leave the field `null`.
+- Hotel name exactly as the hotel calls itself. Check it is in THIS city (same name exists in other cities).
+- Check the gym still exists (closed / renovating → do not pick).
+- Summaries: facts only, 1-2 short sentences, no em dashes (—), no hype ("amazing", "best in the world").
+- Spanish summary is a natural translation, not word by word.
+- Small cities with no confirmable gym in any tier: write the file with all tiers `null` and `"status": "no_data"`. That is a valid result.
+- Max ~4 searches per city. Do not spend more on small cities.
+
+## JSON format
+```json
+{
+  "slug": "madrid-spain",
+  "city": "Madrid",
+  "country": "Spain",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Biggest free-weight section of any Madrid hotel.",
+  "bestReason_es": "La zona de peso libre más grande de los hoteles de Madrid.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Four Seasons Hotel Madrid",
+      "stars": 5,
+      "area": "Centro",
+      "bookingUrl": "https://www.booking.com/hotel/es/four-seasons-madrid.html",
+      "website": "https://www.fourseasons.com/madrid/",
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": ["Dumbbells up to 50 kg", "Several bench press stations"],
+        "extras": ["Indoor pool", "Spa"],
+        "access": "Free for guests"
+      },
+      "summary_en": "...",
+      "summary_es": "...",
+      "sources": ["https://..."],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": { },
+    "budget": null
+  }
+}
+```
+`status`: `ok` (at least one tier) or `no_data`. `best`: tier key of the overall best gym, or `null`. `photo` stays `null` (filled later from Booking).

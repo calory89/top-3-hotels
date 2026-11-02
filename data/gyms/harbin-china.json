@@ -1,0 +1,34 @@
+{
+  "slug": "harbin-china",
+  "city": "Harbin",
+  "country": "China",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "A well-equipped fitness centre with an Excellent Gym label on HotelGyms, plus pool, sauna and steam bath.",
+  "bestReason_es": "Gimnasio bien equipado con la etiqueta Excelente en HotelGyms, además de piscina, sauna y baño de vapor.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Shangri-La Hotel, Harbin",
+      "stars": null,
+      "area": "Daoli",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": ["Outdoor pool", "Sauna", "Steam bath", "Massage"],
+        "access": null
+      },
+      "summary_en": "Described as a well-equipped fitness centre and labelled Excellent Gym on HotelGyms. The health club has an outdoor pool, sauna and steam bath. Equipment details are not published.",
+      "summary_es": "Descrito como gimnasio bien equipado y con la etiqueta Excelente en HotelGyms. El club de salud tiene piscina exterior, sauna y baño de vapor. No se publican detalles del equipamiento.",
+      "sources": ["https://www.hotelgyms.com/hotels/cn/harbin/shangri-la-hotel-harbin/245689"],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

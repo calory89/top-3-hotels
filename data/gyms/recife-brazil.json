@@ -1,0 +1,34 @@
+{
+  "slug": "recife-brazil",
+  "city": "Recife",
+  "country": "Brazil",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "A 4-star beachfront hotel with an equipped fitness centre and sauna; no larger gym could be confirmed.",
+  "bestReason_es": "Hotel de 4 estrellas frente a la playa con gimnasio equipado y sauna; no se pudo confirmar un gimnasio mayor.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": null,
+    "standard": {
+      "hotel": "Grand Mercure Recife Boa Viagem",
+      "stars": 4,
+      "area": "Boa Viagem",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": ["Equipped fitness centre (equipment not itemized)"],
+        "extras": ["Sauna", "Spa and beauty services on request"],
+        "access": "For hotel guests"
+      },
+      "summary_en": "A 4-star hotel facing Boa Viagem Beach with an equipped fitness centre for guests and a sauna. Size, hours and equipment are not published.",
+      "summary_es": "Hotel de 4 estrellas frente a la playa de Boa Viagem con gimnasio equipado para huéspedes y sauna. No constan tamaño, horario ni equipamiento.",
+      "sources": ["https://www.hotelgyms.com/hotels/br/recife/grand-mercure-recife-boa-viagem/241806"],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

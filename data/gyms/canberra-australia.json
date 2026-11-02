@@ -1,0 +1,43 @@
+{
+  "slug": "canberra-australia",
+  "city": "Canberra",
+  "country": "Australia",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Described as one of the largest hotel gyms in Australia, at 1,090 m2, with free daily classes and a pool.",
+  "bestReason_es": "Descrito como uno de los mayores gimnasios de hotel de Australia, con 1.090 m2, clases diarias gratuitas y piscina.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hyatt Hotel Canberra",
+      "stars": 5,
+      "area": "Yarralumla",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": 1090,
+        "hours": null,
+        "equipment": [
+          "Weights and training room"
+        ],
+        "extras": [
+          "Complimentary group classes, up to four daily (yoga, boxing, Pilates, water aerobics)",
+          "Five-lane 16 m pool",
+          "Outdoor tennis court",
+          "On-site trainers and a nutritionist"
+        ],
+        "access": null
+      },
+      "summary_en": "A 1,090 m2 gym, called one of the largest hotel gyms in Australia. Up to four complimentary classes a day, a five-lane 16 m pool, tennis court, trainers and a nutritionist.",
+      "summary_es": "Gimnasio de 1.090 m2, citado como uno de los mayores gimnasios de hotel de Australia. Hasta cuatro clases gratuitas al día, piscina de cinco carriles de 16 m, pista de tenis, entrenadores y nutricionista.",
+      "sources": [
+        "https://qantas.com/travelinsider/en/experiences/stay-fit-and-relax/the-best-hotel-gyms-in-australia.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

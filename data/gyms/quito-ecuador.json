@@ -1,0 +1,42 @@
+{
+  "slug": "quito-ecuador",
+  "city": "Quito",
+  "country": "Ecuador",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Only confirmed option: a hotel gym with two pools, tennis and squash courts and a spa.",
+  "bestReason_es": "Única opción confirmada: gimnasio de hotel con dos piscinas, pistas de tenis y squash y spa.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Swissotel Quito",
+      "stars": 5,
+      "area": "Quito",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "2 pools",
+          "Tennis and squash courts",
+          "Sauna",
+          "Spa"
+        ],
+        "access": "For hotel guests"
+      },
+      "summary_en": "Has a fitness center, two pools, tennis and squash courts, a sauna and a spa. No equipment details found.",
+      "summary_es": "Tiene gimnasio, dos piscinas, pistas de tenis y squash, sauna y spa. No se encontraron detalles del equipamiento.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/ec/quito/swissotel-quito/249917",
+        "https://www.priceline.com/hotel-deals/en-us/P5000469696/H5345005/swissotel-quito.ssp"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

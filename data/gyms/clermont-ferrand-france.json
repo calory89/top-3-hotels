@@ -1,0 +1,36 @@
+{
+  "slug": "clermont-ferrand-france",
+  "city": "Clermont-Ferrand",
+  "country": "France",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "A 4-star hotel with a fitness room open 24 hours.",
+  "bestReason_es": "Un hotel de 4 estrellas con sala de fitness abierta las 24 horas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": null,
+    "standard": {
+      "hotel": "Novotel Suites Clermont-Ferrand Polydome",
+      "stars": 4,
+      "area": "Avenue de la République",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": ["Fitness room (equipment not detailed)"],
+        "extras": [],
+        "access": "For guests"
+      },
+      "summary_en": "A 4-star suite hotel with a fitness room open 24 hours. Size and equipment are not published.",
+      "summary_es": "Un hotel de apartamentos de 4 estrellas con sala de fitness abierta 24 horas. No se publican el tamaño ni el equipamiento.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/fr/clermont-ferrand/novotel-suites-clermont-ferrand-polydome/57292"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}
