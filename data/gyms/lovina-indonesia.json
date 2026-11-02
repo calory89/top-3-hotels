@@ -1,0 +1,66 @@
+{
+  "slug": "lovina-indonesia",
+  "city": "Lovina",
+  "country": "Indonesia",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Compact studio with a treadmill, stationary bike, free weights and a Smith machine, plus free morning yoga.",
+  "bestReason_es": "Sala compacta con cinta, bicicleta estática, peso libre y máquina Smith, además de yoga gratuito por la mañana.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Lovina",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Treadmill",
+          "Stationary bike",
+          "Free weights",
+          "Smith machine"
+        ],
+        "extras": [
+          "Free morning yoga in the garden"
+        ],
+        "access": null
+      },
+      "summary_en": "Compact fitness studio with a treadmill, stationary bike, free weights and a Smith machine, plus free morning yoga in the garden. HotelGyms rates the gym Poor.",
+      "summary_es": "Sala de fitness compacta con cinta de correr, bicicleta estática, peso libre y máquina Smith, además de yoga gratuito por la mañana en el jardín. HotelGyms lo califica como Poor.",
+      "sources": [
+        "https://www.expedia.co.uk/Lovina-Hotels-Hotel-With-Gym.0-0-d553248635930543151-thotelwithgym.Travel-Guide-Filter-Hotels",
+        "https://www.hotelgyms.com/hotels/id/lovina/the-lovina/403404"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Rambutan Boutique Hotel & Spa",
+      "stars": null,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/id/rambutan.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "On-site yoga classes"
+        ],
+        "access": null
+      },
+      "summary_en": "Listed with a gym and on-site yoga classes. No equipment, size or hours are published.",
+      "summary_es": "Figura con gimnasio y clases de yoga en el hotel. No se publican equipo, tamaño ni horario.",
+      "sources": [
+        "https://www.expedia.co.uk/Lovina-Hotels-Hotel-With-Gym.0-0-d553248635930543151-thotelwithgym.Travel-Guide-Filter-Hotels"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

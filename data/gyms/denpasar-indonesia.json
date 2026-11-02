@@ -1,0 +1,66 @@
+{
+  "slug": "denpasar-indonesia",
+  "city": "Denpasar",
+  "country": "Indonesia",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "24-hour gym with Precor machines, free weights and a squat rack, in Sanur.",
+  "bestReason_es": "Gimnasio 24 horas con máquinas Precor, peso libre y jaula de sentadillas, en Sanur.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hyatt Regency Bali",
+      "stars": 5,
+      "area": "Sanur",
+      "bookingUrl": "https://www.booking.com/hotel/id/hyatt-regency-bali.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Precor cardio machines",
+          "Precor strength machines",
+          "Free weights",
+          "Squat rack"
+        ],
+        "extras": [
+          "Personal training",
+          "Yoga on some days",
+          "Views over the spa lagoon"
+        ],
+        "access": null
+      },
+      "summary_en": "24-hour gym in Sanur with Precor cardio and strength machines, free weights and a squat rack, plus personal training. Some guests say it gets crowded.",
+      "summary_es": "Gimnasio 24 horas en Sanur con máquinas Precor de cardio y fuerza, peso libre y jaula de sentadillas, además de entrenador personal. Algunos huéspedes dicen que se llena.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bali/Hotels/gym",
+        "https://www.travelmyth.co.uk/Bali/Hotels/gym-five_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "HARRIS Hotel and Conventions Denpasar Bali",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a gym. No size, equipment or hours are published.",
+      "summary_es": "Figura con gimnasio. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Denpasar/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

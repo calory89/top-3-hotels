@@ -1,0 +1,40 @@
+{
+  "slug": "amalfi-italy",
+  "city": "Amalfi",
+  "country": "Italy",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "5-star hotel listed with a gym, spa and heated pools.",
+  "bestReason_es": "Hotel de 5 estrellas con gimnasio, spa y piscinas climatizadas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Santa Caterina",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/santa-caterina-amalfi.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Spa",
+          "Heated outdoor infinity pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Listed with a gym, spa and heated outdoor pools. No size, equipment or hours are published.",
+      "summary_es": "Figura con gimnasio, spa y piscinas exteriores climatizadas. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Amalfi/Hotels/gym",
+        "https://www.hotelgyms.com/hotels/it/amalfi/hotel-santa-caterina/42558"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

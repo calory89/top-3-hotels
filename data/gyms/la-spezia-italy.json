@@ -1,0 +1,59 @@
+{
+  "slug": "la-spezia-italy",
+  "city": "La Spezia",
+  "country": "Italy",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Harbourfront hotel with a gym that is free for guests.",
+  "bestReason_es": "Hotel frente al puerto con gimnasio gratuito para huéspedes.",
+  "luxuryNote": "No 5-star hotel with a confirmed gym found in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "NH La Spezia",
+      "stars": 4,
+      "area": "City centre, harbourfront",
+      "bookingUrl": "https://www.booking.com/hotel/it/jollyhotellaspezia.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": "Free for guests"
+      },
+      "summary_en": "Gym described as fully equipped and free for guests. HotelGyms rates it an okay gym; no equipment or hours are published.",
+      "summary_es": "Gimnasio descrito como completo y gratuito para huéspedes. HotelGyms lo califica como un gimnasio correcto; no se publican equipamiento ni horario.",
+      "sources": [
+        "https://www.booking.com/fourstars/city/it/la-spezia.html",
+        "https://www.travelmyth.co.uk/La-Spezia/Hotels/gym",
+        "https://www.hotelgyms.com/hotels/it/la-spezia/nh-la-spezia/81725"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Porto Lotti Suite Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/porto-lotti-suites.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a fitness centre, but no size, equipment or hours are published.",
+      "summary_es": "Figura con gimnasio, pero no se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.booking.com/fourstars/city/it/la-spezia.html",
+        "https://www.travelmyth.co.uk/La-Spezia/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

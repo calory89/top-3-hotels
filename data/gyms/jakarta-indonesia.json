@@ -1,0 +1,90 @@
+{
+  "slug": "jakarta-indonesia",
+  "city": "Jakarta",
+  "country": "Indonesia",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "122 m2 gym with about 10 treadmills, 14 exercise machines, free weights and kettlebells, free for guests.",
+  "bestReason_es": "Gimnasio de 122 m2 con unas 10 cintas, 14 máquinas, peso libre y kettlebells, gratuito para huéspedes.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Mulia Senayan, Jakarta",
+      "stars": 5,
+      "area": "Senayan",
+      "bookingUrl": "https://www.booking.com/hotel/id/mulia-senayan.html",
+      "website": null,
+      "gym": {
+        "sizeM2": 122,
+        "hours": null,
+        "equipment": [
+          "About 10 treadmills",
+          "5 stationary bikes",
+          "4 ellipticals",
+          "3 spin bikes",
+          "1 rowing machine",
+          "14 exercise machines",
+          "2 multi-station units",
+          "Benches, dumbbells, barbells, kettlebells"
+        ],
+        "extras": [],
+        "access": "Free for guests"
+      },
+      "summary_en": "122 m2 gym with about 10 treadmills, 4 ellipticals, 3 spin bikes, 14 exercise machines and two multi-stations, plus benches, dumbbells, barbells and kettlebells. Free for guests.",
+      "summary_es": "Gimnasio de 122 m2 con unas 10 cintas, 4 elípticas, 3 bicis de spinning, 14 máquinas y dos multiestaciones, además de bancos, mancuernas, barras y kettlebells. Gratuito para huéspedes.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Jakarta/Hotels/gym",
+        "https://www.travelmyth.co.uk/Jakarta/Hotels/gym-five_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Holiday Inn & Suites Jakarta Gajah Mada by IHG",
+      "stars": 4,
+      "area": "Gajah Mada",
+      "bookingUrl": "https://www.booking.com/hotel/id/holiday-inn-suites-jakarta-gajah-mada.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Rooftop infinity pool on the 8th floor"
+        ],
+        "access": null
+      },
+      "summary_en": "Guest reviews call the gym well equipped and well maintained, suitable for serious training. The hotel has a rooftop infinity pool on the 8th floor.",
+      "summary_es": "Las opiniones describen el gimnasio como bien equipado y cuidado, apto para entrenar en serio. El hotel tiene piscina infinita en la azotea, en la octava planta.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Jakarta/Hotels/gym-four_star",
+        "https://www.booking.com/fourstars/city/id/jakarta.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "ibis Jakarta Raden Saleh",
+      "stars": 3,
+      "area": "Raden Saleh",
+      "bookingUrl": "https://www.booking.com/hotel/id/ibis-jakarta-raden-saleh.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed as a 3-star hotel with a fitness center. No size, equipment or hours are published.",
+      "summary_es": "Figura como hotel de 3 estrellas con gimnasio. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.booking.com/threestars/city/id/jakarta.html",
+        "https://www.travelmyth.co.uk/Jakarta/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

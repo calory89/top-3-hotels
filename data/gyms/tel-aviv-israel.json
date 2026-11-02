@@ -1,0 +1,73 @@
+{
+  "slug": "tel-aviv-israel",
+  "city": "Tel Aviv",
+  "country": "Israel",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Holmes Place club with more than 20 cardio machines, free weights, spin classes and an indoor pool.",
+  "bestReason_es": "Club Holmes Place con más de 20 máquinas de cardio, peso libre, clases de spinning y piscina cubierta.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Crowne Plaza Tel Aviv City Center by IHG",
+      "stars": 5,
+      "area": "City Center",
+      "bookingUrl": "https://www.booking.com/hotel/il/crowne-plaza-city-centre-tlv.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "More than 20 cardio machines",
+          "15 to 19 strength machines",
+          "Dumbbells up to 42 lb (about 19 kg)",
+          "Free weights"
+        ],
+        "extras": [
+          "Holmes Place fitness club",
+          "Spin classes",
+          "Indoor pool",
+          "Sauna",
+          "Spa"
+        ],
+        "access": "Free for guests aged 18 and over"
+      },
+      "summary_en": "Complimentary Holmes Place club with more than 20 cardio machines, free weights, spin classes, an indoor pool and sauna. Guests praise the space, though some note crowding as it is shared with a public club.",
+      "summary_es": "Club Holmes Place gratuito con más de 20 máquinas de cardio, peso libre, spinning, piscina cubierta y sauna. Los huéspedes elogian el espacio, aunque algunos lo ven lleno porque se comparte con socios externos.",
+      "sources": [
+        "https://www.booking.com/fivestars/city/il/tel-aviv.html",
+        "https://www.travelmyth.co.uk/Tel-Aviv/Hotels/gym",
+        "https://www.hotelgyms.com/hotels/il/tel-aviv/crowne-plaza-tel-aviv-city-center-by-ihg/h7162"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Port Tower by Isrotel Design",
+      "stars": 4,
+      "area": "Tel Aviv Port",
+      "bookingUrl": "https://www.booking.com/hotel/il/port-tower-by-isrotel-design-tel-aviv-yafo.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Heated indoor pool",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Small but well-maintained gym open 24/7, with a heated indoor pool and sauna. Guest reviews of the gym are positive.",
+      "summary_es": "Gimnasio pequeño pero bien cuidado, abierto 24 horas, con piscina cubierta climatizada y sauna. Las opiniones sobre el gimnasio son positivas.",
+      "sources": [
+        "https://www.booking.com/fourstars/city/il/tel-aviv.html",
+        "https://www.travelmyth.co.uk/Tel-Aviv/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

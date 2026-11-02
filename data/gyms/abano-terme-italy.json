@@ -1,0 +1,71 @@
+{
+  "slug": "abano-terme-italy",
+  "city": "Abano Terme",
+  "country": "Italy",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Technogym ARKE and Kinesis equipment with personal trainers and a BioGym programme.",
+  "bestReason_es": "Equipamiento Technogym ARKE y Kinesis con entrenadores personales y programa BioGym.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Abano Grand Hotel",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/abano-grand.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Technogym ARKE",
+          "Technogym Kinesis",
+          "Cardio machines",
+          "Weights",
+          "Benches"
+        ],
+        "extras": [
+          "Personal trainer",
+          "BioGym programme"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym with Technogym ARKE and Kinesis equipment, cardio machines, weights and benches. Personal trainers and a BioGym programme are offered.",
+      "summary_es": "Gimnasio con equipos Technogym ARKE y Kinesis, cardio, pesas y bancos. Ofrece entrenador personal y programa BioGym.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Abano-Terme/Hotels/gym"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Mioni Pezzato",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/terme-mioni-pezzato-spa.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Technogym cardio machines",
+          "Technogym weight machines"
+        ],
+        "extras": [
+          "Daily water aerobics"
+        ],
+        "access": null
+      },
+      "summary_en": "Spacious gym with Technogym cardio and weight machines, plus daily water aerobics. Guests describe it as well equipped and clean.",
+      "summary_es": "Gimnasio amplio con máquinas Technogym de cardio y fuerza, y aquagym diario. Los huéspedes lo describen como bien equipado y limpio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Abano-Terme/Hotels/gym",
+        "https://www.booking.com/fourstars/city/it/abano-terme.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

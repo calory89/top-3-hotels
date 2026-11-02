@@ -1,0 +1,102 @@
+{
+  "slug": "galway-ireland",
+  "city": "Galway",
+  "country": "Ireland",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Residents get free use of a 4,500 sq ft gym at Energize Fitness & Leisure, plus an 18 m pool.",
+  "bestReason_es": "Los huéspedes usan gratis un gimnasio de 4.500 pies cuadrados en Energize Fitness & Leisure, además de una piscina de 18 m.",
+  "luxuryNote": "No 5-star hotel with a confirmed gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "The Galmont Hotel & Spa",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/ie/radisson-sas-spa-galway.html",
+      "website": null,
+      "gym": {
+        "sizeM2": 418,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Energize Fitness & Leisure club",
+          "Heated 18 m pool",
+          "Sauna",
+          "Jacuzzi",
+          "Outdoor hot tub"
+        ],
+        "access": "Free for residents"
+      },
+      "summary_en": "Residents get free use of the 4,500 sq ft (about 418 m2) gym at Energize Fitness & Leisure, with a heated 18 m pool, sauna and outdoor hot tub.",
+      "summary_es": "Los huéspedes tienen acceso gratuito al gimnasio de 4.500 pies cuadrados (unos 418 m2) de Energize Fitness & Leisure, con piscina climatizada de 18 m, sauna y jacuzzi exterior.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Galway/Hotels/gym",
+        "https://www.booking.com/fourstars/city/ie/galway.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Salthill Hotel",
+      "stars": 4,
+      "area": "Salthill",
+      "bookingUrl": "https://www.booking.com/hotel/ie/salthill.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio equipment",
+          "Strength equipment"
+        ],
+        "extras": [
+          "Ocean Fitness Centre",
+          "25 m indoor pool",
+          "18 m hydro pool",
+          "Whirlpool",
+          "Sauna",
+          "Steam room"
+        ],
+        "access": null
+      },
+      "summary_en": "Large Ocean Fitness Centre with cardio and strength equipment, a 25 m pool and an 18 m hydro pool. Guests rate it highly and mention good opening hours.",
+      "summary_es": "Amplio Ocean Fitness Centre con equipos de cardio y fuerza, piscina de 25 m y piscina de hidroterapia de 18 m. Los huéspedes lo valoran mucho y destacan su buen horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Galway/Hotels/gym",
+        "https://www.booking.com/fourstars/city/ie/galway.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "The Connacht Hotel",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/ie/the-connacht-hotel.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Active Leisure & Fitness club",
+          "20 m pool",
+          "Sauna",
+          "Steam room",
+          "Hot tub"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Free 24-hour gym in the Active Leisure & Fitness club, with a 20 m pool, sauna and steam room. Reviewers mention its size, new equipment and instructors.",
+      "summary_es": "Gimnasio gratuito 24 horas en el club Active Leisure & Fitness, con piscina de 20 m, sauna y baño de vapor. Los huéspedes destacan su tamaño, el equipo nuevo y los monitores.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Galway/Hotels/gym",
+        "https://www.hotelgyms.com/hotels/ie/galway/the-connacht-hotel/220491",
+        "https://www.priceline.com/hotel-deals/en-us/P3000035934/H8270303/the-connacht-hotel.ssp"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

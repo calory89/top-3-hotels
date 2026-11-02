@@ -1,0 +1,61 @@
+{
+  "slug": "lamezia-terme-italy",
+  "city": "Lamezia Terme",
+  "country": "Italy",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Health club with fitness facilities and a steam room.",
+  "bestReason_es": "Club de salud con gimnasio y baño de vapor.",
+  "luxuryNote": "No 5-star hotel with a confirmed gym found in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Best Western Hotel Class Lamezia",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/class.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Health club",
+          "Steam room"
+        ],
+        "access": null
+      },
+      "summary_en": "Listed with a health club, fitness facilities and a steam room. No size, equipment or hours are published.",
+      "summary_es": "Figura con club de salud, gimnasio y baño de vapor. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.expedia.co.uk/Lamezia-Terme-Hotels-Hotel-With-Gym.0-0-d6056441-thotelwithgym.Travel-Guide-Filter-Hotels",
+        "https://www.travelmyth.co.uk/Lamezia-Terme/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Savant Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/savant.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with fitness facilities, but no size, equipment or hours are published.",
+      "summary_es": "Figura con gimnasio, pero no se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.expedia.co.uk/Lamezia-Terme-Hotels-Hotel-With-Gym.0-0-d6056441-thotelwithgym.Travel-Guide-Filter-Hotels",
+        "https://www.travelmyth.co.uk/Lamezia-Terme/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "slug": "bandung-indonesia",
+  "city": "Bandung",
+  "country": "Indonesia",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Gym, sauna and pool that guests describe as well maintained and new.",
+  "bestReason_es": "Gimnasio, sauna y piscina que los huéspedes describen como cuidados y nuevos.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Pullman Bandung Grand Central",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/id/pullman-bandung-grand-central.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Sauna",
+          "Pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Reviewers say the gym, sauna and pool are well maintained and look new. No size, equipment or hours are published.",
+      "summary_es": "Según las opiniones, el gimnasio, la sauna y la piscina están bien cuidados y parecen nuevos. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bandung/Hotels/gym",
+        "https://www.travelmyth.co.uk/Bandung/Hotels/gym-five_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Novotel Bandung",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a fitness center with basic workout facilities. No size, equipment or hours are published.",
+      "summary_es": "Figura con un gimnasio básico. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bandung/Hotels/gym",
+        "https://www.travelmyth.co.uk/Bandung/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "favehotel Premier Cihampelas",
+      "stars": 3,
+      "area": "Cihampelas",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Review summary mentions a gym and sauna. No size, equipment or hours are published.",
+      "summary_es": "El resumen de opiniones menciona gimnasio y sauna. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bandung/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

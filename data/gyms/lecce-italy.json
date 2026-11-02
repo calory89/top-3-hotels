@@ -1,0 +1,63 @@
+{
+  "slug": "lecce-italy",
+  "city": "Lecce",
+  "country": "Italy",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Free air-conditioned gym that guests describe as well equipped and clean, plus an outdoor pool.",
+  "bestReason_es": "Gimnasio climatizado y gratuito que los huéspedes describen como bien equipado y limpio, además de piscina exterior.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Palazzo Giusti Lecce - Exclusive Boutique hotel",
+      "stars": 5,
+      "area": "Centre",
+      "bookingUrl": "https://www.booking.com/hotel/it/palazzo-giusti-lecce.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Boutique hotel in central Lecce listed with a fitness centre. No size, equipment or hours are published.",
+      "summary_es": "Hotel boutique en el centro de Lecce que figura con gimnasio. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.booking.com/fivestars/city/it/lecce.html",
+        "https://www.travelmyth.co.uk/Lecce/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hilton Garden Inn Lecce",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/hilton-garden-inn-lecce.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio equipment",
+          "Strength equipment"
+        ],
+        "extras": [
+          "Outdoor pool"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Free gym for cardio and strength training plus an outdoor pool. Guests describe it as well equipped, air-conditioned and clean, though some call the equipment a bit old.",
+      "summary_es": "Gimnasio gratuito para cardio y fuerza, además de piscina exterior. Los huéspedes lo describen como bien equipado, climatizado y limpio, aunque algunos ven las máquinas algo viejas.",
+      "sources": [
+        "https://www.booking.com/fourstars/city/it/lecce.html",
+        "https://www.travelmyth.co.uk/Lecce/Hotels/gym"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

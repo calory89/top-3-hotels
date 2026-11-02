@@ -1,0 +1,94 @@
+{
+  "slug": "genoa-italy",
+  "city": "Genoa",
+  "country": "Italy",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "About 50 m2 gym open 24/7 and free for guests, with a Kinesis machine and TRX.",
+  "bestReason_es": "Gimnasio de unos 50 m2 abierto 24 horas y gratuito para huéspedes, con máquina Kinesis y TRX.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Meliá Genova",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/melia-genova.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Modern cardio and strength equipment"
+        ],
+        "extras": [
+          "Wellness centre with indoor pool",
+          "Turkish bath",
+          "Hot tub"
+        ],
+        "access": "Reservation possible; reviews mention extra charges for pool and gym"
+      },
+      "summary_en": "Gym inside a wellness centre with indoor pool, Turkish bath and hot tub. Reviews call the equipment modern, though some find the room small and mention extra charges.",
+      "summary_es": "Gimnasio dentro de un centro de bienestar con piscina cubierta, baño turco y jacuzzi. Las opiniones destacan el equipamiento moderno, aunque a algunos la sala les parece pequeña y mencionan cargos extra.",
+      "sources": [
+        "https://www.booking.com/fivestars/city/it/genova.html",
+        "https://www.travelmyth.co.uk/Genoa/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Best Western Plus City Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/bestwesterncityhotelgenova.html",
+      "website": null,
+      "gym": {
+        "sizeM2": 50,
+        "hours": "24h",
+        "equipment": [
+          "Treadmill",
+          "Exercise bike",
+          "Elliptical",
+          "Kinesis machine",
+          "TRX",
+          "Balance boards",
+          "Fitness balls"
+        ],
+        "extras": [],
+        "access": "Free for guests"
+      },
+      "summary_en": "Gym of about 50 m2, open 24/7 and free for guests, with treadmill, bike, elliptical, a Kinesis machine and TRX. Some reviews mention cleanliness issues.",
+      "summary_es": "Gimnasio de unos 50 m2, abierto 24 horas y gratuito para huéspedes, con cinta, bicicleta, elíptica, máquina Kinesis y TRX. Algunas opiniones señalan problemas de limpieza.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Genoa/Hotels/gym",
+        "https://www.booking.com/fourstars/city/it/genova.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Marathon Hostel",
+      "stars": null,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/marathon-hostel.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Variety of equipment"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Hostel with a compact gym that guests describe as well maintained, new and very well equipped.",
+      "summary_es": "Hostal con un gimnasio compacto que los huéspedes describen como bien cuidado, nuevo y muy bien equipado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Genoa/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "slug": "imola-italy",
+  "city": "Imola",
+  "country": "Italy",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Free Technogym gym with fitness classes, which guests describe as well equipped and clean.",
+  "bestReason_es": "Gimnasio Technogym gratuito con clases, que los huéspedes describen como bien equipado y limpio.",
+  "luxuryNote": "No 5-star hotel with a confirmed gym found in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Molino Rosso",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/molinorosso.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Weight bench",
+          "Step",
+          "Exercise bikes",
+          "Vibration plate"
+        ],
+        "extras": [
+          "Pre-Olympic swimming pool",
+          "Jogging track",
+          "Football pitch",
+          "Sand court"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre with a weight bench, step, exercise bikes and a vibration plate, plus a pre-Olympic pool, jogging track and sports pitches.",
+      "summary_es": "Gimnasio con banco de pesas, step, bicicletas estáticas y plataforma vibratoria, además de piscina preolímpica, circuito para correr y pistas deportivas.",
+      "sources": [
+        "https://www.booking.com/fourstars/city/it/imola.html",
+        "https://www.travelmyth.co.uk/Imola/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Donatello Imola",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/donatello-imola.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Spa and wellness centre",
+          "Indoor pool",
+          "Outdoor pool",
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre next to a spa with indoor and outdoor pools and a hot tub. Sources disagree on whether the gym is free or costs EUR 15 per person.",
+      "summary_es": "Gimnasio junto a un spa con piscinas cubierta y exterior y jacuzzi. Las fuentes no coinciden en si el gimnasio es gratuito o cuesta 15 EUR por persona.",
+      "sources": [
+        "https://www.booking.com/fourstars/city/it/imola.html",
+        "https://www.travelmyth.co.uk/Imola/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Euro Hotel",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/euro-imola.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "9:30 to 20:30",
+        "equipment": [
+          "Technogym equipment"
+        ],
+        "extras": [
+          "Fitness classes",
+          "Top-floor location"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Top-floor Technogym gym, free for guests and open 9:30 to 20:30, with fitness classes. Guests call it well equipped and clean, though some find it small.",
+      "summary_es": "Gimnasio Technogym en la última planta, gratuito para huéspedes y abierto de 9:30 a 20:30, con clases. Los huéspedes lo ven bien equipado y limpio, aunque algunos lo encuentran pequeño.",
+      "sources": [
+        "https://www.booking.com/threestars/city/it/imola.html",
+        "https://www.travelmyth.co.uk/Imola/Hotels/gym"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}
