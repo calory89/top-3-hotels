@@ -1,0 +1,67 @@
+{
+  "slug": "almunecar-spain",
+  "city": "Almuñécar",
+  "country": "Spain",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Sea-view gym with a good variety of machines and free weights, free for guests.",
+  "bestReason_es": "Gimnasio con vistas al mar, buena variedad de máquinas y peso libre, gratuito para huéspedes.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "ON ALETA ROOM designed for adults",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/on-aleta-room.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Machines",
+          "Free weights"
+        ],
+        "extras": [
+          "Sea views"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Modern, well-equipped fitness centre with sea views and a good variety of machines and free weights, free for guests. Reviews say it is somewhat small but clean and uncrowded.",
+      "summary_es": "Gimnasio moderno y bien equipado con vistas al mar, buena variedad de máquinas y peso libre, gratuito para huéspedes. Las opiniones lo ven algo pequeño pero limpio y poco concurrido.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Almunecar/Hotels/gym",
+        "https://www.travelmyth.co.uk/Almunecar/Hotels/gym-four_star",
+        "https://www.booking.com/city/es/almunecar.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Victoria Playa",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/victoria-playa.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Sauna",
+          "Turkish bath"
+        ],
+        "access": null
+      },
+      "summary_en": "Smaller than average gym that reviews call somewhat dated but adequate, with sauna and Turkish bath included at no extra charge.",
+      "summary_es": "Gimnasio más pequeño de lo habitual que las opiniones ven algo anticuado pero suficiente, con sauna y baño turco incluidos sin coste.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Almunecar/Hotels/gym",
+        "https://www.travelmyth.co.uk/Almunecar/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

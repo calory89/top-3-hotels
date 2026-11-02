@@ -1,0 +1,73 @@
+{
+  "slug": "algeciras-spain",
+  "city": "Algeciras",
+  "country": "Spain",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "About 1,000 m2 gym with free weights and machines, open 06:00 to midnight and free for guests.",
+  "bestReason_es": "Gimnasio de unos 1.000 m2 con peso libre y máquinas, abierto de 06:00 a medianoche y gratuito para huéspedes.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": null,
+    "standard": {
+      "hotel": "Globales Reina Cristina",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/hotetursantacristina.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Small on-site fitness centre and a small indoor pool. Some guests found the gym closed during their stay or too small.",
+      "summary_es": "Pequeño gimnasio en el hotel y piscina cubierta pequeña. Algunos huéspedes lo encontraron cerrado o lo consideran demasiado pequeño.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Algeciras/Hotels/gym",
+        "https://www.travelmyth.co.uk/Algeciras/Hotels/gym-four_star",
+        "https://www.booking.com/city/es/algeciras.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Suittes Hotel",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/mercure-algeciras.html",
+      "website": null,
+      "gym": {
+        "sizeM2": 1000,
+        "hours": "06:00-00:00",
+        "equipment": [
+          "Treadmills",
+          "Bikes",
+          "Rowers",
+          "Ellipticals",
+          "Multi-station machines",
+          "Benches",
+          "Dumbbells",
+          "Barbells",
+          "Kettlebells",
+          "Resistance bands"
+        ],
+        "extras": [],
+        "access": "Free for guests"
+      },
+      "summary_en": "Gym of about 1,000 m2 on the first floor with treadmills, rowers, multi-station machines, benches, dumbbells, barbells and kettlebells, open 06:00 to midnight and free for guests. Some guests say gym noise reaches the rooms above.",
+      "summary_es": "Gimnasio de unos 1.000 m2 en la primera planta con cintas, remos, máquinas multiestación, bancos, mancuernas, barras y kettlebells, abierto de 06:00 a medianoche y gratuito. Algunos huéspedes dicen que el ruido llega a las habitaciones de arriba.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Algeciras/Hotels/gym",
+        "https://www.travelmyth.co.uk/Algeciras/Hotels/gym-three_star",
+        "https://www.booking.com/city/es/algeciras.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "slug": "alcala-de-henares-spain",
+  "city": "Alcalá de Henares",
+  "country": "Spain",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "The only Alcalá hotel whose gym is described in reviews, with a spa on site.",
+  "bestReason_es": "El único hotel de Alcalá cuyo gimnasio se describe en las opiniones, con spa propio.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Isla de La Garena",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/isla-de-la-garena.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Basic equipment"
+        ],
+        "extras": [
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Small gym with basic equipment next to a spa. Reviews report some dirty or broken machines and a hot room, while others rate the gym and spa positively.",
+      "summary_es": "Gimnasio pequeño con equipamiento básico junto a un spa. Algunas opiniones señalan máquinas sucias o averiadas y calor en la sala, aunque otras valoran bien el gimnasio y el spa.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Alcala-de-Henares/Hotels/gym",
+        "https://www.travelmyth.co.uk/Alcala-de-Henares/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

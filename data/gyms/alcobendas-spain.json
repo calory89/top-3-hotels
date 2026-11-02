@@ -1,0 +1,96 @@
+{
+  "slug": "alcobendas-spain",
+  "city": "Alcobendas",
+  "country": "Spain",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Good range of machines, bars and dumbbells, plus a pool and sauna.",
+  "bestReason_es": "Buena variedad de máquinas, barras y mancuernas, además de piscina y sauna.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Amura Alcobendas",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/alcobendasmadrid.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Machines",
+          "Bars",
+          "Dumbbells"
+        ],
+        "extras": [
+          "Pool",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Small gym that reviewers call well equipped, with a good range of machines, bars and dumbbells, plus a pool and sauna. Some say it looks a bit tired.",
+      "summary_es": "Gimnasio pequeño que las opiniones describen como bien equipado, con buena variedad de máquinas, barras y mancuernas, además de piscina y sauna. Algunos lo ven algo desgastado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Alcobendas/Hotels/gym",
+        "https://www.travelmyth.co.uk/Alcobendas/Hotels/gym-four_star",
+        "https://www.booking.com/city/es/alcobendas.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Eurostars Madrid Congress",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/rafaelhoteles-madrid-norte.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Reviewers call the gym decent and clean for a basic workout, though limited in size and equipment.",
+      "summary_es": "Las opiniones describen el gimnasio como correcto y limpio para un entrenamiento básico, aunque con espacio y equipos limitados.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Alcobendas/Hotels/gym",
+        "https://www.travelmyth.co.uk/Alcobendas/Hotels/gym-four_star",
+        "https://www.booking.com/city/es/alcobendas.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hampton By Hilton Alcobendas Madrid",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/hampton-by-hilton-alcobendas-madrid.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio machines",
+          "Weight machines"
+        ],
+        "extras": [
+          "Towels and drinking water",
+          "TV",
+          "Air conditioning"
+        ],
+        "access": null
+      },
+      "summary_en": "Small, clean and well-kept gym with cardio and weight machines, fresh towels, drinking water, a TV and air conditioning.",
+      "summary_es": "Gimnasio pequeño, limpio y cuidado, con máquinas de cardio y de pesas, toallas, agua potable, televisión y aire acondicionado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Alcobendas/Hotels/gym",
+        "https://www.travelmyth.co.uk/Alcobendas/Hotels/gym-three_star",
+        "https://www.booking.com/city/es/alcobendas.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}
