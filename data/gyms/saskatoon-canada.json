@@ -1,0 +1,40 @@
+{
+  "slug": "saskatoon-canada",
+  "city": "Saskatoon",
+  "country": "Canada",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Only Saskatoon hotel gym confirmed as open 24 hours at a 4-star hotel with an indoor pool.",
+  "bestReason_es": "Gimnasio de hotel de 4 estrellas confirmado en Saskatoon, abierto 24 horas y con piscina cubierta.",
+  "luxuryNote": "No 5-star hotel with a gym confirmed in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Delta Hotels by Marriott Bessborough",
+      "stars": 4,
+      "area": "Downtown",
+      "bookingUrl": "https://www.booking.com/hotel/ca/delta-bessborough.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Indoor pool",
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "A 24-hour fitness center at a 4-star hotel with an indoor pool and hot tub. Size and equipment are not published.",
+      "summary_es": "Gimnasio abierto 24 horas en un hotel de 4 estrellas, con piscina cubierta y jacuzzi. No publican tamaño ni equipamiento.",
+      "sources": [
+        "https://ca.hotels.com/ho144656/delta-hotels-by-marriott-bessborough-saskatoon-canada",
+        "https://expedia.com/Saskatoon-Downtown-hotels-Delta-Hotels-by-Marriott-Bessborough.h173377.Hotel-information"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

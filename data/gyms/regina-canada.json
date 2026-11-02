@@ -1,0 +1,44 @@
+{
+  "slug": "regina-canada",
+  "city": "Regina",
+  "country": "Canada",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Only Regina hotel gym confirmed: full cardio and resistance equipment, open 24 hours.",
+  "bestReason_es": "El único gimnasio de hotel confirmado en Regina: cardio y resistencia completos, abierto 24 horas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": null,
+    "standard": null,
+    "budget": {
+      "hotel": "Delta Hotels by Marriott Regina",
+      "stars": null,
+      "area": "Downtown",
+      "bookingUrl": "https://www.booking.com/hotel/ca/delta-regina.html",
+      "website": "https://www.marriott.com/en-us/hotels/yqrdr-delta-hotels-regina",
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Full line of cardio equipment",
+          "Resistance weight training equipment"
+        ],
+        "extras": [
+          "Indoor pool with waterslide",
+          "Whirlpool"
+        ],
+        "access": "Complimentary for guests"
+      },
+      "summary_en": "Full line of cardio and resistance weight equipment, open 24 hours and free for guests. Indoor pool with waterslide. Listed at 3.5 stars on Hotels.com, so tier is approximate.",
+      "summary_es": "Equipamiento completo de cardio y pesas de resistencia, abierto 24 horas y gratuito para huéspedes. Piscina cubierta con tobogán. Aparece con 3,5 estrellas en Hotels.com, por lo que el nivel es aproximado.",
+      "sources": [
+        "https://www.marriott.com/en-us/hotels/yqrdr-delta-hotels-regina",
+        "https://www.orbitz.com/es/Regina-Hoteles-Delta-Hotels-By-Marriott-Regina.h422943.Informacion-Hotel",
+        "https://ca.hotels.com/ho540376/delta-hotels-by-marriott-regina-regina-canada"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "slug": "kingston-canada",
+  "city": "Kingston",
+  "country": "Canada",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Open 24 hours, with an indoor rooftop pool in the same hotel.",
+  "bestReason_es": "Abierto 24 horas, con piscina cubierta en la azotea del mismo hotel.",
+  "luxuryNote": "No 5-star hotel in the city (the 4-star listing shows no 5-star hotels)",
+  "tiers": {
+    "luxury": {
+      "hotel": "Delta Hotels by Marriott Kingston Waterfront",
+      "stars": 4,
+      "area": "Downtown waterfront",
+      "bookingUrl": "https://www.booking.com/hotel/ca/radisson-kingston-harbourfront.html",
+      "website": "https://www.marriott.com/en-us/hotels/ygkdk-delta-hotels-kingston-waterfront/overview/",
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Indoor rooftop pool",
+          "Whirlpool"
+        ],
+        "access": "Complimentary for guests"
+      },
+      "summary_en": "A 24-hour fitness centre, free for guests, with an indoor rooftop pool and whirlpool. Size and equipment are not published.",
+      "summary_es": "Gimnasio abierto 24 horas y gratuito para huéspedes, con piscina cubierta en la azotea y jacuzzi. No publican el tamaño ni el equipamiento.",
+      "sources": [
+        "https://www.marriott.com/en-us/hotels/ygkdk-delta-hotels-kingston-waterfront/overview/",
+        "https://canadianaffair.com/destinations/canada/ontario/kingston/hotels/delta-hotels-by-marriott-kingston-waterfront",
+        "https://www.expedia.com/es/Kingston-Hoteles-Delta-Hotels-By-Marriott-Kingston-Waterfront.h18430.Informacion-Hotel"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Residence Inn by Marriott Kingston Water's Edge",
+      "stars": 4,
+      "area": "Waterfront",
+      "bookingUrl": "https://www.booking.com/hotel/ca/residence-inn-kingston-water-s-edge.html",
+      "website": "https://www.marriott.com/ygkri",
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Well-equipped fitness center (details not listed)"
+        ],
+        "extras": [
+          "Indoor pool",
+          "Whirlpool"
+        ],
+        "access": "Complimentary for guests"
+      },
+      "summary_en": "A complimentary fitness center described as well equipped, plus an indoor pool and whirlpool. Size, equipment list and hours are not published.",
+      "summary_es": "Gimnasio gratuito descrito como bien equipado, con piscina cubierta y jacuzzi. No publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.marriott.com/ygkri",
+        "https://ae.trip.com/hotels/star4/city/ca/kingston-1.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "slug": "cordoba-argentina",
+  "city": "Córdoba",
+  "country": "Argentina",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "The only Córdoba hotel found with a 24-hour gym and an indoor pool.",
+  "bestReason_es": "El único hotel de Córdoba encontrado con gimnasio 24 horas y piscina cubierta.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Quinto Centenario Hotel",
+      "stars": 5,
+      "area": "Centro",
+      "bookingUrl": "https://www.booking.com/hotel/ar/sheraton-cordoba.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Indoor pool",
+          "Seasonal outdoor pool (Nov to Feb)"
+        ],
+        "access": "Guests"
+      },
+      "summary_en": "A gym open 24 hours, with an indoor pool and a seasonal outdoor pool. Size and equipment are not published; the 24h and pool facts come from the Sheraton Cordoba listing at the same booking address.",
+      "summary_es": "Un gimnasio abierto 24 horas, con piscina cubierta y piscina exterior de temporada. No se publican tamaño ni equipamiento; los datos de 24h y piscina proceden de la ficha del Sheraton Cordoba en la misma dirección de reserva.",
+      "sources": [
+        "https://za.hotels.com/de12344-am2/gym-hotels-cordoba-argentina",
+        "https://www.wotif.com/Las-Rabonas-Hotels-Sheraton-Cordoba-Hotel.h67287.Hotel-Information",
+        "https://www.booking.com/hotel/ar/sheraton-cordoba.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

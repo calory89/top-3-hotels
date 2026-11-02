@@ -1,0 +1,74 @@
+{
+  "slug": "tirana-albania",
+  "city": "Tirana",
+  "country": "Albania",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "The only Tirana hotel gym with a published size (250 m2) and a full free-weight list, plus a 600 m2 spa.",
+  "bestReason_es": "El único gimnasio de hotel de Tirana con tamaño publicado (250 m2) y lista completa de peso libre, además de un spa de 600 m2.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Maritim Hotel Plaza Tirana",
+      "stars": 5,
+      "area": "Sheshi Italia",
+      "bookingUrl": "https://www.booking.com/hotel/al/the-plaza-tirana.html",
+      "website": "https://maritim.com/en/hotels/albania/plaza-tirana",
+      "gym": {
+        "sizeM2": 250,
+        "hours": null,
+        "equipment": [
+          "Treadmills, bikes, rowers and ellipticals",
+          "Multi-station machines",
+          "Benches",
+          "Dumbbell and barbell sets",
+          "Kettlebells",
+          "ARKE equipment"
+        ],
+        "extras": [
+          "OBLIVION Wellness Spa (600 m2)",
+          "Finnish sauna",
+          "Turkish bath",
+          "Yoga room"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "A 250 m2 gym with cardio machines, benches, dumbbell and barbell sets and kettlebells, with equipment by ARKE. The hotel also has a 600 m2 spa with sauna and Turkish bath.",
+      "summary_es": "Un gimnasio de 250 m2 con máquinas de cardio, bancos, mancuernas, barras y kettlebells, con equipamiento ARKE. El hotel tiene además un spa de 600 m2 con sauna y baño turco.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Albania/Hotels/gym",
+        "https://maritim.com/en/hotels/albania/plaza-tirana",
+        "https://www.hotelgyms.com/hotels/al/tirana/tirana-marriott-hotel/9323782"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hilton Garden Inn Tirana",
+      "stars": 4,
+      "area": "Near Skanderbeg Square (Bulevardi Gjergj Fishta)",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio machines",
+          "Free weights"
+        ],
+        "extras": [],
+        "access": "Guests"
+      },
+      "summary_en": "A fitness center with cardio machines and free weights. No size, hours or pool are published.",
+      "summary_es": "Un centro de fitness con máquinas de cardio y peso libre. No se publican tamaño, horario ni piscina.",
+      "sources": [
+        "https://www.priceline.com/hotel-deals/en-us/P5000254183/H57033106/hilton-garden-inn-tirana.ssp",
+        "https://www.travelmyth.ie/Tirana/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "slug": "north-vancouver-canada",
+  "city": "North Vancouver",
+  "country": "Canada",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "A fitness centre with a yoga studio, 25 m indoor pool, sauna and steam room in the same hotel.",
+  "bestReason_es": "Gimnasio con estudio de yoga, piscina cubierta de 25 m, sauna y baño de vapor en el mismo hotel.",
+  "luxuryNote": "No 5-star hotel with a gym confirmed in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Pinnacle Hotel at the Pier",
+      "stars": 4,
+      "area": "Lower Lonsdale waterfront",
+      "bookingUrl": "https://www.booking.com/hotel/ca/pinnacle-at-the-pier.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Fitness centre (equipment not listed)"
+        ],
+        "extras": [
+          "25 m indoor pool",
+          "Yoga studio",
+          "Sauna",
+          "Steam room",
+          "Hot tub"
+        ],
+        "access": "For hotel guests"
+      },
+      "summary_en": "Fitness centre with a yoga studio, a 25 m heated indoor pool, sauna, steam room and hot tub. Equipment and hours are not published.",
+      "summary_es": "Gimnasio con estudio de yoga, piscina climatizada cubierta de 25 m, sauna, baño de vapor y jacuzzi. No publican equipamiento ni horario.",
+      "sources": [
+        "https://hotels.edreams.net/hotel/ca/pinnacle-at-the-pier.en-gb.html",
+        "https://www.orbitz.com/Vancouver-Hotels-Pinnacle-Hotel-At-The-Pier.h3049471.Hotel-Information"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Coast Lonsdale Quay Hotel",
+      "stars": 4,
+      "area": "Lonsdale Quay",
+      "bookingUrl": null,
+      "website": "https://www.coasthotels.com/coast-lonsdale-quay-hotel/services",
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Treadmills",
+          "Elliptical machine",
+          "Multi-functional gym"
+        ],
+        "extras": [],
+        "access": "For hotel guests"
+      },
+      "summary_en": "A 24-hour fitness centre with treadmills, an elliptical machine and a multi-functional gym. No pool listed.",
+      "summary_es": "Gimnasio abierto 24 horas con cintas de correr, una elíptica y una máquina multifunción. No tiene piscina.",
+      "sources": [
+        "https://www.coasthotels.com/coast-lonsdale-quay-hotel/services",
+        "https://za.hotels.com/ho133210/lonsdale-quay-hotel-north-vancouver-canada"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

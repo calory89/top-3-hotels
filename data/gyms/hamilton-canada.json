@@ -1,0 +1,41 @@
+{
+  "slug": "hamilton-canada",
+  "city": "Hamilton",
+  "country": "Canada",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "The only Hamilton hotel found with a confirmed 24-hour fitness centre and indoor pool.",
+  "bestReason_es": "El único hotel de Hamilton encontrado con centro de fitness 24 horas confirmado y piscina interior.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": null,
+    "standard": null,
+    "budget": {
+      "hotel": "Sheraton Hamilton Hotel",
+      "stars": 3,
+      "area": "Downtown, King Street West",
+      "bookingUrl": "https://www.booking.com/hotel/ca/s-hamilton.html",
+      "website": "https://www.marriott.com/",
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Fitness centre"
+        ],
+        "extras": [
+          "Indoor pool"
+        ],
+        "access": "Guests"
+      },
+      "summary_en": "A 24-hour fitness centre and an indoor pool, next to the Art Gallery of Hamilton. No size or equipment details found.",
+      "summary_es": "Un centro de fitness abierto 24 horas y piscina interior, junto a la Art Gallery of Hamilton. No se encontraron tamaño ni detalles del equipamiento.",
+      "sources": [
+        "https://hotelscombined.com.sg/Hotel/Sheraton_Hamilton_Hotel.htm",
+        "https://ca.hotels.com/de1633548-am2/gym-hotels-hamilton-ontario"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

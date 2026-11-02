@@ -1,0 +1,105 @@
+{
+  "slug": "kelowna-canada",
+  "city": "Kelowna",
+  "country": "Canada",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Top-floor gym with high-end cardio and free weights, plus steam showers and a rooftop pool.",
+  "bestReason_es": "Gimnasio en la planta superior con cardio de gama alta y peso libre, además de duchas de vapor y piscina en la azotea.",
+  "luxuryNote": "No 5-star hotel with a confirmed gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "The Royal Kelowna",
+      "stars": 4,
+      "area": "Downtown (Water Street)",
+      "bookingUrl": null,
+      "website": "https://www.theroyalkelowna.com/",
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "High-end cardio equipment",
+          "Free weights",
+          "Steam showers",
+          "Lockers"
+        ],
+        "extras": [
+          "Rooftop heated infinity pool",
+          "Rooftop hot tub"
+        ],
+        "access": "Guests"
+      },
+      "summary_en": "A top-floor gym with high-end cardio equipment and free weights, steam showers and lockers, next to a rooftop pool.",
+      "summary_es": "Un gimnasio en la planta superior con cardio de gama alta y peso libre, duchas de vapor y taquillas, junto a una piscina en la azotea.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Kelowna-Central-Okanagan/Hotels/gym",
+        "https://www.theroyalkelowna.com/",
+        "https://ca.hotels.com/de1633483-am2/gym-hotels-kelowna-british-columbia",
+        "https://ca.hotels.com/de1633483-st4/four-star-hotels-kelowna-british-columbia"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Delta Hotels by Marriott Grand Okanagan Resort",
+      "stars": 4,
+      "area": "Downtown, lakefront",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Comprehensive fitness center with modern equipment"
+        ],
+        "extras": [
+          "Indoor and outdoor pools",
+          "Hot tubs",
+          "Spa"
+        ],
+        "access": "Guests"
+      },
+      "summary_en": "A fitness center with modern equipment, plus indoor and outdoor pools, hot tubs and a spa. No size or hours found.",
+      "summary_es": "Un centro de fitness con equipamiento moderno, además de piscinas interior y exterior, jacuzzis y spa. No se encontraron tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Kelowna-Central-Okanagan/Hotels/gym",
+        "https://hoteles.com/ho112778/delta-hotels-by-marriott-grand-okanagan-resort-kelowna-canada"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Best Western Plus Kelowna Hotel & Suites",
+      "stars": 3,
+      "area": "Dilworth Mountain",
+      "bookingUrl": null,
+      "website": "https://www.bestwestern.com/it_IT/book/hotels-in-kelowna/best-western-plus-kelowna-hotel-suites/propertyCode.62001.html",
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Treadmills",
+          "Elliptical",
+          "Recumbent bike",
+          "Multi-trainer pulley",
+          "Free weights",
+          "Exercise balls"
+        ],
+        "extras": [
+          "Heated indoor mineral pool",
+          "Two outdoor hot tubs"
+        ],
+        "access": "Guests"
+      },
+      "summary_en": "A gym with treadmills, elliptical, recumbent bike, a pulley trainer and free weights, plus a heated indoor mineral pool.",
+      "summary_es": "Un gimnasio con cintas, elíptica, bicicleta reclinada, polea multifunción y peso libre, además de una piscina mineral interior climatizada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Kelowna-Central-Okanagan/Hotels/gym",
+        "https://ca.hotels.com/de1633483-st3/three-star-hotels-kelowna-british-columbia"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

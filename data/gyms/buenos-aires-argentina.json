@@ -1,0 +1,64 @@
+{
+  "slug": "buenos-aires-argentina",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Faena is the only Buenos Aires hotel gym found with a gym-specific top rating (Amazing GymFactor), though no equipment details are published.",
+  "bestReason_es": "Faena es el único gimnasio de hotel de Buenos Aires con la máxima valoración específica de gimnasio (Amazing GymFactor), aunque no se publica el equipamiento.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Faena Hotel Buenos Aires",
+      "stars": 5,
+      "area": "Puerto Madero",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": "Guests"
+      },
+      "summary_en": "Listed as a state-of-the-art fitness centre and rated Amazing GymFactor on HotelGyms. Size, hours and equipment are not published.",
+      "summary_es": "Descrito como centro de fitness de última generación y valorado como Amazing GymFactor en HotelGyms. No se publican tamaño, horario ni equipamiento.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/ar/buenos-aires/faena-hotel-buenos-aires/186044"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Pestana Buenos Aires",
+      "stars": 4,
+      "area": "Centro (Carlos Pellegrini 877)",
+      "bookingUrl": "https://www.booking.com/hotel/ar/pestana-buenos-aires.html",
+      "website": "https://pestana.com/uk/hotel/pestana-buenos-aires/facilities",
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Gym with machines and equipment for a workout"
+        ],
+        "extras": [
+          "Heated indoor pool",
+          "Jacuzzi",
+          "Dry sauna",
+          "Turkish bath"
+        ],
+        "access": "Guests"
+      },
+      "summary_en": "A well-equipped gym with a heated indoor pool, jacuzzi and sauna. The pool is reported to close at 8 pm.",
+      "summary_es": "Un gimnasio bien equipado con piscina cubierta climatizada, jacuzzi y sauna. Según una reseña, la piscina cierra a las 20:00.",
+      "sources": [
+        "https://pestana.com/uk/hotel/pestana-buenos-aires/facilities",
+        "https://sg.hotels.com/es/ho211368/pestana-buenos-aires-hotel-buenos-aires-argentina"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

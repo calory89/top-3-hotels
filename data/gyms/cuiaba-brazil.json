@@ -1,0 +1,95 @@
+{
+  "slug": "cuiaba-brazil",
+  "city": "Cuiaba",
+  "country": "Brazil",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "The only Cuiaba hotel found with a 24-hour gym, plus sauna, spa and tennis court.",
+  "bestReason_es": "El único hotel de Cuiabá con gimnasio 24 horas encontrado, además de sauna, spa y pista de tenis.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Inter Cuiabá",
+      "stars": null,
+      "area": "Jardim Leblon",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Gym"
+        ],
+        "extras": [
+          "Sauna",
+          "Spa",
+          "Adults-only outdoor pool",
+          "Tennis court"
+        ],
+        "access": "Guests"
+      },
+      "summary_en": "A 24-hour gym with a sauna, spa, outdoor pool and tennis court. Official star rating not confirmed (listed as 4.5 on Hotels.com).",
+      "summary_es": "Un gimnasio abierto 24 horas con sauna, spa, piscina exterior y pista de tenis. La categoría oficial no está confirmada (4,5 en Hotels.com).",
+      "sources": [
+        "https://www.logitravel.pt/hoteis/brasil/region-centro-oeste-brasil/cuiaba-mt/hotel-inter-cuiaba--hotel-1071647",
+        "https://hotels.com/de138311-am2/gym-hotels-cuiaba-and-vicinity-brazil",
+        "https://br.trip.com/hotels/gym/city/br/cuiaba.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Gran Odara",
+      "stars": 4,
+      "area": "Cuiabá",
+      "bookingUrl": "https://www.booking.com/hotel/br/gran-odara.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Treadmill",
+          "Weight machines"
+        ],
+        "extras": [
+          "Pool",
+          "Sauna"
+        ],
+        "access": "Guests"
+      },
+      "summary_en": "A gym with treadmills and weight machines, plus a pool and sauna. Rated 9.4/10 by 733 reviewers on Hotels.com, though not specifically for the gym.",
+      "summary_es": "Un gimnasio con cintas de correr y máquinas de pesas, además de piscina y sauna. Valorado con 9,4/10 por 733 opiniones en Hotels.com, aunque no por el gimnasio en concreto.",
+      "sources": [
+        "https://hotels.com/de138311-am2/gym-hotels-cuiaba-and-vicinity-brazil",
+        "https://www.queroviajarmais.com/hoteis-5-estrelas-em-cuiaba/"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Advanced Hotel e Flats",
+      "stars": 3,
+      "area": "Cuiabá",
+      "bookingUrl": "https://www.booking.com/hotel/br/advanced-business-amp-flats.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Treadmills",
+          "Weight machines"
+        ],
+        "extras": [],
+        "access": "Guests"
+      },
+      "summary_en": "A gym with treadmills and weight machines, based on photo descriptions. No size or hours found.",
+      "summary_es": "Un gimnasio con cintas de correr y máquinas de pesas, según las fotos. No se encontraron tamaño ni horario.",
+      "sources": [
+        "https://hotels.com/de138311-am2/gym-hotels-cuiaba-and-vicinity-brazil"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

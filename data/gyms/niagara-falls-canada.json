@@ -1,0 +1,105 @@
+{
+  "slug": "niagara-falls-canada",
+  "city": "Niagara Falls",
+  "country": "Canada",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Precor cardio, strength machines and free weights on a dedicated floor, open around the clock with Falls views.",
+  "bestReason_es": "Cardio Precor, máquinas de fuerza y peso libre en una planta propia, abierto todo el día y con vistas a las cataratas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Niagara Falls Marriott Fallsview Hotel & Spa",
+      "stars": 5,
+      "area": "Fallsview",
+      "bookingUrl": "https://www.booking.com/hotel/ca/marriott-niagara-falls-fallsview-spa.html",
+      "website": "https://www.marriott.com/de/hotels/iagnf-niagara-falls-marriott-fallsview-hotel-and-spa/experiences",
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio machines",
+          "Strength equipment",
+          "Free weights",
+          "Universal gym"
+        ],
+        "extras": [
+          "Indoor pool",
+          "Whirlpool",
+          "Burning Springs Spa & Thermal Pools"
+        ],
+        "access": "Complimentary for guests"
+      },
+      "summary_en": "Cardio, strength equipment and free weights, with an indoor pool and an on-site thermal spa. Hotel pages disagree on hours (24/7 versus 6 am to 11 pm).",
+      "summary_es": "Cardio, máquinas de fuerza y peso libre, con piscina cubierta y spa termal en el hotel. Las páginas del hotel no coinciden en el horario (24/7 o de 6:00 a 23:00).",
+      "sources": [
+        "https://www.marriott.com/de/hotels/iagnf-niagara-falls-marriott-fallsview-hotel-and-spa/experiences",
+        "https://www.niagarafallshotels.com/hotels/marriott-niagara-falls-fallsview-spa"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hilton Niagara Falls/Fallsview Hotel and Suites",
+      "stars": 4,
+      "area": "Fallsview",
+      "bookingUrl": "https://www.booking.com/hotel/ca/hilton-niagara-falls-fallsview.html",
+      "website": "https://niagarafallshilton.com/pool",
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Precor cardio equipment",
+          "Strength training equipment",
+          "Free weights"
+        ],
+        "extras": [
+          "Infinity pool",
+          "Splash pool",
+          "Falls views",
+          "Dedicated floor with key card access"
+        ],
+        "access": "Room key card entry"
+      },
+      "summary_en": "Latest Precor equipment, strength gear and free weights on a dedicated floor, open around the clock with views of the Falls. Guest reviews on Hotels.com call the gym excellent and well maintained.",
+      "summary_es": "Equipos Precor, máquinas de fuerza y peso libre en una planta propia, abierto todo el día y con vistas a las cataratas. Las reseñas de Hotels.com describen el gimnasio como excelente y bien cuidado.",
+      "sources": [
+        "https://niagarafallshilton.com/pool",
+        "https://www.expedia.com.ph/Niagara-Falls-Hotels-Hilton-Niagara-FallsFallsview-Hotel-Suites.h463153.Hotel-Information",
+        "https://ca.hotels.com/ho169940/hilton-niagara-falls-fallsview-hotel-suites-niagara-falls-canada"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Fairfield by Marriott Niagara Falls, Canada",
+      "stars": 3,
+      "area": "Ferry St",
+      "bookingUrl": "https://www.booking.com/hotel/ca/fairfield-by-marriott-niagara-falls-canada.html",
+      "website": "https://www.marriott.com/en-us/hotels/iagif-fairfield-niagara-falls-canada/overview/",
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Cardio machines",
+          "Peloton",
+          "Free weights",
+          "Yoga mat area"
+        ],
+        "extras": [
+          "Indoor pool"
+        ],
+        "access": "Complimentary for guests"
+      },
+      "summary_en": "Cardio, Peloton, free weights and a yoga mat area, open at all hours and free for guests. Indoor pool on site.",
+      "summary_es": "Cardio, Peloton, peso libre y zona de yoga, abierto a todas horas y gratuito para huéspedes. Piscina cubierta en el hotel.",
+      "sources": [
+        "https://www.marriott.com/en-us/hotels/iagif-fairfield-niagara-falls-canada/overview/",
+        "https://sa.trip.com/hotels/niagara-falls-hotel-detail-76115908/fairfield-niagara-falls-canada"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

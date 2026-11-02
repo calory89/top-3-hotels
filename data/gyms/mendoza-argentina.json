@@ -1,0 +1,66 @@
+{
+  "slug": "mendoza-argentina",
+  "city": "Mendoza",
+  "country": "Argentina",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Full range of cardio equipment and free weights with an indoor lap pool and spa.",
+  "bestReason_es": "Gama completa de cardio y peso libre, con piscina cubierta para largos y spa.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "InterContinental Mendoza",
+      "stars": 5,
+      "area": "Mendoza city",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Full range of cardio equipment",
+          "Free weights"
+        ],
+        "extras": [
+          "Indoor lap pool",
+          "Spa"
+        ],
+        "access": "Guests"
+      },
+      "summary_en": "A fully equipped fitness center with cardio equipment and free weights, plus an indoor lap pool and spa. Size and hours are not published.",
+      "summary_es": "Un centro de fitness completo con cardio y peso libre, además de piscina cubierta para largos y spa. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.friendlyplanet.com/hotels/intercontinental-mendoza.html",
+        "https://www.frommers.com/destinations/mendoza/hotels/intercontinental-mendoza"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Amérian Executive Hotel Mendoza",
+      "stars": 4,
+      "area": "Centro (San Lorenzo 660)",
+      "bookingUrl": "https://www.booking.com/hotel/ar/executive.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Outdoor pool (8:00 to 20:00)",
+          "Sauna"
+        ],
+        "access": "Guests"
+      },
+      "summary_en": "A gym described by one guest as well equipped, with an outdoor pool and a sauna. Equipment and hours are not published.",
+      "summary_es": "Un gimnasio que un huésped describe como bien equipado, con piscina exterior y sauna. No se publican equipamiento ni horario.",
+      "sources": [
+        "https://www.travelocity.com/Mendoza-Hotels-Amerian-Executive-Mendoza-Hotel.h1762809.Hotel-Information"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

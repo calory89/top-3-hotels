@@ -1,0 +1,71 @@
+{
+  "slug": "andorra-la-vella-andorra",
+  "city": "Andorra la Vella",
+  "country": "Andorra",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "The 5-star option with a gym plus sauna and indoor pool, though equipment details are not published.",
+  "bestReason_es": "La opción de 5 estrellas con gimnasio, sauna y piscina cubierta, aunque no se publica el equipamiento.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Andorra Park Hotel",
+      "stars": 5,
+      "area": "Centro (Les Canals)",
+      "bookingUrl": "https://www.booking.com/hotel/ad/andorraparkhotel.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Sauna",
+          "Indoor pool",
+          "Seasonal outdoor pool",
+          "Spa"
+        ],
+        "access": "Guests"
+      },
+      "summary_en": "A fitness centre with a sauna and an indoor pool, plus a seasonal outdoor pool and spa. Size, hours and equipment are not published.",
+      "summary_es": "Un centro de fitness con sauna y piscina cubierta, además de piscina exterior de temporada y spa. No se publican tamaño, horario ni equipamiento.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/ad/andorra-la-vella/andorra-park-hotel/16812",
+        "https://widgets.hotels.com/de1634148-am2/gym-hotels-andorra-la-vella-andorra"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Mercure Andorra",
+      "stars": 4,
+      "area": "Centro (Carrer de la Roda)",
+      "bookingUrl": "https://www.booking.com/hotel/ad/mercure-andorra.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio machines",
+          "Strength machines"
+        ],
+        "extras": [
+          "Indoor pool",
+          "Hot tub",
+          "Turkish bath",
+          "Sauna"
+        ],
+        "access": "Gym and wellness area free for guests"
+      },
+      "summary_en": "Gym with cardio and strength machines, free for guests, with an indoor pool, sauna and Turkish bath. One reviewer said the machines needed updating.",
+      "summary_es": "Gimnasio con máquinas de cardio y fuerza, gratis para huéspedes, con piscina cubierta, sauna y baño turco. Un huésped comentó que las máquinas necesitaban renovarse.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/ad/andorra-la-vella/mercure-andorra/16854",
+        "https://www.priceline.com/hotel-deals/en-us/P5000226786/H1864005/mercure-andorra.ssp"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

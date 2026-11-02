@@ -1,0 +1,79 @@
+{
+  "slug": "blumenau-brazil",
+  "city": "Blumenau",
+  "country": "Brazil",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "The only 5-star hotel with a gym, plus a full-service spa and outdoor pool.",
+  "bestReason_es": "El único hotel de 5 estrellas con gimnasio, además de spa completo y piscina exterior.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Villa do Vale Boutique Hotel",
+      "stars": 5,
+      "area": "Centro (Rua Petrópolis)",
+      "bookingUrl": "https://www.booking.com/hotel/br/villa-do-vale-boutique-bistro.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": ["Gym"],
+        "extras": ["Spa Life with massage and hot tub", "Outdoor pool (9:00-21:00)"],
+        "access": "Guests"
+      },
+      "summary_en": "Gym for guests next to the Spa Life spa, which has massages and a hot tub, and an outdoor pool open 9:00 to 21:00. Equipment and gym hours are not published.",
+      "summary_es": "Gimnasio para huéspedes junto al spa Spa Life, con masajes y jacuzzi, y piscina exterior abierta de 9:00 a 21:00. No se publican equipamiento ni horario del gimnasio.",
+      "sources": [
+        "https://www.wotif.com/Itajai-Hotels-Villa-Do-Vale-Boutique-Hotel.h29098861.Hotel-Information",
+        "https://us.trip.com/hotels/gym/city/br/blumenau.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Caiuá Blumenau",
+      "stars": 4,
+      "area": "Centro (Rua 7 de Setembro)",
+      "bookingUrl": "https://www.booking.com/hotel/br/caiua-blumenau.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": ["Fitness centre"],
+        "extras": [],
+        "access": "Guests"
+      },
+      "summary_en": "Fitness centre listed among the hotel amenities. No pool is listed, and size, equipment and hours are not published.",
+      "summary_es": "Centro de fitness incluido entre los servicios del hotel. No figura piscina y no se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.priceline.com/hotel-deals/en-us/P5000470042/H229641104/hotel-caiua-blumenau.ssp",
+        "https://us.trip.com/hotels/gym/city/br/blumenau.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Plaza Blumenau Hotel",
+      "stars": null,
+      "area": "Centro (Rua Sete de Setembro)",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": ["Fitness room"],
+        "extras": ["Outdoor pool"],
+        "access": "Guests"
+      },
+      "summary_en": "Fitness room and an outdoor pool. A guest review calls the gym and pool limited.",
+      "summary_es": "Sala de fitness y piscina exterior. Un huésped describe el gimnasio y la piscina como limitados.",
+      "sources": [
+        "https://hoteles.com/ho144713/plaza-blumenau-hotel-blumenau-brasil",
+        "https://us.trip.com/hotels/gym/city/br/blumenau.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

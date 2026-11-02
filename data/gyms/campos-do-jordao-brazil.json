@@ -1,0 +1,73 @@
+{
+  "slug": "campos-do-jordao-brazil",
+  "city": "Campos do Jordao",
+  "country": "Brazil",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "The only 5-star pick with a confirmed gym (mountain view), plus heated pool, sauna and spa.",
+  "bestReason_es": "El único 5 estrellas con gimnasio confirmado (con vistas a la montaña), además de piscina climatizada, sauna y spa.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Ort Hotel",
+      "stars": 5,
+      "area": "Vila Natal",
+      "bookingUrl": null,
+      "website": "https://www.orthotel.com.br/",
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Gym with mountain view"
+        ],
+        "extras": [
+          "Heated indoor and outdoor pools",
+          "Sauna",
+          "Spa",
+          "Yoga and Pilates"
+        ],
+        "access": "Guests"
+      },
+      "summary_en": "A gym with a mountain view, alongside heated indoor and outdoor pools, a sauna and a spa. No size, hours or equipment list found.",
+      "summary_es": "Un gimnasio con vistas a la montaña, junto a piscinas climatizadas interior y exterior, sauna y spa. No se encontraron tamaño, horario ni lista de equipos.",
+      "sources": [
+        "https://quantocustaviajar.com/blog/ort-hotel",
+        "https://www.hoteles.com/ho1830157376/ort-hotel-campos-do-jordao-brasil",
+        "https://www.hoteis.com/de1905866-am2/hoteis-academia-campos-do-jordao-brasil/",
+        "https://www.orthotel.com.br/"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Vila Inglesa",
+      "stars": null,
+      "area": "Jardim Primavera",
+      "bookingUrl": "https://www.booking.com/hotel/br/hotel-villa-inglesa.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Fitness room"
+        ],
+        "extras": [
+          "Spa",
+          "Outdoor pool"
+        ],
+        "access": "Guests"
+      },
+      "summary_en": "A fitness room open 24 hours, with a spa and an outdoor pool. No equipment details found.",
+      "summary_es": "Una sala de fitness abierta 24 horas, con spa y piscina exterior. No se encontraron detalles del equipamiento.",
+      "sources": [
+        "https://www.hoteles.com/ho558022/hotel-vila-inglesa-campos-do-jordao-brasil",
+        "https://www.hoteis.com/de1905866-am2/hoteis-academia-campos-do-jordao-brasil/",
+        "https://www.queroviajarmais.com/hoteis-em-campos-do-jordao/"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

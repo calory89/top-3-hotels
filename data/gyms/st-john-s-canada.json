@@ -1,0 +1,68 @@
+{
+  "slug": "st-john-s-canada",
+  "city": "St. John's",
+  "country": "Canada",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "24-hour gym with an indoor pool and hot tub; the other hotel adds a sauna but lists no hours.",
+  "bestReason_es": "Gimnasio 24 horas con piscina cubierta y jacuzzi; el otro hotel añade sauna pero no indica horario.",
+  "luxuryNote": "No 5-star hotel with a gym confirmed in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Delta Hotels by Marriott St. John's Conference Centre",
+      "stars": 4,
+      "area": "Downtown",
+      "bookingUrl": "https://www.booking.com/hotel/ca/st-johns-conference-center.html",
+      "website": "https://marriott.com/en-us/hotels/yytds-delta-hotels-st-johns-conference-centre/overview",
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio equipment",
+          "Strength equipment"
+        ],
+        "extras": [
+          "Indoor pool",
+          "Jacuzzi",
+          "Sauna"
+        ],
+        "access": "Complimentary for guests"
+      },
+      "summary_en": "Fitness centre with cardio and strength equipment, free for guests, plus an indoor pool, jacuzzi and sauna. Size and hours are not published.",
+      "summary_es": "Gimnasio con equipos de cardio y fuerza, gratuito para huéspedes, además de piscina cubierta, jacuzzi y sauna. No publican tamaño ni horario.",
+      "sources": [
+        "https://marriott.com/en-us/hotels/yytds-delta-hotels-st-johns-conference-centre/overview",
+        "https://my.canadianaffair.com/hotels/hotels-in-canada/hotels-in-newfoundland-and-labrador/hotels-in-st-johns/delta-hotels-by-marriott-st-johns-conference-centre"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Sheraton Hotel Newfoundland",
+      "stars": null,
+      "area": "Cavendish Square",
+      "bookingUrl": "https://www.booking.com/hotel/ca/sheraton-newfoundland.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Indoor pool",
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "A 24-hour gym on site, with an indoor pool and hot tub. Official star rating not confirmed; equipment and size are not published.",
+      "summary_es": "Gimnasio abierto 24 horas en el hotel, con piscina cubierta y jacuzzi. No se ha confirmado la categoría oficial de estrellas; no publican equipamiento ni tamaño.",
+      "sources": [
+        "https://www.travelocity.com/Newfoundland-Hotels-Hotels-With-Fitness-Center.0-0-d6057674-tHotelswithFitnessCenter.Travel-Guide-Filter-Hotels",
+        "https://dk.trip.com/hotels/gym/city/ca/st-john-s.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

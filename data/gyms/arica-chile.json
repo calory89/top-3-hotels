@@ -1,0 +1,66 @@
+{
+  "slug": "arica-chile",
+  "city": "Arica",
+  "country": "Chile",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Gym with Pilates and fitness classes plus a spa and several pools; no other Arica hotel gym had details.",
+  "bestReason_es": "Gimnasio con clases de Pilates y fitness, además de spa y varias piscinas; ningún otro gimnasio de hotel de Arica tenía detalles.",
+  "luxuryNote": "No 5-star hotel with a gym confirmed in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Antay Hotel & Spa",
+      "stars": 4,
+      "area": "Arica",
+      "bookingUrl": "https://www.booking.com/hotel/cl/antay-spa.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Pilates and fitness classes",
+          "Spa with sauna",
+          "2 indoor pools",
+          "4 outdoor pools"
+        ],
+        "access": "For hotel guests"
+      },
+      "summary_en": "Gym with Pilates and fitness classes; one guest calls it very complete. Spa with sauna and hydrotherapy, and 2 indoor and 4 outdoor pools. Hours and equipment are not published.",
+      "summary_es": "Gimnasio con clases de Pilates y fitness; un huésped lo describe como muy completo. Spa con sauna e hidroterapia, y 2 piscinas cubiertas y 4 exteriores. No publican horario ni equipamiento.",
+      "sources": [
+        "https://mob.expedia.ae/Arica-Hotels-Antay-Hotel-Spa.h27409997.Hotel-Information",
+        "https://hoteles.com/en/de1634888-am2/gym-hotels-arica-chile",
+        "https://www.bestday.com.mx/hoteles/h-1259817/antay-hotel-spa"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Novotel Arica",
+      "stars": 4,
+      "area": "Arica",
+      "bookingUrl": "https://www.booking.com/hotel/cl/novotel-arica.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Seasonal outdoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Has a gym listed among its amenities and a seasonal outdoor pool. No details on size, equipment or hours.",
+      "summary_es": "Tiene gimnasio entre sus servicios y piscina exterior de temporada. Sin datos de tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://hoteles.com/en/de1634888-am2/gym-hotels-arica-chile",
+        "https://www.despegar.com.mx/hoteles/h-4445985/novotel-arica-arica"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}
