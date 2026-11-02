@@ -1,0 +1,89 @@
+{
+  "slug": "ann-arbor-united-states",
+  "city": "Ann Arbor",
+  "country": "United States",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "24/7 fitness center with treadmills, bikes and free weights.",
+  "bestReason_es": "Gimnasio abierto 24/7 con cintas, bicicletas y peso libre.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Sheraton Ann Arbor Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/boardwalk-hotel-ann-arbor.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Treadmills",
+          "Bikes",
+          "Free weights"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Sheraton Fitness Center open 24/7 with treadmills, bikes and free weights.",
+      "summary_es": "Sheraton Fitness Center abierto 24/7 con cintas, bicicletas y peso libre.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ann-Arbor/Hotels/gym",
+        "https://www.booking.com/fourstars/city/us/ann-arbor.html",
+        "https://www.booking.com/fivestars/city/us/ann-arbor.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "The Kensington Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/kensington-court-ann-arbor.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Dry sauna",
+          "Large indoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness center with a dry sauna and what is described as the largest indoor hotel pool in Ann Arbor. No equipment details.",
+      "summary_es": "Gimnasio con sauna seca y la que se describe como la piscina cubierta de hotel más grande de Ann Arbor. Sin detalles de equipos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ann-Arbor/Hotels/gym",
+        "https://www.booking.com/fourstars/city/us/ann-arbor.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hyatt Place Ann Arbor",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/hyatt-place-ann-arbor.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Treadmills"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Guests say the gym has good treadmills, is kept clean with wipes supplied and all equipment works.",
+      "summary_es": "Los huéspedes dicen que el gimnasio tiene buenas cintas, se mantiene limpio con toallitas y todo el equipo funciona.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ann-Arbor/Hotels/gym",
+        "https://www.booking.com/threestars/city/us/ann-arbor.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

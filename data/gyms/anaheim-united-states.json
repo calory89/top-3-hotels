@@ -1,0 +1,83 @@
+{
+  "slug": "anaheim-united-states",
+  "city": "Anaheim",
+  "country": "United States",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Guests rate the gym as excellent, with many machines and a pool alongside.",
+  "bestReason_es": "Los huéspedes valoran el gimnasio como excelente, con muchas máquinas y una piscina al lado.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "JW Marriott, Anaheim Resort",
+      "stars": 5,
+      "area": "Anaheim Resort",
+      "bookingUrl": "https://www.booking.com/hotel/us/jw-marriott-anaheim-resort.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Described as having a modern fitness area. No equipment list, size or hours are published.",
+      "summary_es": "Se describe con una zona de fitness moderna. No se publican equipos, tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Anaheim/Hotels/gym",
+        "https://www.booking.com/fivestars/city/us/anaheim.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Sheraton Park Hotel at the Anaheim Resort",
+      "stars": 4,
+      "area": "Anaheim Resort",
+      "bookingUrl": "https://www.booking.com/hotel/us/sheraton-park-at-the-anaheim-resort.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Many machines"
+        ],
+        "extras": [
+          "Pool next to the gym"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym with many machines that guests rate as excellent and better than at many hotels, with a pool alongside.",
+      "summary_es": "Gimnasio con muchas máquinas que los huéspedes califican de excelente y mejor que el de muchos hoteles, con una piscina al lado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Anaheim/Hotels/gym",
+        "https://www.booking.com/fourstars/city/us/anaheim.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hampton Inn & Suites Anaheim Resort Convention Center",
+      "stars": 3,
+      "area": "Anaheim Resort",
+      "bookingUrl": "https://www.booking.com/hotel/us/hampton-inn-suites-anaheim-resort-convention-center.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Fitness room that guests describe as clean and organized, with good-quality equipment for a range of workouts.",
+      "summary_es": "Sala de fitness que los huéspedes describen como limpia y ordenada, con equipos de buena calidad para distintos entrenamientos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Anaheim/Hotels/gym",
+        "https://www.booking.com/threestars/city/us/anaheim.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

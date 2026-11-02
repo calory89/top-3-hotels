@@ -1,0 +1,44 @@
+{
+  "slug": "royal-tunbridge-wells-unitedkingdom",
+  "city": "Royal Tunbridge Wells",
+  "country": "United Kingdom",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Health club with gym, fitness classes, indoor pool, sauna and steam room included in the stay.",
+  "bestReason_es": "Club de salud con gimnasio, clases, piscina cubierta, sauna y baño de vapor incluidos en la estancia.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "The Spa Hotel",
+      "stars": 4,
+      "area": "Mount Ephraim",
+      "bookingUrl": "https://www.booking.com/hotel/gb/thespahotel.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Fitness classes",
+          "Indoor pool",
+          "Sauna",
+          "Steam room",
+          "Outdoor tennis court",
+          "Spa"
+        ],
+        "access": "Included for guests"
+      },
+      "summary_en": "Health club with a small gym, fitness classes, indoor pool (6:30 to 21:00), sauna, steam room and a tennis court. Guests say gym, pool, sauna and steam room are included in the stay.",
+      "summary_es": "Club de salud con gimnasio pequeño, clases, piscina cubierta (6:30 a 21:00), sauna, baño de vapor y pista de tenis. Los huéspedes dicen que gimnasio, piscina, sauna y vapor están incluidos en la estancia.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Royal-Tunbridge-Wells/Hotels/gym",
+        "https://expedia.com/Royal-Tunbridge-Wells-hotels-The-Spa-Hotel.h8849.Hotel-information"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

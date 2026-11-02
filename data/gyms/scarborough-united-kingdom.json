@@ -1,0 +1,47 @@
+{
+  "slug": "scarborough-united-kingdom",
+  "city": "Scarborough",
+  "country": "United Kingdom",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Fitness suite with cardio, free weight and functional zones, plus an indoor pool and steam room.",
+  "bestReason_es": "Gimnasio con zonas de cardio, peso libre y entrenamiento funcional, además de piscina cubierta y baño de vapor.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Crown Spa Hotel Scarborough by Compass Hospitality",
+      "stars": 4,
+      "area": "The Esplanade",
+      "bookingUrl": "https://www.booking.com/hotel/gb/crownhotelscarborough.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio zone",
+          "Free weights zone",
+          "Functional training zone"
+        ],
+        "extras": [
+          "Indoor pool",
+          "Hot tub",
+          "Steam room",
+          "Spa",
+          "Fitness classes for members"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness suite with zones for cardio, free weights and functional training, plus an indoor pool, hot tub and steam room. Reviews call the gym well equipped and very good.",
+      "summary_es": "Gimnasio con zonas de cardio, peso libre y entrenamiento funcional, además de piscina cubierta, jacuzzi y baño de vapor. Las opiniones lo describen como bien equipado y muy bueno.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Scarborough/Hotels/gym",
+        "https://expedia.com/England-hotels-Crown-Spa-Hotel-Scarborough-by-Compass-Hospitality.h1636480.Hotel-information"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

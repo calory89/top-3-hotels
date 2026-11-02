@@ -1,0 +1,86 @@
+{
+  "slug": "amarillo-united-states",
+  "city": "Amarillo",
+  "country": "United States",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Guests describe a large 24-hour gym with many machines and treadmills with their own TVs.",
+  "bestReason_es": "Los huéspedes describen un gimnasio amplio abierto 24 horas, con muchas máquinas y cintas con televisión propia.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "The Barfield, Autograph Collection",
+      "stars": 4,
+      "area": "Downtown",
+      "bookingUrl": "https://www.booking.com/hotel/us/the-barfield-autograph-collection.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "24-hour fitness center described as well equipped, in the style of a health club. No equipment list or size is published.",
+      "summary_es": "Gimnasio abierto 24 horas descrito como bien equipado, al estilo de un club deportivo. No se publican equipos ni tamaño.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Amarillo/Hotels/gym",
+        "https://www.booking.com/fourstars/city/us/amarillo.html",
+        "https://www.booking.com/fivestars/city/us/amarillo.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Embassy Suites Amarillo Downtown",
+      "stars": 4,
+      "area": "Downtown",
+      "bookingUrl": "https://www.booking.com/hotel/us/embassy-suites-amarillo-downtown.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool",
+          "Dry sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness center with an indoor pool and a dry sauna. No details on equipment or hours.",
+      "summary_es": "Gimnasio con piscina cubierta y sauna seca. Sin datos de equipos ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Amarillo/Hotels/gym",
+        "https://www.booking.com/fourstars/city/us/amarillo.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Fairfield by Marriott Inn & Suites Amarillo Central",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/clarion-hotel-amarillo.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Many machines",
+          "Treadmills with individual TVs"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "24-hour gym that guests describe as large, clean and well kept, with many machines and treadmills that have their own TVs.",
+      "summary_es": "Gimnasio 24 horas que los huéspedes describen como amplio, limpio y bien cuidado, con muchas máquinas y cintas con televisión individual.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Amarillo/Hotels/gym",
+        "https://www.booking.com/threestars/city/us/amarillo.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "slug": "ames-united-states",
+  "city": "Ames",
+  "country": "United States",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": null,
+  "bestReason_en": null,
+  "bestReason_es": null,
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": null,
+    "standard": null,
+    "budget": {
+      "hotel": "Hilton Garden Inn Ames",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/hilton-garden-inn-ames.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool",
+          "Indoor hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Modern fitness center rated as an okay gym by HotelGyms, with an indoor pool and hot tub. No equipment list or hours.",
+      "summary_es": "Gimnasio moderno que HotelGyms valora como correcto, con piscina cubierta y jacuzzi. Sin lista de equipos ni horario.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/us/ames/hilton-garden-inn-ames/258700",
+        "https://www.travelmyth.co.uk/Ames/Hotels/gym",
+        "https://www.booking.com/threestars/city/us/ames.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}
