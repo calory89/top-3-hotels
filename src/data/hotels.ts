@@ -732,9 +732,8 @@ const seeds: Seed[] = [
  * without touching components. Dates are appended at click time when known.
  */
 function buildAffiliateUrl(slug: string): string {
-  return `https://www.booking.com/searchresults.html?ss=${encodeURIComponent(
-    slug.replace(/-/g, " "),
-  )}`;
+  // Booking.com no longer resolves free-text searches; send people to our own place search instead.
+  return `/find?q=${encodeURIComponent(slug.replace(/-/g, " "))}`;
 }
 
 export const HOTELS: Hotel[] = seeds.map((seed) => ({

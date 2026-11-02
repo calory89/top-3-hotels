@@ -14,6 +14,7 @@ import GUIDES from "../generated/guides.json";
 import LIVE from "../generated/live-prices.json";
 import MINP from "../generated/minprice.json";
 import OVR from "../generated/overrides.json";
+import BKD from "../generated/booking-dest.json";
 import { datasetCsv, datasetJson, openDataPage, priceIndexPage, ninePage, countryValuePage, countryValueSlugs, llmsTxt, GROWTH_LANGS, budgetPage, escapePage, splitPage, awardsPage, comparePicksPage, nearPage, seoPaths, nearMePage, best100Page, voteWidget } from "./growth";
 import BLOG from "../generated/blog.json";
 import { M, CSS_MORE, JS_MORE, SW_JS, MANIFEST } from "./more";
@@ -129,10 +130,18 @@ let maps:
       byCountry: Map<string, IndexCity[]>;
     }
   | undefined;
+/** City slugs that clash with site tools (e.g. /split = "Split the hotel bill"): the city keeps its id as URL (/split-croatia). */
+const RESERVED_CITY_SLUGS = new Set(["split", "budget", "escape", "awards", "near-me", "open-data", "gyms", "find", "hotel", "brand"]);
 export async function data() {
   const d = await load();
   if (!maps) {
-    const bySlug = new Map(d.index.map((c) => [c.slug, c]));
+    const alias: [string, IndexCity][] = [];
+    for (const c of d.index)
+      if (RESERVED_CITY_SLUGS.has(c.slug)) {
+        alias.push([c.slug, c]);
+        c.slug = c.id;
+      }
+    const bySlug = new Map([...alias, ...d.index.map((c) => [c.slug, c] as [string, IndexCity])]);
     const byId = new Map(d.index.map((c) => [c.id, c]));
     const byCountry = new Map<string, IndexCity[]>();
     for (const c of d.index) {
@@ -723,9 +732,16 @@ const ALT_TXT: Record<Lang, string> = {
   pt: "Esgotado nas suas datas? Ver as melhores alternativas disponíveis",
   da: "Udsolgt på dine datoer? Se de bedste ledige alternativer",
 };
-export function altSearch(k: string, nightly: number | undefined, stars: number | undefined, city: { city: string; country: string }) {
+/** Booking.com no longer resolves free-text searches (searchresults.html?ss=... bounces to its home page).
+ *  "See alternatives" links use the city's Booking destination id, resolved once from booking.com (city pages
+ *  and the picks' hotel pages) and stored in src/generated/booking-dest.json. No id -> no link. */
+const BK_DEST = BKD as Record<string, number>;
+export function altSearch(k: string, nightly: number | undefined, stars: number | undefined, city: { id?: string; slug?: string; city: string; country: string }): string | null {
+  const id = (city.id && BK_DEST[city.id]) || (city.slug && BK_DEST[city.slug]);
+  if (!id) return null;
   const u = new URL("https://www.booking.com/searchresults.html");
-  u.searchParams.set("ss", `${city.city}, ${city.country}`);
+  u.searchParams.set("dest_id", String(id));
+  u.searchParams.set("dest_type", "city");
   u.searchParams.set("group_adults", "2");
   u.searchParams.set("no_rooms", "1");
   u.searchParams.set("group_children", "0");
@@ -735,7 +751,7 @@ export function altSearch(k: string, nightly: number | undefined, stars: number 
   if (k === "budget") f = `review_score=80${n ? `;price=EUR-0-${Math.ceil(n * 1.3)}-1` : ""}`;
   else if (k === "value") f = `review_score=80${n ? `;price=EUR-${Math.floor(n * 0.7)}-${Math.ceil(n * 1.35)}-1` : ""}`;
   else f = `review_score=80;class=5${(stars ?? 5) < 5 ? ";class=4" : ""}`;
-  u.searchParams.set("nflt", f);
+  u.searchParams.set("nflt", `ht_id=204;${f}`);
   return CJ_BOOKING(u.toString(), "t3alt");
 }
 /* Honest notes shown on a card when the data needs a caveat. */
@@ -821,7 +837,7 @@ ${ex.pros?.length ? `<ul class="pc"><li class="pro"><small>${esc(t.guestsSay)}</
 ${tags.length ? `<ul class="chips">${tags.map((x) => `<li>${esc(t.tags[x] ?? x)}</li>`).join("")}</ul>` : ""}
 <div class="price"><span>${esc(t.refRate)}</span><span class="total" data-total="${o.nightly ?? ""}" hidden></span></div>
 ${o.checkout && dayMs(o.checkout) < Date.now() ? `<p class="cnote">${esc(NOTE[L].past(range(o.checkin, o.checkout)))}</p>` : ""}${isHostel(h) ? `<p class="cnote">${esc(NOTE[L].hostel)}</p>` : ""}${(h as Hotel & { sameAs?: string }).sameAs ? `<p class="cnote">${esc(NOTE[L].same((h as Hotel & { sameAs?: string }).sameAs!))}</p>` : ""}
-${link ? `<a class="btn" href="${esc(link)}" rel="sponsored nofollow noopener" target="_blank" data-t="check_availability" data-city="${esc(city.slug)}" data-cat="${k}" data-p="booking">${esc(t.checkPrice)} ↗</a><p class="disc">${esc(Z[L].disc)}</p><a class="alt" href="${esc(altSearch(k, o.nightly, b.stars, city))}" rel="sponsored nofollow noopener" target="_blank" data-t="alt_click" data-city="${esc(city.slug)}" data-cat="${k}" data-p="booking-alt">${esc(ALT_TXT[L])} →</a>` : ""}
+${link ? `<a class="btn" href="${esc(link)}" rel="sponsored nofollow noopener" target="_blank" data-t="check_availability" data-city="${esc(city.slug)}" data-cat="${k}" data-p="booking">${esc(t.checkPrice)} ↗</a><p class="disc">${esc(Z[L].disc)}</p>${((a) => a ? `<a class="alt" href="${esc(a)}" rel="sponsored nofollow noopener" target="_blank" data-t="alt_click" data-city="${esc(city.slug)}" data-cat="${k}" data-p="booking-alt">${esc(ALT_TXT[L])} →</a>` : "")(altSearch(k, o.nightly, b.stars, city))}` : ""}
 ${review ? `<a class="alt" href="${esc(review)}" data-t="review_click" data-city="${esc(city.slug)}" data-cat="${k}">${esc(L === "es" ? "Leer el análisis completo" : L === "en" ? "Read the full review" : "Full review (English)")} →</a>` : ""}
 <div class="cmp">${cmp.map(([n, u]) => `<a href="${esc(u)}" rel="nofollow noopener" target="_blank" data-t="compare_click" data-city="${esc(city.slug)}" data-cat="${k}" data-p="${esc(n)}">${esc(n)}</a>`).join("")}<a href="${esc(mapLink(h, city))}" rel="noopener nofollow" target="_blank">${esc(t.map)} ↗</a></div><details class="rep"><summary>${esc(M[L].report)}</summary><form data-report="${esc(JSON.stringify({ city: city.slug, hotel: h.name, category: k, lang: L }))}"><textarea name="message" required minlength="3" maxlength="2000" rows="3" aria-label="${esc(M[L].report)}" placeholder="${esc(REP[L].ph)}"></textarea><input name="email" type="email" maxlength="200" autocomplete="email" placeholder="${esc(REP[L].mail)}" aria-label="${esc(REP[L].mail)}"><button class="btn ghost" type="submit">${esc(REP[L].send)}</button><p class="repmsg" role="status" data-ok="${esc(REP[L].ok)}" data-err="${esc(REP[L].err)}"></p></form></details>
 ${
@@ -1929,7 +1945,7 @@ async function hotelPage(slug: string, L: Lang) {
   const list = await hotelPagesList();
   const live = new Set(list.map((x) => x.slug));
   const bk = f.booking_url ? CJ_BOOKING(String(f.booking_url), "t3hotel") : null;
-  const alt = altSearch(d.cat, f.nightly_eur, f.stars, { city: d.city, country: d.country });
+  const alt = altSearch(d.cat, f.nightly_eur, f.stars, { id: city?.id, slug: d.city_slug, city: d.city, country: d.country });
   const others = ((f.other_picks ?? []) as { name: string; category: string; nightly_eur?: number; score?: number }[]).map((o) => {
     const s2 = hotelSlug(o.name, d.city_slug);
     const href = live.has(s2) ? P(L, `/hotel/${s2}`) : P(L, `/${d.city_slug}`);
@@ -1944,7 +1960,7 @@ async function hotelPage(slug: string, L: Lang) {
     f.area ? `<span>${esc(f.area)}, ${esc(d.city)}</span>` : "",
     f.candidates_compared ? `<span>${esc(t.from)} ${fmtInt(f.candidates_compared)} ${esc(t.hotels)}</span>` : "",
   ].filter(Boolean).join("");
-  const cta = bk ? `<a class="hp-cta" href="${esc(bk)}" rel="sponsored nofollow noopener" target="_blank" data-t="check_availability" data-city="${esc(d.city_slug)}" data-cat="${esc(d.cat)}" data-p="hotel-page">${esc(t.book)} ↗</a><p class="hp-small">${esc(t.disc)}</p><a class="hp-alt" href="${esc(alt)}" rel="sponsored nofollow noopener" target="_blank" data-t="alt_click" data-city="${esc(d.city_slug)}" data-cat="${esc(d.cat)}" data-p="hotel-page-alt">${esc(t.altl)} →</a>` : "";
+  const cta = bk ? `<a class="hp-cta" href="${esc(bk)}" rel="sponsored nofollow noopener" target="_blank" data-t="check_availability" data-city="${esc(d.city_slug)}" data-cat="${esc(d.cat)}" data-p="hotel-page">${esc(t.book)} ↗</a><p class="hp-small">${esc(t.disc)}</p>${alt ? `<a class="hp-alt" href="${esc(alt)}" rel="sponsored nofollow noopener" target="_blank" data-t="alt_click" data-city="${esc(d.city_slug)}" data-cat="${esc(d.cat)}" data-p="hotel-page-alt">${esc(t.altl)} →</a>` : ""}` : "";
   const body = `<style>${CSS_BLOG}${CSS_HP}</style><article class="post">
 <nav class="crumbs"><a href="${P(L, "/")}">${esc(t.home)}</a> › <a href="${P(L, `/${d.city_slug}`)}">${esc(d.city)}</a> › ${esc(f.name)}</nav>
 <span class="hp-badge">${esc(t[`cat_${d.cat}`] ?? d.cat)} · ${esc(d.city)}</span>
