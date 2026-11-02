@@ -1,0 +1,86 @@
+{
+  "slug": "bath-unitedkingdom",
+  "city": "Bath",
+  "country": "United Kingdom",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "24-hour gym with modern machines and a Peloton bike, praised as clean and spacious.",
+  "bestReason_es": "Gimnasio 24 horas con máquinas modernas y bici Peloton, elogiado por limpio y amplio.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Royal Crescent Hotel & Spa",
+      "stars": 5,
+      "area": "Royal Crescent",
+      "bookingUrl": "https://www.booking.com/hotel/gb/the-royal-crescent.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Spa",
+          "Pool"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Fully equipped gym available to all guests, alongside a spa and pool that reviews rate well. No equipment list or hours are published.",
+      "summary_es": "Gimnasio completo disponible para todos los huéspedes, junto a un spa y una piscina bien valorados. No se publican equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bath/Hotels/gym",
+        "https://www.travelmyth.co.uk/Bath/Hotels/gym-five_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hampton By Hilton Bath City",
+      "stars": 4,
+      "area": "City centre",
+      "bookingUrl": "https://www.booking.com/hotel/gb/hampton-by-hilton-bath-city.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Peloton bike",
+          "Modern machines"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "24-hour gym with modern machines including a Peloton bike, praised for cleanliness and space. Some guests want heavier weights and more equipment.",
+      "summary_es": "Gimnasio 24 horas con máquinas modernas, incluida una bici Peloton, elogiado por su limpieza y espacio. Algunos huéspedes echan en falta pesas más pesadas y más equipo.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bath/Hotels/gym",
+        "https://www.travelmyth.co.uk/Bath/Hotels/gym-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Bath YMCA Hostel",
+      "stars": null,
+      "area": "City centre",
+      "bookingUrl": "https://www.booking.com/hotel/gb/bath-ymca-bath.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Fitness classes"
+        ],
+        "access": null
+      },
+      "summary_en": "Hostel gym with a level of equipment reviewers call impressive and well maintained, plus classes. Some reviews say gym use and classes are paid for Booking.com guests, and early classes can be noisy.",
+      "summary_es": "Gimnasio de albergue con un equipamiento que los huéspedes califican de notable y bien mantenido, además de clases. Algunas opiniones dicen que el gimnasio y las clases se pagan si se reserva por Booking.com y que las clases temprano hacen ruido.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bath/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "slug": "darlington-united-kingdom",
+  "city": "Darlington",
+  "country": "United Kingdom",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "The only 5-star hotel with a gym listed for Darlington, with a fitness centre next to its spa.",
+  "bestReason_es": "El único cinco estrellas con gimnasio en Darlington, con fitness junto a su spa.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Rockliffe Hall Hotel Golf & Spa",
+      "stars": 5,
+      "area": "River Tees",
+      "bookingUrl": "https://www.booking.com/hotel/gb/rockliffe-hall.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Spa",
+          "Golf course"
+        ],
+        "access": null
+      },
+      "summary_en": "Riverside resort with a fitness centre alongside its spa and golf course. No size, equipment or hours are published.",
+      "summary_es": "Complejo junto al río con gimnasio al lado de su spa y campo de golf. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Darlington/Hotels/gym",
+        "https://www.travelmyth.co.uk/Darlington/Hotels/gym-five_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Blackwell Grange Hotel",
+      "stars": 4,
+      "area": "Blackwell Grange",
+      "bookingUrl": "https://www.booking.com/hotel/gb/blackwell-grange.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Weights room",
+          "Cardio room"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Separate weights and cardio rooms. Some guests call them well equipped, clean and a good size; others find them old and in need of refurbishment.",
+      "summary_es": "Salas separadas de pesas y cardio. Algunos huéspedes las ven bien equipadas, limpias y de buen tamaño; otros, viejas y necesitadas de reforma.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Darlington/Hotels/gym",
+        "https://www.booking.com/fourstars/city/gb/darlington.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

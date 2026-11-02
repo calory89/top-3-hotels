@@ -1,0 +1,96 @@
+{
+  "slug": "derby-unitedkingdom",
+  "city": "Derby",
+  "country": "United Kingdom",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Large health club with free weights, functional training kit, pool, sauna and steam room.",
+  "bestReason_es": "Club de salud grande con peso libre, material funcional, piscina, sauna y baño de vapor.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Derby Mickleover Hotel, BW Signature Collection",
+      "stars": 4,
+      "area": "Mickleover",
+      "bookingUrl": "https://www.booking.com/hotel/gb/derby-mickleover-bw-signature-collection-by-best-western.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio machines",
+          "Resistance machines",
+          "Free weights",
+          "Functional training equipment"
+        ],
+        "extras": [
+          "Swimming pool",
+          "Sauna",
+          "Steam room",
+          "Jacuzzi"
+        ],
+        "access": null
+      },
+      "summary_en": "Health club with cardio and resistance machines, free weights, functional training kit, pool, sauna, steam room and jacuzzi. Guests call it large and well kept, but some mention tired equipment, closures and time slot bookings.",
+      "summary_es": "Club de salud con máquinas de cardio y fuerza, peso libre, material funcional, piscina, sauna, baño de vapor y jacuzzi. Los huéspedes lo ven grande y cuidado, aunque algunos citan equipo gastado, cierres y reserva por turnos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Derby/Hotels/gym",
+        "https://www.booking.com/fourstars/city/gb/derby.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Leonardo Hotel Derby",
+      "stars": 4,
+      "area": "Cathedral Quarter",
+      "bookingUrl": "https://www.booking.com/hotel/gb/leonardo-hotel-derby.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Functional machines"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Gym open from early morning to late at night that guests find spacious, clean and well organised, with enough equipment for basic workouts. Some say it could be updated.",
+      "summary_es": "Gimnasio abierto desde primera hora hasta tarde que los huéspedes ven amplio, limpio y ordenado, con equipo suficiente para entrenamientos básicos. Algunos piden renovarlo.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Derby/Hotels/gym",
+        "https://www.booking.com/fourstars/city/gb/derby.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "B&B HOTEL Derby",
+      "stars": 3,
+      "area": "Pride Park",
+      "bookingUrl": "https://www.booking.com/hotel/gb/penta-hotel-derby.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Multi-functional machines",
+          "Range of dumbbells"
+        ],
+        "extras": [
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Small 24-hour fitness room with multi-functional machines, a range of dumbbells and a sauna. Guests call it clean and well equipped, though the sauna was sometimes out of order.",
+      "summary_es": "Pequeña sala de fitness 24 horas con máquinas multifunción, mancuernas variadas y sauna. Los huéspedes la ven limpia y bien equipada, aunque la sauna a veces no funcionaba.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Derby/Hotels/gym",
+        "https://www.booking.com/threestars/city/gb/derby.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

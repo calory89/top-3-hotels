@@ -1,0 +1,70 @@
+{
+  "slug": "basingstoke-united-kingdom",
+  "city": "Basingstoke",
+  "country": "United Kingdom",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Large health club with two indoor pools, three spin studios, sauna and steam room, free for guests.",
+  "bestReason_es": "Gran club de salud con dos piscinas cubiertas, tres salas de spinning, sauna y baño de vapor, gratuito para huéspedes.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hampshire Court Hotel & Spa",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/hampshirecentrecourthotel.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Treadmills with screens",
+          "Cross trainers"
+        ],
+        "extras": [
+          "Two indoor pools",
+          "Three spin studios",
+          "Tennis courts",
+          "Sauna",
+          "Steam room"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Health club with modern gym equipment, two indoor pools, three spin studios, tennis courts, sauna and steam room. Reviewers call it a very large gym and say guests use the facilities free.",
+      "summary_es": "Club de salud con equipamiento moderno, dos piscinas cubiertas, tres salas de spinning, pistas de tenis, sauna y baño de vapor. Los huéspedes lo describen como un gimnasio muy grande y de uso gratuito.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Basingstoke/Hotels/gym",
+        "https://www.travelmyth.co.uk/Basingstoke/Hotels/gym-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Village Hotel Basingstoke",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/village-basingstoke.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Fitness classes",
+          "Swimming pool (paid)"
+        ],
+        "access": null
+      },
+      "summary_en": "Modern, fully equipped gym with a broad range of equipment, fitness classes and a pool. The pool is paid and some guests report gym noise in nearby rooms.",
+      "summary_es": "Gimnasio moderno y completo con amplia variedad de equipamiento, clases y piscina. La piscina se paga aparte y algunos huéspedes mencionan ruido del gimnasio en habitaciones cercanas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Basingstoke/Hotels/gym",
+        "https://www.travelmyth.co.uk/Basingstoke/Hotels/gym-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

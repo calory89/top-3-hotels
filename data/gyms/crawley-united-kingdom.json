@@ -1,0 +1,84 @@
+{
+  "slug": "crawley-united-kingdom",
+  "city": "Crawley",
+  "country": "United Kingdom",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Gym open from 6 am with a pool and steam room, rated clean and well kept by guests.",
+  "bestReason_es": "Gimnasio abierto desde las 6:00 con piscina y baño de vapor, valorado como limpio y bien cuidado.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Sandman Signature London Gatwick Hotel",
+      "stars": 4,
+      "area": "Three Bridges",
+      "bookingUrl": "https://www.booking.com/hotel/gb/london-gatwick.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "From 06:00",
+        "equipment": [],
+        "extras": [
+          "Pool",
+          "Steam room"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym that opens at 6 am, with a pool and steam room. Guests call it clean, quiet and well maintained, though some find it basic with dated cardio machines.",
+      "summary_es": "Gimnasio que abre a las 6:00, con piscina y baño de vapor. Los huéspedes lo ven limpio, tranquilo y bien mantenido, aunque algunos lo encuentran básico y con máquinas de cardio anticuadas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Crawley/Hotels/gym",
+        "https://www.booking.com/fourstars/city/gb/crawley.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Crowne Plaza London - Gatwick Airport by IHG",
+      "stars": 4,
+      "area": "Langley Green",
+      "bookingUrl": "https://www.booking.com/hotel/gb/qualityhotelgatwick.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Spa services"
+        ],
+        "access": null
+      },
+      "summary_en": "24-hour gym that guests describe as well equipped and clean, but small, sometimes crowded and in need of refurbishment.",
+      "summary_es": "Gimnasio 24 horas que los huéspedes describen como bien equipado y limpio, pero pequeño, a veces lleno y necesitado de reforma.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Crawley/Hotels/gym",
+        "https://www.booking.com/fourstars/city/gb/crawley.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "ibis Styles London Gatwick Airport",
+      "stars": 3,
+      "area": "London Road",
+      "bookingUrl": "https://www.booking.com/hotel/gb/ibis-gatwick.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with gym facilities, but no details on size, equipment or hours are published.",
+      "summary_es": "Figura con gimnasio, pero no se publican detalles de tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Crawley/Hotels/gym",
+        "https://www.booking.com/threestars/city/gb/crawley.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

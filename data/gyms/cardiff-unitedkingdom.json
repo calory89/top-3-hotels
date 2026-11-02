@@ -1,0 +1,70 @@
+{
+  "slug": "cardiff-unitedkingdom",
+  "city": "Cardiff",
+  "country": "United Kingdom",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Gym with a wide range of equipment including a hack squat and decline bench, a pool and fitness classes.",
+  "bestReason_es": "Gimnasio con amplia gama de equipos, incluidos hack squat y banco declinado, piscina y clases de fitness.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "voco St. David's Cardiff by IHG",
+      "stars": 5,
+      "area": "Cardiff Bay",
+      "bookingUrl": "https://www.booking.com/hotel/gb/voco-st-davids-cardiff.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Technogym equipment"
+        ],
+        "extras": [
+          "Two fitness studios",
+          "Bay views"
+        ],
+        "access": null
+      },
+      "summary_en": "Two fully equipped fitness studios with Technogym equipment and views over Cardiff Bay. No size or hours are published.",
+      "summary_es": "Dos salas de fitness totalmente equipadas con Technogym y vistas a la bahía de Cardiff. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cardiff/Hotels/gym",
+        "https://www.booking.com/fivestars/city/gb/cardiff.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Village Hotel Cardiff",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/viilagehotelcardiff.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Wide range of modern equipment",
+          "Hack squat",
+          "Decline bench press"
+        ],
+        "extras": [
+          "Swimming pool",
+          "Fitness classes"
+        ],
+        "access": "Extra fee"
+      },
+      "summary_en": "Modern gym with a wide range of equipment, a pool and fitness classes; one reviewer calls the training facilities awesome. Gym use needs an extra fee, and a reviewer flagged a slippery hack squat foot plate.",
+      "summary_es": "Gimnasio moderno con amplia gama de equipos, piscina y clases; un huésped califica las instalaciones de entrenamiento de geniales. El uso del gimnasio tiene coste extra y un huésped señaló que la plataforma del hack squat resbala.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cardiff/Hotels/gym",
+        "https://www.booking.com/fourstars/city/gb/cardiff.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

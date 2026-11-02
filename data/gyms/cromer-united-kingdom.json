@@ -1,0 +1,62 @@
+{
+  "slug": "cromer-united-kingdom",
+  "city": "Cromer",
+  "country": "United Kingdom",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Guests rank its gym among the best they have used in a hotel, with an indoor pool on site.",
+  "bestReason_es": "Los huéspedes sitúan su gimnasio entre los mejores que han visto en un hotel, con piscina cubierta.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Cromer Country Club",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/cromer-country-club.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Resort listed with a fitness centre. No size, equipment or hours are published and there are no gym reviews.",
+      "summary_es": "Complejo que figura con gimnasio. No se publican tamaño, equipamiento ni horario y no hay opiniones sobre el gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cromer/Hotels/gym",
+        "https://www.travelmyth.co.uk/Cromer/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Links Country Park Hotel",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/the-links-country-park-and-golf-club.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool",
+          "Golf course",
+          "Tennis courts"
+        ],
+        "access": null
+      },
+      "summary_en": "Golf hotel whose gym guests praise as one of the best they have found in a hotel, with a well maintained indoor pool. One review mentions some noise in the gym.",
+      "summary_es": "Hotel de golf cuyo gimnasio los huéspedes elogian como de los mejores que han visto en un hotel, con piscina cubierta bien cuidada. Una opinión menciona algo de ruido en el gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cromer/Hotels/gym",
+        "https://www.travelmyth.co.uk/Cromer/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}
