@@ -1,0 +1,70 @@
+{
+  "slug": "cascais-portugal",
+  "city": "Cascais",
+  "country": "Portugal",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Guests get free access to a Holmes Place Health Club with gym, classes and indoor pool.",
+  "bestReason_es": "Los huéspedes tienen acceso gratuito a un club Holmes Place con gimnasio, clases y piscina cubierta.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Cascais Miragem Health & Spa",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pt/cascais-miragem-health-spa.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Holmes Place Health Club",
+          "Fitness classes",
+          "Indoor pool",
+          "Outdoor infinity pool",
+          "Sauna",
+          "Turkish bath",
+          "Spa"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Guests have free access to the Holmes Place Health Club, with a gym, fitness classes and an indoor pool. The hotel adds an outdoor infinity pool, sauna, Turkish bath and spa.",
+      "summary_es": "Los huéspedes tienen acceso gratuito al club Holmes Place, con gimnasio, clases de fitness y piscina cubierta. El hotel suma piscina infinita exterior, sauna, baño turco y spa.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/pt/cascais/hotel-cascais-miragem/39093",
+        "https://www.travelmyth.co.uk/Cascais/Hotels/gym",
+        "https://www.priceline.com/hotel-deals/en-us/P5000048168/H6211603/hotel-cascais-miragem-health-spa.ssp"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Pestana Cascais Ocean & Conference Aparthotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pt/pestanaatlanticgardenshotel.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool",
+          "Outdoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Small gym with indoor and outdoor pools. Reviews are mixed: some call it well equipped, others say it is small with outdated or broken machines.",
+      "summary_es": "Gimnasio pequeño con piscinas cubierta y exterior. Opiniones mixtas: algunos lo ven bien equipado y otros dicen que es pequeño y con máquinas anticuadas o averiadas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cascais/Hotels/gym",
+        "https://www.booking.com/fourstars/city/pt/cascais.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "slug": "daejeon-south-korea",
+  "city": "Daejeon",
+  "country": "South Korea",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "24-hour gym with free weights, free for all guests.",
+  "bestReason_es": "Gimnasio 24 horas con peso libre, gratuito para todos los huéspedes.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Onoma Daejeon, Autograph Collection",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/kr/onoma-daejeon-autograph-collection.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Onoma Club",
+          "Yoga programs",
+          "Personal training"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre in the Onoma Club with yoga programs and personal training. No size, equipment list or hours are published.",
+      "summary_es": "Gimnasio en el Onoma Club con programas de yoga y entrenamiento personal. No se publican tamaño, lista de equipos ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Daejeon/Hotels/gym",
+        "https://www.travelmyth.co.uk/Daejeon/Hotels/gym-five_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "LOTTE CITY HOTEL Daejeon",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/kr/lotte-city-daejeon.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Treadmills",
+          "Stationary bikes",
+          "Weight machines",
+          "Free weights"
+        ],
+        "extras": [],
+        "access": "Free for guests"
+      },
+      "summary_en": "Gym open 24 hours with treadmills, bikes, weight machines and free weights, free for all guests.",
+      "summary_es": "Gimnasio abierto 24 horas con cintas, bicis, máquinas de pesas y peso libre, gratuito para todos los huéspedes.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Daejeon/Hotels/gym",
+        "https://www.travelmyth.co.uk/Daejeon/Hotels/gym-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

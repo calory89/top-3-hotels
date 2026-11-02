@@ -1,0 +1,92 @@
+{
+  "slug": "seoul-southkorea",
+  "city": "Seoul",
+  "country": "South Korea",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "24-hour gym with over 20 cardio and 20 strength machines inside a club with tennis and squash courts.",
+  "bestReason_es": "Gimnasio 24 horas con más de 20 máquinas de cardio y 20 de fuerza, dentro de un club con pistas de tenis y squash.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Grand Hyatt Seoul",
+      "stars": 5,
+      "area": "Yongsan",
+      "bookingUrl": "https://www.booking.com/hotel/kr/grand-hyatt-seoul.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "More than 20 cardio machines",
+          "More than 20 strength machines",
+          "Free weights",
+          "Mostly Life Fitness"
+        ],
+        "extras": [
+          "The Club Olympus",
+          "Sauna",
+          "3 tennis courts",
+          "2 squash courts",
+          "Pools",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "24-hour gym in The Club Olympus with more than 20 cardio and 20 strength machines, mostly Life Fitness, plus sauna, three tennis and two squash courts. HotelGyms rates it 3 of 5 and calls it somewhat compact.",
+      "summary_es": "Gimnasio 24 horas en The Club Olympus con más de 20 máquinas de cardio y 20 de fuerza, sobre todo Life Fitness, además de sauna, tres pistas de tenis y dos de squash. HotelGyms le da 3 sobre 5 y lo considera algo compacto.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/kr/seoul/grand-hyatt-seoul/h578",
+        "https://www.travelmyth.co.uk/Seoul/Hotels/gym-five_star",
+        "https://www.booking.com/fivestars/city/kr/seoul.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "RYSE, Autograph Collection",
+      "stars": 4,
+      "area": "Mapo (Hongdae)",
+      "bookingUrl": "https://www.booking.com/hotel/kr/ryse-autograph-collection-korea.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Compact gym open 24/7 that reviews describe as well equipped.",
+      "summary_es": "Gimnasio compacto abierto 24/7 que las opiniones describen como bien equipado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Seoul/Hotels/gym-four_star",
+        "https://www.booking.com/fourstars/city/kr/seoul.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Crown Park Hotel Seoul Myeongdong",
+      "stars": 3,
+      "area": "Myeongdong",
+      "bookingUrl": "https://www.booking.com/hotel/kr/crown-park.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Small fitness centre open 24 hours, adequate for basic workouts but with limited equipment.",
+      "summary_es": "Gimnasio pequeño abierto 24 horas, suficiente para entrenamientos básicos pero con equipamiento limitado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Seoul/Hotels/gym-three_star",
+        "https://www.booking.com/threestars/city/kr/seoul.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

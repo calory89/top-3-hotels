@@ -1,0 +1,87 @@
+{
+  "slug": "dakar-senegal",
+  "city": "Dakar",
+  "country": "Senegal",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "300 m2 gym with Technogym equipment, coaches and yoga classes.",
+  "bestReason_es": "Gimnasio de 300 m2 con equipamiento Technogym, entrenadores y clases de yoga.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Noom Hotel Dakar Sea Plaza, a member of Radisson Individuals",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/sn/radisson-blu-dakar.html",
+      "website": null,
+      "gym": {
+        "sizeM2": 300,
+        "hours": null,
+        "equipment": [
+          "Technogym equipment"
+        ],
+        "extras": [
+          "Coaches",
+          "Fitness and yoga classes",
+          "Spa",
+          "Outdoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym of 300 m2 with Technogym equipment and coaches who run tailored circuits, plus fitness and yoga classes. Also a spa and outdoor pool.",
+      "summary_es": "Gimnasio de 300 m2 con equipamiento Technogym y entrenadores que diseñan circuitos a medida, además de clases de fitness y yoga. Tiene spa y piscina exterior.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Dakar/Hotels/gym",
+        "https://www.expedia.com/Dakar-hotels-Noom-Hotel-Dakar-Sea-Plaza,-a-member-of-Radisson-Individuals.h2642154.Hotel-information",
+        "https://www.booking.com/fivestars/city/sn/dakar.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "BOMA LifeStyle Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/sn/boma-dakar.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a fitness centre. No size, hours, equipment or gym reviews are published.",
+      "summary_es": "Figura con gimnasio. No se publican tamaño, horario, equipamiento ni opiniones sobre él.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Dakar/Hotels/gym",
+        "https://www.booking.com/fourstars/city/sn/dakar.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "HOTEL COLONIA",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/sn/colonia.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Fitness centre with equipment for basic workouts. No size or hours are published.",
+      "summary_es": "Gimnasio con equipos para entrenamientos básicos. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Dakar/Hotels/gym",
+        "https://www.booking.com/threestars/city/sn/dakar.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

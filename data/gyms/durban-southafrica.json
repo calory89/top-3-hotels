@@ -1,0 +1,97 @@
+{
+  "slug": "durban-southafrica",
+  "city": "Durban",
+  "country": "South Africa",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "50 m2 gym with free weights, barbells and kettlebells, free for guests.",
+  "bestReason_es": "Gimnasio de 50 m2 con peso libre, barras y kettlebells, gratuito para huéspedes.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Oyster Box",
+      "stars": 5,
+      "area": "Umhlanga",
+      "bookingUrl": "https://www.booking.com/hotel/za/the-oyster-box.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Cardio equipment",
+          "Strength equipment",
+          "Power plate",
+          "Pilates balls"
+        ],
+        "extras": [
+          "Inside the spa complex"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym inside the spa complex, open 24 hours, with cardio and strength equipment, a power plate and pilates balls. No size is published.",
+      "summary_es": "Gimnasio dentro del spa, abierto 24 horas, con equipos de cardio y fuerza, power plate y pelotas de pilates. No se publica el tamaño.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Durban/Hotels/gym",
+        "https://www.booking.com/fivestars/city/za/durban.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Coastlands Umhlanga Hotel and Convention Centre",
+      "stars": 4,
+      "area": "Umhlanga",
+      "bookingUrl": "https://www.booking.com/hotel/za/coastlands-umhlanga-and-convention-centre.html",
+      "website": null,
+      "gym": {
+        "sizeM2": 50,
+        "hours": null,
+        "equipment": [
+          "Treadmills",
+          "Stationary bicycles",
+          "Rowing machines",
+          "Ellipticals",
+          "Benches",
+          "Dumbbells",
+          "Barbells",
+          "Kettlebells",
+          "Resistance bands",
+          "Balance trainers"
+        ],
+        "extras": [],
+        "access": "Free for guests"
+      },
+      "summary_en": "A 50 m2 gym with treadmills, bikes, rowers, ellipticals, benches, dumbbells, barbells and kettlebells, free for guests. Reviews praise its quality and service.",
+      "summary_es": "Gimnasio de 50 m2 con cintas, bicis, remos, elípticas, bancos, mancuernas, barras y kettlebells, gratuito para huéspedes. Las opiniones destacan su calidad y el servicio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Durban/Hotels/gym",
+        "https://www.hotels.com/ho421331/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Holiday Inn Express Durban - Umhlanga by IHG",
+      "stars": 3,
+      "area": "Umhlanga Ridge",
+      "bookingUrl": "https://www.booking.com/hotel/za/holiday-inn-express-umhlanga.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Fitness room with mixed reviews: some guests praise it, others say it is very small, lacks fresh air and was out of order during their stay.",
+      "summary_es": "Sala de fitness con opiniones mixtas: algunos huéspedes la elogian y otros dicen que es muy pequeña, poco ventilada y que estaba fuera de servicio durante su estancia.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Durban/Hotels/gym",
+        "https://www.booking.com/threestars/city/za/durban.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

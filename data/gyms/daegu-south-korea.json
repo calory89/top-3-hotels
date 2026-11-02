@@ -1,0 +1,67 @@
+{
+  "slug": "daegu-south-korea",
+  "city": "Daegu",
+  "country": "South Korea",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Well-equipped fitness centre with an indoor pool and spa.",
+  "bestReason_es": "Gimnasio bien equipado con piscina cubierta y spa.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Daegu Marriott Hotel",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/kr/daegu-marriott.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Described as a well-equipped fitness centre, with an indoor pool and spa. No size or hours are published.",
+      "summary_es": "Se describe como un gimnasio bien equipado, con piscina cubierta y spa. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Daegu/Hotels/gym",
+        "https://www.travelmyth.co.uk/Daegu/Hotels/gym-five_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Daegu Grand Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/kr/daegu-grand.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio machines",
+          "Workout equipment",
+          "Weights"
+        ],
+        "extras": [
+          "Public bath"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre with cardio machines, workout equipment and weights, plus a public bath. No size or hours are published.",
+      "summary_es": "Gimnasio con máquinas de cardio, equipos de entrenamiento y pesas, además de baño público. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Daegu/Hotels/gym",
+        "https://www.travelmyth.co.uk/Daegu/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

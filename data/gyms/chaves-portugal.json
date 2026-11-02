@@ -1,0 +1,61 @@
+{
+  "slug": "chaves-portugal",
+  "city": "Chaves",
+  "country": "Portugal",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Gym inside a wellness zone with pool and jacuzzi, described by guests as small but functional.",
+  "bestReason_es": "Gimnasio dentro de una zona wellness con piscina y jacuzzi, pequeño pero funcional según los huéspedes.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Castelo Hotel",
+      "stars": 4,
+      "area": "Madalena",
+      "bookingUrl": "https://www.booking.com/hotel/pt/castelo-chaves.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Pool",
+          "Jacuzzi"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym in a wellness zone with a pool and jacuzzi. Guests call it small but functional and well kept, though some found it temporarily closed.",
+      "summary_es": "Gimnasio en una zona wellness con piscina y jacuzzi. Los huéspedes lo describen pequeño pero funcional y cuidado, aunque algunos lo encontraron cerrado temporalmente.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Chaves/Hotels/gym",
+        "https://www.booking.com/fourstars/city/pt/chaves.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Forte de São Francisco Hotel Chaves",
+      "stars": 4,
+      "area": "Madalena",
+      "bookingUrl": "https://www.booking.com/hotel/pt/forte-de-sao-francisco.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a gym. No size, hours, equipment or gym reviews are published.",
+      "summary_es": "Figura con gimnasio. No se publican tamaño, horario, equipamiento ni opiniones sobre él.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Chaves/Hotels/gym",
+        "https://www.booking.com/fourstars/city/pt/chaves.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

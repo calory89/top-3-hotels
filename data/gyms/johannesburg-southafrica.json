@@ -1,0 +1,87 @@
+{
+  "slug": "johannesburg-southafrica",
+  "city": "Johannesburg",
+  "country": "South Africa",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "24-hour gym with the latest Technogym equipment and two steam rooms.",
+  "bestReason_es": "Gimnasio 24 horas con equipamiento Technogym de última generación y dos baños de vapor.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Sandton Sun and Towers",
+      "stars": 5,
+      "area": "Sandton",
+      "bookingUrl": "https://www.booking.com/hotel/za/sandton-sun.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Latest Technogym equipment"
+        ],
+        "extras": [
+          "Two steam rooms",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "24-hour gym in the Towers building with the latest Technogym equipment and two steam rooms. Reviews call it well equipped and maintained, though some found it far from their room or under renovation.",
+      "summary_es": "Gimnasio 24 horas en el edificio Towers con equipamiento Technogym reciente y dos baños de vapor. Las opiniones lo describen bien equipado y cuidado, aunque algunos lo encontraron lejos de su habitación o en obras.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Johannesburg/Hotels/gym",
+        "https://www.booking.com/fivestars/city/za/johannesburg.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Southern Sun Rosebank, Johannesburg",
+      "stars": 4,
+      "area": "Rosebank",
+      "bookingUrl": "https://www.booking.com/hotel/za/the-rosebank.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Pool view"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym open 24 hours with a view of the pool. Reviews call it spacious and clean, though some guests found weights missing.",
+      "summary_es": "Gimnasio abierto 24 horas con vistas a la piscina. Las opiniones lo describen amplio y limpio, aunque algunos huéspedes echaron en falta pesas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Johannesburg/Hotels/gym",
+        "https://www.booking.com/fourstars/city/za/johannesburg.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Garden Court Sandton City",
+      "stars": 3,
+      "area": "Sandton",
+      "bookingUrl": "https://www.booking.com/hotel/za/garden-court-sandton-city.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Modern equipment"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Gym with 24/7 access and modern equipment, according to reviews. Some guests find it small and cramped at times.",
+      "summary_es": "Gimnasio con acceso 24/7 y equipos modernos, según las opiniones. Algunos huéspedes lo encuentran pequeño y a veces abarrotado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Johannesburg/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

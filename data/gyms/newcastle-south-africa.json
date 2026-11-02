@@ -1,0 +1,36 @@
+{
+  "slug": "newcastle-south-africa",
+  "city": "Newcastle",
+  "country": "South Africa",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "The only hotel in Newcastle where a fitness centre could be confirmed.",
+  "bestReason_es": "El único hotel de Newcastle donde se pudo confirmar un gimnasio.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": null,
+    "standard": null,
+    "budget": {
+      "hotel": "Blackrock Hotel",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/za/blackrock-newcastle.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a fitness centre. No equipment, size or hours are published.",
+      "summary_es": "Figura con gimnasio. No se publican equipamiento, tamaño ni horario.",
+      "sources": [
+        "https://www.hotels.com/ho2933851840/"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

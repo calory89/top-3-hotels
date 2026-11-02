@@ -1,0 +1,69 @@
+{
+  "slug": "stellenbosch-southafrica",
+  "city": "Stellenbosch",
+  "country": "South Africa",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "25 m2 gym with barbells, kettlebells, a pull-up bar and four cardio machines, free for guests.",
+  "bestReason_es": "Gimnasio de 25 m2 con barras, kettlebells, barra de dominadas y cuatro máquinas de cardio, gratuito para huéspedes.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Wedgeview Country House & Spa",
+      "stars": 5,
+      "area": "Vlottenburg",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": 25,
+        "hours": null,
+        "equipment": [
+          "4 treadmills, bikes, rowers and ellipticals",
+          "Multi-station machines",
+          "Benches",
+          "Dumbbells",
+          "Barbells",
+          "Kettlebells",
+          "Resistance bands",
+          "Pull-up bar"
+        ],
+        "extras": [
+          "Spa"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "A 25 m2 gym with cardio machines, multi-station equipment, dumbbells, barbells, kettlebells and a pull-up bar, free for guests. The hotel also has a spa.",
+      "summary_es": "Gimnasio de 25 m2 con máquinas de cardio, multiestación, mancuernas, barras, kettlebells y barra de dominadas, gratuito para huéspedes. El hotel tiene además spa.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Stellenbosch/Hotels/gym",
+        "https://www.hotels.com/ho341832/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Devonvale Golf & Wine Estate",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/za/devonvale-lodge.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a fitness centre on a golf and wine estate. No equipment, size or hours are published.",
+      "summary_es": "Figura con gimnasio en una finca de golf y vino. No se publican equipamiento, tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Stellenbosch/Hotels/gym",
+        "https://www.booking.com/fourstars/city/za/stellenbosch.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

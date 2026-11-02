@@ -1,0 +1,69 @@
+{
+  "slug": "ta-if-saudi-arabia",
+  "city": "Ta'if",
+  "country": "Saudi Arabia",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Fitness centre with an indoor pool, sauna and spa at the city's only 5-star hotel with a gym.",
+  "bestReason_es": "Gimnasio con piscina cubierta, sauna y spa en el único hotel de 5 estrellas con gimnasio de la ciudad.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "InterContinental Taif, an IHG Hotel",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/sa/intercontinental-taif.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool",
+          "Tennis court",
+          "Sauna",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre with an indoor pool, tennis court, sauna and spa. HotelGyms rates the gym as okay and no size or equipment is published.",
+      "summary_es": "Gimnasio con piscina cubierta, pista de tenis, sauna y spa. HotelGyms califica el gimnasio como correcto y no se publican tamaño ni equipamiento.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/sa/taif/intercontinental-taif-an-ihg-hotel/184900",
+        "https://www.travelmyth.co.uk/Taif/Hotels/gym",
+        "https://www.priceline.com/hotel-deals/en-us/P5000492236/H5346505/intercontinental-taif-by-ihg.ssp"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Velar Inn Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/sa/velar-inn.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Sports club",
+          "Indoor pool",
+          "Steam room",
+          "Sauna"
+        ],
+        "access": "Spa and sauna for men only"
+      },
+      "summary_en": "Small gym with an attached sports club, indoor pool, steam room and sauna. Guests find it clean but say equipment is limited and the spa areas are men only.",
+      "summary_es": "Gimnasio pequeño con club deportivo anexo, piscina cubierta, baño de vapor y sauna. Los huéspedes lo ven limpio pero con poco equipo, y la zona de spa es solo para hombres.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Taif/Hotels/gym",
+        "https://www.travelmyth.co.uk/Taif/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

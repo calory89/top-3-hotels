@@ -1,0 +1,66 @@
+{
+  "slug": "coimbra-portugal",
+  "city": "Coimbra",
+  "country": "Portugal",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Modern gym inside a spa with jacuzzi, with largely positive guest reviews.",
+  "bestReason_es": "Gimnasio moderno dentro de un spa con jacuzzi y opiniones mayoritariamente positivas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Quinta das Lagrimas - Small Luxury Hotels",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pt/quinta-das-lagrimas.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool",
+          "Outdoor pool",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym with mixed reviews: some guests found it good for a solid workout, others call it basic and in need of updating. The hotel has indoor and outdoor pools and a spa.",
+      "summary_es": "Gimnasio con opiniones mixtas: algunos huéspedes lo ven válido para entrenar bien y otros lo consideran básico y necesitado de renovación. El hotel tiene piscinas cubierta y exterior y spa.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Coimbra/Hotels/gym",
+        "https://www.hotels.com/ho173077",
+        "https://www.centerofportugal.com/entity/quinta-das-lagrimas-2/"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Vila Gale Coimbra",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pt/vila-gale-coimbra.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Spa",
+          "Jacuzzi"
+        ],
+        "access": "No reservation needed"
+      },
+      "summary_en": "Gym in the spa area with modern equipment and a jacuzzi, no booking needed. Reviews are largely positive, with some complaints about heat and faulty machines.",
+      "summary_es": "Gimnasio en la zona de spa con equipos modernos y jacuzzi, sin reserva previa. Opiniones mayoritariamente positivas, con quejas puntuales por el calor y máquinas averiadas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Coimbra/Hotels/gym",
+        "https://www.booking.com/fourstars/city/pt/coimbra.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

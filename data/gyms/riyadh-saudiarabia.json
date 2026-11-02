@@ -1,0 +1,89 @@
+{
+  "slug": "riyadh-saudiarabia",
+  "city": "Riyadh",
+  "country": "Saudi Arabia",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Health club with an indoor pool that guests call very large, with a gym praised for its amenities.",
+  "bestReason_es": "Club de salud con una piscina cubierta que los huéspedes describen como enorme y un gimnasio elogiado por sus instalaciones.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Ritz-Carlton, Riyadh",
+      "stars": 5,
+      "area": "Al Hada",
+      "bookingUrl": "https://www.booking.com/hotel/sa/the-ritz-carlton-riyadh.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool",
+          "Sauna",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Health club with gym, indoor pool, sauna and spa. Review summaries praise the gym's amenities, and one guest calls the pool the largest they have seen.",
+      "summary_es": "Club de salud con gimnasio, piscina cubierta, sauna y spa. Los resúmenes de opiniones elogian el gimnasio y un huésped dice que es la piscina más grande que ha visto.",
+      "sources": [
+        "https://www.hotels.com/ho396179",
+        "https://www.travelmyth.co.uk/Riyadh/Hotels/gym-five_star",
+        "https://www.hotels.com/de1634169-am2/gym-hotels-riyadh-saudi-arabia"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Fraser Suites Riyadh",
+      "stars": 4,
+      "area": "Olaya",
+      "bookingUrl": "https://www.booking.com/hotel/sa/fraser-suites-riyadh.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Steam room",
+          "Rooftop pool",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Health club with 24-hour gym access, steam room and rooftop pool. Guests call the gym excellent and better than most hotel gyms.",
+      "summary_es": "Club de salud con gimnasio abierto 24 horas, baño de vapor y piscina en la azotea. Los huéspedes lo califican de excelente y mejor que la mayoría de gimnasios de hotel.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Riyadh/Hotels/gym-four_star",
+        "https://www.hotels.com/ho638055264"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Gloria Inn Riyadh",
+      "stars": 3,
+      "area": "Old town",
+      "bookingUrl": "https://www.booking.com/hotel/sa/gloria-inn.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Modern equipment"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Guests describe a well-maintained gym with modern equipment. Opening hours are limited.",
+      "summary_es": "Los huéspedes describen un gimnasio bien cuidado y con equipos modernos. El horario es limitado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Riyadh/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

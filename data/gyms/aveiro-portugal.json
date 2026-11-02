@@ -1,0 +1,91 @@
+{
+  "slug": "aveiro-portugal",
+  "city": "Aveiro",
+  "country": "Portugal",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Fitness centre alongside indoor and outdoor pools, sauna, hot tub and hammam.",
+  "bestReason_es": "Gimnasio junto a piscinas cubierta y exterior, sauna, jacuzzi y hammam.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "MS Collection Aveiro - Palacete Valdemouro",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pt/ms-collection-aveiro-palacete-valdemouro.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool",
+          "Outdoor pool",
+          "Sauna",
+          "Hot tub",
+          "Hammam"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre with indoor and outdoor pools, sauna, hot tub and hammam. No size, hours or equipment are published.",
+      "summary_es": "Gimnasio con piscinas cubierta y exterior, sauna, jacuzzi y hammam. No se publican tamaño, horario ni equipamiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Aveiro/Hotels/gym",
+        "https://www.booking.com/fivestars/city/pt/aveiro.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Meliá Ria Hotel & Spa",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pt/melia-ria.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Heated pool",
+          "Sauna",
+          "Massages"
+        ],
+        "access": "Health club costs extra"
+      },
+      "summary_en": "Fitness centre plus a health club with heated pool and sauna, which costs extra. HotelGyms rates the gym as okay.",
+      "summary_es": "Gimnasio y club de salud con piscina climatizada y sauna, este último con coste adicional. HotelGyms califica el gimnasio como correcto.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/pt/aveiro/melia-ria-hotel-and-spa/38764",
+        "https://www.booking.com/fourstars/city/pt/aveiro.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Afonso V & SPA",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pt/afonso-v.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Listed with a gym and a spa. No gym details or reviews are published.",
+      "summary_es": "Figura con gimnasio y spa. No hay detalles ni opiniones sobre el gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Aveiro/Hotels/gym",
+        "https://www.booking.com/threestars/city/pt/aveiro.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

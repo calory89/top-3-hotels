@@ -1,0 +1,67 @@
+{
+  "slug": "braga-portugal",
+  "city": "Braga",
+  "country": "Portugal",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "24-hour fitness centre with health club access, fitness classes, an indoor pool, sauna and steam room.",
+  "bestReason_es": "Gimnasio 24 horas con acceso a club de salud, clases, piscina cubierta, sauna y baño de vapor.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Meliá Braga Hotel & Spa",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pt/melia-braga-spa.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Fitness classes",
+          "Indoor pool with lazy river",
+          "Seasonal outdoor pool",
+          "Sauna",
+          "Steam room",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre open 24 hours with health club access and on-site fitness classes. Also an indoor pool with a lazy river, sauna, steam room and full spa.",
+      "summary_es": "Gimnasio abierto 24 horas con acceso a club de salud y clases de fitness. Además, piscina cubierta con río lento, sauna, baño de vapor y spa completo.",
+      "sources": [
+        "https://www.hotels.com/ho350877",
+        "https://www.booking.com/fivestars/city/pt/braga.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Mercure Braga Centro",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pt/mercure-braga-centro.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Rooftop pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Guests describe the fitness centre as clean and well equipped, though some find it limited and one machine was reported broken. The hotel also has a rooftop pool.",
+      "summary_es": "Los huéspedes describen el gimnasio como limpio y bien equipado, aunque a algunos les parece limitado y se señaló una máquina averiada. El hotel tiene piscina en la azotea.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Braga/Hotels/gym",
+        "https://www.booking.com/fourstars/city/pt/braga.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}
