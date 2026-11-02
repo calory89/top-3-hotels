@@ -1,0 +1,94 @@
+{
+  "slug": "bellevue-united-states",
+  "city": "Bellevue",
+  "country": "United States",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "The only Bellevue hotel gym with a published equipment profile: 24 hours, dumbbells up to 45 kg, Peloton and TRX.",
+  "bestReason_es": "El único gimnasio de hotel de Bellevue con perfil de equipamiento publicado: 24 horas, mancuernas de hasta 45 kg, Peloton y TRX.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "The Westin Bellevue",
+      "stars": 4,
+      "area": "Downtown",
+      "bookingUrl": "https://www.booking.com/hotel/us/the-westin-bellevue.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "10-14 cardio machines",
+          "5-9 strength machines",
+          "Dumbbells up to 45 kg (100 lb)",
+          "Mostly Life Fitness equipment",
+          "Peloton bike",
+          "TRX straps",
+          "No barbell"
+        ],
+        "extras": [
+          "Pool",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "24-hour gym with 10 to 14 cardio machines, 5 to 9 strength machines, mostly Life Fitness, dumbbells up to 45 kg, a Peloton bike and TRX straps. There is no barbell; HotelGyms rates it 3 out of 5.",
+      "summary_es": "Gimnasio abierto 24 horas con 10 a 14 máquinas de cardio, 5 a 9 de fuerza, en su mayoría Life Fitness, mancuernas de hasta 45 kg, bici Peloton y cintas TRX. No tiene barra olímpica; HotelGyms le da un 3 sobre 5.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/us/bellevue/the-westin-bellevue/h9093",
+        "https://www.travelmyth.co.uk/Bellevue/Hotels/gym",
+        "https://www.booking.com/fourstars/city/us/bellevue.html"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "W Bellevue",
+      "stars": 4,
+      "area": "Downtown",
+      "bookingUrl": "https://www.booking.com/hotel/us/w-bellevue.html",
+      "website": "https://www.marriott.com/BVUWH",
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "FIT fitness studio open 24 hours. No size or equipment list is published.",
+      "summary_es": "Gimnasio FIT abierto 24 horas. No se publican tamaño ni lista de equipos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bellevue/Hotels/gym",
+        "https://www.hotels.com/ho570391008/w-bellevue-bellevue-united-states-of-america",
+        "https://www.booking.com/fivestars/city/us/bellevue.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Eastgate Hotel - BW Signature Collection",
+      "stars": 3,
+      "area": "Eastgate",
+      "bookingUrl": "https://www.booking.com/hotel/us/silver-cloud-eastgate.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Fair variety of equipment (per guest reviews)"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Guest reviews describe a good-sized gym with a fair variety of equipment and 24/7 access. Some find it dated and would like more free weights.",
+      "summary_es": "Las opiniones describen un gimnasio de buen tamaño, con bastante variedad de equipos y acceso 24/7. Algunos lo ven anticuado y echan en falta más peso libre.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bellevue/Hotels/gym",
+        "https://www.booking.com/threestars/city/us/bellevue.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

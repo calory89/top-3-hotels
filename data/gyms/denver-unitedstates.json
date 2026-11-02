@@ -1,0 +1,83 @@
+{
+  "slug": "denver-unitedstates",
+  "city": "Denver",
+  "country": "United States",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "A 6,700 sq ft StayFit gym open 24 hours that reviews call huge and very clean.",
+  "bestReason_es": "Gimnasio StayFit de unos 622 m2 abierto 24 horas que las opiniones describen como enorme y muy limpio.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Four Seasons Hotel Denver",
+      "stars": 5,
+      "area": "Downtown",
+      "bookingUrl": "https://www.booking.com/hotel/us/four-seasons-denver.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Cardio machines",
+          "Strength-training machines"
+        ],
+        "extras": [
+          "Pool terrace"
+        ],
+        "access": null
+      },
+      "summary_en": "A 24-hour fitness center overlooking the pool terrace, with cardio and strength-training machines. No size is published.",
+      "summary_es": "Gimnasio abierto 24 horas con vistas a la terraza de la piscina y máquinas de cardio y fuerza. No se publica el tamaño.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Denver/Hotels/gym",
+        "https://www.booking.com/fivestars/city/us/denver.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hyatt Regency Denver at Colorado Convention Center",
+      "stars": 4,
+      "area": "Downtown",
+      "bookingUrl": "https://www.booking.com/hotel/us/hyatt-regency-denver-at-colorado-convention-center.html",
+      "website": null,
+      "gym": {
+        "sizeM2": 622,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "A 6,700 sq ft StayFit gym open 24 hours. Reviews call it huge and very clean, with well-stocked gym bathrooms.",
+      "summary_es": "Gimnasio StayFit de unos 622 m2 abierto las 24 horas. Las opiniones lo describen como enorme y muy limpio, con vestuarios bien surtidos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Denver/Hotels/gym",
+        "https://www.booking.com/fourstars/city/us/denver.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hampton Inn & Suites Denver Downtown-Convention Center",
+      "stars": 3,
+      "area": "Downtown",
+      "bookingUrl": "https://www.booking.com/hotel/us/hamptoninnampsuitesdenverdowntownconventioncenter.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Guest reviews praise the gym for its spacious layout, modern feel and wide choice of equipment.",
+      "summary_es": "Las opiniones destacan el gimnasio por su amplitud, su aire moderno y la variedad de equipamiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Denver/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

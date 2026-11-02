@@ -1,0 +1,91 @@
+{
+  "slug": "delray-beach-united-states",
+  "city": "Delray Beach",
+  "country": "United States",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "24-hour gym with fitness and yoga classes, plus a full-service spa and three outdoor pools.",
+  "bestReason_es": "Gimnasio 24 horas con clases de fitness y yoga, además de spa completo y tres piscinas exteriores.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Seagate Hotel, Golf & Beach Club, Autograph Collection",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/the-seagate-hotel-golf-and-beach-autograph-collection.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Fitness classes",
+          "Yoga classes",
+          "Seagate Spa",
+          "3 outdoor pools"
+        ],
+        "access": null
+      },
+      "summary_en": "A 24-hour gym with fitness and yoga classes, next to the Seagate Spa and three outdoor pools.",
+      "summary_es": "Gimnasio abierto 24 horas con clases de fitness y yoga, junto al Seagate Spa y tres piscinas exteriores.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Delray-Beach/Hotels/gym",
+        "https://www.expedia.com/Delray-Beach-Hotels-The-Seagate-Hotel-Spa.h2803783.Hotel-Reviews",
+        "https://www.booking.com/fivestars/city/us/delray-beach.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "The Ray Hotel Delray Beach, Curio Collection By Hilton",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/the-ray-delray-beach-curio-collection-by-hilton.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Rooftop pool"
+        ],
+        "access": null
+      },
+      "summary_en": "A 24-hour fitness center that a 2026 guest review calls great. No equipment list is published.",
+      "summary_es": "Gimnasio abierto 24 horas que una opinión de 2026 califica de estupendo. No se publica el equipamiento.",
+      "sources": [
+        "https://www.hotels.com/ho2126623392/the-ray-hotel-delray-beach-curio-collection-by-hilton-delray-beach-united-states-of-america/",
+        "https://www.booking.com/fourstars/city/us/delray-beach.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Aloft Delray Beach",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/aloft-delray-beach.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Cardio machines",
+          "Weights",
+          "Mats"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "A 24-hour fitness center with cardio machines, weights and mats. Guests say it is well kept with a variety of equipment.",
+      "summary_es": "Gimnasio abierto 24 horas con máquinas de cardio, pesas y esterillas. Los huéspedes dicen que está bien cuidado y tiene variedad de equipos.",
+      "sources": [
+        "https://www.hotels.com/ho891779840/aloft-delray-beach-delray-beach-united-states-of-america/",
+        "https://www.travelmyth.co.uk/Delray-Beach/Hotels/gym"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "slug": "dallas-united-states",
+  "city": "Dallas",
+  "country": "United States",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "A 2,000 sq ft fitness studio with Peloton bikes that guests call exceptionally well equipped.",
+  "bestReason_es": "Estudio de fitness de unos 186 m2 con bicis Peloton que los huéspedes describen como muy bien equipado.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "HALL Arts Hotel, Dallas, Autograph Collection",
+      "stars": 5,
+      "area": "Arts District",
+      "bookingUrl": "https://www.booking.com/hotel/us/hall-arts.html",
+      "website": null,
+      "gym": {
+        "sizeM2": 186,
+        "hours": null,
+        "equipment": [
+          "Treadmills",
+          "Ellipticals",
+          "Peloton bikes"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "A 2,000 sq ft fitness studio with treadmills, ellipticals and Peloton bikes. Reviews call the gym exceptionally well equipped.",
+      "summary_es": "Estudio de fitness de unos 186 m2 con cintas, elípticas y bicis Peloton. Las opiniones dicen que el gimnasio está excepcionalmente bien equipado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Dallas/Hotels/gym",
+        "https://www.booking.com/fivestars/city/us/dallas.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Omni Dallas Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/omni-dallas-convention-center.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Heated infinity pool",
+          "Sauna",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Described as a state-of-the-art fitness center, with a heated infinity pool, sauna and spa in the hotel. No size, equipment list or hours are published.",
+      "summary_es": "Se describe como un gimnasio moderno, con piscina infinita climatizada, sauna y spa en el hotel. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Dallas/Hotels/gym",
+        "https://www.hotelgyms.com/hotels/us/dallas/omni-dallas-hotel/522903",
+        "https://www.booking.com/fourstars/city/us/dallas.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Crowne Plaza Dallas Market Center",
+      "stars": 3,
+      "area": "Market Center",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Guest reviews describe the gym as well equipped, though some ask for better ventilation and more cleaning supplies.",
+      "summary_es": "Las opiniones describen el gimnasio como bien equipado, aunque algunos piden mejor ventilación y más material de limpieza.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Dallas/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

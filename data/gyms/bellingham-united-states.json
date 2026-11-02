@@ -1,0 +1,43 @@
+{
+  "slug": "bellingham-united-states",
+  "city": "Bellingham",
+  "country": "United States",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "The only Bellingham hotel described with separate rooms for cardio, weights and stretching.",
+  "bestReason_es": "El único hotel de Bellingham descrito con salas separadas para cardio, pesas y estiramientos.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": null,
+    "standard": null,
+    "budget": {
+      "hotel": "Hotel Leo",
+      "stars": 2.5,
+      "area": "Downtown",
+      "bookingUrl": "https://www.booking.com/hotel/us/leo.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio equipment",
+          "Universal machine",
+          "Weight training area",
+          "Stretching room"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Described as an extensive fitness centre spread over several rooms for stretching, cardio, a universal machine and weight training. No size or hours are published.",
+      "summary_es": "Se describe como un gimnasio amplio repartido en varias salas para estiramientos, cardio, máquina multiestación y pesas. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bellingham/Hotels/gym",
+        "https://www.booking.com/fourstars/city/us/bellingham.html",
+        "https://www.priceline.com/hotel-deals/en-us/P3000023135/H141669604/hotel-leo.ssp"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

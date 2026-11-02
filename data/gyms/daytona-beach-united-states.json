@@ -1,0 +1,90 @@
+{
+  "slug": "daytona-beach-united-states",
+  "city": "Daytona Beach",
+  "country": "United States",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "24-hour Body Rock fitness center with cardio and circuit equipment plus steam and sauna rooms.",
+  "bestReason_es": "Gimnasio Body Rock abierto 24 horas con cardio y circuito, además de baño de vapor y sauna.",
+  "luxuryNote": "No 5-star hotel with a confirmed gym found in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hard Rock Hotel Daytona Beach",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/hard-rock-daytona-beach.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Cardio equipment",
+          "Circuit training equipment"
+        ],
+        "extras": [
+          "Steam room",
+          "Sauna",
+          "Lockers",
+          "In-room yoga"
+        ],
+        "access": null
+      },
+      "summary_en": "A 24-hour Body Rock fitness center with cardio and circuit training equipment, plus steam and sauna rooms and lockers.",
+      "summary_es": "Gimnasio Body Rock abierto 24 horas con equipos de cardio y circuito, además de baño de vapor, sauna y taquillas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Daytona-Beach/Hotels/gym",
+        "https://www.booking.com/fourstars/city/us/daytona-beach.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Daytona Grande Oceanfront Resort",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/daytona-grande.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Oceanfront resort with a fitness center and a range of equipment. No size or hours are published.",
+      "summary_es": "Resort frente al mar con gimnasio y variedad de equipos. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Daytona-Beach/Hotels/gym",
+        "https://www.booking.com/fourstars/city/us/daytona-beach.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Homewood Suites by Hilton Daytona Beach Speedway-Airport",
+      "stars": 3,
+      "area": "Speedway",
+      "bookingUrl": "https://www.booking.com/hotel/us/homewood-suites-by-hilton-r-daytona-beach-speedway-airport.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Cardio equipment",
+          "Weight training equipment"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "A 24-hour fitness center with cardio and weight training equipment.",
+      "summary_es": "Gimnasio abierto 24 horas con equipos de cardio y pesas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Daytona-Beach/Hotels/gym",
+        "https://www.hotels.com/ho238877/homewood-suites-by-hilton-daytona-beach-speedway-airport-daytona-beach-united-states-of-america/"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

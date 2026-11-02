@@ -1,0 +1,63 @@
+{
+  "slug": "cupertino-united-states",
+  "city": "Cupertino",
+  "country": "United States",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "The only Cupertino hotel gym with a confirmed 24-hour schedule at a 4-star property.",
+  "bestReason_es": "El único gimnasio de un hotel de 4 estrellas en Cupertino con horario de 24 horas confirmado.",
+  "luxuryNote": "No 5-star hotel with a confirmed gym found in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Juniper Hotel Cupertino, Curio Collection by Hilton",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/cypress-a-kimpton.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "A 24-hour fitness centre rated as an okay gym by HotelGyms. No size or equipment details are published.",
+      "summary_es": "Gimnasio abierto 24 horas que HotelGyms califica como correcto. No se publican tamaño ni equipamiento.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/us/cupertino/juniper-hotel-cupertino-curio-collection-by-hilton/454351",
+        "https://www.booking.com/fourstars/city/us/cupertino.html",
+        "https://www.booking.com/fivestars/city/us/cupertino.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Hilton Garden Inn Cupertino",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/hilton-garden-inn-cupertino.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Treadmills",
+          "Free weights",
+          "Medicine balls"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "A compact 24-hour gym with treadmills, free weights and medicine balls. Guests find it adequate despite the small size.",
+      "summary_es": "Gimnasio compacto abierto 24 horas con cintas, peso libre y balones medicinales. A los huéspedes les parece suficiente pese a su tamaño.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cupertino/Hotels/gym",
+        "https://www.expedia.com/Cupertino-Hotels-Hilton-Garden-Inn-Cupertino.h126572.Hotel-Information"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "slug": "deadwood-united-states",
+  "city": "Deadwood",
+  "country": "United States",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Only gyms with a basic description; none publishes size or equipment.",
+  "bestReason_es": "Solo gimnasios con una descripción básica; ninguno publica tamaño ni equipamiento.",
+  "luxuryNote": "No 5-star hotel with a confirmed gym found in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "The Lodge at Deadwood",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/deadwood100-pinecrest.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Has a fitness center. No size, equipment or hours are published.",
+      "summary_es": "Tiene gimnasio. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Deadwood/Hotels/gym",
+        "https://www.booking.com/fourstars/city/us/deadwood.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "DoubleTree by Hilton Deadwood at Cadillac Jack's",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/hotel-main-street-deadwood.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Has a fitness center. No size, equipment or hours are published.",
+      "summary_es": "Tiene gimnasio. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Deadwood/Hotels/gym",
+        "https://www.booking.com/fourstars/city/us/deadwood.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "SpringHill Suites by Marriott Deadwood",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/suites-main-street-deadwood.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Has a fitness center for guests. No size, equipment or hours are published.",
+      "summary_es": "Tiene gimnasio para huéspedes. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Deadwood/Hotels/gym",
+        "https://www.booking.com/threestars/city/us/deadwood.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

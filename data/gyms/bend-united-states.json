@@ -1,0 +1,101 @@
+{
+  "slug": "bend-united-states",
+  "city": "Bend",
+  "country": "United States",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Tetherow Sport is a separate fitness facility with weights, TRX, yoga, sauna and steam room.",
+  "bestReason_es": "Tetherow Sport es un centro de fitness propio con pesas, TRX, yoga, sauna y baño de vapor.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Tetherow Hotel",
+      "stars": 4,
+      "area": "Tetherow",
+      "bookingUrl": "https://www.booking.com/hotel/us/tetherow-bend.html",
+      "website": "https://tetherow.com/play/fitness-center/",
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio machines",
+          "Weight machines",
+          "Free weights",
+          "TRX"
+        ],
+        "extras": [
+          "Tetherow Sport fitness facility",
+          "Yoga",
+          "Sauna",
+          "Steam room",
+          "Hot tubs",
+          "Pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Tetherow Sport is a separate fitness facility with cardio and weight machines, TRX and yoga, plus sauna, steam room and hot tubs. HotelGyms rates it as okay.",
+      "summary_es": "Tetherow Sport es un centro de fitness propio con máquinas de cardio y de fuerza, TRX y yoga, además de sauna, baño de vapor y jacuzzis. HotelGyms lo califica como correcto.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/us/bend/tetherow-hotel/1092365",
+        "https://www.travelmyth.co.uk/Bend/Hotels/gym",
+        "https://www.booking.com/fourstars/city/us/bend.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Oxford Hotel Bend",
+      "stars": 4,
+      "area": "Downtown",
+      "bookingUrl": "https://www.booking.com/hotel/us/oxford-bend.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio equipment",
+          "Strength equipment"
+        ],
+        "extras": [
+          "Hot tub",
+          "Sauna",
+          "Steam room"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre with cardio and strength equipment, plus a hot tub, sauna and steam room. No size or hours are published.",
+      "summary_es": "Gimnasio con equipos de cardio y fuerza, además de jacuzzi, sauna y baño de vapor. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bend/Hotels/gym",
+        "https://www.booking.com/fourstars/city/us/bend.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Riverhouse Lodge",
+      "stars": 3,
+      "area": "Deschutes River",
+      "bookingUrl": "https://www.booking.com/hotel/us/riverhouse-on-the-deschutes-bend.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Wide range of equipment (per guest reviews)"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "24-hour gym that guests praise for its range of equipment and easy access. No size is published.",
+      "summary_es": "Gimnasio abierto 24 horas que los huéspedes elogian por la variedad de equipos y la facilidad de acceso. No se publica el tamaño.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bend/Hotels/gym",
+        "https://www.booking.com/threestars/city/us/bend.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}
