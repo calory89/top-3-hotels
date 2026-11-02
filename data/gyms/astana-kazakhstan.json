@@ -1,0 +1,92 @@
+{
+  "slug": "astana-kazakhstan",
+  "city": "Astana",
+  "country": "Kazakhstan",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "A 24/7 fitness studio with top-of-the-line equipment plus indoor and outdoor pools and aqua aerobics.",
+  "bestReason_es": "Un gimnasio 24/7 con equipamiento de primera, además de piscinas interior y exterior y aquaeróbic.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Sheraton Astana Hotel",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/kz/sheraton-nur-sultan-hotel.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Top-of-the-line equipment"
+        ],
+        "extras": [
+          "Indoor pool",
+          "Outdoor pool",
+          "Aqua aerobics"
+        ],
+        "access": null
+      },
+      "summary_en": "24/7 fitness studio with top-of-the-line equipment. The hotel also has indoor and outdoor pools and aqua aerobics.",
+      "summary_es": "Gimnasio abierto 24/7 con equipamiento de primera línea. El hotel tiene además piscinas interior y exterior y aquaeróbic.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Astana/Hotels/gym",
+        "https://www.booking.com/fivestars/city/kz/astana.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "NEOS HOTEL",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/kz/neos.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Latest-model equipment"
+        ],
+        "extras": [
+          "Sauna"
+        ],
+        "access": "Included in the stay"
+      },
+      "summary_en": "Gym with latest-model equipment and a sauna, included in the stay. Reviewers compare it to a full fitness club.",
+      "summary_es": "Gimnasio con equipamiento de último modelo y sauna, incluido en la estancia. Los huéspedes lo comparan con un club de fitness completo.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Astana/Hotels/gym",
+        "https://www.booking.com/fourstars/city/kz/astana.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Park Inn by Radisson Hotel Astana",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio machines",
+          "Free weights"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Basic fitness room with cardio machines and free weights. No size or hours are published.",
+      "summary_es": "Sala de fitness básica con máquinas de cardio y pesos libres. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Astana/Hotels/gym",
+        "https://www.travelmyth.co.uk/Astana/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

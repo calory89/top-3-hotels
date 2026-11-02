@@ -1,0 +1,79 @@
+{
+  "slug": "yokohama-japan",
+  "city": "Yokohama",
+  "country": "Japan",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "The only Yokohama hotel gym listed as both 24-hour and well-equipped, with a swimming pool.",
+  "bestReason_es": "El único gimnasio de hotel en Yokohama descrito como abierto 24 horas y bien equipado, con piscina.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Yokohama Bay Sheraton Hotel and Towers",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/jp/yokohama-bay-sheraton-and-towers.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Swimming pool"
+        ],
+        "access": null
+      },
+      "summary_en": "24-hour gym described in reviews as well-equipped, and the hotel also has a swimming pool. No size or equipment list is published.",
+      "summary_es": "Gimnasio abierto 24 horas que las opiniones describen como bien equipado; el hotel tiene además piscina. No se publican tamaño ni equipos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Yokohama/Hotels/gym",
+        "https://www.travelmyth.co.uk/Yokohama/Hotels/gym-five_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hilton Garden Inn Yokohama Minatomirai",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Small gym that reviewers find useful for keeping a routine, with limited space and equipment.",
+      "summary_es": "Gimnasio pequeño que sirve para mantener la rutina, aunque con espacio y equipos limitados.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Yokohama/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Fuji View Hotel Shin-yokohama",
+      "stars": 3,
+      "area": "Shin-Yokohama",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a gym. No details on size, equipment or hours are published.",
+      "summary_es": "Figura con gimnasio. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Yokohama/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

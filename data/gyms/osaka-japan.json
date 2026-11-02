@@ -1,0 +1,84 @@
+{
+  "slug": "osaka-japan",
+  "city": "Osaka",
+  "country": "Japan",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "24-hour fitness centre backed by an indoor pool, sauna and steam room.",
+  "bestReason_es": "Gimnasio abierto 24 horas con piscina cubierta, sauna y baño de vapor.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Ritz-Carlton, Osaka",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/jp/the-ritz-carlton-osaka.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Indoor heated pool",
+          "Sauna",
+          "Steam room",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "24-hour fitness centre with an indoor heated pool with lap lanes, plus a spa with sauna and steam room. No equipment list is published.",
+      "summary_es": "Gimnasio abierto 24 horas con piscina cubierta climatizada con calles, y spa con sauna y baño de vapor. No se publica la lista de equipos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Osaka/Hotels/gym-five_star",
+        "https://uk.hotels.com/ho125898/the-ritz-carlton-osaka-osaka-japan"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Aloft by Marriott Osaka Umeda",
+      "stars": 4,
+      "area": "Umeda",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Modern equipment"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Gym open 24 hours with modern, air-conditioned equipment that guests describe as impressive.",
+      "summary_es": "Gimnasio abierto 24 horas con equipos modernos y aire acondicionado que los huéspedes califican de muy bueno.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Osaka/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "PORTA INN bentencho",
+      "stars": 3,
+      "area": "Bentencho",
+      "bookingUrl": "https://www.booking.com/hotel/jp/porta-inn-da-ban-shi.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [],
+        "access": "Extra fee"
+      },
+      "summary_en": "Gym open 24/7 that reviewers praise for its quality. It costs extra and guests must bring their own workout clothes.",
+      "summary_es": "Gimnasio abierto 24 horas que los huéspedes elogian por su calidad. Tiene coste extra y hay que llevar ropa de deporte propia.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Osaka/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

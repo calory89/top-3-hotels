@@ -1,0 +1,43 @@
+{
+  "slug": "matsuyama-japan",
+  "city": "Matsuyama",
+  "country": "Japan",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "ANA Crowne Plaza Matsuyama has a 24-hour gym with 8 cardio machines and dumbbells up to 22.5 kg.",
+  "bestReason_es": "ANA Crowne Plaza Matsuyama tiene gimnasio 24 horas con 8 máquinas de cardio y mancuernas de hasta 22,5 kg.",
+  "luxuryNote": "No 5-star hotel with a confirmed gym found in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "ANA Crowne Plaza Matsuyama",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/jp/ana-matsuyama.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "8 cardio machines",
+          "Free weights up to 10 kg",
+          "Adjustable dumbbell up to 22.5 kg",
+          "Other machines",
+          "Open space"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "24-hour gym with 8 cardio machines, free weights up to 10 kg and an adjustable dumbbell up to 22.5 kg, plus other machines and open space.",
+      "summary_es": "Gimnasio abierto 24 horas con 8 máquinas de cardio, pesas libres de hasta 10 kg y una mancuerna ajustable de hasta 22,5 kg, además de otras máquinas y espacio libre.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Matsuyama/Hotels/gym",
+        "https://www.travelmyth.co.uk/Matsuyama/Hotels/gym-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

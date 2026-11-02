@@ -1,0 +1,58 @@
+{
+  "slug": "sendai-japan",
+  "city": "Sendai",
+  "country": "Japan",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "The only 5-star hotel in Sendai listed with fitness and spa facilities.",
+  "bestReason_es": "El único hotel de 5 estrellas de Sendai con gimnasio y spa.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Westin Sendai",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/jp/westin-sendai.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "High-rise hotel with fitness and spa facilities. No details on size, equipment or hours are published.",
+      "summary_es": "Hotel en un rascacielos con gimnasio y spa. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Sendai/Hotels/gym-five_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Metropolitan Sendai East",
+      "stars": 4,
+      "area": "Sendai Station",
+      "bookingUrl": "https://www.booking.com/hotel/jp/metropolitan-sendai-east.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Hotel near JR Sendai Station listed with a gym. No details on size, equipment or hours are published.",
+      "summary_es": "Hotel junto a la estación JR de Sendai que figura con gimnasio. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Sendai/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

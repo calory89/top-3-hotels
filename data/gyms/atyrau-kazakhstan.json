@@ -1,0 +1,84 @@
+{
+  "slug": "atyrau-kazakhstan",
+  "city": "Atyrau",
+  "country": "Kazakhstan",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Free gym with an instructor on hand, plus a pool and a sauna.",
+  "bestReason_es": "Gimnasio gratuito con instructor disponible, además de piscina y sauna.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Sultan Palace Hotel",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/kz/sultan-palace.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "From 9:00 or 9:30",
+        "equipment": [],
+        "extras": [
+          "Pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Reviews describe well-equipped, comprehensive fitness facilities opening at 9 or 9:30 in the morning. The gym is not separated from the pool area and can feel stuffy.",
+      "summary_es": "Las opiniones describen instalaciones de fitness completas y bien equipadas que abren a las 9 o 9:30. El gimnasio no está separado de la zona de piscina y puede resultar cargado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Atyrau/Hotels/gym",
+        "https://www.booking.com/fivestars/city/kz/atyrau.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "ATB Grand Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/kz/atb-grand-atyrau.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Pool",
+          "Sauna",
+          "Instructor available"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Free gym for guests with an instructor available to help, plus a pool and a sauna. Reviews say it sometimes has issues but generally suits workouts.",
+      "summary_es": "Gimnasio gratuito para huéspedes con instructor disponible, además de piscina y sauna. Según las opiniones a veces da problemas, pero en general sirve para entrenar.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Atyrau/Hotels/gym",
+        "https://www.booking.com/fourstars/city/kz/atyrau.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Tengri Hotel",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "3-star hotel listed with a gym. No size, equipment or hours are published.",
+      "summary_es": "Hotel de 3 estrellas que figura con gimnasio. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Atyrau/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

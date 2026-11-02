@@ -1,0 +1,62 @@
+{
+  "slug": "miyazaki-japan",
+  "city": "Miyazaki",
+  "country": "Japan",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Phoenix Seagaia Ocean Tower is the only Miyazaki hotel described with a fitness center offering a range of equipment and classes.",
+  "bestReason_es": "Phoenix Seagaia Ocean Tower es el único hotel de Miyazaki descrito con gimnasio con variedad de equipamiento y clases.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Phoenix Seagaia Ocean Tower",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Range of equipment"
+        ],
+        "extras": [
+          "Fitness classes"
+        ],
+        "access": null
+      },
+      "summary_en": "Resort tower with a fitness center offering a range of equipment and fitness classes. No size or hours are published.",
+      "summary_es": "Torre de resort con gimnasio con variedad de equipamiento y clases de fitness. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Miyazaki/Hotels/gym",
+        "https://www.travelmyth.co.uk/Miyazaki/Hotels/gym-five_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "ANA Holiday Inn Resort Miyazaki",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/jp/ana-holiday-inn-resort-miyazaki.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Resort hotel listed with a gym. No details on size, equipment or hours are published.",
+      "summary_es": "Hotel resort que figura con gimnasio. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Miyazaki/Hotels/gym",
+        "https://www.travelmyth.co.uk/Miyazaki/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

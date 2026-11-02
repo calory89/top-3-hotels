@@ -1,0 +1,41 @@
+{
+  "slug": "shizuoka-japan",
+  "city": "Shizuoka",
+  "country": "Japan",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "The only Shizuoka hotel listed with a gym, next to pools, sauna and hot spring.",
+  "bestReason_es": "El único hotel de Shizuoka que figura con gimnasio, junto a piscinas, sauna y aguas termales.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": null,
+    "standard": null,
+    "budget": {
+      "hotel": "Kur and Hotel Suruga",
+      "stars": 3,
+      "area": "Shimizu Ward",
+      "bookingUrl": "https://www.booking.com/hotel/jp/kur-and-suruga.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Two indoor pools",
+          "Sauna",
+          "Hot spring"
+        ],
+        "access": null
+      },
+      "summary_en": "Health resort hotel with a gym, two indoor pools, a sauna and an indoor hot spring. No gym size, equipment or hours are published.",
+      "summary_es": "Hotel balneario con gimnasio, dos piscinas cubiertas, sauna y aguas termales interiores. No se publican tamaño, equipamiento ni horario del gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Shizuoka/Hotels/gym",
+        "https://www.expedia.com/Shizuoka-Hotels-Kur-Hotel-Suruga.h9622970.Hotel-Information"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "slug": "kumamoto-japan",
+  "city": "Kumamoto",
+  "country": "Japan",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "The only hotel gym found in Kumamoto: a small cardio room at THE BLOSSOM KUMAMOTO.",
+  "bestReason_es": "El único gimnasio de hotel encontrado en Kumamoto: una pequeña sala de cardio en THE BLOSSOM KUMAMOTO.",
+  "luxuryNote": "No 5-star hotel with a confirmed gym found in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "THE BLOSSOM KUMAMOTO",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/jp/the-blossom-kumamoto.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Treadmills",
+          "Exercise bike",
+          "Stepper"
+        ],
+        "extras": [
+          "Onsen public bath"
+        ],
+        "access": null
+      },
+      "summary_en": "Small, clean fitness room with new cardio machines (treadmills, a bike and a stepper) but no weights or dumbbells. Guests call it basic.",
+      "summary_es": "Sala de fitness pequeña y limpia con máquinas de cardio nuevas (cintas, bicicleta y stepper), pero sin pesas ni mancuernas. Los huéspedes la consideran básica.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Kumamoto/Hotels/gym",
+        "https://www.travelmyth.co.uk/Kumamoto/Hotels/gym-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

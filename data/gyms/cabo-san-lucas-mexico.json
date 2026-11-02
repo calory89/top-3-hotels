@@ -1,0 +1,88 @@
+{
+  "slug": "cabo-san-lucas-mexico",
+  "city": "Cabo San Lucas",
+  "country": "Mexico",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Medano Hotel and Spa is the only Cabo San Lucas hotel whose guests call the gym large, well equipped and one of the best in town.",
+  "bestReason_es": "Medano Hotel and Spa es el único hotel de Cabo San Lucas cuyo gimnasio describen los huéspedes como grande, bien equipado y de los mejores de la ciudad.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Waldorf Astoria Los Cabos Pedregal",
+      "stars": 5,
+      "area": "Pedregal",
+      "bookingUrl": "https://www.booking.com/hotel/mx/capella-pedregal.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Modern equipment"
+        ],
+        "extras": [
+          "Yoga and Pilates",
+          "Sauna",
+          "Spa",
+          "Hot tubs",
+          "Ocean views"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness center with modern equipment and Pacific views, plus yoga and Pilates. The resort also has a spa, sauna and hot tubs.",
+      "summary_es": "Gimnasio con equipos modernos y vistas al Pacífico, además de yoga y pilates. El resort tiene también spa, sauna y jacuzzis.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cabo-San-Lucas/Hotels/gym",
+        "https://www.travelmyth.co.uk/Cabo-San-Lucas/Hotels/gym-five_star",
+        "https://www.hotelgyms.com/hotels/mx/cabo-san-lucas/waldorf-astoria-los-cabos-pedregal/185827"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Medano Hotel and Spa",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Guest reviews describe the gym as large and well equipped, and one of the best in town.",
+      "summary_es": "Las opiniones describen el gimnasio como grande y bien equipado, de los mejores de la ciudad.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cabo-San-Lucas/Hotels/gym-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Seven Crown Express & Suites by Kavia",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "A review summary calls the gym functional. No size or equipment details are published.",
+      "summary_es": "Un resumen de opiniones describe el gimnasio como funcional. No se publican tamaño ni equipamiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cabo-San-Lucas/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

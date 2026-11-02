@@ -1,0 +1,63 @@
+{
+  "slug": "nagasaki-japan",
+  "city": "Nagasaki",
+  "country": "Japan",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Nagasaki Marriott Hotel has a modern, well-equipped fitness center open 24 hours.",
+  "bestReason_es": "Nagasaki Marriott Hotel tiene un gimnasio moderno y bien equipado abierto 24 horas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Nagasaki Marriott Hotel",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/jp/nagasaki-marriott.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Modern equipment"
+        ],
+        "extras": [],
+        "access": "Hotel guests"
+      },
+      "summary_en": "Modern, well-equipped fitness center open 24 hours for hotel guests. No size or equipment list is published.",
+      "summary_es": "Gimnasio moderno y bien equipado, abierto 24 horas para los huéspedes. No se publican tamaño ni equipamiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Nagasaki/Hotels/gym",
+        "https://www.travelmyth.co.uk/Nagasaki/Hotels/gym-five_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Garden Terrace Nagasaki Hotels & Resorts",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/jp/garden-terrace-nagasaki.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Sauna",
+          "Steam room"
+        ],
+        "access": null
+      },
+      "summary_en": "Resort hotel with a gym, a sauna and a steam room. No size or equipment list is published.",
+      "summary_es": "Hotel resort con gimnasio, sauna y baño de vapor. No se publican tamaño ni equipamiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Nagasaki/Hotels/gym",
+        "https://www.travelmyth.co.uk/Nagasaki/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "slug": "kyoto-japan",
+  "city": "Kyoto",
+  "country": "Japan",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Hotel Vischio Kyoto by GRANVIA has a 24-hour gym with modern equipment and a sauna, with more guest detail than other Kyoto hotels.",
+  "bestReason_es": "Hotel Vischio Kyoto by GRANVIA tiene gimnasio 24 horas con equipamiento moderno y sauna, con más detalle de huéspedes que otros hoteles de Kioto.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "RIHGA Royal Hotel Kyoto",
+      "stars": 5,
+      "area": "Kyoto Station",
+      "bookingUrl": "https://www.booking.com/hotel/jp/rihga-royal-kyoto.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Heated indoor pool",
+          "Jacuzzi",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Hotel near Kyoto Station with a gym, a heated indoor pool, a jacuzzi and a sauna. No size or equipment list is published.",
+      "summary_es": "Hotel cerca de la estación de Kioto con gimnasio, piscina cubierta climatizada, jacuzzi y sauna. No se publican tamaño ni equipamiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Kyoto/Hotels/gym-five_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Vischio Kyoto by GRANVIA",
+      "stars": 4,
+      "area": "Kyoto Station",
+      "bookingUrl": "https://www.booking.com/hotel/jp/hoteruvuisukiojing-du.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Modern machines"
+        ],
+        "extras": [
+          "Public bathhouse",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Compact gym across from Kyoto Station, open 24 hours, with modern, well-maintained equipment. The hotel also has a public bathhouse and sauna.",
+      "summary_es": "Gimnasio compacto frente a la estación de Kioto, abierto 24 horas, con equipamiento moderno y bien cuidado. El hotel tiene además baño público y sauna.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Kyoto/Hotels/gym-four_star",
+        "https://www.hotelgyms.com/hotels/jp/kyoto/hotel-vischio-kyoto-by-granvia/4062111"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Urban Hotel Kyoto Gojo Premium",
+      "stars": 3,
+      "area": "Gojo",
+      "bookingUrl": "https://www.booking.com/hotel/jp/abanhoterujing-du-wu-tiao-puremiamu.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Essential fitness equipment"
+        ],
+        "extras": [
+          "Large public bath with city views"
+        ],
+        "access": "Extra fee, reservation required"
+      },
+      "summary_en": "Gym with essential fitness equipment, used by reservation for an extra fee. The hotel also has a large public bath with city views.",
+      "summary_es": "Gimnasio con el equipamiento básico, con reserva previa y coste extra. El hotel tiene también un gran baño público con vistas a la ciudad.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Kyoto/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "slug": "sapporo-japan",
+  "city": "Sapporo",
+  "country": "Japan",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "New hotel with a 24-hour fitness centre and an indoor pool.",
+  "bestReason_es": "Hotel nuevo con gimnasio abierto 24 horas y piscina cubierta.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "InterContinental Sapporo by IHG",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Indoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Recently opened hotel with a 24-hour fitness centre and an indoor pool. No equipment list is published.",
+      "summary_es": "Hotel de reciente apertura con gimnasio abierto 24 horas y piscina cubierta. No se publica la lista de equipos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Sapporo/Hotels/gym-five_star",
+        "https://uk.hotels.com/ho3661162624"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Keio Prelia Hotel Sapporo",
+      "stars": 4,
+      "area": "Sapporo Station",
+      "bookingUrl": "https://www.booking.com/hotel/jp/keio-prelia-hotel-sapporo.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Modern equipment"
+        ],
+        "extras": [
+          "Public bath"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness center with modern equipment that reviewers call spacious and well-equipped. The hotel also has a public bath.",
+      "summary_es": "Gimnasio con equipos modernos que las opiniones describen como amplio y bien equipado. El hotel tiene además baño público.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Sapporo/Hotels/gym",
+        "https://www.travelmyth.co.uk/Sapporo/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Susukino Granbell Hotel",
+      "stars": 3,
+      "area": "Susukino",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Weights",
+          "Benches",
+          "Running machines",
+          "Exercise bikes"
+        ],
+        "extras": [],
+        "access": "Free for guests"
+      },
+      "summary_en": "Compact free gym with weights, benches, running machines and bikes, plus city views. Reviews say it can be busy and not all machines always work.",
+      "summary_es": "Gimnasio compacto y gratuito con pesas, bancos, cintas y bicicletas, con vistas a la ciudad. Según las opiniones puede estar lleno y no todas las máquinas funcionan siempre.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Sapporo/Hotels/gym",
+        "https://www.travelmyth.co.uk/Sapporo/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "slug": "nagoya-japan",
+  "city": "Nagoya",
+  "country": "Japan",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Guests describe the Hilton Nagoya gym as well equipped with state-of-the-art equipment, the strongest gym feedback among Nagoya hotels.",
+  "bestReason_es": "Los huéspedes describen el gimnasio del Hilton Nagoya como bien equipado y con máquinas de última generación, la mejor valoración entre los hoteles de Nagoya.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hilton Nagoya",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/jp/hilton-nagoya.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "State-of-the-art equipment"
+        ],
+        "extras": [],
+        "access": "Free for guests"
+      },
+      "summary_en": "Gym described by guests as well equipped with state-of-the-art equipment and open to all hotel guests. No size or hours are published.",
+      "summary_es": "Gimnasio que los huéspedes describen como bien equipado, con máquinas de última generación y abierto a todos los huéspedes. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Nagoya/Hotels/gym-five_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "The Royal Park Hotel Iconic Nagoya",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/jp/the-royal-park-iconic-nagoya.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Hotel whose gym and sauna are well received by guests. No size or equipment list is published.",
+      "summary_es": "Hotel cuyo gimnasio y sauna reciben buenas opiniones. No se publican tamaño ni equipamiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Nagoya/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "APA Hotel Nagoya Sakae Ekimae EXCELLENT",
+      "stars": 3,
+      "area": "Sakae",
+      "bookingUrl": "https://www.booking.com/hotel/jp/apa-nagoya.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Sakae hotel listed with a gym. No details on size, equipment or hours are published.",
+      "summary_es": "Hotel en Sakae que figura con gimnasio. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Nagoya/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

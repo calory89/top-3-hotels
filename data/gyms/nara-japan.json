@@ -1,0 +1,37 @@
+{
+  "slug": "nara-japan",
+  "city": "Nara",
+  "country": "Japan",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "The top-rated luxury hotel in Nara listed with a gym.",
+  "bestReason_es": "El hotel de lujo mejor valorado de Nara que figura con gimnasio.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "JW Marriott Hotel Nara",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/jp/jw-marriott-nara.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Luxury hotel listed with a gym. No details on size, equipment or hours are published.",
+      "summary_es": "Hotel de lujo que figura con gimnasio. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Nara/Hotels/gym",
+        "https://www.travelmyth.co.uk/Nara/Hotels/gym-five_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

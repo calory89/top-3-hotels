@@ -1,0 +1,39 @@
+{
+  "slug": "yamagata-japan",
+  "city": "Yamagata",
+  "country": "Japan",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "The only Yamagata hotel listed with a fitness center.",
+  "bestReason_es": "El único hotel de Yamagata que figura con gimnasio.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Daiwa Roynet Hotel Yamagata Ekimae",
+      "stars": 4,
+      "area": "Yamagata Station",
+      "bookingUrl": "https://www.booking.com/hotel/jp/daiwaroynethotel-yamagataekimae.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Massage service"
+        ],
+        "access": null
+      },
+      "summary_en": "Hotel in front of Yamagata Station with a fitness center and massage service. No details on size, equipment or hours are published.",
+      "summary_es": "Hotel frente a la estación de Yamagata con gimnasio y servicio de masajes. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Yamagata/Hotels/gym",
+        "https://www.travelmyth.co.uk/Yamagata/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

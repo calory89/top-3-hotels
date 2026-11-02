@@ -1,0 +1,37 @@
+{
+  "slug": "toyama-japan",
+  "city": "Toyama",
+  "country": "Japan",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "The only Toyama hotel listed with a gym.",
+  "bestReason_es": "El único hotel de Toyama que figura con gimnasio.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "DoubleTree by Hilton Toyama",
+      "stars": 4,
+      "area": "Toyama Station",
+      "bookingUrl": "https://www.booking.com/hotel/jp/doubletree-by-hilton-toyama.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Hotel near Toyama Station listed with a gym. No details on size, equipment or hours are published.",
+      "summary_es": "Hotel cerca de la estación de Toyama que figura con gimnasio. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Toyama/Hotels/gym",
+        "https://www.travelmyth.co.uk/Toyama/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

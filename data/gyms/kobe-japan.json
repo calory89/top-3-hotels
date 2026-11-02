@@ -1,0 +1,86 @@
+{
+  "slug": "kobe-japan",
+  "city": "Kobe",
+  "country": "Japan",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Centurion Hotel&Spa Vintage Kobe has the most detailed gym reports in Kobe: a 24-hour gym with strength training options and quality equipment.",
+  "bestReason_es": "Centurion Hotel&Spa Vintage Kobe tiene el gimnasio con más datos de Kobe: abierto 24 horas, con zona de fuerza y buen equipamiento.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Kobe Portopia Hotel",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/jp/kobe-portopia.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Bay-view hotel whose guests praise the indoor pool, gym and spa. No size or equipment list is published.",
+      "summary_es": "Hotel con vistas a la bahía cuyos huéspedes valoran la piscina cubierta, el gimnasio y el spa. No se publican tamaño ni equipamiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Kobe/Hotels/gym",
+        "https://www.travelmyth.co.uk/Kobe/Hotels/gym-five_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Centurion Hotel&Spa Vintage Kobe",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/jp/centurion-vintage-kobe.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Strength training equipment"
+        ],
+        "extras": [
+          "Large public bath",
+          "Saunas"
+        ],
+        "access": "Fee of about 1000 yen, sometimes free for guests"
+      },
+      "summary_en": "Well-equipped 24-hour gym with strength training options, next to a large public bath with saunas. Access usually costs about 1000 yen, though it is sometimes free.",
+      "summary_es": "Gimnasio abierto 24 horas y bien equipado, con opciones de fuerza, junto a un gran baño público con saunas. El acceso suele costar unos 1000 yenes, aunque a veces es gratis.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Kobe/Hotels/gym",
+        "https://www.travelmyth.co.uk/Kobe/Hotels/gym-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Courtyard by Marriott Kobe",
+      "stars": 3,
+      "area": "Port Island",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Port Island hotel listed with a gym. No details on size, equipment or hours are published.",
+      "summary_es": "Hotel en Port Island que figura con gimnasio. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Kobe/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

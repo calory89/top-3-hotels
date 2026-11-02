@@ -1,0 +1,61 @@
+{
+  "slug": "naha-japan",
+  "city": "Naha",
+  "country": "Japan",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Gym that reviewers call well-planned, with an infinity pool and spa in the same hotel.",
+  "bestReason_es": "Gimnasio que las opiniones describen como bien pensado, con piscina infinita y spa en el mismo hotel.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Collective",
+      "stars": 5,
+      "area": "Kokusai Street",
+      "bookingUrl": "https://www.booking.com/hotel/jp/hoterukorekuteibu-na-ba-shi.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Infinity pool",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym described in reviews as well-planned, alongside an infinity pool and spa. No size or equipment list is published.",
+      "summary_es": "Gimnasio que las opiniones describen como bien pensado, junto a una piscina infinita y spa. No se publican tamaño ni equipos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Naha/Hotels/gym-five_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "HOTEL STRATA NAHA",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Outdoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Small gym that reviewers describe as well-equipped and functional, with good-quality equipment. The hotel has an outdoor pool.",
+      "summary_es": "Gimnasio pequeño que las opiniones describen como bien equipado y funcional, con equipos de calidad. El hotel tiene piscina exterior.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Naha/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}
