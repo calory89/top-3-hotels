@@ -1,0 +1,65 @@
+{
+  "slug": "estoril-portugal",
+  "city": "Estoril",
+  "country": "Portugal",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Guests rate the fitness centre, spa and pool as high quality.",
+  "bestReason_es": "Los huéspedes valoran como de alta calidad el gimnasio, el spa y la piscina.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "InterContinental Cascais-Estoril, an IHG Hotel",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pt/intercontinental-estoril.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Guest summaries call the spa, pool and fitness centre high quality. No size, hours or equipment list are published.",
+      "summary_es": "Los resúmenes de opiniones califican de alta calidad el spa, la piscina y el gimnasio. No se publican tamaño, horario ni lista de equipos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Estoril/Hotels/gym",
+        "https://www.travelmyth.co.uk/Estoril/Hotels/gym-five_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "EVOLUTION Cascais-Estoril Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pt/paris.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Ocean views",
+          "Spa",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Reviewers describe a well-equipped gym with ocean views, linked to the spa and sauna, although the space is small.",
+      "summary_es": "Las opiniones describen un gimnasio bien equipado con vistas al mar, conectado con el spa y la sauna, aunque el espacio es pequeño.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Estoril/Hotels/gym",
+        "https://www.travelmyth.co.uk/Estoril/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

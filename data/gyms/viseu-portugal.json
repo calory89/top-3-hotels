@@ -1,0 +1,70 @@
+{
+  "slug": "viseu-portugal",
+  "city": "Viseu",
+  "country": "Portugal",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Fitness centre described as modern and spacious, with two heated indoor pools, Turkish bath, sauna and a large spa.",
+  "bestReason_es": "Gimnasio descrito como moderno y amplio, con dos piscinas cubiertas climatizadas, baño turco, sauna y un gran spa.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Montebelo Viseu Congress Hotel & Spa",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pt/montebelo-e-spa.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Two heated indoor pools",
+          "Outdoor pool",
+          "Turkish bath",
+          "Sauna",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Guests describe the gym as clean, spacious and modern, though some call it small. It comes with two heated indoor pools, an outdoor pool, Turkish bath, sauna and spa.",
+      "summary_es": "Los huéspedes describen el gimnasio como limpio, amplio y moderno, aunque algunos lo ven pequeño. Se completa con dos piscinas cubiertas climatizadas, piscina exterior, baño turco, sauna y spa.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Viseu/Hotels/gym",
+        "https://www.booking.com/fivestars/city/pt/viseu.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Pousada de Viseu",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pt/pousada-de-viseu.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio equipment",
+          "Strength equipment"
+        ],
+        "extras": [
+          "Heated indoor pool",
+          "Seasonal outdoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre with cardio and strength equipment, plus a heated indoor pool and a seasonal outdoor pool. No gym reviews or hours are published.",
+      "summary_es": "Gimnasio con equipos de cardio y fuerza, además de piscina cubierta climatizada y piscina exterior de temporada. No hay opiniones ni horario publicados del gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Viseu/Hotels/gym",
+        "https://www.centerofportugal.com/entity/pousada-de-viseu"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

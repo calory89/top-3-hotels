@@ -1,0 +1,86 @@
+{
+  "slug": "evora-portugal",
+  "city": "Évora",
+  "country": "Portugal",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "24-hour gym with Technogym equipment, with water, towels and wipes provided.",
+  "bestReason_es": "Gimnasio 24 horas con equipos Technogym, con agua, toallas y toallitas a disposición.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Convento do Espinheiro, Historic Hotel & Spa",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pt/convento-do-espinheiro-heritage-spa.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness facilities in a 15th-century convent about 4 km from the centre, with an indoor pool and spa. No equipment or hours are published.",
+      "summary_es": "Gimnasio en un convento del siglo XV a unos 4 km del centro, con piscina cubierta y spa. No se publican equipos ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Evora/Hotels/gym",
+        "https://www.booking.com/fivestars/city/pt/evora.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hilton Garden Inn Evora",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pt/hilton-garden-inn-evora.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Technogym equipment"
+        ],
+        "extras": [
+          "Water, towels and wipes provided"
+        ],
+        "access": null
+      },
+      "summary_en": "24-hour gym with Technogym equipment, with water, towels and wipes provided. Reviews praise the equipment and views, though some find it small.",
+      "summary_es": "Gimnasio abierto 24 horas con equipos Technogym, con agua, toallas y toallitas. Las opiniones elogian el equipamiento y las vistas, aunque a algunos les parece pequeño.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Evora/Hotels/gym",
+        "https://www.booking.com/fourstars/city/pt/evora.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel ibis Evora",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pt/ibis-evora.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed as having a gym, with no published details on equipment, size or hours.",
+      "summary_es": "Figura con gimnasio, sin datos publicados sobre equipamiento, tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Evora/Hotels/gym",
+        "https://www.booking.com/threestars/city/pt/evora.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}
