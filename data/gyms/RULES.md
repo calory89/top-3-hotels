@@ -18,6 +18,11 @@ A hotel can appear in one tier only. If no hotel in a tier has a gym you can con
 ## Sources (free only)
 WebSearch / WebFetch: hotel official site (fitness/spa page), HotelGyms.com (GymFactor), Hotels.com / Expedia / Trip.com "hotels with gym" pages, Fodor's, Oyster, Condé Nast, Business Traveller, travel blogs, gym club websites. Booking.com cannot be fetched: search the Booking URL instead (query: `"<hotel name>" site:booking.com`) and copy the URL from results.
 
+## Round 2 additions (2-nov-2026)
+- Stars must come from a source (Booking/Expedia/official page or search snippet). Never from memory. If unknown, `stars: null` and say so in the report.
+- For every picked hotel, run one search `"<hotel name>" <city> site:booking.com` and copy the `booking.com/hotel/...html` URL into `bookingUrl` (drop query strings and language suffixes like `.en-gb`).
+- Only write `no_data` after you actually searched the city. If the search budget runs out, write NO file for the remaining cities.
+
 ## Hard rules
 - NO invented facts. Every number or claim must come from a source in `sources`. If unsure, leave the field `null`.
 - Hotel name exactly as the hotel calls itself. Check it is in THIS city (same name exists in other cities).
