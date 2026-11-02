@@ -1,0 +1,88 @@
+{
+  "slug": "billings-united-states",
+  "city": "Billings",
+  "country": "United States",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "The only Billings hotel whose gym guests describe as well equipped, with a pool, hot tub and sauna alongside.",
+  "bestReason_es": "El único hotel de Billings cuyo gimnasio los huéspedes describen como bien equipado, con piscina, jacuzzi y sauna al lado.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Doubletree By Hilton Billings",
+      "stars": 4,
+      "area": "Downtown",
+      "bookingUrl": "https://www.booking.com/hotel/us/crowne-plaza-billings.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Downtown hotel with a fitness centre. No size, hours or equipment details are published.",
+      "summary_es": "Hotel céntrico con gimnasio. No se publican tamaño, horario ni detalles del equipamiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Billings/Hotels/gym",
+        "https://www.hotels.com/de1642705-am2/gym-hotels-billings-and-vicinity-montana/",
+        "https://www.booking.com/fourstars/city/us/billings.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Northern Hotel",
+      "stars": 4,
+      "area": "Downtown",
+      "bookingUrl": "https://www.booking.com/hotel/us/northern.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Historic downtown hotel listed with fitness facilities. No size, hours or equipment details are published.",
+      "summary_es": "Hotel histórico del centro que figura con instalaciones de fitness. No se publican tamaño, horario ni detalles del equipamiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Billings/Hotels/gym",
+        "https://www.hotels.com/de1642705-am2/gym-hotels-billings-and-vicinity-montana/",
+        "https://www.booking.com/fourstars/city/us/billings.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Quality Inn Homestead Park",
+      "stars": 2.5,
+      "area": "West End",
+      "bookingUrl": "https://www.booking.com/hotel/us/hotel-overland-ave-billings.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Well-equipped (per guest reviews)"
+        ],
+        "extras": [
+          "Pool",
+          "Hot tub",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Guest reviews describe a well-equipped fitness centre next to the pool, hot tub and sauna. No size or hours are published.",
+      "summary_es": "Las opiniones de huéspedes describen un gimnasio bien equipado junto a la piscina, el jacuzzi y la sauna. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Billings/Hotels/gym",
+        "https://www.priceline.com/hotel-deals/en-us/P3000012499/H55520/quality-inn-homestead-park-billings.ssp",
+        "https://www.booking.com/fourstars/city/us/billings.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}
