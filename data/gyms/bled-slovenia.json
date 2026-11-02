@@ -1,0 +1,94 @@
+{
+  "slug": "bled-slovenia",
+  "city": "Bled",
+  "country": "Slovenia",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Fitness studio with personal trainer supervision, a squash court, indoor pool and Finnish and infrared saunas.",
+  "bestReason_es": "Sala de fitness con supervisión de entrenador personal, pista de squash, piscina cubierta y saunas finlandesa e infrarroja.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Kompas",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/si/best-western-kompas-bled.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Squash court",
+          "Indoor pool",
+          "Massage tub",
+          "Finnish sauna",
+          "Infrared sauna",
+          "Personal trainer"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness studio with a range of equipment and personal trainer supervision, plus a squash court, indoor pool, massage tub and Finnish and infrared saunas. Guests praise the equipment but some criticise cleanliness and restricted opening hours.",
+      "summary_es": "Sala de fitness con variedad de equipos y supervisión de entrenador personal, además de pista de squash, piscina cubierta, bañera de masaje y saunas finlandesa e infrarroja. Los huéspedes elogian el equipamiento, aunque algunos critican la limpieza y el horario limitado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bled/Hotels/gym",
+        "https://www.booking.com/fourstars/city/si/bled.html",
+        "https://www.travelmyth.co.uk/Bled/Hotels/gym-five_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Park - Sava Hotels & Resorts",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/si/hotelparkbled.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Lake views",
+          "Indoor pool",
+          "Thermal pool",
+          "Wellness centre"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre with lake views next to a wellness centre with a large indoor pool and thermal pool. Some guests call the gym well equipped, others small and basic.",
+      "summary_es": "Gimnasio con vistas al lago junto a un centro wellness con gran piscina cubierta y piscina termal. Algunos huéspedes lo ven bien equipado y otros pequeño y básico.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bled/Hotels/gym",
+        "https://www.booking.com/fourstars/city/si/bled.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Astoria Superior",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/si/astoria.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Weight-training machines"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a fitness centre with weight-training machines. No size or hours are published.",
+      "summary_es": "Figura con gimnasio con máquinas de musculación. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bled/Hotels/gym",
+        "https://www.booking.com/threestars/city/si/bled.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

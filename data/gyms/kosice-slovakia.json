@@ -1,0 +1,64 @@
+{
+  "slug": "kosice-slovakia",
+  "city": "Kosice",
+  "country": "Slovakia",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Compact but well-equipped gym with a fitness studio, wellness area and squash courts.",
+  "bestReason_es": "Gimnasio compacto pero bien equipado con sala de fitness, zona wellness y pistas de squash.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "DoubleTree By Hilton Košice",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/sk/doubletree-by-hilton.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Fitness studio",
+          "Sauna",
+          "Hot tub",
+          "Squash courts"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Reviews call the gym relatively compact but well equipped, with a fitness studio, wellness area with sauna and hot tub, and squash courts. Gym and jacuzzi are free during the stay, though it can get crowded.",
+      "summary_es": "Las opiniones describen el gimnasio como algo compacto pero bien equipado, con sala de fitness, zona wellness con sauna y bañera de hidromasaje, y pistas de squash. Gimnasio y jacuzzi son gratis durante la estancia, aunque puede llenarse.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Kosice/Hotels/gym",
+        "https://www.booking.com/fourstars/city/sk/kosice.html",
+        "https://www.booking.com/fivestars/city/sk/kosice.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Yasmin Košice",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/sk/yasmin-kosice.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "The hotel offers a gym for guests. No size, equipment or hours are published.",
+      "summary_es": "El hotel ofrece gimnasio a sus huéspedes. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Kosice/Hotels/gym",
+        "https://www.booking.com/fourstars/city/sk/kosice.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "slug": "cape-town-southafrica",
+  "city": "Cape Town",
+  "country": "South Africa",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "24-hour health club with an indoor pool and steam room in the city centre.",
+  "bestReason_es": "Club de salud 24 horas con piscina cubierta y baño de vapor en el centro de la ciudad.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Taj Cape Town",
+      "stars": 5,
+      "area": "City centre",
+      "bookingUrl": "https://www.booking.com/hotel/za/taj-cape-town.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Steam room",
+          "Indoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "24-hour health club with a steam room and an indoor pool that reviews praise.",
+      "summary_es": "Club de salud 24 horas con baño de vapor y piscina cubierta muy valorada en las opiniones.",
+      "sources": [
+        "https://www.expedia.co.uk/Cape-Town-Hotels-Hotel-With-Gym.0-0-d6046820-thotelwithgym.Travel-Guide-Filter-Hotels",
+        "https://www.travelmyth.co.uk/Cape-Town/Hotels/gym-five_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Vineyard Hotel",
+      "stars": 4,
+      "area": "Newlands",
+      "bookingUrl": "https://www.booking.com/hotel/za/vineyard-hotel.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Pool",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Reviews mention an excellent gym and a pool area, and the hotel also has a spa. Expedia describes comprehensive fitness facilities.",
+      "summary_es": "Las opiniones mencionan un gimnasio excelente y una zona de piscina, y el hotel tiene además spa. Expedia habla de instalaciones de fitness completas.",
+      "sources": [
+        "https://www.expedia.co.uk/Cape-Town-Hotels-Hotel-With-Gym.0-0-d6046820-thotelwithgym.Travel-Guide-Filter-Hotels",
+        "https://www.travelmyth.co.uk/Cape-Town/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "CampusKey Cape Town",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Mini-gym"
+        ],
+        "access": null
+      },
+      "summary_en": "Reviews mention a mini-gym and a 24-hour gym, upgraded recently. Near UCT.",
+      "summary_es": "Las opiniones mencionan un minigimnasio y un gimnasio 24 horas, renovado hace poco. Cerca de la UCT.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cape-Town/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}
