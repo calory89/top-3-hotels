@@ -15,6 +15,7 @@ import LIVE from "../generated/live-prices.json";
 import MINP from "../generated/minprice.json";
 import OVR from "../generated/overrides.json";
 import BKD from "../generated/booking-dest.json";
+import HOTEL_PHOTOS from "../generated/hotel-photos.json";
 import { datasetCsv, datasetJson, openDataPage, priceIndexPage, ninePage, countryValuePage, countryValueSlugs, llmsTxt, GROWTH_LANGS, budgetPage, escapePage, splitPage, awardsPage, comparePicksPage, nearPage, seoPaths, nearMePage, best100Page, voteWidget } from "./growth";
 import BLOG from "../generated/blog.json";
 import { M, CSS_MORE, JS_MORE, SW_JS, MANIFEST } from "./more";
@@ -181,6 +182,28 @@ function unpack(packed: Packed, value: unknown): unknown {
 }
 
 const BLOCKED_IMG = /onthebeach\.co\.uk/;
+/* Hotel photos: every hotel must show a real photo (2 Nov 2026).
+ * hotel-photos.json: hotels = extra verified photos per Booking hotel ("cc/slug" -> "id:k id:k https://..."),
+ * resolved on booking.com / LiteAPI / official sites; gyms = photos for gym picks without a Booking page;
+ * dead = gallery images that return 404 (skipped). On a runtime error an <img> swaps to the next stored photo. */
+const T3PH = HOTEL_PHOTOS as { hotels: Record<string, string>; gyms: Record<string, [string, string][]>; dead: string[] };
+const DEAD_IMG = new Set(T3PH.dead);
+const phx = (s: string) => (/^\d+:[0-9a-f]+$/.test(s) ? `https://cf.bstatic.com/xdata/images/hotel/max1024x768/${s.split(":")[0]}.jpg?k=${s.split(":")[1]}&o=` : s);
+export const imgKey = (u?: string | null) => {
+  const m = String(u ?? "").match(/bstatic\.com\/xdata\/images\/hotel\/[^/]+\/(\d+)\./);
+  return m ? "b:" + m[1] : String(u ?? "");
+};
+export const isDeadImg = (u?: string | null) => !u || DEAD_IMG.has(imgKey(u));
+export const bkPath = (u?: string | null) => (String(u ?? "").match(/\/hotel\/([a-z]{2}\/[^.?#/]+)/) || [])[1] ?? "";
+export const gymPhotos = (k: string) => (T3PH.gyms[k] ?? []).filter(([u]) => u && !isDeadImg(u));
+export function hotelPhotos(bookingUrl?: string | null, have: (string | null | undefined)[] = []) {
+  const out: string[] = [];
+  const extra = (T3PH.hotels[bkPath(bookingUrl)] ?? "").split(" ").filter(Boolean).map(phx);
+  for (const u of [...have, ...extra]) if (u && !isDeadImg(u) && !out.some((x) => imgKey(x) === imgKey(u))) out.push(u);
+  return out;
+}
+const FB_ON = "var f=(this.dataset.fb||'').split('|').filter(Boolean);if(f.length){this.dataset.fb=f.slice(1).join('|');this.src=f[0]}else{this.onerror=null}";
+export const fbAttr = (list: (string | null | undefined)[]) => ` data-fb="${esc(list.filter(Boolean).join("|"))}" onerror="${FB_ON}"`;
 const hotelKey = (h: Hotel) => {
   try {
     return new URL(h.booking?.url ?? "").pathname;
@@ -224,6 +247,11 @@ export async function cityData(id: string) {
     });
   for (const h of city.hotels ?? []) {
     if (h.gallery) h.gallery = h.gallery.filter((g) => !BLOCKED_IMG.test(g.src ?? ""));
+    {
+      const have = (h.gallery ?? []).filter((g) => g.src && !isDeadImg(g.src));
+      const extra = hotelPhotos(h.booking?.url).filter((u) => !have.some((g) => imgKey(g.src) === imgKey(u)));
+      h.gallery = [...have, ...extra.map((src) => ({ src, source: h.booking?.url ?? "", credit: "Booking.com" }) as unknown as (typeof have)[number])];
+    }
     const e = hx[hotelKey(h)];
     if (e) h.extras = e;
     const lv = (LIVE as Record<string, { checked: string; hotels: Record<string, { total?: number; score?: number | null; count?: number | null; stars?: number | null }> }>)[id];
@@ -825,7 +853,7 @@ function card(
     h.candidateCount ? y.whyFrom(h.candidateCount) : "",
   ].filter(Boolean);
   return `<article class="card ${k}" id="${k}">
-<div class="media"${gal.length ? ` data-gallery="${esc(JSON.stringify(gal))}"` : ""}><div class="acts"><button type="button" data-fav="${esc(JSON.stringify(fav))}" aria-pressed="false" aria-label="${esc(y.js["save"]!)}">♡</button><button type="button" data-sharecard="${esc(`${SITE}${P(L, "/" + city.slug)}#${k}`)}" data-title="${esc(`${label(h, L)}: ${h.name} · ${city.city}`)}" aria-label="${esc(y.js["share"]!)}">↗</button></div>${img ? `<img src="${esc(img)}" alt="${esc(h.name)}, ${esc(city.city)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">` : cityImg ? `<img src="${esc(cityImg)}" alt="${esc(city.city)}" loading="lazy"><span class="cityphoto">${esc(t.cityPhoto)}</span>` : `<div class="nophoto">${esc(h.name.slice(0, 1))}</div>`}
+<div class="media"${gal.length ? ` data-gallery="${esc(JSON.stringify(gal))}"` : ""}><div class="acts"><button type="button" data-fav="${esc(JSON.stringify(fav))}" aria-pressed="false" aria-label="${esc(y.js["save"]!)}">♡</button><button type="button" data-sharecard="${esc(`${SITE}${P(L, "/" + city.slug)}#${k}`)}" data-title="${esc(`${label(h, L)}: ${h.name} · ${city.city}`)}" aria-label="${esc(y.js["share"]!)}">↗</button></div>${img ? `<img src="${esc(img)}" alt="${esc(h.name)}, ${esc(city.city)}" loading="lazy" decoding="async" referrerpolicy="no-referrer"${fbAttr([...gal.slice(1), cityImg])}>` : cityImg ? `<img src="${esc(cityImg)}" alt="${esc(city.city)}" loading="lazy"><span class="cityphoto">${esc(t.cityPhoto)}</span>` : `<div class="nophoto">${esc(h.name.slice(0, 1))}</div>`}
 <div class="badge"><span><i class="ico" aria-hidden="true">${k === "budget" ? "€" : k === "value" ? "★" : "♛"}</i>${esc(label(h, L))}</span>${i === 1 ? `<span class="pick">★ ${esc(t.ourPick)}</span>` : ""}${h.deal ? `<span class="pick deal">🔥 ${esc(M[L].deal)}</span>` : ""}</div>
 <div class="over">${b.score ? `<span class="ring" style="--p:${Math.round(b.score * 10)}" title="Booking.com ${b.score.toFixed(1)}/10"><b>${b.score.toFixed(1)}</b></span>` : "<span></span>"}<span class="pricetag" data-eur="${o.nightly ?? ""}" title="${esc(y.priceRef(fmtDate(isoDay(b.checked), L)))}"><span class="v">${money(o.nightly)}</span><small> ${esc(t.perNight)}</small></span></div></div>
 <div class="body"><h2 class="hname">${esc(h.name)}</h2>
@@ -1041,7 +1069,7 @@ async function tileFor(c: IndexCity, h: Hotel, L: Lang, extra = "") {
   const img =
     h.gallery?.find((g) => g.src)?.src ??
     (cx[c.id]?.hero?.img ? `/api/img/${c.id}/small` : undefined);
-  return `<a class="tile ${catKey(h)}" href="${P(L, "/" + c.slug)}">${img ? `<img src="${esc(img)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : ""}<div><strong>${esc(h.name)}</strong>${esc(c.city)}, ${esc(countryName(c, L))} · ${esc(label(h, L))} · ${h.booking?.score?.toFixed(1) ?? "–"}/10 · ${money(h.offer?.nightly)}${extra}</div></a>`;
+  return `<a class="tile ${catKey(h)}" href="${P(L, "/" + c.slug)}">${img ? `<img src="${esc(img)}" alt="" loading="lazy" referrerpolicy="no-referrer"${fbAttr([...(h.gallery ?? []).map((g) => g.src).filter((s) => s && s !== img).slice(0, 3), `/api/img/${c.id}/small`])}>` : ""}<div><strong>${esc(h.name)}</strong>${esc(c.city)}, ${esc(countryName(c, L))} · ${esc(label(h, L))} · ${h.booking?.score?.toFixed(1) ?? "–"}/10 · ${money(h.offer?.nightly)}${extra}</div></a>`;
 }
 
 async function countryPage(cslug: string, L: Lang) {
@@ -1860,7 +1888,7 @@ async function embedPage(slug: string) {
   const items = d.hotels
     .map((h) => {
       const img = h.gallery?.find((g) => g.src)?.src;
-      return `<a class="h ${catKey(h)}" href="${SITE}/${c.slug}#${catKey(h)}" target="_blank" rel="noopener">${img ? `<img src="${esc(img)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : ""}<span class="t">${esc(label(h, "en"))}</span><strong>${esc(h.name)}</strong><small>${h.booking?.score?.toFixed(1) ?? "–"}/10 · ${money(h.offer?.nightly)} ${esc(t.perNight)}</small></a>`;
+      return `<a class="h ${catKey(h)}" href="${SITE}/${c.slug}#${catKey(h)}" target="_blank" rel="noopener">${img ? `<img src="${esc(img)}" alt="" loading="lazy" referrerpolicy="no-referrer"${fbAttr((h.gallery ?? []).map((g) => g.src).filter((s) => s && s !== img).slice(0, 3))}>` : ""}<span class="t">${esc(label(h, "en"))}</span><strong>${esc(h.name)}</strong><small>${h.booking?.score?.toFixed(1) ?? "–"}/10 · ${money(h.offer?.nightly)} ${esc(t.perNight)}</small></a>`;
     })
     .join("");
   return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Top 3 hotels in ${esc(c.city)} · Top3Hotels</title><style>body{margin:0;font:14px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;color:#10213a;background:#faf8f4}.w{padding:14px}.hd{display:flex;justify-content:space-between;align-items:baseline;margin:0 0 10px}.hd b{font:600 18px Georgia,serif}.hd a{color:#d83b51;font-size:12px;text-decoration:none;font-weight:600}.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}.h{display:flex;flex-direction:column;gap:3px;background:#fff;border:1px solid #e6e1d8;border-top:4px solid var(--c);border-radius:14px;overflow:hidden;color:#10213a;text-decoration:none;padding-bottom:10px}.h img{width:100%;aspect-ratio:3/2;object-fit:cover;background:#f2eee7}.h .t,.h strong,.h small{padding:0 10px}.h .t{font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--c);margin-top:6px}.h strong{font:600 15px/1.25 Georgia,serif}.h small{color:#525d6b}.budget{--c:#1f7a5a}.value{--c:#d83b51}.lux{--c:#9a6b00}</style></head><body><div class="w"><div class="hd"><b>The 3 best hotels in ${esc(c.city)}</b><a href="${SITE}/${c.slug}" target="_blank" rel="noopener">top3hotels.com ↗</a></div><div class="g">${items}</div></div></body></html>`;
@@ -1946,6 +1974,10 @@ async function hotelPage(slug: string, L: Lang) {
   const live = new Set(list.map((x) => x.slug));
   const bk = f.booking_url ? CJ_BOOKING(String(f.booking_url), "t3hotel") : null;
   const alt = altSearch(d.cat, f.nightly_eur, f.stars, { id: city?.id, slug: d.city_slug, city: d.city, country: d.country });
+  const hcd = city ? await cityData(city.id).catch(() => null) : null;
+  const hgal = (hcd?.hotels ?? []).find((h) => bkPath(h.booking?.url) && bkPath(h.booking?.url) === bkPath(f.booking_url))?.gallery?.map((g) => g.src) ?? [];
+  const hphotos = hotelPhotos(f.booking_url, [f.photo, ...hgal]);
+  const hfb = city ? `/api/img/${city.id}/big` : "";
   const others = ((f.other_picks ?? []) as { name: string; category: string; nightly_eur?: number; score?: number }[]).map((o) => {
     const s2 = hotelSlug(o.name, d.city_slug);
     const href = live.has(s2) ? P(L, `/hotel/${s2}`) : P(L, `/${d.city_slug}`);
@@ -1966,7 +1998,7 @@ async function hotelPage(slug: string, L: Lang) {
 <span class="hp-badge">${esc(t[`cat_${d.cat}`] ?? d.cat)} · ${esc(d.city)}</span>
 <h1>${esc(f.name)}</h1>
 <p class="by">${esc(t.by)} ${esc(t.updated)} ${esc(upd)}.</p>
-${f.photo ? `<img class="hp-hero" src="${esc(f.photo)}" alt="${esc(f.name)}, ${esc(d.city)}" loading="eager" referrerpolicy="no-referrer" onerror="this.remove()">` : ""}
+${hphotos[0] || hfb ? `<img class="hp-hero" src="${esc(hphotos[0] || hfb)}" alt="${esc(f.name)}, ${esc(d.city)}" loading="eager" referrerpolicy="no-referrer"${fbAttr([...hphotos.slice(1), hfb])}>` : ""}
 <div class="hp-facts">${facts}</div>
 <p class="hp-verdict">${esc(c.verdict)}</p>
 ${cta}
@@ -1978,7 +2010,7 @@ ${cta}
   const ld: unknown[] = [
     {
       "@context": "https://schema.org", "@type": "Hotel", name: f.name, url: SITE + P(L, path),
-      ...(f.photo ? { image: f.photo } : {}),
+      ...(hphotos.length ? { image: hphotos.slice(0, 3) } : {}),
       address: { "@type": "PostalAddress", ...(f.address ? { streetAddress: f.address } : {}), addressLocality: d.city, addressCountry: city?.cc || d.country },
       ...(f.lat ? { geo: { "@type": "GeoCoordinates", latitude: f.lat, longitude: f.lng } } : {}),
       ...(f.stars ? { starRating: { "@type": "Rating", ratingValue: f.stars } } : {}),
@@ -1993,7 +2025,7 @@ ${cta}
       ],
     },
   ];
-  return page({ L, title: `${c.title} | Top3Hotels`, description: c.meta, path, body, ld, alts: (Object.keys(d.content ?? {}) as Lang[]).filter((l) => HP_LANGS.includes(l)), image: f.photo || undefined });
+  return page({ L, title: `${c.title} | Top3Hotels`, description: c.meta, path, body, ld, alts: (Object.keys(d.content ?? {}) as Lang[]).filter((l) => HP_LANGS.includes(l)), image: hphotos[0] || undefined });
 }
 async function hotelSitemap() {
   const rows = await hotelPagesList();
