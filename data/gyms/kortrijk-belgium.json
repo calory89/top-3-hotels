@@ -1,0 +1,58 @@
+{
+  "slug": "kortrijk-belgium",
+  "city": "Kortrijk",
+  "country": "Belgium",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "The only 5-star hotel in the list with a free fitness room, plus a spa with sauna, hamam and steam room.",
+  "bestReason_es": "El único hotel de 5 estrellas de la lista con sala de fitness gratuita, además de spa con sauna, hamam y baño de vapor.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Cobergher Hotel",
+      "stars": 5,
+      "area": "Centre (Onze-Lieve-Vrouwestraat)",
+      "bookingUrl": "https://www.booking.com/hotel/be/cobergher.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": ["Fitness room"],
+        "extras": ["Spa and wellness centre", "Sauna", "Hamam", "Steam room"],
+        "access": "Free for guests"
+      },
+      "summary_en": "Fitness room with free access for guests, next to a spa with sauna, hamam and steam room. Equipment and hours are not published.",
+      "summary_es": "Sala de fitness de acceso gratuito para huéspedes, junto a un spa con sauna, hamam y baño de vapor. No se publican equipamiento ni horario.",
+      "sources": [
+        "https://www.myboutiquehotel.com/nl/boutique-hotels-kortrijk/cobergher-hotel.html",
+        "https://www.expedia.co.uk/Kortrijk-Hotels-Hotel-With-Gym.0-0-d8289-thotelwithgym.Travel-Guide-Filter-Hotels"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Parkhotel Kortrijk",
+      "stars": 4,
+      "area": "Station (Stationsplein)",
+      "bookingUrl": "https://www.booking.com/hotel/be/parkhotel_kortrijk.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": ["Fitness centre"],
+        "extras": ["Indoor pool", "Sauna", "Steam bath"],
+        "access": "Gym in the South Wing wellness area"
+      },
+      "summary_en": "Fitness centre in the wellness area of the South Wing, with an indoor pool, sauna and steam bath. Equipment and hours are not published.",
+      "summary_es": "Centro de fitness en la zona de bienestar del ala sur, con piscina cubierta, sauna y baño de vapor. No se publican equipamiento ni horario.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/be/kortrijk/parkhotel/20542",
+        "https://www.expedia.co.uk/Kortrijk-Hotels-Hotel-With-Gym.0-0-d8289-thotelwithgym.Travel-Guide-Filter-Hotels"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "slug": "leuven-belgium",
+  "city": "Leuven",
+  "country": "Belgium",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "A 24-hour fitness room with free weights, rower and cross trainer; the other options publish less detail.",
+  "bestReason_es": "Sala de fitness 24 horas con pesas libres, remo y elíptica; las demás opciones publican menos detalle.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "pentahotel Leuven",
+      "stars": 4,
+      "area": "Centre (Alfons Smetsplein)",
+      "bookingUrl": "https://www.booking.com/hotel/be/pentahotel-leuven.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": ["Free weights", "Elliptical machine", "Rowing machine", "Stationary bicycle"],
+        "extras": [],
+        "access": "Guests"
+      },
+      "summary_en": "A 24-hour fitness centre on the first floor with free weights, an elliptical, a rower and a stationary bike. A guest review calls it small but decently equipped.",
+      "summary_es": "Centro de fitness 24 horas en la primera planta con pesas libres, elíptica, remo y bicicleta estática. Un huésped lo describe como pequeño pero bien equipado.",
+      "sources": [
+        "https://www.orbitz.com/Leuven-Hotels-Pentahotel-Leuven.h3756.Hotel-Information",
+        "https://www.expedia.co.uk/Leuven-Hotels-Hotel-With-Gym.0-0-d5176-thotelwithgym.Travel-Guide-Filter-Hotels"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Novotel Leuven Centrum",
+      "stars": 4,
+      "area": "Centre (Vuurkruisenlaan)",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": ["Fitness centre"],
+        "extras": [],
+        "access": "Guests"
+      },
+      "summary_en": "Fitness centre open 24 hours. No pool or spa, and no equipment details are published.",
+      "summary_es": "Centro de fitness abierto 24 horas. Sin piscina ni spa, y no se publican detalles del equipamiento.",
+      "sources": [
+        "https://www.travelocity.com/es/Leuven-Hoteles-Novotel-Leuven-Centrum.h892422.Informacion-Hotel",
+        "https://www.expedia.co.uk/Leuven-Hotels-Hotel-With-Gym.0-0-d5176-thotelwithgym.Travel-Guide-Filter-Hotels"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Park Inn by Radisson Leuven",
+      "stars": null,
+      "area": "Martelarenlaan",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": ["Fitness room"],
+        "extras": [],
+        "access": "Free for guests"
+      },
+      "summary_en": "On-site fitness space, free for guests. Size, equipment and hours are not published.",
+      "summary_es": "Espacio de fitness en el hotel, gratis para huéspedes. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/be/leuven/park-inn-by-radisson-leuven/h21960",
+        "https://www.expedia.co.uk/Leuven-Hotels-Hotel-With-Gym.0-0-d5176-thotelwithgym.Travel-Guide-Filter-Hotels"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}
