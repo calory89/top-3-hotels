@@ -1,0 +1,94 @@
+{
+  "slug": "luxembourg-city-luxembourg",
+  "city": "Luxembourg City",
+  "country": "Luxembourg",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Guests can use the gym and Olympic-style diving pool of the national sports centre next door.",
+  "bestReason_es": "Los huéspedes pueden usar el gimnasio y la piscina olímpica de saltos del centro deportivo nacional contiguo.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Le Royal Hotels & Resorts Luxembourg",
+      "stars": 5,
+      "area": "Ville Haute",
+      "bookingUrl": "https://www.booking.com/hotel/lu/royal.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool",
+          "Sauna",
+          "Hammam"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness area inside the wellness centre, which has an indoor pool, sauna and hammam. No size or equipment list is published.",
+      "summary_es": "Zona de fitness dentro del centro de bienestar, con piscina cubierta, sauna y hammam. No se publican tamaño ni equipamiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Luxembourg/Hotels/gym",
+        "https://www.hotelgyms.com/hotels/lu/luxembourg/hotel-le-royal/19509",
+        "https://www.booking.com/fivestars/city/lu/luxembourg.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Parc Hotel Alvisse",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/lu/alvisseparc.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio machines"
+        ],
+        "extras": [
+          "Pools",
+          "Spa",
+          "Tennis courts"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre with a good cardio range, plus pools, a spa and tennis courts. Reviews are mixed: some find it spacious, others dated, short on dumbbells and closing early.",
+      "summary_es": "Gimnasio con buena variedad de cardio, además de piscinas, spa y pistas de tenis. Opiniones mixtas: unos lo ven amplio y otros anticuado, con pocas mancuernas y cierre temprano.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Luxembourg/Hotels/gym",
+        "https://www.booking.com/fourstars/city/lu/luxembourg.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Coque Hotel",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/lu/d-coque.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Olympic-style diving pool",
+          "Spa",
+          "Sports centre"
+        ],
+        "access": "Extra charge"
+      },
+      "summary_en": "Guests use the gym and pool of the national sports and culture centre, with an Olympic-style diving pool and spa, for an extra charge. Reviews call the gym basic and sometimes busy, with long hours.",
+      "summary_es": "Los huéspedes usan el gimnasio y la piscina del centro nacional de deporte y cultura, con piscina olímpica de saltos y spa, pagando aparte. Las opiniones lo ven básico, a veces lleno y con horario amplio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Luxembourg/Hotels/gym",
+        "https://www.booking.com/threestars/city/lu/luxembourg.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

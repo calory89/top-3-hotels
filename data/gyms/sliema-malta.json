@@ -1,0 +1,72 @@
+{
+  "slug": "sliema-malta",
+  "city": "Sliema",
+  "country": "Malta",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Reviews rate it one of the best-equipped hotel gyms, with professional machines and a good range of weights next to the spa and indoor pool.",
+  "bestReason_es": "Las opiniones lo sitúan entre los gimnasios de hotel mejor equipados, con máquinas profesionales y buena variedad de pesas junto al spa y la piscina cubierta.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "AX The Palace",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/mt/the-palace.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Professional machines",
+          "Range of weights"
+        ],
+        "extras": [
+          "Spa",
+          "Sauna",
+          "Indoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym with professional equipment and a good range of weights and machines, next to the spa, sauna and indoor pool. Reviews say it is small and gets busy with outside members.",
+      "summary_es": "Gimnasio con equipamiento profesional y buena variedad de pesas y máquinas, junto al spa, la sauna y la piscina cubierta. Las opiniones dicen que es pequeño y se llena con socios externos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Sliema/Hotels/gym",
+        "https://www.booking.com/fivestars/city/mt/sliema.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "The Preluna Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/mt/prelunahotel.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "New equipment"
+        ],
+        "extras": [
+          "Indoor pool",
+          "Sauna",
+          "Hammam",
+          "Jacuzzi"
+        ],
+        "access": null
+      },
+      "summary_en": "Spacious gym with new equipment, plus an indoor pool, sauna, hammam and jacuzzi. Some guests dislike the loud music and dark lighting.",
+      "summary_es": "Gimnasio amplio con máquinas nuevas, además de piscina cubierta, sauna, hammam y jacuzzi. Algunos huéspedes se quejan de la música alta y la poca luz.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Sliema/Hotels/gym",
+        "https://www.booking.com/fourstars/city/mt/sliema.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

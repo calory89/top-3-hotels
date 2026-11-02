@@ -1,0 +1,91 @@
+{
+  "slug": "vilnius-lithuania",
+  "city": "Vilnius",
+  "country": "Lithuania",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "120 m2 gym with a pool, jacuzzi and two saunas, the largest hotel gym with a published size in Vilnius.",
+  "bestReason_es": "Gimnasio de 120 m2 con piscina, jacuzzi y dos saunas, el más grande con tamaño publicado en Vilnius.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Pacai, Vilnius, a Member of Design Hotels",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/lt/pacai.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Turkish bath",
+          "Sauna",
+          "Yoga classes",
+          "Wellness centre"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym inside a wellness centre with a Turkish bath, sauna and yoga classes. No size or equipment list is published.",
+      "summary_es": "Gimnasio dentro de un centro de bienestar con baño turco, sauna y clases de yoga. No se publican tamaño ni equipamiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Vilnius/Hotels/gym",
+        "https://www.booking.com/fivestars/city/lt/vilnius.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Radisson Blu Hotel Lietuva",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/lt/hotellietuva-vilnius.html",
+      "website": null,
+      "gym": {
+        "sizeM2": 120,
+        "hours": null,
+        "equipment": [
+          "Cardio machines",
+          "Exercise machines"
+        ],
+        "extras": [
+          "Pool",
+          "Jacuzzi",
+          "2 saunas"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "120 m2 gym with cardio and exercise machines, free for guests. There is also a pool, a jacuzzi and two saunas.",
+      "summary_es": "Gimnasio de 120 m2 con máquinas de cardio y de ejercicio, gratis para huéspedes. También hay piscina, jacuzzi y dos saunas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Vilnius/Hotels/gym",
+        "https://www.booking.com/fourstars/city/lt/vilnius.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Comfort Hotel LT - Rock 'n' Roll Vilnius",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/lt/comfort-vilnius-vilnius.html",
+      "website": null,
+      "gym": {
+        "sizeM2": 50,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [],
+        "access": "Free for guests"
+      },
+      "summary_en": "50 m2 gym open 24 hours and free for guests. Reviews mention modern, well-kept equipment.",
+      "summary_es": "Gimnasio de 50 m2 abierto 24 horas y gratuito para huéspedes. Las opiniones destacan máquinas modernas y bien cuidadas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Vilnius/Hotels/gym",
+        "https://www.booking.com/threestars/city/lt/vilnius.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

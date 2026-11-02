@@ -1,0 +1,101 @@
+{
+  "slug": "riga-latvia",
+  "city": "Riga",
+  "country": "Latvia",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "At 243 m2 with a free weight area, barbells and kettlebells, it is the largest hotel gym listed in Riga.",
+  "bestReason_es": "Con 243 m2, zona de peso libre, barras y kettlebells, es el gimnasio de hotel más grande publicado en Riga.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Grand Hotel Kempinski Riga",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/lv/grand-kempinski-riga.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool",
+          "Sauna",
+          "Bio sauna",
+          "Steam room",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre inside the spa, which has an indoor pool, sauna, bio sauna and steam room. No size or equipment list is published.",
+      "summary_es": "Gimnasio dentro del spa, que tiene piscina cubierta, sauna, biosauna y baño de vapor. No se publican tamaño ni equipamiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Riga/Hotels/gym",
+        "https://www.travelmyth.co.uk/Riga/Hotels/gym-five_star",
+        "https://www.booking.com/fivestars/city/lv/riga.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Radisson Blu Latvija Conference & Spa Hotel, Riga",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/lv/hotellatvija.html",
+      "website": null,
+      "gym": {
+        "sizeM2": 243,
+        "hours": null,
+        "equipment": [
+          "Treadmills",
+          "Stationary bikes",
+          "Rowing machines",
+          "Ellipticals",
+          "Multi-exercise stations",
+          "Dumbbells",
+          "Barbells",
+          "Kettlebells",
+          "Free weight area"
+        ],
+        "extras": [
+          "Spa"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "243 m2 gym with cardio machines, multi-exercise stations, a free weight area with dumbbells, barbells and kettlebells. Free for guests.",
+      "summary_es": "Gimnasio de 243 m2 con máquinas de cardio, multiestaciones y zona de peso libre con mancuernas, barras y kettlebells. Gratis para huéspedes.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Riga/Hotels/gym",
+        "https://www.booking.com/fourstars/city/lv/riga.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Stabu Sēta Residence City Center",
+      "stars": 3,
+      "area": "City Centre",
+      "bookingUrl": "https://www.booking.com/hotel/lv/stabu-seta-residence.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Range of machines",
+          "Kickboxing equipment"
+        ],
+        "extras": [],
+        "access": "Free for guests"
+      },
+      "summary_en": "Small gym with a range of machines and kickboxing equipment, free for guests. Reviews say maintenance and selection could be better.",
+      "summary_es": "Gimnasio pequeño con varias máquinas y material de kickboxing, gratis para huéspedes. Las opiniones dicen que el mantenimiento y la variedad podrían mejorar.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Riga/Hotels/gym-three_star",
+        "https://www.booking.com/threestars/city/lv/riga.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

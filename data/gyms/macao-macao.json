@@ -1,0 +1,68 @@
+{
+  "slug": "macao-macao",
+  "city": "Macao",
+  "country": "Macao",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Guests describe the gym as fairly large and one of the best they have used, with new machines and classes.",
+  "bestReason_es": "Los huéspedes lo describen como bastante grande y de los mejores que han usado, con máquinas nuevas y clases.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "W Macau - Studio City",
+      "stars": 5,
+      "area": "Studio City",
+      "bookingUrl": "https://www.booking.com/hotel/mo/w-macau-studio-city.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "New machines"
+        ],
+        "extras": [
+          "Fitness classes",
+          "Personal training"
+        ],
+        "access": null
+      },
+      "summary_en": "Modern gym with new machines, fitness classes and personal training. Reviews call it fairly large and one of the best hotel gyms they have used.",
+      "summary_es": "Gimnasio moderno con máquinas nuevas, clases y entrenamiento personal. Las opiniones lo describen bastante grande y de los mejores de hotel que han usado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Macau/Hotels/gym",
+        "https://www.booking.com/fivestars/city/mo/macau.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Harbourview Hotel Macau",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/mo/harbourview-macau.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio machines",
+          "Strength equipment"
+        ],
+        "extras": [
+          "Indoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym with cardio and strength equipment and an indoor pool. Reviews say it has a good variety of machines but is not very large.",
+      "summary_es": "Gimnasio con cardio y fuerza y piscina cubierta. Las opiniones dicen que tiene buena variedad de máquinas pero no es muy grande.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Macau/Hotels/gym",
+        "https://www.booking.com/fourstars/city/mo/macau.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

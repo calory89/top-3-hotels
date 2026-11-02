@@ -1,0 +1,90 @@
+{
+  "slug": "beirut-lebanon",
+  "city": "Beirut",
+  "country": "Lebanon",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "InShape Fitness Club with personal trainers, plus an indoor pool, hot tub and sauna.",
+  "bestReason_es": "Club InShape Fitness con entrenadores personales, además de piscina cubierta, jacuzzi y sauna.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Radisson Blu Martinez Beirut",
+      "stars": 5,
+      "area": "Phoenicia Street",
+      "bookingUrl": "https://www.booking.com/hotel/lb/radisson-sas-martinez-beirut.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool",
+          "Hot tub",
+          "Sauna",
+          "Personal trainers"
+        ],
+        "access": "InShape Fitness Club"
+      },
+      "summary_en": "Ground floor gym run as the InShape Fitness Club, with personal trainers and long opening hours. The wellness area has an indoor pool, hot tub and sauna; some guests call the gym old and limited.",
+      "summary_es": "Gimnasio en planta baja gestionado como InShape Fitness Club, con entrenadores personales y horario amplio. La zona de bienestar tiene piscina cubierta, jacuzzi y sauna; algunos huéspedes lo ven antiguo y limitado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Beirut/Hotels/gym",
+        "https://www.booking.com/fivestars/city/lb/beirut.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Bossa Nova Beirut Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/lb/bossa-nova-beirut.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Rooftop pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Listed with a gym and a modest rooftop pool. No size, equipment or hours are published.",
+      "summary_es": "Figura con gimnasio y una piscina modesta en la azotea. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Beirut/Hotels/gym",
+        "https://www.booking.com/fourstars/city/lb/beirut.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hamra Urban Gardens",
+      "stars": 3,
+      "area": "Hamra",
+      "bookingUrl": "https://www.booking.com/hotel/lb/hamra-urban-gardens.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Professional equipment"
+        ],
+        "extras": [
+          "Sports club access"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Large third floor fitness room with professional equipment, free for guests, plus access to a sports club. One review says access may be limited to certain hours.",
+      "summary_es": "Sala de fitness grande en la tercera planta con equipamiento profesional, gratis para huéspedes, y acceso a un club deportivo. Una opinión dice que el acceso puede limitarse a ciertas horas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Beirut/Hotels/gym",
+        "https://www.priceline.com/hotel-deals/en-us/P5000047934/H116574504/hamra-urban-gardens.ssp"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

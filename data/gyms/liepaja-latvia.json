@@ -1,0 +1,70 @@
+{
+  "slug": "liepaja-latvia",
+  "city": "Liepaja",
+  "country": "Latvia",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Only Liepaja hotel gym with both cardio and strength machines listed, free daily from 6:00 to 15:00.",
+  "bestReason_es": "El único gimnasio de hotel en Liepaja con máquinas de cardio y de fuerza publicadas, gratis cada día de 6:00 a 15:00.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Promenade Hotel Liepaja",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/lv/promenade.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "6:00 to 15:00",
+        "equipment": [
+          "Treadmills",
+          "Stationary bikes",
+          "Weight machines"
+        ],
+        "extras": [
+          "Free towels and water"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Small gym with treadmills, stationary bikes and weight machines, free to use daily from 6:00 to 15:00. Reviews say it is on the smaller side and could use heavier free weights.",
+      "summary_es": "Gimnasio pequeño con cintas, bicicletas estáticas y máquinas de fuerza, gratuito cada día de 6:00 a 15:00. Las opiniones dicen que es algo pequeño y que faltan pesos libres más pesados.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Liepaja/Hotels/gym",
+        "https://www.priceline.com/hotel-deals/h6045603/LV/Latvia/Liepaja/Promenade-Hotel-Liepaja.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Liva Hotel",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/lv/liva.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "7:00 to 21:00",
+        "equipment": [
+          "Treadmills",
+          "Stationary bikes",
+          "Elliptical trainers"
+        ],
+        "extras": [
+          "Sauna"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Small cardio room with treadmills, stationary bikes and ellipticals, open 7:00 to 21:00 and free for guests. Some reviews mention broken equipment.",
+      "summary_es": "Sala pequeña de cardio con cintas, bicicletas estáticas y elípticas, abierta de 7:00 a 21:00 y gratuita para huéspedes. Algunas opiniones mencionan máquinas averiadas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Liepaja/Hotels/gym",
+        "https://www.booking.com/threestars/city/lv/liepaja.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

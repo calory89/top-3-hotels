@@ -1,0 +1,91 @@
+{
+  "slug": "mombasa-kenya",
+  "city": "Mombasa",
+  "country": "Kenya",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "The most complete published equipment list in Mombasa, with free weights, a multi-gym, rowers and treadmills, plus five pools.",
+  "bestReason_es": "La lista de equipamiento más completa publicada en Mombasa, con pesos libres, multiestación, remos y cintas, además de cinco piscinas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Sarova Whitesands Beach Resort & Spa",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/ke/sarova-whitesands-beach-resort-amp-spa.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cross trainers",
+          "Exercise bikes",
+          "Free weights",
+          "Multi-gym",
+          "Rowing machines",
+          "Treadmills"
+        ],
+        "extras": [
+          "5 pools",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Beach resort gym with cross trainers, exercise bikes, free weights, a multi-gym, rowing machines and treadmills. The resort has five pools and a spa.",
+      "summary_es": "Gimnasio de resort de playa con elípticas, bicicletas, pesos libres, multiestación, remos y cintas. El resort tiene cinco piscinas y spa.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Mombasa/Hotels/gym",
+        "https://www.booking.com/fivestars/city/ke/mombasa.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "PrideInn Flamingo Beach Resort & Spa Mombasa",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/ke/flamingo-beach-resort-and-spa.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Spa",
+          "Lagoon-shaped pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Beach resort described as having a well-equipped gym, a spa and a lagoon-shaped pool. No size or equipment list is published.",
+      "summary_es": "Resort de playa con un gimnasio descrito como bien equipado, spa y piscina en forma de laguna. No se publican tamaño ni equipamiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Mombasa/Hotels/gym",
+        "https://www.booking.com/fourstars/city/ke/mombasa.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Tulia House",
+      "stars": null,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Hostel listed with a gym. No size, equipment or hours are published.",
+      "summary_es": "Hostel que figura con gimnasio. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Mombasa/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}
