@@ -1,0 +1,88 @@
+{
+  "slug": "sopot-poland",
+  "city": "Sopot",
+  "country": "Poland",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "24/7 gym that reviews call spacious and well equipped, with a sauna and an outdoor gym behind the hotel.",
+  "bestReason_es": "Gimnasio 24/7 que las opiniones describen como amplio y bien equipado, con sauna y gimnasio exterior detrás del hotel.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Sheraton Sopot Hotel",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pl/sheratonsopot.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Classes with professional instructors"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Fitness centre with complimentary gym access and classes led by professional instructors. No equipment, size or hours are published.",
+      "summary_es": "Gimnasio con acceso gratuito y clases dirigidas por instructores profesionales. No se publican equipos, tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Sopot/Hotels/gym",
+        "https://www.booking.com/fivestars/city/pl/sopot.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Radisson Blu Hotel Sopot",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pl/radisson-blu-sopot.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Treadmills"
+        ],
+        "extras": [
+          "Sauna",
+          "Outdoor gym behind the hotel"
+        ],
+        "access": null
+      },
+      "summary_en": "Reviews describe a modern, clean and spacious gym open 24/7 with treadmills, plus a sauna and an outdoor gym behind the hotel.",
+      "summary_es": "Las opiniones describen un gimnasio moderno, limpio y amplio, abierto 24/7 y con cintas de correr, además de sauna y gimnasio exterior detrás del hotel.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Sopot/Hotels/gym",
+        "https://www.booking.com/fourstars/city/pl/sopot.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Eureka",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pl/eureka.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Reviews call the gym modern and well equipped, with ample space and a layout suited to cardio, plus sauna access. There is no barbell.",
+      "summary_es": "Las opiniones describen el gimnasio como moderno y bien equipado, con espacio de sobra y buena distribución para cardio, además de acceso a sauna. No hay barra olímpica.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Sopot/Hotels/gym",
+        "https://www.booking.com/threestars/city/pl/sopot.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

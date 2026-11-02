@@ -1,0 +1,61 @@
+{
+  "slug": "opole-poland",
+  "city": "Opole",
+  "country": "Poland",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Small but well-equipped gym with a variety of equipment, plus a sauna and bowling alley.",
+  "bestReason_es": "Gimnasio pequeño pero bien equipado y con variedad de aparatos, además de sauna y bolera.",
+  "luxuryNote": "No 5-star hotel with a confirmed gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel DeSilva Premium Opole",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pl/desilva-premium-opole.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Described as having a modern fitness centre for guests. No equipment, size or hours are published.",
+      "summary_es": "Se describe con un gimnasio moderno para los huéspedes. No se publican equipos, tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Opole/Hotels/gym",
+        "https://www.booking.com/fourstars/city/pl/opole.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Hotel Szara Willa",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pl/szarawilla.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Sauna",
+          "Bowling alley"
+        ],
+        "access": null
+      },
+      "summary_en": "Reviews describe the gym as small but well equipped, with a variety of equipment close to the rooms. Guests can also use a sauna and a bowling alley.",
+      "summary_es": "Las opiniones describen el gimnasio como pequeño pero bien equipado, con variedad de aparatos y cerca de las habitaciones. Los huéspedes también pueden usar sauna y bolera.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Opole/Hotels/gym",
+        "https://www.booking.com/threestars/city/pl/opole.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

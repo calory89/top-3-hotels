@@ -1,0 +1,94 @@
+{
+  "slug": "cluj-napoca-romania",
+  "city": "Cluj-Napoca",
+  "country": "Romania",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Spacious gym with modern equipment, sauna and a 25 m pool, free for guests.",
+  "bestReason_es": "Gimnasio amplio con equipos modernos, sauna y piscina de 25 m, gratuito para huéspedes.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Wyndham Cluj",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/ro/ramada-hotel-cluj.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool",
+          "Sauna",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Spa and wellness centre with a fitness centre, indoor pool and sauna. No size, equipment or hours are published.",
+      "summary_es": "Centro de spa y bienestar con gimnasio, piscina cubierta y sauna. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cluj-Napoca/Hotels/gym",
+        "https://www.booking.com/fivestars/city/ro/cluj-napoca.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "DoubleTree by Hilton Hotel Cluj - City Plaza",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/ro/doubletree-by-hilton-hotel-cluj.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Modern equipment"
+        ],
+        "extras": [
+          "Pool with panoramic views",
+          "Massage services"
+        ],
+        "access": null
+      },
+      "summary_en": "Reviews call the gym well equipped, modern and well maintained, with helpful staff and cold water on hand. The fitness area has a pool with panoramic views.",
+      "summary_es": "Las opiniones describen el gimnasio como bien equipado, moderno y bien cuidado, con personal atento y agua fría disponible. La zona de fitness tiene piscina con vistas panorámicas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cluj-Napoca/Hotels/gym",
+        "https://www.booking.com/fourstars/city/ro/cluj-napoca.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Belvedere",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/ro/belvedere-cluj-napoca.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Modern, high quality equipment"
+        ],
+        "extras": [
+          "25 m swimming pool",
+          "Sauna",
+          "Spa"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Guests describe a spacious, clean, well equipped gym with modern equipment, a sauna and views, next to the spa and a 25 m pool. Access is free.",
+      "summary_es": "Los huéspedes describen un gimnasio amplio, limpio y bien equipado, con equipos modernos, sauna y vistas, junto al spa y una piscina de 25 m. El acceso es gratuito.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cluj-Napoca/Hotels/gym",
+        "https://www.travelmyth.co.uk/Cluj-Napoca/Hotels/gym-three_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

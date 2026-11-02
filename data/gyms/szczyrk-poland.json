@@ -1,0 +1,62 @@
+{
+  "slug": "szczyrk-poland",
+  "city": "Szczyrk",
+  "country": "Poland",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Fitness centre with modern machines next to the spa.",
+  "bestReason_es": "Gimnasio con máquinas modernas junto al spa.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Aries Hotel & SPA Szczyrk",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pl/aries-amp-spa-szczyrk.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with sport and fitness facilities. No equipment, size or hours are published.",
+      "summary_es": "Figura con instalaciones deportivas y de fitness. No se publican equipos, tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Szczyrk/Hotels/gym",
+        "https://www.travelmyth.co.uk/Szczyrk/Hotels/gym-five_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel META Resort & Vine SPA",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pl/meta.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Modern machines"
+        ],
+        "extras": [
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Described as having a fitness centre with modern machines and a spa. No guest comments on the gym are available.",
+      "summary_es": "Se describe con un gimnasio de máquinas modernas y spa. No hay comentarios de huéspedes sobre el gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Szczyrk/Hotels/gym",
+        "https://www.travelmyth.co.uk/Szczyrk/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

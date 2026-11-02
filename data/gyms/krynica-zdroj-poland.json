@@ -1,0 +1,67 @@
+{
+  "slug": "krynica-zdroj-poland",
+  "city": "Krynica Zdrój",
+  "country": "Poland",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor gym with a cardio zone plus an outdoor gym, with the sports area included in the price.",
+  "bestReason_es": "Gimnasio interior con zona de cardio y gimnasio exterior, con la zona deportiva incluida en el precio.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Czarny Potok Resort SPA & Conference",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pl/czarny-potok-resort-and-spa.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio zone"
+        ],
+        "extras": [
+          "Outdoor gym"
+        ],
+        "access": "Included in the price"
+      },
+      "summary_en": "Fitness centre with a cardio zone and an outdoor gym, and the sports area is included in the price. Reviews call the gym functional but not large, and some say the cardio equipment is worn.",
+      "summary_es": "Gimnasio con zona de cardio y gimnasio exterior, con la zona deportiva incluida en el precio. Las opiniones lo ven funcional pero no grande, y algunas dicen que el equipo de cardio está gastado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Krynica-Zdroj/Hotels/gym",
+        "https://www.travelmyth.co.uk/Krynica-Zdroj/Hotels/gym-five_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Krynica Conference & SPA",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pl/krynicazdroj.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Swimming pool",
+          "Two saunas",
+          "Steam room",
+          "Jacuzzi"
+        ],
+        "access": null
+      },
+      "summary_en": "Listed with a fitness centre alongside a swimming pool, two saunas, a steam room and a jacuzzi. No details on the gym itself are published.",
+      "summary_es": "Figura con gimnasio junto a piscina, dos saunas, baño de vapor y jacuzzi. No se publican detalles del propio gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Krynica-Zdroj/Hotels/gym",
+        "https://www.travelmyth.co.uk/Krynica-Zdroj/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}
