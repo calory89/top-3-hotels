@@ -1,0 +1,61 @@
+{
+  "slug": "lamego-portugal",
+  "city": "Lamego",
+  "country": "Portugal",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "A guest describes a good gym with machines and some free weights.",
+  "bestReason_es": "Un huésped describe un buen gimnasio con máquinas y algo de peso libre.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Pacheca The Wine House Hotel e Spa - Quinta da Pacheca",
+      "stars": 5,
+      "area": "Cambres",
+      "bookingUrl": "https://www.booking.com/hotel/pt/the-wine-house.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Machines",
+          "Some free weights"
+        ],
+        "extras": [
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "A guest review describes a good gym with machines and some free weights. No size or hours are published.",
+      "summary_es": "Una opinión de un huésped describe un buen gimnasio con máquinas y algo de peso libre. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.booking.com/fivestars/city/pt/lamego.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Lamego Hotel & Life",
+      "stars": 4,
+      "area": "Near the city centre",
+      "bookingUrl": "https://www.booking.com/hotel/pt/lamego.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Hotel near the centre of Lamego listed as having a gym. No details about the gym are published.",
+      "summary_es": "Hotel cerca del centro de Lamego que figura con gimnasio. No se publican detalles del gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Lamego/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

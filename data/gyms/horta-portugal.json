@@ -1,0 +1,61 @@
+{
+  "slug": "horta-portugal",
+  "city": "Horta",
+  "country": "Portugal",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "The only Horta hotel gym with published details, including good treadmills and bikes.",
+  "bestReason_es": "El único gimnasio de hotel en Horta con detalles publicados, con buenas cintas y bicicletas.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Azoris Faial Garden - Resort Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pt/fayal-resort.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Treadmills",
+          "Exercise bikes"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Gym with good-quality treadmills and bikes and impressive views, but reviews say many machines are outdated and the only strength machine was out of order.",
+      "summary_es": "Gimnasio con cintas y bicicletas de buena calidad y vistas destacadas, aunque las opiniones dicen que muchas máquinas están anticuadas y la única de fuerza estaba averiada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Horta/Hotels/gym",
+        "https://www.booking.com/fourstars/city/pt/horta.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel do Canal",
+      "stars": 4,
+      "area": "Waterfront",
+      "bookingUrl": "https://www.booking.com/hotel/pt/do-canal.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Waterfront hotel in central Horta listed as having a gym. No details about the gym are published.",
+      "summary_es": "Hotel frente al mar en el centro de Horta que figura con gimnasio. No se publican detalles del gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Horta/Hotels/gym",
+        "https://www.booking.com/fourstars/city/pt/horta.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

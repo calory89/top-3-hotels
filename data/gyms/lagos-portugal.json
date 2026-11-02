@@ -1,0 +1,62 @@
+{
+  "slug": "lagos-portugal",
+  "city": "Lagos",
+  "country": "Portugal",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Fitness centre plus a health club at a golf and spa resort.",
+  "bestReason_es": "Gimnasio y club de salud en un resort de golf y spa.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Boavista Golf & Spa - Bela Colina Village",
+      "stars": 5,
+      "area": "Atalaia",
+      "bookingUrl": "https://www.booking.com/hotel/pt/boavista-golf-resort-spa.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Health club",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Golf and spa resort with an accessible fitness centre and a health club. No size, hours or equipment list are published.",
+      "summary_es": "Resort de golf y spa con gimnasio accesible y club de salud. No se publican tamaño, horario ni lista de equipos.",
+      "sources": [
+        "https://www.expedia.com/Lagos-Hotels-Hotels-With-Gyms.0-0-d5292-tHotelswithGyms.Travel-Guide-Filter-Hotels",
+        "https://www.hotels.com/de1635199-am2/gym-hotels-lagos-portugal/"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Costa D'Oiro Ambiance Village",
+      "stars": 4,
+      "area": "Praia Dona Ana",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Health club"
+        ],
+        "access": null
+      },
+      "summary_en": "Described as having a well-equipped health club and fitness facilities. No size, hours or equipment list are published.",
+      "summary_es": "Se describe con un club de salud y gimnasio bien equipados. No se publican tamaño, horario ni lista de equipos.",
+      "sources": [
+        "https://www.expedia.com/Lagos-Hotels-Hotels-With-Gyms.0-0-d5292-tHotelswithGyms.Travel-Guide-Filter-Hotels"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

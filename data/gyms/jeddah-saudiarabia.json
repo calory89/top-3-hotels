@@ -1,0 +1,80 @@
+{
+  "slug": "jeddah-saudiarabia",
+  "city": "Jeddah",
+  "country": "Saudi Arabia",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Well equipped gym that guests praise, with pool, tennis courts and professional staff.",
+  "bestReason_es": "Gimnasio bien equipado y valorado por los huéspedes, con piscina, pistas de tenis y personal profesional.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Jeddah Hilton",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/sa/jeddah-hilton.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Pool",
+          "Tennis courts"
+        ],
+        "access": null
+      },
+      "summary_en": "Guests praise the well equipped gym, pool and tennis courts and the professional staff. Some suggest longer gym hours and better options for female guests.",
+      "summary_es": "Los huéspedes destacan el gimnasio bien equipado, la piscina, las pistas de tenis y el personal profesional. Algunos piden un horario más amplio y mejores opciones para mujeres.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Jeddah/Hotels/gym-five_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Sunset Jeddah",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/sa/sunset.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Reviews describe a well equipped fitness centre. Some note short closures and no trainer on site.",
+      "summary_es": "Las opiniones describen un gimnasio bien equipado. Algunos señalan cierres puntuales y que no hay entrenador.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Jeddah/Hotels/gym-four_star",
+        "https://www.priceline.com/hotel-deals/en-us/P5000467022/H64838004/sunset-jeddah.ssp"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Comfort Hotel Jeddah King Road",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/sa/comfort-jeddah-king-road.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Reviews are positive about the gym's cleanliness and the quality of its equipment, though some say it needs development.",
+      "summary_es": "Las opiniones valoran la limpieza del gimnasio y la calidad de sus equipos, aunque algunas dicen que necesita mejoras.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Jeddah/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}
