@@ -28,7 +28,10 @@
         "https://www.travelmyth.co.uk/Portimao/Hotels/gym"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/261241077.jpg?k=0c9567f0da86662edeaba96bebd360009d7c7c45e26570a00680beca1ebee9bf&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Jupiter Marina Hotel - Couples & Spa",
@@ -62,7 +65,10 @@
         "https://www.travelmyth.co.uk/Portimao/Hotels/gym-four_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/613396563.jpg?k=4a12eabf74a34e8fc759d36db9fa5d12e1bd161ea6cc17643c47826705fb07bf&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "RR Club Amarilis",
@@ -88,7 +94,10 @@
         "https://www.travelmyth.co.uk/Portimao/Hotels/gym-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/351769799.jpg?k=652b5557d941133f9bbb4890aba136d0fe6df755b5f18e8182fad68dba72387f&o=",
+        "gym": false
+      }
     }
   }
 }

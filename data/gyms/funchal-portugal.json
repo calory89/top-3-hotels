@@ -34,7 +34,10 @@
         "https://www.travelmyth.co.uk/Funchal/Hotels/gym-five_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/419961876.jpg?k=d88969c1792036442584e5d0679edb4aac01aa2b9bcfe352500c566c4d3b169e&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Hotel Porto Mare - PortoBay",
@@ -62,7 +65,10 @@
         "https://www.expedia.com/Funchal-Hotels-Hotel-With-Gym.0-0-d1232-thotelwithgym.Travel-Guide-Filter-Hotels"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/926681716.jpg?k=2321b64165549b66032a3313c716abfaa2a69cef19f0ca285c4f936305fc4709&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Dorisol Mimosa Studio Hotel",
@@ -86,7 +92,10 @@
         "https://www.travelmyth.co.uk/Funchal/Hotels/gym-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/488949254.jpg?k=c882c3cd1da8328df217ff7ed68219a3cf57f0db8d9dfaed128df91a6d57f7db&o=",
+        "gym": true
+      }
     }
   }
 }

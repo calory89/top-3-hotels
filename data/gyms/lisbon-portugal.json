@@ -33,7 +33,10 @@
         "https://www.travelmyth.co.uk/Lisbon/Hotels/gym-five_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/355820658.jpg?k=c05cb73ef735efaa67578c374cddb98d72179fee811a40501d4b6a1008c4c4b0&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "SANA Malhoa Hotel",
@@ -58,7 +61,10 @@
         "https://www.travelmyth.co.uk/Lisbon/Hotels/gym-four_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/411248961.jpg?k=049e5689ae4bff34f458f9b1574088f3b6c37b961a21a550b2cde796e29ebbdf&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Masa Hotel 5 de Outubro",
@@ -79,7 +85,10 @@
         "https://www.travelmyth.co.uk/Lisbon/Hotels/gym-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/215320097.jpg?k=b10e524d2501c52ca5cb50ee3dbd4cacc44b93aefab27fc0c63084461d167f60&o=",
+        "gym": true
+      }
     }
   }
 }

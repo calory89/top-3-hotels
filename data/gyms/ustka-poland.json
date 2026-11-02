@@ -37,7 +37,10 @@
         "https://www.booking.com/fivestars/city/pl/ustka.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/223696006.jpg?k=29d5ec8120bac93e6c7ee7a0c2ad36a0985fa844a16c0370f207e94d706a1f1a&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Hotel Royal Baltic 4* Luxury Boutique",
@@ -59,7 +62,10 @@
         "https://www.booking.com/fourstars/city/pl/ustka.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/23755643.jpg?k=bbbb1bb3db2acafdb2b7265877280cfaae9369019a397abb0da257f81caedf10&o=",
+        "gym": false
+      }
     },
     "budget": null
   }

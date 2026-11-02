@@ -35,7 +35,10 @@
         "https://www.booking.com/fivestars/city/ro/bucharest.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/624154447.jpg?k=a78749d19e05b103987e7241dac32b5447b4652e2014e1080e458accbca2a05f&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Caro Hotel",
@@ -63,7 +66,10 @@
         "https://www.priceline.com/hotel-deals/en-us/P5000061389/H20207305/caro-hotel.ssp"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/515361786.jpg?k=4cd713a5403a3b6230ce92f0fcad1ee3cfff753973c21f19c8b7bf7bab210de8&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "Moxy Bucharest Old Town",
@@ -85,7 +91,10 @@
         "https://www.travelmyth.co.uk/Bucharest/Hotels/gym-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/630145192.jpg?k=6ed10dfca0666ee4ccabce6341daa558cff43d22de1af5f964c470a6327f2574&o=",
+        "gym": false
+      }
     }
   }
 }

@@ -38,7 +38,10 @@
         "https://www.booking.com/fivestars/city/pl/szczecin.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/820205871.jpg?k=ae9bd305d2844de73c8867d0d465901844c1e06f339a88cb25b7aa7d8e6fcdc5&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Courtyard by Marriott Szczecin City",
@@ -60,7 +63,10 @@
         "https://www.booking.com/fourstars/city/pl/szczecin.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/469205536.jpg?k=075ae7d9f05ec85065ec22a5dbfeef9c7a466a3ec9aaf453776ba720915f49e6&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "ibis Styles Szczecin Stare Miasto",
@@ -82,7 +88,10 @@
         "https://www.booking.com/threestars/city/pl/szczecin.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/914997395.jpg?k=b22f569b7163035349bd64e15e887dfe4e9ee34efa658d3f1b9d9d89cfea4e32&o=",
+        "gym": true
+      }
     }
   }
 }

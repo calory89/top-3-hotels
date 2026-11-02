@@ -36,7 +36,10 @@
         "https://www.booking.com/fivestars/city/pl/poznan.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/616802307.jpg?k=3f6f313e2011fde4b3bfbaa5aad316005e24759255f7ab251b6b2c4dcdf1533f&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Grand Royal Hotel",
@@ -61,7 +64,10 @@
         "https://www.booking.com/fourstars/city/pl/poznan.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/202169533.jpg?k=03872e78e9c5e74b8f0c90316a2fafff74d4b4696638643a5187cfab5c1479f4&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Hampton By Hilton Poznan Old Town",
@@ -85,7 +91,10 @@
         "https://www.booking.com/threestars/city/pl/poznan.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/511701964.jpg?k=b0aec7dc8f78edc59d11a6daf9494fcee9a0dd6b2849a1617a4d62969d6608ec&o=",
+        "gym": true
+      }
     }
   }
 }

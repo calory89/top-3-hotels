@@ -33,7 +33,10 @@
         "https://www.booking.com/fivestars/city/pl/szklarska-poreba.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/855759581.jpg?k=96674beb1261f31ef0541351910da25da495a3028c46de71c427112bcb23d552&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Radisson Hotel Szklarska Poręba",
@@ -61,7 +64,10 @@
         "https://www.booking.com/fourstars/city/pl/szklarska-poreba.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/572179591.jpg?k=7d7ba57b35a367268c67584bacb9bc738317266490353fb103b7d9564aa0263f&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Hotel Jakuszyce Sport & Spa",
@@ -87,7 +93,10 @@
         "https://www.travelmyth.co.uk/Szklarska-Poreba/Hotels/gym-three_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/191778600.jpg?k=c489798929840d968be25f0f67f0f1784224f1b9889f85e9c5bd5e9ca0826658&o=",
+        "gym": true
+      }
     }
   }
 }

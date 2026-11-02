@@ -29,7 +29,10 @@
         "https://www.booking.com/fivestars/city/pl/rzeszow.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/601911549.jpg?k=c5b26d56ec6ae9c72c239004d1bced6205565f5b3ff1b26e378548f12b5aa8f6&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Blue Diamond Hotel Active SPA",
@@ -53,7 +56,10 @@
         "https://www.booking.com/fourstars/city/pl/rzeszow.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/112289018.jpg?k=420b9a8030b5a336d4b3becffeeb17a981b9c6b9277d5fbb9a03477a303114e4&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "Grein Hotel",
@@ -75,7 +81,10 @@
         "https://www.booking.com/threestars/city/pl/rzeszow.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/323493327.jpg?k=76b9526b7c46489e155fd5678ab95cde83a1d2a22384e57a6bc45ae216224721&o=",
+        "gym": true
+      }
     }
   }
 }

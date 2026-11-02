@@ -34,7 +34,10 @@
         "https://www.booking.com/fivestars/city/ro/constanta.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/15640317.jpg?k=cfba0ea394b646f9a0cabf72b658603507eedd908482bb5871676699852a6748&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Continental Forum Constanta",
@@ -56,7 +59,10 @@
         "https://www.booking.com/fourstars/city/ro/constanta.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/374898550.jpg?k=df30ddc90e73e46956c2bcb01628d256e1402093addf246360a98c9d889402b5&o=",
+        "gym": true
+      }
     },
     "budget": null
   }

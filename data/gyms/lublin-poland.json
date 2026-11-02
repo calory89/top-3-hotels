@@ -32,7 +32,10 @@
         "https://www.booking.com/fivestars/city/pl/lublin.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/136020922.jpg?k=2605f9a1d03281ff6792922c308ea3bc06f7959d4e45ccd81fd51fc43c01fa0a&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Hotel Ilan",
@@ -56,7 +59,10 @@
         "https://www.booking.com/fourstars/city/pl/lublin.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/126032352.jpg?k=941605dbb88ee7bfc8e960fda9ff60c8470a68d0572c35171d517638920e2740&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "Hotel Agit Congress&Spa",
@@ -81,7 +87,10 @@
         "https://www.booking.com/threestars/city/pl/lublin.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/611350869.jpg?k=3a18658650b55d8c76c9f797b0d9f2bccc17402b19a4c51f8673a54fefd5e81c&o=",
+        "gym": true
+      }
     }
   }
 }

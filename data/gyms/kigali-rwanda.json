@@ -32,7 +32,10 @@
         "https://www.booking.com/fivestars/city/rw/kigali.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/685610417.jpg?k=f226600fc06df3210dc97d0cac356b20b2d7fd7d4509d5d0b52e79e731a88115&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Heaven Boutique Hotel",
@@ -54,7 +57,10 @@
         "https://www.booking.com/fourstars/city/rw/kigali.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/864790952.jpg?k=eaa46394857130d4079e31f1035c63c861301fbcff5779af0efc31b94d7a1abd&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "Dmall Hotel",
@@ -80,7 +86,10 @@
         "https://www.priceline.com/hotel-deals/en-us/P5000473323/H68331803/dmall-hotel.ssp"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/112753713.jpg?k=7c0a9a860688b989e38fd18f3884046560f95ca1a7f6cf18a75aae6cd2e6112c&o=",
+        "gym": true
+      }
     }
   }
 }

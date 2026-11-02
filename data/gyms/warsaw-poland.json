@@ -38,7 +38,10 @@
         "https://www.booking.com/fivestars/city/pl/warsaw.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/430710188.jpg?k=8ebff3a41211499632bcece9f33ff0a80a7412a520871e3230b508fffd318af0&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "DoubleTree by Hilton Hotel & Conference Centre Warsaw",
@@ -66,7 +69,10 @@
         "https://www.travelmyth.co.uk/Warsaw/Hotels/gym-four_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/490833124.jpg?k=5264abd42001929d107461900cbe721692d796761a413bd4e48b0f733cdc56c0&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Hampton by Hilton Warsaw Mokotow",
@@ -87,7 +93,10 @@
         "https://www.travelmyth.co.uk/Warsaw/Hotels/gym-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/484083445.jpg?k=35a08af7220c9345034918f8e4575715f6c8210236abc60307f38776753d4da9&o=",
+        "gym": false
+      }
     }
   }
 }

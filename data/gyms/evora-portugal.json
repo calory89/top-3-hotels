@@ -32,7 +32,10 @@
         "https://www.booking.com/fivestars/city/pt/evora.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/841064150.jpg?k=594965f60592a7f84dc9a0a5114293e858c9aab398ef05006d01ce05340b4aa9&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Hilton Garden Inn Evora",
@@ -58,7 +61,10 @@
         "https://www.booking.com/fourstars/city/pt/evora.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/498855089.jpg?k=1405e625048814713c8f979698065568f06421e36439bf14e3c436bb4d3bba25&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Hotel ibis Evora",
@@ -80,7 +86,10 @@
         "https://www.booking.com/threestars/city/pt/evora.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/820373115.jpg?k=5793d34109dac042eb13673bd657be4c39e4520326ed08312ac2c3edcee3cf4a&o=",
+        "gym": true
+      }
     }
   }
 }
