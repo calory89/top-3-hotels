@@ -1,0 +1,88 @@
+{
+  "slug": "columbus-united-states",
+  "city": "Columbus",
+  "country": "United States",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "24-hour gym with free weights, two Peloton bikes and Rogue equipment.",
+  "bestReason_es": "Gimnasio 24 horas con peso libre, dos bicicletas Peloton y equipamiento Rogue.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Le Meridien Columbus, The Joseph",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/le-meridien-columbus-the-joseph.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Free bikes"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre and free bikes for guests. A guest review calls the gym clean and well equipped.",
+      "summary_es": "Gimnasio y bicicletas gratuitas para los huéspedes. Una opinión dice que el gimnasio está limpio y bien equipado.",
+      "sources": [
+        "https://www.booking.com/fivestars/city/us/columbus.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel LeVeque, Autograph Collection",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/leveque-autograph-collection.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Cardio equipment",
+          "Free weights",
+          "Two Peloton bikes",
+          "Rogue equipment"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Gym open 24 hours with cardio equipment, free weights, two Peloton bikes and Rogue equipment. No size is published.",
+      "summary_es": "Gimnasio abierto 24 horas con cardio, peso libre, dos bicicletas Peloton y equipamiento Rogue. No se publica el tamaño.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Columbus/Hotels/gym",
+        "https://www.booking.com/fourstars/city/us/columbus.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Courtyard by Marriott Columbus Downtown",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/courtyard-columbus-downtown.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio machines",
+          "Free weights"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Fitness centre with cardio machines and free weights. No size or hours are published.",
+      "summary_es": "Gimnasio con máquinas de cardio y peso libre. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Columbus/Hotels/gym",
+        "https://www.booking.com/threestars/city/us/columbus.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

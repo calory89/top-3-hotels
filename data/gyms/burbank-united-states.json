@@ -1,0 +1,81 @@
+{
+  "slug": "burbank-united-states",
+  "city": "Burbank",
+  "country": "United States",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Described as a state-of-the-art fitness center, with guests praising it as clean and recently updated.",
+  "bestReason_es": "Descrito como un gimnasio de última generación, y los huéspedes destacan que está limpio y renovado.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Los Angeles Marriott Burbank Airport",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/los-angeles-marriott-burbank-airport.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Booking describes a state-of-the-art fitness center and a guest praises the gym. Review summaries highlight its cleanliness and modern updates.",
+      "summary_es": "Booking lo describe como un gimnasio de última generación y un huésped elogia el gimnasio. Los resúmenes de opiniones destacan su limpieza y su renovación.",
+      "sources": [
+        "https://www.booking.com/fourstars/city/us/burbank.html",
+        "https://www.travelmyth.co.uk/Burbank/Hotels/gym"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Amarano Burbank-Hollywood",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/graciela.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Variety of equipment"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Compact gym with a variety of equipment, described by guests as clean and well maintained.",
+      "summary_es": "Gimnasio compacto con variedad de equipos, que los huéspedes describen como limpio y bien cuidado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Burbank/Hotels/gym",
+        "https://www.booking.com/fourstars/city/us/burbank.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Burbank",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/holiday-inn-burbank-media-center.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Gym described by guests as clean, well maintained and well equipped, located across the drive from the main building.",
+      "summary_es": "Gimnasio que los huéspedes describen como limpio, bien cuidado y bien equipado, situado al otro lado del acceso al edificio principal.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Burbank/Hotels/gym",
+        "https://www.booking.com/threestars/city/us/burbank.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

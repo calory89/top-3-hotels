@@ -1,0 +1,88 @@
+{
+  "slug": "columbia-united-states",
+  "city": "Columbia",
+  "country": "United States",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "The only Columbia hotel gym with a published equipment list, including free weights.",
+  "bestReason_es": "El único gimnasio de hotel en Columbia con equipamiento publicado, incluido peso libre.",
+  "luxuryNote": "No 5-star hotel with a confirmed gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hilton Columbia Center",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/hilton-columbia-center.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Outdoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Travelmyth describes a well-equipped fitness centre and an outdoor pool. No size or hours are published.",
+      "summary_es": "Travelmyth describe un gimnasio bien equipado y piscina exterior. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Columbia/Hotels/gym",
+        "https://www.booking.com/fourstars/city/us/columbia.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "DoubleTree by Hilton Hotel Columbia",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/doubletree-by-hilton-columbia-south-carolina.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Outdoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre and outdoor pool. No size, hours or equipment are published.",
+      "summary_es": "Gimnasio y piscina exterior. No se publican tamaño, horario ni equipamiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Columbia/Hotels/gym",
+        "https://www.booking.com/fourstars/city/us/columbia.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Holiday Inn Columbia - Downtown by IHG",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/holiday-inn-columbia-downtown.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Treadmills",
+          "Ellipticals",
+          "Yoga balls",
+          "Free weights"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Fitness centre with treadmills, ellipticals, yoga balls and free weights. No size or hours are published.",
+      "summary_es": "Gimnasio con cintas de correr, elípticas, pelotas de yoga y peso libre. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Columbia/Hotels/gym",
+        "https://www.booking.com/threestars/city/us/columbia.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "slug": "cary-united-states",
+  "city": "Cary",
+  "country": "United States",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "24-hour fitness center with treadmills, bikes, an elliptical, free weights and a resistance trainer.",
+  "bestReason_es": "Gimnasio 24 horas con cintas, bicicletas, elíptica, peso libre y máquina de resistencia.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "The Mayton",
+      "stars": 4,
+      "area": "Downtown Cary",
+      "bookingUrl": "https://www.booking.com/hotel/us/the-mayton-inn-cary.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Treadmills",
+          "Stationary bikes",
+          "Elliptical",
+          "Free weights",
+          "Resistance trainer"
+        ],
+        "extras": [],
+        "access": "All guests"
+      },
+      "summary_en": "24-hour fitness center for all guests with treadmills, stationary bikes, an elliptical, free weights and a resistance trainer.",
+      "summary_es": "Gimnasio abierto 24 horas para todos los huéspedes, con cintas de correr, bicicletas estáticas, elíptica, peso libre y máquina de resistencia.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cary/Hotels/gym",
+        "https://www.booking.com/fourstars/city/us/cary.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Embassy Suites by Hilton Raleigh Durham Research Triangle",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/embassy-suites-raleigh-durham-research-triangle.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Has a fitness center. No size, hours or equipment details are published.",
+      "summary_es": "Tiene gimnasio. No se publican tamaño, horario ni equipamiento.",
+      "sources": [
+        "https://www.booking.com/fourstars/city/us/cary.html",
+        "https://www.travelmyth.co.uk/Cary/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Homewood Suites by Hilton Raleigh Cary I-40",
+      "stars": 3,
+      "area": "Crossroads",
+      "bookingUrl": "https://www.booking.com/hotel/us/homewood-suites-by-hilton-raleigh-cary-i-40.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Free weights",
+          "Cardio machines"
+        ],
+        "extras": [
+          "Seasonal outdoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness center open 24 hours with free weights and cardio machines, plus a seasonal outdoor pool.",
+      "summary_es": "Gimnasio abierto 24 horas con peso libre y máquinas de cardio, además de piscina exterior de temporada.",
+      "sources": [
+        "https://www.booking.com/threestars/city/us/cary.html",
+        "https://www.travelmyth.co.uk/Cary/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

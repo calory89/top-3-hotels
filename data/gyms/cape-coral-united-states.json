@@ -1,0 +1,66 @@
+{
+  "slug": "cape-coral-united-states",
+  "city": "Cape Coral",
+  "country": "United States",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Resort with two gyms on the grounds, a sauna, a spa and several pools.",
+  "bestReason_es": "Resort con dos gimnasios en el recinto, sauna, spa y varias piscinas.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "The Westin Cape Coral Resort at Marina Village",
+      "stars": 4,
+      "area": "Tarpon Point Marina",
+      "bookingUrl": "https://www.booking.com/hotel/us/resort-at-marina-village.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Two gyms on the grounds",
+          "Sauna",
+          "Spa",
+          "Several pools"
+        ],
+        "access": null
+      },
+      "summary_en": "A 2026 guest review mentions two gyms on the grounds and a sauna. The resort also has a spa and several pools.",
+      "summary_es": "Una opinión de 2026 menciona dos gimnasios en el recinto y sauna. El resort tiene además spa y varias piscinas.",
+      "sources": [
+        "https://www.hotels.com/ho314678/",
+        "https://www.booking.com/fourstars/city/us/cape-coral.html",
+        "https://www.travelmyth.co.uk/Cape-Coral/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Holiday Inn Express Cape Coral-Fort Myers Area by IHG",
+      "stars": 3,
+      "area": "Cape Coral Parkway",
+      "bookingUrl": "https://www.booking.com/hotel/us/holiday-inn-express-cape-coral-fort-myers-area.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Outdoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Has a gym and an outdoor pool. No size, hours or equipment details are published.",
+      "summary_es": "Tiene gimnasio y piscina exterior. No se publican tamaño, horario ni equipamiento.",
+      "sources": [
+        "https://www.booking.com/threestars/city/us/cape-coral.html",
+        "https://www.travelmyth.co.uk/Cape-Coral/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

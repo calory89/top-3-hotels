@@ -1,0 +1,84 @@
+{
+  "slug": "chico-united-states",
+  "city": "Chico",
+  "country": "United States",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": null,
+  "bestReason_en": null,
+  "bestReason_es": null,
+  "luxuryNote": "No 5-star hotel in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Katerina",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/katerina-chico.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Booking lists a fitness centre. No size, hours or equipment are published.",
+      "summary_es": "Booking indica un gimnasio. No se publican tamaño, horario ni equipamiento.",
+      "sources": [
+        "https://www.booking.com/fourstars/city/us/chico.html",
+        "https://www.travelmyth.co.uk/Chico/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "DoubleTree by Hilton Chico",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/ramada-plaza-by-wyndham.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Pool",
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Listed with a gym on Travelmyth; guests mention a clean pool and hot tub. No gym details are published.",
+      "summary_es": "Figura con gimnasio en Travelmyth y los huéspedes mencionan piscina y jacuzzi limpios. No se publican detalles del gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Chico/Hotels/gym",
+        "https://www.booking.com/fourstars/city/us/chico.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Holiday Inn Express & Suites Chico by IHG",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/holiday-inn-express-suites-chico.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre and an indoor pool open until 11 pm. No size or equipment details are published.",
+      "summary_es": "Gimnasio y piscina cubierta abierta hasta las 23:00. No se publican tamaño ni equipamiento.",
+      "sources": [
+        "https://www.booking.com/threestars/city/us/chico.html",
+        "https://www.travelmyth.co.uk/Chico/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "slug": "cleveland-united-states",
+  "city": "Cleveland",
+  "country": "United States",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Gym open 24 hours with a sauna, with cardio and strength equipment.",
+  "bestReason_es": "Gimnasio abierto 24 horas con sauna y equipos de cardio y fuerza.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "InterContinental Cleveland",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/intercontinental-cleveland.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Cardio equipment",
+          "Strength equipment"
+        ],
+        "extras": [
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym open 24 hours with a sauna and cardio and strength equipment. HotelGyms rates it as okay and no size is published.",
+      "summary_es": "Gimnasio abierto 24 horas con sauna y equipos de cardio y fuerza. HotelGyms lo califica como correcto y no se publica el tamaño.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/us/cleveland/intercontinental-cleveland/185325",
+        "https://www.booking.com/fivestars/city/us/cleveland.html",
+        "https://www.travelmyth.co.uk/Cleveland/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Cleveland Marriott Downtown at Key Tower",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/cleveland-marriott-downtown-at-key-center.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio machines",
+          "Free weights"
+        ],
+        "extras": [
+          "Fitness classes"
+        ],
+        "access": null
+      },
+      "summary_en": "Travelmyth describes a large gym with cardio machines, free weights and fitness classes. No size or hours are published.",
+      "summary_es": "Travelmyth describe un gimnasio grande con máquinas de cardio, peso libre y clases. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cleveland/Hotels/gym",
+        "https://www.booking.com/fourstars/city/us/cleveland.html",
+        "https://www.expedia.com/Downtown-Cleveland-Cleveland-Hotels-Hotels-With-Fitness-Center.0-n6059483-0-tHotelswithFitnessCenter.Travel-Guide-Filter-Hotels"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Crowne Plaza Cleveland at Playhouse Square by IHG",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/wyndham-cleveland-at-playhouse-square.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Guests call the gym clean and inviting and like that it sits with the pool area. Some find it small for the size of the hotel.",
+      "summary_es": "Los huéspedes dicen que el gimnasio está limpio y es agradable, y valoran que esté junto a la piscina. A algunos les parece pequeño para el tamaño del hotel.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cleveland/Hotels/gym",
+        "https://www.booking.com/threestars/city/us/cleveland.html",
+        "https://www.expedia.com/Downtown-Cleveland-Cleveland-Hotels-Hotels-With-Fitness-Center.0-n6059483-0-tHotelswithFitnessCenter.Travel-Guide-Filter-Hotels"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "slug": "chula-vista-united-states",
+  "city": "Chula Vista",
+  "country": "United States",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Guests call it one of the best hotel gyms they have used, with varied equipment and 24-hour access.",
+  "bestReason_es": "Los huéspedes lo consideran uno de los mejores gimnasios de hotel que han usado, con equipamiento variado y acceso 24 horas.",
+  "luxuryNote": "No 5-star hotel in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Gaylord Pacific Resort & Convention Center",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/gaylord-pacific-resort-convention-center.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Spa",
+          "Three outdoor pools"
+        ],
+        "access": null
+      },
+      "summary_en": "24-hour fitness centre at a large resort with a spa and three outdoor pools. No size or equipment details are published.",
+      "summary_es": "Gimnasio 24 horas en un gran resort con spa y tres piscinas exteriores. No se publican tamaño ni equipamiento.",
+      "sources": [
+        "https://uk.hotels.com/ho3577023968/gaylord-pacific-resort-convention-center/",
+        "https://www.booking.com/fourstars/city/us/chula-vista.html",
+        "https://www.travelmyth.co.uk/Chula-Vista/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Ayres Hotel San Diego South - Chula Vista",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/ayres-chula-vista.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Varied equipment"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Guests praise a spacious gym with varied equipment, natural light and 24-hour access, some calling it among the best hotel gyms they have seen. A few find it average.",
+      "summary_es": "Los huéspedes destacan un gimnasio amplio, con equipamiento variado, luz natural y acceso 24 horas, y algunos lo sitúan entre los mejores de hotel. Unos pocos lo ven normal.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Chula-Vista/Hotels/gym",
+        "https://www.booking.com/fourstars/city/us/chula-vista.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Residence Inn by Marriott San Diego Chula Vista",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/residence-inn-by-marriott-san-diego-chula-vista.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a gym. No size, hours or equipment are published.",
+      "summary_es": "Figura con gimnasio. No se publican tamaño, horario ni equipamiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Chula-Vista/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

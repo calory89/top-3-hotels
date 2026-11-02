@@ -1,0 +1,42 @@
+{
+  "slug": "casper-united-states",
+  "city": "Casper",
+  "country": "United States",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "24-hour fitness center with a Peloton bike and an indoor pool.",
+  "bestReason_es": "Gimnasio 24 horas con bicicleta Peloton y piscina cubierta.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": null,
+    "standard": null,
+    "budget": {
+      "hotel": "Hyatt Place Casper",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/hyatt-place-casper.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Peloton bike"
+        ],
+        "extras": [
+          "Indoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "24-hour fitness center with a Peloton bike that a review summary calls top-notch, plus an indoor pool. Booking lists it as 4-star but Hotels.com gives it 3.",
+      "summary_es": "Gimnasio abierto 24 horas con bicicleta Peloton, que un resumen de opiniones califica de excelente, y piscina cubierta. Booking le da 4 estrellas pero Hotels.com 3.",
+      "sources": [
+        "https://www.hotels.com/ho3757492320",
+        "https://www.booking.com/fourstars/city/us/casper.html",
+        "https://www.travelmyth.co.uk/Casper/Hotels/gym"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

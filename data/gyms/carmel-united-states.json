@@ -1,0 +1,78 @@
+{
+  "slug": "carmel-united-states",
+  "city": "Carmel",
+  "country": "United States",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": null,
+  "bestReason_en": null,
+  "bestReason_es": null,
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Carmichael, Autograph Collection",
+      "stars": 4,
+      "area": "Downtown Carmel",
+      "bookingUrl": "https://www.booking.com/hotel/us/carmichael-autograph-collection.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Has a space to work out. Booking rates it 4-star and Hotels.com 4.5. No gym details are published.",
+      "summary_es": "Dispone de un espacio para hacer ejercicio. Booking le da 4 estrellas y Hotels.com 4,5. No se publican detalles del gimnasio.",
+      "sources": [
+        "https://www.hotels.com/de1636673-am2/gym-hotels-carmel-indiana",
+        "https://www.booking.com/fourstars/city/us/carmel.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Renaissance Indianapolis North Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/renaissance-indianapolis-north.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Has a fitness center. Booking rates it 4-star while Hotels.com shows 3.5. No gym details are published.",
+      "summary_es": "Tiene gimnasio. Booking le da 4 estrellas y Hotels.com 3,5. No se publican detalles del gimnasio.",
+      "sources": [
+        "https://www.booking.com/fourstars/city/us/carmel.html",
+        "https://www.hotels.com/de1636673-am2/gym-hotels-carmel-indiana"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Home2 Suites by Hilton Carmel Indianapolis",
+      "stars": 3,
+      "area": "Carmel",
+      "bookingUrl": "https://www.booking.com/hotel/us/home2-suites-by-hilton-carmel-indianapolis.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed among Carmel hotels with a fitness center. No gym details are published.",
+      "summary_es": "Figura entre los hoteles de Carmel con gimnasio. No se publican detalles del gimnasio.",
+      "sources": [
+        "https://www.hotels.com/de1636673-am2/gym-hotels-carmel-indiana"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

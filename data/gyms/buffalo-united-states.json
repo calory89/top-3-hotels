@@ -1,0 +1,91 @@
+{
+  "slug": "buffalo-united-states",
+  "city": "Buffalo",
+  "country": "United States",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "WestinWORKOUT fitness studio, and the hotel appears in a directory of hotels with Peloton bikes.",
+  "bestReason_es": "Estudio WestinWORKOUT, y el hotel figura en un directorio de hoteles con bicicletas Peloton.",
+  "luxuryNote": "No 5-star hotel with a confirmed gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "The Westin Buffalo",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/the-westin-buffalo.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Modern equipment"
+        ],
+        "extras": [
+          "Listed in the Pelobuddy directory of hotels with Peloton bikes"
+        ],
+        "access": null
+      },
+      "summary_en": "WestinWORKOUT fitness studio with modern equipment, and the hotel is listed in a directory of hotels with Peloton bikes. No size or hours are published.",
+      "summary_es": "Estudio de fitness WestinWORKOUT con equipos modernos, y el hotel aparece en un directorio de hoteles con bicicletas Peloton. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Buffalo/Hotels/gym",
+        "https://www.booking.com/fourstars/city/us/buffalo.html",
+        "https://www.pelobuddy.com/directories/the-westin-buffalo-new-york/"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hyatt Regency Buffalo",
+      "stars": 4,
+      "area": "Downtown",
+      "bookingUrl": "https://www.booking.com/hotel/us/hyatt-regency-buffalo.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Standard set of equipment for full-body workouts"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "24-hour fitness center with a standard set of equipment for full-body workouts.",
+      "summary_es": "Gimnasio abierto 24 horas con el equipamiento habitual para entrenar todo el cuerpo.",
+      "sources": [
+        "https://www.booking.com/fourstars/city/us/buffalo.html",
+        "https://www.travelmyth.co.uk/Buffalo/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "The Hilton Garden Inn Buffalo-Downtown",
+      "stars": 3,
+      "area": "Downtown",
+      "bookingUrl": "https://www.booking.com/hotel/us/the-hilton-garden-inn-buffalo-downtown.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio equipment",
+          "Free weights"
+        ],
+        "extras": [
+          "Indoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness center with cardio equipment and free weights, plus an indoor pool.",
+      "summary_es": "Gimnasio con equipos de cardio y peso libre, además de piscina cubierta.",
+      "sources": [
+        "https://www.booking.com/threestars/city/us/buffalo.html",
+        "https://www.travelmyth.co.uk/Buffalo/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

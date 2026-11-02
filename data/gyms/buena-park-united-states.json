@@ -1,0 +1,61 @@
+{
+  "slug": "buena-park-united-states",
+  "city": "Buena Park",
+  "country": "United States",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "The only hotel rated 4 stars by both Booking and Hotels.com, with a guest review calling the gym good.",
+  "bestReason_es": "El único hotel con 4 estrellas tanto en Booking como en Hotels.com, y una opinión que califica el gimnasio de bueno.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Doubletree by Hilton Buena Park",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/doubletree-by-hilton-buena-park.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "On-site gym that a guest review describes as good. No size, hours or equipment list is published.",
+      "summary_es": "Gimnasio propio que una opinión de un huésped describe como bueno. No se publican tamaño, horario ni equipamiento.",
+      "sources": [
+        "https://www.booking.com/fourstars/city/us/buena-park.html",
+        "https://www.hotels.com/de1532794-am2/gym-hotels-buena-park-california",
+        "https://www.travelmyth.co.uk/Buena-Park/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Hilton Buena Park Anaheim",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/hilton-buena-park.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Year-round outdoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness room plus a year-round outdoor pool. Booking lists it as 4-star but Hotels.com gives it 3, so it is placed in the 3-star tier.",
+      "summary_es": "Sala de fitness y piscina exterior abierta todo el año. Booking la clasifica con 4 estrellas pero Hotels.com con 3, así que va en la categoría de 3 estrellas.",
+      "sources": [
+        "https://www.booking.com/fourstars/city/us/buena-park.html",
+        "https://www.hotels.com/de1532794-am2/gym-hotels-buena-park-california"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

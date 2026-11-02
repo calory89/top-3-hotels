@@ -1,0 +1,93 @@
+{
+  "slug": "cincinnati-united-states",
+  "city": "Cincinnati",
+  "country": "United States",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "24-hour fitness centre and health club, the only Cincinnati hotel gym described as a health club.",
+  "bestReason_es": "Gimnasio y club de salud abiertos 24 horas, el único de un hotel de Cincinnati descrito como club de salud.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Lytle Park Hotel, Autograph Collection",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/the-lytle-park-autograph-collection.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "24-hour health club"
+        ],
+        "access": null
+      },
+      "summary_en": "Expedia lists a 24-hour fitness centre and a 24-hour health club. No size or equipment details are published.",
+      "summary_es": "Expedia indica un gimnasio y un club de salud abiertos las 24 horas. No se publican tamaño ni equipamiento.",
+      "sources": [
+        "https://www.expedia.com/Cincinnati-Hotels-Hotels-With-Fitness-Center.0-0-d178249-tHotelswithFitnessCenter.Travel-Guide-Filter-Hotels",
+        "https://www.booking.com/fivestars/city/us/cincinnati.html",
+        "https://www.travelmyth.co.uk/Cincinnati/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "The Summit Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/the-summit-hotel.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Modern fitness equipment"
+        ],
+        "extras": [
+          "Dedicated yoga room",
+          "Yoga classes"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym and workout room plus yoga classes in a dedicated yoga room. Travelmyth describes it as a modern fitness centre.",
+      "summary_es": "Gimnasio y sala de ejercicio, además de clases de yoga en una sala propia. Travelmyth lo describe como un gimnasio moderno.",
+      "sources": [
+        "https://www.expedia.com/Cincinnati-Hotels-Hotels-With-Fitness-Center.0-0-d178249-tHotelswithFitnessCenter.Travel-Guide-Filter-Hotels",
+        "https://www.booking.com/fourstars/city/us/cincinnati.html",
+        "https://www.travelmyth.co.uk/Cincinnati/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Homewood Suites By Hilton Cincinnati Midtown",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/homewood-suites-by-hilton-cincinnati-midtown.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Standard equipment"
+        ],
+        "extras": [
+          "Indoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre with standard equipment and an indoor pool. No size or hours are published.",
+      "summary_es": "Gimnasio con equipamiento básico y piscina cubierta. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.expedia.com/Cincinnati-Hotels-Hotels-With-Fitness-Center.0-0-d178249-tHotelswithFitnessCenter.Travel-Guide-Filter-Hotels",
+        "https://www.booking.com/threestars/city/us/cincinnati.html",
+        "https://www.travelmyth.co.uk/Cincinnati/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

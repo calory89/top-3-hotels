@@ -1,0 +1,81 @@
+{
+  "slug": "bethlehem-united-states",
+  "city": "Bethlehem",
+  "country": "United States",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "The only one of the three with published hours (24h) and an indoor pool; no Bethlehem hotel publishes gym equipment.",
+  "bestReason_es": "El único de los tres con horario publicado (24 h) y piscina cubierta; ningún hotel de Bethlehem publica su equipamiento.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Wind Creek Bethlehem Casino & Resort",
+      "stars": 4,
+      "area": "South Side",
+      "bookingUrl": "https://www.booking.com/hotel/us/bethlehem-77-sands-boulevard.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Casino resort with a fitness centre for guests. No size, hours or equipment details are published.",
+      "summary_es": "Resort con casino y gimnasio para huéspedes. No se publican tamaño, horario ni detalles del equipamiento.",
+      "sources": [
+        "https://www.expedia.com/Bethlehem-Hotels-Hotels-With-Fitness-Center.0-0-d6017-tHotelswithFitnessCenter.Travel-Guide-Filter-Hotels",
+        "https://www.booking.com/fourstars/city/us/bethlehem.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Historic Hotel Bethlehem",
+      "stars": 4,
+      "area": "Historic district",
+      "bookingUrl": "https://www.booking.com/hotel/us/historic-bethlehem.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Historic hotel with accessible fitness facilities. No size, hours or equipment details are published.",
+      "summary_es": "Hotel histórico con gimnasio accesible. No se publican tamaño, horario ni detalles del equipamiento.",
+      "sources": [
+        "https://www.expedia.com/Bethlehem-Hotels-Hotels-With-Fitness-Center.0-0-d6017-tHotelswithFitnessCenter.Travel-Guide-Filter-Hotels",
+        "https://www.booking.com/fourstars/city/us/bethlehem.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hyatt Place Bethlehem-Downtown",
+      "stars": 3,
+      "area": "Downtown",
+      "bookingUrl": "https://www.booking.com/hotel/us/hyatt-place-bethlehem.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Indoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "24-hour fitness facilities and an indoor pool. No size or equipment details are published.",
+      "summary_es": "Gimnasio abierto 24 horas y piscina cubierta. No se publican tamaño ni detalles del equipamiento.",
+      "sources": [
+        "https://www.expedia.com/Bethlehem-Hotels-Hotels-With-Fitness-Center.0-0-d6017-tHotelswithFitnessCenter.Travel-Guide-Filter-Hotels",
+        "https://www.booking.com/threestars/city/us/bethlehem.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

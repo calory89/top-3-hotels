@@ -1,0 +1,38 @@
+{
+  "slug": "camden-united-states",
+  "city": "Camden",
+  "country": "United States",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "The only hotel in Camden with a confirmed fitness center.",
+  "bestReason_es": "El único hotel de Camden con gimnasio confirmado.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Lord Camden Inn",
+      "stars": 4,
+      "area": "Main Street",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Has a fitness center on site. No size, hours or equipment details are published.",
+      "summary_es": "Cuenta con gimnasio propio. No se publican tamaño, horario ni equipamiento.",
+      "sources": [
+        "https://www.hotels.com/ho228423",
+        "https://www.travelmyth.co.uk/Camden/Hotels/gym",
+        "https://www.priceline.com/hotel-deals/en-us/P3000009387/H2205603/lord-camden-inn.ssp"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}
