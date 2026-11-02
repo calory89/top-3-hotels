@@ -1,0 +1,63 @@
+{
+  "slug": "taranto-italy",
+  "city": "Taranto",
+  "country": "Italy",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Technogym gym with treadmills, weights and a Kinesis One station for functional training.",
+  "bestReason_es": "Gimnasio Technogym con cintas de correr, pesas y estación Kinesis One para entrenamiento funcional.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Relais Histò San Pietro Sul Mar Piccolo",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed as having a gym. No size, equipment or hours are published.",
+      "summary_es": "Figura con gimnasio. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Taranto/Hotels/gym",
+        "https://www.travelmyth.co.uk/Taranto/Hotels/gym-five_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Delfino Taranto",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/mercure-delfino-taranto.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Technogym equipment",
+          "Treadmills",
+          "Weights",
+          "Kinesis One"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Gym with Technogym equipment, treadmills, weights and a Kinesis One station for functional training. Details come from a Travelmyth summary.",
+      "summary_es": "Gimnasio con equipos Technogym, cintas de correr, pesas y estación Kinesis One para entrenamiento funcional. Los datos vienen de un resumen de Travelmyth.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Taranto/Hotels/gym",
+        "https://www.travelmyth.co.uk/Taranto/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

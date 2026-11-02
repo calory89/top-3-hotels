@@ -1,0 +1,71 @@
+{
+  "slug": "trento-italy",
+  "city": "Trento",
+  "country": "Italy",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "24-hour gym with treadmills and a range of weights, a trainer and a spa with sauna.",
+  "bestReason_es": "Gimnasio 24 horas con cintas de correr y variedad de pesas, entrenador y spa con sauna.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hi Hotels Trento - Wellness & Spa Adults Only",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/hi-hotel.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Treadmills",
+          "Various weights"
+        ],
+        "extras": [
+          "Trainer",
+          "Spa",
+          "Two hot tubs",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Guests describe a clean, well organised gym with treadmills and various weights, 24-hour access and a trainer. The spa has two hot tubs and a sauna.",
+      "summary_es": "Los huéspedes describen un gimnasio limpio y ordenado con cintas de correr y pesas variadas, acceso 24 horas y entrenador. El spa tiene dos jacuzzis y sauna.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Trento/Hotels/gym",
+        "https://www.travelmyth.co.uk/Trento/Hotels/gym-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Best Western Hotel Adige",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/adige.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool",
+          "Hot tub",
+          "Finnish sauna",
+          "Steam bath"
+        ],
+        "access": null
+      },
+      "summary_en": "Small, clean fitness room that some guests find limited. The wellness centre has an indoor pool, hot tub, Finnish sauna and steam bath.",
+      "summary_es": "Gimnasio pequeño y limpio que algunos huéspedes ven limitado. El centro wellness tiene piscina cubierta, jacuzzi, sauna finlandesa y baño de vapor.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Trento/Hotels/gym",
+        "https://www.travelmyth.co.uk/Trento/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

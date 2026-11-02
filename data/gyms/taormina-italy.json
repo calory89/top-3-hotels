@@ -1,0 +1,65 @@
+{
+  "slug": "taormina-italy",
+  "city": "Taormina",
+  "country": "Italy",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Fitness centre with new Technogym equipment inside the hotel's wellness centre.",
+  "bestReason_es": "Gimnasio con equipos Technogym nuevos dentro del centro wellness del hotel.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Villa Sant'Andrea, A Belmond Hotel, Taormina Mare",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/villa-sant-andrea.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Technogym equipment"
+        ],
+        "extras": [
+          "Wellness centre",
+          "Outdoor pool",
+          "Private beach"
+        ],
+        "access": null
+      },
+      "summary_en": "The wellness centre includes a fitness centre with new Technogym equipment. The hotel also has an outdoor pool and a private beach.",
+      "summary_es": "El centro wellness incluye un gimnasio con equipos Technogym nuevos. El hotel tiene además piscina exterior y playa privada.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/it/taormina/villa-santandrea-a-belmond-hotel-taormina-mare/83042",
+        "https://www.travelmyth.co.uk/Taormina/Hotels/gym",
+        "https://www.travelmyth.co.uk/Taormina/Hotels/gym-five_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Caparena",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/caparena-wellness-club.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": "Pre-booking required"
+      },
+      "summary_en": "Guests call the gym well equipped, but mention outdated equipment, poor ventilation and the need to pre-book.",
+      "summary_es": "Los huéspedes dicen que el gimnasio está bien equipado, pero mencionan equipos anticuados, poca ventilación y la necesidad de reservar.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Taormina/Hotels/gym",
+        "https://www.travelmyth.co.uk/Taormina/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

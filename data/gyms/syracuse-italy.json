@@ -1,0 +1,94 @@
+{
+  "slug": "syracuse-italy",
+  "city": "Syracuse",
+  "country": "Italy",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "24-hour gym with Technogym machines and a spa with hammam, Finnish sauna and Thalasso pool.",
+  "bestReason_es": "Gimnasio 24 horas con máquinas Technogym y spa con hammam, sauna finlandesa y piscina de talasoterapia.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Wellness Spa Hotel Principe Fitalia",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/wellness-principe.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Technogym equipment"
+        ],
+        "extras": [
+          "Indoor heated pool",
+          "Outdoor pool",
+          "Saunas",
+          "Turkish bath",
+          "Wellness centre of 2,000 m2"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre with Technogym equipment inside a wellness hotel with indoor heated and outdoor pools, saunas and a Turkish bath. Details come from a Travelmyth summary.",
+      "summary_es": "Gimnasio con equipos Technogym en un hotel wellness con piscina cubierta climatizada y exterior, saunas y baño turco. Los datos vienen de un resumen de Travelmyth.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Syracuse/Hotels/gym",
+        "https://www.travelmyth.co.uk/Syracuse/Hotels/gym-five_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "UNA Hotels One Siracusa Wellness & SPA",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/one.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Technogym machines"
+        ],
+        "extras": [
+          "Hammam",
+          "Finnish sauna",
+          "Salt grotto",
+          "Kneipp path",
+          "Thalasso pool"
+        ],
+        "access": null
+      },
+      "summary_en": "24-hour gym with Technogym machines. The spa has a hammam, Finnish sauna, salt grotto, Kneipp path and Thalasso pool.",
+      "summary_es": "Gimnasio 24 horas con máquinas Technogym. El spa tiene hammam, sauna finlandesa, gruta de sal, circuito Kneipp y piscina de talasoterapia.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Syracuse/Hotels/gym",
+        "https://www.travelmyth.co.uk/Syracuse/Hotels/gym-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Domus Mariae Albergo",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/domus-mariae-albergo.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed as having a gym. No size, equipment or hours are published.",
+      "summary_es": "Figura con gimnasio. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Syracuse/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

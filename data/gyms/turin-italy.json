@@ -1,0 +1,90 @@
+{
+  "slug": "turin-italy",
+  "city": "Turin",
+  "country": "Italy",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Guests describe the gym at Parco Hotel Sassi as newly renovated, spacious and fitted with new machines.",
+  "bestReason_es": "Los huéspedes describen el gimnasio del Parco Hotel Sassi como recién renovado, amplio y con máquinas nuevas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Principi di Piemonte | UNA Esperienze | Preferred Hotels and Resorts",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/principi-di-piemonte.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Alkemy Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Well-equipped fitness centre next to the hotel's Alkemy Spa. No size, equipment list or hours are published.",
+      "summary_es": "Gimnasio bien equipado junto al Alkemy Spa del hotel. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Turin/Hotels/gym",
+        "https://www.travelmyth.co.uk/Turin/Hotels/gym-five_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "NH Torino Lingotto Congress",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/nh-torino-lingotto.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Rowing machine",
+          "Exercise bike",
+          "Treadmill"
+        ],
+        "extras": [
+          "Sauna",
+          "Rest areas"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Free, modern gym with a rower, exercise bike and treadmill, plus a sauna and rest areas. Some guests find it small.",
+      "summary_es": "Gimnasio moderno y gratuito con remo, bicicleta estática y cinta de correr, además de sauna y zonas de descanso. Algunos huéspedes lo ven pequeño.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Turin/Hotels/gym",
+        "https://www.travelmyth.co.uk/Turin/Hotels/gym-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Parco Hotel Sassi",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/parco-sassi.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "New machines"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Guest reviews describe the fitness centre as newly renovated, spacious and clean, with new machines.",
+      "summary_es": "Las opiniones describen el gimnasio como recién renovado, amplio y limpio, con máquinas nuevas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Turin/Hotels/gym",
+        "https://www.travelmyth.co.uk/Turin/Hotels/gym-three_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

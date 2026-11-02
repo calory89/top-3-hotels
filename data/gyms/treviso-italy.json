@@ -1,0 +1,63 @@
+{
+  "slug": "treviso-italy",
+  "city": "Treviso",
+  "country": "Italy",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Guests call the gym complete and fully stocked, with a sauna and indoor pool.",
+  "bestReason_es": "Los huéspedes describen el gimnasio como completo y bien surtido, con sauna y piscina cubierta.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Maggior Consiglio",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/maggior-consiglio.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Sauna",
+          "Indoor pool",
+          "Spa",
+          "Hot tubs"
+        ],
+        "access": null
+      },
+      "summary_en": "Guests describe the gym as complete and fully stocked, with a sauna and indoor pool. Some say opening hours are inconvenient and it is often closed at weekends.",
+      "summary_es": "Los huéspedes describen el gimnasio como completo y bien surtido, con sauna y piscina cubierta. Algunos dicen que el horario es poco práctico y que suele cerrar los fines de semana.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Treviso/Hotels/gym",
+        "https://www.travelmyth.co.uk/Treviso/Hotels/gym-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Carlton",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/carlton-treviso.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed as having a gym. No size, equipment or hours are published.",
+      "summary_es": "Figura con gimnasio. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Treviso/Hotels/gym",
+        "https://www.travelmyth.co.uk/Treviso/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

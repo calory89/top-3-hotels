@@ -1,0 +1,91 @@
+{
+  "slug": "trieste-italy",
+  "city": "Trieste",
+  "country": "Italy",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Technogym equipment open 24/7 for guests, plus a wellness area with sauna and Turkish bath.",
+  "bestReason_es": "Equipos Technogym abiertos 24 horas para huéspedes, con zona wellness con sauna y baño turco.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Greif Hotel & Spa",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/greif-maria-theresia.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Fitness classes",
+          "Steam room",
+          "Sauna",
+          "Indoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Wellness centre with fitness classes, steam room, sauna and indoor pool. Reviews say the indoor pool has limited hours.",
+      "summary_es": "Centro wellness con clases de fitness, baño de vapor, sauna y piscina cubierta. Las opiniones dicen que la piscina tiene horario limitado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Trieste/Hotels/gym",
+        "https://www.travelmyth.co.uk/Trieste/Hotels/gym-five_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "DoubleTree By Hilton Trieste",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/doubletree-by-hilton-trieste.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Technogym equipment"
+        ],
+        "extras": [
+          "Sauna",
+          "Turkish bath",
+          "Emotional shower",
+          "Massage rooms"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Gym with Technogym equipment, open 24/7 for guests. The wellness area has a sauna, Turkish bath, emotional shower and massage rooms.",
+      "summary_es": "Gimnasio con equipos Technogym, abierto 24 horas para huéspedes. La zona wellness tiene sauna, baño turco, ducha emocional y cabinas de masaje.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Trieste/Hotels/gym",
+        "https://www.travelmyth.co.uk/Trieste/Hotels/gym-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "CX Trieste Giulia",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/cx-trieste-giulia.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with gym facilities for guests. No size, equipment or hours are published.",
+      "summary_es": "Figura con gimnasio para huéspedes. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Trieste/Hotels/gym",
+        "https://www.travelmyth.co.uk/Trieste/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "slug": "stresa-italy",
+  "city": "Stresa",
+  "country": "Italy",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Small but well-equipped terrace gym next to a rooftop pool, praised for quality equipment.",
+  "bestReason_es": "Gimnasio pequeño pero bien equipado en la terraza junto a la piscina de la azotea, elogiado por la calidad de sus equipos.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Villa e Palazzo Aminta - A Leading Hotel of The World",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/villa-aminta.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Spa",
+          "Indoor pool",
+          "Outdoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Listed as having a gym, with a spa and indoor pool. Reviews say the wellness area costs extra. No gym details are published.",
+      "summary_es": "Figura con gimnasio, además de spa y piscina cubierta. Las opiniones dicen que la zona wellness se paga aparte. No se publican detalles del gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Stresa/Hotels/gym",
+        "https://www.travelmyth.co.uk/Stresa/Hotels/gym-five_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel La Palma",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/la-palma.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Rooftop pool"
+        ],
+        "access": "Reservation required"
+      },
+      "summary_en": "Small terrace gym next to the rooftop pool. Reviewers call it well equipped with quality machines, but it needs a reservation and some want more equipment.",
+      "summary_es": "Gimnasio pequeño en la terraza junto a la piscina de la azotea. Lo describen como bien equipado y con buenas máquinas, pero hay que reservar y algunos piden más equipos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Stresa/Hotels/gym",
+        "https://www.travelmyth.co.uk/Stresa/Hotels/gym-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}
