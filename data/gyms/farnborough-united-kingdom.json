@@ -1,0 +1,66 @@
+{
+  "slug": "farnborough-united-kingdom",
+  "city": "Farnborough",
+  "country": "United Kingdom",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Village health club with a gym some guests rate among the best they have used, plus indoor pool, sauna and steam room.",
+  "bestReason_es": "Club de salud Village con un gimnasio que algunos huéspedes sitúan entre los mejores que han probado, más piscina cubierta, sauna y baño de vapor.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Village Hotel Farnborough",
+      "stars": 4,
+      "area": "Farnborough Business Park",
+      "bookingUrl": "https://www.booking.com/hotel/gb/village-prem-farnborough.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Modern gym equipment"
+        ],
+        "extras": [
+          "Indoor pool",
+          "Hot tub",
+          "Sauna",
+          "Steam room"
+        ],
+        "access": "Extra charge on some rates"
+      },
+      "summary_en": "Village health club with a modern gym, indoor pool, hot tub, sauna and steam room. Guests rate the gym highly, but access costs extra on some rates and it can be busy as it is open to the public.",
+      "summary_es": "Club de salud Village con gimnasio moderno, piscina cubierta, jacuzzi, sauna y baño de vapor. Los huéspedes valoran mucho el gimnasio, pero el acceso cuesta aparte en algunas tarifas y puede llenarse porque está abierto al público.",
+      "sources": [
+        "https://www.expedia.com/Farnborough-Hotels-Village-Hotel-Farnborough.h2499369.Hotel-Information",
+        "https://www.travelmyth.co.uk/Farnborough/Hotels/gym",
+        "https://www.booking.com/fourstars/city/gb/farnborough.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Aviator Hampshire",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/aviator-farnborough.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Small but well-equipped and clean gym that is often nearly empty. Several reviewers find it too small.",
+      "summary_es": "Gimnasio pequeño pero bien equipado y limpio, a menudo casi vacío. Varios huéspedes lo encuentran demasiado pequeño.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Farnborough/Hotels/gym",
+        "https://www.booking.com/fourstars/city/gb/farnborough.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

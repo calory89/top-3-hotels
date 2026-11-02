@@ -1,0 +1,64 @@
+{
+  "slug": "durham-united-kingdom",
+  "city": "Durham",
+  "country": "United Kingdom",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Resort gym with a 25 m indoor pool, steam room, sauna and Elemis spa.",
+  "bestReason_es": "Gimnasio de resort con piscina cubierta de 25 m, baño de vapor, sauna y spa Elemis.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Ramside Hall Hotel, Golf & Spa",
+      "stars": 4,
+      "area": "Carrville",
+      "bookingUrl": "https://www.booking.com/hotel/gb/ramsidehall.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "25 m indoor pool",
+          "Bubble pool",
+          "Steam room",
+          "Sauna",
+          "Elemis spa"
+        ],
+        "access": "Spa access complimentary; 2-hour slots at busy times"
+      },
+      "summary_en": "Golf and spa resort with an internal gym, a 25 m indoor pool, steam room and sauna, about 5 minutes from the centre. Spa access is complimentary but may be limited to 2-hour slots at busy times.",
+      "summary_es": "Resort de golf y spa con gimnasio propio, piscina cubierta de 25 m, baño de vapor y sauna, a unos 5 minutos del centro. El acceso al spa es gratuito, aunque en horas punta puede limitarse a turnos de 2 horas.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/gb/durham/ramside-hall-hotel-golf-and-spa/111796",
+        "https://www.booking.com/fourstars/city/gb/durham.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Delta Hotels by Marriott Durham Royal County",
+      "stars": 4,
+      "area": "Old Elvet",
+      "bookingUrl": "https://www.booking.com/hotel/gb/durham-marriott-royal-county.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [],
+        "access": "Free for guests"
+      },
+      "summary_en": "24-hour gym available to all guests in the city centre on Old Elvet. One recent guest called it so-so.",
+      "summary_es": "Gimnasio 24 horas para todos los huéspedes, en el centro, en Old Elvet. Un huésped reciente lo calificó de regular.",
+      "sources": [
+        "https://www.expedia.com/Durham-Hotels-Durham-Marriott-Hotel-Royal-County.h16844.Hotel-Information",
+        "https://www.booking.com/fourstars/city/gb/durham.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "slug": "hull-united-kingdom",
+  "city": "Hull",
+  "country": "United Kingdom",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Village leisure club with cardio, resistance and functional kit, a large heated pool, Les Mills classes and a cycling studio.",
+  "bestReason_es": "Club Village con equipos de cardio, fuerza y funcional, gran piscina climatizada, clases Les Mills y sala de ciclo indoor.",
+  "luxuryNote": "No 5-star hotel in the city; best 4-star shown",
+  "tiers": {
+    "luxury": {
+      "hotel": "Village Hotel Hull",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/villagehotelandleisureclubhull.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio equipment",
+          "Resistance equipment",
+          "Functional fitness equipment"
+        ],
+        "extras": [
+          "Large heated pool",
+          "Whirlpool",
+          "Sauna",
+          "Steam room",
+          "Les Mills classes",
+          "Indoor cycling studio",
+          "Personal training"
+        ],
+        "access": "Small extra fee"
+      },
+      "summary_en": "Leisure club with cardio, resistance and functional equipment, a large heated pool, sauna, Les Mills classes and an indoor cycling studio. Reviews say guests pay a small extra fee.",
+      "summary_es": "Club deportivo con equipos de cardio, fuerza y funcional, gran piscina climatizada, sauna, clases Les Mills y sala de ciclo indoor. Según las opiniones, se paga un pequeño suplemento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Kingston-upon-Hull/Hotels/gym",
+        "https://www.booking.com/fourstars/city/gb/hull.html",
+        "https://www.booking.com/fivestars/city/gb/hull.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Doubletree By Hilton Hull",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/doubletree-by-hilton-hull.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Fitness classes"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym open 24 hours with fitness classes. Reviews praise its cleanliness, though some mention limited equipment and machines out of order.",
+      "summary_es": "Gimnasio abierto 24 horas con clases. Las opiniones elogian su limpieza, aunque algunas señalan poco equipo y máquinas averiadas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Kingston-upon-Hull/Hotels/gym",
+        "https://www.booking.com/fourstars/city/gb/hull.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

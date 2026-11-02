@@ -1,0 +1,69 @@
+{
+  "slug": "southampton-united-kingdom",
+  "city": "Southampton",
+  "country": "United Kingdom",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Gym with cardio machines, resistance equipment and free weights, plus an indoor heated pool and sauna.",
+  "bestReason_es": "Gimnasio con máquinas de cardio, equipos de resistencia y peso libre, además de piscina cubierta climatizada y sauna.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Harbour Hotel & Spa Southampton",
+      "stars": 5,
+      "area": "Ocean Village",
+      "bookingUrl": "https://www.booking.com/hotel/gb/southampton-harbour-amp-spa.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool",
+          "Spa with hydrotherapy",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre alongside an indoor pool and spa with hydrotherapy in Ocean Village. No equipment, size or hours are published.",
+      "summary_es": "Gimnasio junto a una piscina cubierta y un spa con hidroterapia en Ocean Village. No se publican equipamiento, tamaño ni horario.",
+      "sources": [
+        "https://www.hotels.com/ho625138368/",
+        "https://www.travelmyth.co.uk/Southampton/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Leonardo Royal Southampton Grand Harbour",
+      "stars": 4,
+      "area": "City Centre",
+      "bookingUrl": "https://www.booking.com/hotel/gb/leonardo-royal-hotel-southampton-grand-harbour.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio machines",
+          "Resistance equipment",
+          "Free weights"
+        ],
+        "extras": [
+          "Indoor heated pool",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym with cardio machines, resistance equipment and free weights, plus an indoor heated pool and sauna. No size or hours are published.",
+      "summary_es": "Gimnasio con máquinas de cardio, equipos de resistencia y peso libre, además de piscina cubierta climatizada y sauna. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Southampton/Hotels/gym",
+        "https://www.booking.com/fourstars/city/gb/southampton.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

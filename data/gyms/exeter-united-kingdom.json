@@ -1,0 +1,94 @@
+{
+  "slug": "exeter-united-kingdom",
+  "city": "Exeter",
+  "country": "United Kingdom",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Air-conditioned gym with a Concept2 rower, resistance machines and free weights, which reviews call well equipped.",
+  "bestReason_es": "Gimnasio climatizado con remo Concept2, máquinas de musculación y peso libre, que las opiniones describen como bien equipado.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Mercure Exeter Southgate Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/southgatehotel.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool",
+          "Whirlpool",
+          "Sauna",
+          "Fitness classes (charged)"
+        ],
+        "access": null
+      },
+      "summary_en": "Health and fitness centre with a gym, indoor pool, whirlpool and sauna. HotelGyms rates the gym as okay; fitness classes cost extra.",
+      "summary_es": "Centro de salud y fitness con gimnasio, piscina cubierta, hidromasaje y sauna. HotelGyms califica el gimnasio como correcto; las clases se pagan aparte.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/gb/exeter/mercure-exeter-southgate-hotel/112037",
+        "https://www.booking.com/fourstars/city/gb/exeter.html",
+        "https://www.travelmyth.co.uk/Exeter/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Courtyard by Marriott Exeter Sandy Park",
+      "stars": 4,
+      "area": "Sandy Park",
+      "bookingUrl": "https://www.booking.com/hotel/gb/courtyard-by-marriott-exeter-sandy-park.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Compact fitness centre open 24/7 that reviews call clean and well maintained with good equipment. Some guests find the amenities minimal.",
+      "summary_es": "Gimnasio compacto abierto 24/7 que las opiniones describen como limpio y bien cuidado, con buen equipo. A algunos huéspedes les parece básico.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Exeter/Hotels/gym",
+        "https://www.booking.com/fourstars/city/gb/exeter.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "The Devon Hotel",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/the-devon.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "Opens 06:30",
+        "equipment": [
+          "Treadmills",
+          "Exercise bikes",
+          "Concept2 rowing machine",
+          "Cross trainer",
+          "Resistance machines",
+          "Free weights"
+        ],
+        "extras": [
+          "Air conditioning"
+        ],
+        "access": null
+      },
+      "summary_en": "Air-conditioned gym with treadmills, bikes, a Concept2 rower, cross trainer, resistance machines and free weights. Reviews call it well equipped but small at busy times; it opens at 06:30.",
+      "summary_es": "Gimnasio climatizado con cintas, bicicletas, remo Concept2, elíptica, máquinas de musculación y peso libre. Las opiniones lo ven bien equipado pero pequeño en horas punta; abre a las 06:30.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Exeter/Hotels/gym",
+        "https://www.booking.com/threestars/city/gb/exeter.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

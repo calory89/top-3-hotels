@@ -1,0 +1,94 @@
+{
+  "slug": "falmouth-unitedkingdom",
+  "city": "Falmouth",
+  "country": "United Kingdom",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Full health club with a proper gym, indoor pool, sauna, steam room and over 100 classes a week.",
+  "bestReason_es": "Club de salud completo con gimnasio de verdad, piscina cubierta, sauna, baño de vapor y más de 100 clases a la semana.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "St Michaels Resort, Falmouth",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/stmichaels.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool",
+          "Sauna",
+          "Steam room",
+          "Over 100 classes a week",
+          "Personal training",
+          "Spa (optional fee)"
+        ],
+        "access": null
+      },
+      "summary_en": "Health club with a gym guests call a proper gym, an indoor pool, sauna, steam room and over 100 classes a week including yoga and Pilates. The spa carries an optional fee.",
+      "summary_es": "Club de salud con un gimnasio que los huéspedes califican de gimnasio de verdad, piscina cubierta, sauna, baño de vapor y más de 100 clases semanales, entre ellas yoga y pilates. El spa tiene un suplemento opcional.",
+      "sources": [
+        "https://www.expedia.com/Falmouth-Hotels-St-Michaels-Resort.h2951426.Hotel-Information",
+        "https://stmichaelsresort.com/health-club/fitness-classes",
+        "https://www.booking.com/fourstars/city/gb/falmouth.html",
+        "https://www.travelmyth.co.uk/Falmouth/Hotels/gym"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Merchants Manor Spa",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/thegreenlawnshotel.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor heated pool",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Modern leisure club with a fitness suite, indoor heated pool and spa. No size, hours or equipment list is published.",
+      "summary_es": "Club de ocio moderno con sala de fitness, piscina cubierta climatizada y spa. No se publican tamaño, horario ni lista de equipos.",
+      "sources": [
+        "https://www.booking.com/fourstars/city/gb/falmouth.html",
+        "https://www.travelmyth.co.uk/Falmouth/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "The Falmouth Hotel",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/thefalmouthhotel.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Pool",
+          "Jacuzzi"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym inside the spa area with a pool and jacuzzi. Guests describe it as spacious and well equipped, though some equipment is dated and facilities are sometimes unavailable.",
+      "summary_es": "Gimnasio dentro de la zona de spa, con piscina y jacuzzi. Los huéspedes lo describen como amplio y bien equipado, aunque parte del equipo está anticuado y a veces no está disponible.",
+      "sources": [
+        "https://www.booking.com/threestars/city/gb/falmouth.html",
+        "https://www.travelmyth.co.uk/Falmouth/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

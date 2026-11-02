@@ -1,0 +1,70 @@
+{
+  "slug": "gloucester-unitedkingdom",
+  "city": "Gloucester",
+  "country": "United Kingdom",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Free guest access to a Spirit Health and Fitness Club with gym, pool, sauna and jacuzzi.",
+  "bestReason_es": "Acceso gratuito para huéspedes a un club Spirit Health and Fitness con gimnasio, piscina, sauna y jacuzzi.",
+  "luxuryNote": "No 5-star hotel in the city; best 4-star shown",
+  "tiers": {
+    "luxury": {
+      "hotel": "Holiday Inn Gloucester - Cheltenham by IHG",
+      "stars": 4,
+      "area": "Barnwood",
+      "bookingUrl": "https://www.booking.com/hotel/gb/holiday-inn-gloucester-cheltenham.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Spirit Health and Fitness Club",
+          "Swimming pool",
+          "Sauna",
+          "Jacuzzi"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Guests get free use of the Spirit Health and Fitness Club with gym, pool, sauna and jacuzzi. Reviews mention plenty of equipment but say the gym closes early.",
+      "summary_es": "Los huéspedes usan gratis el club Spirit Health and Fitness con gimnasio, piscina, sauna y jacuzzi. Las opiniones destacan el equipamiento, aunque dicen que cierra pronto.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Gloucester/Hotels/gym",
+        "https://www.booking.com/fourstars/city/gb/gloucester.html",
+        "https://www.booking.com/fivestars/city/gb/gloucester.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Gloucester Robinswood Hotel By Sunday",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/gloucester-bw-signature-collection-by-best-western.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool",
+          "Spa pool",
+          "Sauna",
+          "Steam room",
+          "Squash court"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre with an indoor pool, spa pool, sauna, steam room and squash court. Reviews call the gym well equipped and quiet, though some find it basic.",
+      "summary_es": "Gimnasio con piscina cubierta, piscina de hidromasaje, sauna, baño de vapor y pista de squash. Las opiniones lo ven bien equipado y tranquilo, aunque algunos lo encuentran básico.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Gloucester/Hotels/gym",
+        "https://www.booking.com/fourstars/city/gb/gloucester.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

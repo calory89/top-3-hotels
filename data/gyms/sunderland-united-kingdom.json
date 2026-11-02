@@ -1,0 +1,69 @@
+{
+  "slug": "sunderland-united-kingdom",
+  "city": "Sunderland",
+  "country": "United Kingdom",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Gym with cardio and strength equipment plus a heated indoor pool, jacuzzi, sauna and steam room.",
+  "bestReason_es": "Gimnasio con equipos de cardio y fuerza, además de piscina cubierta climatizada, jacuzzi, sauna y baño de vapor.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Grand Hotel Sunderland",
+      "stars": 4,
+      "area": "Queens Parade",
+      "bookingUrl": "https://www.booking.com/hotel/gb/grand-hotel-sunderland.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio equipment",
+          "Strength equipment"
+        ],
+        "extras": [
+          "Heated indoor pool",
+          "Jacuzzi",
+          "Sauna",
+          "Steam room"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym with cardio and strength equipment plus a heated indoor pool, jacuzzi, sauna and steam room. Reviewers call it clean and decent in size, though some say it needs updating.",
+      "summary_es": "Gimnasio con equipos de cardio y fuerza, además de piscina cubierta climatizada, jacuzzi, sauna y baño de vapor. Las opiniones lo ven limpio y de tamaño correcto, aunque algunos dicen que necesita renovación.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Sunderland/Hotels/gym",
+        "https://www.booking.com/fourstars/city/gb/sunderland.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hilton Garden Inn Sunderland",
+      "stars": 4,
+      "area": "Vaux Brewery Way",
+      "bookingUrl": "https://www.booking.com/hotel/gb/hilton-garden-inn-sunderland.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Cardio equipment",
+          "Free weights"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "24-hour fitness centre with cardio equipment and free weights. Several reviewers call it nice and big, while others say it lacks some equipment.",
+      "summary_es": "Gimnasio abierto 24 horas con equipos de cardio y peso libre. Varios huéspedes lo describen como amplio, aunque otros echan en falta algunos equipos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Sunderland/Hotels/gym",
+        "https://www.booking.com/fourstars/city/gb/sunderland.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

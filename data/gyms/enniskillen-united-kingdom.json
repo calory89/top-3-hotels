@@ -1,0 +1,40 @@
+{
+  "slug": "enniskillen-united-kingdom",
+  "city": "Enniskillen",
+  "country": "United Kingdom",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Health club with gym, indoor pool and Elemis spa on the edge of town.",
+  "bestReason_es": "Club de salud con gimnasio, piscina cubierta y spa Elemis en las afueras de la ciudad.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Killyhevlin Lakeside Hotel & Lodges",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/killyhevlin-eniskillen.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool",
+          "Elemis spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Health club with a gym, indoor pool and Elemis spa by Lough Erne. No size, hours or equipment list is published.",
+      "summary_es": "Club de salud con gimnasio, piscina cubierta y spa Elemis junto al lago Erne. No se publican tamaño, horario ni lista de equipos.",
+      "sources": [
+        "https://www.booking.com/fourstars/city/gb/enniskillen.html",
+        "https://www.travelmyth.co.uk/Enniskillen/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

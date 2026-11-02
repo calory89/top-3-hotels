@@ -1,0 +1,94 @@
+{
+  "slug": "glasgow-unitedkingdom",
+  "city": "Glasgow",
+  "country": "United Kingdom",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Full Village leisure club attached to the hotel, with a swimming pool, sauna and steam room.",
+  "bestReason_es": "Club deportivo Village completo junto al hotel, con piscina, sauna y baño de vapor.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Kimpton Blythswood Square Hotel & Spa by IHG",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/blythswood-square.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Rowing machine",
+          "Cross-trainer",
+          "Exercise bike",
+          "Free weights",
+          "Weights bench",
+          "Swiss ball"
+        ],
+        "extras": [
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness suite with a rowing machine, cross-trainer, exercise bike, free weights and a weights bench, inside a hotel with a spa. No size or hours are published.",
+      "summary_es": "Sala de fitness con remo, elíptica, bicicleta estática, peso libre y banco de pesas, en un hotel con spa. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Glasgow/Hotels/gym",
+        "https://www.booking.com/fivestars/city/gb/glasgow.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Village Hotel Glasgow",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/village-urban-resort-glasgow.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Swimming pool",
+          "Sauna",
+          "Steam room"
+        ],
+        "access": null
+      },
+      "summary_en": "Leisure club attached to the hotel with a swimming pool, sauna and steam room. Reviews praise the facilities but mention hygiene issues in the changing rooms.",
+      "summary_es": "Club deportivo junto al hotel con piscina, sauna y baño de vapor. Las opiniones elogian las instalaciones, aunque señalan problemas de limpieza en los vestuarios.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Glasgow/Hotels/gym",
+        "https://www.travelmyth.co.uk/Glasgow/Hotels/gym-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hampton by Hilton Glasgow Central",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/hampton-by-hilton-glasgow-central.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Peloton bike"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Small, clean gym with a Peloton bike. Reviews call it modest in size.",
+      "summary_es": "Gimnasio pequeño y limpio con bicicleta Peloton. Las opiniones lo describen como de tamaño modesto.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Glasgow/Hotels/gym",
+        "https://www.travelmyth.co.uk/Glasgow/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

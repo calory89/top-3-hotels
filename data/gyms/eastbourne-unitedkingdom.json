@@ -1,0 +1,44 @@
+{
+  "slug": "eastbourne-unitedkingdom",
+  "city": "Eastbourne",
+  "country": "United Kingdom",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Health club with gym, indoor and outdoor pools and steam room, complimentary for overnight guests.",
+  "bestReason_es": "Club de salud con gimnasio, piscinas interior y exterior y baño de vapor, gratuito para huéspedes alojados.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Grand Hotel",
+      "stars": 5,
+      "area": "King Edward's Parade",
+      "bookingUrl": "https://www.booking.com/hotel/gb/grandhotel.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool",
+          "Seasonal outdoor pool",
+          "Steam room",
+          "Spa"
+        ],
+        "access": "Complimentary for overnight guests"
+      },
+      "summary_en": "Health club with a gym, indoor pool, seasonal outdoor pool, steam room and spa, complimentary for overnight guests. A guest review describes the gym as small.",
+      "summary_es": "Club de salud con gimnasio, piscina cubierta, piscina exterior de temporada, baño de vapor y spa, gratuito para huéspedes alojados. Una opinión describe el gimnasio como pequeño.",
+      "sources": [
+        "https://www.booking.com/fivestars/city/gb/eastbourne.html",
+        "https://uk.hotels.com/es/ho179191/the-grand-hotel-eastbourne-eastbourne-reino-unido",
+        "https://www.expedia.com/Eastbourne-Hotels-Hotel-With-Gym.0-0-d4629-thotelwithgym.Travel-Guide-Filter-Hotels",
+        "https://grandeastbourne.com/wellness-facilities"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

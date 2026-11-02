@@ -1,0 +1,40 @@
+{
+  "slug": "folkestone-unitedkingdom",
+  "city": "Folkestone",
+  "country": "United Kingdom",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "The only Folkestone hotel found with a confirmed gym, plus a steam room and indoor pool.",
+  "bestReason_es": "El único hotel de Folkestone con gimnasio confirmado, además de baño de vapor y piscina cubierta.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": null,
+    "standard": null,
+    "budget": {
+      "hotel": "The Grand Burstin Hotel",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/grandburstinfolkestone.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Steam room",
+          "Indoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym with a steam room and an indoor pool. No size, hours or equipment list are published.",
+      "summary_es": "Gimnasio con baño de vapor y piscina cubierta. No se publican tamaño, horario ni lista de equipos.",
+      "sources": [
+        "https://www.expedia.co.uk/Folkestone-Hotels-Hotel-With-Gym.0-0-d4640-thotelwithgym.Travel-Guide-Filter-Hotels",
+        "https://booking.com/hotel/gb/grandburstinfolkestone.en-gb.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

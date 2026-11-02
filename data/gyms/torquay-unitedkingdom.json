@@ -1,0 +1,91 @@
+{
+  "slug": "torquay-unitedkingdom",
+  "city": "Torquay",
+  "country": "United Kingdom",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Hesketh Health Club with a 33-station gym and an indoor pool.",
+  "bestReason_es": "Hesketh Health Club con gimnasio de 33 estaciones y piscina cubierta.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Cary Arms & Spa",
+      "stars": 5,
+      "area": "Babbacombe",
+      "bookingUrl": "https://www.booking.com/hotel/gb/cary-arms-babbacombe-torquay.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Listed with a gym and a well-kept spa in Babbacombe. No gym equipment, size or hours are published.",
+      "summary_es": "Figura con gimnasio y un spa bien cuidado en Babbacombe. No se publican equipamiento, tamaño ni horario del gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Torquay/Hotels/gym",
+        "https://www.travelmyth.co.uk/Torquay/Hotels/gym-five_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "The Osborne Hotel",
+      "stars": 4,
+      "area": "Hesketh Crescent",
+      "bookingUrl": "https://www.booking.com/hotel/gb/osborne-hotel-the.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "33-station gym"
+        ],
+        "extras": [
+          "Hesketh Health Club",
+          "Indoor pool",
+          "Seasonal outdoor pool",
+          "Outdoor tennis court"
+        ],
+        "access": null
+      },
+      "summary_en": "The Hesketh Health Club has a 33-station gym and an indoor pool, with a seasonal outdoor pool and tennis court. No size or hours are published.",
+      "summary_es": "El Hesketh Health Club tiene un gimnasio de 33 estaciones y piscina cubierta, además de piscina exterior de temporada y pista de tenis. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Torquay/Hotels/gym",
+        "https://www.travelmyth.co.uk/Torquay/Hotels/gym-four_star",
+        "https://www.hotels.com/ho380846/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "TLH Victoria Hotel - TLH Leisure, Entertainment and Spa Resort",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/victoria-torquay.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Guests use the gym and spa of the TLH Leisure Resort. No equipment, size or hours are published.",
+      "summary_es": "Los huéspedes usan el gimnasio y el spa del TLH Leisure Resort. No se publican equipamiento, tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Torquay/Hotels/gym",
+        "https://www.travelmyth.co.uk/Torquay/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

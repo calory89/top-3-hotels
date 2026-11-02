@@ -1,0 +1,39 @@
+{
+  "slug": "doncaster-united-kingdom",
+  "city": "Doncaster",
+  "country": "United Kingdom",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "The only confirmed hotel gym in Doncaster: compact but modern, open 24 hours, with a Peloton bike.",
+  "bestReason_es": "El único gimnasio de hotel confirmado en Doncaster: compacto pero moderno, abierto 24 horas y con bicicleta Peloton.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hilton Garden Inn Doncaster Racecourse",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/hilton-garden-inn-doncaster-racecourse.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Peloton bike"
+        ],
+        "extras": [],
+        "access": "Free for guests"
+      },
+      "summary_en": "Compact 24-hour gym with a range of equipment including a Peloton bike. Guests praise how modern and clean it is, though some find it small.",
+      "summary_es": "Gimnasio compacto abierto 24 horas con varios equipos, entre ellos una bicicleta Peloton. Los huéspedes destacan que es moderno y limpio, aunque a algunos les parece pequeño.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Doncaster/Hotels/gym",
+        "https://www.booking.com/fourstars/city/gb/doncaster.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

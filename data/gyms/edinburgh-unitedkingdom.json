@@ -1,0 +1,99 @@
+{
+  "slug": "edinburgh-unitedkingdom",
+  "city": "Edinburgh",
+  "country": "United Kingdom",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Gym and fitness studios plus a 19 m pool, all complimentary for guests, next to One Spa with a rooftop hydropool.",
+  "bestReason_es": "Gimnasio y salas de fitness más piscina de 19 m, todo gratis para huéspedes, junto al One Spa con piscina de hidroterapia en la azotea.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Sheraton Grand Hotel & Spa",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/grdhotelspaedinburgh.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Gym",
+          "Fitness studios"
+        ],
+        "extras": [
+          "19 m swimming pool",
+          "One Spa thermal suite (extra charge)",
+          "Rooftop hydropool (extra charge)"
+        ],
+        "access": "Gym, studios and pool complimentary for guests"
+      },
+      "summary_en": "Gym and fitness studios complimentary for guests, with a 19 m pool. One Spa adds a thermal suite and rooftop hydropool at an extra charge, and reviews praise the gym.",
+      "summary_es": "Gimnasio y salas de fitness gratuitos para huéspedes, con piscina de 19 m. El One Spa suma circuito termal y piscina de hidroterapia en la azotea con coste aparte, y las opiniones elogian el gimnasio.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/gb/edinburgh/sheraton-grand-hotel-and-spa/30477",
+        "https://www.travelmyth.co.uk/Edinburgh/Hotels/gym-five_star",
+        "https://www.booking.com/fivestars/city/gb/edinburgh.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Village Hotel Edinburgh",
+      "stars": 4,
+      "area": "Crewe Road South",
+      "bookingUrl": "https://www.booking.com/hotel/gb/village-urban-resort-edinburgh-edinburgh7.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Extensive gym equipment"
+        ],
+        "extras": [
+          "Indoor pool",
+          "Sauna",
+          "Steam room",
+          "Hot tub"
+        ],
+        "access": "Included on Club Room rates; a guest reports a small fee otherwise"
+      },
+      "summary_en": "Village health club with gym, indoor pool, sauna and steam room. Guests call the gym extensive and very big; leisure access may cost extra on some rates.",
+      "summary_es": "Club de salud Village con gimnasio, piscina cubierta, sauna y baño de vapor. Los huéspedes describen el gimnasio como amplio y muy grande; el acceso puede costar aparte según la tarifa.",
+      "sources": [
+        "https://uk.hotels.com/ho475909/village-hotel-edinburgh-edinburgh-united-kingdom",
+        "https://www.travelmyth.co.uk/Edinburgh/Hotels/gym-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Best Western Kings Manor",
+      "stars": 3,
+      "area": "Portobello",
+      "bookingUrl": "https://www.booking.com/hotel/gb/best-western-kings-manor.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "20 m pool",
+          "Sauna",
+          "Steam room",
+          "Beauty therapy suite"
+        ],
+        "access": null
+      },
+      "summary_en": "Fountain Spa Leisure Club with a fitness centre, 20 m pool, sauna and steam room. HotelGyms rates the gym as okay.",
+      "summary_es": "Club Fountain Spa con gimnasio, piscina de 20 m, sauna y baño de vapor. HotelGyms califica el gimnasio como correcto.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/gb/edinburgh/best-western-kings-manor/35784",
+        "https://www.travelmyth.co.uk/Edinburgh/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

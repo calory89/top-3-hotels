@@ -1,0 +1,61 @@
+{
+  "slug": "southport-united-kingdom",
+  "city": "Southport",
+  "country": "United Kingdom",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Guests describe a new, clean gym with free weights and cardio equipment.",
+  "bestReason_es": "Los huéspedes describen un gimnasio nuevo y limpio con peso libre y equipos de cardio.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Waterfront Southport Hotel",
+      "stars": 4,
+      "area": "Promenade",
+      "bookingUrl": "https://www.booking.com/hotel/gb/blisshotel-southport.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Free weights",
+          "Cardio equipment"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Guests describe a new, clean gym with free weights and modern cardio equipment. Several reviewers say it is small.",
+      "summary_es": "Los huéspedes describen un gimnasio nuevo y limpio con peso libre y equipos de cardio modernos. Varios comentan que es pequeño.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Southport/Hotels/gym",
+        "https://www.booking.com/fourstars/city/gb/southport.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "The Vincent Hotel",
+      "stars": 4,
+      "area": "Lord Street",
+      "bookingUrl": "https://www.booking.com/hotel/gb/the-vincent.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a gym on Lord Street in the town centre. No equipment, size or hours are published.",
+      "summary_es": "Figura con gimnasio en Lord Street, en el centro. No se publican equipamiento, tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Southport/Hotels/gym",
+        "https://www.booking.com/fourstars/city/gb/southport.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

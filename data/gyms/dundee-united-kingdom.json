@@ -1,0 +1,90 @@
+{
+  "slug": "dundee-united-kingdom",
+  "city": "Dundee",
+  "country": "United Kingdom",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Leisure club with a spacious gym, pool, sauna, steam room and jacuzzi.",
+  "bestReason_es": "Club de ocio con gimnasio amplio, piscina, sauna, baño de vapor y jacuzzi.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "The Landmark Hotel and SPA Leisure Club Dundee By Sunday",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/swallowdundee.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Pool",
+          "Sauna",
+          "Steam room",
+          "Jacuzzi"
+        ],
+        "access": null
+      },
+      "summary_en": "Spa leisure club with a gym guests describe as spacious and well equipped, plus pool, sauna, steam room and jacuzzi. It is open to the public, so machines can be busy.",
+      "summary_es": "Club de spa con un gimnasio que los huéspedes describen como amplio y bien equipado, además de piscina, sauna, baño de vapor y jacuzzi. Está abierto al público, así que las máquinas pueden estar ocupadas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Dundee/Hotels/gym",
+        "https://www.booking.com/fourstars/city/gb/dundee.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Apex City Quay Hotel & Spa",
+      "stars": 4,
+      "area": "City Quay",
+      "bookingUrl": "https://www.booking.com/hotel/gb/apexcityquayhotel.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Pool",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "City centre hotel with a gym, spa and pool. Reviews praise the spa and pool but say little about the gym itself.",
+      "summary_es": "Hotel céntrico con gimnasio, spa y piscina. Las opiniones elogian el spa y la piscina, pero apenas hablan del gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Dundee/Hotels/gym",
+        "https://www.booking.com/fourstars/city/gb/dundee.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Woodlands Hotel, BW Signature Collection",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/best-western-woodlands.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Pool",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Leisure facilities with a gym, pool and spa that reviews call well maintained. No gym details are published.",
+      "summary_es": "Instalaciones de ocio con gimnasio, piscina y spa que las opiniones describen como bien cuidadas. No se publican detalles del gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Dundee/Hotels/gym",
+        "https://www.booking.com/threestars/city/gb/dundee.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

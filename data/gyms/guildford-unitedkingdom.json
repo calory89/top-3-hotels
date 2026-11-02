@@ -1,0 +1,71 @@
+{
+  "slug": "guildford-unitedkingdom",
+  "city": "Guildford",
+  "country": "United Kingdom",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Spa club with gym, yoga classes and personal training, plus indoor and outdoor pools and a sauna.",
+  "bestReason_es": "Club spa con gimnasio, clases de yoga y entrenamiento personal, además de piscinas interior y exterior y sauna.",
+  "luxuryNote": "No 5-star hotel in the city; best 4-star shown",
+  "tiers": {
+    "luxury": {
+      "hotel": "Harbour Hotel & Spa Guildford",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/guildford-harbor-hotel.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Yoga classes",
+          "Personal training",
+          "Indoor pool",
+          "Outdoor pool",
+          "Stone oven sauna"
+        ],
+        "access": "Extra charge"
+      },
+      "summary_en": "Gym inside the hotel spa club with yoga classes and personal training, an indoor and an outdoor pool and a sauna. Spa and gym access has an extra charge.",
+      "summary_es": "Gimnasio dentro del club spa del hotel con clases de yoga y entrenamiento personal, piscinas interior y exterior y sauna. El acceso al spa y gimnasio tiene coste adicional.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/gb/guildford/harbour-hotel-guildford/331206",
+        "https://www.travelmyth.co.uk/Guildford/Hotels/gym",
+        "https://www.expedia.co.uk/Guildford-Hotels-Hotel-With-Gym.0-0-d4648-thotelwithgym.Travel-Guide-Filter-Hotels",
+        "https://www.booking.com/fourstars/city/gb/guildford.html",
+        "https://www.booking.com/fivestars/city/gb/guildford.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Holiday Inn Guildford by IHG",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/holiday-inn-guildford.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Health club",
+          "Indoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Health club with an indoor pool. Reviews call the gym well equipped but limited in size and in need of updating.",
+      "summary_es": "Club de salud con piscina cubierta. Las opiniones describen el gimnasio como bien equipado pero pequeño y algo anticuado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Guildford/Hotels/gym",
+        "https://www.expedia.co.uk/Guildford-Hotels-Hotel-With-Gym.0-0-d4648-thotelwithgym.Travel-Guide-Filter-Hotels",
+        "https://www.booking.com/fourstars/city/gb/guildford.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

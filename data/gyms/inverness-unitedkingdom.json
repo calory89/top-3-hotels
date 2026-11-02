@@ -1,0 +1,94 @@
+{
+  "slug": "inverness-unitedkingdom",
+  "city": "Inverness",
+  "country": "United Kingdom",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Technogym equipment and a 50-foot swimming pool.",
+  "bestReason_es": "Equipamiento Technogym y piscina de 50 pies (unos 15 m).",
+  "luxuryNote": "No 5-star hotel with a confirmed gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Inverness Palace Hotel & Spa, WorldHotels Distinctive",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/palacemiltonhotel.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Technogym equipment",
+          "Technogym Visio system"
+        ],
+        "extras": [
+          "50-foot swimming pool",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Technogym gym with the Technogym Visio system and a 50-foot swimming pool. No size or hours are published.",
+      "summary_es": "Gimnasio Technogym con sistema Technogym Visio y piscina de 50 pies. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Inverness/Hotels/gym",
+        "https://www.booking.com/fourstars/city/gb/inverness.html",
+        "https://www.booking.com/fivestars/city/gb/inverness.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Leonardo Hotel Inverness",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/leonardo-hotel-inverness.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Juvenate Health & Leisure club",
+          "Swimming pool",
+          "Spa pool",
+          "Sauna",
+          "Steam room"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Air-conditioned gym in the Juvenate Health & Leisure club with a pool, spa pool, sauna and steam room. Reviews praise the gym and say it is free for residents.",
+      "summary_es": "Gimnasio climatizado en el club Juvenate Health & Leisure con piscina, piscina de hidromasaje, sauna y baño de vapor. Las opiniones elogian el gimnasio y dicen que es gratuito para los clientes.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Inverness/Hotels/gym",
+        "https://www.booking.com/fourstars/city/gb/inverness.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "B&B HOTEL Inverness",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/pentahotel-inverness.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Treadmill"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Small, clean gym; reviews mention only one treadmill.",
+      "summary_es": "Gimnasio pequeño y limpio; las opiniones mencionan una sola cinta de correr.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Inverness/Hotels/gym",
+        "https://www.booking.com/threestars/city/gb/inverness.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}
