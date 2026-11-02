@@ -1,0 +1,65 @@
+{
+  "slug": "tavira-portugal",
+  "city": "Tavira",
+  "country": "Portugal",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Health club with an indoor heated pool, Turkish bath and jacuzzi alongside the gym.",
+  "bestReason_es": "Club de salud con piscina cubierta climatizada, baño turco y jacuzzi junto al gimnasio.",
+  "luxuryNote": "No 5-star hotel with a confirmed gym found in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Vila Gale Tavira",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pt/vilagaletavira.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Heated indoor pool",
+          "Turkish bath",
+          "Jacuzzi",
+          "Massage rooms"
+        ],
+        "access": null
+      },
+      "summary_en": "Health club with gym, heated indoor pool, Turkish bath, jacuzzi and massage rooms. Guests call the gym functional but small, with a limited range of weights and some dated machines.",
+      "summary_es": "Club de salud con gimnasio, piscina cubierta climatizada, baño turco, jacuzzi y salas de masaje. Los huéspedes ven el gimnasio funcional pero pequeño, con pocas pesas y algunas máquinas anticuadas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Tavira/Hotels/gym",
+        "https://www.booking.com/fourstars/city/pt/tavira.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Vila Gale Albacora",
+      "stars": 4,
+      "area": "Quatro Águas",
+      "bookingUrl": "https://www.booking.com/hotel/pt/vilagalealbacora.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym and spa in a converted tuna-fishing complex. Reviews praise a clean, bright space with natural light but say it is small and busy at peak times.",
+      "summary_es": "Gimnasio y spa en un antiguo complejo de pesca de atún. Las opiniones destacan un espacio limpio y luminoso, aunque pequeño y concurrido en horas punta.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Tavira/Hotels/gym",
+        "https://www.booking.com/fourstars/city/pt/tavira.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

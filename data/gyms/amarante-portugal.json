@@ -1,0 +1,62 @@
+{
+  "slug": "amarante-portugal",
+  "city": "Amarante",
+  "country": "Portugal",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "The only Amarante hotel gym with guest feedback: a small room with scenic views next to the wine cellar.",
+  "bestReason_es": "El único gimnasio de hotel en Amarante con opiniones de huéspedes: una sala pequeña con vistas junto a la bodega.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Casa da Calçada",
+      "stars": 5,
+      "area": "Historic centre",
+      "bookingUrl": "https://www.booking.com/hotel/pt/casa-da-calcada-relais-chateaux.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Outdoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Relais & Châteaux hotel in the historic centre listed with a gym and an outdoor pool with vineyard views. No gym details or reviews are published.",
+      "summary_es": "Hotel Relais & Châteaux en el centro histórico que figura con gimnasio y piscina exterior con vistas a viñedos. No se publican detalles ni opiniones del gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Amarante/Hotels/gym",
+        "https://www.booking.com/fivestars/city/pt/amarante.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Monverde - Wine Experience Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pt/monverde-wine-experience.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Scenic views"
+        ],
+        "access": null
+      },
+      "summary_en": "Small gym with a scenic window wall next to the wine cellar, fine for a basic workout. Some guests found it tight and some equipment worn.",
+      "summary_es": "Gimnasio pequeño con una pared acristalada con vistas junto a la bodega, suficiente para un entrenamiento básico. Algunos huéspedes lo vieron estrecho y con equipos desgastados.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Amarante/Hotels/gym",
+        "https://www.booking.com/fourstars/city/pt/amarante.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

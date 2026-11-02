@@ -1,0 +1,88 @@
+{
+  "slug": "szczecin-poland",
+  "city": "Szczecin",
+  "country": "Poland",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Free access to a Fitness World club with a pool, over 20 cardio machines and dumbbells up to 42 kg.",
+  "bestReason_es": "Acceso gratuito a un club Fitness World con piscina, más de 20 máquinas de cardio y mancuernas de hasta 42 kg.",
+  "luxuryNote": "No 5-star hotel with a confirmed gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Radisson Blu Szczecin",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pl/radissonsasszczecin.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "More than 20 cardio machines",
+          "15 to 19 strength machines",
+          "Dumbbells up to 42 kg"
+        ],
+        "extras": [
+          "Swimming pool",
+          "Sauna",
+          "Relaxation zone with heated armchairs"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Guests get free access to the Fitness World club, with more than 20 cardio machines, 15 to 19 strength machines, dumbbells up to 42 kg, a pool and a sauna. Reviews call it large and modern, though it is not open 24/7.",
+      "summary_es": "Los huéspedes tienen acceso gratuito al club Fitness World, con más de 20 máquinas de cardio, entre 15 y 19 de fuerza, mancuernas de hasta 42 kg, piscina y sauna. Las opiniones lo describen como grande y moderno, aunque no abre 24 horas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Szczecin/Hotels/gym",
+        "https://www.booking.com/fourstars/city/pl/szczecin.html",
+        "https://www.booking.com/fivestars/city/pl/szczecin.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Courtyard by Marriott Szczecin City",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pl/courtyard-by-marriott-szczecin-city.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Reviews describe a relatively small but clean fitness room with high-quality equipment. Some find it a bit cramped.",
+      "summary_es": "Las opiniones describen una sala de fitness algo pequeña pero limpia y con equipos de calidad. A algunos les resulta un poco estrecha.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Szczecin/Hotels/gym",
+        "https://www.booking.com/fourstars/city/pl/szczecin.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "ibis Styles Szczecin Stare Miasto",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pl/ibis-styles-szczecin-stare-miasto.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": "Free for guests"
+      },
+      "summary_en": "Small gym that is free for guests. Reviews call it clean, well maintained and with a good variety of equipment.",
+      "summary_es": "Gimnasio pequeño y gratuito para los huéspedes. Las opiniones lo describen como limpio, bien cuidado y con buena variedad de equipos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Szczecin/Hotels/gym",
+        "https://www.booking.com/threestars/city/pl/szczecin.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

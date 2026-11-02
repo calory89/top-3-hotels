@@ -1,0 +1,87 @@
+{
+  "slug": "lublin-poland",
+  "city": "Lublin",
+  "country": "Poland",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Reviews call the gym spacious, high quality and well maintained, with a sauna.",
+  "bestReason_es": "Las opiniones describen el gimnasio como amplio, de calidad y bien cuidado, con sauna.",
+  "luxuryNote": "No 5-star hotel with a confirmed gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Luxor",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pl/luxor.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym and fitness area with a sauna. Reviews say it is not large but high quality, spacious and well maintained.",
+      "summary_es": "Gimnasio y zona de fitness con sauna. Las opiniones dicen que no es grande pero sí de calidad, amplio y bien cuidado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Lublin/Hotels/gym",
+        "https://www.booking.com/fourstars/city/pl/lublin.html",
+        "https://www.booking.com/fivestars/city/pl/lublin.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Ilan",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pl/ilan.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Sauna"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Gym and sauna included in the room price. Guests describe the gym as well equipped with plenty of equipment.",
+      "summary_es": "Gimnasio y sauna incluidos en el precio. Los huéspedes describen el gimnasio como bien equipado y con muchos aparatos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Lublin/Hotels/gym",
+        "https://www.booking.com/fourstars/city/pl/lublin.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Agit Congress&Spa",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pl/agit-congress-spa.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Spa and wellness centre",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Guests describe the gym as nice and well equipped with 24/7 access, next to a spa and wellness centre with a sauna.",
+      "summary_es": "Los huéspedes describen el gimnasio como agradable y bien equipado, con acceso 24/7, junto a un spa y centro de bienestar con sauna.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Lublin/Hotels/gym",
+        "https://www.booking.com/threestars/city/pl/lublin.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

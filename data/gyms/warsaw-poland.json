@@ -1,0 +1,93 @@
+{
+  "slug": "warsaw-poland",
+  "city": "Warsaw",
+  "country": "Poland",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Full wellness club with a gym, aerobics studio and heated pool, free for guests.",
+  "bestReason_es": "Club de bienestar completo con gimnasio, sala de aeróbic y piscina climatizada, gratis para huéspedes.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Regent Warsaw Hotel",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pl/regentwarsawhotel.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Gym",
+          "Aerobics studio"
+        ],
+        "extras": [
+          "Wellness Club Oasis",
+          "Heated swimming pool",
+          "Sauna",
+          "Hot tub"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Wellness Club Oasis with a gym, an aerobics studio, a heated pool, sauna and hot tub, free for guests. HotelGyms rates the gym Perfect and reviewers call it excellently equipped.",
+      "summary_es": "Wellness Club Oasis con gimnasio, sala de aeróbic, piscina climatizada, sauna y jacuzzi, gratis para huéspedes. HotelGyms califica el gimnasio como Perfect y las opiniones lo describen como muy bien equipado.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/pl/warsaw/regent-warsaw-hotel/87053",
+        "https://www.travelmyth.co.uk/Warsaw/Hotels/gym-five_star",
+        "https://www.booking.com/fivestars/city/pl/warsaw.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "DoubleTree by Hilton Hotel & Conference Centre Warsaw",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pl/doubletree-centre-warsaw.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Modern equipment"
+        ],
+        "extras": [
+          "Glass-enclosed pool",
+          "Saunas",
+          "Steam room",
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym open 24 hours that guests praise for its modern equipment, next to a glass-enclosed pool, saunas, steam room and hot tub. No size or brands are published.",
+      "summary_es": "Gimnasio abierto 24 horas que los huéspedes elogian por su equipamiento moderno, junto a una piscina acristalada, saunas, baño de vapor y jacuzzi. No se publican tamaño ni marcas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Warsaw/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hampton by Hilton Warsaw Mokotow",
+      "stars": 3,
+      "area": "Mokotów",
+      "bookingUrl": "https://www.booking.com/hotel/pl/hampton-by-hilton-warsaw-mokotow.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Small gym open 24/7 that guests describe as well equipped. No size or equipment list is published.",
+      "summary_es": "Gimnasio pequeño abierto 24/7 que los huéspedes describen como bien equipado. No se publican tamaño ni lista de equipos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Warsaw/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

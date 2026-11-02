@@ -1,0 +1,60 @@
+{
+  "slug": "billund-denmark",
+  "city": "Billund",
+  "country": "Denmark",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "24-hour fitness room with Matrix equipment that guests describe as new, well equipped and clean.",
+  "bestReason_es": "Sala de fitness 24 horas con equipos Matrix que los huéspedes describen como nueva, bien equipada y limpia.",
+  "luxuryNote": "No 5-star hotel with a confirmed gym found in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Legoland",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/dk/legoland.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed as a hotel with a gym next to LEGOLAND. No size, hours or equipment are published.",
+      "summary_es": "Figura como hotel con gimnasio junto a LEGOLAND. No se publican tamaño, horario ni equipamiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Billund/Hotels/gym",
+        "https://www.booking.com/hotel/dk/legoland.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Airport Hotel, Billund",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/dk/billund-airport-hotel.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Matrix equipment"
+        ],
+        "extras": [],
+        "access": "Complimentary for guests"
+      },
+      "summary_en": "24-hour fitness room with Matrix equipment at the airport terminal. Guests call it new, well equipped and clean, though some find it basic.",
+      "summary_es": "Sala de fitness 24 horas con equipos Matrix en la terminal del aeropuerto. Los huéspedes la ven nueva, bien equipada y limpia, aunque a algunos les parece básica.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Billund/Hotels/gym",
+        "https://www.expedia.com/Billund-Hotels-Airport-Hotel.h1614349.Hotel-Information"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

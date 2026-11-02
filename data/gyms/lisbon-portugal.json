@@ -1,0 +1,85 @@
+{
+  "slug": "lisbon-portugal",
+  "city": "Lisbon",
+  "country": "Portugal",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Rooftop running track on the 11th floor plus an indoor pool and spa.",
+  "bestReason_es": "Pista de running en la azotea de la planta 11, además de piscina cubierta y spa.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Four Seasons Hotel Ritz Lisbon",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pt/four-seasons-ritz-lisbon.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Outdoor rooftop running track on the 11th floor",
+          "Indoor pool overlooking Eduardo VII Park",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre on the 11th floor with an outdoor running track overlooking the city, plus an indoor pool and spa. No size, hours or equipment list are published.",
+      "summary_es": "Gimnasio en la planta 11 con pista de running al aire libre sobre la ciudad, además de piscina cubierta y spa. No se publican tamaño, horario ni lista de equipos.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/pt/lisbon/four-seasons-hotel-ritz-lisbon/451927",
+        "https://www.travelmyth.co.uk/Lisbon/Hotels/gym-five_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "SANA Malhoa Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pt/sanamalhoahotellisbon.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Turkish bath",
+          "Sauna",
+          "Jacuzzi"
+        ],
+        "access": null
+      },
+      "summary_en": "Guests describe a well-equipped gym open 24 hours, with Turkish bath, sauna and jacuzzi. Some note that not all facilities always work.",
+      "summary_es": "Los huéspedes describen un gimnasio bien equipado y abierto 24 horas, con baño turco, sauna y jacuzzi. Algunos señalan que no todo funciona siempre.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Lisbon/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Masa Hotel 5 de Outubro",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pt/masa-5-de-outubro.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Reviews highlight the gym's 24-hour access and quality equipment, with some mentions of occasional access issues.",
+      "summary_es": "Las opiniones destacan el acceso 24 horas y el buen equipamiento del gimnasio, con alguna mención a problemas puntuales de acceso.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Lisbon/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

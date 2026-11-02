@@ -1,0 +1,96 @@
+{
+  "slug": "porto-portugal",
+  "city": "Porto",
+  "country": "Portugal",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Hotel gym linked to a Solinca health club, rated 5 of 5 on GymFactor, with indoor pool and sauna.",
+  "bestReason_es": "Gimnasio del hotel vinculado a un club Solinca, con 5 sobre 5 en GymFactor, piscina cubierta y sauna.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Porto Palácio Hotel by The Editory",
+      "stars": 5,
+      "area": "Boavista",
+      "bookingUrl": "https://www.booking.com/hotel/pt/porto-palacio.html",
+      "website": "https://www.editoryhotels.com/en/porto-palacio/overview/",
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Solinca Classic health club in the hotel",
+          "Indoor pool",
+          "Sauna",
+          "Spa"
+        ],
+        "access": "Complimentary for guests"
+      },
+      "summary_en": "Spacious, well-equipped gym with complimentary guest access, plus indoor pool and sauna; a Solinca health club operates in the hotel. Some reviews mention ageing equipment and limited hours.",
+      "summary_es": "Gimnasio amplio y bien equipado con acceso gratuito para huéspedes, además de piscina cubierta y sauna; en el hotel funciona un club Solinca. Algunas opiniones citan equipos algo viejos y horario limitado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Porto/Hotels/gym-five_star",
+        "https://www.hotelgyms.com/hotels/pt/porto/porto-palacio-hotel-by-the-editory/h59",
+        "https://visitporto.travel/en-GB/poi/5cd04b4ef979e00001fe47e1",
+        "https://urbansportsclub.com/en/venues/solinca-classic-porto-palacio-hotel"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "BFRESH Hotel - Padel, Pool & Fitness - Adults Only",
+      "stars": 4,
+      "area": "Ramalde",
+      "bookingUrl": "https://www.booking.com/hotel/pt/oporto-collection-bfresh.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Kettlebells",
+          "Dumbbells",
+          "TRX",
+          "Cable machine",
+          "Lat pulldown",
+          "Ski machine"
+        ],
+        "extras": [
+          "Padel court",
+          "Seasonal outdoor pool",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness-focused hotel with a 24/7 gym that reviewers call one of the best hotel gyms they have used, with kettlebells, dumbbells, TRX, cables and a ski machine. Also a padel court and seasonal outdoor pool.",
+      "summary_es": "Hotel centrado en el deporte con gimnasio 24 horas que los huéspedes sitúan entre los mejores de hotel que han probado, con kettlebells, mancuernas, TRX, poleas y máquina de esquí. Tiene pista de pádel y piscina exterior de temporada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Porto/Hotels/gym-four_star",
+        "https://www.expedia.com/Porto-Hotels-Oporto-Collection-BFRESH-HOTEL.h73023897.Hotel-Information"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Boa - Vista",
+      "stars": 3,
+      "area": "Foz do Douro",
+      "bookingUrl": "https://www.booking.com/hotel/pt/boa-vista-porto.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Gym open 24/7 with well-kept equipment, near the beach in Foz do Douro. Reviewers note there is no water in the gym; no size or equipment list is published.",
+      "summary_es": "Gimnasio abierto 24 horas con equipos bien cuidados, junto a la playa en Foz do Douro. Los huéspedes señalan que no hay agua en el gimnasio; no se publican tamaño ni lista de equipos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Porto/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

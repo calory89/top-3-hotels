@@ -1,0 +1,40 @@
+{
+  "slug": "vila-real-portugal",
+  "city": "Vila Real",
+  "country": "Portugal",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Small, modern gym with sauna, free for guests together with the pool.",
+  "bestReason_es": "Gimnasio pequeño y moderno con sauna, gratuito para huéspedes junto con la piscina.",
+  "luxuryNote": "No 5-star hotel with a confirmed gym found in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Miracorgo",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pt/miracorgo.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Pool",
+          "Sauna"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Small, modern gym that reviewers call well equipped, clean and quiet. Gym, pool and sauna are free for guests.",
+      "summary_es": "Gimnasio pequeño y moderno que las opiniones describen como bien equipado, limpio y tranquilo. Gimnasio, piscina y sauna son gratuitos para los huéspedes.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Vila-Real/Hotels/gym",
+        "https://www.priceline.com/hotel-deals/h15097404/PT/Portugal/Vila-Real/Hotel-Miracorgo.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

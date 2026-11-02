@@ -1,0 +1,67 @@
+{
+  "slug": "sintra-portugal",
+  "city": "Sintra",
+  "country": "Portugal",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Spacious gym with decent equipment, plus an indoor pool, spa and a fitness trail in the hotel park.",
+  "bestReason_es": "Gimnasio amplio con buen equipamiento, además de piscina cubierta, spa y circuito de ejercicio en el parque del hotel.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Vila Gale Collection Sintra",
+      "stars": 5,
+      "area": "Várzea de Sintra",
+      "bookingUrl": "https://www.booking.com/hotel/pt/vila-gale-sintra-varzea-de-sintra.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool",
+          "Spa",
+          "Fitness trail in the hotel park"
+        ],
+        "access": null
+      },
+      "summary_en": "Reviews describe a spacious, clean gym with decent equipment, an indoor pool, spa and a fitness trail in the park. Some guests find it crowded and short on weightlifting gear.",
+      "summary_es": "Las opiniones describen un gimnasio amplio y limpio con equipos de calidad aceptable, piscina cubierta, spa y circuito de ejercicio en el parque. Algunos huéspedes lo encuentran concurrido y con poco material de pesas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Sintra/Hotels/gym",
+        "https://www.booking.com/fivestars/city/pt/sintra.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Arribas Sintra Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pt/arribas.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "07:00-22:00",
+        "equipment": [
+          "Cardio equipment",
+          "Strength equipment"
+        ],
+        "extras": [
+          "Personal trainer on request"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym with cardio and strength equipment, open daily from 07:00 to 22:00. Personal trainer sessions can be booked at reception.",
+      "summary_es": "Gimnasio con equipos de cardio y fuerza, abierto a diario de 07:00 a 22:00. Se pueden reservar sesiones con entrenador personal en recepción.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Sintra/Hotels/gym",
+        "https://www.booking.com/fourstars/city/pt/sintra.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "slug": "setubal-portugal",
+  "city": "Setúbal",
+  "country": "Portugal",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Small but fully functional gym with a bike, rowing machine and weights, plus a pool.",
+  "bestReason_es": "Gimnasio pequeño pero completo, con bicicleta, remo y pesas, además de piscina.",
+  "luxuryNote": "No 5-star hotel with a confirmed gym found in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Novotel Setubal",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pt/novotel-setubal.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Three machines",
+          "Dumbbells"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Small gym that guests describe as having three machines and dumbbells. Reviews mention poor ventilation and no air conditioning.",
+      "summary_es": "Gimnasio pequeño que, según los huéspedes, tiene tres máquinas y mancuernas. Las opiniones mencionan mala ventilación y falta de aire acondicionado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Setubal/Hotels/gym",
+        "https://www.booking.com/fourstars/city/pt/setubal.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Cristal Setúbal",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pt/isidro-setaobal.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed as having a gym, with no published details on equipment, size or hours.",
+      "summary_es": "Figura con gimnasio, sin datos publicados sobre equipamiento, tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Setubal/Hotels/gym",
+        "https://www.booking.com/fourstars/city/pt/setubal.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Sport Hotel A Seleção",
+      "stars": 2,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pt/residencialmanteigadas.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Stationary bike",
+          "Rowing machine",
+          "Weights"
+        ],
+        "extras": [
+          "Pool",
+          "Sports massages"
+        ],
+        "access": null
+      },
+      "summary_en": "Small but fully functional gym with a stationary bike, rowing machine and weights. The hotel also has a pool and offers sports massages.",
+      "summary_es": "Gimnasio pequeño pero completo, con bicicleta estática, remo y pesas. El hotel también tiene piscina y ofrece masajes deportivos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Setubal/Hotels/gym",
+        "https://www.hotels.com/ho647529/sport-hotel-a-selecao-setubal-portugal"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

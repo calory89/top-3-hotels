@@ -1,0 +1,69 @@
+{
+  "slug": "angra-do-heroismo-portugal",
+  "city": "Angra do Heroísmo",
+  "country": "Portugal",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Health club with an indoor pool and fitness classes, and reviews that praise its spacious layout and modern equipment at no extra cost.",
+  "bestReason_es": "Club de salud con piscina cubierta y clases de fitness, y opiniones que destacan su amplitud y equipos modernos sin coste extra.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Torel Terra Brava",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pt/torel-terra-brava-amp-spa.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Spa",
+          "Sauna",
+          "Year-round outdoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre within a wellness area with spa, sauna and a year-round outdoor pool. No gym size, equipment or reviews are published.",
+      "summary_es": "Gimnasio dentro de una zona de bienestar con spa, sauna y piscina exterior abierta todo el año. No se publican tamaño, equipos ni opiniones del gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Angra-do-Heroismo/Hotels/gym",
+        "https://www.booking.com/fivestars/city/pt/angra-do-heroismo.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Terceira Mar Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pt/terceira-mar.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Modern cardio and strength equipment"
+        ],
+        "extras": [
+          "Indoor pool",
+          "Hot tub",
+          "Fitness classes",
+          "Spa"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Health club with indoor pool, hot tub and fitness classes. Reviews praise the spacious gym and its modern equipment, free for guests, though some machines were out of order at times.",
+      "summary_es": "Club de salud con piscina cubierta, jacuzzi y clases de fitness. Las opiniones elogian un gimnasio amplio con equipos modernos, gratuito para huéspedes, aunque a veces había máquinas averiadas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Angra-do-Heroismo/Hotels/gym",
+        "https://www.booking.com/fourstars/city/pt/angra-do-heroismo.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

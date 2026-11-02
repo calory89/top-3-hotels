@@ -1,0 +1,37 @@
+{
+  "slug": "nuuk-greenland",
+  "city": "Nuuk",
+  "country": "Greenland",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "The only Nuuk hotel listed with an on-site fitness centre.",
+  "bestReason_es": "El único hotel de Nuuk que figura con gimnasio propio.",
+  "luxuryNote": "No 5-star hotel with a confirmed gym found in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Hans Egede",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/gl/hans-egede-nuuk.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Has an on-site fitness centre. No size, hours or equipment are published.",
+      "summary_es": "Tiene gimnasio propio. No se publican tamaño, horario ni equipamiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Nuuk/Hotels/gym",
+        "https://www.hotels.com/ho1280245472/hotel-hans-egede-nuuk-greenland"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

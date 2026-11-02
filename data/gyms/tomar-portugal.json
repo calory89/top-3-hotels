@@ -1,0 +1,63 @@
+{
+  "slug": "tomar-portugal",
+  "city": "Tomar",
+  "country": "Portugal",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Gym backed by a spa with heated indoor pool, sauna and steam room.",
+  "bestReason_es": "Gimnasio complementado con spa, piscina cubierta climatizada, sauna y baño de vapor.",
+  "luxuryNote": "No 5-star hotel with a confirmed gym found in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Vila Gale Collection Tomar",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pt/vila-gale-collection-tomar.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Heated indoor pool",
+          "Sauna",
+          "Steam room",
+          "Outdoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Listed with a gym and a spa with heated indoor pool, sauna and steam room, plus an outdoor pool by the river. No gym equipment or hours are published.",
+      "summary_es": "Figura con gimnasio y spa con piscina cubierta climatizada, sauna y baño de vapor, además de piscina exterior junto al río. No se publican equipos ni horario del gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Tomar/Hotels/gym",
+        "https://www.booking.com/fourstars/city/pt/tomar.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Dos Templarios",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pt/dos-templarios.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed as having a gym, with no published details on equipment, size or hours.",
+      "summary_es": "Figura con gimnasio, sin datos publicados sobre equipamiento, tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Tomar/Hotels/gym",
+        "https://www.booking.com/fourstars/city/pt/tomar.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

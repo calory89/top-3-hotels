@@ -1,0 +1,91 @@
+{
+  "slug": "poznan-poland",
+  "city": "Poznań",
+  "country": "Poland",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "24-hour gym with machines and recovery tools, plus a pool and sauna on the eighth floor.",
+  "bestReason_es": "Gimnasio 24 horas con máquinas y material de recuperación, además de piscina y sauna en la octava planta.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Sheraton Poznan Hotel",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pl/sheratonpoznan.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Machines",
+          "Foam rollers",
+          "Recovery tools"
+        ],
+        "extras": [
+          "Pool",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Guests praise 24-hour gym access and a well-equipped room with machines, foam rollers and recovery tools, though some pieces may be dated. A pool and sauna are on the eighth floor.",
+      "summary_es": "Los huéspedes valoran el acceso 24 horas y un gimnasio bien equipado con máquinas, rodillos de espuma y material de recuperación, aunque parte del equipo puede estar anticuado. En la octava planta hay piscina y sauna.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Poznan/Hotels/gym",
+        "https://www.booking.com/fivestars/city/pl/poznan.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Grand Royal Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pl/twardowski-poznan.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Spa",
+          "Pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Reviews describe the gym as large, modern, clean and well equipped, with 24/7 access and a link to the spa and pool. Some equipment is reported as outdated or occasionally faulty.",
+      "summary_es": "Las opiniones describen el gimnasio como amplio, moderno, limpio y bien equipado, con acceso 24/7 y conexión con el spa y la piscina. Algunos aparatos se señalan como anticuados o con fallos puntuales.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Poznan/Hotels/gym",
+        "https://www.booking.com/fourstars/city/pl/poznan.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hampton By Hilton Poznan Old Town",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pl/hampton-by-hilton-poznan-old-town.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Free weights"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Small fitness room on the fifth floor, open 24/7 with free weights. Guests call it basic but reasonably equipped.",
+      "summary_es": "Pequeña sala de fitness en la quinta planta, abierta 24/7 y con peso libre. Los huéspedes la consideran básica pero razonablemente equipada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Poznan/Hotels/gym",
+        "https://www.booking.com/threestars/city/pl/poznan.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}
