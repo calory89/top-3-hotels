@@ -1,0 +1,47 @@
+/* home-v5 redesign: big, plain, fast. Readable for a grandmother, quick for a 20-year-old */
+body{font-size:17px}
+.hero .search .field:not(:first-child),.hero .search .trip-options{display:none!important}
+.hero .search{display:grid!important;grid-template-columns:1fr auto!important;align-items:stretch;gap:0;overflow:visible}
+.hero .search .field:first-child{border:0!important;grid-column:auto!important;padding:14px 20px!important}
+.hero .search .field label{font-size:12px;letter-spacing:.06em}
+.hero #destination{font-size:20px!important;font-weight:600;padding:2px 0!important;min-height:34px}
+.v5-go{background:#e8564f;color:#fff;font-weight:750;font-size:18px;border-radius:0 16px 16px 0;padding:0 28px;min-height:64px;white-space:nowrap;transition:background .15s}
+.v5-go:hover{background:#d4433c}.v5-go:active{transform:translateY(1px)}
+.hero h1{margin-bottom:10px}
+.hero .v5-sub{font-size:18px;line-height:1.45;max-width:560px;opacity:.92}
+.hero .popular{gap:8px!important;margin-top:16px;flex-wrap:wrap!important;overflow:visible!important}
+.hero .popular>span{font-size:14px;opacity:.85}
+.hero .popular .city-chip{font-size:15px!important;padding:9px 16px!important;min-height:42px}
+.hero .popular>:nth-child(n+8){display:none!important}
+.v5-steps{list-style:none;display:flex;flex-wrap:wrap;gap:8px 18px;padding:0;margin:18px 0 0;font-size:14px;opacity:.9}
+.v5-steps li{display:flex;align-items:center;gap:8px}
+.v5-steps b{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:rgba(255,255,255,.18);font-size:13px}
+/* results first, larger and calmer */
+#results .result-heading h2{font-size:clamp(30px,5vw,44px)}
+#results .v3-byline{font-size:13px}
+#cards .availability,#cards a.availability,#cards button.availability{min-height:56px!important;font-size:17px!important;font-weight:700!important}
+#cards .price-label strong{font-size:34px}
+#cards .hotel-title{font-size:24px;line-height:1.2}
+/* "how" stays short */
+.how p{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+/* press logos: quiet, at the bottom */
+.press{opacity:.85;padding-top:28px!important;padding-bottom:28px!important;border-top:1px solid var(--line,#dedfd5);margin-top:40px}
+.press img{filter:grayscale(1);opacity:.7}
+.press small{font-size:12px}
+@media (max-width:1000px){.hero .t3x-pod{display:none!important}}
+@media (max-width:760px){
+  body{font-size:17px}
+  .hero{padding:26px 18px 22px!important;border-radius:22px!important}
+  .hero h1{font-size:40px!important;letter-spacing:-1.5px!important;max-width:none!important;margin:4px 0 10px!important;text-align:left}
+  .hero .v5-sub{font-size:17px;margin:0!important;max-width:none!important;text-align:left}
+  .hero .search{grid-template-columns:1fr!important;margin-top:18px!important;border-radius:18px!important}
+  .v5-go{border-radius:0 0 18px 18px;min-height:58px;width:100%}
+  .hero .popular{justify-content:flex-start!important}
+  .hero .popular>:nth-child(n+6){display:none!important}
+  .v5-steps{font-size:13px;gap:6px 14px}
+  #cards .hotel-title{font-size:22px}
+  .press ul{gap:14px 10px!important}
+  .press img{height:20px!important}
+}
+#results{padding-bottom:12px!important}
+.why{margin-top:8px!important;padding-top:8px!important}
