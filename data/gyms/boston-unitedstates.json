@@ -1,0 +1,95 @@
+{
+  "slug": "boston-unitedstates",
+  "city": "Boston",
+  "country": "United States",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Access to the Equinox Sports Club, a large club with squash courts, sauna and a 25-yard indoor pool.",
+  "bestReason_es": "Acceso al Equinox Sports Club, un gran club con pistas de squash, sauna y piscina cubierta de 25 yardas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Ritz-Carlton, Boston",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/the-ritz-carlton-boston-commons.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Equinox Sports Club",
+          "Squash courts",
+          "Sauna",
+          "25-yard indoor pool"
+        ],
+        "access": "Daily fee, waived in certain suites"
+      },
+      "summary_en": "Guests can use the Equinox Sports Club at the hotel, with squash courts, a sauna and a 25-yard indoor pool. Access carries a daily fee, waived in some suites.",
+      "summary_es": "Los huéspedes pueden usar el Equinox Sports Club del hotel, con pistas de squash, sauna y piscina cubierta de 25 yardas. El acceso tiene una tarifa diaria, gratuita en algunas suites.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Boston/Hotels/gym",
+        "https://www.travelmyth.co.uk/Boston/Hotels/gym-five_star",
+        "https://www.booking.com/fivestars/city/us/boston.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Seaport Hotel® Boston",
+      "stars": 4,
+      "area": "Seaport",
+      "bookingUrl": "https://www.booking.com/hotel/us/seaport.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Cybex cardio machines",
+          "Strength equipment"
+        ],
+        "extras": [
+          "WAVE Health and Fitness club",
+          "Indoor pool",
+          "Steam room",
+          "Private classes"
+        ],
+        "access": null
+      },
+      "summary_en": "WAVE Health and Fitness, a private health club open 24/7 with Cybex cardio machines, strength equipment, an indoor pool, steam room and private classes. Most guest comments on the gym are positive.",
+      "summary_es": "WAVE Health and Fitness, un club privado abierto 24/7 con máquinas de cardio Cybex, equipo de fuerza, piscina cubierta, baño de vapor y clases privadas. La mayoría de comentarios sobre el gimnasio son positivos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Boston/Hotels/gym",
+        "https://www.booking.com/fourstars/city/us/boston.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hilton Boston Back Bay",
+      "stars": 3,
+      "area": "Back Bay",
+      "bookingUrl": "https://www.booking.com/hotel/us/boston-back-bay.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Terrace"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness center with a terrace that guests describe as decent-sized with good equipment. Reviews are mixed, with some reporting air conditioning problems and tired equipment.",
+      "summary_es": "Gimnasio con terraza que los huéspedes describen como de buen tamaño y con buen equipamiento. Las opiniones son mixtas: algunos citan fallos del aire acondicionado y equipos gastados.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Boston/Hotels/gym",
+        "https://www.booking.com/threestars/city/us/boston.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

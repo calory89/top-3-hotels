@@ -1,0 +1,40 @@
+{
+  "slug": "bryan-united-states",
+  "city": "Bryan",
+  "country": "United States",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "24-hour fitness centre and two outdoor pools.",
+  "bestReason_es": "Gimnasio 24 horas y dos piscinas exteriores.",
+  "luxuryNote": "No 5-star hotel with a gym found in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "The Stella Hotel, Autograph Collection",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/the-stella.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Two outdoor pools"
+        ],
+        "access": null
+      },
+      "summary_en": "24-hour fitness centre described as modern, plus two outdoor pools. No equipment list is published.",
+      "summary_es": "Gimnasio 24 horas descrito como moderno, además de dos piscinas exteriores. No se publica la lista de equipamiento.",
+      "sources": [
+        "https://www.hotels.com/ho653773/",
+        "https://www.travelmyth.co.uk/Bryan/Hotels/gym",
+        "https://www.booking.com/fourstars/city/us/bryan.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "slug": "bradenton-united-states",
+  "city": "Bradenton",
+  "country": "United States",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "24-hour fitness centre with Technogym equipment at the IMG Academy sports campus hotel.",
+  "bestReason_es": "Gimnasio 24 horas con equipos Technogym en el hotel del campus deportivo IMG Academy.",
+  "luxuryNote": "No 5-star hotel with a gym found in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Legacy Hotel at IMG Academy",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/legacy-at-img.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Technogym equipment"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "24-hour fitness centre equipped by Technogym, at the hotel on the IMG Academy campus.",
+      "summary_es": "Gimnasio 24 horas equipado por Technogym, en el hotel del campus de IMG Academy.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bradenton/Hotels/gym",
+        "https://www.booking.com/fourstars/city/us/bradenton.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Compass Hotel by Margaritaville Anna Maria Sound",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/compass-by-margaritaville-anna-marie.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Variety of equipment"
+        ],
+        "extras": [
+          "Outdoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Guests describe the gym as clean, spacious and well maintained with a good range of equipment, though some found it small. Outdoor pool on site.",
+      "summary_es": "Los huéspedes describen el gimnasio como limpio, amplio y bien cuidado, con buena variedad de equipos, aunque a algunos les pareció pequeño. Piscina exterior.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bradenton/Hotels/gym",
+        "https://www.booking.com/fourstars/city/us/bradenton.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "SpringHill Suites by Marriott Bradenton Downtown/Riverfront",
+      "stars": 3,
+      "area": "Downtown",
+      "bookingUrl": "https://www.booking.com/hotel/us/springhill-suites-by-marriott-bradenton-downtown-riverfront.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Rooftop pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Listed with a gym and a rooftop pool. No gym size, hours or equipment details are published.",
+      "summary_es": "Figura con gimnasio y piscina en la azotea. No se publican tamaño, horario ni equipamiento del gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bradenton/Hotels/gym",
+        "https://www.booking.com/threestars/city/us/bradenton.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

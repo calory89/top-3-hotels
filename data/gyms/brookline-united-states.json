@@ -1,0 +1,64 @@
+{
+  "slug": "brookline-united-states",
+  "city": "Brookline",
+  "country": "United States",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "24-hour gym with modern, well-maintained equipment and a pool.",
+  "bestReason_es": "Gimnasio 24 horas con equipos modernos y bien cuidados, y piscina.",
+  "luxuryNote": "No 5-star hotel with a gym found in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Iris Hotel Boston",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/iris-boston.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Listed with a gym and a spa. No size, hours or equipment details are published.",
+      "summary_es": "Figura con gimnasio y spa. No se publican tamaño, horario ni equipamiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Brookline/Hotels/gym",
+        "https://www.booking.com/fourstars/city/us/brookline.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Hilton Garden Inn Boston Brookline, Ma",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/hilton-garden-inn-boston-brookline-ma.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Modern, well-maintained equipment"
+        ],
+        "extras": [
+          "Pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Modest-sized gym with modern, well-maintained equipment that guests say is available around the clock. The hotel also has a pool.",
+      "summary_es": "Gimnasio de tamaño modesto con equipos modernos y bien cuidados, disponible a cualquier hora según los huéspedes. El hotel tiene también piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Brookline/Hotels/gym",
+        "https://www.booking.com/threestars/city/us/brookline.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

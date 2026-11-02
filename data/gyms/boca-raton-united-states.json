@@ -1,0 +1,87 @@
+{
+  "slug": "boca-raton-united-states",
+  "city": "Boca Raton",
+  "country": "United States",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Guests get access to The Boca Raton's resort fitness facilities, including fitness classes.",
+  "bestReason_es": "Los huéspedes acceden a las instalaciones de fitness del resort The Boca Raton, con clases incluidas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Yacht Club at The Boca Raton Adults-only",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/yacht-club-the-boca-raton.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Fitness classes",
+          "Beachside Fitness Club at the resort"
+        ],
+        "access": null
+      },
+      "summary_en": "Adults-only hotel within The Boca Raton resort, with a fitness center and fitness classes. Guests use the resort's wider fitness facilities, which include a Beachside Fitness Club.",
+      "summary_es": "Hotel solo para adultos dentro del resort The Boca Raton, con gimnasio y clases de fitness. Los huéspedes usan las instalaciones del resort, que incluyen un Beachside Fitness Club.",
+      "sources": [
+        "https://www.booking.com/fivestars/city/us/boca-raton.html",
+        "https://www.travelmyth.co.uk/Boca-Raton/Hotels/gym",
+        "https://www.thebocaraton.com/wellness/fitness-club/beachside-fitness-club"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Boca Raton Marriott at Boca Center",
+      "stars": 4,
+      "area": "Boca Center",
+      "bookingUrl": "https://www.booking.com/hotel/us/boca-raton-marriott-boca-center.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Outdoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness center and a year-round outdoor pool. No size, equipment or hours are published.",
+      "summary_es": "Gimnasio y piscina exterior abierta todo el año. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.booking.com/fourstars/city/us/boca-raton.html",
+        "https://www.travelmyth.co.uk/Boca-Raton/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hilton Boca Raton Suites - Newly Renovated",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/hilton-suites-boca-raton.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Precor stretch machine"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Small fitness center that guests describe as well equipped and clean, with a Precor stretch machine.",
+      "summary_es": "Gimnasio pequeño que los huéspedes describen como bien equipado y limpio, con una máquina de estiramientos Precor.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Boca-Raton/Hotels/gym",
+        "https://www.booking.com/threestars/city/us/boca-raton.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

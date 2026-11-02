@@ -1,0 +1,97 @@
+{
+  "slug": "boise-united-states",
+  "city": "Boise",
+  "country": "United States",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Fitness club and spa with lap pool, sauna, steam room, classes and personal training.",
+  "bestReason_es": "Club de fitness y spa con piscina de nado, sauna, baño de vapor, clases y entrenamiento personal.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "The Grove Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/the-grove.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio machines",
+          "Weights"
+        ],
+        "extras": [
+          "Lap pool",
+          "Hot tub",
+          "Sauna",
+          "Steam room",
+          "Group classes",
+          "Personal training",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness club and spa described at 12,000 sq ft, with cardio machines, weights, a lap pool, hot tub, sauna, steam room, group classes and personal training. Some guests say the locker room and gym need updating.",
+      "summary_es": "Club de fitness y spa de unos 12.000 pies cuadrados, con cardio, pesas, piscina de nado, jacuzzi, sauna, baño de vapor, clases y entrenamiento personal. Algunos huéspedes dicen que el vestuario y el gimnasio necesitan renovación.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Boise/Hotels/gym",
+        "https://www.booking.com/fourstars/city/us/boise.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel 43 Boise",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/43-boise.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a fitness center. No size, equipment or hours are published.",
+      "summary_es": "Figura con gimnasio. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.booking.com/fourstars/city/us/boise.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Oxford Suites Boise",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/oxford-suites-boise.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Precor machines",
+          "Full set of dumbbells"
+        ],
+        "extras": [
+          "Sauna",
+          "Steam room",
+          "Pool",
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Guests describe a spacious, round-the-clock gym with Precor machines and a full set of dumbbells, plus a sauna, steam room, pool and hot tub.",
+      "summary_es": "Los huéspedes describen un gimnasio amplio abierto a todas horas, con máquinas Precor y juego completo de mancuernas, además de sauna, baño de vapor, piscina y jacuzzi.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Boise/Hotels/gym",
+        "https://www.booking.com/threestars/city/us/boise.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

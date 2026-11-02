@@ -1,0 +1,90 @@
+{
+  "slug": "bozeman-united-states",
+  "city": "Bozeman",
+  "country": "United States",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "24-hour fitness centre with Peloton bikes and a heated rooftop saltwater pool.",
+  "bestReason_es": "Gimnasio 24 horas con bicicletas Peloton y piscina de agua salada climatizada en la azotea.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Kimpton - Armory Hotel Bozeman, an IHG Hotel",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/kimpton-armory-bozeman.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Peloton bikes",
+          "Yoga mats",
+          "Balance balls"
+        ],
+        "extras": [
+          "Heated rooftop saltwater pool",
+          "Rooftop yoga in warmer months"
+        ],
+        "access": null
+      },
+      "summary_en": "24-hour fitness centre with Peloton bikes, plus a heated rooftop saltwater pool open year-round. Rooftop yoga runs in the warmer months.",
+      "summary_es": "Gimnasio 24 horas con bicicletas Peloton y piscina de agua salada climatizada en la azotea todo el año. En los meses cálidos hay yoga en la azotea.",
+      "sources": [
+        "https://www.expedia.com/Bozeman-Hotels-Kimpton-Armory-Hotel-Bozeman.h48550230.Hotel-Information",
+        "https://www.travelmyth.co.uk/Bozeman/Hotels/gym"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Best Western Plus GranTree Inn",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/best-western-plus-grantree-inn.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Multi-functional machines",
+          "Dumbbells"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "24-hour fitness centre with multi-functional machines and dumbbells.",
+      "summary_es": "Gimnasio 24 horas con máquinas multifunción y mancuernas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bozeman/Hotels/gym",
+        "https://www.booking.com/fourstars/city/us/bozeman.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "AC Hotel by Marriott Bozeman Downtown",
+      "stars": 3,
+      "area": "Downtown",
+      "bookingUrl": "https://www.booking.com/hotel/us/ac-by-marriott-bozeman-downtown.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "24-hour fitness centre in the downtown hotel. No equipment list is published.",
+      "summary_es": "Gimnasio 24 horas en este hotel del centro. No se publica la lista de equipamiento.",
+      "sources": [
+        "https://www.hotels.com/ho2286441088/",
+        "https://www.travelmyth.co.uk/Bozeman/Hotels/gym",
+        "https://www.booking.com/threestars/city/us/bozeman.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

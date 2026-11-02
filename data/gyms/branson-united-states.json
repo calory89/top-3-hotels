@@ -1,0 +1,86 @@
+{
+  "slug": "branson-united-states",
+  "city": "Branson",
+  "country": "United States",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "24-hour fitness centre that guests say is larger than typical hotel gyms, with an indoor pool and spa.",
+  "bestReason_es": "Gimnasio 24 horas que los huéspedes consideran más grande de lo habitual en un hotel, con piscina cubierta y spa.",
+  "luxuryNote": "No 5-star hotel with a gym found in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Chateau on the Lake Resort Spa and Convention Center",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/chateau-on-the-lake-resort.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Indoor pool",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "24-hour fitness centre that guests describe as larger than typical hotel gyms. The resort also has an indoor pool and a spa.",
+      "summary_es": "Gimnasio 24 horas que los huéspedes describen como más grande que el típico de hotel. El resort tiene también piscina cubierta y spa.",
+      "sources": [
+        "https://www.hotels.com/ho132526/chateau-on-the-lake-resort-spa-and-convention-center-branson-united-states-of-america/",
+        "https://www.travelmyth.co.uk/Branson/Hotels/gym",
+        "https://www.booking.com/fourstars/city/us/branson.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hilton Branson Convention Center",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/hilton-branson-convention-center.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Described as having modern fitness facilities. No size, hours or equipment details are published.",
+      "summary_es": "Se describe con instalaciones de fitness modernas. No se publican tamaño, horario ni equipamiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Branson/Hotels/gym",
+        "https://www.booking.com/fourstars/city/us/branson.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Westgate Branson Woods Resort",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/westgate-branson-woods-resort.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "Open daily",
+        "equipment": [
+          "Cardio equipment",
+          "Weight training equipment"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Fitness centre with cardio and weight training equipment, open daily.",
+      "summary_es": "Gimnasio con equipos de cardio y de pesas, abierto todos los días.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Branson/Hotels/gym",
+        "https://www.booking.com/threestars/city/us/branson.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

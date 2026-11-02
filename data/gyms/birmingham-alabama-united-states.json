@@ -1,0 +1,79 @@
+{
+  "slug": "birmingham-alabama-united-states",
+  "city": "Birmingham, Alabama",
+  "country": "United States",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "24-hour fitness center at a 4-star hotel.",
+  "bestReason_es": "Gimnasio abierto las 24 horas en un hotel de 4 estrellas.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "The Westin Birmingham",
+      "stars": 4,
+      "area": "Northside",
+      "bookingUrl": "https://www.booking.com/hotel/us/westin-birmingham.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "24-hour fitness center. No size or equipment details are published.",
+      "summary_es": "Gimnasio abierto las 24 horas. No se publican tamaño ni equipamiento.",
+      "sources": [
+        "https://www.hotels.com/ho424328",
+        "https://www.booking.com/fourstars/city/us/birmingham.html",
+        "https://www.booking.com/fivestars/city/us/birmingham.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Elyton Hotel, Autograph Collection",
+      "stars": 4,
+      "area": "Downtown Birmingham",
+      "bookingUrl": "https://www.booking.com/hotel/us/the-empire-autograph-collection.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Downtown hotel listed with a fitness center. No size, equipment or hours are published.",
+      "summary_es": "Hotel céntrico con gimnasio. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.booking.com/fourstars/city/us/birmingham.html",
+        "https://www.hotels.com/de1440841-am2/gym-hotels-birmingham-alabama/"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "John Hand Club Hotel",
+      "stars": 3,
+      "area": "Downtown Birmingham",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Downtown hotel with a 24-hour gym. No size or equipment details are published.",
+      "summary_es": "Hotel céntrico con gimnasio abierto las 24 horas. No se publican tamaño ni equipamiento.",
+      "sources": [
+        "https://www.expedia.com/Birmingham-Hotels-John-Hand-Club-Hotel.h35591307.Hotel-Information"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

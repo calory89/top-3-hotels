@@ -1,0 +1,93 @@
+{
+  "slug": "boulder-united-states",
+  "city": "Boulder",
+  "country": "United States",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Fitness centre plus indoor and outdoor pools and a 12-room spa with sauna and steam room.",
+  "bestReason_es": "Gimnasio con piscinas cubierta y exterior y un spa de 12 cabinas con sauna y baño de vapor.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "St Julien Hotel & Spa",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool",
+          "Outdoor pool",
+          "Spa with 12 treatment rooms",
+          "Sauna",
+          "Steam room",
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre backed by indoor and outdoor pools and a spa with 12 treatment rooms, sauna, steam room and hot tub. No gym size, hours or equipment list is published.",
+      "summary_es": "Gimnasio complementado con piscinas cubierta y exterior y un spa de 12 cabinas con sauna, baño de vapor y jacuzzi. No se publican tamaño, horario ni equipamiento del gimnasio.",
+      "sources": [
+        "https://www.hotels.com/ho38107936/",
+        "https://www.expedia.com/Boulder-Hotels-St-Julien-Hotel-And-Spa.h1159623.Hotel-Information"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Boulder Marriott",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/boulder-marriott.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Variety of equipment"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Described as a comprehensive fitness centre with a variety of equipment. No size or hours are published.",
+      "summary_es": "Se describe como un gimnasio completo con equipamiento variado. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Boulder/Hotels/gym",
+        "https://www.booking.com/fourstars/city/us/boulder.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hampton Inn & Suites Boulder North",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/hampton-inn-amp-suites-boulder-north.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio equipment",
+          "Strength equipment"
+        ],
+        "extras": [
+          "Indoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre with cardio and strength training equipment, plus an indoor pool.",
+      "summary_es": "Gimnasio con equipos de cardio y fuerza, además de piscina cubierta.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Boulder/Hotels/gym",
+        "https://www.booking.com/threestars/city/us/boulder.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

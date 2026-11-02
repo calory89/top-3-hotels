@@ -1,0 +1,63 @@
+{
+  "slug": "bossier-city-united-states",
+  "city": "Bossier City",
+  "country": "United States",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Casino resort with a fitness center and spa.",
+  "bestReason_es": "Resort casino con gimnasio y spa.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Margaritaville Resort Casino",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/margaritaville-resort-casino.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Casino resort with a fitness center and spa. No size, equipment or hours are published.",
+      "summary_es": "Resort casino con gimnasio y spa. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.booking.com/fourstars/city/us/bossier-city.html",
+        "https://www.travelmyth.co.uk/Bossier-City/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Horseshoe Bossier City Hotel & Casino - A Caesars Rewards Destination",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/horseshoe-bossier-casino.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio machines",
+          "Weightlifting equipment"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Fitness center with cardio machines and weightlifting equipment. No size or hours are published.",
+      "summary_es": "Gimnasio con máquinas de cardio y equipo de pesas. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bossier-City/Hotels/gym",
+        "https://www.booking.com/fourstars/city/us/bossier-city.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

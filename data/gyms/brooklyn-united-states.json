@@ -1,0 +1,101 @@
+{
+  "slug": "brooklyn-united-states",
+  "city": "Brooklyn",
+  "country": "United States",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "24-hour fitness centre with Peloton bikes, an indoor pool and guest reviews praising the gym.",
+  "bestReason_es": "Gimnasio 24 horas con bicicletas Peloton, piscina cubierta y reseñas que elogian el gimnasio.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "1 Hotel Brooklyn Bridge",
+      "stars": 5,
+      "area": "Brooklyn Heights",
+      "bookingUrl": "https://www.booking.com/hotel/us/1-brooklyn-bridge.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Cardio machines",
+          "Strength machines"
+        ],
+        "extras": [
+          "Fitness classes",
+          "Personal training",
+          "Pool"
+        ],
+        "access": null
+      },
+      "summary_en": "The hotel describes a 24-hour Fieldhouse fitness centre, with classes and personal training mentioned. HotelGyms estimates a small selection of machines.",
+      "summary_es": "El hotel describe un gimnasio Fieldhouse abierto 24 horas, con clases y entrenamiento personal. HotelGyms estima una selección pequeña de máquinas.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/us/brooklyn/1-hotel-brooklyn-bridge/h50293",
+        "https://www.travelmyth.co.uk/Brooklyn/Hotels/gym",
+        "https://www.booking.com/fivestars/city/us/brooklyn.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "New York Marriott at the Brooklyn Bridge",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/new-york-marriott-at-the-brooklyn-bridge.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Peloton bikes",
+          "Cardio machines",
+          "Free weights"
+        ],
+        "extras": [
+          "Indoor pool",
+          "Fitness classes"
+        ],
+        "access": null
+      },
+      "summary_en": "24-hour fitness centre with Peloton bikes, cardio machines and free weights, plus an indoor pool. Recent guest reviews call the gym fantastic and clean.",
+      "summary_es": "Gimnasio 24 horas con bicicletas Peloton, máquinas de cardio y peso libre, además de piscina cubierta. Reseñas recientes dicen que el gimnasio es fantástico y está limpio.",
+      "sources": [
+        "https://www.expedia.com/New-York-Hotels-New-York-Marriott-At-The-Brooklyn-Bridge.h79216.Hotel-Information",
+        "https://www.travelmyth.co.uk/Brooklyn/Hotels/gym"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Fairfield Inn & Suites by Marriott New York Brooklyn",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/fairfield-inn-suites-by-marriott-brooklyn.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Dumbbells from 10 to 70 lb",
+          "Treadmill",
+          "Elliptical",
+          "Stationary bike"
+        ],
+        "extras": [
+          "Towels and water cooler"
+        ],
+        "access": null
+      },
+      "summary_en": "Compact 24-hour gym with dumbbells from 10 to 70 lb, a treadmill, an elliptical and a stationary bike.",
+      "summary_es": "Gimnasio compacto 24 horas con mancuernas de 10 a 70 lb, cinta de correr, elíptica y bicicleta estática.",
+      "sources": [
+        "https://www.hotels.com/ho360006",
+        "https://www.travelmyth.co.uk/Brooklyn/Hotels/gym"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

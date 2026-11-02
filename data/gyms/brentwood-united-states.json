@@ -1,0 +1,39 @@
+{
+  "slug": "brentwood-united-states",
+  "city": "Brentwood",
+  "country": "United States",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Fitness centre and indoor pool, both praised in a recent guest review.",
+  "bestReason_es": "Gimnasio y piscina cubierta, ambos elogiados en una reseña reciente.",
+  "luxuryNote": "No 5-star hotel with a gym found in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hilton Suites Brentwood",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/hilton-suites-brentwood.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "All-suite hotel with a fitness centre and an indoor pool. A guest review mentions a great pool and gym.",
+      "summary_es": "Hotel de suites con gimnasio y piscina cubierta. Una reseña destaca la piscina y el gimnasio.",
+      "sources": [
+        "https://www.hotels.com/ho121943/",
+        "https://www.booking.com/fourstars/city/us/brentwood.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

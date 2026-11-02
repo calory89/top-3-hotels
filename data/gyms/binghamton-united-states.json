@@ -1,0 +1,62 @@
+{
+  "slug": "binghamton-united-states",
+  "city": "Binghamton",
+  "country": "United States",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Gym that guests describe as fully equipped, with access to an indoor pool, hot tub and sauna.",
+  "bestReason_es": "Gimnasio que los huéspedes describen como completo, con acceso a piscina cubierta, jacuzzi y sauna.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "DoubleTree by Hilton Binghamton",
+      "stars": 4,
+      "area": "Downtown",
+      "bookingUrl": "https://www.booking.com/hotel/us/binghamton-225-water-street-new-york.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool",
+          "Hot tub",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Downtown hotel with a fitness center, sauna and indoor pool. Guest review summaries call the gym fully equipped.",
+      "summary_es": "Hotel céntrico con gimnasio, sauna y piscina cubierta. Los resúmenes de opiniones dicen que el gimnasio está bien equipado.",
+      "sources": [
+        "https://www.hotels.com/ho341158/doubletree-by-hilton-hotel-binghamton-binghamton-united-states-of-america/",
+        "https://www.travelmyth.co.uk/Binghamton/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Holiday Inn Binghamton Downtown by IHG",
+      "stars": 3,
+      "area": "Downtown",
+      "bookingUrl": "https://www.booking.com/hotel/us/holiday-inn-binghamton-downtown-hawley-street.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed as having a gym. No size, equipment or hours are published.",
+      "summary_es": "Figura con gimnasio. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Binghamton/Hotels/gym",
+        "https://www.booking.com/threestars/city/us/binghamton.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

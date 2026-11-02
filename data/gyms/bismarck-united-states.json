@@ -1,0 +1,37 @@
+{
+  "slug": "bismarck-united-states",
+  "city": "Bismarck",
+  "country": "United States",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Only hotel in the city with a confirmed 24-hour gym.",
+  "bestReason_es": "Único hotel de la ciudad con gimnasio de 24 horas confirmado.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": null,
+    "standard": null,
+    "budget": {
+      "hotel": "Courtyard by Marriott Bismarck North",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/courtyard-by-marriott-bismarck-north.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Has a 24-hour gym. No size or equipment details are published.",
+      "summary_es": "Tiene gimnasio abierto las 24 horas. No se publican tamaño ni equipamiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bismarck/Hotels/gym",
+        "https://www.booking.com/threestars/city/us/bismarck.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "slug": "biloxi-united-states",
+  "city": "Biloxi",
+  "country": "United States",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "24/7 gym with Cybex equipment, free weights, sauna and steam room.",
+  "bestReason_es": "Gimnasio abierto 24/7 con equipos Cybex, peso libre, sauna y baño de vapor.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Golden Nugget Biloxi",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/golden-nugget-biloxi.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Cybex equipment",
+          "Utility benches",
+          "Free weights"
+        ],
+        "extras": [
+          "Sauna",
+          "Steam room"
+        ],
+        "access": "Hotel guests"
+      },
+      "summary_en": "Fitness center open 24/7 for hotel guests with Cybex equipment, utility benches and free weights, plus a sauna and steam room.",
+      "summary_es": "Gimnasio abierto 24/7 para huéspedes con equipos Cybex, bancos y peso libre, además de sauna y baño de vapor.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Biloxi/Hotels/gym",
+        "https://www.booking.com/fourstars/city/us/biloxi.html",
+        "https://www.booking.com/fivestars/city/us/biloxi.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Harrah's Gulf Coast Hotel & Casino - A Caesars Rewards Destination",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/grand-casino-biloxi.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Nautilus equipment",
+          "Precor equipment"
+        ],
+        "extras": [
+          "Bellissimo Spa & Salon"
+        ],
+        "access": "Free for guests over 18"
+      },
+      "summary_en": "24-hour fitness center inside the Bellissimo Spa & Salon with Nautilus and Precor equipment. Free for guests over 18.",
+      "summary_es": "Gimnasio 24 horas dentro del Bellissimo Spa & Salon con equipos Nautilus y Precor. Gratis para huéspedes mayores de 18 años.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Biloxi/Hotels/gym",
+        "https://www.booking.com/fourstars/city/us/biloxi.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hyatt Place Biloxi",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/hyatt-place-biloxi.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [],
+        "access": "Hotel guests"
+      },
+      "summary_en": "24-hour fitness center for guests. No equipment details are published.",
+      "summary_es": "Gimnasio abierto las 24 horas para huéspedes. No se publican detalles del equipamiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Biloxi/Hotels/gym",
+        "https://www.booking.com/threestars/city/us/biloxi.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}
