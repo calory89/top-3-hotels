@@ -1,0 +1,63 @@
+{
+  "slug": "teruel-spain",
+  "city": "Teruel",
+  "country": "Spain",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Complete, newly equipped gym, free for guests, with a wellness area.",
+  "bestReason_es": "Gimnasio completo y con equipamiento nuevo, gratuito para huéspedes, con zona de bienestar.",
+  "luxuryNote": "No 5-star hotel with a gym found in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Palacio La Marquesa 4 Estrellas SUP",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/palacio-la-marquesa.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Wellness area"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Guests describe the gym as complete and newly equipped, free to use, next to a wellness area.",
+      "summary_es": "Los huéspedes describen el gimnasio como completo y con aparatos nuevos, de uso gratuito y junto a una zona de bienestar.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Teruel/Hotels/gym",
+        "https://www.travelmyth.co.uk/Teruel/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Hotel Civera",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/civera.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Treadmills",
+          "Exercise bikes"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Gym fine for basic workouts, mainly treadmills and exercise bikes. Some guests find it small and criticise the equipment quality.",
+      "summary_es": "Gimnasio válido para entrenos básicos, sobre todo cintas y bicicletas. Algunos huéspedes lo ven pequeño y critican la calidad del equipo.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Teruel/Hotels/gym",
+        "https://www.travelmyth.co.uk/Teruel/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

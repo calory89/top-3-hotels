@@ -1,0 +1,81 @@
+{
+  "slug": "tarragona-spain",
+  "city": "Tarragona",
+  "country": "Spain",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Modern, complete gym, free for guests with generous hours.",
+  "bestReason_es": "Gimnasio moderno y completo, gratuito para huéspedes y con horario amplio.",
+  "luxuryNote": "No 5-star hotel with a gym found in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Tarraco Park Tarragona",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/tarraco-park.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": "Free for guests"
+      },
+      "summary_en": "Guests describe a modern, complete gym, free for guests with generous hours. Some say it gets hot.",
+      "summary_es": "Los huéspedes describen un gimnasio moderno y completo, gratuito y con horario amplio. Algunos dicen que hace calor.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Tarragona/Hotels/gym",
+        "https://www.booking.com/fourstars/city/es/tarragona.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "AC Hotel Tarragona by Marriott",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/ac-tarragona.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Turkish bath"
+        ],
+        "access": "Included with the stay"
+      },
+      "summary_en": "Top floor gym included with the stay, plus a Turkish bath. Guests call it small, with limited equipment that needs maintenance.",
+      "summary_es": "Gimnasio en la última planta incluido en la estancia, además de baño turco. Los huéspedes lo ven pequeño, con poco equipamiento y falta de mantenimiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Tarragona/Hotels/gym",
+        "https://www.booking.com/fourstars/city/es/tarragona.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Lauria",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/lauria.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Guests mostly describe the gym as clean, well equipped and of decent size, though some say it is not very big.",
+      "summary_es": "La mayoría de huéspedes describe el gimnasio como limpio, bien equipado y de tamaño correcto, aunque algunos dicen que no es muy grande.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Tarragona/Hotels/gym",
+        "https://www.travelmyth.co.uk/Tarragona/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

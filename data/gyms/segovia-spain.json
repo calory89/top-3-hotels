@@ -1,0 +1,60 @@
+{
+  "slug": "segovia-spain",
+  "city": "Segovia",
+  "country": "Spain",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": null,
+  "bestReason_en": null,
+  "bestReason_es": null,
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Áurea Convento Capuchinos by Eurostars Hotel Company",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/aureaconventocapuchinosbyeurostarshotelcompany.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Wellness centre with massages"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Free gym access for guests and a wellness centre with massage treatments. No details on equipment or guest reviews of the gym were found.",
+      "summary_es": "Acceso gratuito al gimnasio para huéspedes y centro de bienestar con masajes. No se encontraron datos de equipamiento ni opiniones sobre el gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Segovia/Hotels/gym",
+        "https://traveleon.ai/hotels/aurea-convento-capuchinos-by-eurostars-hotel-company-6443528"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Cándido",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/candido.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": "Extra fee"
+      },
+      "summary_en": "Guests praise the facilities and design, but report equipment needing repair, limited opening hours and an extra entry fee. Fine for basic workouts.",
+      "summary_es": "Los huéspedes valoran las instalaciones y el diseño, pero mencionan aparatos que necesitan reparación, horario limitado y un pago extra. Sirve para entrenos básicos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Segovia/Hotels/gym",
+        "https://www.booking.com/fourstars/city/es/segovia.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

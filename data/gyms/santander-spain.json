@@ -1,0 +1,82 @@
+{
+  "slug": "santander-spain",
+  "city": "Santander",
+  "country": "Spain",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Large gym on two floors, free for guests, the most complete hotel gym found in Santander.",
+  "bestReason_es": "Gimnasio grande en dos plantas, gratuito para huéspedes, el más completo encontrado en un hotel de Santander.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Eurostars Hotel Real",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/eurostarshotelreal.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "07:00-22:00",
+        "equipment": [
+          "4 cardio machines",
+          "1 multi-station"
+        ],
+        "extras": [],
+        "access": "Free for guests"
+      },
+      "summary_en": "Free gym open 07:00 to 22:00 with 4 cardio machines and one multi-station. Guests say it is old, hot and poorly equipped, with no changing rooms.",
+      "summary_es": "Gimnasio gratuito de 07:00 a 22:00 con 4 máquinas de cardio y una multiestación. Los huéspedes dicen que es antiguo, caluroso y poco equipado, sin vestuarios.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Santander/Hotels/gym",
+        "https://www.booking.com/fivestars/city/es/santander.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Dorma Sardinero",
+      "stars": 4,
+      "area": "El Sardinero",
+      "bookingUrl": "https://www.booking.com/hotel/es/silken-rhin-santander.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": "Free for guests"
+      },
+      "summary_en": "Free gym that guests describe as new, clean and easy to use, but small, with poor ventilation and some dated equipment.",
+      "summary_es": "Gimnasio gratuito que los huéspedes describen como nuevo, limpio y fácil de usar, aunque pequeño, con mala ventilación y algún aparato anticuado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Santander/Hotels/gym",
+        "https://www.booking.com/fourstars/city/es/santander.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel San Millán",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/san-millan.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": "Free for guests"
+      },
+      "summary_en": "Large, well equipped gym over two floors, free for guests. It is also open to outside members, so guests report noise from classes and music.",
+      "summary_es": "Gimnasio grande y bien equipado en dos plantas, gratuito para huéspedes. También lo usan socios externos, y los huéspedes mencionan ruido de clases y música.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Santander/Hotels/gym",
+        "https://www.travelmyth.co.uk/Santander/Hotels/gym-three_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

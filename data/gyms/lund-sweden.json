@@ -1,0 +1,79 @@
+{
+  "slug": "lund-sweden",
+  "city": "Lund",
+  "country": "Sweden",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Guests describe a spacious, fully stocked gym with a wide range of equipment, views, and spa and pool areas.",
+  "bestReason_es": "Los huéspedes describen un gimnasio amplio y completo, con mucha variedad de equipos, vistas y zonas de spa y piscina.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "First Hotel Planetstaden",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/se/first-planetstaden.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": ["Wide range of equipment"],
+        "extras": ["Spa area", "Pool area", "Views"],
+        "access": null
+      },
+      "summary_en": "Guests describe the gym as fully stocked, clean and spacious, with a wide range of equipment and views. The hotel also has spa and pool areas.",
+      "summary_es": "Los huéspedes describen el gimnasio como completo, limpio y amplio, con mucha variedad de equipos y vistas. El hotel tiene además spa y piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Lund/Hotels/gym",
+        "https://www.booking.com/fourstars/city/se/lund.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Best Western Plus Park City Lund",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/se/park-inn-by-radisson-lund.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": ["Studio", "Sauna"],
+        "access": "Open to all guests"
+      },
+      "summary_en": "Modern, well-equipped fitness centre with a studio and sauna, open to all guests. Some guests find it small with limited options.",
+      "summary_es": "Gimnasio moderno y bien equipado con sala de clases y sauna, abierto a todos los huéspedes. Algunos lo ven pequeño y con pocas opciones.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Lund/Hotels/gym",
+        "https://www.booking.com/fourstars/city/se/lund.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Motel L Lund",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/se/motel-l-lund.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": ["Squat rack", "Barbell"],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Compact gym that guests call complete and well equipped, with a squat rack and barbell. A few note there is no water, cups or mirrors.",
+      "summary_es": "Gimnasio compacto que los huéspedes consideran completo y bien equipado, con rack de sentadillas y barra. Algunos señalan que no hay agua, vasos ni espejos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Lund/Hotels/gym",
+        "https://www.booking.com/threestars/city/se/lund.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "slug": "sitges-spain",
+  "city": "Sitges",
+  "country": "Spain",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Free 24-hour fitness room plus a wellness centre with indoor pool, sauna and steam bath.",
+  "bestReason_es": "Sala de fitness gratuita 24 horas y centro de bienestar con piscina cubierta, sauna y baño de vapor.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Eurostars Sitges",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/eurostars-sitges-es.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Indoor pool",
+          "Hot tub",
+          "Sauna",
+          "Steam bath",
+          "Spa (extra charge)"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Free 24-hour fitness room. The wellness centre with indoor pool, hot tub, sauna and steam bath costs extra.",
+      "summary_es": "Sala de fitness gratuita abierta 24 horas. El centro de bienestar con piscina cubierta, jacuzzi, sauna y baño de vapor se paga aparte.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/es/sitges/eurostars-sitges/91957",
+        "https://www.travelmyth.co.uk/Sitges/Hotels/gym-five_star",
+        "https://www.priceline.com/hotel-deals/en-us/P5000048210/H4843205/eurostars-sitges.ssp"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Sabàtic Sitges Hotel, Autograph Collection",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/sabatic-sitges-autograph-collection.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Morning yoga classes",
+          "Terrace"
+        ],
+        "access": null
+      },
+      "summary_en": "Small, well equipped gym open 24/7 that opens onto a planted terrace, with yoga classes each morning.",
+      "summary_es": "Gimnasio pequeño y bien equipado, abierto 24/7 y con salida a una terraza con plantas; hay clases de yoga cada mañana.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Sitges/Hotels/gym",
+        "https://www.booking.com/fourstars/city/es/sitges.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

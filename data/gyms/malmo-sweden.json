@@ -1,0 +1,80 @@
+{
+  "slug": "malmo-sweden",
+  "city": "Malmö",
+  "country": "Sweden",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Spacious gym with a wide range of equipment, a sauna and personal trainers on site.",
+  "bestReason_es": "Gimnasio amplio con mucha variedad de equipos, sauna y entrenadores personales en el hotel.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Clarion Hotel Malmö Live",
+      "stars": 4,
+      "area": "Norr",
+      "bookingUrl": "https://www.booking.com/hotel/se/clarion-malmo-live.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": ["Extensive selection of equipment"],
+        "extras": ["Sauna", "Personal trainers on site"],
+        "access": null
+      },
+      "summary_en": "Spacious, well-equipped gym with a sauna and personal trainers on site. Guests find it clean, though it can feel cramped when busy.",
+      "summary_es": "Gimnasio amplio y bien equipado, con sauna y entrenadores personales. Los huéspedes lo encuentran limpio, aunque se queda pequeño en horas punta.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Malmo/Hotels/gym",
+        "https://www.travelmyth.co.uk/Malmo/Hotels/gym-five_star",
+        "https://www.booking.com/fourstars/city/se/malmo.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Scandic Triangeln",
+      "stars": 4,
+      "area": "Norr",
+      "bookingUrl": "https://www.booking.com/hotel/se/scandic-triangeln.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24/7",
+        "equipment": [],
+        "extras": ["20th-floor city views", "Sauna", "Relaxation area"],
+        "access": "Free for guests, with timeslots"
+      },
+      "summary_en": "Free gym on the 20th floor with city views, open 24/7 with timeslots, next to a sauna and relaxation area. Guests would like more free weights and kettlebells.",
+      "summary_es": "Gimnasio gratuito en la planta 20 con vistas a la ciudad, abierto 24/7 con turnos, junto a sauna y zona de relax. Los huéspedes echan en falta más peso libre y kettlebells.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Malmo/Hotels/gym",
+        "https://www.booking.com/fourstars/city/se/malmo.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Comfort Hotel Malmö",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/se/comfort-malmo.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24/7",
+        "equipment": ["Cardio equipment", "Strength equipment"],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Large basement gym with cardio and strength equipment, open 24/7. Reviewers call it one of the best-equipped hotel gyms they have seen, though some say it needs maintenance.",
+      "summary_es": "Gimnasio grande en el sótano con equipos de cardio y fuerza, abierto 24/7. Los huéspedes dicen que es de los mejor equipados que han visto en un hotel, aunque algunos piden más mantenimiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Malmo/Hotels/gym",
+        "https://www.travelmyth.co.uk/Malmo/Hotels/gym-three_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}
