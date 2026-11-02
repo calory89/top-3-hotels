@@ -1,0 +1,65 @@
+{
+  "slug": "bayreuth-germany",
+  "city": "Bayreuth",
+  "country": "Germany",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Large fitness room with separate workout areas next to a wellness area with two saunas.",
+  "bestReason_es": "Sala de fitness grande con zonas de entrenamiento separadas junto a una zona de bienestar con dos saunas.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Bayerischer Hof",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/bayerischer-hof-bayreuth.html",
+      "website": "https://www.bayerischer-hof.de/en/",
+      "gym": {
+        "sizeM2": null,
+        "hours": "From 09:00",
+        "equipment": [],
+        "extras": [
+          "Dry sauna",
+          "Steam sauna",
+          "Massage on request"
+        ],
+        "access": null
+      },
+      "summary_en": "Guest review summaries describe a large, spacious fitness room with separate workout areas, open from 9 am, though some machines were reported defective. The wellness area has a dry sauna and a steam sauna.",
+      "summary_es": "Los resúmenes de opiniones describen una sala de fitness grande con zonas separadas, abierta desde las 9, aunque algunas máquinas estaban averiadas. La zona de bienestar tiene sauna seca y sauna de vapor.",
+      "sources": [
+        "https://www.bayerischer-hof.de/en/",
+        "https://www.travelmyth.com/Bayreuth/Hotels/gym",
+        "https://www.travelmyth.com/Bayreuth/Hotels/gym-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Rheingold",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/rheingold-bayreuth.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Sauna"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Small but clean gym with good equipment, with free access to the gym and sauna, according to guest review summaries.",
+      "summary_es": "Gimnasio pequeño pero limpio y bien equipado, con acceso gratis al gimnasio y la sauna, según los resúmenes de opiniones.",
+      "sources": [
+        "https://www.travelmyth.com/Bayreuth/Hotels/gym",
+        "https://www.travelmyth.com/Bayreuth/Hotels/gym-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

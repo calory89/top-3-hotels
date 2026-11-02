@@ -1,0 +1,73 @@
+{
+  "slug": "baden-baden-germany",
+  "city": "Baden-Baden",
+  "country": "Germany",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Technogym gym with an Olympic half rack and free weights, plus an outdoor gym and a private training room.",
+  "bestReason_es": "Gimnasio Technogym con media jaula olímpica y peso libre, además de gimnasio exterior y sala privada de entrenamiento.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Brenners Park-Hotel & Spa",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/brennersparkhotelspa.html",
+      "website": "https://www.oetkerhotels.com/hotels/brenners-park-hotel-spa/",
+      "gym": {
+        "sizeM2": null,
+        "hours": "07:00-22:00",
+        "equipment": [
+          "Technogym machines",
+          "Treadmills",
+          "Elliptical trainers",
+          "Olympic half rack",
+          "Free weights"
+        ],
+        "extras": [
+          "Outdoor gym with water resistance equipment",
+          "Private gym for personal training",
+          "Personal trainer",
+          "Pool",
+          "Sauna",
+          "Yoga and aqua fitness"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre with Technogym machines, an Olympic half rack and free weights, open 07:00 to 22:00. There is also an outdoor gym, a private training gym and a personal trainer.",
+      "summary_es": "Gimnasio con máquinas Technogym, media jaula olímpica y peso libre, abierto de 07:00 a 22:00. También hay gimnasio exterior, sala privada de entrenamiento y entrenador personal.",
+      "sources": [
+        "https://www.oetkerhotels.com/hotels/brenners-park-hotel-spa/wellness/fitness/",
+        "https://www.travelmyth.com/Baden-Baden/Hotels/gym-five_star"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "TRIBE Baden-Baden",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/tribe-baden-baden.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Terrace"
+        ],
+        "access": null
+      },
+      "summary_en": "Sunlit fitness suite opening onto a terrace, available 24/7 according to the review summary. Size and equipment list are not published.",
+      "summary_es": "Sala de fitness luminosa con salida a una terraza, disponible 24/7 según el resumen de opiniones. No se publican tamaño ni lista de máquinas.",
+      "sources": [
+        "https://www.travelmyth.com/Baden-Baden/Hotels/gym",
+        "https://www.travelmyth.com/Baden-Baden/Hotels/gym-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "slug": "troyes-france",
+  "city": "Troyes",
+  "country": "France",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Fitness centre with cardio and weight machines plus a Sothys spa with sauna and hammam, the most complete setup in Troyes.",
+  "bestReason_es": "Gimnasio con máquinas de cardio y de pesas y un spa Sothys con sauna y hammam, la oferta más completa de Troyes.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "La Licorne Hotel & Spa Troyes - MGallery Collection",
+      "stars": 5,
+      "area": "Old Town",
+      "bookingUrl": "https://www.booking.com/hotel/fr/la-licorne-troyes-mgallery.html",
+      "website": "https://mgallery.accor.com/en/hotels/B388/wellness.html",
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio machines",
+          "Weight machines"
+        ],
+        "extras": [
+          "Spa Sothys with three treatment rooms",
+          "Sauna",
+          "Hammam",
+          "Sensory shower"
+        ],
+        "access": null
+      },
+      "summary_en": "The hotel lists a fitness centre with cardio and weight machines. Its Sothys spa has a sauna, hammam and sensory shower. Size and hours are not published.",
+      "summary_es": "El hotel indica un gimnasio con máquinas de cardio y de pesas. Su spa Sothys tiene sauna, hammam y ducha sensorial. No se publican tamaño ni horario.",
+      "sources": [
+        "https://mgallery.accor.com/en/hotels/B388/wellness.html",
+        "https://www.travelmyth.co.uk/Troyes/Hotels/gym",
+        "https://www.booking.com/fivestars/city/fr/troyes.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "OKKO Hotels Troyes Centre",
+      "stars": 4,
+      "area": "Centre, near the train station",
+      "bookingUrl": "https://www.booking.com/hotel/fr/okko-hotels-troyes-centre.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "Open 7 days a week",
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Fitness room open seven days a week. Size and equipment are not published.",
+      "summary_es": "Sala de fitness abierta los siete días de la semana. No se publican tamaño ni equipamiento.",
+      "sources": [
+        "https://hotelspreference.com/en/okko-hotels-troyes-centre_608",
+        "https://www.tourmag.com/OKKO-HOTELS-ouvre-un-4-etoiles-a-Troyes_a127143.html",
+        "https://www.travelmyth.co.uk/Troyes/Hotels/gym",
+        "https://www.booking.com/fourstars/city/fr/troyes.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Holiday Inn Express Troyes Gare by IHG",
+      "stars": 3,
+      "area": "Near the train station",
+      "bookingUrl": "https://www.booking.com/hotel/fr/holiday-inn-express-troyes-gare.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a gym. No size, equipment or hours are published.",
+      "summary_es": "Figura con gimnasio. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Troyes/Hotels/gym",
+        "https://www.booking.com/threestars/city/fr/troyes.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

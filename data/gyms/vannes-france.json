@@ -1,0 +1,94 @@
+{
+  "slug": "vannes-france",
+  "city": "Vannes",
+  "country": "France",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Fitness room with treadmill, rower, elliptical and weights machine inside a 650 m2 wellness area with indoor pool.",
+  "bestReason_es": "Sala de fitness con cinta, remo, elíptica y máquina de pesas dentro de una zona de bienestar de 650 m2 con piscina cubierta.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Domaine du Liziec Vannes - MGallery Collection",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/fr/domaine-du-liziec-vannes-mgallery-collection.html",
+      "website": "https://mgallery.accor.com/en/hotels/C1U7/wellness.html",
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Treadmill",
+          "Rowing machine",
+          "Elliptical",
+          "Weights machine"
+        ],
+        "extras": [
+          "650 m2 wellness area",
+          "Indoor pool 10 x 4.4 m at 29°C",
+          "Sauna",
+          "Hammam",
+          "Ella Baché spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness room with a treadmill, rowing machine, elliptical and weights machine. It sits in a 650 m2 wellness area with a heated indoor pool, sauna and hammam.",
+      "summary_es": "Sala de fitness con cinta de correr, remo, elíptica y máquina de pesas. Forma parte de una zona de bienestar de 650 m2 con piscina cubierta climatizada, sauna y hammam.",
+      "sources": [
+        "https://mgallery.accor.com/en/hotels/C1U7/wellness.html",
+        "https://www.travelmyth.co.uk/Vannes/Hotels/gym",
+        "https://www.booking.com/fourstars/city/fr/vannes.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Best Western Plus Hôtel Vannes Centre Ville",
+      "stars": 4,
+      "area": "Place de la Libération",
+      "bookingUrl": "https://www.booking.com/hotel/fr/best-western-vannes-centre.html",
+      "website": "https://www.bestwestern.fr/en/hotel-Vannes-Best-Western-Vannes-Centre-93618",
+      "gym": {
+        "sizeM2": null,
+        "hours": "All day",
+        "equipment": [],
+        "extras": [
+          "Japanese sauna"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Complimentary fitness room with a Japanese sauna, open all day. Guests say it is comfortable but small, and report occasional closures.",
+      "summary_es": "Sala de fitness gratuita con sauna japonesa, abierta todo el día. Los huéspedes dicen que es cómoda pero pequeña y mencionan cierres puntuales.",
+      "sources": [
+        "https://www.bestwestern.fr/en/hotel-Vannes-Best-Western-Vannes-Centre-93618",
+        "https://www.travelmyth.co.uk/Vannes/Hotels/gym",
+        "https://www.booking.com/fourstars/city/fr/vannes.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Ibis Styles Vannes Pte Golfe",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/fr/ibis-styles-vannes-pte-golfe.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a fitness room for custom training. No size, equipment or hours are published.",
+      "summary_es": "Figura con sala de fitness para entrenamiento personalizado. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Vannes/Hotels/gym",
+        "https://www.booking.com/threestars/city/fr/vannes.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

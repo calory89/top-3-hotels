@@ -1,0 +1,68 @@
+{
+  "slug": "valence-france",
+  "city": "Valence",
+  "country": "France",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Free fitness centre open 24 hours, plus a spa with sauna and a seasonal outdoor pool.",
+  "bestReason_es": "Gimnasio gratuito abierto las 24 horas, además de spa con sauna y piscina exterior de temporada.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Best Western Premier Clos Syrah Hotel & Spa",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/fr/yan-s.html",
+      "website": "https://www.bestwestern.se/hotell/best-western-premier-clos-syrah-hotel--spa-93633",
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Full service spa",
+          "Sauna",
+          "Outdoor pool (June to mid-September)"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Best Western lists an on-site fitness centre, free and open 24 hours, plus a spa with sauna. The outdoor pool opens from June to mid-September. Equipment is not published.",
+      "summary_es": "Best Western indica un gimnasio gratuito abierto las 24 horas y un spa con sauna. La piscina exterior abre de junio a mediados de septiembre. No se publica el equipamiento.",
+      "sources": [
+        "https://www.bestwestern.se/hotell/best-western-premier-clos-syrah-hotel--spa-93633",
+        "https://www.travelmyth.co.uk/Valence/Hotels/gym",
+        "https://www.booking.com/fourstars/city/fr/valence.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Best Western Hotel Atrium Valence",
+      "stars": 4,
+      "area": "20 rue Jean Louis Barrault",
+      "bookingUrl": "https://www.booking.com/hotel/fr/atrium-valence.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "8:00 to 22:00",
+        "equipment": [],
+        "extras": [
+          "Sauna",
+          "Hammam",
+          "Jacuzzi"
+        ],
+        "access": null
+      },
+      "summary_en": "Wellness area with a gym and sauna open from 8am to 10pm. Guests describe the gym as well maintained but in need of some updates.",
+      "summary_es": "Zona de bienestar con gimnasio y sauna abierta de 8:00 a 22:00. Los huéspedes dicen que el gimnasio está bien cuidado, aunque necesita algunas mejoras.",
+      "sources": [
+        "https://www.valence-romans-tourisme.com/en/catalog/detail/best-western-hotel-atrium-151899/",
+        "https://www.travelmyth.co.uk/Valence/Hotels/gym",
+        "https://www.booking.com/fourstars/city/fr/valence.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "slug": "vichy-france",
+  "city": "Vichy",
+  "country": "France",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Cardio fitness area that guests call spacious, linked by footbridge to a 7,000 m2 thermal spa with pools.",
+  "bestReason_es": "Zona de cardio que los huéspedes describen como amplia, unida por pasarela a un spa termal de 7.000 m2 con piscinas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Célestins Spa Thermal & Hôtel by Vy Resort",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/fr/vichy-spa-resort-les-celestins.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio training area",
+          "Leg press",
+          "Elliptical"
+        ],
+        "extras": [
+          "Panoramic pool (7:00 to 22:00)",
+          "Indoor and outdoor pools",
+          "Hammam",
+          "7,000 m2 Vy Resort Thermal spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Cardio training area that reviewers call spacious, though some say it lacks air conditioning and that machines need maintenance. The hotel connects to a 7,000 m2 thermal spa.",
+      "summary_es": "Zona de cardio que los huéspedes consideran amplia, aunque algunos señalan que no tiene aire acondicionado y que las máquinas necesitan mantenimiento. El hotel está conectado a un spa termal de 7.000 m2.",
+      "sources": [
+        "https://www.thalasseo.com/hotel/vichy-les-celestins/6372",
+        "https://www.travelmyth.co.uk/Vichy/Hotels/gym",
+        "https://ie.hotels.com/ho195506/vichy-celestins-spa-hotel-vichy-france",
+        "https://www.booking.com/fivestars/city/fr/vichy.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Brit Hotel de Grignan Vichy",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/fr/hoteldegrignan.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Sauna",
+          "Hammam",
+          "Hot tub",
+          "Spa"
+        ],
+        "access": "Extra charge"
+      },
+      "summary_en": "Fitness centre with sauna, hammam and hot tub. Guests describe it as well maintained and well equipped but small, and gym use costs extra.",
+      "summary_es": "Gimnasio con sauna, hammam y jacuzzi. Los huéspedes lo describen como bien cuidado y bien equipado pero pequeño, y su uso tiene coste adicional.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Vichy/Hotels/gym",
+        "https://ie.hotels.com/ho377106/",
+        "https://www.booking.com/fourstars/city/fr/vichy.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "slug": "versailles-france",
+  "city": "Versailles",
+  "country": "France",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Fitness centre plus a large indoor pool and spa at the palace hotel next to the château park.",
+  "bestReason_es": "Gimnasio, gran piscina cubierta y spa en el hotel palacio junto al parque del castillo.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Waldorf Astoria Versailles - Trianon Palace",
+      "stars": 5,
+      "area": "Next to the Château de Versailles park",
+      "bookingUrl": "https://www.booking.com/hotel/fr/trianonpalacehotelspa.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio equipment",
+          "Strength equipment"
+        ],
+        "extras": [
+          "Indoor pool",
+          "Spa",
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre with cardio and strength equipment, plus an indoor pool that guests describe as large and well kept, and a spa. Size and hours are not published.",
+      "summary_es": "Gimnasio con equipos de cardio y de fuerza, más una piscina cubierta que los huéspedes describen como grande y bien cuidada, y un spa. No se publican tamaño ni horario.",
+      "sources": [
+        "https://nz.hotels.com/ho129705/waldorf-astoria-versailles-trianon-palace-versailles-france",
+        "https://www.travelmyth.co.uk/Versailles/Hotels/gym",
+        "https://www.booking.com/fivestars/city/fr/versailles.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Le Louis Hotel Versailles Château - MGallery Collection",
+      "stars": 4,
+      "area": "Near the château",
+      "bookingUrl": "https://www.booking.com/hotel/fr/sofitel-chateau-de-versailles.html",
+      "website": "https://mgallery.accor.com/en/hotels/1300/wellness-fitness.html",
+      "gym": {
+        "sizeM2": null,
+        "hours": "5:00 to 24:00",
+        "equipment": [
+          "Modern equipment"
+        ],
+        "extras": [
+          "Sauna",
+          "Hammam",
+          "Sensory shower"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym open from 5am to midnight in a wellness area with sauna, hammam and sensory shower. Guests call the equipment modern but the room small.",
+      "summary_es": "Gimnasio abierto de 5:00 a medianoche en una zona de bienestar con sauna, hammam y ducha sensorial. Los huéspedes dicen que el equipamiento es moderno pero la sala pequeña.",
+      "sources": [
+        "https://mgallery.accor.com/en/hotels/1300/wellness-fitness.html",
+        "https://www.travelmyth.co.uk/Versailles/Hotels/gym",
+        "https://www.booking.com/fourstars/city/fr/versailles.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

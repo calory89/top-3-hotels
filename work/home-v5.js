@@ -19,6 +19,7 @@
   document.addEventListener('click',function(e){if(e.target.closest('#city-options .option')||e.target.closest('.hero .popular .city-chip:not([href])'))setTimeout(toResults,700)});
   dst.addEventListener('keydown',function(e){if(e.key==='Enter')setTimeout(toResults,700)});
 })();
+function cj(u,sid){try{if(/anrdoezrs\.net/.test(u))return u;var x=new URL(u);if(!/booking\.com$/.test(x.hostname))return u;x.searchParams.delete('aid');x.searchParams.delete('label');return 'https://www.anrdoezrs.net/click-101900239-17293132?sid='+sid+'&url='+encodeURIComponent(x.toString())}catch(_){return u}}
 /* the whole hotel card (and its button) goes straight to the hotel on Booking.com, no in-between window */
 (function(){var cards=document.getElementById('cards');if(!cards)return;
   cards.addEventListener('click',function(e){
@@ -30,6 +31,6 @@
     e.preventDefault();e.stopImmediatePropagation();
     openHotel(Number(a.dataset.hotel));
     var bl=document.getElementById('booking-link'),dlg=document.getElementById('hotel-dialog');
-    if(bl&&!bl.hidden&&bl.href){bl.click();if(dlg&&dlg.open)dlg.close()}
+    if(bl&&!bl.hidden&&bl.href){bl.href=cj(bl.href,'t3home');bl.click();if(dlg&&dlg.open)dlg.close()}
   },true);
 })();

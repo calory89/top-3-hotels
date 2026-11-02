@@ -1,0 +1,93 @@
+{
+  "slug": "augsburg-germany",
+  "city": "Augsburg",
+  "country": "Germany",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Basement gym with weights, a boxing bag and cardio machines, the most detailed equipment list in Augsburg.",
+  "bestReason_es": "Gimnasio en el sótano con pesas, saco de boxeo y máquinas de cardio, el equipamiento más detallado de Augsburgo.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Maximilian's",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/steigenberger-drei-mohren.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Outdoor pool",
+          "Sauna",
+          "Steam room",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre plus a spa with sauna and steam room, and an outdoor pool. Gym size, hours and equipment are not published.",
+      "summary_es": "Gimnasio y spa con sauna y baño de vapor, además de piscina exterior. No se publican tamaño, horario ni equipamiento del gimnasio.",
+      "sources": [
+        "https://www.hotels.com/ho115835/hotel-maximilian-s-augsburg-germany/",
+        "https://www.travelmyth.com/Augsburg/Hotels/gym-five_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Arthotel ANA Style Augsburg",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/hotelprinzleopold.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Weights",
+          "Boxing bag",
+          "Treadmill",
+          "Cross trainer"
+        ],
+        "extras": [
+          "Massage chair"
+        ],
+        "access": null
+      },
+      "summary_en": "Basement gym with a boxing bag, treadmill, cross trainer and weights, plus a massage chair, according to guest review summaries.",
+      "summary_es": "Gimnasio en el sótano con saco de boxeo, cinta de correr, elíptica y pesas, además de un sillón de masaje, según los resúmenes de opiniones.",
+      "sources": [
+        "https://www.travelmyth.com/Augsburg/Hotels/gym",
+        "https://www.travelmyth.com/Augsburg/Hotels/gym-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Dom Hotel",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/dom-augsburg.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Wellness area"
+        ],
+        "access": "Available to all guests"
+      },
+      "summary_en": "Modern gym reached through the wellness area, with a variety of working equipment with instructions, open to all guests.",
+      "summary_es": "Gimnasio moderno al que se accede por la zona de bienestar, con equipos variados que funcionan y tienen instrucciones, abierto a todos los huéspedes.",
+      "sources": [
+        "https://www.travelmyth.com/Augsburg/Hotels/gym",
+        "https://www.travelmyth.com/Augsburg/Hotels/gym-three_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

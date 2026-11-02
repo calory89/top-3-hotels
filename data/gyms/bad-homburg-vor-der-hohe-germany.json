@@ -1,0 +1,68 @@
+{
+  "slug": "bad-homburg-vor-der-hohe-germany",
+  "city": "Bad Homburg vor der Höhe",
+  "country": "Germany",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Fitness room open 24/7 for guests, plus a 12 x 5 m indoor pool.",
+  "bestReason_es": "Sala de fitness abierta 24/7 para huéspedes y piscina interior de 12 x 5 m.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Steigenberger Hotel Bad Homburg",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/steigenbergerbadhomburg.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Technogym machines"
+        ],
+        "extras": [
+          "Finnish sauna",
+          "Roman steam bath"
+        ],
+        "access": "Sauna and steam room free for guests"
+      },
+      "summary_en": "Small fitness room with Technogym machines, plus a Finnish sauna and a Roman steam bath. HotelGyms rates the gym as poor.",
+      "summary_es": "Sala de fitness pequeña con máquinas Technogym, sauna finlandesa y baño de vapor romano. HotelGyms califica el gimnasio como pobre.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/de/bad-homburg-vor-der-hohe/steigenberger-hotel-bad-homburg/60914",
+        "https://hrewards.com/en/steigenberger-hotel-bad-homburg/wellness-spa"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Maritim Hotel Bad Homburg",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": "https://www.maritim.com/en/hotels/germany/hotel-bad-homburg",
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "High-quality machines"
+        ],
+        "extras": [
+          "Indoor pool 12 x 5 m (06:00-22:30)",
+          "Sauna (5 EUR per day)"
+        ],
+        "access": "Hotel guests only"
+      },
+      "summary_en": "Fitness room open 24/7 for hotel guests, a 12 x 5 m indoor pool open 06:00 to 22:30 and a sauna for 5 EUR per day.",
+      "summary_es": "Sala de fitness abierta 24/7 para huéspedes, piscina interior de 12 x 5 m abierta de 06:00 a 22:30 y sauna por 5 EUR al día.",
+      "sources": [
+        "https://www.maritim.com/en/hotels/germany/hotel-bad-homburg/wellness",
+        "https://www.hotel.de/de/hotel/312"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

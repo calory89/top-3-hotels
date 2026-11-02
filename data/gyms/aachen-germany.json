@@ -1,0 +1,90 @@
+{
+  "slug": "aachen-germany",
+  "city": "Aachen",
+  "country": "Germany",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "The only Aachen hotel gym with weights confirmed by guests, free and with a sauna.",
+  "bestReason_es": "El único gimnasio de hotel en Aquisgrán con pesas confirmadas por huéspedes, gratis y con sauna.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Parkhotel Quellenhof Aachen",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/aachen-quellenhof.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Health club",
+          "Indoor pool (07:00-21:00)",
+          "Sauna",
+          "Steam room",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Health club with an indoor pool open 07:00 to 21:00, sauna and steam room. Gym size and equipment are not published.",
+      "summary_es": "Club de salud con piscina interior abierta de 07:00 a 21:00, sauna y baño de vapor. No se publican tamaño ni equipamiento del gimnasio.",
+      "sources": [
+        "https://www.hotels.com/ho108264",
+        "https://www.travelmyth.com/Aachen/Hotels/gym-five_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "INNSiDE by Meliá Aachen",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/innside-by-melia-aachen.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Weights",
+          "Treadmills"
+        ],
+        "extras": [
+          "Sauna"
+        ],
+        "access": "Free for guests, no reservation needed"
+      },
+      "summary_en": "Modern, well kept gym with weights and treadmills, free and without reservation, plus a sauna. Guests describe it as small but adequate.",
+      "summary_es": "Gimnasio moderno y cuidado con pesas y cintas de correr, gratis y sin reserva, además de sauna. Los huéspedes lo describen como pequeño pero suficiente.",
+      "sources": [
+        "https://www.travelmyth.com/Aachen/Hotels/gym",
+        "https://www.travelmyth.com/Aachen/Hotels/gym-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hampton By Hilton Aachen Tivoli",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/hampton-by-hilton-aachen-tivoli.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Small upper-floor gym with a view and well maintained equipment, according to guest review summaries.",
+      "summary_es": "Gimnasio pequeño en una planta alta, con vistas y equipos bien mantenidos, según los resúmenes de opiniones.",
+      "sources": [
+        "https://www.travelmyth.com/Aachen/Hotels/gym",
+        "https://www.travelmyth.com/Aachen/Hotels/gym-three_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

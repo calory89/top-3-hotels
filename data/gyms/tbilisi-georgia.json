@@ -1,0 +1,84 @@
+{
+  "slug": "tbilisi-georgia",
+  "city": "Tbilisi",
+  "country": "Georgia",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "24-hour fitness centre inside a spa with indoor and outdoor pools, sauna and steam room.",
+  "bestReason_es": "Gimnasio abierto 24 horas dentro de un spa con piscinas interior y exterior, sauna y baño de vapor.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Sheraton Grand Tbilisi Metechi Palace",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/ge/sheraton-metechi-palace-tbilisi.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Indoor pool",
+          "Seasonal outdoor pool",
+          "Full-service spa",
+          "Sauna",
+          "Steam room"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre open 24 hours, part of a spa with indoor and seasonal outdoor pools, sauna and steam room. Guest review summaries describe the gym as outstanding.",
+      "summary_es": "Gimnasio abierto las 24 horas, dentro de un spa con piscina interior, piscina exterior de temporada, sauna y baño de vapor. Los resúmenes de opiniones lo describen como excelente.",
+      "sources": [
+        "https://uk.hotels.com/ho1085280/sheraton-grand-tbilisi-metechi-palace-tbilisi-georgia",
+        "https://uk.hotels.com/de1635833-am2/gym-hotels-tbilisi-georgia",
+        "https://www.travelmyth.com/Tbilisi/Hotels/gym-five_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Khedi Hotel Tbilisi",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/ge/khedi-by-ginza-project.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Guest review summaries describe a spacious gym with modern equipment. Size, hours and equipment list are not published.",
+      "summary_es": "Los resúmenes de opiniones describen un gimnasio amplio con equipamiento moderno. No se publican tamaño, horario ni lista de máquinas.",
+      "sources": [
+        "https://www.travelmyth.com/Tbilisi/Hotels/gym-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Tbilisi Times",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a gym. No size, equipment or hours are published.",
+      "summary_es": "Figura con gimnasio. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.com/Tbilisi/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

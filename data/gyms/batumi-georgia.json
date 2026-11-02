@@ -1,0 +1,91 @@
+{
+  "slug": "batumi-georgia",
+  "city": "Batumi",
+  "country": "Georgia",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Health club with fitness classes, indoor pool, sauna, steam room and spa.",
+  "bestReason_es": "Club de salud con clases de fitness, piscina interior, sauna, baño de vapor y spa.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Ramada Plaza by Wyndham Batumi",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/ge/ramada-plaza-by-wyndham-batumi.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Fitness classes",
+          "Indoor pool",
+          "Sauna",
+          "Steam room",
+          "VICTORIA SPA"
+        ],
+        "access": null
+      },
+      "summary_en": "Health club with fitness classes, an indoor pool, sauna, steam room and the VICTORIA SPA. Guest review summaries call the fitness centre well equipped.",
+      "summary_es": "Club de salud con clases de fitness, piscina interior, sauna, baño de vapor y el VICTORIA SPA. Los resúmenes de opiniones dicen que el gimnasio está bien equipado.",
+      "sources": [
+        "https://expedia.co.uk/Batumi-hotels-Ramada-Plaza-By-Wyndham-Batumi.h96215068.Hotel-information",
+        "https://www.wyndhamhotels.com/ramada/batumi-georgia/ramada-plaza-batumi/overview",
+        "https://www.travelmyth.com/Batumi/Hotels/gym-five_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Best Western Plus Batumi",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/ge/best-western-plus-batumi-batumi.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool",
+          "Steam room"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym and fitness centre with an indoor pool and steam room. One guest review describes a huge fitness area with a large pool.",
+      "summary_es": "Gimnasio con piscina interior y baño de vapor. Un huésped describe una zona de fitness muy grande con una piscina amplia.",
+      "sources": [
+        "https://www.orbitz.com/Batumi-Hotels-Best-Western-Plus-Batumi.h103101194.Hotel-Information",
+        "https://www.travelmyth.com/Batumi/Hotels/gym-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "METRO CITY APARTMENTS",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool",
+          "Outdoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Aparthotel listed with a gym and indoor and outdoor pools. No gym details are published.",
+      "summary_es": "Aparthotel con gimnasio y piscinas interior y exterior. No se publican detalles del gimnasio.",
+      "sources": [
+        "https://www.travelmyth.com/Batumi/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

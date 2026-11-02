@@ -1,0 +1,95 @@
+{
+  "slug": "epinal-france",
+  "city": "Épinal",
+  "country": "France",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Modern fitness area inside a wellness centre with indoor pool, jacuzzi, sauna and hammam.",
+  "bestReason_es": "Zona de fitness moderna dentro de un centro de bienestar con piscina cubierta, jacuzzi, sauna y hammam.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Best Western Plus La Fayette Hotel et SPA",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/fr/bestwesternlafayette.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Various workout equipment"
+        ],
+        "extras": [
+          "Indoor pool",
+          "Jacuzzi",
+          "Sauna",
+          "Hammam"
+        ],
+        "access": null
+      },
+      "summary_en": "Best Western describes a modern fitness area with daylight and various equipment, next to an indoor pool and a spa with jacuzzi, sauna and hammam. Hours are not published.",
+      "summary_es": "Best Western describe una zona de fitness moderna con luz natural y equipos variados, junto a una piscina cubierta y un spa con jacuzzi, sauna y hammam. No se publica el horario.",
+      "sources": [
+        "https://www.bestwestern.com/en_US/book/hotels-in-epinal/best-western-plus-la-fayette-hotel-et-spa/propertyCode.93293.html",
+        "https://www.travelmyth.co.uk/Epinal/Hotels/gym",
+        "https://www.booking.com/fourstars/city/fr/epinal.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Mercure Epinal Centre",
+      "stars": 4,
+      "area": "Centre",
+      "bookingUrl": "https://www.booking.com/hotel/fr/epinal-centre.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Modern machines"
+        ],
+        "extras": [
+          "Heated indoor pool",
+          "Sauna",
+          "Hot tub",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre with a heated pool, sauna and hot tub. Guests generally find it functional and some call it well equipped, though equipment condition varies.",
+      "summary_es": "Gimnasio con piscina climatizada, sauna y jacuzzi. Los huéspedes lo consideran funcional y algunos lo ven bien equipado, aunque el estado de las máquinas varía.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Epinal/Hotels/gym",
+        "https://www.france-hotel-guide.com/fr/5843-mercure-epinal-centre-epinal-fr.php",
+        "https://www.booking.com/fourstars/city/fr/epinal.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Campanile Epinal Centre - Gare",
+      "stars": 3,
+      "area": "Near the train station",
+      "bookingUrl": "https://www.booking.com/hotel/fr/kyriad-epinal-centre.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a gym. No size, equipment or hours are published.",
+      "summary_es": "Figura con gimnasio. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Epinal/Hotels/gym",
+        "https://www.booking.com/threestars/city/fr/epinal.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}
