@@ -1,0 +1,89 @@
+{
+  "slug": "reading-unitedkingdom",
+  "city": "Reading",
+  "country": "United Kingdom",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Large, clean 24-hour gym with a good range of equipment and a pool.",
+  "bestReason_es": "Gimnasio grande y limpio abierto 24 horas, con buena variedad de equipos y piscina.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Roseate Reading",
+      "stars": 5,
+      "area": "Forbury Gardens",
+      "bookingUrl": "https://www.booking.com/hotel/gb/the-roseate-reading.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Treadmills and bikes (1 to 4 cardio machines)",
+          "Dumbbells up to 10 kg",
+          "Technogym"
+        ],
+        "extras": [
+          "Sauna",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Small 24-hour Technogym room with up to four cardio machines and dumbbells up to 10 kg. HotelGyms rates it 1 out of 5.",
+      "summary_es": "Sala pequeña Technogym abierta 24 horas con hasta cuatro máquinas de cardio y mancuernas de hasta 10 kg. HotelGyms le da 1 sobre 5.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/gb/reading/the-roseate-reading/h41855",
+        "https://www.booking.com/fivestars/city/gb/reading.html",
+        "https://www.travelmyth.co.uk/Reading/Hotels/gym"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hilton Reading",
+      "stars": 4,
+      "area": "Drake Way",
+      "bookingUrl": "https://www.booking.com/hotel/gb/hilton-reading.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Pool"
+        ],
+        "access": "Booking required"
+      },
+      "summary_en": "Guests describe a clean, large gym with a good range of equipment and 24-hour access. Gym and pool need booking and capacity is limited.",
+      "summary_es": "Los huéspedes describen un gimnasio grande y limpio, con buena variedad de equipos y acceso 24 horas. Gimnasio y piscina requieren reserva y el aforo es limitado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Reading/Hotels/gym",
+        "https://www.booking.com/fourstars/city/gb/reading.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Sure Hotel by Best Western Reading",
+      "stars": 3,
+      "area": "Christchurch Road",
+      "bookingUrl": "https://www.booking.com/hotel/gb/readingcomfortinn.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Has a 24-hour gym. No equipment or size details are published.",
+      "summary_es": "Dispone de gimnasio abierto 24 horas. No se publican equipamiento ni tamaño.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Reading/Hotels/gym",
+        "https://www.expedia.com/Reading-hotels-Sure-Hotel-by-Best-Western-Reading.h64058.Hotel-information"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "slug": "preston-united-kingdom",
+  "city": "Preston",
+  "country": "United Kingdom",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Guests praise a good range of cardio equipment and free weights kept in good condition.",
+  "bestReason_es": "Los huéspedes destacan la variedad de cardio y peso libre en buen estado.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Barton Manor Hotel & Spa, BW Signature Collection",
+      "stars": 4,
+      "area": "Garstang Road",
+      "bookingUrl": "https://www.booking.com/hotel/gb/bartongrange.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio equipment",
+          "Free weights"
+        ],
+        "extras": [
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Reviews describe a good range of cardio equipment and free weights kept in good condition, in a clean and quiet gym with a spa.",
+      "summary_es": "Las opiniones hablan de buena variedad de cardio y peso libre en buen estado, en un gimnasio limpio y tranquilo con spa.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Preston/Hotels/gym",
+        "https://www.booking.com/fourstars/city/gb/preston.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Delta Hotels by Marriott Preston",
+      "stars": 4,
+      "area": "Broughton",
+      "bookingUrl": "https://www.booking.com/hotel/gb/preston-marriott.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Pool",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Guests call the gym and spa better than advertised, with a clean pool. The spa is small.",
+      "summary_es": "Los huéspedes dicen que el gimnasio y el spa superan lo anunciado, con piscina limpia. El spa es pequeño.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Preston/Hotels/gym",
+        "https://www.booking.com/fourstars/city/gb/preston.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Holiday Inn Preston by IHG",
+      "stars": 3,
+      "area": "Ringway",
+      "bookingUrl": "https://www.booking.com/hotel/gb/holiday-inn-preston.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Mini gym that guests say is well equipped for its size. Some rooms near it can be noisy.",
+      "summary_es": "Gimnasio pequeño que los huéspedes consideran bien equipado para su tamaño. Algunas habitaciones cercanas pueden ser ruidosas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Preston/Hotels/gym",
+        "https://www.booking.com/threestars/city/gb/preston.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "slug": "sheffield-united-kingdom",
+  "city": "Sheffield",
+  "country": "United Kingdom",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Newly upgraded gym with Matrix equipment plus an indoor pool, sauna and steam room.",
+  "bestReason_es": "Gimnasio renovado con equipos Matrix, además de piscina cubierta, sauna y baño de vapor.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Sandman Signature Sheffield Quays Hotel",
+      "stars": 4,
+      "area": "Victoria Quays",
+      "bookingUrl": "https://www.booking.com/hotel/gb/quays-hotel-sheffield.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Matrix equipment"
+        ],
+        "extras": [
+          "Indoor heated pool",
+          "Sauna",
+          "Steam room"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Newly upgraded gym with Matrix equipment, a spacious indoor pool, sauna and steam room. Guests say the gym is a good size and free to use.",
+      "summary_es": "Gimnasio recién renovado con equipos Matrix, amplia piscina cubierta, sauna y baño de vapor. Los huéspedes dicen que tiene buen tamaño y es gratuito.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Sheffield/Hotels/gym",
+        "https://www.travelmyth.co.uk/Sheffield/Hotels/gym-four_star",
+        "https://www.booking.com/fourstars/city/gb/sheffield.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Crowne Plaza Royal Victoria - Sheffield by IHG",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/crowneplazasheffield.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio equipment",
+          "Free weights"
+        ],
+        "extras": [
+          "Dance studio",
+          "Treatment room",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Health club with a fully equipped gym, cardio equipment, free weights, a dance studio and a sauna. No size or hours are published.",
+      "summary_es": "Club de salud con gimnasio completo, cardio, peso libre, sala de baile y sauna. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Sheffield/Hotels/gym",
+        "https://www.travelmyth.co.uk/Sheffield/Hotels/gym-four_star",
+        "https://www.booking.com/fourstars/city/gb/sheffield.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hampton by Hilton Sheffield",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/hampton-by-hilton-sheffield.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": "Free for guests"
+      },
+      "summary_en": "Compact fitness room that guests describe as well equipped, rarely crowded and free to use.",
+      "summary_es": "Gimnasio pequeño que los huéspedes describen como bien equipado, poco concurrido y gratuito.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Sheffield/Hotels/gym",
+        "https://www.travelmyth.co.uk/Sheffield/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "slug": "portsmouth-united-kingdom",
+  "city": "Portsmouth",
+  "country": "United Kingdom",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Over 20 cardio machines, 15 to 19 strength machines and a 20 m pool.",
+  "bestReason_es": "Más de 20 máquinas de cardio, entre 15 y 19 de fuerza y piscina de 20 m.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Village Hotel Portsmouth",
+      "stars": 4,
+      "area": "Lakeside North Harbour",
+      "bookingUrl": "https://www.booking.com/hotel/gb/village-portsmouth.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Over 20 cardio machines",
+          "15 to 19 strength machines"
+        ],
+        "extras": [
+          "20 m pool",
+          "Sauna",
+          "Steam room",
+          "Whirlpool",
+          "Classes"
+        ],
+        "access": null
+      },
+      "summary_en": "Health club gym with over 20 cardio machines and 15 to 19 strength machines, plus a 20 m pool, sauna, steam room and whirlpool. Some guests find it noisy, with classes from 8:00.",
+      "summary_es": "Gimnasio tipo club con más de 20 máquinas de cardio y entre 15 y 19 de fuerza, además de piscina de 20 m, sauna, baño de vapor e hidromasaje. Algunos huéspedes lo encuentran ruidoso, con clases desde las 8:00.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Portsmouth/Hotels/gym",
+        "https://www.booking.com/fourstars/city/gb/portsmouth.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Holiday Inn Portsmouth by IHG",
+      "stars": 4,
+      "area": "Pembroke Road",
+      "bookingUrl": "https://www.booking.com/hotel/gb/holiday-inn-portsmouth.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "You Fit Portsmouth leisure club",
+          "Indoor heated pool",
+          "Jacuzzi",
+          "Sauna",
+          "Steam room"
+        ],
+        "access": null
+      },
+      "summary_en": "You Fit Portsmouth leisure club with a fully equipped gym, large indoor heated pool, jacuzzi, sauna and steam room.",
+      "summary_es": "Club You Fit Portsmouth con gimnasio completo, gran piscina cubierta climatizada, jacuzzi, sauna y baño de vapor.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Portsmouth/Hotels/gym",
+        "https://www.booking.com/fourstars/city/gb/portsmouth.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "portrush-united-kingdom",
+  "city": "Portrush",
+  "country": "United Kingdom",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Gym plus an on-site spa at the Royal Portrush golf lodge.",
+  "bestReason_es": "Gimnasio y spa propio en el lodge del campo de golf Royal Portrush.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Dunluce Lodge",
+      "stars": 4,
+      "area": "Dunluce Road",
+      "bookingUrl": "https://www.booking.com/hotel/gb/dunluce-lodge.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Lists a gym and an on-site spa with massages and facials. No equipment, size or hours are published.",
+      "summary_es": "Cuenta con gimnasio y spa propio con masajes y tratamientos faciales. No se publican equipamiento, tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Portrush/Hotels/gym",
+        "https://www.expedia.com/Bushmills-Hotels-Dunluce-Lodge.h109682706.Hotel-Information"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "The Marcus Portrush, Tapestry Collection by Hilton",
+      "stars": 4,
+      "area": "Main Street",
+      "bookingUrl": "https://www.booking.com/hotel/gb/marcus-portrush-tapestry-collection-by-hilton.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Has a 24-hour gym. No equipment or size details are published.",
+      "summary_es": "Dispone de gimnasio abierto 24 horas. No se publican equipamiento ni tamaño.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Portrush/Hotels/gym",
+        "https://www.expedia.com/Portrush-Hotels-Marcus-Hotel-Portrush.h107309524.Hotel-Information"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}
