@@ -1,0 +1,41 @@
+{
+  "slug": "brindisi-italy",
+  "city": "Brindisi",
+  "country": "Italy",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Technogym fitness centre and free bikes in the historic centre.",
+  "bestReason_es": "Gimnasio con equipos Technogym y bicicletas gratuitas en el centro histórico.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": null,
+    "standard": {
+      "hotel": "Hotel Orientale",
+      "stars": 4,
+      "area": "Historic centre",
+      "bookingUrl": "https://www.booking.com/hotel/it/orientale-brindisi.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Technogym equipment"
+        ],
+        "extras": [
+          "Free bikes"
+        ],
+        "access": null
+      },
+      "summary_en": "Technogym fitness centre and free bikes for guests. No size or hours are published.",
+      "summary_es": "Gimnasio con equipos Technogym y bicicletas gratuitas para huéspedes. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Brindisi/Hotels/gym",
+        "https://www.booking.com/fourstars/city/it/brindisi.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

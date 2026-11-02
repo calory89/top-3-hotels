@@ -1,0 +1,73 @@
+{
+  "slug": "desenzano-del-garda-italy",
+  "city": "Desenzano del Garda",
+  "country": "Italy",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Spacious gym open 24/7 with free access and a free 800 m2 spa.",
+  "bestReason_es": "Gimnasio amplio abierto 24 horas, de acceso gratuito, con spa gratuito de 800 m2.",
+  "luxuryNote": "No 5-star hotel with a gym confirmed in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Acquaviva Del Garda",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/acquaviva-del-garda.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Machines",
+          "Limited free weights"
+        ],
+        "extras": [
+          "Free 800 m2 spa",
+          "Outdoor pool"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Guests describe a spacious, well-kept gym open 24/7 with machines and limited free weights, free to use. Some reviews mention outdated or broken machines and missing weights.",
+      "summary_es": "Los huéspedes describen un gimnasio amplio y cuidado, abierto 24 horas, con máquinas y poco peso libre, de uso gratuito. Algunas opiniones mencionan máquinas anticuadas o averiadas y pesas que faltan.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Desenzano-del-Garda/Hotels/gym",
+        "https://www.booking.com/fourstars/city/it/desenzano-del-garda.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Villa Rosa Hotel Desenzano",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/villa-rosa-desenzano-del-garda.html",
+      "website": null,
+      "gym": {
+        "sizeM2": 15,
+        "hours": "24h",
+        "equipment": [
+          "Treadmills",
+          "Exercise bikes",
+          "Rowers",
+          "Ellipticals",
+          "Multi-station"
+        ],
+        "extras": [
+          "Outdoor pool",
+          "Hot tub"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Small 15 m2 gym with treadmills, bikes, rowers, ellipticals and a multi-station, free for guests and described as open 24 hours.",
+      "summary_es": "Gimnasio pequeño de 15 m2 con cintas, bicicletas, remos, elípticas y multiestación, gratuito para huéspedes y descrito como abierto 24 horas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Desenzano-del-Garda/Hotels/gym",
+        "https://www.booking.com/fourstars/city/it/desenzano-del-garda.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

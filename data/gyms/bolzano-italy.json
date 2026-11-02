@@ -1,0 +1,92 @@
+{
+  "slug": "bolzano-italy",
+  "city": "Bolzano",
+  "country": "Italy",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "New Technogym machines, free weights and 24-hour access.",
+  "bestReason_es": "Máquinas Technogym nuevas, peso libre y acceso 24 horas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Castel Hörtenberg",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/castel-hortenberg-bolzano.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "New Technogym machines",
+          "Free weights",
+          "Universal station"
+        ],
+        "extras": [
+          "E-bikes"
+        ],
+        "access": null
+      },
+      "summary_en": "Small gym with new Technogym machines, free weights and a universal station, open 24 hours. Guests call it complete.",
+      "summary_es": "Gimnasio pequeño con máquinas Technogym nuevas, peso libre y estación multifunción, abierto 24 horas. Los huéspedes lo consideran completo.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bolzano/Hotels/gym",
+        "https://www.booking.com/fivestars/city/it/bolzano.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Parkhotel Mondschein, a Member of Design Hotels",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/parkhotel-luna-mondschein.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Varied equipment"
+        ],
+        "extras": [
+          "Sauna",
+          "Yoga room and classes",
+          "Pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Stylish, well-equipped gym with varied equipment, plus sauna, yoga room and pool. Some guests find the area small.",
+      "summary_es": "Gimnasio cuidado y bien equipado con aparatos variados, además de sauna, sala de yoga y piscina. A algunos huéspedes les parece pequeño.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bolzano/Hotels/gym",
+        "https://www.booking.com/fourstars/city/it/bolzano.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Residence - Palais Hörtenberg",
+      "stars": null,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "High-quality equipment"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Aparthotel with a gym open 24/7 that guests describe as well maintained and larger than expected. One review reports defective equipment.",
+      "summary_es": "Aparthotel con gimnasio abierto 24 horas que los huéspedes describen bien cuidado y más grande de lo esperado. Una opinión menciona un aparato averiado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bolzano/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

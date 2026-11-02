@@ -1,0 +1,65 @@
+{
+  "slug": "kuta-indonesia",
+  "city": "Kuta",
+  "country": "Indonesia",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Body Rock Fitness Center with Life Fitness training systems, sauna, steam rooms and hot and cold plunge pools.",
+  "bestReason_es": "Body Rock Fitness Center con sistemas de entrenamiento Life Fitness, sauna, baños de vapor y piscinas de inmersión fría y caliente.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hard Rock Hotel Bali",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/id/hard-rock-bali.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Life Fitness training systems"
+        ],
+        "extras": [
+          "Sauna",
+          "Steam rooms",
+          "Hot and cold plunge pools"
+        ],
+        "access": null
+      },
+      "summary_en": "The Body Rock Fitness Center uses Life Fitness training systems and sits alongside a sauna, steam rooms and hot and cold plunge pools.",
+      "summary_es": "El Body Rock Fitness Center cuenta con sistemas de entrenamiento Life Fitness, junto a sauna, baños de vapor y piscinas de inmersión fría y caliente.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Kuta/Hotels/gym",
+        "https://www.booking.com/fivestars/city/id/legian.html",
+        "https://www.booking.com/fivestars/city/id/jimbaran.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hilton Garden Inn Bali Ngurah Rai Airport",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/id/hilton-garden-inn-bali-ngurah-rai-airport.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [],
+        "access": "Free for guests"
+      },
+      "summary_en": "Open 24 hours and free for guests; reviewers call the gym big, well-equipped and spacious. Some mention weak air conditioning and dust.",
+      "summary_es": "Abierto 24 horas y gratuito para huéspedes; quienes lo reseñan lo describen como grande, bien equipado y espacioso. Algunos mencionan aire acondicionado flojo y polvo.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Kuta/Hotels/gym",
+        "https://www.booking.com/fourstars/city/id/kuta.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

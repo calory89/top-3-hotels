@@ -1,0 +1,62 @@
+{
+  "slug": "brescia-italy",
+  "city": "Brescia",
+  "country": "Italy",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Fully equipped fitness centre with water and towels, open early, plus a seasonal outdoor pool.",
+  "bestReason_es": "Gimnasio completo con agua y toallas, abierto temprano, y piscina exterior de temporada.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "DoubleTree by Hilton Brescia",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/una-brescia.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Seasonal outdoor pool",
+          "Water and towels"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre that guests call fully equipped, clean and uncrowded, with early opening hours. Some find it below the standard of a 4-star hotel.",
+      "summary_es": "Gimnasio que los huéspedes describen completo, limpio y poco concurrido, con apertura temprana. A algunos les parece por debajo de un 4 estrellas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Brescia/Hotels/gym",
+        "https://www.booking.com/fourstars/city/it/brescia.html",
+        "https://www.hotelgyms.com/hotels/it/brescia/doubletree-by-hilton-brescia/83113"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Master",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/bestwesternhotelmaster.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": "Reservation required"
+      },
+      "summary_en": "Guests describe the gym as well equipped but small, and it must be reserved in advance. Some reviews mention upkeep issues.",
+      "summary_es": "Los huéspedes describen el gimnasio bien equipado pero pequeño, y hay que reservarlo. Algunas opiniones mencionan falta de mantenimiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Brescia/Hotels/gym",
+        "https://www.booking.com/fourstars/city/it/brescia.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

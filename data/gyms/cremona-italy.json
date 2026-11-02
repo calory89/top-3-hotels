@@ -1,0 +1,77 @@
+{
+  "slug": "cremona-italy",
+  "city": "Cremona",
+  "country": "Italy",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Fitness centre mentioned in the hotel description, on Piazza della Libertà.",
+  "bestReason_es": "Gimnasio mencionado en la descripción del hotel, en Piazza della Libertà.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Continental",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/cremona-hotels-continental.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "The hotel description mentions a fitness centre. No size, equipment or hours are published.",
+      "summary_es": "La descripción del hotel menciona un gimnasio. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.booking.com/fourstars/city/it/cremona.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "DelleArti Design Hotel",
+      "stars": 4,
+      "area": "Centro",
+      "bookingUrl": "https://www.booking.com/hotel/it/delleartidesignhotel.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Gym listed as available in a central hotel near the cathedral. No further details published.",
+      "summary_es": "Gimnasio disponible en un hotel céntrico cerca de la catedral. Sin más detalles publicados.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cremona/Hotels/gym",
+        "https://www.booking.com/fourstars/city/it/cremona.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "10 Manzoni Aparthotel",
+      "stars": null,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Aparthotel with a gym listed as available. No further details published.",
+      "summary_es": "Aparthotel con gimnasio disponible. Sin más detalles publicados.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cremona/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

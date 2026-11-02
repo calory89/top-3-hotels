@@ -1,0 +1,65 @@
+{
+  "slug": "forli-italy",
+  "city": "Forlì",
+  "country": "Italy",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Gym plus a wellness centre with two outdoor pools, sauna and steam bath.",
+  "bestReason_es": "Gimnasio y centro de bienestar con dos piscinas exteriores, sauna y baño de vapor.",
+  "luxuryNote": "No 5-star hotel with a gym confirmed in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Borgo Conde Wine Resort",
+      "stars": 4,
+      "area": "Fiumana",
+      "bookingUrl": "https://www.booking.com/hotel/it/conde-wine-resort.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Wellness centre",
+          "2 outdoor pools",
+          "Sauna",
+          "Steam bath"
+        ],
+        "access": null
+      },
+      "summary_en": "Listed with gym facilities and a wellness centre with two outdoor pools, sauna and steam bath. No size, equipment or hours are published.",
+      "summary_es": "Figura con gimnasio y un centro de bienestar con dos piscinas exteriores, sauna y baño de vapor. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Forli/Hotels/gym",
+        "https://www.booking.com/fourstars/city/it/forli.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Best Western Hotel Globus City",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/globus-city.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Free wellness centre"
+        ],
+        "access": null
+      },
+      "summary_en": "Listed in Travelmyth's gym category, with a free wellness centre. No size, equipment or hours are published.",
+      "summary_es": "Aparece en la categoría de gimnasio de Travelmyth y tiene centro de bienestar gratuito. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Forli/Hotels/gym",
+        "https://www.booking.com/fourstars/city/it/forli.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

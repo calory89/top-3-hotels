@@ -1,0 +1,70 @@
+{
+  "slug": "sanur-indonesia",
+  "city": "Sanur",
+  "country": "Indonesia",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Large gym with dumbbells up to 40 kg and trainers, which reviewers call exceptional.",
+  "bestReason_es": "Gimnasio grande con mancuernas de hasta 40 kg y entrenadores, que los huéspedes califican de excepcional.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Andaz Bali, By Hyatt",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/id/andaz-bali.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Precor machines",
+          "Free weights",
+          "Squat rack"
+        ],
+        "extras": [
+          "Personal training",
+          "Yoga"
+        ],
+        "access": null
+      },
+      "summary_en": "Shares the gym of the neighbouring Hyatt Regency Bali, with Precor machines, free weights, a squat rack and personal training. Some guests find it crowded.",
+      "summary_es": "Comparte el gimnasio del vecino Hyatt Regency Bali, con máquinas Precor, peso libre, rack de sentadillas y entrenamiento personal. Algunos huéspedes lo encuentran concurrido.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Sanur/Hotels/gym",
+        "https://www.booking.com/fivestars/city/id/sanur.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Prime Plaza Hotel Sanur – Bali",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/id/sanur-paradise-plaza-hotel.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Dumbbells up to 40 kg",
+          "High-standard equipment"
+        ],
+        "extras": [
+          "Trainers available"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Large gym with high-standard equipment, dumbbells up to 40 kg and trainers available. Guests describe it as exceptional and free to use.",
+      "summary_es": "Gimnasio grande con equipos de buen nivel, mancuernas de hasta 40 kg y entrenadores disponibles. Los huéspedes lo describen como excepcional y gratuito.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Sanur/Hotels/gym",
+        "https://www.booking.com/fourstars/city/id/sanur.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

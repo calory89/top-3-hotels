@@ -1,0 +1,96 @@
+{
+  "slug": "cork-ireland",
+  "city": "Cork",
+  "country": "Ireland",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Power Gym with a custom athletic rig, functional kit and cardio, plus classes, free for guests.",
+  "bestReason_es": "Power Gym con rig de entrenamiento, material funcional y cardio, además de clases, gratis para huéspedes.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hayfield Manor",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/ie/hayfieldmanor.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Treadmills",
+          "Rowers",
+          "Bikes",
+          "Free weights",
+          "Bench"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Fitness studio open 24 hours with treadmills, rowers, bikes, free weights and a bench. About 15 minutes' walk from the centre.",
+      "summary_es": "Estudio de fitness abierto 24 horas con cintas, remos, bicicletas, peso libre y banco. A unos 15 minutos a pie del centro.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cork/Hotels/gym",
+        "https://www.booking.com/fivestars/city/ie/cork.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "The Dean Cork",
+      "stars": 4,
+      "area": "Northern Quarter",
+      "bookingUrl": "https://www.booking.com/hotel/ie/the-dean-cork.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Custom athletic rig",
+          "Functional training kit",
+          "Cardio equipment",
+          "Massage guns",
+          "Body scanners"
+        ],
+        "extras": [
+          "Heated relaxation pool",
+          "Sauna",
+          "Steam room",
+          "Classes"
+        ],
+        "access": "Complimentary for guests"
+      },
+      "summary_en": "Power Gym with a custom athletic rig, functional kit, cardio machines and body scanners, plus a heated pool, sauna and steam room. Guests praise the clean, modern kit and the class variety.",
+      "summary_es": "Power Gym con rig de entrenamiento, material funcional, máquinas de cardio y escáneres corporales, además de piscina climatizada, sauna y baño de vapor. Los huéspedes destacan el equipo limpio y moderno y la variedad de clases.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cork/Hotels/gym",
+        "https://www.booking.com/fourstars/city/ie/cork.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Moxy Cork",
+      "stars": 3,
+      "area": "Camden Quays",
+      "bookingUrl": "https://www.booking.com/hotel/ie/moxy-cork.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a gym and fitness centre. No equipment, size or hours are published.",
+      "summary_es": "Figura con gimnasio y centro de fitness. No se publican equipos, tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cork/Hotels/gym",
+        "https://www.booking.com/threestars/city/ie/cork.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

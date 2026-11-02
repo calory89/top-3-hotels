@@ -1,0 +1,68 @@
+{
+  "slug": "como-italy",
+  "city": "Como",
+  "country": "Italy",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Fitness centre plus an eforea health club with indoor pool, sauna, hot tub and Turkish bath.",
+  "bestReason_es": "Gimnasio y club de salud eforea con piscina cubierta, sauna, jacuzzi y baño turco.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Palazzo San Gottardo Lake Como, a Radisson Collection Hotel",
+      "stars": 5,
+      "area": "Centro",
+      "bookingUrl": "https://www.booking.com/hotel/it/palazzo-san-gottardo-lake-como-a-radisson-collection.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Spa",
+          "Yoga and fitness classes"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre and spa in the city centre, with yoga and fitness classes listed. No size or equipment details are published.",
+      "summary_es": "Gimnasio y spa en el centro, con clases de yoga y fitness. No se publican tamaño ni equipamiento.",
+      "sources": [
+        "https://www.booking.com/fivestars/city/it/como.html",
+        "https://www.travelmyth.co.uk/Como/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hilton Lake Como",
+      "stars": 4,
+      "area": "Borgo Vico",
+      "bookingUrl": "https://www.booking.com/hotel/it/hilton-lake-como.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "eforea spa and health club",
+          "Indoor pool",
+          "Finnish sauna",
+          "Hot tub",
+          "Turkish bath",
+          "Rooftop infinity pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre with an eforea spa and health club that has an indoor pool, Finnish sauna, hot tub and Turkish bath, plus a rooftop infinity pool.",
+      "summary_es": "Gimnasio con spa y club de salud eforea que tiene piscina cubierta, sauna finlandesa, jacuzzi y baño turco, además de piscina infinita en la azotea.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Como/Hotels/gym",
+        "https://www.booking.com/fourstars/city/it/como.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

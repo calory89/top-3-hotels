@@ -1,0 +1,39 @@
+{
+  "slug": "assisi-italy",
+  "city": "Assisi",
+  "country": "Italy",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "The only confirmed hotel gym in Assisi.",
+  "bestReason_es": "El único gimnasio de hotel confirmado en Asís.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": null,
+    "standard": {
+      "hotel": "Valle di Assisi Hotel & Spa",
+      "stars": 4,
+      "area": "Santa Maria degli Angeli",
+      "bookingUrl": "https://www.booking.com/hotel/it/valle-di-assisi-resort.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Listed with a gym and spa. No details on the gym are published.",
+      "summary_es": "Figura con gimnasio y spa. No se publican detalles del gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Assisi/Hotels/gym",
+        "https://www.booking.com/fourstars/city/it/assisi.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

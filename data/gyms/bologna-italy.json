@@ -1,0 +1,67 @@
+{
+  "slug": "bologna-italy",
+  "city": "Bologna",
+  "country": "Italy",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Spacious, recently equipped gym with a large range of modern machines, according to guest reviews.",
+  "bestReason_es": "Gimnasio amplio y reciente con gran variedad de máquinas modernas, según las opiniones de los huéspedes.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Grand Hotel Majestic gia' Baglioni",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/grandhotelbaglioni.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Technogym equipment"
+        ],
+        "extras": [
+          "Turkish bath",
+          "Sauna",
+          "Emotional shower",
+          "Relaxation area"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness area with Technogym equipment next to a wellness centre with Turkish bath and sauna. No gym size or hours are published.",
+      "summary_es": "Zona de fitness con equipos Technogym junto a un centro de bienestar con baño turco y sauna. No se publican tamaño ni horario del gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bologna/Hotels/gym",
+        "https://www.booking.com/fivestars/city/it/bologna.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Royal Hotel Carlton",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/royalcarlton.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Large range of modern machines"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Guests describe a spacious, very new and well-equipped gym with a large range of modern machines and good air conditioning. Some mention broken machines and few ellipticals.",
+      "summary_es": "Los huéspedes describen un gimnasio amplio, muy nuevo y bien equipado, con muchas máquinas modernas y buen aire acondicionado. Algunos mencionan máquinas averiadas y pocas elípticas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bologna/Hotels/gym",
+        "https://www.booking.com/fourstars/city/it/bologna.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

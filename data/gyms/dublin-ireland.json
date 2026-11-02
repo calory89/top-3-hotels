@@ -1,0 +1,88 @@
+{
+  "slug": "dublin-ireland",
+  "city": "Dublin",
+  "country": "Ireland",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Guests use Core Fitness at The Mont, a large 24-hour gym with barbells, plates and free weights.",
+  "bestReason_es": "Los huéspedes usan Core Fitness en The Mont, un gimnasio grande abierto 24 horas con barras, discos y peso libre.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Anantara The Marker Dublin- A Leading Hotel of the World",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/ie/the-marker.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Technogym equipment"
+        ],
+        "extras": [
+          "Indoor infinity pool",
+          "Rooftop bar"
+        ],
+        "access": null
+      },
+      "summary_en": "Fully equipped gym with Technogym equipment and an indoor infinity pool. No size or hours are published.",
+      "summary_es": "Gimnasio completo con equipos Technogym y piscina infinita cubierta. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Dublin/Hotels/gym",
+        "https://www.booking.com/fivestars/city/ie/dublin.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "The Alex",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/ie/callaghan-alexander.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Barbells",
+          "Free weights and plates",
+          "Strength and cardio machines"
+        ],
+        "extras": [],
+        "access": "Core Fitness at The Mont, a 2-minute walk away"
+      },
+      "summary_en": "Guests use Core Fitness at The Mont, a 2-minute walk away, open 24/7. Reviewers of The Mont describe it as large, with barbells, free weights, plates and strength and cardio machines.",
+      "summary_es": "Los huéspedes usan Core Fitness en The Mont, a 2 minutos a pie y abierto 24 horas. Quienes lo reseñan lo describen como grande, con barras, peso libre, discos y máquinas de fuerza y cardio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Dublin/Hotels/gym",
+        "https://www.booking.com/fourstars/city/ie/dublin.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hampton By Hilton Dublin City Centre",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/ie/hampton-by-hilton-dublin-four-courts.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "City-centre hotel with a gym open 24/7. Guests value it but mention noise and a lack of gym towels.",
+      "summary_es": "Hotel céntrico con gimnasio abierto 24 horas. Los huéspedes lo valoran, aunque mencionan ruido y falta de toallas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Dublin/Hotels/gym-three_star",
+        "https://www.booking.com/threestars/city/ie/dublin.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "slug": "forte-dei-marmi-italy",
+  "city": "Forte dei Marmi",
+  "country": "Italy",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Guest reviews describe a well-equipped gym, with spa, pool and hot tub.",
+  "bestReason_es": "Los huéspedes describen un gimnasio bien equipado, con spa, piscina y jacuzzi.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Augustus Hotel & Resort",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/augustus1.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Pool",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Listed with a fitness centre, a pool and a spa. No size, equipment or hours are published.",
+      "summary_es": "Figura con gimnasio, piscina y spa. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.booking.com/fivestars/city/it/forte-dei-marmi.html",
+        "https://www.travelmyth.co.uk/Forte-dei-Marmi/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel St. Mauritius",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/st-mauritius.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Spa",
+          "Pool",
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Guest reviews describe a well-equipped gym, alongside a spa, pool and hot tub. No size or hours are published.",
+      "summary_es": "Las opiniones describen un gimnasio bien equipado, junto a spa, piscina y jacuzzi. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Forte-dei-Marmi/Hotels/gym",
+        "https://www.booking.com/fourstars/city/it/forte-dei-marmi.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Mignon",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/mignon-forte-dei-marmi.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed in Travelmyth's gym category. No size, equipment or hours are published.",
+      "summary_es": "Aparece en la categoría de gimnasio de Travelmyth. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Forte-dei-Marmi/Hotels/gym",
+        "https://www.booking.com/threestars/city/it/forte-dei-marmi.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

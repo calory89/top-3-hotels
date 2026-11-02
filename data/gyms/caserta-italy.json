@@ -1,0 +1,67 @@
+{
+  "slug": "caserta-italy",
+  "city": "Caserta",
+  "country": "Italy",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Only Caserta hotel gym with published equipment: treadmills, cross trainers, bikes, incline benches and dumbbells, plus a spa.",
+  "bestReason_es": "El único gimnasio de hotel en Caserta con equipamiento publicado: cintas, elípticas, bicicletas, bancos inclinados y mancuernas, además de spa.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Grand Hotel Vanvitelli",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/grandhotelvanvitelli.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Treadmills",
+          "Cross trainers",
+          "Exercise bikes",
+          "Incline benches",
+          "A few dumbbells"
+        ],
+        "extras": [
+          "Spa",
+          "Pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym with treadmills, cross trainers, bikes, incline benches and a few dumbbells, plus a spa. Some guests report a small, warm room and broken machines.",
+      "summary_es": "Gimnasio con cintas, elípticas, bicicletas, bancos inclinados y algunas mancuernas, además de spa. Algunos huéspedes lo describen pequeño, caluroso y con máquinas averiadas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Caserta/Hotels/gym",
+        "https://www.booking.com/fourstars/city/it/caserta.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Europa Art Caserta",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/europa-caserta.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "The hotel description mentions a fitness centre. No size, equipment or hours are published.",
+      "summary_es": "La descripción del hotel menciona un gimnasio. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Caserta/Hotels/gym",
+        "https://www.booking.com/fourstars/city/it/caserta.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

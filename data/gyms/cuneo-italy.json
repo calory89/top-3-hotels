@@ -1,0 +1,60 @@
+{
+  "slug": "cuneo-italy",
+  "city": "Cuneo",
+  "country": "Italy",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Fitness centre with a sauna, in a 4-star hotel in central Cuneo.",
+  "bestReason_es": "Gimnasio con sauna en un hotel de 4 estrellas de Cuneo.",
+  "luxuryNote": "No 5-star hotel with a gym confirmed in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Palazzo Lovera",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/palazzo-lovera.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Listed with a fitness centre and a sauna. No size, equipment or hours are published.",
+      "summary_es": "Figura con gimnasio y sauna. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.booking.com/fourstars/city/it/cuneo.html",
+        "https://www.travelmyth.co.uk/Cuneo/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Best Western Plus Royal Superga Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/hotelroyalsuperga.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed in Travelmyth's gym category. No size, equipment or hours are published.",
+      "summary_es": "Aparece en la categoría de gimnasio de Travelmyth. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.booking.com/fourstars/city/it/cuneo.html",
+        "https://www.travelmyth.co.uk/Cuneo/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

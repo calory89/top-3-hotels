@@ -1,0 +1,89 @@
+{
+  "slug": "gaeta-italy",
+  "city": "Gaeta",
+  "country": "Italy",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Technogym fitness area plus a panoramic pool with hydromassage jets.",
+  "bestReason_es": "Zona de fitness Technogym y piscina panorámica con hidromasaje.",
+  "luxuryNote": "No 5-star hotel with a gym confirmed in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Grand Hotel Le Rocce",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/grand-le-rocce.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Technogym equipment"
+        ],
+        "extras": [
+          "Panoramic pool with hydromassage jets"
+        ],
+        "access": null
+      },
+      "summary_en": "Dedicated fitness area with Technogym equipment and a panoramic pool with hydromassage jets. No size or hours are published.",
+      "summary_es": "Zona de fitness con equipos Technogym y piscina panorámica con chorros de hidromasaje. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.booking.com/fourstars/city/it/gaeta.html",
+        "https://www.travelmyth.co.uk/Gaeta/Hotels/gym"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Mirasole International",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/mirasole.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Basketball and volleyball",
+          "Spa with steam room and hot tub",
+          "Massages"
+        ],
+        "access": "Extra charge (15 euros)"
+      },
+      "summary_en": "Gym that guests call nice and clean, with basketball and volleyball and a spa with steam room. Access costs 15 euros and some guests found it not open at all hours.",
+      "summary_es": "Gimnasio que los huéspedes describen como agradable y limpio, con baloncesto, voleibol y spa con baño de vapor. El acceso cuesta 15 euros y algunos lo encontraron cerrado a ciertas horas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Gaeta/Hotels/gym",
+        "https://www.booking.com/fourstars/city/it/gaeta.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Gajeta",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/gajeta-residence.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Panoramic gym on the fourth floor with sea views"
+        ],
+        "access": null
+      },
+      "summary_en": "Panoramic gym on the fourth floor with sea views. No size, equipment or hours are published.",
+      "summary_es": "Gimnasio panorámico en la cuarta planta con vistas al mar. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Gaeta/Hotels/gym",
+        "https://www.booking.com/threestars/city/it/gaeta.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

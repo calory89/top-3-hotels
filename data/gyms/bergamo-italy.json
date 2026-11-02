@@ -1,0 +1,95 @@
+{
+  "slug": "bergamo-italy",
+  "city": "Bergamo",
+  "country": "Italy",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Well-furnished gym plus sauna, spa and indoor pool.",
+  "bestReason_es": "Gimnasio bien equipado, además de sauna, spa y piscina cubierta.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Life Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/life-bergamo.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Sauna",
+          "Spa",
+          "Indoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Well-furnished gym together with a sauna, spa and indoor pool. Guests praise its quality but note it is often busy.",
+      "summary_es": "Gimnasio bien equipado junto a sauna, spa y piscina cubierta. Los huéspedes valoran su calidad, aunque suele estar concurrido.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bergamo/Hotels/gym",
+        "https://www.booking.com/fourstars/city/it/bergamo.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "NH Bergamo",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/jollyhotel.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Treadmills",
+          "Stationary bikes",
+          "Weights"
+        ],
+        "extras": [
+          "Towels and water provided"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym open 24/7 with treadmills, stationary bikes and weights. Guests say it is small but well equipped and can be reserved for private use.",
+      "summary_es": "Gimnasio abierto 24 horas con cintas, bicicletas estáticas y pesas. Los huéspedes dicen que es pequeño pero bien equipado y se puede reservar en privado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bergamo/Hotels/gym",
+        "https://www.booking.com/fourstars/city/it/bergamo.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel San Giorgio",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/san-giorgio-bergamo.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio machines",
+          "Weight machines",
+          "Strength machines"
+        ],
+        "extras": [
+          "Fitness classes"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym with cardio, weight and strength machines, plus fitness classes. No size or hours are published.",
+      "summary_es": "Gimnasio con máquinas de cardio, peso y fuerza, además de clases de fitness. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bergamo/Hotels/gym",
+        "https://www.booking.com/threestars/city/it/bergamo.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

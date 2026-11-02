@@ -1,0 +1,90 @@
+{
+  "slug": "bari-italy",
+  "city": "Bari",
+  "country": "Italy",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Wellness area with gym, indoor pool, sauna, Turkish bath and hot tub.",
+  "bestReason_es": "Zona de bienestar con gimnasio, piscina cubierta, sauna, baño turco y jacuzzi.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "JR Hotels Bari Grande Albergo delle Nazioni",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/albergo-delle-nazioni.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Solarium"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym reviews are mixed: some guests call it spacious with a solarium, others find it small, crowded and with limited equipment.",
+      "summary_es": "Las opiniones sobre el gimnasio son dispares: algunos huéspedes lo ven amplio y con solárium, otros lo encuentran pequeño, concurrido y con poco equipamiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bari/Hotels/gym",
+        "https://www.booking.com/fivestars/city/it/bari.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "The Nicolaus Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/nicolaus-bari.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool",
+          "Sauna",
+          "Turkish bath",
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym inside a wellness area with indoor pool, sauna, Turkish bath and hot tub. Guests call the gym small but well equipped and clean.",
+      "summary_es": "Gimnasio dentro de una zona de bienestar con piscina cubierta, sauna, baño turco y jacuzzi. Los huéspedes lo describen pequeño pero bien equipado y limpio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bari/Hotels/gym",
+        "https://www.booking.com/fourstars/city/it/bari.html",
+        "https://www.hotelgyms.com/hotels/it/bari/the-nicolaus-hotel/84863"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Adria",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/adria-bari.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Sauna",
+          "Rooftop terrace"
+        ],
+        "access": null
+      },
+      "summary_en": "Newly renovated fitness area on the top floor with a rooftop terrace and sauna. No equipment list or hours are published.",
+      "summary_es": "Zona de fitness recién renovada en la última planta, con terraza en la azotea y sauna. No se publican equipos ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bari/Hotels/gym",
+        "https://www.booking.com/threestars/city/it/bari.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

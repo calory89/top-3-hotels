@@ -1,0 +1,59 @@
+{
+  "slug": "foligno-italy",
+  "city": "Foligno",
+  "country": "Italy",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Only 4-star hotel in Foligno listed with a gym, plus an outdoor pool.",
+  "bestReason_es": "Único hotel de 4 estrellas de Foligno con gimnasio, además de piscina exterior.",
+  "luxuryNote": "No 5-star hotel with a gym confirmed in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Delfina Palace Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/delfina-palace.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Outdoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Listed in Travelmyth's gym category, with an outdoor pool. Located just outside the town centre. No size, equipment or hours are published.",
+      "summary_es": "Aparece en la categoría de gimnasio de Travelmyth y tiene piscina exterior. Está a las afueras del centro. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Foligno/Hotels/gym",
+        "https://www.booking.com/fourstars/city/it/foligno.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "SKY STAR Guest House",
+      "stars": null,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Guest house listed in Travelmyth's gym category. No size, equipment or hours are published.",
+      "summary_es": "Casa de huéspedes que aparece en la categoría de gimnasio de Travelmyth. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Foligno/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

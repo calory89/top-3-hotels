@@ -1,0 +1,64 @@
+{
+  "slug": "medan-indonesia",
+  "city": "Medan",
+  "country": "Indonesia",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "24-hour fitness centre rated Good on HotelGyms, with an infinity pool and a spa with plunge pools and steam room.",
+  "bestReason_es": "Gimnasio 24 horas con valoración Good en HotelGyms, piscina infinita y spa con piscinas de inmersión y baño de vapor.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "JW Marriott Hotel Medan",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/id/jw-marriott-medan.html",
+      "website": "https://www.marriott.com/MESMC",
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Outdoor infinity pool",
+          "Spa with plunge pools and steam room"
+        ],
+        "access": null
+      },
+      "summary_en": "24-hour fitness centre rated Good GymFactor on HotelGyms, with an outdoor infinity pool and a spa with plunge pools and a steam room. Equipment is not listed.",
+      "summary_es": "Gimnasio 24 horas con valoración Good GymFactor en HotelGyms, piscina infinita exterior y spa con piscinas de inmersión y baño de vapor. No se detalla el equipo.",
+      "sources": [
+        "https://hotelgyms.com/hotels/id/medan/jw-marriott-hotel-medan/176892",
+        "https://www.booking.com/fivestars/city/id/medan.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Four Points by Sheraton Medan",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/id/four-points-by-sheraton-medan.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Multi-functional machines",
+          "Range of dumbbells"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "24-hour fitness centre with multi-functional machines and a range of dumbbells, rated Okay GymFactor.",
+      "summary_es": "Gimnasio 24 horas con máquinas multifunción y una serie de mancuernas, con valoración Okay GymFactor.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Medan/Hotels/gym",
+        "https://www.booking.com/fourstars/city/id/medan.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}
