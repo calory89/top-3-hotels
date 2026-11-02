@@ -1,0 +1,66 @@
+{
+  "slug": "windermere-united-kingdom",
+  "city": "Windermere",
+  "country": "United Kingdom",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "On-site fitness facilities with an indoor pool and steam room.",
+  "bestReason_es": "Gimnasio propio con piscina cubierta y baño de vapor.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Lakes Hotel & Spa",
+      "stars": 5,
+      "area": "Bowness-on-Windermere",
+      "bookingUrl": "https://www.booking.com/hotel/gb/burnsidereservations.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool",
+          "Steam room"
+        ],
+        "access": null
+      },
+      "summary_en": "Listed with on-site fitness facilities, an indoor pool and a steam room. No equipment, size or hours are published.",
+      "summary_es": "Figura con gimnasio propio, piscina cubierta y baño de vapor. No se publican equipamiento, tamaño ni horario.",
+      "sources": [
+        "https://www.expedia.com/Windermere-Hotels-Hotels-With-Fitness-Center.0-0-d5478-tHotelswithFitnessCenter.Travel-Guide-Filter-Hotels",
+        "https://www.booking.com/fivestars/city/gb/windermere.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Low Wood Bay",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/low-wood.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool",
+          "Outdoor pool",
+          "Spa with sauna, hot tub and steam room"
+        ],
+        "access": null
+      },
+      "summary_en": "Lakefront resort with a fitness centre, indoor pool and spa. Guests mention extra charges for the outdoor pool and hot tubs and limited leisure hours for residents.",
+      "summary_es": "Resort junto al lago con gimnasio, piscina cubierta y spa. Los huéspedes mencionan cargos extra por la piscina exterior y los jacuzzis y horarios limitados para residentes.",
+      "sources": [
+        "https://uk.hotels.com/ho1167776/low-wood-bay-windermere-united-kingdom",
+        "https://www.travelmyth.co.uk/Windermere/Hotels/gym",
+        "https://www.booking.com/fourstars/city/gb/windermere.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "slug": "maidstone-unitedkingdom",
+  "city": "Maidstone",
+  "country": "United Kingdom",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Well-equipped Village gym with high-end equipment, connected to a pool, sauna, steam room and spa.",
+  "bestReason_es": "Gimnasio Village bien equipado, con máquinas de gama alta y conectado con piscina, sauna, baño de vapor y spa.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Village Hotel Maidstone",
+      "stars": 4,
+      "area": "Sandling",
+      "bookingUrl": "https://www.booking.com/hotel/gb/villagehotelmaidstone.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "High-end equipment"
+        ],
+        "extras": [
+          "Pool",
+          "Sauna",
+          "Steam room",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Well-equipped gym with high-end equipment, linked to a pool, sauna, steam room and spa. Reviews call it clean and well maintained, though busy at times.",
+      "summary_es": "Gimnasio bien equipado con máquinas de gama alta, junto a piscina, sauna, baño de vapor y spa. Las opiniones lo describen como limpio y bien cuidado, aunque a veces hay mucha gente.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Maidstone/Hotels/gym",
+        "https://www.booking.com/fourstars/city/gb/maidstone.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Orida Maidstone",
+      "stars": 4,
+      "area": "Weavering",
+      "bookingUrl": "https://www.booking.com/hotel/gb/hilton-maidstone.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "Opens 08:00",
+        "equipment": [],
+        "extras": [
+          "Indoor pool",
+          "Sauna",
+          "Steam room"
+        ],
+        "access": null
+      },
+      "summary_en": "Spacious, well-maintained gym with an indoor pool, sauna and steam room. Some reviewers find the equipment limited and the 08:00 opening too late.",
+      "summary_es": "Gimnasio amplio y bien cuidado con piscina cubierta, sauna y baño de vapor. Algunos huéspedes ven el equipamiento limitado y la apertura a las 08:00 demasiado tardía.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Maidstone/Hotels/gym",
+        "https://www.booking.com/fourstars/city/gb/maidstone.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

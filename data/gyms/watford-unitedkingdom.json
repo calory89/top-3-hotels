@@ -1,0 +1,69 @@
+{
+  "slug": "watford-unitedkingdom",
+  "city": "Watford",
+  "country": "United Kingdom",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Fitness and yoga classes, indoor and outdoor pools and the Sequoia spa on a large estate.",
+  "bestReason_es": "Clases de fitness y yoga, piscinas cubierta y exterior y el spa Sequoia en una gran finca.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Grove",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/the-grove-hertfordshire.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Yoga classes",
+          "Fitness classes",
+          "Indoor pool",
+          "Seasonal heated outdoor pool",
+          "Sequoia spa",
+          "Tennis courts"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym with yoga and fitness classes, an indoor pool, a seasonal heated outdoor pool and the Sequoia spa. No size or hours are published.",
+      "summary_es": "Gimnasio con clases de yoga y fitness, piscina cubierta, piscina exterior climatizada de temporada y el spa Sequoia. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.expedia.com/Watford-Hotels-The-Grove.h1754981.Hotel-Information",
+        "https://www.travelmyth.co.uk/Watford/Hotels/gym",
+        "https://www.booking.com/fivestars/city/gb/watford.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hilton London Watford",
+      "stars": 4,
+      "area": "Elton Way",
+      "bookingUrl": "https://www.booking.com/hotel/gb/hilton-watford.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardiovascular equipment",
+          "Free weights"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Gym with cardio equipment and a selection of free weights. HotelGyms rates it as okay.",
+      "summary_es": "Gimnasio con equipos de cardio y una selección de pesos libres. HotelGyms lo califica como correcto.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/gb/watford/hilton-london-watford/45590",
+        "https://www.booking.com/fourstars/city/gb/watford.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

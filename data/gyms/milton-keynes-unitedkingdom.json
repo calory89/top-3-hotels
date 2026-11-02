@@ -1,0 +1,98 @@
+{
+  "slug": "milton-keynes-unitedkingdom",
+  "city": "Milton Keynes",
+  "country": "United Kingdom",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Health club with separate cardio and resistance gyms, a functional area, indoor pool and steam room.",
+  "bestReason_es": "Club de salud con salas separadas de cardio y fuerza, zona funcional, piscina cubierta y baño de vapor.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Holiday Inn Milton Keynes Central by IHG",
+      "stars": 4,
+      "area": "Central Milton Keynes",
+      "bookingUrl": "https://www.booking.com/hotel/gb/holiday-inn-milton-keynes.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio gym",
+          "Resistance gym",
+          "Functional fitness training area"
+        ],
+        "extras": [
+          "Indoor pool",
+          "Steam room",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Health club with separate cardio and resistance gyms, a functional training area, an indoor pool, steam room and spa. Some restrictions apply to pool and gym use.",
+      "summary_es": "Club de salud con salas separadas de cardio y fuerza, zona de entrenamiento funcional, piscina cubierta, baño de vapor y spa. Hay algunas restricciones de uso en piscina y gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Milton-Keynes/Hotels/gym",
+        "https://www.booking.com/fourstars/city/gb/milton-keynes.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel La Tour",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/la-tour-milton-keynes.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "WaterRower",
+          "NOHrD equipment"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Gym with WaterRower and NOHrD equipment. No size or hours are published.",
+      "summary_es": "Gimnasio con equipos WaterRower y NOHrD. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Milton-Keynes/Hotels/gym",
+        "https://www.booking.com/fourstars/city/gb/milton-keynes.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "National Badminton Centre Lodge & Health Club",
+      "stars": null,
+      "area": "Bradwell",
+      "bookingUrl": "https://www.booking.com/hotel/gb/national-badminton-centre-lodge-amp-healthclub.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Treadmills",
+          "Stationary bikes",
+          "Weight machines"
+        ],
+        "extras": [
+          "Fitness classes"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Lodge attached to a health club with treadmills, bikes and weight machines. Reviews praise its modern equipment and varied classes, free for guests.",
+      "summary_es": "Alojamiento unido a un club de salud con cintas, bicis y máquinas de fuerza. Las opiniones destacan el equipamiento moderno y las clases variadas, gratis para huéspedes.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Milton-Keynes/Hotels/gym",
+        "https://www.expedia.com/Milton-Keynes-Hotels-National-Badminton-Centre.h132777090.Hotel-Information",
+        "https://www.priceline.com/hotel-deals/en-us/P5000434822/H126815404/national-badminton-centre-lodge-health-club.ssp",
+        "https://www.mkfm.com/news/local-news/a-new-way-for-fitness-lovers-to-be-inspired-in-milton-keynes"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

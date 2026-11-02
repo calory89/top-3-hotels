@@ -1,0 +1,68 @@
+{
+  "slug": "worcester-unitedkingdom",
+  "city": "Worcester",
+  "country": "United Kingdom",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Guests praise a well-equipped gym with a variety of weights and cardio, free for guests, with a pool.",
+  "bestReason_es": "Los huéspedes elogian un gimnasio bien equipado con variedad de pesas y cardio, gratuito y con piscina.",
+  "luxuryNote": "No 5-star hotel with a confirmed gym found in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "The Worcester Whitehouse Hotel",
+      "stars": 4,
+      "area": "Foregate Street",
+      "bookingUrl": "https://www.booking.com/hotel/gb/theworcesterwhitehousehotel.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Weights",
+          "Cardio equipment"
+        ],
+        "extras": [
+          "Swimming pool",
+          "Jacuzzi",
+          "Steam room"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Guests describe a well-equipped gym with a variety of weights and cardio equipment, plus a pool, jacuzzi and steam room. Free for guests.",
+      "summary_es": "Los huéspedes describen un gimnasio bien equipado con variedad de pesas y cardio, además de piscina, jacuzzi y baño de vapor. Gratuito para huéspedes.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Worcester/Hotels/gym",
+        "https://www.booking.com/fourstars/city/gb/worcester.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Worcester Bank House Hotel Spa & Golf; BW Premier Collection",
+      "stars": 4,
+      "area": "Bransford",
+      "bookingUrl": "https://www.booking.com/hotel/gb/bankhousehotelgolfandcountryclub.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Spa",
+          "Golf course"
+        ],
+        "access": null
+      },
+      "summary_en": "Hotel with gym facilities, a spa and a golf course. No equipment, size or hours are published.",
+      "summary_es": "Hotel con gimnasio, spa y campo de golf. No se publican equipamiento, tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Worcester/Hotels/gym",
+        "https://www.booking.com/fourstars/city/gb/worcester.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

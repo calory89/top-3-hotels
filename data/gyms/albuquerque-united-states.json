@@ -1,0 +1,92 @@
+{
+  "slug": "albuquerque-united-states",
+  "city": "Albuquerque",
+  "country": "United States",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Guest reviews call the fitness room great, and the hotel adds an outdoor pool and hot tub.",
+  "bestReason_es": "Las opiniones califican la sala de fitness de muy buena, y el hotel suma piscina exterior y jacuzzi.",
+  "luxuryNote": "No 5-star hotel with a confirmed gym found in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Chaco",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/chaco.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Outdoor pool",
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre that guest reviews call great, plus an outdoor pool and hot tub. No equipment, size or hours are published.",
+      "summary_es": "Gimnasio que las opiniones califican de muy bueno, además de piscina exterior y jacuzzi. No se publican equipamiento, tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.com/Albuquerque/Hotels/gym-four_star",
+        "https://www.travelmyth.com/Albuquerque/Hotels/gym",
+        "https://www.booking.com/fourstars/city/us/albuquerque.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Marriott Albuquerque",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/albuquerque-marriott.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool",
+          "Outdoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Full-service hotel with a fitness center and indoor and outdoor pools. No equipment, size or hours are published.",
+      "summary_es": "Hotel de servicio completo con gimnasio y piscinas cubierta y exterior. No se publican equipamiento, tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.com/Albuquerque/Hotels/gym",
+        "https://www.booking.com/fourstars/city/us/albuquerque.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hampton Inn & Suites Albuquerque North/I-25",
+      "stars": 3,
+      "area": "North I-25",
+      "bookingUrl": "https://www.booking.com/hotel/us/hampton-inn-amp-suites-albuquerque-north-i-25.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio equipment",
+          "Strength equipment"
+        ],
+        "extras": [
+          "Indoor pool",
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness center with cardio and strength training options, plus an indoor pool and hot tub. No size or hours are published.",
+      "summary_es": "Gimnasio con opciones de cardio y fuerza, además de piscina cubierta y jacuzzi. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.com/Albuquerque/Hotels/gym",
+        "https://www.booking.com/threestars/city/us/albuquerque.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

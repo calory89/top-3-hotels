@@ -1,0 +1,66 @@
+{
+  "slug": "winchester-unitedkingdom",
+  "city": "Winchester",
+  "country": "United Kingdom",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Fitness studio with cardio and resistance equipment, personal trainers and an indoor pool.",
+  "bestReason_es": "Sala de fitness con cardio y fuerza, entrenadores personales y piscina cubierta.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Lainston House",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/lainston-house.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Country house hotel listed with a fitness centre. No equipment, size or hours are published.",
+      "summary_es": "Hotel en casa de campo con gimnasio. No se publican equipamiento, tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Winchester/Hotels/gym",
+        "https://www.booking.com/fivestars/city/gb/winchester.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "The Winchester Hotel and Spa",
+      "stars": 4,
+      "area": "Worthy Lane",
+      "bookingUrl": "https://www.booking.com/hotel/gb/winchestermoathouse.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio equipment",
+          "Resistance equipment"
+        ],
+        "extras": [
+          "Personal trainers",
+          "Indoor pool",
+          "Steam room"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness studio with cardio and resistance equipment and personal trainers, plus an indoor pool and steam room. One guest notes children get only one hour a day in the pool.",
+      "summary_es": "Sala de fitness con equipos de cardio y fuerza y entrenadores personales, además de piscina cubierta y baño de vapor. Un huésped señala que los niños solo pueden usar la piscina una hora al día.",
+      "sources": [
+        "https://www.expedia.co.uk/Winchester-Hotels-Hotel-With-Gym.0-0-d5477-thotelwithgym.Travel-Guide-Filter-Hotels",
+        "https://www.travelmyth.co.uk/Winchester/Hotels/gym",
+        "https://www.booking.com/fourstars/city/gb/winchester.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

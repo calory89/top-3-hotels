@@ -1,0 +1,58 @@
+{
+  "slug": "woking-unitedkingdom",
+  "city": "Woking",
+  "country": "United Kingdom",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Guests call the gym exceptionally clean with top-notch equipment.",
+  "bestReason_es": "Los huéspedes describen el gimnasio como muy limpio y con equipos de primera.",
+  "luxuryNote": "No 5-star hotel with a confirmed gym found in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "DoubleTree by Hilton Woking",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/wokingholidayinn.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Guests describe the gym as exceptionally clean and well maintained with top-notch equipment. One remark says it is small and missing weights.",
+      "summary_es": "Los huéspedes describen el gimnasio como muy limpio y bien cuidado, con equipos de primera. Un comentario dice que es pequeño y le faltan pesas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Woking/Hotels/gym",
+        "https://uk.hotels.com/ho196189/doubletree-by-hilton-hotel-woking-woking-united-kingdom"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Gorse Hill Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/gorse-hill.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a gym. No equipment, size or hours are published.",
+      "summary_es": "Figura con gimnasio. No se publican equipamiento, tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Woking/Hotels/gym",
+        "https://www.priceline.com/hotel-deals/en-us/P5000434638/H6129503/gorse-hill-hotel.ssp"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

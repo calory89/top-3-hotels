@@ -1,0 +1,65 @@
+{
+  "slug": "windsor-unitedkingdom",
+  "city": "Windsor",
+  "country": "United Kingdom",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "HotelGyms gives it a good GymFactor, with an indoor pool, sauna and spa.",
+  "bestReason_es": "HotelGyms le da una buena puntuación de gimnasio, con piscina cubierta, sauna y spa.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Fairmont Windsor Park",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/fairmont-windsor-park.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool",
+          "Sauna",
+          "Hot tub",
+          "Hammam",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre rated good by HotelGyms, alongside an indoor pool, sauna, hot tub and hammam. No equipment, size or hours are published.",
+      "summary_es": "Gimnasio con buena valoración en HotelGyms, junto a piscina cubierta, sauna, jacuzzi y hammam. No se publican equipamiento, tamaño ni horario.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/gb/langley/fairmont-windsor-park/6878021",
+        "https://www.travelmyth.co.uk/Windsor/Hotels/gym",
+        "https://www.booking.com/fivestars/city/gb/windsor.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "De Vere Beaumont Estate",
+      "stars": 4,
+      "area": "Old Windsor",
+      "bookingUrl": "https://www.booking.com/hotel/gb/beaumont-house.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Described as having a gym and leisure facilities with a range of equipment. No size or hours are published.",
+      "summary_es": "Se describe con gimnasio e instalaciones de ocio con variedad de equipos. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Windsor/Hotels/gym",
+        "https://www.booking.com/fourstars/city/gb/windsor.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

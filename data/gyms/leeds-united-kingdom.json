@@ -1,0 +1,69 @@
+{
+  "slug": "leeds-united-kingdom",
+  "city": "Leeds",
+  "country": "United Kingdom",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "State-of-the-art gym and functional studio with an indoor pool, sauna, steam room and jacuzzi.",
+  "bestReason_es": "Gimnasio con equipos de última generación y sala funcional, además de piscina cubierta, sauna, baño de vapor y jacuzzi.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Thorpe Park Hotel and Spa",
+      "stars": 4,
+      "area": "Thorpe Park",
+      "bookingUrl": "https://www.booking.com/hotel/gb/thorpe-park-a-shire-spa.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "State-of-the-art gym equipment"
+        ],
+        "extras": [
+          "Functional studio",
+          "Indoor pool",
+          "Sauna",
+          "Steam room",
+          "Jacuzzi"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym with state-of-the-art equipment and a functional studio, plus an indoor pool, sauna, steam room and jacuzzi. No size or hours are published.",
+      "summary_es": "Gimnasio con equipos de última generación y una sala funcional, además de piscina cubierta, sauna, baño de vapor y jacuzzi. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Leeds/Hotels/gym",
+        "https://www.booking.com/fourstars/city/gb/leeds.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Village Hotel Leeds North",
+      "stars": 4,
+      "area": "Headingley",
+      "bookingUrl": "https://www.booking.com/hotel/gb/villagehotelleeds.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Pool",
+          "Spa"
+        ],
+        "access": "Small fee for guests"
+      },
+      "summary_en": "Leisure club with gym, pool and spa, open to guests for a small fee. Some guests call the gym the best thing about the hotel, while others mention noise from a class.",
+      "summary_es": "Club de ocio con gimnasio, piscina y spa, abierto a los huéspedes por una pequeña tarifa. Algunos huéspedes dicen que el gimnasio es lo mejor del hotel y otros mencionan ruido de una clase.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Leeds/Hotels/gym",
+        "https://www.booking.com/fourstars/city/gb/leeds.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

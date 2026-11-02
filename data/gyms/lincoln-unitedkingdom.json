@@ -1,0 +1,60 @@
+{
+  "slug": "lincoln-unitedkingdom",
+  "city": "Lincoln",
+  "country": "United Kingdom",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Modern fitness centre with cardio equipment, the most detail published for a Lincoln city hotel.",
+  "bestReason_es": "Gimnasio moderno con equipos de cardio, el más detallado de los hoteles de la ciudad de Lincoln.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Holiday Inn Lincoln by IHG",
+      "stars": 4,
+      "area": "Brayford Wharf North",
+      "bookingUrl": "https://www.booking.com/hotel/gb/courtyardlincoln.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio equipment"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Modern fitness centre with cardiovascular equipment. No size, hours or guest comments about the gym are published.",
+      "summary_es": "Gimnasio moderno con equipos de cardio. No se publican tamaño, horario ni opiniones sobre el gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Lincoln/Hotels/gym",
+        "https://www.booking.com/fourstars/city/gb/lincoln.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "DoubleTree by Hilton Lincoln",
+      "stars": 4,
+      "area": "Brayford Wharf North",
+      "bookingUrl": "https://www.booking.com/hotel/gb/doubletree-by-hilton-lincoln.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Gym access for guests. No equipment, size or hours are published.",
+      "summary_es": "Acceso al gimnasio para huéspedes. No se publican equipamiento, tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Lincoln/Hotels/gym",
+        "https://www.booking.com/fourstars/city/gb/lincoln.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

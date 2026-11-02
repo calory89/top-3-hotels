@@ -1,0 +1,94 @@
+{
+  "slug": "york-unitedkingdom",
+  "city": "York",
+  "country": "United Kingdom",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Leisure club with cardio and resistance equipment, fitness classes and a pool, free for hotel residents.",
+  "bestReason_es": "Club deportivo con equipos de cardio y fuerza, clases y piscina, gratuito para los huéspedes.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Grand, York",
+      "stars": 5,
+      "area": "City Centre",
+      "bookingUrl": "https://www.booking.com/hotel/gb/cedar-court-grand.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "13 m pool",
+          "Hot tub",
+          "Sauna",
+          "Steam room"
+        ],
+        "access": "Complimentary for guests, by prior reservation of a time slot"
+      },
+      "summary_en": "Modern fitness centre that guests book in time slots, next to a spa with a 13 m pool, sauna and steam room. HotelGyms rates the gym as poor.",
+      "summary_es": "Gimnasio moderno que se reserva por turnos, junto a un spa con piscina de 13 m, sauna y baño de vapor. HotelGyms califica el gimnasio como pobre.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/gb/york/the-grand-york/175991",
+        "https://uk.hotels.com/ho351475/the-grand-york-york-united-kingdom/",
+        "https://www.booking.com/fivestars/city/gb/york.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "The Milner York",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/the-milner-york.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio equipment",
+          "Resistance equipment"
+        ],
+        "extras": [
+          "Fitness classes",
+          "Swimming pool",
+          "Jacuzzi",
+          "Sauna",
+          "Steam room"
+        ],
+        "access": "Free for hotel residents"
+      },
+      "summary_en": "Leisure club with cardio and resistance equipment, fitness classes, a pool, jacuzzi, sauna and steam room. Free for hotel residents.",
+      "summary_es": "Club deportivo con equipos de cardio y fuerza, clases, piscina, jacuzzi, sauna y baño de vapor. Gratuito para los huéspedes del hotel.",
+      "sources": [
+        "https://www.travelmyth.co.uk/York/Hotels/gym",
+        "https://www.booking.com/fourstars/city/gb/york.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hampton by Hilton York Piccadilly",
+      "stars": 3,
+      "area": "City Centre",
+      "bookingUrl": "https://www.booking.com/hotel/gb/hampton-inn-york-united-kingdom.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Compact gym with 24-hour access. Guests describe it as clean and functional.",
+      "summary_es": "Gimnasio compacto con acceso las 24 horas. Los huéspedes lo describen como limpio y funcional.",
+      "sources": [
+        "https://www.travelmyth.co.uk/York/Hotels/gym",
+        "https://www.booking.com/threestars/city/gb/york.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

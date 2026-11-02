@@ -1,0 +1,91 @@
+{
+  "slug": "manchester-unitedkingdom",
+  "city": "Manchester",
+  "country": "United Kingdom",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Hotel gym plus free use of the gym, sauna and pool at the neighbouring Y Club.",
+  "bestReason_es": "Gimnasio del hotel y además uso gratuito del gimnasio, la sauna y la piscina del Y Club vecino.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Edwardian Manchester, A Radisson Collection Hotel",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/radissonmanchester.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Pool with cabanas",
+          "Sauna",
+          "Steam room",
+          "Jacuzzi"
+        ],
+        "access": null
+      },
+      "summary_en": "Spacious gym with city views, alongside a pool with cabanas, sauna, steam room and jacuzzi. No equipment list or hours are published.",
+      "summary_es": "Gimnasio amplio con vistas a la ciudad, junto a una piscina con cabañas, sauna, baño de vapor y jacuzzi. No se publican equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Manchester/Hotels/gym",
+        "https://www.booking.com/fivestars/city/gb/manchester.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Leonardo Hotel Manchester Piccadilly",
+      "stars": 4,
+      "area": "Piccadilly",
+      "bookingUrl": "https://www.booking.com/hotel/gb/leonardo-manchester-piccadilly.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Treadmills",
+          "Free weights",
+          "Resistance machines",
+          "Bench"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "24-hour gym with several treadmills, free weights, resistance machines and a bench. Reviews praise its cleanliness, though some find it on the small side.",
+      "summary_es": "Gimnasio 24 horas con varias cintas, peso libre, máquinas de resistencia y banco. Las opiniones destacan la limpieza, aunque a algunos les parece pequeño.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Manchester/Hotels/gym",
+        "https://www.booking.com/fourstars/city/gb/manchester.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Castlefield Hotel",
+      "stars": 3,
+      "area": "Castlefield",
+      "bookingUrl": "https://www.booking.com/hotel/gb/castlefieldhotel.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "06:00-22:00",
+        "equipment": [],
+        "extras": [
+          "Free use of the gym, sauna and pool at the neighbouring Y Club"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Hotel gym free for guests from 06:00 to 22:00, plus free use of the gym, sauna and pool at the neighbouring Y Club. Reviews rate the facilities highly.",
+      "summary_es": "Gimnasio del hotel gratuito de 06:00 a 22:00 y uso gratis del gimnasio, la sauna y la piscina del Y Club de al lado. Las opiniones valoran mucho las instalaciones.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Manchester/Hotels/gym",
+        "https://www.travelmyth.co.uk/Manchester/Hotels/gym-three_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

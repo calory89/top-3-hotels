@@ -1,0 +1,63 @@
+{
+  "slug": "luton-unitedkingdom",
+  "city": "Luton",
+  "country": "United Kingdom",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "24-hour gym with new equipment that guests describe as well equipped.",
+  "bestReason_es": "Gimnasio 24 horas con equipos nuevos que los huéspedes describen como bien equipado.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Courtyard by Marriott Luton Airport",
+      "stars": 4,
+      "area": "Airport",
+      "bookingUrl": "https://www.booking.com/hotel/gb/courtyard-by-marriott-luton-airport.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Treadmills",
+          "Dumbbells"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Small fitness centre with treadmills and dumbbells. Reviews call it clean and well equipped but also too small, with broken treadmills.",
+      "summary_es": "Gimnasio pequeño con cintas y mancuernas. Las opiniones lo describen como limpio y bien equipado, pero también demasiado pequeño y con cintas averiadas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Luton/Hotels/gym",
+        "https://www.booking.com/fourstars/city/gb/luton.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Holiday Inn London Luton Airport by IHG",
+      "stars": 3,
+      "area": "Airport",
+      "bookingUrl": "https://www.booking.com/hotel/gb/holiday-inn-london-luton-airport.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "New equipment"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Small fitness centre open 24 hours with new equipment that reviews call well equipped. Some guests say it is occasionally closed.",
+      "summary_es": "Gimnasio pequeño abierto 24 horas con equipos nuevos que las opiniones califican de bien equipado. Algunos huéspedes dicen que a veces está cerrado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Luton/Hotels/gym",
+        "https://www.priceline.com/hotel-deals/en-us/P3000035958/H33842306/holiday-inn-london-luton-airport-by-ihg.ssp"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "slug": "leicester-unitedkingdom",
+  "city": "Leicester",
+  "country": "United Kingdom",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "The widest published equipment list in the city, from free weights and kettlebells to a battle rope.",
+  "bestReason_es": "La lista de equipamiento publicada más completa de la ciudad, desde peso libre y kettlebells hasta cuerda de batalla.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Novotel Leicester",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/novotel-leicester.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Treadmills",
+          "Elliptical trainer",
+          "Rowing machine",
+          "Kettlebells",
+          "Free weights",
+          "Les Mills virtual bike",
+          "Battle rope"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Fitness centre with treadmills, an elliptical, a rowing machine, kettlebells, free weights, a Les Mills virtual bike and a battle rope. Some guests find it small and miss drinking water in the gym.",
+      "summary_es": "Gimnasio con cintas, elíptica, remo, kettlebells, peso libre, bici virtual Les Mills y cuerda de batalla. A algunos huéspedes les parece pequeño y echan en falta agua en la sala.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Leicester/Hotels/gym",
+        "https://www.booking.com/fourstars/city/gb/leicester.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Holiday Inn Leicester City by IHG",
+      "stars": 4,
+      "area": "City centre",
+      "bookingUrl": "https://www.booking.com/hotel/gb/holiday-inn-leicester-city.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Listed with a gym and a pool that reviews say children enjoy. No gym details are published.",
+      "summary_es": "Aparece con gimnasio y una piscina que, según las opiniones, gusta a los niños. No se publican detalles del gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Leicester/Hotels/gym",
+        "https://www.booking.com/fourstars/city/gb/leicester.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Ramada Encore by Wyndham Leicester City Centre",
+      "stars": 3,
+      "area": "City centre",
+      "bookingUrl": "https://www.booking.com/hotel/gb/ramada-encore-leicester.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Modern adjustable equipment"
+        ],
+        "extras": [],
+        "access": "Free for guests"
+      },
+      "summary_en": "Basement gym, free for guests, with modern adjustable equipment. Reviews call it well equipped and quiet, though some find it small.",
+      "summary_es": "Gimnasio en el sótano, gratuito para huéspedes, con equipos modernos y regulables. Las opiniones lo describen como bien equipado y tranquilo, aunque a algunos les parece pequeño.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Leicester/Hotels/gym",
+        "https://uk.hotels.com/ho374492/ramada-encore-by-wyndham-leicester-city-centre-leicester-united-kingdom/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

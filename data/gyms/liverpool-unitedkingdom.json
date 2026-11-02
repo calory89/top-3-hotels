@@ -1,0 +1,84 @@
+{
+  "slug": "liverpool-unitedkingdom",
+  "city": "Liverpool",
+  "country": "United Kingdom",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Gym that guests rate as excellent and well equipped, with a steam room and spa.",
+  "bestReason_es": "Gimnasio que los huéspedes valoran como excelente y bien equipado, con baño de vapor y spa.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Municipal Hotel Liverpool - MGallery Collection",
+      "stars": 5,
+      "area": "Shopping District",
+      "bookingUrl": "https://www.booking.com/hotel/gb/the-municipal-liverpool-mgallery.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Steam room",
+          "Spa"
+        ],
+        "access": "Extra charge"
+      },
+      "summary_en": "Gym that guests call excellent and well equipped, with a steam room and spa. Access costs extra and some reviews say it needs renovation.",
+      "summary_es": "Gimnasio que los huéspedes califican de excelente y bien equipado, con baño de vapor y spa. El acceso tiene coste adicional y algunas opiniones dicen que necesita una renovación.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Liverpool/Hotels/gym",
+        "https://www.booking.com/fivestars/city/gb/liverpool.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Titanic Hotel Liverpool",
+      "stars": 4,
+      "area": "Stanley Dock",
+      "bookingUrl": "https://www.booking.com/hotel/gb/titanic-liverpool.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Technogym equipment"
+        ],
+        "extras": [],
+        "access": "Complimentary for guests"
+      },
+      "summary_en": "Gym with Technogym equipment, complimentary for all hotel guests. No size or hours are published.",
+      "summary_es": "Gimnasio con equipos Technogym, gratuito para todos los huéspedes. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Liverpool/Hotels/gym",
+        "https://www.booking.com/fourstars/city/gb/liverpool.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hampton By Hilton Liverpool City Centre",
+      "stars": 3,
+      "area": "City centre",
+      "bookingUrl": "https://www.booking.com/hotel/gb/hampton-by-hilton-liverpool-city-centre.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Small gym that guests see as a bonus, though reviews mention treadmills that did not work and occasional maintenance issues.",
+      "summary_es": "Gimnasio pequeño que los huéspedes ven como un extra, aunque las opiniones mencionan cintas que no funcionaban y problemas puntuales de mantenimiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Liverpool/Hotels/gym",
+        "https://www.travelmyth.co.uk/Liverpool/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

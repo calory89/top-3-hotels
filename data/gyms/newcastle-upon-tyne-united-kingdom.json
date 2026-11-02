@@ -1,0 +1,94 @@
+{
+  "slug": "newcastle-upon-tyne-united-kingdom",
+  "city": "Newcastle upon Tyne",
+  "country": "United Kingdom",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Cardio room, functional room and free weights room, with an indoor pool, plunge pool, classes and personal trainers.",
+  "bestReason_es": "Sala de cardio, sala funcional y sala de peso libre, con piscina cubierta, piscina de inmersión, clases y entrenadores personales.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Dakota Newcastle",
+      "stars": 5,
+      "area": "Quayside",
+      "bookingUrl": "https://www.booking.com/hotel/gb/dakota-newcastle.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a fitness centre. No equipment, size or hours are published.",
+      "summary_es": "Aparece con gimnasio. No se publican equipamiento, tamaño ni horario.",
+      "sources": [
+        "https://www.booking.com/fivestars/city/gb/newcastle-upon-tyne.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Grand Hotel Gosforth Park",
+      "stars": 4,
+      "area": "Gosforth",
+      "bookingUrl": "https://www.booking.com/hotel/gb/grand-hotel-gosforth-park.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio equipment",
+          "Free weights room"
+        ],
+        "extras": [
+          "Functional fitness room",
+          "Indoor pool",
+          "Sauna",
+          "Steam room",
+          "Plunge pool",
+          "Fitness classes",
+          "Personal trainers"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym with cardio equipment, a functional fitness room and a separate free weights room, plus an indoor pool, sauna, steam room, plunge pool, classes and personal trainers. Reviews call it clean and well maintained.",
+      "summary_es": "Gimnasio con cardio, sala funcional y sala aparte de peso libre, además de piscina cubierta, sauna, baño de vapor, piscina de inmersión, clases y entrenadores personales. Las opiniones lo describen como limpio y bien cuidado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Newcastle-upon-Tyne/Hotels/gym",
+        "https://www.booking.com/fourstars/city/gb/newcastle-upon-tyne.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hampton by Hilton Newcastle",
+      "stars": 3,
+      "area": "City centre",
+      "bookingUrl": "https://www.booking.com/hotel/gb/hampton-by-hilton-newcastle.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Cardio machines",
+          "Resistance machines",
+          "Weights",
+          "Peloton bike"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "24-hour fitness room with cardio and resistance machines, weights and a Peloton bike. Reviewers would like more dumbbells and mention occasional closures for maintenance.",
+      "summary_es": "Gimnasio 24 horas con máquinas de cardio y fuerza, pesas y una bici Peloton. Los huéspedes piden más mancuernas y mencionan cierres puntuales por mantenimiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Newcastle-upon-Tyne/Hotels/gym",
+        "https://www.travelmyth.co.uk/Newcastle-upon-Tyne/Hotels/gym-three_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}
