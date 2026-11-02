@@ -1,0 +1,58 @@
+{
+  "slug": "akita-japan",
+  "city": "Akita",
+  "country": "Japan",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Guests can use JEXER Light Gym Akita, a separate fitness gym, with a paid access pass.",
+  "bestReason_es": "Los huéspedes pueden usar JEXER Light Gym Akita, un gimnasio aparte, con un pase de pago.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Metropolitan Akita",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/jp/hoterumetoroporitanqiu-tian.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": "Paid access pass to JEXER Light Gym Akita"
+      },
+      "summary_en": "Guests have access to JEXER Light Gym Akita with a paid access pass. No size, equipment or hours are published.",
+      "summary_es": "Los huéspedes pueden acceder a JEXER Light Gym Akita con un pase de pago. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Akita/Hotels/gym",
+        "https://www.booking.com/fourstars/city/jp/akita.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "ANA Crowne Plaza Akita by IHG",
+      "stars": 4,
+      "area": "Near Akita Station",
+      "bookingUrl": "https://www.booking.com/hotel/jp/ana-crowne-plaza-akita-an-ihg-hotel.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "City-centre hotel near Akita Station listed with a gym. No gym details are published.",
+      "summary_es": "Hotel céntrico cerca de la estación de Akita que figura con gimnasio. No se publican detalles del gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Akita/Hotels/gym",
+        "https://www.booking.com/fourstars/city/jp/akita.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

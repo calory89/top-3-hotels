@@ -1,0 +1,42 @@
+{
+  "slug": "ragusa-italy",
+  "city": "Ragusa",
+  "country": "Italy",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "The only Ragusa hotel with a confirmed health club, plus a spa and outdoor pool.",
+  "bestReason_es": "El único hotel de Ragusa con health club confirmado, además de spa y piscina exterior.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": null,
+    "standard": {
+      "hotel": "Poggio del Sole Hotel",
+      "stars": 4,
+      "area": "Contrada Cimilla",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Health club",
+          "Spa",
+          "Outdoor pool",
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Hotel in Contrada Cimilla, about 5 km from central Ragusa, with a health club, spa, outdoor pool and hot tub. No gym details are published.",
+      "summary_es": "Hotel en Contrada Cimilla, a unos 5 km del centro de Ragusa, con health club, spa, piscina exterior y jacuzzi. No se publican detalles del gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ragusa/Hotels/gym",
+        "https://www.hotels.com/de712044-am2/gym-hotels-ragusa-italy/"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

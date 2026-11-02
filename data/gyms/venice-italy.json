@@ -1,0 +1,91 @@
+{
+  "slug": "venice-italy",
+  "city": "Venice",
+  "country": "Italy",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "The most detailed hotel gym listing found in Venice: 45 m2 with cardio machines, barbells, dumbbells and kettlebells.",
+  "bestReason_es": "El gimnasio de hotel con más datos publicados en Venecia: 45 m2 con cardio, barras, mancuernas y kettlebells.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "JW Marriott Venice Resort & Spa",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/jw-marriott-venice-resort-amp-spa.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Large wellness area",
+          "Fitness classes",
+          "Personal training"
+        ],
+        "access": null
+      },
+      "summary_en": "Island resort whose gym sits inside a large wellness area, with fitness classes and personal training. No size or equipment list is published.",
+      "summary_es": "Resort en una isla con gimnasio dentro de una gran zona de bienestar, clases y entrenamiento personal. No se publican tamaño ni equipamiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Venice/Hotels/gym",
+        "https://www.booking.com/fivestars/city/it/venice.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Saturnia & International",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/hotelsaturniainternational.html",
+      "website": null,
+      "gym": {
+        "sizeM2": 45,
+        "hours": null,
+        "equipment": [
+          "4 cardio machines (treadmills, bikes, rowers, ellipticals)",
+          "2 multi-station machines",
+          "Benches",
+          "Dumbbells",
+          "Barbells",
+          "Kettlebells",
+          "Resistance bands"
+        ],
+        "extras": [],
+        "access": "7 euros per day"
+      },
+      "summary_en": "Basic 45 m2 fitness room with four cardio machines, two multi-station machines, benches, dumbbells, barbells and kettlebells. Use costs 7 euros per day.",
+      "summary_es": "Sala de fitness básica de 45 m2 con cuatro máquinas de cardio, dos multiestaciones, bancos, mancuernas, barras y kettlebells. Cuesta 7 euros al día.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Venice/Hotels/gym",
+        "https://www.booking.com/fourstars/city/it/venice.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Combo Venezia",
+      "stars": null,
+      "area": "Cannaregio",
+      "bookingUrl": "https://www.booking.com/hotel/it/we-crociferi.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Hostel in Cannaregio listed with a gym. No details on size, equipment or hours are published.",
+      "summary_es": "Hostel en Cannaregio que figura con gimnasio. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Venice/Hotels/gym",
+        "https://sp.booking.com/hotel/it/we-crociferi.en-gb.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

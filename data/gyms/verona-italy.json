@@ -1,0 +1,89 @@
+{
+  "slug": "verona-italy",
+  "city": "Verona",
+  "country": "Italy",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Fitness-themed hotel with an indoor pool, sauna and steam room; reviewers call the gym well equipped.",
+  "bestReason_es": "Hotel dedicado al fitness con piscina cubierta, sauna y baño de vapor; los huéspedes dicen que el gimnasio está bien equipado.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "VISTA Verona",
+      "stars": 5,
+      "area": "Centre",
+      "bookingUrl": "https://www.booking.com/hotel/it/vista-palazzo.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool",
+          "Sauna",
+          "Hot tub",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Central hotel with a fitness centre inside a spa and wellness area that has an indoor pool, sauna and hot tub. No gym size or equipment list is published.",
+      "summary_es": "Hotel céntrico con gimnasio dentro de una zona de spa con piscina cubierta, sauna y jacuzzi. No se publican tamaño ni equipamiento del gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Verona/Hotels/gym",
+        "https://www.booking.com/fivestars/city/it/verona.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel San Marco Fitness Pool & Spa",
+      "stars": 4,
+      "area": "About 4 km from the centre",
+      "bookingUrl": "https://www.booking.com/hotel/it/san-marco-city-resort-spa.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool",
+          "Spa tub",
+          "Sauna",
+          "Steam room"
+        ],
+        "access": null
+      },
+      "summary_en": "Reviewers call the gym very well equipped, though some mention old machines and light weights. Indoor pool, sauna and steam room are available for a surcharge.",
+      "summary_es": "Los huéspedes dicen que el gimnasio está muy equipado, aunque algunos citan máquinas viejas y pesos ligeros. Piscina cubierta, sauna y baño de vapor con suplemento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Verona/Hotels/gym",
+        "https://www.booking.com/hotel/it/san-marco-city-resort-spa.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Piccolo",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/hotelpiccolo.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": "Free for guests"
+      },
+      "summary_en": "Free gym that reviewers describe as spacious, clean and with a wide range of equipment; one guest called it one of the best hotel gyms they had used. Some machines were out of order.",
+      "summary_es": "Gimnasio gratuito que los huéspedes describen como amplio, limpio y con mucho equipamiento; uno lo llamó de los mejores gimnasios de hotel que había usado. Algunas máquinas no funcionaban.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Verona/Hotels/gym",
+        "https://www.booking.com/threestars/city/it/verona.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

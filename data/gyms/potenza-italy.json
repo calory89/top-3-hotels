@@ -1,0 +1,39 @@
+{
+  "slug": "potenza-italy",
+  "city": "Potenza",
+  "country": "Italy",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Free fitness area for guests with Technogym machines.",
+  "bestReason_es": "Zona de fitness gratuita para huéspedes con máquinas Technogym.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": null,
+    "standard": {
+      "hotel": "Albergo La Primula",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/albergo-la-primula.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Technogym machines"
+        ],
+        "extras": [],
+        "access": "Free for guests"
+      },
+      "summary_en": "4-star hotel with a free fitness area for guests equipped with Technogym machines. No size or hours are published.",
+      "summary_es": "Hotel de 4 estrellas con zona de fitness gratuita para huéspedes y máquinas Technogym. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Potenza/Hotels/gym",
+        "https://www.booking.com/fourstars/city/it/potenza.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

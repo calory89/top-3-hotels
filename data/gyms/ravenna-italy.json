@@ -1,0 +1,39 @@
+{
+  "slug": "ravenna-italy",
+  "city": "Ravenna",
+  "country": "Italy",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "The only hotel in central Ravenna confirmed with a free gym for guests.",
+  "bestReason_es": "El único hotel del centro de Rávena con gimnasio gratuito confirmado para huéspedes.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": null,
+    "standard": {
+      "hotel": "Palazzo Bezzi Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/palazzo-bezzi.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Wellness centre"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "4-star hotel about 500 m from the centre with a free gym and a wellness centre. No size, hours or equipment details are published.",
+      "summary_es": "Hotel de 4 estrellas a unos 500 m del centro con gimnasio gratuito y centro de bienestar. No se publican tamaño, horario ni equipamiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ravenna/Hotels/gym",
+        "https://www.booking.com/fourstars/city/it/ravenna.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

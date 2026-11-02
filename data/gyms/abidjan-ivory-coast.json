@@ -1,0 +1,85 @@
+{
+  "slug": "abidjan-ivory-coast",
+  "city": "Abidjan",
+  "country": "Ivory Coast",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Two Technogym fitness centres open 24/7, plus garden yoga sessions.",
+  "bestReason_es": "Dos gimnasios Technogym abiertos 24 horas, además de sesiones de yoga en el jardín.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Sofitel Abidjan Hotel Ivoire",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/ci/sofitel-abidjan-ha-tel-ivoire.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Technogym equipment"
+        ],
+        "extras": [
+          "Second fitness centre on the 22nd floor for tower guests",
+          "Garden yoga sessions"
+        ],
+        "access": null
+      },
+      "summary_en": "Two fitness centres with Technogym equipment, open 24/7, one of them on the 22nd floor for tower guests. Yoga sessions are held in the garden.",
+      "summary_es": "Dos gimnasios con equipos Technogym abiertos 24 horas, uno en la planta 22 para los huéspedes de la torre. Hay sesiones de yoga en el jardín.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Abidjan/Hotels/gym",
+        "https://www.booking.com/fivestars/city/ci/abidjan.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Azalaï Hôtel Abidjan",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/ci/azalai-abidjan.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Spa hotel with a health club and sauna. No gym size or equipment list is published.",
+      "summary_es": "Hotel con spa, club de salud y sauna. No se publican tamaño ni equipamiento del gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Abidjan/Hotels/gym",
+        "https://www.booking.com/fourstars/city/ci/abidjan.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "HOTEL ASTRAL",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Three-star hotel listed with a gym. No details on size, equipment or hours are published.",
+      "summary_es": "Hotel de tres estrellas que figura con gimnasio. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Abidjan/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

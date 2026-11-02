@@ -1,0 +1,65 @@
+{
+  "slug": "viterbo-italy",
+  "city": "Viterbo",
+  "country": "Italy",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Thermal spa hotel with a health club, two outdoor pools, hot springs and a wellness centre.",
+  "bestReason_es": "Hotel termal con club de salud, dos piscinas exteriores, aguas termales y centro de bienestar.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Salus Terme - Adults Only",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/grand-salus-e-delle-terme-pianeta-benessere.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Two outdoor pools",
+          "Hot springs",
+          "Wellness centre",
+          "Saline pool"
+        ],
+        "access": "May cost extra"
+      },
+      "summary_en": "Thermal hotel with a health club, two outdoor pools, hot springs and a wellness centre. The fitness centre may cost extra; no equipment list is published.",
+      "summary_es": "Hotel termal con club de salud, dos piscinas exteriores, aguas termales y centro de bienestar. El gimnasio puede tener coste extra; no se publica el equipamiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Viterbo/Hotels/gym",
+        "https://www.booking.com/fourstars/city/it/viterbo.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Niccolo' V - Terme dei Papi",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/niccolo-39-v-4-terme-dei-papi.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Access to thermal pools"
+        ],
+        "access": null
+      },
+      "summary_en": "Hotel at the Terme dei Papi with a fitness centre and access to the thermal pools. No gym details are published.",
+      "summary_es": "Hotel en las Terme dei Papi con gimnasio y acceso a las piscinas termales. No se publican detalles del gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Viterbo/Hotels/gym",
+        "https://www.booking.com/fourstars/city/it/viterbo.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

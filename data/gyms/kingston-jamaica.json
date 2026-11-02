@@ -1,0 +1,94 @@
+{
+  "slug": "kingston-jamaica",
+  "city": "Kingston",
+  "country": "Jamaica",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Large 24-hour fitness centre with modern equipment, plus a private jogging trail and tennis courts.",
+  "bestReason_es": "Gimnasio grande abierto 24 horas con equipos modernos, además de pista privada para correr y pistas de tenis.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Jamaica Pegasus Hotel",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/jm/the-jamaica-pegasus.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Modern equipment"
+        ],
+        "extras": [
+          "Private jogging trail",
+          "Tennis courts"
+        ],
+        "access": null
+      },
+      "summary_en": "Large 24-hour fitness centre with modern equipment, plus a private jogging trail and tennis courts. No size or detailed equipment list is published.",
+      "summary_es": "Gimnasio grande abierto 24 horas con equipos modernos, además de pista privada para correr y pistas de tenis. No se publican tamaño ni equipamiento detallado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Kingston/Hotels/gym",
+        "https://www.booking.com/fivestars/city/jm/kingston.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "ROK Hotel Kingston, Tapestry Collection By Hilton",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/jm/rok-hotel-kingston-tapestry-collection-by-hilton.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Hotel opened in January 2022 with a fitness centre for guests. No gym details are published.",
+      "summary_es": "Hotel abierto en enero de 2022 con gimnasio para huéspedes. No se publican detalles del gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Kingston/Hotels/gym",
+        "https://www.booking.com/fourstars/city/jm/kingston.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "The Liguanea Club",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/jm/the-liguanea-club.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Strength machines",
+          "Cardio machines",
+          "Free weights",
+          "Mats",
+          "Physio balls"
+        ],
+        "extras": [
+          "Tennis courts",
+          "Squash courts"
+        ],
+        "access": null
+      },
+      "summary_en": "Club gym with strength and cardio machines, free weights, mats and physio balls, plus tennis and squash courts. Guests call it well sized and adequately equipped but dated.",
+      "summary_es": "Gimnasio de club con máquinas de fuerza y cardio, peso libre, esterillas y fitballs, además de tenis y squash. Los huéspedes lo ven amplio y bien equipado, aunque anticuado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Kingston/Hotels/gym",
+        "https://traveleon.ai/hotels/the-liguanea-club-7663575",
+        "https://www.booking.com/hotel/jm/the-liguanea-club.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

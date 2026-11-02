@@ -1,0 +1,43 @@
+{
+  "slug": "rapallo-italy",
+  "city": "Rapallo",
+  "country": "Italy",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Sea-view fitness centre with modern machines plus a wellness centre with a heated indoor pool.",
+  "bestReason_es": "Gimnasio con vistas al mar y máquinas modernas, además de centro de bienestar con piscina cubierta climatizada.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Excelsior Palace Portofino Coast",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/excelsior-palace.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Modern machines"
+        ],
+        "extras": [
+          "Sea view",
+          "Wellness centre",
+          "Heated indoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre with modern machines overlooking the sea, plus a wellness centre with a heated indoor pool. Size and hours are not published.",
+      "summary_es": "Gimnasio con máquinas modernas y vistas al mar, además de centro de bienestar con piscina cubierta climatizada. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Rapallo/Hotels/gym",
+        "https://www.booking.com/fivestars/city/it/rapallo.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}
