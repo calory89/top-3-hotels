@@ -1,0 +1,89 @@
+{
+  "slug": "atlanta-united-states",
+  "city": "Atlanta",
+  "country": "United States",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Guests describe a spacious gym with modern equipment, a wide range of machines and free weights.",
+  "bestReason_es": "Los huéspedes describen un gimnasio amplio con equipos modernos, mucha variedad de máquinas y peso libre.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The St. Regis Atlanta",
+      "stars": 5,
+      "area": "Buckhead",
+      "bookingUrl": "https://www.booking.com/hotel/us/st-regis-buckhead-atlanta.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Personal trainers",
+          "Wellness programs",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Described as a modern gym with dedicated personal trainers and wellness programs, next to the spa. No size, equipment list or hours are published.",
+      "summary_es": "Se describe como un gimnasio moderno con entrenadores personales y programas de bienestar, junto al spa. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Atlanta/Hotels/gym",
+        "https://www.booking.com/fivestars/city/us/atlanta.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hyatt Regency Atlanta",
+      "stars": 4,
+      "area": "Downtown",
+      "bookingUrl": "https://www.booking.com/hotel/us/hyatt-regency-atlanta.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio machines",
+          "Free weights"
+        ],
+        "extras": [
+          "Clean towels"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym with cardio machines and free weights. Reviews praise the spacious layout, modern clean equipment and wide range of machines, though it can get crowded.",
+      "summary_es": "Gimnasio con máquinas de cardio y peso libre. Las opiniones destacan su amplitud, el equipo moderno y limpio y la variedad de máquinas, aunque a veces está lleno.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Atlanta/Hotels/gym",
+        "https://www.booking.com/fourstars/city/us/atlanta.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Courtyard by Marriott Atlanta Buckhead",
+      "stars": 3,
+      "area": "Buckhead",
+      "bookingUrl": "https://www.booking.com/hotel/us/courtyard-buckhead.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness center mentioned by guests alongside an indoor pool. No equipment, size or hours are published.",
+      "summary_es": "Gimnasio que los huéspedes mencionan junto a la piscina cubierta. No se publican equipamiento, tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Atlanta/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

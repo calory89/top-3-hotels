@@ -1,0 +1,60 @@
+{
+  "slug": "cheyenne-united-states",
+  "city": "Cheyenne",
+  "country": "United States",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Resort with a gym, a large warm pool and a 9-hole golf course.",
+  "bestReason_es": "Resort con gimnasio, una piscina grande y templada y campo de golf de 9 hoyos.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Little America Hotel & Resort Cheyenne",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/little-america-resort-cheyenne.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Large pool",
+          "9-hole golf course"
+        ],
+        "access": null
+      },
+      "summary_en": "The resort has a gym, and guests mention a large, warm pool and a 9-hole golf course. No gym size, hours or equipment are published.",
+      "summary_es": "El resort tiene gimnasio, y los huéspedes mencionan una piscina grande y templada y un campo de golf de 9 hoyos. No se publican tamaño, horario ni equipamiento del gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cheyenne/Hotels/gym",
+        "https://www.booking.com/fourstars/city/us/cheyenne.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Home2 Suites By Hilton Cheyenne",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/home2-suites-by-hilton-cheyenne.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "The hotel has a gym. No size, hours or equipment details are published.",
+      "summary_es": "El hotel tiene gimnasio. No se publican tamaño, horario ni equipamiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cheyenne/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

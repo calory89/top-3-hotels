@@ -1,0 +1,79 @@
+{
+  "slug": "chandler-united-states",
+  "city": "Chandler",
+  "country": "United States",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Described as a well-equipped fitness centre; the other picks only list a gym.",
+  "bestReason_es": "Se describe como un gimnasio bien equipado; las otras opciones solo indican que tienen gimnasio.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Marriott Phoenix Chandler",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/marriott-phoenix-chandler.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Described as a well-equipped fitness centre for different routines. No size, hours or equipment list is published.",
+      "summary_es": "Se describe como un gimnasio bien equipado para distintas rutinas. No se publican tamaño, horario ni lista de equipos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Chandler/Hotels/gym",
+        "https://www.booking.com/fourstars/city/us/chandler.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hilton Phoenix Chandler",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/hilton-phoenix-chandler.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "The hotel has a fitness centre. No size, hours or equipment details are published.",
+      "summary_es": "El hotel tiene gimnasio. No se publican tamaño, horario ni equipamiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Chandler/Hotels/gym",
+        "https://www.booking.com/fourstars/city/us/chandler.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hyatt Place Phoenix Chandler - Fashion Center",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/hyatt-place-phoenix-chandler-fashion-center.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "The hotel has a fitness centre. No size, hours or equipment details are published.",
+      "summary_es": "El hotel tiene gimnasio. No se publican tamaño, horario ni equipamiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Chandler/Hotels/gym",
+        "https://www.booking.com/threestars/city/us/chandler.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

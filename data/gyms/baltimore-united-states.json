@@ -1,0 +1,99 @@
+{
+  "slug": "baltimore-united-states",
+  "city": "Baltimore",
+  "country": "United States",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Gym designed by trainer Harley Pasternak, with personal training and an outdoor infinity pool.",
+  "bestReason_es": "Gimnasio diseñado por el entrenador Harley Pasternak, con entrenamiento personal y piscina infinita exterior.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Four Seasons Baltimore",
+      "stars": 5,
+      "area": "Harbor East",
+      "bookingUrl": "https://www.booking.com/hotel/us/four-seasons-baltimore.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio equipment",
+          "Weight equipment"
+        ],
+        "extras": [
+          "Designed by Harley Pasternak",
+          "Personal training",
+          "Seasonal outdoor infinity pool",
+          "Rooftop hot tub",
+          "Peloton bikes delivered to rooms on request",
+          "Full-service spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym designed by Harley Pasternak with cardio and weight equipment and personal training, plus a seasonal outdoor infinity pool and full-service spa. Peloton bikes can be delivered to rooms.",
+      "summary_es": "Gimnasio diseñado por Harley Pasternak con equipos de cardio y pesas y entrenamiento personal, además de piscina infinita exterior de temporada y spa. Se pueden pedir bicis Peloton en la habitación.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Baltimore/Hotels/gym",
+        "https://www.booking.com/fivestars/city/us/baltimore.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "The Royal Sonesta Harbor Court Baltimore",
+      "stars": 4,
+      "area": "Inner Harbor",
+      "bookingUrl": "https://www.booking.com/hotel/us/royal-sonesta-harbor-court-baltimore.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio machines",
+          "Heavier weights"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Gym with cardio machines and workout equipment including heavier weights. Reviewers call it a good gym for a hotel.",
+      "summary_es": "Gimnasio con máquinas de cardio y equipo de entrenamiento con pesos más altos. Los huéspedes lo consideran un buen gimnasio para un hotel.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Baltimore/Hotels/gym",
+        "https://www.booking.com/fourstars/city/us/baltimore.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Tru By Hilton Baltimore Harbor East",
+      "stars": 3,
+      "area": "Harbor East",
+      "bookingUrl": "https://www.booking.com/hotel/us/tru-by-hilton-baltimore-harbor-east.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Dumbbells",
+          "Resistance bands",
+          "TRX bands",
+          "Peloton bike"
+        ],
+        "extras": [
+          "Golf simulator connected"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym with dumbbells, resistance bands, TRX and a Peloton bike, connected to a golf simulator. Some guests find it spacious, others small, and the Peloton has had technical problems.",
+      "summary_es": "Gimnasio con mancuernas, bandas elásticas, TRX y una bici Peloton, conectado a un simulador de golf. A unos huéspedes les parece amplio y a otros pequeño, y la Peloton ha dado fallos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Baltimore/Hotels/gym",
+        "https://www.booking.com/threestars/city/us/baltimore.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

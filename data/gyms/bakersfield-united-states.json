@@ -1,0 +1,85 @@
+{
+  "slug": "bakersfield-united-states",
+  "city": "Bakersfield",
+  "country": "United States",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "24-hour gym that guests describe as clean with nice equipment, next to an outdoor pool.",
+  "bestReason_es": "Gimnasio abierto 24 horas que los huéspedes describen como limpio y con buen equipo, junto a una piscina exterior.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "DoubleTree by Hilton Bakersfield",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/doubletree-bakersfield.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Outdoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "24-hour fitness center next to an outdoor pool. Reviews mention nice equipment and a clean room, though some guests found part of the gym out of use.",
+      "summary_es": "Gimnasio abierto 24 horas junto a una piscina exterior. Las opiniones citan buen equipo y una sala limpia, aunque algunos huéspedes encontraron parte del gimnasio fuera de servicio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bakersfield/Hotels/gym",
+        "https://www.booking.com/fourstars/city/us/bakersfield.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Padre Hotel",
+      "stars": 4,
+      "area": "Downtown",
+      "bookingUrl": "https://www.booking.com/hotel/us/padre.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Has a 24-hour gym. No equipment or size is published.",
+      "summary_es": "Tiene gimnasio abierto 24 horas. No se publican equipamiento ni tamaño.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bakersfield/Hotels/gym",
+        "https://www.booking.com/fourstars/city/us/bakersfield.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Fairfield Inn & Suites by Marriott Bakersfield North/Airport",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/fairfield-inn-suites-by-marriott-bakersfield-north-airport.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Treadmills",
+          "Cross trainers",
+          "Free weights"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "24-hour gym with treadmills, cross trainers and free weights. Reviews call it clean and well maintained.",
+      "summary_es": "Gimnasio abierto 24 horas con cintas, elípticas y peso libre. Las opiniones lo describen como limpio y bien cuidado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bakersfield/Hotels/gym",
+        "https://www.booking.com/threestars/city/us/bakersfield.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

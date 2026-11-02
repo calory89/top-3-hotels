@@ -1,0 +1,95 @@
+{
+  "slug": "charlotte-united-states",
+  "city": "Charlotte",
+  "country": "United States",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Connected to One Athletics, a 30,000 sq ft health club that guests use at no extra cost.",
+  "bestReason_es": "Conectado con One Athletics, un club de salud de 30.000 pies cuadrados que los huéspedes usan sin coste extra.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Ritz-Carlton, Charlotte",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/ritz-carlton-charlotte.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Top-of-the-line equipment"
+        ],
+        "extras": [
+          "Indoor pool",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Described as a calm fitness space with top-of-the-line equipment, alongside an indoor pool and a spa. No size or hours are published.",
+      "summary_es": "Se describe como un gimnasio tranquilo con equipos de gama alta, junto a una piscina cubierta y un spa. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Charlotte/Hotels/gym",
+        "https://www.hotels.com/ho325988",
+        "https://www.booking.com/fivestars/city/us/charlotte.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Omni Charlotte Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/omni-charlotte.html",
+      "website": null,
+      "gym": {
+        "sizeM2": 2787,
+        "hours": null,
+        "equipment": [
+          "Exercise equipment"
+        ],
+        "extras": [
+          "One Athletics health club (30,000 sq ft)",
+          "Fitness classes",
+          "Indoor basketball",
+          "Pickleball",
+          "Yoga",
+          "Trainers",
+          "Massage"
+        ],
+        "access": "No extra cost for guests"
+      },
+      "summary_en": "Guests use One Athletics, a 30,000 sq ft health club connected to the hotel, at no extra cost. It offers classes, indoor basketball, pickleball, yoga, trainers and massage.",
+      "summary_es": "Los huéspedes usan sin coste extra One Athletics, un club de salud de 30.000 pies cuadrados conectado al hotel. Ofrece clases, baloncesto cubierto, pickleball, yoga, entrenadores y masajes.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Charlotte/Hotels/gym",
+        "https://www.booking.com/fourstars/city/us/charlotte.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hyatt Place Charlotte University Research Park",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/hyatt-place-charlotte-university.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Guests call the gym clean, well equipped and well maintained. Some reviews mention its modest size and a limited range of machines.",
+      "summary_es": "Los huéspedes describen el gimnasio como limpio, bien equipado y bien cuidado. Algunas opiniones señalan que es pequeño y con pocas máquinas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Charlotte/Hotels/gym",
+        "https://www.booking.com/threestars/city/us/charlotte.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

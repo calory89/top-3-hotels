@@ -1,0 +1,78 @@
+{
+  "slug": "auburn-alabama-united-states",
+  "city": "Auburn, Alabama",
+  "country": "United States",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": null,
+  "bestReason_en": null,
+  "bestReason_es": null,
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "The Hotel at Auburn University",
+      "stars": 4.5,
+      "area": "Campus",
+      "bookingUrl": "https://www.booking.com/hotel/us/auburn-241-south-college-street-the-hotel-at-auburn-university.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Swimming pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Listed with a fitness center and a swimming pool. No equipment, size or hours are published.",
+      "summary_es": "Figura con gimnasio y piscina. No se publican equipamiento, tamaño ni horario.",
+      "sources": [
+        "https://www.hotels.com/de1447624-am2/gym-hotels-auburn-alabama"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Graduate by Hilton Auburn",
+      "stars": 4,
+      "area": "Downtown",
+      "bookingUrl": "https://www.booking.com/hotel/us/graduate-auburn.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a fitness room. No equipment, size or hours are published.",
+      "summary_es": "Figura con sala de fitness. No se publican equipamiento, tamaño ni horario.",
+      "sources": [
+        "https://www.booking.com/fourstars/city/us/auburn.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Courtyard by Marriott Auburn",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed among Auburn hotels with a fitness center. No equipment, size or hours are published.",
+      "summary_es": "Aparece entre los hoteles de Auburn con gimnasio. No se publican equipamiento, tamaño ni horario.",
+      "sources": [
+        "https://www.hotels.com/de1447624-am2/gym-hotels-auburn-alabama"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

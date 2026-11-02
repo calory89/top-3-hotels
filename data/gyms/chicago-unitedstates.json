@@ -1,0 +1,104 @@
+{
+  "slug": "chicago-unitedstates",
+  "city": "Chicago",
+  "country": "United States",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "A full athletic club with indoor and outdoor pools, tennis, boxing and more than 200 group classes a week.",
+  "bestReason_es": "Un club deportivo completo con piscinas cubierta y exterior, tenis, boxeo y más de 200 clases colectivas a la semana.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Trump International Hotel & Tower Chicago",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/trump-international-tower-chicago.html",
+      "website": null,
+      "gym": {
+        "sizeM2": 2137,
+        "hours": null,
+        "equipment": [
+          "Technogym equipment",
+          "Free weights",
+          "Cardio machines"
+        ],
+        "extras": [
+          "75-foot heated pool",
+          "Sauna",
+          "Steam rooms",
+          "Group classes",
+          "Personal training"
+        ],
+        "access": null
+      },
+      "summary_en": "A 23,000 sq ft club with Technogym equipment, free weights and cardio machines with views. It adds a 75-foot heated pool, sauna, steam rooms, group classes and personal training.",
+      "summary_es": "Club de 23.000 pies cuadrados con equipos Technogym, peso libre y máquinas de cardio con vistas. Suma piscina climatizada de 75 pies, sauna, baños de vapor, clases colectivas y entrenamiento personal.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Chicago/Hotels/gym",
+        "https://www.booking.com/fivestars/city/us/chicago.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "The Hotel & Athletic Club at Midtown",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/the-at-midtown-chicago.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Three-level gym"
+        ],
+        "extras": [
+          "Indoor and outdoor pools",
+          "Tennis courts",
+          "Yoga, boxing and Pilates rooms",
+          "Cycling",
+          "Golf simulators",
+          "200+ group classes a week",
+          "Steam rooms and saunas in the locker rooms"
+        ],
+        "access": null
+      },
+      "summary_en": "The hotel is part of an athletic club with a three-level gym, indoor and outdoor pools, tennis courts and more than 200 group classes a week. Reviews mention yoga, boxing and Pilates rooms plus saunas and steam rooms.",
+      "summary_es": "El hotel forma parte de un club deportivo con gimnasio de tres plantas, piscinas cubierta y exterior, pistas de tenis y más de 200 clases colectivas a la semana. Las opiniones citan salas de yoga, boxeo y pilates, además de saunas y baños de vapor.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Chicago/Hotels/gym",
+        "https://www.priceline.com/hotel-deals/h89597504/US/Illinois/Chicago/The-Hotel-at-Midtown.html",
+        "https://www.booking.com/hotel/us/the-at-midtown-chicago.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hilton Chicago",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/hilton-chicago.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Varied equipment"
+        ],
+        "extras": [
+          "Large pool"
+        ],
+        "access": "15 USD per person per day"
+      },
+      "summary_en": "A sizeable fitness centre with varied equipment and a large pool. Access costs 15 dollars per person per day, which some guests found disappointing.",
+      "summary_es": "Gimnasio amplio con equipamiento variado y una piscina grande. El acceso cuesta 15 dólares por persona y día, algo que a algunos huéspedes no les gustó.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Chicago/Hotels/gym",
+        "https://www.booking.com/threestars/city/us/chicago.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

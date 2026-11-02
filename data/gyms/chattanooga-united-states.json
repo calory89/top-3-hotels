@@ -1,0 +1,87 @@
+{
+  "slug": "chattanooga-united-states",
+  "city": "Chattanooga",
+  "country": "United States",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "24-hour gym with free weights and cardio equipment that guests praise for its equipment quality.",
+  "bestReason_es": "Gimnasio 24 horas con peso libre y cardio que los huéspedes elogian por la calidad del equipo.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "The Read House Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/sheraton-read-house-chattanooga.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Peloton bike"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Fitness facility with a Peloton bike, described as having modern equipment. No size or hours are published.",
+      "summary_es": "Gimnasio con bicicleta Peloton, descrito con equipos modernos. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Chattanooga/Hotels/gym",
+        "https://www.booking.com/fourstars/city/us/chattanooga.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "The Westin Chattanooga",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/the-westin-chattanooga.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "RunWESTIN program",
+          "Gear Lending program"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness studio with the RunWESTIN running program and Gear Lending for workout clothes and shoes. No size or equipment list is published.",
+      "summary_es": "Sala de fitness con el programa de carreras RunWESTIN y préstamo de ropa y zapatillas de deporte. No se publican tamaño ni lista de equipos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Chattanooga/Hotels/gym",
+        "https://www.booking.com/fourstars/city/us/chattanooga.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Aloft by Marriott Chattanooga Hamilton Place",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/aloft-chattanooga-hamilton-place.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Free weights",
+          "Cardio equipment"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "24-hour fitness centre with free weights and cardio equipment. Reviews praise the round-the-clock access and the quality of the equipment.",
+      "summary_es": "Gimnasio 24 horas con peso libre y equipos de cardio. Las opiniones destacan el acceso a cualquier hora y la calidad del equipo.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Chattanooga/Hotels/gym",
+        "https://www.booking.com/threestars/city/us/chattanooga.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

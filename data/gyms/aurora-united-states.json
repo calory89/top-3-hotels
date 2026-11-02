@@ -1,0 +1,90 @@
+{
+  "slug": "aurora-united-states",
+  "city": "Aurora",
+  "country": "United States",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Rated Perfect GymFactor by HotelGyms, with sauna and spa at the resort.",
+  "bestReason_es": "Calificado con GymFactor perfecto en HotelGyms, con sauna y spa en el resort.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Gaylord Rockies Resort & Convention Center",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/gaylord-rockies-resort-convention-center.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Sauna",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "HotelGyms gives the gym a Perfect GymFactor, and the resort lists a fitness center, sauna and spa. No size, equipment list or hours are published.",
+      "summary_es": "HotelGyms da al gimnasio un GymFactor perfecto y el resort cuenta con gimnasio, sauna y spa. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/us/aurora/gaylord-rockies-resort-and-convention-center/3712668",
+        "https://www.travelmyth.co.uk/Aurora/Hotels/gym",
+        "https://www.booking.com/fourstars/city/us/aurora.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hyatt Regency Denver Anschutz Medical Campus",
+      "stars": 4,
+      "area": "Anschutz Medical Campus",
+      "bookingUrl": "https://www.booking.com/hotel/us/hyatt-regency-aurora-conference-ctr.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Seasonal outdoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness center and seasonal outdoor pool; one guest calls the gym decent. No equipment, size or hours are published.",
+      "summary_es": "Gimnasio y piscina exterior de temporada; un huésped lo califica de correcto. No se publican equipamiento, tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Aurora/Hotels/gym",
+        "https://www.booking.com/fourstars/city/us/aurora.html",
+        "https://www.hotels.com/de1523787-am2/gym-hotels-aurora-colorado"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hyatt House Denver Aurora Anschutz Medical Campus",
+      "stars": 3,
+      "area": "Anschutz Medical Campus",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Upgraded equipment"
+        ],
+        "extras": [
+          "Pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Reviews describe a small but spotless gym with upgraded, easy-to-use equipment, plus a clean pool. No hours are published.",
+      "summary_es": "Las opiniones describen un gimnasio pequeño pero impecable, con equipos renovados y fáciles de usar, y una piscina limpia. No se publica el horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Aurora/Hotels/gym",
+        "https://www.hotels.com/de1523787-am2/gym-hotels-aurora-colorado"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

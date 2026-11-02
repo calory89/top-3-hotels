@@ -1,0 +1,41 @@
+{
+  "slug": "centennial-united-states",
+  "city": "Centennial",
+  "country": "United States",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "The only hotel in the city with guest reviews of its gym, which they call clean.",
+  "bestReason_es": "El único hotel de la ciudad con opiniones sobre su gimnasio, que los huéspedes describen como limpio.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": null,
+    "standard": null,
+    "budget": {
+      "hotel": "Drury Inn & Suites Denver Tech Center",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/drury-inn-amp-suitesdenver-tech-center.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Hot tub",
+          "Half indoor, half outdoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Exercise room with a hot tub and a half indoor, half outdoor pool. Reviewers found the gym clean, though the pool and spa were sometimes closed for maintenance.",
+      "summary_es": "Sala de ejercicio con jacuzzi y una piscina mitad cubierta y mitad exterior. Los huéspedes encontraron el gimnasio limpio, aunque la piscina y el spa a veces cerraban por mantenimiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Centennial/Hotels/gym",
+        "https://www.priceline.com/hotel-deals/en-us/P3000002589/H4992805/drury-inn-suites-denver-tech-center.ssp",
+        "https://www.booking.com/fourstars/city/us/centennial.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

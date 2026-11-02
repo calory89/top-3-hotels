@@ -1,0 +1,101 @@
+{
+  "slug": "asheville-united-states",
+  "city": "Asheville",
+  "country": "United States",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Full sports complex with weight and cardio rooms, Peloton bikes, an indoor pool, classes and tennis and pickleball courts.",
+  "bestReason_es": "Complejo deportivo completo con salas de pesas y cardio, bicis Peloton, piscina cubierta, clases y pistas de tenis y pickleball.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "The Omni Grove Park Inn",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/omni-asheville-grove-park-inn-space.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Weight room",
+          "Cardio room",
+          "Peloton bikes"
+        ],
+        "extras": [
+          "Indoor pool",
+          "Indoor and outdoor tennis and pickleball courts",
+          "Classes from Aqua Fit to Body Sculpt",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Sports complex with weight and cardio rooms, Peloton bikes, an indoor pool, indoor and outdoor tennis and pickleball courts and classes from Aqua Fit to Body Sculpt. No hours are published.",
+      "summary_es": "Complejo deportivo con salas de pesas y cardio, bicis Peloton, piscina cubierta, pistas de tenis y pickleball interiores y exteriores y clases de Aqua Fit a Body Sculpt. No se publica el horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Asheville/Hotels/gym",
+        "https://www.booking.com/fourstars/city/us/asheville.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Crowne Plaza Resort Asheville by IHG",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/crowne-plaza-resort-asheville.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "20+ cardio machines",
+          "15 to 19 strength machines",
+          "Dumbbells up to 42 kg"
+        ],
+        "extras": [
+          "Racquet Club",
+          "Saltwater lap pool",
+          "Heated outdoor pool",
+          "9-hole golf course",
+          "Tennis courts"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym described with more than 20 cardio machines, 15 to 19 strength machines and dumbbells up to 42 kg, plus a racquet club, saltwater lap pool and 9-hole golf course.",
+      "summary_es": "Gimnasio con más de 20 máquinas de cardio, entre 15 y 19 de fuerza y mancuernas de hasta 42 kg, además de club de raqueta, piscina de agua salada para nadar largos y golf de 9 hoyos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Asheville/Hotels/gym",
+        "https://www.booking.com/fourstars/city/us/asheville.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Courtyard Asheville Biltmore Village",
+      "stars": 3,
+      "area": "Biltmore Village",
+      "bookingUrl": "https://www.booking.com/hotel/us/courtyard-asheville-biltmore-village.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool",
+          "Towels and water refill station"
+        ],
+        "access": null
+      },
+      "summary_en": "Reviews describe a spacious, clean and well-equipped gym with towels and a water refill station, next to an indoor pool. No equipment list or hours are published.",
+      "summary_es": "Las opiniones describen un gimnasio amplio, limpio y bien equipado, con toallas y fuente de agua, junto a una piscina cubierta. No se publican equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Asheville/Hotels/gym",
+        "https://www.travelmyth.co.uk/Asheville/Hotels/gym-three_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

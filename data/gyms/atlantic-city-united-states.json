@@ -1,0 +1,60 @@
+{
+  "slug": "atlantic-city-united-states",
+  "city": "Atlantic City",
+  "country": "United States",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Guests have a fitness room and access to the Borgata fitness facilities.",
+  "bestReason_es": "Los huéspedes tienen sala de fitness y acceso a las instalaciones deportivas del Borgata.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "MGM Tower at Borgata",
+      "stars": 5,
+      "area": "Marina District",
+      "bookingUrl": "https://www.booking.com/hotel/us/the-water-club.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Access to Borgata fitness facilities"
+        ],
+        "access": null
+      },
+      "summary_en": "Has a fitness room and gives access to the Borgata fitness facilities. No size, equipment list or hours are published.",
+      "summary_es": "Tiene sala de fitness y da acceso a las instalaciones deportivas del Borgata. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Atlantic-City/Hotels/gym",
+        "https://www.booking.com/fivestars/city/us/atlantic-city.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Ocean Casino Resort",
+      "stars": 4,
+      "area": "Boardwalk",
+      "bookingUrl": "https://www.booking.com/hotel/us/ocean-resort-casino-atlantic-city.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Described as a well-equipped fitness center with a dedicated workout space. No size, equipment list or hours are published.",
+      "summary_es": "Se describe como un gimnasio bien equipado con zona de entrenamiento propia. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Atlantic-City/Hotels/gym",
+        "https://www.booking.com/fourstars/city/us/atlantic-city.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

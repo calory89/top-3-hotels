@@ -1,0 +1,92 @@
+{
+  "slug": "berkeley-united-states",
+  "city": "Berkeley",
+  "country": "United States",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "A full health club with classes, three pools, tennis courts, sauna and steam room.",
+  "bestReason_es": "Un club deportivo completo con clases, tres piscinas, pistas de tenis, sauna y baño de vapor.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Claremont Club & Spa, A Fairmont Hotel",
+      "stars": 5,
+      "area": "Claremont Hills",
+      "bookingUrl": "https://www.booking.com/hotel/us/the-claremont-resort-spa.html",
+      "website": "https://www.fairmont.com/claremont-berkeley/",
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Gym machines (per guest reviews)"
+        ],
+        "extras": [
+          "Health club",
+          "Pilates, fitness and yoga classes",
+          "3 outdoor pools",
+          "8 outdoor tennis courts",
+          "4 pickleball courts",
+          "Sauna",
+          "Steam room",
+          "Hot tub"
+        ],
+        "access": "Included in the resort fee; gym reservations required in advance"
+      },
+      "summary_en": "Full health club with Pilates, fitness and yoga classes, three outdoor pools, eight tennis courts, sauna and steam room. Guests praise the machines; access is included in the resort fee and the gym must be booked in advance.",
+      "summary_es": "Club deportivo completo con clases de pilates, fitness y yoga, tres piscinas exteriores, ocho pistas de tenis, sauna y baño de vapor. Los huéspedes elogian las máquinas; el acceso va incluido en la tasa del resort y hay que reservar el gimnasio con antelación.",
+      "sources": [
+        "https://www.expedia.com/Oakland-Hotels-Claremont-Club-Spa-A-Fairmont-Hotel.h6609.Hotel-Information",
+        "https://www.travelmyth.co.uk/Berkeley/Hotels/gym"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "DoubleTree by Hilton Hotel Berkeley Marina",
+      "stars": 4,
+      "area": "Berkeley Marina",
+      "bookingUrl": "https://www.booking.com/hotel/us/doubletree-executive-meeting-center-berkeley-marina.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "05:00-22:00",
+        "equipment": [],
+        "extras": [
+          "Indoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre with access to an indoor pool, open 05:00 to 22:00. Guests call it clean and well maintained, though one notes there is no exercise bike.",
+      "summary_es": "Gimnasio con acceso a piscina cubierta, abierto de 05:00 a 22:00. Los huéspedes lo describen limpio y bien cuidado, aunque uno señala que no hay bicicleta estática.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Berkeley/Hotels/gym",
+        "https://www.booking.com/fourstars/city/us/berkeley.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Holiday Inn Express Berkeley by IHG",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/holiday-inn-express-berkeley.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Gym open 24/7. No size or equipment details are published.",
+      "summary_es": "Gimnasio abierto 24/7. No se publican tamaño ni detalles del equipamiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Berkeley/Hotels/gym",
+        "https://www.booking.com/threestars/city/us/berkeley.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

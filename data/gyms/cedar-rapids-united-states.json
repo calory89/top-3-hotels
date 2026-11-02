@@ -1,0 +1,69 @@
+{
+  "slug": "cedar-rapids-united-states",
+  "city": "Cedar Rapids",
+  "country": "United States",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "An 8,000 sq ft fitness club with free weights, a Hammer Strength area and an aerobics room.",
+  "bestReason_es": "Un club de fitness de 8.000 pies cuadrados con peso libre, zona Hammer Strength y sala de aeróbic.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "DoubleTree by Hilton Hotel Cedar Rapids Convention Complex",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/crowne-plaza-cedar-rapids.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Precor equipment",
+          "Peloton bike"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "24-hour fitness centre with recent Precor equipment and a Peloton bike. No size is published.",
+      "summary_es": "Gimnasio 24 horas con equipos Precor recientes y una bicicleta Peloton. No se publica el tamaño.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cedar-Rapids/Hotels/gym",
+        "https://www.booking.com/fourstars/city/us/cedar-rapids.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Best Western Plus Longbranch Hotel & Convention Center",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/hotel-longbranch-cedar-rapids.html",
+      "website": null,
+      "gym": {
+        "sizeM2": 743,
+        "hours": null,
+        "equipment": [
+          "Free weights",
+          "Hammer Strength area",
+          "Universal gym",
+          "Ellipticals"
+        ],
+        "extras": [
+          "Aerobics room",
+          "Gold Point Fitness Club"
+        ],
+        "access": null
+      },
+      "summary_en": "The Gold Point Fitness Club covers 8,000 sq ft with free weights, a Hammer Strength area, a Universal gym, an elliptical room and an aerobics room.",
+      "summary_es": "El Gold Point Fitness Club ocupa 8.000 pies cuadrados con peso libre, zona Hammer Strength, máquina Universal, sala de elípticas y sala de aeróbic.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cedar-Rapids/Hotels/gym",
+        "https://www.booking.com/threestars/city/us/cedar-rapids.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

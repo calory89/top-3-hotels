@@ -1,0 +1,89 @@
+{
+  "slug": "austin-unitedstates",
+  "city": "Austin",
+  "country": "United States",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "About 260 m2 gym with Technogym bikes, a SKILLMILL and the PRAMA interactive training platform.",
+  "bestReason_es": "Gimnasio de unos 260 m2 con bicis Technogym, SKILLMILL y la plataforma interactiva PRAMA.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Austin Proper Hotel",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/austin-proper.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Signature fitness programming",
+          "Complimentary yoga and boot camp classes",
+          "Personal training",
+          "Cold plunge"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness center with its own programming, complimentary yoga and boot camp classes, personal training and a cold plunge. No size or hours are published.",
+      "summary_es": "Gimnasio con programación propia, clases gratuitas de yoga y boot camp, entrenamiento personal y baño de agua fría. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Austin/Hotels/gym",
+        "https://www.booking.com/fivestars/city/us/austin.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Fairmont Austin",
+      "stars": 4,
+      "area": "Downtown",
+      "bookingUrl": "https://www.booking.com/hotel/us/fairmont-austin.html",
+      "website": null,
+      "gym": {
+        "sizeM2": 260,
+        "hours": null,
+        "equipment": [
+          "SKILLMILL",
+          "Technogym bikes",
+          "PRAMA by Pavigym interactive fitness platform"
+        ],
+        "extras": [
+          "Floor-to-ceiling windows over Palm Park"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym of about 2,800 sq ft (260 m2) with floor-to-ceiling windows over Palm Park, a SKILLMILL, Technogym bikes and the PRAMA interactive platform. No hours are published.",
+      "summary_es": "Gimnasio de unos 260 m2 con ventanales hasta el techo sobre Palm Park, SKILLMILL, bicis Technogym y la plataforma interactiva PRAMA. No se publica el horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Austin/Hotels/gym",
+        "https://www.booking.com/fourstars/city/us/austin.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Residence Inn Austin Downtown / Convention Center",
+      "stars": 3,
+      "area": "Downtown",
+      "bookingUrl": "https://www.booking.com/hotel/us/residence-inn-austin-downtown-convention-center.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a fitness center. No equipment, size or hours are published.",
+      "summary_es": "Figura con gimnasio. No se publican equipamiento, tamaño ni horario.",
+      "sources": [
+        "https://www.booking.com/threestars/city/us/austin.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}
