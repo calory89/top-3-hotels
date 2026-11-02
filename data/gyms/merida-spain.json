@@ -1,0 +1,63 @@
+{
+  "slug": "merida-spain",
+  "city": "Mérida",
+  "country": "Spain",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "24-hour gym included in the room rate, with sauna and pool access.",
+  "bestReason_es": "Gimnasio abierto 24 horas incluido en la tarifa, con acceso a sauna y piscina.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel ILUNION Mérida Palace",
+      "stars": 5,
+      "area": "Old Town",
+      "bookingUrl": "https://www.booking.com/hotel/es/meliameridaboutiquehotel.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "From 09:00, by reservation",
+        "equipment": [],
+        "extras": [
+          "Spa and sauna by reservation"
+        ],
+        "access": "Prior reservation"
+      },
+      "summary_en": "Small, basic gym that opens at 09:00 and must be booked in advance. Some guests ask for more equipment such as free weights.",
+      "summary_es": "Gimnasio pequeño y básico que abre a las 09:00 y requiere reserva previa. Algunos huéspedes piden más equipamiento, como peso libre.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Merida-Badajoz/Hotels/gym",
+        "https://www.expedia.com/Destinations-In-Extremadura-Hotels-With-Fitness-Center.0-0-d6047904-tHotelswithFitnessCenter.Hotel-Filter-Destinations"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "AZZ Mérida Medea",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/azz-merida-medea.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Sauna",
+          "Pool"
+        ],
+        "access": "Included in the room rate"
+      },
+      "summary_en": "Small gym open 24 hours and included in the room rate, along with the sauna and pool. Reviews praise the equipment quality but note missing heavier dumbbells and mats.",
+      "summary_es": "Gimnasio pequeño abierto 24 horas e incluido en la tarifa, igual que la sauna y la piscina. Las opiniones valoran la calidad del equipo, aunque echan en falta mancuernas más pesadas y esterillas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Merida-Badajoz/Hotels/gym",
+        "https://www.hotels.com/ho133166"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

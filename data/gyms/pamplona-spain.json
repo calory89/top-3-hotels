@@ -1,0 +1,91 @@
+{
+  "slug": "pamplona-spain",
+  "city": "Pamplona",
+  "country": "Spain",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "150 m2 gym with a steam bath and sauna next to it.",
+  "bestReason_es": "Gimnasio de 150 m2 con baño de vapor y sauna al lado.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Tres Reyes Pamplona",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/iruna-palace-tres-reyes.html",
+      "website": null,
+      "gym": {
+        "sizeM2": 150,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Steam bath",
+          "Sauna",
+          "Towels and water"
+        ],
+        "access": null
+      },
+      "summary_en": "150 m2 gym with towels and water, and a steam bath and sauna next to it. Reviews call it spacious, though some would like more equipment.",
+      "summary_es": "Gimnasio de 150 m2 con toallas y agua, y baño de vapor y sauna al lado. Las opiniones lo describen como amplio, aunque algunos echan en falta más equipamiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Pamplona/Hotels/gym",
+        "https://www.travelmyth.co.uk/Pamplona/Hotels/gym-five_star",
+        "https://www.booking.com/fourstars/city/es/pamplona.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "NH Pamplona Iruña Park",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/irupark.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "08:00-22:00",
+        "equipment": [
+          "Treadmills",
+          "Free weights",
+          "Exercise bikes",
+          "Mats"
+        ],
+        "extras": [
+          "Water provided"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Large gym on the 11th floor with treadmills, free weights, exercise bikes and mats, free for guests from 08:00 to 22:00. Some reviews note little strength equipment.",
+      "summary_es": "Gimnasio grande en la planta 11 con cintas, peso libre, bicicletas y esterillas, gratuito de 08:00 a 22:00. Algunas opiniones señalan poco material de fuerza.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Pamplona/Hotels/gym",
+        "https://www.booking.com/fourstars/city/es/pamplona.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Yoldi",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/yoldi.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a gym. No equipment, size or hours are published.",
+      "summary_es": "Figura con gimnasio. No se publican equipamiento, tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Pamplona/Hotels/gym",
+        "https://www.travelmyth.co.uk/Pamplona/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "slug": "ourense-spain",
+  "city": "Ourense",
+  "country": "Spain",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Clean, modern cardio-focused gym with a sauna that guests can reserve for themselves.",
+  "bestReason_es": "Gimnasio limpio y moderno centrado en el cardio, con sauna y opción de reservarlo en exclusiva.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Barceló Ourense",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/barcelo-ourense.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio machines"
+        ],
+        "extras": [
+          "Sauna"
+        ],
+        "access": "Can be reserved individually"
+      },
+      "summary_en": "Cardio-focused gym with a sauna that guests can reserve individually. Reviews praise its cleanliness and modern feel but note limited space and little heavy weight equipment.",
+      "summary_es": "Gimnasio centrado en el cardio, con sauna y posibilidad de reservarlo de forma individual. Las opiniones destacan la limpieza y lo moderno, pero señalan poco espacio y escaso material de peso pesado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ourense/Hotels/gym",
+        "https://www.travelmyth.co.uk/Ourense/Hotels/gym-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "NH Ourense",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/nh-ourense.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Treadmill",
+          "Cross trainer",
+          "Exercise bike",
+          "Mats",
+          "A couple of dumbbells"
+        ],
+        "extras": [
+          "Free water and towels"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym with a treadmill, cross trainer, bike and mats, with free water and towels. Some guests call it basic, without natural light and with only a couple of dumbbells.",
+      "summary_es": "Gimnasio con cinta, elíptica, bicicleta y esterillas, con agua y toallas gratis. Algunos huéspedes lo ven básico, sin luz natural y con solo un par de mancuernas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ourense/Hotels/gym",
+        "https://www.travelmyth.co.uk/Ourense/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "slug": "kandy-srilanka",
+  "city": "Kandy",
+  "country": "Sri Lanka",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Gym with cardio, machines, benches, free weights and kettlebells, free for guests, plus a rooftop pool and spa.",
+  "bestReason_es": "Gimnasio con cardio, máquinas, bancos, peso libre y kettlebells, gratuito para huéspedes, además de piscina en la azotea y spa.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Grand Kandyan",
+      "stars": 5,
+      "area": "Lady Gordon's Drive",
+      "bookingUrl": "https://www.booking.com/hotel/lk/the-grand-kandyan.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "06:00-20:00",
+        "equipment": ["Cardio machines", "Machines", "Benches", "Free weights", "Kettlebells", "Resistance bands", "Balance trainers"],
+        "extras": ["Ayu Spa", "Rooftop pool"],
+        "access": "Free for guests"
+      },
+      "summary_en": "Gym with cardio, machines, benches, free weights and kettlebells, free for guests from 06:00 to 20:00. The hotel also has the Ayu Spa and a rooftop pool.",
+      "summary_es": "Gimnasio con cardio, máquinas, bancos, peso libre y kettlebells, gratuito de 06:00 a 20:00. El hotel tiene además el Ayu Spa y piscina en la azotea.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Kandy/Hotels/gym",
+        "https://www.booking.com/fivestars/city/lk/kandy.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Radisson Hotel Kandy",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/lk/ozo-kandy.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": ["Cardio equipment", "Strength equipment"],
+        "extras": ["Hill views"],
+        "access": null
+      },
+      "summary_en": "Gym with cardio and strength equipment and hill views. No size, hours or cost are published.",
+      "summary_es": "Gimnasio con equipos de cardio y fuerza y vistas a las colinas. No se publican tamaño, horario ni precio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Kandy/Hotels/gym",
+        "https://www.booking.com/fourstars/city/lk/kandy.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

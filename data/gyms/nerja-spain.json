@@ -1,0 +1,90 @@
+{
+  "slug": "nerja-spain",
+  "city": "Nerja",
+  "country": "Spain",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Cardio machines and a stretching area, plus a sauna and Turkish bath.",
+  "bestReason_es": "Máquinas de cardio y zona de estiramientos, además de sauna y baño turco.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Riu Monica - Adults Only",
+      "stars": 4,
+      "area": "Playa de la Torrecilla",
+      "bookingUrl": "https://www.booking.com/hotel/es/riu-monica.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Has a fitness centre. No equipment, size or hours are published.",
+      "summary_es": "Dispone de gimnasio. No se publican equipamiento, tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Nerja/Hotels/gym",
+        "https://www.booking.com/fourstars/city/es/nerja.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Balcón de Europa",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/balcon-de-europa.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "From 08:00",
+        "equipment": [],
+        "extras": [
+          "Sauna",
+          "Wellness shower"
+        ],
+        "access": "Book at reception"
+      },
+      "summary_en": "Gym with a sauna area and wellness shower, booked at reception. Reviews call it fairly small and not fully equipped, and it opens at 08:00.",
+      "summary_es": "Gimnasio con zona de sauna y ducha de bienestar, que se reserva en recepción. Las opiniones lo describen como bastante pequeño y no del todo equipado; abre a las 08:00.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Nerja/Hotels/gym",
+        "https://www.booking.com/fourstars/city/es/nerja.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Beneste Villa Flamenca Hotel",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/villa-flamenca.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Treadmill",
+          "Elliptical",
+          "Exercise bike",
+          "Stretching area"
+        ],
+        "extras": [
+          "Sauna",
+          "Turkish bath"
+        ],
+        "access": null
+      },
+      "summary_en": "Small gym with a treadmill, elliptical and bike, plus a stretching area. The hotel also has a sauna and Turkish bath.",
+      "summary_es": "Gimnasio pequeño con cinta, elíptica y bicicleta, y zona de estiramientos. El hotel tiene también sauna y baño turco.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Nerja/Hotels/gym",
+        "https://www.booking.com/threestars/city/es/nerja.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

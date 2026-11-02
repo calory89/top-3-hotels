@@ -1,0 +1,89 @@
+{
+  "slug": "puerto-de-la-cruz-spain",
+  "city": "Puerto de la Cruz",
+  "country": "Spain",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Large fitness centre with deadlift platforms, racks and Olympic weights.",
+  "bestReason_es": "Gran gimnasio con plataformas de peso muerto, racks y barras olímpicas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Botanico y Oriental Spa Garden",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/botanico-y-oriental-spa-garden.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a gym. No equipment, size or hours are published.",
+      "summary_es": "Figura con gimnasio. No se publican equipamiento, tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Puerto-de-la-Cruz/Hotels/gym",
+        "https://www.travelmyth.co.uk/Puerto-de-la-Cruz/Hotels/gym-five_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Precise Resort Tenerife",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/precise-tenerife.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Deadlift platforms",
+          "Racks",
+          "Olympic weights",
+          "Powerlifting area"
+        ],
+        "extras": [
+          "Separate building",
+          "Garden and sea views"
+        ],
+        "access": null
+      },
+      "summary_en": "Large fitness centre in a separate building with deadlift platforms, racks, Olympic weights and a powerlifting area, with garden and sea views. Reviews say some equipment is outdated.",
+      "summary_es": "Gran gimnasio en un edificio aparte con plataformas de peso muerto, racks, barras olímpicas y zona de powerlifting, con vistas al jardín y al mar. Las opiniones dicen que parte del equipo está anticuado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Puerto-de-la-Cruz/Hotels/gym",
+        "https://www.travelmyth.co.uk/Puerto-de-la-Cruz/Hotels/gym-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Don Manolito",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Air conditioning"
+        ],
+        "access": null
+      },
+      "summary_en": "Air-conditioned gym that reviewers describe as well equipped and often quiet. Opening hours may not suit everyone.",
+      "summary_es": "Gimnasio climatizado que los huéspedes describen como bien equipado y a menudo vacío. El horario puede no convenir a todos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Puerto-de-la-Cruz/Hotels/gym",
+        "https://www.travelmyth.co.uk/Puerto-de-la-Cruz/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "slug": "oviedo-spain",
+  "city": "Oviedo",
+  "country": "Spain",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Fitness zone with a heated indoor pool, sauna and gym open 24 hours.",
+  "bestReason_es": "Zona fitness con piscina cubierta climatizada, sauna y gimnasio abierto 24 horas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Eurostars Hotel de la Reconquista",
+      "stars": 5,
+      "area": "City Centre",
+      "bookingUrl": "https://www.booking.com/hotel/es/eurostars-hotel-de-la-reconquista.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a gym. No equipment, size or hours are published.",
+      "summary_es": "Figura con gimnasio. No se publican equipamiento, tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Oviedo/Hotels/gym",
+        "https://www.booking.com/fivestars/city/es/oviedo.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Silken Monumental Naranco",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/monumentalnaranco.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Exercise bikes",
+          "Machines",
+          "Weights"
+        ],
+        "extras": [
+          "Heated indoor pool",
+          "Sauna",
+          "Changing rooms with lockers"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness zone with a heated indoor pool, sauna and a gym with bikes, machines and weights, open 24 hours according to reviews. Guests often call it small and outdated, with some broken machines.",
+      "summary_es": "Zona fitness con piscina cubierta climatizada, sauna y gimnasio con bicicletas, máquinas y pesas, abierto 24 horas según las opiniones. Los huéspedes suelen describirlo como pequeño y anticuado, con algunas máquinas rotas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Oviedo/Hotels/gym",
+        "https://www.booking.com/fourstars/city/es/oviedo.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}
