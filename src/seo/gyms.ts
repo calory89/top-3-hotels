@@ -103,7 +103,7 @@ const CSS_GYM = `.gym{max-width:1100px;margin:0 auto}.gym .crumbs{font-size:13px
 .gcard:before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:var(--c);z-index:2}.gcard.luxury{--c:#b8860b}.gcard.standard{--c:#d83b51}.gcard.budget{--c:#1f7a5a}
 .gcard .ph{position:relative;aspect-ratio:4/3;background:#dfe8f2;overflow:hidden}.gcard .ph img{width:100%;height:100%;object-fit:cover;display:block}
 .gcard .ph small{position:absolute;right:8px;bottom:8px;font-size:10px;background:#000a;color:#fff;border-radius:6px;padding:3px 6px}
-.gcard .gchips{position:absolute;left:12px;top:14px;display:flex;gap:6px;flex-wrap:wrap;z-index:2}.gcard .gchips span{font-size:12px;font-weight:700;letter-spacing:.03em;text-transform:uppercase;padding:5px 10px;border-radius:99px;background:#fff;color:#10213a}
+.gcard .gchips{position:absolute;left:12px;top:14px;display:flex;gap:6px;flex-wrap:wrap;z-index:2}.gcard .gchips span{margin:0!important;display:inline-flex;align-items:center;white-space:nowrap;line-height:1.2;width:auto;height:auto;font-size:12px;font-weight:700;letter-spacing:.03em;text-transform:uppercase;padding:5px 10px;border-radius:99px;background:#fff;color:#10213a}
 .gcard .gchips .top{background:#10213a;color:#fff}
 .gcard .bd{padding:16px 18px 18px;display:flex;flex-direction:column;gap:10px;flex:1}.gcard h2{font-size:22px;line-height:1.2;margin:0}.gcard .meta{font-size:14px;color:var(--muted)}
 .gcard p{margin:0;font-size:15px;line-height:1.55}.gcard dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:14px}.gcard dt{font-weight:600;color:var(--muted)}.gcard dd{margin:0}
