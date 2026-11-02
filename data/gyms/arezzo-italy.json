@@ -1,0 +1,91 @@
+{
+  "slug": "arezzo-italy",
+  "city": "Arezzo",
+  "country": "Italy",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Free fitness centre with modern machines, Turkish bath and Scottish shower, open 9 am to 9 pm.",
+  "bestReason_es": "Gimnasio gratuito con máquinas modernas, baño turco y ducha escocesa, abierto de 9 a 21 h.",
+  "luxuryNote": "No 5-star hotel with a confirmed gym found in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Minerva",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/minerva.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "9:00-21:00",
+        "equipment": [
+          "Modern machines",
+          "Treadmills"
+        ],
+        "extras": [
+          "Turkish bath",
+          "Scottish shower",
+          "Lockers and towels"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Free fitness centre with modern machines, a Turkish bath and a Scottish shower, open 9 am to 9 pm. Reviewers call it small but well equipped; some report treadmill issues.",
+      "summary_es": "Gimnasio gratuito con máquinas modernas, baño turco y ducha escocesa, abierto de 9 a 21 h. Los huéspedes lo describen como pequeño pero bien equipado; algunos señalan fallos en las cintas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Arezzo/Hotels/gym",
+        "https://www.booking.com/fourstars/city/it/arezzo.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Continentale",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/continentale.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Central hotel listed with a gym. No size, equipment or hours are published.",
+      "summary_es": "Hotel céntrico que figura con gimnasio. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Arezzo/Hotels/gym",
+        "https://www.booking.com/fourstars/city/it/arezzo.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "B&B Hotel Arezzo",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/ac-arezzo.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Exercise bikes",
+          "Treadmills",
+          "Dumbbells",
+          "Bench"
+        ],
+        "extras": [],
+        "access": "Free for guests"
+      },
+      "summary_en": "Free 24-hour fitness room on the 4th floor with exercise bikes, treadmills, dumbbells and a bench. Reviewers call it compact but well equipped for its size.",
+      "summary_es": "Sala de fitness gratuita y abierta 24 horas en la 4.ª planta, con bicicletas estáticas, cintas, mancuernas y un banco. Los huéspedes la describen como compacta pero bien equipada para su tamaño.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Arezzo/Hotels/gym",
+        "https://www.hotels.com/ho215236/b-b-hotel-arezzo-arezzo-italy/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

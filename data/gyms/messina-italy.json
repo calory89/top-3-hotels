@@ -1,0 +1,83 @@
+{
+  "slug": "messina-italy",
+  "city": "Messina",
+  "country": "Italy",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Villa Morgana Resort and Spa is the only Messina hotel where Booking lists a fitness center alongside a spa.",
+  "bestReason_es": "Villa Morgana Resort and Spa es el único hotel de Mesina donde Booking indica gimnasio junto a un spa.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Villa Morgana Resort and Spa",
+      "stars": 4,
+      "area": "Torre Faro",
+      "bookingUrl": "https://www.booking.com/hotel/it/villa-morgana.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Resort in Torre Faro with a fitness center and a spa. No equipment, size or hours are published.",
+      "summary_es": "Resort en Torre Faro con gimnasio y spa. No se publican equipos, tamaño ni horario.",
+      "sources": [
+        "https://www.booking.com/fourstars/city/it/messina.html",
+        "https://www.booking.com/fivestars/city/it/messina.html",
+        "https://www.travelmyth.co.uk/Messina/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Royal Palace",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/royalpalacehotelmessina.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Central hotel listed with a gym. No details on size or equipment are published.",
+      "summary_es": "Hotel céntrico que figura con gimnasio. No se publican detalles de tamaño ni equipos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Messina/Hotels/gym",
+        "https://www.booking.com/fourstars/city/it/messina.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "B&B Relax",
+      "stars": null,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/b-amp-b-relax-messina.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Fully-equipped gym"
+        ],
+        "extras": [],
+        "access": "Free access to a fitness studio just below the B&B"
+      },
+      "summary_en": "Guests get free access to a fully-equipped gym in the fitness studio just below the B&B, staffed during opening hours.",
+      "summary_es": "Los huéspedes tienen acceso gratis a un gimnasio completo en el centro de fitness situado justo debajo del B&B, con personal en horario de apertura.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Messina/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

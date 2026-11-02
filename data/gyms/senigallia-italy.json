@@ -1,0 +1,90 @@
+{
+  "slug": "senigallia-italy",
+  "city": "Senigallia",
+  "country": "Italy",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Technogym gym open 24 hours.",
+  "bestReason_es": "Gimnasio Technogym abierto 24 horas.",
+  "luxuryNote": "No 5-star hotel with a confirmed gym found in Senigallia",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Cristallo",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/cristallo-senigallia.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Technogym equipment"
+        ],
+        "extras": [
+          "Seasonal outdoor pool",
+          "Bicycles"
+        ],
+        "access": null
+      },
+      "summary_en": "Technogym gym open 24 hours, plus a seasonal outdoor pool. No size or equipment list is published.",
+      "summary_es": "Gimnasio Technogym abierto 24 horas y piscina exterior de temporada. No se publican tamaño ni lista de equipos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Senigallia/Hotels/gym",
+        "https://www.booking.com/fourstars/city/it/senigallia.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Raffaello Hotel & Mooka Restaurant",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/duchidellarovereancona.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Sky Wellness area",
+          "Panoramic pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym and fitness area alongside a rooftop wellness area and panoramic pool. No gym details are published.",
+      "summary_es": "Zona de fitness junto a un área de bienestar en la azotea y piscina panorámica. No hay detalles del gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Senigallia/Hotels/gym",
+        "https://www.booking.com/fourstars/city/it/senigallia.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Universal",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/universal-senigallia.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Wellness centre",
+          "Private beach"
+        ],
+        "access": "Free for guests, by reservation"
+      },
+      "summary_en": "Gym inside a wellness centre, free for guests and booked in advance. No size or equipment details.",
+      "summary_es": "Gimnasio dentro de un centro de bienestar, gratis para huéspedes con reserva previa. Sin detalles de tamaño ni equipos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Senigallia/Hotels/gym",
+        "https://www.booking.com/threestars/city/it/senigallia.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

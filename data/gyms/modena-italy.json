@@ -1,0 +1,88 @@
+{
+  "slug": "modena-italy",
+  "city": "Modena",
+  "country": "Italy",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "RMH Modena Des Arts has a dedicated Technogym fitness floor with personal trainers on request.",
+  "bestReason_es": "El RMH Modena Des Arts tiene una planta de fitness con equipos Technogym y entrenadores personales bajo petición.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Rua Frati 48 in San Francesco",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/rua-frati-48-in-san-francesco.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Wellness center",
+          "Sauna",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Luxury hotel near the cathedral with a fitness center, wellness center, sauna and spa. No gym details are published.",
+      "summary_es": "Hotel de lujo cerca de la catedral con gimnasio, centro de bienestar, sauna y spa. No se publican detalles del gimnasio.",
+      "sources": [
+        "https://www.booking.com/fivestars/city/it/modena.html",
+        "https://www.travelmyth.co.uk/Modena/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "RMH Modena Des Arts",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/una-modena.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Technogym equipment"
+        ],
+        "extras": [
+          "Spa",
+          "Personal trainers on request",
+          "Massage on request"
+        ],
+        "access": "Included in the room price"
+      },
+      "summary_en": "Fourth-floor fitness area with Technogym equipment, open until late and included with gym and spa access in the price. Reviewers call it clean but smaller and sometimes crowded.",
+      "summary_es": "Zona de fitness en la cuarta planta con equipos Technogym, abierta hasta tarde e incluida en el precio junto con el spa. Los huéspedes la ven limpia, aunque algo pequeña y a veces concurrida.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Modena/Hotels/gym",
+        "https://www.booking.com/fourstars/city/it/modena.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "B&b Igea 50",
+      "stars": null,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/b-amp-b-igea-50.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Bed and breakfast listed with a fitness center. No size or equipment details are published.",
+      "summary_es": "Bed and breakfast que figura con gimnasio. No se publican tamaño ni equipos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Modena/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

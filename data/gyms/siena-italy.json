@@ -1,0 +1,91 @@
+{
+  "slug": "siena-italy",
+  "city": "Siena",
+  "country": "Italy",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "24-hour Technogym fitness centre with a free sauna, rated well equipped by guests.",
+  "bestReason_es": "Gimnasio Technogym abierto 24 horas con sauna gratuita, bien equipado según los huéspedes.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Four Points by Sheraton Siena",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/fourpointsbysheratonsiena.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Technogym equipment"
+        ],
+        "extras": [
+          "Sauna"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "24-hour fitness centre with Technogym equipment and a sauna at no extra charge. Guests call it clean and well equipped, though some find it small.",
+      "summary_es": "Gimnasio 24 horas con equipos Technogym y sauna sin coste extra. Los huéspedes lo ven limpio y bien equipado, aunque algunos lo encuentran pequeño.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Siena/Hotels/gym",
+        "https://www.booking.com/fourstars/city/it/siena.html",
+        "https://www.booking.com/fivestars/city/it/siena.html",
+        "https://www.expedia.com/Siena-Hotels-Four-Points-By-Sheraton-Siena.h852305.Hotel-Information"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Precise House Montaperti Siena",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/precise-house-montaperti-siena.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio equipment",
+          "Weights",
+          "Treadmills"
+        ],
+        "extras": [
+          "Pool",
+          "Spa with sauna and steam bath"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Small gym with panoramic views, cardio machines and weights, next to the pool and spa. Some guests say the machines are dated.",
+      "summary_es": "Gimnasio pequeño con vistas, cardio y pesas, junto a la piscina y el spa. Algunos huéspedes dicen que las máquinas están anticuadas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Siena/Hotels/gym",
+        "https://www.booking.com/fourstars/city/it/siena.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Torre del Fuggisole",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Historic-centre hotel near Piazza del Campo listed with a gym. No gym details are published.",
+      "summary_es": "Hotel del centro histórico, cerca de la Piazza del Campo, que figura con gimnasio. No hay detalles publicados.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Siena/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "slug": "spoleto-italy",
+  "city": "Spoleto",
+  "country": "Italy",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Only Spoleto hotel with a confirmed gym: cardio and multi-station machines, free for guests.",
+  "bestReason_es": "Único hotel de Spoleto con gimnasio confirmado: cardio y máquinas multiestación, gratis para huéspedes.",
+  "luxuryNote": "No 5-star hotel with a confirmed gym found in Spoleto",
+  "tiers": {
+    "luxury": {
+      "hotel": "Albornoz Palace Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/albornozpalacehotel.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio machines",
+          "Multi-station exercise machines"
+        ],
+        "extras": [],
+        "access": "Free for guests"
+      },
+      "summary_en": "Gym with cardio and multi-station machines, free for guests. No fitness classes, and no size or hours published.",
+      "summary_es": "Gimnasio con cardio y máquinas multiestación, gratis para huéspedes. Sin clases y sin tamaño ni horario publicados.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Spoleto/Hotels/gym",
+        "https://www.booking.com/fourstars/city/it/spoleto.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

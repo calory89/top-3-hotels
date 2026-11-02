@@ -1,0 +1,69 @@
+{
+  "slug": "lucca-italy",
+  "city": "Lucca",
+  "country": "Italy",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Gym with dumbbells, a bench and cardio machines in a central hotel.",
+  "bestReason_es": "Gimnasio con mancuernas, banco y máquinas de cardio en un hotel céntrico.",
+  "luxuryNote": "No 5-star hotel with a confirmed gym found in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Grand Universe Lucca, Autograph Collection",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/hoteluniversolucca.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Dumbbells",
+          "Bench",
+          "Treadmill",
+          "Elliptical"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Small fitness room with dumbbells, a bench, a treadmill and an elliptical, according to guest reviews. One reviewer missed a cable machine.",
+      "summary_es": "Sala de fitness pequeña con mancuernas, banco, cinta y elíptica, según los huéspedes. Uno de ellos echó en falta una máquina de poleas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Lucca/Hotels/gym",
+        "https://www.booking.com/fourstars/city/it/lucca.html",
+        "https://www.hotels.com/ho207114/grand-universe-lucca-autograph-collection-lucca-italy/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Best Western Grand Hotel Guinigi",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/grand-guinigi.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio equipment",
+          "Strength equipment"
+        ],
+        "extras": [
+          "Relaxation area with TV lounge"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre with cardio and strength equipment plus a relaxation area. No size or hours are published.",
+      "summary_es": "Gimnasio con equipos de cardio y fuerza y una zona de descanso. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Lucca/Hotels/gym",
+        "https://www.booking.com/fourstars/city/it/lucca.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

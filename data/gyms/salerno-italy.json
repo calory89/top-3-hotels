@@ -1,0 +1,66 @@
+{
+  "slug": "salerno-italy",
+  "city": "Salerno",
+  "country": "Italy",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Fitness centre plus indoor pool, spa, sauna and jacuzzi; no 5-star hotel in Salerno itself.",
+  "bestReason_es": "Gimnasio con piscina cubierta, spa, sauna y jacuzzi; en Salerno no hay hoteles de 5 estrellas.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Grand Hotel Salerno",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/grand-salerno.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool",
+          "Spa",
+          "Sauna",
+          "Jacuzzi"
+        ],
+        "access": "Extra cost"
+      },
+      "summary_en": "Fitness centre with an indoor pool, spa and sauna, but gym use costs extra. Guests report mixed experiences, including the gym being closed or out of service.",
+      "summary_es": "Gimnasio con piscina cubierta, spa y sauna, aunque su uso tiene coste adicional. Las opiniones son mixtas y algunos lo encontraron cerrado o fuera de servicio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Salerno/Hotels/gym",
+        "https://www.hotelgyms.com/hotels/it/salerno/grand-hotel-salerno/88175",
+        "https://www.booking.com/fourstars/city/it/salerno.html",
+        "https://www.booking.com/fivestars/city/it/salerno.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Novotel Salerno Est Arechi",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/novotel-salerno-est-arechi.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Seasonal pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Booking lists a fitness centre and a summer pool. No size, equipment or hours are published.",
+      "summary_es": "Booking indica gimnasio y piscina de verano. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.booking.com/fourstars/city/it/salerno.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

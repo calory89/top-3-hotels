@@ -1,0 +1,89 @@
+{
+  "slug": "olbia-italy",
+  "city": "Olbia",
+  "country": "Italy",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Mercure Olbia Hotel e Spa has a spacious, modern gym with classes and an indoor pool.",
+  "bestReason_es": "El Mercure Olbia Hotel e Spa tiene un gimnasio amplio y moderno con clases y piscina cubierta.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Mercure Olbia Hotel e Spa",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/mercure-olbia-hermaea.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Spa",
+          "Indoor pool",
+          "Classes"
+        ],
+        "access": "Free for guests, reservation required"
+      },
+      "summary_en": "Reviewers call the gym spacious and modern with advanced equipment, free for guests, with classes by the pool. It needs a reservation, is shared with outside members and closes on Sundays.",
+      "summary_es": "Los huéspedes describen el gimnasio como amplio y moderno con equipos avanzados, gratis y con clases junto a la piscina. Requiere reserva, lo comparten socios externos y cierra los domingos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Olbia/Hotels/gym",
+        "https://www.booking.com/fourstars/city/it/olbia.html",
+        "https://www.booking.com/fivestars/city/it/olbia.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Panorama",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/panorama-olbia.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Treadmill",
+          "Exercise bike",
+          "Elliptical",
+          "Weights"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Fitness center open 24 hours with a treadmill, exercise bike, elliptical and weights, plus a rest room with music.",
+      "summary_es": "Gimnasio abierto 24 horas con cinta, bicicleta estática, elíptica y pesas, además de una sala de descanso con música.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Olbia/Hotels/gym",
+        "https://www.booking.com/fourstars/city/it/olbia.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Suites Del Borgo",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/suites-del-borgo.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a gym. No size or equipment details are published.",
+      "summary_es": "Figura con gimnasio. No se publican tamaño ni equipos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Olbia/Hotels/gym",
+        "https://www.booking.com/threestars/city/it/olbia.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

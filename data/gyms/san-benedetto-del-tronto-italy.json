@@ -1,0 +1,88 @@
+{
+  "slug": "san-benedetto-del-tronto-italy",
+  "city": "San Benedetto del Tronto",
+  "country": "Italy",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Modern fitness room with machines and free weights, rated functional by guests.",
+  "bestReason_es": "Sala de fitness moderna con máquinas y peso libre, funcional según los huéspedes.",
+  "luxuryNote": "No 5-star hotel with a confirmed gym found in San Benedetto del Tronto",
+  "tiers": {
+    "luxury": {
+      "hotel": "Smeraldo Suites & Spa",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/smeraldo-suite.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "From 10:00",
+        "equipment": [
+          "Exercise machines",
+          "Free weights"
+        ],
+        "extras": [
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness room with machines and free weights. Guests call it functional but small, and opening only from 10 AM.",
+      "summary_es": "Sala de fitness con máquinas y peso libre. Los huéspedes la ven funcional pero pequeña, y abre a partir de las 10:00.",
+      "sources": [
+        "https://www.travelmyth.co.uk/San-Benedetto-del-Tronto/Hotels/gym",
+        "https://www.booking.com/fourstars/city/it/san-benedetto-del-tronto.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Villa Corallo",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/villa-corallo.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed as a hotel with gym facilities. No gym details are published.",
+      "summary_es": "Figura como hotel con gimnasio. No hay detalles publicados.",
+      "sources": [
+        "https://www.travelmyth.co.uk/San-Benedetto-del-Tronto/Hotels/gym",
+        "https://www.booking.com/fourstars/city/it/san-benedetto-del-tronto.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Marconi",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/marconi-san-benedetto-del-tronto.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Outdoor pool",
+          "Private beach",
+          "Mini golf"
+        ],
+        "access": null
+      },
+      "summary_en": "Mini-gym alongside an outdoor pool and private beach. No equipment or hours are published.",
+      "summary_es": "Pequeño gimnasio junto a piscina exterior y playa privada. No se publican equipos ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/San-Benedetto-del-Tronto/Hotels/gym",
+        "https://www.booking.com/threestars/city/it/san-benedetto-del-tronto.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

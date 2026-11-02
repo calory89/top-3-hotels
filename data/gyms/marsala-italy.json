@@ -1,0 +1,40 @@
+{
+  "slug": "marsala-italy",
+  "city": "Marsala",
+  "country": "Italy",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "The only Marsala property with a listed health club and fitness centre.",
+  "bestReason_es": "El único alojamiento de Marsala con club de salud y gimnasio anunciados.",
+  "luxuryNote": "No 5-star hotel with a confirmed gym found in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Travini Hotel Residence",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Health club",
+          "Seasonal outdoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Apartment-style residence with a health club and fitness centre. No size, equipment or hours are published.",
+      "summary_es": "Residencia de apartamentos con club de salud y gimnasio. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Marsala/Hotels/gym",
+        "https://www.hotels.com/ho1181507392/travini-hotel-residence-marsala-italy/"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "slug": "milan-italy",
+  "city": "Milan",
+  "country": "Italy",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Sheraton Milan San Siro has a renovated, spacious gym open 24/7, plus a spa and pool.",
+  "bestReason_es": "El Sheraton Milan San Siro tiene un gimnasio renovado y amplio abierto 24 horas, además de spa y piscina.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Bvlgari Hotel Milano",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/bulgari-resorts.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Technogym equipment"
+        ],
+        "extras": [
+          "Indoor pool",
+          "Spa",
+          "Personal training"
+        ],
+        "access": null
+      },
+      "summary_en": "On-site gym with Technogym equipment and personal training sessions, next to a spa with an indoor pool. No size or hours are published.",
+      "summary_es": "Gimnasio propio con equipos Technogym y sesiones de entrenamiento personal, junto a un spa con piscina cubierta. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Milan/Hotels/gym",
+        "https://www.hotelgyms.com/hotels/it/milano/bulgari-hotel-milano/23330",
+        "https://www.booking.com/fivestars/city/it/milan.html",
+        "https://www.hotels.com/de712492-am2/gym-hotels-milan-italy"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Sheraton Milan San Siro",
+      "stars": 4,
+      "area": "San Siro",
+      "bookingUrl": "https://www.booking.com/hotel/it/hotel-milan-san-siro.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Modern, well-equipped space"
+        ],
+        "extras": [
+          "Spa",
+          "Pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Renovated sixth-floor gym open 24/7 that reviewers call spacious, very clean and well-equipped. There is also a spa and a pool, though some guests mention limited spa hours.",
+      "summary_es": "Gimnasio renovado en la sexta planta, abierto 24 horas, que los huéspedes describen como amplio, muy limpio y bien equipado. También hay spa y piscina, aunque algunos comentan que el spa tiene horario limitado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Milan/Hotels/gym",
+        "https://www.travelmyth.co.uk/Milan/Hotels/gym-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "21 House of Stories Città Studi",
+      "stars": 3,
+      "area": "Città Studi",
+      "bookingUrl": "https://www.booking.com/hotel/it/21wol-milano-centro.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Modern equipment"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Small gym open 24/7 with modern equipment. Some reviewers find it too compact.",
+      "summary_es": "Gimnasio pequeño abierto 24 horas con equipos modernos. Algunos huéspedes lo encuentran demasiado justo de espacio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Milan/Hotels/gym-three_star",
+        "https://www.hotels.com/de712492-am2/gym-hotels-milan-italy"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

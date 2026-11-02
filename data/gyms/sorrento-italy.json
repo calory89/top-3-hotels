@@ -1,0 +1,68 @@
+{
+  "slug": "sorrento-italy",
+  "city": "Sorrento",
+  "country": "Italy",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Central Fitness Club is a 700 m2 in-house gym with a full range of Technogym equipment, free for guests.",
+  "bestReason_es": "El Central Fitness Club es un gimnasio propio de 700 m2 con equipamiento Technogym completo y gratis para huéspedes.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Grand Hotel Excelsior Vittoria",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/grande-albergo-excelsior-vittoria.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Technogym cardio equipment",
+          "Weights area"
+        ],
+        "extras": [
+          "Personal trainers on request",
+          "Gardens for jogging and yoga"
+        ],
+        "access": null
+      },
+      "summary_en": "Air-conditioned ground-floor gym with Technogym cardio machines and a weights area. Personal trainers are available on request.",
+      "summary_es": "Gimnasio climatizado en la planta baja con cardio Technogym y zona de pesas. Hay entrenador personal bajo petición.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Sorrento/Hotels/gym",
+        "https://www.booking.com/fivestars/city/it/sorrento.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Central Wellness",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/central.html",
+      "website": null,
+      "gym": {
+        "sizeM2": 700,
+        "hours": null,
+        "equipment": [
+          "Full range of Technogym equipment"
+        ],
+        "extras": [
+          "Classes"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "In-house Central Fitness Club of 700 m2 with Technogym equipment and classes, free for guests. Reviewers compare it to a professional gym but find the opening hours limited.",
+      "summary_es": "Gimnasio propio, el Central Fitness Club, de 700 m2 con equipos Technogym y clases, gratis para huéspedes. Lo comparan con un gimnasio profesional, aunque el horario es limitado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Sorrento/Hotels/gym",
+        "https://traveleon.ai/hotels/hotel-central-wellness-7501683"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

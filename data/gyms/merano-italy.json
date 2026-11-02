@@ -1,0 +1,75 @@
+{
+  "slug": "merano-italy",
+  "city": "Merano",
+  "country": "Italy",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Hotel Castel Rundegg publishes a 25 m2 gym with free weights, kettlebells and cardio machines, free for guests.",
+  "bestReason_es": "El Hotel Castel Rundegg declara un gimnasio de 25 m2 con peso libre, kettlebells y máquinas de cardio, gratis para huéspedes.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Ansitz Plantiz",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/ansitz-plantitscherhof-superior.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool",
+          "Sauna",
+          "Spa",
+          "Free fitness classes",
+          "Personal training (paid)"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Gym room free for guests, with free fitness classes and paid personal training. The hotel also has an indoor pool, sauna and spa.",
+      "summary_es": "Sala de fitness gratuita para huéspedes, con clases gratis y entrenamiento personal de pago. El hotel tiene además piscina cubierta, sauna y spa.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Merano/Hotels/gym",
+        "https://www.booking.com/fivestars/city/it/merano.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Castel Rundegg (Adults Only)",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/castel-rundegg.html",
+      "website": null,
+      "gym": {
+        "sizeM2": 25,
+        "hours": null,
+        "equipment": [
+          "Treadmills",
+          "Stationary bicycles",
+          "Rowing machines",
+          "Ellipticals",
+          "Multi-exercise stations",
+          "Training benches",
+          "Dumbbell and barbell sets",
+          "Kettlebells"
+        ],
+        "extras": [
+          "Indoor pool"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "25 m2 gym, free for guests, with cardio machines, multi-exercise stations, benches, dumbbell and barbell sets and kettlebells. There is also an indoor pool.",
+      "summary_es": "Gimnasio de 25 m2, gratuito para huéspedes, con máquinas de cardio, estaciones multiejercicio, bancos, juegos de mancuernas y barras y kettlebells. También hay piscina cubierta.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Merano/Hotels/gym",
+        "https://www.booking.com/fourstars/city/it/merano.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}
