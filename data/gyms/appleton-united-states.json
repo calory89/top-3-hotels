@@ -1,0 +1,90 @@
+{
+  "slug": "appleton-united-states",
+  "city": "Appleton",
+  "country": "United States",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Guests call it one of the nicest hotel fitness rooms they have used, spacious and with many machines.",
+  "bestReason_es": "Los huéspedes lo llaman una de las mejores salas de fitness de hotel que han usado, amplia y con muchas máquinas.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "DoubleTree by Hilton Appleton, WI",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/holiday-inn-appleton.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Variety of cardio and weight machines"
+        ],
+        "extras": [
+          "Indoor pool",
+          "Whirlpool"
+        ],
+        "access": null
+      },
+      "summary_en": "Spacious fitness room with a variety of machines that guests call one of the nicest hotel gyms they have used. Indoor pool and whirlpool.",
+      "summary_es": "Sala de fitness amplia con variedad de máquinas que los huéspedes consideran de las mejores de hotel que han usado. Piscina cubierta y jacuzzi.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Appleton/Hotels/gym",
+        "https://www.booking.com/fourstars/city/us/appleton.html",
+        "https://www.booking.com/fivestars/city/us/appleton.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "CopperLeaf Hotel BW Premier Collection",
+      "stars": 4,
+      "area": "Downtown",
+      "bookingUrl": "https://www.booking.com/hotel/us/college-ave-appleton.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Peloton bike"
+        ],
+        "extras": [
+          "Whirlpool",
+          "Spa BenMarNicos"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness room open 24 hours with a Peloton bike, plus a whirlpool and an on-site spa.",
+      "summary_es": "Gimnasio abierto 24 horas con bicicleta Peloton, además de jacuzzi y spa en el hotel.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Appleton/Hotels/gym",
+        "https://www.booking.com/fourstars/city/us/appleton.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Courtyard by Marriott Appleton Riverfront",
+      "stars": 3,
+      "area": "Riverfront",
+      "bookingUrl": "https://www.booking.com/hotel/us/courtyard-by-marriott-appleton-riverfront.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Fitness center listed. No details on size, equipment or hours are published.",
+      "summary_es": "Tiene gimnasio. No se publican datos de tamaño, equipos ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Appleton/Hotels/gym",
+        "https://www.booking.com/threestars/city/us/appleton.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

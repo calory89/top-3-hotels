@@ -1,0 +1,90 @@
+{
+  "slug": "oxford-unitedkingdom",
+  "city": "Oxford",
+  "country": "United Kingdom",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Guests praise the size and quality of the gym, which comes with an indoor pool and sauna.",
+  "bestReason_es": "Los huéspedes elogian el tamaño y la calidad del gimnasio, que se completa con piscina cubierta y sauna.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Store",
+      "stars": 5,
+      "area": "Broad Street",
+      "bookingUrl": "https://www.booking.com/hotel/gb/the-store-oxfordshire1.html",
+      "website": "https://thestoreoxford.com",
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Sauna",
+          "Steam room",
+          "Spa with thermal area"
+        ],
+        "access": null
+      },
+      "summary_en": "24-hour fitness centre with a sauna, steam room and a spa thermal area. No equipment details are published.",
+      "summary_es": "Gimnasio abierto 24 horas con sauna, baño de vapor y zona termal en el spa. No se publican detalles del equipamiento.",
+      "sources": [
+        "https://www.hotels.com/ho2926639200",
+        "https://www.travelmyth.co.uk/Oxford/Hotels/gym",
+        "https://www.booking.com/fivestars/city/gb/oxford.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Leonardo Royal Hotel Oxford",
+      "stars": 4,
+      "area": "Wolvercote",
+      "bookingUrl": "https://www.booking.com/hotel/gb/leonardo-royal-hotel-oxford.html",
+      "website": "https://www.leonardo-hotels.com/oxford/leonardo-royal-hotel-oxford",
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Plenty of equipment"
+        ],
+        "extras": [
+          "Indoor pool",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Guests were surprised by the size and quality of the gym and say there is plenty of equipment. The hotel also has an indoor pool and sauna.",
+      "summary_es": "Los huéspedes destacan el tamaño y la calidad del gimnasio y dicen que hay mucho equipamiento. El hotel también tiene piscina cubierta y sauna.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Oxford/Hotels/gym",
+        "https://www.hotels.com/ho174040",
+        "https://www.booking.com/fourstars/city/gb/oxford.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hampton by Hilton Oxford",
+      "stars": 3,
+      "area": "Grenoble Road",
+      "bookingUrl": "https://www.booking.com/hotel/gb/hampton-by-hilton-oxford.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Fitness centre described as small but functional and well equipped for its size. Some guests expected more equipment.",
+      "summary_es": "Gimnasio descrito como pequeño pero funcional y bien equipado para su tamaño. Algunos huéspedes esperaban más máquinas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Oxford/Hotels/gym",
+        "https://www.booking.com/threestars/city/gb/oxford.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "slug": "norwich-united-kingdom",
+  "city": "Norwich",
+  "country": "United Kingdom",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Fully equipped health club with gym, pool, sauna, steam room and group classes.",
+  "bestReason_es": "Club de salud completo con gimnasio, piscina, sauna, baño de vapor y clases colectivas.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Holiday Inn Norwich North by IHG",
+      "stars": 4,
+      "area": "Cromer Road",
+      "bookingUrl": "https://www.booking.com/hotel/gb/holidayinnnorwich.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "You Fit Health Club",
+          "Indoor pool",
+          "Sauna",
+          "Steam room",
+          "Group classes"
+        ],
+        "access": null
+      },
+      "summary_en": "Fully equipped health club with a gym, indoor pool, sauna and steam room, linked to You Fit Health Club with group classes. No size or hours are published.",
+      "summary_es": "Club de salud completo con gimnasio, piscina cubierta, sauna y baño de vapor, vinculado a You Fit Health Club con clases colectivas. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.expedia.com/Norwich-Hotels-Hotel-With-Gym.0-0-d2620-thotelwithgym.Travel-Guide-Filter-Hotels",
+        "https://www.travelmyth.co.uk/Norwich/Hotels/gym",
+        "https://www.booking.com/fourstars/city/gb/norwich.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Holiday Inn Norwich, Ipswich Road by IHG",
+      "stars": 4,
+      "area": "Ipswich Road",
+      "bookingUrl": "https://www.booking.com/hotel/gb/holiday-inn-norwich.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Health club",
+          "Indoor pool",
+          "Children's pool",
+          "Steam room",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Health club with fitness facilities, a steam room, spa and an indoor pool with a children's pool. No equipment details are published.",
+      "summary_es": "Club de salud con gimnasio, baño de vapor, spa y piscina cubierta con piscina infantil. No se publican detalles del equipamiento.",
+      "sources": [
+        "https://www.expedia.com/Norwich-Hotels-Hotel-With-Gym.0-0-d2620-thotelwithgym.Travel-Guide-Filter-Hotels",
+        "https://www.travelmyth.co.uk/Norwich/Hotels/gym",
+        "https://www.booking.com/fourstars/city/gb/norwich.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "slug": "arcadia-united-states",
+  "city": "Arcadia",
+  "country": "United States",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Gym with cardio machines and weights that a recent guest describes as in great shape.",
+  "bestReason_es": "Gimnasio con cardio y pesas que un huésped reciente describe en muy buen estado.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Le Méridien Pasadena Arcadia",
+      "stars": 4,
+      "area": "Huntington Drive",
+      "bookingUrl": "https://www.booking.com/hotel/us/le-meridien-pasadena-arcadia.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio machines",
+          "Weights"
+        ],
+        "extras": [
+          "Heated outdoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness center with cardio machines, weights and views. A recent guest wrote that the gym was in great shape. Heated outdoor pool.",
+      "summary_es": "Gimnasio con cardio, pesas y vistas. Un huésped reciente escribió que estaba en muy buen estado. Piscina exterior climatizada.",
+      "sources": [
+        "https://www.expedia.com/Los-Angeles-Hotels-Le-Meridien-Pasadena-Arcadia.h170439.Hotel-Information",
+        "https://www.booking.com/fourstars/city/us/arcadia.html",
+        "https://www.booking.com/fivestars/city/us/arcadia.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hilton Arcadia Pasadena Area",
+      "stars": 4,
+      "area": "Huntington Drive",
+      "bookingUrl": "https://www.booking.com/hotel/us/hilton-arcadia-los-angeles.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Seasonal outdoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "24-hour gym and a seasonal outdoor pool. No equipment details are published.",
+      "summary_es": "Gimnasio 24 horas y piscina exterior de temporada. No se publican detalles de equipos.",
+      "sources": [
+        "https://www.expedia.com/Los-Angeles-Hotels-Hilton-Arcadia-Los-Angeles.h116225908.Hotel-Information",
+        "https://www.booking.com/fourstars/city/us/arcadia.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Embassy Suites by Hilton Arcadia-Pasadena Area",
+      "stars": 3,
+      "area": "Huntington Drive",
+      "bookingUrl": "https://www.booking.com/hotel/us/embassy-suites-arcadia-pasadena-area.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Outdoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Internal gym rated as an okay gym by HotelGyms, with an outdoor pool. No equipment list or hours.",
+      "summary_es": "Gimnasio interno que HotelGyms valora como correcto, con piscina exterior. Sin lista de equipos ni horario.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/us/arcadia/embassy-suites-arcadia-pasadena-area/29988",
+        "https://www.booking.com/threestars/city/us/arcadia.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

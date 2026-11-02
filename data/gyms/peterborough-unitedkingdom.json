@@ -1,0 +1,67 @@
+{
+  "slug": "peterborough-unitedkingdom",
+  "city": "Peterborough",
+  "country": "United Kingdom",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Leisure facilities with a gym, pool with children's pool, large jacuzzi, steam room and sauna.",
+  "bestReason_es": "Instalaciones de ocio con gimnasio, piscina con zona infantil, jacuzzi grande, baño de vapor y sauna.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Delta Hotels by Marriott Peterborough",
+      "stars": 4,
+      "area": "Lynch Wood",
+      "bookingUrl": "https://www.booking.com/hotel/gb/peterborough-marriott.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Pool",
+          "Children's pool",
+          "Jacuzzi",
+          "Steam room",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Leisure facilities with a gym and a pool with a children's pool, plus a large jacuzzi, steam room and sauna that guests praise. No gym details are published.",
+      "summary_es": "Instalaciones de ocio con gimnasio y piscina con zona infantil, además de jacuzzi grande, baño de vapor y sauna elogiados por los huéspedes. No se publican detalles del gimnasio.",
+      "sources": [
+        "https://www.booking.com/fourstars/city/gb/peterborough.html",
+        "https://www.travelmyth.co.uk/Peterborough/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Holiday Inn Peterborough West by IHG",
+      "stars": 4,
+      "area": "Thorpe Wood",
+      "bookingUrl": "https://www.booking.com/hotel/gb/peterboroughmoathouse.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Has a gym, a spa and an indoor pool about five minutes from the city centre. No gym details are published.",
+      "summary_es": "Tiene gimnasio, spa y piscina cubierta a unos cinco minutos del centro. No se publican detalles del gimnasio.",
+      "sources": [
+        "https://www.booking.com/fourstars/city/gb/peterborough.html",
+        "https://www.travelmyth.co.uk/Peterborough/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

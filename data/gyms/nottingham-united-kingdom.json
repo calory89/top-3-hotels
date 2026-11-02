@@ -1,0 +1,90 @@
+{
+  "slug": "nottingham-united-kingdom",
+  "city": "Nottingham",
+  "country": "United Kingdom",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Leisure club gym with a variety of machines and free weights, plus a pool and sauna.",
+  "bestReason_es": "Gimnasio de club de ocio con variedad de máquinas y peso libre, además de piscina y sauna.",
+  "luxuryNote": "No 5-star hotel with a confirmed gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "The Beeches Hotel & Leisure Club",
+      "stars": 4,
+      "area": "Wilford Lane",
+      "bookingUrl": "https://www.booking.com/hotel/gb/the-beeches-nottingham.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Variety of machines",
+          "Free weights"
+        ],
+        "extras": [
+          "Pool",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Leisure club gym described as well kept, with a variety of machines and free weights, plus a pool and sauna. Some guests found the gym hours short.",
+      "summary_es": "Gimnasio de club de ocio descrito como bien cuidado, con variedad de máquinas y peso libre, además de piscina y sauna. Algunos huéspedes encontraron corto el horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Nottingham/Hotels/gym",
+        "https://www.booking.com/fourstars/city/gb/nottingham.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "The Orchard Hotel & Restaurant",
+      "stars": 4,
+      "area": "University Park",
+      "bookingUrl": "https://www.booking.com/hotel/gb/orchard.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Access to a university gym about three minutes' walk away"
+        ],
+        "access": null
+      },
+      "summary_en": "Small on-site gym, and guests can use a university gym about a three-minute walk away that reviewers call state of the art.",
+      "summary_es": "Gimnasio pequeño en el hotel, y los huéspedes pueden usar un gimnasio universitario a unos tres minutos a pie que las opiniones califican de última generación.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Nottingham/Hotels/gym",
+        "https://www.booking.com/fourstars/city/gb/nottingham.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "The Jubilee Hotel",
+      "stars": 3,
+      "area": "Jubilee Campus",
+      "bookingUrl": "https://www.booking.com/hotel/gb/de-vere-venues-jubilee-conference-centre.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio machines",
+          "Free weights"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Compact gym with cardio machines and free weights. Some reviewers say it needs more equipment.",
+      "summary_es": "Gimnasio compacto con máquinas de cardio y peso libre. Algunas opiniones dicen que le falta equipamiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Nottingham/Hotels/gym",
+        "https://www.booking.com/threestars/city/gb/nottingham.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "slug": "plymouth-unitedkingdom",
+  "city": "Plymouth",
+  "country": "United Kingdom",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Club Continental health club with separate weights and cardio gyms, indoor pool and personal trainers.",
+  "bestReason_es": "Club de salud Club Continental con salas separadas de pesas y cardio, piscina cubierta y entrenadores personales.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Boringdon Hall Hotel and Spa",
+      "stars": 5,
+      "area": "Plympton",
+      "bookingUrl": "https://www.booking.com/hotel/gb/boringdon-hall-hotel-and-spa.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Has a gym alongside extensive spa facilities. No gym details are published.",
+      "summary_es": "Tiene gimnasio junto a unas amplias instalaciones de spa. No se publican detalles del gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Plymouth/Hotels/gym",
+        "https://www.booking.com/fivestars/city/gb/plymouth.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Crowne Plaza Plymouth by IHG",
+      "stars": 4,
+      "area": "Armada Way",
+      "bookingUrl": "https://www.booking.com/hotel/gb/plymouthmoathouse.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Modern machines"
+        ],
+        "extras": [
+          "Pool",
+          "Steam room",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Penthouse-level gym with a good range of modern machines, plus a pool, steam room and sauna. Some guests find it small.",
+      "summary_es": "Gimnasio en la planta ático con buena gama de máquinas modernas, además de piscina, baño de vapor y sauna. Algunos huéspedes lo ven pequeño.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Plymouth/Hotels/gym",
+        "https://www.booking.com/fourstars/city/gb/plymouth.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "New Continental Hotel, Sure Hotel Collection by Best Western",
+      "stars": 3,
+      "area": "Millbay Road",
+      "bookingUrl": "https://www.booking.com/hotel/gb/thenewcontinental.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Weights gym",
+          "Cardiovascular gym"
+        ],
+        "extras": [
+          "Indoor heated pool",
+          "Sauna",
+          "Steam room",
+          "Personal trainers"
+        ],
+        "access": null
+      },
+      "summary_en": "Club Continental has air-conditioned weights and cardio gyms, an indoor heated pool, sauna, steam room and personal trainers. Some guests say the equipment is dated.",
+      "summary_es": "El Club Continental tiene salas climatizadas de pesas y cardio, piscina cubierta climatizada, sauna, baño de vapor y entrenadores personales. Algunos huéspedes dicen que el equipo está anticuado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Plymouth/Hotels/gym",
+        "https://www.booking.com/threestars/city/gb/plymouth.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

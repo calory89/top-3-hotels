@@ -1,0 +1,70 @@
+{
+  "slug": "pitlochry-unitedkingdom",
+  "city": "Pitlochry",
+  "country": "United Kingdom",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Clean gym with an indoor pool, spa and tennis courts.",
+  "bestReason_es": "Gimnasio limpio con piscina cubierta, spa y pistas de tenis.",
+  "luxuryNote": "No 5-star hotel with a confirmed gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "The Atholl Palace",
+      "stars": 4,
+      "area": "Perth Road",
+      "bookingUrl": "https://www.booking.com/hotel/gb/athollpalace.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool",
+          "Spa",
+          "Tennis courts"
+        ],
+        "access": null
+      },
+      "summary_en": "Clean, straightforward gym with an indoor pool, spa and tennis courts. Some guests find it small with limited equipment.",
+      "summary_es": "Gimnasio limpio y sencillo con piscina cubierta, spa y pistas de tenis. Algunos huéspedes lo ven pequeño y con poco equipamiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Pitlochry/Hotels/gym",
+        "https://www.booking.com/fourstars/city/gb/pitlochry.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "The Pitlochry Hydro Hotel",
+      "stars": 3,
+      "area": "Knockard Road",
+      "bookingUrl": "https://www.booking.com/hotel/gb/the-pitlochry-hydro.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Treadmills",
+          "Basic fitness machines"
+        ],
+        "extras": [
+          "Indoor pool",
+          "Sauna",
+          "Jacuzzi",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Small gym with basic machines such as treadmills, plus an indoor pool, sauna and jacuzzi. Some reviews say it was out of order or closed.",
+      "summary_es": "Gimnasio pequeño con máquinas básicas como cintas de correr, además de piscina cubierta, sauna y jacuzzi. Algunas opiniones dicen que estaba averiado o cerrado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Pitlochry/Hotels/gym",
+        "https://www.booking.com/threestars/city/gb/pitlochry.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

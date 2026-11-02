@@ -1,0 +1,104 @@
+{
+  "slug": "newquay-unitedkingdom",
+  "city": "Newquay",
+  "country": "United Kingdom",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Pulse cardio and resistance equipment plus Peloton bikes, with a heated pool, sauna and steam room.",
+  "bestReason_es": "Equipos de cardio y fuerza Pulse y bicis Peloton, con piscina climatizada, sauna y baño de vapor.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Headland Hotel and Spa",
+      "stars": 5,
+      "area": "Fistral Beach",
+      "bookingUrl": "https://www.booking.com/hotel/gb/the-headland.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Life Fitness equipment",
+          "Peloton equipment"
+        ],
+        "extras": [
+          "Personal fitness instructors",
+          "AquaFit classes",
+          "Yoga sessions",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym with Life Fitness and Peloton equipment, personal fitness instructors and AquaFit and yoga sessions at the spa. No size or hours are published.",
+      "summary_es": "Gimnasio con equipos Life Fitness y Peloton, entrenadores personales y sesiones de AquaFit y yoga en el spa. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Newquay/Hotels/gym",
+        "https://www.booking.com/fivestars/city/gb/newquay.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Fistral Beach Hotel and Spa - Adults Only",
+      "stars": 4,
+      "area": "Fistral Beach",
+      "bookingUrl": "https://www.booking.com/hotel/gb/fistral-beach-and-spa.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Pulse cardiovascular and resistance equipment",
+          "Treadmills",
+          "Cross trainers",
+          "Two Peloton bikes"
+        ],
+        "extras": [
+          "Vitality Suite with heated pool",
+          "Hot tub",
+          "Steam room",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness suite with Pulse cardio and resistance equipment, treadmills, cross trainers and two Peloton bikes. A Vitality Suite adds a heated pool, hot tub, steam room and sauna.",
+      "summary_es": "Sala de fitness con equipos Pulse de cardio y fuerza, cintas, elípticas y dos bicis Peloton. La Vitality Suite suma piscina climatizada, jacuzzi, baño de vapor y sauna.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Newquay/Hotels/gym",
+        "https://www.booking.com/fourstars/city/gb/newquay.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "The Kilbirnie Hotel",
+      "stars": 3,
+      "area": "Narrowcliff",
+      "bookingUrl": "https://www.booking.com/hotel/gb/the-kilbirnie.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio equipment",
+          "Weight training equipment"
+        ],
+        "extras": [
+          "Indoor pool",
+          "Outdoor pool",
+          "Sauna"
+        ],
+        "access": "Adults only"
+      },
+      "summary_en": "Adults-only fitness studio with cardio and weight training equipment, plus indoor and outdoor pools and a sauna.",
+      "summary_es": "Sala de fitness solo para adultos con equipos de cardio y pesas, además de piscinas cubierta y exterior y sauna.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Newquay/Hotels/gym",
+        "https://www.booking.com/threestars/city/gb/newquay.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

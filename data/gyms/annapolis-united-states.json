@@ -1,0 +1,91 @@
+{
+  "slug": "annapolis-united-states",
+  "city": "Annapolis",
+  "country": "United States",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "24-hour gym with cardio machines, free weights and resistance machines, plus towels and showers.",
+  "bestReason_es": "Gimnasio 24 horas con cardio, peso libre y máquinas de resistencia, además de toallas y duchas.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Annapolis Waterfront Hotel, Autograph Collection",
+      "stars": 4,
+      "area": "Waterfront",
+      "bookingUrl": "https://www.booking.com/hotel/us/annapolis-marriott-waterfront.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Stationary bikes",
+          "Ellipticals",
+          "Treadmills",
+          "Free weights",
+          "Weight-resistance machines"
+        ],
+        "extras": [
+          "Towels and showers"
+        ],
+        "access": null
+      },
+      "summary_en": "24-hour fitness center with bikes, ellipticals, treadmills, free weights and resistance machines. Towels and showers are provided.",
+      "summary_es": "Gimnasio abierto 24 horas con bicicletas, elípticas, cintas, peso libre y máquinas de resistencia. Hay toallas y duchas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Annapolis/Hotels/gym",
+        "https://www.booking.com/fourstars/city/us/annapolis.html",
+        "https://www.booking.com/fivestars/city/us/annapolis.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "The Westin Annapolis",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/t-w-annapolis-annapolis-maryland.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "WestinWORKOUT fitness studio. No details on size, equipment or hours are published.",
+      "summary_es": "Estudio de fitness WestinWORKOUT. No se publican datos de tamaño, equipos ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Annapolis/Hotels/gym",
+        "https://www.booking.com/fourstars/city/us/annapolis.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "SpringHill Suites by Marriott Annapolis",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/springhill-suites-annapolis.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Pool",
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "24-hour fitness center that guests describe as well appointed, clean and with a good number of machines, though some say equipment needs updating. Pool and hot tub on site.",
+      "summary_es": "Gimnasio 24 horas que los huéspedes describen como bien equipado, limpio y con bastantes máquinas, aunque algunos dicen que el equipo necesita renovarse. Tiene piscina y jacuzzi.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Annapolis/Hotels/gym",
+        "https://www.hotels.com/ho236242/springhill-suites-by-marriott-annapolis-annapolis-united-states-of-america/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

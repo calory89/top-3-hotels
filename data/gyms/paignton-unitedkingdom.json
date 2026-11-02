@@ -1,0 +1,64 @@
+{
+  "slug": "paignton-unitedkingdom",
+  "city": "Paignton",
+  "country": "United Kingdom",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Fitness centre alongside an indoor pool, steam room and spa.",
+  "bestReason_es": "Gimnasio junto a piscina cubierta, baño de vapor y spa.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Mercure Paignton Hotel",
+      "stars": 4,
+      "area": "Esplanade Road",
+      "bookingUrl": "https://www.booking.com/hotel/gb/mercure-paignton.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Has a fitness centre, but guest reviews call it very small and sparse.",
+      "summary_es": "Tiene gimnasio, pero las opiniones lo describen como muy pequeño y escaso de equipamiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Paignton/Hotels/gym",
+        "https://www.travelmyth.co.uk/Paignton/Hotels/gym-four_star",
+        "https://www.hotels.com/ho2907711616"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "The Palace Hotel",
+      "stars": 3,
+      "area": "Esplanade Road",
+      "bookingUrl": "https://www.booking.com/hotel/gb/the-palace-paignton12.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool",
+          "Steam room",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre with an indoor pool, steam room and spa that guests rate highly. No gym details are published.",
+      "summary_es": "Gimnasio con piscina cubierta, baño de vapor y spa bien valorados por los huéspedes. No se publican detalles del gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Paignton/Hotels/gym",
+        "https://www.travelmyth.co.uk/Paignton/Hotels/gym-three_star",
+        "https://www.hotels.com/ho684742"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}
