@@ -1,0 +1,81 @@
+{
+  "slug": "campeche-mexico",
+  "city": "Campeche",
+  "country": "Mexico",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Holiday Inn Campeche is the only hotel in the city whose gym guests describe as well equipped.",
+  "bestReason_es": "El Holiday Inn Campeche es el único hotel de la ciudad cuyo gimnasio describen los huéspedes como bien equipado.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Holiday Inn Campeche by IHG",
+      "stars": 5,
+      "area": "Seafront",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Oceanfront hotel with a fitness center that the review summary calls well equipped. No size, equipment list or hours are published.",
+      "summary_es": "Hotel frente al mar con gimnasio que el resumen de opiniones describe como bien equipado. No se publican tamaño, equipos ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Campeche/Hotels/gym",
+        "https://www.travelmyth.co.uk/Campeche/Hotels/gym-five_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Ocean View",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/mx/ocean-view.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Exercise machines"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "The listing describes a fitness center with modern exercise machines. No guest reviews of the gym were found.",
+      "summary_es": "La ficha describe un gimnasio con máquinas de ejercicio modernas. No se encontraron opiniones de huéspedes sobre el gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Campeche/Hotels/gym",
+        "https://www.travelmyth.co.uk/Campeche/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "City Express by Marriott Campeche",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Hotel listed with a gym. No size, equipment or reviews of the gym are published.",
+      "summary_es": "Hotel con gimnasio en su ficha. No se publican tamaño, equipamiento ni opiniones del gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Campeche/Hotels/gym",
+        "https://www.travelmyth.co.uk/Campeche/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}
