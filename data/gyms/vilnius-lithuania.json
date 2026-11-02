@@ -34,7 +34,10 @@
         "https://www.booking.com/fivestars/city/lt/vilnius.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/213970628.jpg?k=62cf816f1dd45726250b6c0337c906c81c725a439796ed510fa4174e72bc12f0&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Radisson Blu Hotel Lietuva",
@@ -63,7 +66,10 @@
         "https://www.booking.com/fourstars/city/lt/vilnius.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/605496829.jpg?k=21092edbcc4e1c47f8d4cd4e2a61fe18070de126188a55476a60feb570dae9c1&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "Comfort Hotel LT - Rock 'n' Roll Vilnius",
@@ -85,7 +91,10 @@
         "https://www.booking.com/threestars/city/lt/vilnius.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/145632217.jpg?k=b0a44d5b7eee6b2767f7c4ae919e49dd1bb7664fd664e3a85b70b5e1b33e25db&o=",
+        "gym": true
+      }
     }
   }
 }

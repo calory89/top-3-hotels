@@ -33,7 +33,10 @@
         "https://www.booking.com/fivestars/city/mx/mazatlan.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/448678567.jpg?k=89785ebd575963e50fc817caa715409ad1563210f5a0d4132c2655c7f39728d2&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Fiesta Inn Mazatlán",
@@ -55,7 +58,10 @@
         "https://www.booking.com/fourstars/city/mx/mazatlan.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/529119168.jpg?k=52b89bec571fd2743fe09db37e4a6fe8a833dd10ab27b4f9566a94e57b6ce397&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Holiday Inn Express & Suites Mazatlan by IHG",
@@ -76,7 +82,10 @@
         "https://www.booking.com/threestars/city/mx/mazatlan.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/885849196.jpg?k=0de5cbca733607f1697268872d5ceacd167df4675462b8ddec5438cb505db630&o=",
+        "gym": false
+      }
     }
   }
 }

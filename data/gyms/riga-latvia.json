@@ -36,7 +36,10 @@
         "https://www.booking.com/fivestars/city/lv/riga.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/932834693.jpg?k=5357da66ad84af942b52d4dbf850e7075948c8ea6014cfd2c117187836ca5b3c&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Radisson Blu Latvija Conference & Spa Hotel, Riga",
@@ -70,7 +73,10 @@
         "https://www.booking.com/fourstars/city/lv/riga.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/399173485.jpg?k=cc619562a85e7f876b35fa5aa2f2ec68451fe9fae2b8822970c9fe10492314ac&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Stabu Sēta Residence City Center",
@@ -95,7 +101,10 @@
         "https://www.booking.com/threestars/city/lv/riga.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/470343180.jpg?k=778bee6abc0fad3f2522c91451f79f8eed6e68d912621fe38da66d16b3f2da06&o=",
+        "gym": true
+      }
     }
   }
 }

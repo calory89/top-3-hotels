@@ -37,7 +37,10 @@
         "https://www.booking.com/fivestars/city/mn/ulaanbaatar.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/188554504.jpg?k=fffe1882d3f317bed8856c89483568b398f8d372a241abbcf7c53ecee1fe29a7&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Bayangol Hotel",
@@ -65,7 +68,10 @@
         "https://www.booking.com/fourstars/city/mn/ulaanbaatar.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/119754202.jpg?k=cc16f16a87282314b8e75477360efbd53913df1d9d25e4c5f78887355bda7db7&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "Springs Hotel Ulaanbaatar",
@@ -87,7 +93,10 @@
         "https://www.booking.com/threestars/city/mn/ulaanbaatar.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/365831729.jpg?k=54ee9cb22b74a9eb7563b3e604106a0ca854f5f212d4762a4b77fd4d837c729e&o=",
+        "gym": false
+      }
     }
   }
 }

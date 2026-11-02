@@ -33,7 +33,10 @@
         "https://m.booking.com/hotel/mx/hyatt-regency-mexico-city.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/599208782.jpg?k=0695ef9052cfe4274b3923811c5b9ea70d8ce7dd01e31d850d4341d39620683e&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "DoubleTree by Hilton Mexico City Santa Fe",
@@ -58,7 +61,10 @@
         "https://www.travelmyth.co.uk/Mexico-City/Hotels/gym-four_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/928458619.jpg?k=490c59487ff62bef14990f94069807e46f7e38a40980891729d694e9e9e8b778&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "VOS Centro",

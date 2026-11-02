@@ -33,7 +33,10 @@
         "https://www.booking.com/fivestars/city/me/budva.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/220357795.jpg?k=f648fcbecd46470709ccc46b8a2e2da70d0eae192c4ddae0e387e27dccad6824&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Avala Resort & Villas",
@@ -59,7 +62,10 @@
         "https://www.booking.com/fourstars/city/me/budva.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/808068467.jpg?k=01886b089475838a76302e24e79992ada6fca8a07153f63269ee5fe19c246f49&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Sunny Side Wellness Resort & Spa",
@@ -87,7 +93,10 @@
         "https://www.booking.com/hotel/me/sunny-side-resort-spa.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/711808768.jpg?k=c856c10e5db04d8787e244fbeafed3bf4502576e4a18dff7ed7b60eed73f9f0e&o=",
+        "gym": true
+      }
     }
   }
 }

@@ -29,7 +29,10 @@
         "https://www.travelmyth.co.uk/Tampico/Hotels/gym-five_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/697223208.jpg?k=e4df27c513553a552cb21d3ed6c30c6b15233d52be99aace43d5488411ffd2d1&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Gamma Tampico",
@@ -56,7 +59,10 @@
         "https://www.travelmyth.co.uk/Tampico/Hotels/gym-four_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/757239827.jpg?k=a27028dafecd7d0762912d11ecdcb3bbe02c20bbd3780761dbbe58f0f3b59fda&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Hampton Inn Tampico Zona Dorada",
@@ -81,7 +87,10 @@
         "https://www.priceline.com/hotel-deals/en-us/P3000061975/H3435603/hampton-inn-by-hilton-tampico-zona-dorada.ssp"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/837679139.jpg?k=7484bb1dd0917edb097035d15af2388c45f9b788aa14806d6d2bf9a67da8f036&o=",
+        "gym": true
+      }
     }
   }
 }

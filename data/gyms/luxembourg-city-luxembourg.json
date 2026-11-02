@@ -34,7 +34,10 @@
         "https://www.booking.com/fivestars/city/lu/luxembourg.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/931936480.jpg?k=4a7335fda62461f9986380cffb6b1666740b25e877b55b2d3a6232c814c27c79&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Parc Hotel Alvisse",
@@ -62,7 +65,10 @@
         "https://www.booking.com/fourstars/city/lu/luxembourg.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/482939579.jpg?k=8c952dfbf8ac8eb74b79bc42839eb4bb71194f8b4a1a1c802e64115a86d91939&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Coque Hotel",
@@ -88,7 +94,10 @@
         "https://www.booking.com/threestars/city/lu/luxembourg.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/746159433.jpg?k=0af1f6e7e7cb0fca5cac48b02f46b4e9707bf3b05bdc61d68670e1a8e2477fc8&o=",
+        "gym": true
+      }
     }
   }
 }

@@ -1,0 +1,64 @@
+{
+  "slug": "salalah-oman",
+  "city": "Salalah",
+  "country": "Oman",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Free weights and modern cardio machines with sauna and outdoor pool, free for guests.",
+  "bestReason_es": "Peso libre y máquinas de cardio modernas con sauna y piscina exterior, gratis para huéspedes.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Salalah Rotana Resort",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/om/salalah-rotana-resort.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Guests describe the gym as spacious with new equipment. A few reviews mention limited amenities; no size or hours are published.",
+      "summary_es": "Los huéspedes describen el gimnasio como amplio y con equipos nuevos. Algunas opiniones mencionan pocos servicios; no se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Salalah/Hotels/gym",
+        "https://www.travelmyth.co.uk/Salalah/Hotels/gym-five_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Salalah Gardens Hotel Managed by Safir Hotels & Resorts",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/om/salalah-gardens-residences.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Free weights",
+          "Modern cardio machines"
+        ],
+        "extras": [
+          "Outdoor pool",
+          "Sauna"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Free gym with free weights and modern cardio machines, plus an outdoor pool and sauna. Guests mention a quiet space with good equipment variety.",
+      "summary_es": "Gimnasio gratuito con peso libre y máquinas de cardio modernas, además de piscina exterior y sauna. Los huéspedes lo describen como tranquilo y con buena variedad de equipos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Salalah/Hotels/gym",
+        "https://www.travelmyth.co.uk/Salalah/Hotels/gym-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

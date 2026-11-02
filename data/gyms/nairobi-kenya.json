@@ -35,7 +35,10 @@
         "https://www.booking.com/fivestars/city/ke/nairobi.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/922079793.jpg?k=100f09baf3629f3fcb3076502acf2eeca991af92e3d788c770842c1b0fc4ebbd&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "PrideInn Azure Hotel Nairobi Westlands",
@@ -59,7 +62,10 @@
         "https://www.booking.com/fourstars/city/ke/nairobi.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/332295702.jpg?k=af5c86a89a2154c2c03158657e123a832c646cc36aea3e87e420b8ec03d44d71&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Jacaranda Hotel Nairobi",
@@ -92,7 +98,10 @@
         "https://www.booking.com/hotel/ke/jacaranda-nairobi.ms.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/129451448.jpg?k=9e4848c078e506c0df7db27d014c635ad316b2ce098539495ffcf2ccb7eaf1b2&o=",
+        "gym": true
+      }
     }
   }
 }

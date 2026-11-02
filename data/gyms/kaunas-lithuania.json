@@ -35,7 +35,10 @@
         "https://www.booking.com/fourstars/city/lt/kaunas.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/36207618.jpg?k=e82cd22df067c1b591c71238d1533d2247939971d2cfbe9d64cb9c461dfe3b72&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Radisson Hotel Kaunas",
@@ -64,7 +67,10 @@
         "https://www.booking.com/fourstars/city/lt/kaunas.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/595686360.jpg?k=e1e8dee40aa54f86d94ff4305b2bde80d674d16ffadb55ebcacea3374ccafc14&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Moxy Kaunas Center",
@@ -86,7 +92,10 @@
         "https://www.priceline.com/hotel-deals/en-us/P5000389968/H131733003/moxy-kaunas.ssp"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/831445945.jpg?k=bc4bd6f03ed724b43c3ad5f0489fb1a796d8ab05547a33d31d66dfd09f0be756&o=",
+        "gym": true
+      }
     }
   }
 }

@@ -33,7 +33,10 @@
         "https://www.booking.com/fivestars/city/la/vientiane.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/923907797.jpg?k=7778beba0532d91778a35ce03b10cab1b9ab8833622d9990a3093ba320416a1c&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Eastin Hotel Vientiane",
@@ -59,7 +62,10 @@
         "https://www.booking.com/fourstars/city/la/vientiane.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/414448778.jpg?k=a190f40dfd0e76afa3bb46999d2dc381ba1d28b920bc172dd1c0ded35bffeffa&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Le Charme Vientiane Hotel",
@@ -85,7 +91,10 @@
         "https://sp.booking.com/hotel/la/best-western-vientiane.en-gb.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/788753216.jpg?k=05cf56c7696b5bb872b248ef3c3381de7d45e856a2cf32290dc42b2f6d3fb916&o=",
+        "gym": true
+      }
     }
   }
 }

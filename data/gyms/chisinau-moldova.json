@@ -33,7 +33,10 @@
         "https://www.booking.com/fivestars/city/md/chisinau.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/623731425.jpg?k=0de250f9bd7564a53d549b0e987964af7d6de95ad7ae4b903f842f3450ead000&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Courtyard by Marriott Chisinau",
@@ -55,7 +58,10 @@
         "https://www.booking.com/fourstars/city/md/chisinau.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/627435925.jpg?k=8c833f3ce6c21e49533494f7a6ec8036a969353488828b7e059fdd370f950889&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "ibis Styles Chisinau",
@@ -77,7 +83,10 @@
         "https://www.booking.com/threestars/city/md/chisinau.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/915052168.jpg?k=ca1d7cc42d9f4c1c3d789f412693bf94b05469c2e2e739f1c8315146e6eb5134&o=",
+        "gym": true
+      }
     }
   }
 }

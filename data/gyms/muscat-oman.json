@@ -1,0 +1,92 @@
+{
+  "slug": "muscat-oman",
+  "city": "Muscat",
+  "country": "Oman",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "A 700 m2 health club, the largest published gym size among Muscat hotels.",
+  "bestReason_es": "Club de salud de 700 m2, el mayor tamaño de gimnasio publicado entre los hoteles de Mascate.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Chedi Muscat",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/om/the-chedi-muscat.html",
+      "website": "https://www.ghmhotels.com/en/muscat/",
+      "gym": {
+        "sizeM2": 700,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Spa",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "A 700 m2 health club at a beachfront resort, the largest gym size published for a Muscat hotel. HotelGyms rates it Okay and lists no equipment details.",
+      "summary_es": "Club de salud de 700 m2 en un resort frente a la playa, el gimnasio de mayor tamaño publicado entre los hoteles de Mascate. HotelGyms lo califica como correcto y no detalla el equipamiento.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/om/muscat/the-chedi-muscat/254839",
+        "https://www.travelmyth.co.uk/Muscat/Hotels/gym"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Royal Tulip Muscat",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/om/royal-tulip-muscat.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Free weights",
+          "Ellipticals",
+          "Exercise bikes",
+          "Indoor cycles",
+          "Rowers",
+          "Steppers",
+          "Treadmills"
+        ],
+        "extras": [
+          "Panoramic views"
+        ],
+        "access": null
+      },
+      "summary_en": "Urban health club with ellipticals, bikes, free weights, indoor cycles, rowers, steppers and treadmills. Reviews praise the space, cleanliness and views, with minor complaints about a few missing machines.",
+      "summary_es": "Club de salud Urban con elípticas, bicicletas, peso libre, bicis de spinning, remos, steppers y cintas. Las opiniones destacan el espacio, la limpieza y las vistas, con alguna queja menor por máquinas que faltan.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Muscat/Hotels/gym",
+        "https://www.booking.com/fourstars/city/om/muscat.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Haffa House Hotel - Experience the Local Hospitality",
+      "stars": 3,
+      "area": "Ruwi",
+      "bookingUrl": "https://www.booking.com/hotel/om/haffa-house-ruwi.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Guests describe the gym as well equipped and useful for keeping a routine. Some reviews mention minor maintenance needs.",
+      "summary_es": "Los huéspedes describen el gimnasio como bien equipado y útil para mantener la rutina. Algunas opiniones mencionan pequeños problemas de mantenimiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Muscat/Hotels/gym-three_star",
+        "https://www.booking.com/threestars/city/om/muscat.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

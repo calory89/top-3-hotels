@@ -30,7 +30,10 @@
         "https://www.travelmyth.co.uk/Nagoya/Hotels/gym-five_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/927050223.jpg?k=ad5d5c857fd26938e76a1c7218e9f0f4ff69243dda72f7d7c452b24414b0afca&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "The Royal Park Hotel Iconic Nagoya",
@@ -53,7 +56,10 @@
         "https://www.travelmyth.co.uk/Nagoya/Hotels/gym-four_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/532160206.jpg?k=f83b221e0ed108ee787de7a625f1efb024b53fbfa871dd41886d3f461d46888a&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "APA Hotel Nagoya Sakae Ekimae EXCELLENT",
@@ -74,7 +80,10 @@
         "https://www.travelmyth.co.uk/Nagoya/Hotels/gym-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/483008865.jpg?k=063a51ace5e89dc15f756074381f1aa5ac9e98dca1ee7ce80d6e3f926b590518&o=",
+        "gym": true
+      }
     }
   }
 }

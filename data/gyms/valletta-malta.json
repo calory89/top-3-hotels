@@ -32,7 +32,10 @@
         "https://www.travelmyth.co.uk/Valletta/Hotels/gym-five_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/106831389.jpg?k=dbbc11d7ba84d9e520fae225f560ffba012c6adf9494ab27920c08c5e88764ef&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "The Gomerino Hotel",
@@ -54,7 +57,10 @@
         "https://www.booking.com/fourstars/city/mt/valletta.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/333042317.jpg?k=3ddabf5daa750bbc460b993bdfb11151c8daee62a0b017ed98a4bc09e355b0ff&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Osborne Hotel",
@@ -80,7 +86,10 @@
         "https://www.booking.com/threestars/city/mt/valletta.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/270927262.jpg?k=d2413be8109fc6686d048d1539b4ae4edabc1b9ba7ef5e57d47874f9d06ed4c0&o=",
+        "gym": true
+      }
     }
   }
 }

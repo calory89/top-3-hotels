@@ -35,7 +35,10 @@
         "https://www.booking.com/fivestars/city/jo/amman.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/498853525.jpg?k=5446c8ccd38fc1e2c2863be7a868c1b7b8378655bae96ec9fcb38d6574e23afb&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "La Casa Hotel Amman by FHM",
@@ -60,7 +63,10 @@
         "https://www.booking.com/fourstars/city/jo/amman.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/232760804.jpg?k=a0e1fcac246ca17cc6789a7de6038374dad77ae09f92036601f82ac64f746f45&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "ibis Amman",
@@ -82,7 +88,10 @@
         "https://www.booking.com/threestars/city/jo/amman.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/876324552.jpg?k=fafc531c3b798238f297d2c8cacdd97b33fbb2a26ed6c0f55800f665d1cdc73c&o=",
+        "gym": true
+      }
     }
   }
 }
