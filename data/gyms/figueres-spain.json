@@ -1,0 +1,37 @@
+{
+  "slug": "figueres-spain",
+  "city": "Figueres",
+  "country": "Spain",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "The only Figueres hotel with gym details, a 24-hour fitness room.",
+  "bestReason_es": "El único hotel de Figueres con datos del gimnasio, una sala de fitness 24 horas.",
+  "luxuryNote": "No 5-star hotel with a confirmed gym found in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Pirineos Figueres by Pierre & Vacances",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/pirineos.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Expedia lists 24-hour fitness facilities. No equipment or size details are published.",
+      "summary_es": "Expedia indica una sala de fitness abierta 24 horas. No se publican equipamiento ni tamaño.",
+      "sources": [
+        "https://www.expedia.co.uk/Figueres-Hotels-Hotel-With-Gym.0-0-d500619-thotelwithgym.Travel-Guide-Filter-Hotels",
+        "https://www.travelmyth.co.uk/Figueres/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

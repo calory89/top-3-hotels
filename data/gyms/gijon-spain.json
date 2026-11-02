@@ -1,0 +1,70 @@
+{
+  "slug": "gijon-spain",
+  "city": "Gijón",
+  "country": "Spain",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Free gym with modern machines plus sauna, heated pool and spa.",
+  "bestReason_es": "Gimnasio gratuito con máquinas modernas, además de sauna, piscina climatizada y spa.",
+  "luxuryNote": "No 5-star hotel with a confirmed gym found in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Silken Ciudad Gijón",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/silken-ciudad-de-gijon.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Modern machines",
+          "Weights"
+        ],
+        "extras": [
+          "Sauna",
+          "Heated pool",
+          "Spa"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Free gym with modern machines, plus sauna, heated pool and spa. Reviews call it well equipped and clean but small, and some say the weights and some equipment need updating.",
+      "summary_es": "Gimnasio gratuito con máquinas modernas, además de sauna, piscina climatizada y spa. Las opiniones lo ven bien equipado y limpio pero pequeño, y algunos dicen que las pesas y parte del equipo necesitan renovarse.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Gijon/Hotels/gym",
+        "https://www.booking.com/fourstars/city/es/gijon.html",
+        "https://www.booking.com/fivestars/city/es/gijon.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Abba Playa Gijón",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/playagijon.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Sauna",
+          "Jacuzzi",
+          "Turkish bath"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre inside a wellness area with sauna, jacuzzi and Turkish bath. No equipment details are published.",
+      "summary_es": "Gimnasio dentro de una zona de bienestar con sauna, jacuzzi y baño turco. No se publican detalles del equipamiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Gijon/Hotels/gym",
+        "https://www.booking.com/fourstars/city/es/gijon.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "slug": "girona-spain",
+  "city": "Girona",
+  "country": "Spain",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Gym open 24/7 in the city centre with modern machines.",
+  "bestReason_es": "Gimnasio abierto 24/7 en el centro con máquinas modernas.",
+  "luxuryNote": "No 5-star hotel with a confirmed gym found in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Gran Ultonia",
+      "stars": 4,
+      "area": "City Centre",
+      "bookingUrl": "https://www.booking.com/hotel/es/gran-ultonia.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Some modern machines"
+        ],
+        "extras": [
+          "Group classes"
+        ],
+        "access": null
+      },
+      "summary_en": "Small, well-kept gym open 24/7 with some modern machines and group classes. Reviews note minimal equipment and no weight machines.",
+      "summary_es": "Gimnasio pequeño y cuidado, abierto 24/7, con algunas máquinas modernas y clases de grupo. Las opiniones señalan poco equipo y ninguna máquina de pesas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Girona/Hotels/gym",
+        "https://www.travelmyth.co.uk/Girona/Hotels/gym-four_star",
+        "https://www.travelmyth.co.uk/Girona/Hotels/gym-five_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Best Western Premier CMC Girona",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/solmeliagirona.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Mostly cardio machines"
+        ],
+        "extras": [
+          "Sauna",
+          "Jacuzzi"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Free gym in the wellness area with sauna and jacuzzi. Reviews call it small and basic, mostly cardio, with no weights and poor ventilation.",
+      "summary_es": "Gimnasio gratuito en la zona de bienestar con sauna y jacuzzi. Las opiniones lo describen pequeño y básico, sobre todo cardio, sin pesas y con poca ventilación.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Girona/Hotels/gym",
+        "https://www.travelmyth.co.uk/Girona/Hotels/gym-four_star",
+        "https://www.booking.com/fourstars/city/es/girona.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Costabella",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/costabellasercotel.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Dumbbells",
+          "Standard equipment"
+        ],
+        "extras": [
+          "Group classes",
+          "Sauna",
+          "Jacuzzi"
+        ],
+        "access": null
+      },
+      "summary_en": "Functional gym with dumbbells and standard equipment, group classes, sauna and jacuzzi. Reviews say it is small and basic, with some dated equipment and no use before 9am.",
+      "summary_es": "Gimnasio funcional con mancuernas y equipo estándar, clases de grupo, sauna y jacuzzi. Las opiniones dicen que es pequeño y básico, con parte del equipo anticuado y sin uso antes de las 9.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Girona/Hotels/gym",
+        "https://www.booking.com/threestars/city/es/girona.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

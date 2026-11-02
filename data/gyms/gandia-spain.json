@@ -1,0 +1,83 @@
+{
+  "slug": "gandia-spain",
+  "city": "Gandía",
+  "country": "Spain",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Modern gym combined with the hotel spa.",
+  "bestReason_es": "Gimnasio moderno unido al spa del hotel.",
+  "luxuryNote": "No 5-star hotel with a confirmed gym found in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "RH Bayren Hotel & Spa 4* Sup",
+      "stars": 4,
+      "area": "Playa de Gandía",
+      "bookingUrl": "https://www.booking.com/hotel/es/rh-bayren-i.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Described as a modern gym combined with spa facilities. No equipment, size or hours are published.",
+      "summary_es": "Se describe como un gimnasio moderno unido al spa. No se publican equipamiento, tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Gandia/Hotels/gym",
+        "https://www.booking.com/fourstars/city/es/gandia.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "VS Gandía Palace Hotel ****",
+      "stars": 4,
+      "area": "Grau de Gandía",
+      "bookingUrl": "https://www.booking.com/hotel/es/gandia-palace-playa-de-gandia.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Some guests find the gym clean and fine for a basic workout, others report dated equipment and closures on Sundays.",
+      "summary_es": "Algunos huéspedes ven el gimnasio limpio y suficiente para entrenar lo básico; otros hablan de equipo anticuado y cierres en domingo.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Gandia/Hotels/gym",
+        "https://www.booking.com/fourstars/city/es/gandia.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Tres Anclas",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/tres-anclas.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Sauna"
+        ],
+        "access": "Extra charge"
+      },
+      "summary_en": "Gym and sauna for an extra charge with limited afternoon hours. Guests call the space nice but say it needs more equipment and some machines are broken or dated.",
+      "summary_es": "Gimnasio y sauna con cargo extra y horario limitado por la tarde. Los huéspedes dicen que el espacio está bien pero falta equipo y algunas máquinas están rotas o anticuadas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Gandia/Hotels/gym",
+        "https://www.booking.com/threestars/city/es/gandia.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

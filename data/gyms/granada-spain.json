@@ -1,0 +1,92 @@
+{
+  "slug": "granada-spain",
+  "city": "Granada",
+  "country": "Spain",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Gym with high-quality equipment next to a spa with sauna and indoor pool.",
+  "bestReason_es": "Gimnasio con equipamiento de calidad junto a un spa con sauna y piscina cubierta.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Palacio Gran Vía, a Royal Hideaway Hotel",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/palacio-de-gran-via-a-royal-hideaway.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Top-quality fitness equipment"
+        ],
+        "extras": [
+          "Spa",
+          "Sauna",
+          "Indoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Reviews describe top-quality equipment and a range of fitness options, with a spa, sauna and indoor pool. Some guests find the gym and spa small and one treadmill needed maintenance.",
+      "summary_es": "Las opiniones hablan de equipamiento de gran calidad y varias opciones de fitness, con spa, sauna y piscina cubierta. Algunos huéspedes ven el gimnasio y el spa pequeños y una cinta necesitaba mantenimiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Granada/Hotels/gym",
+        "https://www.booking.com/fivestars/city/es/granada.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Eurostars Puerta Real",
+      "stars": 4,
+      "area": "City Centre",
+      "bookingUrl": "https://www.booking.com/hotel/es/eurostars-puerta-real.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Sauna",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym open 24 hours that reviewers call modern, spacious and clean, part of a wellness area with sauna and spa.",
+      "summary_es": "Gimnasio abierto 24 horas que las opiniones describen como moderno, amplio y limpio, dentro de una zona de bienestar con sauna y spa.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Granada/Hotels/gym",
+        "https://www.booking.com/fourstars/city/es/granada.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Maciá Granada Five Senses Rooms & Suites",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/maciagranvia.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Mainly cardio machines"
+        ],
+        "extras": [
+          "Terrace access"
+        ],
+        "access": null
+      },
+      "summary_en": "Small gym with mainly cardio machines that guests say is enough for a good workout.",
+      "summary_es": "Gimnasio pequeño, sobre todo con máquinas de cardio, que según los huéspedes basta para entrenar bien.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Granada/Hotels/gym",
+        "https://www.booking.com/threestars/city/es/granada.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

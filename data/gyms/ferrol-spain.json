@@ -1,0 +1,37 @@
+{
+  "slug": "ferrol-spain",
+  "city": "Ferrol",
+  "country": "Spain",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "The only hotel inside Ferrol with a gym listed.",
+  "bestReason_es": "El único hotel dentro de Ferrol con gimnasio.",
+  "luxuryNote": "No 5-star or 4-star hotel with a confirmed gym found in the city",
+  "tiers": {
+    "luxury": null,
+    "standard": null,
+    "budget": {
+      "hotel": "Alda El Suizo",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/el-suizo.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed as having a gym. No equipment, size or hours are published.",
+      "summary_es": "Figura con gimnasio. No se publican equipamiento, tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ferrol/Hotels/gym",
+        "https://www.booking.com/threestars/city/es/ferrol.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "slug": "castelldefels-spain",
+  "city": "Castelldefels",
+  "country": "Spain",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Spacious gym with plenty of cardio machines and a sauna, bookable in slots from 7:00 to 23:00.",
+  "bestReason_es": "Gimnasio amplio con muchas máquinas de cardio y sauna, con reserva por turnos de 7:00 a 23:00.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel SB BCN Events 4* Sup",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/bcnevents.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "07:00-23:00 (time slots)",
+        "equipment": [
+          "Cardio machines",
+          "No free weights"
+        ],
+        "extras": [
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Spacious gym strong on cardio machines but without free weights, booked in time slots from 7:00 to 23:00, with a sauna. Reviews mention some broken machines, warm air and a steam room out of service.",
+      "summary_es": "Gimnasio amplio, fuerte en cardio pero sin pesas libres, con reserva por turnos de 7:00 a 23:00 y sauna. Las opiniones mencionan algunas máquinas averiadas, calor y el baño de vapor fuera de servicio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Castelldefels/Hotels/gym",
+        "https://www.travelmyth.co.uk/Castelldefels/Hotels/gym-four_star",
+        "https://www.booking.com/fivestars/city/es/castelldefels.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Gran Hotel Rey Don Jaime",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Outdoor pool",
+          "Indoor heated pool",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Listed with a gym, but no gym details are published. Guests praise its outdoor, indoor and heated pools; the hotel sits on a hill.",
+      "summary_es": "Figura con gimnasio, pero no hay detalles publicados. Los huéspedes elogian sus piscinas exterior, cubierta y climatizada; el hotel está en una colina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Castelldefels/Hotels/gym",
+        "https://www.travelmyth.co.uk/Castelldefels/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

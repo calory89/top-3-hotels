@@ -1,0 +1,81 @@
+{
+  "slug": "castellon-de-la-plana-spain",
+  "city": "Castellón de la Plana",
+  "country": "Spain",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Brand new, spacious gym with a wide range of equipment, free for guests.",
+  "bestReason_es": "Gimnasio nuevo y amplio con gran variedad de equipos, gratuito para huéspedes.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "RH Silene Hotel & Spa 4 Sup",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Two pools",
+          "Spa with massages"
+        ],
+        "access": null
+      },
+      "summary_en": "Smaller gym that reviewers call well equipped and not crowded, with two pools and a spa with massages. Guests would like earlier opening hours.",
+      "summary_es": "Gimnasio más bien pequeño que los huéspedes describen bien equipado y sin aglomeraciones, con dos piscinas y spa con masajes. Piden que abra antes.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Castellon-de-la-Plana/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Civis Luz Castellón 4*S",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a gym, but no gym details or reviews are published.",
+      "summary_es": "Figura con gimnasio, pero no se publican detalles ni opiniones.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Castellon-de-la-Plana/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Silken Turcosa 3 Sup",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/nhturcosa.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Wide range of equipment"
+        ],
+        "extras": [],
+        "access": "Free for guests"
+      },
+      "summary_en": "Reviews describe a brand new, modern, clean and spacious gym with a wide range of equipment, free for guests. Some would like longer hours.",
+      "summary_es": "Las opiniones describen un gimnasio nuevo, moderno, limpio y amplio, con gran variedad de equipos y gratuito para huéspedes. Algunos querrían más horas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Castellon-de-la-Plana/Hotels/gym"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}
