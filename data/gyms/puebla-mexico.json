@@ -1,0 +1,82 @@
+{
+  "slug": "puebla-mexico",
+  "city": "Puebla",
+  "country": "Mexico",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "The Marriott has a 24-hour gym with weights and machines that guests call well-equipped and well maintained.",
+  "bestReason_es": "El Marriott tiene gimnasio 24 horas con pesas y máquinas que los huéspedes califican de bien equipado y cuidado.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Marriott Puebla Hotel Meson del Angel",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Weights",
+          "Machines"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Gym open 24 hours with weights and machines. Guests describe it as well-equipped and well maintained, and ask for cleaner floors.",
+      "summary_es": "Gimnasio abierto 24 horas con pesas y máquinas. Los huéspedes lo describen como bien equipado y cuidado, aunque piden suelos más limpios.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Puebla/Hotels/gym",
+        "https://www.travelmyth.co.uk/Puebla/Hotels/gym-five_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "NH Puebla Centro Histórico",
+      "stars": 4,
+      "area": "Centro Histórico",
+      "bookingUrl": "https://www.booking.com/hotel/mx/nh-puebla.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Gym open 24 hours that guests find functional and well kept. Some equipment was damaged and the lighting is weak.",
+      "summary_es": "Gimnasio abierto 24 horas que los huéspedes consideran funcional y cuidado. Algún equipo estaba averiado y la iluminación es escasa.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Puebla/Hotels/gym",
+        "https://www.travelmyth.co.uk/Puebla/Hotels/gym-four_star",
+        "https://sp.booking.com/hotel/mx/nh-puebla.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hampton Inn & Suites By Hilton Puebla",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a gym, but no details on size or equipment are published.",
+      "summary_es": "Aparece con gimnasio, pero no se publican datos de tamaño ni equipamiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Puebla/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

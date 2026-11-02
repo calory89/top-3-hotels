@@ -1,0 +1,88 @@
+{
+  "slug": "morelia-mexico",
+  "city": "Morelia",
+  "country": "Mexico",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Mansión Solis has the only detailed gym listing in Morelia: open 24/7 with cardio, dumbbells, kettlebells and a Pilates area.",
+  "bestReason_es": "Mansión Solis tiene el único gimnasio con datos detallados en Morelia: abierto 24/7 con cardio, mancuernas, kettlebells y zona de Pilates.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "HOTEL & SPA MANSION SOLIS by HOTSSON",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/mx/mansion-solis-amp-spa-by-hotsson.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Treadmills",
+          "Elliptical machines",
+          "Weight bench",
+          "Dumbbells",
+          "Kettlebells"
+        ],
+        "extras": [
+          "Pilates area",
+          "Spa"
+        ],
+        "access": "Gymnasium Motívate"
+      },
+      "summary_en": "The Gymnasium Motívate is open 24/7 with treadmills, elliptical machines, a weight bench, dumbbells, kettlebells and a Pilates area. No size or maximum weight is published.",
+      "summary_es": "El Gymnasium Motívate abre 24/7 con cintas, elípticas, banco de pesas, mancuernas, kettlebells y zona de Pilates. No se publica tamaño ni peso máximo.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Morelia/Hotels/gym",
+        "https://www.travelmyth.co.uk/Morelia/Hotels/gym-five_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Fiesta Inn Morelia Altozano",
+      "stars": 4,
+      "area": "Altozano",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Guests appreciate the pool and gym, especially for their views. No equipment details are published.",
+      "summary_es": "Los huéspedes valoran la piscina y el gimnasio, sobre todo por las vistas. No se publican detalles del equipamiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Morelia/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "One Morelia Acueducto",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a gym, but no details on size or equipment are published.",
+      "summary_es": "Aparece con gimnasio, pero no se publican datos de tamaño ni equipamiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Morelia/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "slug": "guanajuato-mexico",
+  "city": "Guanajuato",
+  "country": "Mexico",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Described as a 24-hour health club with spa services, the most complete hotel fitness offer found in Guanajuato.",
+  "bestReason_es": "Se describe como un club de salud abierto 24 horas con spa, la oferta de fitness hotelera más completa de Guanajuato.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Villa Maria Cristina Hotel",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/mx/villa-maria-cristina-boutique.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "5-star hotel with a health club described as open 24 hours, plus spa treatments. No size or equipment list is published.",
+      "summary_es": "Hotel de 5 estrellas con un club de salud descrito como abierto 24 horas y tratamientos de spa. No se publican tamaño ni equipamiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Guanajuato/Hotels/gym",
+        "https://www.booking.com/fivestars/city/mx/guanajuato.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Holiday Inn Express Guanajuato by IHG",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/mx/holiday-inn-express-guanajuato.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "4-star hotel with a gym and an indoor pool. No size, hours or equipment list is published.",
+      "summary_es": "Hotel de 4 estrellas con gimnasio y piscina cubierta. No se publican tamaño, horario ni lista de equipos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Guanajuato/Hotels/gym",
+        "https://www.booking.com/fourstars/city/mx/guanajuato.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

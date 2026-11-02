@@ -1,0 +1,85 @@
+{
+  "slug": "puerto-vallarta-mexico",
+  "city": "Puerto Vallarta",
+  "country": "Mexico",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Hotel Mousai lists Technogym machines and Troy dumbbells, the most specific gym equipment found in Puerto Vallarta.",
+  "bestReason_es": "El Hotel Mousai tiene máquinas Technogym y mancuernas Troy, el equipamiento más concreto encontrado en Puerto Vallarta.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Mousai - Adults Only Puerto Vallarta",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/mx/mousai.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Technogym machines",
+          "Troy dumbbells"
+        ],
+        "extras": [
+          "Yoga space"
+        ],
+        "access": null
+      },
+      "summary_en": "Adults-only hotel whose gym has Technogym machines, Troy dumbbells and space for yoga. No size or hours are published.",
+      "summary_es": "Hotel solo para adultos con gimnasio de máquinas Technogym, mancuernas Troy y espacio para yoga. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Puerto-Vallarta/Hotels/gym",
+        "https://www.travelmyth.co.uk/Puerto-Vallarta/Hotels/gym-five_star",
+        "https://www.booking.com/hotel/mx/mousai.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Holiday Inn Express Puerto Vallarta by IHG",
+      "stars": 4,
+      "area": "Near the airport",
+      "bookingUrl": "https://www.booking.com/hotel/mx/holiday-inn-express-puerto-vallarta.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Guests describe a spacious, clean, well-equipped gym with machines in good condition and convenient hours. Some note missing equipment.",
+      "summary_es": "Los huéspedes describen un gimnasio amplio, limpio y bien equipado, con máquinas en buen estado y buen horario. Algunos echan en falta equipos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Puerto-Vallarta/Hotels/gym",
+        "https://www.travelmyth.co.uk/Puerto-Vallarta/Hotels/gym-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "City Express Plus by Marriott Puerto Vallarta",
+      "stars": 3,
+      "area": "Near the airport and marina",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a gym, but no details on size or equipment are published.",
+      "summary_es": "Aparece con gimnasio, pero no se publican datos de tamaño ni equipamiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Puerto-Vallarta/Hotels/gym",
+        "https://www.travelmyth.co.uk/Puerto-Vallarta/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

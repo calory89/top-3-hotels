@@ -1,0 +1,83 @@
+{
+  "slug": "culiacan-mexico",
+  "city": "Culiacan",
+  "country": "Mexico",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "The only 5-star hotel in Culiacan, with a fitness center and outdoor pool; no gym in the city publishes detailed data.",
+  "bestReason_es": "El único hotel de 5 estrellas de Culiacán, con gimnasio y piscina exterior; ningún gimnasio de la ciudad publica datos detallados.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Culiacan Marriott Hotel",
+      "stars": 5,
+      "area": "Ceiba Comercial",
+      "bookingUrl": "https://www.booking.com/hotel/mx/culiacan-marriott.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Outdoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness center in the city's only 5-star hotel, with an outdoor pool. No size, hours or equipment list is published.",
+      "summary_es": "Gimnasio en el único hotel de 5 estrellas de la ciudad, con piscina exterior. No se publican tamaño, horario ni lista de equipos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Culiacan/Hotels/gym",
+        "https://www.booking.com/fivestars/city/mx/culiacan.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel San Marcos Grand",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/mx/san-marcos-culiacan.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Spa and wellness center"
+        ],
+        "access": null
+      },
+      "summary_en": "4-star hotel with a fitness center plus a spa and wellness center. No size, hours or equipment list is published.",
+      "summary_es": "Hotel de 4 estrellas con gimnasio, spa y centro de bienestar. No se publican tamaño, horario ni lista de equipos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Culiacan/Hotels/gym-four_star",
+        "https://www.booking.com/fourstars/city/mx/culiacan.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Microtel Inn & Suites by Wyndham Culiacán",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/mx/microtel-inn-and-suites-culiacan.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "3-star hotel whose Booking listing mentions a gym. No further details are published.",
+      "summary_es": "Hotel de 3 estrellas cuya ficha en Booking menciona un gimnasio. No se publican más detalles.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Culiacan/Hotels/gym",
+        "https://www.booking.com/threestars/city/mx/culiacan.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

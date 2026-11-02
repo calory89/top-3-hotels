@@ -1,0 +1,82 @@
+{
+  "slug": "mazatlan-mexico",
+  "city": "Mazatlan",
+  "country": "Mexico",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "The only 5-star gym in Mazatlan described with modern equipment; other 5-star gyms are reported as small and basic.",
+  "bestReason_es": "El único gimnasio de 5 estrellas en Mazatlán descrito con equipamiento moderno; los demás se describen como pequeños y básicos.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Courtyard by Marriott Mazatlan Beach Resort",
+      "stars": 5,
+      "area": "Playa Camarón",
+      "bookingUrl": "https://www.booking.com/hotel/mx/courtyard-by-marriott-mazatlan-beach-resort.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Modern equipment"
+        ],
+        "extras": [
+          "Outdoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Beach resort with a fitness center described as having modern equipment, plus an outdoor pool. No size or equipment list is published.",
+      "summary_es": "Resort de playa con gimnasio descrito con equipamiento moderno y piscina exterior. No se publican tamaño ni lista de equipos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Mazatlan/Hotels/gym",
+        "https://www.booking.com/fivestars/city/mx/mazatlan.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Fiesta Inn Mazatlán",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/mx/fiesta-inn-mazatlan-mazatlan.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "4-star hotel with a gym described as fully equipped. No size, hours or equipment list is published.",
+      "summary_es": "Hotel de 4 estrellas con un gimnasio descrito como totalmente equipado. No se publican tamaño, horario ni lista de equipos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Mazatlan/Hotels/gym",
+        "https://www.booking.com/fourstars/city/mx/mazatlan.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Holiday Inn Express & Suites Mazatlan by IHG",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/mx/holiday-inn-express-suites-mazatlan-an-ihg.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "3-star hotel whose Booking listing mentions a fitness center. No further details are published.",
+      "summary_es": "Hotel de 3 estrellas cuya ficha en Booking menciona un gimnasio. No se publican más detalles.",
+      "sources": [
+        "https://www.booking.com/threestars/city/mx/mazatlan.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

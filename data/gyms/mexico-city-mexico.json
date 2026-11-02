@@ -1,0 +1,85 @@
+{
+  "slug": "mexico-city-mexico",
+  "city": "Mexico City",
+  "country": "Mexico",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Guest reviews describe the Hyatt Regency gym as top quality with big, modern machines.",
+  "bestReason_es": "Las opiniones describen el gimnasio del Hyatt Regency como de primer nivel, con máquinas grandes y modernas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hyatt Regency Mexico City",
+      "stars": 5,
+      "area": "Polanco",
+      "bookingUrl": "https://www.booking.com/hotel/mx/hyatt-regency-mexico-city.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Big, modern machines"
+        ],
+        "extras": [
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Guest review summaries call the gym and spa top quality, with big, modern machines. No size, hours or equipment list is published.",
+      "summary_es": "Los resúmenes de opiniones califican el gimnasio y el spa como de primer nivel, con máquinas grandes y modernas. No se publican tamaño, horario ni lista de equipos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Mexico-City/Hotels/gym-five_star",
+        "https://m.booking.com/hotel/mx/hyatt-regency-mexico-city.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "DoubleTree by Hilton Mexico City Santa Fe",
+      "stars": 4,
+      "area": "Santa Fe",
+      "bookingUrl": "https://www.booking.com/hotel/mx/doubletree-by-hilton-mexico-city.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Complete range of equipment"
+        ],
+        "extras": [
+          "Indoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym open 24 hours that guests describe as well maintained, with a complete range of equipment. There is an indoor pool kept at a comfortable temperature.",
+      "summary_es": "Gimnasio abierto 24 horas que los huéspedes describen como bien cuidado y con equipamiento completo. Tiene piscina cubierta a temperatura agradable.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Mexico-City/Hotels/gym-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "VOS Centro",
+      "stars": 3,
+      "area": "Centro Histórico",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Small gym near the Zócalo that guests describe as well-equipped and clean, enough for basic workouts. Some minor issues are noted.",
+      "summary_es": "Gimnasio pequeño cerca del Zócalo que los huéspedes describen como bien equipado y limpio, suficiente para entrenar lo básico. Se mencionan algunos fallos menores.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Mexico-City/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

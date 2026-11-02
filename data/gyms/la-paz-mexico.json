@@ -1,0 +1,84 @@
+{
+  "slug": "la-paz-mexico",
+  "city": "La Paz",
+  "country": "Mexico",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "5-star marina resort with a gym and spa; no La Paz hotel publishes gym size or equipment.",
+  "bestReason_es": "Resort de 5 estrellas en una marina con gimnasio y spa; ningún hotel de La Paz publica tamaño ni equipamiento del gimnasio.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Indigo La Paz Puerta Cortes by IHG",
+      "stars": 5,
+      "area": "Puerta Cortés",
+      "bookingUrl": "https://www.booking.com/hotel/mx/costa-baja-resort.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Spa",
+          "Private marina"
+        ],
+        "access": null
+      },
+      "summary_en": "5-star resort with a gym, spa and private marina. No size, hours or equipment list is published.",
+      "summary_es": "Resort de 5 estrellas con gimnasio, spa y marina privada. No se publican tamaño, horario ni lista de equipos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/La-Paz/Hotels/gym",
+        "https://www.booking.com/fivestars/city/mx/la-paz.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Araiza Palmira Hotel y Centro de Convenciones",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/mx/araiza-palmira-y-centro-de-convenciones.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "4-star hotel and convention center with a fitness center. No size, hours or equipment list is published.",
+      "summary_es": "Hotel de 4 estrellas con centro de convenciones y gimnasio. No se publican tamaño, horario ni lista de equipos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/La-Paz/Hotels/gym",
+        "https://www.booking.com/fourstars/city/mx/la-paz.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "City Express by Marriott La Paz",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/mx/city-express-la-paz.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Outdoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "3-star hotel with a fitness center and an outdoor pool. No further details are published.",
+      "summary_es": "Hotel de 3 estrellas con gimnasio y piscina exterior. No se publican más detalles.",
+      "sources": [
+        "https://www.travelmyth.co.uk/La-Paz/Hotels/gym",
+        "https://www.booking.com/threestars/city/mx/la-paz.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

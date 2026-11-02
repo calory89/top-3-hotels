@@ -1,0 +1,80 @@
+{
+  "slug": "queretaro-mexico",
+  "city": "Querétaro",
+  "country": "Mexico",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "The Ramada Encore gym is open 24 hours and guests call it clean, well-equipped and practical.",
+  "bestReason_es": "El gimnasio del Ramada Encore abre 24 horas y los huéspedes lo describen como limpio, bien equipado y práctico.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "FUJITAYA Querétaro",
+      "stars": 5,
+      "area": "Juriquilla, near Antea",
+      "bookingUrl": "https://www.booking.com/hotel/mx/roygent-parks-queretaro.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Guests praise the gym as clean and modern, though some would like more exercise machines.",
+      "summary_es": "Los huéspedes destacan que el gimnasio es limpio y moderno, aunque algunos querrían más máquinas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Queretaro/Hotels/gym",
+        "https://www.travelmyth.co.uk/Queretaro/Hotels/gym-five_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Ramada Encore by Wyndham Queretaro",
+      "stars": 4,
+      "area": "Near Antea",
+      "bookingUrl": "https://www.booking.com/hotel/mx/encore-queretaro.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Small gym open 24 hours that guests describe as clean, well-equipped and practical.",
+      "summary_es": "Gimnasio pequeño abierto 24 horas que los huéspedes describen como limpio, bien equipado y práctico.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Queretaro/Hotels/gym-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Homewood Suites by Hilton Queretaro",
+      "stars": 3,
+      "area": "North, near Plaza Antea",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Pool",
+          "Basketball court"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym listed among the amenities together with a pool and a basketball court. No equipment details are published.",
+      "summary_es": "Gimnasio incluido entre los servicios junto a piscina y cancha de baloncesto. No se publican detalles del equipamiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Queretaro/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

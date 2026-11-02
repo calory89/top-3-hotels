@@ -1,0 +1,80 @@
+{
+  "slug": "cuernavaca-mexico",
+  "city": "Cuernavaca",
+  "country": "Mexico",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "5-star resort with a gym, fitness center and spa; no Cuernavaca hotel publishes gym size or equipment.",
+  "bestReason_es": "Resort de 5 estrellas con gimnasio y spa; ningún hotel de Cuernavaca publica tamaño ni equipamiento del gimnasio.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Fiesta Americana Hacienda San Antonio El Puente Resort & Spa",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/mx/fiesta-americana-hacienda-san-antonio-el-puente.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "5-star hacienda resort with a gym and spa. No size, hours or equipment list is published.",
+      "summary_es": "Resort de 5 estrellas en una hacienda, con gimnasio y spa. No se publican tamaño, horario ni lista de equipos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cuernavaca/Hotels/gym",
+        "https://www.booking.com/fivestars/city/mx/cuernavaca.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Fiesta Inn Cuernavaca",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/mx/fiesta-inn-cuernavaca.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "4-star hotel listed with a gym. No details on size, equipment or hours are published.",
+      "summary_es": "Hotel de 4 estrellas que figura con gimnasio. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cuernavaca/Hotels/gym",
+        "https://www.booking.com/fourstars/city/mx/cuernavaca.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Azul Turquesa",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/mx/azul-turquesa.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "3-star boutique hotel listed with a gym. No details on size, equipment or hours are published.",
+      "summary_es": "Hotel boutique de 3 estrellas que figura con gimnasio. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cuernavaca/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

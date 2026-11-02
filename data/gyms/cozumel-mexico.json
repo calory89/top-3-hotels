@@ -1,0 +1,89 @@
+{
+  "slug": "cozumel-mexico",
+  "city": "Cozumel",
+  "country": "Mexico",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "The only Cozumel hotel gym with an equipment description: multi-function machines and a range of dumbbells.",
+  "bestReason_es": "El único gimnasio de hotel en Cozumel con equipamiento descrito: máquinas multifunción y una gama de mancuernas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Grand Park Royal Cozumel - All Inclusive",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/mx/park-royal-cozumel-all-inclusive.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Multi-function machines",
+          "Range of dumbbells",
+          "Cardio machines"
+        ],
+        "extras": [
+          "Four pools"
+        ],
+        "access": null
+      },
+      "summary_en": "All-inclusive resort with an \"Okay\" GymFactor rating: multi-function machines and a range of dumbbells, with a cardio focus. The resort has four pools.",
+      "summary_es": "Resort todo incluido con una valoración GymFactor \"Okay\": máquinas multifunción y una gama de mancuernas, con predominio del cardio. Tiene cuatro piscinas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cozumel/Hotels/gym",
+        "https://www.travelmyth.co.uk/Cozumel/Hotels/gym-five_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Dreams Cozumel Cape Resort & Spa",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "4-star resort with a fitness center and spa services. No size, hours or equipment list is published.",
+      "summary_es": "Resort de 4 estrellas con gimnasio y servicios de spa. No se publican tamaño, horario ni lista de equipos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cozumel/Hotels/gym",
+        "https://www.travelmyth.co.uk/Cozumel/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Casa Bahía Cozumel - Adults Only",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Outdoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Adults-only hotel listed with a gym and an outdoor pool. No details on size, equipment or hours are published.",
+      "summary_es": "Hotel solo para adultos que figura con gimnasio y piscina exterior. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cozumel/Hotels/gym",
+        "https://www.travelmyth.co.uk/Cozumel/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}
