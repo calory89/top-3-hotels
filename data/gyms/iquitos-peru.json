@@ -1,0 +1,39 @@
+{
+  "slug": "iquitos-peru",
+  "city": "Iquitos",
+  "country": "Peru",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "The only 5-star hotel in Iquitos listed with a gym, plus an outdoor pool.",
+  "bestReason_es": "El único hotel de 5 estrellas de Iquitos que figura con gimnasio, además de piscina exterior.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Doubletree By Hilton Iquitos",
+      "stars": 5,
+      "area": "Main square",
+      "bookingUrl": "https://www.booking.com/hotel/pe/dorado-iquitos.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Outdoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Hotel on the main square listed with a gym and an outdoor pool. No gym equipment, size or hours are published.",
+      "summary_es": "Hotel en la plaza principal que figura con gimnasio y piscina exterior. No se publican equipos, tamaño ni horario del gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Iquitos/Hotels/gym",
+        "https://www.booking.com/fivestars/city/pe/iquitos.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}
