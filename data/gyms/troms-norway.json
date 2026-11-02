@@ -1,0 +1,66 @@
+{
+  "slug": "troms-norway",
+  "city": "Tromsø",
+  "country": "Norway",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Basement fitness centre in a spa hotel.",
+  "bestReason_es": "Gimnasio en el sótano de un hotel con spa.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "St Elisabeth Hotel & Spa",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/no/enter-st-elisabeth.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Spa"
+        ],
+        "access": "May cost extra"
+      },
+      "summary_en": "Basement fitness centre that reviews say stands out; access may cost extra. No size or equipment list is published.",
+      "summary_es": "Gimnasio en el sótano que, según las opiniones, destaca; el acceso puede tener coste extra. No se publican tamaño ni equipamiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Tromso/Hotels/gym",
+        "https://www.booking.com/fourstars/city/no/tromso.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Home Hotel Aurora",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/no/home-hotel-aurora.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Treadmills",
+          "Weights"
+        ],
+        "extras": [
+          "Sauna",
+          "Rooftop hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Compact top-floor gym with treadmills and weights, plus a sauna and rooftop hot tub.",
+      "summary_es": "Gimnasio compacto en la última planta con cintas y pesas, además de sauna y jacuzzi en la azotea.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Tromso/Hotels/gym",
+        "https://www.booking.com/fourstars/city/no/tromso.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

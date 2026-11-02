@@ -1,0 +1,86 @@
+{
+  "slug": "bergen-norway",
+  "city": "Bergen",
+  "country": "Norway",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "24/7 gym, free for guests, with barbells, squat racks, dumbbells and kettlebells.",
+  "bestReason_es": "Gimnasio 24 horas, gratuito para huéspedes, con barras, racks de sentadilla, mancuernas y kettlebells.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Opus XVI, a member of Small Luxury Hotels of The World",
+      "stars": 5,
+      "area": "Centre",
+      "bookingUrl": "https://www.booking.com/hotel/no/opus-xvi.html",
+      "website": null,
+      "gym": {
+        "sizeM2": 40,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": "Free for guests"
+      },
+      "summary_en": "40 m2 gym, free for guests. No equipment list or hours are published.",
+      "summary_es": "Gimnasio de 40 m2, gratuito para huéspedes. No se publican equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bergen/Hotels/gym",
+        "https://www.booking.com/fivestars/city/no/bergen.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Zander K Hotel",
+      "stars": 4,
+      "area": "Near the station",
+      "bookingUrl": "https://www.booking.com/hotel/no/zander-k.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Reviews describe a large gym with equipment in excellent condition, though a few guests found it small.",
+      "summary_es": "Las opiniones describen un gimnasio grande con equipos en excelente estado, aunque algunos huéspedes lo vieron pequeño.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bergen/Hotels/gym",
+        "https://www.booking.com/fourstars/city/no/bergen.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Comfort Hotel Bergen",
+      "stars": 3,
+      "area": "Centre",
+      "bookingUrl": "https://www.booking.com/hotel/no/comfort-holberg.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Treadmills",
+          "Dumbbells",
+          "Barbells",
+          "Squat racks",
+          "Kettlebells",
+          "Mats"
+        ],
+        "extras": [],
+        "access": "Free for guests"
+      },
+      "summary_en": "24/7 gym, free for guests, with treadmills, dumbbells, barbells, squat racks and kettlebells. Some reviews say it is worn and needs repairs.",
+      "summary_es": "Gimnasio 24 horas, gratuito para huéspedes, con cintas, mancuernas, barras, racks de sentadilla y kettlebells. Algunas opiniones dicen que está desgastado y necesita arreglos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bergen/Hotels/gym",
+        "https://www.booking.com/threestars/city/no/bergen.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

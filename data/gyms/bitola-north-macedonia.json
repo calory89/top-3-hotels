@@ -1,0 +1,42 @@
+{
+  "slug": "bitola-north-macedonia",
+  "city": "Bitola",
+  "country": "North Macedonia",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Only hotel in Bitola with a confirmed gym, with treadmills and an indoor pool.",
+  "bestReason_es": "Único hotel de Bitola con gimnasio confirmado, con cintas de correr y piscina cubierta.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": null,
+    "standard": {
+      "hotel": "Hotel Epinal - Bitola",
+      "stars": null,
+      "area": "Shirok Sokak",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Treadmills"
+        ],
+        "extras": [
+          "Indoor pool",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym with several treadmills and other exercise equipment, plus an indoor pool and spa. Official star rating not confirmed.",
+      "summary_es": "Gimnasio con varias cintas de correr y otros aparatos, además de piscina cubierta y spa. Categoría oficial de estrellas sin confirmar.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bitola/Hotels/gym",
+        "https://www.expedia.com/Bitola-Hotels-Hotel-Epinal-Bitola.h38991635.Hotel-Information"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

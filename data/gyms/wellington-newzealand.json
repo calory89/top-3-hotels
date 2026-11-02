@@ -1,0 +1,75 @@
+{
+  "slug": "wellington-newzealand",
+  "city": "Wellington",
+  "country": "New Zealand",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Exclusive access to the Emerge Health Club with a 24-hour gym, large heated indoor pool, infrared sauna and plunge pool.",
+  "bestReason_es": "Acceso exclusivo al Emerge Health Club, con gimnasio 24 horas, gran piscina cubierta climatizada, sauna de infrarrojos y piscina de inmersión.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "InterContinental Wellington by IHG",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/nz/intercontinental-wellington.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Modern gym equipment"
+        ],
+        "extras": [
+          "Emerge Health Club",
+          "Large heated indoor pool",
+          "Hot tub",
+          "Infrared sauna",
+          "Plunge pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Guests have exclusive access to the refurbished Emerge Health Club, with a 24-hour gym, a large heated indoor pool, hot tub, infrared sauna and plunge pool.",
+      "summary_es": "Los huéspedes tienen acceso exclusivo al renovado Emerge Health Club, con gimnasio 24 horas, gran piscina cubierta climatizada, jacuzzi, sauna de infrarrojos y piscina de inmersión.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Wellington/Hotels/gym",
+        "https://www.booking.com/fivestars/city/nz/wellington.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "James Cook Hotel Grand Chancellor",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/nz/james-cook-grand-chancellor.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Rowing machines",
+          "Treadmills",
+          "Stationary bikes",
+          "Free weights",
+          "Swiss balls",
+          "Yoga mats"
+        ],
+        "extras": [
+          "Free access to Les Mills Lambton Quay, a 10-minute walk away"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Gym on the 16th floor with rowing machines, treadmills, bikes and free weights. Guests also get free access to Les Mills Lambton Quay, a 10-minute walk away.",
+      "summary_es": "Gimnasio en la planta 16 con remos, cintas, bicicletas y peso libre. Los huéspedes también tienen acceso gratuito a Les Mills Lambton Quay, a 10 minutos a pie.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Wellington/Hotels/gym",
+        "https://www.booking.com/fourstars/city/nz/wellington.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

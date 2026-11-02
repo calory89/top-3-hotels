@@ -1,0 +1,97 @@
+{
+  "slug": "auckland-newzealand",
+  "city": "Auckland",
+  "country": "New Zealand",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Health club with free weights, a 25 m heated indoor pool, sauna, steam room and free weekly classes.",
+  "bestReason_es": "Club de salud con peso libre, piscina cubierta climatizada de 25 m, sauna, baño de vapor y clases semanales gratuitas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Pullman Auckland Hotel & Apartments",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/nz/pullman-auckland-hotel-and-apartments.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio equipment",
+          "Strength equipment",
+          "Free weights"
+        ],
+        "extras": [
+          "25 m heated indoor pool",
+          "Jacuzzi",
+          "Sauna",
+          "Steam room",
+          "Outdoor spa terrace",
+          "Free weekly classes (water aerobics, yoga)"
+        ],
+        "access": null
+      },
+      "summary_en": "Power Fitness gym with cardio, strength and free weights, plus a 25 m heated indoor pool, jacuzzi, sauna and steam room. Free weekly classes such as water aerobics and yoga.",
+      "summary_es": "Gimnasio Power Fitness con cardio, fuerza y peso libre, además de piscina cubierta climatizada de 25 m, jacuzzi, sauna y baño de vapor. Clases semanales gratuitas como aquagym y yoga.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Auckland/Hotels/gym",
+        "https://www.booking.com/fivestars/city/nz/auckland.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Crowne Plaza Auckland by IHG",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/nz/crowne-plaza-auckland.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio equipment",
+          "Strength equipment"
+        ],
+        "extras": [
+          "Sauna",
+          "Changing rooms",
+          "Towels"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym with cardio and strength equipment. Reviews praise its cleanliness, changing rooms, towels and sauna.",
+      "summary_es": "Gimnasio con equipos de cardio y fuerza. Las opiniones destacan la limpieza, los vestuarios, las toallas y la sauna.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Auckland/Hotels/gym",
+        "https://www.booking.com/fourstars/city/nz/auckland.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "New Haven Motel",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/nz/new-haven-motel.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Booking lists a fitness centre at this motel. No details on size, equipment or hours are published.",
+      "summary_es": "Booking indica que este motel tiene gimnasio. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.booking.com/threestars/city/nz/auckland.html",
+        "https://www.travelmyth.co.uk/Auckland/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

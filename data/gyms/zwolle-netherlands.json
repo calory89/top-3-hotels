@@ -1,0 +1,63 @@
+{
+  "slug": "zwolle-netherlands",
+  "city": "Zwolle",
+  "country": "Netherlands",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Well-equipped fitness area with TV, towels and water that guests use often.",
+  "bestReason_es": "Zona de fitness bien equipada con televisión, toallas y agua, muy usada por los huéspedes.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Lumen Zwolle",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/nl/lumen.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "TV",
+          "Towels",
+          "Mineral water"
+        ],
+        "access": null
+      },
+      "summary_en": "Reviews describe a well-equipped and popular fitness area with TV, towels and water. Some guests call it small and some equipment somewhat outdated.",
+      "summary_es": "Las opiniones describen una zona de fitness bien equipada y muy usada, con televisión, toallas y agua. Algunos huéspedes la ven pequeña y parte del equipo algo anticuado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Zwolle/Hotels/gym",
+        "https://www.booking.com/fourstars/city/nl/zwolle.html",
+        "https://www.booking.com/fivestars/city/nl/zwolle.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Pillows Grand Boutique Hotel Ter Borch Zwolle",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/nl/pillows.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Travelmyth lists a gym at this hotel. No details on size, equipment or hours are published.",
+      "summary_es": "Travelmyth indica que el hotel tiene gimnasio. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Zwolle/Hotels/gym",
+        "https://www.booking.com/fourstars/city/nl/zwolle.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "slug": "queenstown-newzealand",
+  "city": "Queenstown",
+  "country": "New Zealand",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Well-equipped gym with plenty of weights, an attached sauna and two outdoor spa pools.",
+  "bestReason_es": "Gimnasio bien equipado con muchas pesas, sauna anexa y dos piscinas de hidromasaje exteriores.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel St Moritz, Queenstown - MGallery Collection",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/nz/st-moritz.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Wide range of equipment",
+          "Plenty of weights"
+        ],
+        "extras": [
+          "Sauna",
+          "Two outdoor spa pools"
+        ],
+        "access": null
+      },
+      "summary_en": "Well-equipped gym with a wide range of equipment and plenty of weights, next to a sauna and two outdoor spa pools. Reviews call it small.",
+      "summary_es": "Gimnasio bien equipado con mucha variedad de equipos y pesas, junto a una sauna y dos piscinas de hidromasaje exteriores. Las opiniones lo describen como pequeño.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Queenstown/Hotels/gym",
+        "https://www.booking.com/fivestars/city/nz/queenstown.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Rendezvous Heritage Hotel Queenstown",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/nz/heritage-queenstown.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Wide range of equipment"
+        ],
+        "extras": [
+          "Spa",
+          "Sauna",
+          "Pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym with a wide range of equipment, alongside a spa, sauna and pool. Some guests find it slightly small, others spacious enough.",
+      "summary_es": "Gimnasio con amplia variedad de equipos, junto a spa, sauna y piscina. Algunos huéspedes lo ven algo pequeño y otros suficientemente amplio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Queenstown/Hotels/gym",
+        "https://www.booking.com/fourstars/city/nz/queenstown.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Heartland Hotel Queenstown",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/nz/scenic-circle-a-line.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Travelmyth lists this 3-star hotel as having a gym. No details on size, equipment or hours are published.",
+      "summary_es": "Travelmyth indica que este hotel de 3 estrellas tiene gimnasio. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Queenstown/Hotels/gym-three_star",
+        "https://www.travelmyth.co.uk/Queenstown/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

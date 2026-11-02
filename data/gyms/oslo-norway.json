@@ -1,0 +1,82 @@
+{
+  "slug": "oslo-norway",
+  "city": "Oslo",
+  "country": "Norway",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Spacious, well-equipped gym open 24/7.",
+  "bestReason_es": "Gimnasio amplio y bien equipado, abierto 24 horas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Bristol",
+      "stars": 5,
+      "area": "Centre",
+      "bookingUrl": "https://www.booking.com/hotel/no/bristol.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Reviews describe a spacious, well-equipped gym open 24/7. One review mentions outdated equipment.",
+      "summary_es": "Las opiniones describen un gimnasio amplio y bien equipado, abierto 24 horas. Una opinión menciona equipos anticuados.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Oslo/Hotels/gym-five_star",
+        "https://www.booking.com/fivestars/city/no/oslo.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Amerikalinjen",
+      "stars": 4,
+      "area": "Centre",
+      "bookingUrl": "https://www.booking.com/hotel/no/amerikalinjen.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Spa",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Reviews praise the gym for its range of equipment and design, combined with a spa and sauna. Some guests note few light weights.",
+      "summary_es": "Las opiniones elogian el gimnasio por su equipamiento y diseño, junto a spa y sauna. Algunos huéspedes echan en falta pesas ligeras.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Oslo/Hotels/gym-four_star",
+        "https://www.booking.com/hotel/no/amerikalinjen.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Comfort Hotel Børsparken",
+      "stars": 3,
+      "area": "Near Central Station",
+      "bookingUrl": "https://www.booking.com/hotel/no/comfort-borsparken.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Reviews call the gym well equipped, clean and open 24/7. Its small size is the main drawback.",
+      "summary_es": "Las opiniones describen el gimnasio como bien equipado, limpio y abierto 24 horas. Su pequeño tamaño es la principal pega.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Oslo/Hotels/gym-three_star",
+        "https://www.booking.com/hotel/no/comfort-borsparken.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

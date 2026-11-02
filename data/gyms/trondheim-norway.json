@@ -1,0 +1,63 @@
+{
+  "slug": "trondheim-norway",
+  "city": "Trondheim",
+  "country": "Norway",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "200 m2 fitness room with modern equipment and group workouts with personal trainers.",
+  "bestReason_es": "Sala de fitness de 200 m2 con equipos modernos y clases en grupo con entrenadores personales.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Britannia Hotel",
+      "stars": 5,
+      "area": "Centre",
+      "bookingUrl": "https://www.booking.com/hotel/no/britannia.html",
+      "website": null,
+      "gym": {
+        "sizeM2": 200,
+        "hours": null,
+        "equipment": [
+          "Modern training equipment"
+        ],
+        "extras": [
+          "Group workouts",
+          "Personal trainers"
+        ],
+        "access": null
+      },
+      "summary_en": "200 m2 fitness room with modern training equipment and group workouts with personal trainers.",
+      "summary_es": "Sala de fitness de 200 m2 con equipos modernos y clases en grupo con entrenadores personales.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Trondheim/Hotels/gym",
+        "https://www.booking.com/fivestars/city/no/trondheim.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Quality Hotel Prinsen",
+      "stars": 4,
+      "area": "Centre",
+      "bookingUrl": "https://www.booking.com/hotel/no/prinsen-hotell.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Reviews praise a fully equipped, clean fitness room with new equipment.",
+      "summary_es": "Las opiniones elogian una sala de fitness completa y limpia con equipos nuevos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Trondheim/Hotels/gym",
+        "https://www.booking.com/fourstars/city/no/trondheim.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

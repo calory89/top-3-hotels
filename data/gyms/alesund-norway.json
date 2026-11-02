@@ -1,0 +1,65 @@
+{
+  "slug": "alesund-norway",
+  "city": "Ålesund",
+  "country": "Norway",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Sundet gym and wellness with new equipment, a yoga studio and a sauna by the canal.",
+  "bestReason_es": "Sundet gym & wellness con equipos nuevos, sala de yoga y sauna junto al canal.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Brosundet",
+      "stars": 4,
+      "area": "Centre",
+      "bookingUrl": "https://www.booking.com/hotel/no/brosundet.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Yoga studio",
+          "Yoga classes",
+          "Sauna",
+          "Outdoor bathtubs"
+        ],
+        "access": null
+      },
+      "summary_en": "Sundet gym and wellness has brand new equipment, a yoga studio with classes, a sauna overlooking the canal and outdoor bathtubs.",
+      "summary_es": "Sundet gym & wellness tiene equipos nuevos, sala de yoga con clases, sauna con vistas al canal y bañeras exteriores.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Alesund/Hotels/gym",
+        "https://www.booking.com/fourstars/city/no/alesund.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Noreg",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/no/hotel-noreg.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Reviews describe a spacious, well-equipped basement gym with a sauna and 24-hour access. Some say it was unusable at times.",
+      "summary_es": "Las opiniones describen un gimnasio amplio y bien equipado en el sótano, con sauna y acceso 24 horas. Algunas dicen que a veces no se podía usar.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Alesund/Hotels/gym",
+        "https://www.booking.com/fourstars/city/no/alesund.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

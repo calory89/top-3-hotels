@@ -1,0 +1,62 @@
+{
+  "slug": "lagos-nigeria",
+  "city": "Lagos",
+  "country": "Nigeria",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Fitness centre plus outdoor pool, spa and sauna; HotelGyms rates its GymFactor as amazing.",
+  "bestReason_es": "Gimnasio con piscina exterior, spa y sauna; HotelGyms califica su GymFactor como excelente.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Eko Hotel Main Building",
+      "stars": 5,
+      "area": "Victoria Island",
+      "bookingUrl": "https://www.booking.com/hotel/ng/eko-hotels-limited.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Outdoor pool",
+          "Spa",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre with an outdoor pool, spa and sauna; HotelGyms rates its GymFactor as amazing. No size, equipment or hours are published.",
+      "summary_es": "Gimnasio con piscina exterior, spa y sauna; HotelGyms califica su GymFactor como excelente. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/ng/lagos/eko-hotels-limited/1451647",
+        "https://www.travelmyth.co.uk/Lagos/Hotels/gym-five_star",
+        "https://www.booking.com/fivestars/city/ng/lagos.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Mövenpick Hotel Ikoyi Lagos",
+      "stars": 4,
+      "area": "Ikoyi",
+      "bookingUrl": "https://www.booking.com/hotel/ng/movenpick-hotel-ikoyi-lagos.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "The hotel lists a fitness centre. No details on size, equipment or hours are published.",
+      "summary_es": "El hotel indica que tiene gimnasio. No se publican detalles de tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Lagos/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

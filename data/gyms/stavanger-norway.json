@@ -1,0 +1,87 @@
+{
+  "slug": "stavanger-norway",
+  "city": "Stavanger",
+  "country": "Norway",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Gym plus a spa and wellness area with swimming pool, jacuzzi and sauna.",
+  "bestReason_es": "Gimnasio junto a zona de spa y bienestar con piscina, jacuzzi y sauna.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Scandic Royal Stavanger",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/no/scandic-royal-stavanger.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Swimming pool",
+          "Jacuzzi",
+          "Sauna",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym inside a spa and wellness area with a swimming pool, jacuzzi and sauna. No gym size or equipment list is published.",
+      "summary_es": "Gimnasio dentro de una zona de spa y bienestar con piscina, jacuzzi y sauna. No se publican tamaño ni equipamiento del gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Stavanger/Hotels/gym",
+        "https://www.booking.com/fourstars/city/no/stavanger.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Clarion Hotel Energy",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/no/clarion-energy.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio machines",
+          "Strength machines"
+        ],
+        "extras": [],
+        "access": "Free for guests; can be booked privately"
+      },
+      "summary_en": "Reviews describe a spacious gym with cardio and strength machines that guests can book privately at no extra cost. Some machines were out of order at times.",
+      "summary_es": "Las opiniones describen un gimnasio amplio con máquinas de cardio y fuerza que se puede reservar en privado sin coste. Algunas máquinas estuvieron averiadas a veces.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Stavanger/Hotels/gym",
+        "https://www.booking.com/fourstars/city/no/stavanger.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Quality Hotel Pond",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/no/quality-pond.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "The hotel lists gym and fitness facilities. No details on size, equipment or hours are published.",
+      "summary_es": "El hotel indica que tiene gimnasio. No se publican detalles de tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Stavanger/Hotels/gym",
+        "https://www.booking.com/threestars/city/no/stavanger.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

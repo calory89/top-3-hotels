@@ -1,0 +1,86 @@
+{
+  "slug": "skopje-northmacedonia",
+  "city": "Skopje",
+  "country": "North Macedonia",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "24-hour fitness centre with cardio equipment and free weights, plus an indoor pool.",
+  "bestReason_es": "Gimnasio abierto 24 horas con cardio y peso libre, además de piscina cubierta.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Skopje Marriott Hotel",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/mk/skopje-marriott.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Cardio equipment",
+          "Free weights"
+        ],
+        "extras": [
+          "Indoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "24-hour fitness centre with cardio equipment and free weights, plus an indoor pool.",
+      "summary_es": "Gimnasio abierto 24 horas con máquinas de cardio y peso libre, además de piscina cubierta.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Skopje/Hotels/gym",
+        "https://www.booking.com/fivestars/city/mk/skopje.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Macedonia Square",
+      "stars": 4,
+      "area": "Centre",
+      "bookingUrl": "https://www.booking.com/hotel/mk/macedonia-square-skopje.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Reviews praise the fitness centre as well equipped and clean, and single out the sauna. No size or equipment list is published.",
+      "summary_es": "Las opiniones elogian el gimnasio por estar bien equipado y limpio, y destacan la sauna. No se publican tamaño ni lista de equipos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Skopje/Hotels/gym",
+        "https://www.booking.com/fourstars/city/mk/skopje.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Centar",
+      "stars": 3,
+      "area": "Centre",
+      "bookingUrl": "https://www.booking.com/hotel/mk/centar.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "The hotel offers gym access. No details on size, equipment or hours are published.",
+      "summary_es": "El hotel ofrece acceso a gimnasio. No se publican detalles de tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Skopje/Hotels/gym",
+        "https://www.booking.com/threestars/city/mk/skopje.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

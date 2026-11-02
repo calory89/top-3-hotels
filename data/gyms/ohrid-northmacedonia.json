@@ -1,0 +1,58 @@
+{
+  "slug": "ohrid-northmacedonia",
+  "city": "Ohrid",
+  "country": "North Macedonia",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Only 5-star hotel in Ohrid with a confirmed fitness centre.",
+  "bestReason_es": "Único hotel de 5 estrellas de Ohrid con gimnasio confirmado.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Inex Olgica Hotel & SPA",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/mk/inex-gorica.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "The hotel lists a fitness centre. No details on size, equipment or hours are published.",
+      "summary_es": "El hotel indica que tiene gimnasio. No se publican detalles de tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ohrid/Hotels/gym",
+        "https://www.booking.com/fivestars/city/mk/ohrid.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Lago Hotel & Spa - Adult Recommended",
+      "stars": 4,
+      "area": "Lagadin street",
+      "bookingUrl": "https://www.booking.com/hotel/mk/makotex.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Lakeside hotel listed with a gym. No details on size, equipment or hours are published.",
+      "summary_es": "Hotel junto al lago que figura con gimnasio. No se publican detalles de tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ohrid/Hotels/gym",
+        "https://www.booking.com/fourstars/city/mk/ohrid.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

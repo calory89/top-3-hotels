@@ -1,0 +1,94 @@
+{
+  "slug": "christchurch-newzealand",
+  "city": "Christchurch",
+  "country": "New Zealand",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Part of the YMCA, with a wide range of equipment and 24-hour access.",
+  "bestReason_es": "Forma parte del YMCA, con una amplia gama de equipos y acceso las 24 horas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The George",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/nz/the-george.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Weights",
+          "Machines"
+        ],
+        "extras": [
+          "Small group training",
+          "Personal training",
+          "Electric bikes for guests"
+        ],
+        "access": "Access to adjacent Third Space Fitness"
+      },
+      "summary_en": "Guests have access to the Third Space Fitness gym next to the building, with weights, machines, small group classes and personal training.",
+      "summary_es": "Los huéspedes tienen acceso al gimnasio Third Space Fitness junto al edificio, con pesas, máquinas, clases en grupos reducidos y entrenamiento personal.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Christchurch/Hotels/gym",
+        "https://www.booking.com/fivestars/city/nz/christchurch.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Commodore Airport Hotel Christchurch",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/nz/commodore-christchurch-airport.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Essential gym equipment"
+        ],
+        "extras": [
+          "Indoor pool",
+          "Hot tub",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym open 24/7 with essential equipment, plus an indoor pool, hot tub and sauna. Reviews praise it, though one guest found it small and crowded.",
+      "summary_es": "Gimnasio abierto 24/7 con el equipamiento básico, además de piscina cubierta, jacuzzi y sauna. Las opiniones lo elogian, aunque un huésped lo vio pequeño y concurrido.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Christchurch/Hotels/gym",
+        "https://www.booking.com/fourstars/city/nz/christchurch.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Give",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/nz/ymca-christchurch.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Comprehensive range of equipment"
+        ],
+        "extras": [],
+        "access": "10 dollars per day"
+      },
+      "summary_en": "The hotel is part of the YMCA and its gym has a wide range of equipment with 24-hour access. It costs 10 dollars per day, which many guests consider worth it.",
+      "summary_es": "El hotel forma parte del YMCA y su gimnasio tiene una amplia gama de equipos con acceso 24 horas. Cuesta 10 dólares al día, algo que muchos huéspedes consideran que vale la pena.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Christchurch/Hotels/gym",
+        "https://www.booking.com/threestars/city/nz/christchurch.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}
