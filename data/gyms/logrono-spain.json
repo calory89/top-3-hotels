@@ -1,0 +1,95 @@
+{
+  "slug": "logrono-spain",
+  "city": "Logroño",
+  "country": "Spain",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "The hotel reports an 800 m2 gym with free weights, kettlebells and strength machines.",
+  "bestReason_es": "El hotel declara un gimnasio de 800 m2 con peso libre, kettlebells y máquinas de fuerza.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Áurea Palacio de Correos by Eurostars Hotel Company",
+      "stars": 5,
+      "area": "City Centre",
+      "bookingUrl": "https://www.booking.com/hotel/es/aureapalaciodecorreosbyeurostarshotelcompany.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Spa with pool",
+          "Sauna",
+          "Massage treatments"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym next to a spa with pool and sauna, plus massage treatments. Some guests find the spa small; no gym size, equipment or hours are published.",
+      "summary_es": "Gimnasio junto a un spa con piscina y sauna, además de masajes. Algunos huéspedes ven el spa pequeño; no se publican tamaño, equipamiento ni horario del gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Logrono/Hotels/gym",
+        "https://www.booking.com/fivestars/city/es/logrono.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Gran Via",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/husagranvia.html",
+      "website": null,
+      "gym": {
+        "sizeM2": 800,
+        "hours": null,
+        "equipment": [
+          "Cardio machines",
+          "Strength machines",
+          "Free weights",
+          "Kettlebells",
+          "Resistance bands",
+          "Balance trainers",
+          "Step machine"
+        ],
+        "extras": [],
+        "access": "Free for guests"
+      },
+      "summary_en": "The hotel reports an 800 m2 gym with cardio and strength machines, free weights and kettlebells, free for guests. Hours are not published.",
+      "summary_es": "El hotel declara un gimnasio de 800 m2 con máquinas de cardio y fuerza, peso libre y kettlebells, gratuito para huéspedes. No se publica el horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Logrono/Hotels/gym",
+        "https://www.travelmyth.co.uk/Logrono/Hotels/gym-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "F&G Logroño",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/f-g-logrono.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Sauna",
+          "Jacuzzi",
+          "Small spa"
+        ],
+        "access": "Free with an overnight stay"
+      },
+      "summary_en": "Fitness room with sauna, jacuzzi and a small spa, free for staying guests. Reviews call the gym small and outdated, with treadmills out of order.",
+      "summary_es": "Sala de fitness con sauna, jacuzzi y un pequeño spa, gratis para los huéspedes. Las opiniones lo describen como pequeño y anticuado, con cintas averiadas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Logrono/Hotels/gym",
+        "https://www.booking.com/threestars/city/es/logrono.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

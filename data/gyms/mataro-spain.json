@@ -1,0 +1,61 @@
+{
+  "slug": "mataro-spain",
+  "city": "Mataró",
+  "country": "Spain",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Fitness studio with sauna and spa, the more complete of the two hotel gyms in Mataró.",
+  "bestReason_es": "Sala de fitness con sauna y spa, la más completa de los dos gimnasios de hotel de Mataró.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Atenea Port Barcelona Mataró",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/atenea-port-barcelona-matara3.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Sauna",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness studio with sauna and a spa that guests rate well. Reviews call the gym basic and small, with many machines outdated or not working.",
+      "summary_es": "Sala de fitness con sauna y un spa bien valorado. Las opiniones describen el gimnasio como básico y pequeño, con muchas máquinas anticuadas o averiadas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Mataro/Hotels/gym",
+        "https://www.booking.com/fourstars/city/es/mataro.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "URH Ciutat de Mataró",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/urh-mataro.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": "Free for guests"
+      },
+      "summary_en": "Free gym for guests. Reviews call it small, with outdated equipment, and say it has sometimes been closed.",
+      "summary_es": "Gimnasio gratuito para huéspedes. Las opiniones lo describen como pequeño y con equipo anticuado, y dicen que a veces ha estado cerrado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Mataro/Hotels/gym",
+        "https://www.booking.com/fourstars/city/es/mataro.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

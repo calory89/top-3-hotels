@@ -1,0 +1,96 @@
+{
+  "slug": "lugo-spain",
+  "city": "Lugo",
+  "country": "Spain",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Only gym in Lugo open 24 hours, free for guests and paired with a spa and heated pool.",
+  "bestReason_es": "El único gimnasio de Lugo abierto 24 horas, gratuito para huéspedes y con spa y piscina climatizada.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Auditorio Santiago & Spa",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/santiago-lugo.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Selection of machines"
+        ],
+        "extras": [
+          "Spa",
+          "Heated pool",
+          "Hot tub",
+          "Paddle tennis",
+          "Towels and water"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Gym open 24 hours and included in the price, with a fair selection of machines, towels and water. The hotel also has a spa, heated pool and hot tub.",
+      "summary_es": "Gimnasio abierto 24 horas e incluido en el precio, con una selección razonable de máquinas, toallas y agua. El hotel tiene además spa, piscina climatizada y jacuzzi.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Lugo/Hotels/gym",
+        "https://www.booking.com/fourstars/city/es/lugo.html",
+        "https://www.booking.com/fivestars/city/es/lugo.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Eurostars Gran Hotel Lugo",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/eurostarsgran-lugo.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Many guests describe the gym as large and well equipped. Some suggest updating the equipment or adding a stretching area.",
+      "summary_es": "Muchos huéspedes describen el gimnasio como amplio y bien equipado. Algunos sugieren renovar el equipo o añadir una zona de estiramientos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Lugo/Hotels/gym",
+        "https://www.booking.com/fourstars/city/es/lugo.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Forum Ceao",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/forum-ceao.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Treadmills",
+          "Elliptical bikes",
+          "Weights"
+        ],
+        "extras": [
+          "Towels",
+          "Water",
+          "TV"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Free second-floor gym with treadmills, elliptical bikes and weights, plus towels and water. Reviews call it clean and modern.",
+      "summary_es": "Gimnasio gratuito en la segunda planta con cintas, elípticas y pesas, además de toallas y agua. Las opiniones lo describen como limpio y moderno.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Lugo/Hotels/gym",
+        "https://www.booking.com/threestars/city/es/lugo.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

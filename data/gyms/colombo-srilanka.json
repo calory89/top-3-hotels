@@ -1,0 +1,59 @@
+{
+  "slug": "colombo-srilanka",
+  "city": "Colombo",
+  "country": "Sri Lanka",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Guests rate its gym among the best hotel gyms they have used, with modern cardio and weight equipment, a pool and tennis courts.",
+  "bestReason_es": "Los huéspedes sitúan su gimnasio entre los mejores de hotel que han usado, con equipos modernos de cardio y pesas, piscina y pistas de tenis.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Taj Samudra, Colombo",
+      "stars": 5,
+      "area": "Galle Face",
+      "bookingUrl": "https://www.booking.com/hotel/lk/taj-samudra.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": ["Modern cardio equipment", "Weight equipment"],
+        "extras": ["Swimming pool", "Tennis courts"],
+        "access": null
+      },
+      "summary_en": "Gym with modern cardio and weight equipment, plus a pool and tennis courts. Reviews call it well equipped and among the best hotel gyms, with helpful staff; one guest would like longer hours.",
+      "summary_es": "Gimnasio con equipos modernos de cardio y pesas, además de piscina y pistas de tenis. Las opiniones lo describen como bien equipado y de los mejores de hotel, con personal atento; un huésped pide un horario más amplio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Colombo/Hotels/gym",
+        "https://www.hotels.com/re1646224-am2/gym-hotels-in-colombo-district-sri-lanka",
+        "https://www.booking.com/fivestars/city/lk/colombo.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Granbell Hotel Colombo",
+      "stars": 4,
+      "area": "Kollupitiya",
+      "bookingUrl": "https://www.booking.com/hotel/lk/granbell-colombo.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": ["Separate weight room", "Separate cardio room"],
+        "extras": ["Dance studio with sea view", "Steam room", "Sauna"],
+        "access": null
+      },
+      "summary_en": "Separate weight and cardio rooms with new, well-maintained equipment, plus a sea-view dance studio, steam room and sauna. Some guests find it a bit small.",
+      "summary_es": "Salas separadas de pesas y cardio con equipos nuevos y bien cuidados, además de un estudio de baile con vistas al mar, baño de vapor y sauna. A algunos huéspedes les parece algo pequeño.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Colombo/Hotels/gym",
+        "https://www.booking.com/fourstars/city/lk/colombo.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

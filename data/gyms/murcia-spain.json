@@ -1,0 +1,93 @@
+{
+  "slug": "murcia-spain",
+  "city": "Murcia",
+  "country": "Spain",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Widest published equipment list in Murcia, with towels and changing rooms with individual showers.",
+  "bestReason_es": "La lista de equipamiento publicada más completa de Murcia, con toallas y vestuarios con duchas individuales.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Palacio San Juan, a Royal Hideaway Hotel",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/arco-de-san-juan.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Travelmyth lists a gym at the only 5-star hotel in Murcia, but no size, equipment or hours are published.",
+      "summary_es": "Travelmyth indica que el único hotel de 5 estrellas de Murcia tiene gimnasio, pero no se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Murcia/Hotels/gym",
+        "https://www.booking.com/fivestars/city/es/murcia.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Barceló Murcia Siete Coronas",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/sietecoronas.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Treadmills",
+          "Stationary bikes",
+          "Elliptical",
+          "Pulley machine",
+          "Benches",
+          "Fitball",
+          "Yoga mats"
+        ],
+        "extras": [
+          "Towels",
+          "Changing rooms with individual showers"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym with treadmills, stationary bikes, an elliptical, a pulley machine, benches, fitballs and yoga mats. Towels and changing rooms with individual showers are provided.",
+      "summary_es": "Gimnasio con cintas, bicicletas estáticas, elíptica, máquina de poleas, bancos, fitball y esterillas de yoga. Se ofrecen toallas y vestuarios con duchas individuales.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Murcia/Hotels/gym",
+        "https://www.booking.com/fourstars/city/es/murcia.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Pacoche Murcia",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/pacoche-murcia.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Sauna",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Guests describe a well-equipped fitness area with a sauna next to the spa.",
+      "summary_es": "Los huéspedes describen una zona de fitness bien equipada con sauna junto al spa.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Murcia/Hotels/gym",
+        "https://www.booking.com/threestars/city/es/murcia.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "slug": "marbella-spain",
+  "city": "Marbella",
+  "country": "Spain",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Spacious Technogym fitness centre with its own spinning, barre and boxing studio and trainer-led classes.",
+  "bestReason_es": "Amplio centro de fitness Technogym con sala propia de spinning, barre y boxeo y clases con entrenadores.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Puente Romano Marbella",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/puente-romano-marbella.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Technogym equipment"
+        ],
+        "extras": [
+          "Spinning, barre and boxing studio",
+          "Classes with professional trainers"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre with Technogym equipment and a studio for spinning, barre and boxing, with classes led by professional trainers. Guests describe it as spacious.",
+      "summary_es": "Centro de fitness con equipamiento Technogym y sala de spinning, barre y boxeo, con clases dirigidas por entrenadores profesionales. Los huéspedes lo describen como amplio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Marbella/Hotels/gym",
+        "https://www.booking.com/fivestars/city/es/marbella.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Barceló Marbella",
+      "stars": 4,
+      "area": "Guadalmina Alta",
+      "bookingUrl": "https://www.booking.com/hotel/es/barcelomarbellagolf.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Modern machines"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Reviews describe a well-equipped gym with modern machines. They also note it has no air conditioning and gets very hot.",
+      "summary_es": "Las opiniones describen un gimnasio bien equipado con máquinas modernas. También señalan que no tiene aire acondicionado y hace mucho calor.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Marbella/Hotels/gym",
+        "https://www.booking.com/fourstars/city/es/marbella.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

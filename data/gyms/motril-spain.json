@@ -1,0 +1,66 @@
+{
+  "slug": "motril-spain",
+  "city": "Motril",
+  "country": "Spain",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Modern Technogym equipment that guests describe as well maintained, free for guests.",
+  "bestReason_es": "Equipamiento Technogym moderno que los huéspedes describen como bien mantenido, gratuito para clientes.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Elba Motril Beach & Business Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/granhotelelbamotril.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Technogym equipment"
+        ],
+        "extras": [
+          "Jacuzzi",
+          "Views"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Free gym with Technogym equipment that guests call modern, clean and well maintained. Complaints include a broken treadmill, limited hours and no air conditioning.",
+      "summary_es": "Gimnasio gratuito con equipamiento Technogym que los huéspedes describen como moderno, limpio y bien mantenido. Las quejas mencionan una cinta averiada, horario limitado y falta de aire acondicionado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Motril/Hotels/gym",
+        "https://www.booking.com/fourstars/city/es/motril.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Impressive Playa Granada Golf",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/club-playa-granada.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Zumba",
+          "Ping pong"
+        ],
+        "access": null
+      },
+      "summary_en": "Small two-room gym that guests describe as clean and well equipped. Some report worn equipment, no dumbbells and machines out of order.",
+      "summary_es": "Gimnasio pequeño de dos salas que los huéspedes describen como limpio y bien equipado. Algunos señalan equipo gastado, falta de mancuernas y máquinas averiadas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Motril/Hotels/gym",
+        "https://www.booking.com/fourstars/city/es/motril.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

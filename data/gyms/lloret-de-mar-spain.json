@@ -1,0 +1,90 @@
+{
+  "slug": "lloret-de-mar-spain",
+  "city": "Lloret de Mar",
+  "country": "Spain",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Rooftop gym with bikes, treadmills, incline benches and dumbbells, the most detailed equipment list in town.",
+  "bestReason_es": "Gimnasio en la azotea con bicicletas, cintas, bancos inclinados y mancuernas, el equipamiento mejor documentado de la ciudad.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Santa Marta",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/santa-marta-lloret-de-mar.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Travelmyth lists a gym at this 5-star hotel, but no size, equipment or hours are published.",
+      "summary_es": "Travelmyth indica que este hotel de 5 estrellas tiene gimnasio, pero no se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Lloret-de-Mar/Hotels/gym",
+        "https://www.booking.com/fivestars/city/es/lloret-de-mar.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "L'Azure Hotel SPA 4Sup",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/azure.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "Closes 19:00",
+        "equipment": [
+          "Spinning bikes",
+          "Elliptical bikes",
+          "Upright bikes",
+          "Treadmills",
+          "Incline benches",
+          "Dumbbells"
+        ],
+        "extras": [
+          "Rooftop location",
+          "Bike station with repair workshop",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop gym with spinning, elliptical and upright bikes, treadmills, incline benches and dumbbells. Reviews call it well equipped, though some find it small, and it closes at 19:00.",
+      "summary_es": "Gimnasio en la azotea con bicicletas de spinning, elípticas y estáticas, cintas, bancos inclinados y mancuernas. Las opiniones lo ven bien equipado, aunque algunos lo encuentran pequeño, y cierra a las 19:00.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Lloret-de-Mar/Hotels/gym",
+        "https://www.booking.com/fourstars/city/es/lloret-de-mar.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Samba",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/samba.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": "3 EUR per day"
+      },
+      "summary_en": "Small gym that guests say is short on equipment. It costs 3 EUR per day.",
+      "summary_es": "Gimnasio pequeño y, según los huéspedes, con poco equipamiento. Cuesta 3 EUR al día.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Lloret-de-Mar/Hotels/gym",
+        "https://www.booking.com/threestars/city/es/lloret-de-mar.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}
