@@ -1,0 +1,93 @@
+{
+  "slug": "odz-poland",
+  "city": "Łódź",
+  "country": "Poland",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Large modern gym split into cardio and weight zones, open 24 hours, with a glass-enclosed pool.",
+  "bestReason_es": "Gimnasio grande y moderno dividido en zonas de cardio y pesas, abierto 24 horas, con piscina acristalada.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Grand Hotel",
+      "stars": 5,
+      "area": "Śródmieście",
+      "bookingUrl": "https://www.booking.com/hotel/pl/grand-lodz.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Fitness equipment"
+        ],
+        "extras": [
+          "Indoor pool",
+          "Dry and wet sauna",
+          "Turkish bath"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym with designer decor next to a wellness area with an indoor pool, saunas and a Turkish bath. Some guests say the strength equipment suits home-level training, not serious athletes.",
+      "summary_es": "Gimnasio con decoración de diseño junto a una zona de bienestar con piscina cubierta, saunas y baño turco. Algunos huéspedes dicen que el equipo de fuerza es de nivel doméstico, no para deportistas exigentes.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Lodz/Hotels/gym",
+        "https://www.booking.com/fivestars/city/pl/lodz.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Vienna House by Wyndham Andel's Lodz",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pl/hotelandelslodz.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Cardio machines",
+          "Weight machines"
+        ],
+        "extras": [
+          "Glass-enclosed pool",
+          "Top-floor spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Large, modern gym split into zones with cardio and weight machines, described as open 24 hours, plus a glass-enclosed pool and top-floor spa. Some guests would like more machines.",
+      "summary_es": "Gimnasio grande y moderno dividido en zonas con máquinas de cardio y pesas, abierto 24 horas según la descripción, además de piscina acristalada y spa en la última planta. Algunos huéspedes querrían más máquinas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Lodz/Hotels/gym",
+        "https://www.booking.com/fourstars/city/pl/lodz.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hampton by Hilton Łódź City Center",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pl/hampton-inn-lodz-poland.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24/7",
+        "equipment": [
+          "Standard equipment"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Relatively small gym open 24/7, described as clean, modern and well maintained with standard equipment.",
+      "summary_es": "Gimnasio relativamente pequeño abierto 24/7, descrito como limpio, moderno y bien cuidado, con equipamiento estándar.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Lodz/Hotels/gym",
+        "https://www.travelmyth.co.uk/Lodz/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

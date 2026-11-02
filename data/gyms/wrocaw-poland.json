@@ -1,0 +1,89 @@
+{
+  "slug": "wrocaw-poland",
+  "city": "Wrocław",
+  "country": "Poland",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Well-equipped 24-hour gym with a cardio area that guests rate highly with few complaints.",
+  "bestReason_es": "Gimnasio 24 horas bien equipado, con zona de cardio, muy valorado por los huéspedes y con pocas quejas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "AC Hotel by Marriott Wroclaw",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pl/ac-by-marriott-wroclaw.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Cardio area",
+          "Balanced mix of equipment"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Gym open 24 hours with a cardio area and a good balance of equipment. Guests call it clean and well maintained, and it is often quiet.",
+      "summary_es": "Gimnasio abierto 24 horas con zona de cardio y una buena combinación de equipos. Los huéspedes lo describen limpio y bien cuidado, y suele estar tranquilo.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Wroclaw/Hotels/gym",
+        "https://www.booking.com/fivestars/city/pl/wroclaw.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Novotel Wrocław Centrum",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pl/novotel-wroclaw-centrum.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Treadmills",
+          "Modern equipment"
+        ],
+        "extras": [
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym open 24 hours with treadmills and modern equipment, plus a sauna. Reviews are generally positive, though one treadmill was reported out of order.",
+      "summary_es": "Gimnasio abierto 24 horas con cintas y equipos modernos, además de sauna. Las opiniones son en general positivas, aunque se señaló una cinta averiada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Wroclaw/Hotels/gym",
+        "https://www.booking.com/fourstars/city/pl/wroclaw.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Europeum Hotel",
+      "stars": 3,
+      "area": "Near Market Square",
+      "bookingUrl": "https://www.booking.com/hotel/pl/europeumwroclaw.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Free sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Relatively small gym that guests call clean, well maintained and good for a decent workout, with a free sauna.",
+      "summary_es": "Gimnasio relativamente pequeño que los huéspedes describen limpio, bien cuidado y suficiente para entrenar bien, con sauna gratuita.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Wroclaw/Hotels/gym",
+        "https://www.travelmyth.co.uk/Wroclaw/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

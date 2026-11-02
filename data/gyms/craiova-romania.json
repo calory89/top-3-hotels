@@ -1,0 +1,62 @@
+{
+  "slug": "craiova-romania",
+  "city": "Craiova",
+  "country": "Romania",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Fitness centre combined with an indoor pool and spa.",
+  "bestReason_es": "Gimnasio combinado con piscina cubierta y spa.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Ramada Plaza by Wyndham Craiova",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/ro/ramada-plaza-craiova.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool",
+          "Spa and wellness centre"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre with an indoor pool and an on-site spa and wellness centre. No size, equipment or hours are published.",
+      "summary_es": "Gimnasio con piscina cubierta y spa y centro de bienestar en el hotel. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Craiova/Hotels/gym",
+        "https://www.booking.com/fourstars/city/ro/craiova.html",
+        "https://www.booking.com/fivestars/city/ro/craiova.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel 5 Continents",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/ro/5-continents.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Fitness centre open 24 hours with recreation amenities. No size or equipment details are published.",
+      "summary_es": "Gimnasio abierto las 24 horas con instalaciones recreativas. No se publican tamaño ni equipamiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Craiova/Hotels/gym",
+        "https://www.booking.com/fourstars/city/ro/craiova.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

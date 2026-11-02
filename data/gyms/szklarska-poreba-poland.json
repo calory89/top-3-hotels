@@ -9,7 +9,32 @@
   "bestReason_es": "Equipos Matrix y acceso 24 horas, valorado por los huéspedes por encima de otros gimnasios de hotel.",
   "luxuryNote": null,
   "tiers": {
-    "luxury": null,
+    "luxury": {
+      "hotel": "Hotel Bergo Resort & SPA",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pl/hotel-bergo-resort-spa.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24/7",
+        "equipment": [],
+        "extras": [
+          "Sauna",
+          "Jacuzzi",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness room with 24/7 access next to a sauna, jacuzzi and spa. Guests call it adequate but not fully equipped, and some mention no towels and broken air conditioning.",
+      "summary_es": "Sala de fitness con acceso 24/7 junto a sauna, jacuzzi y spa. Los huéspedes la consideran correcta pero no del todo equipada, y algunos mencionan falta de toallas y aire acondicionado averiado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Szklarska-Poreba/Hotels/gym",
+        "https://www.booking.com/fivestars/city/pl/szklarska-poreba.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
     "standard": {
       "hotel": "Radisson Hotel Szklarska Poręba",
       "stars": 4,

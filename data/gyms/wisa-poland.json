@@ -1,0 +1,64 @@
+{
+  "slug": "wisa-poland",
+  "city": "Wisła",
+  "country": "Poland",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Modern, spacious fitness centre open 24/7, with a pool.",
+  "bestReason_es": "Gimnasio moderno y amplio abierto 24/7, con piscina.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Crystal Mountain Hotel Wisła",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pl/crystal-mountain-wisla.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24/7",
+        "equipment": [
+          "Modern equipment"
+        ],
+        "extras": [
+          "Swimming pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Modern, spacious and clean fitness centre open 24/7, next to a pool. Some guests say equipment is limited and there is no Olympic barbell.",
+      "summary_es": "Gimnasio moderno, amplio y limpio abierto 24/7, junto a la piscina. Algunos huéspedes dicen que el equipo es limitado y que no hay barra olímpica.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Wisla/Hotels/gym",
+        "https://www.booking.com/fivestars/city/pl/wisla.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Hotel New Wave",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pl/gawra-wisla.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Wellness area"
+        ],
+        "access": null
+      },
+      "summary_en": "Small gym that reviewers describe as functional and well equipped, with a wellness area. It was closed at least once during a stay.",
+      "summary_es": "Gimnasio pequeño que las opiniones describen como funcional y bien equipado, con zona de bienestar. Estuvo cerrado al menos una vez durante una estancia.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Wisla/Hotels/gym",
+        "https://www.travelmyth.co.uk/Wisla/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

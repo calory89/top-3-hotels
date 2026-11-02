@@ -1,0 +1,70 @@
+{
+  "slug": "swinoujscie-poland",
+  "city": "Świnoujście",
+  "country": "Poland",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Modern fitness centre open 24/7 with an infinity pool and Finnish sauna.",
+  "bestReason_es": "Gimnasio moderno abierto 24/7 con piscina infinita y sauna finlandesa.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Radisson Blu Resort Swinoujscie",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pl/radisson-blu-resort.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24/7",
+        "equipment": [],
+        "extras": [
+          "Infinity pool",
+          "Whirlpool",
+          "Finnish sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Modern fitness centre open 24/7, with a pool area that has an infinity pool, whirlpool and Finnish sauna. No equipment list or size is published.",
+      "summary_es": "Gimnasio moderno abierto 24/7, con zona de piscina con piscina infinita, hidromasaje y sauna finlandesa. No se publican lista de equipos ni tamaño.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Swinoujscie/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Interferie Medical SPA",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pl/interferie-medical-spa.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "Opens at 9 or 10 am",
+        "equipment": [
+          "Weights",
+          "Elliptical trainers",
+          "Treadmills"
+        ],
+        "extras": [
+          "Trainer",
+          "Indoor pool",
+          "Spa",
+          "Water gymnastics"
+        ],
+        "access": "Included in the price"
+      },
+      "summary_en": "Small gym included in the price, with weights, ellipticals, treadmills and a trainer, plus an indoor pool and spa. Some equipment is old or broken and it opens at 9 or 10 am.",
+      "summary_es": "Gimnasio pequeño incluido en el precio, con pesas, elípticas, cintas y entrenador, además de piscina cubierta y spa. Parte del equipo está viejo o averiado y abre a las 9 o 10 h.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Swinoujscie/Hotels/gym",
+        "https://www.booking.com/fourstars/city/pl/swinoujscie.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

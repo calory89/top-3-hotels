@@ -1,0 +1,91 @@
+{
+  "slug": "guimaraes-portugal",
+  "city": "Guimarães",
+  "country": "Portugal",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Sports hotel with a gym guests rank among the best in any hotel, plus personal trainers, tennis and pools.",
+  "bestReason_es": "Hotel deportivo con un gimnasio que los huéspedes sitúan entre los mejores, además de entrenadores, tenis y piscinas.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Open Village Sports Hotel & Spa Club",
+      "stars": 4,
+      "area": "Mesão Frio",
+      "bookingUrl": "https://www.booking.com/hotel/pt/open-village-sports.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Personal trainers",
+          "Tennis courts",
+          "Two pools",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Sports hotel whose gym guests call among the best they have found in a hotel, with personal trainers, tennis courts, two pools and a spa.",
+      "summary_es": "Hotel deportivo cuyo gimnasio los huéspedes sitúan entre los mejores que han visto en un hotel, con entrenadores personales, pistas de tenis, dos piscinas y spa.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Guimaraes/Hotels/gym",
+        "https://www.booking.com/fourstars/city/pt/guimaraes.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel de Guimarães Business & SPA",
+      "stars": 4,
+      "area": "Historic centre",
+      "bookingUrl": "https://www.booking.com/hotel/pt/de-guimaraes.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio machines",
+          "Weights"
+        ],
+        "extras": [
+          "Spa"
+        ],
+        "access": "Included in the room price"
+      },
+      "summary_en": "Well-equipped gym with cardio machines and weights, included in the room price. A few reviewers found some equipment in poor condition.",
+      "summary_es": "Gimnasio bien equipado con máquinas de cardio y pesas, incluido en el precio. Algunos huéspedes encontraron parte del equipo en mal estado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Guimaraes/Hotels/gym",
+        "https://www.booking.com/fourstars/city/pt/guimaraes.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Vale de São Torcato Hotel Rural",
+      "stars": null,
+      "area": "São Torcato",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Treadmill",
+          "Weight machine"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Small, basic gym with a treadmill and a weight machine, suited to light workouts. Reviews say it needs updates and some maintenance.",
+      "summary_es": "Gimnasio pequeño y básico con cinta de correr y una máquina de pesas, para entrenamientos ligeros. Las opiniones dicen que necesita renovarse y mantenimiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Guimaraes/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

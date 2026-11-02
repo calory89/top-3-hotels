@@ -1,0 +1,65 @@
+{
+  "slug": "fatima-portugal",
+  "city": "Fátima",
+  "country": "Portugal",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Well-equipped gym with instructor-led classes, according to reviews.",
+  "bestReason_es": "Gimnasio bien equipado con clases dirigidas, según las opiniones.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Lux Fatima Park - Hotel, Suites & Residence",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pt/lux-fa-tima-park-suites.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Instructor-led classes"
+        ],
+        "access": null
+      },
+      "summary_en": "Reviewers call the gym well maintained and well equipped, and some mention instructor-led classes. Others report unexpected closures or shorter hours than advertised.",
+      "summary_es": "Las opiniones describen el gimnasio como cuidado y bien equipado, y algunas mencionan clases con instructor. Otras hablan de cierres imprevistos u horarios más cortos de lo anunciado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Fatima/Hotels/gym",
+        "https://www.booking.com/fourstars/city/pt/fatima.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Dom Goncalo & Spa",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pt/hotel-dom-goncalo-spa.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "Opens 09:00",
+        "equipment": [
+          "Range of machines",
+          "Rowing machine"
+        ],
+        "extras": [
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Small but well-maintained gym with a range of machines and a rowing machine. Guests would like more free weights and an opening earlier than 9 a.m.",
+      "summary_es": "Gimnasio pequeño pero cuidado, con varias máquinas y un remo. Los huéspedes echan en falta más peso libre y una apertura antes de las 9:00.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Fatima/Hotels/gym",
+        "https://www.booking.com/fourstars/city/pt/fatima.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "slug": "constanta-romania",
+  "city": "Constanta",
+  "country": "Romania",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Premium equipment with audio and video systems and sea views.",
+  "bestReason_es": "Equipamiento premium con sistemas de audio y vídeo y vistas al mar.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Vega Hotel",
+      "stars": 5,
+      "area": "Mamaia",
+      "bookingUrl": "https://www.booking.com/hotel/ro/vega.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Premium equipment"
+        ],
+        "extras": [
+          "Audio and video systems",
+          "Sea views"
+        ],
+        "access": null
+      },
+      "summary_en": "Well equipped gym with premium equipment, audio and video systems and front sea views. No size or hours are published.",
+      "summary_es": "Gimnasio bien equipado con material premium, sistemas de audio y vídeo y vistas frontales al mar. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Constanta/Hotels/gym",
+        "https://www.booking.com/fivestars/city/ro/constanta.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Continental Forum Constanta",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/ro/continental-forum-constanta.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Hotel with a gym and fitness centre that reviewers call excellent, praising both access and equipment. No size or hours are published.",
+      "summary_es": "Hotel con gimnasio que los huéspedes califican de excelente, destacando el acceso y el equipamiento. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Constanta/Hotels/gym",
+        "https://www.booking.com/fourstars/city/ro/constanta.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

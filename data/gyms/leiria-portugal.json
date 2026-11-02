@@ -1,0 +1,58 @@
+{
+  "slug": "leiria-portugal",
+  "city": "Leiria",
+  "country": "Portugal",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Central hotel with a fitness centre open 24 hours.",
+  "bestReason_es": "Hotel céntrico con gimnasio abierto 24 horas.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "TRYP by Wyndham Leiria",
+      "stars": 4,
+      "area": "City centre",
+      "bookingUrl": "https://www.booking.com/hotel/pt/tryp-leiria.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Central hotel with a fitness centre open 24 hours. No size or equipment details are published.",
+      "summary_es": "Hotel céntrico con gimnasio abierto 24 horas. No se publican tamaño ni equipamiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Leiria/Hotels/gym",
+        "https://www.booking.com/fourstars/city/pt/leiria.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Eurosol Residence Hotel Apartamento",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pt/eurosol-residence.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "16:00-21:00",
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Guests call the gym a great facility, but reported hours are 4 PM to 9 PM, with weekend closures and occasional shutdowns for events.",
+      "summary_es": "Los huéspedes valoran bien el gimnasio, pero el horario indicado es de 16:00 a 21:00, con cierre los fines de semana y cierres puntuales por eventos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Leiria/Hotels/gym",
+        "https://www.booking.com/fourstars/city/pt/leiria.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}
