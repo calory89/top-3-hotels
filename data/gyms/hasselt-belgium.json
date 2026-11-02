@@ -1,0 +1,42 @@
+{
+  "slug": "hasselt-belgium",
+  "city": "Hasselt",
+  "country": "Belgium",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Mini-gym plus free entrance to an associated health and leisure club.",
+  "bestReason_es": "Mini gimnasio y entrada gratuita a un club de salud y ocio asociado.",
+  "luxuryNote": "No 5-star hotel with a gym confirmed in the city",
+  "tiers": {
+    "luxury": null,
+    "standard": {
+      "hotel": "Holiday Inn Hasselt",
+      "stars": 4,
+      "area": "City centre",
+      "bookingUrl": "https://www.booking.com/hotel/be/hihasselt.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Dumbbells up to about 7 kg"
+        ],
+        "extras": [
+          "Sauna",
+          "Health and leisure club access"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Small mini-gym with dumbbells up to about 7 kg and a sauna, plus free entrance to a health and leisure club. One guest review reports the sauna out of order.",
+      "summary_es": "Mini gimnasio con mancuernas de hasta unos 7 kg y sauna, además de entrada gratuita a un club de salud y ocio. Una reseña indica que la sauna estaba fuera de servicio.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/be/hasselt/holiday-inn-hasselt/20125",
+        "https://www.expedia.com/Hasselt-Hoteles-Holiday-Inn-Hasselt.h17212.Informacion-Hotel"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "slug": "knokke-heist-belgium",
+  "city": "Knokke-Heist",
+  "country": "Belgium",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Fitness area with heated indoor pool, sauna and hammam.",
+  "bestReason_es": "Zona de fitness con piscina cubierta climatizada, sauna y hammam.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "La Réserve Resort",
+      "stars": 5,
+      "area": "Knokke",
+      "bookingUrl": "https://www.booking.com/hotel/be/la-reserve-resort.html",
+      "website": "https://la-reserve.be/",
+      "gym": {
+        "sizeM2": null,
+        "hours": "07:00-20:00",
+        "equipment": [
+          "Fitness room"
+        ],
+        "extras": [
+          "Heated indoor pool",
+          "Sauna",
+          "Hammam",
+          "Spa treatments"
+        ],
+        "access": "Pool free for guests; fitness access terms not stated"
+      },
+      "summary_en": "Fitness area open 7:00 to 20:00 daily, next to a heated indoor pool, sauna and hammam. Equipment and size not published.",
+      "summary_es": "Zona de fitness abierta de 7:00 a 20:00 todos los días, junto a piscina cubierta climatizada, sauna y hammam. No se publican equipamiento ni tamaño.",
+      "sources": [
+        "https://la-reserve.be/en/node/54",
+        "https://hotels.easyjet.com/hotel/be/la-reserve-resort.en-gb.html?aid=356980"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

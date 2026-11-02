@@ -1,0 +1,38 @@
+{
+  "slug": "ghent-belgium",
+  "city": "Ghent",
+  "country": "Belgium",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Only gym confirmed with 24-hour access, free for guests, and strength equipment.",
+  "bestReason_es": "El único gimnasio confirmado con acceso 24 horas, gratis para huéspedes y con equipo de fuerza.",
+  "luxuryNote": "No 5-star hotel with a gym confirmed in the city",
+  "tiers": {
+    "luxury": null,
+    "standard": {
+      "hotel": "Ghent Marriott Hotel",
+      "stars": 4,
+      "area": "Centre (Drabstraat)",
+      "bookingUrl": "https://www.booking.com/hotel/be/ghent-marriott.html",
+      "website": "https://www.marriott.com/nl/hotels/gnemc-ghent-marriott-hotel/",
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Strength-training equipment"
+        ],
+        "extras": [],
+        "access": "Free for guests"
+      },
+      "summary_en": "Modern fitness center open at any time of day or night, free for guests, with strength-training equipment. Size and equipment list not published.",
+      "summary_es": "Gimnasio moderno abierto a cualquier hora, gratis para huéspedes, con equipo de fuerza. No se publican tamaño ni lista de equipos.",
+      "sources": [
+        "https://www.marriott.com/nl/hotels/gnemc-ghent-marriott-hotel/"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

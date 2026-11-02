@@ -1,0 +1,45 @@
+{
+  "slug": "sheki-azerbaijan",
+  "city": "Sheki",
+  "country": "Azerbaijan",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Only hotel in Sheki with a confirmed fitness center and a sports trainer, plus a spa.",
+  "bestReason_es": "El único hotel de Sheki con gimnasio confirmado y entrenador deportivo, además de spa.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Sheki Palace Hotel",
+      "stars": 5,
+      "area": "Akhundzadeh Avenue",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Fitness center",
+          "Sports trainer"
+        ],
+        "extras": [
+          "Sauna",
+          "Turkish bath",
+          "Steam room",
+          "Massages"
+        ],
+        "access": "Guest facility"
+      },
+      "summary_en": "Has a fitness center and a sports trainer, with a sauna, Turkish bath and steam room at Zogal Spa. Star rating differs by source (5-star on TopHotels, class 3 on Expedia).",
+      "summary_es": "Tiene gimnasio y entrenador deportivo, con sauna, baño turco y sala de vapor en el spa Zogal. La categoría varía según la fuente (5 estrellas en TopHotels, clase 3 en Expedia).",
+      "sources": [
+        "https://tophotels.com/hotel/azerbaijan/sheki-palace-hotel-shaki",
+        "https://www.expedia.co.uk/Sheki-Hotels-Sheki-Palace-Hotel.h33301439.Hotel-Information"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

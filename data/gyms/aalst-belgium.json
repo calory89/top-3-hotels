@@ -1,0 +1,38 @@
+{
+  "slug": "aalst-belgium",
+  "city": "Aalst",
+  "country": "Belgium",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Only 4-star in Aalst with a fitness room and sauna free for guests that we could confirm.",
+  "bestReason_es": "El único 4 estrellas de Aalst con sala de fitness y sauna gratis para huéspedes que hemos podido confirmar.",
+  "luxuryNote": "No 5-star hotel with a gym confirmed in the city",
+  "tiers": {
+    "luxury": null,
+    "standard": {
+      "hotel": "Keizershof Hotel Aalst",
+      "stars": 4,
+      "area": "Centre (Korte Nieuwstraat)",
+      "bookingUrl": "https://www.booking.com/hotel/be/keizershofhotelaalst.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Sauna"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Fitness center and sauna free for guests. No size or equipment details published.",
+      "summary_es": "Centro de fitness y sauna gratis para huéspedes. No se publican datos de tamaño ni equipamiento.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/be/aalst/keizershof-hotel-aalst/20466"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

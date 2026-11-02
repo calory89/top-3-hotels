@@ -1,0 +1,68 @@
+{
+  "slug": "bruges-belgium",
+  "city": "Bruges",
+  "country": "Belgium",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Fitness centre plus a cellar wellness area with hammam, sauna and Turkish bath.",
+  "bestReason_es": "Centro de fitness y zona wellness en las bodegas con hammam, sauna y baño turco.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Dukes' Palace Brugge",
+      "stars": 5,
+      "area": "Near the Markt",
+      "bookingUrl": "https://www.booking.com/hotel/be/dukes-palace.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Fitness center"
+        ],
+        "extras": [
+          "Sauna",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness center with sauna and spa in a 15th-century former ducal palace. No equipment details published.",
+      "summary_es": "Centro de fitness con sauna y spa en un antiguo palacio ducal del siglo XV. No se publican datos de equipamiento.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/be/bruges/dukes-palace-brugge/21393"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Grand Hotel Casselbergh",
+      "stars": 4,
+      "area": "Historic centre",
+      "bookingUrl": "https://www.booking.com/hotel/be/grand-casselbergh.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Fitness centre"
+        ],
+        "extras": [
+          "Hammam",
+          "Sauna",
+          "Turkish bath",
+          "Massages"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre with a wellness area in 16th-century cellars, including hammam, sauna and Turkish bath. No equipment details published.",
+      "summary_es": "Centro de fitness con zona wellness en bodegas del siglo XVI, con hammam, sauna y baño turco. No se publican datos de equipamiento.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/be/bruges/grand-hotel-casselbergh/174697"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}
