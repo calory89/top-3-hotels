@@ -1,0 +1,82 @@
+{
+  "slug": "belfast-unitedkingdom",
+  "city": "Belfast",
+  "country": "United Kingdom",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Gym with city views and a thermal area in the historic centre.",
+  "bestReason_es": "Gimnasio con vistas a la ciudad y zona termal en el centro histórico.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Merchant Hotel",
+      "stars": 5,
+      "area": "Cathedral Quarter",
+      "bookingUrl": "https://www.booking.com/hotel/gb/the-merchant.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Thermal area",
+          "Spa",
+          "City views"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym described as having modern facilities, panoramic city views and a thermal area, alongside the hotel spa. No equipment list or hours are published.",
+      "summary_es": "Gimnasio descrito con instalaciones modernas, vistas panorámicas de la ciudad y zona termal, junto al spa del hotel. No se publican equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Belfast/Hotels/gym",
+        "https://www.travelmyth.co.uk/Belfast/Hotels/gym-five_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hilton Belfast",
+      "stars": 4,
+      "area": "Lanyon Place",
+      "bookingUrl": "https://www.booking.com/hotel/gb/hilton-belfast.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Gym on the lower ground floor with a comprehensive range of equipment, praised as clean and well organised. Some guests find it compact and mention an odour; there is no pool.",
+      "summary_es": "Gimnasio en la planta baja inferior con equipamiento completo, elogiado por limpio y ordenado. Algunos huéspedes lo encuentran pequeño y mencionan mal olor; no hay piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Belfast/Hotels/gym",
+        "https://www.travelmyth.co.uk/Belfast/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Holiday Inn Express Belfast City by IHG",
+      "stars": 3,
+      "area": "City centre",
+      "bookingUrl": "https://www.booking.com/hotel/gb/express-by-holiday-inn-belfast.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a gym, but no size or equipment details are published.",
+      "summary_es": "Figura con gimnasio, pero no se publican datos de tamaño ni equipamiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Belfast/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "slug": "birmingham-united-kingdom",
+  "city": "Birmingham",
+  "country": "United Kingdom",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "24-hour gym with Matrix machines, plus a 16-metre indoor pool and health spa.",
+  "bestReason_es": "Gimnasio 24 horas con máquinas Matrix, además de piscina cubierta de 16 metros y spa.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Grand Hotel Birmingham",
+      "stars": 5,
+      "area": "City centre",
+      "bookingUrl": "https://www.booking.com/hotel/gb/the-grand-birmingham.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Treadmills",
+          "Cross trainers",
+          "Exercise bike",
+          "Weight machine",
+          "Free weights"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "24-hour fitness centre on the third floor with treadmills, cross trainers, a bike, a weight machine and free weights.",
+      "summary_es": "Gimnasio 24 horas en la tercera planta con cintas de correr, elípticas, bicicleta, máquina de fuerza y peso libre.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Birmingham/Hotels/gym",
+        "https://www.travelmyth.co.uk/Birmingham/Hotels/gym-five_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hyatt Regency Birmingham",
+      "stars": 4,
+      "area": "City centre",
+      "bookingUrl": "https://www.booking.com/hotel/gb/hyatt-regency-birmingham.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Matrix machines"
+        ],
+        "extras": [
+          "16-metre indoor pool",
+          "Health spa"
+        ],
+        "access": null
+      },
+      "summary_en": "24-hour gym with Matrix machines, plus a 16-metre indoor pool and a health spa.",
+      "summary_es": "Gimnasio 24 horas con máquinas Matrix, además de piscina cubierta de 16 metros y spa.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Birmingham/Hotels/gym",
+        "https://www.travelmyth.co.uk/Birmingham/Hotels/gym-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "B&B HOTEL Birmingham Centre",
+      "stars": 3,
+      "area": "City centre",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Running machine",
+          "Exercise bike",
+          "Dumbbells up to 20 kg"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Small 24/7 gym with a running machine, exercise bike and dumbbells up to 20 kg. Reviews call it basic and hard to find.",
+      "summary_es": "Gimnasio pequeño abierto 24 horas con cinta de correr, bicicleta estática y mancuernas de hasta 20 kg. Las opiniones lo describen como básico y difícil de encontrar.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Birmingham/Hotels/gym",
+        "https://www.travelmyth.co.uk/Birmingham/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

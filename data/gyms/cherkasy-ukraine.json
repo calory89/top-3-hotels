@@ -1,0 +1,37 @@
+{
+  "slug": "cherkasy-ukraine",
+  "city": "Cherkasy",
+  "country": "Ukraine",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "The only hotel in the city listed with a gym.",
+  "bestReason_es": "El único hotel de la ciudad que figura con gimnasio.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Dnipro Hotel",
+      "stars": 4,
+      "area": "City centre",
+      "bookingUrl": "https://www.booking.com/hotel/ua/dnepr-cherkassy.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "City-centre hotel near the Dnieper River, listed with a gym. No size, equipment or hours are published.",
+      "summary_es": "Hotel céntrico junto al río Dniéper que figura con gimnasio. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cherkasy/Hotels/gym",
+        "https://www.booking.com/fourstars/city/ua/cherkasy.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}
