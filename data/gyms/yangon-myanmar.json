@@ -1,0 +1,67 @@
+{
+  "slug": "yangon-myanmar",
+  "city": "Yangon",
+  "country": "Myanmar",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "24-hour gym with cardio machines and weights, plus a jogging track.",
+  "bestReason_es": "Gimnasio abierto 24 horas con máquinas de cardio y pesas, además de pista para correr.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Wyndham Grand Yangon",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/mm/wyndham-grand-yangon.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Cardio machines",
+          "Weights"
+        ],
+        "extras": [
+          "Jogging track"
+        ],
+        "access": null
+      },
+      "summary_en": "24-hour gym with cardio machines and weights, plus a jogging track. Travelmyth notes a good GymFactor rating.",
+      "summary_es": "Gimnasio abierto 24 horas con máquinas de cardio y pesas, además de pista para correr. Travelmyth indica una buena puntuación GymFactor.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Yangon/Hotels/gym",
+        "https://www.travelmyth.co.uk/Yangon/Hotels/gym-five_star",
+        "https://www.booking.com/fivestars/city/mm/yangon.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel G Yangon",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/mm/g.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Cardio equipment",
+          "Strength equipment"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Fitness centre open 24 hours with modern cardio and strength equipment. No size is published.",
+      "summary_es": "Gimnasio abierto 24 horas con equipos modernos de cardio y fuerza. No se publica el tamaño.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Yangon/Hotels/gym",
+        "https://www.travelmyth.co.uk/Yangon/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

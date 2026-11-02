@@ -1,0 +1,64 @@
+{
+  "slug": "amstelveen-the-netherlands",
+  "city": "Amstelveen",
+  "country": "Netherlands",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "24/7 gym on the 10th floor with a focus on weight training and a good variety of machines.",
+  "bestReason_es": "Gimnasio 24/7 en la planta 10, centrado en pesas y con buena variedad de máquinas.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Radisson Hotel & Suites Amsterdam South",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/nl/radisson-hotel-suites-amsterdam-south.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Weight training machines",
+          "Limited cardio"
+        ],
+        "extras": [
+          "10th-floor views"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym on the 10th floor with views, open 24/7, geared towards weight training with a good variety of machines but limited cardio. Some guests report treadmills out of order.",
+      "summary_es": "Gimnasio en la planta 10 con vistas, abierto 24/7 y orientado a pesas, con buena variedad de máquinas pero poco cardio. Algunos huéspedes señalan cintas averiadas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Amstelveen/Hotels/gym",
+        "https://www.booking.com/fourstars/city/nl/amstelveen.html",
+        "https://www.booking.com/fivestars/city/nl/amstelveen.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Best Western Plus Amstelveen - Amsterdam",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/nl/best-western-plus-amstelveen.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "From 09:00",
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Functional, well-equipped fitness room for a quick workout. It opens at 9:00.",
+      "summary_es": "Sala de fitness funcional y bien equipada para un entrenamiento rápido. Abre a las 9:00.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Amstelveen/Hotels/gym",
+        "https://www.booking.com/fourstars/city/nl/amstelveen.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

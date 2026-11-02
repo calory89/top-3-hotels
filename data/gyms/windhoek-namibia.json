@@ -1,0 +1,81 @@
+{
+  "slug": "windhoek-namibia",
+  "city": "Windhoek",
+  "country": "Namibia",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "10 cardio machines and 6 multi-station or special-purpose machines, free for guests.",
+  "bestReason_es": "10 máquinas de cardio y 6 máquinas multiestación o específicas, gratis para huéspedes.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Mövenpick Hotel Windhoek",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/na/movenpick-hotel-windhoek.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "10 cardio machines (treadmills, bikes, rowers, ellipticals)",
+          "6 multi-station or special-purpose machines"
+        ],
+        "extras": [],
+        "access": "Free for guests"
+      },
+      "summary_en": "Gym with 10 cardio machines (treadmills, bikes, rowers, ellipticals) and 6 multi-station or special-purpose machines, free for guests. No hours or free-weight details are published.",
+      "summary_es": "Gimnasio con 10 máquinas de cardio (cintas, bicis, remos, elípticas) y 6 máquinas multiestación o específicas, gratis para huéspedes. No se publican horario ni detalles de peso libre.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Windhoek/Hotels/gym",
+        "https://www.booking.com/fivestars/city/na/windhoek.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hilton Garden Inn Windhoek",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/na/hilton-garden-inn-windhoek.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a fully equipped fitness centre. No equipment, size or hours are published.",
+      "summary_es": "Figura con un gimnasio completamente equipado. No se publican equipamiento, tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Windhoek/Hotels/gym",
+        "https://www.booking.com/fourstars/city/na/windhoek.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Na’ankusê @ Utopia",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/na/the-utopia-boutique-guesthouse.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Guest house listed with gym facilities. No equipment, size or hours are published.",
+      "summary_es": "Casa de huéspedes que figura con gimnasio. No se publican equipamiento, tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Windhoek/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

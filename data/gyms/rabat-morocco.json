@@ -1,0 +1,94 @@
+{
+  "slug": "rabat-morocco",
+  "city": "Rabat",
+  "country": "Morocco",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "24-hour gym with free weights, classes and certified trainers, plus three pools including an indoor saltwater pool.",
+  "bestReason_es": "Gimnasio 24 horas con peso libre, clases y entrenadores certificados, además de tres piscinas, una de ellas cubierta de agua salada.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Four Seasons Hotel Rabat at Kasr Al Bahr",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/ma/four-seasons-rabat-at-kasr-al-bahr.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Strength equipment",
+          "Free weights",
+          "Cardio machines"
+        ],
+        "extras": [
+          "Classes",
+          "Certified trainers",
+          "Outdoor terrace used for yoga",
+          "Three pools including an indoor saltwater pool",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "24-hour fitness centre with strength equipment, free weights and cardio machines, plus classes and certified trainers. The hotel has three pools, including an indoor saltwater pool, and a spa.",
+      "summary_es": "Gimnasio abierto 24 horas con equipos de fuerza, peso libre y cardio, además de clases y entrenadores certificados. El hotel tiene tres piscinas, una de ellas cubierta de agua salada, y spa.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Rabat/Hotels/gym",
+        "https://www.booking.com/fivestars/city/ma/rabat.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "BRĂAT Hôtel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/ma/braat.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Listed with a fitness centre, a fitness room and a spa. No equipment, size or hours are published.",
+      "summary_es": "Figura con centro de fitness, sala de ejercicio y spa. No se publican equipamiento, tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Rabat/Hotels/gym",
+        "https://www.travelmyth.co.uk/Rabat/Hotels/gym-four_star",
+        "https://www.booking.com/fourstars/city/ma/rabat.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hôtel Texuda",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/ma/texuda.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Spa and relaxation facilities"
+        ],
+        "access": null
+      },
+      "summary_en": "Described as having a modern fitness centre, with spa and relaxation facilities. No equipment, size or hours are published.",
+      "summary_es": "Se describe con un gimnasio moderno y zona de spa y relax. No se publican equipamiento, tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Rabat/Hotels/gym",
+        "https://www.travelmyth.co.uk/Rabat/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

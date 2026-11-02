@@ -1,0 +1,82 @@
+{
+  "slug": "kathmandu-nepal",
+  "city": "Kathmandu",
+  "country": "Nepal",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "More than 20 cardio machines, 10 to 14 strength machines and dumbbells up to 35 kg.",
+  "bestReason_es": "Más de 20 máquinas de cardio, entre 10 y 14 de fuerza y mancuernas de hasta 35 kg.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Soaltee Kathmandu, Autograph Collection",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/np/the-soaltee-kathmandu.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "More than 20 cardio machines",
+          "10 to 14 strength machines",
+          "Dumbbells up to 35 kg"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Well-equipped gym with more than 20 cardio machines, 10 to 14 strength machines and dumbbells up to 35 kg.",
+      "summary_es": "Gimnasio bien equipado con más de 20 máquinas de cardio, entre 10 y 14 máquinas de fuerza y mancuernas de hasta 35 kg.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Kathmandu/Hotels/gym",
+        "https://www.priceline.com/hotel-deals/en-us/P5000045847/H5409305/the-soaltee-kathmandu-autograph-collection.ssp"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Thrive, A Tropical Courtyard",
+      "stars": 4,
+      "area": "Thamel",
+      "bookingUrl": "https://www.booking.com/hotel/np/thrive-kathmandu.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Thamel hotel listed with a fitness centre. No equipment, size or hours are published.",
+      "summary_es": "Hotel en Thamel que figura con gimnasio. No se publican equipamiento, tamaño ni horario.",
+      "sources": [
+        "https://www.booking.com/fourstars/city/np/kathmandu.html",
+        "https://www.travelmyth.co.uk/Kathmandu/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Everest Boutique Hotel",
+      "stars": 3,
+      "area": "Thamel",
+      "bookingUrl": "https://www.booking.com/hotel/np/everest-boutique-pvt-ltd.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Guest reviews mention a well-equipped gym with rooftop views. No size or hours are published.",
+      "summary_es": "Las opiniones mencionan un gimnasio bien equipado con vistas desde la azotea. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Kathmandu/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "slug": "alkmaar-netherlands",
+  "city": "Alkmaar",
+  "country": "Netherlands",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Fitness room with weight stations and an elliptical trainer, plus a sauna and steam bath.",
+  "bestReason_es": "Sala de fitness con estaciones de pesas y elíptica, además de sauna y baño de vapor.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "HOTEL ALKMAAR - Bar & Restaurant - Meeting & Events",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/nl/gtalkmaar.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Weight stations",
+          "Elliptical trainer"
+        ],
+        "extras": [
+          "Sauna",
+          "Steam bath"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness room with weight stations and an elliptical trainer, plus a wellness area with sauna and steam bath. Guests call it well equipped, though some find it small.",
+      "summary_es": "Sala de fitness con estaciones de pesas y elíptica, además de zona wellness con sauna y baño de vapor. Los huéspedes la consideran bien equipada, aunque a algunos les parece pequeña.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Alkmaar/Hotels/gym",
+        "https://www.booking.com/fourstars/city/nl/alkmaar.html",
+        "https://www.booking.com/fivestars/city/nl/alkmaar.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Fletcher Hotel-Restaurant De Oude Gevangenis-Alkmaar",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/nl/the-fallon-alkmaar.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "From 09:00",
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Guests describe a spacious, clean gym with quality equipment, but it opens at 9:00 and some reviews are mixed.",
+      "summary_es": "Los huéspedes describen un gimnasio amplio y limpio con buen equipo, pero abre a las 9:00 y algunas opiniones son dispares.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Alkmaar/Hotels/gym",
+        "https://www.booking.com/fourstars/city/nl/alkmaar.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "slug": "pokhara-nepal",
+  "city": "Pokhara",
+  "country": "Nepal",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Health club with fitness facilities and a sauna, plus an outdoor pool and spa.",
+  "bestReason_es": "Club de salud con gimnasio y sauna, además de piscina exterior y spa.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Pokhara Grande",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/np/pokhara-grande.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Listed with a gym and a spa. No equipment, size or hours are published.",
+      "summary_es": "Figura con gimnasio y spa. No se publican equipamiento, tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Pokhara/Hotels/gym",
+        "https://www.booking.com/fivestars/city/np/pokhara.html",
+        "https://www.expedia.com/Pokhara-Hotels-Hotel-With-Gym.0-0-d2811-thotelwithgym.Travel-Guide-Filter-Hotels"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Temple Tree Resort & Spa",
+      "stars": 4,
+      "area": "Lakeside",
+      "bookingUrl": "https://www.booking.com/hotel/np/temple-tree-resort.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Outdoor pool",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Health club with fitness facilities and an outdoor pool with sun loungers. No equipment details are published.",
+      "summary_es": "Club de salud con gimnasio y piscina exterior con tumbonas. No se publican detalles del equipamiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Pokhara/Hotels/gym",
+        "https://www.expedia.com/Pokhara-Hotels-Hotel-With-Gym.0-0-d2811-thotelwithgym.Travel-Guide-Filter-Hotels"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Fish Tail Lodge",
+      "stars": 3,
+      "area": "Lakeside",
+      "bookingUrl": "https://www.booking.com/hotel/np/fish-tail-lodge.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Sauna",
+          "Outdoor pool",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Health club with fitness facilities and a sauna, plus an outdoor pool and spa treatments. No equipment details are published.",
+      "summary_es": "Club de salud con gimnasio y sauna, además de piscina exterior y tratamientos de spa. No se publican detalles del equipamiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Pokhara/Hotels/gym",
+        "https://www.expedia.com/Pokhara-Hotels-Hotel-With-Gym.0-0-d2811-thotelwithgym.Travel-Guide-Filter-Hotels"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "slug": "tangier-morocco",
+  "city": "Tangier",
+  "country": "Morocco",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Large gym with modern equipment, boxing gear, separate areas for men and women and a fitness coach.",
+  "bestReason_es": "Gimnasio grande con equipos modernos, material de boxeo, zonas separadas para hombres y mujeres y entrenador.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Royal Tulip City Center",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/ma/royal-tulip-city-center.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Multi-functional machines",
+          "Dumbbells",
+          "Cardio equipment",
+          "Boxing gear"
+        ],
+        "extras": [
+          "Separate men's and women's areas",
+          "Fitness coach",
+          "Pool nearby"
+        ],
+        "access": null
+      },
+      "summary_en": "Reviews describe a very large gym with modern equipment, dumbbells, multi-functional machines and boxing gear, separate areas for men and women and a fitness coach. It is also open to outside visitors.",
+      "summary_es": "Las opiniones hablan de un gimnasio muy grande con equipos modernos, mancuernas, máquinas multifunción y material de boxeo, zonas separadas para hombres y mujeres y entrenador. También está abierto a usuarios externos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Tangier/Hotels/gym",
+        "https://www.booking.com/fivestars/city/ma/tangier.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hilton Garden Inn Tanger City Center",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/ma/hilton-garden-inn-tanger-city-centre.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Guests describe the gym as clean, modern and spacious, though the choice of equipment is limited.",
+      "summary_es": "Los huéspedes describen el gimnasio como limpio, moderno y amplio, aunque con poca variedad de equipos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Tangier/Hotels/gym",
+        "https://www.booking.com/fourstars/city/ma/tangier.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}
