@@ -36,7 +36,10 @@
         "https://www.booking.com/fivestars/city/it/cefalu.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/750188724.jpg?k=124d16344f6f154d03fba4851c2d66b390669e42a3ba0cbe8191d72dd8d98307&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Alberi del Paradiso",
@@ -60,7 +63,10 @@
         "https://www.booking.com/fourstars/city/it/cefalu.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/218939859.jpg?k=18fa7868cf5c905a4cebe24126ab585a368c7feb45886e22818053d96fba0a8c&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "B&B Villa Di Giorgi",
@@ -83,7 +89,10 @@
         "https://www.travelmyth.co.uk/Cefalu/Hotels/gym"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/300494779.jpg?k=404850b90013e823e920ae3de7bc9c19e8e5e4d36a21f53a44356ecce76b1091&o=",
+        "gym": false
+      }
     }
   }
 }

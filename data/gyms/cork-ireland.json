@@ -35,7 +35,10 @@
         "https://www.booking.com/fivestars/city/ie/cork.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/41246635.jpg?k=eb285a9ebdfd2def4575dae326d20d9f5043e48be9ae97bf0ad8117d492ef582&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "The Dean Cork",
@@ -68,7 +71,10 @@
         "https://www.booking.com/fourstars/city/ie/cork.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/356708645.jpg?k=20f0250ceb9a59cc8c254900cba508997747b59ebdbcbfa64a7638fe9bd174fa&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Moxy Cork",
@@ -90,7 +96,10 @@
         "https://www.booking.com/threestars/city/ie/cork.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/607125329.jpg?k=dd48e7373cbe409b3886a5f23fb7ca9a20d75bee861bdcc417d1387740f321cb&o=",
+        "gym": true
+      }
     }
   }
 }

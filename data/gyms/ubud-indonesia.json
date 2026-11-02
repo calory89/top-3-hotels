@@ -29,7 +29,10 @@
         "https://www.booking.com/fivestars/city/id/ubud.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/630270382.jpg?k=968d7dcb1af41fd90449830c77402fddcdcb65fa09299afd1bfe270b600af61e&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "SenS Hotel and Spa",
@@ -51,7 +54,10 @@
         "https://www.booking.com/fourstars/city/id/ubud.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/48475363.jpg?k=19a3b1fed453e06962baf87c110f5a39de93300fe0793733c3fa798121f1972b&o=",
+        "gym": true
+      }
     },
     "budget": null
   }

@@ -31,7 +31,10 @@
         "https://www.booking.com/fivestars/city/it/bari.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/212489351.jpg?k=b1e0037b59fb7b666400c96d6a96e7bae30e607498c1c9de54e98df75cb5dc73&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "The Nicolaus Hotel",
@@ -59,7 +62,10 @@
         "https://www.hotelgyms.com/hotels/it/bari/the-nicolaus-hotel/84863"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/726639268.jpg?k=e8827cc79a4870d0e2a649f60e2f26c85fe6e0a82523169418a79cf60ecf16ec&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Hotel Adria",
@@ -84,7 +90,10 @@
         "https://www.booking.com/threestars/city/it/bari.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/14744388.jpg?k=429ea98d7b418926481b8032515093f04b246305c61d571ce68eefe252746630&o=",
+        "gym": true
+      }
     }
   }
 }

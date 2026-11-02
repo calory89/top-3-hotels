@@ -32,7 +32,10 @@
         "https://www.booking.com/fivestars/city/id/medan.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/446991504.jpg?k=b773908bf79f82e18c1b8316087779f37dcf5fa2611312db72e31f7b6709e07a&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Four Points by Sheraton Medan",
@@ -57,7 +60,10 @@
         "https://www.booking.com/fourstars/city/id/medan.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/725552016.jpg?k=07500703bf35f26b3b3d6b430f7dc94f7749cbe28de8a25b282dbf198ba9bbf0&o=",
+        "gym": true
+      }
     },
     "budget": null
   }

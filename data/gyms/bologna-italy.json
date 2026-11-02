@@ -36,7 +36,10 @@
         "https://www.booking.com/fivestars/city/it/bologna.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/27644533.jpg?k=7c65cac8f35099a28c23c85678526250074f0d4f7abb68e6cd4d73320376d103&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Royal Hotel Carlton",
@@ -60,7 +63,10 @@
         "https://www.booking.com/fourstars/city/it/bologna.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/36939497.jpg?k=a19865165115f029376b14a4830663faef380b29216adf09555a58f61f09c3fa&o=",
+        "gym": true
+      }
     },
     "budget": null
   }

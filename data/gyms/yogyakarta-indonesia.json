@@ -36,7 +36,10 @@
         "https://www.booking.com/fivestars/city/id/yogyakarta.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/467524871.jpg?k=23f4ddf9e9e1bc2d6ce41cfb2b1451b39ad69b1d25ce9b76e5e913f8361103dd&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Swiss-Belboutique Yogyakarta",
@@ -60,7 +63,10 @@
         "https://www.booking.com/fourstars/city/id/yogyakarta.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/373199915.jpg?k=807b6d58f43a41b0c2c8e993a6f46968328430342a90772035b9c9304ac697ad&o=",
+        "gym": true
+      }
     },
     "budget": null
   }

@@ -33,7 +33,10 @@
         "https://www.travelmyth.co.uk/Gaeta/Hotels/gym"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/105534928.jpg?k=b2eb45c774786604227fece2c3f46a94035f5a8751985dcf6b36b4deed338951&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Hotel Mirasole International",
@@ -59,7 +62,10 @@
         "https://www.booking.com/fourstars/city/it/gaeta.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/33483487.jpg?k=e07e69f81fd735d5c0cd1106b8b5f2f2235120a671aab5ab170f6997e3c24769&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "Hotel Gajeta",
@@ -83,7 +89,10 @@
         "https://www.booking.com/threestars/city/it/gaeta.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/302134468.jpg?k=abe4e03f5eb994bfb671d394f1fab2cada1ea8756d5cf6de5e75be91e9a754d4&o=",
+        "gym": true
+      }
     }
   }
 }

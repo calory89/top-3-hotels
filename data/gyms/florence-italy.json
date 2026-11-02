@@ -35,7 +35,10 @@
         "https://www.booking.com/fivestars/city/it/florence.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/687627619.jpg?k=194e3785aa95b44d72730a8d2c56e11663c2dca5c47f030cc9e016338999507e&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Hotel Grifone Firenze - Meetings & Spa",
@@ -62,7 +65,10 @@
         "https://www.booking.com/fourstars/city/it/florence.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/553769086.jpg?k=22cc1edebffcf2ba85f8f5b65d1c10adc1a5dc7318a6bc8e0895b75eead2f7ce&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Casual Rinascimento Firenze by Casual Hoteles",
@@ -83,7 +89,10 @@
         "https://www.travelmyth.co.uk/Florence/Hotels/gym-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/443874420.jpg?k=1c43a03667fd7dbad4b26e105e2ae0492f996722f0d997af158c631a6e1a340f&o=",
+        "gym": true
+      }
     }
   }
 }

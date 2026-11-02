@@ -33,7 +33,10 @@
         "https://www.booking.com/fourstars/city/it/cattolica.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/295663744.jpg?k=1862a77365a652dd53f8c15339f276b474fad788c7133cae65f280df858603e6&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Victoria Palace Hotel",
@@ -63,7 +66,10 @@
         "https://www.booking.com/fourstars/city/it/cattolica.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/86039976.jpg?k=2eab323101bd3bd975b5e9fa99a08f0bc5ea571c34cc2bd98910eae94926a7a5&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "Residence Le Vele",
@@ -87,7 +93,10 @@
         "https://www.travelmyth.co.uk/Cattolica/Hotels/gym"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/886025948.jpg?k=70eba55264540d4a8a497a01514cf2015e8daadcd327a902d390032ab662e5a6&o=",
+        "gym": false
+      }
     }
   }
 }

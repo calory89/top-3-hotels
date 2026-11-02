@@ -29,7 +29,10 @@
         "https://www.travelmyth.co.uk/Ferrara/Hotels/gym"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/446011259.jpg?k=1344a681231bd90ef867ad9db356dd96af44cb781ea359f0a8c11730d65fecca&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Best Western Palace Inn Hotel",
@@ -51,7 +54,10 @@
         "https://www.travelmyth.co.uk/Ferrara/Hotels/gym"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/147923723.jpg?k=be93d2612644a54446f85b516a6f7174d944dcbe83de76894709f751c315ba93&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Hotel Carlton",
@@ -76,7 +82,10 @@
         "https://www.booking.com/threestars/city/it/ferrara.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/40925407.jpg?k=e08e7e510a703142b3236ec23b2c780228f3534094ca72d640eda8d2a0e16928&o=",
+        "gym": true
+      }
     }
   }
 }

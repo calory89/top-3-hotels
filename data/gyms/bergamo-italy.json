@@ -33,7 +33,10 @@
         "https://www.booking.com/fourstars/city/it/bergamo.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/319312603.jpg?k=af8cbdb959fe7feaf4e68105f5988e1f8923dd0f30f5f31fdb9ed95ed706e29f&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "NH Bergamo",
@@ -61,7 +64,10 @@
         "https://www.booking.com/fourstars/city/it/bergamo.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/632453573.jpg?k=3536894a46c6886082e4d3755efd472392695cca31ffaca1f075424baadb7ca7&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Hotel San Giorgio",
@@ -89,7 +95,10 @@
         "https://www.booking.com/threestars/city/it/bergamo.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/264086642.jpg?k=8bb0cf89d9c9377e6f239afca71d576b510537202f7d302c0ed60c3f87bdd6b9&o=",
+        "gym": false
+      }
     }
   }
 }

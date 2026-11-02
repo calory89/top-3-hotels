@@ -34,7 +34,10 @@
         "https://www.booking.com/fivestars/city/ie/dublin.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/677693802.jpg?k=576b870ae2f5da76cfc84c233a58824872fcf93b583ab2b19464c51480654769&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "The Alex",
@@ -60,7 +63,10 @@
         "https://www.booking.com/fourstars/city/ie/dublin.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/157571943.jpg?k=8622dffc2ee593903c1d4334b3124cd7c21f4a69e0439a12123a90d87b2102cc&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Hampton By Hilton Dublin City Centre",
@@ -82,7 +88,10 @@
         "https://www.booking.com/threestars/city/ie/dublin.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/484041671.jpg?k=091130b7bb701ae88d151beb6a4e57d32e8a9eb19a7f8b55f5a5867478c022d3&o=",
+        "gym": true
+      }
     }
   }
 }
