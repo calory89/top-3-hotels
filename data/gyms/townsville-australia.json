@@ -1,0 +1,73 @@
+{
+  "slug": "townsville-australia",
+  "city": "Townsville",
+  "country": "Australia",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Only hotel in the city with a confirmed 24-hour gym.",
+  "bestReason_es": "El único hotel de la ciudad con un gimnasio de 24 horas confirmado.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Ville Resort-Casino",
+      "stars": null,
+      "area": "Sir Leslie Thiess Drive, near the ferry terminal",
+      "bookingUrl": "https://www.booking.com/hotel/au/the-ville-resort-casino.html",
+      "website": "https://www.theville.com.au/",
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Outdoor pool",
+          "Spa"
+        ],
+        "access": "Fitness centre for guests"
+      },
+      "summary_en": "A fitness centre is listed, with no size, equipment or hours published. There is an outdoor pool and a full-service spa. The listing shows a 4.5 property class, not an official star rating.",
+      "summary_es": "Figura un centro de fitness, sin datos de tamaño, equipamiento ni horario. Hay piscina exterior y spa. El anuncio indica una clase de propiedad de 4,5, no una categoría oficial de estrellas.",
+      "sources": [
+        "https://lookup.hotels.com/ho105576/the-ville-resort-casino-townsville-australia"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/208778236.jpg?k=0b3ab317397b002c9b325915b588d9cb565a8e5aa0251c70068248a3671507bd&o=",
+        "gym": false
+      }
+    },
+    "standard": {
+      "hotel": "Hotel Grand Chancellor Townsville",
+      "stars": 4,
+      "area": "City centre (Flinders Street)",
+      "bookingUrl": "https://www.booking.com/hotel/au/hotel-grand-chancellor-townsville.html",
+      "website": "https://grandchancellorhotels.com/hotel-grand-chancellor-townsville/",
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Treadmills",
+          "Cardio machines",
+          "Extensive range of equipment (not itemised)"
+        ],
+        "extras": [
+          "Rooftop pool (level 20)"
+        ],
+        "access": "Gym on level 3"
+      },
+      "summary_en": "A 24-hour gym on level 3 with treadmills and other cardio machines, plus a rooftop pool on level 20. Free weights are not described.",
+      "summary_es": "Un gimnasio abierto 24 horas en la planta 3 con cintas de correr y otras máquinas de cardio, y piscina en la azotea en la planta 20. No se describen pesas libres.",
+      "sources": [
+        "https://grandchancellorhotels.com/hotel-grand-chancellor-townsville/hotel-information/fitness-amenities",
+        "https://townsvilleenterprise.com.au/townsville-north-queensland-trade-portal/hotel-grand-chancellor-townsville-tz5jy7",
+        "https://www.expedia.com.au/Townsville-Hotels-Hotel-Grand-Chancellor-Townsville.h16326.Hotel-Information"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/51240139.jpg?k=969d7c015f4dd4f0bf923262951a61e9e3a55085c2517231fe255cd104b60863&o=",
+        "gym": true
+      }
+    },
+    "budget": null
+  }
+}

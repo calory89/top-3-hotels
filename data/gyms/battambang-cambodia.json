@@ -20,15 +20,26 @@
       "gym": {
         "sizeM2": null,
         "hours": null,
-        "equipment": ["Fitness centre"],
-        "extras": ["Outdoor pool", "Sauna", "Massage"],
+        "equipment": [
+          "Fitness centre"
+        ],
+        "extras": [
+          "Outdoor pool",
+          "Sauna",
+          "Massage"
+        ],
         "access": null
       },
       "summary_en": "A fitness centre with an outdoor pool and sauna. Rated Okay on GymFactor, with no size or equipment details published.",
       "summary_es": "Un gimnasio con piscina exterior y sauna. Valorado como Okay en GymFactor, sin datos publicados de tamaño ni equipamiento.",
-      "sources": ["https://www.hotelgyms.com/hotels/kh/battambang/classy-hotel/822835"],
+      "sources": [
+        "https://www.hotelgyms.com/hotels/kh/battambang/classy-hotel/822835"
+      ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/31212865.jpg?k=79d1b4a4707872ebf69a03df3f7ee5f6c19052bbb2048a8139d10a539228207e&o=",
+        "gym": true
+      }
     }
   }
 }

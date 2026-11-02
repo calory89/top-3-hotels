@@ -18,8 +18,14 @@
       "gym": {
         "sizeM2": null,
         "hours": "7:00 to 22:00 daily",
-        "equipment": ["Cross trainers", "Treadmills", "Weight lifting equipment"],
-        "extras": ["Spa Shiseido (separate)"],
+        "equipment": [
+          "Cross trainers",
+          "Treadmills",
+          "Weight lifting equipment"
+        ],
+        "extras": [
+          "Spa Shiseido (separate)"
+        ],
         "access": null
       },
       "summary_en": "Fitness centre with cross trainers, treadmills and weight equipment, open daily from 7:00 to 22:00. No pool is mentioned for the gym; Spa Shiseido is listed separately.",
@@ -29,7 +35,10 @@
         "https://www.hotelsbarriere.com/en/la-baule/activities/le-royal-health-club.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/272422759.jpg?k=b703196e2c057667c5974a4d441552c7379d9888f8720fd7cd47670a978276dd&o=",
+        "gym": true
+      }
     },
     "standard": null,
     "budget": null

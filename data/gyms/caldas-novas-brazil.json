@@ -1,0 +1,72 @@
+{
+  "slug": "caldas-novas-brazil",
+  "city": "Caldas Novas",
+  "country": "Brazil",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "A free gym inside a thermal resort with a spa, sauna and many pools; the budget pick shows more equipment but no spa.",
+  "bestReason_es": "Gimnasio gratuito dentro de un resort termal con spa, sauna y muchas piscinas; la opción económica muestra más equipamiento pero sin spa.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Ecologic Ville Resort",
+      "stars": 4,
+      "area": "Bandeirantes (Av. Presidente Juscelino Kubitschek)",
+      "bookingUrl": "https://www.booking.com/hotel/br/ecologic-ville-resort-caldas-novas12345.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Fitness room"
+        ],
+        "extras": [
+          "Spa with massage",
+          "Sauna",
+          "Jacuzzi",
+          "Thermal and cold pools"
+        ],
+        "access": "Free gym listed by the hotel"
+      },
+      "summary_en": "Fitness room listed as a free gym, inside a resort with a spa, sauna, jacuzzi and thermal and cold pools. A guest review asks for better cleaning and equipment upkeep. Star rating differs by source (3 or 4).",
+      "summary_es": "Sala de fitness indicada como gimnasio gratuito, dentro de un resort con spa, sauna, jacuzzi y piscinas termales y frías. Un huésped pide mejor limpieza y mantenimiento de los equipos. La categoría varía según la fuente (3 o 4 estrellas).",
+      "sources": [
+        "https://book.omnibees.com/chain/1263/hotel/13151?lang=en-US",
+        "https://www.travelmyth.co.uk/Goias/Hotels/gym-four_star",
+        "https://nz.trip.com/hotels/caldas-novas-hotel-detail-3121269/ecologic-ville-resort"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/361360764.jpg?k=df4b5d4e10d516d962495f463e51365bbfac035c42fb702ecaa9dcc6c13e9cc6&o=",
+        "gym": false
+      }
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Lacqua Di Roma I Via Caldas",
+      "stars": 3,
+      "area": "Caldas Novas",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Treadmills",
+          "Ellipticals",
+          "Weight machines"
+        ],
+        "extras": [],
+        "access": "Guests"
+      },
+      "summary_en": "Gym photo captioned as having treadmills, ellipticals and weight machines. Size and hours are not published.",
+      "summary_es": "Foto del gimnasio descrita con cintas de correr, elípticas y máquinas de pesas. No se publican tamaño ni horario.",
+      "sources": [
+        "https://ms.hotels.com/en/nh11045478-am2/gym-hotels-in-prive-das-caldas-caldas-novas-brazil"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

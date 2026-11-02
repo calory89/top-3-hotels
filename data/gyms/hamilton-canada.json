@@ -16,7 +16,7 @@
       "stars": 3,
       "area": "Downtown, King Street West",
       "bookingUrl": "https://www.booking.com/hotel/ca/s-hamilton.html",
-      "website": "https://www.marriott.com/",
+      "website": null,
       "gym": {
         "sizeM2": null,
         "hours": "24h",
@@ -35,7 +35,10 @@
         "https://ca.hotels.com/de1633548-am2/gym-hotels-hamilton-ontario"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/658823374.jpg?k=145192cd8ef516935195f4535258d91632c8f50d4cf9eb8fd5a3057744cbfcd6&o=",
+        "gym": false
+      }
     }
   }
 }

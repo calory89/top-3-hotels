@@ -18,7 +18,12 @@
       "gym": {
         "sizeM2": null,
         "hours": "24h",
-        "equipment": ["Free weights", "Elliptical machine", "Rowing machine", "Stationary bicycle"],
+        "equipment": [
+          "Free weights",
+          "Elliptical machine",
+          "Rowing machine",
+          "Stationary bicycle"
+        ],
         "extras": [],
         "access": "Guests"
       },
@@ -29,7 +34,10 @@
         "https://www.expedia.co.uk/Leuven-Hotels-Hotel-With-Gym.0-0-d5176-thotelwithgym.Travel-Guide-Filter-Hotels"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/733889982.jpg?k=bcf9da8cc8cf8ac98bbd83549c7e6f2da639118588bf05b17e5095d3edb6742f&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Novotel Leuven Centrum",
@@ -40,7 +48,9 @@
       "gym": {
         "sizeM2": null,
         "hours": "24h",
-        "equipment": ["Fitness centre"],
+        "equipment": [
+          "Fitness centre"
+        ],
         "extras": [],
         "access": "Guests"
       },
@@ -62,7 +72,9 @@
       "gym": {
         "sizeM2": null,
         "hours": null,
-        "equipment": ["Fitness room"],
+        "equipment": [
+          "Fitness room"
+        ],
         "extras": [],
         "access": "Free for guests"
       },

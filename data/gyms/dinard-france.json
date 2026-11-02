@@ -19,8 +19,13 @@
       "gym": {
         "sizeM2": null,
         "hours": null,
-        "equipment": ["Sport studio (equipment not detailed)"],
-        "extras": ["Thalasso", "Spa"],
+        "equipment": [
+          "Sport studio (equipment not detailed)"
+        ],
+        "extras": [
+          "Thalasso",
+          "Spa"
+        ],
         "access": "Guests aged 16 and over"
       },
       "summary_en": "A 4-star thalasso and spa hotel with a sport studio open to guests aged 16 and over. Size, equipment and hours are not published.",
@@ -30,7 +35,10 @@
         "https://www.brittanytourism.com/plan-my-holiday/things-to-do-see/all-activities/emeria-dinard-hotel-thalasso-spa-dinard-en-2077232/"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/246948725.jpg?k=abef92dd96189b228cf169cd0375a9afbfabd80f194b9014f8de3fc32d236a40&o=",
+        "gym": false
+      }
     },
     "budget": null
   }

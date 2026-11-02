@@ -1,0 +1,74 @@
+{
+  "slug": "innsbruck-austria",
+  "city": "Innsbruck",
+  "country": "Austria",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "24/7 free gym with dumbbells and a cable tower, linked to a larger gym across the street.",
+  "bestReason_es": "Gimnasio gratuito 24/7 con mancuernas y torre de poleas, conectado con un gimnasio mayor al otro lado de la calle.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "STAGE 12 Hotel by Penz",
+      "stars": 4,
+      "area": "Innsbruck",
+      "bookingUrl": "https://www.booking.com/hotel/at/stage-12.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Spa with two saunas and a steam bath (18+)"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "A clean, well-equipped but minimalist gym reportedly open around the clock, with a spa of two saunas and a steam bath. Equipment is not itemised.",
+      "summary_es": "Un gimnasio limpio y bien equipado pero minimalista, abierto según reseñas las 24 horas, con spa de dos saunas y baño de vapor. No se detalla el equipamiento.",
+      "sources": [
+        "https://www.travelmyth.ie/Innsbruck/Hotels/gym",
+        "https://www.expedia.com/Innsbruck-Hotels-Hotels-With-Fitness-Center.0-0-d6051204-tHotelswithFitnessCenter.Travel-Guide-Filter-Hotels"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/131080231.jpg?k=3a7b58d0fb28bfd109acf1ef7df22133aa6a671e438084a450960063687790b1&o=",
+        "gym": true
+      }
+    },
+    "standard": {
+      "hotel": "AC Hotel by Marriott Innsbruck",
+      "stars": 4,
+      "area": "Wilten",
+      "bookingUrl": "https://www.booking.com/hotel/at/tc-hotel-austria.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Treadmills",
+          "Exercise bike",
+          "Many dumbbells",
+          "Cable tower"
+        ],
+        "extras": [
+          "Sauna",
+          "Steam room"
+        ],
+        "access": "Free for guests; linked to a larger gym across the street"
+      },
+      "summary_en": "A modern, clean gym open 24/7 with treadmills, a bike, many dumbbells and a cable tower. Some guests call it small.",
+      "summary_es": "Un gimnasio moderno y limpio abierto 24/7 con cintas de correr, una bicicleta, muchas mancuernas y una torre de poleas. Algunos huéspedes lo consideran pequeño.",
+      "sources": [
+        "https://www.travelmyth.ie/Innsbruck/Hotels/gym",
+        "https://www.expedia.com/Innsbruck-Hotels-Hotels-With-Fitness-Center.0-0-d6051204-tHotelswithFitnessCenter.Travel-Guide-Filter-Hotels"
+      ],
+      "confidence": "medium",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/626983450.jpg?k=98c00a76ea256ab4138693f24eb99175682eb1113ce3ab8da87bff9beb3b73bf&o=",
+        "gym": true
+      }
+    },
+    "budget": null
+  }
+}

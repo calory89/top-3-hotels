@@ -1,0 +1,75 @@
+{
+  "slug": "graz-austria",
+  "city": "Graz",
+  "country": "Austria",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Technogym gym on the top floor next to a free rooftop sauna.",
+  "bestReason_es": "Gimnasio Technogym en la última planta junto a una sauna gratuita en la azotea.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Schlossberghotel",
+      "stars": 4,
+      "area": "Schlossberg, old town",
+      "bookingUrl": "https://www.booking.com/hotel/at/schlossberg.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Rooftop pool (seasonal)",
+          "Sauna",
+          "Steam room"
+        ],
+        "access": "Free gym access for guests"
+      },
+      "summary_en": "A fitness centre with free guest access, a sauna and a seasonal rooftop pool. No size, equipment or hours are published.",
+      "summary_es": "Un centro de fitness de acceso gratuito para huéspedes, con sauna y piscina de azotea de temporada. No hay datos de tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.myboutiquehotel.com/en/boutique-hotels-graz/schlossberghotel.html",
+        "https://ca.hotels.com/de1633766-am2/gym-hotels-graz-austria"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/818245241.jpg?k=1ef8f203adcacabf66fd333da1d82ca0fede06a7704b4df07bfa3e6864fa6847&o=",
+        "gym": true
+      }
+    },
+    "standard": {
+      "hotel": "Hotel Weitzer Graz",
+      "stars": 4,
+      "area": "Centre of Graz",
+      "bookingUrl": "https://www.booking.com/hotel/at/dasweitzer.html",
+      "website": "https://hotelweitzer.com/en/the-hotel/rooftopsauna-gym",
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Technogym equipment",
+          "Dumbbells",
+          "Treadmill",
+          "Training machines"
+        ],
+        "extras": [
+          "Free Finnish rooftop sauna with panoramic view"
+        ],
+        "access": "Gym on the 5th floor, in the attic"
+      },
+      "summary_en": "A fitness room on the top floor with Technogym equipment, dumbbells and a treadmill, beside a free Finnish sauna with a rooftop view. Size and hours are not stated.",
+      "summary_es": "Una sala de fitness en la última planta con equipamiento Technogym, mancuernas y cinta de correr, junto a una sauna finlandesa gratuita con vistas a los tejados. No se indican tamaño ni horario.",
+      "sources": [
+        "https://hotelweitzer.com/en/the-hotel/rooftopsauna-gym",
+        "https://ca.hotels.com/de1633766-am2/gym-hotels-graz-austria"
+      ],
+      "confidence": "medium",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/316076855.jpg?k=b3efcd6a36c8abb17da1f65fc183e0f8a220eaa9d03a09cdb259bcd295498c26&o=",
+        "gym": true
+      }
+    },
+    "budget": null
+  }
+}

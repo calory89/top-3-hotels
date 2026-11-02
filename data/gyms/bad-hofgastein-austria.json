@@ -1,0 +1,48 @@
+{
+  "slug": "bad-hofgastein-austria",
+  "city": "Bad Hofgastein",
+  "country": "Austria",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Technogym equipment with free weights, though open only 7:00 to 20:00.",
+  "bestReason_es": "Equipamiento Technogym con peso libre, aunque solo abre de 7:00 a 20:00.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": null,
+    "standard": {
+      "hotel": "DAS.GOLDBERG",
+      "stars": null,
+      "area": "Bad Hofgastein centre",
+      "bookingUrl": "https://www.booking.com/hotel/at/das-goldberg.html",
+      "website": "https://www.dasgoldberg.at/",
+      "gym": {
+        "sizeM2": null,
+        "hours": "07:00-20:00",
+        "equipment": [
+          "Technogym equipment",
+          "Treadmills",
+          "Cross trainers",
+          "Ergometers",
+          "Free weights",
+          "Functional training equipment"
+        ],
+        "extras": [
+          "Spa and sauna areas"
+        ],
+        "access": "Included for hotel guests"
+      },
+      "summary_en": "A Technogym fitness room with treadmills, cross trainers, ergometers, free weights and functional training gear, open daily 7:00 to 20:00. No supervised classes in the room.",
+      "summary_es": "Una sala de fitness Technogym con cintas, elípticas, ergómetros, peso libre y material de entrenamiento funcional, abierta a diario de 7:00 a 20:00. Sin clases dirigidas en la sala.",
+      "sources": [
+        "https://www.dasgoldberg.at/en/natures-nest/fitness/"
+      ],
+      "confidence": "medium",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/933633633.jpg?k=15b4bce467ad677527873edd9d98784f9df21fcf1fe972734177b93c7e2c3614&o=",
+        "gym": true
+      }
+    },
+    "budget": null
+  }
+}

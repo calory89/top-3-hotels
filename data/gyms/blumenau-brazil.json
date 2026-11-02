@@ -18,8 +18,13 @@
       "gym": {
         "sizeM2": null,
         "hours": null,
-        "equipment": ["Gym"],
-        "extras": ["Spa Life with massage and hot tub", "Outdoor pool (9:00-21:00)"],
+        "equipment": [
+          "Gym"
+        ],
+        "extras": [
+          "Spa Life with massage and hot tub",
+          "Outdoor pool (9:00-21:00)"
+        ],
         "access": "Guests"
       },
       "summary_en": "Gym for guests next to the Spa Life spa, which has massages and a hot tub, and an outdoor pool open 9:00 to 21:00. Equipment and gym hours are not published.",
@@ -29,7 +34,10 @@
         "https://us.trip.com/hotels/gym/city/br/blumenau.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/882855028.jpg?k=48517a6d4813f6cd18ef663d08879241ac92ccc27165de4dec94c812004ed76c&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Hotel Caiuá Blumenau",
@@ -40,7 +48,9 @@
       "gym": {
         "sizeM2": null,
         "hours": null,
-        "equipment": ["Fitness centre"],
+        "equipment": [
+          "Fitness centre"
+        ],
         "extras": [],
         "access": "Guests"
       },
@@ -51,7 +61,10 @@
         "https://us.trip.com/hotels/gym/city/br/blumenau.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/498105630.jpg?k=05d182c93ee18dd3fbeee9b2c4d3272de15b2125658504cfc450acfc81299ad4&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Plaza Blumenau Hotel",
@@ -62,8 +75,12 @@
       "gym": {
         "sizeM2": null,
         "hours": null,
-        "equipment": ["Fitness room"],
-        "extras": ["Outdoor pool"],
+        "equipment": [
+          "Fitness room"
+        ],
+        "extras": [
+          "Outdoor pool"
+        ],
         "access": "Guests"
       },
       "summary_en": "Fitness room and an outdoor pool. A guest review calls the gym and pool limited.",

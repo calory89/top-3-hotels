@@ -1,0 +1,44 @@
+{
+  "slug": "bad-ischl-austria",
+  "city": "Bad Ischl",
+  "country": "Austria",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Only hotel in Bad Ischl with a confirmed gym area.",
+  "bestReason_es": "El único hotel de Bad Ischl con una zona de gimnasio confirmada.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": null,
+    "standard": {
+      "hotel": "Stadthotel Goldenes Schiff",
+      "stars": 4,
+      "area": "Town centre, on the Traun river",
+      "bookingUrl": "https://www.booking.com/hotel/at/goldenesschiff.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Saunas",
+          "Steam room",
+          "Relaxation area over the river"
+        ],
+        "access": "Fitness area for guests"
+      },
+      "summary_en": "A fitness area next to the saunas and relaxation area. No size, equipment or hours are published. The 4 comes from a hotels.com property class.",
+      "summary_es": "Una zona de fitness junto a las saunas y la zona de relax. No hay datos de tamaño, equipamiento ni horario. El 4 viene de la clase de propiedad de hotels.com.",
+      "sources": [
+        "https://ca.trip.com/hotels/bad-ischl-gym/hotels-c36926f4",
+        "https://za.hotels.com/ho290615/hotel-goldenes-schiff-bad-ischl-austria"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/286382021.jpg?k=08aa1cf166426f83f7134333d7a8eed2caf3cdf85a8eb6d6d1dd53f91517c3d8&o=",
+        "gym": false
+      }
+    },
+    "budget": null
+  }
+}

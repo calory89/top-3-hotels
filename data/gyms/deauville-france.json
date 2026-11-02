@@ -18,8 +18,13 @@
       "gym": {
         "sizeM2": null,
         "hours": null,
-        "equipment": ["Fitness centre (equipment not detailed)"],
-        "extras": ["Spa with hammam", "Outdoor pool"],
+        "equipment": [
+          "Fitness centre (equipment not detailed)"
+        ],
+        "extras": [
+          "Spa with hammam",
+          "Outdoor pool"
+        ],
         "access": "For guests"
       },
       "summary_en": "A 5-star hotel with a fitness centre, a spa with a hammam and an outdoor pool. Gym size, equipment and hours are not published.",
@@ -28,7 +33,10 @@
         "https://www.wotif.com/Deauville-Hotels-Hotel-Barriere-Le-Royal-Deauville.h425562.Hotel-Information"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/772363383.jpg?k=f34e28246184e2edae847dd96611e892c9df1c5891e9d3c7918406985c8d64a9&o=",
+        "gym": false
+      }
     },
     "standard": null,
     "budget": null

@@ -1,0 +1,47 @@
+{
+  "slug": "bregenz-austria",
+  "city": "Bregenz",
+  "country": "Austria",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Free gym of roughly 90 to 110 m2 with sauna, the best-documented gym in Bregenz.",
+  "bestReason_es": "Gimnasio gratuito de unos 90 a 110 m2 con sauna, el mejor documentado de Bregenz.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": null,
+    "standard": {
+      "hotel": "Hotel Schwärzler",
+      "stars": 4,
+      "area": "Bregenz",
+      "bookingUrl": "https://www.booking.com/hotel/at/schwarzler.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Equipment not itemised"
+        ],
+        "extras": [
+          "Sauna",
+          "Infrared cabin",
+          "Sun bed"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "A gym of about 110 units (110 m2 per HotelGyms, 110 square yards per the Booking text) that guests use free, with sauna and infrared cabin. Equipment is not listed and HotelGyms rates it Poor.",
+      "summary_es": "Un gimnasio de unos 110 (110 m2 según HotelGyms, 110 yardas cuadradas según el texto de Booking) de uso gratuito, con sauna y cabina de infrarrojos. No se detalla el equipamiento y HotelGyms lo califica como Poor.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/at/bregenz/hotel-schwarzler/70483",
+        "https://www.myboutiquehotel.com/en/boutique-hotels-bregenz/hotel-schwarzler.html",
+        "https://www.priceline.com/hotel-deals/en-us/P5000218485/H7039003/hotel-schwarzler.ssp"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/297181353.jpg?k=0d9cee1eb24f0b8d62714ba7fe80bde0cbab6d8d6f1fc004e86c0ced83331a22&o=",
+        "gym": true
+      }
+    },
+    "budget": null
+  }
+}

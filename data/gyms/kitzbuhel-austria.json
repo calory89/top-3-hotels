@@ -1,0 +1,76 @@
+{
+  "slug": "kitzbuhel-austria",
+  "city": "Kitzbühel",
+  "country": "Austria",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "A 288 m2 gym open around the clock with a supervised training programme.",
+  "bestReason_es": "Un gimnasio de 288 m2 abierto todo el día con programa de entrenamiento supervisado.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Grand Tirolia Kitzbühel",
+      "stars": 5,
+      "area": "Kitzbühel",
+      "bookingUrl": "https://www.booking.com/hotel/at/grand-tirolia-kitzbuhel.html",
+      "website": "https://grand-tirolia-kitzbuehel.hommage-hotels.com/",
+      "gym": {
+        "sizeM2": 288,
+        "hours": "24h",
+        "equipment": [
+          "Equipment not itemised"
+        ],
+        "extras": [
+          "Three yoga rooms",
+          "Weekly supervised training and functional exercise programme",
+          "Spa"
+        ],
+        "access": "Grand Alps Fitness"
+      },
+      "summary_en": "Grand Alps Fitness covers 288 m2 and is open every day around the clock. It adds three yoga rooms and a weekly supervised training programme. Equipment brands are not listed.",
+      "summary_es": "Grand Alps Fitness ocupa 288 m2 y abre todos los días las 24 horas. Incluye tres salas de yoga y un programa semanal de entrenamiento supervisado. No se indican marcas de equipamiento.",
+      "sources": [
+        "https://grand-tirolia-kitzbuehel.hommage-hotels.com/en/body-mind/grand-alps-fitness/",
+        "https://ph.hotels.com/de1811916-am2/gym-hotels-kitzbuehel-and-vicinity-austria"
+      ],
+      "confidence": "medium",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/741257430.jpg?k=3d4eca5e37565aafd75d4c4bcfe3969a3c452ee7e1f462af7b7cbf53c6cca434&o=",
+        "gym": false
+      }
+    },
+    "standard": {
+      "hotel": "Hotel Kaiserhof Kitzbühel",
+      "stars": 4,
+      "area": "Kitzbühel",
+      "bookingUrl": "https://www.booking.com/hotel/at/best-western-premier-kaiserhof-kitzbuhel.html",
+      "website": "https://kitz.hotel-kaiserhof.at/en/hotel/spa",
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio, strength and weight training equipment"
+        ],
+        "extras": [
+          "Panorama indoor pool",
+          "Steam room",
+          "Saunas"
+        ],
+        "access": "Fitness centre with Kitzbüheler Horn views"
+      },
+      "summary_en": "A fitness centre with cardio, strength and weight equipment and mountain views, next to a panorama indoor pool, steam room and saunas. Size and hours are not stated.",
+      "summary_es": "Un centro de fitness con equipos de cardio, fuerza y pesas y vistas a la montaña, junto a piscina cubierta panorámica, baño de vapor y saunas. No se indican tamaño ni horario.",
+      "sources": [
+        "https://kitz.hotel-kaiserhof.at/en/hotel/spa",
+        "https://www.booking.com/hotel/at/best-western-premier-kaiserhof-kitzbuhel.en-gb.html"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/827232516.jpg?k=0404b15802284e5f09dfaa16592a5ad9adacf731c3b66e04988790d8e95b7fbc&o=",
+        "gym": true
+      }
+    },
+    "budget": null
+  }
+}

@@ -19,7 +19,9 @@
       "gym": {
         "sizeM2": null,
         "hours": null,
-        "equipment": ["Gym (equipment not detailed)"],
+        "equipment": [
+          "Gym (equipment not detailed)"
+        ],
         "extras": [],
         "access": "For guests"
       },
@@ -29,7 +31,10 @@
         "https://www.expedia.com.my/Dunkirk-Hotels-Mercure-Dunkerque-Centre-Gare.h87548666.Hotel-Information"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/934250856.jpg?k=518eddd7eccc300a551a591485ffd861bf8ce88f4478c3d18163118187d12cd7&o=",
+        "gym": true
+      }
     },
     "budget": null
   }
