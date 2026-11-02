@@ -1,0 +1,72 @@
+{
+  "slug": "salta-argentina",
+  "city": "Salta",
+  "country": "Argentina",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Open 24 hours with classes, plus a spa, sauna and hammam.",
+  "bestReason_es": "Abierto 24 horas con clases, y además spa, sauna y hammam.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Alejandro I - Affiliated by Meliá",
+      "stars": 5,
+      "area": "Centro",
+      "bookingUrl": null,
+      "website": "https://www.melia.com/en/hotels/argentina/salta/hotel-alejandro-5956",
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Cardio and weight equipment"
+        ],
+        "extras": [
+          "Pilates and fitness classes",
+          "Spa",
+          "Sauna",
+          "Hammam",
+          "Hot tub"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "A 24-hour gym with cardio and weight equipment and fitness classes. The hotel adds a spa, sauna and hammam, though some guests mention older cardio machines.",
+      "summary_es": "Gimnasio abierto 24 horas con equipos de cardio y pesas y clases de fitness. El hotel suma spa, sauna y hammam, aunque algunos huéspedes mencionan máquinas de cardio antiguas.",
+      "sources": [
+        "https://www.expedia.ie/Salta-Hotels-Alejandro-I-Hotel.h1430239.Hotel-Information",
+        "https://www.travelmyth.co.uk/Salta/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Design Suites Salta",
+      "stars": 4,
+      "area": "Centro histórico (Pasaje Castro)",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Gym inside a health club"
+        ],
+        "extras": [
+          "Dry sauna",
+          "Wet sauna",
+          "Massage room"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "A gym inside an on-site health club, with dry and wet saunas and a massage room. HotelGyms rates the gym itself as poor.",
+      "summary_es": "Un gimnasio dentro de un health club del hotel, con sauna seca y húmeda y sala de masajes. HotelGyms valora el gimnasio como flojo.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/ar/salta/design-suites-salta/79800",
+        "https://www.travelmyth.co.uk/Salta/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

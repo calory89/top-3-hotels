@@ -1,0 +1,47 @@
+{
+  "slug": "klagenfurt-austria",
+  "city": "Klagenfurt",
+  "country": "Austria",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Only Klagenfurt hotel with a confirmed training area of 142 m2, Precor equipment and daily guest classes.",
+  "bestReason_es": "El único hotel de Klagenfurt con una zona de entrenamiento confirmada de 142 m2, equipos Precor y clases diarias para huéspedes.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Das Seepark - Move & Relax",
+      "stars": 4,
+      "area": "Lendkanal (Universitätsstraße)",
+      "bookingUrl": "https://www.booking.com/hotel/at/seepark-congress-spa-klagenfurt-am-worthersee.html",
+      "website": "https://www.dasseepark.at/en",
+      "gym": {
+        "sizeM2": 142,
+        "hours": null,
+        "equipment": [
+          "Precor equipment",
+          "Queenax",
+          "Dumbbells and barbells",
+          "Cardio machines",
+          "Icaros training devices"
+        ],
+        "extras": [
+          "Group courses (yoga, TRX, functional training)",
+          "25 m sports pool",
+          "Guided runs"
+        ],
+        "access": "All group courses included for hotel guests"
+      },
+      "summary_en": "A 142 m2 indoor training area with Precor equipment, a Queenax, dumbbells and barbells. Group courses are included for guests, and there is a 25 m sports pool.",
+      "summary_es": "Una zona de entrenamiento interior de 142 m2 con equipos Precor, un Queenax, mancuernas y barras. Las clases en grupo están incluidas para los huéspedes y hay una piscina deportiva de 25 m.",
+      "sources": [
+        "https://www.dasseepark.at/en/move-relax/fitness-room-group-trainings",
+        "https://www.dasseepark.at/en"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

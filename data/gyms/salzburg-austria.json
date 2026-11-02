@@ -1,0 +1,69 @@
+{
+  "slug": "salzburg-austria",
+  "city": "Salzburg",
+  "country": "Austria",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Only 5-star pick with a confirmed fitness centre, linked to a spa with sauna and steam bath; gym size is not published.",
+  "bestReason_es": "El único 5 estrellas con centro de fitness confirmado, conectado a un spa con sauna y baño de vapor; no se publica el tamaño del gimnasio.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Sheraton Grand Salzburg",
+      "stars": 5,
+      "area": "Auerspergstraße",
+      "bookingUrl": "https://www.booking.com/hotel/at/sheratonsalzburg.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Fitness centre (equipment not listed)"
+        ],
+        "extras": [
+          "Sauna",
+          "Steam bath",
+          "Massages on request",
+          "Link to Paracelsus Bad & Kurhaus"
+        ],
+        "access": "Guests"
+      },
+      "summary_en": "A fitness centre with sauna and steam bath, connected to the Paracelsus Bad & Kurhaus. Size, hours and equipment are not published.",
+      "summary_es": "Un centro de fitness con sauna y baño de vapor, conectado al Paracelsus Bad & Kurhaus. No se publican tamaño, horario ni equipamiento.",
+      "sources": [
+        "https://www.dayuse.com/hotels/austria/sheraton-grand-salzburg",
+        "https://www.hotelgyms.com/hotels/at/salzburg/sheraton-grand-salzburg/70282"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Parkhotel Brunauer",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/at/parkhotel-brunauer.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Fitness equipment (not itemised)"
+        ],
+        "extras": [
+          "Sauna",
+          "Relaxation room"
+        ],
+        "access": "Guests"
+      },
+      "summary_en": "A fitness room with a sauna and relaxation room. Equipment is not itemised.",
+      "summary_es": "Una sala de fitness con sauna y sala de relax. El equipamiento no está detallado.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/at/salzburg/parkhotel-brunauer/73651"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

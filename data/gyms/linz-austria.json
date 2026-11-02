@@ -1,0 +1,42 @@
+{
+  "slug": "linz-austria",
+  "city": "Linz",
+  "country": "Austria",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Only Linz hotel with a confirmed full gym and a linked leisure club, though size and equipment are not published.",
+  "bestReason_es": "El único hotel de Linz con gimnasio completo confirmado y un club de ocio asociado, aunque no se publican tamaño ni equipamiento.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Courtyard by Marriott Linz",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/at/courtyard-linz.html",
+      "website": "https://www.marriott.com/en-us/hotels/lnzcy-courtyard-linz/overview/",
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Fully equipped gym"
+        ],
+        "extras": [
+          "Sauna",
+          "Steam bath"
+        ],
+        "access": "Free for guests (Euro Freizeit & Fitness Club)"
+      },
+      "summary_en": "Marriott lists a Euro Freizeit & Fitness Club with a fully equipped gym, sauna and steam bath, free for guests. Size and hours are not published.",
+      "summary_es": "Marriott indica un Euro Freizeit & Fitness Club con gimnasio totalmente equipado, sauna y baño de vapor, gratis para huéspedes. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.marriott.com/en-us/hotels/lnzcy-courtyard-linz/overview/",
+        "https://www.hotelgyms.com/hotels/at/linz/courtyard-by-marriott-linz/74629"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

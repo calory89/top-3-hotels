@@ -1,0 +1,66 @@
+{
+  "slug": "villach-austria",
+  "city": "Villach",
+  "country": "Austria",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "An 800 m2 Vitality Club with Technogym equipment and classes, far bigger than any other confirmed gym in Villach.",
+  "bestReason_es": "Un Vitality Club de 800 m2 con equipos Technogym y clases, mucho mayor que cualquier otro gimnasio confirmado en Villach.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "voco Villach",
+      "stars": 4,
+      "area": "Drau river, next to Congress Center",
+      "bookingUrl": "https://www.booking.com/hotel/at/holiday-inn-villach.html",
+      "website": "https://villach.at/congress-center/hotels/hotel?lang=en-us",
+      "gym": {
+        "sizeM2": 800,
+        "hours": "06:30-22:00",
+        "equipment": [
+          "Technogym weight and cardio machines"
+        ],
+        "extras": [
+          "Yoga and fitness room with classes",
+          "Sauna, steam bath, sanarium"
+        ],
+        "access": "Free for guests on business rate; Vitality Club membership also sold"
+      },
+      "summary_en": "An 800 m2 Vitality Club with Technogym weight and cardio machines, open 06:30 to 22:00. Includes a classes room, sauna and steam bath.",
+      "summary_es": "Un Vitality Club de 800 m2 con máquinas Technogym de peso y cardio, abierto de 06:30 a 22:00. Incluye sala de clases, sauna y baño de vapor.",
+      "sources": [
+        "https://villach.at/congress-center/hotels/hotel?lang=en-us"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Thermenhotel Karawankenhof",
+      "stars": 4,
+      "area": "Warmbad Villach",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Fitness centre (equipment not listed)"
+        ],
+        "extras": [
+          "Free access to Kärnten Therme",
+          "Saunas, steam baths, pools"
+        ],
+        "access": "Guests"
+      },
+      "summary_en": "A fitness centre plus free access to the connected Kärnten Therme with pools, saunas and steam baths. Gym size and equipment are not published.",
+      "summary_es": "Un centro de fitness y acceso gratuito a la Kärnten Therme conectada, con piscinas, saunas y baños de vapor. No se publican tamaño ni equipamiento del gimnasio.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/at/villach/thermenhotel-karawankenhof/383208"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

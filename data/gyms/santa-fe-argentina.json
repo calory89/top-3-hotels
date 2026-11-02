@@ -1,0 +1,44 @@
+{
+  "slug": "santa-fe-argentina",
+  "city": "Santa Fe",
+  "country": "Argentina",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Only 4-star hotel found in the city with a gym and a sauna.",
+  "bestReason_es": "Único hotel de 4 estrellas encontrado en la ciudad con gimnasio y sauna.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "InterTower Hotel",
+      "stars": 4,
+      "area": "Santa Fe city (San Jerónimo 2779)",
+      "bookingUrl": "https://www.booking.com/hotel/ar/holiday-inn-santa-fe.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Fitness room"
+        ],
+        "extras": [
+          "Sauna",
+          "Massage room",
+          "Mud bath"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "A fitness room in a 4-star spa hotel, with a sauna and massage room. No size, hours or equipment details were published.",
+      "summary_es": "Una sala de fitness en un hotel spa de 4 estrellas, con sauna y sala de masajes. No hay datos publicados de tamaño, horario ni equipamiento.",
+      "sources": [
+        "https://www.travelocity.com/Santa-Fe-Hotels-InterTower-Hotel.h9845278.Hotel-Information",
+        "https://www.hotelgyms.com/hotels/ar/santa-fe/intertower-hotel/382357",
+        "https://ca.trip.com/gym/province/ar-santa-fe.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

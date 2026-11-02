@@ -1,0 +1,42 @@
+{
+  "slug": "wels-austria",
+  "city": "Wels",
+  "country": "Austria",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "A 142 m2 air-conditioned Technogym training area, free for all guests.",
+  "bestReason_es": "Una zona de entrenamiento Technogym con aire acondicionado de 142 m2, gratis para todos los huéspedes.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Ploberger",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/at/hotel-ploberger.html",
+      "website": "https://www.hotel-ploberger.at/hotel-in-wels-with-sauna-and-gym/",
+      "gym": {
+        "sizeM2": 142,
+        "hours": "06:30-22:00",
+        "equipment": [
+          "Technogym strength and cardio machines"
+        ],
+        "extras": [
+          "Sauna",
+          "Relaxation room",
+          "Protein shakes on site"
+        ],
+        "access": "Free for all guests"
+      },
+      "summary_en": "A 142 m2 air-conditioned training area with Technogym strength and cardio machines, next to a sauna. Hours listed as 06:30 to 22:00.",
+      "summary_es": "Una zona de entrenamiento con aire acondicionado de 142 m2 con máquinas Technogym de fuerza y cardio, junto a una sauna. Horario indicado de 06:30 a 22:00.",
+      "sources": [
+        "https://www.hotel-ploberger.at/hotel-in-wels-with-sauna-and-gym/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

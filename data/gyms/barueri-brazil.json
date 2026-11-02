@@ -1,0 +1,58 @@
+{
+  "slug": "barueri-brazil",
+  "city": "Barueri",
+  "country": "Brazil",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Only option with published gym hours, plus an indoor pool and massage services.",
+  "bestReason_es": "La única opción con horario de gimnasio publicado, además de piscina cubierta y masajes.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Radisson Hotel Alphaville",
+      "stars": 4,
+      "area": "Alphaville",
+      "bookingUrl": "https://www.booking.com/hotel/br/radisson-alphaville.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "Mon-Fri 6:00-22:00, Sat 9:00-13:00",
+        "equipment": ["Fitness centre"],
+        "extras": ["Indoor pool", "Massage services"],
+        "access": "Guests"
+      },
+      "summary_en": "Fitness centre open weekdays 6:00 to 22:00 and Saturdays 9:00 to 13:00, with an indoor pool and massages. Size and equipment are not published.",
+      "summary_es": "Centro de fitness abierto de lunes a viernes de 6:00 a 22:00 y sábados de 9:00 a 13:00, con piscina cubierta y masajes. No se publican tamaño ni equipamiento.",
+      "sources": [
+        "https://www.hotels.com/ho276855",
+        "https://hotels.com/de143871-am2/gym-hotels-barueri-brazil"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Blue Tree Premium Alphaville",
+      "stars": null,
+      "area": "Alphaville",
+      "bookingUrl": "https://www.booking.com/hotel/br/blue-tree-premium-alphaville.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": ["Fitness centre"],
+        "extras": ["Indoor pool", "Spa with massage"],
+        "access": "Guests"
+      },
+      "summary_en": "Fitness centre with an indoor pool and a spa offering massage. Size, equipment and hours are not published.",
+      "summary_es": "Centro de fitness con piscina cubierta y spa con masajes. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://zh.hotels.com/ho537074/lan-shu-a-er-fa-cun-ding-ji-jiu-dian-ba-lu-ye-li-ba-xi",
+        "https://hotels.com/de143871-am2/gym-hotels-barueri-brazil"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "slug": "cairns-australia",
+  "city": "Cairns",
+  "country": "Australia",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "5-star hotel with a 24-hour gym and a full spa.",
+  "bestReason_es": "Hotel de 5 estrellas con gimnasio 24 horas y spa completo.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Crystalbrook Flynn",
+      "stars": 5,
+      "area": "Cairns CBD",
+      "bookingUrl": "https://www.booking.com/hotel/au/flynn-a-crystalbrook-collection.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "On-site gym"
+        ],
+        "extras": [
+          "Full-service spa"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "A 24-hour on-site gym at a 5-star hotel, with a full-service spa. No equipment list was published.",
+      "summary_es": "Gimnasio en el hotel abierto 24 horas en un 5 estrellas, con spa completo. No hay lista de equipamiento publicada.",
+      "sources": [
+        "https://www.expedia.co.uk/Cairns-Hotels-Hotel-With-Gym.0-0-d553248635404168639-thotelwithgym.Travel-Guide-Filter-Hotels"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Cairns Sheridan Hotel",
+      "stars": 4,
+      "area": "Cairns CBD",
+      "bookingUrl": "https://www.booking.com/hotel/au/quality-sheridan-plaza.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Fitness facilities"
+        ],
+        "extras": [
+          "Massage room"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Described as having top fitness facilities, plus a massage room. No equipment or hours were listed.",
+      "summary_es": "Descrito como con muy buenas instalaciones de fitness, además de sala de masajes. No se indican equipos ni horario.",
+      "sources": [
+        "https://www.expedia.co.uk/Cairns-Hotels-Hotel-With-Gym.0-0-d553248635404168639-thotelwithgym.Travel-Guide-Filter-Hotels",
+        "https://au.trip.com/hotels/gym/city/au/cairns.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

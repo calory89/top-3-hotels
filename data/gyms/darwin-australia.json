@@ -1,0 +1,66 @@
+{
+  "slug": "darwin-australia",
+  "city": "Darwin",
+  "country": "Australia",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "24-hour rooftop gym with cardio machines and weights.",
+  "bestReason_es": "Gimnasio en la azotea abierto 24 horas con cardio y pesas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hilton Darwin",
+      "stars": 5,
+      "area": "Darwin CBD (Mitchell Street)",
+      "bookingUrl": "https://www.booking.com/hotel/au/hilton-darwin.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Fitness center"
+        ],
+        "extras": [
+          "Outdoor pool"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "A fitness center with harbour views at a 5-star hotel. Size, hours and equipment were not published.",
+      "summary_es": "Un centro de fitness con vistas al puerto en un hotel de 5 estrellas. No se publican tamaño, horario ni equipamiento.",
+      "sources": [
+        "https://www.priceline.com/hotel-deals/en-us/P3000040009/H4997305/hilton-darwin.ssp"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Courtyard by Marriott Darwin",
+      "stars": 4,
+      "area": "Darwin Waterfront",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Cardio machines",
+          "Weights",
+          "Yoga balls"
+        ],
+        "extras": [
+          "Rooftop location"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "A 24-hour rooftop fitness centre with cardio machines, weights and yoga balls.",
+      "summary_es": "Un centro de fitness en la azotea abierto 24 horas, con máquinas de cardio, pesas y balones de yoga.",
+      "sources": [
+        "https://www.expedia.co.uk/Darwin-Hotels-Hotel-With-Gym.0-0-d6131317-thotelwithgym.Travel-Guide-Filter-Hotels"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

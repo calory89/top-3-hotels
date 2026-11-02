@@ -1,0 +1,63 @@
+{
+  "slug": "hobart-australia",
+  "city": "Hobart",
+  "country": "Australia",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "24-hour fitness centre at a 5-star hotel.",
+  "bestReason_es": "Centro de fitness abierto 24 horas en un hotel de 5 estrellas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Tasman, a Luxury Collection Hotel, Hobart",
+      "stars": 5,
+      "area": "Hobart waterfront",
+      "bookingUrl": "https://www.booking.com/hotel/au/the-tasman-a-luxury-collection-hobart.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Fitness centre"
+        ],
+        "extras": [],
+        "access": "Free for guests"
+      },
+      "summary_en": "A 24-hour accessible fitness centre at a 5-star hotel. Equipment was not described.",
+      "summary_es": "Un centro de fitness accesible abierto 24 horas en un hotel de 5 estrellas. No se describe el equipamiento.",
+      "sources": [
+        "https://www.expedia.co.uk/Hobart-Hotels-Hotel-With-Gym.0-0-d6052485-thotelwithgym.Travel-Guide-Filter-Hotels"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Vibe Hotel Hobart",
+      "stars": 4,
+      "area": "Hobart",
+      "bookingUrl": "https://www.booking.com/hotel/au/vibe-hobart.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Modern gym"
+        ],
+        "extras": [
+          "Indoor pool",
+          "Outdoor pool"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "A modern gym with both an indoor and an outdoor pool. Size, hours and equipment were not published.",
+      "summary_es": "Un gimnasio moderno con piscina cubierta y exterior. No se publican tamaño, horario ni equipamiento.",
+      "sources": [
+        "https://www.expedia.co.uk/Hobart-Hotels-Hotel-With-Gym.0-0-d6052485-thotelwithgym.Travel-Guide-Filter-Hotels"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

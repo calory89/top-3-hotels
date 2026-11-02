@@ -1,0 +1,70 @@
+{
+  "slug": "zell-am-see-austria",
+  "city": "Zell am See",
+  "country": "Austria",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "A 300+ m2 Technogym gym plus a 70 m2 fitness room with daily supervised programmes.",
+  "bestReason_es": "Un gimnasio Technogym de más de 300 m2 más una sala de fitness de 70 m2 con programas supervisados a diario.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Salzburgerhof, das 5-Sterne Hotel von Zell am See",
+      "stars": 5,
+      "area": "Auerspergstraße",
+      "bookingUrl": "https://www.booking.com/hotel/at/wellness-golf-und-geniesserhotel-salzburgerhof.html",
+      "website": "https://www.salzburgerhof.at/ar/wellness-spa/fitness",
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Technogym treadmill, ergometer, fitness station",
+          "Weight training with dumbbells"
+        ],
+        "extras": [
+          "Personal training (25 min EUR 55, 50 min EUR 95)",
+          "Indoor golf",
+          "3,500 m2 wellness area"
+        ],
+        "access": "Guests"
+      },
+      "summary_en": "A Technogym gym with treadmill, ergometer and dumbbells overlooking the outdoor pool. Size and hours are not published.",
+      "summary_es": "Un gimnasio Technogym con cinta, ergómetro y mancuernas con vistas a la piscina exterior. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.salzburgerhof.at/ar/wellness-spa/fitness"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Superior Sport und Familienresort Alpenblick",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/at/sporthotel-alpenblick.html",
+      "website": "https://alpenblick.at/en/spa-wellness/overview",
+      "gym": {
+        "sizeM2": 300,
+        "hours": null,
+        "equipment": [
+          "Technogym cardio and weight-training machines",
+          "Separate 70 m2 fitness room"
+        ],
+        "extras": [
+          "FitMindBody programme 7 days a week with workouts and yoga",
+          "Personal coach optional",
+          "Water World and Sauna World"
+        ],
+        "access": "Included in the room rate"
+      },
+      "summary_en": "SEGL'S Power Place is over 300 m2 with Technogym machines, plus a separate 70 m2 fitness room. A supervised workout and yoga programme runs seven days a week.",
+      "summary_es": "SEGL'S Power Place tiene más de 300 m2 con máquinas Technogym, además de una sala de fitness independiente de 70 m2. Hay un programa supervisado de entrenamiento y yoga los siete días.",
+      "sources": [
+        "https://alpenblick.at/en/spa-wellness/overview"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

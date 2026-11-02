@@ -1,0 +1,71 @@
+{
+  "slug": "seefeld-in-tirol-austria",
+  "city": "Seefeld in Tirol",
+  "country": "Austria",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "A 325 m2 Technogym fitness centre with strength machines and an Octagon zone, the biggest confirmed in Seefeld.",
+  "bestReason_es": "Un centro de fitness Technogym de 325 m2 con máquinas de fuerza y zona Octagon, el mayor confirmado en Seefeld.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Alpin Resort Sacher",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": null,
+      "website": "https://seefeld.sacher.com/en/alpin-resort-sacher/good-to-know/",
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Modern fitness room"
+        ],
+        "extras": [
+          "Fitness classes",
+          "Yoga classes",
+          "Personal trainer"
+        ],
+        "access": "Guests"
+      },
+      "summary_en": "A modern fitness room in the wellness area, with classes and a personal trainer. Size, hours and equipment are not published.",
+      "summary_es": "Una sala de fitness moderna en la zona de bienestar, con clases y entrenador personal. No se publican tamaño, horario ni equipamiento.",
+      "sources": [
+        "https://www.myboutiquehotel.com/en/boutique-hotels-seefeld-in-tirol/alpin-resort-sacher.html",
+        "https://www.secretescapes.com/hotel-sacher-seefeld-seefeld-in-tyrol-tyrol-austria/sale-hotel"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Krumers Alpin – Your Mountain Oasis",
+      "stars": 4,
+      "area": "Krinz",
+      "bookingUrl": "https://www.booking.com/hotel/at/hotelundspaseefeld.html",
+      "website": "https://www.krumers.com/en/fitness-centre",
+      "gym": {
+        "sizeM2": 325,
+        "hours": null,
+        "equipment": [
+          "Technogym Selection 900 strength machines (cable, leg press, pulldown, shoulder press)",
+          "Technogym skillbike, rower, ergometer, treadmill, cross-trainer",
+          "Octagon zone with pull-up bar, battle rope, punching bag"
+        ],
+        "extras": [
+          "3,400 m2 spa",
+          "Fitness coach for equipment introduction"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "A 325 m2 fitness centre with Technogym cardio and strength machines and an Octagon zone with battle rope and punching bag. Linked to a 3,400 m2 spa.",
+      "summary_es": "Un centro de fitness de 325 m2 con cardio y máquinas de fuerza Technogym y una zona Octagon con cuerdas de batalla y saco de boxeo. Conectado a un spa de 3.400 m2.",
+      "sources": [
+        "https://www.krumers.com/en/fitness-centre",
+        "https://www.seefeld.com/en/hotel-tyrol/hotel-search-and-book/seefeld-in-tirol/hotel/a-krumers-alpin-resort-spa"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

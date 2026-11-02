@@ -1,0 +1,60 @@
+{
+  "slug": "newcastle-australia",
+  "city": "Newcastle",
+  "country": "Australia",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "24-hour fitness centre at the highest-rated 4-star option found.",
+  "bestReason_es": "Centro de fitness abierto 24 horas en la opción de 4 estrellas mejor valorada.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Little National Hotel Newcastle",
+      "stars": 4,
+      "area": "Newcastle",
+      "bookingUrl": "https://www.booking.com/hotel/au/little-national-newcastle.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Fitness centre"
+        ],
+        "extras": [],
+        "access": "Free for guests"
+      },
+      "summary_en": "A 24-hour fitness centre at a 4-star hotel. Equipment was not described.",
+      "summary_es": "Un centro de fitness abierto 24 horas en un hotel de 4 estrellas. No se describe el equipamiento.",
+      "sources": [
+        "https://www.expedia.co.uk/Newcastle-Hotels-Hotel-With-Gym.0-0-d6047788-thotelwithgym.Travel-Guide-Filter-Hotels"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Crown on Darby",
+      "stars": 4,
+      "area": "Newcastle",
+      "bookingUrl": "https://www.booking.com/hotel/au/crown-on-darby-pty-ltd.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Fitness facilities"
+        ],
+        "extras": [],
+        "access": "Free for guests"
+      },
+      "summary_en": "Accessible fitness facilities at a 4-star hotel. No hours or equipment details were published.",
+      "summary_es": "Instalaciones de fitness accesibles en un hotel de 4 estrellas. No se publican horario ni equipamiento.",
+      "sources": [
+        "https://www.expedia.co.uk/Newcastle-Hotels-Hotel-With-Gym.0-0-d6047788-thotelwithgym.Travel-Guide-Filter-Hotels"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}
