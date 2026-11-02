@@ -1,0 +1,88 @@
+{
+  "slug": "solo-indonesia",
+  "city": "Solo",
+  "country": "Indonesia",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Fitness centre with cardio, strength machines and free weights, plus an outdoor pool and spa.",
+  "bestReason_es": "Gimnasio con cardio, máquinas de fuerza y peso libre, además de piscina exterior y spa.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Royal Surakarta Heritage - Handwritten Collection",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/id/the-royal-surakarta-heritage.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Outdoor pool",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Listed with a gym, an outdoor pool and a sauna. No equipment, size or hours are published.",
+      "summary_es": "Figura con gimnasio, piscina exterior y sauna. No se publican equipos, tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Surakarta/Hotels/gym",
+        "https://www.booking.com/fivestars/city/id/surakarta.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Swiss-Belhotel Solo",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/id/swiss-belhotel-solo.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio machines",
+          "Strength machines",
+          "Free weights"
+        ],
+        "extras": [
+          "Outdoor pool",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre with cardio and strength machines and free weights, with towels and water provided. The hotel also has an outdoor pool and a full-service spa.",
+      "summary_es": "Gimnasio con máquinas de cardio y fuerza y peso libre, con toallas y agua. El hotel tiene además piscina exterior y spa completo.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Surakarta/Hotels/gym",
+        "https://www.booking.com/fourstars/city/id/surakarta.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Lorin Dwangsa Solo Hotel",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a gym. No equipment, size or hours are published.",
+      "summary_es": "Figura con gimnasio. No se publican equipos, tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Surakarta/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

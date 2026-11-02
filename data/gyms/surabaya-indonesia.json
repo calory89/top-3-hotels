@@ -1,0 +1,67 @@
+{
+  "slug": "surabaya-indonesia",
+  "city": "Surabaya",
+  "country": "Indonesia",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Large, well-equipped gym open 24 hours, with sauna and jacuzzi nearby.",
+  "bestReason_es": "Gimnasio amplio y bien equipado abierto 24 horas, con sauna y jacuzzi al lado.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "JW Marriott Hotel Surabaya",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/id/jw-marriott-surabaya.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Well-equipped gym"
+        ],
+        "extras": [
+          "Sauna",
+          "Jacuzzi"
+        ],
+        "access": null
+      },
+      "summary_en": "Large, well-equipped gym open 24 hours and in good condition, with a sauna and jacuzzi nearby. Couples and families praise it.",
+      "summary_es": "Gimnasio amplio y bien equipado, abierto 24 horas y en buen estado, con sauna y jacuzzi al lado. Parejas y familias lo elogian.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Surabaya/Hotels/gym",
+        "https://www.booking.com/fivestars/city/id/surabaya.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Four Points by Sheraton Surabaya, Pakuwon Indah",
+      "stars": 4,
+      "area": "Pakuwon Mall",
+      "bookingUrl": "https://www.booking.com/hotel/id/four-points-by-sheraton-surabaya-pakuwon-indah.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Varied equipment"
+        ],
+        "extras": [
+          "Pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Large, clean and quiet gym open 24 hours with varied equipment, next to the pool. Guests praise the gym and pool together.",
+      "summary_es": "Gimnasio grande, limpio y tranquilo, abierto 24 horas y con equipos variados, junto a la piscina. Los huéspedes valoran la combinación de gimnasio y piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Surabaya/Hotels/gym",
+        "https://www.booking.com/fourstars/city/id/surabaya.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

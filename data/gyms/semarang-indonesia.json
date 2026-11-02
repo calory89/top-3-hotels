@@ -1,0 +1,72 @@
+{
+  "slug": "semarang-indonesia",
+  "city": "Semarang",
+  "country": "Indonesia",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "150 m2 gym with free weights, benches, cardio and machines, free for guests.",
+  "bestReason_es": "Gimnasio de 150 m2 con peso libre, bancos, cardio y máquinas, gratis para huéspedes.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "PO Hotel Semarang",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/id/crowne-plaza-semarang.html",
+      "website": null,
+      "gym": {
+        "sizeM2": 150,
+        "hours": null,
+        "equipment": [
+          "5 cardio machines",
+          "5 exercise machines",
+          "Benches",
+          "Free weights",
+          "Resistance bands",
+          "Balance trainers"
+        ],
+        "extras": [
+          "Indoor pool"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "150 m2 gym with five cardio machines, five exercise machines, benches and free weights. Free for guests.",
+      "summary_es": "Gimnasio de 150 m2 con cinco máquinas de cardio, cinco de ejercicio, bancos y peso libre. Gratis para huéspedes.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Semarang/Hotels/gym",
+        "https://www.booking.com/fivestars/city/id/semarang.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Louis Kienne Hotel Simpang Lima",
+      "stars": 4,
+      "area": "Simpang Lima",
+      "bookingUrl": "https://www.booking.com/hotel/id/louis-kienne-simpang-lima.html",
+      "website": null,
+      "gym": {
+        "sizeM2": 300,
+        "hours": null,
+        "equipment": [
+          "Treadmills",
+          "Stationary bikes",
+          "Rowing machines",
+          "Ellipticals"
+        ],
+        "extras": [],
+        "access": "Free for guests"
+      },
+      "summary_en": "300 m2 gym with treadmills, stationary bikes, rowing machines and ellipticals, free for guests. No free weights are listed.",
+      "summary_es": "Gimnasio de 300 m2 con cintas, bicicletas estáticas, remos y elípticas, gratis para huéspedes. No figura peso libre.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Semarang/Hotels/gym",
+        "https://www.booking.com/fourstars/city/id/semarang.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

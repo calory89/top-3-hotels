@@ -1,0 +1,67 @@
+{
+  "slug": "yogyakarta-indonesia",
+  "city": "Yogyakarta",
+  "country": "Indonesia",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "24-hour gym with boxing, cardio and weights, praised by guests for its size and variety.",
+  "bestReason_es": "Gimnasio 24 horas con boxeo, cardio y pesas, elogiado por su tamaño y variedad.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Yogyakarta Marriott Hotel",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/id/yogyakarta-marriott.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Boxing equipment",
+          "Cardio machines",
+          "Weights"
+        ],
+        "extras": [
+          "Pool",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym open 24 hours with boxing, cardio and weights, next to the pool and spa. Guests praise its size and variety, with minor complaints about air conditioning.",
+      "summary_es": "Gimnasio abierto 24 horas con boxeo, cardio y pesas, junto a la piscina y el spa. Los huéspedes elogian su tamaño y variedad, con quejas menores sobre el aire acondicionado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Yogyakarta/Hotels/gym",
+        "https://www.booking.com/fivestars/city/id/yogyakarta.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Swiss-Belboutique Yogyakarta",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/id/swiss-belhotel-yogyakarta.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Rooftop pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Listed with gym facilities and a rooftop pool. No equipment, size or hours are published.",
+      "summary_es": "Figura con gimnasio y piscina en la azotea. No se publican equipos, tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Yogyakarta/Hotels/gym",
+        "https://www.booking.com/fourstars/city/id/yogyakarta.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}
