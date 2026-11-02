@@ -1,0 +1,91 @@
+{
+  "slug": "the-hague-netherlands",
+  "city": "The Hague",
+  "country": "Netherlands",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Health club with personal trainers, high-tech machines, jet pool, sauna and steam bath.",
+  "bestReason_es": "Club de salud con entrenadores personales, máquinas de alta tecnología, piscina de chorros, sauna y baño de vapor.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Des Indes The Hague - The Leading Hotels of the World",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/nl/desindes.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Personal trainers",
+          "Jet pool",
+          "Sauna",
+          "Steam bath",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Health club and spa with a gym offering high-tech fitness machines and personal trainers, plus a jet pool, sauna and steam bath. No size or hours are published.",
+      "summary_es": "Club de salud y spa con gimnasio de máquinas de alta tecnología y entrenadores personales, además de piscina de chorros, sauna y baño de vapor. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/The-Hague/Hotels/gym",
+        "https://www.booking.com/fivestars/city/nl/rotterdam.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Leonardo Royal Hotel Den Haag Promenade",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/nl/leonardo-royal-hotel-den-haag.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool",
+          "Saunas",
+          "Steam room",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Guests call the gym well equipped and good for a hotel. The hotel also has a spa, saunas, a steam room and a small indoor pool.",
+      "summary_es": "Los huéspedes describen el gimnasio como bien equipado y bueno para un hotel. El hotel tiene además spa, saunas, baño de vapor y una pequeña piscina cubierta.",
+      "sources": [
+        "https://www.travelmyth.co.uk/The-Hague/Hotels/gym",
+        "https://www.travelmyth.co.uk/The-Hague/Hotels/gym-four_star",
+        "https://www.hotels.com/ho148801"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "The Social Hub The Hague",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/nl/the-social-hub-the-hague.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [],
+        "access": "Free for guests"
+      },
+      "summary_en": "Free gym open 24 hours that guests describe as well equipped, clean and not too crowded.",
+      "summary_es": "Gimnasio gratuito abierto 24 horas que los huéspedes describen como bien equipado, limpio y poco concurrido.",
+      "sources": [
+        "https://www.travelmyth.co.uk/The-Hague/Hotels/gym",
+        "https://www.travelmyth.co.uk/The-Hague/Hotels/gym-three_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

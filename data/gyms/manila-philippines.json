@@ -1,0 +1,90 @@
+{
+  "slug": "manila-philippines",
+  "city": "Manila",
+  "country": "Philippines",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Fitness centre with free weights, cardio and strength equipment, training sessions, outdoor pool and sauna.",
+  "bestReason_es": "Gimnasio con peso libre, cardio y fuerza, sesiones de entrenamiento, piscina exterior y sauna.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Manila Hotel",
+      "stars": 5,
+      "area": "Rizal Park",
+      "bookingUrl": "https://www.booking.com/hotel/ph/the-manila-hotel.html",
+      "website": "https://www.manila-hotel.com.ph/",
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Free weights",
+          "Cardio equipment",
+          "Strength equipment"
+        ],
+        "extras": [
+          "Outdoor pool",
+          "Sauna",
+          "Spa",
+          "Training sessions"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre with free weights, cardio and strength equipment and training sessions, plus an outdoor pool, sauna and spa. Reviewers call it clean and well maintained and praise the changing rooms.",
+      "summary_es": "Gimnasio con peso libre, cardio y fuerza y sesiones de entrenamiento, además de piscina exterior, sauna y spa. Los huéspedes lo describen limpio y bien mantenido y elogian los vestuarios.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Manila/Hotels/gym",
+        "https://www.hotelgyms.com/hotels/ph/manila/the-manila-hotel/778247",
+        "https://www.manila-hotel.com.ph/facilities/health-club/",
+        "https://www.booking.com/fivestars/city/ph/manila.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel H2O",
+      "stars": 4,
+      "area": "Manila Ocean Park",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed as a 4-star hotel with a gym inside the Manila Ocean Park complex. No details on equipment, size or hours are published.",
+      "summary_es": "Aparece como hotel de 4 estrellas con gimnasio dentro del complejo Manila Ocean Park. No se publican detalles de equipamiento, tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Manila/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Amelie Hotel Manila",
+      "stars": 3,
+      "area": "Malate",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Rooftop pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Reviewers describe adequate training facilities with a city view, and the hotel has a rooftop pool.",
+      "summary_es": "Los huéspedes describen instalaciones de entrenamiento correctas con vistas a la ciudad, y el hotel tiene piscina en la azotea.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Manila/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

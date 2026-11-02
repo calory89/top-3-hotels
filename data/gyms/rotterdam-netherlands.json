@@ -1,0 +1,89 @@
+{
+  "slug": "rotterdam-netherlands",
+  "city": "Rotterdam",
+  "country": "Netherlands",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "24-hour gym plus an indoor pool, sauna, steam room and full-service spa.",
+  "bestReason_es": "Gimnasio 24 horas con piscina cubierta, sauna, baño de vapor y spa completo.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Haven Hotel Rotterdam, Curio Collection by Hilton",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/nl/mainport-hotel.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Indoor pool",
+          "Sauna",
+          "Steam room",
+          "Full-service spa"
+        ],
+        "access": null
+      },
+      "summary_en": "24-hour fitness centre with an indoor pool (07:00 to 23:00), sauna, steam room and a full-service spa. No equipment list or size is published.",
+      "summary_es": "Gimnasio abierto 24 horas con piscina cubierta (de 07:00 a 23:00), sauna, baño de vapor y spa completo. No se publican equipamiento ni tamaño.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Rotterdam/Hotels/gym",
+        "https://www.booking.com/fivestars/city/nl/rotterdam.html",
+        "https://www.hotels.com/ho427255/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "nhow Rotterdam",
+      "stars": 4,
+      "area": "Kop van Zuid",
+      "bookingUrl": "https://www.booking.com/hotel/nl/nhow-rotterdam.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Technogym machines"
+        ],
+        "extras": [
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym on the 9th floor with Technogym machines and river views, open 24 hours, with a sauna area. Some guests find it small and say booking may be needed.",
+      "summary_es": "Gimnasio en la planta 9 con máquinas Technogym y vistas al río, abierto 24 horas y con zona de sauna. Algunos huéspedes lo ven pequeño y dicen que puede hacer falta reservar.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Rotterdam/Hotels/gym",
+        "https://www.booking.com/fourstars/city/nl/rotterdam.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "The Social Hub Rotterdam",
+      "stars": 3,
+      "area": "Kralingen-Crooswijk",
+      "bookingUrl": "https://www.booking.com/hotel/nl/the-social-hub-rotterdam.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [],
+        "access": "Free for guests"
+      },
+      "summary_en": "Free gym open 24/7 that guests describe as spacious, modern and well maintained, with a variety of equipment.",
+      "summary_es": "Gimnasio gratuito abierto 24/7 que los huéspedes describen como amplio, moderno y bien cuidado, con equipamiento variado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Rotterdam/Hotels/gym",
+        "https://www.booking.com/threestars/city/nl/rotterdam.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

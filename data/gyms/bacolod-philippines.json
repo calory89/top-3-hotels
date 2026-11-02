@@ -1,0 +1,90 @@
+{
+  "slug": "bacolod-philippines",
+  "city": "Bacolod",
+  "country": "Philippines",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "24/7 gym with weight training and cardio equipment, lockers and showers.",
+  "bestReason_es": "Gimnasio 24 horas con zona de pesas y cardio, taquillas y duchas.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Park Inn By Radisson Bacolod",
+      "stars": 4,
+      "area": "SM City Bacolod Complex",
+      "bookingUrl": "https://www.booking.com/hotel/ph/park-inn-by-radisson-bacolod.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Weight training equipment",
+          "Cardio equipment"
+        ],
+        "extras": [
+          "Pool (06:00-21:00)",
+          "Lockers and showers"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym open 24/7 with weight training and cardio equipment, complimentary water and towels, and locker and shower rooms. The pool is open from 6 am to 9 pm.",
+      "summary_es": "Gimnasio abierto 24 horas con pesas y cardio, agua y toallas gratuitas, y taquillas y duchas. La piscina abre de 6:00 a 21:00.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bacolod/Hotels/gym",
+        "https://www.booking.com/fourstars/city/ph/bacolod.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Seda Capitol Central Bacolod City",
+      "stars": 4,
+      "area": "Lacson Street",
+      "bookingUrl": "https://www.booking.com/hotel/ph/seda-capitol-central.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Infinity pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Described as a well-equipped gym, next to an infinity pool. No size, hours or equipment list are published.",
+      "summary_es": "Se describe como un gimnasio bien equipado, junto a una piscina infinita. No se publican tamaño, horario ni lista de equipos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bacolod/Hotels/gym",
+        "https://www.booking.com/fourstars/city/ph/bacolod.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Roy's Hotel and Convention Center",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/ph/roys-and-convention-center.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Outdoor pool",
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Has a fitness centre, an outdoor pool and a hot tub. No details on equipment, size or hours are published.",
+      "summary_es": "Tiene gimnasio, piscina exterior y bañera de hidromasaje. No se publican detalles de equipamiento, tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bacolod/Hotels/gym",
+        "https://www.booking.com/threestars/city/ph/bacolod.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

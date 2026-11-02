@@ -1,0 +1,95 @@
+{
+  "slug": "katowice-poland",
+  "city": "Katowice",
+  "country": "Poland",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Guests reach the Altus fitness club, which they call a real gym rather than a hotel fitness room, open 24/7.",
+  "bestReason_es": "Los huéspedes usan el club Altus Fitness, que describen como un gimnasio de verdad y no una sala de hotel, abierto 24/7.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Monopol",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pl/hotelmonopolkatowice.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Extensive range of equipment"
+        ],
+        "extras": [
+          "Cycling room",
+          "Pool",
+          "Dry sauna",
+          "Steam room"
+        ],
+        "access": null
+      },
+      "summary_en": "Basement gym with fitness and cycling rooms, a pool and dry and steam rooms. Guests often rank it among the best-equipped hotel gyms, though some find it dark and partly dated.",
+      "summary_es": "Gimnasio en el sótano con salas de fitness y ciclismo, piscina, sauna seca y baño de vapor. Muchos huéspedes lo sitúan entre los mejor equipados, aunque algunos lo ven oscuro y con parte del equipo anticuado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Katowice/Hotels/gym",
+        "https://www.booking.com/fivestars/city/pl/katowice.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Courtyard by Marriott Katowice City Center",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pl/courtyard-marriott-katowice-city-center.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Wide range of training options"
+        ],
+        "extras": [
+          "Altus fitness club",
+          "Sauna and sports room outside the hotel"
+        ],
+        "access": null
+      },
+      "summary_en": "Guests use the Altus fitness club, reached through the shopping gallery and open 24/7, with a wide range of training options. Reviews call it a real gym, not a basic hotel room.",
+      "summary_es": "Los huéspedes usan el club Altus Fitness, con acceso por la galería comercial y abierto 24/7, con muchas opciones de entrenamiento. Las opiniones lo describen como un gimnasio de verdad.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Katowice/Hotels/gym",
+        "https://www.booking.com/fourstars/city/pl/katowice.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Bażantowo Sport",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pl/baa1-4antowo-sport.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Extensive equipment"
+        ],
+        "extras": [
+          "Swimming pool"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Gym with extensive equipment and a swimming pool, free for guests. Reviews call it well equipped and a highlight of the stay.",
+      "summary_es": "Gimnasio con mucho equipamiento y piscina, gratis para huéspedes. Las opiniones lo describen como bien equipado y uno de los puntos fuertes del hotel.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Katowice/Hotels/gym",
+        "https://www.booking.com/threestars/city/pl/katowice.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

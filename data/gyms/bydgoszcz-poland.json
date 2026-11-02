@@ -1,0 +1,85 @@
+{
+  "slug": "bydgoszcz-poland",
+  "city": "Bydgoszcz",
+  "country": "Poland",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Large, well-equipped fitness centre with a squash court next to the hotel.",
+  "bestReason_es": "Gimnasio grande y bien equipado con pista de squash junto al hotel.",
+  "luxuryNote": "No 5-star hotel with a confirmed gym found in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Wodnik",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pl/wodnik-bydgoszcz.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Squash court"
+        ],
+        "access": "Extra charge"
+      },
+      "summary_en": "Large, well-equipped gym and fitness centre with a squash court next door to the hotel. Access costs extra and it closes after 4 pm on Saturdays.",
+      "summary_es": "Gimnasio grande y bien equipado con pista de squash, en el edificio contiguo al hotel. El acceso se paga aparte y los sábados cierra después de las 16:00.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bydgoszcz/Hotels/gym",
+        "https://www.booking.com/fourstars/city/pl/bydgoszcz.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "City Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pl/city-bydgoszcz.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Variety of machines"
+        ],
+        "extras": [
+          "Sauna",
+          "Jacuzzi"
+        ],
+        "access": null
+      },
+      "summary_en": "Small basement gym with a variety of machines that reviewers say are in good condition, though some need repair. Guests praise the sauna and jacuzzi area.",
+      "summary_es": "Gimnasio pequeño en el sótano con variedad de máquinas que los huéspedes ven en buen estado, aunque alguna necesita reparación. Elogian la zona de sauna y jacuzzi.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bydgoszcz/Hotels/gym",
+        "https://www.booking.com/fourstars/city/pl/bydgoszcz.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel IKAR",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed as a 3-star hotel with a gym. No details on equipment, size or hours are published.",
+      "summary_es": "Aparece como hotel de 3 estrellas con gimnasio. No se publican detalles de equipamiento, tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bydgoszcz/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

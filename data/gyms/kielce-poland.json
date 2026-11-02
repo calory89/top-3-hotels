@@ -1,0 +1,92 @@
+{
+  "slug": "kielce-poland",
+  "city": "Kielce",
+  "country": "Poland",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Guests call the gym nice, clean and modern, and the hotel has a spa with three saunas and a pool.",
+  "bestReason_es": "Los huéspedes describen el gimnasio como agradable, limpio y moderno, y el hotel tiene un spa con tres saunas y piscina.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Odyssey Hotel Wellness & SPA Adults Only",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pl/odyssey-clubhotel-wellness.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Swimming pool",
+          "Steam room",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Adults-only wellness hotel listed with a gym, a swimming pool, steam room and sauna. No gym size, equipment or reviews are published.",
+      "summary_es": "Hotel wellness solo para adultos con gimnasio, piscina, baño de vapor y sauna. No se publican tamaño, equipamiento ni opiniones sobre el gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Kielce/Hotels/gym",
+        "https://www.booking.com/fivestars/city/pl/kielce.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Binkowski",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pl/binkowski.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio machines",
+          "Workout equipment"
+        ],
+        "extras": [
+          "3 saunas",
+          "Swimming pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre with cardio machines and workout equipment that guests call nice, clean and modern. The Sauny Świętokrzyskie spa adds three saunas and a pool.",
+      "summary_es": "Gimnasio con máquinas de cardio y equipos de entrenamiento que los huéspedes describen como agradable, limpio y moderno. El spa Sauny Świętokrzyskie suma tres saunas y piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Kielce/Hotels/gym",
+        "https://www.booking.com/fourstars/city/pl/kielce.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel La Mar",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pl/la-mar.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Pool",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Guests mention the fitness centre, pool and sauna as part of the appeal. No gym size, equipment or hours are published.",
+      "summary_es": "Los huéspedes mencionan el gimnasio, la piscina y la sauna como parte del atractivo. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Kielce/Hotels/gym",
+        "https://www.booking.com/threestars/city/pl/kielce.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

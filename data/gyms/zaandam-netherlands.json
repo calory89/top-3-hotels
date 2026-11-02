@@ -1,0 +1,68 @@
+{
+  "slug": "zaandam-netherlands",
+  "city": "Zaandam",
+  "country": "Netherlands",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Free modern gym inside a wellness area with sauna, steam room and swimming pool.",
+  "bestReason_es": "Gimnasio moderno y gratuito dentro de una zona wellness con sauna, baño de vapor y piscina.",
+  "luxuryNote": "No 5-star hotel with a confirmed gym found in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Inntel Hotels Amsterdam Zaandam",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/nl/inntel-zaandam.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Swimming pool",
+          "Sauna",
+          "Steam room"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Small gym with modern equipment, free for guests, sharing a wellness area with a sauna, steam room and swimming pool. Some guests find it cramped.",
+      "summary_es": "Gimnasio pequeño con equipos modernos, gratuito para huéspedes, que comparte zona wellness con sauna, baño de vapor y piscina. Algunos huéspedes lo ven estrecho.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Zaandam/Hotels/gym",
+        "https://www.booking.com/fourstars/city/nl/zaandam.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Zaan Hotel Amsterdam - Zaandam",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/nl/zaan-amsterdam-zaandam-zaandam.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Treadmill",
+          "Exercise bike",
+          "Cross trainer",
+          "Combination weight machine",
+          "Free weights from 4 kg"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Small gym with a treadmill, exercise bike, cross trainer, a combination weight machine and free weights from 4 kg. Some guests find it too small.",
+      "summary_es": "Gimnasio pequeño con cinta de correr, bicicleta estática, elíptica, máquina de pesas combinada y pesas libres desde 4 kg. Algunos huéspedes lo ven demasiado pequeño.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Zaandam/Hotels/gym",
+        "https://www.booking.com/fourstars/city/nl/zaandam.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

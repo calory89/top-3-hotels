@@ -1,0 +1,91 @@
+{
+  "slug": "utrecht-netherlands",
+  "city": "Utrecht",
+  "country": "Netherlands",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Life Fitness gym open at all hours next to a rooftop pool, with free access to Spa Dôme.",
+  "bestReason_es": "Gimnasio Life Fitness abierto a todas horas junto a una piscina en la azotea, con acceso gratuito a Spa Dôme.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Grand Hotel Karel V",
+      "stars": 5,
+      "area": "City Centre",
+      "bookingUrl": "https://www.booking.com/hotel/nl/ghkarelv.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre described as well equipped, with an indoor pool and a spa in the hotel. No size, hours or equipment list are published.",
+      "summary_es": "Gimnasio descrito como bien equipado, con piscina cubierta y spa en el hotel. No se publican tamaño, horario ni equipamiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Utrecht/Hotels/gym",
+        "https://www.hotels.com/ho318843"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Inntel Hotels Utrecht Centre",
+      "stars": 4,
+      "area": "City Centre",
+      "bookingUrl": "https://www.booking.com/hotel/nl/inntel-hotels-utrecht-centre.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Life Fitness equipment"
+        ],
+        "extras": [
+          "Rooftop pool",
+          "Spa Dôme access"
+        ],
+        "access": null
+      },
+      "summary_en": "Life Fitness gym on the 11th floor with city views, next to a rooftop pool and open at all hours, plus free access to Spa Dôme. Guests say it is small and has a mix of old and new equipment.",
+      "summary_es": "Gimnasio Life Fitness en la planta 11 con vistas a la ciudad, junto a una piscina en la azotea y abierto a todas horas, con acceso gratuito a Spa Dôme. Los huéspedes dicen que es pequeño y mezcla equipos viejos y nuevos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Utrecht/Hotels/gym",
+        "https://www.booking.com/fourstars/city/nl/utrecht.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hampton By Hilton Utrecht Centraal Station",
+      "stars": 3,
+      "area": "Hoog Catharijne",
+      "bookingUrl": "https://www.booking.com/hotel/nl/hampton-by-hilton-utrecht-central-station.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Treadmills",
+          "Elliptical machines",
+          "Dumbbells"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Small gym open 24/7 with treadmills, elliptical machines and dumbbells. Some guests report key problems and an empty water dispenser.",
+      "summary_es": "Gimnasio pequeño abierto 24/7 con cintas de correr, elípticas y mancuernas. Algunos huéspedes mencionan problemas con la llave y el dispensador de agua vacío.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Utrecht/Hotels/gym",
+        "https://www.travelmyth.co.uk/Utrecht/Hotels/gym-three_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

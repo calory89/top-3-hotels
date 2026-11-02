@@ -1,0 +1,39 @@
+{
+  "slug": "valkenburg-netherlands",
+  "city": "Valkenburg",
+  "country": "Netherlands",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": null,
+  "bestReason_en": null,
+  "bestReason_es": null,
+  "luxuryNote": "No 5-star hotel with a confirmed gym found in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Parkhotel Valkenburg",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/nl/rooding.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Listed as having a gym, but no size, hours or equipment are published. The hotel also has a pool.",
+      "summary_es": "Figura con gimnasio, pero no se publican tamaño, horario ni equipamiento. El hotel tiene además piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Valkenburg/Hotels/gym",
+        "https://www.booking.com/fourstars/city/nl/valkenburg.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

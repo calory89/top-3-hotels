@@ -1,0 +1,62 @@
+{
+  "slug": "chorzow-poland",
+  "city": "Chorzów",
+  "country": "Poland",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "The only 4-star hotel in Chorzów with gym reviews, which describe a well-equipped room with varied equipment.",
+  "bestReason_es": "Es el único 4 estrellas de Chorzów con opiniones sobre el gimnasio, que lo describen como bien equipado y variado.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Diament Arsenal Palace Katowice - Chorzów",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pl/arsenal-palace.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Variety of equipment"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Reviewers describe a well-equipped gym with a variety of equipment, and some mention morning swimming. Complaints cover cleanliness and no heating or air conditioning in the gym.",
+      "summary_es": "Las opiniones describen un gimnasio bien equipado y variado, y algunas mencionan nado por la mañana. Las quejas hablan de limpieza y de falta de calefacción y aire acondicionado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Chorzow/Hotels/gym",
+        "https://www.booking.com/fourstars/city/pl/chorzow.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Focus Hotel Katowice Chorzów",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pl/focus-katowice-chorza3w.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Small mini gym with a sauna. Reviewers say the equipment is limited and the cardio machines are old and not always working.",
+      "summary_es": "Mini gimnasio pequeño con sauna. Las opiniones dicen que hay poco equipo y que las máquinas de cardio son antiguas y no siempre funcionan.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Chorzow/Hotels/gym",
+        "https://www.booking.com/threestars/city/pl/katowice.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

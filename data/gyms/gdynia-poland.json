@@ -1,0 +1,85 @@
+{
+  "slug": "gdynia-poland",
+  "city": "Gdynia",
+  "country": "Poland",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Modern, well-equipped gym open around the clock, with a sauna also open at night.",
+  "bestReason_es": "Gimnasio moderno y bien equipado abierto a todas horas, con sauna también disponible por la noche.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Relais & Châteaux Hotel Quadrille - Adults Only",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pl/quadrille-conference-amp-spa.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Adults-only hotel with a dedicated fitness centre. No size, equipment or gym reviews are published.",
+      "summary_es": "Hotel solo para adultos con gimnasio propio. No se publican tamaño, equipamiento ni opiniones sobre el gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Gdynia/Hotels/gym",
+        "https://www.booking.com/fivestars/city/pl/gdansk.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "My Story Gdynia Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pl/my-story-gdynia-gdynia.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Modern equipment"
+        ],
+        "extras": [
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Modern, well-equipped gym open around the clock, with a sauna also open through the night.",
+      "summary_es": "Gimnasio moderno y bien equipado, abierto a todas horas, con sauna también abierta por la noche.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Gdynia/Hotels/gym",
+        "https://www.booking.com/fourstars/city/pl/gdynia.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Business Faltom Gdynia",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pl/business-faltom.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Good range of equipment"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Described as a well-equipped gym with a good range of equipment. No size or hours are published.",
+      "summary_es": "Se describe como un gimnasio bien equipado y con buena variedad de máquinas. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Gdynia/Hotels/gym",
+        "https://www.booking.com/threestars/city/pl/gdynia.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

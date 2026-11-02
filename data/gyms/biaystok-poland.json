@@ -1,0 +1,86 @@
+{
+  "slug": "biaystok-poland",
+  "city": "Białystok",
+  "country": "Poland",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Spacious, well-stocked gym with a wide range of equipment, free for guests.",
+  "bestReason_es": "Gimnasio amplio y bien surtido, con mucha variedad de equipos y gratuito para huéspedes.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Royal & Spa",
+      "stars": 5,
+      "area": "Old Town",
+      "bookingUrl": "https://www.booking.com/hotel/pl/royal-amp-spa.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio equipment"
+        ],
+        "extras": [
+          "Indoor pool",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Small gym with modern, good-quality equipment, mostly cardio, next to an indoor pool and spa area. Some guests would like more equipment.",
+      "summary_es": "Gimnasio pequeño con equipo moderno y de calidad, sobre todo cardio, junto a piscina cubierta y zona de spa. Algunos huéspedes echan en falta más equipos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bialystok/Hotels/gym",
+        "https://www.booking.com/fivestars/city/pl/bialystok.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Gołębiewski Białystok",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pl/golebiewskibialystok.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "From 10:00",
+        "equipment": [],
+        "extras": [],
+        "access": "Free for guests"
+      },
+      "summary_en": "Spacious gym with a wide range of equipment, free for guests and often empty in the morning. It opens at 10 am, which some guests find late.",
+      "summary_es": "Gimnasio amplio con mucha variedad de equipos, gratuito para huéspedes y a menudo vacío por la mañana. Abre a las 10:00, algo tarde para algunos huéspedes.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bialystok/Hotels/gym",
+        "https://www.booking.com/fourstars/city/pl/bialystok.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hampton By Hilton Bialystok",
+      "stars": 3,
+      "area": "Old Town",
+      "bookingUrl": "https://www.booking.com/hotel/pl/hampton-by-hilton-bialystok.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "New equipment"
+        ],
+        "extras": [],
+        "access": "Included in the room price"
+      },
+      "summary_en": "Small gym on the first floor with new equipment and 24-hour access, included in the room price. Reviewers rate it highly.",
+      "summary_es": "Gimnasio pequeño en la primera planta con equipo nuevo y acceso 24 horas, incluido en el precio. Los huéspedes lo valoran muy bien.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bialystok/Hotels/gym",
+        "https://www.booking.com/threestars/city/pl/bialystok.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

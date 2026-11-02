@@ -1,0 +1,64 @@
+{
+  "slug": "tilburg-netherlands",
+  "city": "Tilburg",
+  "country": "Netherlands",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Own fitness centre plus direct access to Basic-Fit and a sauna and wellness area.",
+  "bestReason_es": "Gimnasio propio más acceso directo a Basic-Fit y zona de sauna y wellness.",
+  "luxuryNote": "No 5-star hotel with a confirmed gym found in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Mercure Hotel Tilburg Centrum",
+      "stars": 4,
+      "area": "City Centre",
+      "bookingUrl": "https://www.booking.com/hotel/nl/mercure-tilburg.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Basic-Fit access",
+          "Sauna",
+          "Wellness area"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre that guests find decently equipped, with direct access to Basic-Fit facilities and a sauna and wellness area. Some reviews mention unclear information about the gym.",
+      "summary_es": "Gimnasio que los huéspedes consideran correctamente equipado, con acceso directo a las instalaciones de Basic-Fit y zona de sauna y wellness. Algunas opiniones dicen que la información sobre el gimnasio es confusa.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Tilburg/Hotels/gym",
+        "https://www.booking.com/fourstars/city/nl/tilburg.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Van der Valk Hotel Tilburg",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/nl/van-der-valk-tilburg.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Pool"
+        ],
+        "access": "Included in room price"
+      },
+      "summary_en": "Fitness room included in the room price, and the hotel has a pool. Reviews are mixed: some call it well equipped, others below expectations.",
+      "summary_es": "Sala de fitness incluida en el precio de la habitación, y el hotel tiene piscina. Las opiniones son mixtas: unos la ven bien equipada y otros por debajo de lo esperado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Tilburg/Hotels/gym",
+        "https://www.booking.com/fourstars/city/nl/tilburg.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

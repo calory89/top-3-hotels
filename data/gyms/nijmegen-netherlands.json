@@ -1,0 +1,66 @@
+{
+  "slug": "nijmegen-netherlands",
+  "city": "Nijmegen",
+  "country": "Netherlands",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Well-equipped fitness centre inside a spa hotel with free spa access for guests.",
+  "bestReason_es": "Gimnasio bien equipado dentro de un hotel spa con acceso gratuito al spa para los huéspedes.",
+  "luxuryNote": "No 5-star hotel with a confirmed gym found in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Sanadome Hotel & Spa Nijmegen",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/nl/scandic-sanadome-nijmegen.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Spa with mineral-water springs"
+        ],
+        "access": null
+      },
+      "summary_en": "Spa hotel with a fitness centre described as well equipped and free access to its spa with mineral-water springs. No size, hours or equipment list are published.",
+      "summary_es": "Hotel spa con gimnasio descrito como bien equipado y acceso gratuito a su spa de aguas minerales. No se publican tamaño, horario ni equipamiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Nijmegen/Hotels/gym",
+        "https://www.booking.com/fourstars/city/nl/nijmegen.html",
+        "https://www.hotelgyms.com/hotels/nl/nijmegen/sanadome-nijmegen/43776"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Mercure Hotel Nijmegen Centre",
+      "stars": 4,
+      "area": "City Centre",
+      "bookingUrl": "https://www.booking.com/hotel/nl/mercure-nijmegen.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "Until 23:00",
+        "equipment": [
+          "Cross trainer",
+          "Stationary bike"
+        ],
+        "extras": [
+          "Larger gym next door"
+        ],
+        "access": "Booking required"
+      },
+      "summary_en": "Small fitness room with a cross trainer and a stationary bike, open until 23:00 with prior booking and one guest at a time. Guests can also use a larger gym next door.",
+      "summary_es": "Sala de fitness pequeña con elíptica y bicicleta estática, abierta hasta las 23:00 con reserva previa y de uno en uno. Los huéspedes también pueden usar un gimnasio más grande al lado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Nijmegen/Hotels/gym",
+        "https://www.booking.com/fourstars/city/nl/nijmegen.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

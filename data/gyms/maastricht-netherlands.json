@@ -1,0 +1,62 @@
+{
+  "slug": "maastricht-netherlands",
+  "city": "Maastricht",
+  "country": "Netherlands",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Spacious, well-equipped gym with a variety of machines, free access and a wellness area with sauna.",
+  "bestReason_es": "Gimnasio amplio y bien equipado con máquinas variadas, acceso gratuito y zona wellness con sauna.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Maison Maastricht Centrum - Handwritten Collection",
+      "stars": 5,
+      "area": "Statenkwartier",
+      "bookingUrl": "https://www.booking.com/hotel/nl/maison-maastricht-centrum-handwritten-collection.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "The hotel lists a fitness centre, but no size, hours or equipment are published.",
+      "summary_es": "El hotel indica que tiene gimnasio, pero no publica tamaño, horario ni equipamiento.",
+      "sources": [
+        "https://www.booking.com/fivestars/city/nl/maastricht.html",
+        "https://www.hotels.com/ho3729755392/",
+        "https://www.travelmyth.co.uk/Maastricht/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "NH Maastricht",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/nl/nhmaastricht.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Sauna",
+          "Wellness area"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Guests describe a clean, spacious and well-equipped gym with a variety of machines, free access and fresh towels, inside a wellness area with sauna. Some found it closed or less well kept during their stay.",
+      "summary_es": "Los huéspedes describen un gimnasio limpio, amplio y bien equipado con máquinas variadas, acceso gratuito y toallas limpias, dentro de una zona wellness con sauna. Algunos lo encontraron cerrado o menos cuidado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Maastricht/Hotels/gym",
+        "https://www.booking.com/fourstars/city/nl/maastricht.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

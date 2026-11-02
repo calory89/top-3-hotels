@@ -1,0 +1,91 @@
+{
+  "slug": "lima-peru",
+  "city": "Lima",
+  "country": "Peru",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Technogym equipment with more machines and weights than most Lima hotels, plus a personal trainer.",
+  "bestReason_es": "Equipamiento Technogym con más máquinas y pesas que la mayoría de hoteles de Lima, y entrenador personal.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Westin Lima Hotel & Convention Center",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pe/the-westin-lima.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Technogym equipment",
+          "Weights"
+        ],
+        "extras": [
+          "Personal trainer"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym with Technogym equipment and more machines and weights than the average hotel gym, with a personal trainer available. No size or hours are published.",
+      "summary_es": "Gimnasio con equipamiento Technogym y más máquinas y pesas que la media de los hoteles, con entrenador personal disponible. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Lima/Hotels/gym",
+        "https://www.booking.com/fivestars/city/pe/lima.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "INNSiDE by Meliá Lima Miraflores",
+      "stars": 4,
+      "area": "Miraflores",
+      "bookingUrl": "https://www.booking.com/hotel/pe/innside-by-melia-lima-miraflores.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Treadmills",
+          "Weights"
+        ],
+        "extras": [
+          "Rooftop location",
+          "Pool",
+          "Changing rooms"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop gym with treadmills and weights that reviewers call well equipped, clean and modern, with tidy changing rooms. Some say it is small and the air conditioning could be better.",
+      "summary_es": "Gimnasio en la azotea con cintas y pesas que los huéspedes describen como bien equipado, limpio y moderno, con vestuarios cuidados. Algunos dicen que es pequeño y que el aire acondicionado podría mejorar.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Lima/Hotels/gym",
+        "https://www.booking.com/fourstars/city/pe/lima.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Swan Hotel",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pe/swan.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed as a 3-star hotel with a gym. No details on equipment, size or hours are published.",
+      "summary_es": "Aparece como hotel de 3 estrellas con gimnasio. No se publican detalles de equipamiento, tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Lima/Hotels/gym-three_star",
+        "https://www.booking.com/threestars/city/pe/lima.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

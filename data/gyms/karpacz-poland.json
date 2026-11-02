@@ -1,0 +1,91 @@
+{
+  "slug": "karpacz-poland",
+  "city": "Karpacz",
+  "country": "Poland",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Well-kept fitness room plus a spa with pool and saunas and classes including yoga, pilates, aqua fitness and circuit training.",
+  "bestReason_es": "Sala de fitness bien cuidada, spa con piscina y saunas y clases de yoga, pilates, aquagym y circuito.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Green Mountain 5* Hotel",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pl/green-mountain-apartments.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Spa",
+          "Saunas",
+          "Pool",
+          "Yoga, pilates, aqua fitness and circuit classes"
+        ],
+        "access": null
+      },
+      "summary_en": "Smaller fitness room, well maintained and rarely crowded, with solid equipment that some find limited. Spa with saunas and pool, and classes such as yoga, pilates, aqua fitness and circuit training.",
+      "summary_es": "Sala de fitness pequeña, bien cuidada y poco concurrida, con buen equipo aunque algunos lo ven limitado. Spa con saunas y piscina, y clases de yoga, pilates, aquagym y circuito.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Karpacz/Hotels/gym",
+        "https://www.booking.com/fivestars/city/pl/karpacz.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Tremonti Hotel Karpacz",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pl/tremonti-ski-amp-bike-resort.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "Until 23:00",
+        "equipment": [
+          "Varied modern equipment"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Modern, well-maintained gym with varied equipment, open until 23:00. Some reviewers say it is small and that some machines do not work.",
+      "summary_es": "Gimnasio moderno y bien cuidado con equipamiento variado, abierto hasta las 23:00. Algunas opiniones dicen que es pequeño y que hay máquinas que no funcionan.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Karpacz/Hotels/gym",
+        "https://www.booking.com/fourstars/city/pl/karpacz.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Rezydencja AS & Spa-Najwyżej w Karpaczu",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pl/rezydencja-as.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Mountain views",
+          "Sauna",
+          "Whirlpool",
+          "Massage"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Free, modest and functional gym with mountain views and somewhat dated equipment. Sauna, whirlpool and massage on site.",
+      "summary_es": "Gimnasio gratuito, sencillo y funcional, con vistas a la montaña y equipo algo anticuado. Hay sauna, bañera de hidromasaje y masajes.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Karpacz/Hotels/gym",
+        "https://www.booking.com/threestars/city/pl/karpacz.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

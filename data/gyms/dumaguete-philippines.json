@@ -1,0 +1,63 @@
+{
+  "slug": "dumaguete-philippines",
+  "city": "Dumaguete",
+  "country": "Philippines",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Fitness centre with exercise machines and free weights next to an outdoor pool.",
+  "bestReason_es": "Gimnasio con máquinas y peso libre junto a una piscina exterior.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "UNWND Boutique Hotel Dumaguete",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/ph/unwnd-boutique-dumaguete.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a gym. No details on equipment, size or hours are published.",
+      "summary_es": "Aparece con gimnasio. No se publican detalles de equipamiento, tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Dumaguete/Hotels/gym",
+        "https://www.booking.com/fourstars/city/ph/dumaguete.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Sierra Hotel",
+      "stars": 3,
+      "area": "Piapi",
+      "bookingUrl": "https://www.booking.com/hotel/ph/sierra-amp-resort.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Exercise machines",
+          "Free weights"
+        ],
+        "extras": [
+          "Outdoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre with exercise machines and a range of free weights, and an outdoor pool. No size or hours are published.",
+      "summary_es": "Gimnasio con máquinas y variedad de peso libre, y piscina exterior. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Dumaguete/Hotels/gym",
+        "https://www.booking.com/threestars/city/ph/dumaguete.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

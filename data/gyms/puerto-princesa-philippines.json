@@ -1,0 +1,92 @@
+{
+  "slug": "puerto-princesa-philippines",
+  "city": "Puerto Princesa",
+  "country": "Philippines",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Treadmills, stationary bikes and weight machines, plus sauna and outdoor pool.",
+  "bestReason_es": "Cintas, bicicletas estáticas y máquinas de pesas, además de sauna y piscina exterior.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hue Hotels and Resorts Puerto Princesa Managed by HII",
+      "stars": 4,
+      "area": "San Manuel",
+      "bookingUrl": "https://www.booking.com/hotel/ph/hue-hotels-amp-resorts-puerto-princesa-managed-by-hii.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Rooftop location",
+          "Outdoor yoga space",
+          "Pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop gym with a view, modern equipment and an outdoor yoga and meditation space. Some reviewers say it is small and lacks a treadmill.",
+      "summary_es": "Gimnasio en la azotea con vistas, equipo moderno y espacio exterior para yoga y meditación. Algunos huéspedes dicen que es pequeño y que no tiene cinta de correr.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Puerto-Princesa/Hotels/gym",
+        "https://www.booking.com/fourstars/city/ph/puerto-princesa.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Princesa Garden Island Resort and Spa",
+      "stars": 4,
+      "area": "Bancao-Bancao",
+      "bookingUrl": "https://www.booking.com/hotel/ph/princesa-garden-island-resort-and-spa-puerto-princesa1.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Resort with a fitness centre and an on-site spa. No details on equipment, size or hours are published.",
+      "summary_es": "Resort con gimnasio y spa propio. No se publican detalles de equipamiento, tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Puerto-Princesa/Hotels/gym",
+        "https://www.booking.com/fourstars/city/ph/puerto-princesa.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Fersal Hotel - Puerto Princesa",
+      "stars": 3,
+      "area": "Bancao-Bancao",
+      "bookingUrl": "https://www.booking.com/hotel/ph/fersal-puerto-princesa.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Treadmills",
+          "Stationary bikes",
+          "Weight machines"
+        ],
+        "extras": [
+          "Sauna",
+          "Outdoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym with treadmills, stationary bikes and weight machines, plus a sauna and outdoor pool. No size or hours are published.",
+      "summary_es": "Gimnasio con cintas, bicicletas estáticas y máquinas de pesas, además de sauna y piscina exterior. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Puerto-Princesa/Hotels/gym",
+        "https://www.booking.com/threestars/city/ph/puerto-princesa.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

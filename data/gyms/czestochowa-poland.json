@@ -1,0 +1,58 @@
+{
+  "slug": "czestochowa-poland",
+  "city": "Częstochowa",
+  "country": "Poland",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Only 4-star hotel in the city listed with a gym; no details are published.",
+  "bestReason_es": "Único 4 estrellas de la ciudad que figura con gimnasio; no se publican detalles.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Park 17",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pl/park-17-czestochowa.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed as having a gym, but no size, equipment, hours or reviews are published.",
+      "summary_es": "Figura con gimnasio, pero no se publican tamaño, equipamiento, horario ni opiniones.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Czestochowa/Hotels/gym",
+        "https://www.travelmyth.co.uk/Czestochowa/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Mercure Czestochowa Centrum",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pl/patria-czestochowa.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed as having a gym, at the foot of Jasna Góra. No size, equipment, hours or reviews are published.",
+      "summary_es": "Figura con gimnasio, a los pies de Jasna Góra. No se publican tamaño, equipamiento, horario ni opiniones.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Czestochowa/Hotels/gym",
+        "https://www.travelmyth.co.uk/Czestochowa/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}
