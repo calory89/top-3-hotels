@@ -1,0 +1,88 @@
+{
+  "slug": "potsdam-germany",
+  "city": "Potsdam",
+  "country": "Germany",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Gym guests describe as well kept with varied equipment, plus a spa with several saunas and an indoor pool.",
+  "bestReason_es": "Gimnasio que los huéspedes describen como bien cuidado y con equipos variados, además de spa con varias saunas y piscina cubierta.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Dorint Hotel Potsdam",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/berlin-potsdam.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool (7:00 to 22:00)",
+          "Aqua Spa",
+          "Several saunas"
+        ],
+        "access": "Pool access reported at 5 EUR extra per day"
+      },
+      "summary_en": "Gym that guests describe as in good condition with a variety of equipment, next to a spa with several saunas and an indoor pool open 7:00 to 22:00. Guests report a 5 EUR daily fee for the pool.",
+      "summary_es": "Gimnasio que los huéspedes describen en buen estado y con equipos variados, junto a un spa con varias saunas y piscina cubierta abierta de 7:00 a 22:00. Los huéspedes indican un suplemento de 5 EUR al día por la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Potsdam/Hotels/gym",
+        "https://www.expedia.com/Potsdam-Hotels-Dorint-Sanssouci-BerlinPotsdam.h68567.Hotel-Information",
+        "https://www.booking.com/fourstars/city/de/potsdam.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Seminaris Sunday See Hotel Potsdam",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/seminarisseehotel.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "6:30 to 22:00",
+        "equipment": [],
+        "extras": [
+          "Pool",
+          "Sauna",
+          "Massages"
+        ],
+        "access": "Sauna and wellness reported at about 6 EUR per person per day"
+      },
+      "summary_en": "Guests describe the gym as well equipped. It opens 6:30 to 22:00, with a pool and sauna; some guests report an extra fee of about 6 EUR a day.",
+      "summary_es": "Los huéspedes describen el gimnasio como bien equipado. Abre de 6:30 a 22:00 y hay piscina y sauna; algunos huéspedes indican un suplemento de unos 6 EUR al día.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Potsdam/Hotels/gym",
+        "https://www.booking.com/fourstars/city/de/potsdam.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hampton By Hilton Potsdam Babelsberg",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/hampton-by-hilton-potsdam-babelsberg.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a fitness centre. No size, equipment or hours are published.",
+      "summary_es": "Figura con gimnasio. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Potsdam/Hotels/gym",
+        "https://www.booking.com/threestars/city/de/potsdam.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

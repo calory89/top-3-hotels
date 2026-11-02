@@ -1,0 +1,97 @@
+{
+  "slug": "stuttgart-germany",
+  "city": "Stuttgart",
+  "country": "Germany",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "24-hour gym inside an 850 m2 spa with indoor pool, saunas and steam bath.",
+  "bestReason_es": "Gimnasio abierto 24 horas dentro de un spa de 850 m2 con piscina cubierta, saunas y baño de vapor.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Le Méridien Stuttgart",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/le-meridien-stuttgart.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Cardio equipment",
+          "Strength equipment"
+        ],
+        "extras": [
+          "Le SPA, 850 m2 spa and fitness area",
+          "Indoor pool",
+          "Saunas",
+          "Steam bath",
+          "Hot tub",
+          "Massages"
+        ],
+        "access": null
+      },
+      "summary_en": "24-hour fitness centre with cardio and strength equipment, part of the 850 m2 Le SPA with indoor pool, saunas, steam bath and hot tub. No equipment list is published.",
+      "summary_es": "Gimnasio abierto 24 horas con equipos de cardio y fuerza, dentro de Le SPA, de 850 m2, con piscina cubierta, saunas, baño de vapor y jacuzzi. No se publica la lista de equipos.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/de/stuttgart/le-meridien-stuttgart/64862",
+        "https://www.hotels.com/ho223846/le-meridien-stuttgart-stuttgart-germany/",
+        "https://www.travelmyth.co.uk/Stuttgart/Hotels/gym",
+        "https://www.booking.com/fivestars/city/de/stuttgart.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Adina Apartment Hotel Stuttgart",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/adina-apartment-stuttgart.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre with an indoor pool and sauna. Guests say the gym and pool are well kept, though some mention broken equipment and limited variety.",
+      "summary_es": "Gimnasio con piscina cubierta y sauna. Los huéspedes dicen que el gimnasio y la piscina están bien cuidados, aunque algunos mencionan máquinas averiadas y poca variedad.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/de/stuttgart/adina-apartment-hotel-stuttgart/8215323",
+        "https://www.travelmyth.co.uk/Stuttgart/Hotels/gym",
+        "https://www.booking.com/fourstars/city/de/stuttgart.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hampton by Hilton Stuttgart City Centre",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/hampton-by-hilton-stuttgart-city-centre.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Cardio machines"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Gym open 24 hours with cardio machines. Guests describe it as well equipped, clean and spacious enough.",
+      "summary_es": "Gimnasio abierto 24 horas con máquinas de cardio. Los huéspedes lo describen como bien equipado, limpio y con espacio suficiente.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Stuttgart/Hotels/gym",
+        "https://www.booking.com/threestars/city/de/stuttgart.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "slug": "quedlinburg-germany",
+  "city": "Quedlinburg",
+  "country": "Germany",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "The only hotel in the city with a confirmed fitness centre, plus sauna and spa services.",
+  "bestReason_es": "El único hotel de la ciudad con gimnasio confirmado, además de sauna y servicios de spa.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Schlosshotel zum Markgrafen",
+      "stars": 4,
+      "area": "Old Town",
+      "bookingUrl": "https://www.booking.com/hotel/de/schlosshotel-zum-markgrafen.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Sauna",
+          "Spa services"
+        ],
+        "access": null
+      },
+      "summary_en": "Listed with a fitness centre, sauna and spa services. No size, equipment or hours are published.",
+      "summary_es": "Figura con gimnasio, sauna y servicios de spa. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Quedlinburg/Hotels/gym",
+        "https://www.hotels.com/ho92557408/",
+        "https://www.booking.com/fourstars/city/de/quedlinburg.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

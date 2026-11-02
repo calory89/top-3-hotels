@@ -1,0 +1,90 @@
+{
+  "slug": "athens-greece",
+  "city": "Athens",
+  "country": "Greece",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "120 m2 gym with benches, free weights and kettlebells, free for guests.",
+  "bestReason_es": "Gimnasio de 120 m2 con bancos, peso libre y kettlebells, gratuito para huéspedes.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Grand Hyatt Athens",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/gr/grand-hyatt-athens.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Cardio and strength equipment"
+        ],
+        "extras": [
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Guests describe a well-equipped gym open 24/7 and praise the equipment, though some would like it bigger. The gym and spa share one area.",
+      "summary_es": "Los huéspedes describen un gimnasio bien equipado abierto 24 horas y elogian las máquinas, aunque algunos lo querrían más grande. Gimnasio y spa comparten espacio.",
+      "sources": [
+        "https://www.booking.com/fivestars/city/gr/athens.html",
+        "https://www.travelmyth.co.uk/Athens/Hotels/gym"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "The Stanley",
+      "stars": 4,
+      "area": "Karaiskaki Square",
+      "bookingUrl": "https://www.booking.com/hotel/gr/stanleyhotelathens.html",
+      "website": null,
+      "gym": {
+        "sizeM2": 120,
+        "hours": null,
+        "equipment": [
+          "Cardio machines",
+          "Multi-station",
+          "Benches",
+          "Free weights",
+          "Kettlebells"
+        ],
+        "extras": [],
+        "access": "Free for guests"
+      },
+      "summary_en": "120 m2 gym with cardio machines, a multi-station, benches, free weights and kettlebells, free for guests. Travelmyth describes it as a basic workout setup.",
+      "summary_es": "Gimnasio de 120 m2 con máquinas de cardio, multiestación, bancos, peso libre y kettlebells, gratuito para huéspedes. Travelmyth lo describe como un equipamiento básico.",
+      "sources": [
+        "https://www.booking.com/fourstars/city/gr/athens.html",
+        "https://www.travelmyth.co.uk/Athens/Hotels/gym",
+        "https://www.travelmyth.co.uk/Athens/Hotels/gym-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "The Square Hotel by X&N",
+      "stars": 3,
+      "area": "Exarcheia",
+      "bookingUrl": "https://www.booking.com/hotel/gr/exarchion-square.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a fitness centre. No size, equipment or hours are published.",
+      "summary_es": "Figura con gimnasio. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.booking.com/threestars/city/gr/athens.html",
+        "https://www.travelmyth.co.uk/Athens/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

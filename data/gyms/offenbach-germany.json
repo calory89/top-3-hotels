@@ -1,0 +1,94 @@
+{
+  "slug": "offenbach-germany",
+  "city": "Offenbach",
+  "country": "Germany",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "24-hour gym with treadmill, cross trainer, bike and dumbbells up to 14 kg.",
+  "bestReason_es": "Gimnasio 24 horas con cinta, elíptica, bicicleta y mancuernas de hasta 14 kg.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Leonardo Hotel Offenbach Frankfurt",
+      "stars": 4,
+      "area": "Kaiserlei",
+      "bookingUrl": "https://www.booking.com/hotel/de/leonardo-offenbach-frankfurt-offenbach-am-main.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Treadmill",
+          "Cross trainer",
+          "Bike",
+          "Dumbbells up to 14 kg"
+        ],
+        "extras": [
+          "Free water"
+        ],
+        "access": null
+      },
+      "summary_en": "Clean, modern gym open 24 hours with a treadmill, cross trainer, bike and dumbbells up to 14 kg. Some guests wish it were larger.",
+      "summary_es": "Gimnasio limpio y moderno abierto 24 horas con cinta, elíptica, bicicleta y mancuernas de hasta 14 kg. Algunos huéspedes lo querrían más grande.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Offenbach/Hotels/gym",
+        "https://www.booking.com/fourstars/city/de/offenbach.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Four Points by Sheraton Offenbach Plaza",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/pplazaoffenbach.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Treadmills",
+          "Bikes",
+          "Steppers"
+        ],
+        "extras": [
+          "Sauna with limited hours",
+          "Sun terrace",
+          "Towels"
+        ],
+        "access": null
+      },
+      "summary_en": "Compact, mostly cardio gym with treadmills, bikes and steppers and no weights, plus a sauna with limited hours. Guests report some faulty machines.",
+      "summary_es": "Gimnasio compacto, sobre todo de cardio, con cintas, bicicletas y steppers y sin pesas, además de una sauna con horario limitado. Los huéspedes mencionan algunas máquinas averiadas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Offenbach/Hotels/gym",
+        "https://www.booking.com/fourstars/city/de/offenbach.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "LOGINN Hotel Offenbach",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/loginn-offenbach.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a fitness centre. No size, equipment or hours are published.",
+      "summary_es": "Figura con gimnasio. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Offenbach/Hotels/gym",
+        "https://www.booking.com/threestars/city/de/offenbach.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

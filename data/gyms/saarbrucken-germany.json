@@ -1,0 +1,64 @@
+{
+  "slug": "saarbrucken-germany",
+  "city": "Saarbrücken",
+  "country": "Germany",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Fitness facilities with an indoor pool, the most complete offer confirmed in the city.",
+  "bestReason_es": "Instalaciones de fitness con piscina cubierta, la oferta más completa confirmada en la ciudad.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Best Western Victor's Residenz-Hotel Rodenhof",
+      "stars": 4,
+      "area": "Rodenhof",
+      "bookingUrl": "https://www.booking.com/hotel/de/best-western-victor-s-residenz-rodenhof.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Described as equipped with fitness facilities and an indoor pool. No size, equipment or hours are published.",
+      "summary_es": "Se describe con instalaciones de fitness y piscina cubierta. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Saarbrucken/Hotels/gym",
+        "https://www.booking.com/fourstars/city/de/saarbrucken.html",
+        "https://www.expedia.com/Destinations-In-Saarland-Hotels-With-Fitness-Center.0-0-d6049270-tHotelswithFitnessCenter.Hotel-Filter-Destinations"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Am Triller - Hotel & Serviced Apartments",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/am-triller.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Heated indoor pool",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Listed with a gym, a heated indoor pool and a sauna that guests rate well. No gym details are published.",
+      "summary_es": "Figura con gimnasio, piscina cubierta climatizada y sauna bien valorada por los huéspedes. No se publican detalles del gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Saarbrucken/Hotels/gym",
+        "https://www.booking.com/fourstars/city/de/saarbrucken.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

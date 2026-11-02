@@ -1,0 +1,61 @@
+{
+  "slug": "passau-germany",
+  "city": "Passau",
+  "country": "Germany",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Newly furnished 24-hour fitness studio with Life Fitness equipment, praised by guests.",
+  "bestReason_es": "Gimnasio renovado y abierto 24 horas con equipos Life Fitness, bien valorado por los huéspedes.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Altstadt-Hotel Passau",
+      "stars": 4,
+      "area": "Old Town",
+      "bookingUrl": "https://www.booking.com/hotel/de/altstadt-passau.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Life Fitness equipment"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Newly furnished fitness studio with Life Fitness equipment, open 24 hours. Guests describe it as well equipped.",
+      "summary_es": "Gimnasio recién equipado con máquinas Life Fitness, abierto 24 horas. Los huéspedes lo describen como bien equipado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Passau/Hotels/gym",
+        "https://www.hotels.com/ho3597214016/altstadt-hotel-passau/",
+        "https://www.booking.com/fourstars/city/de/passau.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Dreiflüssehof",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/dreiflussehof.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a gym. No size, equipment or hours are published.",
+      "summary_es": "Figura con gimnasio. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Passau/Hotels/gym",
+        "https://www.booking.com/fourstars/city/de/passau.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

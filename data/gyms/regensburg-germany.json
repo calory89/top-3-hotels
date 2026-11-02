@@ -1,0 +1,90 @@
+{
+  "slug": "regensburg-germany",
+  "city": "Regensburg",
+  "country": "Germany",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "24-hour gym with free weights, treadmills, bikes and cable machines, praised by guests.",
+  "bestReason_es": "Gimnasio 24 horas con peso libre, cintas, bicicletas y poleas, bien valorado por los huéspedes.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Garden & SPA Hotel Das Götzfried",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/kultur-seminar-spa-das-gotzfried.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Spa",
+          "Wellness area"
+        ],
+        "access": null
+      },
+      "summary_en": "Described as having a well-equipped gym alongside its spa and wellness area. No size, equipment or hours are published.",
+      "summary_es": "Se describe con un gimnasio bien equipado junto a su spa y zona de bienestar. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Regensburg/Hotels/gym",
+        "https://www.booking.com/fourstars/city/de/regensburg.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel INCLUDiO",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/includio.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a fitness centre. No size, equipment or hours are published.",
+      "summary_es": "Figura con gimnasio. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Regensburg/Hotels/gym",
+        "https://www.booking.com/fourstars/city/de/regensburg.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hampton By Hilton Regensburg",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/hampton-by-hilton-regensburg.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Free weights",
+          "Treadmills",
+          "Stationary bikes",
+          "Cable machines"
+        ],
+        "extras": [
+          "Towels and water",
+          "Air conditioning"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym open 24 hours with free weights, treadmills, bikes and cable machines, plus towels and water. Guests praise its cleanliness and modern equipment.",
+      "summary_es": "Gimnasio abierto 24 horas con peso libre, cintas, bicicletas y poleas, con toallas y agua. Los huéspedes destacan la limpieza y el equipo moderno.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Regensburg/Hotels/gym",
+        "https://www.booking.com/threestars/city/de/regensburg.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

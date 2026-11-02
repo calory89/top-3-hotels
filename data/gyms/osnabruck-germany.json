@@ -1,0 +1,67 @@
+{
+  "slug": "osnabruck-germany",
+  "city": "Osnabrück",
+  "country": "Germany",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Gym with swimming pool, Finnish sauna and bio sauna next to the main station.",
+  "bestReason_es": "Gimnasio con piscina, sauna finlandesa y biosauna junto a la estación central.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Best Western Hotel Hohenzollern",
+      "stars": 4,
+      "area": "Opposite the main station",
+      "bookingUrl": "https://www.booking.com/hotel/de/osnabrueck_hohenzollern.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Swimming pool",
+          "Finnish sauna",
+          "Bio sauna",
+          "Massage and beauty treatments"
+        ],
+        "access": null
+      },
+      "summary_en": "Listed with a gym, a swimming pool, Finnish sauna and bio sauna. Guests rate the wellness area well; no gym size or equipment is published.",
+      "summary_es": "Figura con gimnasio, piscina, sauna finlandesa y biosauna. Los huéspedes valoran bien la zona de bienestar; no se publican tamaño ni equipos del gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Osnabruck/Hotels/gym",
+        "https://www.booking.com/fourstars/city/de/osnabruck.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Holiday Inn - Osnabrück by IHG",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/holiday-inn-osnabruck.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Sauna",
+          "Pool",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre with sauna and pool. Some guests ask for longer spa and sauna opening times.",
+      "summary_es": "Gimnasio con sauna y piscina. Algunos huéspedes piden horarios más amplios para el spa y la sauna.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Osnabruck/Hotels/gym",
+        "https://www.booking.com/fourstars/city/de/osnabruck.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

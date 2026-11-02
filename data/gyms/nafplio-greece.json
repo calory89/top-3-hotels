@@ -1,0 +1,41 @@
+{
+  "slug": "nafplio-greece",
+  "city": "Nafplio",
+  "country": "Greece",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Only hotel in Nafplio listed with a gym, next to a large pool and tennis court.",
+  "bestReason_es": "Único hotel de Nauplia con gimnasio, junto a una gran piscina y pista de tenis.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Amalia Hotel Nafplio",
+      "stars": 4,
+      "area": "Nea Tiryns",
+      "bookingUrl": "https://www.booking.com/hotel/gr/amalia-nauplia.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Large swimming pool",
+          "Tennis court"
+        ],
+        "access": null
+      },
+      "summary_en": "Listed with a gym, a large swimming pool and a tennis court. No size, equipment or hours are published.",
+      "summary_es": "Figura con gimnasio, gran piscina y pista de tenis. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Nafplio/Hotels/gym",
+        "https://www.travelmyth.co.uk/Nafplio/Hotels/gym-four_star",
+        "https://hotels.com/ho256255/amalia-hotel-nafplio-nafplio-greece"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "slug": "accra-ghana",
+  "city": "Accra",
+  "country": "Ghana",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Fitness centre next to a large spa and a year-round outdoor pool, rated okay by HotelGyms.",
+  "bestReason_es": "Gimnasio junto a un gran spa y una piscina exterior abierta todo el año, con nota aceptable en HotelGyms.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Kempinski Hotel Gold Coast City",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/gh/kempinski-gold-coast-city.html",
+      "website": "https://www.kempinski.com/en/hotel-gold-coast-city/luxury-spa/fitness-centre-pool/fitness-centre",
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Year-round outdoor pool",
+          "Large spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre alongside a large spa and a year-round outdoor pool. HotelGyms rates the gym as okay; no size or equipment list is published.",
+      "summary_es": "Gimnasio junto a un gran spa y una piscina exterior abierta todo el año. HotelGyms lo califica como aceptable; no se publican tamaño ni equipamiento.",
+      "sources": [
+        "https://www.booking.com/fivestars/city/gh/accra.html",
+        "https://www.travelmyth.co.uk/Accra/Hotels/gym",
+        "https://www.hotelgyms.com/hotels/gh/accra/kempinski-hotel-gold-coast-city/1584216"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Accra City Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/gh/accra-city-hotel.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Tennis court"
+        ],
+        "access": null
+      },
+      "summary_en": "Listed with a fitness centre and a tennis court. No size, equipment or hours are published.",
+      "summary_es": "Figura con gimnasio y pista de tenis. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.booking.com/fourstars/city/gh/accra.html",
+        "https://www.travelmyth.co.uk/Accra/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Mendiata Hotel",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/gh/mendiata-accra.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a fitness centre. No size, equipment or hours are published.",
+      "summary_es": "Figura con gimnasio. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.booking.com/threestars/city/gh/accra.html",
+        "https://www.travelmyth.co.uk/Accra/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

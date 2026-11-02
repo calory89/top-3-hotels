@@ -1,0 +1,65 @@
+{
+  "slug": "heraklion-greece",
+  "city": "Heraklion",
+  "country": "Greece",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Fitness centre with treadmills and workout machines, plus a hammam and massage room.",
+  "bestReason_es": "Gimnasio con cintas de correr y máquinas, además de hammam y sala de masajes.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Galaxy Iraklio Hotel",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/gr/galaxy-iraklio.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Treadmills",
+          "Various workout machines"
+        ],
+        "extras": [
+          "Hammam",
+          "Massage room",
+          "Free wellness centre"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre with treadmills and various workout machines, next to a hammam and massage room. No size or hours are published.",
+      "summary_es": "Gimnasio con cintas de correr y varias máquinas, junto a un hammam y una sala de masajes. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.booking.com/fivestars/city/gr/heraklion.html",
+        "https://www.travelmyth.co.uk/Heraklion/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "DOM Boutique Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/gr/dom-boutique.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a fitness centre. No size, equipment or hours are published, and reviews do not mention the gym.",
+      "summary_es": "Figura con gimnasio. No se publican tamaño, equipamiento ni horario, y las opiniones no lo mencionan.",
+      "sources": [
+        "https://www.booking.com/fourstars/city/gr/heraklion.html",
+        "https://www.travelmyth.co.uk/Heraklion/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

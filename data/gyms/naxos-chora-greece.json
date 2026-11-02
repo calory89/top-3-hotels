@@ -1,0 +1,89 @@
+{
+  "slug": "naxos-chora-greece",
+  "city": "Naxos Chora",
+  "country": "Greece",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Fitness centre with TechnoGym equipment and a spa, a few metres from St George Beach.",
+  "bestReason_es": "Gimnasio con equipos TechnoGym y spa, a pocos metros de la playa de San Jorge.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Naxos Resort",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/gr/naxos-resort-beach.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "TechnoGym equipment"
+        ],
+        "extras": [
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre with TechnoGym equipment and a spa, a few metres from St George Beach. No size or hours are published.",
+      "summary_es": "Gimnasio con equipos TechnoGym y spa, a pocos metros de la playa de San Jorge. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Naxos/Hotels/gym",
+        "https://www.travelmyth.co.uk/Naxos/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Argo Boutique Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/gr/apartments-argo.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "08:00-22:00",
+        "equipment": [
+          "Resistance bands",
+          "Balance trainers"
+        ],
+        "extras": [
+          "Jacuzzi",
+          "Sauna",
+          "Steam room"
+        ],
+        "access": "EUR 10 per day"
+      },
+      "summary_en": "Gym open 08:00 to 22:00 at EUR 10 per day, with a spa that has a jacuzzi and sauna. No size is published.",
+      "summary_es": "Gimnasio abierto de 08:00 a 22:00 por 10 euros al día, con spa con jacuzzi y sauna. No se publica el tamaño.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Naxos/Hotels/gym",
+        "https://www.travelmyth.co.uk/Naxos/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Naxos Green Village Hotel",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a gym. No size, equipment or hours are published.",
+      "summary_es": "Figura con gimnasio. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Naxos/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}
