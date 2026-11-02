@@ -1,0 +1,88 @@
+{
+  "slug": "huelva-spain",
+  "city": "Huelva",
+  "country": "Spain",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Large basement gym with new equipment plus access to a sports club.",
+  "bestReason_es": "Gimnasio amplio en el sótano con equipos nuevos y acceso a un club deportivo.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "NH Luz Huelva",
+      "stars": 4,
+      "area": "Alameda Sundheim",
+      "bookingUrl": "https://www.booking.com/hotel/es/ngluzhuelva.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "Open daily",
+        "equipment": [
+          "Cardio machines",
+          "Weights"
+        ],
+        "extras": [
+          "Towels, fruit and water provided"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Gym with cardio machines and weights, free for guests and open daily, with towels, fruit and water. No size is published.",
+      "summary_es": "Gimnasio con máquinas de cardio y pesas, gratuito para huéspedes y abierto todos los días, con toallas, fruta y agua. No se publica el tamaño.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Huelva/Hotels/gym",
+        "https://www.booking.com/fourstars/city/es/huelva.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "AC Hotel Huelva by Marriott",
+      "stars": 4,
+      "area": "Avenida Andalucía",
+      "bookingUrl": "https://www.booking.com/hotel/es/ac-huelva.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a gym, but no equipment, size or hours are published.",
+      "summary_es": "Figura con gimnasio, pero no se publican equipamiento, tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Huelva/Hotels/gym",
+        "https://www.booking.com/fourstars/city/es/huelva.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Familia Conde",
+      "stars": 3,
+      "area": "Alameda Sundheim",
+      "bookingUrl": "https://www.booking.com/hotel/es/familia-conde.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "New equipment"
+        ],
+        "extras": [
+          "Access to a sports club"
+        ],
+        "access": "Guests can use the gym and sports club"
+      },
+      "summary_en": "Reviews describe a big basement gym with new equipment, and guests can also use a sports club. Some reviews are mixed on availability.",
+      "summary_es": "Las opiniones hablan de un gimnasio grande en el sótano con equipos nuevos, y los huéspedes pueden usar también un club deportivo. Algunas opiniones son dispares sobre su disponibilidad.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Huelva/Hotels/gym",
+        "https://www.booking.com/threestars/city/es/huelva.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

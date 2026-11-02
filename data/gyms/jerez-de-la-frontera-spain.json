@@ -1,0 +1,70 @@
+{
+  "slug": "jerez-de-la-frontera-spain",
+  "city": "Jerez de la Frontera",
+  "country": "Spain",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Full range of cardio machines and free weights including barbells and kettlebells, free for guests.",
+  "bestReason_es": "Gama completa de máquinas de cardio y peso libre con barras y kettlebells, gratis para huéspedes.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Casa Palacio María Luisa",
+      "stars": 5,
+      "area": "Casco antiguo",
+      "bookingUrl": "https://www.booking.com/hotel/es/casa-palacio-maria-luisa.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Outdoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym described as modern, well maintained and comprehensive, alongside an outdoor pool. No size or hours are published.",
+      "summary_es": "Gimnasio descrito como moderno, bien cuidado y completo, junto a una piscina exterior. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Jerez-de-la-Frontera/Hotels/gym",
+        "https://www.booking.com/fivestars/city/es/jerez-de-la-frontera.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hipotels Sherry Park",
+      "stars": 4,
+      "area": "Avenida Álvaro Domecq",
+      "bookingUrl": "https://www.booking.com/hotel/es/sherry-park.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "08:00-21:00",
+        "equipment": [
+          "Treadmills",
+          "Stationary bikes",
+          "Rowing machines",
+          "Ellipticals",
+          "Multi-station machines",
+          "Benches",
+          "Dumbbells",
+          "Barbells",
+          "Kettlebells"
+        ],
+        "extras": [],
+        "access": "Free for guests"
+      },
+      "summary_en": "Relatively small gym with treadmills, bikes, rowers, benches, dumbbells, barbells and kettlebells, free from 08:00 to 21:00. Some guests mention poor ventilation.",
+      "summary_es": "Gimnasio algo pequeño con cintas, bicis, remos, bancos, mancuernas, barras y kettlebells, gratuito de 08:00 a 21:00. Algunos huéspedes mencionan poca ventilación.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Jerez-de-la-Frontera/Hotels/gym",
+        "https://www.booking.com/fourstars/city/es/jerez-de-la-frontera.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

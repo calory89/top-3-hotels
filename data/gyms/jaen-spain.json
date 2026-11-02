@@ -1,0 +1,68 @@
+{
+  "slug": "jaen-spain",
+  "city": "Jaén",
+  "country": "Spain",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "24-hour gym with Technogym equipment that reviewers call one of the best hotel gyms they have used.",
+  "bestReason_es": "Gimnasio 24 horas con equipamiento Technogym que los huéspedes consideran de los mejores de hotel que han usado.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "HO By Olivencia Ciudad de Jaén",
+      "stars": 4,
+      "area": "Afueras",
+      "bookingUrl": "https://www.booking.com/hotel/es/hociudaddejaen.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Technogym cardio machines",
+          "Weights"
+        ],
+        "extras": [
+          "Free coffee machine in the gym",
+          "Paddle courts",
+          "Tennis courts",
+          "Outdoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "24-hour gym with Technogym cardio machines and weights that reviewers call modern and very complete. The hotel also has paddle and tennis courts.",
+      "summary_es": "Gimnasio 24 horas con máquinas de cardio Technogym y pesas, que las opiniones describen como moderno y muy completo. El hotel tiene además pistas de pádel y tenis.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Jaen/Hotels/gym",
+        "https://www.booking.com/fourstars/city/es/jaen.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Condestable Iranzo",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/condestable-iranzo.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Updated equipment"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Modest gym with updated equipment, adequate for basic workouts. Some reviews mention broken machines and poor ventilation.",
+      "summary_es": "Gimnasio modesto con equipamiento actualizado, suficiente para entrenar lo básico. Algunas opiniones mencionan máquinas averiadas y poca ventilación.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Jaen/Hotels/gym",
+        "https://www.booking.com/fourstars/city/es/jaen.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

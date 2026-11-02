@@ -1,0 +1,65 @@
+{
+  "slug": "leon-spain",
+  "city": "León",
+  "country": "Spain",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Fully equipped small gym with sauna and showers, praised for design and upkeep.",
+  "bestReason_es": "Gimnasio pequeño y completo con sauna y duchas, elogiado por su diseño y mantenimiento.",
+  "luxuryNote": "No 5-star hotel with a confirmed gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "AC Hotel León San Antonio by Marriott",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/sanantonio.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Fully equipped mini gym"
+        ],
+        "extras": [
+          "Sauna",
+          "Gym showers"
+        ],
+        "access": null
+      },
+      "summary_en": "Fully equipped mini gym with sauna and showers. Reviews praise its design and upkeep, though some found dumbbells missing.",
+      "summary_es": "Minigimnasio completo con sauna y duchas. Las opiniones elogian su diseño y mantenimiento, aunque algunos echaron en falta mancuernas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Leon/Hotels/gym",
+        "https://www.booking.com/fourstars/city/es/leon.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel MyPalace León",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/mypalace-leon.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Recently installed equipment"
+        ],
+        "extras": [],
+        "access": "Free for guests"
+      },
+      "summary_en": "Small gym with recently installed equipment in good working order, free to use. Guests suggest adding towels and water.",
+      "summary_es": "Gimnasio pequeño con equipos recién instalados y en buen estado, de uso gratuito. Los huéspedes sugieren añadir toallas y agua.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Leon/Hotels/gym",
+        "https://www.booking.com/fourstars/city/es/leon.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

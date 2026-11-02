@@ -1,0 +1,92 @@
+{
+  "slug": "lleida-spain",
+  "city": "Lleida",
+  "country": "Spain",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Very large, spacious gym with a wide variety of machines.",
+  "bestReason_es": "Gimnasio muy grande y amplio con gran variedad de máquinas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Finca Prats Hotel Golf & Spa",
+      "stars": 5,
+      "area": "N-240",
+      "bookingUrl": "https://www.booking.com/hotel/es/finca-prats-golf-spa.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool",
+          "Hot tubs",
+          "Steam bath",
+          "Sauna",
+          "Solarium"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre inside the spa, which has an indoor pool, hot tubs, steam bath and sauna. No equipment, size or hours are published.",
+      "summary_es": "Gimnasio dentro del spa, que tiene piscina cubierta, jacuzzis, baño de vapor y sauna. No se publican equipamiento, tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Lleida/Hotels/gym",
+        "https://www.booking.com/fivestars/city/es/lleida.html",
+        "https://www.expedia.com/Lleida-Hotels-Finca-Prats-Hotel-Golf-Spa.h2314288.Hotel-Information"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Nastasi Hotel & Spa",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/spa-del-nastasi.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Wide variety of machines"
+        ],
+        "extras": [
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Reviews describe a very large, spacious gym with a wide variety of machines. Some find parts of it outdated and mention broken equipment and poor lighting.",
+      "summary_es": "Las opiniones describen un gimnasio muy grande y amplio con gran variedad de máquinas. Algunos lo ven anticuado en parte y mencionan equipos rotos y poca luz.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Lleida/Hotels/gym",
+        "https://www.booking.com/fourstars/city/es/lleida.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Ramon Berenguer IV",
+      "stars": 2,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/ramon-berenguer-iv.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Several machines"
+        ],
+        "extras": [],
+        "access": "Free with the stay"
+      },
+      "summary_en": "Small gym with several basic machines, free with the stay. Guests ask for more dumbbells.",
+      "summary_es": "Gimnasio pequeño con varias máquinas básicas, gratuito con la estancia. Los huéspedes piden más mancuernas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Lleida/Hotels/gym",
+        "https://www.hotels.com/ho354203/ramon-berenguer-iv-lleida-spain"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

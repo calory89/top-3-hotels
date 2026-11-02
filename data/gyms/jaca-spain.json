@@ -1,0 +1,41 @@
+{
+  "slug": "jaca-spain",
+  "city": "Jaca",
+  "country": "Spain",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "The only Jaca hotel with gym details, a small room with basic equipment plus a pool.",
+  "bestReason_es": "El único hotel de Jaca con datos del gimnasio, una sala pequeña con equipo básico y piscina.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Eurostars Reina Felicia",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/eurostars-reina-felicia.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Basic fitness equipment"
+        ],
+        "extras": [
+          "Swimming pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Small, modest gym with basic equipment and access to a pool. Reviews say the equipment looks old and needs better upkeep.",
+      "summary_es": "Gimnasio pequeño y modesto con equipo básico y acceso a piscina. Las opiniones dicen que el equipo parece viejo y necesita mejor mantenimiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Jaca/Hotels/gym",
+        "https://www.booking.com/fourstars/city/es/jaca.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

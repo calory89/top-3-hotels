@@ -1,0 +1,64 @@
+{
+  "slug": "ibiza-spain",
+  "city": "Ibiza",
+  "country": "Spain",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Reviewers call it one of the best gyms they have used, with extensive modern equipment.",
+  "bestReason_es": "Los huéspedes lo consideran uno de los mejores gimnasios que han usado, con equipamiento moderno y abundante.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Standard, Ibiza",
+      "stars": 5,
+      "area": "Centro",
+      "bookingUrl": "https://www.booking.com/hotel/es/the-standard-ibiza.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a gym in the city centre, but no equipment, size or hours are published.",
+      "summary_es": "Figura con gimnasio en el centro de la ciudad, pero no se publican equipamiento, tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ibiza-Town/Hotels/gym",
+        "https://www.expedia.com/Ibiza-Town-Hotels-The-Standard-Ibiza.h73771315.Hotel-Information",
+        "https://www.booking.com/fivestars/city/es/ibiza.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Sud Ibiza Suites",
+      "stars": 4,
+      "area": "Centro",
+      "bookingUrl": "https://www.booking.com/hotel/es/sud-ibiza-suites.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Extensive, up-to-date equipment"
+        ],
+        "extras": [
+          "Free bicycle rental"
+        ],
+        "access": null
+      },
+      "summary_en": "Modern, well-equipped gym with extensive, up-to-date equipment. Reviewers call it one of the best gyms they have used.",
+      "summary_es": "Gimnasio moderno y bien equipado, con equipamiento abundante y actual. Los huéspedes lo consideran uno de los mejores que han usado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ibiza-Town/Hotels/gym",
+        "https://www.travelmyth.co.uk/Ibiza/Hotels/gym",
+        "https://www.booking.com/fourstars/city/es/ibiza.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}
