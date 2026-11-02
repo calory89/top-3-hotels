@@ -1,0 +1,88 @@
+{
+  "slug": "bilbao-spain",
+  "city": "Bilbao",
+  "country": "Spain",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Gym run by the Metropolitan club chain, with pools and spa, praised for equipment and cleanliness (access costs extra).",
+  "bestReason_es": "Gimnasio de la cadena Metropolitan, con piscinas y spa, elogiado por su equipamiento y limpieza (el acceso se paga aparte).",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Radisson Collection Bilbao",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/radisson-collection-bilbao.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Weights",
+          "Two treadmills",
+          "Exercise bike",
+          "Elliptical"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Gym open 24/7 with weights, two treadmills, an exercise bike and an elliptical. Some guests find it small or hot.",
+      "summary_es": "Gimnasio abierto 24/7 con pesas, dos cintas, una bici estática y una elíptica. A algunos huéspedes les parece pequeño o caluroso.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bilbao/Hotels/gym",
+        "https://www.booking.com/fivestars/city/es/bilbao.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Occidental Bilbao",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/occidental-bilbao.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Metropolitan club",
+          "Pools",
+          "Spa"
+        ],
+        "access": "Extra fee (guests mention about 8 euros)"
+      },
+      "summary_en": "The gym is part of the Metropolitan club chain, described as superbly equipped and clean, with pools and a spa. Access is not included in the room rate; guests mention about 8 euros.",
+      "summary_es": "El gimnasio pertenece a la cadena Metropolitan, descrito como muy bien equipado y limpio, con piscinas y spa. El acceso no está incluido en la tarifa; los huéspedes hablan de unos 8 euros.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bilbao/Hotels/gym",
+        "https://www.travelmyth.co.uk/Bilbao/Hotels/gym-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "voco Bilbao - City by IHG",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [],
+        "access": "Included in room price"
+      },
+      "summary_en": "Small gym open 24/7 with a good variety of equipment, included in the room price. Some guests would like heavier weights.",
+      "summary_es": "Gimnasio pequeño abierto 24/7 con buena variedad de equipos, incluido en el precio. Algunos huéspedes querrían pesas más pesadas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bilbao/Hotels/gym",
+        "https://www.travelmyth.co.uk/Bilbao/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

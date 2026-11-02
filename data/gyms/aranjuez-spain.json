@@ -1,0 +1,65 @@
+{
+  "slug": "aranjuez-spain",
+  "city": "Aranjuez",
+  "country": "Spain",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "24-hour gym with modern equipment and a large wellness centre with spa and six padel courts.",
+  "bestReason_es": "Gimnasio 24 horas con equipos modernos y un gran centro de bienestar con spa y seis pistas de pádel.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Occidental Aranjuez",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/barceloaranjuez.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Modern cardio and strength equipment"
+        ],
+        "extras": [
+          "Spa with thermal pool, sauna and Turkish bath",
+          "Six padel courts",
+          "Outdoor pool"
+        ],
+        "access": "No children"
+      },
+      "summary_en": "Open 24 hours, with extensive modern equipment that reviews praise for cleanliness and short waits. The hotel also has a large wellness centre with spa and six padel courts.",
+      "summary_es": "Abierto las 24 horas, con equipos modernos y abundantes que las opiniones elogian por su limpieza y pocas esperas. El hotel tiene además un gran centro de bienestar con spa y seis pistas de pádel.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Aranjuez/Hotels/gym",
+        "https://www.travelmyth.co.uk/Aranjuez/Hotels/gym-four_star",
+        "https://www.hotelgyms.com/hotels/es/aranjuez/occidental-aranjuez/91554"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "NH Collection Palacio de Aranjuez",
+      "stars": 4,
+      "area": "Centro",
+      "bookingUrl": "https://www.booking.com/hotel/es/nh-collection-palacio-de-aranjuez.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed as having a gym, opposite the Royal Palace. No gym details are published.",
+      "summary_es": "Figura con gimnasio, frente al Palacio Real. No se publican detalles del gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Aranjuez/Hotels/gym",
+        "https://www.travelmyth.co.uk/Aranjuez/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

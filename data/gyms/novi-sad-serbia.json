@@ -1,0 +1,67 @@
+{
+  "slug": "novi-sad-serbia",
+  "city": "Novi Sad",
+  "country": "Serbia",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Spa and wellness centre with a fitness centre, sauna, hot tub and Turkish bath.",
+  "bestReason_es": "Spa y centro wellness con gimnasio, sauna, bañera de hidromasaje y baño turco.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Prezident Luxury Hotel Wellnes&Spa",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/rs/prezident.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Spa",
+          "Hot tub",
+          "Massage"
+        ],
+        "access": null
+      },
+      "summary_en": "The hotel has a fitness centre and spa services, with a hot tub and massages. No size, equipment or hours are published.",
+      "summary_es": "El hotel tiene gimnasio y servicios de spa, con bañera de hidromasaje y masajes. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Novi-Sad/Hotels/gym",
+        "https://www.booking.com/fivestars/city/rs/novi-sad.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Sheraton Novi Sad",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/rs/sheraton-novi-sad.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Sauna",
+          "Hot tub",
+          "Turkish bath",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Spa and wellness centre with a fitness centre, sauna, hot tub and Turkish bath. No size, equipment or hours are published.",
+      "summary_es": "Spa y centro wellness con gimnasio, sauna, bañera de hidromasaje y baño turco. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Novi-Sad/Hotels/gym",
+        "https://www.booking.com/fourstars/city/rs/novi-sad.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

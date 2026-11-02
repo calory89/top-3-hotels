@@ -1,0 +1,69 @@
+{
+  "slug": "altea-spain",
+  "city": "Altea",
+  "country": "Spain",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Gym backed by a thalassotherapy spa, several pools and dedicated sports services for athletes.",
+  "bestReason_es": "Gimnasio respaldado por un spa de talasoterapia, varias piscinas y servicios deportivos para atletas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "SH Villa Gadea",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/melia-villa-gadea.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Thalassotherapy spa",
+          "Several pools",
+          "Services for athletes"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym alongside a thalassotherapy spa, several pools and dedicated sports services, including special services for athletes. No size, hours or equipment list are published.",
+      "summary_es": "Gimnasio junto a un spa de talasoterapia, varias piscinas y servicios deportivos, con atención especial para deportistas. No se publican tamaño, horario ni lista de equipos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Altea/Hotels/gym",
+        "https://www.booking.com/fivestars/city/es/altea.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Tossal d'Altea",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/tossal-d-altea.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Elliptical",
+          "Exercise bike",
+          "Weight bench",
+          "Dumbbells"
+        ],
+        "extras": [
+          "Yoga and wellness classes"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness room with an elliptical, exercise bike, weight bench and dumbbells, plus a naturally lit wooden space used for yoga and wellness classes.",
+      "summary_es": "Sala de fitness con elíptica, bicicleta estática, banco de pesas y mancuernas, además de un espacio de madera con luz natural para clases de yoga y bienestar.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Altea/Hotels/gym",
+        "https://www.booking.com/fourstars/city/es/altea.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

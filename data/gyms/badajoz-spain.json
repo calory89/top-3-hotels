@@ -1,0 +1,71 @@
+{
+  "slug": "badajoz-spain",
+  "city": "Badajoz",
+  "country": "Spain",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Free gym open 07:00 to 23:00 with treadmill, cross trainer, bikes and free weights.",
+  "bestReason_es": "Gimnasio gratuito de 07:00 a 23:00 con cinta, elíptica, bicicletas y peso libre.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "NH Gran Hotel Casino de Extremadura",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/nhgranhotelcasinodeextremadura.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "07:00-23:00",
+        "equipment": [
+          "Treadmill",
+          "Cross trainer",
+          "Exercise bikes",
+          "Free weights"
+        ],
+        "extras": [],
+        "access": "Free for guests"
+      },
+      "summary_en": "Complimentary gym open daily from 07:00 to 23:00 with a treadmill, cross trainer, exercise bikes and free weights.",
+      "summary_es": "Gimnasio gratuito abierto a diario de 07:00 a 23:00 con cinta de correr, elíptica, bicicletas estáticas y peso libre.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Badajoz/Hotels/gym",
+        "https://www.minorhotels.com/es/destinations/spain/badajoz/nh-gran-hotel-casino-extremadura"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Badajoz Center",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/badajozcenter.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Multi-station",
+          "Spinning bike",
+          "Cross trainer",
+          "Treadmills",
+          "Weights"
+        ],
+        "extras": [
+          "Towels and water"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym with a multi-station, spinning bike, cross trainer, treadmills and weights, with towels and water. Some reviews call it basic and dated and say there are no dumbbells.",
+      "summary_es": "Gimnasio con multiestación, bicicleta de spinning, elíptica, cintas y pesas, con toallas y agua. Algunas opiniones lo ven básico y anticuado y dicen que no hay mancuernas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Badajoz/Hotels/gym",
+        "https://www.travelmyth.co.uk/Badajoz/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

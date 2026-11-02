@@ -1,0 +1,82 @@
+{
+  "slug": "freetown-sierra-leone",
+  "city": "Freetown",
+  "country": "Sierra Leone",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Health club with an outdoor pool and two tennis courts; guests call the gym pretty decent.",
+  "bestReason_es": "Club de salud con piscina exterior y dos pistas de tenis; los huéspedes dicen que el gimnasio está bastante bien.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Richcastle Hotel",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a gym, but no size, equipment or hours are published.",
+      "summary_es": "Figura con gimnasio, pero no se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Freetown/Hotels/gym",
+        "https://www.travelmyth.co.uk/Freetown/Hotels/gym-five_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Radisson Blu Mammy Yoko Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/sl/radisson-blu-mammy-yoko.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Outdoor pool",
+          "2 outdoor tennis courts"
+        ],
+        "access": null
+      },
+      "summary_en": "Health club with an outdoor pool and two outdoor tennis courts. Guests describe great facilities including the gym, and call it pretty decent.",
+      "summary_es": "Club de salud con piscina exterior y dos pistas de tenis al aire libre. Los huéspedes destacan las instalaciones, gimnasio incluido, y lo califican de bastante bueno.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Freetown/Hotels/gym",
+        "https://www.hotels.com/ho454848/radisson-blu-mammy-yoko-hotel-freetown-freetown-sierra-leone"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Golden Tulip Essential Kimbima Freetown",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a gym, but no size, equipment or hours are published.",
+      "summary_es": "Figura con gimnasio, pero no se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Freetown/Hotels/gym",
+        "https://www.travelmyth.co.uk/Freetown/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "slug": "benicassim-spain",
+  "city": "Benicàssim",
+  "country": "Spain",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Gym inside a thalasso clinic with personal trainer, physiotherapists, thermal indoor pool and yoga.",
+  "bestReason_es": "Gimnasio dentro de una clínica de talasoterapia con entrenador personal, fisioterapeutas, piscina termal cubierta y yoga.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "PALASIET Wellness Clinic&Thalasso 4 SUP",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/el-palasiet.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Personal trainer",
+          "Indoor thermal pool",
+          "Sauna and hammam",
+          "Yoga and tai chi"
+        ],
+        "access": null
+      },
+      "summary_en": "In-house gym within a thalasso clinic with a personal trainer, physiotherapists, an indoor thermal pool, sauna and hammam, plus yoga and tai chi. No equipment list is published.",
+      "summary_es": "Gimnasio propio dentro de una clínica de talasoterapia con entrenador personal, fisioterapeutas, piscina termal cubierta, sauna y hammam, además de yoga y taichí. No se publica lista de equipos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Benicassim/Hotels/gym",
+        "https://www.travelmyth.co.uk/Benicassim/Hotels/gym-four_star",
+        "https://www.hotelgyms.com/hotels/es/benicassim/thalasso-hotel-el-palasiet/93929"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Albades Hotel & Spa - Adults Only - 4 Star Superior",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/albades-only-adults.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Spa",
+          "Heated indoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Adults-only hotel listed with a gym, a spa and a heated indoor pool. No gym details are published.",
+      "summary_es": "Hotel solo para adultos con gimnasio, spa y piscina cubierta climatizada. No se publican detalles del gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Benicassim/Hotels/gym",
+        "https://www.travelmyth.co.uk/Benicassim/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Bulevard",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Listed with a gym, pool and cafeteria. No gym details are published.",
+      "summary_es": "Figura con gimnasio, piscina y cafetería. No se publican detalles del gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Benicassim/Hotels/gym",
+        "https://www.travelmyth.co.uk/Benicassim/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

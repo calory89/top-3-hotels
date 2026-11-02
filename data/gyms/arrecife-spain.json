@@ -1,0 +1,65 @@
+{
+  "slug": "arrecife-spain",
+  "city": "Arrecife",
+  "country": "Spain",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Fitness centre alongside a spa with sauna, steam room and an indoor pool.",
+  "bestReason_es": "Gimnasio junto a un spa con sauna, baño de vapor y piscina cubierta.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Arrecife Gran Hotel & Spa",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/arrecife-gran.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Spa with sauna and steam room",
+          "Hot tub",
+          "Indoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Has a fitness centre, plus a spa with sauna, steam room, hot tub and an indoor pool. No gym equipment, size or hours are published.",
+      "summary_es": "Cuenta con gimnasio, además de spa con sauna, baño de vapor, jacuzzi y piscina cubierta. No se publican equipos, tamaño ni horario del gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Arrecife/Hotels/gym",
+        "https://www.travelmyth.co.uk/Arrecife/Hotels/gym-five_star",
+        "https://www.hotels.com/ho225772"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Hotel Lancelot",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/lancelot.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Rooftop pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Listed as having a fitness centre, plus a rooftop pool. No gym details are published.",
+      "summary_es": "Figura con gimnasio, además de piscina en la azotea. No se publican detalles del gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Arrecife/Hotels/gym-three_star",
+        "https://www.hotels.com/ho324156"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

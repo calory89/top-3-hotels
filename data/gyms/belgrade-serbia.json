@@ -1,0 +1,96 @@
+{
+  "slug": "belgrade-serbia",
+  "city": "Belgrade",
+  "country": "Serbia",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Gym inside a spa centre of over 1,200 m2, with cardio machines and heavier weights; guests describe a large fitness room.",
+  "bestReason_es": "Gimnasio dentro de un spa de más de 1.200 m2, con máquinas de cardio y pesos más pesados; los huéspedes hablan de una sala de fitness grande.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Metropol Palace, Belgrade",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/rs/metropol-palace.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio machines",
+          "Workout machines",
+          "Heavier weights"
+        ],
+        "extras": [
+          "Spa centre over 1,200 m2",
+          "Pool",
+          "Pilates"
+        ],
+        "access": "Pool and spa access included"
+      },
+      "summary_en": "The gym sits inside a spa centre of over 1,200 m2 and has cardio and workout machines plus heavier weights. Guests mention a large fitness room with professional-grade machines and pilates, though some find it on the smaller side.",
+      "summary_es": "El gimnasio está dentro de un spa de más de 1.200 m2 y tiene máquinas de cardio y musculación además de pesos más pesados. Los huéspedes hablan de una sala amplia con máquinas profesionales y pilates, aunque a algunos les parece algo pequeña.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Belgrade/Hotels/gym",
+        "https://www.booking.com/fivestars/city/rs/belgrade.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "IN Hotel Beograd",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/rs/in-beograd.html",
+      "website": null,
+      "gym": {
+        "sizeM2": 220,
+        "hours": null,
+        "equipment": [
+          "Cardio equipment"
+        ],
+        "extras": [
+          "Separate locker rooms",
+          "Sauna",
+          "Hydro massage tub"
+        ],
+        "access": "Included in the room rate"
+      },
+      "summary_en": "A 220 m2 fitness area with cardio equipment, separate locker rooms, sauna and hydro massage tub, included in the room rate.",
+      "summary_es": "Zona de fitness de 220 m2 con equipos de cardio, vestuarios separados, sauna y bañera de hidromasaje, incluida en el precio de la habitación.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Belgrade/Hotels/gym",
+        "https://www.booking.com/fourstars/city/rs/belgrade.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Putnik Inn Belgrade",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/rs/tulip-inn-putnik-belgrade.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Pool",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Reviews describe the gym as well equipped and spacious, though some equipment may need updating. The pool and spa get mixed reviews.",
+      "summary_es": "Las opiniones describen el gimnasio como bien equipado y amplio, aunque parte del equipo necesitaría renovarse. La piscina y el spa reciben opiniones dispares.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Belgrade/Hotels/gym-three_star",
+        "https://www.booking.com/threestars/city/rs/belgrade.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "slug": "antequera-spain",
+  "city": "Antequera",
+  "country": "Spain",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Described as a huge gym with weight equipment comparable to a serious gym, free for guests, plus four padel courts.",
+  "bestReason_es": "Descrito como un gimnasio enorme con equipo de pesas comparable al de un gimnasio serio, gratuito para huéspedes y con cuatro pistas de pádel.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Finca Eslava",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/finca-eslava.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Weight training equipment"
+        ],
+        "extras": [
+          "Four padel courts",
+          "Swimming pool",
+          "Spa"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Review summaries describe a huge, well-run gym with weight equipment comparable to a serious gym, free for guests. Guests also get four padel courts, a pool and the spa.",
+      "summary_es": "Los resúmenes de opiniones describen un gimnasio enorme y bien gestionado, con equipo de pesas comparable al de un gimnasio serio y gratuito para huéspedes. También hay cuatro pistas de pádel, piscina y spa.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Antequera/Hotels/gym",
+        "https://www.travelmyth.co.uk/Antequera/Hotels/gym-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Fuente del Sol",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Private spa",
+          "Pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Listed as having a gym, with a private spa and pool in a countryside setting. No gym details are published.",
+      "summary_es": "Figura con gimnasio, además de spa privado y piscina en un entorno rural. No se publican detalles del gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Antequera/Hotels/gym",
+        "https://www.travelmyth.co.uk/Antequera/Hotels/gym-four_star",
+        "https://www.hotels.com/ho296424"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Los Dólmenes",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/los-dolmenes.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed as having a gym. No equipment, size or hours are published.",
+      "summary_es": "Figura con gimnasio. No se publican equipos, tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Antequera/Hotels/gym",
+        "https://www.travelmyth.co.uk/Antequera/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

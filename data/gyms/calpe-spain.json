@@ -1,0 +1,87 @@
+{
+  "slug": "calpe-spain",
+  "city": "Calpe",
+  "country": "Spain",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Reviewers call it clean, spacious and well equipped, with a sauna.",
+  "bestReason_es": "Los huéspedes lo describen limpio, amplio y bien equipado, con sauna.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel RH Ifach",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/sol-ifach.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Reviews describe a clean, spacious and well-equipped gym with a sauna. Some mention no air conditioning.",
+      "summary_es": "Las opiniones describen un gimnasio limpio, amplio y bien equipado, con sauna. Algunos echan en falta aire acondicionado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Calpe/Hotels/gym",
+        "https://www.travelmyth.co.uk/Calpe/Hotels/gym-four_star",
+        "https://www.booking.com/fivestars/city/es/calpe.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "AR Diamante Beach & SPA Hotel 4 SUP",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/diamante-beach.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Spa and wellness centre"
+        ],
+        "access": null
+      },
+      "summary_en": "Has a gym and a full spa and wellness centre with treatments. No gym details are published.",
+      "summary_es": "Tiene gimnasio y un completo centro de spa y bienestar con tratamientos. No se publican detalles del gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Calpe/Hotels/gym",
+        "https://www.travelmyth.co.uk/Calpe/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Porto Calpe",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/porto-calpe.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio machines",
+          "Fitball"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Functional, clean gym with cardio machines and a fitball, but only a few machines and not suited to weightlifting. One guest found the treadmill out of order.",
+      "summary_es": "Gimnasio funcional y limpio con máquinas de cardio y fitball, pero con pocas máquinas y poco apto para pesas. Un huésped encontró la cinta averiada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Calpe/Hotels/gym",
+        "https://www.travelmyth.co.uk/Calpe/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

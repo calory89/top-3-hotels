@@ -1,0 +1,95 @@
+{
+  "slug": "benalmadena-spain",
+  "city": "Benalmádena",
+  "country": "Spain",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Modern gym with a full equipment set and a professional trainer on site, inside a spa hotel.",
+  "bestReason_es": "Gimnasio moderno con equipamiento completo y entrenador profesional, dentro de un hotel con spa.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Vincci Selección Aleysa",
+      "stars": 5,
+      "area": "Benalmádena Costa",
+      "bookingUrl": "https://www.booking.com/hotel/es/aleysaplaya.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Strength equipment",
+          "Cardio equipment"
+        ],
+        "extras": [
+          "Yoga or Pilates",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym with equipment for strength, flexibility and cardio, plus yoga or Pilates with garden or sea views and a spa. No size or hours are published.",
+      "summary_es": "Gimnasio con equipos de fuerza, flexibilidad y cardio, además de yoga o pilates con vistas al jardín o al mar y spa. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Benalmadena/Hotels/gym",
+        "https://www.travelmyth.co.uk/Benalmadena/Hotels/gym-five_star",
+        "https://www.vinccihoteles.com/en/hotels/malaga/vincci-seleccion-aleysa"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Benalmadena Palace Spa",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/benalmadenapalace.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Professional trainer",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Modern gym with a full set of equipment and a professional trainer present. No size or hours are published.",
+      "summary_es": "Gimnasio moderno con equipamiento completo y entrenador profesional presente. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Benalmadena/Hotels/gym",
+        "https://www.travelmyth.co.uk/Benalmadena/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "San Fermín by Dorobe",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Treadmill",
+          "Cross trainer",
+          "Exercise bike",
+          "Weights machine",
+          "Free weights"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Gym with one treadmill, a cross trainer, an exercise bike, a weights machine and free weights. Reviews call it clean with good machines, if slightly small.",
+      "summary_es": "Gimnasio con una cinta, una elíptica, una bicicleta estática, una máquina de pesas y peso libre. Las opiniones lo ven limpio y con buenas máquinas, aunque algo pequeño.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Benalmadena/Hotels/gym",
+        "https://www.travelmyth.co.uk/Benalmadena/Hotels/gym-three_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "slug": "burgos-spain",
+  "city": "Burgos",
+  "country": "Spain",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Free gym open 7:00 to 23:00 with a heated indoor pool, sauna and padel court.",
+  "bestReason_es": "Gimnasio gratuito de 7:00 a 23:00 con piscina cubierta climatizada, sauna y pista de pádel.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Landa",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/landa.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool",
+          "Outdoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Listed with a gym, plus a Gothic-style indoor pool and an outdoor pool praised by guests. No gym details are published. Just off the main highway, about 5 minutes' drive from central Burgos.",
+      "summary_es": "Figura con gimnasio, además de una piscina cubierta de estilo gótico y otra exterior que los huéspedes elogian. No hay detalles del gimnasio. Junto a la autovía, a unos 5 minutos en coche del centro de Burgos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Burgos/Hotels/gym",
+        "https://www.booking.com/fivestars/city/es/burgos.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Abba Burgos",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/abbaburgos.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "07:00-23:00",
+        "equipment": [],
+        "extras": [
+          "Heated indoor pool",
+          "Sauna",
+          "Padel court"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Well-equipped gym, free for guests and open 7:00 to 23:00, with a heated indoor pool, sauna and padel court. Reviews say it is on the small side and a few machines do not work well.",
+      "summary_es": "Gimnasio bien equipado, gratuito y abierto de 7:00 a 23:00, con piscina cubierta climatizada, sauna y pista de pádel. Las opiniones dicen que es algo pequeño y que alguna máquina falla.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Burgos/Hotels/gym",
+        "https://www.travelmyth.co.uk/Burgos/Hotels/gym-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "aviles-spain",
+  "city": "Avilés",
+  "country": "Spain",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "24-hour gym, free for guests, with towels provided.",
+  "bestReason_es": "Gimnasio 24 horas, gratuito para huéspedes y con toallas.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Oca Villa de Avilés Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/villadeaviles.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Towels provided"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Free 24-hour gym with towels. Reviews call it well equipped and clean, though some find it small.",
+      "summary_es": "Gimnasio gratuito 24 horas con toallas. Las opiniones lo describen como bien equipado y limpio, aunque a algunos les parece pequeño.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Aviles/Hotels/gym",
+        "https://www.travelmyth.co.uk/Aviles/Hotels/gym-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Hotel La Serrana, antiguo 40 Nudos",
+      "stars": 3,
+      "area": "Historic centre",
+      "bookingUrl": "https://www.booking.com/hotel/es/luzana.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "In the historic centre and listed as having a gym. No gym details are published.",
+      "summary_es": "En el casco histórico y figura con gimnasio. No se publican detalles del gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Aviles/Hotels/gym",
+        "https://www.travelmyth.co.uk/Aviles/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}
