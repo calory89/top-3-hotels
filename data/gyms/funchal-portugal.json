@@ -1,0 +1,92 @@
+{
+  "slug": "funchal-portugal",
+  "city": "Funchal",
+  "country": "Portugal",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Modern, well-equipped gym with classes, personal training, indoor pool, sauna and steam room.",
+  "bestReason_es": "Gimnasio moderno y bien equipado con clases, entrenamiento personal, piscina cubierta, sauna y baño de vapor.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Enotel Lido - All Inclusive",
+      "stars": 5,
+      "area": "Lido",
+      "bookingUrl": "https://www.booking.com/hotel/pt/lido-madeira.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Fitness and aerobics classes",
+          "Steam room",
+          "Full-service spa",
+          "Indoor and outdoor pools"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness facilities with fitness and aerobics classes, a steam room, a full-service spa and indoor and outdoor pools. No size, hours or equipment list are published.",
+      "summary_es": "Gimnasio con clases de fitness y aeróbic, baño de vapor, spa completo y piscinas cubierta y exterior. No se publican tamaño, horario ni lista de equipos.",
+      "sources": [
+        "https://www.expedia.com/Funchal-Hotels-Hotel-With-Gym.0-0-d1232-thotelwithgym.Travel-Guide-Filter-Hotels",
+        "https://www.travelmyth.co.uk/Funchal/Hotels/gym-five_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Porto Mare - PortoBay",
+      "stars": 4,
+      "area": "Lido",
+      "bookingUrl": "https://www.booking.com/hotel/pt/porto-mare.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Fitness classes",
+          "Personal training",
+          "Indoor pool",
+          "Sauna",
+          "Steam room"
+        ],
+        "access": null
+      },
+      "summary_en": "Guests call the gym compact but modern, well equipped and well maintained. The hotel offers fitness classes, personal training, an indoor pool, sauna and steam room.",
+      "summary_es": "Los huéspedes describen el gimnasio como compacto pero moderno, bien equipado y cuidado. El hotel ofrece clases, entrenamiento personal, piscina cubierta, sauna y baño de vapor.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Funchal/Hotels/gym-four_star",
+        "https://www.expedia.com/Funchal-Hotels-Hotel-With-Gym.0-0-d1232-thotelwithgym.Travel-Guide-Filter-Hotels"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Dorisol Mimosa Studio Hotel",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pt/dorisolmimosa.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Tennis courts",
+          "Swimming pools"
+        ],
+        "access": null
+      },
+      "summary_en": "Compact, well-equipped gym, with tennis courts and swimming pools also available to guests.",
+      "summary_es": "Gimnasio compacto y bien equipado; los huéspedes también pueden usar pistas de tenis y piscinas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Funchal/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}
