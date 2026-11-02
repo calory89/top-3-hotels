@@ -39,7 +39,10 @@
         "https://www.booking.com/fourstars/city/gb/derby.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/727861485.jpg?k=a85757ca303c413d922c987be8b14e9e1b0a7acd5fa653090af3fa69406ec00e&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Leonardo Hotel Derby",
@@ -63,7 +66,10 @@
         "https://www.booking.com/fourstars/city/gb/derby.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/780576477.jpg?k=283a96970e7ea17bc0e10a4fe022a5995f37bd7ac09148ae97da7a5c36a50656&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "B&B HOTEL Derby",
@@ -90,7 +96,10 @@
         "https://www.booking.com/threestars/city/gb/derby.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/785183913.jpg?k=7b3c196b2f2dd5e00b76ca3b2bae7443bfcf7fe087dfd0faedc9ccdf33c3fcb3&o=",
+        "gym": false
+      }
     }
   }
 }

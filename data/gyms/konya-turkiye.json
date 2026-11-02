@@ -39,7 +39,10 @@
         "https://www.booking.com/fivestars/city/tr/konya.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/856292205.jpg?k=b2a06e6de93a4daf972a7b5e12f599b852bd06f907abe00f861286b433accb40&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Bera Konya Hotel",
@@ -63,7 +66,10 @@
         "https://www.booking.com/fourstars/city/tr/konya.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/621665072.jpg?k=ae7f1bcc623451f39eea32ff447bbfbaf0c07987b57724383810d2c1765fda04&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "Rumi Hotel",
@@ -85,7 +91,10 @@
         "https://www.booking.com/threestars/city/tr/konya.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/28853918.jpg?k=8f61882b8dab99e4d4d36b8d18063f1e8f84a42558de19136be5806a1147a10a&o=",
+        "gym": true
+      }
     }
   }
 }

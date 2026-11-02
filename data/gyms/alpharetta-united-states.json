@@ -1,0 +1,90 @@
+{
+  "slug": "alpharetta-united-states",
+  "city": "Alpharetta",
+  "country": "United States",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Wellness-focused hotel whose gym guests rate for size and variety, with workout gear in every room.",
+  "bestReason_es": "Hotel centrado en el bienestar cuyo gimnasio destacan los huéspedes por tamaño y variedad, con material de ejercicio en cada habitación.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "EVEN Hotel Alpharetta - Avalon Area by IHG",
+      "stars": 4,
+      "area": "Avalon",
+      "bookingUrl": "https://www.booking.com/hotel/us/even-hotels-alpharetta.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Diverse gym equipment"
+        ],
+        "extras": [
+          "In-room exercise equipment",
+          "Stretch bands, exercise balls and yoga props in rooms"
+        ],
+        "access": null
+      },
+      "summary_en": "Dedicated gym that guests describe as large, varied and very clean. Rooms also include exercise equipment, stretch bands, balls and yoga props.",
+      "summary_es": "Gimnasio propio que los huéspedes describen como amplio, variado y muy limpio. Las habitaciones también tienen material de ejercicio, bandas, pelotas y accesorios de yoga.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Alpharetta/Hotels/gym",
+        "https://www.booking.com/fourstars/city/us/alpharetta.html",
+        "https://www.booking.com/fivestars/city/us/alpharetta.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Atlanta Marriott Alpharetta",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/atlanta-marriott-alpharetta.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Two pools",
+          "Whirlpool"
+        ],
+        "access": null
+      },
+      "summary_en": "Described as having a large fitness center, plus two pools and a whirlpool. No equipment list or hours are published.",
+      "summary_es": "Se describe con un gimnasio amplio, además de dos piscinas y un jacuzzi. No se publican equipos ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Alpharetta/Hotels/gym",
+        "https://www.booking.com/fourstars/city/us/alpharetta.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Home2 Suites By Hilton Alpharetta, Ga",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/home2-suites-by-hilton-alpharetta-ga.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Outdoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness center and outdoor pool listed. No details on size, equipment or hours.",
+      "summary_es": "Tiene gimnasio y piscina exterior. No hay datos de tamaño, equipos ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Alpharetta/Hotels/gym",
+        "https://www.booking.com/threestars/city/us/alpharetta.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

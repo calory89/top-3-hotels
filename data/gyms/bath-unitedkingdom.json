@@ -32,7 +32,10 @@
         "https://www.travelmyth.co.uk/Bath/Hotels/gym-five_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/25735388.jpg?k=b9fa0cbd2e2cb62c5d377b2e2d70daeb709e22cddf4df40e3d003145df8a02c9&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Hampton By Hilton Bath City",
@@ -57,7 +60,10 @@
         "https://www.travelmyth.co.uk/Bath/Hotels/gym-four_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/928951090.jpg?k=9ab2e59f27d98670016ec6ca0bb362d6792489e5adf2df57e799fac1ae42a9e7&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Bath YMCA Hostel",
@@ -80,7 +86,10 @@
         "https://www.travelmyth.co.uk/Bath/Hotels/gym"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/607068643.jpg?k=1a2a27022cb7e21c8d9e82d9fe8ee1e84b6d0f8275ffbb4f30d4afd5f57aa67d&o=",
+        "gym": false
+      }
     }
   }
 }

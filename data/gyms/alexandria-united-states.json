@@ -1,0 +1,100 @@
+{
+  "slug": "alexandria-united-states",
+  "city": "Alexandria",
+  "country": "United States",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Technogym equipment with free weights, fitness classes, infrared sauna and cold plunge.",
+  "bestReason_es": "Equipos Technogym con peso libre, clases de fitness, sauna de infrarrojos y baño de agua fría.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "The Satire, Autograph Collection",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/the-satire-autograph-collection.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Technogym cross-trainers and bikes",
+          "Free weights",
+          "Circuit machines"
+        ],
+        "extras": [
+          "Fitness classes on the terrace",
+          "Pilates",
+          "Infrared sauna",
+          "Cold plunge"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym with Technogym cardio, free weights and circuit machines, plus terrace fitness classes, Pilates, an infrared sauna and a cold plunge.",
+      "summary_es": "Gimnasio con cardio Technogym, peso libre y máquinas de circuito, además de clases en la terraza, pilates, sauna de infrarrojos y baño de agua fría.",
+      "sources": [
+        "https://www.travelmyth.com/Alexandria-Virginia/Hotels/gym",
+        "https://www.booking.com/fourstars/city/us/alexandria.html",
+        "https://www.booking.com/fivestars/city/us/alexandria.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Archer Hotel Old Town Alexandria",
+      "stars": 4,
+      "area": "Old Town",
+      "bookingUrl": "https://www.booking.com/hotel/us/archerhoteloldtownalexandria.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Treadmills",
+          "Ellipticals",
+          "Spin bikes",
+          "Peloton bikes",
+          "Premium free weights"
+        ],
+        "extras": [
+          "Live weekly Peloton classes"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness room with treadmills, ellipticals, spin bikes, Peloton bikes with live weekly classes and premium free weights.",
+      "summary_es": "Sala de fitness con cintas, elípticas, bicis de spinning, bicis Peloton con clases semanales en directo y peso libre de calidad.",
+      "sources": [
+        "https://www.travelmyth.com/Alexandria-Virginia/Hotels/gym",
+        "https://www.booking.com/fourstars/city/us/alexandria.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Residence Inn Alexandria Old Town/Duke Street",
+      "stars": 3,
+      "area": "Old Town",
+      "bookingUrl": "https://www.booking.com/hotel/us/residence-inn-alexandria-old-town.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio equipment",
+          "Weight equipment"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Guests describe the gym as larger than expected and well stocked with cardio and weight equipment, though some machines could be better.",
+      "summary_es": "Los huéspedes dicen que el gimnasio es más grande de lo esperado y está bien surtido de cardio y pesas, aunque algunas máquinas podrían ser mejores.",
+      "sources": [
+        "https://www.travelmyth.com/Alexandria-Virginia/Hotels/gym",
+        "https://www.booking.com/threestars/city/us/alexandria.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

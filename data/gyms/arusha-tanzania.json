@@ -33,7 +33,10 @@
         "https://www.booking.com/fivestars/city/tz/arusha.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/931783343.jpg?k=c58b1a24ae3dd6060c9c94c8beb2d76a3c126ee8471f1cf1d8046ca1d914263b&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Sanna Boutique Hotel",
@@ -62,7 +65,10 @@
         "https://www.booking.com/fourstars/city/tz/arusha.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/514919219.jpg?k=db19ec3e8880b7b38b4bd3ca2ada0c383e27ce3038425fb520de14d62862efc1&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Greenside Hotel",
@@ -84,7 +90,10 @@
         "https://www.booking.com/threestars/city/tz/arusha.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/563383181.jpg?k=70f1ccf9605bba8ddaec2553fea09248c11880d070c2c85b1206805d1a0ba71f&o=",
+        "gym": false
+      }
     }
   }
 }

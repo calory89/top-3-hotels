@@ -29,7 +29,10 @@
         "https://www.booking.com/fivestars/city/gb/blackpool.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/215232808.jpg?k=f2aa092ba92c35dff7ead08c6e7f40d23f6fedd9fcc4147778ed91161ac9f658&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Village Hotel Blackpool",
@@ -58,7 +61,10 @@
         "https://www.booking.com/fourstars/city/gb/blackpool.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/109379451.jpg?k=baff58dd59459cc504a43c26a51d7302598152b6367147b804e0271374c57cfd&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Cliffs Hotel",
@@ -88,7 +94,10 @@
         "https://www.booking.com/threestars/city/gb/blackpool.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/399807703.jpg?k=5085310b1300b8ce4ccca3ffe61d7057fd8e9e60e8d8f320f43e57cd298d51bc&o=",
+        "gym": false
+      }
     }
   }
 }

@@ -34,7 +34,10 @@
         "https://www.booking.com/fivestars/city/ch/lugano.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/248266124.jpg?k=5105a522937befe96a15adccf158dd192c28c4b23408d73de28e1b10b65d02ff&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Villa Sassa",
@@ -61,7 +64,10 @@
         "https://www.booking.com/fourstars/city/ch/lugano.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/245049305.jpg?k=f742d3b0a3fe2fb8513754baa08ca321ef2ac10765433ef9f6d0ccd3939d8cab&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Acquarello Swiss Quality Hotel",
@@ -82,7 +88,10 @@
         "https://www.travelmyth.co.uk/Lugano/Hotels/gym-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/435878146.jpg?k=837ff2a7149c1e6923de12d7cd8da7b8a5aa4c35301695a3ebe0dfb1a1b5190b&o=",
+        "gym": false
+      }
     }
   }
 }

@@ -36,7 +36,10 @@
         "https://www.booking.com/fivestars/city/ae/abu-dhabi.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/789792525.jpg?k=32f8406696c7213165cfe729cfe8ad8856afa728ea527ebb53140abf8baa598f&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Novotel Abu Dhabi Al Bustan",
@@ -58,7 +61,10 @@
         "https://www.booking.com/fourstars/city/ae/abu-dhabi.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/914498953.jpg?k=565f3deeba0c0837f1198f52491fed07674221430ca1ed3c6fff76ae54861644&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Ibis Abu Dhabi Gate",
@@ -79,7 +85,10 @@
         "https://www.travelmyth.co.uk/Abu-Dhabi/Hotels/gym-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/904168416.jpg?k=8c7ee33f04ffd875081d7d92c2daf6dc8babfcb62e285422eba3c7229df33d06&o=",
+        "gym": false
+      }
     }
   }
 }

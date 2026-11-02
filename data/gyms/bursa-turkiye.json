@@ -1,0 +1,66 @@
+{
+  "slug": "bursa-turkiye",
+  "city": "Bursa",
+  "country": "Türkiye",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "250 m2 fitness room with Technogym equipment and professional trainers, which guests say is open 24 hours.",
+  "bestReason_es": "Sala de fitness de 250 m2 con equipos Technogym y entrenadores profesionales, abierta 24 horas según los huéspedes.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Mövenpick Hotel & Thermal Spa Bursa",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/tr/movenpick-bursa.html",
+      "website": null,
+      "gym": {
+        "sizeM2": 250,
+        "hours": "24h",
+        "equipment": [
+          "Technogym equipment"
+        ],
+        "extras": [
+          "Professional trainers",
+          "Thermal spa"
+        ],
+        "access": null
+      },
+      "summary_en": "A 250 m2 fitness room with Technogym equipment and professional trainers. Guests praise its cleanliness and 24-hour access, though some would like more equipment.",
+      "summary_es": "Sala de fitness de 250 m2 con equipos Technogym y entrenadores profesionales. Los huéspedes destacan la limpieza y el acceso 24 horas, aunque algunos echan en falta más equipos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bursa/Hotels/gym",
+        "https://www.travelmyth.co.uk/Bursa/Hotels/gym-five_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Holiday Inn Bursa - City Centre by IHG",
+      "stars": 4,
+      "area": "City centre",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Treadmill",
+          "Dumbbells"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Small gym with basic equipment such as a treadmill and dumbbells. Guests criticise its size and say it needs maintenance.",
+      "summary_es": "Gimnasio pequeño con equipo básico como cinta de correr y mancuernas. Los huéspedes critican su tamaño y dicen que necesita mantenimiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bursa/Hotels/gym",
+        "https://www.travelmyth.co.uk/Bursa/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

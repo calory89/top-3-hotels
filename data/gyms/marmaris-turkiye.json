@@ -38,7 +38,10 @@
         "https://www.booking.com/fivestars/city/tr/marmaris.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/31237258.jpg?k=59c83d2436b62bc4fdc1de7cb9986c6b82053592a22cdfd7f4e062e8bdf10a08&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Elite World Marmaris - Adult Only",
@@ -60,7 +63,10 @@
         "https://www.booking.com/fourstars/city/tr/marmaris.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/121270235.jpg?k=3844cf2569c6b039557c6e6a59019c1fa439ac280e7ab17d7abcffd86beb833f&o=",
+        "gym": false
+      }
     },
     "budget": null
   }

@@ -29,7 +29,10 @@
         "https://www.booking.com/fivestars/city/gb/bournemouth.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/930463501.jpg?k=441af09357f731dfa2b65b1688d475ea87492fdfc2d20d3c78c0b3910b1f3389&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Village Hotel Bournemouth",
@@ -61,7 +64,10 @@
         "https://www.booking.com/fourstars/city/gb/bournemouth.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/371971888.jpg?k=522c414162bdbebcad2708d611c24d5189f15e54c508aa6b2d0aac8be5f7f124&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Bournemouth West Cliff Hotel & Spa",
@@ -92,7 +98,10 @@
         "https://www.expedia.com/Bournemouth-Hotels-Bournemouth-West-Cliff-Hotel.h19693.Hotel-Information"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/561406197.jpg?k=bbe84ada5269962c1156ebc63bf0ae116c8405879ddef3f9298e96a51f9a436e&o=",
+        "gym": true
+      }
     }
   }
 }

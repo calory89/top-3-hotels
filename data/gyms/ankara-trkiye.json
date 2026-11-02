@@ -1,0 +1,66 @@
+{
+  "slug": "ankara-trkiye",
+  "city": "Ankara",
+  "country": "Türkiye",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Reviewers describe a spacious, well-equipped gym with machines for every muscle group, plus a squash court.",
+  "bestReason_es": "Las opiniones describen un gimnasio amplio y bien equipado, con máquinas para cada grupo muscular, además de pista de squash.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Sheraton Ankara Hotel & Convention Center",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/tr/sheraton-convention-center.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Machines for every muscle group"
+        ],
+        "extras": [
+          "Squash court",
+          "Pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Reviewers call the gym exceptional, spacious and well equipped, with machines for every muscle group. The hotel also has a squash court and a pool.",
+      "summary_es": "Los huéspedes califican el gimnasio de excepcional, amplio y bien equipado, con máquinas para cada grupo muscular. El hotel tiene además pista de squash y piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ankara/Hotels/gym",
+        "https://www.travelmyth.co.uk/Ankara/Hotels/gym-five_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Occidental Ankara",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/tr/divan-ankara.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Hammam",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym inside a wellness centre with hammam and sauna, described as modern and well maintained. No guest reviews of the gym were found.",
+      "summary_es": "Gimnasio dentro de un centro de bienestar con hammam y sauna, descrito como moderno y bien cuidado. No se encontraron opiniones de huéspedes sobre el gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ankara/Hotels/gym",
+        "https://www.travelmyth.co.uk/Ankara/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

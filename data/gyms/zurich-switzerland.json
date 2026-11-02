@@ -31,7 +31,10 @@
         "https://www.booking.com/fivestars/city/ch/zurich.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/395383267.jpg?k=28df3b12435b88ddf039b4c785786677d125fd3b0a1e18aa397ac5a2799dabfa&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Crowne Plaza Zürich by IHG",
@@ -57,7 +60,10 @@
         "https://www.booking.com/fourstars/city/ch/zurich.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/681125576.jpg?k=edac30619982c3568002cf1cacc9a1b54fd6c2ca3bde3cf4079f27b121a00937&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Swiss Night by Fassbind",
@@ -78,7 +84,10 @@
         "https://www.travelmyth.co.uk/Zurich/Hotels/gym-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/120199171.jpg?k=32134b1a14a6da817730c1491c50d851937d375a25d6c1463c6de17c75427172&o=",
+        "gym": true
+      }
     }
   }
 }

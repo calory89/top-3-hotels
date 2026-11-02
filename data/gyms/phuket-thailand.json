@@ -34,7 +34,10 @@
         "https://www.booking.com/fivestars/city/th/phuket.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/795470903.jpg?k=a6507c57ac66842e6e87bad45e931dfb61f9d737af99f0a5115ca20f81f7fef6&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Courtyard by Marriott Phuket Town",
@@ -60,7 +63,10 @@
         "https://www.booking.com/fourstars/city/th/phuket.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/643395583.jpg?k=afb039718d0d8eb73fae54c246ba0e9dc4a4772f8836d4b38043503181e61b5c&o=",
+        "gym": false
+      }
     },
     "budget": null
   }

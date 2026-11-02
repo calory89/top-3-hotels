@@ -18,8 +18,14 @@
       "gym": {
         "sizeM2": null,
         "hours": null,
-        "equipment": ["Technogym equipment"],
-        "extras": ["Indoor pool", "Outdoor pool", "Spa"],
+        "equipment": [
+          "Technogym equipment"
+        ],
+        "extras": [
+          "Indoor pool",
+          "Outdoor pool",
+          "Spa"
+        ],
         "access": null
       },
       "summary_en": "Gym inside The Club and Spa with a varied selection of Technogym equipment, plus indoor and outdoor pools. No size or hours are published.",
@@ -31,7 +37,10 @@
         "https://www.expedia.com/es/Chester-Hoteles-The-Chester-Grosvenor.h7555.Informacion-Hotel"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/490787029.jpg?k=c8598396d5ac8d34679f9197ee1b27e412fe645f754944eeef1cb56b714b09e4&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Leonardo Hotel Chester",
@@ -53,7 +62,10 @@
         "https://www.booking.com/fourstars/city/gb/chester.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/838718924.jpg?k=174922be29fa00498781b9ec6dc5fe866079cc882e83f92fc894b38124f2d523&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "MILL Hotel & Spa",
@@ -65,7 +77,13 @@
         "sizeM2": null,
         "hours": null,
         "equipment": [],
-        "extras": ["Swimming pool", "Sauna", "Steam room", "Whirlpool", "Personal trainers"],
+        "extras": [
+          "Swimming pool",
+          "Sauna",
+          "Steam room",
+          "Whirlpool",
+          "Personal trainers"
+        ],
         "access": "Health club access included with overnight stays"
       },
       "summary_en": "Leisure centre with a gym, personal trainer support, pool, sauna, steam room and whirlpool. Health club access is included with overnight stays.",
@@ -75,7 +93,10 @@
         "https://www.booking.com/threestars/city/gb/chester.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/207618789.jpg?k=4e34b047e8473f4883ab98bc77f7824469466f2c05ca1aa1be401166001c83dc&o=",
+        "gym": true
+      }
     }
   }
 }
