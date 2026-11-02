@@ -1,0 +1,61 @@
+{
+  "slug": "malang-indonesia",
+  "city": "Malang",
+  "country": "Indonesia",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Five-star hotel with a gym rated Okay GymFactor and an outdoor pool.",
+  "bestReason_es": "Hotel de cinco estrellas con gimnasio valorado como Okay GymFactor y piscina exterior.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Grand Mercure Malang Mirama",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/id/grand-mercure-malang.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Outdoor swimming pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Five-star hotel on Jl. Raden Panji Suroso with a gym rated Okay GymFactor and an outdoor pool. Equipment, size and hours are not published.",
+      "summary_es": "Hotel de cinco estrellas en Jl. Raden Panji Suroso con gimnasio valorado como Okay GymFactor y piscina exterior. No se publican equipo, tamaño ni horario.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/id/malang/grand-mercure-malang/7519260",
+        "https://uk.hotels.com/de663892-am2/gym-hotels-malang-indonesia"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "HARRIS Hotel & Conventions Malang",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/id/harris-amp-conventions-malang.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "3 outdoor pools"
+        ],
+        "access": null
+      },
+      "summary_en": "Internal fitness centre rated Okay Gym on HotelGyms, with three outdoor pools. No equipment, size or hours are published.",
+      "summary_es": "Gimnasio interno valorado como Okay Gym en HotelGyms, con tres piscinas exteriores. No se publican equipo, tamaño ni horario.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/id/malang/harris-hotel-and-conventions-malang/476275"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}
