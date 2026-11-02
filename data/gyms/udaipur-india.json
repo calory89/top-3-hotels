@@ -1,0 +1,94 @@
+{
+  "slug": "udaipur-india",
+  "city": "Udaipur",
+  "country": "India",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Gym with Technogym and Life Fitness equipment, yoga classes and a steam room overlooking Lake Pichola.",
+  "bestReason_es": "Gimnasio con equipos Technogym y Life Fitness, clases de yoga y baño de vapor con vistas al lago Pichola.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Leela Palace Udaipur",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/in/the-leela-palace.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Technogym equipment",
+          "Life Fitness equipment"
+        ],
+        "extras": [
+          "Yoga classes",
+          "Steam room",
+          "Lake Pichola views"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym with Technogym and Life Fitness equipment, yoga classes and a steam room, overlooking Lake Pichola. No size or hours are published.",
+      "summary_es": "Gimnasio con equipos Technogym y Life Fitness, clases de yoga y baño de vapor, con vistas al lago Pichola. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Udaipur/Hotels/gym",
+        "https://www.booking.com/fivestars/city/in/udaipur.html"
+      ],
+      "confidence": "medium",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/696515346.jpg?k=57729efbeddc684215e9bd22107bacc77d477bba59cffaebf3fe128cc8cd5f35&o=",
+        "gym": false
+      }
+    },
+    "standard": {
+      "hotel": "Howard Johnson by Wyndham Udaipur Roop Nagar",
+      "stars": 4,
+      "area": "Roop Nagar",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with fitness amenities. No size, equipment or hours are published.",
+      "summary_es": "Figura con instalaciones de fitness. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Udaipur/Hotels/gym",
+        "https://www.travelmyth.co.uk/Udaipur/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Ginger Udaipur, Shastri Circle",
+      "stars": 3,
+      "area": "Shastri Circle",
+      "bookingUrl": "https://www.booking.com/hotel/in/ginger-udaipur-shastri-circle.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Listed with a gym and an indoor pool. No size, equipment or hours are published.",
+      "summary_es": "Figura con gimnasio y piscina cubierta. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Udaipur/Hotels/gym",
+        "https://www.travelmyth.co.uk/Udaipur/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/622859017.jpg?k=eed948c77379de0ab34b41e469d92778329157f1364fe45381b321d238b8a0f6&o=",
+        "gym": true
+      }
+    }
+  }
+}

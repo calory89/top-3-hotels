@@ -33,7 +33,10 @@
         "https://www.booking.com/fivestars/city/hu/budapest.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/293099277.jpg?k=0c6e69fa51ea8f3fdfc14f1de00e29cad82d9e612ec6b194bd39fcc1d111464f&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Danubius Hotel Arena",
@@ -62,7 +65,10 @@
         "https://www.booking.com/fourstars/city/hu/budapest.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/50974586.jpg?k=dedc14b0a141b6d5f4bf0410d0e328ac6d7190dee900efbfc0f920a6046b9ac6&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "CEU Konferencia Központ",
@@ -87,7 +93,10 @@
         "https://www.priceline.com/hotel-deals/en-us/P3000035888/H17030904/ceu-konferencia-kozpont.ssp"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/33164294.jpg?k=4b853edb6db42771ac8fd5698900e1c8c67da39e748f25df12dd4616f4ff0ba3&o=",
+        "gym": true
+      }
     }
   }
 }

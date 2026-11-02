@@ -32,7 +32,10 @@
         "https://www.booking.com/fivestars/city/de/weimar.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/643356103.jpg?k=1ca1f37bc8d14d4526efe8d94f04121f334a2c58087ca42dad9aacb4d25f3488&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Dorint Am Goethepark Weimar",
@@ -57,7 +60,10 @@
         "https://www.booking.com/fourstars/city/de/weimar.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/92779851.jpg?k=8491965c929861731de443a49a1fe9db62fab206e7574979802e15248737e9a2&o=",
+        "gym": true
+      }
     },
     "budget": null
   }

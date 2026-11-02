@@ -31,7 +31,10 @@
         "https://www.booking.com/fourstars/city/de/kaiserslautern.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/119568360.jpg?k=99e5284cd31712f796069902447e775475f7828f114b6826a8b3df6cf8955822&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Hotel-Restaurant Barbarossahof",
@@ -53,7 +56,10 @@
         "https://www.booking.com/fourstars/city/de/kaiserslautern.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/232099832.jpg?k=bc9b10528babaccf23719d76a8ee452699c7c6913268ea1ccdce43fc61601404&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Best Western Hotel Kaiserslautern",
@@ -77,7 +83,10 @@
         "https://www.booking.com/threestars/city/de/kaiserslautern.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/914112182.jpg?k=fa9ee155b4170501decff2ec55b10a08b5b8ca09a3a41d529180858d69a4aba7&o=",
+        "gym": true
+      }
     }
   }
 }

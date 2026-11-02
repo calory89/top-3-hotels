@@ -37,7 +37,10 @@
         "https://www.booking.com/fivestars/city/de/hamburg.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/612982836.jpg?k=69422bebc04f34c0966ac154cc71c9c804047aded80bcd129b32fe0931885274&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Holiday Inn Hamburg HafenCity by IHG",
@@ -63,7 +66,10 @@
         "https://www.booking.com/fourstars/city/de/hamburg.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/245804069.jpg?k=caf6187ae3309b238a67f8dc75b4c82ba2f9f22a8d547348ea6a1524024a1dc0&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Sporthotel Racket Inn",
@@ -91,7 +97,10 @@
         "https://www.priceline.com/hotel-deals/en-us/P3000035918/H6981303/sporthotel-racket-inn.ssp"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/236549596.jpg?k=4b53422683089ddf7a57475311335978bb0183d6d5055b07233d980a4f320efd&o=",
+        "gym": true
+      }
     }
   }
 }

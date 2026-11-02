@@ -1,0 +1,91 @@
+{
+  "slug": "jaipur-india",
+  "city": "Jaipur",
+  "country": "India",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "24-hour gym with personal trainers, which a guest review calls well equipped.",
+  "bestReason_es": "Gimnasio 24 horas con entrenadores personales, que un huésped describe como bien equipado.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "ITC Rajputana, a Luxury Collection Hotel, Jaipur",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/in/itc-rajputana.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Personal trainers",
+          "Spa",
+          "Swimming pools"
+        ],
+        "access": null
+      },
+      "summary_en": "24-hour gym with personal trainers available, alongside a spa and swimming pools. A guest review calls the gym well equipped and good for a workout.",
+      "summary_es": "Gimnasio abierto 24 horas con entrenadores personales, junto a un spa y piscinas. Un huésped lo describe como bien equipado y bueno para entrenar.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Jaipur/Hotels/gym",
+        "https://www.booking.com/fivestars/city/in/jaipur.html"
+      ],
+      "confidence": "medium",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/628232324.jpg?k=8671800762aa27d5bc073f52ff33f5f6ebaad44e6ddf42350ead746c222d902c&o=",
+        "gym": false
+      }
+    },
+    "standard": {
+      "hotel": "Holiday Inn Express & Suites Jaipur Gopalpura by IHG",
+      "stars": 4,
+      "area": "Gopalpura",
+      "bookingUrl": "https://www.booking.com/hotel/in/holiday-inn-express-suites-jaipur-gopalpura-an-ihg.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Fitness room on the 11th floor"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness room on the 11th floor that a guest review mentions positively. No size, equipment or hours are published.",
+      "summary_es": "Sala de fitness en la planta 11 que un huésped menciona de forma positiva. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Jaipur/Hotels/gym",
+        "https://www.travelmyth.co.uk/Jaipur/Hotels/gym-four_star",
+        "https://www.booking.com/fourstars/city/in/jaipur.html"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/417236349.jpg?k=5fac6a54b4279a583d0bc2a05c8be3e40f6220ca86298c7efa363d5236c908c5&o=",
+        "gym": true
+      }
+    },
+    "budget": {
+      "hotel": "Red Fox by Lemon Tree Hotels, Jaipur",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed as a hotel with a gym. No size, equipment or hours are published.",
+      "summary_es": "Figura como hotel con gimnasio. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Jaipur/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

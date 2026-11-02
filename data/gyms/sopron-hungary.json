@@ -36,7 +36,10 @@
         "https://www.booking.com/fivestars/city/hu/sopron.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/403359071.jpg?k=49a3b92869ff5e68790ebda4391fe0f3ade75b897137af89fdeab0678fe081f2&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Hotel Sopron",
@@ -61,7 +64,10 @@
         "https://www.booking.com/fourstars/city/hu/sopron.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/475245421.jpg?k=a97a8b1fc779264d4dd5ed0871aca8f2b8e880255cac36ff35f7b31670cdde2e&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "Hotel Lövér Sopron",
@@ -89,7 +95,10 @@
         "https://www.booking.com/threestars/city/hu/sopron.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/152476615.jpg?k=7d6eb263b0ba682f8c546861c1af1494e070a649f329a0467174a050d71f6ed1&o=",
+        "gym": true
+      }
     }
   }
 }

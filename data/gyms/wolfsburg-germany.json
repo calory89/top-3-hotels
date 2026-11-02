@@ -40,7 +40,10 @@
         "https://www.booking.com/fivestars/city/de/wolfsburg.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/447086464.jpg?k=af4c0b904b812fcb93950c4c11db9bcb26397bdd7a59c2c2c29cd80d6278672a&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "INNSiDE by Meliá Wolfsburg",
@@ -66,7 +69,10 @@
         "https://www.booking.com/fourstars/city/de/wolfsburg.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/932109948.jpg?k=4479b06d90a60593ffb8a86a35b69032e28cc2302be13c2bc0d87ef8b09bb0b5&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Boutique Hotel Wolfsburg",
@@ -96,7 +102,10 @@
         "https://www.booking.com/threestars/city/de/wolfsburg.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/51381947.jpg?k=74c2b5cd39e46f998b997a2d70931c3b214e7cfa46cd9959fd34becf1f578fe8&o=",
+        "gym": true
+      }
     }
   }
 }

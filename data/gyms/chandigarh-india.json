@@ -37,7 +37,10 @@
         "https://www.booking.com/fivestars/city/in/chandigarh.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/639788730.jpg?k=e808306951698d7b75ba308a53c34749a364af96bafa4f441bc155cb33791b6a&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Lemon Tree Hotel Chandigarh",
@@ -64,7 +67,10 @@
         "https://www.booking.com/fourstars/city/in/chandigarh.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/504109459.jpg?k=36cb062cd730a884d62b65348f56916f984964e0d273f80ff4f8f1ef8a2c6b07&o=",
+        "gym": true
+      }
     },
     "budget": null
   }

@@ -40,7 +40,10 @@
         "https://www.booking.com/fivestars/city/is/reykjavik.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/434762475.jpg?k=cf1257b2502162520de5221ace29e6b3561eee54cb327eaa0cbf171c99116599&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Hilton Reykjavik",
@@ -72,7 +75,10 @@
         "https://www.booking.com/fourstars/city/is/reykjavik.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/914645011.jpg?k=27428db1ab20290e13b06237ec89a048bb43e2d45cc39491a5acd677c5baeae2&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "Hotel Local 101",
@@ -94,7 +100,10 @@
         "https://www.booking.com/threestars/city/is/reykjavik.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/505951787.jpg?k=964eb6cd2b687c6145d1c5926006914df8677a54dbc4cdd73901d981c04d28bf&o=",
+        "gym": true
+      }
     }
   }
 }

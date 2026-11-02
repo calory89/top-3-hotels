@@ -1,0 +1,84 @@
+{
+  "slug": "catania-italy",
+  "city": "Catania",
+  "country": "Italy",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Gym plus a pool in the city centre, though guests report it is sometimes closed or unstaffed.",
+  "bestReason_es": "Gimnasio y piscina en pleno centro, aunque los huéspedes dicen que a veces está cerrado o sin personal.",
+  "luxuryNote": "No 5-star hotel with a confirmed gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "NH Catania Centro",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/nh-catania-centro.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym with a pool. Guest reviews are split between well organised and minimal, and the gym is often unstaffed.",
+      "summary_es": "Gimnasio con piscina. Las opiniones se dividen entre bien organizado y básico, y a menudo no hay personal.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Catania/Hotels/gym",
+        "https://www.booking.com/fourstars/city/it/catania.html",
+        "https://www.booking.com/fivestars/city/it/catania.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Palace Catania | UNA Esperienze",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/una-palace.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Gym in a central hotel with a rooftop terrace. Some guests call it well equipped, others small and sometimes crowded.",
+      "summary_es": "Gimnasio en un hotel céntrico con terraza en la azotea. Algunos huéspedes lo ven bien equipado y otros pequeño y a veces lleno.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Catania/Hotels/gym",
+        "https://www.booking.com/fourstars/city/it/catania.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Le Dune Sicily Hotel",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/le-dune-sicily.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Basic equipment"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Fitness centre with basic equipment, near the beach on Viale Kennedy.",
+      "summary_es": "Gimnasio con equipamiento básico, cerca de la playa en Viale Kennedy.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Catania/Hotels/gym",
+        "https://www.booking.com/threestars/city/it/catania.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

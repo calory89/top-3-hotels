@@ -1,0 +1,90 @@
+{
+  "slug": "kolkata-india",
+  "city": "Kolkata",
+  "country": "India",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "24-hour gym with free weights up to 40 kg, strength equipment and a dedicated yoga room.",
+  "bestReason_es": "Gimnasio 24 horas con peso libre hasta 40 kg, equipos de fuerza y sala de yoga propia.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "ITC Royal Bengal, a Luxury Collection Hotel, Kolkata",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/in/itc-royal-bengal-a-luxury-collection-kolkata.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Cardio machines",
+          "Strength equipment",
+          "Free weights up to 40 kg"
+        ],
+        "extras": [
+          "Dedicated yoga room"
+        ],
+        "access": null
+      },
+      "summary_en": "24-hour gym with cardio machines, strength equipment and free weights up to 40 kg, plus a dedicated yoga room.",
+      "summary_es": "Gimnasio abierto 24 horas con máquinas de cardio, equipos de fuerza y peso libre hasta 40 kg, además de una sala de yoga.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Kolkata/Hotels/gym",
+        "https://www.booking.com/fivestars/city/in/kolkata.html"
+      ],
+      "confidence": "medium",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/463617136.jpg?k=b0eeb5e470e5d14244f3833dcc31d1b1b4c5a6739118037c62bd0a3d29787f41&o=",
+        "gym": true
+      }
+    },
+    "standard": {
+      "hotel": "Fairfield by Marriott Kolkata",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/in/fairfield-by-marriott-kolkata.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Fitness centre with essential equipment. Guests describe it as clean and well ventilated, with good facilities.",
+      "summary_es": "Gimnasio con el equipamiento básico. Los huéspedes lo describen como limpio, bien ventilado y con buenas instalaciones.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Kolkata/Hotels/gym",
+        "https://www.booking.com/fourstars/city/in/kolkata.html"
+      ],
+      "confidence": "medium",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/725535394.jpg?k=035a79d3dce70981a074b2b1dc6eebebe6632130d2fa89ab25e306d1ae091bc9&o=",
+        "gym": true
+      }
+    },
+    "budget": {
+      "hotel": "The Lindsay",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed as a hotel with a gym. No size, equipment or hours are published.",
+      "summary_es": "Figura como hotel con gimnasio. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Kolkata/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

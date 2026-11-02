@@ -1,0 +1,96 @@
+{
+  "slug": "jodhpur-india",
+  "city": "Jodhpur",
+  "country": "India",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "24-hour fitness centre with an outdoor pool and spa on site.",
+  "bestReason_es": "Gimnasio 24 horas con piscina exterior y spa en el hotel.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Taj Hari Mahal Jodhpur",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/in/taj-hari-mahal.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Outdoor pool",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "24-hour fitness centre with an outdoor pool and spa on site. No size or equipment list is published.",
+      "summary_es": "Gimnasio abierto 24 horas, con piscina exterior y spa en el hotel. No se publican tamaño ni lista de equipos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Jodhpur/Hotels/gym",
+        "https://www.booking.com/fivestars/city/in/jodhpur.html"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/219657468.jpg?k=9c94d84dc71ec99c6067991a875a09ee640dc17310effa711948cf0bbf59cdc5&o=",
+        "gym": false
+      }
+    },
+    "standard": {
+      "hotel": "Indana Palace, Jodhpur",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/in/indana-palace-jodhpur.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Swimming pool",
+          "Spa and wellness centre"
+        ],
+        "access": null
+      },
+      "summary_en": "Listed with a fitness centre, swimming pool and spa. No size, equipment or hours are published.",
+      "summary_es": "Figura con gimnasio, piscina y spa. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Jodhpur/Hotels/gym",
+        "https://www.booking.com/fourstars/city/in/jodhpur.html"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/27191988.jpg?k=7ca04af68ffb57cdafdcd8ca03ca5d46a7b555ece642aa9a07753b5b5920da18&o=",
+        "gym": true
+      }
+    },
+    "budget": {
+      "hotel": "The Fern Residency Jodhpur, Series by Marriott",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/in/fern-residency-jodhpur.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Listed as a hotel with a gym and a pool. No size, equipment or hours are published.",
+      "summary_es": "Figura como hotel con gimnasio y piscina. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Jodhpur/Hotels/gym",
+        "https://www.travelmyth.co.uk/Jodhpur/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/831651218.jpg?k=0f669447ed099a3c3b304f42102041153ff8ccdd79f92405d89ed488bfdf903d&o=",
+        "gym": true
+      }
+    }
+  }
+}

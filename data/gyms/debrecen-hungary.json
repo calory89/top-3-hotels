@@ -33,7 +33,10 @@
         "https://www.booking.com/fivestars/city/hu/debrecen.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/508139493.jpg?k=1168bb019ccd0bdab86cd2c5feaedf3350202b2abd56c049f95a86fe17f5dee4&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Erdőspuszta Club Hotel",
@@ -60,7 +63,10 @@
         "https://www.booking.com/fourstars/city/hu/debrecen.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/786810275.jpg?k=ef069e42ef2a435a04051a7eb9a3061cf724cf4738e826dbc2160949ef56b9b5&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "Sport Hotel",
@@ -85,7 +91,10 @@
         "https://www.booking.com/threestars/city/hu/debrecen.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/19423231.jpg?k=378c58cfb6bef56040742c671f6365f38d531bcf8bb5ea41fce9c714191018a3&o=",
+        "gym": true
+      }
     }
   }
 }

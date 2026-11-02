@@ -30,7 +30,10 @@
         "https://www.booking.com/fivestars/city/de/lubeck.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/819859452.jpg?k=8b95fa78780278429349652dcc3580dbd6b227b6b6eea5a7cc613ab613ba6a3b&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Holiday Inn Lübeck by IHG",
@@ -58,7 +61,10 @@
         "https://www.booking.com/fourstars/city/de/lubeck.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/777058181.jpg?k=a99ccc9a233025f1396b48cdbf24aec498589e4f8b86234022576988e22f3052&o=",
+        "gym": true
+      }
     },
     "budget": null
   }

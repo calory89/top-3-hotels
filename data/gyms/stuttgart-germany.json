@@ -41,7 +41,10 @@
         "https://www.booking.com/fivestars/city/de/stuttgart.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/606162340.jpg?k=121c3e270d0add8b2dc03b3d83f78ed15496197f38f5920cb56d0e0191e4cd58&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Adina Apartment Hotel Stuttgart",
@@ -67,7 +70,10 @@
         "https://www.booking.com/fourstars/city/de/stuttgart.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/450300430.jpg?k=a172e02d72c23db321fae627e27bf35851d3cd42db099a22d82c7a2d34c14e4d&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Hampton by Hilton Stuttgart City Centre",
@@ -91,7 +97,10 @@
         "https://www.booking.com/threestars/city/de/stuttgart.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/484099275.jpg?k=fc6d87a18a53db02dafe07ecc9a44c2eaa9826a3e0a90a2487e7a71c625596b2&o=",
+        "gym": true
+      }
     }
   }
 }

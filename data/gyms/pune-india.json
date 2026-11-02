@@ -1,0 +1,91 @@
+{
+  "slug": "pune-india",
+  "city": "Pune",
+  "country": "India",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "24-hour studio with Technogym equipment including the Selection 900 line, kettlebells and classes.",
+  "bestReason_es": "Estudio 24 horas con equipos Technogym, incluida la línea Selection 900, kettlebells y clases.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Ritz-Carlton, Pune",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/in/the-ritz-carlton-pune.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Technogym equipment (incl. Selection 900)",
+          "Premium kettlebells"
+        ],
+        "extras": [
+          "Wellness floor",
+          "Fitness and yoga classes"
+        ],
+        "access": null
+      },
+      "summary_en": "24-hour studio on the wellness floor with Technogym equipment, including the Selection 900 line, and premium kettlebells. Fitness and yoga classes are offered.",
+      "summary_es": "Estudio abierto 24 horas en la planta de bienestar con equipos Technogym, incluida la línea Selection 900, y kettlebells. Ofrece clases de fitness y yoga.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Pune/Hotels/gym",
+        "https://www.booking.com/fivestars/city/in/pune.html"
+      ],
+      "confidence": "medium",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/658312878.jpg?k=d0586ece0b33afb45ea5ab803a82e40efc28508e754ecc290181e46a3df53dab&o=",
+        "gym": false
+      }
+    },
+    "standard": {
+      "hotel": "Lemon Tree Hotel Viman Nagar Pune",
+      "stars": 4,
+      "area": "Viman Nagar",
+      "bookingUrl": "https://www.booking.com/hotel/in/lemon-tree-viman-nagar-pune.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "A guest review on Booking.com praises the gym. No size, equipment or hours are published.",
+      "summary_es": "Un huésped elogia el gimnasio en Booking.com. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.booking.com/fourstars/city/in/pune.html"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/230606444.jpg?k=1252128b86945c68043aa44cae1cf05035723cd40b896d7459db536c54be36fd&o=",
+        "gym": true
+      }
+    },
+    "budget": {
+      "hotel": "Residency Club",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Tennis"
+        ],
+        "access": null
+      },
+      "summary_en": "Listed as a hotel with a gym and tennis. No size, equipment or hours are published.",
+      "summary_es": "Figura como hotel con gimnasio y tenis. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Pune/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

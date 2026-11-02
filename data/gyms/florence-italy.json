@@ -1,0 +1,69 @@
+{
+  "slug": "florence-italy",
+  "city": "Florence",
+  "country": "Italy",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Technogym cardio, weight and resistance machines in an airy studio, with weekly yoga and dance classes.",
+  "bestReason_es": "Máquinas Technogym de cardio, peso y resistencia en un estudio luminoso, con clases semanales de yoga y baile.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Rocco Forte Hotel Savoy",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/savoy-firenze.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Technogym cardio machines",
+          "Weight and resistance machines"
+        ],
+        "extras": [
+          "Weekly yoga and dance classes",
+          "Spa Suite"
+        ],
+        "access": null
+      },
+      "summary_en": "Airy fitness studio with Technogym cardio, weight and resistance machines, plus weekly yoga and dance classes. A Spa Suite is also on site.",
+      "summary_es": "Estudio de fitness luminoso con máquinas Technogym de cardio, peso y resistencia, y clases semanales de yoga y baile. También cuenta con una Spa Suite.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Florence/Hotels/gym",
+        "https://www.booking.com/fivestars/city/it/florence.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Grifone Firenze - Meetings & Spa",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/hotelresidencegrifone.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio equipment",
+          "Free weights"
+        ],
+        "extras": [
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym with cardio equipment and free weights, next to the hotel spa. No size or hours are published.",
+      "summary_es": "Gimnasio con equipos de cardio y peso libre, junto al spa del hotel. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Florence/Hotels/gym",
+        "https://www.booking.com/fourstars/city/it/florence.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

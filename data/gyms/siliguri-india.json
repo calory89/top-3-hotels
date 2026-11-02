@@ -1,0 +1,108 @@
+{
+  "slug": "siliguri-india",
+  "city": "Siliguri",
+  "country": "India",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Most detailed equipment list in the city: treadmill, cycles, elliptical, rower and free weights, plus pool, sauna and steam.",
+  "bestReason_es": "La lista de equipos más detallada de la ciudad: cinta, bicicletas, elíptica, remo y peso libre, además de piscina, sauna y vapor.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Courtyard by Marriott Siliguri",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/in/courtyard-by-marriott-siliguri.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Outdoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "24-hour fitness centre described as well equipped, with an outdoor pool. No size or equipment list is published.",
+      "summary_es": "Gimnasio abierto 24 horas descrito como bien equipado, con piscina exterior. No se publican tamaño ni lista de equipos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Siliguri/Hotels/gym",
+        "https://www.travelmyth.co.uk/Siliguri/Hotels/gym-five_star"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/627424331.jpg?k=588a17a7326aa78640729cbfe6238f4b4be6c9d638d3c2485e47950d54d66a7e&o=",
+        "gym": false
+      }
+    },
+    "standard": {
+      "hotel": "The Cindrella Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/in/the-cindrella.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Modern equipment"
+        ],
+        "extras": [
+          "Playfit Fitness Centre",
+          "Steam room",
+          "Sauna",
+          "Adult and kids pools"
+        ],
+        "access": null
+      },
+      "summary_en": "Playfit Fitness Centre with modern equipment, steam room and sauna, plus adult and kids pools. No size or hours are published.",
+      "summary_es": "Gimnasio Playfit con equipos modernos, baño de vapor y sauna, además de piscinas para adultos y niños. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Siliguri/Hotels/gym",
+        "https://www.travelmyth.co.uk/Siliguri/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/205101178.jpg?k=73d2f14d217a82b16f5f367e715aa6036f4b106ffc09912e8d96deba6f06e82f&o=",
+        "gym": true
+      }
+    },
+    "budget": {
+      "hotel": "Sinclairs Siliguri",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/in/sinclairs-siliguri.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Treadmill",
+          "Exercise cycles",
+          "Elliptical",
+          "Rowing machine",
+          "Free weights"
+        ],
+        "extras": [
+          "Floor and yoga space",
+          "Outdoor pool",
+          "Sauna",
+          "Steam room"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym with a treadmill, exercise cycles, elliptical, rowing machine and free weights, plus floor and yoga space. The hotel also has an outdoor pool, sauna and steam room.",
+      "summary_es": "Gimnasio con cinta, bicicletas estáticas, elíptica, remo y peso libre, además de espacio para suelo y yoga. El hotel tiene también piscina exterior, sauna y baño de vapor.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Siliguri/Hotels/gym",
+        "https://www.travelmyth.co.uk/Siliguri/Hotels/gym-three_star"
+      ],
+      "confidence": "medium",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/639377453.jpg?k=cbda5701ed7d8820655436b3a7cc07940ba9715db0f47a6ce02e40cfdec0fd08&o=",
+        "gym": true
+      }
+    }
+  }
+}

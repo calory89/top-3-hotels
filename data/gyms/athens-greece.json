@@ -33,7 +33,10 @@
         "https://www.travelmyth.co.uk/Athens/Hotels/gym"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/476590504.jpg?k=ba72bb83788656a87ffebeb74fd817b5d0cdaf08214f7668aebd1204cf163f9e&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "The Stanley",
@@ -62,7 +65,10 @@
         "https://www.travelmyth.co.uk/Athens/Hotels/gym-four_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/820329393.jpg?k=1893be5b513230ce3e61603716d816ba327a1963998e1f5ec8960d29a7892135&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "The Square Hotel by X&N",
@@ -84,7 +90,10 @@
         "https://www.travelmyth.co.uk/Athens/Hotels/gym-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/910521424.jpg?k=ec5500dea749322f6b49c121b9aa9fa5919fb3a7da2bfc671cd6fda17d396527&o=",
+        "gym": true
+      }
     }
   }
 }

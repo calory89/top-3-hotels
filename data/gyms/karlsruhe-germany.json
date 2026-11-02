@@ -32,7 +32,10 @@
         "https://www.booking.com/fourstars/city/de/karlsruhe.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/902267964.jpg?k=85783dc7b8e124d8cc56920226d888fb0182e134b1659fd2c0441556e5ed55cf&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Hotel Der Blaue Reiter Design- & Tagungshotel",
@@ -57,7 +60,10 @@
         "https://www.booking.com/fourstars/city/de/karlsruhe.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/213136449.jpg?k=f9c822a3d7200c24b2810abac107f4252a37a0b1b2d9717fbc80fadaba58fd3a&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "Moxy Karlsruhe",
@@ -81,7 +87,10 @@
         "https://www.booking.com/threestars/city/de/karlsruhe.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/495550883.jpg?k=360c88fa43b6c081c1a7388a7c51935cb7f75c9efb6f523ad0afdbd8699f78a2&o=",
+        "gym": true
+      }
     }
   }
 }

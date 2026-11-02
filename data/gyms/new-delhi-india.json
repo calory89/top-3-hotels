@@ -1,0 +1,96 @@
+{
+  "slug": "new-delhi-india",
+  "city": "New Delhi",
+  "country": "India",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Spacious 24-hour gym with modern machines, praised by guests for upkeep and cleanliness.",
+  "bestReason_es": "Gimnasio amplio y abierto 24 horas con máquinas modernas, elogiado por su limpieza y mantenimiento.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Pullman New Delhi Aerocity",
+      "stars": 5,
+      "area": "Aerocity",
+      "bookingUrl": "https://www.booking.com/hotel/in/pullman-new-delhi-aerocity.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Modern, well-maintained machines"
+        ],
+        "extras": [
+          "Pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Spacious 24-hour gym with modern, well-maintained machines. Guests praise its cleanliness, upkeep and round-the-clock access, as well as the pool area.",
+      "summary_es": "Gimnasio amplio abierto 24 horas con máquinas modernas y bien cuidadas. Los huéspedes destacan la limpieza, el mantenimiento y el acceso a cualquier hora, además de la zona de piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/New-Delhi/Hotels/gym",
+        "https://www.booking.com/fivestars/city/in/new-delhi.html"
+      ],
+      "confidence": "medium",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/883297063.jpg?k=fcca41501c64cedf1e2ac613592d9a7ce464fc28b79d201cdd209b965668d285&o=",
+        "gym": true
+      }
+    },
+    "standard": {
+      "hotel": "The Connaught, New Delhi - IHCL SeleQtions",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/in/the-connaught.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Weight equipment",
+          "Resistance equipment"
+        ],
+        "extras": [
+          "Temperature-controlled pool next to the gym"
+        ],
+        "access": null
+      },
+      "summary_en": "24-hour gym with weight and resistance equipment, next to the temperature-controlled pool in the basement. Guests describe it as well equipped and well maintained.",
+      "summary_es": "Gimnasio abierto 24 horas con equipos de pesas y resistencia, junto a la piscina climatizada del sótano. Los huéspedes dicen que está bien equipado y cuidado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/New-Delhi/Hotels/gym",
+        "https://www.travelmyth.co.uk/New-Delhi/Hotels/gym-four_star"
+      ],
+      "confidence": "medium",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/278342313.jpg?k=4af3f6ec35f04dc34db668c11ab677c9bfd05edd59a46e7ee5bc9d3c29ab3b10&o=",
+        "gym": true
+      }
+    },
+    "budget": {
+      "hotel": "Pause by Saltstayz- East of Kailash",
+      "stars": 3,
+      "area": "East of Kailash",
+      "bookingUrl": "https://www.booking.com/hotel/in/saltstayz-premier-east-of-kailash.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a fitness centre. No size, equipment or hours are published.",
+      "summary_es": "Figura con gimnasio. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.booking.com/threestars/city/in/new-delhi.html"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/921071220.jpg?k=4ccb31d52bb2abca80d1c7c114800fce9bdf18e7f77f6d72e0c0b38168d97817&o=",
+        "gym": true
+      }
+    }
+  }
+}

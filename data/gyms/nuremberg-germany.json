@@ -36,7 +36,10 @@
         "https://www.hotelgyms.com/hotels/de/nurnberg/sheraton-carlton-nuernberg/61944"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/765055571.jpg?k=4115ceabb6b961b45ff39b9015e86ab3979b52438cbf8b514393143c458186a0&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Scandic Nürnberg Central",
@@ -68,7 +71,10 @@
         "https://www.booking.com/fourstars/city/de/nurnberg.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/680314327.jpg?k=801842a9ccdb8a5e0c2764e3def0e5f2ebbdba612dd9e5af2c3c382099dda3e3&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "Hampton by Hilton Nürnberg City Center",
@@ -90,7 +96,10 @@
         "https://www.booking.com/threestars/city/de/nurnberg.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/484096794.jpg?k=ae9484be9592502a1aaef09598d959fa62473800051ab64ec9ad9688f658b300&o=",
+        "gym": true
+      }
     }
   }
 }

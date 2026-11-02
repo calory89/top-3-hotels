@@ -30,7 +30,10 @@
         "https://www.booking.com/fourstars/city/de/wurzburg.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/465573771.jpg?k=cfc471a99f1998a6c12772a440647c21e6b2d31f17c6b750ecce572476176eef&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Hotel Melchior Park",
@@ -56,7 +59,10 @@
         "https://www.booking.com/fourstars/city/de/wurzburg.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/834458407.jpg?k=a001013a29336736739277ac790fdcbf9227b8c5fb4e358808903ba43247c276&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Moxy Wuerzburg",
@@ -81,7 +87,10 @@
         "https://www.booking.com/threestars/city/de/wurzburg.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/527398534.jpg?k=8559e576363961432a667a36b9352011bb6f183385724562579747d9dd33762c&o=",
+        "gym": true
+      }
     }
   }
 }

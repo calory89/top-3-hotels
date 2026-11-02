@@ -34,7 +34,10 @@
         "https://www.booking.com/fourstars/city/de/heilbronn.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/916428146.jpg?k=469bf6ebb98a2df3d3ebb1a3ee7898642790f86cffcbda165e7256ac8fa66ed9&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Insel-Hotel Heilbronn",
@@ -60,7 +63,10 @@
         "https://www.booking.com/fourstars/city/de/heilbronn.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/49197847.jpg?k=dc1323f0bc06025645c778c9f148cceb5bbe59525e6e9cfc0c419c2395a911a5&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "HARBR Hotel Heilbronn",
@@ -85,7 +91,10 @@
         "https://www.booking.com/threestars/city/de/heilbronn.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/913229245.jpg?k=41042c932e62ab7ec87043d61d59beac553d09e4bcf22b453f19db597316df00&o=",
+        "gym": true
+      }
     }
   }
 }

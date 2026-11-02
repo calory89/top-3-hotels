@@ -36,7 +36,10 @@
         "https://www.booking.com/fourstars/city/de/offenbach.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/823742813.jpg?k=42e9d5331a9bcac7d9b7dedf8583d2dc76922bf694b901ea7ffa47ba952ec3e8&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Four Points by Sheraton Offenbach Plaza",
@@ -66,7 +69,10 @@
         "https://www.booking.com/fourstars/city/de/offenbach.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/776528953.jpg?k=b136a267cd3f7fabb10cc6b4dff26bfa1af426735dcab133b6514a169b48b184&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "LOGINN Hotel Offenbach",
@@ -88,7 +94,10 @@
         "https://www.booking.com/threestars/city/de/offenbach.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/591476939.jpg?k=15894fe98b1bcb82cc1170ff45a9619e2311f529839a83e3abcdd9846be40067&o=",
+        "gym": true
+      }
     }
   }
 }

@@ -37,7 +37,10 @@
         "https://www.booking.com/fivestars/city/de/munich.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/605365512.jpg?k=1d60296a71b6f33ce8522843b098123ad56b4ff1ce0035eb2fdb65ebf42aa69f&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Platzl Hotel - Superior",
@@ -64,7 +67,10 @@
         "https://expedia.com/Altstadt-Lehel-hotels-Platzl-Hotel.h17741.Hotel-information"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/675950630.jpg?k=0a61d59af05c9876cf514c02d1f79fa92ed6a200347d052a370e3e2a57c81310&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "The Base Munich",
@@ -85,7 +91,10 @@
         "https://www.booking.com/threestars/city/de/munich.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/558589607.jpg?k=c257f5c9fb8447285627980c1559925fe5423816fe106e1268c9db3bfac7ce1f&o=",
+        "gym": true
+      }
     }
   }
 }

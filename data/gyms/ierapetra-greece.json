@@ -35,7 +35,10 @@
         "https://www.travelmyth.co.uk/Ierapetra/Hotels/gym-five_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/929445400.jpg?k=7c7bd87130bb11658cb89d284aa94d9cb2bbe3c4166a7da2cb4d7be6fa1aa7cd&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Kakkos Terra Blu Hotel",
@@ -67,7 +70,10 @@
         "https://www.travelmyth.co.uk/Ierapetra/Hotels/gym"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/883129266.jpg?k=7a6f8a801e91a3c288b2a067a58def93c74b18d8db01e5b928c412d9df3d7152&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Galaxy Hotel",
@@ -89,7 +95,10 @@
         "https://www.travelmyth.co.uk/Ierapetra/Hotels/gym-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/145826687.jpg?k=b40659f6654431b5965e5893e26ff8747e2bc17ab90b91d985ce7abc984bfdee&o=",
+        "gym": false
+      }
     }
   }
 }

@@ -34,7 +34,10 @@
         "https://uk.hotels.com/ho461037"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/130160470.jpg?k=51ae47ecf49c27f9432a7e8bc1a2ae3f2ab5b188b9d18c1b7f0d76e79badc32e&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "nestor Hotel Stuttgart-Ludwigsburg",
@@ -56,7 +59,10 @@
         "https://www.booking.com/fourstars/city/de/ludwigsburg.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/332697750.jpg?k=de82b8cae829168f43ed0088213dd40f87f1fc94884b3e4c33d9c099f64fce01&o=",
+        "gym": false
+      }
     },
     "budget": null
   }

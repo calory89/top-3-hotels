@@ -36,7 +36,10 @@
         "https://www.booking.com/fivestars/city/hk/hong-kong.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/270088226.jpg?k=d69fa68a3b7588225e65f291b30ffe6245b414588acda73f6d776ab71b112f39&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Hyatt Centric Victoria Harbour",
@@ -63,7 +66,10 @@
         "https://www.booking.com/fourstars/city/hk/hong-kong.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/915210115.jpg?k=305dcc35517da7687ef5d306a85e9204daf2b19883b7fc7b4dea12933ae224ee&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "ibis Hong Kong Central & Sheung Wan",
@@ -84,7 +90,10 @@
         "https://www.travelmyth.co.uk/Hong-Kong/Hotels/three_star-gym"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/880533363.jpg?k=b34f83e0b4dd85b6d3852d7cba7741f444e87e079874961ccc7c92fe24292444&o=",
+        "gym": false
+      }
     }
   }
 }

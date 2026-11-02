@@ -33,7 +33,10 @@
         "https://www.booking.com/fivestars/city/gr/volos.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/602263401.jpg?k=b98655e68ca4abd4f2b313225530091b0a76548764a6964d6bd6759610757e96&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Magnes Hotel",
@@ -59,7 +62,10 @@
         "https://www.booking.com/fourstars/city/gr/volos.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/503587579.jpg?k=14357436e3fecfaffab435c01b7f4ed15dcc569e1d193832cb12a734ddb68908&o=",
+        "gym": false
+      }
     },
     "budget": null
   }

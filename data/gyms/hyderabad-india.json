@@ -1,0 +1,98 @@
+{
+  "slug": "hyderabad-india",
+  "city": "Hyderabad",
+  "country": "India",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Modern gym with personal training, pool and sauna, and guest reviews that praise the gym and trainers.",
+  "bestReason_es": "Gimnasio moderno con entrenamiento personal, piscina y sauna, con opiniones que elogian el gimnasio y a los entrenadores.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Radisson Blu Plaza Hotel Hyderabad Banjara Hills",
+      "stars": 5,
+      "area": "Banjara Hills",
+      "bookingUrl": "https://www.booking.com/hotel/in/radisson-blu-plaza.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Modern equipment"
+        ],
+        "extras": [
+          "Personal training",
+          "Pool",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre with modern equipment and personal training, plus a pool and sauna in the wellness area. Guests call the gym good and well equipped, with helpful trainers.",
+      "summary_es": "Gimnasio con equipos modernos y entrenamiento personal, además de piscina y sauna en la zona de bienestar. Los huéspedes dicen que está bien equipado y que los entrenadores ayudan.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Hyderabad/Hotels/gym",
+        "https://www.booking.com/fivestars/city/in/hyderabad.html"
+      ],
+      "confidence": "medium",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/329245832.jpg?k=b69612e423b654883b61cf5901595e3c9718e636b28733696f1d3c63103b3e02&o=",
+        "gym": false
+      }
+    },
+    "standard": {
+      "hotel": "The Golkonda Hotel - Banjara Hills",
+      "stars": 4,
+      "area": "Banjara Hills",
+      "bookingUrl": "https://www.booking.com/hotel/in/the-golkonda-hyderabad.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Machines",
+          "Free weights"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a well-equipped gym with machines and free weights. No size or hours are published.",
+      "summary_es": "Figura con un gimnasio bien equipado con máquinas y peso libre. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Hyderabad/Hotels/gym",
+        "https://www.travelmyth.co.uk/Hyderabad/Hotels/gym-four_star",
+        "https://www.booking.com/fourstars/city/in/hyderabad.html"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/14039566.jpg?k=4c1e1fb823f7a1d21c93228738e7adb7ab568c28c3d8926916c41a23dee86134&o=",
+        "gym": true
+      }
+    },
+    "budget": {
+      "hotel": "Hotel Radhe Pride Hitech City",
+      "stars": 3,
+      "area": "HITEC City",
+      "bookingUrl": "https://www.booking.com/hotel/in/radhe-pride-hitech-city.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed as a hotel with a gym. No size, equipment or hours are published.",
+      "summary_es": "Figura como hotel con gimnasio. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Hyderabad/Hotels/gym-three_star",
+        "https://www.booking.com/threestars/city/in/hyderabad.html"
+      ],
+      "confidence": "low",
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/587762741.jpg?k=f9152083e49681eb3f998bdb56b457d9d872ac7e7b56deff8536acb7c11c089c&o=",
+        "gym": false
+      }
+    }
+  }
+}

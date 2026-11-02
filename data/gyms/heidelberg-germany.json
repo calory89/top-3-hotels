@@ -33,7 +33,10 @@
         "https://www.booking.com/fivestars/city/de/heidelberg.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/66857873.jpg?k=b4eb1acc21f77d95048486b62168922a7a1677fe497f6740bd7034f5eaf8cec8&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "ATLANTIC Hotel Heidelberg",
@@ -59,7 +62,10 @@
         "https://www.booking.com/fourstars/city/de/heidelberg.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/650185009.jpg?k=cd5a97cd451d08d3fc055c9a2cdb43884b6ba1857d590d69203edcd6fb46c62f&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "Hotel ISG Heidelberg",
@@ -83,7 +89,10 @@
         "https://www.priceline.com/hotel-deals/en-us/P5000234525/H8352505/hotel-isg-heidelberg.ssp"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/193706686.jpg?k=6a965a8c13cc17fa2a557e48799932addfb62aa9e14113e12adfffbae7817d62&o=",
+        "gym": true
+      }
     }
   }
 }
