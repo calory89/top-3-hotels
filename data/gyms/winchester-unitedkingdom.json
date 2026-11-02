@@ -29,7 +29,10 @@
         "https://www.booking.com/fivestars/city/gb/winchester.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/137158147.jpg?k=92b8ae0fc93ec6edcb361d92dea529dfcd748c38f3a980766de61a645961bdd9&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "The Winchester Hotel and Spa",
@@ -59,7 +62,10 @@
         "https://www.booking.com/fourstars/city/gb/winchester.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/388720424.jpg?k=9fe40f722a59105a3219512eb1e92dd4d9cf37976839172472645f82858683d8&o=",
+        "gym": true
+      }
     },
     "budget": null
   }

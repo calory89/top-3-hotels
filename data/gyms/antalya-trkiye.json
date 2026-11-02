@@ -36,7 +36,10 @@
         "https://www.travelmyth.co.uk/Antalya/Hotels/gym-five_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/804769242.jpg?k=a6c956c4f7d742103f2e8a4f6a4dafbf6f9c0cb3f84bfd46d21b3ef4d855c643&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "IC Hotels Airport",
@@ -62,7 +65,10 @@
         "https://www.travelmyth.co.uk/Antalya/Hotels/gym-four_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/56944009.jpg?k=c3578d8e647724d49b9f849bb5f1433fb1840a6999c44bffe188479aa96152da&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Lupo Libero Hotel Spa",
@@ -85,7 +91,10 @@
         "https://www.travelmyth.co.uk/Antalya/Hotels/gym-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/520267691.jpg?k=67ccbb92df41e87fd067e4fe8e422e739e86c7f4288ae613fca0bd1966a1bf7a&o=",
+        "gym": true
+      }
     }
   }
 }

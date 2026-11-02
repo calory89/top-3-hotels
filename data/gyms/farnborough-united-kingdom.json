@@ -37,7 +37,10 @@
         "https://www.booking.com/fourstars/city/gb/farnborough.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/325143186.jpg?k=dc0b9bd661bd3fa3d57f0e4625da911d711f1f6a45cb1e304f3983757f660050&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Aviator Hampshire",
@@ -59,7 +62,10 @@
         "https://www.booking.com/fourstars/city/gb/farnborough.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/440584732.jpg?k=fa5fbe9ef605577b0fdc9ff8a44b58e60b695dbd91c4b6b6ef44f39398af8e2c&o=",
+        "gym": false
+      }
     },
     "budget": null
   }

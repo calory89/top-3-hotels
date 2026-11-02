@@ -29,7 +29,10 @@
         "https://www.booking.com/fivestars/city/us/anaheim.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/643422605.jpg?k=f4654752bc754872f5245dd7e0058143a4920989fced6a077d49d2d539743916&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Sheraton Park Hotel at the Anaheim Resort",
@@ -55,7 +58,10 @@
         "https://www.booking.com/fourstars/city/us/anaheim.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/437421053.jpg?k=e7384033479f2ba54dbc865eb5dc57457bb74a6f055fb3c774446f74234ee8e2&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "Hampton Inn & Suites Anaheim Resort Convention Center",
@@ -77,7 +83,10 @@
         "https://www.booking.com/threestars/city/us/anaheim.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/928449695.jpg?k=25cab81747de05ea3b4d3057234483d10e0ce539fd795236ccd4ebb59d1c80ef&o=",
+        "gym": false
+      }
     }
   }
 }

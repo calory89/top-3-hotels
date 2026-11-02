@@ -37,7 +37,10 @@
         "https://www.booking.com/fivestars/city/gb/watford.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/514110371.jpg?k=44f1a06bd469f0ef16e1ddc02eb00005bb141f217bc3063b4ae5e9e54d19c52b&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Hilton London Watford",
@@ -62,7 +65,10 @@
         "https://www.booking.com/fourstars/city/gb/watford.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/927340019.jpg?k=b3cbaa4c033d7f5c9e676767a01044b7e8f9d762450b6ca28979fba9db53060e&o=",
+        "gym": true
+      }
     },
     "budget": null
   }

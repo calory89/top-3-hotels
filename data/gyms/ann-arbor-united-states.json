@@ -34,7 +34,10 @@
         "https://www.booking.com/fivestars/city/us/ann-arbor.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/556577773.jpg?k=4e80ea80deeb65cb1e7db8f5528be1551b111edd889d4759f78c9b0929879e8e&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "The Kensington Hotel",
@@ -59,7 +62,10 @@
         "https://www.booking.com/fourstars/city/us/ann-arbor.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/47901823.jpg?k=eea0d667cfb21be7d5e2ee49cc02143f16f4f439d8708e194198f28740c9b8aa&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Hyatt Place Ann Arbor",
@@ -83,7 +89,10 @@
         "https://www.booking.com/threestars/city/us/ann-arbor.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/131354745.jpg?k=688ae9d502a09521e5a343b25a3838d8c416a4e4c0ce1700d694043e9cdda9ec&o=",
+        "gym": true
+      }
     }
   }
 }

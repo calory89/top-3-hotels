@@ -34,7 +34,10 @@
         "https://www.booking.com/fivestars/city/gb/manchester.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/857462629.jpg?k=d6499636dcf24c8088f6260b99d3964ad6d6287942dc4c7d2e9ec5ec21dab4f4&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Leonardo Hotel Manchester Piccadilly",
@@ -61,7 +64,10 @@
         "https://www.booking.com/fourstars/city/gb/manchester.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/361521919.jpg?k=f022b5a7bec89cd0145fe21a94dc3e562919e40249ff15cbf64f5ff9a76b0ae9&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Castlefield Hotel",
@@ -85,7 +91,10 @@
         "https://www.travelmyth.co.uk/Manchester/Hotels/gym-three_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/228999617.jpg?k=db0bd89a047bf181c47ce54e24adaa72aecd6918f6ff917c6ed1912c5ba16569&o=",
+        "gym": true
+      }
     }
   }
 }

@@ -38,7 +38,10 @@
         "https://www.booking.com/fivestars/city/gb/glasgow.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/271177015.jpg?k=17dab1c2baa878ebd28385917249af70ab2752a3beae34e83946c598e72bc242&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Village Hotel Glasgow",
@@ -64,7 +67,10 @@
         "https://www.travelmyth.co.uk/Glasgow/Hotels/gym-four_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/374543025.jpg?k=a0e6837f0a7adb116535417c4891de2f70aa14d999364227385b49a134085e70&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Hampton by Hilton Glasgow Central",
@@ -88,7 +94,10 @@
         "https://www.travelmyth.co.uk/Glasgow/Hotels/gym-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/484061276.jpg?k=6a6a2294b729434c9b2ae99d1b163e5c091091dafba121405b2638f75fdb89f8&o=",
+        "gym": true
+      }
     }
   }
 }

@@ -36,7 +36,10 @@
         "https://www.booking.com/fivestars/city/gb/inverness.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/538625826.jpg?k=4aa598d8902759504bc16f57e247d09f6f08846df50233705f896353ad2be894&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Leonardo Hotel Inverness",
@@ -64,7 +67,10 @@
         "https://www.booking.com/fourstars/city/gb/inverness.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/91746701.jpg?k=44a974b00b9209e1f35322c5fba070b5fe6334510bba48945e717cef3e11c884&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "B&B HOTEL Inverness",
@@ -88,7 +94,10 @@
         "https://www.booking.com/threestars/city/gb/inverness.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/833789200.jpg?k=6c87f7303f962eeeb79f9256292e8834f4b776580c1cd2cf7e2c6b501d772ad8&o=",
+        "gym": false
+      }
     }
   }
 }

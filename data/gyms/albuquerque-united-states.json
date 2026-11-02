@@ -33,7 +33,10 @@
         "https://www.booking.com/fourstars/city/us/albuquerque.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/916271705.jpg?k=cefe764b957443258342e05866769e56be2a7c17a58cc7a322a0638aaaaa1b5c&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Marriott Albuquerque",
@@ -58,7 +61,10 @@
         "https://www.booking.com/fourstars/city/us/albuquerque.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/639874723.jpg?k=f158d923603d1401e9d0b6817534ce27e145d8a4703732fd2eb42a8a7949b576&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Hampton Inn & Suites Albuquerque North/I-25",
@@ -86,7 +92,10 @@
         "https://www.booking.com/threestars/city/us/albuquerque.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/749084565.jpg?k=351946744f8fcaf1beff9e37eca3105f7746b92eab2ca8c4351652254f7b9fc9&o=",
+        "gym": true
+      }
     }
   }
 }

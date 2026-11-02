@@ -31,7 +31,10 @@
         "https://www.booking.com/fivestars/city/gb/plymouth.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/366539068.jpg?k=3087bc604de16a8c5f5411633cd511cea5086f1f52c8ebb4f356eb95b5c211f3&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Crowne Plaza Plymouth by IHG",
@@ -59,7 +62,10 @@
         "https://www.booking.com/fourstars/city/gb/plymouth.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/288659689.jpg?k=f4f6bc8daf2dabd0edbd66c9cd633aedd19afe5a229fe894e398db702e275f0d&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "New Continental Hotel, Sure Hotel Collection by Best Western",
@@ -89,7 +95,10 @@
         "https://www.booking.com/threestars/city/gb/plymouth.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/203332193.jpg?k=179255bf26258e3323421584e6734ef1db2354c820df17679aecca467f7fee2d&o=",
+        "gym": true
+      }
     }
   }
 }

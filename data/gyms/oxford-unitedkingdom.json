@@ -34,7 +34,10 @@
         "https://www.booking.com/fivestars/city/gb/oxford.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/731779385.jpg?k=3af9f60b05a700a2ee98ce13e75c1b3552007501ea062186f65417a9d41784c3&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Leonardo Royal Hotel Oxford",
@@ -62,7 +65,10 @@
         "https://www.booking.com/fourstars/city/gb/oxford.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/476311445.jpg?k=7eb704839617c92de58e1ec7e2ffe3e9edd4bd31e707414a82b3a859edac5d30&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Hampton by Hilton Oxford",
@@ -84,7 +90,10 @@
         "https://www.booking.com/threestars/city/gb/oxford.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/492210071.jpg?k=4681b09d6e637b261858b6f08daf7658d68347d8f50ac209153c3036998c9113&o=",
+        "gym": true
+      }
     }
   }
 }

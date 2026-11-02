@@ -35,7 +35,10 @@
         "https://www.booking.com/fivestars/city/us/alpharetta.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/860067676.jpg?k=fad15e6e9e027ff8a6ae76e06de460ebd355dee929428234c6c35dbc6958b9d3&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Atlanta Marriott Alpharetta",
@@ -60,7 +63,10 @@
         "https://www.booking.com/fourstars/city/us/alpharetta.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/725537614.jpg?k=bdf891dffcd224d54acf35a06f6c795fab45b2cc26cd3e852ee3b5f82bd0a06e&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Home2 Suites By Hilton Alpharetta, Ga",
@@ -84,7 +90,10 @@
         "https://www.booking.com/threestars/city/us/alpharetta.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/474924136.jpg?k=221c2485d7fe50a12e333270c5af5148c4c4864c4c7035859ca50a5d223749b4&o=",
+        "gym": true
+      }
     }
   }
 }

@@ -30,7 +30,10 @@
         "https://www.booking.com/fivestars/city/us/amarillo.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/433335276.jpg?k=9da544f4ac8a234b07cdc961713175a6dc2312ce25c9d5143417fb721f4ee7ff&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Embassy Suites Amarillo Downtown",
@@ -55,7 +58,10 @@
         "https://www.booking.com/fourstars/city/us/amarillo.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/484313272.jpg?k=f8f182f693b2d0513c48d32898e0259d5de354395a989520e4311fb326a30c27&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Fairfield by Marriott Inn & Suites Amarillo Central",
@@ -80,7 +86,10 @@
         "https://www.booking.com/threestars/city/us/amarillo.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/627554637.jpg?k=6ef7ebd102a13f5004cf55ab24c6e1b076284908b5c93d18e87b3d729fab43df&o=",
+        "gym": true
+      }
     }
   }
 }

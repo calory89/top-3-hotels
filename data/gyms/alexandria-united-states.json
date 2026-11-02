@@ -39,7 +39,10 @@
         "https://www.booking.com/fivestars/city/us/alexandria.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/889163074.jpg?k=afa68f3bc615e2d4d93f11e24294ded7ad4c0ad83393ba83e2bf2561577f03ec&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Archer Hotel Old Town Alexandria",
@@ -69,7 +72,10 @@
         "https://www.booking.com/fourstars/city/us/alexandria.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/851381515.jpg?k=05cb9bb8cce891c219d3b75b56c7aa8da15995db29632e2b255162e924d00198&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "Residence Inn Alexandria Old Town/Duke Street",
@@ -94,7 +100,10 @@
         "https://www.booking.com/threestars/city/us/alexandria.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/726807299.jpg?k=7299a3ccf51022f51a1d13b288e474827b5302654fe38e17dc3a97b060649af1&o=",
+        "gym": true
+      }
     }
   }
 }

@@ -28,7 +28,10 @@
         "https://www.booking.com/fivestars/city/gb/newcastle-upon-tyne.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/667658628.jpg?k=4bc105f77380d1e055906879939640247b4724ad9c5c50d99d2ed20830dfe617&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Grand Hotel Gosforth Park",
@@ -61,7 +64,10 @@
         "https://www.booking.com/fourstars/city/gb/newcastle-upon-tyne.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/229381925.jpg?k=7fe4766a379a7af1704149fdb801790cbe37c6faa6f85250628e71dfe2158326&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Hampton by Hilton Newcastle",
@@ -88,7 +94,10 @@
         "https://www.travelmyth.co.uk/Newcastle-upon-Tyne/Hotels/gym-three_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/484053577.jpg?k=2ae06c526a3f0b00b1debb96c973231d8ecf8e3369bc353d2526dd3335fa26c1&o=",
+        "gym": true
+      }
     }
   }
 }

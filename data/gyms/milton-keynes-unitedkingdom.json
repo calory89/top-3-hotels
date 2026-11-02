@@ -37,7 +37,10 @@
         "https://www.booking.com/fourstars/city/gb/milton-keynes.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/345239898.jpg?k=7aa95f2c655a0f5fb281c8ed8659497efea479dc64a384952ad9d4e93aa05d2a&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Hotel La Tour",
@@ -62,7 +65,10 @@
         "https://www.booking.com/fourstars/city/gb/milton-keynes.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/310639561.jpg?k=a86212d67b75469f3ca4da71054c07e6a32083d64e369140017a0aed763fbc13&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "National Badminton Centre Lodge & Health Club",
@@ -92,7 +98,10 @@
         "https://www.mkfm.com/news/local-news/a-new-way-for-fitness-lovers-to-be-inspired-in-milton-keynes"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/640496571.jpg?k=91c1a0a54e1255be841466a968cf925bcc762c1fced4e09338f7cca328a34906&o=",
+        "gym": true
+      }
     }
   }
 }

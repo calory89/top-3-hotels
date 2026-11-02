@@ -37,7 +37,10 @@
         "https://www.booking.com/fivestars/city/gb/edinburgh.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/527411977.jpg?k=925faaf3c48aae553112013d75ad8ffc413b43ba1a52bab06a6fbd6555f64335&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Village Hotel Edinburgh",
@@ -66,7 +69,10 @@
         "https://www.travelmyth.co.uk/Edinburgh/Hotels/gym-four_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/382673263.jpg?k=2ad284b29a9bce0d3e9e883ccbaec6c0f4e4019a7b3eae5ac4b1eac5df8c9d65&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Best Western Kings Manor",
@@ -93,7 +99,10 @@
         "https://www.travelmyth.co.uk/Edinburgh/Hotels/gym-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/188542851.jpg?k=038856880d4a7fb5e7f2cece3dafc179c8c08346de355b125da2e995a786bf8a&o=",
+        "gym": true
+      }
     }
   }
 }

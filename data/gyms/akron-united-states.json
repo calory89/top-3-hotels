@@ -7,30 +7,9 @@
   "best": "budget",
   "bestReason_en": "Downtown hotel with a fitness center and an indoor pool.",
   "bestReason_es": "Hotel céntrico con gimnasio y piscina cubierta.",
-  "luxuryNote": "No 5-star hotel with a confirmed gym found in the city",
+  "luxuryNote": null,
   "tiers": {
-    "luxury": {
-      "hotel": "Comfort Inn & Suites Akron South",
-      "stars": 4,
-      "area": null,
-      "bookingUrl": "https://www.booking.com/hotel/us/fairfield-inn-akron.html",
-      "website": null,
-      "gym": {
-        "sizeM2": null,
-        "hours": null,
-        "equipment": [],
-        "extras": [],
-        "access": null
-      },
-      "summary_en": "Listed with a gym. No equipment, size or hours are published.",
-      "summary_es": "Figura con gimnasio. No se publican equipamiento, tamaño ni horario.",
-      "sources": [
-        "https://www.travelmyth.com/Akron/Hotels/gym",
-        "https://www.booking.com/fourstars/city/us/akron.html"
-      ],
-      "confidence": "low",
-      "photo": null
-    },
+    "luxury": null,
     "standard": null,
     "budget": {
       "hotel": "Courtyard by Marriott Akron Downtown",
@@ -54,7 +33,10 @@
         "https://www.booking.com/threestars/city/us/akron.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/643100772.jpg?k=c4e331c83b792345f0c1ab62dd79c71e7a475e572fb4564010e8bc6d00854da2&o=",
+        "gym": true
+      }
     }
   }
 }

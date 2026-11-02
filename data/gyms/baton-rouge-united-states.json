@@ -1,0 +1,88 @@
+{
+  "slug": "baton-rouge-united-states",
+  "city": "Baton Rouge",
+  "country": "United States",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "The only Baton Rouge hotel gym that guest reviews praise specifically, for clean, state-of-the-art equipment.",
+  "bestReason_es": "El único gimnasio de hotel de Baton Rouge que los huéspedes elogian expresamente, por su equipo limpio y moderno.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Renaissance Baton Rouge Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/renaissance-baton-rouge-baton-rouge.html",
+      "website": "https://www.marriott.com/BTRBB",
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Modern exercise equipment"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "24-hour fitness centre with modern exercise equipment. No size or equipment list is published.",
+      "summary_es": "Gimnasio abierto 24 horas con equipamiento moderno. No se publican tamaño ni lista de equipos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Baton-Rouge/Hotels/gym",
+        "https://www.expedia.com/Baton-Rouge-Hotels-Hotels-With-Fitness-Center.0-0-d603004-tHotelswithFitnessCenter.Travel-Guide-Filter-Hotels",
+        "https://www.booking.com/fourstars/city/us/baton-rouge.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Drury Inn & Suites Baton Rouge",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/seven-nine-three-nine-essen-park-inn-and-suites-baton-rouge.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Outdoor pool"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Complimentary 24-hour fitness centre and an outdoor pool. No equipment details are published.",
+      "summary_es": "Gimnasio gratuito abierto 24 horas y piscina exterior. No se publican detalles del equipamiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Baton-Rouge/Hotels/gym",
+        "https://www.expedia.com/Baton-Rouge-Hotels-Hotels-With-Fitness-Center.0-0-d603004-tHotelswithFitnessCenter.Travel-Guide-Filter-Hotels",
+        "https://www.booking.com/fourstars/city/us/baton-rouge.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Holiday Inn Baton Rouge College Drive I-10 by IHG",
+      "stars": 3,
+      "area": "College Drive",
+      "bookingUrl": "https://www.booking.com/hotel/us/holiday-inn-baton-rouge-college-drive-i-10.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "State-of-the-art equipment (per guest reviews)"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Guest reviews describe the fitness centre as clean and excellent, with state-of-the-art equipment. No size or hours are published.",
+      "summary_es": "Las opiniones de huéspedes describen el gimnasio como limpio y excelente, con equipos de última generación. No se publican tamaño ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Baton-Rouge/Hotels/gym",
+        "https://www.expedia.com/Baton-Rouge-Hotels-Hotels-With-Fitness-Center.0-0-d603004-tHotelswithFitnessCenter.Travel-Guide-Filter-Hotels",
+        "https://www.booking.com/threestars/city/us/baton-rouge.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

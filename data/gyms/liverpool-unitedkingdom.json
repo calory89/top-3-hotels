@@ -32,7 +32,10 @@
         "https://www.booking.com/fivestars/city/gb/liverpool.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/933153114.jpg?k=56bc59aad3a7025171f860c0da7908079256533eeaa52ad67652bc9ab01f4b5e&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Titanic Hotel Liverpool",
@@ -56,7 +59,10 @@
         "https://www.booking.com/fourstars/city/gb/liverpool.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/553044962.jpg?k=396322881c4681ce5ba58130621e2bd390055054caa097dfef2b6c217fb163dc&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Hampton By Hilton Liverpool City Centre",
@@ -78,7 +84,10 @@
         "https://www.travelmyth.co.uk/Liverpool/Hotels/gym-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/484051621.jpg?k=4b531e579d182aababfbe0d4a328c73d2dfe9529689415dc6cee1b41c040a211&o=",
+        "gym": true
+      }
     }
   }
 }

@@ -35,7 +35,10 @@
         "https://www.booking.com/fivestars/city/us/appleton.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/485497405.jpg?k=3b5865abf24f0249fc6a585b9438444f0eb12a1e2546cdad311548f906ed1b6d&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "CopperLeaf Hotel BW Premier Collection",
@@ -62,7 +65,10 @@
         "https://www.booking.com/fourstars/city/us/appleton.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/453351344.jpg?k=0f002f1ef0a965888e2ca7c051c10b935b02366d6a3dddd608ecd1e87fb42f90&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Courtyard by Marriott Appleton Riverfront",
@@ -84,7 +90,10 @@
         "https://www.booking.com/threestars/city/us/appleton.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/627265852.jpg?k=ddd64cbfa971b651db32fd83daadc568a79f2f1bc2381187746b198098c9184d&o=",
+        "gym": true
+      }
     }
   }
 }

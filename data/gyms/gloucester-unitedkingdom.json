@@ -35,7 +35,10 @@
         "https://www.booking.com/fivestars/city/gb/gloucester.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/639029424.jpg?k=6c98f597e6bb914552bbc0cab34e18a13bf18e88447de4caf09a5b5b7609ab86&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Gloucester Robinswood Hotel By Sunday",
@@ -63,7 +66,10 @@
         "https://www.booking.com/fourstars/city/gb/gloucester.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/880007033.jpg?k=101ff0a17506eb4e6663de88c5f3de1c74d2fe41a9cc74641eb7cf15538572f6&o=",
+        "gym": false
+      }
     },
     "budget": null
   }

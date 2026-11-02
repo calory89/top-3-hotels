@@ -38,7 +38,10 @@
         "https://www.travelmyth.co.uk/Falmouth/Hotels/gym"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/161874045.jpg?k=2b9f581fa3b2a48ab4ba481aa1739e020108035ba45680d7b66b080539d16cf5&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Merchants Manor Spa",
@@ -63,7 +66,10 @@
         "https://www.travelmyth.co.uk/Falmouth/Hotels/gym"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/49303717.jpg?k=7771b7624e023ee2003bef9900c0819f84a6b4225a2add58b2c95070ef40c11b&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "The Falmouth Hotel",
@@ -88,7 +94,10 @@
         "https://www.travelmyth.co.uk/Falmouth/Hotels/gym"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/668179927.jpg?k=8ddafc97126a4d28667e2bc7ef91fee78a19aef42b8296bd882eba415f433b63&o=",
+        "gym": true
+      }
     }
   }
 }

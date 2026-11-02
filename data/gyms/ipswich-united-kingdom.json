@@ -45,7 +45,10 @@
         "https://www.booking.com/fivestars/city/gb/ipswich.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/290825862.jpg?k=5550b5a8567c97861b9c44adfbd7d10a3ef1a283b4fe3da36fd812134ff0765a&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Muthu Belstead Brook Hotel",
@@ -76,7 +79,10 @@
         "https://www.booking.com/fourstars/city/gb/ipswich.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/479244791.jpg?k=27441d9af02a12a95dcb30fad6affd3ca21624bfe49552a68c483d7171a24289&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "B&B HOTEL Ipswich",
@@ -98,7 +104,10 @@
         "https://www.booking.com/threestars/city/gb/ipswich.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/785184440.jpg?k=f9cd039d714cf8df691b506395d01298c59ebb1a48a3aea6440200202a3a6c52&o=",
+        "gym": false
+      }
     }
   }
 }

@@ -35,7 +35,10 @@
         "https://www.travelmyth.co.uk/Exeter/Hotels/gym"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/874893692.jpg?k=a568e6a9f539d074ff0ddc8b687b260b54e7b4949daf77dfde16bd9e6a4b25d0&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Courtyard by Marriott Exeter Sandy Park",
@@ -57,7 +60,10 @@
         "https://www.booking.com/fourstars/city/gb/exeter.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/430840645.jpg?k=904281bdd8342b93d1e1e0afa782a856f37d965e9e5deb3efc0c6189488453bc&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "The Devon Hotel",
@@ -88,7 +94,10 @@
         "https://www.booking.com/threestars/city/gb/exeter.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/901761901.jpg?k=394c664fe4c2630b9515c8161218dbd6095013998fa19388f89ca96890e51d44&o=",
+        "gym": true
+      }
     }
   }
 }

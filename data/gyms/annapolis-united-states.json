@@ -38,7 +38,10 @@
         "https://www.booking.com/fivestars/city/us/annapolis.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/643096242.jpg?k=4c850af1c0a2d5191f154bd4df884bf1454a9d8211d80be59fc541f89da76247&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "The Westin Annapolis",
@@ -60,7 +63,10 @@
         "https://www.booking.com/fourstars/city/us/annapolis.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/630253284.jpg?k=572f7ad617ed56e1728625d682a03eb65e8ab3e97356bbd2fcd20482daa6c5b1&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "SpringHill Suites by Marriott Annapolis",
@@ -85,7 +91,10 @@
         "https://www.hotels.com/ho236242/springhill-suites-by-marriott-annapolis-annapolis-united-states-of-america/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/510172181.jpg?k=bc0c85162066ddc73a27fb68a328928b0c75e744c2c6b51d065151152c0fc947&o=",
+        "gym": true
+      }
     }
   }
 }

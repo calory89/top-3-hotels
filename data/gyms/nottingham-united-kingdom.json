@@ -35,7 +35,10 @@
         "https://www.booking.com/fourstars/city/gb/nottingham.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/270933785.jpg?k=182d3dba57bc6a8092e6b6be9fc8cf683a9e6daa9d98714c079b805472b02fbf&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "The Orchard Hotel & Restaurant",
@@ -59,7 +62,10 @@
         "https://www.booking.com/fourstars/city/gb/nottingham.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/103608105.jpg?k=c605950bbc1df6f5ed1af5fb867b2ff8dcc55dc8b3ec34c73e78f27f3f466821&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "The Jubilee Hotel",
@@ -84,7 +90,10 @@
         "https://www.booking.com/threestars/city/gb/nottingham.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/103583468.jpg?k=9582f0f1f24289abdf0e20113efa31fdc303b728c64d4590936a36273f0110ee&o=",
+        "gym": false
+      }
     }
   }
 }
