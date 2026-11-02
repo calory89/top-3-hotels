@@ -1,0 +1,95 @@
+{
+  "slug": "porto-vecchio-france",
+  "city": "Porto-Vecchio",
+  "country": "France",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Fitness room with a view over the gulf inside a 250 m2 spa, with a personal coach and a 25 m heated pool.",
+  "bestReason_es": "Sala de fitness con vistas al golfo dentro de un spa de 250 m2, con entrenador personal y piscina climatizada de 25 m.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Casadelmar",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/fr/casadelmar.html",
+      "website": "https://www.casadelmar.fr/",
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Fitness room"
+        ],
+        "extras": [
+          "myBlend spa 250 m2",
+          "Hammam",
+          "Sauna",
+          "Heated 25 m pool",
+          "Personal coach for private sessions"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness room with a panoramic view over the Gulf of Porto-Vecchio, inside the 250 m2 myBlend spa with hammam and sauna. A personal coach is available for private sessions.",
+      "summary_es": "Sala de fitness con vistas panorámicas al golfo de Porto-Vecchio, dentro del spa myBlend de 250 m2 con hammam y sauna. Hay entrenador personal para sesiones privadas.",
+      "sources": [
+        "https://www.casadelmar.fr/",
+        "https://www.travelmyth.co.uk/Porto-Vecchio/Hotels/gym",
+        "https://www.travelmyth.co.uk/Porto-Vecchio/Hotels/gym-five_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Golden Tulip Porto-Vecchio",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/fr/golden-tulip-porto-vecchio.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Exercise bike",
+          "Treadmill"
+        ],
+        "extras": [
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Compact gym without windows and with limited equipment. Guests mention a good-quality bike and treadmill, plus a sauna.",
+      "summary_es": "Gimnasio compacto sin ventanas y con equipamiento limitado. Los huéspedes destacan una bicicleta y una cinta de buena calidad, además de una sauna.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Porto-Vecchio/Hotels/gym",
+        "https://www.travelmyth.co.uk/Porto-Vecchio/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hôtel Holzer II",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/fr/holzer.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Machines"
+        ],
+        "extras": [],
+        "access": "Free for guests"
+      },
+      "summary_en": "Guest reviews describe a modern, clean gym with high-quality machines and free access. Size is not published.",
+      "summary_es": "Los huéspedes describen un gimnasio moderno y limpio con máquinas de buena calidad y acceso gratuito. No se publica el tamaño.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Porto-Vecchio/Hotels/gym",
+        "https://www.travelmyth.co.uk/Porto-Vecchio/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

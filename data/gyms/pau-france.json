@@ -1,0 +1,71 @@
+{
+  "slug": "pau-france",
+  "city": "Pau",
+  "country": "France",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Fitness room with latest-generation equipment plus indoor pool, sauna and hammam.",
+  "bestReason_es": "Sala de fitness con equipos de última generación, piscina cubierta, sauna y hammam.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Parc Beaumont Hôtel & Spa Pau - MGallery Collection",
+      "stars": 5,
+      "area": "Parc Beaumont",
+      "bookingUrl": "https://www.booking.com/hotel/fr/hoteldeparcbaumont.html",
+      "website": "https://www.hotel-parc-beaumont.com/",
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Latest-generation equipment"
+        ],
+        "extras": [
+          "Indoor pool",
+          "Sauna",
+          "Hammam",
+          "Jacuzzi",
+          "Sothys spa"
+        ],
+        "access": null
+      },
+      "summary_en": "The hotel describes a fitness room with latest-generation equipment that can be used at any time of day, next to an indoor pool, sauna and hammam. Size is not published.",
+      "summary_es": "El hotel describe una sala de fitness con equipos de última generación que se puede usar a cualquier hora del día, junto a piscina cubierta, sauna y hammam. No se publica el tamaño.",
+      "sources": [
+        "https://www.hotel-parc-beaumont.com/",
+        "https://www.travelmyth.co.uk/Pau/Hotels/gym-five_star",
+        "https://www.travelmyth.co.uk/Pau/Hotels/gym"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Mercure Pau Palais des Sports",
+      "stars": 4,
+      "area": "Palais des Sports",
+      "bookingUrl": "https://www.booking.com/hotel/fr/mercure-pau-palais-des-sports.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Fitness centre"
+        ],
+        "extras": [
+          "Outdoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "On-site gym and an outdoor pool. Guest reviews recommend the gym, but size and equipment are not published.",
+      "summary_es": "Gimnasio en el hotel y piscina exterior. Los huéspedes recomiendan el gimnasio, pero no se publican tamaño ni equipamiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Pau/Hotels/gym",
+        "https://www.travelmyth.co.uk/Pau/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "slug": "perpignan-france",
+  "city": "Perpignan",
+  "country": "France",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "The only Perpignan hotel with a gym listed as open 24 hours.",
+  "bestReason_es": "El único hotel de Perpiñán con gimnasio indicado como abierto las 24 horas.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Novotel Suites Perpignan Centre",
+      "stars": 4,
+      "area": "Espace Méditerranée",
+      "bookingUrl": "https://www.booking.com/hotel/fr/suite-novotel-perpignan-centre.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Fitness room"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a 24-hour gym. Size and equipment are not published.",
+      "summary_es": "Figura con gimnasio abierto las 24 horas. No se publican tamaño ni equipamiento.",
+      "sources": [
+        "https://www.expedia.ie/Perpignan-Hotels-Novotel-Suites-Perpignan-Mediterranee.h3445562.Hotel-Information",
+        "https://www.orbitz.com/Perpignan-Hotels-Hotels-With-Fitness-Center.0-0-d2777-tHotelswithFitnessCenter.Travel-Guide-Filter-Hotels",
+        "https://www.travelmyth.co.uk/Perpignan/Hotels/gym-four_star",
+        "https://www.tourisme-occitanie.com/fr/fiche/hotellerie/novotel-suites-perpignan-centre-perpignan_TFOHOTLAR066FS0008K/"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Dali Hôtel Perpignan - Restaurant",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/fr/best-western-park-ha-tel-perpignan.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Fitness room"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a fitness room. No size, equipment or hours are published.",
+      "summary_es": "Figura con sala de fitness. No se publican tamaño, equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Perpignan/Hotels/gym-four_star",
+        "https://www.tourisme-occitanie.com/fr/fiche/hotellerie/dali-hotel-perpignan_TFOHOTLAR0660001293/",
+        "https://uk.trip.com/hotels/gym/city/fr/perpignan.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

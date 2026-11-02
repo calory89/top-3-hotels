@@ -1,0 +1,76 @@
+{
+  "slug": "nimes-france",
+  "city": "Nîmes",
+  "country": "France",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "The hotel describes a large gym with cardio and weight-training equipment next to a heated indoor pool.",
+  "bestReason_es": "El hotel describe un gimnasio amplio con máquinas de cardio y musculación junto a una piscina cubierta climatizada.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Maison Albar Hotels L'Imperator",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/fr/imperator-nimes.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Fitness area"
+        ],
+        "extras": [
+          "Yoga and fitness classes",
+          "Personal trainer",
+          "Indoor pool",
+          "Seasonal outdoor pool",
+          "Spa by CODAGE with hammam and whirlpool"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness area with yoga and fitness classes and a personal trainer, plus indoor and outdoor pools and a spa. Gym size, equipment and hours are not published.",
+      "summary_es": "Zona de fitness con clases de yoga y fitness y entrenador personal, además de piscinas cubierta y exterior y spa. No se publican tamaño, equipamiento ni horario del gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Nimes/Hotels/gym",
+        "https://www.myboutiquehotel.com/fr/boutique-hotels-nimes/maison-albar-hotels-limperator.html",
+        "https://ca.trip.com/hotels/gym/city/fr/nimes.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hôtel & Spa Vatel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/fr/vatel.html",
+      "website": "https://www.hotelvatel.fr/fr/nimes/spa",
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio machines",
+          "Weight-training equipment"
+        ],
+        "extras": [
+          "Heated indoor pool",
+          "Hammam",
+          "Jacuzzi",
+          "Spas de France label"
+        ],
+        "access": "Spa facilities open to all hotel guests"
+      },
+      "summary_en": "The hotel describes a large gym overlooking the heated indoor pool, with cardio and weight-training equipment. Hammam and jacuzzi are also on site.",
+      "summary_es": "El hotel describe un gimnasio amplio con vistas a la piscina cubierta climatizada, con máquinas de cardio y musculación. También hay hammam y jacuzzi.",
+      "sources": [
+        "https://www.hotelvatel.fr/fr/nimes/spa",
+        "https://www.hotelvatel.fr/",
+        "https://www.travelmyth.co.uk/Nimes/Hotels/gym-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

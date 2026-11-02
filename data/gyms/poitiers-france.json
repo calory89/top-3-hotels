@@ -1,0 +1,47 @@
+{
+  "slug": "poitiers-france",
+  "city": "Poitiers",
+  "country": "France",
+  "checked": "2026-11-02",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "The only Poitiers hotel with a published equipment list, including a weight bench and free weights.",
+  "bestReason_es": "El único hotel de Poitiers con lista de equipamiento publicada, que incluye banco de pesas y pesas libres.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": null,
+    "standard": null,
+    "budget": {
+      "hotel": "Logis Hôtel de l'Europe",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/fr/de-l-europe-poitiers.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Rowing machine",
+          "Treadmill",
+          "Exercise bike",
+          "Pull-up bar",
+          "Weight bench",
+          "Weights",
+          "Punching bag",
+          "Mats"
+        ],
+        "extras": [],
+        "access": "Free for guests during set hours"
+      },
+      "summary_en": "Small gym with a rowing machine, treadmill, exercise bike, weight bench, weights and a punching bag. Free for guests during set hours.",
+      "summary_es": "Gimnasio pequeño con remo, cinta de correr, bicicleta estática, banco de pesas, pesas y saco de boxeo. Gratis para huéspedes en horario fijo.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Poitiers/Hotels/gym",
+        "https://www.travelmyth.co.uk/Poitiers/Hotels/gym-three_star",
+        "https://uk.hotels.com/de541422-am2/gym-hotels-poitiers-france"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}
