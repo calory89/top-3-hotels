@@ -1,0 +1,69 @@
+name: Research hotel features (Claude API)
+
+# Run from the Actions tab: "Run workflow". Uses the ANTHROPIC_API_KEY repository secret (API credit).
+on:
+  workflow_dispatch:
+    inputs:
+      kind:
+        description: "gyms or pools"
+        required: true
+        default: pools
+        type: choice
+        options: [pools, gyms]
+      limit:
+        description: "How many cities without a file (ignored if slugs is set)"
+        required: true
+        default: "10"
+      slugs:
+        description: "Optional: comma-separated city slugs"
+        required: false
+        default: ""
+      model:
+        description: "Model"
+        required: true
+        default: claude-haiku-5-5
+        type: choice
+        options: [claude-haiku-5-5, claude-sonnet-5-5]
+      max_usd:
+        description: "Stop when this run has spent this many USD"
+        required: true
+        default: "3"
+      workers:
+        description: "Parallel cities"
+        required: true
+        default: "2"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: research-${{ inputs.kind }}
+  cancel-in-progress: false
+
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Research
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          python3 tools/research/run.py --kind "${{ inputs.kind }}" --limit "${{ inputs.limit }}" \
+            --slugs "${{ inputs.slugs }}" --model "${{ inputs.model }}" \
+            --max-usd "${{ inputs.max_usd }}" --workers "${{ inputs.workers }}"
+          python3 "data/${{ inputs.kind }}/validate.py" | tail -1
+      - name: Commit results
+        if: always()
+        run: |
+          git config user.name "top3hotels-research"
+          git config user.email "research@users.noreply.github.com"
+          git add "data/${{ inputs.kind }}"
+          git diff --cached --quiet && exit 0
+          git commit -m "${{ inputs.kind }}: research run (${{ inputs.model }})"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && exit 0; sleep 5; done
+          exit 1
