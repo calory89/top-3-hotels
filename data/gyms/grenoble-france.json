@@ -19,8 +19,13 @@
       "gym": {
         "sizeM2": null,
         "hours": null,
-        "equipment": ["Fitness machines"],
-        "extras": ["Steam bath", "Experience shower"],
+        "equipment": [
+          "Fitness machines"
+        ],
+        "extras": [
+          "Steam bath",
+          "Experience shower"
+        ],
         "access": "For guests"
       },
       "summary_en": "Fitness machines in a wellness room that also has a steam bath and an experience shower. HotelGyms rates the gym as poor, and size and hours are not published.",
@@ -30,7 +35,10 @@
         "https://www.thehotelguru.com/en-gb/hotel/park-hotel-grenoble-grenoble"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/871779903.jpg?k=52942288261579cb201f626d1fe566f4000d30882af2e5d17a5f3d9a85c5f9e7&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Hipark by Adagio Grenoble",
@@ -41,7 +49,9 @@
       "gym": {
         "sizeM2": null,
         "hours": null,
-        "equipment": ["Fitness room (equipment not detailed)"],
+        "equipment": [
+          "Fitness room (equipment not detailed)"
+        ],
         "extras": [],
         "access": "For guests"
       },

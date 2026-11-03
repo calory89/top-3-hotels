@@ -42,7 +42,10 @@
         "https://www.booking.com/fourstars/city/us/bend.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/110928807.jpg?k=536cd509982cd48d4d52dadd185ff1f84a758215b0a375814da229ad5ac1c664&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Oxford Hotel Bend",
@@ -71,7 +74,10 @@
         "https://www.booking.com/fourstars/city/us/bend.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/29548854.jpg?k=652998d8f8b4e625bf04dd926eeb29cd2613281aaf4ae790d4ef3b493c9bc8da&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "Riverhouse Lodge",
@@ -95,7 +101,10 @@
         "https://www.booking.com/threestars/city/us/bend.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/81770946.jpg?k=95d9501c778ecdf344abda53adf4fb785145ec088255dee6be1b3bb7ab05d48d&o=",
+        "gym": true
+      }
     }
   }
 }

@@ -18,8 +18,17 @@
       "gym": {
         "sizeM2": null,
         "hours": "24h (per one travel blog)",
-        "equipment": ["Treadmill", "Stationary bike", "Multi-gym", "Dumbbells"],
-        "extras": ["Indoor pool", "Spa", "Sauna"],
+        "equipment": [
+          "Treadmill",
+          "Stationary bike",
+          "Multi-gym",
+          "Dumbbells"
+        ],
+        "extras": [
+          "Indoor pool",
+          "Spa",
+          "Sauna"
+        ],
         "access": "Free spa and fitness access for guests"
       },
       "summary_en": "Described as a compact but well-kept gym with cardio, a multi-gym and dumbbells, reported open 24 hours. Guests get free access to the spa and fitness centre.",
@@ -29,7 +38,10 @@
         "https://www.hotelgyms.com/hotels/fr/lille/hotel-barriere-lille/177301"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/15758588.jpg?k=a5927c172ab0e4140537b95faa801f0bfd33b3bd23a214de282beed428b59887&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Crowne Plaza Lille",
@@ -40,7 +52,11 @@
       "gym": {
         "sizeM2": null,
         "hours": "24h (per one travel blog)",
-        "equipment": ["Treadmill", "Elliptical", "Free weights"],
+        "equipment": [
+          "Treadmill",
+          "Elliptical",
+          "Free weights"
+        ],
         "extras": [],
         "access": null
       },

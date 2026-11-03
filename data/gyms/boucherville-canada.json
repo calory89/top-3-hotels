@@ -20,15 +20,25 @@
       "gym": {
         "sizeM2": null,
         "hours": null,
-        "equipment": ["Fitness room"],
-        "extras": ["Indoor pool", "Sauna"],
+        "equipment": [
+          "Fitness room"
+        ],
+        "extras": [
+          "Indoor pool",
+          "Sauna"
+        ],
         "access": null
       },
       "summary_en": "Lists a fitness room, an indoor pool and a sauna. No size, hours or equipment details are published.",
       "summary_es": "Cuenta con sala de fitness, piscina cubierta y sauna. No se publican tamaño, horario ni equipamiento.",
-      "sources": ["https://www.quebecvacances.com/fr/hebergement/imperia-hotel-et-suites-boucherville"],
+      "sources": [
+        "https://www.quebecvacances.com/fr/hebergement/imperia-hotel-et-suites-boucherville"
+      ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/216967753.jpg?k=969b8dd657db1d94c23d2d34e9835a65f3832ef703becc91707a12de4adb6a69&o=",
+        "gym": false
+      }
     }
   }
 }

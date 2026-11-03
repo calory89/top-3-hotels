@@ -39,7 +39,10 @@
         "https://www.booking.com/fivestars/city/us/chicago.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/345890043.jpg?k=e53ebd1f1ba3b9453f406de745af9992dcf31a5e9665957c4ddf86b974d7c3b7&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "The Hotel & Athletic Club at Midtown",
@@ -72,7 +75,10 @@
         "https://www.booking.com/hotel/us/the-at-midtown-chicago.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/129257216.jpg?k=c1bb55a36e4e4d8b8661305a5d271caceb38ea115818cd318fe6c457e9ff54f4&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Hilton Chicago",
@@ -98,7 +104,10 @@
         "https://www.booking.com/threestars/city/us/chicago.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/926504844.jpg?k=1f48e8677491a4adeb6dd17fc3ba5f701d3c710343b4df9311d250e4dc12ba82&o=",
+        "gym": true
+      }
     }
   }
 }

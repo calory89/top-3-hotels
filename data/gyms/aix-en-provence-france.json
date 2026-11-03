@@ -19,8 +19,15 @@
       "gym": {
         "sizeM2": null,
         "hours": null,
-        "equipment": ["Treadmill", "Exercise bike", "Weight training bench"],
-        "extras": ["Outdoor pool", "Heated pool"],
+        "equipment": [
+          "Treadmill",
+          "Exercise bike",
+          "Weight training bench"
+        ],
+        "extras": [
+          "Outdoor pool",
+          "Heated pool"
+        ],
         "access": null
       },
       "summary_en": "A small fitness room with a treadmill, a bike and a weight training bench, with natural light. The hotel also has an outdoor pool.",
@@ -30,7 +37,10 @@
         "https://all.accor.com/a/en/destination/city/hotels-aix-en-provence-v0043/fitness.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/834450775.jpg?k=c1b26d005bbdd99719588fa0ee25e30ebe898aee90c992dfbe22957dd4045c26&o=",
+        "gym": false
+      }
     },
     "budget": null
   }

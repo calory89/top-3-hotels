@@ -60,7 +60,10 @@
         "https://www.booking.com/fourstars/city/us/boulder.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/708760565.jpg?k=f30f2bbcfd94b833c487b1c47675f3c580bb312c295ac8352bf88f5a23c6ec87&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "Hampton Inn & Suites Boulder North",
@@ -87,7 +90,10 @@
         "https://www.booking.com/threestars/city/us/boulder.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/485735281.jpg?k=57c2a6fd30e9cede3b7510e02beaf3730d07958e6f7df532548cccd7357bb0a2&o=",
+        "gym": true
+      }
     }
   }
 }

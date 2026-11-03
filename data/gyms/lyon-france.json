@@ -19,15 +19,29 @@
       "gym": {
         "sizeM2": null,
         "hours": null,
-        "equipment": ["Fitness centre"],
-        "extras": ["Indoor pool", "Seasonal outdoor pool", "Hammam", "Saunas", "Hot tub", "4 tennis courts"],
+        "equipment": [
+          "Fitness centre"
+        ],
+        "extras": [
+          "Indoor pool",
+          "Seasonal outdoor pool",
+          "Hammam",
+          "Saunas",
+          "Hot tub",
+          "4 tennis courts"
+        ],
         "access": "Free for guests (well-being area)"
       },
       "summary_en": "A 4-star hotel with a 2,500 m2 well-being area that includes the fitness centre, indoor and seasonal outdoor pools, hammam and saunas. Guests use it free; the gym itself is not described in detail.",
       "summary_es": "Un hotel de 4 estrellas con una zona de bienestar de 2.500 m2 que incluye el centro de fitness, piscinas interior y exterior de temporada, hammam y saunas. Los huéspedes la usan gratis; el gimnasio no se describe en detalle.",
-      "sources": ["https://www.hotelgyms.com/hotels/fr/lyon/hotel-lyon-metropole/53418"],
+      "sources": [
+        "https://www.hotelgyms.com/hotels/fr/lyon/hotel-lyon-metropole/53418"
+      ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/584317370.jpg?k=08165c702be669f774b7f2120770e6c140e986f253b13c190e0c84a0dc5dfb87&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Hotel Lyon-Ouest",
@@ -44,7 +58,9 @@
       },
       "summary_en": "A 3-star hotel on the Saône with an on-site fitness room. No size, equipment or hours are published.",
       "summary_es": "Un hotel de 3 estrellas junto al Saona con sala de fitness. No se publican tamaño, equipamiento ni horario.",
-      "sources": ["https://www.hotelgyms.com/hotels/fr/lyon/hotel-lyon-ouest/400054"],
+      "sources": [
+        "https://www.hotelgyms.com/hotels/fr/lyon/hotel-lyon-ouest/400054"
+      ],
       "confidence": "low",
       "photo": null
     }

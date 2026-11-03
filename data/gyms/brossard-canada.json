@@ -19,15 +19,24 @@
       "gym": {
         "sizeM2": null,
         "hours": null,
-        "equipment": ["Large gymnasium"],
-        "extras": ["Indoor pool"],
+        "equipment": [
+          "Large gymnasium"
+        ],
+        "extras": [
+          "Indoor pool"
+        ],
         "access": null
       },
       "summary_en": "The tourism listing mentions a large gymnasium and an indoor pool. No size, hours or equipment details are published.",
       "summary_es": "La ficha turística menciona un gran gimnasio y piscina cubierta. No se publican tamaño, horario ni equipamiento.",
-      "sources": ["https://www.bonjourquebec.com/en/listing/accommodation/marriott-courtyard-brossard/05iw"],
+      "sources": [
+        "https://www.bonjourquebec.com/en/listing/accommodation/marriott-courtyard-brossard/05iw"
+      ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/627549405.jpg?k=f33879259748f4355b545494fd3b9062b1f8933d0514b18d571c5e6383a3fef4&o=",
+        "gym": true
+      }
     },
     "budget": null
   }

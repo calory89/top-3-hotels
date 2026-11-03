@@ -19,7 +19,11 @@
         "sizeM2": null,
         "hours": null,
         "equipment": [],
-        "extras": ["Spa", "Sauna", "Swimming pool"],
+        "extras": [
+          "Spa",
+          "Sauna",
+          "Swimming pool"
+        ],
         "access": "Fitness centre listed among hotel amenities"
       },
       "summary_en": "A fitness centre is listed among the amenities, alongside a spa, sauna and swimming pool. GymFactor rating is okay; size, equipment and hours are not given.",
@@ -28,7 +32,10 @@
         "https://www.hotelgyms.com/hotels/fr/ajaccio/sofitel-golfe-dajaccio-thalassa-sea-and-spa/57373"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/511166908.jpg?k=f578039c712003e195584e21b793ca7c203d4735f634ced85dc9c431792e35e2&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Radisson Blu Resort & Spa, Ajaccio Bay",
@@ -40,7 +47,10 @@
         "sizeM2": null,
         "hours": null,
         "equipment": [],
-        "extras": ["Spa", "Indoor pool"],
+        "extras": [
+          "Spa",
+          "Indoor pool"
+        ],
         "access": "Fitness centre with no access restriction listed; spa and indoor pool are 13+"
       },
       "summary_en": "A fitness centre is listed under fitness and wellness, with a spa and indoor pool. No details on equipment, size or hours.",
@@ -49,7 +59,10 @@
         "https://www.radissonhotels.com/fr-fr/hotels/radisson-blu-resort-ajaccio-bay-spa/services"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/137154291.jpg?k=1ffc0ddc75e3a2bceca3c9aeb2ac7a6ca590405a2c38ed03eb8ee188cba07e00&o=",
+        "gym": false
+      }
     },
     "budget": null
   }

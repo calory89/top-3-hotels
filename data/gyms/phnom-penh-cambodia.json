@@ -18,15 +18,25 @@
       "gym": {
         "sizeM2": null,
         "hours": "24h for hotel guests",
-        "equipment": ["State-of-the-art equipment"],
-        "extras": ["Personal training", "Membership for non-guests (6 am to 9 pm)"],
+        "equipment": [
+          "State-of-the-art equipment"
+        ],
+        "extras": [
+          "Personal training",
+          "Membership for non-guests (6 am to 9 pm)"
+        ],
         "access": "24-hour access for in-house guests"
       },
       "summary_en": "A naturally lit fitness centre overlooking the city skyline, open 24 hours to guests. Personal training and outside memberships are available.",
       "summary_es": "Un centro de fitness con luz natural y vistas al skyline, abierto 24 horas para huéspedes. Ofrece entrenamiento personal y membresías para no huéspedes.",
-      "sources": ["https://www.rosewoodhotels.com/en/phnom-penh/wellness/fitness"],
+      "sources": [
+        "https://www.rosewoodhotels.com/en/phnom-penh/wellness/fitness"
+      ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/120163870.jpg?k=70d61374aa33229f2f04ad6641744d515ccce320e1b41bee51cbe258570f46be&o=",
+        "gym": false
+      }
     },
     "standard": null,
     "budget": null

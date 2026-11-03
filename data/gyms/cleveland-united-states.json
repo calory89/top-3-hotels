@@ -35,7 +35,10 @@
         "https://www.travelmyth.co.uk/Cleveland/Hotels/gym"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/245805946.jpg?k=9630175b4c48af9a9bca2ab3024cfec3d38dca36ac3ecde58faae6b094174929&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Cleveland Marriott Downtown at Key Tower",
@@ -63,7 +66,10 @@
         "https://www.expedia.com/Downtown-Cleveland-Cleveland-Hotels-Hotels-With-Fitness-Center.0-n6059483-0-tHotelswithFitnessCenter.Travel-Guide-Filter-Hotels"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/500427750.jpg?k=1c96be12169876854e39ec52286cbee66f96bbcff772e4bb5094b5d5435f8e88&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "Crowne Plaza Cleveland at Playhouse Square by IHG",
@@ -88,7 +94,10 @@
         "https://www.expedia.com/Downtown-Cleveland-Cleveland-Hotels-Hotels-With-Fitness-Center.0-n6059483-0-tHotelswithFitnessCenter.Travel-Guide-Filter-Hotels"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/273394786.jpg?k=83c1d8f62e1606d08e7fbc6b59800c67e7a8ea7f65497f3beaabb4635d1a5fbc&o=",
+        "gym": true
+      }
     }
   }
 }

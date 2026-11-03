@@ -18,8 +18,16 @@
       "gym": {
         "sizeM2": null,
         "hours": "24h (per one travel blog)",
-        "equipment": ["Technogym machines", "Free weights"],
-        "extras": ["Yoga studio", "Spa with hammam and sauna", "Indoor pool", "Personal training (paid)"],
+        "equipment": [
+          "Technogym machines",
+          "Free weights"
+        ],
+        "extras": [
+          "Yoga studio",
+          "Spa with hammam and sauna",
+          "Indoor pool",
+          "Personal training (paid)"
+        ],
         "access": null
       },
       "summary_en": "Reported to have Technogym machines, free weights and a separate yoga studio, open 24 hours. The hotel also has a Clarins spa with hammam, sauna and indoor pool (spa access is extra for guests).",
@@ -29,7 +37,10 @@
         "https://www.hotelgyms.com/hotels/fr/marseille/intercontinental-marseille-hotel-dieu/443299"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/893126235.jpg?k=b93b65e9fef09ccf46f0d99f38737e3630b1b8af3b3816330524e7fe00678f96&o=",
+        "gym": false
+      }
     },
     "standard": null,
     "budget": null

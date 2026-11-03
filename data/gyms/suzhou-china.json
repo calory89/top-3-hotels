@@ -19,14 +19,25 @@
         "sizeM2": null,
         "hours": "24h",
         "equipment": [],
-        "extras": ["Full-size indoor pool", "Outdoor tennis courts", "Sauna", "Whirlpools", "Spa"],
+        "extras": [
+          "Full-size indoor pool",
+          "Outdoor tennis courts",
+          "Sauna",
+          "Whirlpools",
+          "Spa"
+        ],
         "access": null
       },
       "summary_en": "Fitness centre open 24 hours, rated Good on HotelGyms. The hotel has a full-size indoor pool, tennis courts, sauna and whirlpools. Equipment is not published.",
       "summary_es": "Gimnasio abierto 24 horas, valorado como Bueno en HotelGyms. El hotel tiene piscina cubierta de tamaño completo, pistas de tenis, sauna y jacuzzis. No se publica el equipamiento.",
-      "sources": ["https://www.hotelgyms.com/hotels/cn/suzhou/shangri-la-suzhou/256536"],
+      "sources": [
+        "https://www.hotelgyms.com/hotels/cn/suzhou/shangri-la-suzhou/256536"
+      ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/795970595.jpg?k=bf03708dcb80a80ff92f4d682bad173e71462015082e92b0716f371b99dd0fb0&o=",
+        "gym": true
+      }
     },
     "standard": null,
     "budget": null

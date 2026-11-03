@@ -18,8 +18,17 @@
       "gym": {
         "sizeM2": 3200,
         "hours": "6:00 to 22:00",
-        "equipment": ["Technogym equipment", "Yoga and meditation area"],
-        "extras": ["Saltwater pool", "Jasmine Spa", "Sauna", "Jacuzzi", "Classes"],
+        "equipment": [
+          "Technogym equipment",
+          "Yoga and meditation area"
+        ],
+        "extras": [
+          "Saltwater pool",
+          "Jasmine Spa",
+          "Sauna",
+          "Jacuzzi",
+          "Classes"
+        ],
         "access": null
       },
       "summary_en": "A 3,200 m2 Sokha Fitness facility with Technogym equipment and a yoga area, open 6:00 to 22:00. It shares a saltwater pool with the Jasmine Spa.",
@@ -29,7 +38,10 @@
         "https://sokhahotels.com.kh/siemreap/media-centre/sokha-fulfills-market-demand-to-open-3200sqm-sokha-fitness-in-siem-reap"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/539798855.jpg?k=3ad420d6bb16ee213de5178994e950eb39248bc2941aeace593d9957e4abc3f9&o=",
+        "gym": true
+      }
     },
     "standard": null,
     "budget": null

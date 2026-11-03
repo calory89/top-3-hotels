@@ -29,7 +29,10 @@
         "https://www.booking.com/fourstars/city/us/carmel.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/481003988.jpg?k=95f9e70da531e27d0003fbc3c347fb2839fee5add683a3dbb3ce20ef523fd8ae&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Renaissance Indianapolis North Hotel",
@@ -72,7 +75,10 @@
         "https://www.hotels.com/de1636673-am2/gym-hotels-carmel-indiana"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/474934668.jpg?k=1fbccbfa5649857710498a1d86cfaad74cc5d937c8fbc3d2fce5bbe954c9400c&o=",
+        "gym": true
+      }
     }
   }
 }

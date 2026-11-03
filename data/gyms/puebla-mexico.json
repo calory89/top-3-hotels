@@ -32,7 +32,10 @@
         "https://www.travelmyth.co.uk/Puebla/Hotels/gym-five_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/628224854.jpg?k=4df3159cb4bcd19766236ececaefe3d92afe1fa096403620f8947a2e38832195&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "NH Puebla Centro Histórico",
@@ -79,7 +82,10 @@
         "https://www.travelmyth.co.uk/Puebla/Hotels/gym-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/474437015.jpg?k=dfe0c0600894f48ac20dbdea9d31e3082b91a7ab60aca5c9efd73c28819d60a4&o=",
+        "gym": true
+      }
     }
   }
 }

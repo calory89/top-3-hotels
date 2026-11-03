@@ -31,7 +31,10 @@
         "https://www.booking.com/fourstars/city/us/brookline.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/538242335.jpg?k=c0e898ba48fd3ac29321e9448279707d95b5e4b32be4d8356761754cf1fa5b38&o=",
+        "gym": false
+      }
     },
     "standard": null,
     "budget": {
@@ -58,7 +61,10 @@
         "https://www.booking.com/threestars/city/us/brookline.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/484920907.jpg?k=d59cf3551401435aafbbf2b8a3e917e7cec2b68c99f2115c3932e362fa5b8942&o=",
+        "gym": true
+      }
     }
   }
 }

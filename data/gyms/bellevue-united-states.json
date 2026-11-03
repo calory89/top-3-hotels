@@ -41,7 +41,10 @@
         "https://www.booking.com/fourstars/city/us/bellevue.html"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/525058394.jpg?k=e9be68dfc5e711b5823fa1d409092ee5e307b175c11fb33f866546f7b072eacb&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "W Bellevue",
@@ -64,7 +67,10 @@
         "https://www.booking.com/fivestars/city/us/bellevue.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/470953169.jpg?k=96bfe500e40e0166da38aa73ae387ec411e36ede446b3a15a1cff0a7c4f2869f&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "Eastgate Hotel - BW Signature Collection",
@@ -88,7 +94,10 @@
         "https://www.booking.com/threestars/city/us/bellevue.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/768679410.jpg?k=29d2ab05021db17128fedfc9d3f393e326fd2fc2a1e905b370b7b1962594865a&o=",
+        "gym": true
+      }
     }
   }
 }

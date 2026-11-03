@@ -32,7 +32,10 @@
         "https://www.booking.com/fourstars/city/us/baton-rouge.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/725547501.jpg?k=2ef345f50a64dff2518033987011f8089465c20cc2f024fc6f34a3902528b32f&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Drury Inn & Suites Baton Rouge",
@@ -57,7 +60,10 @@
         "https://www.booking.com/fourstars/city/us/baton-rouge.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/810435938.jpg?k=b7a6daff1bc1b5fea7edf08aade36c843f53e444872317cd3bdc46a448df1218&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "Holiday Inn Baton Rouge College Drive I-10 by IHG",
@@ -82,7 +88,10 @@
         "https://www.booking.com/threestars/city/us/baton-rouge.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/682454322.jpg?k=8c806874b8ad627813c8860f27c09c46294744ffa8585b41d61a7b61b3f0b345&o=",
+        "gym": true
+      }
     }
   }
 }

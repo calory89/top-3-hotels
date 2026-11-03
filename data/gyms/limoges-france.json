@@ -20,14 +20,21 @@
         "sizeM2": null,
         "hours": null,
         "equipment": [],
-        "extras": ["Outdoor swimming pool"],
+        "extras": [
+          "Outdoor swimming pool"
+        ],
         "access": null
       },
       "summary_en": "A 4-star hotel with a fitness room and an outdoor pool. Size, equipment and hours are not published.",
       "summary_es": "Un hotel de 4 estrellas con sala de fitness y piscina exterior. No se publican tamaño, equipamiento ni horario.",
-      "sources": ["https://www.destination-limoges.com/en/hotels/hotel-novotel-limoges-le-lac/"],
+      "sources": [
+        "https://www.destination-limoges.com/en/hotels/hotel-novotel-limoges-le-lac/"
+      ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/914376125.jpg?k=7e4dcc2fb56a4e049de83916205b78257f2b97a513b06dc3333dd8da8e510287&o=",
+        "gym": true
+      }
     },
     "budget": null
   }

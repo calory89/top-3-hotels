@@ -20,14 +20,24 @@
         "sizeM2": null,
         "hours": null,
         "equipment": [],
-        "extras": ["Sauna (extra cost)", "Hammam (extra cost)", "Hot tubs (extra cost)", "Massages"],
+        "extras": [
+          "Sauna (extra cost)",
+          "Hammam (extra cost)",
+          "Hot tubs (extra cost)",
+          "Massages"
+        ],
         "access": null
       },
       "summary_en": "A 4-star hotel with a gym in its wellness centre, 10 minutes on foot from the centre. Sauna, hammam and hot tubs are paid extras; gym size and equipment are not published.",
       "summary_es": "Un hotel de 4 estrellas con gimnasio en su centro de bienestar, a 10 minutos a pie del centro. La sauna, el hammam y los jacuzzis son de pago; no se publican tamaño ni equipamiento del gimnasio.",
-      "sources": ["https://www.hotelgyms.com/hotels/fr/la-rochelle/central-park-hotel-and-spa/1846352"],
+      "sources": [
+        "https://www.hotelgyms.com/hotels/fr/la-rochelle/central-park-hotel-and-spa/1846352"
+      ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/836932796.jpg?k=f25c1b72f7f6d1f75c086823a7e19619a0c8d2f611be77db4152e84e9125623a&o=",
+        "gym": true
+      }
     },
     "budget": null
   }

@@ -18,8 +18,17 @@
       "gym": {
         "sizeM2": null,
         "hours": "24h",
-        "equipment": ["Fitness centre"],
-        "extras": ["Fitness and yoga classes", "Personal trainers", "32 m lap pool", "20 m heated outdoor pool", "Sauna", "Spa"],
+        "equipment": [
+          "Fitness centre"
+        ],
+        "extras": [
+          "Fitness and yoga classes",
+          "Personal trainers",
+          "32 m lap pool",
+          "20 m heated outdoor pool",
+          "Sauna",
+          "Spa"
+        ],
         "access": null
       },
       "summary_en": "A fitness centre open 24 hours, with fitness and yoga classes and certified personal trainers. Rated Good on GymFactor.",
@@ -29,7 +38,10 @@
         "https://www.hotelgyms.com/hotels/ca/banff/fairmont-banff-springs/294554"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/914599499.jpg?k=6408a3218dbd914d69ac21962b3f82b0057bb9fcb7c07c1f9e1648f1145d6de1&o=",
+        "gym": false
+      }
     },
     "standard": null,
     "budget": null

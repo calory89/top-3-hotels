@@ -19,7 +19,9 @@
       "gym": {
         "sizeM2": null,
         "hours": "24h",
-        "equipment": ["Fitness room (equipment not detailed)"],
+        "equipment": [
+          "Fitness room (equipment not detailed)"
+        ],
         "extras": [],
         "access": "For guests"
       },
@@ -29,7 +31,10 @@
         "https://www.hotelgyms.com/hotels/fr/clermont-ferrand/novotel-suites-clermont-ferrand-polydome/57292"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/914494155.jpg?k=bb110a7610b5350fa999aaf2ee73e247826939e37794c3204f85ccdb9953016b&o=",
+        "gym": true
+      }
     },
     "budget": null
   }

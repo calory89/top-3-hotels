@@ -40,7 +40,10 @@
         "https://www.travelmyth.co.uk/Berkeley/Hotels/gym"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/243579489.jpg?k=d8711ffb42f7138fb6348d6491393dfe18d7446ee2a49635e8e042f2183bfe7b&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "DoubleTree by Hilton Hotel Berkeley Marina",
@@ -64,7 +67,10 @@
         "https://www.booking.com/fourstars/city/us/berkeley.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/668160112.jpg?k=7a65a7ca0abab544b0d68103f6161904e7e7358fb2661d4a57efd147486a9075&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Holiday Inn Express Berkeley by IHG",
@@ -86,7 +92,10 @@
         "https://www.booking.com/threestars/city/us/berkeley.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/304789516.jpg?k=d635cf2bb0b7e1d6bfc30d7270cd99ff6b5674cb92ea63aadfd3d5173417522d&o=",
+        "gym": false
+      }
     }
   }
 }

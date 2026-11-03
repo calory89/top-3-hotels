@@ -19,8 +19,13 @@
       "gym": {
         "sizeM2": null,
         "hours": null,
-        "equipment": ["Internal gym (equipment not detailed)"],
-        "extras": ["Spa of about 1,800 m2", "Thermal pool"],
+        "equipment": [
+          "Internal gym (equipment not detailed)"
+        ],
+        "extras": [
+          "Spa of about 1,800 m2",
+          "Thermal pool"
+        ],
         "access": "For guests"
       },
       "summary_en": "A 4-star hotel with an internal gym and a spa of about 1,800 m2 with a thermal pool. The gym itself is rated poor on HotelGyms, so the draw here is the spa.",
@@ -29,7 +34,10 @@
         "https://www.hotelgyms.com/hotels/fr/dax/hotel-and-spa-vacances-bleues-le-splendid/57250"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/140851831.jpg?k=0848d9f3cff26ef6b3a27edcfe4934bac2f7719578b1e2a3efe936de2233a976&o=",
+        "gym": false
+      }
     },
     "budget": null
   }

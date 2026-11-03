@@ -35,7 +35,10 @@
         "https://www.travelmyth.co.uk/Colorado-Springs/Hotels/gym"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/39631396.jpg?k=bcbdfb906396f6a1631063a74e64f6be6479abde3d572096c45911d2503c94f3&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Cheyenne Mountain Resort, a Destination by Hyatt Hotels",
@@ -59,7 +62,10 @@
         "https://www.booking.com/fourstars/city/us/colorado-springs.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/607049506.jpg?k=e1a69eec043503361cc84ba653b8bb74c800f0961549f4b887c16c62d7655d54&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Hyatt Place Colorado Springs Downtown",
@@ -86,7 +92,10 @@
         "https://www.booking.com/threestars/city/us/colorado-springs.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/350844967.jpg?k=de6bdadf72c6e796e368366cead95312828e413df3d965073a0e71c777f509c7&o=",
+        "gym": true
+      }
     }
   }
 }

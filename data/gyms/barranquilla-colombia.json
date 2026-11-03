@@ -19,14 +19,22 @@
         "sizeM2": null,
         "hours": null,
         "equipment": [],
-        "extras": ["Swimming pool", "Spa"],
+        "extras": [
+          "Swimming pool",
+          "Spa"
+        ],
         "access": null
       },
       "summary_en": "Has an internal gym, a swimming pool and spa facilities. Size, equipment and hours are not published.",
       "summary_es": "Tiene gimnasio interno, piscina y spa. No se publican tamaño, equipamiento ni horario.",
-      "sources": ["https://www.hotelgyms.com/hotels/co/barranquilla/hotel-dann-carlton-barranquilla/316644"],
+      "sources": [
+        "https://www.hotelgyms.com/hotels/co/barranquilla/hotel-dann-carlton-barranquilla/316644"
+      ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/641599531.jpg?k=581a8020564421d952e05f3789d684e758eeac8751ec60aae1fb8b8b1cc9e1ff&o=",
+        "gym": true
+      }
     },
     "standard": null,
     "budget": null

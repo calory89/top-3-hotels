@@ -39,7 +39,10 @@
         "https://ca.hotels.com/de1633483-st4/four-star-hotels-kelowna-british-columbia"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/314532332.jpg?k=41c6a0135c675261b1314b726e6aed9ad3d443ed528c435e6f5dbfe17cd432e8&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Delta Hotels by Marriott Grand Okanagan Resort",
@@ -67,7 +70,10 @@
         "https://hoteles.com/ho112778/delta-hotels-by-marriott-grand-okanagan-resort-kelowna-canada"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/426623471.jpg?k=6fed3179362077c16c5328ebdf2f55a1b7f0e0b78954b99d31aa7026b50f36ca&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "Best Western Plus Kelowna Hotel & Suites",
@@ -99,7 +105,10 @@
         "https://ca.hotels.com/de1633483-st3/three-star-hotels-kelowna-british-columbia"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/773330597.jpg?k=09f432788c0879a238e9ac318beed8b742a21b5632ee845b5dae61159571379d&o=",
+        "gym": true
+      }
     }
   }
 }

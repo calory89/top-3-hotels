@@ -38,7 +38,10 @@
         "https://www.booking.com/fivestars/city/us/corpus-christi.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/374715254.jpg?k=3fc0a394cda35fc783d9f77f304f8c4fe479bd702c35f92843b2c853c5a3c1a8&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "DoubleTree by Hilton Corpus Christi Beachfront",
@@ -60,7 +63,10 @@
         "https://www.booking.com/fourstars/city/us/corpus-christi.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/540917309.jpg?k=dfe667ce663edbcafba52241bac03156a1c532529ef815b451213bee01b72d5d&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Embassy Suites Corpus Christi",
@@ -84,7 +90,10 @@
         "https://www.booking.com/threestars/city/us/corpus-christi.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/485823018.jpg?k=250e394f1693e64c70e43bc2c9735088b3d99691b1f66458ed438f19ef117899&o=",
+        "gym": true
+      }
     }
   }
 }

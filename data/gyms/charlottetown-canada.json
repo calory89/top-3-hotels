@@ -19,15 +19,25 @@
       "gym": {
         "sizeM2": null,
         "hours": null,
-        "equipment": ["Fitness centre with floor-to-ceiling windows"],
-        "extras": ["Indoor pool", "Whirlpool"],
+        "equipment": [
+          "Fitness centre with floor-to-ceiling windows"
+        ],
+        "extras": [
+          "Indoor pool",
+          "Whirlpool"
+        ],
         "access": null
       },
       "summary_en": "A fitness centre with floor-to-ceiling windows over downtown, next to an indoor pool and whirlpool. Size, hours and equipment are not published.",
       "summary_es": "Un gimnasio con ventanales sobre el centro, junto a piscina cubierta y jacuzzi. No se publican tamaño, horario ni equipamiento.",
-      "sources": ["https://www.marriott.com/hotels/travel/yygdp-delta-prince-edward"],
+      "sources": [
+        "https://www.marriott.com/hotels/travel/yygdp-delta-prince-edward"
+      ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/724618152.jpg?k=0ffcba495b5c7dc15fc07ba5274ca1773dd59640a88dcc3530ef6f55822cb1b8&o=",
+        "gym": false
+      }
     },
     "budget": null
   }

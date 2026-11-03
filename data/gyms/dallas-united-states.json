@@ -33,7 +33,10 @@
         "https://www.booking.com/fivestars/city/us/dallas.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/494113416.jpg?k=47bfce34774c1bbe4361609c7d6dac0bdceebc73e1dfaed24a2e5d8d5090c51b&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Omni Dallas Hotel",
@@ -60,7 +63,10 @@
         "https://www.booking.com/fourstars/city/us/dallas.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/374721483.jpg?k=8415d4887d6300e2584560001c27658f3de8a27d905240a6aad5cdd275853b48&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "Crowne Plaza Dallas Market Center",

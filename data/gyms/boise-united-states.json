@@ -40,7 +40,10 @@
         "https://www.booking.com/fourstars/city/us/boise.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/849410170.jpg?k=e15f27bec5d36c6956dcff5ea3057c8c6508bb4ca7e05fff8a186ea62f090c56&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Hotel 43 Boise",
@@ -61,7 +64,10 @@
         "https://www.booking.com/fourstars/city/us/boise.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/775036555.jpg?k=ebc9b192e215abed5c9bc0eb2ee6995e99a448245159cd75abdec42d901689a3&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "Oxford Suites Boise",
@@ -91,7 +97,10 @@
         "https://www.booking.com/threestars/city/us/boise.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/251648086.jpg?k=e20d69a1d7ef9c88e27df37216950f768635399edde2f17faad411808eaff247&o=",
+        "gym": true
+      }
     }
   }
 }

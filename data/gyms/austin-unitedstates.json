@@ -34,7 +34,10 @@
         "https://www.booking.com/fivestars/city/us/austin.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/443017131.jpg?k=5663855092a52c3cfaf0220f869a8a8f51627ea4dfa0029ebf150139411e973f&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Fairmont Austin",
@@ -62,7 +65,10 @@
         "https://www.booking.com/fourstars/city/us/austin.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/934162228.jpg?k=59c13ef49f445066a6be15112d689822065daeae63a46d9e8f20420bfb56fbca&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "Residence Inn Austin Downtown / Convention Center",
@@ -83,7 +89,10 @@
         "https://www.booking.com/threestars/city/us/austin.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/439496283.jpg?k=b2e21cb3e9222f6c673a1c1dec71017fed661823229678f0cee8caccc40d44b4&o=",
+        "gym": true
+      }
     }
   }
 }

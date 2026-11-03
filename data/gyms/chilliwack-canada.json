@@ -20,15 +20,24 @@
       "gym": {
         "sizeM2": null,
         "hours": null,
-        "equipment": ["Fitness centre"],
-        "extras": ["Indoor pool"],
+        "equipment": [
+          "Fitness centre"
+        ],
+        "extras": [
+          "Indoor pool"
+        ],
         "access": null
       },
       "summary_en": "A fitness centre with an indoor pool, rated Poor on GymFactor. Size, hours and equipment are not published.",
       "summary_es": "Un gimnasio con piscina cubierta, valorado como Poor en GymFactor. No se publican tamaño, horario ni equipamiento.",
-      "sources": ["https://www.hotelgyms.com/hotels/ca/chilliwack/hampton-inn-by-hilton-chilliwack/788752"],
+      "sources": [
+        "https://www.hotelgyms.com/hotels/ca/chilliwack/hampton-inn-by-hilton-chilliwack/788752"
+      ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/473616536.jpg?k=670b32ce58c662dd3e034868589420992558c1659db1d922cd80a3eb06ac6607&o=",
+        "gym": true
+      }
     }
   }
 }

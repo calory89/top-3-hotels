@@ -35,7 +35,10 @@
         "https://www.booking.com/fivestars/city/us/charlotte.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/630058553.jpg?k=d111132793df0b0a5745aa609195da24ed595727ea506e764ce65b850ab0d589&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Omni Charlotte Hotel",
@@ -67,7 +70,10 @@
         "https://www.booking.com/fourstars/city/us/charlotte.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/374714683.jpg?k=ae2f2ddd89fc83bf06508633cabbbbdc899e923dd8d3d3a8d917f1ae27b80d3f&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "Hyatt Place Charlotte University Research Park",
@@ -89,7 +95,10 @@
         "https://www.booking.com/threestars/city/us/charlotte.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/339640886.jpg?k=267f2c09e0684cf0ad913d03a763f7125f91700147a850df7719ce908da562ec&o=",
+        "gym": true
+      }
     }
   }
 }

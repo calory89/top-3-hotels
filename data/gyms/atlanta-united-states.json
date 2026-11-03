@@ -33,7 +33,10 @@
         "https://www.booking.com/fivestars/city/us/atlanta.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/439253793.jpg?k=10f46dd6d2855dd3bea71fda4fc0541dbb61a15541b0eb5642f9bf2780b86e5d&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Hyatt Regency Atlanta",
@@ -60,7 +63,10 @@
         "https://www.booking.com/fourstars/city/us/atlanta.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/110316879.jpg?k=a0314f5cc85675a64df2bb5c0b12e1f85cd235f0c022921bdd04e9ac9aecccac&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Courtyard by Marriott Atlanta Buckhead",
@@ -83,7 +89,10 @@
         "https://www.travelmyth.co.uk/Atlanta/Hotels/gym-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/698833559.jpg?k=084a6f5f0c9eff16f735c7f900a0745bcbd372adaa58cd55c26fd86b687891a7&o=",
+        "gym": false
+      }
     }
   }
 }

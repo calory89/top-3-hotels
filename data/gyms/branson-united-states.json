@@ -33,7 +33,10 @@
         "https://www.booking.com/fourstars/city/us/branson.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/304020698.jpg?k=7470d32c765e1769fb322d403c6bffa4d25357e79954cb8fbb7b08d4c3d7aff2&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Hilton Branson Convention Center",
@@ -55,7 +58,10 @@
         "https://www.booking.com/fourstars/city/us/branson.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/926823029.jpg?k=09f55328da81bee7880a96bfde2cfd1f9893ae3a1bfa8d6836f10e1193229b2e&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Westgate Branson Woods Resort",
@@ -80,7 +86,10 @@
         "https://www.booking.com/threestars/city/us/branson.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/72472125.jpg?k=3be4d75c0e7bd83bae8e1cb0f99c2f2c5c45696beb11839bb7a315b20b2fb4b1&o=",
+        "gym": false
+      }
     }
   }
 }

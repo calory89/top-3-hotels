@@ -19,14 +19,22 @@
         "sizeM2": null,
         "hours": "24h",
         "equipment": [],
-        "extras": ["Indoor heated pool", "Spa"],
+        "extras": [
+          "Indoor heated pool",
+          "Spa"
+        ],
         "access": null
       },
       "summary_en": "Gym open 24 hours, rated Okay on HotelGyms, with an indoor heated pool and spa massages. Size and equipment are not published.",
       "summary_es": "Gimnasio abierto 24 horas, valorado como Aceptable en HotelGyms, con piscina cubierta climatizada y masajes en el spa. No se publican tamaño ni equipamiento.",
-      "sources": ["https://www.hotelgyms.com/hotels/cn/xian/shangri-la-xian/358333"],
+      "sources": [
+        "https://www.hotelgyms.com/hotels/cn/xian/shangri-la-xian/358333"
+      ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/675099547.jpg?k=0ce5b37c046d02f1bf8d34bb80c3196037d39685cf73379b13306a70f2af2ec9&o=",
+        "gym": true
+      }
     },
     "standard": null,
     "budget": null

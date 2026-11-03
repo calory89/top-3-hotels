@@ -19,14 +19,21 @@
         "sizeM2": null,
         "hours": "24h",
         "equipment": [],
-        "extras": ["Outdoor pool"],
+        "extras": [
+          "Outdoor pool"
+        ],
         "access": "Hotel fitness centre"
       },
       "summary_en": "A 5-star hotel about a block from Avenida Paulista with a 24-hour fitness centre and an outdoor pool. HotelGyms gives its gym a Perfect rating; size and equipment are not published.",
       "summary_es": "Hotel de 5 estrellas a una manzana de la Avenida Paulista con gimnasio abierto 24 horas y piscina exterior. HotelGyms le da valoración perfecta; no constan tamaño ni equipamiento.",
-      "sources": ["https://www.hotelgyms.com/hotels/br/sao-paulo/intercontinental-sao-paulo/255344"],
+      "sources": [
+        "https://www.hotelgyms.com/hotels/br/sao-paulo/intercontinental-sao-paulo/255344"
+      ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/669657177.jpg?k=ac3e0fff09c0a8aacbc32df7735b7c476afb286f6018a41941ce7f31ffd20acc&o=",
+        "gym": true
+      }
     },
     "standard": null,
     "budget": null

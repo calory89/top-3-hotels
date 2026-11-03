@@ -36,7 +36,10 @@
         "https://www.travelmyth.co.uk/Bozeman/Hotels/gym"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/680466243.jpg?k=f2815338bfdc05a77e1db39067929759221f8d2fe0f71adf504fac6f116b415e&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Best Western Plus GranTree Inn",
@@ -61,7 +64,10 @@
         "https://www.booking.com/fourstars/city/us/bozeman.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/893064992.jpg?k=4df2a304603509fd91cc6355169bfa50f5f341b5893679676b6d5d381b581404&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "AC Hotel by Marriott Bozeman Downtown",
@@ -84,7 +90,10 @@
         "https://www.booking.com/threestars/city/us/bozeman.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/643097332.jpg?k=72a09cb4d8a1fc37d0b5f580d977269adf5791ba26be029ac4bf08f16312c68b&o=",
+        "gym": true
+      }
     }
   }
 }

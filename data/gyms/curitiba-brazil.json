@@ -18,15 +18,26 @@
       "gym": {
         "sizeM2": null,
         "hours": null,
-        "equipment": ["Equipped gym (equipment not itemized)"],
-        "extras": ["Small indoor pool", "Sauna", "Massage"],
+        "equipment": [
+          "Equipped gym (equipment not itemized)"
+        ],
+        "extras": [
+          "Small indoor pool",
+          "Sauna",
+          "Massage"
+        ],
         "access": "Internal hotel gym"
       },
       "summary_en": "A 5-star hotel in Batel with an equipped internal gym, a small indoor pool and a sauna. Size, hours and equipment are not published in the sources found.",
       "summary_es": "Hotel de 5 estrellas en Batel con gimnasio interno equipado, piscina cubierta pequeña y sauna. Los datos de tamaño, horario y equipamiento no constan en las fuentes encontradas.",
-      "sources": ["https://www.hotelgyms.com/hotels/br/curitiba/radisson-hotel-curitiba/250414"],
+      "sources": [
+        "https://www.hotelgyms.com/hotels/br/curitiba/radisson-hotel-curitiba/250414"
+      ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/916766360.jpg?k=decbf1b0c2d2a7c6cad0b07bee4fa7b3109ce79a0dfaafcb163775812e61fa8b&o=",
+        "gym": true
+      }
     },
     "standard": null,
     "budget": {
@@ -44,7 +55,9 @@
       },
       "summary_en": "A 3-star downtown hotel with a fitness centre listed. HotelGyms rates its gym as Poor.",
       "summary_es": "Hotel de 3 estrellas en el centro con gimnasio indicado. HotelGyms valora su gimnasio como pobre.",
-      "sources": ["https://www.hotelgyms.com/hotels/br/curitiba/hotel-centro-europeu/13689"],
+      "sources": [
+        "https://www.hotelgyms.com/hotels/br/curitiba/hotel-centro-europeu/13689"
+      ],
       "confidence": "low",
       "photo": null
     }

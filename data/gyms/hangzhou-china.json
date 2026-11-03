@@ -18,15 +18,29 @@
       "gym": {
         "sizeM2": null,
         "hours": "24h",
-        "equipment": ["Cardio machines", "Strength training machines", "Power Plate platforms", "TRX trainers"],
-        "extras": ["Indoor heated pool", "Sauna", "Massage"],
+        "equipment": [
+          "Cardio machines",
+          "Strength training machines",
+          "Power Plate platforms",
+          "TRX trainers"
+        ],
+        "extras": [
+          "Indoor heated pool",
+          "Sauna",
+          "Massage"
+        ],
         "access": null
       },
       "summary_en": "Gym open 24 hours with cardio and strength machines, Power Plate platforms and TRX trainers. The hotel has a year-round indoor heated pool and a sauna.",
       "summary_es": "Gimnasio abierto 24 horas con máquinas de cardio y fuerza, plataformas Power Plate y TRX. El hotel tiene piscina cubierta climatizada todo el año y sauna.",
-      "sources": ["https://www.hotelgyms.com/hotels/cn/hangzhou/grand-hyatt-hangzhou/399800"],
+      "sources": [
+        "https://www.hotelgyms.com/hotels/cn/hangzhou/grand-hyatt-hangzhou/399800"
+      ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/892412585.jpg?k=c750e9a316a4ac202c00d8b8489d6b8383094283ded83e9105aec06866d71e30&o=",
+        "gym": false
+      }
     },
     "standard": null,
     "budget": null

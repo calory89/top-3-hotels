@@ -19,14 +19,24 @@
         "sizeM2": null,
         "hours": null,
         "equipment": [],
-        "extras": ["Spa", "Heated indoor pool", "Jacuzzis", "Saunas"],
+        "extras": [
+          "Spa",
+          "Heated indoor pool",
+          "Jacuzzis",
+          "Saunas"
+        ],
         "access": null
       },
       "summary_en": "A 5-star hotel in a private park that lists a fitness centre, with a spa, heated indoor pool, jacuzzis and saunas. Gym size, equipment and hours are not published.",
       "summary_es": "Un hotel de 5 estrellas en un parque privado con centro de fitness, spa, piscina cubierta climatizada, jacuzzis y saunas. No se publican tamaño, equipamiento ni horario del gimnasio.",
-      "sources": ["https://www.hotelgyms.com/hotels/fr/lourdes/belfry-and-spa-by-ligne-st-barth/209796"],
+      "sources": [
+        "https://www.hotelgyms.com/hotels/fr/lourdes/belfry-and-spa-by-ligne-st-barth/209796"
+      ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/197513259.jpg?k=f2ac1819830a0bbce240c1e531cafbcd66be8686902e799bfa66e75f3c41ec11&o=",
+        "gym": true
+      }
     },
     "standard": null,
     "budget": null

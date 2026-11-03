@@ -39,7 +39,10 @@
         "https://www.booking.com/fivestars/city/us/baltimore.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/147866357.jpg?k=457559de831b086d6e957981a79cdeeb8fbe2e5868e8763603f2908af07eba0a&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "The Royal Sonesta Harbor Court Baltimore",
@@ -64,7 +67,10 @@
         "https://www.booking.com/fourstars/city/us/baltimore.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/340607374.jpg?k=31cb1b7e7a5e6cdf70b31b8b435707751043fe929447dded6c01b8d7f1bf6a6a&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "Tru By Hilton Baltimore Harbor East",
@@ -93,7 +99,10 @@
         "https://www.booking.com/threestars/city/us/baltimore.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/484338143.jpg?k=01f3bfd4399502b6cfcb6941baa619cf8a81fa94234c6767de46a5fefac35065&o=",
+        "gym": true
+      }
     }
   }
 }

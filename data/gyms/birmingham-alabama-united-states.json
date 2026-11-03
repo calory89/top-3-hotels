@@ -30,7 +30,10 @@
         "https://www.booking.com/fivestars/city/us/birmingham.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/727385130.jpg?k=fb19185713c4633e5f26ecf791fb6ba6d2a026b0cd020a83407fcc2439b4b83e&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Elyton Hotel, Autograph Collection",
@@ -52,7 +55,10 @@
         "https://www.hotels.com/de1440841-am2/gym-hotels-birmingham-alabama/"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/625299056.jpg?k=7231b6afdb3905e30d7d1fc1fc574d453238bc9951435e74cf5b2e1153ff8045&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "John Hand Club Hotel",

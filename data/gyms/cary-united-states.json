@@ -35,7 +35,10 @@
         "https://www.booking.com/fourstars/city/us/cary.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/485735497.jpg?k=a7076ebe992a28670566cc1460b979172940c630cf88b2fdc117e8690131f056&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Embassy Suites by Hilton Raleigh Durham Research Triangle",
@@ -57,7 +60,10 @@
         "https://www.travelmyth.co.uk/Cary/Hotels/gym"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/927175920.jpg?k=2f05d13b822185103be49ef126abdb08f55a49a5db62bc35ca28694ebf14c32c&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Homewood Suites by Hilton Raleigh Cary I-40",
@@ -84,7 +90,10 @@
         "https://www.travelmyth.co.uk/Cary/Hotels/gym"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/485707202.jpg?k=2f5daf1d2e7bcf71b753eaefd5cd1f1407411993ae8fa2790dd59572e2c8c8df&o=",
+        "gym": true
+      }
     }
   }
 }

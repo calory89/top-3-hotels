@@ -19,14 +19,24 @@
         "sizeM2": null,
         "hours": null,
         "equipment": [],
-        "extras": ["Outdoor pool", "Sauna", "Steam bath", "Massage"],
+        "extras": [
+          "Outdoor pool",
+          "Sauna",
+          "Steam bath",
+          "Massage"
+        ],
         "access": null
       },
       "summary_en": "Described as a well-equipped fitness centre and labelled Excellent Gym on HotelGyms. The health club has an outdoor pool, sauna and steam bath. Equipment details are not published.",
       "summary_es": "Descrito como gimnasio bien equipado y con la etiqueta Excelente en HotelGyms. El club de salud tiene piscina exterior, sauna y baño de vapor. No se publican detalles del equipamiento.",
-      "sources": ["https://www.hotelgyms.com/hotels/cn/harbin/shangri-la-hotel-harbin/245689"],
+      "sources": [
+        "https://www.hotelgyms.com/hotels/cn/harbin/shangri-la-hotel-harbin/245689"
+      ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/295686480.jpg?k=b7b332f7f14b49981b3648da3523ecba86662c42807705e2ce3e58ebe7f0d4e3&o=",
+        "gym": true
+      }
     },
     "standard": null,
     "budget": null

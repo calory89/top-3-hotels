@@ -19,14 +19,25 @@
         "sizeM2": null,
         "hours": null,
         "equipment": [],
-        "extras": ["25 m pool", "Children's pool", "Sauna", "Steam room", "Spa"],
+        "extras": [
+          "25 m pool",
+          "Children's pool",
+          "Sauna",
+          "Steam room",
+          "Spa"
+        ],
         "access": null
       },
       "summary_en": "Fitness centre rated Good on HotelGyms, within a Health Club with a 25 m pool, sauna and steam room. Size and equipment are not published.",
       "summary_es": "Gimnasio valorado como Bueno en HotelGyms, dentro de un Health Club con piscina de 25 m, sauna y baño de vapor. No se publican tamaño ni equipamiento.",
-      "sources": ["https://www.hotelgyms.com/hotels/cn/qingdao/shangri-la-hotel-qingdao/243787"],
+      "sources": [
+        "https://www.hotelgyms.com/hotels/cn/qingdao/shangri-la-hotel-qingdao/243787"
+      ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/295685214.jpg?k=b938b13533bb6474718ac0f5f32f38f1818b2ecb9f319bb887cda251d0484f9e&o=",
+        "gym": true
+      }
     },
     "standard": null,
     "budget": null

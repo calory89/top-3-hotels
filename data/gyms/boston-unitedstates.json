@@ -35,7 +35,10 @@
         "https://www.booking.com/fivestars/city/us/boston.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/448669584.jpg?k=8da9041b00c5d153621ba358fb11656ac3f75ea572fc485687981e6b74d194ae&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Seaport Hotel® Boston",
@@ -65,7 +68,10 @@
         "https://www.booking.com/fourstars/city/us/boston.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/15509409.jpg?k=ae5798c4c545abd3b40d0fa9d2cbddfde7bef30ee087ad1c3654df22ba9f3e5e&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "Hilton Boston Back Bay",
@@ -89,7 +95,10 @@
         "https://www.booking.com/threestars/city/us/boston.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/926479786.jpg?k=81dbfe5c445f373be09c93e77378e9671249f549291a3a9a5ed3a212088a209e&o=",
+        "gym": true
+      }
     }
   }
 }

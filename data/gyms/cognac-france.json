@@ -18,8 +18,17 @@
       "gym": {
         "sizeM2": null,
         "hours": null,
-        "equipment": ["Fitness centre (equipment not detailed)"],
-        "extras": ["Indoor pool", "Outdoor pool", "Spa", "Jacuzzi", "Hammam", "Sauna"],
+        "equipment": [
+          "Fitness centre (equipment not detailed)"
+        ],
+        "extras": [
+          "Indoor pool",
+          "Outdoor pool",
+          "Spa",
+          "Jacuzzi",
+          "Hammam",
+          "Sauna"
+        ],
         "access": "For guests"
       },
       "summary_en": "A 5-star hotel with a fitness centre and a spa with indoor and outdoor pools, jacuzzi, hammam and sauna. Gym size, equipment and hours are not published.",
@@ -29,7 +38,10 @@
         "https://theluxuryeditor.com/accommodation/hotel-chais-monnet-spa/"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/426652497.jpg?k=5bb93126c5fd3a1356cbc21af9a8d299243aa572213e9ab674777f8edbe0f837&o=",
+        "gym": false
+      }
     },
     "standard": null,
     "budget": null

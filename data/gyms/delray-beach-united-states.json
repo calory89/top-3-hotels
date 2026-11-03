@@ -35,7 +35,10 @@
         "https://www.booking.com/fivestars/city/us/delray-beach.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/776529742.jpg?k=d7c9b65a2025e93c4c35a5b642905787578dd08d35393a3193f7b9832415aec5&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "The Ray Hotel Delray Beach, Curio Collection By Hilton",
@@ -59,7 +62,10 @@
         "https://www.booking.com/fourstars/city/us/delray-beach.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/833751466.jpg?k=46a5c973f240aa6391cd610197f0b34fc9b9b24e16c7aea26254c1fb97423679&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Aloft Delray Beach",
@@ -85,7 +91,10 @@
         "https://www.travelmyth.co.uk/Delray-Beach/Hotels/gym"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/522471930.jpg?k=2ff4534fcc6fa3210b0d0211b375abe276b36100c78f963c58ca80257accfa02&o=",
+        "gym": false
+      }
     }
   }
 }

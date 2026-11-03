@@ -19,8 +19,16 @@
       "gym": {
         "sizeM2": null,
         "hours": null,
-        "equipment": ["Treadmill", "Recumbent exercise bike", "Rowing machine", "Elliptical trainer"],
-        "extras": ["Heated outdoor pool (seasonal)", "8-person jacuzzi"],
+        "equipment": [
+          "Treadmill",
+          "Recumbent exercise bike",
+          "Rowing machine",
+          "Elliptical trainer"
+        ],
+        "extras": [
+          "Heated outdoor pool (seasonal)",
+          "8-person jacuzzi"
+        ],
         "access": "For guests"
       },
       "summary_en": "A fitness room with a treadmill, recumbent bike, rowing machine and elliptical trainer. It has a heated seasonal outdoor pool and an 8-person jacuzzi.",
@@ -29,7 +37,10 @@
         "https://destinia.com/en/h/h156131-hotel-mercure-dinan-port-le-jerzual"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/914566593.jpg?k=11709e8828605c3767eeed1bae5d6374cba51d19e916c9121664a709f8f49f70&o=",
+        "gym": true
+      }
     },
     "budget": null
   }

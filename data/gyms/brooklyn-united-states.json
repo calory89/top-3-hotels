@@ -37,7 +37,10 @@
         "https://www.booking.com/fivestars/city/us/brooklyn.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/107603618.jpg?k=1d6b55dac48b62f30a27ed707e2da97c96e05095a169ba6c3f7d958bc3d09245&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "New York Marriott at the Brooklyn Bridge",
@@ -66,7 +69,10 @@
         "https://www.travelmyth.co.uk/Brooklyn/Hotels/gym"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/508460793.jpg?k=f3ea64f256efceda57cfd537597930e22a442829b504aa261eae5d67961202a4&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "Fairfield Inn & Suites by Marriott New York Brooklyn",
@@ -95,7 +101,10 @@
         "https://www.travelmyth.co.uk/Brooklyn/Hotels/gym"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/628098897.jpg?k=ad8b3777efcb917beadbc60b92708b2a05998738e2b24bc37e40b3f24be90efc&o=",
+        "gym": true
+      }
     }
   }
 }

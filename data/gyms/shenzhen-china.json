@@ -19,14 +19,24 @@
         "sizeM2": null,
         "hours": null,
         "equipment": [],
-        "extras": ["Indoor pool", "Outdoor pool", "Sauna", "Spa"],
+        "extras": [
+          "Indoor pool",
+          "Outdoor pool",
+          "Sauna",
+          "Spa"
+        ],
         "access": null
       },
       "summary_en": "Has a fitness centre rated Good on HotelGyms, with an indoor and an outdoor pool, sauna and spa. Size and equipment are not published.",
       "summary_es": "Tiene un gimnasio valorado como Bueno en HotelGyms, con piscina interior y exterior, sauna y spa. No se publican el tamaño ni el equipamiento.",
-      "sources": ["https://www.hotelgyms.com/hotels/cn/shenzhen/four-seasons-hotel-shenzhen/696559"],
+      "sources": [
+        "https://www.hotelgyms.com/hotels/cn/shenzhen/four-seasons-hotel-shenzhen/696559"
+      ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/200552038.jpg?k=2283665e53252a9a437a5b54c25b3b34daa0a48480df1d09857ea6b6f4a22c41&o=",
+        "gym": true
+      }
     },
     "standard": null,
     "budget": null

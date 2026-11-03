@@ -21,7 +21,9 @@
         "sizeM2": null,
         "hours": null,
         "equipment": [],
-        "extras": ["Sauna"],
+        "extras": [
+          "Sauna"
+        ],
         "access": "Fitness centre listed among hotel amenities"
       },
       "summary_en": "A fitness centre is listed among the amenities, with a sauna. GymFactor rating is poor and no equipment details are given.",
@@ -31,7 +33,10 @@
         "https://www.expedia.co.uk/Vaasa-Hotels-Hotel-With-Gym.0-0-d3673-thotelwithgym.Travel-Guide-Filter-Hotels"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/675147036.jpg?k=a62f0ebfe62cd42bca0ec5f0874291f82ef3ac4c5591d98dd9e79387c53904da&o=",
+        "gym": false
+      }
     }
   }
 }

@@ -25,14 +25,21 @@
           "Free weights",
           "Strength training equipment"
         ],
-        "extras": ["Free towels, water and headphones"],
+        "extras": [
+          "Free towels, water and headphones"
+        ],
         "access": "Hotel guests only"
       },
       "summary_en": "Life Fitness cardio machines with touch screens, free weights and strength equipment. Hours are shown inconsistently on the hotel page.",
       "summary_es": "Máquinas de cardio Life Fitness con pantalla táctil, peso libre y equipos de fuerza. El horario aparece de forma incoherente en la web del hotel.",
-      "sources": ["https://www.marriott.com/en-us/hotels/yycdt-calgary-marriott-downtown-hotel/experiences/fitness/"],
+      "sources": [
+        "https://www.marriott.com/en-us/hotels/yycdt-calgary-marriott-downtown-hotel/experiences/fitness/"
+      ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/908795106.jpg?k=0aabbbd18f230ef8850534aeb8f1fbdc7656e15b208d7004c82f57b2a1a684b2&o=",
+        "gym": true
+      }
     },
     "budget": null
   }

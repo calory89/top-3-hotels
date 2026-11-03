@@ -33,7 +33,10 @@
         "https://www.booking.com/fourstars/city/us/aurora.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/635301379.jpg?k=fb34081aa53743166a78b97ff963ffe6e37fc401a26faad058c9e1b7f4b54721&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Hyatt Regency Denver Anschutz Medical Campus",
@@ -58,7 +61,10 @@
         "https://www.hotels.com/de1523787-am2/gym-hotels-aurora-colorado"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/111792186.jpg?k=6a357f36b1a743cf1d248173cdbc25be4f159abc876e8e68f5287326f3a7f8cc&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Hyatt House Denver Aurora Anschutz Medical Campus",

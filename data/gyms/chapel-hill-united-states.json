@@ -31,7 +31,10 @@
         "https://www.booking.com/fourstars/city/us/chapel-hill.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/215978220.jpg?k=84c63f1670079767fee3bbb5a3b7c0f036057aa0296bd8066c46fdb939ede344&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "The Carolina Inn, a Destination by Hyatt Hotel",
@@ -53,7 +56,10 @@
         "https://www.booking.com/fourstars/city/us/chapel-hill.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/896306522.jpg?k=1624e2fd1856b5872c88b35f4dedd061e8136c0c058f62e9dbf215eb97473792&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "Sheraton Chapel Hill",
@@ -77,7 +83,10 @@
         "https://www.booking.com/threestars/city/us/chapel-hill.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/346309528.jpg?k=36ebd1caae1d3e90c5d3465a6c82a940f5a709bc4841367c9db5fd56fdb345e9&o=",
+        "gym": true
+      }
     }
   }
 }

@@ -30,7 +30,10 @@
         "https://www.booking.com/fivestars/city/us/columbus.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/727387794.jpg?k=dd813bbaf4ff5d396aec232223156443d52a0a2b7d5a98ac685fe29c38ff941c&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Hotel LeVeque, Autograph Collection",
@@ -57,7 +60,10 @@
         "https://www.booking.com/fourstars/city/us/columbus.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/643128869.jpg?k=04acb783bd6631d861800edc1ef8a37e4a5d62ab50fe07fd914892bcf8d42773&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Courtyard by Marriott Columbus Downtown",
@@ -82,7 +88,10 @@
         "https://www.booking.com/threestars/city/us/columbus.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/605000593.jpg?k=c8caa9489c358ec27bd3281ec55132b5009c9d6ccc6e673edca788cac6d28450&o=",
+        "gym": true
+      }
     }
   }
 }

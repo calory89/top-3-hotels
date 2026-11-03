@@ -19,14 +19,23 @@
         "sizeM2": null,
         "hours": null,
         "equipment": [],
-        "extras": ["Swimming pool", "Sauna", "Spa"],
+        "extras": [
+          "Swimming pool",
+          "Sauna",
+          "Spa"
+        ],
         "access": "Fitness centre listed among hotel amenities"
       },
       "summary_en": "A 5-star hotel in Praia do Futuro with a fitness centre, pool, sauna and spa. HotelGyms rates its gym as Poor and gives no size or equipment.",
       "summary_es": "Hotel de 5 estrellas en Praia do Futuro con gimnasio, piscina, sauna y spa. HotelGyms valora su gimnasio como pobre y no indica tamaño ni equipamiento.",
-      "sources": ["https://www.hotelgyms.com/hotels/br/fortaleza/vila-gale-fortaleza/11886"],
+      "sources": [
+        "https://www.hotelgyms.com/hotels/br/fortaleza/vila-gale-fortaleza/11886"
+      ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/292193757.jpg?k=b94048cc4b6d630d2eca68ddc3df8662fa7cb8a2ccf9fdaa3f99757e44fad70a&o=",
+        "gym": false
+      }
     },
     "standard": null,
     "budget": null

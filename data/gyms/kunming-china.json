@@ -19,14 +19,22 @@
         "sizeM2": null,
         "hours": null,
         "equipment": [],
-        "extras": ["Indoor heated pool", "Spa"],
+        "extras": [
+          "Indoor heated pool",
+          "Spa"
+        ],
         "access": null
       },
       "summary_en": "Has a fitness centre rated Okay on HotelGyms and an indoor heated pool. Size, equipment and hours are not published.",
       "summary_es": "Tiene un gimnasio valorado como Aceptable en HotelGyms y una piscina cubierta climatizada. No se publican tamaño, equipamiento ni horario.",
-      "sources": ["https://www.hotelgyms.com/hotels/cn/kunming/sofitel-kunming/1635837"],
+      "sources": [
+        "https://www.hotelgyms.com/hotels/cn/kunming/sofitel-kunming/1635837"
+      ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/876864717.jpg?k=e68bb446054be0d8d9178e69068033720290a10d165f2f9ead16bba407f55698&o=",
+        "gym": true
+      }
     },
     "standard": null,
     "budget": null

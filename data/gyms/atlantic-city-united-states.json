@@ -31,7 +31,10 @@
         "https://www.booking.com/fivestars/city/us/atlantic-city.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/793656385.jpg?k=ae749c0a2b729ad2ce09b17f3d6bc302fe4e1b84b229d0f14a26e61c46b1e99e&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Ocean Casino Resort",
@@ -53,7 +56,10 @@
         "https://www.booking.com/fourstars/city/us/atlantic-city.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/338313422.jpg?k=ae32ff096c1c1e6dc8aa9cb77eab10fd93e2d0dcbe2da65060c93547579f44c7&o=",
+        "gym": false
+      }
     },
     "budget": null
   }

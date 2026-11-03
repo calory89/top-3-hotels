@@ -29,7 +29,10 @@
         "https://www.travelmyth.co.uk/Burbank/Hotels/gym"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/677856420.jpg?k=47f1a2eb67659a975e68bf8523373eeac7cd883457ce9bd8ca172729deb211c7&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Hotel Amarano Burbank-Hollywood",
@@ -53,7 +56,10 @@
         "https://www.booking.com/fourstars/city/us/burbank.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/264488788.jpg?k=2240e86a26aad1db15db5acb2bea0ea0b1f4f4291df284dcb1d3faef6a41bd4c&o=",
+        "gym": true
+      }
     },
     "budget": {
       "hotel": "Hotel Burbank",
@@ -75,7 +81,10 @@
         "https://www.booking.com/threestars/city/us/burbank.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/725736933.jpg?k=6f8d8f3bc55ae81118eef425d986a2adb7eb3c6f25ae5f42203d96092a263acb&o=",
+        "gym": true
+      }
     }
   }
 }

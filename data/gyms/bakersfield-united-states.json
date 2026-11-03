@@ -31,7 +31,10 @@
         "https://www.booking.com/fourstars/city/us/bakersfield.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/474346235.jpg?k=b8aaf00d16683ab1313c5961334f24d9f3bbcc67569e14aed275797c820cb396&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Padre Hotel",
@@ -53,7 +56,10 @@
         "https://www.booking.com/fourstars/city/us/bakersfield.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/576859326.jpg?k=4744474f8dc5e4dca7101078128038b015702e86ee8018d4638b206b5c9447c1&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "Fairfield Inn & Suites by Marriott Bakersfield North/Airport",
@@ -79,7 +85,10 @@
         "https://www.booking.com/threestars/city/us/bakersfield.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/725550562.jpg?k=48bd35932ff4e1294ee7a359d61555fe03afdea625387a3b8243e86cce82b1f4&o=",
+        "gym": true
+      }
     }
   }
 }

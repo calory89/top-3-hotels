@@ -21,6 +21,7 @@ import BLOG from "../generated/blog.json";
 import { M, CSS_MORE, JS_MORE, SW_JS, MANIFEST } from "./more";
 import { CSS_DP, JS_DP } from "./ux";
 import { gymCityPage, gymIndexPage, gymPaths, gymLink, CARD_CLICK } from "./gyms";
+import { poolCityPage, poolIndexPage, poolPaths, poolLink } from "./pools";
 
 type Packed = { dictionary: [string[], string[][]]; cities: Record<string, unknown> };
 type IndexCity = {
@@ -132,7 +133,7 @@ let maps:
     }
   | undefined;
 /** City slugs that clash with site tools (e.g. /split = "Split the hotel bill"): the city keeps its id as URL (/split-croatia). */
-const RESERVED_CITY_SLUGS = new Set(["split", "budget", "escape", "awards", "near-me", "open-data", "gyms", "find", "hotel", "brand"]);
+const RESERVED_CITY_SLUGS = new Set(["split", "budget", "escape", "awards", "near-me", "open-data", "gyms", "pools", "find", "hotel", "brand"]);
 export async function data() {
   const d = await load();
   if (!maps) {
@@ -1055,7 +1056,7 @@ async function cityPage(city: IndexCity, L: Lang) {
 <form class="plan" action="/" method="get"><input type="hidden" name="city" value="${esc(city.slug)}"><label>${esc(t.checkIn)}<input type="date" name="checkin"></label><label>${esc(t.checkOut)}<input type="date" name="checkout"></label>${guestSel}${curSel}<button class="btn" type="submit" data-t="dates_submit" data-city="${esc(city.slug)}">${esc(t.seeDates)}</button><div class="quick"><span>${esc(xt.quick)}:</span><button type="button" data-quick="-1">${esc(xt.thisWeekend)}</button><button type="button" data-quick="-2">${esc(xt.nextWeekend)}</button><button type="button" data-quick="30">${esc(xt.inAMonth)}</button></div></form>
 <div class="cards" id="hotels">${hs.map((h, i) => card(h, city, i, L, sights, hero?.img ? `/api/img/${city.id}/big` : undefined, hpLive.has(hotelSlug(h.name, city.slug)) ? P(hpL.get(hotelSlug(h.name, city.slug))?.includes(L) ? L : "en", `/hotel/${hotelSlug(h.name, city.slug)}`) : undefined)).join("")}</div>
 <p class="more-links" style="margin:14px 0 4px;font-size:15px"><a href="${P(GROWTH_LANGS.includes(L) ? L : "en", `/compare-picks/${city.slug}`)}">${L === "es" ? "Comparar los tres hoteles" : "Compare the three hotels side by side"}</a>${(sights ?? []).length ? ` · ${L === "es" ? "Hoteles cerca de" : "Hotels near"}: ${(sights ?? []).slice(0, 6).map((x: { name: string }) => `<a href="${P(GROWTH_LANGS.includes(L) ? L : "en", `/near/${city.slug}/${x.name.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/&/g, " and ").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")}`)}">${esc(x.name)}</a>`).join(", ")}` : ""}</p>${GROWTH_LANGS.includes(L) ? voteWidget(L, city.slug) : ""}
-${gymLink(city.id, city.slug, L)}<aside class="curator"><span class="av" aria-hidden="true">CO</span><div><h3>${esc(M[L].curatorT)}</h3><p>${esc(M[L].curatorB)}</p><p style="margin-top:6px"><a href="/how-we-choose">${esc(M[L].how)} →</a><a href="/affiliate-disclosure">${esc(M[L].money)} →</a></p></div></aside>${guideFor(city.slug) ? `<p class="note" style="margin:14px 0"><a href="/guides/${guideFor(city.slug)!.slug}">📖 ${esc(guideFor(city.slug)!.h1)}: areas, tips and our three picks →</a></p>` : ""}
+${gymLink(city.id, city.slug, L)}${poolLink(city.id, city.slug, L)}<aside class="curator"><span class="av" aria-hidden="true">CO</span><div><h3>${esc(M[L].curatorT)}</h3><p>${esc(M[L].curatorB)}</p><p style="margin-top:6px"><a href="/how-we-choose">${esc(M[L].how)} →</a><a href="/affiliate-disclosure">${esc(M[L].money)} →</a></p></div></aside>${guideFor(city.slug) ? `<p class="note" style="margin:14px 0"><a href="/guides/${guideFor(city.slug)!.slug}">📖 ${esc(guideFor(city.slug)!.h1)}: areas, tips and our three picks →</a></p>` : ""}
 <p class="note">${esc(t.refRate)}: ${esc(dates)}, 2 adults, 1 room · ${esc(checkedText)}.</p>
 <div class="sharebar"><span>${esc(xt.share)}:</span><button type="button" data-shareimg="${esc(JSON.stringify({ slug: city.slug, city: city.city, t1: "Top 3 hotels in", url: `top3hotels.com/${city.slug}`, h: hs.map((h) => ({ k: catKey(h), l: label(h, "en"), n: h.name, s: `${h.booking?.score ? h.booking.score.toFixed(1) + "/10 · " : ""}${money(h.offer?.nightly)} / night` })) }))}">📸 ${esc(M[L].shareImg)}</button><a href="https://wa.me/?text=${encodeURIComponent(t.h1(city.city) + " " + SITE + P(L, path))}" target="_blank" rel="noopener" data-t="share" data-p="whatsapp">WhatsApp</a><a href="https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(SITE + P(L, path))}" target="_blank" rel="noopener" data-t="share" data-p="facebook">Facebook</a><a href="https://x.com/intent/post?url=${encodeURIComponent(SITE + P(L, path))}&amp;text=${encodeURIComponent(t.h1(city.city))}" target="_blank" rel="noopener" data-t="share" data-p="x">X</a><button type="button" data-copy="${esc(SITE + P(L, path))}" data-done="${esc(xt.copied)}">${esc(xt.copyLink)}</button><a href="mailto:?subject=${encodeURIComponent(t.h1(city.city))}&amp;body=${encodeURIComponent(hs.map((h) => `${label(h, L)}: ${h.name} (${h.booking?.score?.toFixed(1) ?? "–"}/10, ${money(h.offer?.nightly)} ${t.perNight})`).join("\n") + "\n\n" + SITE + P(L, path))}" data-t="share" data-p="email">✉ ${esc(xt.emailMe)}</a></div>
 ${filmingBlock(city, L)}
@@ -2116,11 +2117,12 @@ async function sitemapFor(L: Lang) {
           "/guides",
           ...POSTS.map((x) => `/guides/${x.slug}`),
           ...(await gymPaths()),
+          ...(await poolPaths()),
         ]
           .map((p) => `<url><loc>${SITE}${p}</loc><lastmod>${SNAPSHOT_DATE}</lastmod></url>`)
           .join("\n") + "\n"
       : L === "es"
-        ? ["/guides", ...POSTS_ES.map((x) => `/guides/${x.slug}`), ...(await gymPaths())].map((x) => `<url><loc>${SITE}/es${x}</loc><lastmod>${SNAPSHOT_DATE}</lastmod></url>`).join("\n") + "\n"
+        ? ["/guides", ...POSTS_ES.map((x) => `/guides/${x.slug}`), ...(await gymPaths()), ...(await poolPaths())].map((x) => `<url><loc>${SITE}/es${x}</loc><lastmod>${SNAPSHOT_DATE}</lastmod></url>`).join("\n") + "\n"
         : "";
   const growth = GROWTH_LANGS.includes(L)
     ? ["/open-data", "/hotel-price-index", "/rated-9-under-60", "/budget", "/escape", "/split", "/awards", "/near-me", "/best-value-hotels-2026", ...(await seoPaths()), ...(await countryValueSlugs()).map((c) => `/best-value/${c}`)]
@@ -2335,6 +2337,9 @@ export async function handleSeo(request: Request, env?: Env): Promise<Response |
   if (p === "/gyms") return html(await gymIndexPage("en"));
   const gy = p.match(/^\/gyms\/([a-z0-9-]+)\/?$/);
   if (gy) { const out = await gymCityPage(gy[1]!, "en"); return out instanceof Response ? out : out ? html(out) : null; }
+  if (p === "/pools") return html(await poolIndexPage("en"));
+  const po = p.match(/^\/pools\/([a-z0-9-]+)\/?$/);
+  if (po) { const out = await poolCityPage(po[1]!, "en"); return out instanceof Response ? out : out ? html(out) : null; }
 
   // Language prefix
   let L: Lang = "en";
@@ -2349,6 +2354,9 @@ export async function handleSeo(request: Request, env?: Env): Promise<Response |
     if (L === "es" && p === "/gyms") return html(await gymIndexPage("es"));
     const gye = p.match(/^\/gyms\/([a-z0-9-]+)\/?$/);
     if (gye) { if (L !== "es") return Response.redirect(`${SITE}${p}`, 302); const out = await gymCityPage(gye[1]!, "es"); return out instanceof Response ? out : out ? html(out) : null; }
+    if (L === "es" && p === "/pools") return html(await poolIndexPage("es"));
+    const poe = p.match(/^\/pools\/([a-z0-9-]+)\/?$/);
+    if (poe) { if (L !== "es") return Response.redirect(`${SITE}${p}`, 302); const out = await poolCityPage(poe[1]!, "es"); return out instanceof Response ? out : out ? html(out) : null; }
   }
 
   {

@@ -37,7 +37,10 @@
         "https://www.booking.com/fivestars/city/us/biloxi.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/109330753.jpg?k=9c780f9ff26572a8ee7d8836a655f25b935928b23c7ea0a5badf8d9d8f83872f&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Harrah's Gulf Coast Hotel & Casino - A Caesars Rewards Destination",
@@ -64,7 +67,10 @@
         "https://www.booking.com/fourstars/city/us/biloxi.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/499999230.jpg?k=a3859161b48d8e9ad73a6544be0daa744bb979afc268385ab1ca5c7daffcc03f&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "Hyatt Place Biloxi",
@@ -86,7 +92,10 @@
         "https://www.booking.com/threestars/city/us/biloxi.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/860390157.jpg?k=acacfbb43a9d395c5c655c8aea7b9564754df0ef354409a3044bb7495d5dcf08&o=",
+        "gym": true
+      }
     }
   }
 }

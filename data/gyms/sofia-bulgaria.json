@@ -18,15 +18,28 @@
       "gym": {
         "sizeM2": null,
         "hours": "24h",
-        "equipment": ["Technogym equipment"],
-        "extras": ["Indoor hydrotherapy pool", "Steam room", "Salt therapy room", "Hammam", "Saunas"],
+        "equipment": [
+          "Technogym equipment"
+        ],
+        "extras": [
+          "Indoor hydrotherapy pool",
+          "Steam room",
+          "Salt therapy room",
+          "Hammam",
+          "Saunas"
+        ],
         "access": "Hotel fitness centre"
       },
       "summary_en": "A 5-star hotel on Vasil Levski Square with a 24/7 fitness centre using Technogym equipment. The hotel wellness area has an indoor hydrotherapy pool, steam room, hammam and saunas.",
       "summary_es": "Hotel de 5 estrellas en la plaza Vasil Levski con gimnasio abierto 24/7 y equipos Technogym. La zona de bienestar del hotel tiene piscina de hidroterapia cubierta, baño de vapor, hammam y saunas.",
-      "sources": ["https://www.hotelgyms.com/hotels/bg/sofia/hyatt-regency-sofia/6202941"],
+      "sources": [
+        "https://www.hotelgyms.com/hotels/bg/sofia/hyatt-regency-sofia/6202941"
+      ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/276854319.jpg?k=dbf2060bfe7d712767c52add010bd7c06296b992c92d737b790daadfd1c1aad3&o=",
+        "gym": true
+      }
     },
     "standard": null,
     "budget": null

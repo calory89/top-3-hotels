@@ -19,14 +19,24 @@
         "sizeM2": null,
         "hours": null,
         "equipment": [],
-        "extras": ["Gym classes", "Swimming pool", "Sauna", "Willow Stream Spa"],
+        "extras": [
+          "Gym classes",
+          "Swimming pool",
+          "Sauna",
+          "Willow Stream Spa"
+        ],
         "access": "Free for guests"
       },
       "summary_en": "A 5-star hotel on Copacabana Beach where guests can use the fitness centre and gym classes, plus pool, sauna and spa. HotelGyms rates the gym as Poor and gives no size or equipment.",
       "summary_es": "Hotel de 5 estrellas en la playa de Copacabana donde los huéspedes pueden usar el gimnasio y sus clases, además de piscina, sauna y spa. HotelGyms valora el gimnasio como pobre y no indica tamaño ni equipamiento.",
-      "sources": ["https://www.hotelgyms.com/hotels/br/rio-de-janeiro/fairmont-rio-de-janeiro-copacabana/11825"],
+      "sources": [
+        "https://www.hotelgyms.com/hotels/br/rio-de-janeiro/fairmont-rio-de-janeiro-copacabana/11825"
+      ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/914917709.jpg?k=63ce2781e8e895cc4507094cf1fb6e17f27b4ec8c494f55a6ba85a8904c16ba1&o=",
+        "gym": false
+      }
     },
     "standard": null,
     "budget": null

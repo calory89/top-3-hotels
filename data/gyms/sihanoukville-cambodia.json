@@ -19,15 +19,24 @@
       "gym": {
         "sizeM2": null,
         "hours": null,
-        "equipment": ["Gym and fitness center"],
-        "extras": ["Beachside infinity pool"],
+        "equipment": [
+          "Gym and fitness center"
+        ],
+        "extras": [
+          "Beachside infinity pool"
+        ],
         "access": null
       },
       "summary_en": "A modern gym and fitness center at a beachside resort with an infinity pool. Size, hours and equipment are not published.",
       "summary_es": "Un gimnasio moderno en un resort frente a la playa con piscina infinita. No se publican tamaño, horario ni equipamiento.",
-      "sources": ["https://all.accor.com/hotel/A611/index.en.shtml"],
+      "sources": [
+        "https://all.accor.com/hotel/A611/index.en.shtml"
+      ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/915043707.jpg?k=017c9dea3ccb8577d8684d8819e16e58d7ab7428b5cd77241c92014fbc7ad040&o=",
+        "gym": true
+      }
     },
     "budget": null
   }

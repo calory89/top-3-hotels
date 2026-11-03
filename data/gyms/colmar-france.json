@@ -18,8 +18,14 @@
       "gym": {
         "sizeM2": null,
         "hours": "24h",
-        "equipment": ["Gym (equipment not detailed)"],
-        "extras": ["Indoor pool (8:00 to 20:00)", "Clarins spa", "Hot tub"],
+        "equipment": [
+          "Gym (equipment not detailed)"
+        ],
+        "extras": [
+          "Indoor pool (8:00 to 20:00)",
+          "Clarins spa",
+          "Hot tub"
+        ],
         "access": "For guests"
       },
       "summary_en": "A 5-star hotel with a gym open 24 hours, an indoor pool and a Clarins spa. Equipment and size are not published.",
@@ -28,7 +34,10 @@
         "https://www.expedia.com/Colmar-Hotels-LEsquisse-Hotel-Spa-Colmar-MGallery.h174835.Hotel-Information"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/914981737.jpg?k=55d4340dfe1de59db947232f0f62e03cc3cc361db1fd9157a252076968dda0ee&o=",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Novotel Suites Colmar Centre",
@@ -39,8 +48,12 @@
       "gym": {
         "sizeM2": null,
         "hours": null,
-        "equipment": ["Fitness centre (equipment not detailed)"],
-        "extras": ["Spa"],
+        "equipment": [
+          "Fitness centre (equipment not detailed)"
+        ],
+        "extras": [
+          "Spa"
+        ],
         "access": "For guests"
       },
       "summary_en": "A 4-star hotel with a fitness centre and a spa, a few minutes' walk from Little Venice. Gym size, equipment and hours are not published.",
@@ -49,7 +62,10 @@
         "https://www.orbitz.com/Colmar-Hotels-Novotel-Suites-Colmar-Centre.h22870113.Hotel-Information"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/914864454.jpg?k=b66354c004301edb2d40244b422693c5bf7ee61c73b1d7e50166706686bdedae&o=",
+        "gym": true
+      }
     },
     "budget": null
   }

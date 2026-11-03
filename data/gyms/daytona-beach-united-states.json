@@ -37,7 +37,10 @@
         "https://www.booking.com/fourstars/city/us/daytona-beach.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/134563189.jpg?k=ee539d2c52f4f5f896339dc4e73f9713b2b071f6c27824a3e5b590e300840a79&o=",
+        "gym": true
+      }
     },
     "standard": {
       "hotel": "Daytona Grande Oceanfront Resort",
@@ -59,7 +62,10 @@
         "https://www.booking.com/fourstars/city/us/daytona-beach.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/304904589.jpg?k=c192b88bfaef735546c7066af661a40118bfe956ad6f16217ae502909904a591&o=",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "Homewood Suites by Hilton Daytona Beach Speedway-Airport",
@@ -84,7 +90,10 @@
         "https://www.hotels.com/ho238877/homewood-suites-by-hilton-daytona-beach-speedway-airport-daytona-beach-united-states-of-america/"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/838458556.jpg?k=d53ff4327e7feb1c6346fb64b15936b547b5c3574681abb6d8347034d4edc990&o=",
+        "gym": true
+      }
     }
   }
 }
