@@ -4,11 +4,12 @@
  * One hotel per tier (luxury = 5 stars, standard = 4 stars, budget = 3 stars or less), judged on the gym only.
  */
 import IDX from "../generated/gyms-index.json";
-/** Full data is loaded lazily (keeps the worker startup small); IDX maps id -> city name. */
-const I = IDX as unknown as Record<string, string>;
+/** Full data is a static file fetched on first use (keeps the worker bundle small); IDX has its path and id -> city name. */
+const IX = IDX as unknown as { file: string; ids: Record<string, string> };
+const I = IX.ids;
 let G: Record<string, GymCity> = {};
 let loaded: Promise<void> | null = null;
-const load = () => (loaded ??= import("../generated/gyms.json").then((m) => { G = (m.default ?? m) as unknown as Record<string, GymCity>; }));
+const load = () => (loaded ??= fetch(`${SITE}${IX.file}`).then((r) => { if (!r.ok) throw new Error(`data ${r.status}`); return r.json(); }).then((j) => { G = j as Record<string, GymCity>; }).catch((e) => { loaded = null; throw e; }));
 import { CJ_BOOKING, cityData, data, esc, money, P, page, SITE, bkPath, bsSet, fbAttr, gymPhotos, hotelPhotos, isDeadImg } from "./site";
 import { Y } from "./plus";
 import type { Lang } from "./i18n";
