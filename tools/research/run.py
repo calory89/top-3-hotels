@@ -34,13 +34,13 @@ STATE = {"usd": 0.0, "stop": False}
 def tools(variant, kind):
     if variant == "new":
         return [
-            {"type": "web_search_20260318", "name": "web_search", "max_uses": 6, "allowed_callers": ["direct"]},
-            {"type": "web_fetch_20260318", "name": "web_fetch", "max_uses": 6, "max_content_tokens": 9000,
+            {"type": "web_search_20260318", "name": "web_search", "max_uses": 4, "allowed_callers": ["direct"]},
+            {"type": "web_fetch_20260318", "name": "web_fetch", "max_uses": 4, "max_content_tokens": 4500,
              "allowed_domains": FETCH_DOMAINS, "allowed_callers": ["direct"]},
         ]
     return [
-        {"type": "web_search_20250305", "name": "web_search", "max_uses": 6},
-        {"type": "web_fetch_20250910", "name": "web_fetch", "max_uses": 6, "max_content_tokens": 9000,
+        {"type": "web_search_20250305", "name": "web_search", "max_uses": 4},
+        {"type": "web_fetch_20250910", "name": "web_fetch", "max_uses": 4, "max_content_tokens": 4500,
          "allowed_domains": FETCH_DOMAINS},
     ]
 
@@ -108,7 +108,7 @@ def research(city, kind, model, key, variant, system, total):
         f"https://www.travelmyth.co.uk/{tm}/Hotels/{feat}-five_star https://www.travelmyth.co.uk/{tm}/Hotels/{feat}-four_star "
         f"https://www.travelmyth.co.uk/{tm}/Hotels/{feat}-three_star\n"
         "Search for the Booking.com star-category pages (fivestars / fourstars / threestars city pages) and the Booking hotel URLs.\n"
-        "Keep it efficient: at most 6 searches and 6 fetches. When done, reply with ONLY the JSON in one ```json block."
+        "Keep it efficient: at most 3 searches and 4 fetches; fetch the Travelmyth pages first, they usually give stars and pools. When done, reply with ONLY the JSON in one ```json block."
     )
     msgs = [{"role": "user", "content": user}]
     beta = None if variant == "new" else "web-fetch-2025-09-10"
