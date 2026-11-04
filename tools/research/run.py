@@ -108,6 +108,7 @@ def research(city, kind, model, key, variant, system, total):
         f"https://www.travelmyth.co.uk/{tm}/Hotels/{feat}-five_star https://www.travelmyth.co.uk/{tm}/Hotels/{feat}-four_star "
         f"https://www.travelmyth.co.uk/{tm}/Hotels/{feat}-three_star\n"
         "Search for the Booking.com star-category pages (fivestars / fourstars / threestars city pages) and the Booking hotel URLs.\n"
+        "Tiers are strict: budget is 3 stars or fewer (never 3.5 or 4); if no such hotel qualifies, set budget to null.\n"
         "Keep it efficient: at most 3 searches and 4 fetches; fetch the Travelmyth pages first, they usually give stars and pools. When done, reply with ONLY the JSON in one ```json block."
     )
     msgs = [{"role": "user", "content": user}]
