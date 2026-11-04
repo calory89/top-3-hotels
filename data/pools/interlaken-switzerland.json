@@ -1,0 +1,103 @@
+{
+  "slug": "interlaken-switzerland",
+  "city": "Interlaken",
+  "country": "Switzerland",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool with lap lanes, plus an outdoor pool and two jacuzzis, at the Victoria Jungfrau Grand Hotel & Spa.",
+  "bestReason_es": "Piscina cubierta climatizada con calles para nadar, además de una piscina exterior y dos jacuzzis, en el Victoria Jungfrau Grand Hotel & Spa.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Victoria Jungfrau Grand Hotel & Spa",
+      "stars": 5,
+      "area": "Central Interlaken",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Outdoor pool",
+          "Two jacuzzis",
+          "Pool lap lanes",
+          "Solbad-Aussenbad"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool of about 200 m² with lap lanes, next to an outdoor pool. Guests can also use two jacuzzis.",
+      "summary_es": "Piscina cubierta climatizada de unos 200 m² con calles para nadar, junto a una piscina exterior. Los huéspedes también pueden usar dos jacuzzis.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Interlaken/Hotels/pool",
+        "https://www.travelmyth.com/Interlaken-Bern/Hotels/five_star-pool",
+        "https://www.booking.com/fivestars/city/ch/interlaken.html",
+        "https://us.trip.com/hotels/star5/city/ch/interlaken.html"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Grand Hotel Beau Rivage Interlaken",
+      "stars": 4,
+      "area": "Central Interlaken",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Spa and wellness centre",
+          "Sun terrace",
+          "Garden"
+        ],
+        "access": "Included in wellness packages"
+      },
+      "summary_en": "Indoor pool at a central hotel, with a sauna, spa and wellness centre. Wellness packages include access to the pool.",
+      "summary_es": "Piscina cubierta en un hotel céntrico, con sauna, spa y centro de bienestar. Los paquetes de bienestar incluyen acceso a la piscina.",
+      "sources": [
+        "https://www.expedia.com/cn/Interlaken-Hotels-Hotel-With-Pool.0-0-d6052439-tHotelwithPool.Travel-Guide-Filter-Hotels",
+        "https://www.interlakenhotelsweb.com/4-stars/",
+        "https://interlaken.hotelswithindoorpool.com/",
+        "https://www.booking.com/pool/city/ch/interlaken.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Backpackers Villa Sonnenhof - Hostel Interlaken",
+      "stars": null,
+      "area": "Interlaken",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": null,
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Hostel in Interlaken listed as having a swimming pool. No further pool details were confirmed.",
+      "summary_es": "Albergue en Interlaken que consta con piscina. No se han confirmado más detalles sobre la piscina.",
+      "sources": [
+        "https://www.interlakenhotelsweb.com/en/"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

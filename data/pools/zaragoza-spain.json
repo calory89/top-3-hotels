@@ -1,0 +1,77 @@
+{
+  "slug": "zaragoza-spain",
+  "city": "Zaragoza",
+  "country": "Spain",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor pool in the hotel spa, usable beyond the summer months.",
+  "bestReason_es": "Piscina cubierta en el spa del hotel, utilizable fuera de los meses de verano.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Reina Petronila",
+      "stars": 5,
+      "area": "Romareda",
+      "bookingUrl": "https://www.booking.com/hotel/es/reina-petronila.html",
+      "website": "https://www.palafoxhoteles.com/en/zaragoza-hotels/hotel-reina-petronila",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa",
+          "Jacuzzi",
+          "Steam room"
+        ],
+        "access": "Hotel spa; reviews note restricted access for children"
+      },
+      "summary_en": "Indoor pool in the hotel spa, which is heated for most of the year. Reviews say the spa jacuzzi and steam room need better maintenance.",
+      "summary_es": "Piscina cubierta en el spa del hotel, climatizada la mayor parte del año. Las opiniones señalan que el jacuzzi y la sauna de vapor del spa necesitan mejor mantenimiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Zaragoza/Hotels/pool-five_star",
+        "https://www.booking.com/hotel/es/reina-petronila.html",
+        "https://www.palafoxhoteles.com/en/zaragoza-hotels/hotel-reina-petronila"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Hiberus",
+      "stars": 4,
+      "area": "La Almozara",
+      "bookingUrl": null,
+      "website": "https://hiberus.hotelszaragoza.com/en/",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": false,
+        "hours": null,
+        "seasonal": "June to September",
+        "extras": [
+          "Solarium",
+          "Sun terrace",
+          "Pool bar"
+        ],
+        "access": null
+      },
+      "summary_en": "Large outdoor pool with a solarium, open from June to September. Guests mention it can get crowded and that there are not enough sunbeds.",
+      "summary_es": "Piscina exterior grande con solárium, abierta de junio a septiembre. Algunos huéspedes comentan que se llena en temporada alta y que faltan tumbonas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Zaragoza/Hotels/pool",
+        "https://www.palafoxhoteles.com/en/zaragoza-hotels/hotel-hiberus",
+        "https://hiberus.hotelszaragoza.com/en/",
+        "https://www.booking.com/reviews/es/hotel/hiberus.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

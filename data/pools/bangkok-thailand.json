@@ -1,0 +1,70 @@
+{
+  "slug": "bangkok-thailand",
+  "city": "Bangkok",
+  "country": "Thailand",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "25-metre rooftop infinity pool on an upper floor, with panoramic city views.",
+  "bestReason_es": "Piscina infinita de 25 metros en la azotea, en una planta alta, con vistas panorámicas de la ciudad.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Okura Prestige Bangkok",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "infinity"
+        ],
+        "lengthM": 25,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Panoramic city views"
+        ],
+        "access": null
+      },
+      "summary_en": "A 25-metre infinity pool on the roof of an upper floor, overlooking the city skyline. Sources place it on the 24th or 25th floor.",
+      "summary_es": "Piscina infinita de 25 metros en la azotea de una planta alta, con vistas al skyline de la ciudad. Las fuentes la sitúan en la planta 24 o 25.",
+      "sources": [
+        "https://www.travelmyth.com/Bangkok/Hotels/pool-five_star",
+        "https://rooftopbangkok.com/pools",
+        "https://thaiest.com/blog/best-rooftop-pools-infinity-pools-in-bangkok-hotels",
+        "https://www.therooftopguide.com/rooftop-pools/best-rooftop-pools-at-hotels-in-bangkok.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Mode Sathorn Hotel",
+      "stars": 4,
+      "area": "Sathorn",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "infinity"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Infinity-edge pool at a 4-star hotel on Sathorn Road, with views over the city.",
+      "summary_es": "Piscina de borde infinito en un hotel de 4 estrellas en la calle Sathorn, con vistas a la ciudad.",
+      "sources": [
+        "https://www.thai.lt/blog/795-the-20-best-rooftop-pools-infinity-pools-in-bangkok-hotels"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

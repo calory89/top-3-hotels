@@ -1,0 +1,100 @@
+{
+  "slug": "arlington-united-states",
+  "city": "Arlington",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool that can be used all year, the strongest pool option among the Arlington hotels checked.",
+  "bestReason_es": "Piscina cubierta climatizada que se puede usar todo el año, la mejor opción de piscina entre los hoteles revisados en Arlington.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "The Westin Arlington",
+      "stars": 4,
+      "area": "Ballston",
+      "bookingUrl": null,
+      "website": "https://www.marriott.com/en-us/hotels/wasag-the-westin-arlington/overview/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "24-hour fitness studio on site"
+        ],
+        "access": "Complimentary"
+      },
+      "summary_en": "Heated indoor pool included for guests, with a fitness studio open 24 hours on site.",
+      "summary_es": "Piscina cubierta climatizada incluida para los huéspedes, con un gimnasio abierto las 24 horas en el hotel.",
+      "sources": [
+        "https://www.marriott.com/en-us/hotels/wasag-the-westin-arlington/overview/",
+        "https://www.hotels.com/de1498952-am128/pool-hotels-arlington-virginia/",
+        "https://us.trip.com/hotels/star4/city/us/arlington-1.html"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hyatt Regency Crystal City at Reagan National Airport",
+      "stars": 4,
+      "area": "Crystal City",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "24-hour fitness centre"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated outdoor pool at this Crystal City hotel, with gym access that runs around the clock.",
+      "summary_es": "Piscina exterior climatizada en este hotel de Crystal City, con acceso a un gimnasio que funciona las 24 horas.",
+      "sources": [
+        "https://www.travelmyth.com/Arlington-Virginia/Hotels/four_star-pool",
+        "https://www.hotel.com.au/arlington/4-star-arlington-hotels-with-pool.htm"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Residence Inn by Marriott Arlington Courthouse",
+      "stars": 3,
+      "area": "Courthouse",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool with a hot tub at an extended-stay hotel near the Courthouse Metro. Guests report limited pool hours on weekdays.",
+      "summary_es": "Piscina cubierta con jacuzzi en un hotel de estancia prolongada cerca del metro Courthouse. Los huéspedes indican que el horario de la piscina es limitado entre semana.",
+      "sources": [
+        "https://www.priceline.com/hotel-deals/en-us/P3000022201/H17619404/residence-inn-by-marriott-arlington-courthouse.ssp",
+        "https://www.expedia.com/Clarendon-Washington-Hotels-Hotels-With-Outdoor-Pool.0-n553248635939578363-0-tHotelswithOutdoorPool.Travel-Guide-Filter-Hotels",
+        "https://www.tripadvisor.com/Hotel_Feature-g30242-d1500004-zft6217-Residence_Inn_by_Marriott_Arlington_Courthouse.html",
+        "https://www.travelmyth.co.uk/Arlington/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "slug": "stuttgart-germany",
+  "city": "Stuttgart",
+  "country": "Germany",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated pool inside an 850 m² spa, open to hotel guests and kept warm year-round.",
+  "bestReason_es": "Piscina cubierta climatizada dentro de un spa de 850 m², abierta a los huéspedes del hotel durante todo el año.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Le Méridien Stuttgart",
+      "stars": 5,
+      "area": "Stuttgart-Mitte",
+      "bookingUrl": null,
+      "website": "https://www.marriott.com/en-us/hotels/strmd-le-meridien-stuttgart/overview/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Year-round",
+        "extras": [
+          "Sauna",
+          "Steam room",
+          "Jacuzzi",
+          "Pool bar",
+          "Kids splash time until 13:00"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "An indoor pool sits inside Le SPA, a wellness area of about 850 m² with a sauna and steam room. The pool is available to hotel guests and is kept warm for use through the year.",
+      "summary_es": "Una piscina cubierta se encuentra en Le SPA, una zona de bienestar de unos 850 m² con sauna y baño de vapor. Está disponible para los huéspedes del hotel y se mantiene caliente para usarla durante todo el año.",
+      "sources": [
+        "https://www.booking.com/fivestars/city/de/stuttgart.html",
+        "https://mstuttgarthotel.com/le-meridien-stuttgart/",
+        "https://www.marriott.com/en-us/hotels/strmd-le-meridien-stuttgart/overview/",
+        "https://www.marriott.com/en-us/hotels/strmd-le-meridien-stuttgart/experiences/",
+        "https://le-meridien.badenwurtemberghotel.com/en/",
+        "https://le-meridien-stuttgart-hotel.hotel-ds.com/en/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Azenberg",
+      "stars": 4,
+      "area": "Stuttgart-Nord",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "06:00-22:00",
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Steam bath",
+          "Pool loungers",
+          "Garden setting"
+        ],
+        "access": null
+      },
+      "summary_en": "A heated indoor pool is part of the wellness area, which also has a sauna and steam bath. The pool is open from 06:00 to 22:00 and sits in a garden setting.",
+      "summary_es": "Una piscina cubierta climatizada forma parte de la zona de bienestar, que también incluye sauna y baño de vapor. Abre de 06:00 a 22:00 y está rodeada de un jardín.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Stuttgart/Hotels/pool",
+        "https://www.travelmyth.co.uk/Stuttgart/Hotels/pool-four_star",
+        "https://www.booking.com/city/de/stuttgart.en-gb.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "slug": "davenport-united-states",
+  "city": "Davenport",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Outdoor pool at a hotel listed as 3-star in Davenport, with guest access. Pool details in the sources are limited.",
+  "bestReason_es": "Piscina exterior en un hotel de 3 estrellas en Davenport, de acceso para huéspedes. Los datos sobre la piscina en las fuentes son limitados.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": null,
+    "standard": null,
+    "budget": {
+      "hotel": "Hampton Inn Orlando-Maingate South",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Gym",
+          "Pool area views"
+        ],
+        "access": "Available to guests"
+      },
+      "summary_en": "Outdoor pool for guests, with a gym on site. Listed among the 3-star hotels in Davenport.",
+      "summary_es": "Piscina exterior para huéspedes, con gimnasio en el hotel. Figura entre los hoteles de 3 estrellas de Davenport.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Davenport/Hotels/pool",
+        "https://www.orbitz.com/Davenport-Hotels.d6301.Travel-Guide-Hotels",
+        "https://www.davenport-hotels.com/en/"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "slug": "la-spezia-italy",
+  "city": "La Spezia",
+  "country": "Italy",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated infinity pool with sea and harbour views, praised by guests for its cleanliness.",
+  "bestReason_es": "Piscina infinita climatizada con vistas al mar y al puerto, valorada por su limpieza.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Miramare Apartments&Suites",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor",
+          "infinity"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Garden",
+          "Bar",
+          "Snack and pizza spot"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated infinity pool with sea, mountain and harbour views, set in a garden with a small bar.",
+      "summary_es": "Piscina infinita climatizada con vistas al mar, a las montañas y al puerto, rodeada de jardín y con un pequeño bar.",
+      "sources": [
+        "https://www.travelmyth.co.uk/La-Spezia/Hotels/pool",
+        "https://www.travelmyth.co.uk/La-Spezia/Hotels/pool-four_star",
+        "https://www.laspezialhotel.com/en/4-stars/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Affittacamere La Collina Degli Ulivi",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Outdoor pool on a hillside property among olive trees, with views and guest reviews that mention the pool setting.",
+      "summary_es": "Piscina exterior en una propiedad en la ladera entre olivos, con vistas y reseñas de huéspedes que destacan el entorno de la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/La-Spezia/Hotels/pool-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Villa Nina",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": "https://www.piccolihotel.com/en/property/villa-nina-la-spezia/",
+      "pool": {
+        "kind": [
+          "outdoor",
+          "infinity"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": "08:00-20:00",
+        "seasonal": "Seasonal",
+        "extras": [
+          "Pool bar",
+          "Solarium"
+        ],
+        "access": "For guests"
+      },
+      "summary_en": "Seasonal outdoor saltwater pool with harbour views and a poolside bar.",
+      "summary_es": "Piscina exterior de agua salada, de temporada, con vistas al puerto y bar junto a la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/La-Spezia/Hotels/Villa-Nina_tmid128599",
+        "https://www.hotel.info/en/hotel/656408",
+        "https://villa-nina.la-spezia.hotels-italian-riviera.com/en/",
+        "https://laspezia.bed-and-breakfasts.org/villa-nina-la-spezia/",
+        "https://en.planetofhotels.com/italy/la-spezia/villa-nina",
+        "https://www.piccolihotel.com/en/property/villa-nina-la-spezia/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "slug": "singapore-singapore",
+  "city": "Singapore",
+  "country": "Singapore",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Infinity pool about 150 m long on the 57th floor of the Sands SkyPark, open daily to hotel guests.",
+  "bestReason_es": "Piscina infinita de unos 150 m en la planta 57 del Sands SkyPark, abierta a diario para huéspedes del hotel.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Marina Bay Sands",
+      "stars": 5,
+      "area": "Marina Bay",
+      "bookingUrl": null,
+      "website": "https://www.marinabaysands.com/attractions/infinity-pool.html",
+      "pool": {
+        "kind": [
+          "rooftop",
+          "infinity",
+          "outdoor"
+        ],
+        "lengthM": 150,
+        "heated": null,
+        "hours": "06:00-00:00",
+        "seasonal": null,
+        "extras": [
+          "Swim-up bar",
+          "Poolside cabanas",
+          "Children's pool",
+          "Heated outdoor jacuzzis",
+          "Adults-only area"
+        ],
+        "access": "Hotel guests only (keycard required)"
+      },
+      "summary_en": "Infinity pool on the Sands SkyPark, 57 storeys above the city, with views over the Marina Bay skyline. It is open daily from 6am to midnight and is reserved for hotel guests.",
+      "summary_es": "Piscina infinita en el Sands SkyPark, a 57 plantas sobre la ciudad, con vistas al skyline de Marina Bay. Abre a diario de 6:00 a 00:00 y está reservada para huéspedes del hotel.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Singapore/Hotels/pool-five_star",
+        "https://www.marinabaysands.com/attractions/infinity-pool.html",
+        "https://www.booking.com/fivestars/city/sg/singapore.html",
+        "https://ozhotel.org/luxury-stays/marina-bay-sands-pool-access-guide/"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Louis Kienne Serviced Residences - Havelock",
+      "stars": 4,
+      "area": "Havelock Road, Tiong Bahru",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Whirlpool",
+          "Sun loungers",
+          "Barbecue pit on the rooftop"
+        ],
+        "access": "In-house guests and residents"
+      },
+      "summary_en": "Small rooftop pool with city views and a whirlpool, at a serviced residence on Havelock Road. Only a few sun loungers are available, so it can feel busy at weekends.",
+      "summary_es": "Pequeña piscina en la azotea con vistas a la ciudad y jacuzzi, en una residencia de apartamentos de Havelock Road. Tiene pocas tumbonas, así que puede llenarse los fines de semana.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Singapore/Hotels/pool-four_star",
+        "https://www.oyster.com/singapore/hotels/louis-kienne-serviced-residences/",
+        "https://www.travelmyth.com/Singapore-Singapore/Hotels/Louis-Kienne-Serviced-Residences-Havelock_tmid955830",
+        "https://www.trivago.com/en-US/oar/serviced-apartment-louis-kienne-serviced-residences-havelock-singapore?search=100-3535332"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Changi Transit Hotel Terminal 1",
+      "stars": 3,
+      "area": "Changi Airport, Terminal 1",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Runway views"
+        ],
+        "access": "Hotel guests"
+      },
+      "summary_en": "Rooftop pool overlooking the airport runway, at a transit hotel inside Changi Airport Terminal 1. Reviewers mention that opening hours are limited.",
+      "summary_es": "Piscina en la azotea con vistas a la pista del aeropuerto, en un hotel de tránsito de la Terminal 1 de Changi. Según las reseñas, su horario es limitado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Singapore/Hotels/pool-three_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

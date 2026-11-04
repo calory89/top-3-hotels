@@ -1,0 +1,101 @@
+{
+  "slug": "nuremberg-germany",
+  "city": "Nuremberg",
+  "country": "Germany",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated rooftop pool at a 5-star hotel near the old town, in its spa area with views.",
+  "bestReason_es": "Piscina climatizada en la azotea de un hotel de 5 estrellas cerca del casco antiguo, en su zona de spa con vistas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Sheraton Carlton Nuernberg",
+      "stars": 5,
+      "area": "Central, within walking distance of the train station and old town",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa and wellness area"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated pool listed as part of the spa and wellness area, with a rooftop setting. Guest reviews praise the views from the spa.",
+      "summary_es": "Piscina climatizada incluida en la zona de spa y bienestar, con ubicación en la azotea. Los huéspedes destacan las vistas desde el spa.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Nuremberg/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Nuremberg/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Novotel Nürnberg Centre Ville",
+      "stars": 4,
+      "area": "City centre, near the train station",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": "Open until 23:00",
+        "seasonal": null,
+        "extras": [
+          "Sauna area",
+          "Children's pool",
+          "Spa area",
+          "Pool loungers"
+        ],
+        "access": null
+      },
+      "summary_en": "Two indoor pools with a sauna area and a separate pool for children. Guests can use the pool and spa until 23:00.",
+      "summary_es": "Dos piscinas cubiertas con zona de sauna y una piscina separada para niños. Los huéspedes pueden usar la piscina y el spa hasta las 23:00.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Nuremberg/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Nuremberg/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Burghotel Nürnberg",
+      "stars": 3,
+      "area": "Historic Old Town",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa area"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool with an on-site spa area in the Old Town. Guest reviews describe the pool and spa as well maintained.",
+      "summary_es": "Piscina cubierta con zona de spa en el casco antiguo. Los huéspedes describen la piscina y el spa como bien cuidados.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Nuremberg/Hotels/pool-three_star",
+        "https://www.travelmyth.co.uk/Nuremberg/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

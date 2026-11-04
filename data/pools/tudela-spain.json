@@ -1,0 +1,44 @@
+{
+  "slug": "tudela-spain",
+  "city": "Tudela",
+  "country": "Spain",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Large outdoor pool at a 4-star hotel on the edge of the Bardenas Reales reserve, open to guests. It is not heated.",
+  "bestReason_es": "Piscina exterior grande en un hotel de 4 estrellas a las afueras de la reserva de las Bardenas Reales, abierta a los huéspedes. No está climatizada.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Aire de Bardenas",
+      "stars": 4,
+      "area": "Carretera de Ejea, Km 1",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": false,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Large outdoor pool, reviewed by guests for its size and setting near the Bardenas Reales. Guests report the water is not heated and the pool needs maintenance.",
+      "summary_es": "Piscina exterior grande, valorada por los huéspedes por su tamaño y su entorno cerca de las Bardenas Reales. Los huéspedes señalan que el agua no está climatizada y que la piscina necesita mantenimiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Tudela/Hotels/pool",
+        "https://www.travelmyth.co.uk/Tudela/Hotels/pool-four_star",
+        "https://www.google.es/travel/hotels/tudela-hotels",
+        "https://www.viajeselcorteingles.es/hoteles/cat/4-estrellas/espana/tudela/centro-ciudad-de-tudela",
+        "https://www.hotelscombined.com/Place/Tudela.htm"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "slug": "munich-germany",
+  "city": "Munich",
+  "country": "Germany",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor pool under a retractable glass roof, with a rooftop terrace over the city.",
+  "bestReason_es": "Piscina cubierta con techo de cristal retráctil y terraza en la azotea sobre la ciudad.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Bayerischer Hof - The Leading Hotels of the World",
+      "stars": 5,
+      "area": "Altstadt-Lehel",
+      "bookingUrl": "https://www.booking.com/hotel/de/bayerischer-hof-munchen.html",
+      "website": "https://www.bayerischerhof.de/",
+      "pool": {
+        "kind": [
+          "indoor",
+          "rooftop"
+        ],
+        "lengthM": 14.5,
+        "heated": null,
+        "hours": "07:00-20:00",
+        "seasonal": "Year-round",
+        "extras": [
+          "Rooftop terrace",
+          "Sauna and steam room"
+        ],
+        "access": null
+      },
+      "summary_en": "The pool is in the Blue Spa on the upper floors and measures 14.5 m. Its glass roof can be opened to the sky in good weather.",
+      "summary_es": "La piscina está en el Blue Spa, en las plantas superiores, y mide 14,5 m. Su techo de cristal se puede abrir al cielo con buen tiempo.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Munich/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Munich/Hotels/pool",
+        "https://www.booking.com/hotel/de/bayerischer-hof-munchen.html",
+        "https://www.lhw.com/hotel/Bayerischer-Hof-Munich-Germany/services-amenities/spa",
+        "https://www.super.com/travel/hotels/hotel-bayerischer-hof-munich/DlZx3rGJ",
+        "https://www.businesstraveller.com/tried-tested/hotel-check-bayerischer-hof/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Novotel München City",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool that guests describe as large and clean. The hotel is in central Munich.",
+      "summary_es": "Piscina cubierta climatizada que los huéspedes describen como amplia y limpia. El hotel está en el centro de Múnich.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Munich/Hotels/pool-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

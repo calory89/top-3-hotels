@@ -1,0 +1,79 @@
+{
+  "slug": "dunkerque-france",
+  "city": "Dunkerque",
+  "country": "France",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Indoor heated pool at a beachfront aparthotel, with sauna, hot tub and kids' pool, free for guests.",
+  "bestReason_es": "Piscina cubierta climatizada en un aparthotel frente a la playa, con sauna, jacuzzi y piscina infantil, gratuita para huéspedes.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Radisson Blu Grand Hotel & Spa, Malo-Les-Bains",
+      "stars": 4,
+      "area": "Malo-les-Bains",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa area",
+          "Sensory showers"
+        ],
+        "access": "Free for guests only early morning and late evening; daytime access carries an additional fee"
+      },
+      "summary_en": "Heated indoor pool in a beachfront 4-star hotel with a spa. Free access for guests is limited to early morning and late evening.",
+      "summary_es": "Piscina interior climatizada en un hotel de 4 estrellas frente a la playa, con spa. El acceso gratuito para huéspedes se limita a primera hora de la mañana y a última hora de la tarde.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Dunkerque/Hotels/pool",
+        "https://www.travelmyth.co.uk/Dunkerque/Hotels/Radisson-Blu-Grand-Hotel-Spa-Malo-Les-Bains_tmid5312885",
+        "https://www.booking.com/city/fr/dunkerque.html",
+        "https://in.trip.com/hotels/star4/city/fr/dunkerque.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Résidence Services DOMITYS La Cantate",
+      "stars": 4,
+      "area": "Beachfront, Dunkerque",
+      "bookingUrl": "https://www.booking.com/hotel/fr/residence-domitys-la-cantate.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Indoor pool open all year",
+        "extras": [
+          "Sauna",
+          "Hot tub/jacuzzi",
+          "Kids' pool",
+          "Spa facilities"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Indoor heated pool open all year at a beachfront aparthotel, with sauna, hot tub and kids' pool. Listed as free for guests.",
+      "summary_es": "Piscina cubierta climatizada abierta todo el año en un aparthotel frente a la playa, con sauna, jacuzzi y piscina infantil. Figura como gratuita para huéspedes.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Dunkerque/Hotels/pool",
+        "https://www.booking.com/hotel/fr/residence-domitys-la-cantate.html",
+        "https://au.trip.com/hotels/dunkerque-hotel-detail-106685617/domitys-la-cantate/",
+        "https://en.planetofhotels.com/france/dunkerque/residence-services-seniors-domitys-la-cantate",
+        "https://www.france-voyage.com/hotels-guide/hotel-dunkerque-6848128.htm"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "budget": null
+  }
+}

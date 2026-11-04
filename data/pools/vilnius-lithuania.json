@@ -1,0 +1,72 @@
+{
+  "slug": "vilnius-lithuania",
+  "city": "Vilnius",
+  "country": "Lithuania",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor pool with sauna and spa access in a historic Old Town hotel.",
+  "bestReason_es": "Piscina cubierta con sauna y acceso al spa en un hotel histórico de la Ciudad Vieja.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Stikliai Hotel - Relais & Châteaux",
+      "stars": 5,
+      "area": "Vilnius Old Town",
+      "bookingUrl": "https://www.booking.com/hotel/lt/stikliai.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Full-service spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool, sauna and full-service spa in a historic building in Vilnius Old Town. Listed as a 5-star property.",
+      "summary_es": "Piscina cubierta, sauna y spa completo en un edificio histórico del casco antiguo de Vilna. Figura como hotel de 5 estrellas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Vilnius/Hotels/pool-five_star",
+        "https://www.hotels.com/de1644852-st5/five-star-hotels-vilnius-and-vicinity-lithuania/?locale=en_US&pos=HCOM_US&siteid=300000001",
+        "https://uk.hotels.com/ho316299/stikliai-hotel-vilnius-lithuania/",
+        "https://www.booking.com/fivestars/city/lt/vilnius.html",
+        "https://www.booking.com/hotel/lt/stikliai.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Mabre Residence",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool in a former monastery building in central Vilnius. Listed as a 4-star hotel.",
+      "summary_es": "Piscina cubierta climatizada en un antiguo monasterio del centro de Vilna. Figura como hotel de 4 estrellas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Vilnius/Hotels/pool-four_star",
+        "https://www.trip.com/hotels/star4/city/lt/vilnius.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "slug": "vaasa-finland",
+  "city": "Vaasa",
+  "country": "Finland",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated pool on the top floor with views, next to a sauna, available to hotel guests.",
+  "bestReason_es": "Piscina cubierta climatizada en la última planta con vistas, junto a una sauna, disponible para los huéspedes del hotel.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Original Sokos Hotel Royal",
+      "stars": 4,
+      "area": "City centre",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "rooftop"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Pool with view",
+          "Pool lap lanes"
+        ],
+        "access": null
+      },
+      "summary_en": "The heated indoor pool is on the top floor and has views. A sauna is available next to it, and guests may use the pool.",
+      "summary_es": "La piscina cubierta climatizada está en la última planta y tiene vistas. Junto a ella hay una sauna, y los huéspedes pueden usar la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Vaasa/Hotels/pool",
+        "https://www.travelmyth.com/Vaasa/Hotels/Original-Sokos-Hotel-Royal_tmid159744",
+        "https://www.trip.com/hotels/vaasa-hotel-detail-2137535/original-sokos-hotel-royal-vaasa/",
+        "https://www.kayak.co.uk/Vaasa-Hotels-Original-Sokos-Hotel-Royal-Vaasa.13452.ksp",
+        "https://www.momondo.com/hotels/vaasa/Original-Sokos-Hotel-Royal-Vaasa.mhd13452.ksp",
+        "https://www.hrs.com/en/hotel/5585",
+        "https://original-sokos-royal.hotelsinfinland.net/en/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

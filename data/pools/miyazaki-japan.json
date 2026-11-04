@@ -1,0 +1,110 @@
+{
+  "slug": "miyazaki-japan",
+  "city": "Miyazaki",
+  "country": "Japan",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor and outdoor pools at a resort with ocean views, plus outdoor onsens.",
+  "bestReason_es": "Piscinas cubiertas y al aire libre en un complejo con vistas al mar, además de onsen al aire libre.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Phoenix Seagaia Ocean Tower",
+      "stars": 5,
+      "area": "Hamayama, Phoenix Seagaia Resort",
+      "bookingUrl": null,
+      "website": "https://en.seagaia.co.jp/",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Outdoor pools are seasonal",
+        "extras": [
+          "Outdoor onsen",
+          "Hot springs",
+          "Lap lanes",
+          "Ocean views"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Indoor and seasonal outdoor pools at a resort with ocean and garden views. Two outdoor onsens are also available.",
+      "summary_es": "Piscinas cubiertas y piscinas exteriores de temporada en un complejo con vistas al mar y a los jardines. También hay dos onsen al aire libre.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Miyazaki/Hotels/pool",
+        "https://www.travelmyth.co.uk/Miyazaki/Hotels/pool-five_star",
+        "https://en.seagaia.co.jp/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "The Meibia Miyazaki",
+      "stars": 4,
+      "area": "Shimoharacho",
+      "bookingUrl": "https://www.booking.com/hotel/jp/garden-terrace-miyazaki.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "April 1 to October 31",
+        "extras": [
+          "Hot tub",
+          "Terrace"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Seasonal outdoor pool with a hot tub, open April to October. Travelmyth lists the hotel at 4 stars, while Expedia shows 3.5.",
+      "summary_es": "Piscina exterior de temporada con jacuzzi, abierta de abril a octubre. Travelmyth la clasifica con 4 estrellas, mientras que Expedia muestra 3,5.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Miyazaki/Hotels/pool-four_star",
+        "https://www.hafh.com/en/properties/25116",
+        "https://www.kyushuisland.com/en/property/garden-terracehotels-and-resort.html",
+        "https://www.expedia.com/Miyazaki-Hotels-GARDEN-TERRACE-MIYAZAKI-HOTELS-RESORTS.h31469142.Hotel-Information",
+        "https://www.booking.com/hotel/jp/garden-terrace-miyazaki.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Seagaia Forest Cottages",
+      "stars": 3,
+      "area": "Hamayama, Yamasaki-cho",
+      "bookingUrl": null,
+      "website": "https://en.seagaia.co.jp/hotel/forest-cottages/",
+      "pool": {
+        "kind": [
+          "outdoor",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Outdoor pool in summer",
+        "extras": [
+          "Garden setting",
+          "Poolside barbecue in summer"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Seasonal outdoor garden pool in summer, set among pine forest. Some listings also mention an indoor pool.",
+      "summary_es": "Piscina exterior en el jardín, abierta en verano y rodeada de pinar. Algunos listados también mencionan una piscina cubierta.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Miyazaki/Hotels/pool-three_star",
+        "https://us.trip.com/hotels/miyazaki-hotel-detail-6140579/seagaia-forest-cottage/",
+        "https://www.hotels.com/ho615724/luxze-hitotsuba-cottage-himuka-miyazaki-japan/",
+        "https://en.seagaia.co.jp/hotel/forest-cottages/"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

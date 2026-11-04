@@ -1,0 +1,62 @@
+{
+  "slug": "abu-dhabi-unitedarabemirates",
+  "city": "Abu Dhabi",
+  "country": "United Arab Emirates",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Infinity pool listed at this 5-star hotel, with spa and sauna facilities.",
+  "bestReason_es": "Piscina infinita en este hotel de 5 estrellas, con spa y sauna.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Royal M Hotel Abu Dhabi by Gewan",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "infinity"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "An infinity pool is listed among the facilities of this 5-star hotel. The property also offers spa facilities and a sauna.",
+      "summary_es": "Este hotel de 5 estrellas cuenta con piscina infinita entre sus instalaciones. También ofrece spa y sauna.",
+      "sources": [
+        "https://www.booking.com/fivestars/city/ae/abu-dhabi.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Cristal Hotel Abu Dhabi",
+      "stars": 4,
+      "area": "Al Markaziyah (Downtown Abu Dhabi)",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": null,
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "A pool is listed among the facilities of this 4-star hotel, alongside a spa and concierge service.",
+      "summary_es": "Este hotel de 4 estrellas tiene piscina entre sus instalaciones, junto con spa y servicio de conserjería.",
+      "sources": [
+        "https://www.holidify.com/hotel-collections/luxury-hotels-in-abu-dhabi"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "slug": "portimao-portugal",
+  "city": "Portimão",
+  "country": "Portugal",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated pool at a clifftop 5-star hotel above Praia da Rocha, with sea views and a spa.",
+  "bestReason_es": "Piscina climatizada en un hotel de 5 estrellas sobre el acantilado de Praia da Rocha, con vistas al mar y spa.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Bela Vista Hotel & Spa",
+      "stars": 5,
+      "area": "Praia da Rocha",
+      "bookingUrl": null,
+      "website": "https://www.hotelbelavista.net/",
+      "pool": {
+        "kind": [],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa by L'Occitane"
+        ],
+        "access": null
+      },
+      "summary_en": "The hotel's pool is heated and sits in a 1918 villa on the Praia da Rocha clifftop, with sea views. A spa by L'Occitane is on site.",
+      "summary_es": "La piscina está climatizada y se encuentra en una villa de 1918 sobre el acantilado de Praia da Rocha, con vistas al mar. El hotel cuenta también con un spa de L'Occitane.",
+      "sources": [
+        "https://www.booking.com/fivestars/city/pt/portimao.en-gb.html",
+        "https://www.hotelbelavista.net/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Jupiter Marina Hotel - Couples & Spa",
+      "stars": 4,
+      "area": "Portimão riverside",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor",
+          "indoor",
+          "rooftop",
+          "infinity"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub",
+          "Spa"
+        ],
+        "access": "Adults only"
+      },
+      "summary_en": "The hotel has an outdoor pool, an indoor pool and a rooftop infinity pool with views of the Arade River. A hot tub is also available.",
+      "summary_es": "El hotel tiene una piscina exterior, una piscina cubierta y una piscina infinita en la azotea con vistas al río Arade. También dispone de jacuzzi.",
+      "sources": [
+        "https://us.trip.com/hotels/star4/city/pt/portimao.html",
+        "https://luxuryhotel.guru/portimao/",
+        "https://www.portimao-hotels.com/en/4-stars/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

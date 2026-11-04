@@ -1,0 +1,100 @@
+{
+  "slug": "nantes-france",
+  "city": "Nantes",
+  "country": "France",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated pool with sauna and gym access, free for guests, but it closes at 5 PM.",
+  "bestReason_es": "Piscina interior climatizada con sauna y gimnasio de acceso gratuito para huéspedes, aunque cierra a las 17:00.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Citadines Confluent Nantes",
+      "stars": 4,
+      "area": "Nantes Sud (Avenue Anne Cazeneuve)",
+      "bookingUrl": "https://www.booking.com/hotel/fr/citadines-confluent-nantes.html",
+      "website": "https://www.citadinesconfluentnantes.com/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "Closes at 17:00 (per guest reviews)",
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Gym"
+        ],
+        "access": "Free for guests (per guest reviews)"
+      },
+      "summary_en": "Indoor heated pool in an annex next to the aparthotel, with sauna and gym access. Guest reviews say it closes at 5 PM and is sometimes unavailable on Mondays.",
+      "summary_es": "Piscina interior climatizada en un anexo junto al aparthotel, con acceso a sauna y gimnasio. Según las opiniones de huéspedes, cierra a las 17:00 y a veces no está disponible los lunes.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Nantes/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Nantes/Hotels/pool",
+        "https://www.booking.com/hotel/fr/citadines-confluent-nantes.html",
+        "https://www.hotels.com/ho1063824608/citadines-confluent-nantes-nantes-france/",
+        "https://www.google.fr/travel/hotels/entity/ChkIhqfC69rTpsItGg0vZy8xMWg1NXo4dDd6EAE"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Chez Victoria Nantes Erdre",
+      "stars": 4,
+      "area": "Erdre",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Private pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Private outdoor pool listed at this small bed and breakfast, which is rated 9.4 on Travelmyth.",
+      "summary_es": "Piscina exterior privada en este pequeño bed and breakfast, con una valoración de 9,4 en Travelmyth.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Nantes/Hotels/pool-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Comfort Aparthotel Nantes La Beaujoire",
+      "stars": 3,
+      "area": "Doulon - Bottière (La Beaujoire)",
+      "bookingUrl": "https://www.booking.com/hotel/fr/univea-suites-confort-nantes-la-beaujoire.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "Open until 20:30 (per guest reviews)",
+        "seasonal": "Seasonal outdoor pool (dates not published)",
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Small outdoor heated pool that guests describe as clean and popular with families. Reviews mention it is open until 8:30 pm.",
+      "summary_es": "Piscina exterior climatizada y pequeña, que los huéspedes describen como limpia y popular entre las familias. Las opiniones indican que abre hasta las 20:30.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Nantes/Hotels/pool-three_star",
+        "https://www.travelmyth.co.uk/Nantes/Hotels/pool",
+        "https://www.hotels.com/ho245938/zenitude-hotel-residences-nantes-la-beaujoire-nantes-france/",
+        "https://www.booking.com/hotel/fr/univea-suites-confort-nantes-la-beaujoire.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

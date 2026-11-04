@@ -1,0 +1,105 @@
+{
+  "slug": "imperia-italy",
+  "city": "Imperia",
+  "country": "Italy",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Indoor and heated pools at a 4-star aparthotel in the hills above Imperia, usable outside summer.",
+  "bestReason_es": "Piscinas cubiertas y climatizadas en un aparthotel de 4 estrellas en las colinas sobre Imperia, utilizables fuera del verano.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Relais San Damian",
+      "stars": 4,
+      "area": "Hillside above Imperia (Strada Vasia)",
+      "bookingUrl": "https://www.booking.com/hotel/it/relais-san-damian.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "infinity",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": false,
+        "hours": null,
+        "seasonal": "Open all year",
+        "extras": [
+          "Sun loungers",
+          "Jacuzzi",
+          "Pool with view"
+        ],
+        "access": "Adults only"
+      },
+      "summary_en": "Adults-only aparthotel on a hillside near Imperia with an infinity pool and an outdoor pool open all year. The pool is not heated.",
+      "summary_es": "Aparthotel solo para adultos en una colina cerca de Imperia, con piscina infinity y piscina exterior abierta todo el año. La piscina no está climatizada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Imperia/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/it/relais-san-damian.html",
+        "https://relais-san-damian-bed-breakfast.liguriatophotels.com/en/",
+        "https://www.tripadvisor.com/Hotel_Review-g194781-d632594-Reviews-Relais_San_Damian-Imperia_Italian_Riviera_Liguria.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Villa Giada Resort",
+      "stars": 4,
+      "area": "Hills of Imperia",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Water slide",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Four-star aparthotel in the hills above Imperia with indoor and heated pools, an outdoor pool and a water slide.",
+      "summary_es": "Aparthotel de cuatro estrellas en las colinas sobre Imperia, con piscinas cubiertas y climatizadas, una piscina exterior y un tobogán acuático.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Imperia/Hotels/pool-four_star",
+        "https://www.tripadvisor.com/Imperia-Hotels.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Residence RTA Villa Marina",
+      "stars": 3,
+      "area": "Above the marina, Imperia",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sun loungers",
+          "Sun terrace"
+        ],
+        "access": null
+      },
+      "summary_en": "Three-star aparthotel above the marina with an outdoor pool and a sun terrace. Reviews describe the pool as well maintained, with plenty of sunbeds.",
+      "summary_es": "Aparthotel de tres estrellas sobre la marina, con piscina exterior y terraza solárium. Las opiniones describen la piscina como bien cuidada, con numerosas tumbonas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Imperia/Hotels/pool-three_star",
+        "https://www.booking.com/threestars/city/it/imperia.it.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

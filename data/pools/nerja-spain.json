@@ -1,0 +1,109 @@
+{
+  "slug": "nerja-spain",
+  "city": "Nerja",
+  "country": "Spain",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Several pools, including an indoor pool inside the spa, at a beachfront 4-star aparthotel.",
+  "bestReason_es": "Varias piscinas, incluida una cubierta dentro del spa, en un aparthotel de 4 estrellas frente a la playa.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Ona Marinas de Nerja Spa Resort",
+      "stars": 4,
+      "area": "Punta Lara beach",
+      "bookingUrl": "https://www.booking.com/hotel/es/marinasdenerjabeachspa.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool bar",
+          "Sun loungers",
+          "Children's pool area",
+          "Spa with sauna and hammam"
+        ],
+        "access": null
+      },
+      "summary_en": "Beachfront resort with several pools, including an indoor pool in the spa and a saltwater outdoor pool with a pool bar. The outdoor pool is not heated.",
+      "summary_es": "Complejo junto a la playa con varias piscinas: una cubierta dentro del spa y una exterior de agua salada, con bar junto a la piscina. La exterior no está climatizada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Nerja/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/es/marinasdenerjabeachspa.html",
+        "https://www.hotels.com/ho230971/marinas-de-nerja-beach-spa-nerja-spain/",
+        "https://www.hotelscombined.com/Hotel/Marinas_de_Nerja_Beach_Spa.htm"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Perla Marina",
+      "stars": 4,
+      "area": "Seafront",
+      "bookingUrl": "https://www.booking.com/hotel/es/perla-marina.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool café",
+          "Sun loungers"
+        ],
+        "access": null
+      },
+      "summary_en": "Two outdoor pools, one of them on the rooftop, with views of the sea from the seafront location.",
+      "summary_es": "Dos piscinas exteriores, una de ellas en la azotea, con vistas al mar desde su ubicación en el paseo marítimo.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Nerja/Hotels/pool-four_star",
+        "https://www.hotelscombined.com/Hotel/Perla_Marina_Nerja.htm",
+        "https://www.booking.com/hotel/es/perla-marina.en-gb.html",
+        "https://perla-marina.hotelsnerja.com/en/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Mena Plaza",
+      "stars": 3,
+      "area": "Centro (Plaza de España)",
+      "bookingUrl": "https://www.booking.com/hotel/es/mena-plaza.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool café and bar"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop pool with sea views, a short walk from the Balcón de Europa, at a 3-star hotel.",
+      "summary_es": "Piscina en la azotea con vistas al mar, a poca distancia del Balcón de Europa, en un hotel de 3 estrellas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Nerja/Hotels/pool-three_star",
+        "https://mena-plaza.hotelsnerja.com/en/",
+        "https://www.booking.com/hotel/es/mena-plaza.html",
+        "https://www.booking.com/hotel/es/mena-plaza.en-gb.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

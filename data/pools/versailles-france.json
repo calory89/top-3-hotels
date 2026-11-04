@@ -1,0 +1,70 @@
+{
+  "slug": "versailles-france",
+  "city": "Versailles",
+  "country": "France",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated pool beside the spa at the Trianon Palace, free for guests.",
+  "bestReason_es": "Piscina cubierta climatizada junto al spa del Trianon Palace, de uso gratuito para huéspedes.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Waldorf Astoria Versailles - Trianon Palace",
+      "stars": 5,
+      "area": "Park of the Château de Versailles",
+      "bookingUrl": "https://www.booking.com/hotel/fr/trianonpalacehotelspa.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Guerlain spa",
+          "Sauna and steam bath"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Indoor heated pool next to the Guerlain spa, with free access for guests. Some reviews say the pool area could use refurbishment.",
+      "summary_es": "Piscina cubierta climatizada junto al spa Guerlain, con acceso gratuito para huéspedes. Algunas reseñas indican que la zona de la piscina necesita una renovación.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Versailles/Hotels/pool",
+        "https://www.booking.com/luxury/city/fr/versailles.en-gb.html",
+        "https://www.booking.com/hotel/fr/trianonpalacehotelspa.html",
+        "https://us.trip.com/hotels/star5/city/fr/versailles.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "DOMITYS - Le Solstice",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed on Travelmyth with an indoor pool at this 4-star aparthotel in Versailles. Pool hours, heating and access terms were not found in the sources checked.",
+      "summary_es": "Figura en Travelmyth con piscina cubierta en este aparthotel de 4 estrellas en Versalles. No encontramos en las fuentes consultadas el horario, la climatización ni las condiciones de acceso.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Versailles/Hotels/pool-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

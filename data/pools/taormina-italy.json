@@ -1,0 +1,100 @@
+{
+  "slug": "taormina-italy",
+  "city": "Taormina",
+  "country": "Italy",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Clifftop infinity pool of about 21 m overlooking the Ionian Sea.",
+  "bestReason_es": "Piscina infinita junto al acantilado, de unos 21 m, con vistas al mar Jónico.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "San Domenico Palace, Taormina, A Four Seasons Hotel",
+      "stars": 5,
+      "area": "Piazza San Domenico",
+      "bookingUrl": null,
+      "website": "https://www.fourseasons.com/taormina/",
+      "pool": {
+        "kind": [
+          "infinity",
+          "outdoor"
+        ],
+        "lengthM": 21,
+        "heated": null,
+        "hours": "Closes at 18:00 (per guest reviews)",
+        "seasonal": null,
+        "extras": [
+          "Pool bar",
+          "Pool restaurant",
+          "Private plunge pools in some suites"
+        ],
+        "access": null
+      },
+      "summary_en": "Clifftop infinity pool of about 21 metres facing the Ionian Sea, with a pool bar and restaurant. Some suites have their own plunge pool.",
+      "summary_es": "Piscina infinita junto al acantilado, de unos 21 metros, frente al mar Jónico, con bar y restaurante junto a la piscina. Algunas suites tienen piscina privada de inmersión.",
+      "sources": [
+        "https://www.fourseasons.com/taormina/",
+        "https://www.hotels.com/ho127022/san-domenico-palace-taormina-a-four-seasons-hotel-taormina-italy/",
+        "https://www.travelmyth.co.uk/Taormina/Hotels/pool",
+        "https://www.luxurylink.com/5star/hotels/taormina-italy/san-domenico-palace-taormina-a-four-seasons-hotel"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Medea Residence appartamenti vacanze",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sun loungers"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated outdoor pool set among gardens with views of Mount Etna, according to guest reviews.",
+      "summary_es": "Piscina exterior climatizada rodeada de jardines, con vistas al monte Etna, según las reseñas de huéspedes.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Taormina/Hotels/pool-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Il Piccolo Giardino GH ***Superior",
+      "stars": 3,
+      "area": "Centre of Taormina",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "infinity"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Rooftop pool with views over Taormina and the sea, according to guest reviews. Some reviewers describe it as small.",
+      "summary_es": "Piscina en la azotea con vistas a Taormina y al mar, según las reseñas de huéspedes. Algunos la describen como pequeña.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Taormina/Hotels/pool-three_star",
+        "https://www.hotelstaormina.net/en/3-stars/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

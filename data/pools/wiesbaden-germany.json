@@ -1,0 +1,75 @@
+{
+  "slug": "wiesbaden-germany",
+  "city": "Wiesbaden",
+  "country": "Germany",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Rooftop pool with thermal water and city views, reserved for adult guests.",
+  "bestReason_es": "Piscina en la azotea con agua termal y vistas a la ciudad, reservada para huéspedes adultos.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Nassauer Hof",
+      "stars": 5,
+      "area": "Mitte",
+      "bookingUrl": "https://www.booking.com/hotel/de/wiesbaden_nassauerhof.html",
+      "website": "https://www.nassauer-hof.de/",
+      "pool": {
+        "kind": [
+          "rooftop",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Thermal water",
+          "Sun terrace",
+          "Sauna",
+          "Spa area"
+        ],
+        "access": "Adults only"
+      },
+      "summary_en": "A rooftop pool with thermal water and a sun terrace in the hotel's spa area. Guests describe it as a highlight of the stay, and the spa also includes an indoor pool.",
+      "summary_es": "Piscina en la azotea con agua termal y solárium, situada en la zona spa del hotel. Los huéspedes la destacan como uno de los puntos fuertes de la estancia, y el spa cuenta además con una piscina cubierta.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Wiesbaden/Hotels/pool-five_star",
+        "https://www.booking.com/hotel/de/wiesbaden_nassauerhof.html",
+        "https://hotel-nassauer-hof-wiesbaden.bookstaygo.com/",
+        "https://grandhotelsoftheworld.com/nassauerhof/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Mercure Hotel Wiesbaden City",
+      "stars": 4,
+      "area": "Mitte",
+      "bookingUrl": "https://www.booking.com/hotel/de/mercure-hotel-wiesbaden-city.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "A heated indoor pool at a city-centre hotel. Guests describe it as small and sometimes crowded because of external swimming courses.",
+      "summary_es": "Piscina cubierta climatizada en un hotel del centro de la ciudad. Los huéspedes la describen como pequeña y a veces concurrida por cursos de natación externos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Wiesbaden/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/de/mercure-hotel-wiesbaden-city.html",
+        "https://www.hotels.com/ho273607/mercure-hotel-wiesbaden-city-wiesbaden-germany/?pos=HCOM_EMEA&locale=en_IE&siteid=300000025&posredirect=true"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "slug": "bergamo-italy",
+  "city": "Bergamo",
+  "country": "Italy",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool with sauna and wellness area, open all year for guests.",
+  "bestReason_es": "Piscina interior climatizada con sauna y zona de bienestar, abierta todo el año para huéspedes.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Quarto Verde",
+      "stars": 4,
+      "area": "Stazione",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "Open until 20:00 (per guest reviews)",
+        "seasonal": "Open all year (indoor)",
+        "extras": [
+          "Sauna",
+          "Biosauna",
+          "Massage jets",
+          "Solarium",
+          "Public bath"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Heated indoor pool with massage jets and a counter-current swimming option, next to a sauna and biosauna. Guests say the pool is small but suits families.",
+      "summary_es": "Piscina cubierta climatizada con chorros de masaje y opción de natación a contracorriente, junto a una sauna y una biosauna. Los huéspedes señalan que la piscina es pequeña, pero apta para familias.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bergamo/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Bergamo/Hotels/pool-four_star",
+        "https://www.bergamohotels.net/quarto-verde.en.html",
+        "https://www.lastminute.com/hotels/italy/bergamo/domitys-quarto-verde_hid-9331413",
+        "https://www.trip.com/hotels/bergamo-hotel-detail-66804550/quarto-verde/",
+        "https://www.tripadvisor.com/Hotel_Review-g187830-d26108802-Reviews-Quarto_Verde_Apartments-Bergamo_Province_of_Bergamo_Lombardy.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Life Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa",
+          "Gym"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool within a wellness area that also includes a spa and gym. Guests praise the quality and upkeep of these facilities.",
+      "summary_es": "Piscina cubierta dentro de una zona de bienestar que incluye spa y gimnasio. Los huéspedes destacan la calidad y el mantenimiento de estas instalaciones.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bergamo/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Bergamo-Lombardia/Hotels/four_star",
+        "https://www.allbergamohotels.com/en/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Da Noi Due",
+      "stars": 2,
+      "area": "San Colombano",
+      "bookingUrl": "https://www.booking.com/hotel/it/da-noi-due.html",
+      "website": "http://www.danoidue.com/en/home-en/",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": 12,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Seasonal (exact months not published)",
+        "extras": [
+          "Children's pool",
+          "Sun loungers",
+          "Sun terrace",
+          "Solarium"
+        ],
+        "access": null
+      },
+      "summary_en": "Garden pool of 12 metres with a smaller pool for children, set in a private garden with a sun terrace. Guests often mention the pool area as a highlight of their stay.",
+      "summary_es": "Piscina de jardín de 12 metros con una piscina más pequeña para niños, en un jardín privado con terraza soleada. Los huéspedes suelen mencionar la zona de la piscina como lo mejor de su estancia.",
+      "sources": [
+        "https://www.booking.com/hotel/it/da-noi-due.html",
+        "http://www.danoidue.com/en/home-en/",
+        "https://www.bergamohotels.net/bnb-da-noi-due.en-us.html",
+        "https://da-noi-due-bergamo.it-lombardy.com/",
+        "https://da-noi-due-bergamo.hotels-lombardy.com/en/",
+        "https://da-noi-due-bed-breakfast.allbergamohotels.com/en/",
+        "https://www.google.com.gh/travel/hotels/entity/ChkI2LGG86qAzcMxGg0vZy8xMWI2ZHB5X3M3EAE",
+        "https://www.lonelyplanet.com/italy/bergamo/hotels/da-noi-due/a/lod/1892c8f0-1982-415e-9e7a-fad51ba14d9e/359943",
+        "https://www.travelmyth.co.uk/Bergamo/Hotels/pool-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

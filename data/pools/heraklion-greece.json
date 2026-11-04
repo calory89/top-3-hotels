@@ -1,0 +1,102 @@
+{
+  "slug": "heraklion-greece",
+  "city": "Heraklion",
+  "country": "Greece",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Rooftop pool plus an indoor pool in the city centre, with a seasonal outdoor pool also available.",
+  "bestReason_es": "Piscina en la azotea y piscina cubierta en el centro de la ciudad, además de una piscina exterior de temporada.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Ethereal White Resort Hotel & Spa - Adults Only",
+      "stars": 5,
+      "area": "Heraklion city centre",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Outdoor pool is seasonal",
+        "extras": [
+          "Spa facilities",
+          "Sun terrace",
+          "Fitness centre",
+          "Bar"
+        ],
+        "access": "Adults-only hotel"
+      },
+      "summary_en": "Rooftop pool and indoor pool in the city centre, with a seasonal outdoor pool as well. Adults-only 5-star hotel.",
+      "summary_es": "Piscina en la azotea y piscina cubierta en el centro de la ciudad, además de una piscina exterior de temporada. Hotel de 5 estrellas solo para adultos.",
+      "sources": [
+        "https://www.booking.com/city/gr/heraklio-town.html",
+        "https://www.travelmyth.com/Heraklio/Hotels/five_star",
+        "https://www.travelmyth.com/Heraklion/Hotels/five_star",
+        "https://heraklion.fivestarhotels.guide/",
+        "https://us.trip.com/hotels/star4/city/gr/heraklion-prefecture.html"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Ammos Eco Residence",
+      "stars": 4,
+      "area": "Karteros",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Lists both an indoor pool and an outdoor pool for this 4-star hotel in Karteros. The source gives no pool hours or guest reviews.",
+      "summary_es": "Figura con piscina cubierta y piscina exterior en este hotel de 4 estrellas en Karteros. La fuente no indica horarios ni opiniones sobre la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Heraklion/Hotels/pool-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Nancy - Chara Apartments",
+      "stars": 3,
+      "area": "Karteros",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Garden setting"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool set among gardens, which guests describe as calm and clean. Aparthotel with 3 stars in Karteros.",
+      "summary_es": "Piscina exterior rodeada de jardines, con opiniones que destacan su tranquilidad y limpieza. Aparthotel de 3 estrellas en Karteros.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Heraklion/Hotels/pool-three_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

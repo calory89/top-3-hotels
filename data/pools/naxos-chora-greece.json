@@ -1,0 +1,107 @@
+{
+  "slug": "naxos-chora-greece",
+  "city": "Naxos Chora",
+  "country": "Greece",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Heated indoor pool in a spa area with sauna and steam room, open to hotel guests.",
+  "bestReason_es": "Piscina cubierta climatizada en una zona de spa con sauna y baño de vapor, abierta a los huéspedes del hotel.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Nissaki Beach Hotel",
+      "stars": 5,
+      "area": "Agios Georgios beach, Naxos Chora",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "infinity",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Beachfront 5-star boutique hotel on Agios Georgios beach, listed with an infinity pool and an outdoor pool. Guests describe the pool as small.",
+      "summary_es": "Hotel boutique de 5 estrellas frente a la playa de Agios Georgios, con piscina infinity y piscina exterior según su ficha. Los huéspedes describen la piscina como pequeña.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Naxos-Chora/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Naxos-Chora/Hotels/Nissaki-Beach-Hotel_tmid100172"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Naxos Resort",
+      "stars": 4,
+      "area": "Agios Georgios Beach, Naxos Chora",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": "11:00-19:00",
+        "seasonal": null,
+        "extras": [
+          "Pool bar",
+          "Sun loungers",
+          "Garden setting",
+          "Panoramic views",
+          "Pool towels"
+        ],
+        "access": null
+      },
+      "summary_en": "Resort on St. George beach with a large outdoor pool, a pool bar and panoramic views. Some guests mention limited pool hours.",
+      "summary_es": "Complejo junto a la playa de St. George con una gran piscina exterior, bar de piscina y vistas panorámicas. Algunos huéspedes señalan un horario de piscina limitado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Naxos-Chora/Hotels/Naxos-Resort_tmid49755",
+        "https://www.travelmyth.co.uk/Naxos-Chora/Hotels/pool",
+        "https://www.booking.com/fourstars/city/gr/naxos.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Grotta",
+      "stars": 2,
+      "area": "Naxos Chora, hillside above the port",
+      "bookingUrl": "https://www.booking.com/hotel/gr/grotta.html",
+      "website": "https://www.hotelgrotta.gr/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Steam room",
+          "Hot tub",
+          "Private 30-minute slots"
+        ],
+        "access": "Free for guests, booked through the front desk for the spa area"
+      },
+      "summary_en": "Indoor heated pool in a spa area with a sauna, steam room and hot tub. Guests can reserve a private 30-minute slot.",
+      "summary_es": "Piscina cubierta climatizada en una zona de spa con sauna, baño de vapor y jacuzzi. Los huéspedes pueden reservar una franja privada de 30 minutos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Naxos-Chora/Hotels/Hotel-Grotta_tmid28441",
+        "https://www.trivago.com/en-US/oar/hotel-grotta-naxos-chora?search=100-503831",
+        "https://www.hotelscombined.com/Hotel/Hotel_Grotta.htm",
+        "https://www.booking.com/hotel/gr/grotta.en-gb.html",
+        "https://www.hotelgrotta.gr/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

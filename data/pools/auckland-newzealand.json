@@ -1,0 +1,117 @@
+{
+  "slug": "auckland-newzealand",
+  "city": "Auckland",
+  "country": "New Zealand",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "25-metre infinity pool over the Waitematā Harbour, with a hydrotherapy area and sauna, open to hotel guests.",
+  "bestReason_es": "Piscina infinita de 25 metros con vistas al puerto de Waitematā, con zona de hidroterapia y sauna, abierta a los huéspedes del hotel.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Park Hyatt Auckland",
+      "stars": 5,
+      "area": "Wynyard Quarter",
+      "bookingUrl": "https://www.booking.com/hotel/nz/park-hyatt-auckland.html",
+      "website": "https://www.hyatt.com/en-US/hotel/new-zealand/park-hyatt-auckland/aklph/",
+      "pool": {
+        "kind": [
+          "infinity",
+          "outdoor"
+        ],
+        "lengthM": 25,
+        "heated": true,
+        "hours": "06:30-21:30",
+        "seasonal": null,
+        "extras": [
+          "Hot tub",
+          "Steam room",
+          "Sauna",
+          "Cold plunge",
+          "Harbour views",
+          "Sun terrace"
+        ],
+        "access": null
+      },
+      "summary_en": "A 25-metre infinity pool faces the harbour and sits beside a spa with a hydrotherapy room. Reviews single out the pool area as a highlight of the stay.",
+      "summary_es": "Una piscina infinita de 25 metros frente al puerto, junto a un spa con sala de hidroterapia. Las opiniones destacan la zona de la piscina como uno de los puntos fuertes de la estancia.",
+      "sources": [
+        "https://www.booking.com/hotel/nz/park-hyatt-auckland.html",
+        "https://www.hyatt.com/en-US/hotel/new-zealand/park-hyatt-auckland/aklph/",
+        "https://www.trivago.co.nz/en-NZ/oar/hotel-park-hyatt-auckland?search=100-16160724",
+        "https://www.travelmyth.co.uk/Auckland/Hotels/pool-five_star",
+        "https://www.aucklandtribune.co.nz/accommodation/park-hyatt-auckland",
+        "https://www.fivestaralliance.com/luxury-hotels/auckland/park-hyatt-auckland"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Avani Metropolis Auckland Residences",
+      "stars": 4,
+      "area": "Auckland CBD",
+      "bookingUrl": "https://www.booking.com/hotel/nz/metro-suites.html",
+      "website": "https://www.avanihotels.com/en/metropolis-auckland/rooms",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa",
+          "Sauna",
+          "Jacuzzi",
+          "Fitness centre"
+        ],
+        "access": null
+      },
+      "summary_en": "An indoor pool sits in a complex with a spa, sauna and jacuzzi, usable regardless of weather. Guests praise the pool area for its cleanliness and relaxed feel.",
+      "summary_es": "Una piscina cubierta forma parte de un complejo con spa, sauna y jacuzzi, disponible sin depender del tiempo. Los huéspedes valoran la limpieza y el ambiente tranquilo de la zona de la piscina.",
+      "sources": [
+        "https://www.booking.com/hotel/nz/metro-suites.html",
+        "https://www.booking.com/hotel/nz/metro-suites.en-gb.html",
+        "https://www.travelmyth.co.uk/Auckland/Hotels/pool-four_star",
+        "https://www.avanihotels.com/en/metropolis-auckland/rooms"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "New Haven Motel",
+      "stars": 3,
+      "area": "New Lynn",
+      "bookingUrl": "https://www.booking.com/hotel/nz/new-haven-motel.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub",
+          "Sauna",
+          "Garden",
+          "Fitness centre"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "An outdoor swimming pool stands in the grounds of this motel, with a hot tub and sauna on site. The motel is in New Lynn, in the Waitakere area.",
+      "summary_es": "Este motel tiene una piscina exterior en sus instalaciones, además de jacuzzi y sauna. Se encuentra en New Lynn, en la zona de Waitakere.",
+      "sources": [
+        "https://www.booking.com/hotel/nz/new-haven-motel.html",
+        "https://www.hotels.com/ho505146/new-haven-motel-auckland-new-zealand/",
+        "https://www.expedia.co.nz/Auckland-Hotels-New-Haven-Motel.h9628534.Hotel-Information",
+        "https://www.travelmyth.co.uk/Auckland/Hotels/pool-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

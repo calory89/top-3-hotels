@@ -1,0 +1,108 @@
+{
+  "slug": "castelldefels-spain",
+  "city": "Castelldefels",
+  "country": "Spain",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor, outdoor and heated pools, plus a private pool with sea and town views.",
+  "bestReason_es": "Piscinas interior, exterior y climatizada, además de una piscina privada con vistas al mar y a la localidad.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Gran Hotel Rey Don Jaime",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Private pool with panoramic views",
+          "Jacuzzis",
+          "Steam bath",
+          "Turkish bath",
+          "Poolside bar"
+        ],
+        "access": null
+      },
+      "summary_en": "The hotel has outdoor, indoor and heated pools, plus a private pool overlooking the town and the sea. Jacuzzis, a steam bath, a Turkish bath and a poolside bar sit alongside the pool area.",
+      "summary_es": "El hotel dispone de piscinas exterior, interior y climatizada, además de una piscina privada con vistas a la localidad y al mar. Jacuzzis, baño de vapor, baño turco y un bar junto a la piscina completan la zona.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Castelldefels/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Castelldefels/Hotels/pool-five_star",
+        "https://www.momondo.com/hotels/castelldefels/Gran-Hotel-Rey-Don-Jaime.mhd51186.ksp",
+        "https://us.trip.com/hotels/castelldefels-hotel-detail-2535609/gran-hotel-rey-don-jaime/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Masd Mediterraneo Hotel Apartamentos Spa",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Outdoor pool open in summer; covered and heated in winter",
+        "extras": [
+          "Jacuzzi in the indoor pool",
+          "Separate shallow children's pool",
+          "Sea views from the outdoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "The indoor pool is heated and has a jacuzzi, while the outdoor pool faces the sea. The hotel sits beside the beach.",
+      "summary_es": "La piscina interior está climatizada y cuenta con jacuzzi, mientras que la exterior tiene vistas al mar. El hotel está junto a la playa.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Castelldefels/Hotels/pool-four_star",
+        "https://www.booking.com/fourstars/city/es/castelldefels.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Ciudad de Castelldefels",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sun loungers",
+          "Pool bar"
+        ],
+        "access": null
+      },
+      "summary_en": "An outdoor pool with sun loungers and a pool bar, which guests describe as well maintained. The hotel is a few minutes from the beach.",
+      "summary_es": "Piscina exterior con tumbonas y bar de piscina, que los huéspedes describen como bien cuidada. El hotel está a pocos minutos de la playa.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Castelldefels/Hotels/pool-three_star",
+        "https://www.tripadvisor.com/Hotel_Review-g652129-d578990-Reviews-Hotel_Ciudad_de_Castelldefels-Castelldefels_Catalonia.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

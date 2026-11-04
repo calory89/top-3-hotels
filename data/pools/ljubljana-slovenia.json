@@ -1,0 +1,79 @@
+{
+  "slug": "ljubljana-slovenia",
+  "city": "Ljubljana",
+  "country": "Slovenia",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool with panoramic city views, plus a jacuzzi, sauna and hammam.",
+  "bestReason_es": "Piscina interior climatizada con vistas panorámicas a la ciudad, además de jacuzzi, sauna y hammam.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "InterContinental - Ljubljana by IHG",
+      "stars": 5,
+      "area": "Center District",
+      "bookingUrl": "https://www.booking.com/hotel/si/intercontinental-ljubljana.html",
+      "website": "https://www.ihg.com/intercontinental/hotels/us/en/ljubljana/ljuha/hoteldetail",
+      "pool": {
+        "kind": [
+          "indoor",
+          "rooftop"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Jacuzzi",
+          "Sauna",
+          "Hammam",
+          "Panoramic city views"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool with panoramic city views, plus a jacuzzi, sauna and hammam. Travelmyth also lists a rooftop pool in its description.",
+      "summary_es": "Piscina interior climatizada con vistas panorámicas a la ciudad, además de jacuzzi, sauna y hammam. Travelmyth también menciona una piscina en la azotea.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ljubljana/Hotels/pool",
+        "https://www.travelmyth.co.uk/Ljubljana/Hotels/pool-five_star",
+        "https://www.booking.com/hotel/si/intercontinental-ljubljana.html",
+        "https://www.ihg.com/intercontinental/hotels/us/en/ljubljana/ljuha/hoteldetail"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Four Points by Sheraton Ljubljana Mons",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/si/mons.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Fitness centre",
+          "Forest views"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool with forest views, with a sauna and fitness centre at the hotel. Guests describe the pool as large but sometimes crowded.",
+      "summary_es": "Piscina interior climatizada con vistas al bosque, y sauna y gimnasio en el hotel. Los huéspedes la describen como grande, aunque a veces con mucha gente.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ljubljana/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/si/mons.html",
+        "https://fourpointsmons.ljubljanashotel.com/en/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

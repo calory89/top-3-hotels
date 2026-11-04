@@ -1,0 +1,73 @@
+{
+  "slug": "metz-france",
+  "city": "Metz",
+  "country": "France",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated outdoor pool in the city centre, open May to September.",
+  "bestReason_es": "Piscina exterior climatizada en el centro de la ciudad, abierta de mayo a septiembre.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Novotel Metz Centre",
+      "stars": 4,
+      "area": "Centre Saint Jacques (city centre)",
+      "bookingUrl": "https://www.booking.com/hotel/fr/novotel-metz-centre.html",
+      "website": "https://www.novotel-metz.com/en",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "May to September",
+        "extras": [
+          "Sun terrace",
+          "Poolside bar"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool in the city centre, heated from May through September. Guests mention a sun terrace and a poolside bar.",
+      "summary_es": "Piscina exterior en pleno centro de la ciudad, climatizada de mayo a septiembre. Los huéspedes destacan la terraza soleada y el bar junto a la piscina.",
+      "sources": [
+        "https://www.novotel-metz.com/en",
+        "https://www.tourisme-metz.com/en/page/838060004-hotel-restaurant-novotel-metz-centre",
+        "https://www.booking.com/hotel/fr/novotel-metz-centre.html",
+        "https://www.tripadvisor.com/Hotel_Feature-g187164-d240915-zft6217-Novotel_Metz_Centre.html",
+        "https://www.travelmyth.co.uk/Metz/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Best Western Plus Metz Technopole",
+      "stars": 4,
+      "area": "Metz Technopole",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Large outdoor pool with a parking area close by. Guest reviews describe it as clean, though some found the water cold and the pool was closed during some stays.",
+      "summary_es": "Piscina exterior grande con aparcamiento cercano. Las opiniones de los huéspedes la describen como limpia, aunque algunos la encontraron fría y hubo estancias con la piscina cerrada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Metz/Hotels/pool",
+        "https://www.tripadvisor.com/Hotels-g187164-zfc4-Metz_Moselle_Grand_Est-Hotels.html",
+        "https://www.booking.com/fourstars/city/fr/metz.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

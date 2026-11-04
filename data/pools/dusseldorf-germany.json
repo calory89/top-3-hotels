@@ -1,0 +1,76 @@
+{
+  "slug": "dusseldorf-germany",
+  "city": "Düsseldorf",
+  "country": "Germany",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "21 m indoor sports pool with whirlpool and saunas, for guests aged 18 and over.",
+  "bestReason_es": "Piscina deportiva cubierta de 21 m con jacuzzi y saunas, para mayores de 18 años.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Kö59 Düsseldorf - Member of Hommage Luxury Hotels Collection",
+      "stars": 5,
+      "area": "Stadtmitte",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "lap",
+          "indoor"
+        ],
+        "lengthM": 21,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Whirlpool",
+          "Sauna"
+        ],
+        "access": "Guests aged 18 and over, via the Holmes Place club in the same building"
+      },
+      "summary_en": "21 m indoor sports pool in the Holmes Place club in the same building, with a whirlpool and saunas. Guests aged 18 and over can use it.",
+      "summary_es": "Piscina deportiva cubierta de 21 m en el club Holmes Place del mismo edificio, con jacuzzi y saunas. La pueden usar huéspedes de 18 años o más.",
+      "sources": [
+        "https://suitespot.com/en-US/luxury-hotels/germany/dusseldorf",
+        "https://www.vio.com/p/35095/en/germany/dusseldorf/f/swimming-pool",
+        "https://dusseldorf.fivestarhotels.guide/",
+        "https://us.trip.com/hotels/star5/city/de/dusseldorf.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Maritim Hotel Düsseldorf",
+      "stars": 4,
+      "area": "Unterrath",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa",
+          "Turkish steam room"
+        ],
+        "access": null
+      },
+      "summary_en": "Large indoor pool in the hotel's spa, next to a Turkish steam room.",
+      "summary_es": "Gran piscina cubierta en el spa del hotel, junto a un baño turco.",
+      "sources": [
+        "https://www.booking.com/pool/city/de/dusseldorf.html",
+        "https://www.dusseldorfcityhotels.com/4-stars/",
+        "https://us.trip.com/hotels/dusseldorf-hotel-detail-2562144/maritim-hotel-dsseldorf/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

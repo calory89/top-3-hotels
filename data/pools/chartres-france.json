@@ -1,0 +1,77 @@
+{
+  "slug": "chartres-france",
+  "city": "Chartres",
+  "country": "France",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated pool in a city-centre aparthotel, usable all year, with a hot tub and fitness room.",
+  "bestReason_es": "Piscina cubierta y climatizada en un aparthotel del centro, utilizable todo el año, con jacuzzi y gimnasio.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Résidence Services Séniors MONTANA CHARTRES",
+      "stars": 4,
+      "area": "Centre",
+      "bookingUrl": "https://www.booking.com/hotel/fr/residence-services-seniors-montana-chartres.html",
+      "website": "https://www.residences-montana.com/fr",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub",
+          "Fitness room"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool at this 4-star aparthotel in Chartres, with a hot tub and fitness room. Listed as usable all year.",
+      "summary_es": "Piscina cubierta y climatizada en este aparthotel de 4 estrellas en Chartres, con jacuzzi y gimnasio. Figura como disponible todo el año.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Chartres/Hotels/pool-four_star",
+        "https://www.chartres-hotels.com/en/property/residence-services-seniors-montana.html",
+        "https://www.servicedapartment.com/france/chartres/9386845-r%C3%A9sidence-services-s%C3%A9niors-montana-chartres.html",
+        "https://www.facebook.com/p/Montana-Chartres-100078804580323/",
+        "https://www.booking.com/hotel/fr/residence-services-seniors-montana-chartres.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Novotel Chartres",
+      "stars": 4,
+      "area": "Business district near Chartrexpo",
+      "bookingUrl": "https://www.booking.com/hotel/fr/chartres.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": false,
+        "hours": null,
+        "seasonal": "Open seasonally",
+        "extras": [
+          "Pergola for shade",
+          "Large terrace"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool at this 4-star hotel near the Chartrexpo exhibition park. Guest reviews describe it as small and unheated.",
+      "summary_es": "Piscina exterior en este hotel de 4 estrellas cerca del parque de exposiciones Chartrexpo. Las reseñas la describen como pequeña y sin calefacción.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Chartres/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Chartres/Hotels/pool",
+        "https://www.chartres-hotels.com/en/property/novotel.html",
+        "https://www.booking.com/hotel/fr/chartres.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

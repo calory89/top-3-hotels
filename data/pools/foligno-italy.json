@@ -1,0 +1,106 @@
+{
+  "slug": "foligno-italy",
+  "city": "Foligno",
+  "country": "Italy",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Two outdoor pools, one infinity and one heated, on a hillside with panoramic valley views.",
+  "bestReason_es": "Dos piscinas exteriores, una infinity y otra climatizada, en una colina con vistas panorámicas al valle.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "La Quercetta",
+      "stars": 4,
+      "area": "Via Carpello, Foligno (countryside, about 10 minutes from the centre)",
+      "bookingUrl": "https://www.booking.com/hotel/it/la-quercetta.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor",
+          "infinity"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool bar",
+          "Pool with view",
+          "Sauna"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Two outdoor pools, one an infinity pool and one heated, with views over the Umbrian valley. Guests can use the pools at no extra charge.",
+      "summary_es": "Dos piscinas exteriores, una infinity y otra climatizada, con vistas al valle umbro. Los huéspedes pueden usarlas sin coste adicional.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Foligno/Hotels/pool",
+        "https://www.booking.com/hotel/it/la-quercetta.html",
+        "https://us.trip.com/hotels/foligno-hotel-detail-8992521/la-quercetta/",
+        "https://ae.hotels.com/ho576263/la-quercetta-foligno-italy",
+        "https://www.hotelscombined.com/Hotel/La_Quercetta.htm"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Guesia Village Hotel e Spa",
+      "stars": 4,
+      "area": "Ponte Santa Lucia, Pale di Foligno",
+      "bookingUrl": null,
+      "website": "https://www.guesia.com/hotel-en/rooms-foligno-umbria/",
+      "pool": {
+        "kind": [
+          "outdoor",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Jacuzzi area",
+          "Spa",
+          "Garden"
+        ],
+        "access": null
+      },
+      "summary_en": "An outdoor pool in a garden setting and a heated indoor pool at the spa, with a jacuzzi area. Guests note the outdoor pool is small and the indoor pool is not always available.",
+      "summary_es": "Piscina exterior en un jardín y piscina cubierta climatizada en el spa, con zona de jacuzzi. Los huéspedes señalan que la exterior es pequeña y que la cubierta no siempre está disponible.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Foligno/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Foligno/Hotels/pool",
+        "https://guesiavillagehotelespa.com-hotel.com/",
+        "https://reserving.com/hotels/europe/italy/umbria/perugia/pale-di-foligno/guesia-village-hotel-e-spa"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Residenza San Bartolomeo",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Seasonal",
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "A seasonal outdoor pool with mountain views at a country house set in a historic building.",
+      "summary_es": "Piscina exterior de temporada con vistas a las montañas, en una casa de campo ubicada en un edificio histórico.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Foligno/Hotels/pool-three_star",
+        "https://www.travelmyth.co.uk/Foligno/Hotels/pool"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "slug": "mulhouse-france",
+  "city": "Mulhouse",
+  "country": "France",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated pool with a built-in jacuzzi, sauna and infrared cabin, the most complete pool setup found in Mulhouse.",
+  "bestReason_es": "Piscina cubierta climatizada con jacuzzi integrado, sauna y cabina de infrarrojos, la instalación de piscina más completa encontrada en Mulhouse.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "DOMITYS - Le Jardin d'Edo",
+      "stars": 4,
+      "area": "Nouveau Bassin",
+      "bookingUrl": "https://www.booking.com/hotel/fr/le-jardin-d-39-edo.fr.html",
+      "website": "https://www.lejardindedo.fr/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Built-in jacuzzi",
+          "Jets and back water spray",
+          "Sauna",
+          "Infrared cabin"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool with a built-in jacuzzi, jets, a sauna and an infrared cabin. Guest review summaries mention its cleanliness and family use.",
+      "summary_es": "Piscina cubierta climatizada con jacuzzi integrado, chorros, sauna y cabina de infrarrojos. Los resúmenes de opiniones de huéspedes destacan su limpieza y su uso en familia.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Mulhouse/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Mulhouse/Hotels/pool",
+        "https://www.booking.com/hotel/fr/le-jardin-d-39-edo.fr.html",
+        "https://www.lejardindedo.fr/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Lagrange Apart Hôtel Mulhouse Saint Sauveur",
+      "stars": 3,
+      "area": "Saint-Sauveur",
+      "bookingUrl": "https://www.booking.com/hotel/fr/lagrange-apart-mulhouse-saint-sauveur.html",
+      "website": "https://www.lagrange-aparthotel.com/mulhouse/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Massage jets",
+          "Waterfall feature"
+        ],
+        "access": "Included in the room price"
+      },
+      "summary_en": "Small heated indoor pool with a sauna, massage jets and a waterfall feature. Guests say the pool is clean and pleasantly warm.",
+      "summary_es": "Piscina cubierta climatizada y pequeña, con sauna, chorros de masaje y cascada. Los huéspedes la describen como limpia y agradablemente templada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Mulhouse/Hotels/pool-three_star",
+        "https://www.travelmyth.co.uk/Mulhouse/Hotels/pool",
+        "https://www.booking.com/hotel/fr/lagrange-apart-mulhouse-saint-sauveur.html",
+        "https://www.lagrange-aparthotel.com/mulhouse/",
+        "https://www.hotels.com/ho243523/lagrange-apart-hotel-mulhouse-mulhouse-france/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

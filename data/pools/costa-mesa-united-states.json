@@ -1,0 +1,98 @@
+{
+  "slug": "costa-mesa-united-states",
+  "city": "Costa Mesa",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Two heated outdoor pools with several jacuzzis, plus a courtyard pool beside an atrium restaurant.",
+  "bestReason_es": "Dos piscinas exteriores climatizadas con varios jacuzzis, además de una piscina de patio junto a un restaurante con atrio.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Ayres Hotel Costa Mesa Newport Beach",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Jacuzzis",
+          "Courtyard pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Two heated outdoor pools and several jacuzzis, with a courtyard pool next to an atrium restaurant. Guest reviews on Travelmyth describe the pool areas as well kept and generously sized.",
+      "summary_es": "Dos piscinas exteriores climatizadas y varios jacuzzis, además de una piscina de patio junto a un restaurante con atrio. Las reseñas de Travelmyth describen las zonas de piscina como bien cuidadas y de buen tamaño.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Costa-Mesa/Hotels/pool",
+        "https://www.booking.com/fourstars/city/us/costa-mesa.html",
+        "https://www.hotels.com/de1468084-am128/pool-hotels-costa-mesa-california/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Crowne Plaza Costa Mesa Orange County by IHG",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub",
+          "Pool beds"
+        ],
+        "access": null
+      },
+      "summary_en": "Large heated outdoor pool with a hot tub and plenty of pool beds, surrounded by tropical plants. Guests on Travelmyth describe the water as warm and clean.",
+      "summary_es": "Piscina exterior grande y climatizada con jacuzzi y numerosas camas de piscina, rodeada de plantas tropicales. Los huéspedes en Travelmyth describen el agua como cálida y limpia.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Costa-Mesa/Hotels/pool",
+        "https://www.booking.com/pool/city/us/costa-mesa.en-gb.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Residence Inn by Marriott Costa Mesa Newport Beach",
+      "stars": 3,
+      "area": "South Coast Metro",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Outdoor pool at a 3-star hotel in the South Coast Metro area, about a 15-minute walk from South Coast Plaza.",
+      "summary_es": "Piscina exterior en un hotel de 3 estrellas en la zona de South Coast Metro, a unos 15 minutos a pie de South Coast Plaza.",
+      "sources": [
+        "https://www.hotels.com/de1468084-am128/pool-hotels-costa-mesa-california/",
+        "https://www.booking.com/threestars/city/us/costa-mesa.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "slug": "strasbourg-france",
+  "city": "Strasbourg",
+  "country": "France",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "17-metre indoor pool with water kept at 30°, inside a spa with sauna and hammam in the Petite France area.",
+  "bestReason_es": "Piscina cubierta de 17 metros con agua a 30 °C, dentro de un spa con sauna y hammam en la zona de Petite France.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Les Haras",
+      "stars": 4,
+      "area": "Petite France",
+      "bookingUrl": null,
+      "website": "https://les-haras-hotel.com/en/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": 17,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa",
+          "Sauna",
+          "Hammam",
+          "Fitness room"
+        ],
+        "access": "Hotel guests get one spa hour per night in the room rate; non-hotel guests can book; no entry under 16"
+      },
+      "summary_en": "A 17-metre indoor pool with water kept at 30°, next to a spa with sauna and hammam. Hotel guests get one spa hour per night included in the room rate.",
+      "summary_es": "Piscina cubierta de 17 metros con agua a 30 °C, junto a un spa con sauna y hammam. Los huéspedes del hotel tienen una hora de spa por noche incluida en la tarifa.",
+      "sources": [
+        "https://www.hotels.com/ho442813/hotel-les-haras-strasbourg-france/",
+        "https://les-haras-hotel.com/en/",
+        "https://les-haras-hotel.com/en/spa-gym/",
+        "https://www.enprimeurclub.com/hotels/les-haras-strasbourg-hotel",
+        "https://www.hotels-strasbourg.com/en/hotel-ha-tel-les-haras.html",
+        "https://www.visit.alsace/en/223009122-hotel-les-haras/"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hôtel Villa La Florangerie - SPA & Piscine",
+      "stars": 4,
+      "area": "Quartier Européen - Orangerie",
+      "bookingUrl": null,
+      "website": "https://garrigae.fr/en/hotel-with-swimming-pool-strasbourg/",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Seasonal outdoor pool",
+          "Sauna",
+          "Hammam",
+          "Hot tub",
+          "Counter-current swim channel"
+        ],
+        "access": "Included with any room booking"
+      },
+      "summary_en": "A heated indoor pool open all year, plus a seasonal outdoor pool. Sauna, hammam and hot tub are available, and pool access is included with any room booking.",
+      "summary_es": "Piscina cubierta climatizada todo el año y piscina exterior de temporada. Hay sauna, hammam y bañera de hidromasaje, y el acceso a la piscina está incluido con cualquier reserva de habitación.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Strasbourg/Hotels/pool-four_star",
+        "https://www.travelmyth.fr/strasbourg/hotels/hotel-garrigae-villa-la-florangerie-spa-piscine-hotel-villa-la-florangerie-spa-piscine_tmid129980",
+        "https://www.strasbourg-hotels.com/hotel-garrigae-villa-la-florangerie-53806-fr",
+        "https://www.strasbourgfrancehotels.com/en/property/villa-novarina.html",
+        "https://garrigae.fr/en/hotel-with-swimming-pool-strasbourg/",
+        "https://www.thalasseo.com/hotel/garrigae-villa-la-florangerie/109131",
+        "https://www.strasbourg-hotels.com/hotel-garrigae-villa-la-florangerie-53806-fr"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Logis Hôtel Restaurant Au Cerf d'Or",
+      "stars": 3,
+      "area": "Petite France - Centre",
+      "bookingUrl": null,
+      "website": "https://www.cerf-dor-strasbourg.fr/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Jacuzzi",
+          "Spa"
+        ],
+        "access": "Spa access carries an additional fee"
+      },
+      "summary_en": "A small heated indoor pool at a 3-star hotel, with sauna and jacuzzi nearby. Spa access carries an additional fee.",
+      "summary_es": "Pequeña piscina cubierta climatizada en un hotel de 3 estrellas, con sauna y jacuzzi. El acceso al spa tiene un coste adicional.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Strasbourg/Hotels/pool-three_star",
+        "https://www.hotel-strasbourg-fr.com/en/property/hotel-restaurant-au-cerf-dor.html",
+        "https://www.strasbourghotels.org/logis-restaurant-au-cerf-dor.en.html",
+        "https://www.cerf-dor-strasbourg.fr/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}
