@@ -1,0 +1,65 @@
+{
+  "slug": "naples-florida-united-states",
+  "city": "Naples, Florida",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Only a listed fitness centre could be confirmed, so this pick is low confidence.",
+  "bestReason_es": "Solo se pudo confirmar un centro de fitness en la lista, así que esta elección tiene confianza baja.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Ritz-Carlton Naples",
+      "stars": 5,
+      "area": "Pelican Bay",
+      "bookingUrl": "https://www.booking.com/hotel/us/ritz-carlton-naples.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Two outdoor pools",
+          "Spa",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Booking.com lists a fitness centre at this Gulf-front 5-star hotel, next to a spa and sauna. No gym size or equipment details were found.",
+      "summary_es": "Booking.com indica que este hotel de 5 estrellas frente al Golfo tiene centro de fitness, junto a un spa y sauna. No se encontraron datos de tamaño ni equipamiento del gimnasio.",
+      "sources": [
+        "https://www.booking.com/hotel/us/ritz-carlton-naples.html",
+        "https://www.booking.com/hotel/us/ritz-carlton-naples.en-gb.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "The Ritz-Carlton Naples, Tiburon",
+      "stars": 4,
+      "area": "Tiburón",
+      "bookingUrl": "https://www.booking.com/hotel/us/ritz-carlton-golf-resort-naples.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Outdoor swimming pool",
+          "Spa and wellness centre"
+        ],
+        "access": null
+      },
+      "summary_en": "Booking.com lists a fitness centre at this golf resort, which Booking.com describes as 4-star. No gym size, equipment or hours were found.",
+      "summary_es": "Booking.com indica que este resort de golf, al que describe como de 4 estrellas, tiene centro de fitness. No se encontraron datos de tamaño, equipamiento ni horario del gimnasio.",
+      "sources": [
+        "https://www.booking.com/hotel/us/ritz-carlton-golf-resort-naples.html",
+        "https://www.booking.com/hotel/us/ritz-carlton-golf-resort-naples.en-gb.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

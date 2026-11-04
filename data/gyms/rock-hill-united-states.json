@@ -1,0 +1,96 @@
+{
+  "slug": "rock-hill-united-states",
+  "city": "Rock Hill",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "24-hour fitness center at a 4-star hotel that also lists a heated indoor pool and a health and wellness center.",
+  "bestReason_es": "Gimnasio abierto 24 horas en un hotel de 4 estrellas que además ofrece piscina cubierta climatizada y un centro de salud y bienestar.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Cambria Hotel Rock Hill - University Center",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/cambria-rock-hill-university-center.html",
+      "website": "https://www.cambriarockhill.com/about-amenities",
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Heated indoor pool",
+          "Health and wellness center"
+        ],
+        "access": null
+      },
+      "summary_en": "The hotel's fitness center is open 24 hours a day. The hotel also lists a heated indoor pool and a health and wellness center among its amenities.",
+      "summary_es": "El gimnasio del hotel está abierto las 24 horas del día. El hotel también incluye entre sus servicios una piscina cubierta climatizada y un centro de salud y bienestar.",
+      "sources": [
+        "https://www.cambriarockhill.com/about-amenities",
+        "https://www.booking.com/hotel/us/cambria-rock-hill-university-center.en-gb.html",
+        "https://www.booking.com/landmark/us/stadium-park.html",
+        "https://www.travelmyth.co.uk/Rock-Hill/Hotels/gym-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Comfort Inn & Suites Rock Hill Northeast",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Standard set of equipment for basic exercise (per Travelmyth summary)"
+        ],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "The hotel offers a fitness center for guest use. Travelmyth describes its equipment as a standard set for basic exercise.",
+      "summary_es": "El hotel ofrece un gimnasio para uso de los huéspedes. Travelmyth describe su equipamiento como un conjunto estándar para ejercicio básico.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Rock-Hill/Hotels/gym-four_star",
+        "https://www.travelmyth.co.uk/Rock-Hill/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Home2 Suites By Hilton Rock Hill",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/home2-suites-by-hilton-rock-hill.html",
+      "website": "https://www.hilton.com/en/hotels/rkhbdht-home2-suites-rock-hill/",
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Dumbbell rack",
+          "Weight bench",
+          "Weight machine",
+          "Treadmills",
+          "Cross-trainer",
+          "Cycle machine"
+        ],
+        "extras": [
+          "Indoor swimming pool"
+        ],
+        "access": null
+      },
+      "summary_en": "The fitness center has a dumbbell rack, weight bench, weight machine, treadmills, a cross-trainer and a cycle machine. Travelmyth guest summaries mention the gym's cleanliness and equipment variety.",
+      "summary_es": "El gimnasio cuenta con un soporte de mancuernas, banco de pesas, máquina de musculación, cintas de correr, elíptica y bicicleta estática. Los resúmenes de reseñas de Travelmyth destacan la limpieza del gimnasio y la variedad de su equipamiento.",
+      "sources": [
+        "https://www.hilton.com/en/hotels/rkhbdht-home2-suites-rock-hill/",
+        "https://www.booking.com/hotel/us/home2-suites-by-hilton-rock-hill.en-gb.html",
+        "https://www.travelmyth.co.uk/Rock-Hill/Hotels/gym-three_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

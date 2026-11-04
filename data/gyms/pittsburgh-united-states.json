@@ -1,0 +1,98 @@
+{
+  "slug": "pittsburgh-united-states",
+  "city": "Pittsburgh",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Full health club of about 6,000 sq ft with Precor equipment, a private group fitness studio, steam rooms and dry saunas.",
+  "bestReason_es": "Club de salud completo de unos 557 m² con equipos Precor, estudio privado para clases grupales, baño de vapor y sauna seca.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Fairmont Pittsburgh",
+      "stars": 5,
+      "area": "Downtown",
+      "bookingUrl": "https://www.booking.com/hotel/us/fairmont-pittsburgh.html",
+      "website": null,
+      "gym": {
+        "sizeM2": 557,
+        "hours": null,
+        "equipment": [
+          "Precor equipment"
+        ],
+        "extras": [
+          "Private group fitness studio",
+          "Eucalyptus steam rooms",
+          "Cedar dry saunas",
+          "Wellness professionals on hand"
+        ],
+        "access": null
+      },
+      "summary_en": "A health club of about 6,000 sq ft with Precor machines, a private group studio, steam rooms and dry saunas. Trainers and wellness staff are available to guests.",
+      "summary_es": "Club de salud de unos 557 m² con máquinas Precor, estudio privado para clases grupales, baño de vapor y saunas secas. Hay entrenadores y personal de bienestar para los huéspedes.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Pittsburgh/Hotels/gym-five_star",
+        "https://www.travelmyth.co.uk/Pittsburgh/Hotels/gym",
+        "https://www.booking.com/fivestars/region/us/pennsylvania.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Omni William Penn Hotel",
+      "stars": 4,
+      "area": "Downtown",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Cybex machines",
+          "Free weights",
+          "Lifecycle bikes"
+        ],
+        "extras": [
+          "Locker rooms with showers",
+          "Complimentary water, fruit and towels"
+        ],
+        "access": "Complimentary"
+      },
+      "summary_en": "A complimentary fitness centre open 24 hours, with Cybex machines, free weights and Lifecycle bikes. Locker rooms with showers are on site.",
+      "summary_es": "Gimnasio gratuito abierto las 24 horas, con máquinas Cybex, pesas libres y bicicletas Lifecycle. El hotel cuenta con vestuarios con duchas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Pittsburgh/Hotels/gym-four_star",
+        "https://www.travelmyth.co.uk/Pittsburgh/Hotels/gym",
+        "https://www.booking.com/fourstars/district/us/pittsburgh/downtown.ca.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Sheraton Pittsburgh Hotel at Station Square",
+      "stars": 3,
+      "area": "Station Square",
+      "bookingUrl": "https://www.booking.com/hotel/us/sheraton-station-square.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor swimming pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Booking.com describes its fitness centre as state-of-the-art, alongside an indoor pool. No equipment list or opening hours were found.",
+      "summary_es": "Booking.com describe su gimnasio como de última generación, junto a una piscina cubierta. No se encontraron lista de equipos ni horario.",
+      "sources": [
+        "https://www.booking.com/threestars/city/us/pittsburgh.html",
+        "https://www.booking.com/hotel/us/sheraton-station-square.en-gb.html",
+        "https://www.travelmyth.co.uk/Pittsburgh/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

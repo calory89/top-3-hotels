@@ -1,0 +1,99 @@
+{
+  "slug": "new-orleans-unitedstates",
+  "city": "New Orleans",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Large fitness centre with free weights, cardio machines, a spin studio and an indoor resistance pool.",
+  "bestReason_es": "Gimnasio amplio con peso libre, máquinas de cardio, sala de spinning y piscina de resistencia cubierta.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Ritz-Carlton, New Orleans",
+      "stars": 5,
+      "area": "French Quarter / Canal Street",
+      "bookingUrl": "https://www.booking.com/hotel/us/nine-twenty-one-canal-street-new-orleans.html",
+      "website": "https://www.ritzcarlton.com/en/hotels/new-orleans/spa/fitness-center",
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Free weights",
+          "Weight machines",
+          "Treadmills and elliptical machines",
+          "Two Peloton bikes"
+        ],
+        "extras": [
+          "Indoor resistance pool inside the fitness centre",
+          "Spinning studio with a virtual coach",
+          "Adjacent 25,000 sq ft spa",
+          "Around 20,000 sq ft workout space (older guest review)"
+        ],
+        "access": "Free for hotel guests"
+      },
+      "summary_en": "Fitness centre with cardio and weight machines, free weights and two Peloton bikes, open 24 hours with room-key access. An indoor resistance pool sits within the gym area.",
+      "summary_es": "Gimnasio con máquinas de cardio y de musculación, peso libre y dos bicicletas Peloton, con acceso las 24 horas con la llave de la habitación. Una piscina de resistencia cubierta está dentro de la zona del gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/New-Orleans/Hotels/gym-five_star",
+        "https://www.ritzcarlton.com/en/hotels/new-orleans/spa/fitness-center",
+        "https://www.ritzcarlton.com/en/hotels/msyrz-the-ritz-carlton-new-orleans/spa/",
+        "https://athleticmindedtraveler.com/browse-cities/new-orleans-la/ritz-carlton-new-orleans",
+        "https://www.hotelplanner.com/Hotels/124832/Reservations-The-Ritz-Carlton-New-Orleans-New-Orleans-921-Canal-St-70112",
+        "https://www.booking.com/hotel/us/nine-twenty-one-canal-street-new-orleans.html"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hilton New Orleans Riverside",
+      "stars": 4,
+      "area": "Downtown",
+      "bookingUrl": "https://www.booking.com/hotel/us/hilton-new-orleans-riverside.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Two swimming pools (per Booking.com listing)",
+          "Spacious fitness area (guest reviews)"
+        ],
+        "access": "Paid day entry of $12 (guest reviews)"
+      },
+      "summary_en": "Guest reviews describe a spacious fitness area with a pool, though some reviewers say the equipment needs updating. A $12 daily gym entry fee is mentioned.",
+      "summary_es": "Las opiniones de huéspedes describen una zona de fitness espaciosa con piscina, aunque algunos comentan que el equipo necesita renovarse. Se menciona una tarifa de entrada diaria al gimnasio de 12 dólares.",
+      "sources": [
+        "https://www.travelmyth.co.uk/New-Orleans/Hotels/gym-four_star",
+        "https://www.travelmyth.co.uk/New-Orleans/Hotels/Hilton-New-Orleans-Riverside_tmid253223",
+        "https://www.booking.com/hotel/us/hilton-new-orleans-riverside.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hilton Garden Inn New Orleans French Quarter/CBD",
+      "stars": 3,
+      "area": "French Quarter / CBD",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Rooftop pool (guest reviews)"
+        ],
+        "access": null
+      },
+      "summary_en": "Guest reviews describe the fitness room as smaller than average and missing some amenities, but well maintained.",
+      "summary_es": "Las opiniones de huéspedes describen la sala de fitness como más pequeña de lo habitual y con menos equipamiento, aunque bien mantenida.",
+      "sources": [
+        "https://www.travelmyth.co.uk/New-Orleans/Hotels/gym-three_star",
+        "https://www.travelmyth.co.uk/New-Orleans/Hotels/Hilton-Garden-Inn-New-Orleans-French-Quarter-CBD_tmid43046"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

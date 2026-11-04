@@ -1,0 +1,64 @@
+{
+  "slug": "monterey-united-states",
+  "city": "Monterey",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Only hotel gym in Monterey with a 24-hour fitness centre stated in the sources.",
+  "bestReason_es": "Único gimnasio de hotel en Monterey con un centro de fitness de 24 horas indicado en las fuentes.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hyatt Regency Monterey Hotel and Spa",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/hyatt-regency-monterrey.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Spa",
+          "Pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Guest review summaries describe the gym as good, with friendly staff. Equipment, size and opening hours are not confirmed in the sources.",
+      "summary_es": "Los resúmenes de opiniones de huéspedes describen el gimnasio como bueno, con personal amable. El equipamiento, el tamaño y el horario no están confirmados en las fuentes.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Monterey/Hotels/gym-five_star",
+        "https://monterey.fivestarhotels.guide/",
+        "https://www.booking.com/hotel/us/hyatt-regency-monterrey.en-gb.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "InterContinental The Clement Monterey by IHG",
+      "stars": 4,
+      "area": "Cannery Row",
+      "bookingUrl": "https://www.booking.com/hotel/us/intercontinental-the-clement-monterey.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "A Travelmyth summary describes a 24-hour fitness centre and spa services. Size and equipment list are not confirmed by the sources.",
+      "summary_es": "Un resumen de Travelmyth describe un centro de fitness abierto las 24 horas y servicios de spa. El tamaño y la lista de equipamiento no están confirmados por las fuentes.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Monterey/Hotels/gym",
+        "https://www.booking.com/fourstars/city/us/monterey.en-gb.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

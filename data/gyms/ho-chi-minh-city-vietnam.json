@@ -1,0 +1,104 @@
+{
+  "slug": "ho-chi-minh-city-vietnam",
+  "city": "Ho Chi Minh City",
+  "country": "Vietnam",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "The only 5-star gym found in the city with a confirmed 24-hour schedule, free weights, cardio machines, and a sauna with steam room.",
+  "bestReason_es": "El único gimnasio de 5 estrellas encontrado en la ciudad con horario de 24 horas confirmado, peso libre, máquinas de cardio, sauna y baño de vapor.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "JW Marriott Hotel & Suites Saigon",
+      "stars": 5,
+      "area": "District 1",
+      "bookingUrl": "https://www.booking.com/hotel/vn/sgnjs-jw-marriott-hotel-and-suites-saigon.html",
+      "website": "https://www.marriott.com/en-us/hotels/sgnjs-jw-marriott-hotel-and-suites-saigon/overview/",
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Free weights",
+          "Treadmills",
+          "Elliptical machines",
+          "Weight machines",
+          "Cardio equipment"
+        ],
+        "extras": [
+          "Sauna",
+          "Steam room",
+          "Spa",
+          "Outdoor pool",
+          "Yoga instruction"
+        ],
+        "access": "Complimentary for hotel guests"
+      },
+      "summary_en": "Fitness centre open around the clock, with free weights, cardio machines and a sauna and steam room. Each of the hotel's two towers has its own gym.",
+      "summary_es": "Centro de fitness abierto las 24 horas, con peso libre, máquinas de cardio, sauna y baño de vapor. Cada una de las dos torres del hotel tiene su propio gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ho-Chi-Minh-City/Hotels/gym-five_star",
+        "https://www.marriott.com/en-us/hotels/sgnjs-jw-marriott-hotel-and-suites-saigon/overview/",
+        "https://www.marriott.com/en-us/hotels/sgnjs-jw-marriott-hotel-and-suites-saigon/experiences/",
+        "https://www.booking.com/hotel/vn/sgnjs-jw-marriott-hotel-and-suites-saigon.html",
+        "https://www.hotels.com/ho325999/intercontinental-residences-saigon-an-ihg-hotel-ho-chi-minh-city-vietnam/",
+        "https://vir.com.vn/jw-marriott-hotel-suites-saigon-opens-in-ho-chi-minh-city-114248.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Silverland Yen Hotel",
+      "stars": 4,
+      "area": "District 1",
+      "bookingUrl": "https://www.booking.com/hotel/vn/silverland-yenhotel.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Fitness classes",
+          "Sauna",
+          "Steam room",
+          "Outdoor hot tub",
+          "Outdoor swimming pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness room that offers classes, plus a sauna, steam bath and outdoor pool. No equipment list or opening hours were found.",
+      "summary_es": "Sala de fitness con clases, además de sauna, baño de vapor y piscina al aire libre. No se encontraron el listado de equipamiento ni el horario.",
+      "sources": [
+        "https://itsallabouthotels.com/ho-chi-minh-city-4-star-hotels/",
+        "https://hotelswithfourstars.com/ho-chi-minh-city/",
+        "https://www.booking.com/hotel/vn/silverland-yenhotel.en-us.html",
+        "https://www.booking.com/pool/city/vn/ho-chi-minh-city.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "SANTINY Hotel",
+      "stars": 3,
+      "area": "District 1",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Listed on Travelmyth as a 3-star hotel with a gym and a spa. No equipment or opening hours were found.",
+      "summary_es": "Figura en Travelmyth como hotel de 3 estrellas con gimnasio y spa. No se encontraron datos de equipamiento ni de horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ho-Chi-Minh-City/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

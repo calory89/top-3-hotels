@@ -1,0 +1,71 @@
+{
+  "slug": "valencia-united-states",
+  "city": "Valencia",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Gym open 24 hours with treadmills and ellipticals, free for guests.",
+  "bestReason_es": "Gimnasio abierto las 24 horas con cintas de correr y elípticas, gratuito para los huéspedes.",
+  "luxuryNote": "No 5-star hotel with a gym in the city. Star class unconfirmed: one source gives 4 stars and another gives 3.5.",
+  "tiers": {
+    "luxury": {
+      "hotel": "Embassy Suites by Hilton Valencia",
+      "stars": null,
+      "area": "Valencia, near Six Flags Magic Mountain",
+      "bookingUrl": "https://www.booking.com/hotel/us/embassy-suites-valencia.html",
+      "website": "https://www.hilton.com/en/hotels/valeses-embassy-suites-valencia/",
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Treadmills",
+          "Ellipticals"
+        ],
+        "extras": [
+          "Outdoor pool",
+          "Hot tub"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Fitness center open 24 hours with treadmills and ellipticals, next to an outdoor pool and hot tub. Free for guests.",
+      "summary_es": "Gimnasio abierto las 24 horas con cintas de correr y elípticas, junto a una piscina exterior y un jacuzzi. Gratuito para los huéspedes.",
+      "sources": [
+        "https://www.travelocity.com/es/Los-Angeles-Hoteles-Embassy-Suites-By-Hilton-Valencia.h1747235.Informacion-Hotel",
+        "https://www.hilton.com/en/hotels/valeses-embassy-suites-valencia/",
+        "https://www.booking.com/hotel/us/embassy-suites-valencia.html",
+        "https://www.trivago.com/en-US/odr/hotels-valencia-california?search=200-73808",
+        "https://www.americansouthwest.net/california/hotels/valencia.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Courtyard by Marriott Santa Clarita Valencia",
+      "stars": 3,
+      "area": "Valencia, near Six Flags Magic Mountain",
+      "bookingUrl": "https://www.booking.com/hotel/us/courtyard-santa-clarita-valencia.html",
+      "website": "https://www.marriott.com/en-us/hotels/bursc-courtyard-santa-clarita-valencia/overview/",
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Outdoor heated pool",
+          "Whirlpool"
+        ],
+        "access": "Complimentary"
+      },
+      "summary_en": "24-hour fitness center, complimentary for guests, with an outdoor heated pool and whirlpool. Gym equipment is not confirmed in the sources.",
+      "summary_es": "Gimnasio abierto las 24 horas, gratuito para los huéspedes, junto a una piscina exterior climatizada y un jacuzzi. El equipamiento del gimnasio no está confirmado en las fuentes.",
+      "sources": [
+        "https://www.marriott.com/en-us/hotels/bursc-courtyard-santa-clarita-valencia/overview/",
+        "https://www.expedia.com/Valencia-Hotels.d56018.Travel-Guide-Hotels",
+        "https://www.booking.com/hotel/us/courtyard-santa-clarita-valencia.en-gb.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

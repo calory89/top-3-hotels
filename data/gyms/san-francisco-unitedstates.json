@@ -1,0 +1,92 @@
+{
+  "slug": "san-francisco-unitedstates",
+  "city": "San Francisco",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Its fitness area sits in a wider wellness set-up with a pool, jacuzzi, sauna and steam room.",
+  "bestReason_es": "Su zona de fitness forma parte de un conjunto de bienestar con piscina, jacuzzi, sauna y baño de vapor.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Nikko San Francisco",
+      "stars": 5,
+      "area": "Union Square",
+      "bookingUrl": "https://www.booking.com/hotel/us/nikko-san-francisco.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor heated pool",
+          "Jacuzzi",
+          "Sauna",
+          "Steam room"
+        ],
+        "access": null
+      },
+      "summary_en": "Guest review summaries describe the fitness area as part of a wellness set-up with a pool, jacuzzi, sauna and steam room. Booking.com lists the property as a 5-star hotel.",
+      "summary_es": "Los resúmenes de reseñas describen el área de fitness como parte de un conjunto de bienestar con piscina, jacuzzi, sauna y baño de vapor. Booking.com lo clasifica como hotel de 5 estrellas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/San-Francisco/Hotels/gym-five_star",
+        "https://www.booking.com/fivestars/district/us/san-francisco/downtown.ms.html",
+        "https://www.booking.com/hotel/us/nikko-san-francisco.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "InterContinental San Francisco by IHG",
+      "stars": 4,
+      "area": "SoMa",
+      "bookingUrl": "https://www.booking.com/hotel/us/inter-continental-san-francisco.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor swimming pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Booking.com lists a fitness center alongside an indoor pool. No equipment or size details were found.",
+      "summary_es": "Booking.com indica un centro de fitness junto a una piscina cubierta. No se encontraron datos de equipamiento ni de superficie.",
+      "sources": [
+        "https://www.travelmyth.co.uk/San-Francisco/Hotels/gym-four_star",
+        "https://www.booking.com/hotel/us/inter-continental-san-francisco.en-gb.html?aid=319319&amp=&label=gt4u",
+        "https://www.booking.com/reviews/us/hotel/inter-continental-san-francisco.en-gb.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Holiday Inn San Francisco - Golden Gateway newly renovated with No Resort Fee",
+      "stars": 3,
+      "area": "Nob Hill",
+      "bookingUrl": "https://www.booking.com/hotel/us/holiday-inn-san-francisco-golden-gateway.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Outdoor pool next to the gym, on the roof"
+        ],
+        "access": null
+      },
+      "summary_en": "A 24-hour gym is paired with a rooftop pool, according to a guest review on the Booking.com listing. Booking.com classes the hotel as a 3-star property.",
+      "summary_es": "Según una reseña de la ficha de Booking.com, un gimnasio abierto las 24 horas comparte zona con una piscina en la azotea. Booking.com lo clasifica como hotel de 3 estrellas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/San-Francisco/Hotels/gym-three_star",
+        "https://www.booking.com/hotel/us/holiday-inn-san-francisco-golden-gateway.html",
+        "https://www.booking.com/reviews/us/hotel/holiday-inn-san-francisco-golden-gateway.en-gb.html",
+        "https://www.booking.com/parking/city/us/san-francisco.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

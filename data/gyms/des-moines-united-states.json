@@ -1,0 +1,88 @@
+{
+  "slug": "des-moines-united-states",
+  "city": "Des Moines",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Treadmill and elliptical fitness room, with a pool, at Hilton Des Moines Downtown.",
+  "bestReason_es": "Sala de fitness con cintas de correr y elípticas, y piscina, en el Hilton Des Moines Downtown.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hilton Des Moines Downtown",
+      "stars": 4,
+      "area": "Downtown",
+      "bookingUrl": "https://www.booking.com/hotel/us/hilton-des-moines-downtown.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Treadmills",
+          "Elliptical machines"
+        ],
+        "extras": [
+          "Pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Booking.com gallery photos show a gym with treadmills and elliptical machines. The hotel also has a large pool, but gym size and hours are not confirmed.",
+      "summary_es": "Las fotos de la galería de Booking.com muestran un gimnasio con cintas de correr y máquinas elípticas. El hotel también tiene una piscina grande, pero el tamaño del gimnasio y el horario no están confirmados.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Des-Moines/Hotels/gym-four_star",
+        "https://www.travelmyth.co.uk/Des-Moines/Hotels/gym-five_star",
+        "https://www.booking.com/hotel/us/hilton-des-moines-downtown.en-us.html",
+        "https://www.booking.com/fourstars/city/us/des-moines.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Fort Des Moines, Curio Collection By Hilton",
+      "stars": 4,
+      "area": "Downtown",
+      "bookingUrl": "https://www.booking.com/hotel/us/fort-des-moines.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Booking.com lists a fitness center among the property highlights. A guest review summary on Travelmyth mentions the hotel's fitness facilities, but equipment and hours are not confirmed.",
+      "summary_es": "Booking.com incluye un centro de fitness entre los servicios destacados. Un resumen de opiniones de Travelmyth menciona sus instalaciones deportivas, pero el equipo y el horario no están confirmados.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Des-Moines/Hotels/gym-four_star",
+        "https://www.booking.com/hotel/us/fort-des-moines.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Des Moines Marriott Downtown",
+      "stars": 3,
+      "area": "Downtown",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool",
+          "Pool lap lanes"
+        ],
+        "access": null
+      },
+      "summary_en": "Travelmyth lists a gym and an indoor pool for this 3-star hotel. Equipment and hours are not confirmed.",
+      "summary_es": "Travelmyth indica gimnasio y piscina cubierta en este hotel de 3 estrellas. El equipo y el horario no están confirmados.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Des-Moines/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

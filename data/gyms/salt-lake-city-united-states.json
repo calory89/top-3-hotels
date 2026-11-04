@@ -1,0 +1,109 @@
+{
+  "slug": "salt-lake-city-united-states",
+  "city": "Salt Lake City",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "24-hour fitness centre in a 5-star hotel that also has a spa, sauna, steam room and two pools.",
+  "bestReason_es": "Centro de fitness de 24 horas en un hotel de 5 estrellas que también cuenta con spa, sauna, baño de vapor y dos piscinas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Grand America Hotel",
+      "stars": 5,
+      "area": "Downtown",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Multi-functional machines",
+          "Range of dumbbells"
+        ],
+        "extras": [
+          "Indoor pool",
+          "Seasonal outdoor pool",
+          "Full-service spa",
+          "Sauna",
+          "Steam room",
+          "Yoga classes"
+        ],
+        "access": null
+      },
+      "summary_en": "The hotel's fitness centre is open 24 hours and offers yoga classes. Guests can also use the sauna, steam room and indoor and outdoor pools.",
+      "summary_es": "El centro de fitness del hotel está abierto las 24 horas y ofrece clases de yoga. Los huéspedes también pueden usar la sauna, el baño de vapor y las piscinas interior y exterior.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Salt-Lake-City/Hotels/gym-five_star",
+        "https://www.expedia.com/Salt-Lake-City-Hotels-Hotels-With-Fitness-Center.0-0-d178302-tHotelswithFitnessCenter.Travel-Guide-Filter-Hotels",
+        "https://www.hotelgyms.com/hotels/us/salt-lake-city/grand-america-hotel/h1825",
+        "https://www.hotels.com/ho192686",
+        "https://www.tripadvisor.com/Hotel_Feature-g60922-d225341-zft9188-The_Grand_America_Hotel.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Little America Hotel Salt Lake City",
+      "stars": 4,
+      "area": "Downtown",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "4am-11pm",
+        "equipment": [
+          "Cardio machines",
+          "Strength-training equipment",
+          "Weight equipment",
+          "Yoga mats"
+        ],
+        "extras": [
+          "Indoor and outdoor pools",
+          "Sauna",
+          "Whirlpool",
+          "Free fitness classes",
+          "Premium fitness classes (with fee)"
+        ],
+        "access": "Free for guests with room key"
+      },
+      "summary_en": "The fitness centre has cardio and strength equipment and is free for guests with a room key. Reviews describe it as a decent room with a good range of equipment, while another rating site rates it poorly.",
+      "summary_es": "El centro de fitness tiene equipos de cardio y de fuerza y es gratuito para los huéspedes con llave de habitación. Las reseñas lo describen como una sala correcta con buena variedad de equipos, mientras que otro sitio de valoraciones le da una calificación baja.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Salt-Lake-City/Hotels/gym-four_star",
+        "https://travel.usnews.com/hotels/review-little_america_hotel-salt_lake_city-utah-79805/",
+        "https://www.oyster.com/salt-lake-city/hotels/little-america-hotel/",
+        "https://www.hotelgyms.com/hotels/us/salt-lake-city/little-america-hotel-salt-lake-city/h1817"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hilton Garden Inn Salt Lake City Downtown",
+      "stars": 3,
+      "area": "Downtown",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Well-maintained equipment"
+        ],
+        "extras": [
+          "Indoor pool",
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Guest review summaries describe the gym as well maintained and open 24 hours. The indoor pool and hot tub are also available around the clock.",
+      "summary_es": "Los resúmenes de reseñas de huéspedes describen el gimnasio como bien mantenido y abierto las 24 horas. La piscina cubierta y el jacuzzi también están disponibles a todas horas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Salt-Lake-City/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

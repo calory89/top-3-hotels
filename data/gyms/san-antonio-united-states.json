@@ -1,0 +1,101 @@
+{
+  "slug": "san-antonio-united-states",
+  "city": "San Antonio",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Third-floor fitness centre with cardio machines, Peloton bikes and dumbbells, described in more detail than the other San Antonio gyms found.",
+  "bestReason_es": "Gimnasio en la tercera planta con máquinas de cardio, bicicletas Peloton y mancuernas, descrito con más detalle que los otros gimnasios de San Antonio encontrados.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Emma at Pearl on the Riverwalk",
+      "stars": 5,
+      "area": "Pearl District",
+      "bookingUrl": "https://www.booking.com/hotel/us/emma.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Two Peloton bikes",
+          "Treadmills",
+          "Ellipticals",
+          "Rowing machine",
+          "Dumbbells",
+          "Kettlebells",
+          "Resistance bands"
+        ],
+        "extras": [
+          "Rooftop pool",
+          "Hiatus Spa & Retreat next door"
+        ],
+        "access": null
+      },
+      "summary_en": "Third-floor fitness centre with river views, cardio machines, Peloton bikes and free weights. The hotel's spa partner operates next door.",
+      "summary_es": "Gimnasio en la tercera planta con vistas al río, máquinas de cardio, bicicletas Peloton y pesas libres. El socio spa del hotel funciona en el edificio contiguo.",
+      "sources": [
+        "https://www.travelmyth.co.uk/San-Antonio/Hotels/gym-five_star",
+        "https://emmapearl.mlkmemorial.org/",
+        "https://feastio.com/hotel-emma-san-antonio/",
+        "https://boutiquehotels.org/hotels/hotel-emma/",
+        "https://www.booking.com/hotel/us/emma.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hyatt Regency Hill Country Resort and Spa",
+      "stars": 4,
+      "area": "West San Antonio",
+      "bookingUrl": "https://www.booking.com/hotel/us/hyatt-regency-hill-country-resort-spa.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "4-acre water park with lazy river",
+          "3 outdoor pools",
+          "Tennis court",
+          "27-hole golf course"
+        ],
+        "access": null
+      },
+      "summary_en": "Resort gym listed alongside a water park with a lazy river, three pools, a tennis court and a 27-hole golf course. Gym size, equipment and hours are not confirmed.",
+      "summary_es": "Gimnasio del complejo, junto a un parque acuático con río lento, tres piscinas, una pista de tenis y un campo de golf de 27 hoyos. El tamaño, el equipamiento y el horario del gimnasio no están confirmados.",
+      "sources": [
+        "https://www.travelmyth.co.uk/San-Antonio/Hotels/gym-four_star",
+        "https://www.travelmyth.co.uk/San-Antonio/Hotels/gym",
+        "https://www.booking.com/hotel/us/hyatt-regency-hill-country-resort-spa.html",
+        "https://booking.com/resorts/city/us/san-antonio.es-mx.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Best Western Plus Lackland Hotel and Suites.",
+      "stars": 3,
+      "area": "Lackland AFB area",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre that guests describe with mixed reviews because of some equipment issues. The hotel also has an indoor pool.",
+      "summary_es": "Centro de fitness que los huéspedes valoran de forma desigual por algunos problemas con el equipamiento. El hotel también tiene piscina cubierta.",
+      "sources": [
+        "https://www.travelmyth.co.uk/San-Antonio/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

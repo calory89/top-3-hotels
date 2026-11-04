@@ -1,0 +1,65 @@
+{
+  "slug": "richmond-united-states",
+  "city": "Richmond",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": null,
+  "bestReason_en": "Neither confirmed gym has enough verified detail (size, equipment, hours) to rank it above the other.",
+  "bestReason_es": "Ningún gimnasio confirmado tiene suficientes datos verificados (superficie, equipamiento, horario) para ponerlo por encima del otro.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Jefferson Hotel",
+      "stars": 5,
+      "area": "Downtown Richmond",
+      "bookingUrl": null,
+      "website": "https://www.jeffersonhotel.com/",
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Listed with a spa and gym among its key amenities. The hotel also has an indoor pool.",
+      "summary_es": "Aparece con spa y gimnasio entre sus principales servicios. El hotel también tiene piscina cubierta.",
+      "sources": [
+        "https://www.makemytrip.com/hotels-international/en-us/united_states/richmond_virginia-hotels/five_star-hotels.html",
+        "https://www.hotelscombined.com/Place/Richmond-5-Star-Hotels.5sr.30756.ksp",
+        "https://expedia.com/Downtown-Richmond-hotels-The-Jefferson-Hotel.h9868548.Hotel-information",
+        "https://en.wikipedia.org/wiki/Jefferson_Hotel_(Richmond,_Virginia)"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hilton Richmond Downtown",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Pool",
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Tripadvisor guest reviews are mixed: one calls the second-floor fitness centre nice, while another calls it a disappointment.",
+      "summary_es": "Las reseñas de Tripadvisor son dispares: una describe el gimnasio de la segunda planta como bueno y otra lo califica de decepcionante.",
+      "sources": [
+        "https://www.hotelscombined.com/Place/Richmond-5-Star-Hotels.5sr.30756.ksp",
+        "https://www.tripadvisor.com/Hotel_Feature-g60893-d1200891-zft9188-Hilton_Richmond_Downtown.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

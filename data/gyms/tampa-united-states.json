@@ -1,0 +1,94 @@
+{
+  "slug": "tampa-united-states",
+  "city": "Tampa",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Most concrete gym details of the picks: a 2,200 sq ft facility, 24-hour access and Life Fitness cardio, although HotelGyms.com rates the gym only Okay.",
+  "bestReason_es": "La opción con más datos concretos del gimnasio: 2.200 pies cuadrados, acceso las 24 horas y equipos de cardio Life Fitness, aunque HotelGyms.com lo califica solo como correcto.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Tampa EDITION",
+      "stars": 5,
+      "area": "Channelside",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Saltwater pool",
+          "Heated swimming pool",
+          "Spa & wellness centre"
+        ],
+        "access": null
+      },
+      "summary_en": "Five-star hotel on Channelside Drive with a fitness centre and a fitness studio for guests. The sources checked do not list equipment, size or hours.",
+      "summary_es": "Hotel de cinco estrellas en Channelside Drive con gimnasio y estudio de fitness para huéspedes. Las fuentes consultadas no indican equipamiento, tamaño ni horario.",
+      "sources": [
+        "https://5starhotelstampa.com/",
+        "https://us.trip.com/hotels/star5/city/us/tampa.html",
+        "https://hotelgymguide.com/tampa/"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Grand Hyatt Tampa Bay",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": "https://www.hyatt.com/grand-hyatt/en-US/tparw-grand-hyatt-tampa-bay",
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Life Fitness cardio equipment",
+          "Free weights",
+          "Yoga mats",
+          "2,200 sq ft facility"
+        ],
+        "extras": [
+          "Two outdoor pools",
+          "Outdoor hiking and jogging trails"
+        ],
+        "access": null
+      },
+      "summary_en": "Official page describes a 2,200 sq ft, 24-hour fitness center with Life Fitness cardio and free weights. HotelGyms.com rates the gym only Okay.",
+      "summary_es": "La página oficial describe un gimnasio de 2.200 pies cuadrados, abierto las 24 horas, con cardio Life Fitness y peso libre. HotelGyms.com lo califica solo como correcto.",
+      "sources": [
+        "https://www.hyatt.com/grand-hyatt/en-US/tparw-grand-hyatt-tampa-bay",
+        "https://www.hotelgyms.com/hotels/us/tampa/grand-hyatt-tampa-bay/h1168",
+        "https://www.travelocity.com/4Star-Tampa-Hotels.s40-0-d602996.Travel-Guide-Filter-Hotels"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hampton Inn & Suites Tampa-North",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Outdoor swimming pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Three-star hotel in Tampa listed with a fitness centre and an outdoor pool. No equipment or hours were found in the sources checked.",
+      "summary_es": "Hotel de tres estrellas en Tampa con gimnasio y piscina exterior. No se encontraron datos de equipamiento ni horario en las fuentes consultadas.",
+      "sources": [
+        "https://hotelgymguide.com/tampa/"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

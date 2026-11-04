@@ -1,0 +1,42 @@
+{
+  "slug": "portsmouth-united-states",
+  "city": "Portsmouth",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "The only 3-star hotel with a confirmed gym equipment list in these sources is the Residence Inn by Marriott Portsmouth Downtown.",
+  "bestReason_es": "El único hotel de 3 estrellas con una lista de equipos de gimnasio confirmada en estas fuentes es el Residence Inn by Marriott Portsmouth Downtown.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": null,
+    "standard": null,
+    "budget": {
+      "hotel": "Residence Inn by Marriott Portsmouth Downtown",
+      "stars": 3,
+      "area": "Downtown",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardiovascular equipment",
+          "Free weights"
+        ],
+        "extras": [
+          "Indoor saline pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Guests of this downtown Residence Inn get a workout area with cardio machines and free weights, plus an indoor saltwater pool.",
+      "summary_es": "Los huéspedes de este Residence Inn del centro disponen de una zona de entrenamiento con máquinas de cardio y pesas libres, además de una piscina cubierta de agua salada.",
+      "sources": [
+        "https://www.booking.com/threestars/city/us/portsmouth.en-gb.html",
+        "https://hotels-with-gym.com/portsmouth-united-states/"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

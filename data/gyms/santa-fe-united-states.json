@@ -1,0 +1,69 @@
+{
+  "slug": "santa-fe-united-states",
+  "city": "Santa Fe",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Named cardio brands, a Hoist multi-gym and free weights, listed on the hotel's own page.",
+  "bestReason_es": "Máquinas cardio de marcas conocidas, un multiestación Hoist y pesas libres, según la página del propio hotel.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Inn of Five Graces",
+      "stars": 5,
+      "area": "Historic district (downtown Santa Fe)",
+      "bookingUrl": null,
+      "website": "https://fivegraces.com/the-inn/",
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "True and Octane cardio equipment",
+          "Hoist multi-gym",
+          "Free weights"
+        ],
+        "extras": [
+          "Yoga and meditation room",
+          "Spa services"
+        ],
+        "access": "Included for guests, no resort fee"
+      },
+      "summary_en": "A fitness centre next to the historic stone building, with True and Octane cardio machines, a Hoist multi-gym and free weights. A separate yoga and meditation room is also available to guests.",
+      "summary_es": "Un centro de fitness junto al edificio histórico de piedra, con máquinas cardio True y Octane, un multiestación Hoist y pesas libres. Los huéspedes también tienen una sala separada de yoga y meditación.",
+      "sources": [
+        "https://fivegraces.com/the-inn/",
+        "https://www.booking.com/fivestars/city/us/santa-fe.html",
+        "https://www.travelmyth.ie/Santa-Fe/Hotels/gym-five_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Drury Plaza Hotel in Santa Fe",
+      "stars": 4,
+      "area": "Downtown Santa Fe",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Rooftop pool",
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Guest reviews mention the gym alongside the rooftop pool and hot tub, with views of the cathedral. No equipment list was found in the sources checked.",
+      "summary_es": "Las opiniones de huéspedes mencionan el gimnasio junto a la piscina y el jacuzzi de la azotea, con vistas a la catedral. No se encontró una lista de equipamiento en las fuentes consultadas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Santa-Fe/Hotels/gym-four_star",
+        "https://www.booking.com/fourstars/city/us/santa-fe.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

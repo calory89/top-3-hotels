@@ -1,0 +1,72 @@
+{
+  "slug": "milwaukee-united-states",
+  "city": "Milwaukee",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "24-hour fitness center with free weights, machines and cardio, plus an indoor pool.",
+  "bestReason_es": "Gimnasio abierto 24 horas con peso libre, máquinas y cardio, junto a una piscina cubierta.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": null,
+    "standard": {
+      "hotel": "The Pfister Hotel",
+      "stars": 4,
+      "area": "Downtown",
+      "bookingUrl": null,
+      "website": "https://www.thepfisterhotel.com/",
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Free weights",
+          "Resistance machines",
+          "Treadmills",
+          "Peloton bikes"
+        ],
+        "extras": [
+          "Indoor pool",
+          "WELL Spa + Salon"
+        ],
+        "access": "Complimentary for hotel guests"
+      },
+      "summary_en": "The hotel's fitness center runs 24 hours and has free weights, resistance machines, treadmills and Peloton bikes. Guests can also use the indoor pool and the spa.",
+      "summary_es": "El gimnasio del hotel funciona las 24 horas y cuenta con peso libre, máquinas de resistencia, cintas y bicicletas Peloton. Los huéspedes también pueden usar la piscina cubierta y el spa.",
+      "sources": [
+        "https://www.booking.com/fourstars/city/us/milwaukee.html",
+        "https://www.thepfisterhotel.com/wellness/fitness-center/",
+        "https://www.thepfisterhotel.com/welcome-letter/",
+        "https://www.travelmyth.co.uk/Milwaukee/Hotels/gym-four_star",
+        "https://athleticmindedtraveler.com/browse-cities/milwaukee-wi/pfister-hotel-milwaukee",
+        "https://www.pelobuddy.com/directories/the-pfister-hotel-milwaukee-wisconsin/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hilton Garden Inn Milwaukee Airport",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor heated pool",
+          "Jacuzzi"
+        ],
+        "access": null
+      },
+      "summary_en": "Travelmyth lists a gym at this 3-star hotel, but no equipment or hours were found. Guests reserve time slots for the indoor heated pool and jacuzzi.",
+      "summary_es": "Travelmyth indica que este hotel de 3 estrellas tiene gimnasio, pero no se encontraron datos de equipamiento ni horario. Los huéspedes reservan turno para la piscina cubierta climatizada y el jacuzzi.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Milwaukee/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "slug": "seattle-unitedstates",
+  "city": "Seattle",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Largest gym among the Seattle hotels checked, at 10,800 sq ft and open 24 hours.",
+  "bestReason_es": "El gimnasio más grande de los hoteles de Seattle revisados: 10.800 pies cuadrados y abierto 24 horas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Fairmont Olympic Hotel",
+      "stars": 5,
+      "area": "Central Business District",
+      "bookingUrl": "https://www.booking.com/hotel/us/fairmont-olympic.html",
+      "website": "https://www.fairmontolympic.com/",
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Fully equipped cardio area and weight room",
+          "Kinesis Technogym weight equipment",
+          "Free weights, adjustable benches, barbells and plates",
+          "Two Peloton bikes"
+        ],
+        "extras": [
+          "Heated indoor pool with hot tub",
+          "Dry sauna",
+          "Locker rooms with showers",
+          "Stretching cylinders and jump ropes"
+        ],
+        "access": "Key card access"
+      },
+      "summary_en": "A 10,800 sq ft fitness area open around the clock, with Kinesis weight equipment and a heated indoor pool beside it.",
+      "summary_es": "Zona de entrenamiento de 10.800 pies cuadrados abierta las 24 horas, con equipos de pesas Kinesis y una piscina cubierta climatizada junto a ella.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Seattle/Hotels/gym-five_star",
+        "https://www.fairmont.com/en/hotels/seattle/fairmont-olympic-hotel/wellness.html",
+        "https://www.fairmontolympic.com/wellness/health-club-fitness/",
+        "https://www.booking.com/hotel/us/fairmont-olympic.html"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hyatt at Olive 8",
+      "stars": 4,
+      "area": "Central Business District",
+      "bookingUrl": "https://www.booking.com/hotel/us/hyatt-at-olive-8.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Sauna",
+          "Indoor swimming pool",
+          "Full-service spa"
+        ],
+        "access": null
+      },
+      "summary_en": "A round-the-clock StayFit room that a 2019 travel blog calls spacious, with a sauna and an indoor pool in the hotel.",
+      "summary_es": "Sala de entrenamiento abierta las 24 horas, que un blog de viajes de 2019 describe como amplia, con sauna y piscina cubierta en el hotel.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Seattle/Hotels/gym-four_star",
+        "https://www.fittesttravel.com/blog/2019/4/25/best-hotel-gyms-in-seattle",
+        "https://www.booking.com/hotel/us/hyatt-at-olive-8.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Four Points by Sheraton Downtown Seattle Center",
+      "stars": 3,
+      "area": "Seattle Center",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a gym on Travelmyth's 3-star gym list; equipment and opening hours were not found.",
+      "summary_es": "Aparece con gimnasio en la lista de hoteles de 3 estrellas de Travelmyth; no se encontraron datos de equipamiento ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Seattle/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

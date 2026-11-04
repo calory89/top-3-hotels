@@ -1,0 +1,68 @@
+{
+  "slug": "dalat-vietnam",
+  "city": "Dalat",
+  "country": "Vietnam",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Dedicated gym on the 9th floor beside the pool, with posted opening hours.",
+  "bestReason_es": "Gimnasio propio en la novena planta, junto a la piscina, con horario publicado.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "MerPerle Dalat Hotel",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/vn/merperle-dalat-thanh-pho-da-lat.html",
+      "website": "https://merperledalat.vn/en/",
+      "gym": {
+        "sizeM2": null,
+        "hours": "06:00 to 20:00",
+        "equipment": [],
+        "extras": [
+          "Indoor pool",
+          "Sauna",
+          "Steam room",
+          "Hot tub",
+          "Spa and wellness centre"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym on the ninth floor next to the pool, open from 06:00 to 20:00 according to the hotel. The property also lists a sauna, steam room and hot tub.",
+      "summary_es": "Gimnasio en la novena planta, junto a la piscina, con horario de 06:00 a 20:00 según el hotel. La propiedad también ofrece sauna, baño de vapor y jacuzzi.",
+      "sources": [
+        "https://merperledalat.vn/en/facilities/gym-fitness/",
+        "https://www.booking.com/hotel/vn/merperle-dalat-thanh-pho-da-lat.html",
+        "https://www.booking.com/fivestars/city/vn/dalat.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Saigon Dalat Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/vn/saigon-dalat.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Heated indoor pool",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Fitness centre listed with a heated indoor pool and sauna. No further details on gym size or equipment were found.",
+      "summary_es": "Centro de fitness incluido junto con una piscina cubierta climatizada y sauna. No se encontraron más datos sobre el tamaño ni el equipamiento del gimnasio.",
+      "sources": [
+        "https://www.booking.com/hotel/vn/saigon-dalat.html",
+        "https://www.letsbookhotel.com/en/vietnam/dalat/hotels-accommodation/fac/fitness-gym.aspx"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "slug": "new-york-unitedstates",
+  "city": "New York",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "A 60,000 sq ft Equinox fitness club that hotel guests can use for free.",
+  "bestReason_es": "Un club Equinox de 60.000 pies cuadrados al que los huéspedes del hotel pueden acceder gratis.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Equinox Hotel New York",
+      "stars": 5,
+      "area": "Hudson Yards",
+      "bookingUrl": "https://www.booking.com/hotel/us/equinox-hudson-yards.html",
+      "website": null,
+      "gym": {
+        "sizeM2": 5574,
+        "hours": "24h",
+        "equipment": [
+          "Strength and cardio floors overlooking the Hudson River",
+          "Free weights and weight machines",
+          "Cardio equipment"
+        ],
+        "extras": [
+          "Indoor saltwater lap pool",
+          "Seasonal outdoor pool",
+          "Group fitness classes",
+          "Personal training",
+          "Spa",
+          "Sauna and steam room"
+        ],
+        "access": "Complimentary access for hotel guests (Equinox Club reserved for guests aged 18+)"
+      },
+      "summary_en": "A 60,000 sq ft Equinox club with strength and cardio floors over the Hudson River, plus classes, pools and a spa. Hotel guests get complimentary access.",
+      "summary_es": "Club Equinox de 60.000 pies cuadrados con zonas de fuerza y cardio con vistas al río Hudson, además de clases, piscinas y spa. Los huéspedes tienen acceso gratuito.",
+      "sources": [
+        "https://www.travelmyth.co.uk/New-York/Hotels/gym-five_star",
+        "https://www.booking.com/hotel/us/equinox-hudson-yards.html",
+        "https://www.forbestravelguide.com/hotels/new-york-city-new-york/equinox-hotel-new-york",
+        "https://www.hudsonyardsnewyork.com/equinox-hotels",
+        "https://www.thepointsguy.com/hotel/reviews/equinox-hotel-hudson-yards-new-york/",
+        "https://guide.michelin.com/us/en/best-of/the-best-michelin-guide-hotels-with-gyms-in-new-york-city-"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Virgin Hotels New York City",
+      "stars": 4,
+      "area": "NoMad",
+      "bookingUrl": null,
+      "website": "https://virginhotels.com/new-york/the-hotel/",
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Treadmills",
+          "Two Technogym bikes",
+          "Ellipticals",
+          "Rowing machines",
+          "Free weights"
+        ],
+        "extras": [
+          "Seasonal rooftop pool",
+          "Exhale Spa with sauna and steam room"
+        ],
+        "access": null
+      },
+      "summary_en": "A 24-hour fitness centre on the fifth floor with cardio machines and free weights, and views of the Empire State Building. Reviews note a few minor equipment issues.",
+      "summary_es": "Gimnasio de 24 horas en la quinta planta con máquinas de cardio y peso libre, y vistas al Empire State Building. Algunas reseñas mencionan pequeños problemas con el equipamiento.",
+      "sources": [
+        "https://virginhotels.com/new-york/the-hotel/gym/",
+        "https://www.travelmyth.co.uk/New-York/Hotels/gym-four_star",
+        "https://www.travelmyth.co.uk/New-York/Hotels/Virgin-Hotels-New-York-City_tmid6060594",
+        "https://hotelnyc.info/hotel/virginnewyork",
+        "https://virginhotels.com/new-york/the-hotel/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hilton Garden Inn New York Central Park South-Midtown West",
+      "stars": 3,
+      "area": "Midtown West",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "A 24-hour gym that guests describe as well-equipped and clean, though small with limited equipment.",
+      "summary_es": "Gimnasio de 24 horas que los huéspedes describen como bien equipado y limpio, aunque pequeño y con equipamiento limitado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/New-York/Hotels/gym-three_star",
+        "https://www.travelmyth.co.uk/New-York/Hotels/Hilton-Garden-Inn-New-York-Central-Park-South-Midtown-West_tmid385290"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

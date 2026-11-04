@@ -1,0 +1,71 @@
+{
+  "slug": "spokane-united-states",
+  "city": "Spokane",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Athletic club attached to the hotel, with a large cardio and strength selection and an Olympic-sized pool.",
+  "bestReason_es": "Club deportivo anexo al hotel, con una amplia selección de máquinas de cardio y fuerza y una piscina olímpica.",
+  "luxuryNote": "No 5-star hotel with a confirmed gym was found in the city. Davenport Hotel, Autograph Collection is listed with a 24-hour fitness center, but its star class could not be confirmed, so it is not placed in a tier.",
+  "tiers": {
+    "luxury": null,
+    "standard": {
+      "hotel": "The Davenport Tower, Autograph Collection",
+      "stars": 4,
+      "area": "Downtown",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Pool",
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Listed with a gym in the Travelmyth 4-star gym directory. Guest reviews name the pool and hot tub but do not describe the gym.",
+      "summary_es": "Aparece con gimnasio en el directorio de hoteles de 4 estrellas con gimnasio de Travelmyth. Las opiniones de huéspedes mencionan la piscina y el jacuzzi, pero no describen el gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Spokane/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Spokane Club Hotel",
+      "stars": 3,
+      "area": "Downtown",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Over 20 cardio machines",
+          "15 to 19 strength machines",
+          "Dumbbells up to 42 kg (93 lbs)"
+        ],
+        "extras": [
+          "Olympic-sized swimming pool",
+          "Basketball courts",
+          "Racquetball courts",
+          "River views",
+          "Attached athletic club"
+        ],
+        "access": null
+      },
+      "summary_en": "An athletic club is attached to the hotel, with an Olympic-sized pool, basketball courts and racquetball courts. Guests in reviews call the gym a standout feature of the hotel.",
+      "summary_es": "El hotel tiene un club deportivo anexo, con piscina olímpica, pistas de baloncesto y de racquetball. Los huéspedes en sus opiniones destacan el gimnasio como uno de los puntos fuertes del hotel.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Spokane/Hotels/gym",
+        "https://www.travelmyth.co.uk/Spokane/Hotels/gym-three_star",
+        "https://www.booking.com/design/region/us/spokane.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

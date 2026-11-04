@@ -1,0 +1,81 @@
+{
+  "slug": "phoenix-united-states",
+  "city": "Phoenix",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Largest gym of the Phoenix hotels checked: about 20,000 sq ft with over 40 cardio machines, a free-weight room and a racquetball court.",
+  "bestReason_es": "El gimnasio más grande de los hoteles de Phoenix revisados: unos 20.000 pies cuadrados con más de 40 máquinas de cardio, una sala de peso libre y una cancha de racquetball.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Arizona Biltmore, LXR Hotels & Resorts",
+      "stars": 5,
+      "area": "Camelback East",
+      "bookingUrl": "https://www.booking.com/hotel/us/arizona-biltmore-resort-spa.html",
+      "website": "https://www.arizonabiltmore.com",
+      "gym": {
+        "sizeM2": 279,
+        "hours": null,
+        "equipment": [
+          "Life Fitness cardio equipment",
+          "Peloton bikes",
+          "Free weights",
+          "TRX station",
+          "Assault Air Bike"
+        ],
+        "extras": [
+          "Yoga, aqua aerobics and body sculpting classes",
+          "Outdoor functional training area with battle ropes and kettlebells",
+          "Full-service spa"
+        ],
+        "access": null
+      },
+      "summary_en": "A roughly 3,000 sq ft fitness centre with Life Fitness cardio, Peloton bikes, free weights and a TRX station. Group classes are held in the spa's fitness space.",
+      "summary_es": "Un centro de fitness de unos 3.000 pies cuadrados con equipos de cardio Life Fitness, bicicletas Peloton, peso libre y una estación TRX. Las clases grupales se realizan en el espacio de fitness del spa.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Phoenix/Hotels/gym-five_star",
+        "https://www.travelmyth.co.uk/Phoenix/Hotels/gym",
+        "https://www.booking.com/hotel/us/arizona-biltmore-resort-spa.en-gb.html",
+        "https://en.wikipedia.org/wiki/Arizona_Biltmore_Hotel"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Arizona Grand Resort",
+      "stars": 4,
+      "area": "South Mountain",
+      "bookingUrl": "https://www.booking.com/hotel/us/arizona-grand-resort.html",
+      "website": null,
+      "gym": {
+        "sizeM2": 1858,
+        "hours": null,
+        "equipment": [
+          "Over 40 cardio machines",
+          "Separate free-weight room",
+          "Indoor racquetball court"
+        ],
+        "extras": [
+          "Five-lane, 20-metre heated lap pool",
+          "Water park",
+          "Full-service spa",
+          "Access to South Mountain Preserve trails"
+        ],
+        "access": null
+      },
+      "summary_en": "The Arizona Grand Athletic Club has about 20,000 sq ft of workout space, a separate free-weight room and a heated lap pool. The resort also has trails nearby for hiking and mountain biking.",
+      "summary_es": "El Arizona Grand Athletic Club tiene unos 20.000 pies cuadrados de espacio para entrenar, una sala aparte de peso libre y una piscina climatizada para nado en calle. El resort también tiene senderos cercanos para senderismo y ciclismo de montaña.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Phoenix/Hotels/gym",
+        "https://www.travelmyth.co.uk/Phoenix/Hotels/gym-four_star",
+        "https://www.booking.com/fourstars/city/us/phoenix.html",
+        "https://www.booking.com/hotel/us/arizona-grand-resort.en-gb.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

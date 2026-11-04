@@ -1,0 +1,99 @@
+{
+  "slug": "sacramento-united-states",
+  "city": "Sacramento",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "24-hour gym with cardio and strength equipment, described as large in a guest review.",
+  "bestReason_es": "Gimnasio abierto 24 horas con equipo de cardio y de fuerza, descrito como amplio en una reseña de huésped.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hyatt Regency Sacramento",
+      "stars": 4,
+      "area": "Downtown Sacramento, across from the State Capitol",
+      "bookingUrl": null,
+      "website": "https://sacramento.regency.hyatt.com/en/hotel/our-hotel/fitness-center.html",
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Life Fitness cardio equipment",
+          "Weight-training and strength equipment",
+          "Stretching equipment and exercise mats",
+          "Corner with three Peloton bikes"
+        ],
+        "extras": [
+          "Outdoor heated pool and hot tub",
+          "Emperia Spa with sauna",
+          "Free fitness classes and premium classes for a fee"
+        ],
+        "access": "Room key required"
+      },
+      "summary_en": "The StayFit gym runs 24 hours and has cardio machines, strength equipment and a Peloton corner. It shares its space with the Emperia Spa.",
+      "summary_es": "El gimnasio StayFit funciona las 24 horas y cuenta con máquinas de cardio, equipo de fuerza y una zona Peloton. Comparte espacio con el Emperia Spa.",
+      "sources": [
+        "https://sacramento.regency.hyatt.com/en/hotel/our-hotel/fitness-center.html",
+        "https://www.oyster.com/sacramento/hotels/hyatt-regency-sacramento/",
+        "https://gatetoadventures.com/hyatt-regency-sacramento-review/",
+        "https://travel.usnews.com/hotels/review-hyatt_regency_sacramento-sacramento-california-117397/",
+        "https://www.travelmyth.co.uk/Sacramento/Hotels/gym-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "The Westin Sacramento Hotel & Marina",
+      "stars": 4,
+      "area": "Downtown Sacramento",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Year-round outdoor heated pool",
+          "Hot tub",
+          "On-site dining"
+        ],
+        "access": null
+      },
+      "summary_en": "Listed with a 24-hour gym, a year-round heated outdoor pool and a hot tub. No equipment details were found in the sources checked.",
+      "summary_es": "Figura con un gimnasio abierto las 24 horas, una piscina exterior climatizada todo el año y un jacuzzi. No se encontraron detalles del equipamiento en las fuentes consultadas.",
+      "sources": [
+        "https://www.booking.com/self-catering/city/us/sacramento.html",
+        "https://www.travelmyth.co.uk/Sacramento/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Residence Inn by Marriott Sacramento Downtown at Capitol Park",
+      "stars": 3,
+      "area": "Downtown Sacramento, Capitol Park",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Outdoor pool",
+          "Hot tub",
+          "Complimentary breakfast"
+        ],
+        "access": null
+      },
+      "summary_en": "Lists a fitness center alongside an outdoor pool and hot tub. One guest review describes the gym as well equipped.",
+      "summary_es": "Cuenta con un centro de fitness junto a una piscina exterior y un jacuzzi. Una reseña de huésped describe el gimnasio como bien equipado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Sacramento/Hotels/gym-three_star",
+        "https://www.holidify.com/hotel-collections/luxury-hotels-in-sacramento"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

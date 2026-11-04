@@ -1,0 +1,97 @@
+{
+  "slug": "omaha-united-states",
+  "city": "Omaha",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Full health club inside the Hilton Omaha, with a fitness centre, locker rooms, pool, hot tub and sauna.",
+  "bestReason_es": "Club de salud completo dentro del Hilton Omaha, con sala de fitness, vestuarios, piscina, jacuzzi y sauna.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hilton Omaha",
+      "stars": 4,
+      "area": "Downtown",
+      "bookingUrl": null,
+      "website": "https://www.hiltonomahahealthclub.com",
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h secure access",
+        "equipment": [
+          "Fitness centre",
+          "Locker rooms"
+        ],
+        "extras": [
+          "Pool",
+          "Hot tub",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "The Hilton Omaha houses a health club with a fitness centre, locker rooms, a pool, a hot tub and a sauna. The club states it offers 24-hour secure access.",
+      "summary_es": "El Hilton Omaha alberga un club de salud con sala de fitness, vestuarios, piscina, jacuzzi y sauna. El club indica que ofrece acceso seguro las 24 horas.",
+      "sources": [
+        "https://www.facebook.com/HiltonOmahaHealthClub/",
+        "https://www.travelocity.com/4Star-Omaha-Hotels.s40-0-d2670.Travel-Guide-Filter-Hotels",
+        "https://www.tripadvisor.com/HotelsList-Omaha-Hotels-With-Gym-zfp17127161.html",
+        "https://travel.usnews.com/hotels/fitness-omaha_ne/n-carter-lake/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Kimpton Cottonwood Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": "https://www.thecottonwoodhotel.com/hotel-amenities/fitness-center/",
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Peloton equipment"
+        ],
+        "extras": [
+          "Lap pool"
+        ],
+        "access": null
+      },
+      "summary_en": "The on-site fitness centre is described by the hotel as fully equipped. It includes Peloton equipment and a lap pool is also available.",
+      "summary_es": "El hotel describe su gimnasio en el propio establecimiento como totalmente equipado. Incluye equipos Peloton y también hay piscina de largos.",
+      "sources": [
+        "https://www.thecottonwoodhotel.com/hotel-amenities/fitness-center/",
+        "https://travel.usnews.com/hotels/fitness-omaha_ne/n-downtown-omaha/",
+        "https://www.travelocity.com/4Star-Omaha-Hotels.s40-0-d2670.Travel-Guide-Filter-Hotels"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Holiday Inn Omaha Downtown - Waterpark by IHG",
+      "stars": 3,
+      "area": "Downtown",
+      "bookingUrl": "https://www.booking.com/hotel/us/holiday-inn-omaha-downtown-airport.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Indoor waterpark",
+          "Swimming pool"
+        ],
+        "access": null
+      },
+      "summary_en": "The hotel has a fitness centre that guests can use around the clock. It also has an indoor waterpark. No equipment details are published.",
+      "summary_es": "El hotel tiene un gimnasio al que los huéspedes pueden acceder a cualquier hora. También cuenta con un parque acuático cubierto. No se publican detalles del equipamiento.",
+      "sources": [
+        "https://www.booking.com/hotel/us/holiday-inn-omaha-downtown-airport.html",
+        "https://www.booking.com/hotel/us/holiday-inn-omaha-downtown-airport.en-gb.html",
+        "https://www.travelmyth.co.uk/Omaha/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

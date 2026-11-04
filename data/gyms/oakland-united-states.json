@@ -1,0 +1,85 @@
+{
+  "slug": "oakland-united-states",
+  "city": "Oakland",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "24-hour gym rated Good by HotelGyms.com, and a Tripadvisor reviewer describes it as expansive.",
+  "bestReason_es": "Gimnasio de 24 horas que HotelGyms.com califica como bueno, y una reseña de Tripadvisor lo describe como amplio.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Oakland Marriott City Center",
+      "stars": 4,
+      "area": "Downtown Oakland (1001 Broadway)",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Tennis court",
+          "Squash / racquetball"
+        ],
+        "access": null
+      },
+      "summary_en": "A 24-hour fitness centre that HotelGyms.com rates as good. A Tripadvisor reviewer calls the gym expansive and well stocked with equipment.",
+      "summary_es": "Centro de fitness abierto las 24 horas que HotelGyms.com califica como bueno. Una reseña de Tripadvisor describe el gimnasio como amplio y con buen equipamiento.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/us/oakland/oakland-marriott-city-center/h18844",
+        "https://www.tripadvisor.com/HotelsList-Oakland-Hotels-With-Gym-zfp17172330.html",
+        "https://www.hotelscombined.com/Place/Oakland-4-Star-Hotels.4sr.304.ksp",
+        "https://www.thecaliforniahotels.com/en/oakland-hotels-1950/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Waterfront Hotel, part of JdV by Hyatt",
+      "stars": 4,
+      "area": "Jack London Square",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Outdoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Hotel with a 24-hour fitness centre and an outdoor pool near Jack London Square. No equipment details were found.",
+      "summary_es": "Hotel con centro de fitness de 24 horas y piscina exterior, cerca de Jack London Square. No se encontraron detalles del equipamiento.",
+      "sources": [
+        "https://www.hotels.com/de1538105-am2/gym-hotels-oakland-california/",
+        "https://www.booking.com/fourstars/city/us/west-oakland.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "SpringHill Suites by Marriott Oakland Airport",
+      "stars": 3,
+      "area": "Near Oakland-Alameda County Coliseum",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "3-star hotel listed with a fitness centre. No equipment, hours or access details were found.",
+      "summary_es": "Hotel de 3 estrellas con centro de fitness. No se encontraron detalles de equipamiento, horario ni acceso.",
+      "sources": [
+        "https://www.booking.com/city/us/oakland.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

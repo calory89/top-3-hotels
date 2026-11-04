@@ -1,0 +1,77 @@
+{
+  "slug": "washington-dc-unitedstates",
+  "city": "Washington DC",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Of the two picks, the Marriott Marquis has the largest documented gym, at 8,000 sq ft over two levels.",
+  "bestReason_es": "De las dos opciones, el Marriott Marquis tiene el gimnasio de mayor superficie documentada, con 8.000 pies cuadrados repartidos en dos plantas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Four Seasons Washington DC",
+      "stars": 5,
+      "area": "Northwest",
+      "bookingUrl": "https://www.booking.com/hotel/us/four-seasons-washington-dc.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Three-level fitness centre (floor area not stated)"
+        ],
+        "extras": [
+          "Indoor heated lap pool",
+          "Whirlpool",
+          "Sauna",
+          "Full-service spa"
+        ],
+        "access": null
+      },
+      "summary_en": "A three-level gym open 24 hours, with an indoor heated lap pool, sauna and spa in the same hotel.",
+      "summary_es": "Gimnasio de tres plantas abierto las 24 horas, con piscina cubierta climatizada para nadar largos, sauna y spa en el mismo hotel.",
+      "sources": [
+        "https://www.booking.com/hotel/us/four-seasons-washington-dc.html",
+        "https://www.booking.com/hotel/us/four-seasons-washington-dc.en-gb.html",
+        "https://www.booking.com/spa/city/us/washington.en-gb.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Marriott Marquis Washington, DC",
+      "stars": 4,
+      "area": "Northwest",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Weight equipment",
+          "Cardio equipment",
+          "Yoga mats",
+          "Space for stretching",
+          "8,000 sq ft bi-level floor"
+        ],
+        "extras": [
+          "Free fitness classes",
+          "Premium fitness classes (with fee)"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "An 8,000 sq ft gym over two floors with weights, cardio and yoga space, open around the clock. It offers free classes and paid premium classes.",
+      "summary_es": "Gimnasio de 8.000 pies cuadrados repartido en dos plantas, con máquinas de pesas, cardio y zona de yoga, abierto las 24 horas. Ofrece clases gratuitas y clases premium de pago.",
+      "sources": [
+        "https://travel.usnews.com/hotels/review-marriott_marquis_washington_dc-washington-district_of_columbia-131919/",
+        "https://www.tripadvisor.com/Hotel_Review-g28970-d5308250-Reviews-or50-Marriott_Marquis_Washington_DC-Washington_DC_District_of_Columbia.html",
+        "https://stay.washington.org/property/8429/marriott-marquis-washington-dc",
+        "https://www.priceline.com/hotel-deals/en-us/P3000003032/H42314506/marriott-marquis-washington-dc.ssp"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

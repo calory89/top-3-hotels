@@ -1,0 +1,49 @@
+{
+  "slug": "plymouth-united-states",
+  "city": "Plymouth",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "The only 4-star gym I could confirm in Plymouth, with weights, cardio, Peloton bikes, TRX and daily classes.",
+  "bestReason_es": "El único gimnasio de 4 estrellas confirmado en Plymouth, con pesas, cardio, bicicletas Peloton, TRX y clases diarias.",
+  "luxuryNote": "No 5-star hotel with a gym was confirmed in the sources checked.",
+  "researchNote": "The Travelmyth Plymouth pages (the URLs provided) list hotels in Plymouth, England, so they were not used. Plymouth, Massachusetts was assumed because the city name has no state. Stars and gym details for other Plymouth hotels (Hilton Garden Inn, Hampton Inn & Suites, Holiday Inn Express, Fairfield by Marriott, Cambria) could not be confirmed from a star source within the search budget. Booking star pages and hotel Booking URLs were not retrieved, so bookingUrl is null.",
+  "tiers": {
+    "luxury": null,
+    "standard": {
+      "hotel": "Mirbeau Inn & Spa Plymouth",
+      "stars": 4,
+      "area": "The Pinehills",
+      "bookingUrl": null,
+      "website": "https://www.plymouth.mirbeau.com/spa",
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio machines with individual televisions",
+          "Weight training area",
+          "Peloton bikes",
+          "TRX",
+          "Pilates equipment"
+        ],
+        "extras": [
+          "Daily yoga and fitness classes in a Motion Studio and a Yoga Studio",
+          "16,000 sq ft spa with steam rooms and whirlpool"
+        ],
+        "access": "Fitness access included with spa packages"
+      },
+      "summary_en": "The fitness centre has cardio machines with individual TVs, weight training, Peloton bikes, TRX and Pilates equipment. A daily schedule of expert-led yoga and fitness classes runs alongside the 16,000 sq ft spa.",
+      "summary_es": "El gimnasio cuenta con máquinas de cardio con televisor individual, zona de pesas, bicicletas Peloton, TRX y equipos de Pilates. Un horario diario de clases de yoga y fitness dirigidas por profesionales complementa el spa de 16.000 pies cuadrados.",
+      "sources": [
+        "https://www.plymouth.mirbeau.com/spa",
+        "https://www.priceline.com/hotel-deals/en-us/P3000008832/hotels-in-plymouth.ssp",
+        "https://www.travelmyth.com/Plymouth-Plymouth/Hotels/four_star",
+        "https://www.booking.com/accommodation/city/us/plymouth-massachusetts.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

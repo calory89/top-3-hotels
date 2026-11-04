@@ -1,0 +1,97 @@
+{
+  "slug": "raleigh-united-states",
+  "city": "Raleigh",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "24-hour fitness center with free weights, Peloton bikes and cardio machines, plus an indoor heated pool.",
+  "bestReason_es": "Gimnasio abierto 24 horas con pesas libres, bicicletas Peloton y máquinas de cardio, además de una piscina cubierta climatizada.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Raleigh Marriott City Center",
+      "stars": 4,
+      "area": "Downtown",
+      "bookingUrl": null,
+      "website": "https://www.marriott.com/en-us/hotels/rdumc-raleigh-marriott-city-center/experiences/",
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Free weights",
+          "Weight machines",
+          "Peloton bikes",
+          "Treadmills",
+          "Ellipticals",
+          "Stair climbers",
+          "Exercise bikes"
+        ],
+        "extras": [
+          "Indoor heated pool",
+          "Hot tub"
+        ],
+        "access": "Complimentary for hotel guests"
+      },
+      "summary_en": "The complimentary fitness center on the 4th floor has cardio machines, strength equipment, free weights and Peloton bikes. Guests can use it at any hour, and it sits beside the indoor pool.",
+      "summary_es": "El gimnasio gratuito de la cuarta planta tiene máquinas de cardio, equipo de fuerza, pesas libres y bicicletas Peloton. Los huéspedes pueden usarlo a cualquier hora, junto a la piscina cubierta.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Raleigh/Hotels/gym-four_star",
+        "https://www.booking.com/fourstars/city/us/raleigh.html",
+        "https://www.marriott.com/en-us/hotels/rdumc-raleigh-marriott-city-center/experiences/",
+        "https://www.tripadvisor.com/Hotel_Feature-g49463-d1147493-zft9188-Raleigh_Marriott_City_Center.html",
+        "https://www.hotelgyms.com/hotels/us/raleigh/raleigh-marriott-city-center/h1477"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Raleigh Marriott Crabtree Valley",
+      "stars": 4,
+      "area": "Crabtree Valley",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [],
+        "extras": [
+          "Outdoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "A 24-hour gym is listed among the hotel's features, alongside an outdoor pool. Equipment details were not found in the sources checked.",
+      "summary_es": "Entre las instalaciones del hotel figura un gimnasio abierto 24 horas, junto a una piscina exterior. No se encontraron detalles del equipamiento en las fuentes consultadas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Raleigh/Hotels/gym-four_star",
+        "https://www.orbitz.com/5Star-Raleigh-Hotels.s50-0-d178300.Travel-Guide-Filter-Hotels"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Embassy Suites by Hilton Raleigh Crabtree",
+      "stars": 3,
+      "area": "Crabtree",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Seasonal outdoor pool"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Guests have free access to the gym, and the hotel also has a seasonal outdoor pool. No details on equipment or opening hours were found.",
+      "summary_es": "Los huéspedes tienen acceso gratuito al gimnasio, y el hotel también cuenta con una piscina exterior de temporada. No se encontraron datos sobre el equipamiento ni el horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Raleigh/Hotels/gym-three_star",
+        "https://hotels-with-gym.com/raleigh/"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

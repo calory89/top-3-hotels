@@ -1,0 +1,110 @@
+{
+  "slug": "taos-united-states",
+  "city": "Taos",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Most detailed gym description of the Taos hotels found, with free weights, cardio machines and a Peloton bike.",
+  "bestReason_es": "La descripción de gimnasio más detallada de los hoteles de Taos encontrados, con pesas libres, máquinas de cardio y bicicleta Peloton.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "El Monte Sagrado Resort & Spa",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/el-monte-sagrado-autograph-collection.html",
+      "website": "https://www.elmontesagrado.com/",
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Peloton bike",
+          "Treadmills",
+          "Free weights",
+          "Medicine balls",
+          "Elliptical trainers",
+          "Mats"
+        ],
+        "extras": [
+          "Indoor saltwater pool",
+          "The Living Spa",
+          "Complimentary yoga classes",
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Full-service fitness centre with cardio machines, free weights and a Peloton bike. The hotel also has an indoor pool, a spa and complimentary yoga classes.",
+      "summary_es": "Centro de fitness completo con máquinas de cardio, pesas libres y una bicicleta Peloton. El hotel también ofrece piscina cubierta, spa y clases de yoga gratuitas.",
+      "sources": [
+        "https://www.elmontesagrado.com/wellness",
+        "https://www.travelmyth.co.uk/Taos/Hotels/gym-four_star",
+        "https://www.booking.com/hotel/us/el-monte-sagrado-autograph-collection.html",
+        "https://www.hotelgyms.com/hotels/us/taos/el-monte-sagrado-resort-and-spa/248269",
+        "https://www.aaa.com/tripcanvas/hotel/el-monte-sagrado-AA131174",
+        "https://excelsior-hotels.com/hotel/elmontesagradoresortspa"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hilton Tapestry Collection, Hotel Don Fernando De Taos",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor swimming pool",
+          "Tennis court",
+          "Bar"
+        ],
+        "access": null
+      },
+      "summary_en": "Booking.com lists a fitness center among the hotel's amenities, with no equipment or hours details found.",
+      "summary_es": "Booking.com incluye un centro de fitness entre las instalaciones del hotel, sin detalles de equipamiento ni horarios.",
+      "sources": [
+        "https://www.booking.com/city/us/taos.html",
+        "https://www.booking.com/resorts/region/us/new-mexico.html",
+        "https://www.booking.com/airport/us/tsm.html",
+        "https://www.travelmyth.co.uk/Taos/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "WorldMark Taos",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/resort-at-taos.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Treadmills",
+          "Cardio machines"
+        ],
+        "extras": [
+          "Outdoor swimming pool",
+          "Hot tub",
+          "Game room"
+        ],
+        "access": null
+      },
+      "summary_en": "On-site fitness room with several treadmills and cardio machines, next to an outdoor pool and a hot tub.",
+      "summary_es": "Sala de fitness en el hotel con varias cintas de correr y máquinas de cardio, junto a una piscina exterior y un jacuzzi.",
+      "sources": [
+        "https://www.booking.com/hotel/us/resort-at-taos.html",
+        "https://www.booking.com/hotel/us/resort-at-taos.de.html",
+        "https://www.booking.com/city/us/taos.de.html",
+        "https://www.travelmyth.co.uk/Taos/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

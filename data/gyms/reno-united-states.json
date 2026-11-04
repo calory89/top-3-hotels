@@ -1,0 +1,82 @@
+{
+  "slug": "reno-united-states",
+  "city": "Reno",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Largest gym size stated in the sources, at about 7,000 sq ft with cardio, strength, rowing and a separate yoga room.",
+  "bestReason_es": "El gimnasio de mayor tamaño de los que describen las fuentes, de unos 7.000 pies cuadrados (650 m²), con cardio, fuerza, remo y una sala de yoga aparte.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Peppermill Resort Spa Casino",
+      "stars": 4,
+      "area": "South Virginia Street",
+      "bookingUrl": "https://www.booking.com/hotel/us/po-peppermill-resort-spa-casino-reno.html",
+      "website": null,
+      "gym": {
+        "sizeM2": 650,
+        "hours": null,
+        "equipment": [
+          "30 Precor bikes",
+          "Elliptical cross-trainers and treadmills",
+          "15 full-body workout machines",
+          "Racks of free weights",
+          "Aviron rowers"
+        ],
+        "extras": [
+          "Separate room for stretching and yoga",
+          "Full-service locker rooms with eucalyptus steam rooms",
+          "Sauna",
+          "Spa",
+          "Outdoor swimming pool"
+        ],
+        "access": "Included in the resort fee"
+      },
+      "summary_en": "A roughly 7,000 sq ft fitness area with cardio machines, free weights and rowers. A separate room serves stretching and yoga.",
+      "summary_es": "Una zona de fitness de unos 7.000 pies cuadrados con máquinas de cardio, pesas libres y remo. Una sala separada se usa para estiramientos y yoga.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Reno/Hotels/gym",
+        "https://www.booking.com/hotel/us/po-peppermill-resort-spa-casino-reno.es-mx.html",
+        "https://www.booking.com/hotel/us/po-peppermill-resort-spa-casino-reno.html",
+        "https://www.kayak.com/Reno-Hotels-Peppermill-Resort-Spa-Casino.32333.ksp"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Atlantis Casino Resort Spa",
+      "stars": 4,
+      "area": "Virginia Street",
+      "bookingUrl": "https://www.booking.com/hotel/us/atlantis-casino-resort-spa.html",
+      "website": "https://atlantiscasino.com",
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Precor Techno Gym cardio equipment",
+          "Active Wellness TVs on cardio machines"
+        ],
+        "extras": [
+          "Cardio theater",
+          "Complimentary infused water for recovery",
+          "Indoor and outdoor pools",
+          "Spa Atlantis"
+        ],
+        "access": null
+      },
+      "summary_en": "A fitness centre with Precor cardio equipment and a cardio theater, according to Travelmyth. The Travelmyth listing is marked as currently inactive, so the gym should be checked before booking.",
+      "summary_es": "Centro de fitness con equipos de cardio Precor y una sala de cardio, según Travelmyth. El listado de Travelmyth figura como inactivo, así que conviene verificar el gimnasio antes de reservar.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Reno/Hotels/gym",
+        "https://www.travelmyth.co.uk/Reno/Hotels/gym-five_star",
+        "https://www.booking.com/hotel/us/atlantis-casino-resort-spa.et.html",
+        "https://en.wikipedia.org/wiki/Atlantis_Casino_Resort_Spa"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

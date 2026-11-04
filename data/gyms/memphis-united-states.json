@@ -1,0 +1,92 @@
+{
+  "slug": "memphis-united-states",
+  "city": "Memphis",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Guest reviews describe its workout room as well-maintained and well-equipped.",
+  "bestReason_es": "Los huéspedes describen su sala de entrenamiento como bien mantenida y bien equipada.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "River Inn of Harbor Town",
+      "stars": 5,
+      "area": "Harbor Town (Mud Island)",
+      "bookingUrl": "https://www.booking.com/hotel/us/river-inn-of-harbor-town.html",
+      "website": "https://www.riverinnmemphis.com/",
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Cardio machines"
+        ],
+        "extras": [],
+        "access": "Available to registered hotel guests"
+      },
+      "summary_en": "A small on-site fitness room with cardio machines, described as tiny by Oyster reviewers. Hotel sources give conflicting star ratings (Travelmyth lists it as 5-star; HotelPlanner shows 4.0).",
+      "summary_es": "Una sala de fitness pequeña en el hotel, con máquinas de cardio; Oyster la describe como diminuta. Las fuentes dan categorías distintas (Travelmyth indica 5 estrellas; HotelPlanner muestra 4,0).",
+      "sources": [
+        "https://www.travelmyth.co.uk/Memphis/Hotels/gym-five_star",
+        "https://www.oyster.com/memphis/hotels/river-inn-of-harbor-town/photos/amenities/",
+        "https://www.oyster.com/memphis/hotels/river-inn-of-harbor-town/",
+        "https://www.hotelplanner.com/Hotels/228475/Reservations-River-Inn-of-Harbor-Town-Memphis-50-Harbor-Town-Sq-38103",
+        "https://www.riverinnmemphis.com/frequently-asked-questions",
+        "https://www.booking.com/hotel/us/river-inn-of-harbor-town.en-gb.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hilton Garden Inn Memphis Downtown Beale Street",
+      "stars": 4,
+      "area": "Downtown",
+      "bookingUrl": "https://www.booking.com/hotel/us/hilton-garden-inn-memphis-downtown-tn.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Workout room described by guests as well-equipped"
+        ],
+        "extras": [
+          "Pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Guest reviews praise the workout room as well-maintained and well-equipped. Size, hours and equipment list are not published in the sources checked.",
+      "summary_es": "Los comentarios de huéspedes elogian la sala de entrenamiento por estar bien mantenida y bien equipada. El tamaño, los horarios y la lista de equipos no aparecen en las fuentes consultadas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Memphis/Hotels/gym-four_star",
+        "https://www.booking.com/fourstars/city/us/memphis.html",
+        "https://www.booking.com/hotel/us/hilton-garden-inn-memphis-downtown-tn.en-gb.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Holiday Inn & Suites Memphis - Wolfchase Galleria by IHG",
+      "stars": 3,
+      "area": "Cordova (Wolfchase Galleria)",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Guest reviews call the fitness centre generally adequate, though some mention temperature and cleanliness problems. No size or equipment details were found.",
+      "summary_es": "Los huéspedes consideran que el centro de fitness es en general adecuado, aunque algunos mencionan problemas de temperatura y limpieza. No se encontraron datos de tamaño ni de equipamiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Memphis/Hotels/gym-three_star",
+        "https://www.booking.com/city/us/memphis.en-gb.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

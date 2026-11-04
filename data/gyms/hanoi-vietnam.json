@@ -1,0 +1,78 @@
+{
+  "slug": "hanoi-vietnam",
+  "city": "Hanoi",
+  "country": "Vietnam",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Gym with free weights, cardio and strength machines, open 24 hours, according to the hotel listing and guest reviews.",
+  "bestReason_es": "Gimnasio con peso libre, máquinas de cardio y de fuerza, abierto 24 horas según la ficha del hotel y las reseñas de huéspedes.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "JW Marriott Hotel Hanoi",
+      "stars": 5,
+      "area": "Me Tri",
+      "bookingUrl": "https://www.booking.com/hotel/vn/jw-marriott-hanoi.html",
+      "website": "https://www.marriott.com/en-us/hotels/hanjw-jw-marriott-hotel-hanoi/experiences/",
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Free weights",
+          "Strength equipment",
+          "Weight machines",
+          "Treadmills",
+          "Elliptical machines",
+          "Exercise bikes",
+          "Technogym machines (per guest review)"
+        ],
+        "extras": [
+          "Indoor pool",
+          "Sauna",
+          "Steam room and jacuzzi in the locker rooms",
+          "Separate room for group classes such as yoga",
+          "Trainers available on request"
+        ],
+        "access": "Complimentary for hotel guests"
+      },
+      "summary_en": "The fitness centre has cardio, strength and free-weight equipment and is open around the clock. Guests describe it as sitting beside the indoor pool and sauna area.",
+      "summary_es": "El centro de fitness cuenta con equipos de cardio, de fuerza y de peso libre, y abre las 24 horas. Los huéspedes lo describen junto a la piscina cubierta y la zona de sauna.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Hanoi/Hotels/gym-five_star",
+        "https://www.marriott.com/en-us/hotels/hanjw-jw-marriott-hotel-hanoi/experiences/",
+        "https://www.tripadvisor.com/Hotel_Review-g23230534-d4042083-Reviews-JW_Marriott_Hotel_Hanoi-Me_Tri_Hanoi.html",
+        "https://www.tripadvisor.in/Hotel_Feature-g23230534-d4042083-zft9188-JW_Marriott_Hotel_Hanoi.html",
+        "https://finelinetravels.com/2015/01/23/jw-marriott-hanoi-hotel-accommodation-review/",
+        "https://www.booking.com/hotel/vn/jw-marriott-hanoi.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Aira Boutique Hanoi Hotel & Spa",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Rooftop pool",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "A guest review summary describes the gym as small, with essential equipment for basic workouts. The hotel also has a rooftop pool and a spa.",
+      "summary_es": "El resumen de reseñas de huéspedes describe el gimnasio como pequeño, con el equipo básico para entrenar. El hotel también tiene piscina en la azotea y spa.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Hanoi/Hotels/gym-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

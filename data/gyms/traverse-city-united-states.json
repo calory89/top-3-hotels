@@ -1,0 +1,51 @@
+{
+  "slug": "traverse-city-united-states",
+  "city": "Traverse City",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "A 100,000 sq ft health club with a weight room, cardio studio and personal training.",
+  "bestReason_es": "Club de salud de 100.000 pies cuadrados con sala de pesas, estudio de cardio y entrenamiento personal.",
+  "luxuryNote": "No 5-star hotel with a confirmed gym in the city",
+  "tiers": {
+    "luxury": null,
+    "standard": {
+      "hotel": "Grand Traverse Resort and Spa",
+      "stars": 4,
+      "area": "Acme",
+      "bookingUrl": "https://www.booking.com/hotel/us/grand-traverse-resort-and-spa.html",
+      "website": "https://www.grandtraverseresort.com/",
+      "gym": {
+        "sizeM2": 9290,
+        "hours": null,
+        "equipment": [
+          "Weight room",
+          "Cardio-fitness studio",
+          "Free-weight studio"
+        ],
+        "extras": [
+          "Two indoor pools",
+          "Spa with sauna",
+          "Five indoor tennis courts",
+          "Aerobics and yoga studio",
+          "Personal training",
+          "Indoor and outdoor pickleball courts"
+        ],
+        "access": "Official site says the health club is open to resort guests and members; Booking.com lists the fitness centre as an additional charge"
+      },
+      "summary_en": "The resort's health club covers about 100,000 sq ft, with a weight room, cardio studio and free-weight studio. Personal training, aerobics and yoga classes, two indoor pools and a spa are part of the same complex.",
+      "summary_es": "El club de salud del complejo ocupa unos 100.000 pies cuadrados e incluye sala de pesas, estudio de cardio y zona de peso libre. El mismo complejo ofrece entrenamiento personal, clases de aeróbic y yoga, dos piscinas cubiertas y spa.",
+      "sources": [
+        "https://www.grandtraverseresort.com/wellness/health-club/",
+        "https://www.grandtraverseresort.com/stay/amenities",
+        "https://www.booking.com/hotel/us/grand-traverse-resort-and-spa.html",
+        "https://www.hotelgyms.com/hotels/us/traverse-city/grand-traverse-resort-and-spa/h19497",
+        "https://www.travelmyth.co.uk/Traverse-City/Hotels/gym-four_star"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "budget": null
+  }
+}

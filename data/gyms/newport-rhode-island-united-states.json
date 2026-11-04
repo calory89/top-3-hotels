@@ -1,0 +1,73 @@
+{
+  "slug": "newport-rhode-island-united-states",
+  "city": "Newport, Rhode Island",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "The only gym found here with its own room beside the spa, free weights and a Peloton bike.",
+  "bestReason_es": "El único gimnasio encontrado aquí con sala propia junto al spa, pesas libres y una bicicleta Peloton.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Vanderbilt, Auberge Resorts Collection",
+      "stars": 5,
+      "area": "Central Newport",
+      "bookingUrl": "https://www.booking.com/hotel/us/vanderbilt-hall.html",
+      "website": "https://auberge.com/vanderbilt/wellness/fitness-center/",
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Free weights",
+          "Fitness machines with built-in cable television and computerized workout programs",
+          "Peloton bike"
+        ],
+        "extras": [
+          "Spa pool",
+          "Outdoor swimming pool",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "The gym sits next to the spa and offers free weights and machines with built-in screens. A Peloton is among the equipment.",
+      "summary_es": "El gimnasio está junto al spa y ofrece pesas libres y máquinas con pantallas integradas. Entre el equipamiento hay una Peloton.",
+      "sources": [
+        "https://auberge.com/vanderbilt/wellness/fitness-center/",
+        "https://www.booking.com/fivestars/city/us/newport-us.html",
+        "https://www.booking.com/hotel/us/vanderbilt-hall.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Newport Marriott Hotel & Spa",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Essential fitness equipment (described as moderately equipped)"
+        ],
+        "extras": [
+          "Indoor pool",
+          "Full service spa"
+        ],
+        "access": null
+      },
+      "summary_en": "HotelGyms.com gives the hotel's fitness centre a Good rating and describes it as moderately equipped. A guest review on Yelp praises the gym.",
+      "summary_es": "HotelGyms.com otorga al centro de fitness del hotel una valoración de bueno y lo describe como de equipamiento moderado. Una reseña de un huésped en Yelp elogia el gimnasio.",
+      "sources": [
+        "https://www.hotelgyms.com/hotels/us/newport/newport-marriott-hotel-spa/h1122",
+        "https://www.booking.com/fourstars/city/us/newport-us.html",
+        "https://www.yelp.com/search?find_desc=Hotel+Gym&find_loc=Newport%2C+RI"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

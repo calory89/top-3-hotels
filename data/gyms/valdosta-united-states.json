@@ -1,0 +1,91 @@
+{
+  "slug": "valdosta-united-states",
+  "city": "Valdosta",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Gym with the most specific guest feedback among the picks, covering equipment condition and opening hours.",
+  "bestReason_es": "Gimnasio con los comentarios de huéspedes más concretos de las opciones elegidas, sobre el estado del equipo y el horario.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Comfort Suites Valdosta Mall Area",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Outdoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Travelmyth lists it as the only 5-star hotel in Valdosta with a gym. No gym size, hours or equipment were found in the sources.",
+      "summary_es": "Travelmyth lo incluye como el único hotel de 5 estrellas de Valdosta con gimnasio. En las fuentes no se encontraron el tamaño, el horario ni el equipo del gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Valdosta/Hotels/gym-five_star",
+        "https://www.booking.com/city/us/valdosta.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Country Inn & Suites by Radisson, Valdosta, GA",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Booking.com describes an on-site gym alongside an indoor pool. No gym size or equipment details were found.",
+      "summary_es": "Booking.com describe un gimnasio en el propio hotel junto a una piscina cubierta. No se encontraron datos sobre el tamaño ni el equipo del gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Valdosta/Hotels/gym-four_star",
+        "https://www.booking.com/budget/city/us/valdosta.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Drury Plaza Hotel Valdosta",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "Open until 11:00 PM (per guest review summary)",
+        "equipment": [
+          "Treadmills",
+          "Stretching mats"
+        ],
+        "extras": [
+          "Indoor pool",
+          "Outdoor pool",
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Guest reviews describe the gym as clean and modern, with stretching mats and treadmills, open until 11 PM. Some equipment, including treadmills, has been reported out of order.",
+      "summary_es": "Las opiniones de huéspedes describen el gimnasio como limpio y moderno, con colchonetas de estiramiento y cintas de correr, abierto hasta las 23:00. Algunos equipos, entre ellos cintas de correr, han aparecido averiados según los comentarios.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Valdosta/Hotels/gym-three_star",
+        "https://www.travelmyth.co.uk/Valdosta/Hotels/gym",
+        "https://www.booking.com/city/us/valdosta.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

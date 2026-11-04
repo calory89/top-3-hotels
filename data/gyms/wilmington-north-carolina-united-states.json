@@ -1,0 +1,63 @@
+{
+  "slug": "wilmington-north-carolina-united-states",
+  "city": "Wilmington, North Carolina",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Only hotel tier with a gym source that also lists a pool on site; gym details are limited to 'fitness center'.",
+  "bestReason_es": "Es el único nivel con un gimnasio confirmado y una piscina en el mismo hotel; los datos del gimnasio son limitados.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": null,
+    "standard": {
+      "hotel": "DoubleTree by Hilton Wilmington, NC",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/wilmington-market-street.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Indoor swimming pool",
+          "Restaurant"
+        ],
+        "access": null
+      },
+      "summary_en": "Listed with a fitness center and an indoor pool. No size, equipment or opening hours were found in the sources checked.",
+      "summary_es": "Consta con un centro de fitness y una piscina cubierta. En las fuentes consultadas no se encontraron el tamaño, el equipamiento ni el horario.",
+      "sources": [
+        "https://www.booking.com/fourstars/city/us/wilmington.html",
+        "https://www.booking.com/hotel/us/wilmington-market-street.html",
+        "https://www.cozycozy.com/us/wilmington-hotels",
+        "https://www.hotel.com.au/wilmington-north-carolina/wilmington-north-carolina-hotels-with-a-gym.htm"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Tru by Hilton Wilmington",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a fitness centre among its facilities. No size, equipment or opening hours were found in the sources checked.",
+      "summary_es": "Figura con un centro de fitness entre sus instalaciones. En las fuentes consultadas no se encontraron el tamaño, el equipamiento ni el horario.",
+      "sources": [
+        "https://www.hotel.com.au/wilmington-north-carolina/wilmington-north-carolina-hotels-with-a-gym.htm",
+        "https://hotels-with-gym.com/wilmington-united-states-2/"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

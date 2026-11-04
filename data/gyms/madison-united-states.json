@@ -1,0 +1,43 @@
+{
+  "slug": "madison-united-states",
+  "city": "Madison",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "24-hour gym with cardio machines and free weights, according to the hotel's own site.",
+  "bestReason_es": "Gimnasio de 24 horas con máquinas de cardio y peso libre, según la propia web del hotel.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": null,
+    "standard": {
+      "hotel": "Best Western Premier Park Hotel",
+      "stars": 4,
+      "area": "Capitol Square, downtown",
+      "bookingUrl": null,
+      "website": "https://www.parkhotelmadison.com/",
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Cardio machines",
+          "Free weights"
+        ],
+        "extras": [
+          "Heated indoor pool",
+          "Wellness room"
+        ],
+        "access": null
+      },
+      "summary_en": "The on-site gym is open 24 hours and has cardio machines and free weights. A heated indoor pool is also available.",
+      "summary_es": "El gimnasio del hotel está abierto las 24 horas y cuenta con máquinas de cardio y peso libre. También hay una piscina cubierta climatizada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Madison/Hotels/gym-four_star",
+        "https://www.parkhotelmadison.com/the-hotel"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "slug": "san-diego-unitedstates",
+  "city": "San Diego",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "A branded fitness club attached to the hotel, with about 200 cardio and weight machines, open to hotel guests.",
+  "bestReason_es": "Club de fitness con marca propia, unido al hotel, con unas 200 máquinas de cardio y pesas, abierto a los huéspedes del hotel.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "InterContinental San Diego by IHG",
+      "stars": 5,
+      "area": "Downtown San Diego",
+      "bookingUrl": "https://www.booking.com/hotel/us/intercontinental-hotels-san-diego.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Bay views from the health and wellness center",
+          "Personalized video wall",
+          "Outdoor yoga terrace",
+          "Outdoor swimming pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Health and wellness center with San Diego Bay views, a video wall and an outdoor yoga terrace. Travelmyth guest review summaries describe the gym as impressive, with glass views and quality equipment.",
+      "summary_es": "Centro de salud y bienestar con vistas a la bahía de San Diego, una pantalla de vídeo y una terraza de yoga al aire libre. Los resúmenes de reseñas de Travelmyth describen el gimnasio como destacado, con amplios ventanales y equipamiento de calidad.",
+      "sources": [
+        "https://www.travelmyth.co.uk/San-Diego/Hotels/gym-five_star",
+        "https://www.booking.com/fivestars/city/us/san-diego.html",
+        "https://www.booking.com/hotel/us/intercontinental-hotels-san-diego.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "The Westgate Hotel",
+      "stars": 4,
+      "area": "Downtown San Diego",
+      "bookingUrl": "https://www.booking.com/hotel/us/the-westgate.html",
+      "website": "https://www.westgatehotel.com/",
+      "gym": {
+        "sizeM2": null,
+        "hours": "Fitness club and pool: Mon-Fri 5am-10pm; Sat-Sun 7am-7pm",
+        "equipment": [
+          "About 200 cardio and weight machines",
+          "Life Fitness equipment",
+          "Pelotons",
+          "Free weights"
+        ],
+        "extras": [
+          "Rooftop heated Junior Olympic-size pool",
+          "Sauna and steam room",
+          "Group fitness classes",
+          "Spa",
+          "Running track around the pool deck"
+        ],
+        "access": "Included for all hotel guests"
+      },
+      "summary_en": "AquaVie Fitness + Wellness Club is a four-floor club next to the hotel, open to its guests. It has about 200 cardio and weight machines, a rooftop pool and a running track around the pool deck.",
+      "summary_es": "AquaVie Fitness + Wellness Club es un club de cuatro plantas junto al hotel, abierto a sus huéspedes. Tiene unas 200 máquinas de cardio y pesas, una piscina en la azotea y una pista para correr alrededor de la zona de piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/San-Diego/Hotels/gym-four_star",
+        "https://www.booking.com/fourstars/city/us/san-diego.html",
+        "https://www.booking.com/hotel/us/the-westgate.html",
+        "https://www.aquaviewellness.com/westgate/",
+        "https://www.travelzoo.com/local-deals/san-diego/spa/446704/aquavie-fitness-wellness-club/",
+        "https://wanderlog.com/place/details/1735133/aquavie-fitness--wellness-club",
+        "https://www.sandiego.org/members/the-westgate-hotel/876",
+        "https://thesandiegosun.com/working-in-the-city-the-westgate-hotel/"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "budget": null
+  }
+}

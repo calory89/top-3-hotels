@@ -1,0 +1,47 @@
+{
+  "slug": "franklin-united-states",
+  "city": "Franklin",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "The only Franklin hotel with a confirmed gym, a fitness centre with free weights, a treadmill and an elliptical machine.",
+  "bestReason_es": "El único hotel de Franklin con gimnasio confirmado: un centro de fitness con pesas libres, cinta de correr y elíptica.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
+  "tiers": {
+    "luxury": null,
+    "standard": null,
+    "budget": {
+      "hotel": "Hampton Inn Franklin, NC",
+      "stars": 3,
+      "area": "East of downtown Franklin, Cunningham Road",
+      "bookingUrl": "https://www.booking.com/hotel/us/hampton-inn-franklin1.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Free weights",
+          "Treadmill",
+          "Elliptical machine",
+          "Weight machines"
+        ],
+        "extras": [
+          "Seasonal outdoor pool"
+        ],
+        "access": "Fitness centre listed as free for guests"
+      },
+      "summary_en": "A 3-star hotel on Cunningham Road whose fitness centre has free weights, a treadmill and an elliptical machine. Size and opening hours could not be confirmed.",
+      "summary_es": "Hotel de 3 estrellas en Cunningham Road cuyo centro de fitness cuenta con pesas libres, cinta de correr y elíptica. No se pudieron confirmar el tamaño ni el horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Franklin/Hotels/gym",
+        "https://www.booking.com/reviews/us/hotel/hampton-inn-franklin1.html",
+        "https://www.google.com/travel/hotels/entity/ChgI8sD7nJHS4YvzARoLL2cvMXRmanJmMGgQAQ",
+        "https://hampton-inn-28734.northcarolina-hotels.net/en/",
+        "https://www.booking.com/hotel/us/hampton-inn-franklin1.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

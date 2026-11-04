@@ -1,0 +1,101 @@
+{
+  "slug": "portland-unitedstates",
+  "city": "Portland",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "A 4,000 sq ft fitness center on the 19th floor with free weights up to 100 lbs, open 24 hours.",
+  "bestReason_es": "Un gimnasio de 4.000 pies cuadrados en la planta 19, con pesas libres de hasta 100 libras y abierto las 24 horas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Ritz-Carlton, Portland",
+      "stars": 5,
+      "area": "Downtown",
+      "bookingUrl": "https://www.booking.com/hotel/us/the-ritz-carlton-portland.html",
+      "website": "https://www.ritzcarlton.com/en/hotels/pdxrz-the-ritz-carlton-portland/overview/",
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Free weights up to 100 lbs",
+          "Technogym cardio and strength equipment",
+          "Peloton bikes",
+          "Cable and resistance equipment",
+          "Yoga and movement studio"
+        ],
+        "extras": [
+          "Infinity pool on the 19th floor",
+          "Ritz-Carlton Spa with five treatment rooms",
+          "Saunas and steam rooms"
+        ],
+        "access": "Complimentary for hotel guests"
+      },
+      "summary_en": "The 4,000 sq ft fitness center sits on the 19th floor beside the infinity pool and spa. It combines cardio, cable and free weight equipment, and it is open around the clock.",
+      "summary_es": "El gimnasio de 4.000 pies cuadrados está en la planta 19, junto a la piscina infinita y el spa. Combina equipos de cardio, cable y peso libre, y abre las 24 horas.",
+      "sources": [
+        "https://www.booking.com/fivestars/city/us/portland.html",
+        "https://www.ritzcarlton.com/en/hotels/pdxrz-the-ritz-carlton-portland/experiences/",
+        "https://theluxuryeditor.com/accommodation/the-ritz-carlton-portland/",
+        "https://www.booking.com/hotel/us/the-ritz-carlton-portland.en-gb.html",
+        "https://www.travelmyth.co.uk/Portland/Hotels/gym-five_star"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "The Heathman Hotel",
+      "stars": 4,
+      "area": "Downtown Portland, Cultural District",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Peloton bikes",
+          "Precor machines",
+          "Free weights",
+          "Lululemon MIRROR"
+        ],
+        "extras": [
+          "Yoga classes",
+          "Aerobics classes"
+        ],
+        "access": null
+      },
+      "summary_en": "The historic downtown hotel has a 24-hour fitness center with Peloton bikes, Precor machines and free weights.",
+      "summary_es": "Este hotel histórico del centro tiene un gimnasio abierto las 24 horas, con bicicletas Peloton, máquinas Precor y pesas libres.",
+      "sources": [
+        "https://theluxuryeditor.com/accommodation/heathman-hotel-portland/",
+        "https://www.hotels.com/ho114075/the-heathman-hotel-portland-united-states-of-america/",
+        "https://www.travelmyth.co.uk/Portland/Hotels/gym-four_star",
+        "https://www.momondo.com/hotels/portland/The-Heathman-Hotel.mhd35626.ksp"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Aloft by Marriott Portland Airport at Cascade Station",
+      "stars": 3,
+      "area": "Cascade Station, near Portland Airport",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Travelmyth lists a gym at this 3-star hotel near the airport. Equipment, hours and guest comments about the gym were not confirmed.",
+      "summary_es": "Travelmyth indica que este hotel de 3 estrellas cerca del aeropuerto tiene gimnasio. No se confirmaron el equipamiento, el horario ni opiniones de huéspedes sobre el gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Portland/Hotels/gym"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

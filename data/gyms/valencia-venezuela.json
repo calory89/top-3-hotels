@@ -1,0 +1,89 @@
+{
+  "slug": "valencia-venezuela",
+  "city": "Valencia",
+  "country": "Venezuela",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Its official site describes a fully equipped fitness centre alongside a spa and swimming pool.",
+  "bestReason_es": "Su web oficial describe un centro de fitness totalmente equipado junto a un spa y una piscina.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hesperia WTC Valencia",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": null,
+      "website": "https://www.hesperia.com/en/hotel-hesperia-wtc-valencia/",
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": null,
+        "extras": [
+          "Spa",
+          "Swimming pool"
+        ],
+        "access": null
+      },
+      "summary_en": "The hotel's official FAQ says guests can use a fully equipped fitness centre during their stay. Size, equipment list and opening hours were not found in the sources checked.",
+      "summary_es": "Las preguntas frecuentes de la web oficial indican que los huéspedes pueden usar un centro de fitness totalmente equipado durante su estancia. No se encontraron en las fuentes revisadas el tamaño, el equipamiento ni el horario.",
+      "sources": [
+        "https://www.hesperia.com/en/hotel-hesperia-wtc-valencia/",
+        "https://www.google.co.ve/travel/hotels/carabobo-hotels",
+        "https://www.trip.com/hotels/valencia-3-hotels-list-6249/"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "GH Guaparo Suites",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": null,
+        "extras": [
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "A 4-star hotel in Valencia whose listing includes a gym among its facilities. Trip.com also reports fitness facilities and spa services. No size or equipment details were found.",
+      "summary_es": "Hotel de 4 estrellas en Valencia cuyo listado incluye un gimnasio entre sus instalaciones. Trip.com también indica instalaciones de fitness y servicios de spa. No se encontraron datos de tamaño ni de equipamiento.",
+      "sources": [
+        "https://www.google.co.ve/travel/hotels/carabobo-hotels",
+        "https://www.trip.com/hotels/valencia-3-hotels-list-6249/",
+        "https://www.btravel.com/hoteles/valencia-valencia-carabobo"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel & Casino Internacional Valencia",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": null,
+        "extras": [
+          "Outdoor swimming pool",
+          "Restaurant",
+          "Bar"
+        ],
+        "access": null
+      },
+      "summary_en": "A 3-star hotel whose listed amenities include a gym, alongside an outdoor pool and restaurant. No other gym details were found.",
+      "summary_es": "Hotel de 3 estrellas cuyas instalaciones incluyen un gimnasio, junto a una piscina exterior y restaurante. No se encontraron otros datos sobre el gimnasio.",
+      "sources": [
+        "https://www.google.co.ve/travel/hotels/urbanizaci%C3%B3n-carabobo-hotels"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

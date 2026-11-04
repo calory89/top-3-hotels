@@ -1,0 +1,65 @@
+{
+  "slug": "st-augustine-united-states",
+  "city": "St. Augustine",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Cardio machines with personal screens, a wide free-weight selection and 24-hour access.",
+  "bestReason_es": "Máquinas de cardio con pantallas individuales, una amplia selección de peso libre y acceso las 24 horas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Comfort Suites St Augustine Historic District Area",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Outdoor swimming pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Booking.com lists this hotel among its 5-star properties in Florida, with a fitness center among its amenities.",
+      "summary_es": "Booking.com lo incluye entre sus hoteles de 5 estrellas en Florida, con gimnasio entre sus servicios.",
+      "sources": [
+        "https://www.booking.com/fivestars/region/us/florida.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "DoubleTree by Hilton St. Augustine Historic District",
+      "stars": null,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24-hour",
+        "equipment": [
+          "Cardio machines with personal TVs and free earbuds",
+          "Large selection of free weights"
+        ],
+        "extras": [
+          "Heated outdoor pool",
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Guests get cardio machines with individual screens and a broad free-weight selection, open around the clock. Star rating not confirmed by the sources checked.",
+      "summary_es": "Los huéspedes disponen de máquinas de cardio con pantallas individuales y una amplia selección de peso libre, abierto las 24 horas. Categoría de estrellas no confirmada por las fuentes consultadas.",
+      "sources": [
+        "https://www.oyster.com/st-augustine/hotels/doubletree-by-hilton-hotel-st-augustine-historic-district/",
+        "https://www.expedia.com/St-Augustine-Hotels-DoubleTree-By-Hilton-Hotel-St-Augustine-Historic-District.h14483.Hotel-Information"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

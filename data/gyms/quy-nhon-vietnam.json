@@ -1,0 +1,71 @@
+{
+  "slug": "quy-nhon-vietnam",
+  "city": "Quy Nhon",
+  "country": "Vietnam",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Fleur de Lys has the best-documented gym in the city, with 24-hour free access and free weights plus machines.",
+  "bestReason_es": "Fleur de Lys tiene el gimnasio mejor documentado de la ciudad, con acceso gratuito las 24 horas, pesas libres y máquinas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Grand Hyams Hotel - Quy Nhon Beach",
+      "stars": 5,
+      "area": "Le Loi ward",
+      "bookingUrl": "https://www.booking.com/hotel/vn/grand-hyams-quy-nhon-beach-quy-nhon1.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Fitness studio with fitness classes"
+        ],
+        "access": null
+      },
+      "summary_en": "Booking.com lists a fitness centre at this five-star beachfront hotel. A fitness studio with classes is mentioned, but no size or equipment list was found.",
+      "summary_es": "Booking.com indica que este hotel de cinco estrellas frente a la playa tiene centro de fitness. Se menciona un estudio de fitness con clases, pero no encontramos el tamaño ni la lista de equipos.",
+      "sources": [
+        "https://www.booking.com/fivestars/city/vn/quy-nhon.html",
+        "https://www.booking.com/hotel/vn/grand-hyams-quy-nhon-beach-quy-nhon1.html",
+        "https://quynhon.spahotels.guru/",
+        "https://sg.trip.com/hotels/star5/city/vn/qui-nhon.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Fleur de Lys Hotel Quy Nhon",
+      "stars": 4,
+      "area": "Le Loi ward",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Dumbbells",
+          "Barbells",
+          "Machines for arms, chest and legs"
+        ],
+        "extras": [
+          "Spa",
+          "Outdoor pool"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "The gym is open 24 hours a day at no extra cost and sits next to the spa. It has dumbbells, barbells and machines for arms, chest and legs.",
+      "summary_es": "El gimnasio abre las 24 horas sin coste adicional y está junto al spa. Tiene mancuernas, barras y máquinas para brazos, pecho y piernas.",
+      "sources": [
+        "https://vnexpress.net/trai-nghiem-da-dich-vu-tai-fleur-de-lys-hotel-quy-nhon-4754128.html",
+        "https://www.expedia.com/Quy-Nhon-Hotels-Fleur-De-Lys-Hotel-Quy-Nhon.h74257079.Hotel-Information",
+        "https://www.booking.com/fourstars/city/vn/quy-nhon.html",
+        "https://www.travelmyth.co.uk/Quy-Nhon/Hotels/gym"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

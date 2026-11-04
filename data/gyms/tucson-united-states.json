@@ -1,0 +1,101 @@
+{
+  "slug": "tucson-united-states",
+  "city": "Tucson",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "The only shortlisted gym with a stated size (about 1,450 sq ft), 24-hour access and free weights.",
+  "bestReason_es": "Es el único gimnasio de la lista con superficie indicada (unos 1.450 pies cuadrados), acceso las 24 horas y zona de peso libre.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "JW Marriott Tucson Starr Pass Resort",
+      "stars": 5,
+      "area": "Starr Pass",
+      "bookingUrl": "https://www.booking.com/hotel/us/rjw-marriott-tucson-star-pass-resort.html",
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Extensive spa",
+          "Three outdoor swimming pools",
+          "Multiple hot tubs"
+        ],
+        "access": null
+      },
+      "summary_en": "Travelmyth lists it as a 5-star resort with a gym, described as a large fitness center with various equipment. Booking.com describes an extensive spa and three outdoor pools.",
+      "summary_es": "Travelmyth lo incluye como resort de 5 estrellas con gimnasio, descrito como un centro de fitness amplio con equipamiento variado. Booking.com indica un spa extenso y tres piscinas exteriores.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Tucson/Hotels/gym-five_star",
+        "https://www.travelmyth.co.uk/Tucson/Hotels/gym",
+        "https://www.booking.com/hotel/us/rjw-marriott-tucson-star-pass-resort.html",
+        "https://www.booking.com/parking/city/us/tucson.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Omni Tucson National Resort & Spa",
+      "stars": 4,
+      "area": "Oro Valley / northwest Tucson",
+      "bookingUrl": "https://www.booking.com/hotel/us/omni-tucson-national-resort.html",
+      "website": null,
+      "gym": {
+        "sizeM2": 134.7,
+        "hours": "24h",
+        "equipment": [
+          "Free weights",
+          "Weight resistance machines",
+          "Treadmills",
+          "Stair steppers",
+          "Ellipticals",
+          "Peloton stationary bikes"
+        ],
+        "extras": [
+          "Mokara Spa (9,000 sq ft)",
+          "Two outdoor pools",
+          "Two 18-hole golf courses"
+        ],
+        "access": null
+      },
+      "summary_en": "The fitness center is described as 1,450 sq ft, open 24 hours, with free weights, treadmills, ellipticals and Peloton bikes. Booking.com lists the resort as 4 stars and mentions a 9,000 sq ft spa.",
+      "summary_es": "El centro de fitness tiene 1.450 pies cuadrados, abre las 24 horas y cuenta con pesas libres, cintas, elípticas y bicicletas Peloton. Booking.com indica 4 estrellas y menciona un spa de 9.000 pies cuadrados.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Tucson/Hotels/gym-four_star",
+        "https://www.travelmyth.co.uk/Tucson/Hotels/gym",
+        "https://www.booking.com/hotel/us/omni-tucson-national-resort.html",
+        "https://www.booking.com/accessible-traveling/city/us/tucson.en-gb.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Best Western InnSuites Tucson Foothills Hotel & Suites",
+      "stars": 3,
+      "area": "North Oracle Road",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Heated pool",
+          "Tennis courts"
+        ],
+        "access": null
+      },
+      "summary_en": "Travelmyth lists it as a 3-star hotel with a gym, which it describes as small and basic, with limited equipment. The hotel also has a heated pool and tennis courts.",
+      "summary_es": "Travelmyth lo incluye como hotel de 3 estrellas con gimnasio, que describe como pequeño y básico, con equipamiento limitado. El hotel también tiene piscina climatizada y pistas de tenis.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Tucson/Hotels/gym-three_star",
+        "https://www.booking.com/parking/city/us/tucson.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

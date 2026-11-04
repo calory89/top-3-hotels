@@ -1,0 +1,93 @@
+{
+  "slug": "montevideo-uruguay",
+  "city": "Montevideo",
+  "country": "Uruguay",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Life Fitness cardio machines and free weights, plus a heated indoor pool.",
+  "bestReason_es": "Máquinas cardio Life Fitness y peso libre, además de una piscina cubierta climatizada.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hyatt Centric Montevideo",
+      "stars": 5,
+      "area": "Pocitos",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [
+          "Life Fitness treadmills, ellipticals and bikes",
+          "Free weights"
+        ],
+        "extras": [
+          "Heated indoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Gym with Life Fitness cardio machines and free weights, next to a heated indoor pool.",
+      "summary_es": "Gimnasio con máquinas cardio Life Fitness y peso libre, junto a una piscina cubierta climatizada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Montevideo/Hotels/gym",
+        "https://www.travelmyth.co.uk/Montevideo/Hotels/gym-five_star",
+        "https://www.booking.com/fivestars/city/uy/montevideo.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Dazzler by Wyndham Montevideo",
+      "stars": 4,
+      "area": "Pocitos",
+      "bookingUrl": null,
+      "website": "https://dazzlermontevideo.com/",
+      "gym": {
+        "sizeM2": null,
+        "hours": "24h",
+        "equipment": [
+          "Technogym equipment"
+        ],
+        "extras": [
+          "Ananda Wellness & Spa with sauna and hydromassage",
+          "Seasonal rooftop pool with panoramic views"
+        ],
+        "access": "Exclusive to hotel guests"
+      },
+      "summary_en": "Technogym gym open 24 hours for hotel guests, next to a wellness area with sauna.",
+      "summary_es": "Gimnasio Technogym abierto las 24 horas para huéspedes, junto a un área de bienestar con sauna.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Montevideo/Hotels/gym",
+        "https://dazzlermontevideo.com/",
+        "https://www.booking.com/fourstars/city/uy/montevideo.html",
+        "https://www.kayak.co.in/Montevideo-Hotels-Dazzler-Montevideo.553157.ksp"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hampton By Hilton Montevideo Carrasco",
+      "stars": 3,
+      "area": "Carrasco",
+      "bookingUrl": null,
+      "website": null,
+      "gym": {
+        "sizeM2": null,
+        "hours": null,
+        "equipment": [],
+        "extras": [
+          "Outdoor pool with limited hours"
+        ],
+        "access": null
+      },
+      "summary_en": "Spacious gym that guests describe as well equipped, though it can get warm.",
+      "summary_es": "Gimnasio amplio que los huéspedes describen como bien equipado, aunque a veces resulta caluroso.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Montevideo/Hotels/gym-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}
