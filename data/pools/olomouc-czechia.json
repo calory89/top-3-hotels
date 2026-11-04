@@ -1,0 +1,83 @@
+{
+  "slug": "olomouc-czechia",
+  "city": "Olomouc",
+  "country": "Czechia",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor pool with sauna and hot tub at a 4-star hotel in the city centre, usable all year.",
+  "bestReason_es": "Piscina cubierta con sauna y jacuzzi en un hotel de 4 estrellas en el centro de la ciudad, disponible todo el año.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Central Park Flora",
+      "stars": 4,
+      "area": "Centre, near Smetanovy Sady park",
+      "bookingUrl": null,
+      "website": "https://flora.czechhotel.net/en/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Hot tub",
+          "Foot bath",
+          "Spa and wellness centre",
+          "Sun terrace"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool inside the hotel's wellness area, with a sauna and hot tub. Sources list it as a 4-star property, while two booking sites show 3 stars.",
+      "summary_es": "Piscina cubierta dentro del área de bienestar del hotel, con sauna y jacuzzi. Las fuentes lo califican de 4 estrellas, aunque dos webs de reservas indican 3.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Olomouc/Hotels/pool-four_star",
+        "https://www.travelmyth.com/Olomouc/Hotels/CENTRAL-PARK-FLORA_tmid88009",
+        "https://flora.czechhotel.net/en/",
+        "https://flora.czechhotels.info/en/",
+        "https://in.trip.com/hotels/olomouc-hotel-detail-3002647/flora/",
+        "https://www.trivago.com/en-US/oar/hotel-central-park-flora-olomouc?search=100-319706",
+        "https://ie.hotels.com/ho332377/hotel-flora-olomouc-czech-republic/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "NH Collection Olomouc Congress",
+      "stars": 4,
+      "area": "Historic centre",
+      "bookingUrl": null,
+      "website": "https://www.minorhotels.com/en/destinations/czech-republic/olomouc/nh-collection-olomouc-congress",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa",
+          "Sauna",
+          "Whirlpool",
+          "Gym",
+          "Outdoor hotel terrace"
+        ],
+        "access": "Guests use the pool at the adjoining Omega Sports Centre"
+      },
+      "summary_en": "Swimming pool located in the adjoining Omega Sports Centre, which hotel guests can access. The spa there has saunas and a whirlpool.",
+      "summary_es": "Piscina situada en el Omega Sports Centre contiguo, al que pueden acceder los huéspedes del hotel. El spa de ese centro cuenta con saunas y jacuzzi.",
+      "sources": [
+        "https://www.minorhotels.com/en/destinations/czech-republic/olomouc/nh-collection-olomouc-congress",
+        "https://www.google.com/travel/hotels/olomouc-hotels"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

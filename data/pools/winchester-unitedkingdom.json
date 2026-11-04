@@ -1,0 +1,49 @@
+{
+  "slug": "winchester-unitedkingdom",
+  "city": "Winchester",
+  "country": "United Kingdom",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor pool with jacuzzi, sauna and steam room, free for hotel guests; some reviews say the water is cold.",
+  "bestReason_es": "Piscina cubierta con jacuzzi, sauna y baño de vapor, gratuita para huéspedes; algunas reseñas dicen que el agua está fría.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "The Winchester Hotel and Spa",
+      "stars": 4,
+      "area": "Worthy Lane, city centre",
+      "bookingUrl": "https://www.booking.com/hotel/gb/winchestermoathouse.html",
+      "website": "https://www.thewinchesterhotel.co.uk/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Jacuzzi",
+          "Sauna",
+          "Steam room"
+        ],
+        "access": "Free for hotel guests (spa access includes the pool)"
+      },
+      "summary_en": "Indoor pool within the spa, with a jacuzzi, sauna and steam room. Some guests find the pool too cold.",
+      "summary_es": "Piscina cubierta dentro del spa, con jacuzzi, sauna y baño de vapor. Algunos huéspedes la encuentran demasiado fría.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Winchester/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Winchester/Hotels/pool",
+        "https://www.booking.com/hotel/gb/winchestermoathouse.html",
+        "https://www.booking.com/reviews/gb/hotel/winchestermoathouse.en-gb.html",
+        "https://www.thewinchesterhotel.co.uk/spa",
+        "https://uk.hotels.com/ho181334/the-winchester-hotel-spa-winchester-united-kingdom/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

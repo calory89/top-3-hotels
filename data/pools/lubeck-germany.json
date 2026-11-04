@@ -1,0 +1,74 @@
+{
+  "slug": "lubeck-germany",
+  "city": "Lübeck",
+  "country": "Germany",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool with views of the old town, plus saunas.",
+  "bestReason_es": "Piscina cubierta climatizada con vistas al casco antiguo y saunas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Radisson Blu Senator Hotel, Lübeck",
+      "stars": 5,
+      "area": "Innenstadt",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Guests get a heated indoor pool with views of the old town, along with saunas. Reviews of the pool and wellness area are mixed.",
+      "summary_es": "Los huéspedes disponen de una piscina cubierta climatizada con vistas al casco antiguo, además de saunas. Las opiniones sobre la piscina y la zona de bienestar son mixtas.",
+      "sources": [
+        "https://www.travelmyth.com/Lubeck/Hotels/pool",
+        "https://www.booking.com/pool/city/de/lubeck.html",
+        "https://nosincontournables.com/en/europe/germany/schleswig-holstein/lubeck/hotels-with-parking"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Hanseatischer Hof",
+      "stars": 4,
+      "area": "St. Lorenz",
+      "bookingUrl": null,
+      "website": "https://hanseatischerhof.hotelluebeck.com/en/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Year-round",
+        "extras": [
+          "Sauna",
+          "Steam bath",
+          "Spa and wellness area"
+        ],
+        "access": "Wellness area open to guests aged 16 and over"
+      },
+      "summary_en": "Year-round heated indoor pool in a wellness area of about 1,500 m², with a Finnish sauna and a steam bath. The wellness area is for guests aged 16 and over.",
+      "summary_es": "Piscina cubierta climatizada todo el año, en un área de bienestar de unos 1.500 m², con sauna finlandesa y baño de vapor. El área de bienestar es para mayores de 16 años.",
+      "sources": [
+        "https://hanseatischerhof.hotelluebeck.com/en/",
+        "https://de.reserving.com/hotels/europa/deutschland/schleswig-holstein/luebeck/hotel-hanseatischer-hof",
+        "https://www.hotels.com/ho406244/hotel-hanseatischer-hof-luebeck-germany/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

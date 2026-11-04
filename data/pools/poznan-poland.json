@@ -1,0 +1,78 @@
+{
+  "slug": "poznan-poland",
+  "city": "Poznań",
+  "country": "Poland",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor, plunge and rooftop pools at a five-star hotel in the Grunwald district.",
+  "bestReason_es": "Piscinas cubierta, de inmersión y en la azotea en un hotel de cinco estrellas del barrio de Grunwald.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "City Park Hotel & Residence",
+      "stars": 5,
+      "area": "Grunwald",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "rooftop",
+          "plunge"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Children's pool",
+          "Turkish steam room",
+          "Dry sauna",
+          "Fitness suite"
+        ],
+        "access": null
+      },
+      "summary_en": "Lists an indoor pool, a rooftop pool, a plunge pool and a children's pool. Turkish steam room and sauna are also available.",
+      "summary_es": "Cuenta con piscina cubierta, piscina en la azotea, piscina de inmersión y piscina infantil. También ofrece baño turco y sauna.",
+      "sources": [
+        "https://poznan.5starhotelso.com/",
+        "https://poznan.fivestarhotels.guide/",
+        "https://uk.trip.com/hotels/star5/city/pl/poznan.html",
+        "https://poznanmagazine.com/poznans-top-hotel-with-swimming-pools"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Grand Royal Hotel",
+      "stars": 4,
+      "area": "City Centre",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Health club",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool with a health club and sauna in central Poznań.",
+      "summary_es": "Piscina cubierta con gimnasio y sauna en el centro de Poznań.",
+      "sources": [
+        "https://www.hotels.com/de1053596-qu4/luxury-hotels-poznan-poland/",
+        "https://www.trip.com/hotels/swimming-pool/city/pl/poznan.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

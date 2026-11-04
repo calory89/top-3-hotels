@@ -1,0 +1,103 @@
+{
+  "slug": "anaheim-united-states",
+  "city": "Anaheim",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Two heated pools, one of them indoor, plus a pool bar and a hot tub.",
+  "bestReason_es": "Dos piscinas climatizadas, una de ellas interior, además de bar de piscina y jacuzzi.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "JW Marriott, Anaheim Resort",
+      "stars": 5,
+      "area": "Anaheim Resort",
+      "bookingUrl": "https://www.booking.com/hotel/us/jw-marriott-anaheim-resort.html",
+      "website": "https://www.marriott.com/en-us/hotels/snajw-jw-marriott-anaheim-resort/rooms/",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Poolside bar"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor swimming pool with a poolside bar, at a resort a short walk from Disney California Adventure.",
+      "summary_es": "Piscina exterior con bar junto a la piscina, en un resort a poca distancia a pie de Disney California Adventure.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Anaheim/Hotels/pool-five_star",
+        "https://www.booking.com/hotel/us/jw-marriott-anaheim-resort.html",
+        "https://www.booking.com/marriott/city/us/anaheim.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hilton Anaheim",
+      "stars": 4,
+      "area": "Anaheim Convention Center / Anaheim Resort",
+      "bookingUrl": "https://www.booking.com/hotel/us/hilton-anaheim.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool bar",
+          "Hot tub",
+          "Splash pad"
+        ],
+        "access": "Facilities fee of $14 per person per day, which includes pool use"
+      },
+      "summary_en": "Two heated pools, one outdoor and one indoor, with a pool bar and a hot tub. Pool use is included in a facilities fee of $14 per person per day.",
+      "summary_es": "Dos piscinas climatizadas, una exterior y otra interior, con bar de piscina y jacuzzi. El uso de la piscina está incluido en una tarifa de instalaciones de 14 $ por persona y día.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Anaheim/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/us/hilton-anaheim.html",
+        "https://www.booking.com/hotel/us/hilton-anaheim.en-gb.html",
+        "https://www.hotels.com/ho112976/hilton-anaheim-anaheim-united-states-of-america/",
+        "https://bookonline.com/hotel/hilton-anaheim"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Embassy Suites by Hilton Anaheim North",
+      "stars": 3,
+      "area": "North Anaheim (East Frontera)",
+      "bookingUrl": "https://www.booking.com/hotel/us/embassy-suites-anaheim-north.html",
+      "website": "https://www.hilton.com/en/hotels/laxanes-embassy-suites-anaheim-north/rooms/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool that guest reviews describe as a good option for families in any weather.",
+      "summary_es": "Piscina interior climatizada, que los huéspedes destacan como opción para familias sin importar el clima.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Anaheim/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/us/embassy-suites-anaheim-north.html",
+        "https://www.booking.com/hotel/us/embassy-suites-anaheim-north.en-gb.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

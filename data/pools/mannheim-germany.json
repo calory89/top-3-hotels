@@ -1,0 +1,44 @@
+{
+  "slug": "mannheim-germany",
+  "city": "Mannheim",
+  "country": "Germany",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Pool listed among the facilities of this 4-star hotel, alongside a sauna and spa area.",
+  "bestReason_es": "Piscina incluida entre las instalaciones de este hotel de 4 estrellas, junto con sauna y zona spa.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Leonardo Hotel Mannheim City Center",
+      "stars": 4,
+      "area": "Quadrate",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "The hotel lists a swimming pool among its facilities, together with a spa and sauna. A guest on Booking.com describes the pool as refreshing in the morning.",
+      "summary_es": "El hotel incluye una piscina entre sus instalaciones, junto con spa y sauna. Un huésped en Booking.com describe la piscina como refrescante por la mañana.",
+      "sources": [
+        "https://www.booking.com/fourstars/city/de/mannheim.html",
+        "https://www.mannheimihotel.com/en/4-stars/",
+        "https://www.makemytrip.com/hotels-international/en-us/germany/mannheim-hotels/four_star-hotels.html",
+        "https://www.hotel.com.au/mannheim/4-star-mannheim-hotels-with-pool.htm"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

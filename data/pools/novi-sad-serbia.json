@@ -1,0 +1,84 @@
+{
+  "slug": "novi-sad-serbia",
+  "city": "Novi Sad",
+  "country": "Serbia",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated pool plus an outdoor pool, with a jacuzzi, sauna and Turkish bath in the spa area of a 5-star hotel.",
+  "bestReason_es": "Piscina cubierta climatizada y piscina exterior, con jacuzzi, sauna y baño turco en la zona spa de un hotel de 5 estrellas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Prezident Luxury Hotel Wellnes&Spa",
+      "stars": 5,
+      "area": "Futoška street, near the Novi Sad Fair",
+      "bookingUrl": null,
+      "website": "https://www.prezidenthotel.com/en/about-hotel",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Outdoor pool is seasonal",
+        "extras": [
+          "Jacuzzi",
+          "Sauna",
+          "Turkish bath",
+          "Steam room",
+          "Pool bar"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool and a seasonal outdoor pool, with a jacuzzi, sauna and Turkish bath. Guests often mention the warm, clean water.",
+      "summary_es": "Piscina cubierta climatizada y piscina exterior de temporada, con jacuzzi, sauna y baño turco. Los huéspedes suelen destacar que el agua está caliente y limpia.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Novi-Sad/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Novi-Sad/Hotels/pool",
+        "https://www.hoteles.com/en/ho311194/prezident-hotel-novi-sad-serbia/",
+        "https://novisad.travel/en/wellness-spa/",
+        "https://www.prezidenthotel.com/en/about-hotel",
+        "https://www.intenzafitness.com/installations/luxury_spa__wellness_hotel_prezident/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Garni Hotel Dash",
+      "stars": 4,
+      "area": "Vršačka street, about 2 km from the Novi Sad Fair",
+      "bookingUrl": "https://www.booking.com/hotel/rs/dash-star.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Jacuzzi",
+          "Sauna",
+          "Fitness center"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool with a sauna and fitness center on site. Some guests praise the warm water and the value it adds to the stay.",
+      "summary_es": "Piscina cubierta climatizada, con sauna y gimnasio en el hotel. Algunos huéspedes valoran el agua caliente y lo que aporta a la estancia.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Novi-Sad/Hotels/pool-four_star",
+        "https://www.kayak.com/Novi-Sad-Hotels-Dash-Hotel.475228.ksp",
+        "https://www.kayak.co.uk/Novi-Sad-Hotels-Dash-Hotel.475228.ksp",
+        "https://www.hotelscombined.com/Hotel/Garni_Hotel_Dash.htm",
+        "https://www.booking.com/hotel/rs/dash-star.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

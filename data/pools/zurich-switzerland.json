@@ -1,0 +1,106 @@
+{
+  "slug": "zurich-switzerland",
+  "city": "Zurich",
+  "country": "Switzerland",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Large indoor pool with panoramic views inside the Dolder Grand spa, and guest reviews praise the pool area.",
+  "bestReason_es": "Gran piscina cubierta con vistas panorámicas dentro del spa del Dolder Grand, y los huéspedes elogian la zona de piscina.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Dolder Grand - City and Spa Resort Zurich",
+      "stars": 5,
+      "area": "Zürichberg",
+      "bookingUrl": "https://www.booking.com/hotel/ch/the-dolder-grand.html",
+      "website": "https://www.thedoldergrand.com/en/",
+      "pool": {
+        "kind": [
+          "indoor",
+          "infinity"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Full spa",
+          "Ladies' and gentlemen's spa areas",
+          "Panoramic views"
+        ],
+        "access": "Children under 12 are not allowed in the pool or spa"
+      },
+      "summary_en": "Large pool with panoramic views inside the hotel's spa above Zurich. Guests praise the pool landscape and its spa facilities.",
+      "summary_es": "Gran piscina con vistas panorámicas dentro del spa del hotel, en lo alto de Zúrich. Los huéspedes elogian el conjunto de la piscina y las instalaciones del spa.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Zurich/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Zurich/Hotels/pool",
+        "https://www.thedoldergrand.com/en/",
+        "https://www.booking.com/hotel/ch/the-dolder-grand.en-gb.html"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "B2 Hotel Zürich",
+      "stars": 4,
+      "area": "Enge",
+      "bookingUrl": "https://www.booking.com/hotel/ch/b2-boutique.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "infinity",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Panoramic city views",
+          "Access to Hürlimannbad & Spa"
+        ],
+        "access": "Extra fee for pool use"
+      },
+      "summary_en": "Rooftop infinity pool with panoramic city views, linked to the Hürlimannbad spa in a former brewery. Some guests report an extra fee for pool use.",
+      "summary_es": "Piscina infinita en la azotea con vistas panorámicas a la ciudad, vinculada al spa Hürlimannbad en una antigua cervecera. Algunos huéspedes indican un coste extra por usar la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Zurich/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Zurich/Hotels/pool",
+        "https://www.hotelscombined.com/Hotel/B2_Boutique_Hotel_Spa.htm",
+        "https://www.booking.com/hotel/ch/b2-boutique.en-gb.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "ibis Zurich City West",
+      "stars": 3,
+      "area": "Zürich-West",
+      "bookingUrl": null,
+      "website": "https://all.accor.com/hotel/2942/index.en.shtml",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": "Extra charge, CHF 15 per day"
+      },
+      "summary_en": "Indoor heated pool in the same building as the hotel. Pool use is charged extra.",
+      "summary_es": "Piscina cubierta climatizada en el mismo edificio que el hotel. El uso de la piscina tiene un coste adicional.",
+      "sources": [
+        "https://all.accor.com/hotel/2942/index.en.shtml",
+        "https://www.hotelscombined.com/Hotel/ibis_Zurich_City_West.htm",
+        "https://www.travelmyth.co.uk/Zurich/Hotels/pool-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

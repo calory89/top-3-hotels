@@ -1,0 +1,111 @@
+{
+  "slug": "makarska-croatia",
+  "city": "Makarska",
+  "country": "Croatia",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Multi-pool complex with a heated indoor pool and outdoor pools, plus an adults-only spa area.",
+  "bestReason_es": "Complejo de varias piscinas con una piscina cubierta climatizada y piscinas exteriores, además de una zona spa solo para adultos.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Aminess Laurel Khalani Hotel",
+      "stars": 5,
+      "area": "Makarska",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Children's pool",
+          "Pool bar",
+          "Sun loungers",
+          "Adults-only spa area"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool and outdoor pools, with a children's pool and a poolside bar. Reviews mention limited sunbeds at peak times.",
+      "summary_es": "Piscina cubierta climatizada y piscinas exteriores, con piscina infantil y bar junto a la piscina. Las reseñas mencionan pocas tumbonas en temporada alta.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Makarska/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Makarska/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Valamar Meteor Hotel",
+      "stars": 4,
+      "area": "Donja Luka",
+      "bookingUrl": "https://www.booking.com/hotel/hr/meteor.hr.html",
+      "website": "https://www.valamar.com/hr/hoteli-makarska/meteor-hotel",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor",
+          "infinity",
+          "lap"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Outdoor pool is seasonal",
+        "extras": [
+          "Children's pool",
+          "Lap lanes",
+          "Sea view",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool, outdoor pool, children's pool and lap lanes, with a sea view from the heated pool. Trip.com describes an infinity pool shaded by trees.",
+      "summary_es": "Piscina cubierta climatizada, piscina exterior, piscina infantil y calles de natación, con vistas al mar desde la piscina climatizada. Trip.com describe una piscina infinity a la sombra de los árboles.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Makarska/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Makarska/Hotels/pool",
+        "https://www.travelocity.com/Statue-Of-Friar-Andrija-Kacic-Miosic-Hotels-Hotel-Meteor.h7697531.Hotel-Information",
+        "https://us.trip.com/hotels/makarska-hotel-detail-8357510/valamar-meteor-hotel/",
+        "https://hotelihrvatska.com/vodici/valamar-meteor-hotel-makarska-recenzija-cijene/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Sunny Makarska by Valamar",
+      "stars": 3,
+      "area": "Put Cvitačke",
+      "bookingUrl": "https://www.booking.com/hotel/hr/rivijera.html",
+      "website": "https://www.valamar.com/en/hotels-makarska/makarska-sunny-resort",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": false,
+        "hours": null,
+        "seasonal": "Seasonal outdoor pool",
+        "extras": [
+          "Waterslide"
+        ],
+        "access": null
+      },
+      "summary_en": "Seasonal outdoor pool with a waterslide at a 3-star hotel in Makarska. No indoor or heated pool is listed.",
+      "summary_es": "Piscina exterior de temporada con tobogán acuático en un hotel de 3 estrellas en Makarska. No consta ninguna piscina cubierta ni climatizada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Makarska/Hotels/pool-three_star",
+        "https://id.hotels.com/en/ho3279108736/makarska-sunny-resort-makarska-croatia/",
+        "https://www.booking.com/hotel/hr/rivijera.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

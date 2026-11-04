@@ -1,0 +1,86 @@
+{
+  "slug": "birmingham-united-kingdom",
+  "city": "Birmingham",
+  "country": "United Kingdom",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated 14 m indoor pool with a spa pool and steam room, usable all year.",
+  "bestReason_es": "Piscina cubierta climatizada de 14 m con piscina de hidromasaje y baño de vapor, disponible todo el año.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "New Hall Hotel & Spa, Birmingham",
+      "stars": 4,
+      "area": "Sutton Coldfield (Walmley Road)",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": 14,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa pool",
+          "Steam room",
+          "Sauna",
+          "Jacuzzi",
+          "Sun loungers"
+        ],
+        "access": "Children have set swim times, 9 to 11 am and 3 to 5 pm daily; children aged 8 and above need adult supervision in the pool hall"
+      },
+      "summary_en": "Heated 14 m indoor pool next to a spa pool, steam room and sauna. Reviewers often single out the pool and spa as a highlight of the stay.",
+      "summary_es": "Piscina cubierta climatizada de 14 m junto a una piscina de hidromasaje, baño de vapor y sauna. Los huéspedes suelen destacar la piscina y el spa como uno de los puntos fuertes.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Birmingham/Hotels/pool",
+        "https://www.travelmyth.co.uk/Birmingham/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Birmingham/Hotels/pool-five_star",
+        "https://newhallspa.birminghamuhotel.com/en/",
+        "https://www.priceline.com/hotel-deals/en-us/P3000035850/H8271403/new-hall-hotel-spa-birmingham.ssp",
+        "https://uk.trip.com/hotels/sutton-coldfield-hotel-detail-3150308/new-hall-hotel-and-spa/",
+        "https://www.lastminute.com/hotels/united-kingdom/birmingham/new-hall-hotel-spa_hid-37398"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hyatt Regency Birmingham",
+      "stars": 4,
+      "area": "City centre (2 Bridge Street)",
+      "bookingUrl": "https://www.booking.com/hotel/gb/hyatt-regency-birmingham.html",
+      "website": "https://www.hyatt.com/hyatt-regency/en-US/birmi-hyatt-regency-birmingham",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": 16,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Lap lanes",
+          "Sauna",
+          "Steam room",
+          "Whirlpool",
+          "Cold water plunge pool",
+          "Poolside lounge chairs"
+        ],
+        "access": "Adults only Friday to Sunday; children under 12 may not use the leisure facilities; no lifeguard on duty"
+      },
+      "summary_en": "16 m heated indoor pool with lap lanes, plus a sauna, steam room and whirlpool. The pool is adults only from Friday to Sunday, and some guests found the water cold.",
+      "summary_es": "Piscina cubierta climatizada de 16 m con calles para nadar, además de sauna, baño de vapor y jacuzzi. De viernes a domingo solo puede usarla la gente adulta, y algunos huéspedes notaron que el agua estaba fría.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Birmingham/Hotels/pool",
+        "https://www.travelmyth.co.uk/Birmingham/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/gb/hyatt-regency-birmingham.en-gb.html",
+        "https://www.hyatt.com/hyatt-regency/en-US/birmi-hyatt-regency-birmingham"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

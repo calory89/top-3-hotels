@@ -1,0 +1,94 @@
+{
+  "slug": "louisville-united-states",
+  "city": "Louisville",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Rooftop pool with city views and a poolside bar, listed as heated.",
+  "bestReason_es": "Piscina en la azotea con vistas a la ciudad y barra junto a la piscina, indicada como climatizada.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Purple Martin - The Perch",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed by Travelmyth as a 5-star hotel with an outdoor pool. No further pool details were confirmed.",
+      "summary_es": "Travelmyth lo incluye como hotel de 5 estrellas con piscina exterior. No se han confirmado más detalles de la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Louisville/Hotels/pool-five_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Omni Louisville Hotel",
+      "stars": 4,
+      "area": "Downtown",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub",
+          "Pool bar",
+          "Lounge chairs"
+        ],
+        "access": "Hotel guests; the property also sells daily pool passes to the public"
+      },
+      "summary_en": "Rooftop pool with city views, a bar and a hot tub, plus a separate outdoor pool listed as heated. Reviewers say the pool could be larger and that it can get crowded on some days.",
+      "summary_es": "Piscina en la azotea con vistas a la ciudad, bar y jacuzzi, además de una piscina exterior indicada como climatizada. Algunos huéspedes dicen que podría ser más grande y que a veces se llena.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Louisville/Hotels/pool",
+        "https://www.travelmyth.co.uk/Louisville/Hotels/pool-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hilton Garden Inn Louisville Mall Of St. Matthews",
+      "stars": 3,
+      "area": "St. Matthews",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed by Travelmyth as a 3-star hotel with a heated indoor pool, usable year-round. No reviews or hours of the pool were confirmed.",
+      "summary_es": "Travelmyth lo incluye como hotel de 3 estrellas con piscina cubierta climatizada, utilizable todo el año. No se han confirmado reseñas ni horarios de la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Louisville/Hotels/pool-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

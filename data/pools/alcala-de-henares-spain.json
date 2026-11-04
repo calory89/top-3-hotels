@@ -1,0 +1,108 @@
+{
+  "slug": "alcala-de-henares-spain",
+  "city": "Alcalá de Henares",
+  "country": "Spain",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Indoor pool that can be used all year, at an adults-only hotel. Judged above the city's seasonal outdoor pools.",
+  "bestReason_es": "Piscina interior utilizable todo el año, en un hotel solo para adultos. Se considera por encima de las piscinas exteriores de temporada de la ciudad.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Parador de Alcalá de Henares",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Seasonal outdoor pool",
+        "extras": [
+          "Indoor spa pool",
+          "Sauna",
+          "Terrace"
+        ],
+        "access": null
+      },
+      "summary_en": "Seasonal outdoor pool, with an indoor spa pool and a sauna. One guest review says the outdoor pool closed before the season ended.",
+      "summary_es": "Piscina exterior de temporada, con piscina interior en el spa y sauna. Una reseña de un huésped indica que la piscina exterior cerró antes de que terminara la temporada.",
+      "sources": [
+        "https://www.booking.com/fourstars/city/es/alcala-de-henares.html",
+        "https://www.trivago.com/en-US/odr/hotels-alcal%C3%A1-de-henares-spain?search=200-54433",
+        "https://www.expedia.com/Madrid-Hotels-Parador-De-Alcala.h2750146.Hotel-Information",
+        "https://www.tripadvisor.com/Hotel_Review-g562644-d1490165-Reviews-Parador_de_Alcala_de_Henares-Alcala_De_Henares.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Sercotel El Encin Golf",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "plunge"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Golf views",
+          "Sports complex"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop plunge pool with golf views. The hotel also has a sports complex.",
+      "summary_es": "Piscina de chapoteo en la azotea con vistas al campo de golf. El hotel también cuenta con un complejo deportivo.",
+      "sources": [
+        "https://www.trivago.com/en-US/odr/hotels-alcal%C3%A1-de-henares-spain?search=200-54433",
+        "https://alcaladehenares.fourstarhotels.net/es/",
+        "https://alcaladehenares.staywithpool.com/es/"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Zouk Hotel (Adults Only)",
+      "stars": 2,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Jacuzzi in some suites",
+          "Garden"
+        ],
+        "access": "Adults only"
+      },
+      "summary_en": "Indoor pool for adults only, with a sauna and a garden. Some suites have a private pool and jacuzzi.",
+      "summary_es": "Piscina cubierta solo para adultos, con sauna y jardín. Algunas suites tienen piscina privada y jacuzzi.",
+      "sources": [
+        "https://www.trivago.com/en-US/odr/hotels-alcal%C3%A1-de-henares-spain?search=200-54433",
+        "https://www.trivago.com/en-US/oar/zouk-hotel-alcal%25C3%25A1-de-henares?search=100-154958",
+        "https://alcaladehenares.staywithpool.com/es/",
+        "https://www.hotels.com/de466115-am128/pool-hotels-alcala-de-henares-spain/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "slug": "nashville-unitedstates",
+  "city": "Nashville",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated pool deck on Broadway with a pool bar and views toward Upper Broadway, and guest reviews that single out the pool.",
+  "bestReason_es": "Piscina climatizada en una terraza sobre Broadway, con barra de piscina y vistas hacia Upper Broadway, y reseñas de huéspedes que destacan la piscina.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Grand Hyatt Nashville",
+      "stars": 5,
+      "area": "Downtown",
+      "bookingUrl": "https://www.booking.com/hotel/us/grand-hyatt-nashville.html",
+      "website": "https://www.hyatt.com/en-US/hotel/tennessee/grand-hyatt-nashville/bnarn",
+      "pool": {
+        "kind": [
+          "outdoor",
+          "rooftop"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool bar",
+          "Sun shelf",
+          "Loungers",
+          "Live music at the pool",
+          "Dog friendly"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated outdoor pool with a large deck, loungers and a pool bar, overlooking Upper Broadway and Union Station Hotel. Travelmyth lists it as a 5-star hotel, and Time Out rates it 5 out of 5 stars.",
+      "summary_es": "Piscina exterior climatizada con una amplia terraza, tumbonas y barra de piscina, con vistas a Upper Broadway y al Union Station Hotel. Travelmyth la clasifica como hotel de 5 estrellas y Time Out le asigna 5 de 5 estrellas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Nashville/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Nashville/Hotels/pool",
+        "https://www.booking.com/hotel/us/grand-hyatt-nashville.html",
+        "https://www.hyatt.com/en-US/hotel/tennessee/grand-hyatt-nashville/bnarn",
+        "https://ww2.aaa.com/tripcanvas/hotel/grand-hyatt-nashville-AA129519",
+        "https://www.timeout.com/nashville/hotels/best-hotels-nashville"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "The Westin Nashville",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "infinity"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Rooftop bar",
+          "City views"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop pool listed as infinity and heated, with skyline views and a rooftop bar. Guests report that it can feel small and crowded at times, and that it has occasional closures and limited hours.",
+      "summary_es": "Piscina en la azotea, catalogada como infinity y climatizada, con vistas al skyline y bar en la azotea. Algunos huéspedes indican que puede sentirse pequeña y llena de gente, y que a veces cierra o tiene horario limitado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Nashville/Hotels/pool-four_star",
+        "https://nosincontournables.com/en/north-america/united-states/tennessee/nashville/4-star-hotels"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hampton Inn & Suites by Hilton Nashville North Skyline",
+      "stars": 3,
+      "area": "North Skyline",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool that guests describe as clean and well maintained. Travelmyth lists the hotel as 3-star.",
+      "summary_es": "Piscina cubierta climatizada, que los huéspedes describen como limpia y bien mantenida. Travelmyth la clasifica como hotel de 3 estrellas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Nashville/Hotels/pool-three_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

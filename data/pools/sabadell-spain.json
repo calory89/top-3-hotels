@@ -1,0 +1,70 @@
+{
+  "slug": "sabadell-spain",
+  "city": "Sabadell",
+  "country": "Spain",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Seasonal outdoor pool with a poolside bar at a 3-star hotel in central Sabadell.",
+  "bestReason_es": "Piscina exterior de temporada con bar junto a la piscina, en un hotel de 3 estrellas en el centro de Sabadell.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Catalonia Gran Hotel Verdi",
+      "stars": 4,
+      "area": "Centre (commercial district)",
+      "bookingUrl": "https://www.booking.com/hotel/es/granhotelverdi.html",
+      "website": "https://www.cataloniahotels.com/en/hotel/catalonia-gran-hotel-verdi",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "4-star hotel in central Sabadell with an outdoor pool. Pool size, hours and opening season were not found in the sources.",
+      "summary_es": "Hotel de 4 estrellas en el centro de Sabadell con piscina exterior. No se han encontrado en las fuentes el tamaño, el horario ni la temporada de apertura de la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Sabadell/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/es/granhotelverdi.html",
+        "https://www.cataloniahotels.com/en/hotel/catalonia-gran-hotel-verdi"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Hotel Urpí",
+      "stars": 3,
+      "area": "Centre (commercial district)",
+      "bookingUrl": "https://www.booking.com/hotel/es/urpisabadell.html",
+      "website": "https://www.hotelurpi.com/en/location",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Seasonal (exact months not published in the sources)",
+        "extras": [
+          "Pool bar"
+        ],
+        "access": null
+      },
+      "summary_en": "3-star hotel in central Sabadell with a seasonal outdoor pool and a poolside bar. Opening dates and access rules were not found in the sources.",
+      "summary_es": "Hotel de 3 estrellas en el centro de Sabadell con piscina exterior de temporada y bar junto a la piscina. No se han encontrado las fechas de apertura ni las condiciones de acceso.",
+      "sources": [
+        "https://www.kayak.com/Sabadell-Hotels.4391.hotel.ksp",
+        "https://www.booking.com/hotel/es/urpisabadell.html",
+        "https://www.google.com.gh/travel/hotels/entity/ChgIn52kgPfShOcoGgwvZy8xMnFnX2djOHgQAQ"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

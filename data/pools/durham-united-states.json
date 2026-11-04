@@ -1,0 +1,98 @@
+{
+  "slug": "durham-united-states",
+  "city": "Durham",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor pool and hot tub on the Duke University campus, with guest reviews praising its temperature and size for laps.",
+  "bestReason_es": "Piscina cubierta y jacuzzi en el campus de la Universidad de Duke, con reseñas de huéspedes que destacan su temperatura y su tamaño para nadar.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Washington Duke Inn & Golf Club",
+      "stars": 4,
+      "area": "Duke University campus",
+      "bookingUrl": "https://www.booking.com/hotel/us/washignton-duke-inn.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub"
+        ],
+        "access": "Accessible to guests"
+      },
+      "summary_en": "Indoor pool and hot tub that guests can use, located on the Duke University campus. Guest reviews mention the pool's temperature and size.",
+      "summary_es": "Piscina cubierta y jacuzzi de uso para huéspedes, en el campus de la Universidad de Duke. Las reseñas mencionan la temperatura y el tamaño de la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Durham/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/us/washignton-duke-inn.html",
+        "https://www.hotels.com/ho122781/washington-duke-inn-golf-club-durham-united-states",
+        "https://www.nz.kayak.com/Durham-Hotels-Washington-Duke-Inn-Golf-Club.3876.ksp",
+        "https://bookonline.com/hotel/washington-duke-inn-&-golf-club",
+        "https://washingtondukeinngolfclub.besthotelsnorthcarolina.com/en/",
+        "https://www.super.com/travel/hotels/washington-duke-inn-golf-club-durham/7jdxy4jd"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "DoubleTree by Hilton Raleigh Durham Airport at Research Triangle Park",
+      "stars": 4,
+      "area": "Research Triangle Park",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Outdoor pool on picturesque grounds, which guests describe as a delightful feature for families.",
+      "summary_es": "Piscina exterior en terrenos pintorescos, que los huéspedes describen como un atractivo para familias.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Durham/Hotels/pool-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "DoubleTree Suites by Hilton Raleigh-Durham",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": "Open until 22:00",
+        "seasonal": "Year-round (indoor-outdoor configuration)",
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Indoor-outdoor pool that can be used year-round. Guest reviews praise its cleanliness and size.",
+      "summary_es": "Piscina interior y exterior que se puede usar todo el año. Las reseñas de los huéspedes destacan su limpieza y su tamaño.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Durham/Hotels/pool",
+        "https://www.travelmyth.co.uk/Durham/Hotels/pool-three_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "slug": "treviso-italy",
+  "city": "Treviso",
+  "country": "Italy",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated pool with a hot tub, sauna and Turkish steam bath in the hotel's spa area.",
+  "bestReason_es": "Piscina cubierta climatizada con jacuzzi, sauna y baño turco en la zona spa del hotel.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Maggior Consiglio",
+      "stars": 4,
+      "area": "Via Terraglio, south Treviso",
+      "bookingUrl": "https://www.booking.com/hotel/it/maggior-consiglio.html",
+      "website": "https://maggior-consiglio.hotelinveneto.com/en/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub",
+          "Sauna",
+          "Turkish steam bath",
+          "Solarium",
+          "Spa and fitness centre"
+        ],
+        "access": "Included in the room rate, subject to operating times; bathrobe, swimming cap and slippers required"
+      },
+      "summary_en": "Heated indoor pool in the spa area, with a hot tub and sauna. Guests report restricted opening hours, and a 2025 maintenance closure was announced.",
+      "summary_es": "Piscina cubierta climatizada en la zona spa, con jacuzzi y sauna. Los huéspedes mencionan horarios de apertura restringidos, y se anunció un cierre por mantenimiento en 2025.",
+      "sources": [
+        "https://www.booking.com/fourstars/city/it/treviso.html",
+        "https://maggior-consiglio.hotelinveneto.com/en/",
+        "https://www.booking.com/hotel/it/maggior-consiglio.html",
+        "https://www.travelmyth.co.uk/Treviso/Hotels/pool-four_star",
+        "https://www.hrs.com/en/hotel/88955",
+        "https://www.frommers.com/destinations/treviso/hotels/hotel-maggior-consiglio/",
+        "https://www.tripadvisor.com/Hotel_Feature-g187869-d277070-zft6217-Hotel_Maggior_Consiglio.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Villa Zane",
+      "stars": 4,
+      "area": "Treviso",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Outdoor pool at a 4-star bed and breakfast in Treviso, as listed by Travelmyth. No further pool details were found.",
+      "summary_es": "Piscina exterior en un bed and breakfast de 4 estrellas en Treviso, según Travelmyth. No se encontraron más detalles de la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Treviso/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Treviso/Hotels/pool"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

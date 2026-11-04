@@ -1,0 +1,81 @@
+{
+  "slug": "tenby-united-kingdom",
+  "city": "Tenby",
+  "country": "United Kingdom",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated pool that is open all year, at a 4-star spa hotel.",
+  "bestReason_es": "Piscina cubierta y climatizada abierta todo el año, en un hotel spa de 4 estrellas.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Heywood Spa Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/heywoodmount.html",
+      "website": "https://heywood.pembrokeshirehotel.com/en/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "All year",
+        "extras": [
+          "Spa",
+          "Hot tub",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool, open all year according to the hotel. The spa also has a hot tub and a sauna.",
+      "summary_es": "Piscina cubierta y climatizada, abierta todo el año según el hotel. El spa cuenta también con jacuzzi y sauna.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Tenby/Hotels/pool",
+        "https://www.travelmyth.co.uk/Tenby/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Tenby/Hotels/pool-five_star",
+        "https://www.hotels.com/ho750089088/heywood-spa-hotel-tenby-united-kingdom/",
+        "https://heywood.pembrokeshirehotel.com/en/",
+        "https://www.booking.com/hotel/gb/heywoodmount.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "The Park Hotel",
+      "stars": 3,
+      "area": "North Cliff",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "May to September",
+        "extras": [
+          "Sun loungers",
+          "Direct access to North Beach"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor heated pool, described as 40 feet, open from May to September. The hotel sits on the clifftops with direct access to North Beach.",
+      "summary_es": "Piscina exterior climatizada, de 40 pies según la descripción, abierta de mayo a septiembre. El hotel está en lo alto de los acantilados con acceso directo a North Beach.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Tenby/Hotels/pool",
+        "https://www.travelmyth.co.uk/Tenby/Hotels/pool-three_star",
+        "https://www.travelmyth.co.uk/Tenby/Hotels/The-Park-Hotel_tmid146644",
+        "https://www.booking.com/threestars/city/gb/tenby.en-gb.html",
+        "https://www.cozycozy.com/gb/tenby-hotels",
+        "https://www.hotel.com.au/tenby/3-star-tenby-hotels.htm"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

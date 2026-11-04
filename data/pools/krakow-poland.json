@@ -1,0 +1,100 @@
+{
+  "slug": "krakow-poland",
+  "city": "Kraków",
+  "country": "Poland",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Indoor pool of about 15 metres, heated to 29°C, at the DoubleTree by Hilton in Grzegórzki.",
+  "bestReason_es": "Piscina cubierta de unos 15 metros, climatizada a 29 °C, en el DoubleTree by Hilton de Grzegórzki.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Copernicus",
+      "stars": 5,
+      "area": "Old Town",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Treatment room",
+          "Foot bath"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool in the vaulted cellars of a Renaissance building in the Old Town. A sauna is also located there.",
+      "summary_es": "Piscina cubierta climatizada en las bóvedas de un edificio renacentista del casco antiguo. En la misma zona hay sauna.",
+      "sources": [
+        "https://www.hotelsofkrakow.com/en/5-stars/",
+        "https://nosincontournables.com/en/europe/poland/lesser-poland/krakow/5-star-hotels",
+        "https://www.krakowhotel.net/en/theme/pool-hotels-34/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "DoubleTree by Hilton Krakow Hotel & Convention Center",
+      "stars": 4,
+      "area": "Grzegórzki",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": 15,
+        "heated": true,
+        "hours": "06:00-22:00",
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool of about 15 metres, kept at 29°C, with floor-to-ceiling windows overlooking a birch grove. Open from 6am to 10pm.",
+      "summary_es": "Piscina cubierta de unos 15 metros, mantenida a 29 °C, con ventanales de suelo a techo sobre una arboleda de abedules. Abierta de 6:00 a 22:00.",
+      "sources": [
+        "https://www.hotelswithtoys.com/poland/krakow/indoor-pool",
+        "https://www.hotels.com/de1053546-am128/pool-hotels-krakow-poland/",
+        "https://hotels-with-pool.com/krakow/"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Aparthotel Pergamin",
+      "stars": null,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Aparthotel about 700 metres from Saint Florian's Gate with an outdoor and an indoor swimming pool.",
+      "summary_es": "Aparthotel a unos 700 metros de la Puerta de San Floriano, con una piscina exterior y una piscina cubierta.",
+      "sources": [
+        "https://ultratrail-worldtour.com/four-star-hotels-krakow/"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

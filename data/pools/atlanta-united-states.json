@@ -1,0 +1,111 @@
+{
+  "slug": "atlanta-united-states",
+  "city": "Atlanta",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool at a 5-star hotel in Buckhead, with sauna and hot tub listed among its amenities.",
+  "bestReason_es": "Piscina cubierta climatizada en un hotel de 5 estrellas en Buckhead, con sauna y jacuzzi entre sus servicios.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Whitley, a Luxury Collection Hotel, Atlanta Buckhead",
+      "stars": 5,
+      "area": "Buckhead",
+      "bookingUrl": "https://www.booking.com/hotel/us/ritz-carlton-buckhead.html",
+      "website": "https://thewhitleyhotel.com/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool at this Buckhead hotel, with a sauna and hot tub listed among its amenities.",
+      "summary_es": "Piscina cubierta climatizada en este hotel de Buckhead, con sauna y jacuzzi entre sus servicios.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Atlanta/Hotels/pool-five_star",
+        "https://www.aaa.com/travelinfo/georgia/atlanta/hotels/the-whitley-a-luxury-collection-hotel-atlanta-buckhead-37448.html",
+        "https://thewhitleybuckhead.atlantaghotel.com/en/",
+        "https://www.booking.com/hotel/us/ritz-carlton-buckhead.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "JW Marriott Atlanta Downtown",
+      "stars": 4,
+      "area": "Downtown",
+      "bookingUrl": null,
+      "website": "https://www.marriott.com/en-us/hotels/atljd-jw-marriott-atlanta-downtown/overview/",
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool bar"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated rooftop pool on the 16th floor with skyline views. The property was converted from a W hotel in 2026.",
+      "summary_es": "Piscina climatizada en la azotea, en la planta 16, con vistas al skyline. El hotel pasó de W a JW Marriott en 2026.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Atlanta/Hotels/pool-four_star",
+        "https://www.hotels.com/ho276789/w-atlanta-downtown-atlanta-united-states-of-america/",
+        "https://www.marriott.com/en-us/hotels/atljd-jw-marriott-atlanta-downtown/overview/",
+        "https://helloaxel.com/en/hotels/atlanta/jw-marriott-atlanta-downtown-1980272",
+        "https://bedandbreakfast-atlanta.com/w-atlanta-downtown-hotel/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hilton Garden Inn Atlanta Downtown",
+      "stars": 3,
+      "area": "Downtown",
+      "bookingUrl": "https://www.booking.com/hotel/us/garden-inn-atlanta-downtown.html",
+      "website": "https://www.hilton.com/en/hotels/atldogi-hilton-garden-inn-atlanta-downtown/",
+      "pool": {
+        "kind": [
+          "indoor",
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "07:00-22:00",
+        "seasonal": "Outdoor pool seasonal",
+        "extras": [
+          "Jacuzzi",
+          "Sun loungers",
+          "Pool with view"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool, rooftop pool and seasonal outdoor pool, with pool access listed from 7 AM to 10 PM.",
+      "summary_es": "Piscina cubierta, piscina en la azotea y piscina exterior de temporada, con acceso de 7:00 a 22:00.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Atlanta/Hotels/pool-three_star",
+        "https://hiltongardendowntowninn.atlantaghotel.com/en/",
+        "https://www.hotels.com/ho257373/hilton-garden-inn-atlanta-downtown-atlanta-united-states-of-america/",
+        "https://www.hilton.com/en/hotels/atldogi-hilton-garden-inn-atlanta-downtown/",
+        "https://www.booking.com/hotel/us/garden-inn-atlanta-downtown.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

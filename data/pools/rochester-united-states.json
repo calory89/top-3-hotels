@@ -1,0 +1,44 @@
+{
+  "slug": "rochester-united-states",
+  "city": "Rochester",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor pool with lounge seating, the only 4-star pool I could confirm in Rochester.",
+  "bestReason_es": "Piscina cubierta con zona de tumbonas, la única de un hotel de 4 estrellas que pude confirmar en Rochester.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Courtyard by Marriott Rochester East/Penfield",
+      "stars": 4,
+      "area": "Penfield",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool lounge seating"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool with pool lounge seating, listed by Marriott. Hours and heating are not published in the sources checked.",
+      "summary_es": "Piscina cubierta con zona de tumbonas, según Marriott. Los horarios y la climatización no aparecen en las fuentes consultadas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Rochester/Hotels/pool-five_star",
+        "https://www.marriott.com/en-us/destinations/united-states/new-york/rochester/pool-hotels.mi",
+        "https://www.booking.com/fourstars/city/us/rochester.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "slug": "cape-town-southafrica",
+  "city": "Cape Town",
+  "country": "South Africa",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "18 m infinity pool beside a jacuzzi, with views over Camps Bay and the Atlantic.",
+  "bestReason_es": "Piscina infinita de 18 m junto a un jacuzzi, con vistas a Camps Bay y al Atlántico.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Taj Cape Town",
+      "stars": 5,
+      "area": "Cape Town CBD",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool, which reviewers praise. The hotel is listed as a 5-star property in the city centre.",
+      "summary_es": "Piscina cubierta climatizada, que los clientes elogian en sus opiniones. El hotel figura como de 5 estrellas en el centro de la ciudad.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cape-Town/Hotels/pool-five_star",
+        "https://www.booking.com/fivestars/city/za/cape-town.html",
+        "https://ie.hotels.com/de1613001-st5/booking-five-star-hotels-cape-town-south-africa-hotel-rooms/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Sea Star Rocks Boutique Hotel",
+      "stars": 4,
+      "area": "Camps Bay",
+      "bookingUrl": "https://www.booking.com/hotel/za/sea-star-rocks-bakoven.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "infinity",
+          "outdoor"
+        ],
+        "lengthM": 18,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Jacuzzi",
+          "Private plunge pool suite",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "An 18 m infinity pool next to a jacuzzi, overlooking Camps Bay and the Atlantic. Sources disagree on whether the pool is heated.",
+      "summary_es": "Piscina infinita de 18 m junto a un jacuzzi, con vistas a Camps Bay y al Atlántico. Las fuentes no coinciden sobre si la piscina está climatizada.",
+      "sources": [
+        "https://www.bestofsouthafricatravel.com/accommodation/sea-star-rocks",
+        "https://www.capetowngetaways.com/properties/sea-star-rocks",
+        "https://www.authentichotels.com/en/hotels/sea-star-rocks",
+        "https://www.hotels.com/ho570467/sea-star-rocks-cape-town-south-africa/",
+        "https://www.tripadvisor.com/Hotel_Feature-g312658-d9791632-zft6217-Sea_Star_Rocks.html",
+        "https://www.booking.com/hotel/za/sea-star-rocks-bakoven.html",
+        "https://www.travelmyth.co.uk/Cape-Town/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Antrim Villa by Totalstay",
+      "stars": 3,
+      "area": "Greenpoint",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Outdoor pool that guests describe as clean, although a few mention dirty cushions.",
+      "summary_es": "Piscina exterior que los huéspedes describen como limpia, aunque algunos mencionan cojines sucios.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cape-Town/Hotels/pool-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

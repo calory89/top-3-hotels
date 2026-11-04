@@ -1,0 +1,58 @@
+{
+  "slug": "wismar-germany",
+  "city": "Wismar",
+  "country": "Germany",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor and outdoor pools, including a 25 m lap pool, connected to a large water park, with unlimited pool entry for guests on higher rates.",
+  "bestReason_es": "Piscinas cubiertas y exteriores, con una piscina de 25 m, conectadas a un gran parque acuático, con entrada ilimitada para huéspedes con tarifas superiores.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "WONNEMAR Resort-Hotel Wismar",
+      "stars": 4,
+      "area": "Wismar, near the old town",
+      "bookingUrl": null,
+      "website": "https://www.wonnemar-resorts.de/wismar/",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor",
+          "lap"
+        ],
+        "lengthM": 25,
+        "heated": true,
+        "hours": "10:00-21:00",
+        "seasonal": null,
+        "extras": [
+          "Pool bar",
+          "Children's pool",
+          "Water slides",
+          "Lazy river",
+          "Whirlpool",
+          "Sauna",
+          "Wave pool"
+        ],
+        "access": "Free for guests on Smart rate or higher"
+      },
+      "summary_en": "Indoor and outdoor pools, including a 25 m lap pool, linked to the adjoining WONNEMAR water park. Guests on the Smart rate or higher get unlimited entry to the pool area.",
+      "summary_es": "Piscinas cubiertas y exteriores, con una piscina de 25 m, conectadas al parque acuático contiguo. Los huéspedes con la tarifa Smart o superior tienen entrada ilimitada a la zona de piscinas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Wismar/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Wismar/Hotels/pool",
+        "https://www.visit-mv.com/destinations/a-wonnemar-resort-hotel-wismar",
+        "https://www.hrs.com/en/hotel/826402",
+        "https://www.hotelscombined.com/Hotel/WONNEMAR_Resort_Hotel.htm",
+        "https://www.holidaycheck.de/hi/wonnemar-resort-hotel/d3fa98d3-b11b-4cab-8153-b1523c5cbed1",
+        "https://www.wonnemar-resorts.de/wismar/hotel/inklusivleistungen/",
+        "https://www.wonnemar-resorts.de/wismar/die-wonnemar-welt/erlebnis-spass-und-sportbad/",
+        "https://www.wonnemar-resorts.de/wismar/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

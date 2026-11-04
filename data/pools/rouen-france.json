@@ -1,0 +1,75 @@
+{
+  "slug": "rouen-france",
+  "city": "Rouen",
+  "country": "France",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated pool in a historic 5-star hotel, with a hammam and sauna in the spa area.",
+  "bestReason_es": "Piscina cubierta climatizada en un hotel histórico de 5 estrellas, con hammam y sauna en la zona de spa.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hôtel de Bourgtheroulde, Autograph Collection",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hammam",
+          "Sauna",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool in the spa, with a hammam and sauna. Reviewers on Travelmyth describe the pool area as a guest favourite.",
+      "summary_es": "Piscina cubierta climatizada en el spa, con hammam y sauna. Según las reseñas recogidas por Travelmyth, la zona de la piscina es una de las preferidas de los huéspedes.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Rouen/Hotels/pool-five_star",
+        "https://www.hotels.com/de1634561-qu4/luxury-hotels-rouen-france/",
+        "https://www.expedia.com/Rouen-Hotels-Hotel-With-Pool.0-0-d3650-tHotelwithPool.Travel-Guide-Filter-Hotels"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hyatt Place Rouen",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Indoor pool listed as open all year",
+        "extras": [
+          "Shallow pool",
+          "Pool with view"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool listed as open all year, plus a shallow pool. The hotel is listed as a 4-star hotel in Rouen.",
+      "summary_es": "Piscina cubierta climatizada, indicada como abierta todo el año, además de una piscina poco profunda. El hotel figura como de 4 estrellas en Rouen.",
+      "sources": [
+        "https://www.hotels-rouen.com/en/hotel-hyatt-place-rouen.html",
+        "https://www.travelmyth.ie/Rouen/Hotels/four_star-pool",
+        "https://www.rouentophotels.com/en/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

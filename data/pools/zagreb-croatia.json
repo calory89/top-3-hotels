@@ -1,0 +1,112 @@
+{
+  "slug": "zagreb-croatia",
+  "city": "Zagreb",
+  "country": "Croatia",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Indoor rooftop pool with panoramic city views, heated and free for hotel guests through the spa.",
+  "bestReason_es": "Piscina cubierta en la azotea con vistas panorámicas de la ciudad, climatizada y gratuita para los huéspedes a través del spa.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Sheraton Zagreb Hotel",
+      "stars": 5,
+      "area": "Lower Town (Donji Grad)",
+      "bookingUrl": "https://www.booking.com/hotel/hr/sheratonzagreb.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Steam room",
+          "Hammam",
+          "Spa",
+          "Gym"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Heated indoor pool in the hotel's wellness centre, free for guests. A sauna, steam room and hammam are also part of the wellness area.",
+      "summary_es": "Piscina cubierta climatizada en el centro de bienestar del hotel, gratuita para los huéspedes. El área de bienestar también incluye sauna, baño de vapor y hammam.",
+      "sources": [
+        "https://www.booking.com/hotel/hr/sheratonzagreb.html",
+        "https://www.travelmyth.co.uk/Zagreb/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Zagreb/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Antunovic Zagreb",
+      "stars": 4,
+      "area": "Zagrebačka avenija",
+      "bookingUrl": "https://www.booking.com/hotel/hr/antunovic-zagreb.html",
+      "website": "https://antunovic.zagrebehotel.com/en/",
+      "pool": {
+        "kind": [
+          "indoor",
+          "rooftop"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Whirlpool",
+          "Sauna",
+          "Steam bath",
+          "Solarium",
+          "Panoramic views"
+        ],
+        "access": "Free entrance to the spa facilities for guests"
+      },
+      "summary_en": "Indoor rooftop pool with panoramic views in the hotel's spa area. Guests can use the spa facilities for free.",
+      "summary_es": "Piscina cubierta en la azotea con vistas panorámicas, situada en la zona de spa. Los huéspedes pueden usar las instalaciones del spa sin coste.",
+      "sources": [
+        "https://www.booking.com/hotel/hr/antunovic-zagreb.html",
+        "https://www.travelmyth.co.uk/Zagreb/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Zagreb/Hotels/pool",
+        "https://antunovic.zagrebehotel.com/en/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Apartments City Wellness Center",
+      "stars": null,
+      "area": "Donji Grad",
+      "bookingUrl": "https://www.booking.com/hotel/hr/apartment-city-wellness-center.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Open all year",
+        "extras": [
+          "Dry sauna",
+          "Steam room",
+          "Wellness centre"
+        ],
+        "access": "Fee applies, booked in 2-hour sessions"
+      },
+      "summary_en": "Large indoor heated pool at a wellness centre next to the apartments, open all year. Use is booked in 2-hour sessions for a fee.",
+      "summary_es": "Gran piscina cubierta climatizada en un centro de bienestar junto a los apartamentos, abierta todo el año. Se reserva en sesiones de 2 horas y tiene coste.",
+      "sources": [
+        "https://www.booking.com/hotel/hr/apartment-city-wellness-center.html",
+        "https://www.booking.com/hotel/hr/apartment-city-wellness-center.en-gb.html",
+        "https://www.travelmyth.co.uk/Zagreb/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "slug": "kumamoto-japan",
+  "city": "Kumamoto",
+  "country": "Japan",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Only hotel I could tie to a 3-star rating and a pool in Kumamoto, but the sources disagree on whether the pool is indoor or outdoor.",
+  "bestReason_es": "Es el único hotel que pude vincular a una clasificación de 3 estrellas y a una piscina en Kumamoto, aunque las fuentes no coinciden en si la piscina es cubierta o al aire libre.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": null,
+    "standard": null,
+    "budget": {
+      "hotel": "Hotel Kumamoto Terrsa",
+      "stars": 3,
+      "area": "Chuo-ku",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": null,
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Fitness centre"
+        ],
+        "access": null
+      },
+      "summary_en": "Travelmyth lists an indoor pool, while Skyscanner describes an outdoor pool, so the pool type is unconfirmed. The 3-star hotel is in Chuo-ku, Kumamoto.",
+      "summary_es": "Travelmyth indica una piscina cubierta, mientras que Skyscanner describe una piscina al aire libre, así que el tipo de piscina no está confirmado. El hotel de 3 estrellas está en Chuo-ku, Kumamoto.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Kumamoto/Hotels/pool",
+        "https://www.skyscanner.co.in/hotels/japan/kumamoto-hotels/ci-27543034",
+        "https://www.cozycozy.com/us/kumamoto-hotels"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

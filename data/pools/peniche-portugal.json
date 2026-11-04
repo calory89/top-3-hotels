@@ -1,0 +1,111 @@
+{
+  "slug": "peniche-portugal",
+  "city": "Peniche",
+  "country": "Portugal",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated pool plus a large outdoor pool, usable all year, with a children's pool, sauna and hot tub.",
+  "bestReason_es": "Piscina interior climatizada y piscina exterior grande, utilizable todo el año, con piscina infantil, sauna y jacuzzi.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "MH Peniche",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Children's pool",
+          "Sauna",
+          "Hot tub",
+          "Pool bar",
+          "Spa area"
+        ],
+        "access": null
+      },
+      "summary_en": "The hotel has an indoor pool and a spacious outdoor pool, plus a children's pool. The spa includes a sauna and a jacuzzi.",
+      "summary_es": "El hotel cuenta con una piscina interior y otra exterior amplia, además de una piscina infantil. El spa incluye sauna y jacuzzi.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Peniche/Hotels/pool",
+        "https://www.travelmyth.co.uk/Peniche/Hotels/pool-four_star",
+        "https://www.expedia.com/Peniche-Hotels-Hotel-With-Pool.0-0-d602838-tHotelwithPool.Travel-Guide-Filter-Hotels"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Surfers Lodge Peniche",
+      "stars": 4,
+      "area": "Ferrel",
+      "bookingUrl": "https://www.booking.com/hotel/pt/surfers-lodge-peniche.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor",
+          "rooftop"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub",
+          "Rooftop terrace",
+          "Sun terrace",
+          "Bar and restaurant"
+        ],
+        "access": null
+      },
+      "summary_en": "The lodge has an outdoor pool and a rooftop terrace with a hot tub. It is close to Baleal Beach.",
+      "summary_es": "El alojamiento dispone de una piscina exterior y una terraza en la azotea con jacuzzi. Está cerca de la playa de Baleal.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Peniche/Hotels/pool",
+        "https://www.travelmyth.co.uk/Peniche/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/pt/surfers-lodge-peniche.en-gb.html",
+        "https://www.thehotelguru.com/hotel/surfers-lodge-peniche-peniche",
+        "https://www.tripadvisor.co.uk/Hotel_Review-g608952-d6215774-Reviews-Surfers_Lodge_Peniche-Peniche_Leiria_District_Central_Portugal.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Neptuno",
+      "stars": 3,
+      "area": "Lugar da Estrada",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Jacuzzi",
+          "Areas for children"
+        ],
+        "access": null
+      },
+      "summary_en": "The garden has several outdoor pools, including heated saltwater pools, and a jacuzzi. Some reviews report pools that were closed or not heated.",
+      "summary_es": "El jardín tiene varias piscinas exteriores, entre ellas piscinas de agua salada climatizadas, y un jacuzzi. Algunas opiniones señalan piscinas cerradas o sin calefacción.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Peniche/Hotels/pool",
+        "https://nosincontournables.com/en/europe/portugal/centro/peniche/3-star-hotels"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

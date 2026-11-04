@@ -1,0 +1,104 @@
+{
+  "slug": "verona-italy",
+  "city": "Verona",
+  "country": "Italy",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Saltwater outdoor pool with views over Verona, open seasonally from May to September.",
+  "bestReason_es": "Piscina exterior de agua salada con vistas sobre Verona, abierta de mayo a septiembre.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "VISTA Verona",
+      "stars": 5,
+      "area": "Città Antica",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Indoor pool at this 5-star hotel in the historic centre. Published details about the pool are limited.",
+      "summary_es": "Piscina cubierta en este hotel de 5 estrellas del centro histórico. Los datos publicados sobre la piscina son escasos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Verona/Hotels/pool-five_star",
+        "https://www.booking.com/fivestars/city/it/verona.html",
+        "https://verona.fivestarhotels.guide/"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Relais Fra' Lorenzo",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/fra-lorenzo-relais.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "May to September",
+        "extras": [
+          "Pool bar",
+          "Sun loungers",
+          "Pool with view",
+          "Garden"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Outdoor salt-water pool in a hillside garden overlooking the city. Seasonal use, with a pool bar and loungers.",
+      "summary_es": "Piscina exterior de agua salada en un jardín en la colina, con vistas a la ciudad. Uso de temporada, con bar junto a la piscina y tumbonas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Verona/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/it/fra-lorenzo-relais.html",
+        "https://www.veronahotel.net/en/property/relais-fra-lorenzo-hotel.html",
+        "https://www.jet2holidays.com/italy/verona/verona-city/relais-fra-lorenzo"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Park Hotel Elefante",
+      "stars": 3,
+      "area": "Ovest",
+      "bookingUrl": "https://www.booking.com/hotel/it/park-elefante-srl.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": "Closes 19:00",
+        "seasonal": null,
+        "extras": [
+          "Poolside bar",
+          "Garden"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool in a garden setting, with a poolside bar. Guest reviews say the pool area closes at 19:00.",
+      "summary_es": "Piscina exterior en un jardín, con bar junto a la piscina. Según reseñas de huéspedes, la zona de la piscina cierra a las 19:00.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Verona/Hotels/pool",
+        "https://www.booking.com/hotel/it/park-elefante-srl.html",
+        "https://www.veronaitaly-hotels.com/en/property/park-hotel-elefante.html",
+        "https://uk.hotels.com/ho399220/park-hotel-elefante-verona-italy/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

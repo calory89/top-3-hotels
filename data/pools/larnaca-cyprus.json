@@ -1,0 +1,101 @@
+{
+  "slug": "larnaca-cyprus",
+  "city": "Larnaca",
+  "country": "Cyprus",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated and outdoor pools on the beachfront, with a pool bar and a kids pool with waterslide.",
+  "bestReason_es": "Piscina cubierta climatizada y piscina exterior junto a la playa, con bar de piscina y zona infantil con tobogán.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Golden Bay Beach Hotel",
+      "stars": 5,
+      "area": "Larnaca-Dhekelia Road",
+      "bookingUrl": "https://www.booking.com/hotel/cy/golden-bay-beach.html",
+      "website": "https://goldenbay.com.cy/",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool bar",
+          "Jacuzzi pool",
+          "Kids pool with waterslide",
+          "Pool sunbeds and umbrellas"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool and outdoor pool on the beachfront, with a jacuzzi pool, a kids pool with waterslide and a pool bar. Guests have also described the pool area as beautiful and relaxing.",
+      "summary_es": "Piscina cubierta climatizada y piscina exterior junto a la playa, con jacuzzi, zona infantil con tobogán y bar de piscina. Los huéspedes también describen la zona de la piscina como bonita y relajante.",
+      "sources": [
+        "https://goldenbay.com.cy/",
+        "https://www.travelmyth.co.uk/Larnaca/Hotels/pool-five_star",
+        "https://www.booking.com/hotel/cy/golden-bay-beach.html",
+        "https://www.booking.com/fivestars/city/cy/larnaca.html",
+        "https://reserving.com/hotels/europe/cyprus/larnaca/larnaca/golden-bay-beach-hotel"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Best Western Plus Larco Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Heated outdoor pool, praised by guests for its cleanliness and temperature control.",
+      "summary_es": "Piscina exterior climatizada, que los huéspedes valoran por su limpieza y por el control de la temperatura.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Larnaca/Hotels/pool-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Lebay Beach Hotel",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Panoramic views"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop pool with panoramic views, at a beachfront hotel.",
+      "summary_es": "Piscina en la azotea con vistas panorámicas, en un hotel frente a la playa.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Larnaca/Hotels/pool-three_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

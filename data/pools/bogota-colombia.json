@@ -1,0 +1,76 @@
+{
+  "slug": "bogota-colombia",
+  "city": "Bogotá",
+  "country": "Colombia",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor lap pool at the JW Marriott Hotel Bogota, with a jacuzzi, so it does not depend on the weather.",
+  "bestReason_es": "Piscina de carriles cubierta en el JW Marriott Hotel Bogota, con jacuzzi, sin depender del clima.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "JW Marriott Hotel Bogota",
+      "stars": 5,
+      "area": "Calle 73",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "lap"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Jacuzzi"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor lap pool at this 5-star hotel on Calle 73, with a jacuzzi on site. Hours and heating are not confirmed in the sources.",
+      "summary_es": "Piscina de carriles cubierta en este hotel de 5 estrellas de la Calle 73, con jacuzzi. No se confirman el horario ni la calefacción en las fuentes.",
+      "sources": [
+        "https://www.tophotelsbogota.com/en/5-stars/",
+        "https://bogota.fivestarhotels.guide/",
+        "https://www.cartagenaexplorer.com/best-5-star-hotels-bogota/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Cosmos 100 Hotel & Centro de Convenciones - Hoteles Cosmos",
+      "stars": 4,
+      "area": "Usaquén",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Health club"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor rooftop pool with city views and views of the Andes, plus a sauna.",
+      "summary_es": "Piscina cubierta en la azotea, con vistas a la ciudad y a los Andes, y sauna.",
+      "sources": [
+        "https://www.hotels-bogota.com/en/4-stars/",
+        "https://www.trivago.com/en-US/odr/hotels-bogot%C3%A1-colombia?search=200-65500",
+        "https://www.trip.com/hotels/star4/city/co/bogota.html",
+        "https://bogota.hotels-withpool.com/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

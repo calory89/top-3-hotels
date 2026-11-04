@@ -1,0 +1,110 @@
+{
+  "slug": "la-paz-mexico",
+  "city": "La Paz",
+  "country": "Mexico",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Infinity pool facing the Sea of Cortés, heated, with a swim-up bar and beach access.",
+  "bestReason_es": "Piscina infinita frente al Mar de Cortés, climatizada, con bar dentro del agua y acceso a la playa.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Indigo La Paz Puerta Cortes by IHG",
+      "stars": 5,
+      "area": "Puerta Cortés, Carretera a Pichilingue Km 7.5",
+      "bookingUrl": "https://www.booking.com/hotel/mx/costa-baja-resort.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "infinity",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Swim-up bar",
+          "Panoramic view",
+          "Beach access"
+        ],
+        "access": null
+      },
+      "summary_en": "The infinity pool looks out over the Sea of Cortés and La Paz Bay. Guests also get a swim-up bar and a white-sand beach nearby.",
+      "summary_es": "La piscina infinita mira hacia el Mar de Cortés y la bahía de La Paz. También hay bar dentro de la piscina y una playa de arena blanca cercana.",
+      "sources": [
+        "https://www.travelmyth.co.uk/La-Paz/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/La-Paz/Hotels/pool",
+        "https://www.booking.com/hotel/mx/costa-baja-resort.html",
+        "https://costa-baja-resort-and-spa.hoteleslapazciudad.com/en/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "La Concha Beach Hotel & Club",
+      "stars": 4,
+      "area": "Playa La Concha, Carretera a Pichilingue Km 5",
+      "bookingUrl": "https://www.booking.com/hotel/mx/la-concha.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": false,
+        "hours": null,
+        "seasonal": "Year-round",
+        "extras": [
+          "Children's pool",
+          "Beachfront setting",
+          "Pool bar (9:00 to 22:30)"
+        ],
+        "access": null
+      },
+      "summary_en": "Several outdoor pools sit beside the beach, including a children's pool. Guests report the water is unheated and sometimes cold.",
+      "summary_es": "Varias piscinas al aire libre están junto a la playa, con una para niños. Los huéspedes indican que el agua no está climatizada y a veces está fría.",
+      "sources": [
+        "https://www.travelmyth.co.uk/La-Paz/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/mx/la-concha.html",
+        "https://www.letsbookhotel.com/en/mexico/la-paz/hotel/hotel-la-concha-beach-resort.aspx"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel HBlue Centro",
+      "stars": 3,
+      "area": "Centro, Aquiles Serdán 2042",
+      "bookingUrl": "https://www.booking.com/hotel/mx/blue.html",
+      "website": "https://hotelhblue.mx/en",
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Rooftop bar",
+          "Panoramic bay and city views"
+        ],
+        "access": null
+      },
+      "summary_en": "The rooftop pool offers views over the city and the bay. Reviewers describe it as smaller than average and sometimes chilly.",
+      "summary_es": "La piscina en la azotea ofrece vistas a la ciudad y a la bahía. Las reseñas la describen como más pequeña de lo habitual y a veces fría.",
+      "sources": [
+        "https://www.travelmyth.co.uk/La-Paz/Hotels/pool-three_star",
+        "https://www.booking.com/hotel/mx/blue.html",
+        "https://hotelhblue.mx/en",
+        "https://hblue.hoteleslapazciudad.com/en/",
+        "https://www.tripadvisor.com/Hotel_Review-g150771-d8595834-Reviews-Hotel_HBlue-La_Paz_Baja_California.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

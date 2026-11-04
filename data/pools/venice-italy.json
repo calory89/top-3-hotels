@@ -1,0 +1,71 @@
+{
+  "slug": "venice-italy",
+  "city": "Venice",
+  "country": "Italy",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Rooftop pool with views over Venice, listed as infinity and heated, at a five-star resort.",
+  "bestReason_es": "Piscina en la azotea con vistas a Venecia, catalogada como infinita y climatizada, en un resort de cinco estrellas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "JW Marriott Venice Resort & Spa",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "infinity",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Panoramic view pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop pool with views over Venice, listed among the hotel's infinity and heated pool options. The hotel sits on a lagoon island with shuttle links to the city centre.",
+      "summary_es": "Piscina en la azotea con vistas a Venecia, incluida entre las opciones infinita y climatizada del hotel. El hotel está en una isla de la laguna con enlaces de lanzadera al centro.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Venice/Hotels/pool-five_star",
+        "https://www.booking.com/fivestars/city/it/venice.en-gb.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Viktoria Palace Hotel",
+      "stars": 4,
+      "area": "Lido",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Garden setting"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool set in a large garden on Lido, with lagoon views. Guest reviews single out the pool area as a highlight.",
+      "summary_es": "Piscina exterior en un amplio jardín del Lido, con vistas a la laguna. Las reseñas de huéspedes destacan la zona de la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Venice/Hotels/pool-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "slug": "chattanooga-united-states",
+  "city": "Chattanooga",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated rooftop pool with a poolside cabana, the strongest pool type and heating combination among the sourced hotels.",
+  "bestReason_es": "Piscina climatizada en la azotea con cabaña junto a la zona de baño, la opción con mejor tipo de piscina entre los hoteles verificados.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "The Westin Chattanooga",
+      "stars": 4,
+      "area": "Downtown",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Poolside cabana"
+        ],
+        "access": null
+      },
+      "summary_en": "A heated pool on the roof, with a cabana beside the water. The property sits in the middle of downtown.",
+      "summary_es": "Piscina climatizada en la azotea, con una cabaña junto al agua. El hotel está en el centro de la ciudad.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Chattanooga/Hotels/pool-four_star",
+        "https://trip101.com/article/chattanooga-hotels-with-pools"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "DoubleTree by Hilton Hotel Chattanooga Downtown",
+      "stars": 4,
+      "area": "Downtown",
+      "bookingUrl": "https://www.booking.com/hotel/us/doubletree-chattanooga.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Summer, per Travelmyth listing",
+        "extras": [
+          "Pool lap lanes",
+          "Poolside drink service from the H2O Lounge bar",
+          "Sun loungers"
+        ],
+        "access": "Free for guests, per Booking.com listing"
+      },
+      "summary_en": "Outdoor saltwater pool with lap lanes. Some guests find the water not warm enough.",
+      "summary_es": "Piscina exterior de agua salada con calles para nadar. Algunos huéspedes la encuentran poco cálida.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Chattanooga/Hotels/pool-four_star",
+        "https://www.travelmyth.com/Chattanooga/Hotels/DoubleTree-by-Hilton-Hotel-Chattanooga-Downtown_tmid183198",
+        "https://www.booking.com/hotel/us/doubletree-chattanooga.html",
+        "https://www.priceline.com/hotel-deals/en-us/P3000020394/H59041/doubletree-by-hilton-hotel-chattanooga-downtown.ssp",
+        "https://www.visitchattanooga.com/blog/post/featured-blog-doubletree-hotel/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Staybridge Suites Chattanooga Downtown - Convention Center",
+      "stars": 3,
+      "area": "Downtown",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub",
+          "Fitness centre"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool with a hot tub, at a downtown hotel near the convention center.",
+      "summary_es": "Piscina cubierta con jacuzzi, en un hotel del centro cerca del centro de convenciones.",
+      "sources": [
+        "https://trip101.com/article/chattanooga-hotels-with-pools",
+        "https://www.chattanoogathotel.com/3-stars/"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

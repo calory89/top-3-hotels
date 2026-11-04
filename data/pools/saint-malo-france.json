@@ -1,0 +1,107 @@
+{
+  "slug": "saint-malo-france",
+  "city": "Saint-Malo",
+  "country": "France",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated seawater pool under a glass roof, part of a beachfront 5-star spa.",
+  "bestReason_es": "Piscina interior de agua de mar calentada, con techo de cristal, dentro de un spa de 5 estrellas frente a la playa.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Grand Hôtel Des Thermes",
+      "stars": 5,
+      "area": "Sillon",
+      "bookingUrl": "https://www.booking.com/hotel/fr/desthermessaintmalo.html",
+      "website": "https://www.warwickhotels.com/le-grand-hotel-des-thermes",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Hammam",
+          "Aquatonic course"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor seawater pool, heated and covered by a glass roof, inside a beachfront wellness area. Guests mention it can get crowded.",
+      "summary_es": "Piscina interior de agua de mar calentada, cubierta por un techo de cristal, dentro de una zona de bienestar frente a la playa. Los huéspedes indican que a veces se llena de gente.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Saint-Malo/Hotels/pool-five_star",
+        "https://www.booking.com/hotel/fr/desthermessaintmalo.html",
+        "https://za.hotels.com/ho350613/grand-hotel-des-thermes-saint-malo-france"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Oceania Saint Malo",
+      "stars": 4,
+      "area": "Sillon",
+      "bookingUrl": null,
+      "website": "https://www.oceaniahotels.com/en/oceania-saint-malo",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "Until midnight",
+        "seasonal": null,
+        "extras": [
+          "Jacuzzi",
+          "Steam room"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool on the Sillon beachfront, open until midnight. Guest reviews describe it as fairly small.",
+      "summary_es": "Piscina interior climatizada en el frente marítimo del Sillon, abierta hasta medianoche. Las opiniones la describen como bastante pequeña.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Saint-Malo/Hotels/pool-four_star",
+        "https://www.oceaniahotels.com/en/oceania-saint-malo",
+        "https://uk.hotels.com/ho223388/hotel-oceania-saint-malo-saint-malo-france/",
+        "https://www.hotelscombined.com/Hotel/Hotel_Oceania_Saint_Malo.htm"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Kyriad Prestige Saint-Malo",
+      "stars": 3,
+      "area": "Pointe de la Bretagne",
+      "bookingUrl": "https://www.booking.com/hotel/fr/kyriad-prestige-saint-malo-xml.html",
+      "website": "https://prestige-saint-malo.kyriad.com/en-us/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Steam room",
+          "Hammam"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool with sauna and steam room. Guests describe the pool as large and well kept.",
+      "summary_es": "Piscina interior climatizada con sauna y baño de vapor. Los huéspedes la describen como grande y bien cuidada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Saint-Malo/Hotels/pool-three_star",
+        "https://prestige-saint-malo.kyriad.com/en-us/",
+        "https://www.booking.com/hotel/fr/kyriad-prestige-saint-malo-xml.en-gb.html",
+        "https://reserving.com/hotels/europe/france/brittany/ille-et-vilaine/saint-malo/kyriad-prestige-saint-malo"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

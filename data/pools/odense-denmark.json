@@ -1,0 +1,69 @@
+{
+  "slug": "odense-denmark",
+  "city": "Odense",
+  "country": "Denmark",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor pool and sauna at Frederik VI's Hotel, the only 4-star hotel with a confirmed pool found in Odense.",
+  "bestReason_es": "Piscina cubierta y sauna en Frederik VI's Hotel, el único hotel de 4 estrellas con piscina confirmada en Odense.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Frederik VI's Hotel",
+      "stars": 4,
+      "area": "Rugaardsvej, about 8 km from the city centre",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor swimming pool and sauna at a 4-star hotel about 8 km from the centre. Used here as the luxury pick because no 5-star hotel with a confirmed pool was found.",
+      "summary_es": "Piscina cubierta y sauna en un hotel de 4 estrellas a unos 8 km del centro. Se usa como opción de lujo porque no se encontró ningún hotel de 5 estrellas con piscina confirmada.",
+      "sources": [
+        "https://www.trivago.com/en-US/odr/hotels-odense-denmark?search=200-25785",
+        "https://www.readytotrip.com/hotels/Denmark/Funen/Odense/pool/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "DCU-Camping Odense",
+      "stars": null,
+      "area": "Odensevej, about 1.5 km from the city centre",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Outdoor pool listed at this campground-style hotel. One aggregator also lists a heated indoor pool at the Odensevej property, which could not be confirmed.",
+      "summary_es": "Piscina exterior en este alojamiento tipo camping. Un agregador también menciona una piscina cubierta climatizada en la propiedad de Odensevej, que no se ha podido confirmar.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Odense/Hotels/pool",
+        "https://www.google.com/travel/hotels/landingpage/odense-hotels",
+        "https://www.hotelodense.org/en/"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

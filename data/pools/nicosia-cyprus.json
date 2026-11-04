@@ -1,0 +1,77 @@
+{
+  "slug": "nicosia-cyprus",
+  "city": "Nicosia",
+  "country": "Cyprus",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor and outdoor pools in landscaped grounds, with guest reviews that praise the pool area.",
+  "bestReason_es": "Piscinas cubierta y exterior en jardines, con opiniones de huéspedes que destacan la zona de piscina.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hilton Nicosia",
+      "stars": 5,
+      "area": "Egkomi",
+      "bookingUrl": null,
+      "website": "https://louishotels.com/en/hilton-nicosia.html",
+      "pool": {
+        "kind": [
+          "outdoor",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Children's pool",
+          "Sorrento Pool Bar"
+        ],
+        "access": null
+      },
+      "summary_en": "Has an indoor pool and an outdoor lagoon-style pool, plus a children's pool. Reviewers mention the outdoor pool and the indoor pool favourably.",
+      "summary_es": "Cuenta con una piscina cubierta y una piscina exterior de estilo laguna, además de piscina infantil. Las opiniones destacan la piscina exterior y la cubierta.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Nicosia/Hotels/pool-five_star",
+        "https://www.booking.com/fivestars/city/cy/nicosia.html",
+        "https://louishotels.com/en/hilton-nicosia.html",
+        "https://www.trip.com/hotels/nicosia-hotel-detail-3152935/hilton-park-nicosia/",
+        "https://www.google.com/travel/hotels/entity/CgsIz8jJw8D0isXjARAB"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Cleopatra Hotel",
+      "stars": 4,
+      "area": "City centre",
+      "bookingUrl": "https://www.booking.com/hotel/cy/cleopatra.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Seasonal outdoor pool",
+        "extras": [
+          "Children's pool",
+          "Poolside restaurant"
+        ],
+        "access": null
+      },
+      "summary_en": "Seasonal outdoor pool with a children's pool and a restaurant beside the pool. Reviewers describe the outdoor pool as a highlight of the hotel.",
+      "summary_es": "Piscina exterior de temporada con piscina infantil y un restaurante junto a la piscina. Las opiniones señalan la piscina exterior como un punto destacado del hotel.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Nicosia/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/cy/cleopatra.html",
+        "https://www.prestigia.com/en/cleopatra-hotel.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

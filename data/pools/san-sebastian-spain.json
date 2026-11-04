@@ -1,0 +1,80 @@
+{
+  "slug": "san-sebastian-spain",
+  "city": "San Sebastián",
+  "country": "Spain",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Rooftop infinity pool with bay views, open to hotel guests during the season.",
+  "bestReason_es": "Piscina infinita en la azotea con vistas a la bahía, para huéspedes durante la temporada.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Nobu Hotel San Sebastián",
+      "stars": 5,
+      "area": "San Sebastián Centro",
+      "bookingUrl": "https://www.booking.com/hotel/es/nobu-san-sebastian-donostia.html",
+      "website": "https://nobu.sansebastianehotel.com/en/",
+      "pool": {
+        "kind": [
+          "rooftop",
+          "infinity",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Seasonal outdoor pool; months not confirmed in sources",
+        "extras": [
+          "Sun loungers",
+          "Pool umbrellas",
+          "Sun terrace",
+          "Pool bar terrace nearby"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "The rooftop infinity pool overlooks the bay and sits beside a Nobu restaurant. It is a seasonal outdoor pool with sun loungers and umbrellas.",
+      "summary_es": "La piscina infinita de la azotea tiene vistas a la bahía y está junto al restaurante Nobu. Es una piscina exterior de temporada, con tumbonas y sombrillas.",
+      "sources": [
+        "https://www.booking.com/hotel/es/nobu-san-sebastian-donostia.html",
+        "https://www.expedia.com/San-Sebastian-Hotels-Nobu-Hotel-San-Sebastian.h92814794.Hotel-Information",
+        "https://us.trip.com/hotels/san-sebastian-hotel-detail-107876954/nobu-hotel-san-sebastin/",
+        "https://www.sansebastianhotels.org/nobu.en.html",
+        "https://nobu.sansebastianehotel.com/en/",
+        "https://www.thehotelguru.com/en-us/hotel/lasala-plaza-hotel-san-sebastian"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Lasala Plaza Hotel",
+      "stars": 4,
+      "area": "Near La Concha Bay and the Old Town",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Panoramic views of La Concha Bay from the rooftop terrace"
+        ],
+        "access": "Adults only"
+      },
+      "summary_en": "The rooftop pool at this adults-only hotel is praised by guests. The hotel sits close to La Concha Bay and the Old Town.",
+      "summary_es": "La piscina de la azotea de este hotel solo para adultos recibe buenas valoraciones de los huéspedes. El hotel está cerca de la bahía de La Concha y de la Parte Vieja.",
+      "sources": [
+        "https://thebetterbeyond.com/san-sebastian-hotels-boutique/",
+        "https://www.thehotelguru.com/en-us/hotel/lasala-plaza-hotel-san-sebastian"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "slug": "blackpool-united-kingdom",
+  "city": "Blackpool",
+  "country": "United Kingdom",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor and outdoor pools, with family swim sessions and adult-only hours.",
+  "bestReason_es": "Piscinas climatizadas, interior y exterior, con sesiones familiares y horarios solo para adultos.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Village Hotel Blackpool",
+      "stars": 4,
+      "area": "East Park Drive",
+      "bookingUrl": null,
+      "website": "https://village.hotelblackpool.com/en/",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Outdoor pool used mainly in warmer months",
+        "extras": [
+          "Family swim times",
+          "Adult-only pool hours",
+          "Swimming lessons",
+          "Jacuzzi",
+          "Sauna",
+          "Solarium"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool and a heated outdoor pool, the latter mostly used in warmer months. Scheduled family swim times and adult-only sessions are offered.",
+      "summary_es": "Piscina interior climatizada y piscina exterior climatizada, esta última usada sobre todo en los meses cálidos. Hay horarios de baño familiar y sesiones solo para adultos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Blackpool/Hotels/pool-four_star",
+        "https://village.hotelblackpool.com/en/",
+        "https://www.booking.com/fourstars/city/gb/blackpool.html",
+        "https://www.travelmyth.co.uk/Blackpool/Hotels/pool-five_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Grand Hotel Blackpool",
+      "stars": 4,
+      "area": "North Promenade",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Health club",
+          "Gym",
+          "Spa area"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool beside a health club and gym on the North Promenade. Some guest reviews mention chlorine levels, while others describe the pool area as clean.",
+      "summary_es": "Piscina interior climatizada junto a un club de salud y un gimnasio en el North Promenade. Algunas reseñas mencionan los niveles de cloro, mientras otras describen la zona de la piscina como limpia.",
+      "sources": [
+        "https://hilton.blackpoolhotelsbooking.co.uk/en/",
+        "https://www.booking.com/fourstars/city/gb/blackpool.html",
+        "https://www.travelmyth.co.uk/Blackpool/Hotels/pool-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Doric Hotel",
+      "stars": 3,
+      "area": "Queens Promenade",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Outdoor pool open in summer",
+        "extras": [
+          "Sun patio",
+          "Poolside bar",
+          "Sauna",
+          "Steam room",
+          "Jacuzzi",
+          "Plunge pool"
+        ],
+        "access": "Free for hotel guests"
+      },
+      "summary_en": "Indoor pool with a sauna, steam room and spa, plus a heated outdoor pool with a sun patio that opens in summer. Pool areas are for hotel guests only, and some reviews describe the facilities as dated.",
+      "summary_es": "Piscina cubierta con sauna, baño de vapor y spa, además de una piscina exterior climatizada con solárium que abre en verano. Las zonas de piscina son solo para huéspedes, y algunas reseñas describen las instalaciones como anticuadas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Blackpool/Hotels/pool-three_star",
+        "https://www.kayak.co.uk/Blackpool-Hotels-The-Doric-Hotel.279491.ksp",
+        "https://the-doric.blackpoolhotelsbooking.co.uk/en/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

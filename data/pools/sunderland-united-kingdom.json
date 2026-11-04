@@ -1,0 +1,50 @@
+{
+  "slug": "sunderland-united-kingdom",
+  "city": "Sunderland",
+  "country": "United Kingdom",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool with sauna and jacuzzi, usable all year by guests.",
+  "bestReason_es": "Piscina cubierta climatizada con sauna y jacuzzi, disponible todo el año para los huéspedes.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Grand Hotel Sunderland",
+      "stars": 4,
+      "area": "Seafront, Queens Parade",
+      "bookingUrl": "https://www.booking.com/hotel/gb/grand-hotel-sunderland.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "All year",
+        "extras": [
+          "Jacuzzi",
+          "Sauna",
+          "Steam room",
+          "Kids' pool"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Indoor heated pool at a seafront hotel, with a sauna, steam room and jacuzzi included in the leisure club. Booking pages list the pool as free to use and open all year.",
+      "summary_es": "Piscina cubierta climatizada en un hotel frente al mar, con sauna, baño de vapor y jacuzzi en el club de bienestar. Según las páginas de reserva, el uso es gratuito y está disponible todo el año.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Sunderland/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Sunderland/Hotels/pool",
+        "https://www.booking.com/hotel/gb/grand-hotel-sunderland.html",
+        "https://grand-hotel-sunderland.h-rez.com/",
+        "https://www.google.com.jm/travel/hotels/entity/ChkIq4STl6bX4danARoML2cvMTEzZzUybHl2EAE",
+        "https://uk.hotels.com/ho133052/grand-hotel-sunderland-sunderland-united-kingdom/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

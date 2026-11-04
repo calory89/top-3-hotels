@@ -1,0 +1,109 @@
+{
+  "slug": "sanremo-italy",
+  "city": "Sanremo",
+  "country": "Italy",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated outdoor pool in the gardens with sea views, praised by guests for its upkeep.",
+  "bestReason_es": "Piscina exterior climatizada en los jardines, con vistas al mar, que los huéspedes elogian por su mantenimiento.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Miramare The Palace Resort",
+      "stars": 5,
+      "area": "Sanremo seafront",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sea views",
+          "Garden setting",
+          "Sun loungers",
+          "Pool bar"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated outdoor pool set in a garden with sea views. Guests mention sun loungers and occasional service gaps at the pool bar.",
+      "summary_es": "Piscina exterior climatizada en un jardín con vistas al mar. Los huéspedes mencionan las tumbonas y algunos fallos ocasionales del servicio en el bar de la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Sanremo/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Sanremo/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Grand Hotel De Londres",
+      "stars": 4,
+      "area": "Seafront, near the casino",
+      "bookingUrl": "https://www.booking.com/hotel/it/grand-de-londres.html",
+      "website": "https://www.londrahotelsanremo.it/",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Seasonal outdoor pool, reported to operate in the off-season as well",
+        "extras": [
+          "Sea-water pool",
+          "Children's pool",
+          "Free sunbeds",
+          "Poolside restaurant",
+          "Diving board"
+        ],
+        "access": null
+      },
+      "summary_en": "Large seawater outdoor pool on the seafront, with a children's pool and free sunbeds. Reviews note it can be less clean at times.",
+      "summary_es": "Gran piscina exterior de agua de mar frente al paseo marítimo, con piscina infantil y tumbonas gratuitas. Algunas reseñas indican que a veces no está tan limpia.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Sanremo/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/it/grand-de-londres.html",
+        "https://grand-de-londres.sanremohotels24.com/en/",
+        "https://www.historichotelsthenandnow.com/grandlondrasanremo.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Napoleon",
+      "stars": 3,
+      "area": "Corso Marconi, seafront",
+      "bookingUrl": "https://www.booking.com/hotel/it/napoleon-sanremo.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Seasonal",
+        "extras": [
+          "Sea views",
+          "Direct beach access",
+          "Garden setting"
+        ],
+        "access": null
+      },
+      "summary_en": "Seasonal outdoor pool in a garden facing the sea, with direct beach access. Guests describe the pool as well maintained.",
+      "summary_es": "Piscina exterior de temporada en un jardín frente al mar, con acceso directo a la playa. Los huéspedes la describen como bien cuidada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Sanremo/Hotels/pool-three_star",
+        "https://www.travelocity.com/Sanremo-Hotels-Hotel-Napoleon.h916043.Hotel-Reviews",
+        "https://www.booking.com/hotel/it/napoleon-sanremo.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

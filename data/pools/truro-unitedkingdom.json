@@ -1,0 +1,43 @@
+{
+  "slug": "truro-unitedkingdom",
+  "city": "Truro",
+  "country": "United Kingdom",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor pool at The Alverton, which the hotel describes as 12 metres long; the only 4-star hotel in central Truro.",
+  "bestReason_es": "Piscina cubierta en The Alverton, que el hotel describe de 12 metros; es el único hotel de 4 estrellas en el centro de Truro.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "The Alverton",
+      "stars": 4,
+      "area": "City centre",
+      "bookingUrl": null,
+      "website": "https://thealverton.co.uk/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": 12,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "The hotel's blog mentions a 12-metre indoor pool. Opening hours, heating and access are not published in the sources checked.",
+      "summary_es": "El blog del hotel menciona una piscina cubierta de 12 metros. Los horarios, la climatización y el acceso no aparecen en las fuentes consultadas.",
+      "sources": [
+        "https://www.visitcornwall.com/accommodation/hotel/truro/the-alverton",
+        "https://thealverton.co.uk/blog/the-best-of-both-worlds-the-alverton-truro/",
+        "https://thealverton.co.uk/",
+        "https://www.hotelsincornwall.net/en/truro-hotels-17548/4-stars/"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

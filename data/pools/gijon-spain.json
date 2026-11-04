@@ -1,0 +1,76 @@
+{
+  "slug": "gijon-spain",
+  "city": "Gijón",
+  "country": "Spain",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool that can be used all year, with sauna and spa access for guests.",
+  "bestReason_es": "Piscina cubierta climatizada, utilizable todo el año, con sauna y acceso al spa para huéspedes.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Silken Ciudad Gijón",
+      "stars": 4,
+      "area": "Poniente",
+      "bookingUrl": null,
+      "website": "https://www.hoteles-silken.com/en/hotel-ciudad-gijon/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Gym",
+          "Spa with jacuzzi and massage cabin"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Heated indoor pool that guests can use at no extra charge. The hotel also has a sauna and a spa with a jacuzzi.",
+      "summary_es": "Piscina cubierta climatizada que los huéspedes pueden usar sin coste adicional. El hotel cuenta también con sauna y un spa con jacuzzi.",
+      "sources": [
+        "https://www.hoteles-silken.com/en/hotel-ciudad-gijon/",
+        "https://rooftoppoolguide.com/gijon/luxury_pool/",
+        "https://www.trivago.com/en-US/odr/hotels-gijon-spain?search=200-53965"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "NH Gijón",
+      "stars": 4,
+      "area": "San Lorenzo",
+      "bookingUrl": null,
+      "website": "https://www.nh-hotels.com/en/hotel/nh-gijon",
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Summer",
+        "extras": [
+          "Rooftop terrace",
+          "Sun loungers"
+        ],
+        "access": null
+      },
+      "summary_en": "Seasonal rooftop pool with sun loungers, a short walk from San Lorenzo Beach. The hotel also has a rooftop terrace and a spa.",
+      "summary_es": "Piscina en la azotea de temporada, con tumbonas, a poca distancia de la playa de San Lorenzo. El hotel dispone también de una terraza en la azotea y de spa.",
+      "sources": [
+        "https://www.nh-hotels.com/en/hotel/nh-gijon",
+        "https://rooftoppoolguide.com/gijon/luxury_pool/",
+        "https://theluxuryeditor.com/location/europe/spain/asturias/gijon/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

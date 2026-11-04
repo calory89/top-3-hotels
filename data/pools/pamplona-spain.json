@@ -1,0 +1,74 @@
+{
+  "slug": "pamplona-spain",
+  "city": "Pamplona",
+  "country": "Spain",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor pool inside the hotel spa, with sauna, hot tub and gym, so it is not limited to summer.",
+  "bestReason_es": "Piscina cubierta dentro del spa del hotel, con sauna, jacuzzi y gimnasio, por lo que no depende del verano.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Eurostars Pamplona",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Hot tub",
+          "Gym"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool in the hotel spa, next to a sauna, hot tub and gym. Booking.com lists the hotel as four-star.",
+      "summary_es": "Piscina cubierta en el spa del hotel, junto a sauna, jacuzzi y gimnasio. Booking.com lo clasifica como hotel de cuatro estrellas.",
+      "sources": [
+        "https://www.booking.com/city/es/pamplona.en-gb.html",
+        "https://www.booking.com/fourstars/city/es/pamplona.en-gb.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Tres Reyes Pamplona",
+      "stars": 4,
+      "area": "Centro (Jardines de la Taconera)",
+      "bookingUrl": "https://www.booking.com/hotel/es/iruna-palace-tres-reyes.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": false,
+        "hours": "11:00-20:00",
+        "seasonal": "Summer only, mainly July and August",
+        "extras": [
+          "Garden setting"
+        ],
+        "access": null
+      },
+      "summary_en": "Seasonal outdoor pool in the hotel garden, used mainly in July and August. Guest feedback notes it is unheated and often cold.",
+      "summary_es": "Piscina exterior de temporada en el jardín del hotel, usada sobre todo en julio y agosto. Según las opiniones de los huéspedes no tiene calefacción y suele estar fría.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Pamplona/Hotels/pool",
+        "https://www.booking.com/fourstars/city/es/pamplona.en-gb.html",
+        "https://www.booking.com/hotel/es/iruna-palace-tres-reyes.html",
+        "https://www.google.com/travel/hotels/entity/ChgI2rrRzMuF5uPAARoLL2cvMXRqNF8wNnAQAQ"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

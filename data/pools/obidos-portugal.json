@@ -1,0 +1,102 @@
+{
+  "slug": "obidos-portugal",
+  "city": "Óbidos",
+  "country": "Portugal",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated pool and outdoor pool at a 5-star hotel, with views over the lagoon and Atlantic.",
+  "bestReason_es": "Piscina interior climatizada y piscina exterior en un hotel de 5 estrellas, con vistas a la laguna y al Atlántico.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Evolutee Hotel",
+      "stars": 5,
+      "area": "Cabeço da Serra - Vau (Royal Óbidos Scenic Resort)",
+      "bookingUrl": null,
+      "website": "https://www.royalobidos.com/resort/evolutee-hotel.html",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sun loungers",
+          "Sauna",
+          "Turkish bath",
+          "Spa with massages",
+          "Portuguese tile design around the outdoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "The resort has an indoor heated pool in its health club and an outdoor pool with sun loungers. The outdoor pool uses Portuguese tiles and sits near the Óbidos Lagoon.",
+      "summary_es": "El complejo tiene una piscina interior climatizada en su club de salud y una piscina exterior con tumbonas. La piscina exterior combina azulejos portugueses y está cerca de la laguna de Óbidos.",
+      "sources": [
+        "https://www.royalobidos.com/resort/evolutee-hotel.html",
+        "https://www.trivago.com/en-US/oar/hotel-royal-%C3%B3bidos-scenic-resort-obidos?search=100-3164836"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Vila D'Óbidos",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "A 4-star hotel with both an indoor and an outdoor pool, plus a spa. It is about a five-minute drive from the medieval village.",
+      "summary_es": "Hotel de 4 estrellas con piscina interior y exterior, además de spa. Se encuentra a unos cinco minutos en coche del casco medieval.",
+      "sources": [
+        "https://booking.com/fourstars/city/pt/obidos.it.html",
+        "https://www.booking.com/searchresults.en-us.html?aid=347381&sid=e50f37d753c9943cd728ff9a92fe40a3&city=-2170835&class_interval=1&dest_id=-2170835&dest_type=city&dtdisc=0&group_adults=2&inac=0&index_postcard=0&keep_landing=1&label_click=undef&no_rooms=1&offset=0&postcard=0&room1=A,A&sb_price_type=total&shw_aparth=1&slp_r_match=0&ss_all=0&ssb=empty&sshis=0&top_ufis=1&sig=v1xeEAButk",
+        "https://www.booking.com/pool/city/pt/obidos.en-gb.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Louro",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "A 3-star hotel with an outdoor swimming pool, about a five-minute walk from the medieval village.",
+      "summary_es": "Hotel de 3 estrellas con piscina exterior, a unos cinco minutos a pie del pueblo medieval.",
+      "sources": [
+        "https://www.booking.com/city/pt/obidos.html",
+        "https://www.booking.com/searchresults.en-us.html?aid=347381&sid=e50f37d753c9943cd728ff9a92fe40a3&city=-2170835&class_interval=1&dest_id=-2170835&dest_type=city&dtdisc=0&group_adults=2&inac=0&index_postcard=0&keep_landing=1&label_click=undef&no_rooms=1&offset=0&postcard=0&room1=A,A&sb_price_type=total&shw_aparth=1&slp_r_match=0&ss_all=0&ssb=empty&sshis=0&top_ufis=1&sig=v1xeEAButk"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

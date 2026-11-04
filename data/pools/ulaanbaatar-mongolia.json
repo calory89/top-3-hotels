@@ -1,0 +1,77 @@
+{
+  "slug": "ulaanbaatar-mongolia",
+  "city": "Ulaanbaatar",
+  "country": "Mongolia",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "25-metre heated indoor pool with five lanes, inside the Shangri-La Sports Club.",
+  "bestReason_es": "Piscina cubierta climatizada de 25 metros y cinco calles, dentro del Shangri-La Sports Club.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Shangri-La Ulaanbaatar",
+      "stars": 5,
+      "area": "Sukhbaatar District, city centre",
+      "bookingUrl": "https://www.booking.com/hotel/mn/shangri-la-ulaanbaatar.html",
+      "website": "https://www.shangri-la.com/ulaanbaatar/shangrila/",
+      "pool": {
+        "kind": [
+          "indoor",
+          "lap"
+        ],
+        "lengthM": 25,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Jacuzzi",
+          "Sauna",
+          "Steam room",
+          "Gym in the Sports Club"
+        ],
+        "access": "Included with select room offers; ask the front desk about pool hours and rules"
+      },
+      "summary_en": "A 25-metre heated indoor pool with five lanes, inside the hotel's Sports Club. A jacuzzi, sauna and steam room are nearby.",
+      "summary_es": "Piscina cubierta climatizada de 25 metros y cinco calles, dentro del Sports Club del hotel. Hay jacuzzi, sauna y baño de vapor cerca.",
+      "sources": [
+        "https://www.shangri-la.com/ulaanbaatar/shangrila/",
+        "https://www.expedia.com/Ulaanbaatar-Hotels-Shangri-La-Ulaanbaatar.h11455824.Hotel-Information",
+        "https://www.momondo.com/hotels/ulaanbaatar/Shangri-La-Ulaanbaatar.mhd2330987.ksp",
+        "https://www.privateupgrades.com/mongolia/shangri-la-hotel-ulaanbaatar",
+        "https://www.booking.com/hotel/mn/shangri-la-ulaanbaatar.html",
+        "https://www.travelmyth.co.uk/Ulaanbaatar/Hotels/pool-five_star"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Ramada by Wyndham Ulaanbaatar Citycenter",
+      "stars": 4,
+      "area": "City centre",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": null,
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa and wellness centre"
+        ],
+        "access": null
+      },
+      "summary_en": "Listed with a swimming pool at this 4-star city-centre hotel. Size, heating and opening hours are not confirmed.",
+      "summary_es": "Figura con piscina en este hotel de 4 estrellas del centro de la ciudad. No se han confirmado su tamaño, climatización ni horario.",
+      "sources": [
+        "https://www.agoda.com/theme/fourstars/city/ulaanbaatar-mn.html",
+        "https://www.letsbookhotel.com/en/mongolia/ulaanbaatar/hotels-accommodation/4-star-hotels.aspx",
+        "https://www.viewmongolia.com/Mongolia-hotels.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

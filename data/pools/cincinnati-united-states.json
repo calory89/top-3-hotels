@@ -1,0 +1,99 @@
+{
+  "slug": "cincinnati-united-states",
+  "city": "Cincinnati",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool under a glass dome on the 5th floor, open to guests from 6 a.m. to 10 p.m.",
+  "bestReason_es": "Piscina cubierta climatizada bajo una cúpula de cristal en la planta 5, abierta a huéspedes de 6 a. m. a 10 p. m.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hyatt Regency Cincinnati",
+      "stars": 4,
+      "area": "Downtown",
+      "bookingUrl": "https://www.booking.com/hotel/us/hyatt-regency-cincinnati.html",
+      "website": "https://www.hyatt.com/hyatt-regency/en-US/cinci-hyatt-regency-cincinnati",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "06:00-22:00",
+        "seasonal": null,
+        "extras": [
+          "Glass dome",
+          "Outdoor sun deck with loungers"
+        ],
+        "access": "Open to hotel guests"
+      },
+      "summary_en": "Heated indoor pool on the 5th floor under a glass dome, with an outdoor sun deck. Some guests describe the pool as small and cold.",
+      "summary_es": "Piscina cubierta climatizada en la planta 5, bajo una cúpula de cristal, con terraza exterior para tomar el sol. Algunos huéspedes la describen como pequeña y fría.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cincinnati/Hotels/pool-four_star",
+        "https://www.hyatt.com/hyatt-regency/en-US/cinci-hyatt-regency-cincinnati",
+        "https://www.hyatt.com/hyatt-regency/en-US/cinci-hyatt-regency-cincinnati/faqs",
+        "https://www.hotels.com/de1479185-am128/pool-hotels-cincinnati-ohio/",
+        "https://www.booking.com/hotel/us/hyatt-regency-cincinnati.html",
+        "https://www.tripadvisor.com/Hotel_Feature-g60993-d95133-zft6217-Hyatt_Regency_Cincinnati.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "voco The Clair Cincinnati Downtown by IHG",
+      "stars": 4,
+      "area": "Downtown",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Indoor pool listed for this 4-star downtown hotel. A Tripadvisor reviewer commented on the pool water temperature.",
+      "summary_es": "Piscina cubierta registrada en este hotel de 4 estrellas en el centro. Una reseña de Tripadvisor comenta la temperatura del agua de la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cincinnati/Hotels/pool-four_star",
+        "https://www.kayak.com/Cincinnati-Hotels_Pool.Hpo.22335.hotel.ksp",
+        "https://www.tripadvisor.com/Hotels-g60993-zfa3-Cincinnati_Ohio-Hotels.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "SpringHill Suites by Marriott Cincinnati Midtown",
+      "stars": 3,
+      "area": "Midtown",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool listed by Travelmyth. A Tripadvisor reviewer found the pool water warmer than most.",
+      "summary_es": "Piscina cubierta climatizada según Travelmyth. Una reseña de Tripadvisor indica que el agua de la piscina estaba más caliente que en la mayoría.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cincinnati/Hotels/pool-three_star",
+        "https://www.tripadvisor.com/Hotels-g60993-zfa3-Cincinnati_Ohio-Hotels.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "slug": "sierra-vista-united-states",
+  "city": "Sierra Vista",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Heated outdoor pool open year-round, with a hot tub.",
+  "bestReason_es": "Piscina exterior climatizada abierta todo el año, con jacuzzi.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": null,
+    "standard": null,
+    "budget": {
+      "hotel": "Garden Place Suites",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Year-round",
+        "extras": [
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated outdoor pool that operates all year, plus a hot tub. The property also lists a 24-hour fitness center.",
+      "summary_es": "Piscina exterior climatizada que funciona todo el año, además de jacuzzi. El establecimiento también ofrece un gimnasio las 24 horas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Sierra-Vista/Hotels/pool-three_star",
+        "https://www.booking.com/city/us/sierra-vista.en-gb.html",
+        "https://www.trivago.com/en-US/odr/hotels-sierra-vista-arizona?search=200-40721"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "slug": "aswan-egypt",
+  "city": "Aswan",
+  "country": "Egypt",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Infinity pool and heated pool with Nile views at the 5-star Old Cataract, Aswan.",
+  "bestReason_es": "Piscina infinita y piscina climatizada con vistas al Nilo en el Old Cataract, Aswan, hotel de 5 estrellas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Old Cataract, Aswan",
+      "stars": 5,
+      "area": "Abtal El Tahrir Street, near Elephantine Island",
+      "bookingUrl": "https://www.booking.com/hotel/eg/sohitel-legend-old-cataract.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "infinity",
+          "outdoor",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Panoramic Nile views",
+          "Pool area surrounded by gardens"
+        ],
+        "access": null
+      },
+      "summary_en": "The pool area has an infinity pool and a heated pool, both with panoramic views over the Nile. Reviewers also single out the gardens around the pools.",
+      "summary_es": "La zona de piscinas incluye una piscina infinita y una climatizada, ambas con vistas panorámicas al Nilo. Las reseñas también destacan los jardines que rodean las piscinas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Aswan/Hotels/pool",
+        "https://www.travelmyth.co.uk/Aswan/Hotels/pool-five_star",
+        "https://www.booking.com/fivestars/city/eg/aswan.html",
+        "https://www.booking.com/hotel/eg/sohitel-legend-old-cataract.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Basma Hotel Aswan",
+      "stars": 4,
+      "area": "El Fanadek Street, near the Nubian Museum",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Nile views from the poolside seating area"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool that guests describe as large, with a Nile view from the poolside seating. Reviews also mention that the water is sometimes cold.",
+      "summary_es": "Piscina exterior que los huéspedes describen como grande, con vistas al Nilo desde la zona de asientos junto a la piscina. Algunas reseñas indican que el agua a veces está fría.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Aswan/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Aswan/Hotels/pool",
+        "https://www.priceline.com/hotel-deals/en-us/P5000466937/H11902903/basma-hotel-aswan.ssp",
+        "https://www.kayak.com/Aswan-Hotels-Basma-Hotel-Aswan.94622.ksp"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Orchida St. George Hotel",
+      "stars": 3,
+      "area": "Near the train station and Nile promenade",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": "24 hours",
+        "seasonal": null,
+        "extras": [
+          "Popular with families"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop pool open 24 hours, popular with families. Reviewers mention occasional maintenance issues.",
+      "summary_es": "Piscina en la azotea abierta las 24 horas, popular entre familias. Algunas reseñas mencionan problemas ocasionales de mantenimiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Aswan/Hotels/pool-three_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

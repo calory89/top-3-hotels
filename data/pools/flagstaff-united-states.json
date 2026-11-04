@@ -1,0 +1,100 @@
+{
+  "slug": "flagstaff-united-states",
+  "city": "Flagstaff",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Outdoor pool and hot tub in a pine forest setting, praised by guests for its size and surroundings.",
+  "bestReason_es": "Piscina exterior y jacuzzi en un bosque de pinos, valorados por los huéspedes por su tamaño y entorno.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Little America Hotel Flagstaff",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool and hot tub set in a pine forest, with on-site hiking trails nearby. Guest reviews praise its size, though it can close during thunderstorms.",
+      "summary_es": "Piscina exterior y jacuzzi en un bosque de pinos, con senderos para senderismo en el propio hotel. Las opiniones de los huéspedes destacan su tamaño, aunque puede cerrar durante las tormentas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Flagstaff/Hotels/pool",
+        "https://www.travelmyth.co.uk/Flagstaff/Hotels/pool-four_star",
+        "https://www.booking.com/luxury/city/us/flagstaff.en-gb.html",
+        "https://www.kayak.com/Flagstaff-Hotels_Pool.Hpo.13812.hotel.ksp"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "DoubleTree by Hilton Hotel Flagstaff",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Outdoor hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated outdoor pool with an outdoor hot tub. Guest reviews describe the pool as clean, well maintained and of good length.",
+      "summary_es": "Piscina exterior climatizada con jacuzzi exterior. Las opiniones de los huéspedes describen la piscina como limpia, bien cuidada y de buena longitud.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Flagstaff/Hotels/pool",
+        "https://www.travelmyth.co.uk/Flagstaff/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Flagstaff/Hotels/pool-three_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hilton Garden Inn Flagstaff",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "Open until 23:00 (per guest reviews)",
+        "seasonal": null,
+        "extras": [
+          "Jacuzzi"
+        ],
+        "access": "Reservation system for pool time, which keeps it uncrowded"
+      },
+      "summary_en": "Heated indoor pool with a jacuzzi, described by guests as clean and well maintained. Guests say the pool is popular with families and open until 11pm.",
+      "summary_es": "Piscina cubierta climatizada con jacuzzi, descrita por los huéspedes como limpia y bien cuidada. Según los huéspedes, es muy apreciada por las familias y abre hasta las 23:00.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Flagstaff/Hotels/pool",
+        "https://www.travelmyth.co.uk/Flagstaff/Hotels/pool-three_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "slug": "lleida-spain",
+  "city": "Lleida",
+  "country": "Spain",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Large outdoor pool with two jacuzzis and an indoor pool, on the outskirts of Lleida.",
+  "bestReason_es": "Gran piscina exterior con dos jacuzzis y piscina interior, a las afueras de Lleida.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Finca Prats Hotel Golf & Spa",
+      "stars": 5,
+      "area": "Outskirts of Lleida",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Heated outdoor jacuzzi",
+          "Sauna",
+          "Turkish bath"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool area with a heated jacuzzi, sauna and Turkish bath, plus an indoor pool. Reviews mention the pool can feel small and refer to recent renovation work.",
+      "summary_es": "Zona de piscina exterior con jacuzzi climatizado, sauna y baño turco, además de una piscina interior. Las opiniones señalan que la piscina a veces parece pequeña y mencionan obras de renovación recientes.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Lleida/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Lleida/Hotels/pool",
+        "https://www.travelmyth.co.uk/Lleida-Lleida/Hotels/Finca-Prats-Hotel-Golf-Spa_tmid264802"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Nastasi Hotel & Spa",
+      "stars": 4,
+      "area": "Outskirts of Lleida",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Seasonal outdoor pool",
+        "extras": [
+          "Jacuzzi next to the pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Small seasonal outdoor pool with a jacuzzi beside it, popular with families. Reviews report cold water, excess chlorine and malfunctioning jets.",
+      "summary_es": "Piscina exterior pequeña de temporada con un jacuzzi junto a ella, popular entre familias. Las opiniones señalan agua fría, exceso de cloro y chorros que no funcionan.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Lleida/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Lleida/Hotels/pool",
+        "https://www.travelmyth.co.uk/Lleida-Lleida/Hotels/Nastasi-Hotel-Spa_tmid160084"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

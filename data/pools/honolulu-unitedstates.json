@@ -1,0 +1,103 @@
+{
+  "slug": "honolulu-unitedstates",
+  "city": "Honolulu",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Infinity pool with panoramic views at a 5-star Waikiki beachfront resort.",
+  "bestReason_es": "Piscina infinita con vistas panorámicas en un hotel de 5 estrellas frente a la playa de Waikiki.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Ka Laʻi Waikiki Beach, LXR Hotels & Resorts",
+      "stars": 5,
+      "area": "Waikiki",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "infinity",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Panoramic view pool",
+          "Poolside dining service"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor infinity pool with panoramic views, plus an outdoor swimming pool with dining service. Guest feedback on the infinity pool is mixed.",
+      "summary_es": "Piscina exterior infinita con vistas panorámicas, además de una piscina exterior con servicio de restaurante. Las opiniones de los huéspedes sobre la piscina infinita son variadas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Honolulu/Hotels/pool-five_star",
+        "https://www.booking.com/fivestars/city/us/honolulu.en-gb.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hyatt Regency Waikiki Beach Resort & Spa",
+      "stars": 4,
+      "area": "Waikiki",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Ocean views",
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop outdoor pool with ocean views at this Waikiki resort, which also has a hot tub.",
+      "summary_es": "Piscina exterior en la azotea con vistas al océano en este complejo de Waikiki, que también cuenta con jacuzzi.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Honolulu/Hotels/pool-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hilton Grand Vacations Club Grand Waikikian Honolulu",
+      "stars": 3,
+      "area": "Waikiki",
+      "bookingUrl": "https://www.booking.com/hotel/us/grand-waikikian-by-hilton-grand-vacations-club.html",
+      "website": "https://www.hilton.com/en/hotels/hnlgwgv-hilton-grand-vacations-club-grand-waikikian-honolulu/",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Four pools including a saltwater lagoon",
+          "Pool water slide"
+        ],
+        "access": null
+      },
+      "summary_en": "Four outdoor pools, including a saltwater lagoon, within the Hilton Hawaiian Village complex. Listings also mention a heated pool and a water slide.",
+      "summary_es": "Cuatro piscinas exteriores, entre ellas una laguna de agua salada, dentro del complejo Hilton Hawaiian Village. Los listados también mencionan una piscina climatizada y un tobogán acuático.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Honolulu/Hotels/pool-three_star",
+        "https://www.booking.com/hotel/us/grand-waikikian-by-hilton-grand-vacations-club.html",
+        "https://www.hilton.com/en/hotels/hnlgwgv-hilton-grand-vacations-club-grand-waikikian-honolulu/",
+        "https://www.hilton.com/en/locations/usa/hawaii/hilton-grand-vacations/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

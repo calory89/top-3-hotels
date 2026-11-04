@@ -1,0 +1,80 @@
+{
+  "slug": "baltimore-united-states",
+  "city": "Baltimore",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Rooftop infinity pool at a 5-star hotel in Harbor East.",
+  "bestReason_es": "Piscina infinita en la azotea de un hotel de 5 estrellas en Harbor East.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Four Seasons Baltimore",
+      "stars": 5,
+      "area": "Harbor East",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "infinity"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Poolside bar",
+          "Kids pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop infinity pool, with a full-service spa on site. Sources differ on whether the pool is seasonal.",
+      "summary_es": "Piscina infinita en la azotea, con spa de servicio completo en el hotel. Las fuentes no coinciden sobre si la piscina es de temporada.",
+      "sources": [
+        "https://www.booking.com/fivestars/city/us/baltimore.html",
+        "https://www.nosincontournables.com/en/europe/united-states/maryland/baltimore/5-star-hotels",
+        "https://5starhotels.guide/5-star-hotels-baltimore/",
+        "https://baltimore.theworldofhotels.com/5-star-hotels/",
+        "https://www.hotels.com/de1424150-am128/pool-hotels-baltimore-maryland/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "The Royal Sonesta Harbor Court Baltimore",
+      "stars": 4,
+      "area": "Inner Harbor",
+      "bookingUrl": "https://www.booking.com/hotel/us/royal-sonesta-harbor-court-baltimore.html",
+      "website": "https://www.sonesta.com/royal-sonesta/md/baltimore/royal-sonesta-harbor-court-baltimore",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "07:00-22:00",
+        "seasonal": null,
+        "extras": [
+          "Lap lane",
+          "Whirlpool",
+          "Dry sauna"
+        ],
+        "access": "Included in the hotel's destination fee"
+      },
+      "summary_en": "Heated indoor pool with a lap lane, open daily from 7:00 to 22:00. A whirlpool and dry sauna are also available.",
+      "summary_es": "Piscina cubierta climatizada con calle de natación, abierta a diario de 7:00 a 22:00. También hay jacuzzi y sauna seca.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Baltimore/Hotels/pool-four_star",
+        "https://www.sonesta.com/royal-sonesta/md/baltimore/royal-sonesta-harbor-court-baltimore",
+        "https://www.sonesta.com/royal-sonesta/md/baltimore/royal-sonesta-harbor-court-baltimore/baltimore-universities",
+        "https://www.booking.com/hotel/us/royal-sonesta-harbor-court-baltimore.html",
+        "https://www.momondo.com/hotels/baltimore/The-Royal-Sonesta-Harbor-Court-Baltimore.mhd34203.ksp"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "budget": null
+  }
+}

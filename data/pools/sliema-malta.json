@@ -1,0 +1,112 @@
+{
+  "slug": "sliema-malta",
+  "city": "Sliema",
+  "country": "Malta",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Rooftop and infinity pools with panoramic views, plus indoor and outdoor pools.",
+  "bestReason_es": "Piscinas en la azotea e infinity con vistas panorámicas, además de piscinas cubiertas y al aire libre.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "AX The Palace",
+      "stars": 5,
+      "area": "Sliema",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "infinity",
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Panoramic view"
+        ],
+        "access": null
+      },
+      "summary_en": "Listed in Sliema's five-star category with a rooftop pool, an infinity pool, and indoor and outdoor options. Guest reviews on Travelmyth single out the rooftop pool and its views.",
+      "summary_es": "Aparece en la categoría de cinco estrellas de Sliema con piscina en la azotea, piscina infinity y opciones cubiertas y al aire libre. Las opiniones de huéspedes en Travelmyth destacan la piscina de la azotea y sus vistas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Sliema/Hotels/pool-five_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Waterfront",
+      "stars": 4,
+      "area": "Sliema",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor",
+          "indoor",
+          "rooftop"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sea views",
+          "Whirlpool",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool with views, plus a rooftop terrace with a small indoor pool, whirlpool and sauna. Guests on Travelmyth comment on the pool area.",
+      "summary_es": "Piscina exterior con vistas, y una terraza en la azotea con una pequeña piscina cubierta, jacuzzi y sauna. Los huéspedes en Travelmyth comentan la zona de la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Sliema/Hotels/pool-four_star",
+        "https://www.booking.com/fourstars/city/mt/sliema.html",
+        "https://www.hotelscombined.com/Place/Sliema-4-Star-Hotels.4sr.10764.ksp",
+        "https://uk.hotels.com/ho324120/waterfront-sliema-malta/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Plaza Regency Hotels",
+      "stars": 3,
+      "area": "Sliema",
+      "bookingUrl": "https://www.booking.com/hotel/mt/plaza-plaza-regency-hotels.html",
+      "website": "http://plazaregencyhotelssliema.com/",
+      "pool": {
+        "kind": [
+          "indoor",
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Indoor pool November to April; outdoor and rooftop pools May to October",
+        "extras": [
+          "Pool bar",
+          "Children's pool",
+          "Sun loungers"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool, plus a rooftop pool and a seasonal outdoor pool with a children's pool and pool bar. Guests on Booking.com praise the rooftop pool views.",
+      "summary_es": "Piscina cubierta climatizada, además de una piscina en la azotea y otra exterior de temporada, con piscina infantil y bar en la piscina. Los huéspedes en Booking.com elogian las vistas desde la piscina de la azotea.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Sliema/Hotels/pool-three_star",
+        "https://www.booking.com/threestars/city/mt/sliema.html",
+        "https://www.booking.com/hotel/mt/plaza-plaza-regency-hotels.html",
+        "https://www.hotels.com/ho326563/plaza-regency-hotels-sliema-malta/",
+        "https://plazaregencyhotels.com-malta.com/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

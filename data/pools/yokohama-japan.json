@@ -1,0 +1,78 @@
+{
+  "slug": "yokohama-japan",
+  "city": "Yokohama",
+  "country": "Japan",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor pool with a jacuzzi overlooking the city, plus a separate children's pool, at a 5-star hotel.",
+  "bestReason_es": "Piscina cubierta con jacuzzi con vistas a la ciudad y piscina infantil aparte, en un hotel de 5 estrellas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Kahala Hotel & Resort Yokohama",
+      "stars": 5,
+      "area": "Minatomirai",
+      "bookingUrl": "https://www.booking.com/hotel/jp/the-kahala-hotel-and-resort-yokohama.html",
+      "website": "https://thekahala.jp/yokohama",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Jacuzzi with a view over Yokohama",
+          "Children's pool",
+          "Gym and onsen nearby in the spa area"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool with a jacuzzi that has views over Yokohama. Reviewers describe the pool area as clean and uncrowded, and there is a separate children's pool.",
+      "summary_es": "Piscina cubierta con jacuzzi y vistas sobre Yokohama. Las reseñas describen la zona como limpia y poco concurrida, y cuenta con una piscina infantil aparte.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Yokohama/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Yokohama/Hotels/pool",
+        "https://www.booking.com/hotel/jp/the-kahala-hotel-and-resort-yokohama.html",
+        "https://resortthekahalayokohama.yokohamanohotel.com/en/",
+        "https://maps.apple.com/place?place-id=I1CD9DC2EC883E73"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Rose Hotel Yokohama, The Distinctive Collection By WORLDHOTELS",
+      "stars": 4,
+      "area": "Yamashitacho, Chinatown",
+      "bookingUrl": "https://www.booking.com/hotel/jp/rose-yokohama-yokohama-kanagawa.html",
+      "website": "https://www.worldhotels.com/content/luxury-hotels/en_US/book/yokohama/hotel-rooms/rose-hotel-yokohama/propertyCode.86160.html",
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Seasonal outdoor pool (per Booking.com listing)",
+        "extras": [
+          "Jacuzzi",
+          "Time-limited sessions per room"
+        ],
+        "access": "Additional fee"
+      },
+      "summary_en": "Rooftop pool with a jacuzzi, listed as a seasonal outdoor pool, with an extra fee for use. Set time limits per room help keep it from getting crowded.",
+      "summary_es": "Piscina en la azotea con jacuzzi, descrita como piscina exterior de temporada, con un cargo adicional por su uso. Los turnos limitados por habitación evitan las aglomeraciones.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Yokohama/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/jp/rose-yokohama-yokohama-kanagawa.html",
+        "https://rose-yokohama-the-distinctive-collection-by.hotelsinkanagawa.com/en/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

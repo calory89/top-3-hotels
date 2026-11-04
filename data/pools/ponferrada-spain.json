@@ -1,0 +1,73 @@
+{
+  "slug": "ponferrada-spain",
+  "city": "Ponferrada",
+  "country": "Spain",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Year-round outdoor pool at a country house in Valdecañada, Ponferrada, with a guest score of 9.7 from three reviews.",
+  "bestReason_es": "Piscina exterior abierta todo el año en una casa rural de Valdecañada, en Ponferrada, con una puntuación de 9,7 de tres opiniones.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Temple Ponferrada",
+      "stars": 4,
+      "area": "Ponferrada",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Seasonal (months not published)",
+        "extras": [
+          "Terrace"
+        ],
+        "access": null
+      },
+      "summary_en": "Two seasonal outdoor pools and a terrace, with the pools open only part of the year. Listed as a 4-star hotel.",
+      "summary_es": "Dos piscinas exteriores de temporada y una terraza; las piscinas solo funcionan parte del año. Hotel de 4 estrellas.",
+      "sources": [
+        "https://www.booking.com/fourstars/city/es/ponferrada.html",
+        "https://www.trivago.com/en-US/odr/hotels-ponferrada-spain?search=200-82240"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Ribera del Cantero",
+      "stars": 3,
+      "area": "Valdecañada",
+      "bookingUrl": "https://www.booking.com/hotel/es/ribera-del-cantero.html",
+      "website": "http://www.riberadelcantero.es",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Year-round",
+        "extras": [
+          "Garden",
+          "Terrace"
+        ],
+        "access": null
+      },
+      "summary_en": "Country house in Valdecañada, Ponferrada, with a year-round outdoor pool, garden and terrace. Listed as a 3-star property.",
+      "summary_es": "Casa rural en Valdecañada, Ponferrada, con piscina exterior abierta todo el año, jardín y terraza. Figura como alojamiento de 3 estrellas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ponferrada/Hotels/pool-three_star",
+        "https://www.booking.com/placestostay/city/es/ponferrada.html",
+        "https://www.tripingguide.com/es/ribera-del-cantero",
+        "https://www.ponferrada.org/turismo/en/guia-alojamientos.children,30"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

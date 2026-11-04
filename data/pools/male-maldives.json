@@ -1,0 +1,73 @@
+{
+  "slug": "male-maldives",
+  "city": "Malé",
+  "country": "Maldives",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Rooftop infinity pool on a 14-storey hotel, with Indian Ocean and city views.",
+  "bestReason_es": "Piscina infinita en la azotea de un hotel de 14 plantas, con vistas al océano Índico y a la ciudad.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "OBLU SELECT Lobigili",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Beachfront hotel with an outdoor swimming pool, fitness centre and garden.",
+      "summary_es": "Hotel frente a la playa con piscina exterior, gimnasio y jardín.",
+      "sources": [
+        "https://www.booking.com/pool/city/mv/male.html",
+        "https://www.kayak.com/Male-Hotels.11293.hotel.ksp"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "JEN Maldives Male by Shangri-La",
+      "stars": 4,
+      "area": "Henveiru",
+      "bookingUrl": null,
+      "website": "https://www.shangri-la.com/hotels/jen/male/maldives/",
+      "pool": {
+        "kind": [
+          "rooftop",
+          "infinity"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Rooftop restaurant",
+          "Gym",
+          "Aristo Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop infinity pool on the 14th-floor roof, with views over the Indian Ocean and the city skyline.",
+      "summary_es": "Piscina infinita en la azotea de la planta 14, con vistas al océano Índico y al skyline de la ciudad.",
+      "sources": [
+        "https://www.fivestaralliance.com/4star-hotels/male/jen-maldives-male-shangri-la",
+        "https://www.expedia.com/Male-Hotels.d2343.Travel-Guide-Hotels",
+        "https://maldives-magazine.com/budget/5-hotels-with-rooftop-pool.htm",
+        "https://www.shangri-la.com/hotels/jen/male/maldives/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

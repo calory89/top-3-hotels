@@ -1,0 +1,98 @@
+{
+  "slug": "sendai-japan",
+  "city": "Sendai",
+  "country": "Japan",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Infinity and outdoor pools at a traditional inn in Akiu, Sendai, with a Travelmyth rating of 8.9.",
+  "bestReason_es": "Piscinas infinita y exterior en una posada tradicional de Akiu, Sendai, con una valoración de 8,9 en Travelmyth.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Sakan",
+      "stars": 4,
+      "area": "Akiu, Taihaku-ku",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "infinity",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Infinity and outdoor pools at this traditional Japanese inn near the Akiu hot spring resort. Guest reviews on Hotels.com name it one of the top Sendai hotels with a pool.",
+      "summary_es": "Piscinas infinita y exterior en esta posada tradicional japonesa cerca del balneario de Akiu. Las reseñas de huéspedes en Hotels.com lo citan entre los mejores hoteles con piscina de Sendai.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Sendai/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Sendai/Hotels/pool",
+        "https://sg.hotels.com/de729735-am128/pool-sendai-japan-hotel-rooms/",
+        "https://www.com-sendai.com/en/"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Ooedo Onsen Monogatari Premium Sendai Sakunami",
+      "stars": 4,
+      "area": "Sakunami Onsen, Aoba-ku",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Indoor pool at a hot spring hotel in the Sakunami area, listed by Travelmyth as family friendly with parking.",
+      "summary_es": "Piscina cubierta en un hotel de aguas termales de la zona de Sakunami, catalogado por Travelmyth como apto para familias y con aparcamiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Sendai/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Sendai/Hotels/pool"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Lala Resort Hotel Green Green",
+      "stars": 3,
+      "area": "Sakunami, Aoba-ku",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Free parking",
+          "Free train station pick-up"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor and outdoor pools at a hotel near Sakunami Hot Spring, with free parking and free train station pick-up.",
+      "summary_es": "Piscinas cubierta y exterior en un hotel cercano al manantial termal de Sakunami, con aparcamiento y recogida gratuita en la estación.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Sendai/Hotels/pool",
+        "https://ie.hotels.com/ho633626/lala-resort-hotel-green-green-sendai-japan/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

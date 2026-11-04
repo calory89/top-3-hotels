@@ -1,0 +1,101 @@
+{
+  "slug": "new-york-unitedstates",
+  "city": "New York",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor lap pool, about 75 feet long, with Hudson River views.",
+  "bestReason_es": "Piscina cubierta climatizada de unos 75 pies de largo, con vistas al río Hudson.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Mandarin Oriental, New York",
+      "stars": 5,
+      "area": "Upper West Side (Columbus Circle)",
+      "bookingUrl": "https://www.booking.com/hotel/us/mandarin-oriental.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "lap"
+        ],
+        "lengthM": 22.9,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna (spa)",
+          "Hudson River views"
+        ],
+        "access": null
+      },
+      "summary_en": "A heated indoor lap pool, 75 feet long, lit by natural daylight with Hudson River views. The hotel spa includes a sauna.",
+      "summary_es": "Piscina cubierta climatizada de 75 pies (unos 23 m), con luz natural y vistas al río Hudson. El spa del hotel tiene sauna.",
+      "sources": [
+        "https://www.travelmyth.co.uk/New-York/Hotels/pool",
+        "https://www.travelmyth.co.uk/New-York/Hotels/pool-five_star",
+        "https://www.booking.com/hotel/us/mandarin-oriental.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Margaritaville Resort Times Square",
+      "stars": 4,
+      "area": "Times Square",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Rooftop bar nearby"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool with a heated section, which guest reviews name as one of the hotel's main attractions. Pool access may have limited hours.",
+      "summary_es": "Piscina exterior con una zona climatizada, que los huéspedes citan como uno de los principales atractivos del hotel. El acceso a la piscina puede tener horario limitado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/New-York/Hotels/pool-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "West Side YMCA",
+      "stars": 3,
+      "area": "Midtown West (Columbus Circle)",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "lap"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Changing rooms",
+          "Lockers"
+        ],
+        "access": "Included with the stay, according to guest reviews"
+      },
+      "summary_en": "Indoor lap pool inside the fitness facilities, with a sauna and changing rooms. Guest reviews describe the pool area as clean and pleasant.",
+      "summary_es": "Piscina cubierta con calles para nadar, dentro de las instalaciones deportivas, con sauna y vestuarios. Las reseñas de huéspedes describen la zona de la piscina como limpia y agradable.",
+      "sources": [
+        "https://www.travelmyth.co.uk/New-York/Hotels/pool-three_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

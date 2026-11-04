@@ -1,0 +1,108 @@
+{
+  "slug": "benicassim-spain",
+  "city": "Benicàssim",
+  "country": "Spain",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Infinity pool on the rooftop with sea views, at an adults-only spa hotel.",
+  "bestReason_es": "Piscina infinita en la azotea con vistas al mar, en un hotel con spa solo para adultos.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Albades Hotel & Spa - Adults Only",
+      "stars": 4,
+      "area": "Near Torre San Vicente Beach",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "infinity",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Seasonal outdoor pool (dates not published in sources)",
+        "extras": [
+          "Rooftop skybar",
+          "Spa",
+          "Multiple pool options"
+        ],
+        "access": "Adults-only hotel"
+      },
+      "summary_en": "The rooftop skybar holds an infinity pool facing the sea at this adults-only spa hotel. Booking listings describe the pool as seasonal.",
+      "summary_es": "En este hotel con spa solo para adultos, la piscina infinita de la azotea da al mar. Los listados de Booking indican que la piscina es de temporada.",
+      "sources": [
+        "https://www.booking.com/fourstars/city/es/benicasim.html",
+        "https://www.booking.com/city/es/benicasim.en-gb.html",
+        "https://www.trivago.co.uk/en-GB/odr/hotels-benic%C3%A0ssim-spain?search=200-63303",
+        "https://www.cozycozy.com/us/benicassim-hotels"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Intelier Orange",
+      "stars": 4,
+      "area": "Heliópolis Beach",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Garden setting",
+          "Wellness centre"
+        ],
+        "access": null
+      },
+      "summary_en": "A large outdoor pool surrounded by gardens is complemented by a small indoor pool and a wellness centre. The hotel is set just off Heliópolis Beach.",
+      "summary_es": "Una gran piscina exterior rodeada de jardines se complementa con una pequeña piscina cubierta y un centro de bienestar. El hotel se encuentra junto a la playa de Heliópolis.",
+      "sources": [
+        "https://www.booking.com/city/es/benicasim.en-gb.html",
+        "https://www.trivago.co.uk/en-GB/odr/hotels-benic%C3%A0ssim-spain?search=200-63303",
+        "https://www.hotel.com.au/benicassim/4-star-benicassim-hotels.htm"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Bulevard",
+      "stars": 3,
+      "area": "Centre, quiet area about 10 minutes from the beach",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Seasonal outdoor pool",
+        "extras": [
+          "Sundeck",
+          "Terrace"
+        ],
+        "access": null
+      },
+      "summary_en": "This 3-star hotel offers a seasonal outdoor pool with a sundeck and a terrace. It sits about a ten-minute walk from the beach.",
+      "summary_es": "Este hotel de 3 estrellas ofrece una piscina exterior de temporada con solárium y terraza. Está a unos diez minutos a pie de la playa.",
+      "sources": [
+        "https://www.trivago.com/en-US/odr/hotels-benic%C3%A0ssim-spain?search=200-63303",
+        "https://www.booking.com/city/es/benicasim.es-ar.html",
+        "https://www.cozycozy.com/en-ae/benicassim-hotels"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

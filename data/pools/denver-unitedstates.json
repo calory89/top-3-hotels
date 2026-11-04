@@ -1,0 +1,110 @@
+{
+  "slug": "denver-unitedstates",
+  "city": "Denver",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated rooftop pool with a terrace area at a 5-star downtown hotel.",
+  "bestReason_es": "Piscina climatizada en la azotea con zona de terraza en un hotel de 5 estrellas del centro.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Four Seasons Hotel Denver",
+      "stars": 5,
+      "area": "Downtown Denver",
+      "bookingUrl": "https://www.booking.com/hotel/us/four-seasons-denver.html",
+      "website": "https://www.fourseasons.com/denver/offers/room_rate/",
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Terrace area"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop pool with an adjoining terrace at this 5-star hotel in downtown Denver. The hotel's own site describes the pool as heated.",
+      "summary_es": "Piscina en la azotea con terraza contigua en este hotel de 5 estrellas del centro de Denver. Según la web del hotel, la piscina está climatizada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Denver/Hotels/pool-five_star",
+        "https://fourseasons.hoteldenver.org/en/",
+        "https://www.ca.kayak.com/Denver-Hotels-Four-Seasons-Hotel-Denver.349754.ksp",
+        "https://www.booking.com/hotel/us/four-seasons-denver.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "The Westin Denver Downtown",
+      "stars": 4,
+      "area": "Downtown Denver",
+      "bookingUrl": "https://www.booking.com/hotel/us/westin-tabor-center.html",
+      "website": "https://www.marriott.com/en-us/hotels/denwi-the-westin-denver-downtown/overview/",
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "All year",
+        "extras": [
+          "Pool cabana",
+          "Day beds",
+          "Sun loungers"
+        ],
+        "access": "Pool day passes and day beds can be booked by non-guests on the hotel site"
+      },
+      "summary_en": "Heated rooftop pool with a large deck and views of the downtown skyline and the Rockies, usable year-round. Pool day passes and day beds can be reserved.",
+      "summary_es": "Piscina climatizada en la azotea, con una amplia terraza y vistas del skyline del centro y de las Rocosas, disponible todo el año. Se pueden reservar pases de día y camas de día.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Denver/Hotels/pool-four_star",
+        "https://www.travelmyth.com/Denver/Hotels/The-Westin-Denver-Downtown_tmid43603",
+        "https://www.marriott.com/en-us/hotels/denwi-the-westin-denver-downtown/overview/",
+        "https://westindowntown.cityhotel.org/",
+        "https://the-westin-denver-downtown.all-hotels.com/",
+        "https://www.trivago.com/en-US/oar/hotel-the-westin-denver-downtown?search=100-79314",
+        "https://www.booking.com/hotel/us/westin-tabor-center.html"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hyatt Place Denver Downtown",
+      "stars": 3,
+      "area": "Downtown Denver",
+      "bookingUrl": "https://www.booking.com/hotel/us/hyatt-place-denver-downtown.html",
+      "website": "https://www.hyatt.com/hyatt-place/en-US/denzd-hyatt-place-denver-downtown",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "10:00-22:00",
+        "seasonal": "Year-round",
+        "extras": [],
+        "access": "Use requires a reservation at the front desk"
+      },
+      "summary_en": "Heated indoor saltwater pool open year-round, daily from 10:00 to 22:00. Use requires a reservation at the front desk.",
+      "summary_es": "Piscina interior de agua salada climatizada, abierta todo el año, a diario de 10:00 a 22:00. Su uso requiere reserva en recepción.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Denver/Hotels/pool-three_star",
+        "https://denverdowntown.place.hyatt.com/en/hotel/our-hotel/pool.html",
+        "https://www.hyatt.com/hyatt-place/en-US/denzd-hyatt-place-denver-downtown/faqs",
+        "https://bedandbreakfastdenver.com/hyatt-place-denver-downtown-hotel/",
+        "https://www.tripadvisor.com/Hotel_Review-g33388-d8679020-Reviews-Hyatt_Place_Denver_Downtown-Denver_Colorado.html",
+        "https://www.booking.com/hotel/us/hyatt-place-denver-downtown.en-gb.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "slug": "plymouth-united-states",
+  "city": "Plymouth",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Indoor heated pool with a splash pad, waterslide and hot tub, in a harbor-front hotel in downtown Plymouth.",
+  "bestReason_es": "Piscina cubierta climatizada con zona de chapoteo, tobogán y jacuzzi, en un hotel frente al puerto del centro de Plymouth.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Pilgrim Sands on Long Beach",
+      "stars": 4,
+      "area": "Long Beach",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Private beach area"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor swimming pool at a hotel that also has a private beach area on Long Beach. Pool hours and heating are not published in the sources checked.",
+      "summary_es": "Piscina cubierta en un hotel que también tiene zona de playa privada en Long Beach. Las fuentes consultadas no indican el horario ni si la piscina está climatizada.",
+      "sources": [
+        "https://www.booking.com/city/us/plymouth-massachusetts.html",
+        "https://www.booking.com/beach/city/us/plymouth-massachusetts.html",
+        "https://www.massachusetts-top-hotels.com/en/plymouth-hotels-3271/4-stars/"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Cambria Hotel & Suites Plymouth",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Fitness area"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool at an upscale hotel in Plymouth, with a fitness area. Sources differ on whether a seasonal outdoor pool also exists.",
+      "summary_es": "Piscina cubierta en un hotel de categoría alta en Plymouth, con zona de gimnasio. Las fuentes no coinciden sobre si también hay una piscina exterior de temporada.",
+      "sources": [
+        "https://www.travelmyth.com/Plymouth-Plymouth/Hotels/four_star",
+        "https://www.massachusetts-top-hotels.com/en/plymouth-hotels-3271/4-stars/",
+        "https://www.trip.com/hotels/rooftop-pools/city/us/plymouth-1.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel 1620 Plymouth Harbor",
+      "stars": 3,
+      "area": "Downtown Waterfront District",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "09:00-22:00",
+        "seasonal": null,
+        "extras": [
+          "Hot tub",
+          "Splash pad",
+          "Waterslide",
+          "Free water park access"
+        ],
+        "access": "Free water park access for guests; separate paid pool and hot tub passes are also offered"
+      },
+      "summary_en": "Indoor heated pool with a splash pad, waterslide and hot tub, across the street from Plymouth Harbor. One listing gives daytime hours of 11:00-19:00, which conflicts with the 9:00-22:00 access hours given elsewhere.",
+      "summary_es": "Piscina cubierta climatizada con zona de chapoteo, tobogán y jacuzzi, frente al puerto de Plymouth. Un listado indica un horario diurno de 11:00 a 19:00, que no coincide con el horario de acceso de 9:00 a 22:00 indicado en otras fuentes.",
+      "sources": [
+        "https://www.orbitz.com/Plymouth-Hotels-Hotel-1620-Plymouth-Harbor.h9001.Hotel-Information",
+        "https://www.travelocity.com/es/Plymouth-Hoteles-Hotel-1620-Plymouth-Harbor.h9001.Informacion-Hotel",
+        "https://www.resortpass.com/hotels/hotel-1620-plymouth-harbor",
+        "https://www.reservationdesk.com/hotel/60bf3db/hotel-1620-plymouth-harbor",
+        "https://www.tripadvisor.com/Hotel_Feature-g41773-d89818-zft6217-Hotel_1620_Plymouth_Harbor.html",
+        "https://seeplymouth.com/listing/hotel-1620-at-plymouth-harbor/",
+        "https://www.booking.com/city/us/plymouth-massachusetts.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

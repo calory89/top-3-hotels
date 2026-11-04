@@ -1,0 +1,110 @@
+{
+  "slug": "monopoli-italy",
+  "city": "Monopoli",
+  "country": "Italy",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor and outdoor pools at a 5-star masseria, with a spa, sauna and beach club.",
+  "bestReason_es": "Piscinas cubierta y al aire libre en una masía de 5 estrellas, con spa, sauna y club de playa.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Masseria Il Melograno",
+      "stars": 5,
+      "area": "Contrada Torricella, outside Monopoli",
+      "bookingUrl": "https://www.booking.com/hotel/it/il-melograno-monopoli1.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa",
+          "Sauna",
+          "Beach club",
+          "Pool-side breakfast"
+        ],
+        "access": null
+      },
+      "summary_en": "Five-star masseria in the countryside near Monopoli with two swimming pools, one indoor and one outdoor. Guests can also use the spa and a beach club.",
+      "summary_es": "Masía de cinco estrellas en el campo cerca de Monopoli con dos piscinas, una cubierta y otra al aire libre. Los huéspedes también pueden usar el spa y un club de playa.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Monopoli/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Monopoli/Hotels/pool",
+        "https://www.booking.com/hotel/it/il-melograno-monopoli1.html",
+        "https://www.hotelscombined.com/Hotel/Masseria_Il_Melograno.htm",
+        "https://masseriailmelograno.luxury-hotels.com/"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Playa del Mar - Adults Only",
+      "stars": 4,
+      "area": "Beach area, Monopoli",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Jacuzzi",
+          "Daybeds",
+          "Panoramic sea views"
+        ],
+        "access": "Adults only hotel"
+      },
+      "summary_en": "Adults-only hotel with a heated rooftop pool and daybeds overlooking the sea. Travelmyth lists it as a 4-star property.",
+      "summary_es": "Hotel solo para adultos con una piscina climatizada en la azotea y tumbonas con vistas al mar. Travelmyth lo recoge como establecimiento de 4 estrellas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Monopoli/Hotels/pool-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Bellavista Suites",
+      "stars": 3,
+      "area": "Historic centre, Monopoli",
+      "bookingUrl": "https://www.booking.com/hotel/it/bellavista-monopoli.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Jacuzzi",
+          "Rooftop terrace"
+        ],
+        "access": null
+      },
+      "summary_en": "Bed and breakfast in the old town of Monopoli with an outdoor pool, a rooftop terrace and a jacuzzi. Other sources list it as a 4-star property.",
+      "summary_es": "Bed and breakfast en el casco antiguo de Monopoli con piscina al aire libre, terraza en la azotea y jacuzzi. Otras fuentes lo consideran de 4 estrellas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Monopoli/Hotels/pool-three_star",
+        "https://www.momondo.com/hotels/monopoli/Bellavista-Suites.mhd410786.ksp",
+        "https://www.booking.com/hotel/it/bellavista-monopoli.html",
+        "https://www.nz.kayak.com/Monopoli-Hotels-B-B-Bellavista-Suite.410786.ksp"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

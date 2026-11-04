@@ -1,0 +1,77 @@
+{
+  "slug": "cupertino-united-states",
+  "city": "Cupertino",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Heated outdoor pool that Booking lists as open year-round, with a sun terrace and pool towels.",
+  "bestReason_es": "Piscina exterior climatizada que Booking indica abierta todo el año, con terraza solárium y toallas de piscina.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Juniper Hotel Cupertino, Curio Collection by Hilton",
+      "stars": 4,
+      "area": "Business district",
+      "bookingUrl": null,
+      "website": "https://www.hilton.com/en/hotels/sjcccqq-juniper-hotel-cupertino/hotel-info/",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sun terrace",
+          "Garden area"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool listed as heated, with a sun terrace and garden area. One aggregator notes that seasonal availability is not guaranteed.",
+      "summary_es": "Piscina exterior que figura como climatizada, con terraza solárium y zona de jardín. Un agregador indica que su disponibilidad estacional no está garantizada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cupertino/Hotels/pool-four_star",
+        "https://www.hilton.com/en/hotels/sjcccqq-juniper-hotel-cupertino/hotel-info/",
+        "https://www.hotels.com/ho203234/juniper-hotel-cupertino-curio-collection-by-hilton-cupertino-united-states-of-america/",
+        "https://juniper-curio-collection-by-hilton.allhotelscalifornia.com/en/",
+        "http://juniper-hotel-cupertino-curio-collection-by-hilton.cupertino.thecaliforniahotels.com/en/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Aloft Cupertino",
+      "stars": 3,
+      "area": "Near Apple Headquarters",
+      "bookingUrl": "https://www.booking.com/hotel/us/aloft-cupertino.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Year-round",
+        "extras": [
+          "Pool towels",
+          "Sun terrace"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated outdoor pool that Booking describes as open year-round, next to a sun terrace. Pool towels are provided for guests.",
+      "summary_es": "Piscina exterior climatizada que Booking describe como abierta todo el año, junto a una terraza solárium. El hotel ofrece toallas de piscina a los huéspedes.",
+      "sources": [
+        "https://www.booking.com/hotel/us/aloft-cupertino.html",
+        "https://www.booking.com/hotel/us/aloft-cupertino.en-gb.html",
+        "https://www.travelmyth.co.uk/Cupertino/Hotels/pool-three_star",
+        "https://www.hotels.com/ho424450/aloft-cupertino-cupertino-united-states-of-america/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

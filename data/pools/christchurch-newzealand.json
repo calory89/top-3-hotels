@@ -1,0 +1,49 @@
+{
+  "slug": "christchurch-newzealand",
+  "city": "Christchurch",
+  "country": "New Zealand",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Indoor heated pool beside a courtyard, with spa, sauna and hot tub, so it can be used all year.",
+  "bestReason_es": "Piscina cubierta con calefacción junto a un patio, con spa, sauna y jacuzzi, por lo que se puede usar todo el año.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": null,
+    "standard": {
+      "hotel": "Commodore Airport Hotel Christchurch",
+      "stars": 4,
+      "area": "Burnside",
+      "bookingUrl": null,
+      "website": "https://www.commodorehotel.co.nz/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa",
+          "Sauna",
+          "Hot tub",
+          "Garden courtyard",
+          "Tennis court"
+        ],
+        "access": null
+      },
+      "summary_en": "A heated indoor pool sits next to an outdoor courtyard, with a spa, sauna and hot tub. The hotel is about ten minutes' drive from the city centre.",
+      "summary_es": "Una piscina cubierta climatizada da a un patio exterior, con spa, sauna y jacuzzi. El hotel está a unos diez minutos en coche del centro de la ciudad.",
+      "sources": [
+        "https://www.commodorehotel.co.nz/",
+        "https://www.newzealand.com/nz/plan/business/commodore-airport-hotel/",
+        "https://www.trivago.co.nz/en-NZ/oar/commodore-airport-hotel-christchurch?search=100-98850",
+        "https://www.travelmyth.co.uk/Christchurch/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

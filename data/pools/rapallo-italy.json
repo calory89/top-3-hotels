@@ -1,0 +1,80 @@
+{
+  "slug": "rapallo-italy",
+  "city": "Rapallo",
+  "country": "Italy",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Two sea-facing infinity pools at the beach club, one with hydromassage beds.",
+  "bestReason_es": "Dos piscinas infinity frente al mar en el beach club, una con camas de hidromasaje.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Excelsior Palace Portofino Coast",
+      "stars": 5,
+      "area": "Pagana (Via San Michele di Pagana 8)",
+      "bookingUrl": null,
+      "website": "https://excelsiorpalace.it/en/hotel-excelsior-palace/",
+      "pool": {
+        "kind": [
+          "infinity",
+          "outdoor",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hydromassage beds in one infinity pool",
+          "Indoor heated pool",
+          "Sauna and Turkish bath",
+          "Pool bar",
+          "Sun terraces"
+        ],
+        "access": null
+      },
+      "summary_en": "Two infinity pools face the sea at the beach club, one with hydromassage beds. An indoor heated pool, sauna and Turkish bath complete the pool area.",
+      "summary_es": "Dos piscinas infinity frente al mar en el beach club, una con camas de hidromasaje. Una piscina interior climatizada, sauna y baño turco completan la zona de piscinas.",
+      "sources": [
+        "https://excelsiorpalace.it/en/hotel-excelsior-palace/",
+        "https://www.travelmyth.co.uk/Rapallo/Hotels/pool",
+        "https://www.travelmyth.co.uk/Rapallo/Hotels/pool-five_star",
+        "https://www.trip.com/hotels/star5/city/it/rapallo.html",
+        "https://excelsior-palace.hotel-rez.com/"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Re dream suite a tema - Rapallo",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": "24/7",
+        "seasonal": null,
+        "extras": [
+          "Hot tub",
+          "Pool terrace"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool on a hill with views of the Gulf of Tigullio, accessible around the clock. A hot tub and a terrace by the pool are nearby.",
+      "summary_es": "Piscina exterior en una colina con vistas al golfo de Tigullio, accesible las 24 horas. Cerca hay un jacuzzi y una terraza junto a la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Rapallo/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Rapallo/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

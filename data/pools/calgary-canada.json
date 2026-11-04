@@ -1,0 +1,103 @@
+{
+  "slug": "calgary-canada",
+  "city": "Calgary",
+  "country": "Canada",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Indoor pool with a water slide and lap lanes, plus a children's pool, available to guests who book a Waterpark Access room.",
+  "bestReason_es": "Piscina cubierta con tobogán y calles para nadar, además de piscina infantil, disponible para huéspedes que reserven una habitación con acceso al parque acuático.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Fairmont Palliser",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool with an adjoining hot tub. Reviewers single out the pool area for its cleanliness.",
+      "summary_es": "Piscina cubierta climatizada con jacuzzi contiguo. Las reseñas destacan la limpieza de la zona de la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Calgary/Hotels/pool-five_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Sheraton Cavalier Calgary Hotel",
+      "stars": 4,
+      "area": "Horizon",
+      "bookingUrl": "https://www.booking.com/hotel/ca/sheraton-cavalier-hotel-calgary.html",
+      "website": "https://sheratoncavalier.calgaryabhotel.com/en/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Water slide",
+          "Lap lanes",
+          "Children's pool"
+        ],
+        "access": "Waterpark Access room must be booked; hotel guests only"
+      },
+      "summary_en": "Indoor pool within a waterpark setup, with slides and marked lap lanes. Use requires booking a Waterpark Access room.",
+      "summary_es": "Piscina cubierta dentro de un parque acuático, con toboganes y calles de natación marcadas. Su uso requiere reservar una habitación con acceso al parque acuático.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Calgary/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/ca/sheraton-cavalier-hotel-calgary.html",
+        "https://sg.hotels.com/ho105708/sheraton-cavalier-calgary-hotel-calgary-canada",
+        "https://www.bookonline.com/hotel/sheraton-cavalier-calgary-hotel",
+        "https://sheratoncavalier.calgaryabhotel.com/en/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Four Points by Sheraton Hotel & Suites Calgary West",
+      "stars": 3,
+      "area": "Northwest Calgary",
+      "bookingUrl": "https://www.booking.com/hotel/ca/4-p-suites-calgary-west-calgary-alberta.html",
+      "website": "https://fourpointswest.calgaryabhotel.com/en/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Water slide"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool with a water slide. A reviewer mentions the slide in the pool area.",
+      "summary_es": "Piscina cubierta climatizada con tobogán. Una reseña menciona el tobogán en la zona de la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Calgary/Hotels/pool-three_star",
+        "https://www.tripadvisor.com/Hotel_Review-g154913-d183873-Reviews-Four_Points_by_Sheraton_Hotel_Suites_Calgary_West-Calgary_Alberta.html",
+        "https://www.booking.com/hotel/ca/4-p-suites-calgary-west-calgary-alberta.html",
+        "https://fourpointswest.calgaryabhotel.com/en/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

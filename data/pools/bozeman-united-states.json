@@ -1,0 +1,109 @@
+{
+  "slug": "bozeman-united-states",
+  "city": "Bozeman",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated rooftop saltwater pool with mountain views, open year-round to guests.",
+  "bestReason_es": "Piscina de agua salada climatizada en la azotea, con vistas a las montañas, abierta todo el año para huéspedes.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Kimpton - Armory Hotel Bozeman by IHG",
+      "stars": 5,
+      "area": "Downtown",
+      "bookingUrl": "https://www.booking.com/hotel/us/kimpton-armory-bozeman.html",
+      "website": "https://www.armoryhotelbzn.com/",
+      "pool": {
+        "kind": [
+          "rooftop",
+          "infinity",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Year-round",
+        "extras": [
+          "Sky Shed rooftop bar",
+          "Sun loungers",
+          "Poolside drink service"
+        ],
+        "access": "Hotel guests; family members may join when accompanied by a guest"
+      },
+      "summary_en": "Heated rooftop saltwater pool with views of the surrounding mountains, open all year. Poolside drink service is available.",
+      "summary_es": "Piscina de agua salada climatizada en la azotea, con vistas a las montañas y abierta todo el año. Hay servicio de bebidas junto a la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bozeman/Hotels/pool-five_star",
+        "https://www.armoryhotelbzn.com/",
+        "https://www.booking.com/hotel/us/kimpton-armory-bozeman.html",
+        "https://www.resortpass.com/hotels/kimpton-armory-hotel-bozeman",
+        "https://stay.visit-bozeman.com/property/13418/kimpton-armory-hotel-bozeman",
+        "https://kimptonarmory.hoteldowntown.net/"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Lewis & Clark Motel - Bozeman",
+      "stars": 4,
+      "area": "Main Street",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub",
+          "Sauna",
+          "Steam room"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool that guests use alongside a hot tub, sauna and steam room.",
+      "summary_es": "Piscina cubierta climatizada, con jacuzzi, sauna y baño de vapor.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bozeman/Hotels/pool-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Best Western Plus GranTree Inn",
+      "stars": 2.5,
+      "area": "North 7th Avenue",
+      "bookingUrl": null,
+      "website": "https://bwpbozeman.com/amenities",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "09:00-22:00",
+        "seasonal": "Year-round",
+        "extras": [
+          "Hot tub",
+          "Pool lift"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool with a hot tub, open year-round with set daily hours.",
+      "summary_es": "Piscina cubierta climatizada con jacuzzi, abierta todo el año en un horario fijo cada día.",
+      "sources": [
+        "https://www.bestwestern.com/en_US/book/hotels-in-bozeman/best-western-plus-grantree-inn/propertyCode.27064.html",
+        "https://www.hotels.com/ho180089/best-western-plus-grantree-inn-bozeman-united-states-of-america/",
+        "https://bwpbozeman.com/amenities",
+        "https://www.travelmyth.co.uk/Bozeman/Hotels/pool-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

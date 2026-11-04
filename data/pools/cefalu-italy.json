@@ -1,0 +1,84 @@
+{
+  "slug": "cefalu-italy",
+  "city": "Cefalù",
+  "country": "Italy",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated saltwater and infinity pools with sea views, plus a children's pool and a poolside bar.",
+  "bestReason_es": "Piscinas climatizadas de agua salada e infinity con vistas al mar, además de piscina infantil y bar junto a la piscina.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Le Calette N.5",
+      "stars": 5,
+      "area": "Caldura",
+      "bookingUrl": "https://www.booking.com/hotel/it/le-calette-boutique.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor",
+          "infinity"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "09:00-19:00",
+        "seasonal": null,
+        "extras": [
+          "Saltwater pool",
+          "Children's pool",
+          "Poolside bar",
+          "Sun loungers",
+          "Hot tub",
+          "Pool views from rooms"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated saltwater and infinity pools with sea views, plus a children's pool and a poolside bar. Sources differ on whether the pool is seasonal or open all year.",
+      "summary_es": "Piscinas climatizadas de agua salada e infinity con vistas al mar, además de piscina infantil y bar junto a la piscina. Las fuentes no coinciden sobre si la piscina es estacional o abierta todo el año.",
+      "sources": [
+        "https://calette-n5.hotelsonsicily.com/en/",
+        "https://www.priceline.com/hotel-deals/en-us/P5000057314/H59030903/le-calette-n-5.ssp",
+        "https://en.escapio.com/hotel/calette-n-5",
+        "https://www.expedia.com/Cefalu-Hotels-Le-Calette-N5.h14732530.Hotel-Information",
+        "https://www.booking.com/hotel/it/le-calette-boutique.html"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Alberi del Paradiso",
+      "stars": 4,
+      "area": "Via dei Mulini, hillside above the town",
+      "bookingUrl": "https://www.booking.com/hotel/it/glialberidelparadiso.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sun loungers",
+          "Gardens",
+          "Private beach shuttle"
+        ],
+        "access": null
+      },
+      "summary_en": "Large outdoor pool set among lush gardens on a hillside overlooking the town and the sea. Guests can reach the private beach by a seasonal shuttle.",
+      "summary_es": "Piscina exterior grande rodeada de jardines frondosos en una ladera con vistas al pueblo y al mar. Los huéspedes pueden llegar a la playa privada en un autobús lanzadera de temporada.",
+      "sources": [
+        "https://www.booking.com/hotel/it/glialberidelparadiso.html",
+        "https://www.google.com/travel/hotels/entity/CgoIt9SCpJ_fhLImEAE",
+        "https://www.citalia.com/holidays/italy/sicily-and-the-aeolian-islands/cefalu/hotels/hotel-alberi-del-paradiso/",
+        "https://www.expedia.co.uk/Cefalu-Hotels-Hotels-With-Pool.0-0-d602597-tHotelswithPool.Travel-Guide-Filter-Hotels",
+        "https://destinationwellknown.com/where-to-stay-cefalu"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

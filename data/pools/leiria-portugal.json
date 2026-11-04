@@ -1,0 +1,111 @@
+{
+  "slug": "leiria-portugal",
+  "city": "Leiria",
+  "country": "Portugal",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor and outdoor pools with a swim-up bar, and guest reviews that single out the pool area.",
+  "bestReason_es": "Piscinas cubierta y exterior, con bar de piscina y opiniones de huéspedes que destacan la zona de la piscina.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Lisotel - Hotel & Spa",
+      "stars": 4,
+      "area": "Leiria",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Swim-up bar at the outdoor pool",
+          "Children's slides",
+          "Spa with sauna and Turkish bath"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor and outdoor pools, with a swim-up bar at the outdoor pool. Guests often mention the pool area as one of the hotel's strongest features.",
+      "summary_es": "Piscinas cubierta y exterior, con bar de piscina en la zona exterior. Los huéspedes suelen citar la zona de piscina como uno de los puntos fuertes del hotel.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Leiria/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Leiria/Hotels/pool",
+        "https://www.travelmyth.co.uk/Leiria/Hotels/pool-five_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Leiriartem by Grupo Quinta dos Lagos",
+      "stars": 4,
+      "area": "Azoia, Leiria",
+      "bookingUrl": "https://www.booking.com/hotel/pt/leiriartem-by-grupo-quinta-dos-lagos.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Outdoor pool operates in summer only; indoor pool open all year",
+        "extras": [
+          "Saltwater pool",
+          "Spa and wellness centre",
+          "Sauna",
+          "Jacuzzi",
+          "Sun loungers"
+        ],
+        "access": "Extra fee may apply"
+      },
+      "summary_en": "Heated indoor pool open all year, plus a seasonal outdoor pool. Spa, sauna and jacuzzi are listed among its facilities.",
+      "summary_es": "Piscina cubierta climatizada abierta todo el año, además de una piscina exterior de temporada. También dispone de spa, sauna y jacuzzi.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Leiria/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/pt/leiriartem-by-grupo-quinta-dos-lagos.html",
+        "https://www.amimir.com/en/hoteles/1023501-hotel-leiriartem-by-grupo-quinta-dos-lagos/",
+        "https://en.planetofhotels.com/portugal/leiria/hotel-leiriartem-grupo-quinta-dos-lagos"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Fonte Seca GuestHouse",
+      "stars": 3,
+      "area": "Marrazes, Leiria",
+      "bookingUrl": "https://www.booking.com/hotel/pt/alojamento-fonte-seca.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub",
+          "Sauna",
+          "Jacuzzi"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool next to a jacuzzi and sauna at this guesthouse. Guests frequently praise the pool area.",
+      "summary_es": "Piscina cubierta climatizada junto a jacuzzi y sauna en esta casa de huéspedes. Los clientes elogian con frecuencia la zona de la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Leiria/Hotels/pool-three_star",
+        "https://www.booking.com/hotel/pt/alojamento-fonte-seca.html",
+        "https://www.booking.com/reviews/pt/hotel/alojamento-fonte-seca.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

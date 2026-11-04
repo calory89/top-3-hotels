@@ -1,0 +1,81 @@
+{
+  "slug": "oxford-unitedkingdom",
+  "city": "Oxford",
+  "country": "United Kingdom",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool of about 13 metres with a spa pool, sauna and steam room, open daily from 06:30 to 21:30.",
+  "bestReason_es": "Piscina cubierta climatizada de unos 13 metros, con jacuzzi, sauna y baño de vapor, abierta a diario de 06:30 a 21:30.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "voco Oxford Spires by IHG",
+      "stars": 4,
+      "area": "Abingdon Road, South Oxford",
+      "bookingUrl": "https://www.booking.com/hotel/gb/oxfordspires-fourpillars.html",
+      "website": "https://www.ihg.com/voco/hotels/us/en/oxford/oxfar/hoteldetail",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": 13,
+        "heated": true,
+        "hours": "06:30-21:30",
+        "seasonal": null,
+        "extras": [
+          "Spa pool",
+          "Sauna",
+          "Steam room"
+        ],
+        "access": "Listed under the Spires Leisure Club for residents and local members"
+      },
+      "summary_en": "A 13-metre heated indoor pool in the Spires Leisure Club, with a spa pool, sauna and steam room. The pool is listed as open from 06:30 to 21:30.",
+      "summary_es": "Piscina cubierta climatizada de 13 metros en el Spires Leisure Club, con jacuzzi, sauna y baño de vapor. Según la ficha del hotel, abre de 06:30 a 21:30.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Oxford/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Oxford/Hotels/pool-four_star",
+        "https://www.booking.com/fourstars/city/gb/oxford.html",
+        "https://www.booking.com/hotel/gb/oxfordspires-fourpillars.html",
+        "https://www.ihg.com/voco/hotels/us/en/oxford/oxfar/hoteldetail/amenities",
+        "https://www.hotels.com/ho174430/voco-oxford-spires-an-ihg-hotel-oxford-united-kingdom/"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "voco Oxford Thames by IHG",
+      "stars": 4,
+      "area": "Henley Road, Sandford-on-Thames",
+      "bookingUrl": null,
+      "website": "https://www.ihg.com/voco/hotels/us/en/oxford/oxfdt/hoteldetail",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Steam room",
+          "Spa treatments"
+        ],
+        "access": null
+      },
+      "summary_en": "A heated indoor pool at a riverside 4-star hotel, with sauna and steam room nearby. One guest review notes the pool is closed to children between 11:00 and 15:00.",
+      "summary_es": "Piscina cubierta climatizada en un hotel de 4 estrellas junto al Támesis, con sauna y baño de vapor cerca. Una reseña de huésped indica que la piscina no está abierta a niños entre las 11:00 y las 15:00.",
+      "sources": [
+        "https://www.ihg.com/voco/hotels/us/en/oxford/oxfdt/hoteldetail",
+        "https://www.travelmyth.co.uk/Oxford/Hotels/pool-four_star",
+        "https://www.booking.com/fourstars/city/gb/oxford.html",
+        "https://www.hotels.com/ho174431/voco-oxford-thames-hotel-an-ihg-hotel-oxford-united-kingdom/",
+        "https://www.priceline.com/hotel-deals/en-us/P3000035865/H5648905/voco-oxford-thames-by-ihg.ssp"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

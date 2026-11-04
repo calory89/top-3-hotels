@@ -1,0 +1,51 @@
+{
+  "slug": "st-andrews-united-kingdom",
+  "city": "St Andrews",
+  "country": "United Kingdom",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor 20-metre pool in the Kohler Waters Spa, with hydrotherapy and plunge pools, beside the Old Course.",
+  "bestReason_es": "Piscina cubierta de 20 metros en el Kohler Waters Spa, con piscinas de hidroterapia e inmersión fría, junto al Old Course.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Old Course Hotel St Andrews",
+      "stars": 5,
+      "area": "Old Station Road",
+      "bookingUrl": "https://www.booking.com/hotel/gb/oldcourse.html",
+      "website": "https://www.oldcoursehotel.co.uk/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": 20,
+        "heated": null,
+        "hours": "08:00-20:00",
+        "seasonal": null,
+        "extras": [
+          "Hydrotherapy pool",
+          "Plunge pool",
+          "Ice fountain",
+          "Sauna",
+          "Steam room"
+        ],
+        "access": "Leisure and fitness centre included with an overnight stay; spa water areas GBP 40 per person per day (Booking.com)"
+      },
+      "summary_en": "Indoor pool of about 20 metres in the Kohler Waters Spa, with a hydrotherapy pool, plunge pool and sauna. The hotel overlooks the Old Course and West Sands beach.",
+      "summary_es": "Piscina cubierta de unos 20 metros en el Kohler Waters Spa, con piscina de hidroterapia, piscina de inmersión fría y sauna. El hotel da al Old Course y a la playa West Sands.",
+      "sources": [
+        "https://www.booking.com/hotel/gb/oldcourse.html",
+        "https://www.oldcoursehotel.co.uk/spa-and-fitness/kohler-waters-spa",
+        "https://www.spabreaks.com/venues/old-course-hotel-resort-and-spa",
+        "https://spahotel.net/hotel/oldcourse",
+        "https://www.travelmyth.co.uk/St-Andrews/Hotels/pool-five_star",
+        "https://www.standrewsgolfweek.com/st-andrews-accommodation/the-old-course-hotel-golf-resort-spa/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

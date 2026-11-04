@@ -1,0 +1,68 @@
+{
+  "slug": "blacksburg-united-states",
+  "city": "Blacksburg",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Heated indoor pool, open daily from 6:00 to 22:00, at a hotel near Virginia Tech.",
+  "bestReason_es": "Piscina cubierta climatizada, abierta a diario de 6:00 a 22:00, en un hotel cerca de Virginia Tech.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Comfort Inn Blacksburg University Area",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Travelmyth lists a heated outdoor pool here. No opening hours or access rules were found.",
+      "summary_es": "Según Travelmyth, tiene una piscina exterior climatizada. No se encontraron horarios ni condiciones de acceso.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Blacksburg/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Blacksburg/Hotels/pool"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Hyatt Place Blacksburg/University",
+      "stars": 3,
+      "area": "McBryde",
+      "bookingUrl": "https://www.booking.com/hotel/us/hyatt-place-blacksburg-university.html",
+      "website": "https://blacksburguniversity.place.hyatt.com/en/hotel/our-hotel/pool.html",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "06:00-22:00",
+        "seasonal": "Open all year",
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "The hotel's indoor heated pool is open daily from 6:00 to 22:00. It sits across the street from the Virginia Tech campus.",
+      "summary_es": "La piscina cubierta climatizada del hotel abre a diario de 6:00 a 22:00. Está frente al campus de Virginia Tech.",
+      "sources": [
+        "https://blacksburguniversity.place.hyatt.com/en/hotel/our-hotel/pool.html",
+        "https://www.booking.com/hotel/us/hyatt-place-blacksburg-university.en-gb.html",
+        "https://www.travelmyth.co.uk/Blacksburg/Hotels/pool-three_star",
+        "https://www.orbitz.com/Blacksburg-Hotels-Hyatt-Place-Blacksburg-University.h17325254.Hotel-Information"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

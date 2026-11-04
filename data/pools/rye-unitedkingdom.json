@@ -1,0 +1,48 @@
+{
+  "slug": "rye-unitedkingdom",
+  "city": "Rye",
+  "country": "United Kingdom",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Indoor heated pool at a country house hotel near Rye, with sauna, steam room and jacuzzi; guests praise the indoor pool.",
+  "bestReason_es": "Piscina climatizada cubierta en un hotel de casa de campo cerca de Rye, con sauna, baño de vapor y jacuzzi; los huéspedes destacan la piscina cubierta.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": null,
+    "standard": null,
+    "budget": {
+      "hotel": "Flackley Ash Country House Hotel",
+      "stars": 3,
+      "area": "Peasmarsh, near Rye",
+      "bookingUrl": null,
+      "website": "https://www.flackleyashhotel.co.uk/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Steam room",
+          "Jacuzzi",
+          "Health club"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool at a Georgian country house hotel a few miles from Rye, with a sauna, steam room and jacuzzi. Booking.com guests describe the indoor pool as fantastic.",
+      "summary_es": "Piscina cubierta climatizada en un hotel de casa de campo de estilo georgiano, a pocas millas de Rye, con sauna, baño de vapor y jacuzzi. Los huéspedes de Booking.com la describen como excelente.",
+      "sources": [
+        "https://www.booking.com/pool/region/gb/east-sussex-county.en-gb.html",
+        "https://www.travelmyth.co.uk/Rye-East-Sussex/Hotels/pool",
+        "https://www.flackleyashhotel.co.uk/",
+        "https://www.booking.com/city/gb/rye-aireborough.en-gb.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

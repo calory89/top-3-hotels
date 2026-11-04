@@ -1,0 +1,96 @@
+{
+  "slug": "austin-unitedstates",
+  "city": "Austin",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated rooftop pool at a downtown 5-star hotel, with an outdoor pool as well.",
+  "bestReason_es": "Piscina climatizada en la azotea de un hotel de 5 estrellas en el centro, además de una piscina exterior.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Austin Proper Hotel, a Member of Design Hotels",
+      "stars": 5,
+      "area": "Downtown",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Heated rooftop pool and an outdoor pool at this downtown design hotel.",
+      "summary_es": "Piscina climatizada en la azotea y piscina exterior en este hotel de diseño del centro.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Austin/Hotels/pool-five_star",
+        "https://www.booking.com/fivestars/city/us/austin.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Fairmont Austin",
+      "stars": 4,
+      "area": "Downtown",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Jacuzzi",
+          "Panoramic view"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated rooftop pool with panoramic views and a jacuzzi, praised by guests.",
+      "summary_es": "Piscina climatizada en la azotea con vistas panorámicas y jacuzzi, elogiada por los huéspedes.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Austin/Hotels/pool-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Indigo Austin Downtown - University by IHG",
+      "stars": 3,
+      "area": "Downtown",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Rooftop bar"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated rooftop pool beside a rooftop bar, praised by guests for its cleanliness and space.",
+      "summary_es": "Piscina climatizada en la azotea junto a un bar, elogiada por su limpieza y amplitud.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Austin/Hotels/pool-three_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

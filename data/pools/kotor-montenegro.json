@@ -1,0 +1,112 @@
+{
+  "slug": "kotor-montenegro",
+  "city": "Kotor",
+  "country": "Montenegro",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated pool and outdoor pools with views over Kotor Bay.",
+  "bestReason_es": "Piscina cubierta climatizada y piscinas al aire libre con vistas a la bahía de Kotor.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hyatt Regency Kotor Bay Resort",
+      "stars": 5,
+      "area": "Donji Stoliv",
+      "bookingUrl": null,
+      "website": "https://www.hyatt.com/hyatt-regency/en-US/tivrk-hyatt-regency-kotor-bay-resort",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor",
+          "infinity"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Private beach",
+          "Spa",
+          "Hot tubs on some balconies"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor and outdoor pools on Kotor Bay, plus a private beach and a spa.",
+      "summary_es": "Piscinas cubierta y exterior junto a la bahía de Kotor, además de playa privada y spa.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Kotor/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Kotor/Hotels/pool",
+        "https://www.hotels-kotor.com/en/theme/pool-hotels-34/",
+        "https://www.booking.com/fivestars/city/me/kotor.en-gb.html",
+        "https://www.hyatt.com/hyatt-regency/en-US/tivrk-hyatt-regency-kotor-bay-resort"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Palazzo del Mare - Essenza",
+      "stars": 4,
+      "area": "Dobrota",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Outdoor pool seasonal (season dates not published)",
+        "extras": [
+          "Sun loungers",
+          "Spa",
+          "Sun terrace"
+        ],
+        "access": null
+      },
+      "summary_en": "Has an indoor pool and a seasonal outdoor pool with sun loungers, plus a spa.",
+      "summary_es": "Cuenta con piscina cubierta y piscina exterior de temporada con tumbonas, además de spa.",
+      "sources": [
+        "https://www.hotels-kotor.com/en/4-stars/",
+        "https://www.booking.com/fourstars/region/me/kotor-county.html",
+        "https://www.expedia.co.uk/Kotor-Hotels-Hotels-With-Pool.0-0-d6058243-tHotelswithPool.Travel-Guide-Filter-Hotels",
+        "https://hand-picked-hotels.com/kotor"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Splendido",
+      "stars": 3,
+      "area": "Prcanj",
+      "bookingUrl": "https://www.booking.com/hotel/me/splendido.html",
+      "website": "https://splendido-hotel.com/",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Seasonal outdoor pool (per third-party listing)",
+        "extras": [
+          "Sun loungers",
+          "Large terrace",
+          "Sea-facing setting"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor saltwater pool beside the bay, with sun loungers and a terrace.",
+      "summary_es": "Piscina exterior de agua salada junto a la bahía, con tumbonas y terraza.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Kotor/Hotels/pool-three_star",
+        "https://www.booking.com/hotel/me/splendido.html",
+        "https://www.letsbookhotel.com/en/montenegro/kotor/hotel/hotel-splendido.aspx"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

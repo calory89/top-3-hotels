@@ -1,0 +1,82 @@
+{
+  "slug": "trento-italy",
+  "city": "Trento",
+  "country": "Italy",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Adults-only spa hotel with a heated indoor pool and outdoor whirlpools, paid access for guests.",
+  "bestReason_es": "Hotel solo para adultos con piscina interior climatizada y jacuzzis exteriores, acceso de pago para huéspedes.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hi Hotels Trento - Wellness & Spa Adults Only",
+      "stars": 4,
+      "area": "Near Buonconsiglio Castle, Via Torre d'Augusto",
+      "bookingUrl": "https://www.booking.com/hotel/it/hi-hotel.html",
+      "website": "https://www.hihotels.it/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": 8,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Outdoor whirlpools",
+          "Sauna",
+          "Steam bath",
+          "Turkish bath",
+          "Solarium"
+        ],
+        "access": "Extra charge for guests; guest reviews mention free use in the early morning (7:00-10:00)"
+      },
+      "summary_en": "Adults-only hotel with an 8 x 4 m heated indoor pool in its spa, plus outdoor whirlpools. Pool access is charged separately.",
+      "summary_es": "Hotel solo para adultos con una piscina interior climatizada de 8 x 4 m en el spa, además de jacuzzis exteriores. El acceso a la piscina tiene un coste aparte.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Trento/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/it/hi-hotel.html",
+        "https://hiwellnessspatrento.it-hotels.com/en/",
+        "https://www.google.com.mt/travel/hotels/entity/ChkIz_7Ks7fFmb4-Gg0vZy8xMW5fMWZzZ3Z4EAE"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Villa Madruzzo",
+      "stars": 4,
+      "area": "Hills above Trento, Via Ponte Alto",
+      "bookingUrl": "https://www.booking.com/hotel/it/villa-madruzzo.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "08:00-21:00",
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Steam room",
+          "Turkish bath",
+          "Outdoor hot tub (summer)",
+          "Sun loungers"
+        ],
+        "access": "Extra charge for wellness centre access"
+      },
+      "summary_en": "Heated indoor pool in the wellness centre, with large windows facing the garden and mountains. Access to the wellness centre costs extra.",
+      "summary_es": "Piscina interior climatizada en el centro de bienestar, con grandes ventanales hacia el jardín y las montañas. El acceso al centro de bienestar tiene un coste adicional.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Trento/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/it/villa-madruzzo.html",
+        "https://www.hotels.com/ho318570/villa-madruzzo-trento-italy/",
+        "https://www.trivago.com/en-US/oar/hotel-villa-madruzzo-trento?search=100-923881"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

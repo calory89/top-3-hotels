@@ -1,0 +1,77 @@
+{
+  "slug": "guimaraes-portugal",
+  "city": "Guimarães",
+  "country": "Portugal",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor pool in the historic centre, next to a spa with sauna and steam room.",
+  "bestReason_es": "Piscina cubierta en el centro histórico, junto a un spa con sauna y baño de vapor.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel de Guimarães",
+      "stars": 4,
+      "area": "Centro histórico",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa",
+          "Health club",
+          "Sauna",
+          "Steam room",
+          "Hot tub",
+          "Rooftop terrace"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool in the city centre, part of a spa with sauna and steam room. Listed as a 4-star property.",
+      "summary_es": "Piscina cubierta en el centro de la ciudad, dentro de un spa con sauna y baño de vapor. Figura como hotel de 4 estrellas.",
+      "sources": [
+        "https://www.hotels.com/ho249082/hotel-de-guimaraes-guimaraes-portugal/",
+        "https://www.trivago.com/en-US/odr/hotels-guimar%C3%A2es-portugal?search=200-31828",
+        "https://www.frommers.com/destinations/guimaraes/hotels/",
+        "https://www.portugaltravel.org/hotels-in-guimaraes",
+        "https://uk.trip.com/hotels/swimming-pool/city/pt/guimaraes.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Open Village Sports Hotel & Spa Club",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa",
+          "Tennis courts"
+        ],
+        "access": null
+      },
+      "summary_en": "Spa and sports hotel with two pools. The sources do not specify the pool types.",
+      "summary_es": "Hotel con spa y pistas deportivas que cuenta con dos piscinas. Las fuentes no especifican el tipo de piscinas.",
+      "sources": [
+        "https://www.portugaltravel.org/hotels-in-guimaraes",
+        "https://www.frommers.com/destinations/guimaraes/hotels/"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "slug": "vancouver-united-states",
+  "city": "Vancouver",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "The only pool with confirmed facts in Vancouver, Washington: indoor and outdoor pools plus a hot tub.",
+  "bestReason_es": "La única piscina con datos confirmados en Vancouver (Washington): piscinas cubierta y exterior y jacuzzi.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": null,
+    "standard": null,
+    "budget": {
+      "hotel": "Howard Johnson Hotel & Suites by Wyndham Vancouver",
+      "stars": 2,
+      "area": "NE Vancouver Mall Drive",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool, outdoor pool and hot tub on site, at 9201 NE Vancouver Mall Drive.",
+      "summary_es": "Piscina cubierta, piscina exterior y jacuzzi en el hotel, situado en 9201 NE Vancouver Mall Drive.",
+      "sources": [
+        "https://www.orbitz.com/Vancouver-Hotels-Hotels-With-Indoor-Pool.0-0-d6134835-tHotelswithIndoorPool.Travel-Guide-Filter-Hotels",
+        "https://vancouver-wa.staywithpool.com/"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

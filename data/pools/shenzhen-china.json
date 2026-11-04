@@ -1,0 +1,98 @@
+{
+  "slug": "shenzhen-china",
+  "city": "Shenzhen",
+  "country": "China",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Five pools on a beachfront site, including an ocean-facing infinity pool and a children's pool with slides.",
+  "bestReason_es": "Cinco piscinas junto a la playa, con una piscina infinita frente al océano y una piscina infantil con toboganes.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Intercontinental Shenzhen Dameisha Resort by IHG",
+      "stars": 5,
+      "area": "Dameisha",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor",
+          "indoor",
+          "infinity"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Children's pool",
+          "Swim-up pool bar",
+          "Water slide",
+          "Private beach access"
+        ],
+        "access": null
+      },
+      "summary_en": "The resort has five pools, including an ocean-facing infinity pool and an indoor pool with a water slide and swim-up bar. Some guests report that the outdoor pool needs more shade in summer.",
+      "summary_es": "El complejo tiene cinco piscinas, entre ellas una piscina infinita con vistas al océano y una piscina cubierta con tobogán y barra de bar con acceso desde el agua. Algunos huéspedes indican que la piscina exterior necesita más sombra en verano.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Shenzhen/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Shenzhen/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Holiday Inn Shenzhen Donghua by IHG",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Lap lanes"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool with lap lanes at this 4-star hotel.",
+      "summary_es": "Piscina cubierta climatizada con calles para nadar en este hotel de 4 estrellas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Shenzhen/Hotels/pool-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Bossfield",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Indoor pool at this 3-star hotel.",
+      "summary_es": "Piscina cubierta en este hotel de 3 estrellas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Shenzhen/Hotels/pool-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

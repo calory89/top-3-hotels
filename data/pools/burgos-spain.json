@@ -1,0 +1,112 @@
+{
+  "slug": "burgos-spain",
+  "city": "Burgos",
+  "country": "Spain",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated pool in a Gothic-style hall plus a seasonal outdoor pool, at a 5-star hotel.",
+  "bestReason_es": "Piscina interior climatizada en una sala de estilo gótico y piscina exterior de temporada, en un hotel de 5 estrellas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Landa",
+      "stars": 5,
+      "area": "Carretera Madrid-Irun (A-1), near Burgos",
+      "bookingUrl": null,
+      "website": "https://landa.burgosehotel.com/en/",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Outdoor pool is seasonal (months not confirmed)",
+        "extras": [
+          "Gothic-style indoor pool",
+          "Fireplace by the indoor pool",
+          "Outdoor sunbathing area",
+          "Children's pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool in a Gothic-style room, with a seasonal outdoor pool beside it. Guests in reviews single out the architecture of the indoor pool.",
+      "summary_es": "Piscina interior climatizada en una sala de estilo gótico, junto a una piscina exterior de temporada. Los huéspedes destacan sobre todo la arquitectura de la piscina interior.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Burgos/Hotels/pool",
+        "https://www.travelmyth.co.uk/Burgos/Hotels/pool-five_star",
+        "https://www.burgosehotel.com/en/5-stars/",
+        "https://landa.burgosehotel.com/en/",
+        "https://landa.luxury-hotels.com/",
+        "https://www.momondo.com/hotels/burgos/Landa.mhd75099.ksp"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Abba Burgos",
+      "stars": 4,
+      "area": "Near Burgos Cathedral (Fernán González, 72)",
+      "bookingUrl": "https://www.booking.com/hotel/es/abbaburgos.html",
+      "website": "http://www.abbaburgoshotel.com",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Gym",
+          "Sun terrace",
+          "Loungers"
+        ],
+        "access": "Free use for guests"
+      },
+      "summary_en": "Heated indoor pool with a sauna and gym in the same wellness area. Reviews describe it as spacious, though a few guests find the water cold.",
+      "summary_es": "Piscina interior climatizada, con sauna y gimnasio en la misma zona de bienestar. Las opiniones la describen como espaciosa, aunque algunos huéspedes notan el agua fría.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Burgos/Hotels/pool",
+        "https://www.travelmyth.co.uk/Burgos/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/es/abbaburgos.html",
+        "https://abba.burgosehotel.com/en/",
+        "https://uk.hotels.com/ho208135/abba-burgos-hotel-4-superior-burgos-spain/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Alojamientos Castellana Jardín 1 y 2 PARKING Y PISCINA GRATIS!!",
+      "stars": null,
+      "area": "Near the city centre",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Shaded areas around the pool",
+          "Sunlit terrace",
+          "Garden setting"
+        ],
+        "access": "Free (listed as free pool)"
+      },
+      "summary_en": "Outdoor pool set in a garden with shaded areas, in apartments near the centre. Some guests find the water on the cool side.",
+      "summary_es": "Piscina exterior en un jardín con zonas de sombra, en apartamentos cerca del centro. Algunos huéspedes notan que el agua está algo fría.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Burgos/Hotels/pool"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "slug": "sitges-spain",
+  "city": "Sitges",
+  "country": "Spain",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated outdoor pool, indoor pool and lap lanes, with guests praising the pool area.",
+  "bestReason_es": "Piscina exterior climatizada, piscina cubierta y calles de natación, muy valoradas por los huéspedes.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Eurostars Sitges",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/eurostars-sitges-es.html",
+      "website": "https://www.eurostarshotels.co.uk/eurostars-sitges.html",
+      "pool": {
+        "kind": [
+          "outdoor",
+          "indoor",
+          "lap"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Children's pool",
+          "Panoramic view",
+          "Pool bar"
+        ],
+        "access": null
+      },
+      "summary_en": "Five-star hotel above the Mediterranean with a heated outdoor pool, an indoor pool, a children's pool and lap lanes. Guests mention the pool bar and the views from the pool area.",
+      "summary_es": "Hotel de cinco estrellas frente al Mediterráneo con piscina exterior climatizada, piscina cubierta, piscina infantil y calles de natación. Los huéspedes destacan el bar de la piscina y las vistas desde la zona.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Sitges/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Sitges/Hotels/pool",
+        "https://www.booking.com/hotel/es/eurostars-sitges-es.en-gb.html",
+        "https://www.eurostarshotels.co.uk/eurostars-sitges.html"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Meliá Sitges",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sun loungers"
+        ],
+        "access": null
+      },
+      "summary_en": "Four-star hotel near the beach and marina with a heated outdoor pool. Guests describe the pool as clean and spacious, with plenty of sun loungers.",
+      "summary_es": "Hotel de cuatro estrellas cerca de la playa y del puerto deportivo, con piscina exterior climatizada. Los huéspedes la describen como limpia y amplia, con abundantes tumbonas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Sitges/Hotels/pool-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Medium Sitges Park",
+      "stars": 3,
+      "area": "Town Center",
+      "bookingUrl": "https://www.booking.com/hotel/es/medium-sitges-park.html",
+      "website": "https://mediumhoteles.com/",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": false,
+        "hours": null,
+        "seasonal": "Seasonal",
+        "extras": [
+          "Pool bar"
+        ],
+        "access": null
+      },
+      "summary_en": "Three-star hotel in a Modernist building with a seasonal outdoor pool set in gardens. The pool is not heated and has a pool bar.",
+      "summary_es": "Hotel de tres estrellas en un edificio modernista, con piscina exterior de temporada rodeada de jardines. La piscina no está climatizada y cuenta con bar.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Sitges/Hotels/pool-three_star",
+        "https://www.booking.com/hotel/es/medium-sitges-park.html",
+        "https://uk.hotels.com/ho230565/hotel-medium-sitges-park-sitges-spain/",
+        "https://www.travelmyth.co.uk/Sitges/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

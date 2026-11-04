@@ -1,0 +1,111 @@
+{
+  "slug": "girona-spain",
+  "city": "Girona",
+  "country": "Spain",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated pool and an outdoor pool inside a historic palace in the Old Town.",
+  "bestReason_es": "Piscina cubierta climatizada y piscina exterior en un palacio histórico del casco antiguo.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Palau Fugit",
+      "stars": 4,
+      "area": "Barri Vell (Old Town)",
+      "bookingUrl": "https://www.booking.com/hotel/es/palau-fugit.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Outdoor pool is seasonal",
+        "extras": [
+          "Spa",
+          "Sun loungers",
+          "Beach umbrellas",
+          "Garden"
+        ],
+        "access": null
+      },
+      "summary_en": "The hotel has an indoor pool and a seasonal outdoor pool in its courtyard garden. A spa is also on site.",
+      "summary_es": "El hotel tiene una piscina cubierta y una piscina exterior de temporada en el patio ajardinado. También cuenta con spa.",
+      "sources": [
+        "https://www.booking.com/hotel/es/palau-fugit.html",
+        "https://slh.com/hotels/hotel-palau-fugit",
+        "https://www.hilton.com/en/hotels/gropflx-hotel-palau-fugit/",
+        "https://www.travelmyth.co.uk/Girona/Hotels/pool-four_star",
+        "https://palau-fugit.hoteles-de-girona.com/en/",
+        "https://palaufugit.luxury-hotels.com/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Nord 1901",
+      "stars": 4,
+      "area": "Old Town, near Girona Cathedral",
+      "bookingUrl": "https://www.booking.com/hotel/es/nord-1901.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": "09:00-21:00",
+        "seasonal": null,
+        "extras": [
+          "Sun loungers",
+          "Garden terrace"
+        ],
+        "access": null
+      },
+      "summary_en": "Compact outdoor pool in a garden courtyard next to the poolside terrace. Some guests note limited sunbeds.",
+      "summary_es": "Piscina exterior compacta en un patio ajardinado, junto a una terraza. Algunos huéspedes señalan que hay pocas tumbonas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Girona/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/es/nord-1901.html",
+        "https://www.hotelscombined.com/Hotel/Hotel_Nord_1901_Superior.htm",
+        "https://nord-1901-girona.hotel-rn.com/",
+        "https://domus-selecta-nord.hoteles-de-girona.com/en/",
+        "https://www.tripadvisor.com/Hotel_Review-g187499-d1536245-Reviews-Nord_1901-Girona_Province_of_Girona_Catalonia.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Costabella",
+      "stars": 3,
+      "area": "Outskirts of Girona",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Lounge chairs",
+          "Surrounding gardens"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor saltwater pool surrounded by gardens, with lounge chairs. Guests praise its cleanliness and say it suits families.",
+      "summary_es": "Piscina exterior de agua salada rodeada de jardines, con tumbonas. Los huéspedes destacan su limpieza y que es adecuada para familias.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Girona/Hotels/pool-three_star",
+        "https://www.travelmyth.co.uk/Girona/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

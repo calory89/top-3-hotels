@@ -1,0 +1,110 @@
+{
+  "slug": "asheville-united-states",
+  "city": "Asheville",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor and outdoor pools, including a lap pool, a mineral pool and plunge pools, with mountain views.",
+  "bestReason_es": "Piscinas cubierta y exterior, incluidas una de largos, una mineral y piscinas de inmersión, con vistas a las montañas.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "The Omni Grove Park Inn & Spa - Asheville",
+      "stars": 4,
+      "area": "Grove Park",
+      "bookingUrl": "https://www.booking.com/hotel/us/the-grove-park-inn.html",
+      "website": "http://www.omnihotels.com/hotels/asheville-grove-park",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor",
+          "lap",
+          "plunge"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Outdoor pool is seasonal; dates not confirmed in sources",
+        "extras": [
+          "Mineral pool",
+          "Plunge pools",
+          "Waterfalls",
+          "Heated outdoor tub with mountain views"
+        ],
+        "access": "Day passes sold to non-guests; guest reviews say the day pass price has increased"
+      },
+      "summary_en": "Indoor and outdoor pools, including a lap pool, a mineral pool and plunge pools. A heated outdoor tub overlooks the mountains, and guests report that day pass prices have risen.",
+      "summary_es": "Piscinas cubierta y exterior, con una de largos, una mineral y piscinas de inmersión. Una bañera exterior climatizada tiene vistas a las montañas, y los huéspedes señalan que los pases de día han subido de precio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Asheville/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Asheville/Hotels/pool",
+        "https://www.booking.com/hotel/us/the-grove-park-inn.html",
+        "https://www.omnihotels.com/hotels/asheville-grove-park/spa",
+        "https://us.trip.com/hotels/asheville-hotel-detail-2870192/the-omni-grove-park-inn-asheville/",
+        "https://www.travelocity.com/es/Asheville-Hoteles-The-Omni-Grove-Park-Inn.h438107.Informacion-Hotel"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "DoubleTree by Hilton Asheville Downtown",
+      "stars": 4,
+      "area": "Downtown",
+      "bookingUrl": "https://www.booking.com/hotel/us/doubletree-by-hilton-asheville-downtown.html",
+      "website": "https://www.hilton.com/en/hotels/avlildt-doubletree-asheville-downtown/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool at a downtown hotel, a short walk from the city's shops and restaurants. Published details about the pool itself are limited.",
+      "summary_es": "Piscina cubierta climatizada en un hotel del centro, a poca distancia a pie de tiendas y restaurantes. Hay pocos detalles publicados sobre la propia piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Asheville/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/us/doubletree-by-hilton-asheville-downtown.html",
+        "https://doubletreebyhiltonasheville.hoteldowntown.net/",
+        "https://www.exploreasheville.com/asheville/listing/places-to-stay/doubletree-hilton-asheville-downtown"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Holiday Inn Asheville - Biltmore West by IHG",
+      "stars": 3,
+      "area": "West Asheville",
+      "bookingUrl": "https://www.booking.com/hotel/us/holiday-inn-asheville-biltmore-west.html",
+      "website": "https://www.ihg.com/holidayinn/hotels/us/en/asheville/avlpp/hoteldetail",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Outdoor pool is seasonal",
+        "extras": [
+          "Hot tub",
+          "Family use"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool and a seasonal outdoor pool, with a hot tub. Guest reviews mention the pool as a good option for families with children.",
+      "summary_es": "Piscina cubierta climatizada y piscina exterior de temporada, con jacuzzi. Los comentarios de los huéspedes destacan la piscina para familias con niños.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Asheville/Hotels/pool-three_star",
+        "https://www.booking.com/hotel/us/holiday-inn-asheville-biltmore-west.html",
+        "https://www.momondo.com/hotels/asheville/Holiday-Inn-Asheville---Biltmore-West.mhd35306.ksp"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

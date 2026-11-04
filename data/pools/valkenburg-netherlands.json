@@ -1,0 +1,103 @@
+{
+  "slug": "valkenburg-netherlands",
+  "city": "Valkenburg",
+  "country": "Netherlands",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor and outdoor thermal pools with saunas and a spa, the largest pool complex found in Valkenburg.",
+  "bestReason_es": "Piscinas termales interiores y exteriores con saunas y spa, el complejo de piscinas más grande encontrado en Valkenburg.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Wellnesshotel Thermae 2000",
+      "stars": 4,
+      "area": "Cauberg",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Thermal baths"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor and outdoor pools sit alongside saunas and thermal baths in the spa. Guests can use the spa with their room rate.",
+      "summary_es": "Piscinas interiores y exteriores junto a saunas y baños termales en el spa. Los huéspedes pueden usar el spa con la tarifa de su habitación.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Valkenburg/Hotels/pool-four_star",
+        "https://beach-front-hotels.com/valkenburg/luxury_pool/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Château St Gerlach - Oostwegel Collection, member of Relais and Châteaux",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/nl/gerlach.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": 14,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Turkish bath",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool of about 14 metres, with a sauna and Turkish bath. The hotel also has a full spa.",
+      "summary_es": "Piscina cubierta climatizada de unos 14 metros, con sauna y baño turco. El hotel también cuenta con un spa completo.",
+      "sources": [
+        "https://www.travelmyth.com/Valkenburg/Hotels/Chateau-St-Gerlach-Oostwegel-Collection-member-of-Relais-and-Chateaux_tmid98646",
+        "https://www.booking.com/hotel/nl/gerlach.html",
+        "https://us.trip.com/hotels/valkenburg-hotel-detail-8407613/chteau-st-gerlach/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Walram",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sun loungers",
+          "Garden area"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool on site, with sun loungers and a garden area.",
+      "summary_es": "Piscina cubierta climatizada en el propio hotel, con tumbonas y zona de jardín.",
+      "sources": [
+        "https://www.hotelvalkenburg.net/en/property/best-western-walram-valkenburg-aan-de-geul.html",
+        "https://www.hotelvalkenburg.net/en/3-stars/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

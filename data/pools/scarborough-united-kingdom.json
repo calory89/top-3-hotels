@@ -1,0 +1,106 @@
+{
+  "slug": "scarborough-united-kingdom",
+  "city": "Scarborough",
+  "country": "United Kingdom",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Heated indoor pool with a sauna and hot tub, praised by guests, at an apartment property in Scarborough.",
+  "bestReason_es": "Piscina cubierta climatizada con sauna y jacuzzi, muy valorada por los huéspedes, en apartamentos de Scarborough.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Crown Spa Hotel Scarborough by Compass Hospitality",
+      "stars": 4,
+      "area": "Esplanade",
+      "bookingUrl": "https://www.booking.com/hotel/gb/crownhotelscarborough.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Steam room",
+          "Jacuzzi",
+          "Full-service spa"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Indoor pool with a sauna, steam room and jacuzzi at a 4-star beachfront hotel on the Esplanade. Guests report the water can feel cool.",
+      "summary_es": "Piscina cubierta con sauna, baño de vapor y jacuzzi en un hotel de 4 estrellas frente a la playa, en el Esplanade. Algunos huéspedes indican que el agua resulta fría.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Scarborough/Hotels/pool",
+        "https://www.travelmyth.co.uk/Scarborough/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Scarborough/Hotels/pool-five_star",
+        "https://ph.hotels.com/ho256236/crown-spa-hotel-scarborough-by-compass-hospitality-scarborough-united-kingdom/",
+        "https://www.booking.com/hotel/gb/crownhotelscarborough.en-gb.html",
+        "https://www.kayak.co.uk/Scarborough-Hotels-Crown-Spa-Hotel-Scarborough-by-Compass-Hospitality.188731.ksp"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Asquith Hall Hotel & Spa Scarborough",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "4-star hotel in Scarborough listed with an indoor pool and a spa.",
+      "summary_es": "Hotel de 4 estrellas en Scarborough con piscina cubierta y spa.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Scarborough/Hotels/pool-four_star",
+        "https://www.scarborough-hotels.co.uk/en/4-stars/"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Red Lea Apartments with Pool and Spa",
+      "stars": null,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub",
+          "Sauna",
+          "Gym",
+          "Half-hour exclusive pool slots"
+        ],
+        "access": null
+      },
+      "summary_en": "Apartments in Scarborough with a heated indoor pool, hot tub and sauna. Guests can book half-hour slots for exclusive use of the pool.",
+      "summary_es": "Apartamentos en Scarborough con piscina cubierta climatizada, jacuzzi y sauna. Los huéspedes pueden reservar franjas de media hora para usar la piscina en exclusiva.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Scarborough/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

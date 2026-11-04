@@ -1,0 +1,105 @@
+{
+  "slug": "motril-spain",
+  "city": "Motril",
+  "country": "Spain",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor pool open all year plus an outdoor pool, hot tub and sauna, next to Playa de Poniente.",
+  "bestReason_es": "Piscina cubierta abierta todo el año, piscina exterior, jacuzzi y sauna, junto a la playa de Poniente.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Elba Motril Beach & Business Hotel",
+      "stars": 4,
+      "area": "Playa de Poniente",
+      "bookingUrl": "https://www.booking.com/hotel/es/granhotelelbamotril.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Outdoor pool seasonal (summer); indoor pool open all year",
+        "extras": [
+          "Hot tub",
+          "Sauna",
+          "Children's pool"
+        ],
+        "access": "Free for guests; Booking.com lists the indoor pool as adults only"
+      },
+      "summary_en": "Indoor pool open all year alongside a seasonal outdoor pool and a hot tub. Guests often mention the pool area's cleanliness, though some found the pools small.",
+      "summary_es": "Piscina cubierta abierta todo el año, junto a una piscina exterior de temporada y un jacuzzi. Los huéspedes destacan la limpieza de la zona de piscinas, aunque algunos la encuentran pequeña.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Motril/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/es/granhotelelbamotril.html",
+        "https://www.ebooking.com/en/hotel-elba-motril-beach-business/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Impressive Playa Granada Golf",
+      "stars": 4,
+      "area": "Playa Granada",
+      "bookingUrl": "https://www.booking.com/hotel/es/club-playa-granada.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": false,
+        "hours": "10:00-18:00",
+        "seasonal": "Year-round",
+        "extras": [
+          "Children's pool",
+          "Sun loungers",
+          "Direct beach access"
+        ],
+        "access": null
+      },
+      "summary_en": "Three outdoor pools on the beachfront, including a children's pool. Guest reviews say the water is not heated and the pools open from 10:00 to 18:00.",
+      "summary_es": "Tres piscinas exteriores junto a la playa, con una piscina infantil. Según las opiniones de los huéspedes, el agua no está climatizada y las piscinas abren de 10:00 a 18:00.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Motril/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/es/club-playa-granada.html",
+        "https://www.lastminute.com/hotels/spain/motril/impressive-playa-granada-golf_hid-241445"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Casa de los Bates",
+      "stars": null,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Garden setting",
+          "Terrace",
+          "Views of Salobreña"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool set in a garden on a hill with sea views. Guest reviews describe it as quiet, with plenty of loungers and few people.",
+      "summary_es": "Piscina exterior en un jardín, en una colina con vistas al mar. Los huéspedes la describen como tranquila, con muchas tumbonas y poca gente.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Motril/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "slug": "grosseto-italy",
+  "city": "Grosseto",
+  "country": "Italy",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated pool and infinity-edge pool with a hot tub, in the hotel's spa area.",
+  "bestReason_es": "Piscina cubierta climatizada y piscina infinita con jacuzzi, en la zona spa del hotel.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Granduca SPA & Parking",
+      "stars": 4,
+      "area": "Via Senese, about 2 km from the centre",
+      "bookingUrl": "https://www.booking.com/hotel/it/granduca.html",
+      "website": "https://www.hotelgranduca.com/en/",
+      "pool": {
+        "kind": [
+          "indoor",
+          "infinity"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "15:00-20:00",
+        "seasonal": "Open all year according to the hotel listings",
+        "extras": [
+          "Hot tub",
+          "Sauna",
+          "Spa"
+        ],
+        "access": "Indoor pool listed as an additional charge"
+      },
+      "summary_en": "Heated indoor pool plus an infinity pool with a hot tub, both listed as open all year. The spa and sauna are part of the same wellness area.",
+      "summary_es": "Piscina cubierta climatizada y piscina infinita con jacuzzi, ambas indicadas como abiertas todo el año. El spa y la sauna forman parte de la misma zona de bienestar.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Grosseto/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/it/granduca.html",
+        "https://granduca.tuscanyitalyhotels.com/en/",
+        "https://granduca-grosseto.ohotel.it/",
+        "https://grosseto.hotel-lusso.com/hotel-granduca-spa-and-parking-grosseto/",
+        "https://www.trip.com/hotels/grosseto-hotel-detail-3118612/hotel-granduca-spa-and-parking",
+        "https://www.hotelgranduca.com/en/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Airone",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Listed with a heated indoor pool. The spa operates in the afternoons by reservation.",
+      "summary_es": "Consta con una piscina cubierta climatizada. El spa funciona por las tardes con reserva.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Grosseto/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Grosseto/Hotels/pool"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Residence Il Boschetto - Villa Con Piscina",
+      "stars": 3,
+      "area": "Via Etiopia",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Year-round",
+        "extras": [
+          "Sunbathing area",
+          "Garden"
+        ],
+        "access": null
+      },
+      "summary_en": "Guest house with a year-round outdoor pool and a garden with a sunbathing area.",
+      "summary_es": "Casa de huéspedes con piscina exterior abierta todo el año y jardín con zona para tomar el sol.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Grosseto/Hotels/pool-three_star",
+        "https://www.laterooms.com/en-us/hotel/grosseto/residence-il-boschetto---villa-con-piscina/",
+        "https://us.trip.com/hotels/grosseto-hotel-detail-126446953/residence-il-boschetto-villa-con-piscina/",
+        "https://villa-residence-il-boschetto-con-piscina.hotels-tuscany.info/en/"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "slug": "bydgoszcz-poland",
+  "city": "Bydgoszcz",
+  "country": "Poland",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool in the spa area, with a sauna and steam room nearby.",
+  "bestReason_es": "Piscina cubierta climatizada en la zona de spa, con sauna y baño de vapor cerca.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Bohema Boutique Hotel & Spa",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Steam room",
+          "Jacuzzi"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool in the spa area, with a sauna and steam room. Reviewers describe the pool as small but clean, and sometimes a little cold.",
+      "summary_es": "Piscina cubierta en la zona de spa, con sauna y baño de vapor. Los huéspedes la describen como pequeña pero limpia, y a veces algo fría.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bydgoszcz/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Bydgoszcz/Hotels/pool",
+        "https://www.bydgoszcz-hotel.com/en/theme/luxury-hotels-14/",
+        "https://www.bydgoszcz-hotel.com/en/theme/pool-hotels-34/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Studio Jurasz I",
+      "stars": null,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Apartment in Bydgoszcz listed with an indoor swimming pool. Opening hours and guest access details were not confirmed.",
+      "summary_es": "Apartamento en Bydgoszcz con piscina cubierta según los listados. No se han confirmado el horario ni las condiciones de acceso.",
+      "sources": [
+        "https://www.bydgoszcz-hotel.com/en/theme/pool-hotels-34/",
+        "https://www.travelmyth.co.uk/Bydgoszcz/Hotels/pool"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

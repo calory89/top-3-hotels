@@ -1,0 +1,103 @@
+{
+  "slug": "braganca-portugal",
+  "city": "Bragança",
+  "country": "Portugal",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Outdoor pool on a hilltop with views of Bragança Castle, available to guests.",
+  "bestReason_es": "Piscina exterior en lo alto de una colina, con vistas al castillo de Bragança, disponible para los huéspedes.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Pousada Bragança",
+      "stars": 4,
+      "area": "Hilltop, Nogueira Mountain Range",
+      "bookingUrl": null,
+      "website": "https://www.pousadas.pt/en/hotel/pousada-braganca",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Views of Bragança Castle",
+          "Grass surroundings"
+        ],
+        "access": "Guests have access"
+      },
+      "summary_en": "Outdoor swimming pool on a hilltop with views of Bragança Castle and the surrounding countryside. Guests have access to the pool.",
+      "summary_es": "Piscina exterior en lo alto de una colina, con vistas al castillo de Bragança y al campo circundante. Los huéspedes tienen acceso a ella.",
+      "sources": [
+        "https://www.pousadas.pt/en/hotel/pousada-braganca",
+        "https://www.trivago.co.uk/en-GB/odr/hotels-bragan%C3%A7a-portugal?search=200-31833",
+        "https://www.thehotelguru.com/en-us/hotel/pousada-de-braganca-braganca"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Estalagem Turismo",
+      "stars": 4,
+      "area": "Outskirts of Bragança",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Seasonal",
+        "extras": [
+          "Two pond-shaped pools",
+          "Sun terraces",
+          "Kids pool",
+          "Pool loungers"
+        ],
+        "access": null
+      },
+      "summary_en": "Two pond-shaped outdoor pools and spacious sun terraces on the outskirts of the city. The seasonal pool has a kids pool and pool loungers.",
+      "summary_es": "Dos piscinas exteriores con forma de estanque y amplias terrazas para tomar el sol, a las afueras de la ciudad. La piscina es de temporada y cuenta con piscina infantil y tumbonas.",
+      "sources": [
+        "https://www.portugaltravel.org/hotels-in-braganca",
+        "https://www.hotels.com/de1067300-am128/pool-hotels-braganca-portugal/?locale=en_US&pos=HCOM_US&siteid=300000001"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "O Abel Hotel rural",
+      "stars": 2,
+      "area": "Bragança",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "plunge"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Private pool in bungalow",
+          "Nature views"
+        ],
+        "access": "Private pool for bungalow"
+      },
+      "summary_en": "Bungalow with a private pool and views of nature.",
+      "summary_es": "Bungalow con piscina privada y vistas a la naturaleza.",
+      "sources": [
+        "https://www.trivago.co.uk/en-GB/odr/hotels-bragan%C3%A7a-portugal?search=200-31833",
+        "https://www.trivago.com/en-US/odr/hotels-bragan%C3%A7a-portugal?search=200-31833"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

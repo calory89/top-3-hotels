@@ -1,0 +1,86 @@
+{
+  "slug": "ingolstadt-germany",
+  "city": "Ingolstadt",
+  "country": "Germany",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated pool with a Finnish sauna at the Maritim Hotel, open from early morning to late evening.",
+  "bestReason_es": "Piscina cubierta climatizada con sauna finlandesa en el Maritim Hotel, abierta desde primera hora de la mañana hasta la noche.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Maritim Hotel Ingolstadt",
+      "stars": 4,
+      "area": "Mitte",
+      "bookingUrl": null,
+      "website": "https://maritim.hotelingolstadt.com/de/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "06:00-22:30",
+        "seasonal": null,
+        "extras": [
+          "Finnish sauna",
+          "Saunarium",
+          "Sun loungers",
+          "Experience shower"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool at the 4-star Maritim Hotel on the Danube, with a Finnish sauna. Listed opening hours run from 06:00 to 22:30.",
+      "summary_es": "Piscina cubierta climatizada en el Maritim Hotel, de 4 estrellas y junto al Danubio, con sauna finlandesa. El horario publicado va de 06:00 a 22:30.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ingolstadt/Hotels/pool-four_star",
+        "https://maritim.hotelingolstadt.com/de/",
+        "https://www.hrs.com/en/hotel/1125976",
+        "https://en.planetofhotels.com/germany/ingolstadt/maritim-hotel-ingolstadt",
+        "https://us.trip.com/hotels/ingolstadt-hotel-detail-104548209/maritim-hotel-ingolstadt/",
+        "https://www.booking.com/pool/city/de/ingolstadt.de.html",
+        "https://www.holidaycheck.de/hi/maritim-hotel-ingolstadt/b143ced2-f08c-49db-8f14-3ea6ced2ab16"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Bavaria Hotel",
+      "stars": 3,
+      "area": "Nord",
+      "bookingUrl": "https://www.booking.com/hotel/de/bavaria-ingolstadt.html",
+      "website": "https://www.bavariahotel-ingolstadt.de/en/hotel-2/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Steam room",
+          "Solarium",
+          "Sunbathing area"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool in a family-run 3-star hotel in northern Ingolstadt, with a sauna and steam room nearby in the wellness area.",
+      "summary_es": "Piscina cubierta climatizada en un hotel familiar de 3 estrellas en el norte de Ingolstadt, con sauna y baño de vapor en la zona de bienestar.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ingolstadt/Hotels/pool-three_star",
+        "https://www.booking.com/hotel/de/bavaria-ingolstadt.html",
+        "https://www.bavariahotel-ingolstadt.de/en/hotel-2/",
+        "https://www.com-bavaria.com/en/ingolstadt-hotels-747/type/hotels-12/",
+        "https://bavaria-hotel-ingolstadt.com-bavaria.com/",
+        "https://www.hotelscombined.com/Hotel/Bavaria_Hotel_Ingolstadt.htm",
+        "https://en.hotel.info/hotel/4122"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

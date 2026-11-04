@@ -1,0 +1,108 @@
+{
+  "slug": "kelowna-canada",
+  "city": "Kelowna",
+  "country": "Canada",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated rooftop infinity pool with lake views, plus an indoor pool, open year-round.",
+  "bestReason_es": "Piscina infinita climatizada en la azotea, con vistas al lago, además de una piscina cubierta y abierta todo el año.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "The Royal Kelowna - Bellstar Hotels & Resorts",
+      "stars": 4,
+      "area": "Downtown Kelowna, Water Street",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "infinity",
+          "outdoor",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Rooftop hot tubs",
+          "Steam room",
+          "BBQ area on the rooftop"
+        ],
+        "access": null
+      },
+      "summary_en": "A heated rooftop infinity pool overlooks Okanagan Lake, and a second pool is located indoors. Guests also have rooftop hot tubs and a steam room.",
+      "summary_es": "Una piscina infinita climatizada en la azotea ofrece vistas al lago Okanagan, y hay otra piscina en el interior. Los huéspedes también disponen de jacuzzis en la azotea y de sauna de vapor.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Kelowna/Hotels/pool",
+        "https://theluxuryeditor.com/accommodation/the-royal-kelowna-by-bellstar-hotels/",
+        "https://theluxuryeditor.com/location/north-america/canada/british-columbia/kelowna/",
+        "https://us.trip.com/hotels/kelowna-hotel-detail-3066191/the-royal-kelowna-bellstar-hotels-and-resorts/?rankingId=100200219027",
+        "https://www.booking.com/fourstars/city/ca/kelowna.html",
+        "https://www.tripadvisor.com/Hotel_Feature-g154933-d1382466-zft6217-The_Royal_Kelowna_Bellstar_Hotels_Resorts.html"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Manteo at Eldorado Resort",
+      "stars": 4,
+      "area": "Lakeshore Road",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Outdoor pools are seasonal",
+        "extras": [
+          "Indoor and outdoor hot tubs",
+          "Access to pools at Hotel Eldorado"
+        ],
+        "access": null
+      },
+      "summary_en": "Two indoor pools and two seasonal outdoor pools, with indoor and outdoor hot tubs. The pools sit on the lake shore.",
+      "summary_es": "Dos piscinas cubiertas y dos piscinas exteriores de temporada, con jacuzzis interiores y exteriores. Las instalaciones están junto al lago.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Kelowna/Hotels/pool-four_star",
+        "https://www.booking.com/fourstars/city/ca/kelowna.html",
+        "http://www.kelownahotel.net/en/4-stars/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hyatt Place Kelowna",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "A heated indoor pool with a hot tub. Guest reviews mention the pool area's maintenance and warmth.",
+      "summary_es": "Piscina cubierta climatizada con jacuzzi. Las opiniones de huéspedes mencionan el buen mantenimiento y la temperatura de la zona de la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Kelowna/Hotels/pool-three_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

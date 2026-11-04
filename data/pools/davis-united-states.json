@@ -1,0 +1,50 @@
+{
+  "slug": "davis-united-states",
+  "city": "Davis",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Indoor heated pool open year-round at a mountain resort, plus a seasonal outdoor pool with valley views.",
+  "bestReason_es": "Piscina cubierta climatizada abierta todo el año en un complejo de montaña, además de una piscina exterior de temporada con vistas al valle.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": null,
+    "standard": null,
+    "budget": {
+      "hotel": "Canaan Valley Resort",
+      "stars": 2,
+      "area": "Canaan Valley",
+      "bookingUrl": null,
+      "website": "https://www.canaanresort.com/",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "Indoor: 07:30-20:00 Sun-Thu, 07:30-22:00 Fri-Sat; outdoor: 10:00-18:00",
+        "seasonal": "Indoor pool year-round; outdoor pool typically Memorial Day to Labor Day",
+        "extras": [
+          "Hot tub",
+          "Fitness center",
+          "Sauna"
+        ],
+        "access": "Free for lodge, cabin and cottage guests; outdoor pool open to the public for a small fee"
+      },
+      "summary_en": "Indoor heated pool at a mountain resort in Davis, with a seasonal outdoor pool overlooking the valley. The pool complex sits beside a fitness center and a hot tub.",
+      "summary_es": "Piscina cubierta climatizada en un complejo de montaña cerca de Davis, con una piscina exterior de temporada con vistas al valle. El complejo incluye gimnasio y jacuzzi.",
+      "sources": [
+        "https://www.canaanresort.com/summer-activities/outdoor-pool",
+        "https://www.canaanresort.com/resort/beech-club-pool-fitness",
+        "https://www.americasstateparks.org/state-park/canaan-valley-resort/",
+        "https://www.kayak.com/Davis-Hotels-Canaan-Valley-Resort-State-Park.135893.ksp",
+        "https://www.hotelplanner.com/Hotels/180330/Reservations-Canaan-Valley-Resort-Conference-Center-Davis-230-Main-Lodge-Rd-26260",
+        "https://wvstateparks.com/parks/canaan-valley-resort-state-park/lodging/lodge-at-canaan-valley-resort-state-park/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

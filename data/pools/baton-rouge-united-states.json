@@ -1,0 +1,103 @@
+{
+  "slug": "baton-rouge-united-states",
+  "city": "Baton Rouge",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated pool with a whirlpool, usable year-round, at a 4-star hotel.",
+  "bestReason_es": "Piscina cubierta climatizada con jacuzzi, utilizable todo el año, en un hotel de 4 estrellas.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Embassy Suites Baton Rouge",
+      "stars": 4,
+      "area": "Constitution Avenue",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Whirlpool",
+          "Spa area"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool with a whirlpool, which Travelmyth describes as heated. Guest reviews on Travelmyth praise the pool and spa for families and relaxing swims.",
+      "summary_es": "Piscina cubierta con jacuzzi, que Travelmyth describe como climatizada. Las opiniones de huéspedes en Travelmyth destacan la piscina y el spa para familias y para nadar con calma.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Baton-Rouge/Hotels/pool",
+        "https://www.travelmyth.co.uk/Baton-Rouge/Hotels/pool-four_star",
+        "https://nosincontournables.com/en/north-america/united-states/louisiana/baton-rouge/4-star-hotels",
+        "https://www.virtualtourist.com/baton-rouge-hotels-with-pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Renaissance Baton Rouge Hotel",
+      "stars": 4,
+      "area": "Bluebonnet Boulevard",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Cocktail lounge nearby"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool with a cocktail lounge, named in Travelmyth guest review summaries as a notable feature of the hotel. Listed as a 4-star hotel with a pool on KAYAK.",
+      "summary_es": "Piscina exterior con un bar de cócteles cercano, que las reseñas de huéspedes en Travelmyth mencionan como un punto destacado del hotel. KAYAK lo recoge como hotel de 4 estrellas con piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Baton-Rouge/Hotels/pool-four_star",
+        "https://www.kayak.com/Baton-Rouge-Hotels_Pool.Hpo.10501.hotel.ksp",
+        "https://www.booking.com/fourstars/city/us/baton-rouge.html",
+        "https://nosincontournables.com/en/north-america/united-states/louisiana/baton-rouge/4-star-hotels"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Courtyard Baton Rouge South",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool and hot tub at a 3-star hotel, with a fitness centre on site.",
+      "summary_es": "Piscina cubierta y jacuzzi en un hotel de 3 estrellas, con gimnasio en el establecimiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Baton-Rouge/Hotels/pool-three_star",
+        "https://batonrouge.3-star-hotels.com/",
+        "https://www.travelmyth.co.uk/Baton-Rouge/Hotels/pool"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

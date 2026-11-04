@@ -1,0 +1,71 @@
+{
+  "slug": "huelva-spain",
+  "city": "Huelva",
+  "country": "Spain",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Rooftop pool at a central 4-star hotel, which the hotel describes as the only pool in Huelva city.",
+  "bestReason_es": "Piscina en la azotea de un hotel céntrico de 4 estrellas, que según el propio hotel es la única piscina de la ciudad.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "NH Luz Huelva",
+      "stars": 4,
+      "area": "Centro",
+      "bookingUrl": null,
+      "website": "https://www.nh-hotels.com/en/hotel/nh-luz-huelva",
+      "pool": {
+        "kind": [
+          "rooftop"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Open-air bar terrace"
+        ],
+        "access": null
+      },
+      "summary_en": "The rooftop pool is the main pool feature of this hotel in central Huelva. The hotel states it is the only pool in the city.",
+      "summary_es": "La piscina de azotea es la principal instalación de piscina de este hotel del centro de Huelva. El propio hotel afirma que es la única piscina de la ciudad.",
+      "sources": [
+        "https://www.nh-hotels.com/en/hotel/nh-luz-huelva",
+        "https://www.minorhotels.com/en/destinations/spain/huelva/nh-luz-huelva",
+        "https://en.planetofhotels.com/spain/huelva/nh-luz-huelva"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Growers Boutique Huelva",
+      "stars": 4,
+      "area": "Huelva centre",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sun terrace",
+          "Garden"
+        ],
+        "access": null
+      },
+      "summary_en": "A swimming pool sits on the sun terrace of this boutique hotel in Huelva. Booking.com lists the property as a 4-star hotel.",
+      "summary_es": "Una piscina ocupa la terraza solárium de este hotel boutique de Huelva. Booking.com lo clasifica como hotel de 4 estrellas.",
+      "sources": [
+        "https://www.booking.com/city/es/huelva.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

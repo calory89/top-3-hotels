@@ -1,0 +1,113 @@
+{
+  "slug": "porto-portugal",
+  "city": "Porto",
+  "country": "Portugal",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Outdoor pool with Douro River views plus a heated indoor pool in the Calla spa.",
+  "bestReason_es": "Piscina exterior con vistas al río Duero y una piscina interior climatizada en el spa Calla.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Torel Avantgarde",
+      "stars": 5,
+      "area": "Centro",
+      "bookingUrl": "https://www.booking.com/hotel/pt/torel-avantgarde.html",
+      "website": "https://www.torelavantgarde.com/destination/",
+      "pool": {
+        "kind": [
+          "infinity",
+          "outdoor",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "10:00-20:00",
+        "seasonal": "Outdoor pool seasonal",
+        "extras": [
+          "Swim-up bar",
+          "Poolside bar",
+          "Sun loungers",
+          "Pool umbrellas",
+          "Heated indoor pool with sauna and river-view jacuzzi in the spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Two pools in landscaped gardens, with the outdoor pool overlooking the Douro River. A heated indoor pool, sauna and jacuzzi sit within the Calla Wellness & Spa.",
+      "summary_es": "Dos piscinas en jardines con vistas panorámicas del río Duero. La piscina interior climatizada, la sauna y el jacuzzi forman parte del spa Calla Wellness.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Porto/Hotels/pool-five_star",
+        "https://www.booking.com/hotel/pt/torel-avantgarde.html",
+        "https://www.expedia.com/Porto-Hotels-Torel-AvantGarde.h19121961.Hotel-Information",
+        "https://www.hotelsporto-pt.com/en/property/torel-avantgarde.html",
+        "https://www.trivago.com/en-US/oar/hotel-torel-avantgarde-porto?search=100-7741486"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Vila Gale Porto - Centro",
+      "stars": 4,
+      "area": "Centro",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Jacuzzi",
+          "Sauna",
+          "Steam room",
+          "Spa with city views"
+        ],
+        "access": null
+      },
+      "summary_en": "Pool on the 19th floor with panoramic city views, listed as an indoor pool. Guests mention jacuzzi, sauna and steam room nearby, and report that it can get crowded.",
+      "summary_es": "Piscina en la planta 19 con vistas panorámicas de la ciudad, catalogada como piscina interior. Los huéspedes mencionan el jacuzzi, la sauna y el baño de vapor, y señalan que puede llenarse.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Porto/Hotels/pool-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Boa - Vista",
+      "stars": 3,
+      "area": "Foz do Douro",
+      "bookingUrl": "https://www.booking.com/hotel/pt/boa-vista-porto.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": false,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool bar",
+          "Panoramic rooftop terrace",
+          "Pool cover"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop outdoor pool with views of the Atlantic and the Douro estuary, accessible all year. The pool is not heated and is provided with a pool cover.",
+      "summary_es": "Piscina exterior en la azotea con vistas al Atlántico y a la desembocadura del Duero, accesible todo el año. No está climatizada y dispone de cubierta.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Porto/Hotels/pool-three_star",
+        "https://www.booking.com/hotel/pt/boa-vista-porto.html",
+        "https://www.hotelsporto-pt.com/en/property/boa-vista.html",
+        "https://www.trivago.com/en-US/oar/hotel-boa-vista-porto?search=100-34960"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

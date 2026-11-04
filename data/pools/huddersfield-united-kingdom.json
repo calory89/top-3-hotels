@@ -1,0 +1,49 @@
+{
+  "slug": "huddersfield-united-kingdom",
+  "city": "Huddersfield",
+  "country": "United Kingdom",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated pool with sauna, steam room and hot tub, usable all year.",
+  "bestReason_es": "Piscina cubierta y climatizada con sauna, baño de vapor y jacuzzi, disponible todo el año.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Cedar Court Huddersfield Hotel",
+      "stars": 4,
+      "area": "Ainley Top",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Steam room",
+          "Hot tub",
+          "Jacuzzi"
+        ],
+        "access": null
+      },
+      "summary_en": "The hotel has an indoor heated swimming pool in its fitness suite. Guests can also use a sauna, steam room and hot tub.",
+      "summary_es": "El hotel cuenta con una piscina cubierta y climatizada en su zona de fitness, además de sauna, baño de vapor y jacuzzi.",
+      "sources": [
+        "https://www.getaroom.co.uk/huddersfield/huddersfield-hotels-with-a-swimming-pool.htm",
+        "https://www.cozycozy.com/gb/huddersfield-hotels",
+        "https://www.cozycozy.com/us/huddersfield-hotels",
+        "https://huddersfield.org/place-to-stay/cedar-court-huddersfield-hotel/",
+        "https://www.expedia.co.uk/Huddersfield-Hotels-Hotels-With-Pool.0-0-d4663-tHotelswithPool.Travel-Guide-Filter-Hotels"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

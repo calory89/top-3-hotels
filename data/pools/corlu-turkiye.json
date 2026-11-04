@@ -1,0 +1,79 @@
+{
+  "slug": "corlu-turkiye",
+  "city": "Corlu",
+  "country": "Türkiye",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor and outdoor pools at a 5-star hotel, with sauna, Turkish bath and jacuzzi listed among its facilities.",
+  "bestReason_es": "Piscinas cubierta y exterior en un hotel de 5 estrellas, con sauna, baño turco y jacuzzi entre sus instalaciones.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Silverside Hotel",
+      "stars": 5,
+      "area": "Seymen Koyu, Balagazli Mevkii (near Corlu Airport)",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Turkish bath",
+          "Jacuzzi",
+          "Sun loungers",
+          "Pool umbrellas"
+        ],
+        "access": null
+      },
+      "summary_en": "The hotel has an indoor pool and an outdoor pool with sun loungers and umbrellas. A sauna and Turkish bath are also available.",
+      "summary_es": "El hotel cuenta con una piscina cubierta y una piscina exterior, con tumbonas y sombrillas. También ofrece sauna y baño turco.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Corlu/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Corlu-Corlu/Hotels/Silverside-Hotel_tmid4281501",
+        "https://www.hotels.com/ho737320032/silverside-hotel-corlu-turkey/",
+        "https://www.expedia.com/Corlu-Hotels-Silverside-Hotel.h23010001.Hotel-Information",
+        "https://www.tripadvisor.com/Hotel_Review-g781304-d1913019-Reviews-Silverside_Hotel-Corlu_Tekirdag_Province.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Divan Corlu",
+      "stars": 3,
+      "area": "Corlu city centre",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Spa",
+          "Fitness centre"
+        ],
+        "access": null
+      },
+      "summary_en": "A swimming pool is listed among the facilities, together with a sauna, spa and fitness centre. Star rating differs between sources (3 on Booking, 4 on Google); the lower one is used.",
+      "summary_es": "Entre sus instalaciones figura una piscina, junto con sauna, spa y gimnasio. Las fuentes indican distinta categoría (3 en Booking, 4 en Google); se usa la más baja.",
+      "sources": [
+        "https://www.cozycozy.com/en-ae/corlu-hotels",
+        "https://www.booking.com/threestars/city/tr/corlu.html",
+        "https://www.google.com/travel/hotels/%C3%A7orlu-hotels"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

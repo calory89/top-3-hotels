@@ -1,0 +1,83 @@
+{
+  "slug": "utrecht-netherlands",
+  "city": "Utrecht",
+  "country": "Netherlands",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Heated indoor pool on the 20th floor with city views, free for hotel guests.",
+  "bestReason_es": "Piscina cubierta climatizada en la planta 20, con vistas a la ciudad, gratuita para huéspedes del hotel.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Grand Hotel Karel V, WorldHotels Luxury",
+      "stars": 5,
+      "area": "City centre",
+      "bookingUrl": "https://www.booking.com/hotel/nl/ghkarelv.html",
+      "website": "https://www.karelv.nl/en/home/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Turkish steam bath",
+          "Hot tub",
+          "Spa"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Indoor pool inside a historic former monastery in central Utrecht, with a sauna and steam bath. Free for hotel guests.",
+      "summary_es": "Piscina cubierta en un antiguo monasterio histórico del centro de Utrecht, con sauna y baño de vapor. Gratuita para los huéspedes del hotel.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Utrecht/Hotels/pool-five_star",
+        "https://www.trip.com/hotels/utrecht-hotel-detail-2547235/grand-hotel-karel-v/",
+        "https://www.kayak.com/Utrecht-Hotels-Grand-Hotel-Karel-V.38924.ksp",
+        "https://www.booking.com/hotel/nl/ghkarelv.html",
+        "https://www.booking.com/fivestars/region/nl/utrecht.html",
+        "https://www.momondo.com/hotels/utrecht/Grand-Hotel-Karel-V.mhd38924.ksp"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Van der Valk Hotel Utrecht",
+      "stars": 4,
+      "area": "Business park outside the city centre",
+      "bookingUrl": null,
+      "website": "https://www.vandervalkhotelutrecht.com/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "07:00-24:00",
+        "seasonal": null,
+        "extras": [
+          "Finnish sauna",
+          "Infrared sauna",
+          "Turkish steam room",
+          "City views from the 20th floor",
+          "Fitness area"
+        ],
+        "access": "Free for hotel guests"
+      },
+      "summary_en": "Heated indoor pool on the 20th floor with views over Utrecht, open daily until midnight. Free for guests, with saunas and a steam room in the same wellness area.",
+      "summary_es": "Piscina cubierta climatizada en la planta 20, con vistas sobre Utrecht, abierta a diario hasta medianoche. Gratuita para huéspedes, con saunas y baño turco en la misma zona de bienestar.",
+      "sources": [
+        "https://www.vandervalkhotelutrecht.com/facilities/pool-wellness/",
+        "https://www.vandervalkhotelutrecht.com/facilities/",
+        "https://www.travelmyth.co.uk/Utrecht/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Utrecht-Netherlands/Hotels/pool"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "budget": null
+  }
+}

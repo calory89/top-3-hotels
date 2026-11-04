@@ -1,0 +1,100 @@
+{
+  "slug": "siena-italy",
+  "city": "Siena",
+  "country": "Italy",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Outdoor saltwater pool in the grounds of a former monastery, with olive trees, sun loungers and a lounge area.",
+  "bestReason_es": "Piscina exterior de agua salada en el recinto de un antiguo monasterio, con olivos, tumbonas y una zona de descanso.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Certosa Di Maggiano",
+      "stars": 4,
+      "area": "Siena",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": false,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sun loungers",
+          "Lounge area",
+          "Poolside shower service"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor saltwater pool in the grounds of a former monastery, surrounded by olive trees and sun loungers. Guests note the pool is not heated.",
+      "summary_es": "Piscina exterior de agua salada en el recinto de un antiguo monasterio, rodeada de olivos y tumbonas. Los huéspedes señalan que no está climatizada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Siena/Hotels/pool",
+        "https://www.tripadvisor.com/Hotels-g187902-zfc4-Siena_Tuscany-Hotels.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Four Points by Sheraton Siena",
+      "stars": 4,
+      "area": "Siena",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sun loungers",
+          "Mountain views"
+        ],
+        "access": "Seasonal, with extra charges reported by guests"
+      },
+      "summary_en": "Large outdoor pool with mountain views and sun loungers. Guests report seasonal access and occasional closures.",
+      "summary_es": "Gran piscina exterior con vistas a las montañas y tumbonas. Los huéspedes indican que el acceso es de temporada y que a veces está cerrada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Siena/Hotels/pool",
+        "https://in.trip.com/hotels/star4/city/it/siena.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Borgo Grondaie",
+      "stars": null,
+      "area": "Siena",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sun loungers",
+          "Outdoor entertainment area"
+        ],
+        "access": null
+      },
+      "summary_en": "Large outdoor pool at an aparthotel on a Tuscan farm-style property, with sun loungers and an outdoor entertainment area.",
+      "summary_es": "Gran piscina exterior en un aparthotel de estilo rural toscano, con tumbonas y una zona de ocio al aire libre.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Siena/Hotels/pool"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

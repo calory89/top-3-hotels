@@ -1,0 +1,68 @@
+{
+  "slug": "burlington-united-states",
+  "city": "Burlington",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor pool at a four-star hotel near the University of Vermont.",
+  "bestReason_es": "Piscina cubierta en un hotel de cuatro estrellas cerca de la Universidad de Vermont.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "DoubleTree by Hilton Burlington Vermont",
+      "stars": 4,
+      "area": "South Burlington (midtown)",
+      "bookingUrl": null,
+      "website": "https://www.hilton.com/en/hotels/btvbsdt-doubletree-burlington-vermont/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Indoor pool at a midtown hotel within two miles of Burlington International Airport. Guests also get access to a fitness centre.",
+      "summary_es": "Piscina cubierta en un hotel del centro urbano a menos de tres kilómetros del aeropuerto internacional de Burlington. Los huéspedes también tienen acceso a un gimnasio.",
+      "sources": [
+        "https://www.hilton.com/en/hotels/btvbsdt-doubletree-burlington-vermont/",
+        "https://ca.trip.com/hotels/burlington-6-hotel-detail-2194069/doubletree-by-hilton-hotel-burlington-vermont/",
+        "https://www.orbitz.com/4Star-Burlington-Hotels.s40-0-d601763.Travel-Guide-Filter-Hotels",
+        "https://www.kayak.com/Burlington-Hotels_Pool.Hpo.14027.hotel.ksp"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "The Harborvale, Autograph Collection",
+      "stars": 3,
+      "area": "Downtown",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Indoor pool at a three-star hotel in downtown Burlington. Guests rate the hotel 9 out of 10 on Hotels.com.",
+      "summary_es": "Piscina cubierta en un hotel de tres estrellas en el centro de Burlington. Los huéspedes le dan 9 sobre 10 en Hotels.com.",
+      "sources": [
+        "https://www.hotels.com/de1643142-am128/pool-hotels-burlington-and-vicinity-vermont/",
+        "https://www.kayak.com/Burlington-Hotels_Pool.Hpo.14027.hotel.ksp"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

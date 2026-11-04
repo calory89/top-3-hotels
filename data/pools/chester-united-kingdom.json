@@ -1,0 +1,109 @@
+{
+  "slug": "chester-united-kingdom",
+  "city": "Chester",
+  "country": "United Kingdom",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated pool with hot tub, sauna and steam room, free for guests.",
+  "bestReason_es": "Piscina interior climatizada con jacuzzi, sauna y baño de vapor, incluida para huéspedes.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Crowne Plaza Chester",
+      "stars": 4,
+      "area": "City centre",
+      "bookingUrl": null,
+      "website": "https://www.ihg.com/crowneplaza/hotels/gb/en/chester/chets/hoteldetail",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub",
+          "Sauna",
+          "Steam room",
+          "Spa"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Indoor heated pool in the city centre, with a hot tub, sauna and steam room. Leisure facilities are complimentary for guests.",
+      "summary_es": "Piscina cubierta climatizada en el centro de la ciudad, con jacuzzi, sauna y baño de vapor. Las instalaciones de ocio son gratuitas para los huéspedes.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Chester/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Chester/Hotels/pool",
+        "https://www.booking.com/fourstars/city/gb/chester.en-gb.html",
+        "https://www.ihg.com/crowneplaza/hotels/gb/en/chester/chets/hoteldetail",
+        "https://www.travelmyth.co.uk/Chester/Hotels/pool-five_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Rowton Hall Hotel and Spa",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Steam room",
+          "Jacuzzi",
+          "Spa"
+        ],
+        "access": "Guest access; some guests report time limits or surcharges"
+      },
+      "summary_en": "Heated indoor pool in the spa of a Georgian manor, with a sauna, steam room and Jacuzzi. Some guests report time limits or surcharges.",
+      "summary_es": "Piscina interior climatizada en el spa de una casona georgiana, con sauna, baño de vapor y jacuzzi. Algunos huéspedes citan límites de horario o recargos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Chester/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Chester/Hotels/pool",
+        "https://us.trip.com/hotels/star4/city/gb/chester.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "MILL Hotel & Spa",
+      "stars": 3,
+      "area": "City centre",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Jacuzzi",
+          "Gym",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool in the spa, with a jacuzzi and gym. Reviews praise the pool, though the jacuzzi can be cool.",
+      "summary_es": "Piscina interior climatizada en el spa, con jacuzzi y gimnasio. Los comentarios elogian la piscina, aunque el jacuzzi puede estar frío.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Chester/Hotels/pool-three_star",
+        "https://www.travelmyth.co.uk/Chester/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

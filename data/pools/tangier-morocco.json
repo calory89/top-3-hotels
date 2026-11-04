@@ -1,0 +1,104 @@
+{
+  "slug": "tangier-morocco",
+  "city": "Tangier",
+  "country": "Morocco",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Large heated outdoor pool on a terrace with city views and cabanas.",
+  "bestReason_es": "Piscina exterior grande y climatizada en una terraza con vistas a la ciudad y cabañas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Fairmont Tazi Palace Tangier",
+      "stars": 5,
+      "area": "Boubana (hills above the medina)",
+      "bookingUrl": "https://www.booking.com/hotel/ma/fairmont-tazi-palace-tangier.html",
+      "website": "https://www.fairmont.com/en/hotels/tangier/fairmont-tazi-palace-tangier.html",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Listed as a seasonal outdoor pool on Booking.com; reviews mention limited access in February",
+        "extras": [
+          "Cabanas",
+          "Terrace with city views",
+          "Spa on site"
+        ],
+        "access": null
+      },
+      "summary_en": "Large heated outdoor pool on a terrace overlooking Tangier, with cabanas. Booking.com lists it as seasonal, and reviews note limited access in February.",
+      "summary_es": "Piscina exterior grande y climatizada en una terraza con vistas a Tánger, con cabañas. Booking.com la indica como estacional, y las reseñas mencionan acceso limitado en febrero.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Tangier/Hotels/pool",
+        "https://www.travelmyth.co.uk/Tangier/Hotels/pool-five_star",
+        "https://www.fairmont.com/en/hotels/tangier/fairmont-tazi-palace-tangier.html",
+        "https://www.fairmonttazipalace.com/",
+        "https://all.accor.com/hotel/B6A9/index.en.shtml",
+        "https://www.booking.com/hotel/ma/fairmont-tazi-palace-tangier.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Aux 3 Portes",
+      "stars": 4,
+      "area": "Old town (highest point of the medina)",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Garden setting with tropical trees",
+          "Sea views"
+        ],
+        "access": "Adults only (per hotel listing summary)"
+      },
+      "summary_en": "Garden pool among tropical trees with views of the Mediterranean, named by reviews as a guest favourite. Reviews mention water temperature and cleanliness as minor issues.",
+      "summary_es": "Piscina en el jardín, entre árboles tropicales, con vistas al Mediterráneo; las reseñas la citan como una de las preferidas de los huéspedes. Algunas opiniones señalan la temperatura del agua y la limpieza como aspectos menores a mejorar.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Tangier/Hotels/pool-four_star",
+        "https://www.thehotelguru.com/best-hotels-in/morocco/tangier"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Mnar Castle",
+      "stars": null,
+      "area": "Near the beach",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Two pools",
+          "Shallow areas for children"
+        ],
+        "access": null
+      },
+      "summary_en": "Two outdoor pools overlooking the sea, praised by guests for cleanliness and maintenance. Shallow areas suit children, and some guests find the pools smaller than expected.",
+      "summary_es": "Dos piscinas exteriores con vistas al mar, que los huéspedes elogian por su limpieza y mantenimiento. Las zonas poco profundas son adecuadas para niños, y algunos huéspedes las encuentran más pequeñas de lo esperado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Tangier/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

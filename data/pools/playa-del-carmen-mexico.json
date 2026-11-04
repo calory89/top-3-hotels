@@ -1,0 +1,103 @@
+{
+  "slug": "playa-del-carmen-mexico",
+  "city": "Playa del Carmen",
+  "country": "Mexico",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Several outdoor pools plus an indoor pool, included for guests of the All-Fun Inclusive package.",
+  "bestReason_es": "Varias piscinas exteriores y una piscina cubierta, incluidas para los huéspedes del paquete All-Fun Inclusive.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Xcaret Mexico All Parks All Fun Inclusive",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/mx/xcaret-all-tours-amp-parks-included.html",
+      "website": "https://www.xcaret.com/en/hotel-xcaret-mexico/",
+      "pool": {
+        "kind": [
+          "outdoor",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Children's pool",
+          "Poolside bars",
+          "Swim-up pool bar"
+        ],
+        "access": "Included with the All-Fun Inclusive package"
+      },
+      "summary_en": "Several outdoor pools and an indoor pool, with a children's pool and poolside bars. Sources give different pool counts (11 or 15 outdoor pools).",
+      "summary_es": "Varias piscinas al aire libre y una piscina cubierta, además de una piscina infantil y barras junto a la piscina. Las fuentes indican cifras distintas de piscinas exteriores (11 o 15).",
+      "sources": [
+        "https://www.travelmyth.co.uk/Playa-del-Carmen/Hotels/pool-five_star",
+        "https://www.hoteles.com/en/ho692243/hotel-xcaret-mexico-all-parks-all-fun-inclusive-xcaret-mexico/",
+        "https://www.guestreservations.com/hotel-xcaret-mexico-all-parks-all-fun-inclusive/booking",
+        "https://www.guestreservations.com/hotel-xcaret-mexico-all-parks-and-tours-all-fun-inclusive/booking",
+        "https://www.hotelxcaret.com/en/all-fun-inclusive/",
+        "https://www.booking.com/hotel/mx/xcaret-all-tours-amp-parks-included.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Kinbe Hotel Boutique",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Jungle-style garden setting"
+        ],
+        "access": null
+      },
+      "summary_en": "A small outdoor pool in a jungle-style setting, described by guests as well suited for a refreshing dip. Guests report some maintenance issues with the pool.",
+      "summary_es": "Piscina exterior pequeña en un entorno de estilo selvático, que los huéspedes describen como adecuada para un baño refrescante. Algunos huéspedes señalan problemas de mantenimiento en la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Playa-del-Carmen/Hotels/pool-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Days Inn by Wyndham Playa del Carmen",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Rooftop bar",
+          "Rooftop restaurant"
+        ],
+        "access": null
+      },
+      "summary_en": "Two small pools on the rooftop terrace, next to a bar and restaurant. Guests describe the pools as clean and well maintained.",
+      "summary_es": "Dos piscinas pequeñas en la terraza de la azotea, junto a un bar y un restaurante. Los huéspedes describen las piscinas como limpias y bien mantenidas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Playa-del-Carmen/Hotels/pool-three_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

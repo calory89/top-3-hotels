@@ -1,0 +1,99 @@
+{
+  "slug": "antigua-guatemala-guatemala",
+  "city": "Antigua Guatemala",
+  "country": "Guatemala",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Two large outdoor pools, one of them heated, plus a smaller private pool and a spa.",
+  "bestReason_es": "Dos piscinas grandes al aire libre, una de ellas climatizada, más una piscina privada más pequeña y un spa.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Porta Hotel Antigua",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa",
+          "Saunas",
+          "Poolside snack bar",
+          "Family friendly",
+          "Dog friendly"
+        ],
+        "access": null
+      },
+      "summary_en": "Two large outdoor pools and a smaller, more private pool set among gardens. The hotel also has a spa with saunas.",
+      "summary_es": "Dos piscinas grandes al aire libre y una más pequeña y privada, rodeadas de jardines. El hotel cuenta con spa y saunas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Antigua-Guatemala/Hotels/pool",
+        "https://www.travelmyth.com/Antigua-Guatemala/Hotels/five_star",
+        "https://www.booking.com/fivestars/city/gt/antigua-guatemala.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Meson Panza Verde",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "All year (per hotel questionnaire)",
+        "extras": [
+          "Terraces with volcano views"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool beside the restaurant, with terraces that overlook the volcanoes. Some reviews mention weekday morning limits and weekend closures.",
+      "summary_es": "Piscina al aire libre junto al restaurante, con terrazas que dan a los volcanes. Algunas reseñas mencionan limitaciones por la mañana entre semana y cierres algunos fines de semana.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Antigua-Guatemala/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Antigua-Guatemala/Hotels/pool"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Socialtel Antigua",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Outdoor pool that guests describe as pleasant and well kept, though sometimes small and cold.",
+      "summary_es": "Piscina al aire libre que los huéspedes describen como agradable y bien cuidada, aunque a veces pequeña y fría.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Antigua-Guatemala/Hotels/pool-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

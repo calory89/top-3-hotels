@@ -1,0 +1,93 @@
+{
+  "slug": "san-jose-costarica",
+  "city": "San José",
+  "country": "Costa Rica",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Rooftop pool with a bar, next to a gym, at a 5-star boutique hotel.",
+  "bestReason_es": "Piscina en la azotea con bar, junto a un gimnasio, en un hotel boutique de 5 estrellas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Studio Hotel Boutique",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sky Bar",
+          "Gym"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop pool beside the Sky Bar, with a gym in the hotel. The hotel is rated 5 stars.",
+      "summary_es": "Piscina en la azotea junto al Sky Bar, con gimnasio en el hotel. El hotel tiene categoría de 5 estrellas.",
+      "sources": [
+        "https://www.travelmyth.com/San-Jose-Costa-Rica/Hotels/rooftop_pool",
+        "https://www.booking.com/fivestars/city/cr/san-jose.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Aloft San Jose Hotel, Costa Rica",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Rooftop swimming pool at a 4-star hotel in San José.",
+      "summary_es": "Piscina en la azotea de un hotel de 4 estrellas en San José.",
+      "sources": [
+        "https://www.trivago.com/en-US/odr/hotels-san-jos%C3%A9-costa-rica?search=200-69183"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Colonial",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Courtyard swimming pool at a 3-star hotel near the National Museum.",
+      "summary_es": "Piscina en el patio interior de un hotel de 3 estrellas cerca del Museo Nacional.",
+      "sources": [
+        "https://www.trivago.com/en-US/odr/hotels-san-jos%C3%A9-costa-rica?search=200-69183"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

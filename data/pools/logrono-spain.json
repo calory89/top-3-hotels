@@ -1,0 +1,70 @@
+{
+  "slug": "logrono-spain",
+  "city": "Logroño",
+  "country": "Spain",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor pool area renovated in 2021 alongside the hotel's spa.",
+  "bestReason_es": "Zona de piscina cubierta reformada en 2021 junto con el spa del hotel.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Áurea Palacio de Correos by Eurostars Hotel Company",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "The indoor pool area was refurbished in 2021, together with the spa. The building is a former neo-baroque post office.",
+      "summary_es": "La zona de piscina cubierta se renovó en 2021, junto con el spa. El edificio fue en el pasado la oficina de correos neobarroca de la ciudad.",
+      "sources": [
+        "https://us.trip.com/hotels/star5/city/es/logrono.html",
+        "https://www.es-logrono.com/en/5-stars/",
+        "https://theluxuryeditor.com/location/europe/spain/la-rioja/logrono/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Iraipe Logroño Hotel",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Summer months only",
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Outdoor pool that is only available in the warmer months. The hotel is a modern city hotel near the centre.",
+      "summary_es": "Piscina exterior que solo está disponible en los meses cálidos. Es un hotel urbano moderno cerca del centro.",
+      "sources": [
+        "https://www.booking.com/threestars/city/es/logrono.html",
+        "https://destinia.com/en/hotels/europe/spain/la-rioja/logronyo/ht-32214/swimming-pool",
+        "https://www.tripadvisor.com/HotelsList-Logrono-Hotels-With-Outdoor-Pool-zfp17108739.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

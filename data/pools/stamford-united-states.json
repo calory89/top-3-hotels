@@ -1,0 +1,75 @@
+{
+  "slug": "stamford-united-states",
+  "city": "Stamford",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool with a hot tub and sauna, where guests report warm water.",
+  "bestReason_es": "Piscina cubierta climatizada con jacuzzi y sauna, donde los huéspedes mencionan el agua templada.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "The Armon Stamford Hotel & Conference Center",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Outdoor pool is seasonal; season dates not stated",
+        "extras": [
+          "Hot tub",
+          "Sauna",
+          "Steam room"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool with a hot tub and sauna. Reviewers on Travelmyth say the water is warm, though the pool was sometimes closed temporarily.",
+      "summary_es": "Piscina cubierta climatizada con jacuzzi y sauna. Las reseñas de Travelmyth destacan el agua templada, aunque a veces estuvo cerrada temporalmente.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Stamford-Fairfield/Hotels/pool",
+        "https://www.booking.com/fourstars/region/us/connecticut.html",
+        "https://www.expedia.com/Stamford-Hotels-Hotel-With-Pool.0-0-d602523-tHotelwithPool.Travel-Guide-Filter-Hotels",
+        "https://www.hotelplanner.com/Hotels/3937-Pool-Hotels-in-Stamford-CT"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "DoubleTree by Hilton Stamford",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "24 hours (per guest reviews)",
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool at a 4-star hotel that also has a fitness center. Guests on Travelmyth speak well of the pool, and some mention it is open around the clock.",
+      "summary_es": "Piscina cubierta climatizada en un hotel de 4 estrellas que también cuenta con gimnasio. Los huéspedes de Travelmyth hablan bien de la piscina, y algunos indican que está abierta las 24 horas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Stamford-Fairfield/Hotels/pool",
+        "https://www.trivago.com/en-US/odr/hotels-stamford-connecticut?search=200-14315",
+        "https://www.tripadvisor.com/Hotels-g33936-zfc4-Stamford_Connecticut-Hotels.html",
+        "https://www.expedia.com/Stamford-Hotels-Hotels-With-Indoor-Pool.0-0-d602523-tHotelswithIndoorPool.Travel-Guide-Filter-Hotels"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

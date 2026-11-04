@@ -1,0 +1,108 @@
+{
+  "slug": "bastia-france",
+  "city": "Bastia",
+  "country": "France",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Outdoor pool in a garden above Bastia, open all year, with views over the town and the Mediterranean.",
+  "bestReason_es": "Piscina exterior en un jardín sobre Bastia, abierta todo el año, con vistas a la ciudad y al Mediterráneo.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "ROSEMARY hôtel",
+      "stars": 5,
+      "area": "Centre",
+      "bookingUrl": null,
+      "website": "https://www.rosemary-hotel.com/en",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Open all year round",
+        "extras": [
+          "Sun terrace",
+          "Pool with view"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor swimming pool in the hillside garden, overlooking Bastia and the Mediterranean. The hotel lists the pool as open all year.",
+      "summary_es": "Piscina exterior en el jardín de la ladera, con vistas a Bastia y al Mediterráneo. El hotel indica que está abierta todo el año.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bastia/Hotels/pool-five_star",
+        "https://www.rosemary-hotel.com/en",
+        "https://www.bastia-tourisme.com/en/find-accommodation/rosemary-hotel/",
+        "https://www.booking.com/city/fr/bastia.html",
+        "https://rosemarylagouzon.hotelbastia.net/en/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Ostella Spa & Resort",
+      "stars": 4,
+      "area": "South of Bastia",
+      "bookingUrl": "https://www.booking.com/hotel/fr/ostella.html",
+      "website": "https://www.hotel-ostella.com/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Jacuzzi",
+          "Hammam",
+          "Spa",
+          "Children's pool"
+        ],
+        "access": null
+      },
+      "summary_en": "A 450 m² wellness area houses a heated indoor pool, a jacuzzi and a hammam. A smaller children's pool is also available.",
+      "summary_es": "Un centro de bienestar de 450 m² alberga una piscina interior climatizada, un jacuzzi y un hammam. También hay una piscina infantil más pequeña.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bastia/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Bastia/Hotels/pool",
+        "https://ostellasparesort.corsica-hotel.com/",
+        "https://ostella-bastia.hotel-in-corsica.com/en/",
+        "https://www.booking.com/hotel/fr/ostella.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Port Toga",
+      "stars": 3,
+      "area": "Harbour",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "infinity"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": "Morning until 23:00",
+        "seasonal": null,
+        "extras": [
+          "Pool bar"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop infinity-edge pool with harbour views, open until 23:00. Some guests note the pool is small and the water is unheated.",
+      "summary_es": "Piscina en la azotea de borde infinito con vistas al puerto, abierta hasta las 23:00. Algunos huéspedes indican que es pequeña y que el agua no está climatizada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bastia/Hotels/pool-three_star",
+        "https://www.travelmyth.co.uk/Bastia/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

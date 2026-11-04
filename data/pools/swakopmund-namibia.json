@@ -1,0 +1,71 @@
+{
+  "slug": "swakopmund-namibia",
+  "city": "Swakopmund",
+  "country": "Namibia",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Infinity pool with ocean views at a beachfront guesthouse.",
+  "bestReason_es": "Piscina infinita con vistas al océano en una casa de huéspedes frente a la playa.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "AT THE SEA Boutique Guesthouse",
+      "stars": 4,
+      "area": "Beachfront",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "infinity"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Ocean views",
+          "Beach access"
+        ],
+        "access": null
+      },
+      "summary_en": "Infinity pool with a view of the sea, next to the beach. Guests say it looks larger in person than in photos and can be used for lap swimming.",
+      "summary_es": "Piscina infinita con vista al mar, junto a la playa. Los huéspedes dicen que en persona parece más grande que en las fotos y que sirve para nadar largos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Swakopmund/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Swakopmund/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Beach Hotel Swakopmund",
+      "stars": 3,
+      "area": "Beachfront",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Beachfront location"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool at a hotel right by the ocean, a short walk from the centre of Swakopmund.",
+      "summary_es": "Piscina exterior en un hotel junto al océano, a poca distancia a pie del centro de Swakopmund.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Swakopmund/Hotels/pool-three_star",
+        "https://www.travelmyth.co.uk/Swakopmund/Hotels/pool"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

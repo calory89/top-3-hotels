@@ -1,0 +1,104 @@
+{
+  "slug": "chihuahua-mexico",
+  "city": "Chihuahua",
+  "country": "Mexico",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Infinity pool with panoramic city views at a 5-star hotel, though guests report cold water.",
+  "bestReason_es": "Piscina infinita con vistas panorámicas de la ciudad en un hotel de 5 estrellas, aunque los huéspedes reportan agua fría.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Sheraton Chihuahua Soberano",
+      "stars": 5,
+      "area": "Chihuahua city",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "infinity",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Bar nearby"
+        ],
+        "access": null
+      },
+      "summary_en": "Infinity pool with panoramic views of the city, listed as an outdoor pool. Guest reviews mention cold water, heating problems and closures for events.",
+      "summary_es": "Piscina infinita con vistas panorámicas de la ciudad, catalogada como piscina exterior. Los huéspedes mencionan agua fría, problemas con la calefacción y cierres por eventos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Chihuahua/Hotels/pool",
+        "https://www.travelmyth.co.uk/Chihuahua/Hotels/pool-five_star",
+        "https://www.booking.com/fivestars/city/mx/chihuahua.html",
+        "https://www.hoteleschihuahuaciudad.com/en/theme/luxury-hotels-14/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Best Western Plus Chihuahua Juventud",
+      "stars": 4,
+      "area": "Juventud",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Loungers",
+          "City views from the pool area"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated outdoor pool with loungers and city views from the pool area. Guests describe it as relatively small but clean.",
+      "summary_es": "Piscina exterior climatizada con tumbonas y vistas de la ciudad desde la zona de la piscina. Los huéspedes la describen como algo pequeña pero limpia.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Chihuahua/Hotels/pool-four_star",
+        "https://www.booking.com/fourstars/region/mx/chihuahua.html",
+        "https://www.booking.com/fourstars/city/mx/chihuahua.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hilton Garden Inn Chihuahua",
+      "stars": 3,
+      "area": "Chihuahua city",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Loungers"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop heated pool with views over the city and loungers. Guest reviews are mixed on cleanliness and water temperature.",
+      "summary_es": "Piscina en la azotea climatizada con vistas a la ciudad y tumbonas. Las opiniones de los huéspedes son mixtas sobre la limpieza y la temperatura del agua.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Chihuahua/Hotels/pool-three_star",
+        "https://www.travelmyth.co.uk/Chihuahua/Hotels/pool",
+        "https://all-hotels.com/hotels/mexico/chihuahua-18478"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

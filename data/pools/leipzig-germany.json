@@ -1,0 +1,103 @@
+{
+  "slug": "leipzig-germany",
+  "city": "Leipzig",
+  "country": "Germany",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor pool that the hotel calls Leipzig's largest, though guests pay extra to use it.",
+  "bestReason_es": "Piscina cubierta que el hotel describe como la más grande de Leipzig, aunque los huéspedes pagan un suplemento para usarla.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "The Westin Leipzig",
+      "stars": 4,
+      "area": "Mitte",
+      "bookingUrl": "https://www.booking.com/hotel/de/westinleipzig.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Spa area"
+        ],
+        "access": "Extra fee for pool, sauna and gym, according to guest reviews"
+      },
+      "summary_en": "Indoor pool that the hotel describes as the largest hotel pool in Leipzig, near the main station. Guests say the pool area costs extra to use.",
+      "summary_es": "Piscina cubierta que el hotel describe como la más grande de un hotel en Leipzig, cerca de la estación central. Según los huéspedes, el uso de la zona de piscina tiene un coste adicional.",
+      "sources": [
+        "https://www.booking.com/hotel/de/westinleipzig.html",
+        "https://www.travelmyth.co.uk/Leipzig/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Leipzig/Hotels/pool",
+        "https://www.hotelscombined.com/Hotel/The_Westin_Leipzig.htm"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Pentahotel Leipzig",
+      "stars": 4,
+      "area": "Mitte",
+      "bookingUrl": "https://www.booking.com/hotel/de/penta-leipzig.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "24 hours",
+        "seasonal": "All year",
+        "extras": [
+          "Jacuzzi",
+          "Sauna"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Heated indoor pool with free 24-hour access for guests, plus a jacuzzi and sauna.",
+      "summary_es": "Piscina cubierta climatizada, de acceso gratuito las 24 horas para los huéspedes, con jacuzzi y sauna.",
+      "sources": [
+        "https://www.booking.com/hotel/de/penta-leipzig.en-gb.html",
+        "https://www.travelmyth.co.uk/Leipzig/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Leipzig/Hotels/pool",
+        "https://www.hotelscombined.com/Hotel/pentahotel_Leipzig.htm"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Auenwald Hotel und Apartmenthaus",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Counter-current system"
+        ],
+        "access": "Extra fee of 5 euros per person per day, according to guest reviews"
+      },
+      "summary_en": "Small heated indoor pool in the basement with a counter-current system. Guests pay 5 euros per person per day to use it.",
+      "summary_es": "Piscina cubierta climatizada y pequeña en el sótano, con sistema de contracorriente. Los huéspedes pagan 5 euros por persona al día para usarla.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Leipzig/Hotels/pool-three_star",
+        "https://www.travelmyth.co.uk/Leipzig/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

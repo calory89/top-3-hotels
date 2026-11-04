@@ -1,0 +1,109 @@
+{
+  "slug": "szklarska-poreba-poland",
+  "city": "Szklarska Poręba",
+  "country": "Poland",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Three heated indoor pools and a seasonal outdoor pool in a 5-star hotel, plus a sauna and floating zone.",
+  "bestReason_es": "Tres piscinas cubiertas climatizadas y una piscina exterior de temporada en un hotel de 5 estrellas, con sauna y zona flotante.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Platinum Mountain Hotel & Spa",
+      "stars": 5,
+      "area": "Kilinskiego, town centre",
+      "bookingUrl": null,
+      "website": "https://www.platinum-mountain.pl/en",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Floating zone",
+          "Children's paddling pool",
+          "Pool bar",
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Three heated indoor pools (recreational, sports and children's) and a seasonal outdoor pool within the resort.",
+      "summary_es": "Tres piscinas cubiertas climatizadas (recreativa, deportiva e infantil) y una piscina exterior de temporada dentro del complejo.",
+      "sources": [
+        "https://www.platinum-mountain.pl/en",
+        "https://www.booking.com/city/pl/szklarska-poreba.pl.html"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Radisson Hotel Szklarska Poręba",
+      "stars": 4,
+      "area": "Osiedle Podgórze",
+      "bookingUrl": null,
+      "website": "https://www.radissonhotels.com/en-us/hotels/radisson-resort-szklarska-poreba",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Outdoor hot tub",
+          "Children's pool",
+          "Kids' club",
+          "Fitness center"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool in the spa zone, with saunas, an outdoor hot tub and a children's pool.",
+      "summary_es": "Piscina cubierta en la zona spa, con saunas, jacuzzi exterior y piscina infantil.",
+      "sources": [
+        "https://www.radissonhotels.com/en-us/hotels/radisson-resort-szklarska-poreba",
+        "https://www.trip.com/hotels/szklarska-poreba-hotel-detail-71418673/radisson-hotel-szklarska-porba/",
+        "https://www.szklarskaporebahotels.com/en/type/hotels-12/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Blue Mountain Resort",
+      "stars": 3,
+      "area": "1 Maja street",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Multiple pools",
+          "Water slides",
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Multi-pool aquapark with slides, plus a swimming pool with a hot tub.",
+      "summary_es": "Complejo acuático con varias piscinas y toboganes, además de una piscina con jacuzzi.",
+      "sources": [
+        "https://www.trivago.com/en-US/odr/hotels-szklarska-poreba-poland?search=200-94362",
+        "https://www.szklarskaporebahotels.com/en/4-stars/",
+        "https://www.szklarskaporebahotels.com/en/",
+        "https://www.tripadvisor.com/Hotels-g274808-zfa3-Szklarska_Poreba_Lower_Silesia_Province_Southern_Poland-Hotels.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

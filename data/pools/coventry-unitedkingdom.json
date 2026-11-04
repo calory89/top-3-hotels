@@ -1,0 +1,110 @@
+{
+  "slug": "coventry-unitedkingdom",
+  "city": "Coventry",
+  "country": "United Kingdom",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool with lap lanes, steam rooms and a sauna, which guests often rate highly.",
+  "bestReason_es": "Piscina cubierta climatizada con calles de natación, baño de vapor y sauna, muy bien valorada por los huéspedes.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Village Hotel Coventry",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool lap lanes",
+          "Sauna",
+          "Steam room",
+          "Gym",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool with lap lanes, near sauna and steam rooms. Reviewers describe the pool area as clean and well kept.",
+      "summary_es": "Piscina cubierta climatizada con calles de natación, junto a sauna y baño de vapor. Los huéspedes describen la zona de la piscina como limpia y bien cuidada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Coventry/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Coventry/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Coventry/Hotels/pool",
+        "https://www.hotels.com/de547050-qu4/luxury-hotels-coventry-united-kingdom/",
+        "https://www.booking.com/pool/city/gb/coventry.en-gb.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "DoubleTree by Hilton Coventry",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool lap lanes",
+          "Sauna",
+          "Gym",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool with lap lanes, plus a sauna and gym. Some guests find the water too cool and others say the pool looks dated.",
+      "summary_es": "Piscina cubierta climatizada con calles de natación, además de sauna y gimnasio. Algunos huéspedes notan que el agua está fría y otros opinan que la piscina necesita renovarse.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Coventry/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Coventry/Hotels/pool",
+        "https://www.hotel.com.au/coventry/4-star-coventry-hotels-with-pool.htm",
+        "https://www.hotels.com/de547050-qu4/luxury-hotels-coventry-united-kingdom/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Royal Court Hotel",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Jacuzzi"
+        ],
+        "access": "Paid, separate charge for pool and jacuzzi per reviews"
+      },
+      "summary_en": "Indoor pool that guests pay extra to use, with limited opening hours that shorten at weekends. Reviews describe it as pleasant but sometimes cold.",
+      "summary_es": "Piscina cubierta por la que hay que pagar un suplemento, con horario limitado que se acorta los fines de semana. Las opiniones la describen como agradable, aunque a veces fría.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Coventry/Hotels/pool-three_star",
+        "https://www.travelmyth.co.uk/Coventry/Hotels/pool",
+        "https://www.travelmyth.com/Coventry/Hotels/pool-three_star?adults=2&date_format=dd/mm/yy&cur=USD&visitor_country_code=us&sid=210e645a94a57c7bd43fa9f4ce42a7ca"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

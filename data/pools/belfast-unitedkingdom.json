@@ -1,0 +1,83 @@
+{
+  "slug": "belfast-unitedkingdom",
+  "city": "Belfast",
+  "country": "United Kingdom",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Spacious indoor pool with a skylight at a five-star estate, with spa facilities that guest summaries rate highly.",
+  "bestReason_es": "Piscina cubierta y espaciosa con tragaluz en una finca de cinco estrellas, con instalaciones de spa muy valoradas por los huéspedes.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Culloden Estate and Spa",
+      "stars": 5,
+      "area": "Holywood Hills, Bangor Road (5 miles from city centre)",
+      "bookingUrl": "https://www.booking.com/hotel/gb/culloden.html",
+      "website": "https://www.cullodenestateandspa.com/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa",
+          "Jacuzzi",
+          "Sauna",
+          "Steam room"
+        ],
+        "access": null
+      },
+      "summary_en": "Spacious indoor pool with a skylight, located on the estate of a five-star hotel overlooking Belfast Lough. Travelmyth guest summaries rate the spa and pool facilities highly.",
+      "summary_es": "Piscina cubierta y espaciosa con tragaluz, situada en la finca de un hotel de cinco estrellas con vistas al Belfast Lough. Según los resúmenes de huéspedes de Travelmyth, las instalaciones de spa y piscina reciben valoraciones muy altas.",
+      "sources": [
+        "https://www.cullodenestateandspa.com/",
+        "https://www.travelmyth.co.uk/Belfast/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Belfast/Hotels/pool",
+        "https://www.booking.com/fivestars/city/gb/belfast.en-gb.html",
+        "https://www.booking.com/hotel/gb/culloden.en-gb.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Crowne Plaza - Belfast by IHG",
+      "stars": 4,
+      "area": "Milltown Road (Lagan Valley Regional Park)",
+      "bookingUrl": "https://www.booking.com/hotel/gb/ramadabelfast.html",
+      "website": "https://www.ihg.com/crowneplaza/hotels/gb/en/belfast/bfswn/hoteldetail",
+      "pool": {
+        "kind": [
+          "indoor",
+          "lap"
+        ],
+        "lengthM": 20,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Steam room",
+          "Gym"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool of about 20 metres with lap lanes, within a health club that also has a sauna and steam room. Guest reviews are mixed, with some calling the pool small or cold and others rating it excellent.",
+      "summary_es": "Piscina cubierta de unos 20 metros con calles de natación, dentro de un club de salud que también tiene sauna y baño de vapor. Las reseñas de huéspedes son dispares: algunas describen la piscina como pequeña o fría, y otras la consideran excelente.",
+      "sources": [
+        "https://www.ihg.com/crowneplaza/hotels/gb/en/belfast/bfswn/hoteldetail",
+        "https://www.travelmyth.co.uk/Belfast/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Belfast/Hotels/pool",
+        "https://www.booking.com/fivestars/city/gb/belfast.en-gb.html",
+        "https://www.booking.com/hotel/gb/ramadabelfast.en-gb.html",
+        "https://lookup.hotels.com/ho195175/crowne-plaza-belfast-belfast-united-kingdom"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "slug": "st-gallen-switzerland",
+  "city": "St. Gallen",
+  "country": "Switzerland",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Largest pool found in the city: a 20 m indoor pool plus an outdoor heated pool, with a spa area.",
+  "bestReason_es": "La piscina más grande encontrada en la ciudad: una piscina cubierta de 20 m y una piscina exterior climatizada, con zona spa.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Oberwaid - Das Hotel",
+      "stars": 4,
+      "area": "Oberwaid, St. Gallen",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": 20,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Steam bath",
+          "Gym",
+          "Sunbathing terrace",
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Has a 20 m indoor pool and a heated outdoor pool. The spa area includes a sauna, steam bath and gym.",
+      "summary_es": "Dispone de una piscina cubierta de 20 m y otra exterior climatizada. La zona spa incluye sauna, baño de vapor y gimnasio.",
+      "sources": [
+        "https://www.travelmyth.com/St-Gallen/Hotels/pool",
+        "https://www.booking.com/fourstars/city/ch/sankt-gallen.html",
+        "https://www.google.com/travel/hotels/st-gallen-hotels"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Einstein St. Gallen",
+      "stars": 4,
+      "area": "City centre, St. Gallen",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub",
+          "Sauna",
+          "Steam room",
+          "Health club"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool in the city centre, with a hot tub, sauna and steam room in the wellness area.",
+      "summary_es": "Piscina cubierta en el centro de la ciudad, con jacuzzi, sauna y baño de vapor en la zona de bienestar.",
+      "sources": [
+        "https://www.hotels.com/ho144876/einstein-st-gallen-st-gallen-switzerland/",
+        "https://www.booking.com/fourstars/city/ch/sankt-gallen.html",
+        "https://www.st-gallen-hotels.com/en/",
+        "https://us.trip.com/hotels/star4/city/ch/saint-gallen.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

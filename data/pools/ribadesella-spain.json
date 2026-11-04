@@ -1,0 +1,107 @@
+{
+  "slug": "ribadesella-spain",
+  "city": "Ribadesella",
+  "country": "Spain",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Outdoor saltwater pool with sea and river views, next to Santa Marina beach.",
+  "bestReason_es": "Piscina exterior de agua salada con vistas al mar y al río, junto a la playa de Santa Marina.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Silken Gran Hotel del Sella",
+      "stars": 4,
+      "area": "Santa Marina beach",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Seasonal outdoor pool",
+        "extras": [
+          "Saltwater pool",
+          "Sea and river views",
+          "Terrace and garden"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor saltwater pool with panoramic sea and river views. Listings describe it as seasonal.",
+      "summary_es": "Piscina exterior de agua salada con vistas panorámicas al mar y al río. Los anuncios la describen como de temporada.",
+      "sources": [
+        "https://www.booking.com/fourstars/city/es/ribadesella.html",
+        "https://www.travelmyth.co.uk/Ribadesella/Hotels/pool",
+        "https://www.trivago.com/en-US/odr/hotels-ribadesella-spain?search=200-13716",
+        "https://ca.trip.com/hotels/ribadesella-playa-de-ribadesella/hotels-c41339m57582033/",
+        "https://nosincontournables.com/en/europe/spain/asturias/ribadesella/hotels-with-swimming-pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "La Piconera Hotel & Spa",
+      "stars": 4,
+      "area": "Sardalla",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hydro-jets",
+          "Spa",
+          "Restaurant Las Terrazas de Sardalla"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool with hydro-jets at a hotel with a spa. Only one listing describes the pool in detail.",
+      "summary_es": "Piscina cubierta con hidromasaje en un hotel con spa. Solo un anuncio describe la piscina con detalle.",
+      "sources": [
+        "https://www.booking.com/fourstars/city/es/ribadesella.html",
+        "https://www.trivago.com/en-US/odr/hotels-ribadesella-spain?search=200-13716",
+        "https://www.atrapalo.com/hoteles/4estrellas/europa/espana/asturias/ribadesella/"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Villadesella",
+      "stars": 3,
+      "area": "Ribadesella, about 0.9 mi from the town centre",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Seasonal outdoor pool",
+        "extras": [
+          "Large gardens",
+          "Restaurant"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool set in large gardens at a 1819 Asturian country house. Listings describe it as seasonal.",
+      "summary_es": "Piscina exterior en amplios jardines, en una casona asturiana de 1819. Los anuncios la describen como de temporada.",
+      "sources": [
+        "https://www.booking.com/threestars/city/es/ribadesella.html",
+        "https://www.booking.com/city/es/ribadesella.en-gb.html",
+        "https://www.trivago.com/en-US/odr/hotels-ribadesella-spain?search=200-13716"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

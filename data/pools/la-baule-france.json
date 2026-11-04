@@ -1,0 +1,81 @@
+{
+  "slug": "la-baule-france",
+  "city": "La Baule",
+  "country": "France",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Beachfront indoor and outdoor seawater pools, with a sauna and a pool-side bar.",
+  "bestReason_es": "Piscinas de agua de mar, cubierta y al aire libre, frente a la playa, con sauna y bar junto a la piscina.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hôtel Barrière L'Hermitage",
+      "stars": 5,
+      "area": "Beachfront",
+      "bookingUrl": "https://www.booking.com/hotel/fr/hermitage-barriere.html",
+      "website": "https://www.hotelsbarriere.com/en/la-baule/l-hermitage",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool-side bar",
+          "Sauna",
+          "Fitness centre"
+        ],
+        "access": null
+      },
+      "summary_en": "Beachfront 5-star hotel with indoor and outdoor seawater pools. Sauna, steam room and fitness room are also on site.",
+      "summary_es": "Hotel de 5 estrellas frente a la playa, con piscinas de agua de mar cubierta y exterior. También cuenta con sauna, baño de vapor y gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/La-Baule/Hotels/pool-five_star",
+        "https://www.hotelsbarriere.com/en/la-baule/l-hermitage/hotel.html",
+        "https://www.hotelsbarriere.com/en/la-baule/l-hermitage",
+        "https://www.booking.com/hotel/fr/hermitage-barriere.html",
+        "https://hotelbarrierelhermitage.com-hotel.com/"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Les Pléiades – La Baule",
+      "stars": 3,
+      "area": "Close to town centre",
+      "bookingUrl": "https://www.booking.com/hotel/fr/les-pleiades-la-baule.html",
+      "website": "https://www.les-pleiades.com/en/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Hammam",
+          "Spa"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "3-star hotel with a heated indoor pool that is open all year. Sauna and hammam are part of the wellness area.",
+      "summary_es": "Hotel de 3 estrellas con piscina cubierta climatizada, abierta todo el año. El sauna y el hammam forman parte del área de bienestar.",
+      "sources": [
+        "https://www.travelmyth.co.uk/La-Baule/Hotels/pool",
+        "https://www.les-pleiades.com/en/",
+        "https://www.booking.com/hotel/fr/les-pleiades-la-baule.html",
+        "https://www.hotels.com/ho3270991584/hotel-mileade-les-pleiades-la-baule-la-baule-escoublac-france/",
+        "https://www.expedia.com/La-Baule-Escoublac-Hotels-Hotel-Mileade-Les-Pleiades-La-Baule.h102187237.Hotel-Information"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

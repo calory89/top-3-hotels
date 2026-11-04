@@ -1,0 +1,126 @@
+{
+  "slug": "riccione-italy",
+  "city": "Riccione",
+  "country": "Italy",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Indoor heated sea-water pool open all year, with lap lanes and an outdoor heated pool at a seafront spa hotel.",
+  "bestReason_es": "Piscina cubierta de agua de mar climatizada, abierta todo el año, con calles para nadar y una piscina exterior climatizada en un spa frente al mar.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Promenade Luxury Wellness Hotel",
+      "stars": 5,
+      "area": "Viale Milano, seafront",
+      "bookingUrl": "https://www.booking.com/hotel/it/promenade-residence-wellness.html",
+      "website": "https://www.thepromenadeluxury.com/en/index",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor",
+          "rooftop",
+          "infinity"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Outdoor pool seasonal",
+        "extras": [
+          "Pool bar",
+          "Beach bar",
+          "Rooftop terrace",
+          "Spa with sauna and Turkish bath"
+        ],
+        "access": null
+      },
+      "summary_en": "Lists an indoor pool and a seasonal outdoor pool, with the outdoor pool described as heated. A rooftop bar with an infinity pool is mentioned in one guest review.",
+      "summary_es": "Cuenta con una piscina cubierta y otra exterior de temporada, que según Travelmyth está climatizada. Un huésped menciona un bar en la azotea con piscina infinita.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Riccione/Hotels/pool-five_star",
+        "https://www.booking.com/hotel/it/promenade-residence-wellness.html",
+        "https://www.hotels.com/ho861405280/hotel-promenade-riccione-riccione-italy/",
+        "https://promenade.emiliaromagnahotel.com/en/",
+        "https://maps.apple.com/place?place-id=I58C8914A5F23FAA0"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Atlantic Hotel & SPA",
+      "stars": 4,
+      "area": "Lungomare della Libertà, seafront",
+      "bookingUrl": "https://www.booking.com/hotel/it/atlantic.html",
+      "website": "https://atlantic.emiliaromagnahotel.com/en/",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sea-water pool",
+          "Lap lanes",
+          "Hot tubs",
+          "Sauna",
+          "Turkish bath",
+          "Children's pool",
+          "Adult-only pool hours"
+        ],
+        "access": "Indoor pool free for guests according to Booking.com; spa and beach access at extra cost"
+      },
+      "summary_en": "Heated indoor sea-water pool that the hotel describes as available all year, plus an outdoor heated pool. Guests praise the saltwater pool area and mention two hours of adult-only pool time each day.",
+      "summary_es": "Piscina cubierta de agua de mar climatizada, disponible todo el año según el hotel, además de una piscina exterior climatizada. Los huéspedes destacan la zona de agua salada y las dos horas diarias solo para adultos.",
+      "sources": [
+        "https://www.booking.com/hotel/it/atlantic.html",
+        "https://www.riccionehospitality.it/struttura/hotel-atlantic/",
+        "https://www.travelmyth.co.uk/Riccione/Hotels/pool",
+        "https://www.travelmyth.co.uk/Riccione/Hotels/pool-four_star",
+        "https://www.travelocity.com/es/Riccione-Hoteles-Atlantic-Hotel.h4698579.Informacion-Hotel"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Dan Hotel",
+      "stars": 3,
+      "area": "Viale Puccini, near the centre",
+      "bookingUrl": "https://www.booking.com/hotel/it/dan.html",
+      "website": "https://www.danhotelriccione.com/en",
+      "pool": {
+        "kind": [
+          "rooftop",
+          "infinity",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Seasonal outdoor pool",
+        "extras": [
+          "Whirlpool area",
+          "Sun loungers",
+          "Sun umbrellas",
+          "Pool with view",
+          "Sauna",
+          "Turkish bath"
+        ],
+        "access": "Listed as free on Booking.com"
+      },
+      "summary_en": "Rooftop pool with a whirlpool area, described by guests as a highlight of the hotel. The hotel's listing describes it as a seasonal outdoor pool.",
+      "summary_es": "Piscina en la azotea con zona de hidromasaje, que los huéspedes destacan entre lo mejor del hotel. El hotel la describe como piscina exterior de temporada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Riccione/Hotels/pool-three_star",
+        "https://www.booking.com/hotel/it/dan.en-gb.html",
+        "https://dan.emiliaromagnahotel.com/en/",
+        "https://www.danhotelriccione.com/en",
+        "https://www.tripadvisor.com/Hotel_Review-g194878-d12516148-Reviews-Dan_Hotel-Riccione_Province_of_Rimini_Emilia_Romagna.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

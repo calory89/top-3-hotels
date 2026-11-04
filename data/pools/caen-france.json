@@ -1,0 +1,73 @@
+{
+  "slug": "caen-france",
+  "city": "Caen",
+  "country": "France",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated outdoor pool beside a terrace and garden, seasonal from April to October.",
+  "bestReason_es": "Piscina exterior climatizada junto a una terraza y un jardín, abierta de abril a octubre.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Novotel Caen Côte de Nacre",
+      "stars": 4,
+      "area": "La Pierre-Heuzé",
+      "bookingUrl": null,
+      "website": "https://all.accor.com/hotel/0405/index.en.shtml",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "10:00-20:00",
+        "seasonal": "April to October",
+        "extras": [
+          "Terrace overlooking the pool",
+          "Garden",
+          "Sun loungers",
+          "Bar"
+        ],
+        "access": null
+      },
+      "summary_en": "A heated outdoor pool sits beside a large terrace and garden. Reviews on Travelmyth describe it as clean and well kept, and popular with families.",
+      "summary_es": "Una piscina exterior climatizada se encuentra junto a una amplia terraza y un jardín. Las reseñas de Travelmyth la describen como limpia, bien cuidada y muy popular entre las familias.",
+      "sources": [
+        "https://all.accor.com/hotel/0405/index.en.shtml",
+        "https://en.normandie-tourisme.fr/hotels/novotel-caen-cote-de-nacre/",
+        "https://www.expedia.com/Caen-Hotels-Novotel-Caen-Cote-De-Nacre.h3810.Hotel-Information",
+        "https://www.travelmyth.co.uk/Caen/Hotels/pool-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Domitys - Les Robes d'Airain",
+      "stars": null,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "An aparthotel in Caen listed with an indoor pool, which can be used year-round. Travelmyth gives no pool details beyond this.",
+      "summary_es": "Aparthotel en Caen que figura con piscina cubierta, utilizable todo el año. Travelmyth no ofrece más detalles sobre la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Caen/Hotels/pool",
+        "https://www.travelmyth.co.uk/Caen/Hotels/pool-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

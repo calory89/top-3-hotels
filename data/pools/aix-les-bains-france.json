@@ -1,0 +1,104 @@
+{
+  "slug": "aix-les-bains-france",
+  "city": "Aix-les-Bains",
+  "country": "France",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Rooftop outdoor pool plus an indoor pool in the spa, with a children's pool area and facilities open until 23:00.",
+  "bestReason_es": "Piscina exterior en la azotea y piscina cubierta dentro del spa, con zona infantil y horario abierto hasta las 23:00.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hôtel & Spa L'Incomparable",
+      "stars": 5,
+      "area": "Hills above Lake Bourget",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool inside the hotel spa, on the heights above Lake Bourget. The pool is usable outside summer because it is indoors and heated.",
+      "summary_es": "Piscina cubierta climatizada dentro del spa del hotel, en las alturas sobre el lago del Bourget. Al ser cubierta y climatizada, se puede usar fuera del verano.",
+      "sources": [
+        "https://voyage-prive.com/offres/meilleurs-hotels-5-etoiles-aix-les-bains",
+        "https://www.staycation.co/fr/hotel-spa-france/aix-les-bains",
+        "https://www.staycation.co/fr/hotel-piscine-france/aix-les-bains"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Le Riviera - Hôtel Restaurant & Spa",
+      "stars": 4,
+      "area": "City centre",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": "Until 23:00",
+        "seasonal": null,
+        "extras": [
+          "Children's pool area",
+          "Indoor jacuzzi",
+          "Spa"
+        ],
+        "access": "Included with the spa, which has a daily charge according to guest reviews"
+      },
+      "summary_en": "Rooftop outdoor pool and an indoor pool within the spa, with a children's pool area. Guests report the outdoor water can sometimes be too cold.",
+      "summary_es": "Piscina exterior en la azotea y piscina cubierta dentro del spa, con zona infantil. Algunos huéspedes indican que el agua de la piscina exterior puede estar demasiado fría.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Aix-les-Bains/Hotels/pool",
+        "https://www.staycation.co/fr/hotel-spa-france/aix-les-bains",
+        "https://www.trip.com/hotels/aix-les-bains-hotels-list-22429/",
+        "https://www.kayak.com/Aix-les-Bains-Hotels.40495.hotel.ksp"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Urban Hotel & Spa Aix-les-Bains - BW Signature Collection",
+      "stars": 3,
+      "area": "Centre of Aix-les-Bains",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated pool kept at about 30°C and accessible all year. The hotel also has a spa.",
+      "summary_es": "Piscina climatizada a unos 30 °C y accesible todo el año. El hotel también cuenta con spa.",
+      "sources": [
+        "https://www.staycation.co/fr/hotel-piscine-france/aix-les-bains",
+        "https://www.travelmyth.co.uk/Aix-les-Bains/Hotels/pool",
+        "https://ville-data.com/hotel-5-etoiles/Aix-les-Bains-73-73008",
+        "https://voyage-prive.com/offres/meilleurs-hotels-5-etoiles-aix-les-bains"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

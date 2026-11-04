@@ -1,0 +1,80 @@
+{
+  "slug": "washington-dc-unitedstates",
+  "city": "Washington DC",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated rooftop pool with Potomac River views, open sunrise to sunset weather permitting.",
+  "bestReason_es": "Piscina climatizada en la azotea con vistas al río Potomac, abierta del amanecer al atardecer si el tiempo lo permite.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "InterContinental Washington D.C. - The Wharf",
+      "stars": 5,
+      "area": "The Wharf",
+      "bookingUrl": null,
+      "website": "https://www.ihg.com/intercontinental/hotels/us/en/washington/washc/hoteldetail/amenities",
+      "pool": {
+        "kind": [
+          "rooftop",
+          "infinity"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "Sunrise to sunset, weather permitting",
+        "seasonal": "Seasonal",
+        "extras": [
+          "WAVES seasonal poolside bar",
+          "Washington Monument views",
+          "Sun loungers on the rooftop deck"
+        ],
+        "access": "Hotel guests (overnight guests only, per third-party guides)"
+      },
+      "summary_en": "Heated outdoor rooftop pool overlooking the Potomac and the Washington Monument, with a seasonal poolside bar. Open from sunrise to sunset when the weather allows.",
+      "summary_es": "Piscina exterior climatizada en la azotea, con vistas al Potomac y al Monumento a Washington, y bar junto a la piscina de temporada. Abierta del amanecer al atardecer si el tiempo lo permite.",
+      "sources": [
+        "https://www.ihg.com/intercontinental/hotels/us/en/washington/washc/hoteldetail/amenities",
+        "https://washingtonian.com/2023/03/14/the-9-best-washington-dc-hotels-with-pools/",
+        "https://travel.usnews.com/hotels/pools-washington_dc/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "YOTEL Washington DC",
+      "stars": 4,
+      "area": "Capitol Hill",
+      "bookingUrl": null,
+      "website": "https://www.yotel.com/en/hotels/yotel-washington-dc",
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Warmer months",
+        "extras": [
+          "Deck 11 full-service bar",
+          "Cabanas with charging points",
+          "Sun loungers",
+          "Fire pits",
+          "Skyline views"
+        ],
+        "access": "Free rooftop pool access for guests"
+      },
+      "summary_en": "Seasonal outdoor rooftop pool on Deck 11, with cabanas, sun loungers and a full-service bar. Open through the warmer months.",
+      "summary_es": "Piscina exterior en la azotea del Deck 11, con cabañas, tumbonas y bar de servicio completo. Abierta durante los meses cálidos.",
+      "sources": [
+        "https://www.yotel.com/en/hotels/yotel-washington-dc",
+        "https://travel.usnews.com/hotels/pools-washington_dc/",
+        "https://washington.org/places-to-stay/hotels-pools-washington-dc"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

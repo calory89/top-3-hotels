@@ -1,0 +1,96 @@
+{
+  "slug": "los-angeles-unitedstates",
+  "city": "Los Angeles",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated rooftop pool with city views, plus a heated outdoor pool on the same property.",
+  "bestReason_es": "Piscina climatizada en la azotea con vistas a la ciudad, además de una piscina exterior climatizada en el mismo hotel.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Sofitel Los Angeles at Beverly Hills",
+      "stars": 4,
+      "area": "Beverly Boulevard / La Cienega",
+      "bookingUrl": "https://www.booking.com/hotel/us/sofitel-los-angeles.html",
+      "website": "https://www.sofitel-los-angeles.com/the-hotel/",
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Poolside bar in summer",
+          "Sun loungers"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated rooftop pool with city views and a poolside bar that operates in the summer months.",
+      "summary_es": "Piscina climatizada en la azotea con vistas a la ciudad y bar junto a la piscina que funciona en los meses de verano.",
+      "sources": [
+        "https://all.accor.com/hotel/0937/index.en.shtml",
+        "https://sofitellosangeles.wellnesshotel.org/en/",
+        "https://boutiquehotel.info/hotel/sofitellosangeles",
+        "https://www.travelmyth.co.uk/Los-Angeles/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/us/sofitel-los-angeles.html"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Los Angeles Athletic Club",
+      "stars": 4,
+      "area": "Downtown",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Indoor pool inside the club, alongside a gym and a basketball court.",
+      "summary_es": "Piscina cubierta dentro del club, junto a un gimnasio y una cancha de baloncesto.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Los-Angeles/Hotels/pool-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Residence Inn by Marriott Los Angeles L.A. LIVE",
+      "stars": 3,
+      "area": "Downtown L.A. LIVE",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Heated outdoor pool, which guests describe as having a modern design.",
+      "summary_es": "Piscina exterior climatizada, que los huéspedes describen con un diseño moderno.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Los-Angeles/Hotels/pool-three_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

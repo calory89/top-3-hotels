@@ -1,0 +1,102 @@
+{
+  "slug": "quito-ecuador",
+  "city": "Quito",
+  "country": "Ecuador",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated rooftop pool with city views, plus an indoor pool, sauna and jacuzzi.",
+  "bestReason_es": "Piscina climatizada en la azotea con vistas a la ciudad, además de piscina cubierta, sauna y jacuzzi.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Mercure Alameda Quito",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Jacuzzi"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop pool with city views, heated, alongside an indoor pool, sauna and jacuzzi. Guest reviews praise the heated water.",
+      "summary_es": "Piscina climatizada en la azotea con vistas a la ciudad, junto a una piscina cubierta, sauna y jacuzzi. Los huéspedes destacan la temperatura del agua.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Quito/Hotels/pool",
+        "https://www.travelmyth.co.uk/Quito/Hotels/pool-five_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Quito",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Children's pool",
+          "Whirlpool",
+          "Sauna",
+          "Turkish bath"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool with Andean valley views and a heated indoor pool. The wellness centre has a whirlpool, sauna and Turkish bath, and there is a children's pool.",
+      "summary_es": "Piscina exterior con vistas al valle andino y piscina cubierta climatizada. El centro de bienestar cuenta con hidromasaje, sauna y baño turco, y hay piscina infantil.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Quito/Hotels/pool",
+        "https://www.travelmyth.co.uk/Quito/Hotels/pool-four_star",
+        "https://www.booking.com/fourstars/city/ec/quito.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Adagio Quito Coliving Ecuador Residences",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Indoor pool at this aparthotel in Quito. No further pool details were found in the sources.",
+      "summary_es": "Piscina cubierta en este aparthotel de Quito. No se encontraron más detalles sobre la piscina en las fuentes.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Quito/Hotels/pool-three_star",
+        "https://www.travelmyth.co.uk/Quito/Hotels/pool"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

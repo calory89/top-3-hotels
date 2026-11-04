@@ -1,0 +1,49 @@
+{
+  "slug": "ronne-denmark",
+  "city": "Rønne",
+  "country": "Denmark",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool with sea views at a spa hotel, with saunas and an outdoor jacuzzi nearby.",
+  "bestReason_es": "Piscina cubierta climatizada con vistas al mar en un hotel spa, con saunas y jacuzzi exterior cercano.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Griffen Spahotel",
+      "stars": 4,
+      "area": "Nordre Kystvej, between the old town and the harbour promenade",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Massage pool",
+          "Outdoor jacuzzi",
+          "Biosauna",
+          "Infrared sauna",
+          "Sea views from the pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool with sea views, part of the spa area with saunas and a massage pool. Some other listings state the hotel has no pool, so confirm before booking.",
+      "summary_es": "Piscina cubierta climatizada con vistas al mar, dentro de la zona spa con saunas y piscina de masaje. Algunos listados indican que el hotel no tiene piscina, así que conviene confirmarlo antes de reservar.",
+      "sources": [
+        "https://www.trivago.com/en-US/oar/griffen-spahotel-roenne",
+        "https://griffen-spa-hotel-ronne.ibooked.dk/",
+        "https://www.tripadvisor.com/Hotel_Review-g189514-d238307-Reviews-Griffen_Spahotel-Roenne_Bornholm.html",
+        "https://www.hotelscombined.com/Hotel/Griffen_Spa_Hotel.htm"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

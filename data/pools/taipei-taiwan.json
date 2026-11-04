@@ -1,0 +1,92 @@
+{
+  "slug": "taipei-taiwan",
+  "city": "Taipei",
+  "country": "Taiwan",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Rooftop pool with a view of Taipei 101, plus a pool-side bar.",
+  "bestReason_es": "Piscina en la azotea con vistas al Taipei 101 y bar junto a la piscina.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "W Taipei",
+      "stars": 5,
+      "area": "Xinyi",
+      "bookingUrl": "https://www.booking.com/hotel/tw/w-taipei.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool bar"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop pool with a view of Taipei 101, listed as an outdoor pool on Booking.com. Guest summaries also mention a pool-side bar.",
+      "summary_es": "Piscina en la azotea con vistas al Taipei 101, que Booking.com clasifica como piscina exterior. Los resúmenes de huéspedes también mencionan un bar junto a la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Taipei/Hotels/pool-five_star",
+        "https://www.booking.com/hotel/tw/w-taipei.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "ILLUME Taipei",
+      "stars": 4,
+      "area": "Near Taipei Arena",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Outdoor pool that reviewers describe as large and kid-friendly. Reviews also note swim caps are required, cold water and cleanliness issues.",
+      "summary_es": "Piscina exterior que los huéspedes describen como amplia y apta para niños. Las reseñas also señalan que es obligatorio usar gorro, que el agua está fría y que hay problemas de limpieza.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Taipei/Hotels/pool-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Bon Hotel Taipei",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "City views from the pool"
+        ],
+        "access": null
+      },
+      "summary_en": "3-star hotel with a swimming pool that has city views. The pool type (indoor or outdoor) is not confirmed.",
+      "summary_es": "Hotel de 3 estrellas con piscina y vistas a la ciudad. No se confirma si la piscina es interior o exterior.",
+      "sources": [
+        "https://www.gettaipeihotels.com/en/3-stars/"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

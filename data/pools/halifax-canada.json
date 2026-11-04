@@ -1,0 +1,108 @@
+{
+  "slug": "halifax-canada",
+  "city": "Halifax",
+  "country": "Canada",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated pool beside a plunge pool, inside a hotel spa with sauna and steam room.",
+  "bestReason_es": "Piscina interior climatizada junto a una piscina de inmersión, dentro de un spa con sauna y baño de vapor.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Muir, a Luxury Collection Hotel, Halifax",
+      "stars": 5,
+      "area": "Downtown Halifax",
+      "bookingUrl": "https://www.booking.com/hotel/ca/muir-autograph-collection.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "plunge"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Steam room",
+          "Spa",
+          "Plunge pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool and a plunge pool, part of a spa with sauna and steam room. Reviews describe the pool as small but well kept.",
+      "summary_es": "Piscina interior climatizada y piscina de inmersión, dentro de un spa con sauna y baño de vapor. Las opiniones describen la piscina como pequeña pero bien cuidada.",
+      "sources": [
+        "https://www.booking.com/fivestars/city/ca/halifax.html",
+        "https://www.booking.com/hotel/ca/muir-autograph-collection.html",
+        "https://www.travelmyth.co.uk/Halifax/Hotels/pool-five_star",
+        "https://www.halifaxhotels.org/muir-a-luxury-collection-hotel.en.html",
+        "https://www.tripadvisor.com/Hotel_Feature-g154976-d23610475-zft6217-Muir_A_Luxury_Collection_Hotel_Halifax.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Halifax Marriott Harbourfront Hotel",
+      "stars": 4,
+      "area": "Downtown Halifax",
+      "bookingUrl": null,
+      "website": "https://www.marriott.com/en-us/hotels/yhzmc-halifax-marriott-harbourfront-hotel/experiences/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "07:00-22:00 Mon-Fri, 08:00-22:00 Sat-Sun",
+        "seasonal": "Year-round",
+        "extras": [
+          "Whirlpool",
+          "Hot tub",
+          "Sun loungers"
+        ],
+        "access": "For hotel guests; first and last hour of the day reserved for adults"
+      },
+      "summary_en": "Heated indoor pool with a whirlpool, open daily with adults-only periods at opening and closing. Guests describe the pool area as well maintained.",
+      "summary_es": "Piscina interior climatizada con jacuzzi, abierta a diario con horas exclusivas para adultos al inicio y al final del día. Los huéspedes describen la zona de la piscina como bien mantenida.",
+      "sources": [
+        "https://www.marriott.com/en-us/hotels/yhzmc-halifax-marriott-harbourfront-hotel/experiences/",
+        "https://www.halifaxhotels.org/marriott-harbourfront.en.html",
+        "https://www.travelmyth.co.uk/Halifax/Hotels/pool-four_star",
+        "https://www.travelocity.com/Selma-Hotels-Halifax-Marriott-Harbourfront-Hotel.h888370.Hotel-Information",
+        "https://marriotthalifax.hoteldowntown.net/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Best Western Plus Chocolate Lake Hotel - Halifax",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Lap lanes"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool with lap lanes, frequently used by younger guests. The hotel sits beside Chocolate Lake.",
+      "summary_es": "Piscina interior climatizada con calles para nadar, muy usada por los huéspedes más jóvenes. El hotel está junto al lago Chocolate.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Halifax/Hotels/pool-three_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "slug": "torshavn-faroe-islands",
+  "city": "Tórshavn",
+  "country": "Faroe Islands",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Only 4-star candidate with a pool listing found; the pool is not confirmed by other sources.",
+  "bestReason_es": "Único candidato de 4 estrellas con piscina en los listados encontrados; otras fuentes no lo confirman.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hilton Garden Inn Faroe Islands",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub",
+          "Spa",
+          "Fitness center"
+        ],
+        "access": null
+      },
+      "summary_en": "Some booking listings show a swimming pool, but other sources list none. Hot tub, spa and fitness center are also listed.",
+      "summary_es": "Algunos listados de reserva muestran piscina, pero otras fuentes no mencionan ninguna. También figuran jacuzzi, spa y gimnasio.",
+      "sources": [
+        "https://www.zenhotels.com/hotel/en-us/faroe_islands/torshavn/pool/",
+        "https://www.trivago.com/en-US/oar/hotel-f%C3%B8royar-t%C3%B3rshavn?search=100-195791",
+        "https://www.google.com/travel/hotels/t%C3%B3rshavn-hotels",
+        "https://www.booking.com/city/fo/torshavn.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

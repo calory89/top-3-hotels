@@ -1,0 +1,99 @@
+{
+  "slug": "arequipa-peru",
+  "city": "Arequipa",
+  "country": "Peru",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Garden pool with a hot-water jacuzzi and a sauna, although guests often find the water cold.",
+  "bestReason_es": "Piscina en un jardín con jacuzzi de agua caliente y sauna, aunque los huéspedes suelen encontrar el agua fría.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Wyndham Costa del Sol Arequipa",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": false,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Jacuzzi with hot water",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool set in the hotel's garden, with a hot-water jacuzzi and a sauna. Several guests report that the pool water is too cold.",
+      "summary_es": "Piscina exterior en el jardín del hotel, con jacuzzi de agua caliente y sauna. Varios huéspedes indican que el agua de la piscina está demasiado fría.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Arequipa/Hotels/pool",
+        "https://www.travelmyth.co.uk/Arequipa/Hotels/pool-five_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Casa Andina Select Arequipa Plaza",
+      "stars": 4,
+      "area": "Plaza de Armas",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop pool on the fifth floor, next to a sauna room, with views of the surroundings. Guests often find the water cold and mention periods of maintenance.",
+      "summary_es": "Piscina en la azotea, en la quinta planta, junto a una sauna con vistas al entorno. Los huéspedes suelen encontrar el agua fría y mencionan periodos de mantenimiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Arequipa/Hotels/pool",
+        "https://www.travelmyth.co.uk/Arequipa/Hotels/pool-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Boutique Villa Elisa",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Lounge chairs"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool surrounded by greenery, with lounge chairs. Listed as a heated pool.",
+      "summary_es": "Piscina exterior rodeada de vegetación, con tumbonas. Figura como piscina climatizada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Arequipa/Hotels/pool",
+        "https://www.travelmyth.co.uk/Arequipa/Hotels/pool-three_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

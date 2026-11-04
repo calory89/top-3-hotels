@@ -1,0 +1,80 @@
+{
+  "slug": "amiens-france",
+  "city": "Amiens",
+  "country": "France",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool in a vaulted cellar, with a spa and Turkish steam bath in the city centre.",
+  "bestReason_es": "Piscina cubierta climatizada en una bodega abovedada, con spa y baño turco en el centro de la ciudad.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Une maison en ville Hypercentre - Spa",
+      "stars": 4,
+      "area": "Hypercentre",
+      "bookingUrl": null,
+      "website": "https://unemaisonspa.hotelamiens.org/fr/",
+      "pool": {
+        "kind": [
+          "indoor",
+          "plunge"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Turkish steam bath",
+          "Garden",
+          "Massage packages"
+        ],
+        "access": "Extra fee for the spa and pool"
+      },
+      "summary_en": "Small heated indoor plunge pool in the spa area of a bed and breakfast in the city centre. The spa costs extra, and some guests mention the water temperature.",
+      "summary_es": "Pequeña piscina cubierta climatizada en la zona de spa de un bed and breakfast en el centro de la ciudad. El spa tiene un coste adicional y algunos huéspedes comentan la temperatura del agua.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Amiens/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Amiens/Hotels/pool",
+        "https://en.planetofhotels.com/france/amiens/une-maison-en-ville",
+        "https://www.hotel.com.au/amiens/4-star-amiens-hotels.htm",
+        "https://unemaisonspa.hotelamiens.org/fr/",
+        "https://nuitenville.com/hebergement/amiens/une-maison-en-ville-hypercentre-spa/644610"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "DOMITYS - L'Edito",
+      "stars": null,
+      "area": "Quartier de la Hotoie",
+      "bookingUrl": null,
+      "website": "https://www.domitys.fr/residence-services-senior/hauts-de-france/somme-80/amiens-ledito-80",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Fitness room"
+        ],
+        "access": "Free access for residents"
+      },
+      "summary_en": "Indoor pool in an aparthotel-style senior residence near the Hotoie park. The operator states that the pool is freely accessible.",
+      "summary_es": "Piscina cubierta en una residencia con estilo de aparthotel para personas mayores, cerca del parque de la Hotoie. El operador indica que la piscina es de acceso libre.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Amiens/Hotels/pool-indoor_pool",
+        "https://www.domitys.fr/residence-services-senior/hauts-de-france/somme-80/amiens-ledito-80",
+        "https://www.guestreservations.com/domitys-ledito/booking",
+        "https://www.leguidedupatrimoine.com/residence-seniors/domitys-edito"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

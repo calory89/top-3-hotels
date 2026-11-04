@@ -1,0 +1,101 @@
+{
+  "slug": "taichung-taiwan",
+  "city": "Taichung",
+  "country": "Taiwan",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated pool with a 25-metre lane, open all season within the ALFA Club facilities.",
+  "bestReason_es": "Piscina cubierta climatizada con un carril de 25 metros, abierta todo el año dentro de las instalaciones del ALFA Club.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Windsor Hotel Taichung",
+      "stars": 5,
+      "area": "Xitun",
+      "bookingUrl": "https://www.booking.com/hotel/tw/windsor-hotel-taichung.html",
+      "website": "https://www.windsortaiwan.com/en/club",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "All season",
+        "extras": [
+          "Sauna",
+          "Steam room",
+          "Hot tub"
+        ],
+        "access": "Free for guests (sources differ on adults-only versus a children's pool)"
+      },
+      "summary_en": "Heated indoor pool with a 25-metre swimming lane and an 18-metre training lane. It sits within the hotel's ALFA Club, which also has a sauna and steam room.",
+      "summary_es": "Piscina cubierta climatizada con un carril de natación de 25 metros y otro de entrenamiento de 18 metros. Forma parte del ALFA Club del hotel, que también cuenta con sauna y baño de vapor.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Taichung/Hotels/pool-five_star",
+        "https://www.booking.com/fivestars/city/tw/tai-chung.html",
+        "https://www.booking.com/hotel/tw/windsor-hotel-taichung.html",
+        "https://www.windsortaiwan.com/en/club",
+        "https://www.tripadvisor.com/Hotel_Feature-g13808534-d671048-zft16304-Windsor_Hotel_Taichung.html",
+        "https://windsor-hotel-taichung.bookstaygo.com/"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "HUAN Serviced Residence",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "infinity"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Views from the 21st floor"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop infinity pool on the 21st floor with city views and soft music. Guest reviews are mixed on the water temperature.",
+      "summary_es": "Piscina infinita en la azotea, en la planta 21, con vistas a la ciudad y música suave. Las opiniones de los huéspedes son dispares sobre la temperatura del agua.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Taichung/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Taichung/Hotels/HUAN-Serviced-Residence_tmid2189867"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Goya Spring Resort",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Children's pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Listed with a children's pool. No further details on the pool were confirmed.",
+      "summary_es": "Consta una piscina infantil. No se han confirmado más detalles sobre la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Taichung/Hotels/pool-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

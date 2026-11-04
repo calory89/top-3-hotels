@@ -1,0 +1,113 @@
+{
+  "slug": "berlin-germany",
+  "city": "Berlin",
+  "country": "Germany",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated 18 m lap pool with sauna and steam facilities, free for hotel guests.",
+  "bestReason_es": "Piscina cubierta climatizada de 18 m, con sauna y baño de vapor, de uso gratuito para huéspedes.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "PULLMAN Berlin Schweizerhof - City Center, Zoo und Kurfürstendamm",
+      "stars": 5,
+      "area": "Mitte",
+      "bookingUrl": "https://www.booking.com/hotel/de/berlin-schweizerhof.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "lap"
+        ],
+        "lengthM": 18,
+        "heated": true,
+        "hours": "06:30-21:00",
+        "seasonal": null,
+        "extras": [
+          "Sun terrace",
+          "Sauna",
+          "Steam bath",
+          "Turkish bath",
+          "Fit and Spa Lounge"
+        ],
+        "access": "Fit and Spa Lounge available to hotel guests at no additional cost"
+      },
+      "summary_en": "An 18 m indoor lap pool in the Fit and Spa Lounge, open daily from 6:30 to 21:00. Some reviewers say the water was not heated.",
+      "summary_es": "Piscina cubierta de 18 m de largo en el Fit and Spa Lounge, abierta a diario de 6:30 a 21:00. Algunos huéspedes indican que el agua no estaba climatizada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Berlin/Hotels/pool",
+        "https://www.travelmyth.co.uk/Berlin/Hotels/pool-five_star",
+        "https://www.booking.com/hotel/de/berlin-schweizerhof.html",
+        "https://www.hotels.com/ho186595/pullman-berlin-schweizerhof-berlin-germany/",
+        "https://www.berlin-hotels.org/en/property/pullman-berlin-schweizerhof.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "centrovital Hotel Berlin",
+      "stars": 4,
+      "area": "Spandau",
+      "bookingUrl": "https://www.booking.com/hotel/de/centrovital.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Turkish steam bath",
+          "Hot tub",
+          "Spa and sports club"
+        ],
+        "access": null
+      },
+      "summary_en": "A heated indoor pool inside a spa and sports club, with six saunas on site. Guests often mention the spa and pool area.",
+      "summary_es": "Piscina cubierta climatizada dentro de un club de spa y deporte, con seis saunas en el hotel. Los huéspedes suelen mencionar la zona de spa y piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Berlin/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/de/centrovital.html",
+        "https://centrovital.berlinehotel.com/en/",
+        "https://centrovital.hotelsofberlin.net/en/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "HOLI DAY SPA 2-Bett Zimmer App 3",
+      "stars": 3,
+      "area": "Reinickendorf",
+      "bookingUrl": "https://www.booking.com/hotel/de/holi-day-spa-doppelzimmer-3.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Turkish bath"
+        ],
+        "access": null
+      },
+      "summary_en": "A heated indoor pool at a renovated 3-star guest house in Waidmannslust. Sauna and Turkish bath are also listed.",
+      "summary_es": "Piscina cubierta climatizada en una casa de huéspedes reformada de 3 estrellas en Waidmannslust. También figuran sauna y baño turco.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Berlin/Hotels/pool-three_star",
+        "https://www.booking.com/hotel/de/holi-day-spa-doppelzimmer-3.html",
+        "https://www.berlin-hotels.org/en/property/holi-day-spa-doppelzimmer-3.html",
+        "https://www.hotelin-berlin.de/de/property/holi-day-spa-doppelzimmer-3.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

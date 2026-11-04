@@ -1,0 +1,82 @@
+{
+  "slug": "segovia-spain",
+  "city": "Segovia",
+  "country": "Spain",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Outdoor pool with city views plus a heated indoor pool with sauna, used seasonally and in winter at set hours.",
+  "bestReason_es": "Piscina exterior con vistas a la ciudad y piscina cubierta climatizada con sauna, con uso de verano y horario limitado en invierno.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Parador de Segovia",
+      "stars": 4,
+      "area": "Carretera de Valladolid",
+      "bookingUrl": "https://www.booking.com/hotel/es/parador-de-turismo-de-segovia.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "10:00-20:30 (outdoor pool, June to September)",
+        "seasonal": "Outdoor pool June to September; heated indoor pool open in winter at limited times",
+        "extras": [
+          "Sauna",
+          "Solarium",
+          "Panoramic views of the city",
+          "Gardens"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool in the hotel gardens with views of the historic skyline. A heated indoor pool with sauna is available in winter.",
+      "summary_es": "Piscina exterior en los jardines del hotel con vistas al perfil histórico de la ciudad. En invierno hay una piscina cubierta climatizada con sauna.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Segovia/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Segovia/Hotels/pool",
+        "https://www.booking.com/hotel/es/parador-de-turismo-de-segovia.html",
+        "https://www.booking.com/hotel/es/parador-de-turismo-de-segovia.en-gb.html",
+        "https://www.google.es/travel/hotels/entity/CgsIkZ2DnZfN-bG8ARAB"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Cándido",
+      "stars": 4,
+      "area": "Avenida Gerardo Diego",
+      "bookingUrl": "https://www.booking.com/hotel/es/candido.html",
+      "website": "https://www.candidohotel.es/en/home",
+      "pool": {
+        "kind": [
+          "outdoor",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Outdoor pool during the summer season",
+        "extras": [
+          "Children's pool",
+          "Lifeguard service",
+          "Spa with hot tub and sauna"
+        ],
+        "access": "Spa and indoor pool available for a fee, Wednesday to Sunday"
+      },
+      "summary_en": "Large outdoor pool with a separate children's pool, used in summer. The spa has an indoor heated pool that carries an extra charge.",
+      "summary_es": "Piscina exterior grande con piscina infantil separada, de uso en verano. El spa cuenta con una piscina interior climatizada con cargo adicional.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Segovia/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/es/candido.html",
+        "https://www.hotelcandidosegovia.com/",
+        "https://www.candidohotel.es/en/home"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

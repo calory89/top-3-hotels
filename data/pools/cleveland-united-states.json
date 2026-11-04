@@ -1,0 +1,105 @@
+{
+  "slug": "cleveland-united-states",
+  "city": "Cleveland",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Heated indoor pool open year-round from early morning, with sun loungers.",
+  "bestReason_es": "Piscina cubierta climatizada, abierta todo el año desde la mañana temprano, con tumbonas.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hilton Cleveland Downtown",
+      "stars": 4,
+      "area": "Downtown",
+      "bookingUrl": "https://www.booking.com/hotel/us/hilton-cleveland-downtown.html",
+      "website": "https://www.hilton.com/en/hotels/cledohh-hilton-cleveland-downtown/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": "06:00-22:00",
+        "seasonal": "Year-round (indoor)",
+        "extras": [
+          "Pool and beach towels",
+          "Fitness centre nearby in the hotel"
+        ],
+        "access": "Guests"
+      },
+      "summary_en": "Indoor swimming pool at a 4-star downtown hotel connected to the Huntington Convention Center. Guest reviews mention families enjoying the pool.",
+      "summary_es": "Piscina cubierta en un hotel de 4 estrellas en el centro, conectado con el Huntington Convention Center. Los huéspedes con niños mencionan que disfrutaron de la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cleveland/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/us/hilton-cleveland-downtown.html",
+        "https://www.hilton.com/en/hotels/cledohh-hilton-cleveland-downtown/",
+        "https://www.hotelplanner.com/Hotels/2066-Pool-Hotels-in-Cleveland-OH",
+        "https://www.orbitz.com/Cleveland-Hotels-Hilton-Cleveland-Downtown.h13304695.Hotel-Information"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Drury Plaza Hotel Cleveland Downtown",
+      "stars": 4,
+      "area": "Downtown",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Year-round (indoor)",
+        "extras": [
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool and hot tub at a 4-star downtown hotel. Guests with children mention the pool as a family amenity.",
+      "summary_es": "Piscina cubierta y jacuzzi en un hotel de 4 estrellas en el centro. Los huéspedes con niños destacan la piscina como una instalación para familias.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cleveland/Hotels/pool-four_star",
+        "https://trip101.com/article/cleveland-hotels-with-pools"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Residence Inn by Marriott Cleveland University Circle/Medical Center",
+      "stars": 3,
+      "area": "University Circle",
+      "bookingUrl": null,
+      "website": "http://www.marriott.com/hotels/travel/cleuv-residence-inn-cleveland-university-circle-medical-center/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "From 06:00",
+        "seasonal": "Year-round",
+        "extras": [
+          "Sun loungers or beach chairs"
+        ],
+        "access": "Guests have access"
+      },
+      "summary_en": "Heated indoor pool open year-round from 6am, with sun loungers. Reviews describe the pool as a pleasant spot for families.",
+      "summary_es": "Piscina cubierta climatizada, abierta todo el año desde las 6:00, con tumbonas. Las opiniones describen la piscina como un lugar agradable para familias.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cleveland/Hotels/pool-three_star",
+        "https://www.sleephotelscleveland.com/residence-inn-4674799-en",
+        "https://residence-inn-by-marriott-university-circle.clevelandtophotels.com/en/",
+        "https://www.hotels.com/ho1113281632/residence-inn-by-marriott-cleveland-university-circle-medical-center-cleveland-united-states-of-america/",
+        "https://www.universitycircle.org/destinations/residence-inn-by-marriott",
+        "https://residencebycenterinn.hotelcleveland.org/en/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

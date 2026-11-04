@@ -1,0 +1,112 @@
+{
+  "slug": "brescia-italy",
+  "city": "Brescia",
+  "country": "Italy",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor pool usable all year, plus a seasonal outdoor pool with a pool bar.",
+  "bestReason_es": "Piscina cubierta utilizable todo el año y piscina exterior de temporada con bar de piscina.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Santellone Lifestyle Resort",
+      "stars": 4,
+      "area": "Villaggio Badia",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "10:00-19:00",
+        "seasonal": "Outdoor pool open June to September",
+        "extras": [
+          "Pool bar",
+          "Sun loungers",
+          "Pool umbrellas",
+          "Shallow end",
+          "Sauna and steam room"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool for year-round swimming, plus a seasonal outdoor pool with loungers and a pool bar. Pool access is listed from 10:00 to 19:00.",
+      "summary_es": "Piscina cubierta para nadar todo el año y piscina exterior de temporada con tumbonas y bar de piscina. El acceso a la piscina figura de 10:00 a 19:00.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Brescia/Hotels/pool-four_star",
+        "https://www.hotels.com/ho233444/santellone-resort-brescia-italy/",
+        "https://lookup.hotels.com/ho233444/santellone-resort-brescia-italy",
+        "https://www.icastelli.net/en/santellone-resort-events-wellness",
+        "https://en.planetofhotels.com/italy/brescia/santellone-resort-events-wellness"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "DoubleTree by Hilton Brescia",
+      "stars": 4,
+      "area": "Viale Europa",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": "09:00-19:00",
+        "seasonal": null,
+        "extras": [
+          "Pool bar",
+          "Sun loungers",
+          "Sun umbrellas"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool with sun loungers, umbrellas and a poolside bar. Guest reports mention hours of about 9:00 to 19:00 and occasional maintenance closures.",
+      "summary_es": "Piscina exterior con tumbonas, sombrillas y bar junto a la piscina. Según los huéspedes, el horario ronda las 9:00 a 19:00 y a veces cierra por mantenimiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Brescia/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Brescia/Hotels/pool",
+        "https://www.budgetyourtrip.com/hotels/italy/brescia-3181554-t_luxury"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Regal Residence",
+      "stars": 3,
+      "area": "Viale Europa",
+      "bookingUrl": "https://www.booking.com/hotel/it/regal-residence.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Seasonal",
+        "extras": [
+          "Sun loungers",
+          "Sun terrace",
+          "Solarium"
+        ],
+        "access": "Listed as free on Booking.com"
+      },
+      "summary_en": "Seasonal panoramic pool on the top floor with views over Brescia. Booking.com lists the outdoor pool as free.",
+      "summary_es": "Piscina panorámica de temporada en la última planta, con vistas a Brescia. Booking.com indica que la piscina exterior es gratuita.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Brescia/Hotels/pool-three_star",
+        "https://www.booking.com/hotel/it/regal-residence.html",
+        "https://regalresidence.hotelbrescia.org/us/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

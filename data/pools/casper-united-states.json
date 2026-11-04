@@ -1,0 +1,46 @@
+{
+  "slug": "casper-united-states",
+  "city": "Casper",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Heated indoor pool open year-round for registered guests.",
+  "bestReason_es": "Piscina interior climatizada, abierta todo el año para huéspedes registrados.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": null,
+    "standard": null,
+    "budget": {
+      "hotel": "Hyatt Place Casper",
+      "stars": 3,
+      "area": "Near downtown Casper",
+      "bookingUrl": null,
+      "website": "https://www.hyatt.com/hyatt-place/en-US/cprzc-hyatt-place-casper",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "24-hour fitness center",
+          "Outdoor patio with fire pit"
+        ],
+        "access": "Available to registered guests"
+      },
+      "summary_en": "Heated indoor pool that the hotel keeps open year-round. Guests also have a 24-hour fitness center.",
+      "summary_es": "Piscina interior climatizada que el hotel mantiene abierta todo el año. Los huéspedes también disponen de un gimnasio abierto las 24 horas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Casper/Hotels/pool-four_star",
+        "https://www.hyatt.com/hyatt-place/en-US/cprzc-hyatt-place-casper",
+        "https://www.hyatt.com/hyatt-place/en-US/cprzc-hyatt-place-casper/faqs",
+        "https://id.hotels.com/en/ho3757492320/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

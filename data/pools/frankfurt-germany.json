@@ -1,0 +1,79 @@
+{
+  "slug": "frankfurt-germany",
+  "city": "Frankfurt",
+  "country": "Germany",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Large heated indoor pool with lap lanes at a 5-star hotel near Opera Square.",
+  "bestReason_es": "Gran piscina cubierta climatizada con calles de natación, en un hotel de 5 estrellas junto a la Ópera.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Sofitel Frankfurt Opera",
+      "stars": 5,
+      "area": "Innenstadt",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa centre",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Large heated indoor pool with lap lanes, next to the hotel's spa centre. Guests describe the pool as enormous.",
+      "summary_es": "Piscina cubierta climatizada y grande, con calles de natación, junto al centro de spa del hotel. Los huéspedes la describen como enorme.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Frankfurt/Hotels/pool-five_star",
+        "https://www.travelmyth.com/Frankfurt/Hotels/five_star-indoor_pool",
+        "https://www.travelmyth.com/Frankfurt-am-Main/Hotels/five_star-pool",
+        "https://www.booking.com/fivestars/city/de/frankfurt-am-main.html",
+        "https://www.trip.com/hotels/star5/city/de/frankfurt.html"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Radisson Blu Hotel Frankfurt",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sun loungers",
+          "Sauna"
+        ],
+        "access": "Free for guests, including the spa and pool"
+      },
+      "summary_en": "Heated rooftop pool with city skyline views, in the same top-floor wellness area as the fitness centre. Some guests find it smaller than expected.",
+      "summary_es": "Piscina climatizada en la azotea con vistas al skyline de la ciudad, en la misma zona de bienestar de la planta superior que el gimnasio. Algunos huéspedes la encuentran más pequeña de lo esperado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Frankfurt/Hotels/pool-four_star",
+        "https://www.travelmyth.com/Frankfurt-am-Main/Hotels/Radisson-Blu-Hotel-Frankfurt_tmid217770",
+        "https://www.travelmyth.com/Frankfurt-am-Main/Hotels/rooftop_pool",
+        "https://www.hotels.com/ho236069/radisson-blu-hotel-frankfurt-frankfurt-germany/?pos=HCOM_US&locale=en_US",
+        "https://www.momondo.com/hotels/frankfurt/Radisson-Blu-Hotel-Frankfurt-am-Main.mhd315922.ksp"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

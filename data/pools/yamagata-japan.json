@@ -1,0 +1,71 @@
+{
+  "slug": "yamagata-japan",
+  "city": "Yamagata",
+  "country": "Japan",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Seasonal indoor pool at a Zao Onsen hotel with on-site hot spring baths, the only pool hotel with a 4-star rating I could confirm in the city.",
+  "bestReason_es": "Piscina cubierta de temporada en un hotel de Zao Onsen con baños termales propios, el único hotel con piscina y 4 estrellas que pude confirmar en la ciudad.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Takamiya Hotel Rurikura Resort",
+      "stars": 4,
+      "area": "Zao Onsen",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Seasonal, dates not confirmed",
+        "extras": [
+          "On-site hot spring baths",
+          "Ski-to-door access"
+        ],
+        "access": null
+      },
+      "summary_en": "Seasonal indoor swimming pool at a Zao Onsen resort hotel. Guests also have on-site hot spring baths.",
+      "summary_es": "Piscina cubierta de temporada en un hotel resort de Zao Onsen. Los huéspedes también disponen de baños termales en el propio hotel.",
+      "sources": [
+        "https://www.trivago.com/en-US/odr/hotels-yamagata-japan?search=200-72380",
+        "https://www.cozycozy.com/gb/yamagata-hotels"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Sakaiya Mori No Hotel Wald Berg",
+      "stars": 2.5,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Jacuzzi",
+          "Sauna",
+          "Bar"
+        ],
+        "access": null
+      },
+      "summary_en": "Lodge with a swimming pool, jacuzzi and sauna. Pool type and opening hours are not published in the sources.",
+      "summary_es": "Alojamiento con piscina, jacuzzi y sauna. Las fuentes no indican el tipo de piscina ni el horario.",
+      "sources": [
+        "https://www.cozycozy.com/gb/yamagata-hotels",
+        "https://www.cozycozy.com/us/yamagata-hotels"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

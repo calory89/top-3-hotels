@@ -1,0 +1,105 @@
+{
+  "slug": "appleton-united-states",
+  "city": "Appleton",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool with a hot tub and sauna, open all year.",
+  "bestReason_es": "Piscina cubierta climatizada con jacuzzi y sauna, abierta todo el año.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hilton Appleton Paper Valley",
+      "stars": 4,
+      "area": "Downtown Appleton",
+      "bookingUrl": "https://www.booking.com/hotel/us/hilton-appleton-paper-valley.html",
+      "website": "https://www.hilton.com/en/hotels/atwpvhh-hilton-appleton-paper-valley/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Open all year",
+        "extras": [
+          "Hot tub",
+          "Sauna",
+          "Sun loungers"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool in the downtown hotel, with a hot tub and sauna next to it. Reviews on Travelmyth mention the size of the pool area and the hot tub.",
+      "summary_es": "Piscina cubierta climatizada en el hotel del centro, con jacuzzi y sauna cercanos. Las opiniones en Travelmyth destacan el tamaño de la zona de la piscina y del jacuzzi.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Appleton/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Appleton/Hotels/pool",
+        "https://www.hrs.com/en/hotel/371877",
+        "https://radisson-paper-valley.hotelsofwisconsin.com/en/",
+        "https://www.booking.com/hotel/us/hilton-appleton-paper-valley.html",
+        "https://www.hilton.com/en/hotels/atwpvhh-hilton-appleton-paper-valley/",
+        "https://www.trivago.com/en-US/odr/hotels-appleton-wisconsin?search=200-15040"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "DoubleTree by Hilton Appleton",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool with a hot tub, listed among the 4-star hotels with a pool in Appleton. Guest reviews describe the pool area as spacious and suited to families.",
+      "summary_es": "Piscina cubierta con jacuzzi, incluida entre los hoteles de 4 estrellas con piscina en Appleton. Las opiniones describen la zona de la piscina como amplia y adecuada para familias.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Appleton/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Appleton/Hotels/pool",
+        "https://www.booking.com/fourstars/city/us/appleton.html",
+        "https://www.expedia.com/Appleton-Hotels-Luxury-Hotel.0-0-d6059808-tLuxuryHotel.Travel-Guide-Filter-Hotels"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Fairfield Inn & Suites by Marriott Appleton",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Indoor pool that Travelmyth lists as heated, at a 3-star hotel. Few other pool details are published.",
+      "summary_es": "Piscina cubierta que Travelmyth indica como climatizada, en un hotel de 3 estrellas. Se publican pocos otros detalles sobre la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Appleton/Hotels/pool-three_star",
+        "https://www.travelmyth.co.uk/Appleton/Hotels/pool",
+        "https://www.booking.com/threestars/city/us/appleton.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

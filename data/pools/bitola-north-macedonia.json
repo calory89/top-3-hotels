@@ -1,0 +1,79 @@
+{
+  "slug": "bitola-north-macedonia",
+  "city": "Bitola",
+  "country": "North Macedonia",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor pool and spa at the only 4-star hotel with a listed pool in Bitola.",
+  "bestReason_es": "Piscina cubierta y spa en el único hotel de 4 estrellas con piscina registrado en Bitola.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Epinal - Bitola",
+      "stars": 4,
+      "area": "Shirok Sokak",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa",
+          "Honeymoon package"
+        ],
+        "access": null
+      },
+      "summary_en": "Listed on Travelmyth with an indoor pool and a spa. The hotel is on Shirok Sokak in central Bitola.",
+      "summary_es": "Aparece en Travelmyth con piscina cubierta y spa. El hotel está en Shirok Sokak, en el centro de Bitola.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bitola/Hotels/pool",
+        "https://www.travelmyth.co.uk/Bitola/Hotels/pool-four_star",
+        "https://www.travelocity.com/es/Trnovo-Hoteles.d708968498513518592.Guia-Viajes-Hoteles"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Hotel Sumski Feneri",
+      "stars": 3,
+      "area": "Trnovo",
+      "bookingUrl": "https://www.booking.com/hotel/mk/sumski-feneri.html",
+      "website": "https://sumskifeneri.com/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Spa",
+          "Sun deck",
+          "Terrace"
+        ],
+        "access": null
+      },
+      "summary_en": "Listed with an indoor pool, sauna and spa in Trnovo, near Bitola. Some other listings state the hotel has no pool.",
+      "summary_es": "Figura con piscina cubierta, sauna y spa en Trnovo, cerca de Bitola. Otros listados indican que el hotel no tiene piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bitola/Hotels/pool-three_star",
+        "https://www.hotelscombined.com/Hotel/Hotel_Sumski_Feneri.htm",
+        "https://hotel-sumski-feneri.macedonia-hotels.com/en/",
+        "https://momondo.com/hotels/bitola/Hotel-Sumski-Feneri.mhd252161.ksp",
+        "https://www.booking.com/hotel/mk/sumski-feneri.html",
+        "https://destinia.com/en/hotels/europe/macedonia/bitola/bitola/sumski-feneri/ho-218059"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

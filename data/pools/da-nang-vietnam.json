@@ -1,0 +1,110 @@
+{
+  "slug": "da-nang-vietnam",
+  "city": "Da Nang",
+  "country": "Vietnam",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated infinity pool and a long pool beside the beach at a 5-star resort.",
+  "bestReason_es": "Piscina infinita climatizada y piscina larga junto a la playa, en un resort de 5 estrellas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "InterContinental Danang Sun Peninsula Resort by IHG",
+      "stars": 5,
+      "area": "Son Tra",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "infinity",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Jacuzzi pool",
+          "Loungers",
+          "Private beach access"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated infinity pool and a long pool, plus a separate Jacuzzi pool with beach views. Guests also have access to a private beach.",
+      "summary_es": "Piscina infinita climatizada y una piscina larga, además de un jacuzzi separado con vistas a la playa. Los huéspedes también tienen acceso a una playa privada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Da-Nang/Hotels/pool",
+        "https://sg.trip.com/hotels/star5/city/vn/da-nang.html",
+        "https://www.danang-hotels.com/en/5-stars/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Diamond Sea Hotel",
+      "stars": 4,
+      "area": "My Khe Beach",
+      "bookingUrl": "https://www.booking.com/hotel/vn/diamond-sea.html",
+      "website": "https://diamondseahotel.com/",
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sky bar",
+          "Sea views",
+          "Playroom for young children"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop pool with sea views, across from My Khe Beach. The hotel also has a sky bar.",
+      "summary_es": "Piscina en la azotea con vistas al mar, frente a la playa My Khe. El hotel también tiene un bar en las alturas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Da-Nang/Hotels/pool-four_star",
+        "https://diamondseahotel.com/",
+        "https://www.booking.com/hotel/vn/diamond-sea.html",
+        "https://zh.hotels.com/ho505883/zuan-shi-hai-jiu-dian-xian-gang-yue-nan"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Eco Green Boutique Hotel Da Nang",
+      "stars": 3,
+      "area": "Ngu Hanh Son",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "06:00-21:00",
+        "seasonal": "Year-round",
+        "extras": [
+          "Jacuzzi",
+          "Children's pool",
+          "Pool bar"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool with a jacuzzi and a children's pool. Open from 06:00 to 21:00.",
+      "summary_es": "Piscina cubierta climatizada con jacuzzi y piscina para niños. Abierta de 06:00 a 21:00.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Da-Nang/Hotels/pool-three_star",
+        "https://www.travelmyth.com/Da-Nang/Hotels/heated_pool",
+        "https://www.hotels.com/ho633210912/eco-green-boutique-da-nang-vietnam/",
+        "https://www.expedia.com/Da-Nang-Hotels-Eco-Green-Boutique.h19756591.Hotel-Information"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

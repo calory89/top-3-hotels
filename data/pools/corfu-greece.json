@@ -1,0 +1,112 @@
+{
+  "slug": "corfu-greece",
+  "city": "Corfu",
+  "country": "Greece",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Infinity pool over the Ionian Sea plus a heated indoor pool in the spa, with spa facilities free to use.",
+  "bestReason_es": "Piscina infinita sobre el mar Jónico y piscina cubierta climatizada en el spa, cuyas instalaciones son gratuitas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Kontokali Bay Resort & Spa",
+      "stars": 5,
+      "area": "Kontokali",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "infinity",
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Saltwater pool",
+          "Kids' pool",
+          "Hammam",
+          "Sauna",
+          "Hot tub"
+        ],
+        "access": "Spa and indoor heated pool free to use"
+      },
+      "summary_en": "A saltwater infinity pool faces the Ionian Sea, and an indoor heated pool sits inside the spa. A kids' pool is also available.",
+      "summary_es": "Una piscina infinita de agua salada da al mar Jónico, y una piscina cubierta climatizada se encuentra en el spa. También hay piscina infantil.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Corfu/Hotels/pool-five_star",
+        "https://www.travelmyth.com/Kontokali/Hotels/Kontokali-Bay-Resort-Spa_tmid155870",
+        "https://www.expedia.co.uk/Corfu-Hotels-Kontokali-Bay-Resort-Spa.h1142604.Hotel-Information",
+        "https://travel.usnews.com/hotels/review-kontokali_bay_resort_spa-corfu-greece-44695/",
+        "https://resorthotel.co.uk/hotel/kontokalibay",
+        "https://www.priceline.com/hotel-deals/en-us/P5000497091/H2066603/kontokali-bay-resort-spa.ssp"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Aeolos Beach Resort",
+      "stars": 4,
+      "area": "Gastouri",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "infinity",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Children's pool",
+          "Panoramic view pool",
+          "Beachfront setting"
+        ],
+        "access": null
+      },
+      "summary_en": "An infinity pool and a children's pool at a beachfront resort on Corfu's southeast coast. Guests describe the pools as excellent.",
+      "summary_es": "Una piscina infinita y una piscina infantil en un complejo frente a la playa, en la costa sureste de Corfú. Los huéspedes describen las piscinas como excelentes.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Corfu/Hotels/pool-four_star",
+        "https://www.korfuhotels.com/en/property/aeolos-beach-resort-perama.html",
+        "https://aeolosbeach.beachresort.net/",
+        "https://aeolosbeach.resorthotel.me/us/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Erofili Hotel",
+      "stars": 3,
+      "area": "Kavos",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sun beds",
+          "Panoramic sea views"
+        ],
+        "access": null
+      },
+      "summary_en": "A large outdoor pool with panoramic views over the Ionian Sea, near a quiet beach in Kavos.",
+      "summary_es": "Una piscina exterior grande con vistas panorámicas al mar Jónico, cerca de una playa tranquila en Kavos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Corfu/Hotels/pool-three_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

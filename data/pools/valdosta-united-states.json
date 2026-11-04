@@ -1,0 +1,71 @@
+{
+  "slug": "valdosta-united-states",
+  "city": "Valdosta",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Indoor and outdoor pools plus a hot tub, the most complete pool setup in the sources checked.",
+  "bestReason_es": "Piscinas cubierta y exterior, además de jacuzzi; la oferta de piscina más completa entre las fuentes consultadas.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Sleep Inn & Suites Valdosta Mall Area",
+      "stars": 4,
+      "area": "Near Interstate 75",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Outdoor pool at a hotel near Interstate 75. Guest reviews on the pool are limited.",
+      "summary_es": "Piscina exterior en un hotel cercano a la Interestatal 75. Las opiniones sobre la piscina son escasas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Valdosta/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Valdosta/Hotels/pool"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Drury Plaza Hotel Valdosta",
+      "stars": 3,
+      "area": "Adjacent to Valdosta Mall",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor and outdoor pools plus a hot tub, located next to Valdosta Mall.",
+      "summary_es": "Piscinas cubierta y exterior y jacuzzi, junto al centro comercial Valdosta Mall.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Valdosta/Hotels/pool-three_star",
+        "https://www.travelmyth.co.uk/Valdosta/Hotels/pool",
+        "https://us.trip.com/hotels/swimming-pool/city/us/valdosta.html",
+        "https://www.booking.com/city/us/valdosta.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

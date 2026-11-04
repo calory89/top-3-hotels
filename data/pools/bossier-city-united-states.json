@@ -1,0 +1,101 @@
+{
+  "slug": "bossier-city-united-states",
+  "city": "Bossier City",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Indoor heated pool that guests can use year-round, which beats the seasonal outdoor pools in the city.",
+  "bestReason_es": "Piscina cubierta y climatizada, disponible todo el año, frente a las piscinas exteriores de temporada de la ciudad.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Margaritaville Resort Casino",
+      "stars": 4,
+      "area": "Red River riverfront",
+      "bookingUrl": "https://www.booking.com/hotel/us/margaritaville-resort-casino.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Seasonal, dates not published",
+        "extras": [
+          "Pool bar",
+          "Hot tub"
+        ],
+        "access": "Adults only after 7:00 PM"
+      },
+      "summary_en": "Seasonal outdoor pool and hot tub on the Red River, with a pool bar. Adults only after 7 PM.",
+      "summary_es": "Piscina exterior de temporada y jacuzzi junto al río Rojo, con bar en la piscina. Solo para adultos después de las 19:00.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bossier-City/Hotels/pool-four_star",
+        "https://www.trivago.com/en-US/oar/margaritaville-resort-casino-bossier-city?search=100-2800230",
+        "https://www.booking.com/hotel/us/margaritaville-resort-casino.html",
+        "https://uk.hotels.com/ho436950/margaritaville-resort-casino-bossier-city-united-states-of-america/",
+        "https://www.travelocity.com/Shreveport-Hotels-Margaritaville-Resort-Casino.h6334931.Hotel-Information"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Comfort Suites Bossier City - Shreveport East",
+      "stars": 4,
+      "area": "East Texas Street, Bossier City",
+      "bookingUrl": "https://www.booking.com/hotel/us/hotel-east-texas-street-bossier-city.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "10:00-22:00",
+        "seasonal": "Open all year",
+        "extras": [],
+        "access": "For guests"
+      },
+      "summary_en": "Heated indoor pool open all year, with access listed from 10 AM to 10 PM.",
+      "summary_es": "Piscina cubierta climatizada, abierta todo el año, con acceso de 10:00 a 22:00.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bossier-City/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/us/hotel-east-texas-street-bossier-city.html",
+        "https://www.travelocity.com/Shreveport-Hotels-Comfort-Suites-Bossier-City-Shreveport.h5628154.Hotel-Information",
+        "https://www.hotels.com/ho425590/comfort-suites-bossier-city-shreveport-bossier-city-united-states-of-america/",
+        "https://www.trivago.com/en-US/oar/hotel-comfort-suites-bossier-city-shreveport-east?search=100-2617644",
+        "https://www.trip.com/hotels/bossier-city-hotel-detail-3176709/comfort-suites-bossier-city-shreveport-east/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Homewood Suites by Hilton Shreveport Bossier City, LA",
+      "stars": 3,
+      "area": "Near Louisiana Boardwalk",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Outdoor pool listed as heated, with a putting green on the property.",
+      "summary_es": "Piscina exterior con calefacción según el listado, y campo de minigolf en la propiedad.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bossier-City/Hotels/pool-three_star",
+        "https://www.trivago.com/en-US/odr/hotels-bossier-city-louisiana?search=200-14498"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

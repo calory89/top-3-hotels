@@ -1,0 +1,113 @@
+{
+  "slug": "pula-croatia",
+  "city": "Pula",
+  "country": "Croatia",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Infinity pool with sea views, plus indoor and heated pools.",
+  "bestReason_es": "Piscina infinita con vistas al mar, además de piscinas cubierta y climatizada.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Grand Hotel Brioni Pula, A Radisson Collection Hotel",
+      "stars": 5,
+      "area": "Verudela",
+      "bookingUrl": "https://www.booking.com/hotel/hr/brioni.html",
+      "website": "https://www.grandhotelbrioni.com/",
+      "pool": {
+        "kind": [
+          "infinity",
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa",
+          "Pool with views over the sea"
+        ],
+        "access": null
+      },
+      "summary_en": "The infinity pool overlooks the sea and sits alongside an indoor pool and a heated pool. Guests can also use the spa.",
+      "summary_es": "La piscina infinita da al mar y se encuentra junto a una piscina cubierta y otra climatizada. Los huéspedes también pueden usar el spa.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Pula/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Pula/Hotels/pool",
+        "https://www.booking.com/hotel/hr/brioni.html",
+        "https://www.grandhotelbrioni.com/",
+        "https://www.tripadvisor.com/Hotel_Feature-g295373-d506794-zft9169-Grand_Hotel_Brioni_Pula_A_Radisson_Collection_Hotel.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Park Plaza Histria Pula",
+      "stars": 4,
+      "area": "Verudela",
+      "bookingUrl": "https://www.booking.com/hotel/hr/park-plaza-histria-pula.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Outdoor pool is seasonal",
+        "extras": [
+          "Poolside bar",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool and outdoor pool, with the outdoor pool open seasonally. A poolside bar and a sauna are part of the facilities.",
+      "summary_es": "Piscinas cubierta y exterior; la exterior funciona por temporada. El complejo cuenta con bar junto a la piscina y sauna.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Pula/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/hr/park-plaza-histria-pula.html",
+        "https://www.hotelscombined.com/Hotel/Park_Plaza_Histria_Pula.htm",
+        "https://hotels.com/ho278835/park-plaza-histria-pula-pula-croatia",
+        "https://hotelivodic.com/budzet/hotel-park-plaza-histria-recenzija/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Park Plaza Arena Pula",
+      "stars": 3,
+      "area": "Verudela",
+      "bookingUrl": "https://www.booking.com/hotel/hr/park-pula.html",
+      "website": "https://www.arenahotels.com/en/hotel/park-plaza-arena",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Children's pool",
+          "Poolside bar",
+          "Sun loungers"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool with sea water, a children's pool, and a poolside bar with sun loungers.",
+      "summary_es": "Piscina exterior de agua de mar, piscina infantil y bar junto a la piscina con tumbonas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Pula/Hotels/pool-three_star",
+        "https://www.hotelscombined.com/Hotel/Park_Plaza_Arena_Pula.htm",
+        "https://uk.hotels.com/ho325795/park-plaza-arena-pula-pula-croatia/",
+        "https://www.booking.com/hotel/hr/park-pula.html",
+        "https://www.arenahotels.com/en/hotel/park-plaza-arena"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "slug": "aurora-united-states",
+  "city": "Aurora",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor and outdoor basins in a water park setting, with a lazy river and slides.",
+  "bestReason_es": "Conjunto de piscinas cubiertas y al aire libre dentro de un parque acuático, con río lento y toboganes.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Gaylord Rockies Resort & Convention Center",
+      "stars": 4,
+      "area": "Aurora (Gaylord Rockies Boulevard)",
+      "bookingUrl": "https://www.booking.com/hotel/us/gaylord-rockies-resort-convention-center.html",
+      "website": "https://www.marriott.com/en-us/hotels/dengr-gaylord-rockies-resort-and-convention-center/overview/",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Outdoor lazy river open seasonally",
+        "extras": [
+          "Lazy river",
+          "Water slides",
+          "Hot tub",
+          "Children's pool",
+          "Cabanas"
+        ],
+        "access": "Reservations required for the pool area, per guest reviews on Travelmyth"
+      },
+      "summary_en": "Water park style pool complex with indoor and outdoor basins, a lazy river and slides. Guest reviews describe the water as warm.",
+      "summary_es": "Complejo de piscinas estilo parque acuático, con vasos cubiertos y al aire libre, río lento y toboganes. Según las reseñas, el agua está templada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Aurora/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Aurora/Hotels/pool",
+        "https://www.booking.com/hotel/us/gaylord-rockies-resort-convention-center.html",
+        "https://www.marriott.com/en-us/hotels/dengr-gaylord-rockies-resort-and-convention-center/overview/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hyatt Regency Denver Anschutz Medical Campus",
+      "stars": 4,
+      "area": "Anschutz Medical Campus",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Heated outdoor pool next to the gym. Some guests find it small or busy at times.",
+      "summary_es": "Piscina exterior climatizada junto al gimnasio. Algunos huéspedes la encuentran pequeña o concurrida.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Aurora/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Aurora/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Residence Inn by Marriott Denver Aurora",
+      "stars": 3,
+      "area": "Heather Gardens, Aurora",
+      "bookingUrl": "https://www.booking.com/hotel/us/residence-inn-by-marriott-denver-aurora.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Indoor swimming pool at this Aurora extended-stay hotel, listed as heated on Travelmyth.",
+      "summary_es": "Piscina cubierta en este hotel de estancias prolongadas de Aurora, que Travelmyth indica como climatizada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Aurora/Hotels/pool-three_star",
+        "https://www.booking.com/hotel/us/residence-inn-by-marriott-denver-aurora.html",
+        "https://www.expedia.com/Denver-Hotels-Residence-Inn-By-Marriott-Denver-Aurora.h92505391.Hotel-Information"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

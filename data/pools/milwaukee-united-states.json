@@ -1,0 +1,103 @@
+{
+  "slug": "milwaukee-united-states",
+  "city": "Milwaukee",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool on the 23rd floor with views over downtown and Lake Michigan.",
+  "bestReason_es": "Piscina cubierta y climatizada en la planta 23, con vistas al centro y al lago Michigan.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "The Pfister Hotel",
+      "stars": 4,
+      "area": "Downtown",
+      "bookingUrl": "https://www.booking.com/hotel/us/the-pfister.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "rooftop"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Panoramic city and lake views",
+          "Rooftop bar nearby"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool on the 23rd floor, with views over downtown and Lake Michigan. Reviewers mention the pool is small for some guests.",
+      "summary_es": "Piscina cubierta y climatizada en la planta 23, con vistas al centro y al lago Michigan. Algunos huéspedes la consideran pequeña.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Milwaukee/Hotels/pool",
+        "https://www.travelmyth.co.uk/Milwaukee/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/us/the-pfister.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Drury Plaza Hotel Milwaukee Downtown",
+      "stars": 4,
+      "area": "Downtown",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Whirlpool"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool and whirlpool in a historic building in downtown Milwaukee. Some guests find the pool smaller than expected and would like later opening hours.",
+      "summary_es": "Piscina cubierta y jacuzzi en un edificio histórico del centro de Milwaukee. Algunos huéspedes la encuentran más pequeña de lo esperado y piden un horario más largo.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Milwaukee/Hotels/pool",
+        "https://www.travelmyth.co.uk/Milwaukee/Hotels/pool-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hilton Garden Inn Milwaukee Airport",
+      "stars": 3,
+      "area": "Airport area",
+      "bookingUrl": "https://www.booking.com/hotel/us/hilton-garden-inn-milwaukee-airport.html",
+      "website": "https://www.hilton.com/en/hotels/mkegigi-hilton-garden-inn-milwaukee-airport/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub",
+          "Patio furniture on pool deck"
+        ],
+        "access": "Guests book time slots"
+      },
+      "summary_en": "Indoor heated pool and hot tub, with guests booking time slots to limit crowding.",
+      "summary_es": "Piscina cubierta climatizada y jacuzzi, con turnos reservados por los huéspedes para evitar aglomeraciones.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Milwaukee/Hotels/pool-three_star",
+        "https://ms.hotels.com/ho352620",
+        "https://www.hilton.com/en/hotels/mkegigi-hilton-garden-inn-milwaukee-airport/",
+        "https://www.booking.com/hotel/us/hilton-garden-inn-milwaukee-airport.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

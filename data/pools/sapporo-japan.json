@@ -1,0 +1,105 @@
+{
+  "slug": "sapporo-japan",
+  "city": "Sapporo",
+  "country": "Japan",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated 20-metre indoor pool on the ninth floor, with views over Nakajima Park.",
+  "bestReason_es": "Piscina cubierta climatizada de 20 metros en la novena planta, con vistas al parque Nakajima.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "InterContinental Sapporo by IHG",
+      "stars": 5,
+      "area": "Nakajima Park",
+      "bookingUrl": "https://www.booking.com/hotel/jp/intercontinental-hotels-sapporo.html",
+      "website": "https://www.ihg.com/intercontinental/hotels/us/en/sapporo/spkha/hoteldetail",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": 20,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub",
+          "Pool with views over Nakajima Park"
+        ],
+        "access": null
+      },
+      "summary_en": "A heated indoor pool of about 20 metres on the ninth floor. The hotel also lists a hot tub among its facilities.",
+      "summary_es": "Piscina cubierta climatizada de unos 20 metros en la novena planta. El hotel también ofrece bañera de hidromasaje.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Sapporo/Hotels/pool-five_star",
+        "https://guide.michelin.com/en/hotels-stays/sapporo/intercontinental-sapporo-15831",
+        "https://www.ihg.com/intercontinental/hotels/us/en/sapporo/spkha/hoteldetail",
+        "https://www.cvent.com/venues/-/hotel/intercontinental-sapporo/venue-80e5cce4-e12c-4212-a843-260775eaf573",
+        "https://www.booking.com/hotel/jp/intercontinental-hotels-sapporo.html",
+        "https://www.trip.com/hotels/sapporo-hotel-detail-126663008/intercontinental-hotels-sapporo-by-ihg/",
+        "https://www.sapporohotels.org/intercontinental-by-ihg.en.html"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Chateraise Gateaux Kingdom Sapporo",
+      "stars": 4,
+      "area": "Outskirts of Sapporo, about 15 km from the centre",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Water slide",
+          "Children's pool",
+          "Night pool",
+          "Onsen included with the stay"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor and outdoor pools, with a water slide and a children's pool. Guest reviews describe the pool as spacious but sometimes crowded at peak times.",
+      "summary_es": "Piscinas cubiertas y al aire libre, con tobogán y piscina infantil. Las opiniones de huéspedes la describen como amplia, aunque a veces llena en temporada alta.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Sapporo/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Sapporo/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "APA Hotel & Resort Sapporo",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with an indoor pool. Guest reviews focus on its public baths and hot springs rather than the pool.",
+      "summary_es": "Figura con piscina cubierta. Las opiniones de huéspedes se centran en sus baños públicos y aguas termales más que en la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Sapporo/Hotels/pool-three_star",
+        "https://www.travelmyth.co.uk/Sapporo/Hotels/pool"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

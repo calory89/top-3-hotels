@@ -1,0 +1,109 @@
+{
+  "slug": "banff-canada",
+  "city": "Banff",
+  "country": "Canada",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor lap pool and heated outdoor pool, both open year round.",
+  "bestReason_es": "Piscina cubierta con carriles para nadar y piscina exterior climatizada, ambas abiertas todo el año.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Fairmont Banff Springs",
+      "stars": 5,
+      "area": "Banff Springs District",
+      "bookingUrl": null,
+      "website": "https://www.fairmont.com/en/hotels/banff/fairmont-banff-springs.html",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor",
+          "lap"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "06:00-22:00",
+        "seasonal": "Year-round",
+        "extras": [
+          "Pool bar",
+          "Hot tub",
+          "Lap lanes"
+        ],
+        "access": "Included with resort fee for hotel guests; limited to hotel guests from June 15 to September 15"
+      },
+      "summary_en": "Two saltwater pools, one indoor with lap lanes and one heated outdoor, both available year round. A pool bar serves the outdoor area.",
+      "summary_es": "Dos piscinas de agua salada, una cubierta con carriles para nadar y otra exterior climatizada, ambas disponibles todo el año. Un bar junto a la piscina atiende la zona exterior.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Banff/Hotels/pool-five_star",
+        "https://www.banff-springs-hotel.com/wellness/resort-pools/",
+        "https://www.banff-springs-hotel.com/dine/pool-bar/",
+        "https://www.super.com/travel/hotels/fairmont-banff-springs-banff/EW0dnaWV",
+        "https://www.fairmont.com/en/hotels/banff/fairmont-banff-springs.html",
+        "https://www.tripadvisor.com/Hotel_Feature-g154911-d184171-zft6217-Fairmont_Banff_Springs.html"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Moose Hotel and Suites",
+      "stars": 4,
+      "area": "Banff Avenue",
+      "bookingUrl": null,
+      "website": "https://moosehotelandsuites.com/",
+      "pool": {
+        "kind": [
+          "rooftop",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "06:30-23:00",
+        "seasonal": "Year-round",
+        "extras": [
+          "Sauna",
+          "Fire pit"
+        ],
+        "access": null
+      },
+      "summary_en": "Two heated rooftop hot pools with mountain views and an indoor pool, open daily from 6:30 to 23:00. A rooftop sauna and fire pit are also on the roof.",
+      "summary_es": "Dos piscinas de agua caliente en la azotea con vistas a las montañas y una piscina cubierta, abiertas a diario de 6:30 a 23:00. La azotea también tiene sauna y un brasero.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Banff/Hotels/pool-four_star",
+        "https://moosehotelandsuites.com/faq/",
+        "https://moosehotelandsuites.com/",
+        "https://travel.usnews.com/hotels/review-moose_hotel_suites-banff-canada-134228/",
+        "https://www.tripadvisor.co.uk/Hotel_Feature-g154911-d10155680-zft6217-Moose_Hotel_and_Suites.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Banff Caribou Lodge and Spa",
+      "stars": 3,
+      "area": "Near Banff Avenue",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool with a hot pool that guests use for relaxing. Some reviews mention high chlorine levels.",
+      "summary_es": "Piscina cubierta climatizada con una piscina de agua caliente para relajarse. Algunas reseñas mencionan niveles altos de cloro.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Banff/Hotels/pool-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

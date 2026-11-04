@@ -1,0 +1,110 @@
+{
+  "slug": "geneva-switzerland",
+  "city": "Geneva",
+  "country": "Switzerland",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor and outdoor heated pools in lakeside gardens, with complimentary spa access for guests.",
+  "bestReason_es": "Piscinas climatizadas, interior y exterior, en jardines junto al lago, con acceso al spa incluido para huéspedes.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "La Réserve Genève Hotel & Spa",
+      "stars": 5,
+      "area": "Bellevue",
+      "bookingUrl": "https://www.booking.com/hotel/ch/la-reserve-geneve-spa.html",
+      "website": "https://lareserve-geneve.com/en",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Outdoor pool is seasonal",
+        "extras": [
+          "Spa pool",
+          "Hammam",
+          "Sauna",
+          "Steam room",
+          "Lake views from the outdoor pool"
+        ],
+        "access": "Complimentary access to the spa for hotel guests"
+      },
+      "summary_en": "Indoor and outdoor heated pools, with the outdoor pool set in landscaped gardens that overlook the lake. The outdoor pool operates seasonally.",
+      "summary_es": "Piscinas climatizadas, interior y exterior. La exterior está en jardines cuidados con vistas al lago y funciona por temporada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Geneva/Hotels/pool",
+        "https://www.travelmyth.co.uk/Geneva/Hotels/pool-five_star",
+        "https://www.booking.com/hotel/ch/la-reserve-geneve-spa.html",
+        "https://guide.michelin.com/en/hotels-stays/geneva/la-reserve-geneve-hotel-spa-6471",
+        "https://www.hrs.com/en/hotel/71048",
+        "https://www.timeout.com/switzerland/hotels/la-reserve-geneve-hotel-spa",
+        "https://www.facebook.com/LaReserveGeneve/"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hilton Geneva Hotel and Conference Centre",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Jacuzzi",
+          "24/7 gym near the pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Large heated indoor pool with a jacuzzi, which guests often praise in reviews. A 24/7 gym is located near the pool.",
+      "summary_es": "Gran piscina cubierta climatizada con jacuzzi, que los huéspedes suelen elogiar en sus opiniones. El gimnasio, abierto las 24 horas, está cerca de la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Geneva/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Geneva/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "9Hotel Paquis",
+      "stars": 3,
+      "area": "Paquis",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Jacuzzi",
+          "Sauna",
+          "Steam room"
+        ],
+        "access": null
+      },
+      "summary_en": "Small heated indoor pool, praised by guests for its cleanliness and quiet atmosphere. A jacuzzi, sauna and steam room are included in the wellness area.",
+      "summary_es": "Piscina cubierta climatizada pequeña, que los huéspedes destacan por su limpieza y su ambiente tranquilo. El área de bienestar incluye jacuzzi, sauna y baño de vapor.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Geneva/Hotels/pool-three_star",
+        "https://www.travelmyth.co.uk/Geneva/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "thun-switzerland",
+  "city": "Thun",
+  "country": "Switzerland",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor salt-water pool and an outdoor pool, both warm, in a wellness area directly on Lake Thun, open all year.",
+  "bestReason_es": "Piscina cubierta de agua salada y piscina exterior, ambas templadas, en una zona wellness junto al lago de Thun, abierta todo el año.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Deltapark Vitalresort",
+      "stars": 4,
+      "area": "Gwatt",
+      "bookingUrl": "https://www.booking.com/hotel/ch/deltapark.html",
+      "website": "https://en.deltapark.ch/",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Steam baths",
+          "Relaxation zone"
+        ],
+        "access": null
+      },
+      "summary_en": "Two warm pools, an indoor salt-water pool and a smaller outdoor one, sit inside a wellness area of more than 2,000 m² by the lake. The hotel is open all year.",
+      "summary_es": "Dos piscinas templadas, una cubierta de agua salada y otra exterior más pequeña, forman parte de un área wellness de más de 2.000 m² junto al lago. El hotel abre todo el año.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Thun/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/ch/deltapark.html",
+        "https://www.myswitzerland.com/en-th/accommodations/deltapark-vitalresort/",
+        "https://en.deltapark.ch/hotel-uebernachten/zimmer-suiten",
+        "https://www.tripadvisor.com/Hotel_Review-g4421190-d1812377-Reviews-Deltapark_Vitalresort-Gwatt_Canton_of_Bern.html",
+        "https://www.discovergermany.com/deltapark-vitalresort-relaxation-and-wellness-on-lake-thun/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

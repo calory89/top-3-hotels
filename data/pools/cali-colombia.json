@@ -1,0 +1,97 @@
+{
+  "slug": "cali-colombia",
+  "city": "Cali",
+  "country": "Colombia",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated pool with city views, mentioned in guest reviews.",
+  "bestReason_es": "Piscina cubierta climatizada con vistas a la ciudad, citada en opiniones de huéspedes.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Dann Carlton Cali",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Jacuzzi"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool with heated water and views over the city, placed beside the bar and restaurant. Some guests note the pool has little privacy because it is in plain view.",
+      "summary_es": "Piscina cubierta de agua climatizada con vistas a la ciudad, junto al bar y el restaurante. Algunos huéspedes señalan que tiene poca privacidad, ya que queda a la vista de todos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cali/Hotels/pool",
+        "https://www.booking.com/fivestars/city/co/cali.html",
+        "https://www.calicohotel.com/en/5-stars/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Boutique Villa Casuarinas",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Children's pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool with a separate children's pool, listed for this bed and breakfast. No pool reviews or opening hours were found in the sources.",
+      "summary_es": "Piscina exterior con una piscina infantil aparte, según el listado de este bed and breakfast. No se encontraron opiniones sobre la piscina ni horarios en las fuentes.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cali/Hotels/pool-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Viajero Cali Hostel & Salsa School",
+      "stars": null,
+      "area": "San Antonio",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": "Closes 19:00 (per guest reviews)",
+        "seasonal": null,
+        "extras": [
+          "Sunbathing area"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool that guests describe as attractive and well maintained, with a closing time of 19:00. Some guests find the water cold.",
+      "summary_es": "Piscina exterior que los huéspedes describen como atractiva y bien cuidada, con cierre a las 19:00. Algunos huéspedes encuentran el agua fría.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cali/Hotels/pool-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "worcester-united-states",
+  "city": "Worcester",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Indoor saltwater pool, listed as heated, with sun loungers and a sun terrace.",
+  "bestReason_es": "Piscina cubierta de agua salada, con calefacción, tumbonas y terraza para tomar el sol.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": null,
+    "standard": null,
+    "budget": {
+      "hotel": "Homewood Suites By Hilton Worcester",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sun loungers",
+          "Sun terrace"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor saltwater pool with sun loungers and a sun terrace, listed as heated. Guests on Booking.com describe the pool as great.",
+      "summary_es": "Piscina cubierta de agua salada con tumbonas y terraza para tomar el sol, descrita como climatizada. Los huéspedes en Booking.com la califican como excelente.",
+      "sources": [
+        "https://www.travelmyth.ie/Worcester-Massachusetts/Hotels/pool",
+        "https://www.travelmyth.com/Worcester-Worcester-2/Hotels/pool-heated_pool",
+        "https://worcester.hotelswithindoorpool.com/",
+        "https://www.booking.com/pool/city/us/worcester.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "leicester-unitedkingdom",
+  "city": "Leicester",
+  "country": "United Kingdom",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool with sauna, hot tub and steam room access, at a 4-star hotel.",
+  "bestReason_es": "Piscina cubierta climatizada con acceso a sauna, jacuzzi y baño de vapor, en un hotel de 4 estrellas.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hilton Leicester Hotel",
+      "stars": 4,
+      "area": "Junction 21, M1 motorway",
+      "bookingUrl": "https://www.booking.com/hotel/gb/hilton-leicester.html",
+      "website": "https://www.hilton.com/en/hotels/emalehn-hilton-leicester-hotel/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": 18,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Hot tub",
+          "Steam room",
+          "Fitness centre"
+        ],
+        "access": "Shared with external customers at busy times, which can limit access for hotel guests (guest review summary)"
+      },
+      "summary_en": "An 18-metre heated indoor pool at this 4-star hotel off M1 junction 21, with a sauna, hot tub and steam room in the health club.",
+      "summary_es": "Piscina cubierta climatizada de 18 metros en este hotel Hilton de 4 estrellas, junto a la salida 21 de la M1, con sauna, jacuzzi y baño de vapor en el club de salud.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Leicester/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Leicester/Hotels/pool",
+        "https://www.travelmyth.co.uk/Leicester/Hotels/family-pool",
+        "https://www.booking.com/hotel/gb/hilton-leicester.en-gb.html",
+        "https://www.hilton.com/en/hotels/emalehn-hilton-leicester-hotel/",
+        "https://uk.hotels.com/ho160744/hilton-leicester-leicester-united-kingdom/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

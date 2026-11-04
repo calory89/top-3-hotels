@@ -1,0 +1,72 @@
+{
+  "slug": "burnaby-canada",
+  "city": "Burnaby",
+  "country": "Canada",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor pool with a hot tub at a 4-star hotel in Metrotown, the only indoor hotel pool found in Burnaby's 4-star list.",
+  "bestReason_es": "Piscina cubierta con jacuzzi en un hotel de 4 estrellas en Metrotown, la única piscina cubierta de hotel de 4 estrellas encontrada en Burnaby.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Element by Westin Vancouver Metrotown",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool with a hot tub at a 4-star hotel in Metrotown, Burnaby. Guest reviews mention the indoor pool as a draw for children.",
+      "summary_es": "Piscina cubierta con jacuzzi en un hotel de 4 estrellas en Metrotown, Burnaby. Las reseñas de huéspedes mencionan la piscina cubierta como atractivo para los niños.",
+      "sources": [
+        "https://www.booking.com/fourstars/city/ca/burnaby.html",
+        "https://www.booking.com/pool/city/ca/burnaby.html",
+        "https://www.tripadvisor.ca/HotelsList-Burnaby-Hotels-Motels-Indoor-Pool-zfp15651272.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Executive Suites Hotel & Conference Centre, Metro Vancouver",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub",
+          "Patio around the pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool with a hot tub and a patio around the pool, at a 4-star hotel in Burnaby. Guests on Tripadvisor praise the outdoor pool and hot tub.",
+      "summary_es": "Piscina exterior con jacuzzi y terraza alrededor de la piscina, en un hotel de 4 estrellas en Burnaby. Huéspedes en Tripadvisor destacan la piscina exterior y el jacuzzi.",
+      "sources": [
+        "https://www.booking.com/fourstars/city/ca/burnaby.html",
+        "https://www.tripadvisor.com/HotelsList-Burnaby-Hotels-With-Outdoor-Pool-zfp17071147.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

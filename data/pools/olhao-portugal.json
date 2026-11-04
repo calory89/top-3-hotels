@@ -1,0 +1,109 @@
+{
+  "slug": "olhao-portugal",
+  "city": "Olhão",
+  "country": "Portugal",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool overlooking the Ria Formosa, plus an outdoor pool and a children's pool.",
+  "bestReason_es": "Piscina cubierta climatizada con vistas a la Ria Formosa, además de una piscina exterior y una infantil.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Real Marina Hotel & Spa",
+      "stars": 5,
+      "area": "Avenida 5 de Outubro, waterfront",
+      "bookingUrl": "https://www.booking.com/hotel/pt/real-marina-spa.html",
+      "website": "https://www.realmarina.realhotelsgroup.com/",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Heated indoor pool",
+          "Outdoor children's pool",
+          "Sun loungers",
+          "Spa with sauna and jacuzzi"
+        ],
+        "access": null
+      },
+      "summary_en": "A 5-star hotel facing the Ria Formosa with an outdoor pool, a heated indoor pool and a children's pool. Its spa includes a sauna and a jacuzzi.",
+      "summary_es": "Hotel de 5 estrellas frente a la Ria Formosa, con piscina exterior, piscina cubierta climatizada y piscina infantil. Su spa incluye sauna y jacuzzi.",
+      "sources": [
+        "https://www.realmarina.realhotelsgroup.com/rooms-and-suites/twin-or-double-rooms-village-view/",
+        "https://www.realmarina.realhotelsgroup.com/",
+        "https://www.booking.com/hotel/pt/real-marina-spa.html",
+        "https://real-marina-hotel-spa.h-rez.com/"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Quinta dos Poetas Nature Hotel & Apartments",
+      "stars": 4,
+      "area": "Countryside outside Olhão",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Garden with lakes",
+          "Fitness course in the grounds"
+        ],
+        "access": null
+      },
+      "summary_en": "A 4-star countryside hotel in Olhão with a large outdoor pool and a garden with lakes. A guest review mentions enjoying the pool before checkout.",
+      "summary_es": "Hotel de 4 estrellas en el campo de Olhão, con una gran piscina exterior y un jardín con lagos. Una reseña de huésped menciona que pudo disfrutar de la piscina antes del check-out.",
+      "sources": [
+        "https://www.booking.com/fourstars/city/pt/olhao.html",
+        "https://www.travelated.com/portugal/olhao",
+        "https://www.booking.com/pool/city/pt/olhao.en-gb.html",
+        "https://www.booking.com/city/pt/olhao.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Pure Formosa Concept Hotel",
+      "stars": 3,
+      "area": "Olhão centre",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Terrace",
+          "Bar"
+        ],
+        "access": null
+      },
+      "summary_en": "A 3-star hotel in Olhão centre with an outdoor swimming pool, a terrace and a bar. One guide describes the pool as rooftop, which other sources do not mention.",
+      "summary_es": "Hotel de 3 estrellas en el centro de Olhão, con piscina exterior, terraza y bar. Una guía describe la piscina como de azotea, algo que otras fuentes no mencionan.",
+      "sources": [
+        "https://www.booking.com/city/pt/olhao.html",
+        "https://www.booking.com/pool/city/pt/olhao.en-gb.html",
+        "https://www.travelated.com/portugal/olhao",
+        "https://classytravelguides.com/hotels-in-olhao-portugal-where-to-stay/"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

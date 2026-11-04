@@ -1,0 +1,96 @@
+{
+  "slug": "karlsruhe-germany",
+  "city": "Karlsruhe",
+  "country": "Germany",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor pool with sun loungers at a 4-star hotel in the city centre. No 5-star hotel with a pool in the city could be confirmed.",
+  "bestReason_es": "Piscina cubierta con tumbonas en un hotel de 4 estrellas en el centro. No se pudo confirmar ningún hotel de 5 estrellas con piscina en la ciudad.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Novotel Karlsruhe City",
+      "stars": 4,
+      "area": "Karlsruhe City Centre",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sun loungers"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool with sun loungers at this 4-star hotel in central Karlsruhe. Listed as a 4-star property by Hotels.com and Trip.com.",
+      "summary_es": "Piscina cubierta con tumbonas en este hotel de 4 estrellas en el centro de Karlsruhe. Hotels.com y Trip.com lo catalogan como hotel de 4 estrellas.",
+      "sources": [
+        "https://www.hotels.com/de392620-qu4/luxury-hotels-karlsruhe-germany/",
+        "https://sg.trip.com/hotels/star4/city/de/karlsruhe.html",
+        "https://www.cozycozy.com/us/karlsruhe-hotels"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Schlosshotel Karlsruhe",
+      "stars": 4,
+      "area": "Near Karlsruhe Central Station",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Full-service spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool and full-service spa at this 4-star hotel at Bahnhofplatz 2, close to the central station.",
+      "summary_es": "Piscina cubierta y spa completo en este hotel de 4 estrellas en Bahnhofplatz 2, junto a la estación central.",
+      "sources": [
+        "https://www.travelocity.com/es/4Estrellas-Karlsruhe-Hoteles.s40-0-d5431.Guia-Viajes-Filter-Hoteles",
+        "https://www.hotels.com/de392620-qu4/luxury-hotels-karlsruhe-germany/",
+        "https://us.trip.com/hotels/star4/city/de/karlsruhe.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Holiday Inn Express Karlsruhe - City Park",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed as a 3-star hotel with a swimming pool. Pool type, size and access could not be confirmed.",
+      "summary_es": "Figura como hotel de 3 estrellas con piscina. No se pudieron confirmar el tipo, el tamaño ni el acceso a la piscina.",
+      "sources": [
+        "https://www.cozycozy.com/us/karlsruhe-hotels",
+        "https://www.travelmyth.com/Karlsruhe/Hotels/three_star",
+        "https://www.trip.com/hotels/star3/city/de/karlsruhe.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "slug": "munster-germany",
+  "city": "Münster",
+  "country": "Germany",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated pool open all year, with a sauna and whirlpool in the spa area.",
+  "bestReason_es": "Piscina cubierta climatizada abierta todo el año, con sauna y jacuzzi en la zona de spa.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Parkhotel Hohenfeld Münster",
+      "stars": 4,
+      "area": "Roxel (Dingbängerweg, outskirts of Münster)",
+      "bookingUrl": "https://www.booking.com/hotel/de/parkhotel-schloss-hohenfeld.html",
+      "website": "https://parkhotelhohenfeldmuenster.hotelmuenster.com/en/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Finnish sauna",
+          "Whirlpool/jacuzzi",
+          "Pool/beach towels",
+          "Garden"
+        ],
+        "access": "Sauna costs EUR 2.50 per person per day; pool access terms not stated"
+      },
+      "summary_en": "Indoor heated pool in the spa area, about 28 °C, with a Finnish sauna and whirlpool. Set in a 15,000 m² park about 6 km from the city centre.",
+      "summary_es": "Piscina cubierta climatizada en la zona de spa, a unos 28 °C, con sauna finlandesa y jacuzzi. Está en un parque de 15.000 m² a unos 6 km del centro de la ciudad.",
+      "sources": [
+        "https://www.booking.com/hotel/de/parkhotel-schloss-hohenfeld.html",
+        "https://www.hotels.com/ho2549568/parkhotel-schloss-hohenfeld-muenster-germany",
+        "https://parkhotelhohenfeldmuenster.hotelmuenster.com/en/",
+        "https://uk.hotels.com/ho2549568/parkhotel-hohenfeld-munster-munster-germany/",
+        "https://www.tripadvisor.com/Hotel_Review-g187382-d234737-Reviews-Parkhotel_Hohenfeld_Munster-Muenster_North_Rhine_Westphalia.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Landhaus Eggert",
+      "stars": 4,
+      "area": "Eggert district",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa facilities"
+        ],
+        "access": null
+      },
+      "summary_en": "Spa with a heated pool that guests describe as large enough for lap swimming. Sources disagree on whether the pool is indoor or outdoor.",
+      "summary_es": "Spa con piscina climatizada que los huéspedes describen como lo bastante grande para nadar largos. Las fuentes no coinciden en si la piscina es cubierta o al aire libre.",
+      "sources": [
+        "https://www.booking.com/city/de/munster.de.html",
+        "https://www.travelmyth.co.uk/Munster/Hotels/pool",
+        "https://www.trivago.com/en-US/odr/hotels-m%C3%BCnster-germany?search=200-6644"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Weberhof-Münster 2",
+      "stars": null,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Garden",
+          "Terrace"
+        ],
+        "access": null
+      },
+      "summary_en": "Recently renovated apartment in Münster with a seasonal outdoor swimming pool and a garden.",
+      "summary_es": "Apartamento reformado recientemente en Münster, con piscina exterior de temporada y jardín.",
+      "sources": [
+        "https://www.booking.com/pool/city/de/munster.de.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "slug": "cognac-france",
+  "city": "Cognac",
+  "country": "France",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor and outdoor pools inside a spa with sauna, hammam and jacuzzi, and guest reviews single out the pool.",
+  "bestReason_es": "Piscinas interior y exterior dentro de un spa con sauna, hammam y jacuzzi, y las reseñas destacan la piscina.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hôtel Chais Monnet & Spa",
+      "stars": 5,
+      "area": "Centre",
+      "bookingUrl": "https://www.booking.com/hotel/fr/chais-monnet.html",
+      "website": "https://www.chaismonnethotel.com/en",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Hammam",
+          "Jacuzzi",
+          "Rooftop bar"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor and outdoor pools are part of a spa in a former distillery in central Cognac. Reviews call the pool area a standout feature, and the rooftop bar sits nearby.",
+      "summary_es": "Las piscinas interior y exterior forman parte de un spa instalado en una antigua destilería del centro de Cognac. Las reseñas destacan la zona de la piscina, y junto a ella hay un bar en la azotea.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cognac/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Cognac/Hotels/pool",
+        "https://www.destination-cognac.com/en/hotels/hotel-chais-monnet-spa/",
+        "https://www.booking.com/hotel/fr/chais-monnet.html",
+        "https://www.chaismonnethotel.com/en"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hôtel François Premier Cognac Centre",
+      "stars": 4,
+      "area": "Centre",
+      "bookingUrl": "https://www.booking.com/hotel/fr/ha-tel-franassois-premier-cognac-centre.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hammam",
+          "Steam room"
+        ],
+        "access": null
+      },
+      "summary_en": "Small indoor pool in a 19th-century building in the centre of Cognac, with a hammam and steam room. Guests mention it can feel crowded at busy times.",
+      "summary_es": "Piscina interior pequeña en un edificio del siglo XIX en el centro de Cognac, con hammam y baño de vapor. Algunos huéspedes comentan que puede llenarse en las horas punta.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cognac/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/fr/ha-tel-franassois-premier-cognac-centre.en-gb.html",
+        "https://uk.hotels.com/ho406775/hotel-francois-premier-cognac-france/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

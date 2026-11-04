@@ -1,0 +1,103 @@
+{
+  "slug": "stellenbosch-southafrica",
+  "city": "Stellenbosch",
+  "country": "South Africa",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Two outdoor pools and one heated indoor pool on a historic wine estate, with views over the vineyards.",
+  "bestReason_es": "Dos piscinas exteriores y una piscina cubierta climatizada en una antigua finca vinícola, con vistas a los viñedos.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Lanzerac Hotel & Spa",
+      "stars": 5,
+      "area": "Jonkershoek Valley, Stellenbosch winelands",
+      "bookingUrl": "https://www.booking.com/hotel/za/the-lanzerac-spa.html",
+      "website": "https://lanzerac.co.za/spa/",
+      "pool": {
+        "kind": [
+          "outdoor",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sun loungers on the pool deck",
+          "Views over the vineyards"
+        ],
+        "access": "Complimentary use of the spa pool and gym for guests, according to guest review summaries"
+      },
+      "summary_en": "Two outdoor pools and one heated indoor pool on a private wine estate. Guest reviews mention the pool area and its views of the winelands.",
+      "summary_es": "Dos piscinas exteriores y una piscina cubierta climatizada en una finca vinícola privada. Las opiniones de los huéspedes destacan la zona de la piscina y sus vistas a la campiña vinícola.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Stellenbosch/Hotels/pool-five_star",
+        "https://www.booking.com/fivestars/city/za/stellenbosch.html",
+        "https://www.booking.com/hotel/za/the-lanzerac-spa.html",
+        "https://lanzerac.co.za/spa/",
+        "https://www.thehotelguru.com/hotel/lanzerac-hotel-spa-stellenbosch",
+        "https://www.travelmyth.co.uk/Stellenbosch/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Cultivar Boutique Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pools set in gardens",
+          "Rooms with pool views"
+        ],
+        "access": null
+      },
+      "summary_en": "Two outdoor swimming pools set in gardens in the Winelands. Some rooms have direct garden access and pool views.",
+      "summary_es": "Dos piscinas exteriores situadas en jardines en la zona de las bodegas. Algunas habitaciones tienen acceso directo al jardín y vistas a la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Stellenbosch/Hotels/pool-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Protea Hotel by Marriott Stellenbosch & Conference Centre",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor",
+          "lap"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Lap lanes"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool with lap lanes at a hotel set among the mountains and vineyards of Stellenbosch.",
+      "summary_es": "Piscina exterior con calles para nadar en un hotel rodeado de montañas y viñedos de Stellenbosch.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Stellenbosch/Hotels/pool-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

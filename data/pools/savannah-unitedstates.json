@@ -1,0 +1,107 @@
+{
+  "slug": "savannah-unitedstates",
+  "city": "Savannah",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Rooftop pool with 360-degree views of the Historic District, open year-round and heated in cooler months.",
+  "bestReason_es": "Piscina en la azotea con vistas de 360 grados al Distrito Histórico, abierta todo el año y climatizada en los meses fríos.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Perry Lane Hotel, a Luxury Collection Hotel, Savannah",
+      "stars": 5,
+      "area": "Historic District",
+      "bookingUrl": null,
+      "website": "https://www.perrylanehotel.com/",
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "Sunrise to sunset",
+        "seasonal": null,
+        "extras": [
+          "Rooftop cabanas (bookable)",
+          "Peregrin rooftop bar",
+          "Pool loungers"
+        ],
+        "access": "Reserved for registered hotel guests"
+      },
+      "summary_en": "Rooftop pool above the Historic District, open year-round and heated in cooler months. Cabanas can be reserved, and access is limited to hotel guests.",
+      "summary_es": "Piscina en la azotea sobre el Distrito Histórico, abierta todo el año y climatizada en los meses fríos. Se pueden reservar cabañas, y el acceso es solo para huéspedes del hotel.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Savannah/Hotels/pool-five_star",
+        "https://www.perrylanehotel.com/our-hotel/rooftop-pool",
+        "https://savannahga.com/perry-lane-hotel/",
+        "https://www.orbitz.com/Savannah-Hotels-Perry-Lane-Hotel.h20154636.Hotel-Information",
+        "https://www.marriott.com/hotels/hotel-information/fitness-center/savlc-perry-lane-hotel-a-luxury-collection-hotel-savannah/"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "The Westin Savannah Harbor Golf Resort & Spa",
+      "stars": 4,
+      "area": "Savannah River District (Hutchinson Island)",
+      "bookingUrl": "https://www.booking.com/hotel/us/westin-savannah-harbor-golf-resort-spa.html",
+      "website": "https://www.marriott.com/en-us/hotels/savwi-the-westin-savannah-harbor-golf-resort-and-spa/overview/",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Year-round",
+        "extras": [
+          "Whirlpool",
+          "Riverside cabanas (bookable)",
+          "Lounge chairs"
+        ],
+        "access": "Complimentary for hotel guests"
+      },
+      "summary_en": "Outdoor pool beside the Savannah River, with a whirlpool and riverside cabanas that can be booked. Guests describe the pool area as a highlight of the resort.",
+      "summary_es": "Piscina exterior junto al río Savannah, con jacuzzi y cabañas junto al agua que se pueden reservar. Los huéspedes destacan la zona de la piscina como uno de los puntos fuertes del resort.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Savannah/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/us/westin-savannah-harbor-golf-resort-spa.html",
+        "https://www.marriott.com/en-us/hotels/savwi-the-westin-savannah-harbor-golf-resort-and-spa/overview/",
+        "https://thewestin-savannah-harbor.h-rez.com/",
+        "https://www.booking.com/reviews/us/hotel/westin-savannah-harbor-golf-resort-spa.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hilton Garden Inn Savannah Historic District",
+      "stars": 3,
+      "area": "Historic District",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub / whirlpool"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop pool with a hot tub beside it. Guests describe the area as relaxing, though some mention it needs updates.",
+      "summary_es": "Piscina en la azotea con jacuzzi cercano. Los huéspedes lo describen como un espacio relajante, aunque algunos indican que necesita mejoras.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Savannah/Hotels/pool-three_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "slug": "binghamton-united-states",
+  "city": "Binghamton",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor pool with lap lanes at a downtown 4-star hotel, free for guests.",
+  "bestReason_es": "Piscina cubierta con calles para nadar en un hotel de 4 estrellas del centro, gratuita para huéspedes.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "DoubleTree by Hilton Binghamton",
+      "stars": 4,
+      "area": "Downtown",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "lap"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Lap lanes",
+          "Sauna",
+          "Hot tub",
+          "Athletic center"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "An indoor pool with lap lanes, plus a sauna and hot tub, in the downtown hotel. Guests reach the pool through the athletic center at no extra charge.",
+      "summary_es": "Piscina cubierta con calles para nadar, además de sauna y jacuzzi, en el hotel del centro. Los huéspedes acceden a ella a través del centro deportivo sin coste adicional.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Binghamton/Hotels/pool",
+        "https://www.hotelscombined.com/Place/Binghamton-4-Star-Hotels.4sr.6242.ksp",
+        "https://www.expedia.com/cn/Binghamton-Hotels-Hotel-With-Pool.0-0-d6034018-tHotelwithPool.Travel-Guide-Filter-Hotels",
+        "https://us.trip.com/hotels/swimming-pool/city/us/binghamton.html",
+        "https://www.tripadvisor.com/Hotels-g47320-zfa3-Binghamton_New_York-Hotels.html",
+        "https://www.orbitz.com/Binghamton-Hotels-Luxury-Hotel.0-0-d6034018-tLuxuryHotel.Travel-Guide-Filter-Hotels"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

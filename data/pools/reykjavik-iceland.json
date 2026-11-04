@@ -1,0 +1,76 @@
+{
+  "slug": "reykjavik-iceland",
+  "city": "Reykjavík",
+  "country": "Iceland",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Indoor swimming pool, usable all year in Iceland's cold months, the fullest pool option found in the sources.",
+  "bestReason_es": "Piscina cubierta, utilizable todo el año pese al clima frío de Islandia, la opción de piscina más completa encontrada en las fuentes.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Reykjavík EDITION",
+      "stars": 5,
+      "area": "Old Harbour, downtown",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "plunge"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Thermal plunge pool",
+          "Steam room",
+          "Sauna",
+          "Hammam",
+          "Spa bar"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor thermal plunge pool inside the spa, with a bar beside it. The hotel stands by the Old Harbour, next to Harpa.",
+      "summary_es": "Piscina de inmersión termal cubierta dentro del spa, con un bar junto a ella. El hotel está junto al Puerto Antiguo, al lado de Harpa.",
+      "sources": [
+        "https://www.fivestaralliance.com/luxury-hotels/reykjavik/reykjavik-edition",
+        "https://guidetoiceland.is/travel-info/the-best-5-star-hotels-in-iceland"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Fosshotel Reykjavik",
+      "stars": 4,
+      "area": "Höfðatorg",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Shuttle service",
+          "Concierge"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor swimming pool at a 4-star hotel at Þórunnartún 1 in Höfðatorg, near Hlemmur.",
+      "summary_es": "Piscina cubierta en un hotel de 4 estrellas en Þórunnartún 1, en Höfðatorg, cerca de Hlemmur.",
+      "sources": [
+        "https://reykjavikhotels-iceland.com/reykjavik-4-star-hotels/",
+        "https://www.expedia.com/Laugardalslaug-Geothermal-Pool-Laugardalur.d6205724.Vacation-Attraction"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

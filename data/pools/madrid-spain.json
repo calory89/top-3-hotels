@@ -1,0 +1,114 @@
+{
+  "slug": "madrid-spain",
+  "city": "Madrid",
+  "country": "Spain",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor pool of 14 metres on the eighth floor under a glass roof, with terraces overlooking Madrid's rooftops.",
+  "bestReason_es": "Piscina cubierta de 14 metros en la octava planta, bajo techo de cristal y con terrazas sobre los tejados de Madrid.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Four Seasons Hotel Madrid",
+      "stars": 5,
+      "area": "Barrio de las Letras / Sol",
+      "bookingUrl": "https://www.booking.com/hotel/es/four-seasons-madrid.html",
+      "website": "https://www.fourseasons.com/madrid/",
+      "pool": {
+        "kind": [
+          "indoor",
+          "rooftop"
+        ],
+        "lengthM": 14,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sun terrace",
+          "Hydro pool",
+          "Sauna",
+          "Steam room",
+          "Jacuzzi"
+        ],
+        "access": null
+      },
+      "summary_en": "A 14-metre indoor pool on the eighth floor, lit by a skylight and glass walls. It sits beside a sun terrace with views over the city's rooftops.",
+      "summary_es": "Piscina cubierta de 14 metros en la octava planta, iluminada por un tragaluz y muros de cristal. Junto a ella hay una terraza solárium con vistas a los tejados de la ciudad.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Madrid/Hotels/pool-five_star",
+        "https://www.fourseasons.com/madrid/services-and-amenities/",
+        "https://www.booking.com/hotel/es/four-seasons-madrid.html",
+        "https://fourseasonsmadrid.luxury-hotels.com/",
+        "https://us.trip.com/hotels/madrid-hotel-detail-53260591/four-seasons-hotel-madrid/"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Pestana Collection Plaza Mayor",
+      "stars": 4,
+      "area": "Centro (Plaza Mayor)",
+      "bookingUrl": "https://www.booking.com/hotel/es/pestana-plaza-mayor.html",
+      "website": "https://www.pestana.com/en/hotel/pestana-madrid-plaza-mayor",
+      "pool": {
+        "kind": [
+          "rooftop",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Two pools in the hotel: a rooftop pool and an indoor pool in a former coal mine with original arches. The hotel also has a spa and a sauna.",
+      "summary_es": "El hotel cuenta con dos piscinas: una en la azotea y otra cubierta, instalada en una antigua mina de carbón con arcos originales. También dispone de spa y sauna.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Madrid/Hotels/pool-four_star",
+        "https://www.pestana.com/en/spain/madrid",
+        "https://www.booking.com/hotel/es/pestana-plaza-mayor.html",
+        "https://pestana-plaza-mayor.hoteles-madrid.net/en/",
+        "https://uk.hotels.com/ho259212"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Room Mate Oscar, Madrid",
+      "stars": 3,
+      "area": "Chueca / Gran Vía",
+      "bookingUrl": "https://www.booking.com/hotel/es/room-mate-oscar.html",
+      "website": "https://room-matehotels.com/gb/hotel-oscar-madrid/",
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool bar",
+          "City views"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop pool and bar with city views, in the Chueca area near Gran Vía. Guests describe the pool as small and busy, with limited access hours.",
+      "summary_es": "Piscina y bar en la azotea con vistas a la ciudad, en la zona de Chueca cerca de la Gran Vía. Los huéspedes describen la piscina como pequeña y concurrida, con horario de acceso limitado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Madrid/Hotels/pool-three_star",
+        "https://www.booking.com/hotel/es/room-mate-oscar.html",
+        "https://uk.hotels.com/ho259212",
+        "https://room-matehotels.com/gb/hotel-oscar-madrid/"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

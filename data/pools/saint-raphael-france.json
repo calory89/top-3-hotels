@@ -1,0 +1,84 @@
+{
+  "slug": "saint-raphael-france",
+  "city": "Saint-Raphaël",
+  "country": "France",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Beachfront 5-star hotel with two pools, including a natural seawater pool and a lap pool.",
+  "bestReason_es": "Hotel frente al mar de 5 estrellas con dos piscinas, una de agua de mar natural y una piscina de largos.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Les Roches Rouges, a Beaumier hotel",
+      "stars": 5,
+      "area": "Corniche de l'Estérel (Le Dramont side)",
+      "bookingUrl": "https://www.booking.com/hotel/fr/les-roches-rouges.html",
+      "website": "https://www.beaumier.com/en/properties/les-roches-rouges-hotel/",
+      "pool": {
+        "kind": [
+          "outdoor",
+          "lap"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Seawater pool",
+          "Direct access to the sea",
+          "Private beach",
+          "Spa",
+          "Sea-view terrace"
+        ],
+        "access": null
+      },
+      "summary_en": "Five-star hotel on the Corniche de l'Estérel with a seawater pool and a lap pool. Guests also have a private beach.",
+      "summary_es": "Hotel de cinco estrellas en el Corniche de l'Estérel, con una piscina de agua de mar y una piscina de largos. Los huéspedes también disponen de playa privada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Saint-Raphaël/Hotels/pool-five_star",
+        "https://www.booking.com/hotel/fr/les-roches-rouges.html",
+        "https://www.beaumier.com/en/properties/les-roches-rouges-hotel/",
+        "https://www.saint-raphael.com/en/accommodation/hotel/saint-raphael/les-roches-rouges-639135/",
+        "https://www.thehotelguru.com/best-hotels-in/france/saint-raphael",
+        "https://www.myboutiquehotel.com/en/boutique-hotels-saint-raphael/hotel-les-roches-rouges.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Brise de Mer - Piscine intérieure & extérieure",
+      "stars": 4,
+      "area": "Avenue du Touring Club, overlooking the marina",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Outdoor pool open mid-May to September; indoor pool heated until May",
+        "extras": [
+          "Sauna",
+          "Hot tub",
+          "Fitness centre",
+          "Full-service spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Four-star hotel close to the marina with an indoor pool heated until May and a seasonal outdoor pool. It also has a sauna and a hot tub.",
+      "summary_es": "Hotel de cuatro estrellas cerca de la marina, con piscina cubierta climatizada hasta mayo y piscina exterior de temporada. También cuenta con sauna y jacuzzi.",
+      "sources": [
+        "https://www.hotelscombined.com/Place/Saint_Raphael.htm",
+        "https://hand-picked-hotels.com/saint-raphael",
+        "https://fr.mappy.com/poi/5beb834d0351d10d6c940f05"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

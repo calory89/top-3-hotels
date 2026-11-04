@@ -1,0 +1,84 @@
+{
+  "slug": "adana-turkiye",
+  "city": "Adana",
+  "country": "Türkiye",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool plus an outdoor pool with a bar area, the most complete pool setup among the city's listed 5-star hotels.",
+  "bestReason_es": "Piscina interior climatizada y piscina exterior con zona de bar, la oferta de piscinas más completa entre los hoteles de 5 estrellas de la ciudad.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Sheraton Grand Adana",
+      "stars": 5,
+      "area": "Centro (Haci Sabanci Bulvari)",
+      "bookingUrl": "https://www.booking.com/hotel/tr/sheraton-adana.html",
+      "website": "https://www.sheratongrandadana.com/",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Outdoor pool is seasonal; months not published in the sources",
+        "extras": [
+          "Pool bar area",
+          "Children's pool",
+          "Spa",
+          "Fitness center"
+        ],
+        "access": "Hotel guests; fee not stated in the sources"
+      },
+      "summary_en": "Two pools: a heated indoor pool and a seasonal outdoor pool with a bar area. Reviews mention the outdoor pool as a good place to relax.",
+      "summary_es": "Dos piscinas: una cubierta climatizada y otra exterior de temporada, con zona de bar. Las opiniones destacan la piscina exterior como lugar para relajarse.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Adana/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Adana/Hotels/Sheraton-Grand-Adana_tmid443343",
+        "https://www.booking.com/hotel/tr/sheraton-adana.html",
+        "https://www.hotels.com/ho441823/sheraton-grand-adana-adana-turkey/",
+        "https://www.hotelscombined.com/Hotel/Sheraton_Grand_Adana.htm"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "DoubleTree by Hilton Adana",
+      "stars": 4,
+      "area": "Kurtulus, near Adana Central Station",
+      "bookingUrl": "https://www.booking.com/hotel/tr/doubletree-by-hilton-adana.html",
+      "website": "https://www.hilton.com/en/hotels/adadidi-doubletree-adana/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Turkish hammam",
+          "Spa",
+          "Fitness center"
+        ],
+        "access": "Free for guests, according to one listing"
+      },
+      "summary_en": "Indoor pool, with a sauna and hammam in the same wellness area. One listing places the pool on the 8th floor with city views.",
+      "summary_es": "Piscina cubierta, con sauna y hamán en la misma zona de bienestar. Un anuncio sitúa la piscina en la planta 8 con vistas a la ciudad.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Adana/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/tr/doubletree-by-hilton-adana.html",
+        "https://www.hilton.com/en/hotels/adadidi-doubletree-adana/",
+        "https://www.obilet.com/en/hotel/doubletree-by-hilton-adana",
+        "https://www.trip.com/hotels/adana-hotel-detail-47117183/doubletree-by-hilton-adana/",
+        "https://ar.trivago.com/en-145/oar/hotel-doubletree-by-hilton-adana?search=100-13556376"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

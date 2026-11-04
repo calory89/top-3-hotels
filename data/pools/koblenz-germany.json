@@ -1,0 +1,82 @@
+{
+  "slug": "koblenz-germany",
+  "city": "Koblenz",
+  "country": "Germany",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor pool with Moselle views in the FÄHRHAUS spa, free for hotel guests.",
+  "bestReason_es": "Piscina cubierta con vistas al Mosela en el spa del FÄHRHAUS, gratuita para los huéspedes.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "FÄHRHAUS Koblenz",
+      "stars": 5,
+      "area": "Metternich",
+      "bookingUrl": "https://www.booking.com/hotel/de/fahrhaus-koblenz.html",
+      "website": "https://www.faehr.haus/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Steam bath",
+          "Counter-current system",
+          "Waterfall",
+          "Spa day area"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Indoor panoramic pool in the FÄHRHAUS spa, with views over the Moselle, next to a sauna and steam bath. Travelmyth's review summary is mixed, mentioning a small pool and cool water at times.",
+      "summary_es": "Piscina cubierta panorámica en el spa del FÄHRHAUS, con vistas al Mosela, junto a sauna y baño de vapor. El resumen de opiniones de Travelmyth es mixto: menciona una piscina pequeña y, a veces, agua fría.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Koblenz/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Koblenz/Hotels/pool",
+        "https://www.booking.com/hotel/de/fahrhaus-koblenz.html",
+        "https://faehr.haus/faehrhaus-spa/",
+        "https://faehrhauskoblenz.de-rheinland-pfalz.de/",
+        "https://www.varta-guide.de/hotels/koblenz/faehrhaus-koblenz",
+        "https://die-101-besten.com/hotel/faehrhaus-koblenz-2/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Hotel Weinlaube",
+      "stars": 3,
+      "area": "Horchheim",
+      "bookingUrl": "https://www.booking.com/hotel/de/weinlaube.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Garden setting",
+          "Beer garden",
+          "Views of the Rhine valley"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated outdoor pool set in the hotel's garden, which guests describe as clean and warm. Opening hours and access conditions were not found in the sources.",
+      "summary_es": "Piscina exterior climatizada en el jardín del hotel, que los huéspedes describen como limpia y cálida. Las fuentes no indican horarios ni condiciones de acceso.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Koblenz/Hotels/pool-three_star",
+        "https://www.travelmyth.co.uk/Koblenz/Hotels/pool",
+        "https://www.booking.com/hotel/de/weinlaube.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

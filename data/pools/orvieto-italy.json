@@ -1,0 +1,105 @@
+{
+  "slug": "orvieto-italy",
+  "city": "Orvieto",
+  "country": "Italy",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Two outdoor pools, one of them infinity-edged, with vineyard views and a pool bar; adults only.",
+  "bestReason_es": "Dos piscinas exteriores, una de ellas de borde infinito, con vistas a los viñedos y bar junto a la piscina; solo para adultos.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Villa Ciconia",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sun loungers",
+          "Wine served by the pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool set among greenery at a historic villa, with sun loungers. Guest reviews describe the water as heated.",
+      "summary_es": "Piscina exterior rodeada de vegetación en una villa histórica, con tumbonas. Las reseñas de huéspedes describen el agua como climatizada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Orvieto/Hotels/pool",
+        "https://www.travelmyth.co.uk/Orvieto/Hotels/pool-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Agriturismo Il Poggio Di Orvieto",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sun loungers"
+        ],
+        "access": null
+      },
+      "summary_en": "Small, shallow outdoor pool with sun loungers on a countryside farm with panoramic views of Orvieto. Guests suggest the pool area needs better maintenance.",
+      "summary_es": "Piscina exterior pequeña y poco profunda, con tumbonas, en una granja de campo con vistas panorámicas de Orvieto. Los huéspedes sugieren mejorar el mantenimiento de la zona de la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Orvieto/Hotels/pool-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Altarocca Wine Resort Adults Only",
+      "stars": 3,
+      "area": "Rocca Ripesena, countryside outside Orvieto",
+      "bookingUrl": "https://www.booking.com/hotel/it/la-rocca-orvieto.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor",
+          "infinity"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": "08:30-20:00",
+        "seasonal": "June to September",
+        "extras": [
+          "Pool bar",
+          "Sun loungers",
+          "Pool umbrellas",
+          "Pool with a view"
+        ],
+        "access": "Adults only resort"
+      },
+      "summary_en": "Two outdoor pools, one with infinity edge, overlooking vineyards and countryside. A poolside bar and loungers are available during the seasonal opening from June to September.",
+      "summary_es": "Dos piscinas exteriores, una de ellas de borde infinito, con vistas a viñedos y campiña. Hay bar junto a la piscina y tumbonas durante la temporada de junio a septiembre.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Orvieto/Hotels/pool",
+        "https://www.booking.com/hotel/it/la-rocca-orvieto.html",
+        "https://hotels.com/es/ho451405/altarocca-wine-resort-orvieto-italia",
+        "https://www.hotelscombined.com/Hotel/Altarocca_Wine_Resort.htm",
+        "https://www.momondo.com/hotels/orvieto/Altarocca-Wine-Resort.mhd604756.ksp",
+        "https://www.trip.com/hotels/orvieto-hotel-detail-4355082/altarocca-wine-resort/"
+      ],
+      "confidence": "high",
+      "photo": null
+    }
+  }
+}

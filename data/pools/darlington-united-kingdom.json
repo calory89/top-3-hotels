@@ -1,0 +1,103 @@
+{
+  "slug": "darlington-united-kingdom",
+  "city": "Darlington",
+  "country": "United Kingdom",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated spa pool and hydrotherapy pool, with an outdoor pool as well, at a 5-star resort.",
+  "bestReason_es": "Piscina cubierta climatizada del spa y piscina de hidroterapia, además de una piscina exterior, en un complejo de 5 estrellas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Rockliffe Hall Hotel Golf & Spa",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hydrotherapy pool",
+          "Thermal suites",
+          "Spa"
+        ],
+        "access": "Indoor spa facilities for guests; outdoor pool carries an extra charge, according to guest reviews"
+      },
+      "summary_en": "Indoor heated pool in the spa, plus a hydrotherapy pool and thermal suites. The outdoor pool costs extra to use.",
+      "summary_es": "Piscina cubierta climatizada en el spa, con piscina de hidroterapia y suites térmicas. La piscina exterior tiene un coste adicional.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Darlington/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Darlington/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Redworth Hall Hotel- Part of the Cairn Collection",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Jacuzzi",
+          "Health club"
+        ],
+        "access": "Part of the leisure facilities; children's access restrictions are reported"
+      },
+      "summary_en": "Indoor heated pool within the leisure facilities, with a jacuzzi. Guest reviews are split on its size and temperature.",
+      "summary_es": "Piscina cubierta climatizada dentro de las instalaciones de ocio, con jacuzzi. Las opiniones de los huéspedes están divididas sobre su tamaño y temperatura.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Darlington/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Darlington/Hotels/pool"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Blackwell Grange Hotel",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Lap lanes",
+          "Jacuzzi"
+        ],
+        "access": "Available to hotel guests; reviews describe it as small"
+      },
+      "summary_en": "Small indoor heated pool with lap lanes, next to a jacuzzi. Guests say it is compact and in need of refurbishment.",
+      "summary_es": "Piscina cubierta climatizada y pequeña, con calles de natación, junto a un jacuzzi. Los huéspedes indican que es compacta y necesita renovación.",
+      "sources": [
+        "https://www.hotels.com/ho144681/blackwell-grange-hotel-darlington-united-kingdom/",
+        "https://www.kayak.com/Darlington-Hotels.49319.hotel.ksp",
+        "https://www.travelmyth.co.uk/Darlington/Hotels/pool"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

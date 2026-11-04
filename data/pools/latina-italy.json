@@ -1,0 +1,105 @@
+{
+  "slug": "latina-italy",
+  "city": "Latina",
+  "country": "Italy",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool in the wellness area with sauna and hydromassage, in central Latina.",
+  "bestReason_es": "Piscina cubierta climatizada en la zona de bienestar, con sauna e hidromasaje, en el centro de Latina.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Europa",
+      "stars": 4,
+      "area": "Centro",
+      "bookingUrl": "https://www.booking.com/hotel/it/europa-latina.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Hydromassage",
+          "Wellness area"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor swimming pool in the wellness area, with sauna and hydromassage options. The hotel sits in central Latina.",
+      "summary_es": "Piscina cubierta climatizada en la zona de bienestar, con opciones de sauna e hidromasaje. El hotel está en el centro de Latina.",
+      "sources": [
+        "https://www.booking.com/hotel/it/europa-latina.html",
+        "https://www.trivago.com/en-US/oar/hotel-europa-latina?search=100-939796",
+        "https://hotelsinit.com/latina-hotels/",
+        "https://www.hotelscombined.com/Hotel/Hotel_Europa_Latina.htm"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Villa Primavera",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/villaprimavera.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Garden",
+          "Barbecue facilities"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool set in a garden, with pool views from the property. Barbecue facilities are also available.",
+      "summary_es": "Piscina exterior en un jardín, con vistas a la piscina desde el establecimiento. También hay zona de barbacoa.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Latina/Hotels/pool-four_star",
+        "https://www.google.com.jm/travel/hotels/entity/ChkI_JjBqMep6pXmARoML2cvMTEzZHFqcXg2EAE",
+        "https://www.booking.com/hotel/it/villaprimavera.html",
+        "https://www.hotels-in-it.com/en/h/villaprimavera04100.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Park Hotel",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Outdoor pool operates seasonally",
+        "extras": [
+          "24-hour fitness center"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool plus a seasonal outdoor pool. A 24-hour fitness center is also listed.",
+      "summary_es": "Piscina cubierta y piscina exterior de temporada. También figura un gimnasio abierto las 24 horas.",
+      "sources": [
+        "https://hotelsinit.com/latina-hotels/",
+        "https://www.trip.com/hotels/latina-hotels-list-32675/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

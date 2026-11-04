@@ -1,0 +1,109 @@
+{
+  "slug": "pompei-italy",
+  "city": "Pompei",
+  "country": "Italy",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Large outdoor pool with views of Mount Vesuvius and a poolside bar; unheated according to guest reviews.",
+  "bestReason_es": "Piscina exterior grande con vistas al Vesubio y bar junto a la piscina; sin calefacción según las opiniones de huéspedes.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Resort & Winery Bosco De Medici",
+      "stars": 4,
+      "area": "Pompei",
+      "bookingUrl": "https://www.booking.com/hotel/it/resort-bosco-de-medici.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": false,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool bar",
+          "Sun loungers",
+          "Children's pool",
+          "Panoramic views of Mount Vesuvius"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool with views of Mount Vesuvius, sun loungers and a poolside bar. Guest reviews describe it as large and well maintained, but it is not heated.",
+      "summary_es": "Piscina exterior con vistas al Vesubio, tumbonas y bar junto a la piscina. Las opiniones de huéspedes la describen como grande y bien cuidada, aunque no tiene calefacción.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Pompei/Hotels/pool",
+        "https://www.travelmyth.co.uk/Pompei/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/it/resort-bosco-de-medici.html",
+        "https://uk.hotels.com/ho590186/resort-winery-bosco-de-medici-boscoreale-italy/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "La Villa Franca Pompeii",
+      "stars": 4,
+      "area": "Pompei",
+      "bookingUrl": "https://www.booking.com/hotel/it/love-actually-pompei.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Poolside bar",
+          "Sun terrace",
+          "Garden"
+        ],
+        "access": null
+      },
+      "summary_en": "Small outdoor pool in a garden setting, close to the Villa dei Misteri entrance of the archaeological park. Guests praise its cleanliness.",
+      "summary_es": "Piscina exterior pequeña en un jardín, cerca de la entrada de la Villa dei Misteri en el parque arqueológico. Los huéspedes destacan su limpieza.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Pompei/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/it/love-actually-pompei.html",
+        "https://uk.hotels.com/ho407870/villa-franca-torre-annunziata-italy/",
+        "https://love-actually.pompeihotelspage.com/en/"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Beatrice Home",
+      "stars": 3,
+      "area": "Pompei",
+      "bookingUrl": "https://www.booking.com/hotel/it/beatrice-home.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Seasonal",
+        "extras": [
+          "Garden",
+          "Terrace"
+        ],
+        "access": null
+      },
+      "summary_en": "Seasonal outdoor pool with clear water, next to the garden and breakfast area. Guest reviews mention the pool is of limited size.",
+      "summary_es": "Piscina exterior de temporada, de agua limpia, junto al jardín y la zona de desayuno. Las opiniones de huéspedes señalan que es de tamaño limitado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Pompei/Hotels/pool-three_star",
+        "https://beatrice-home.hotels-in-campania.com/en/",
+        "https://www.hotels.com/ho733121792/beatrice-home-b-b-santa-maria-la-carita-italy/",
+        "https://www.booking.com/hotel/it/beatrice-home.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

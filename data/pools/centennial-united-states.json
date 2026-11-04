@@ -1,0 +1,78 @@
+{
+  "slug": "centennial-united-states",
+  "city": "Centennial",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor year-round pool plus a seasonal outdoor pool, with a hot tub.",
+  "bestReason_es": "Piscina cubierta todo el año y piscina exterior de temporada, con jacuzzi.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Drury Inn & Suites Denver Near the Tech Center",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/drury-inn-amp-suitesdenver-tech-center.html",
+      "website": "https://www.druryhotels.com/locations/denver-co/drury-inn-and-suites-denver-near-the-tech-center",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Outdoor pool is seasonal; indoor pool is open year round",
+        "extras": [
+          "Hot tub",
+          "Family-friendly indoor/outdoor layout"
+        ],
+        "access": null
+      },
+      "summary_en": "Year-round indoor pool and a seasonal outdoor pool, with a hot tub. Guests with families often mention the pool.",
+      "summary_es": "Piscina cubierta abierta todo el año y piscina exterior de temporada, con jacuzzi. Las familias suelen mencionar la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Centennial/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/us/drury-inn-amp-suitesdenver-tech-center.html",
+        "https://drury-inn-suites-denver-tech-center.besthotelscolorado.com/en/",
+        "https://www.druryhotels.com/locations/denver-co/drury-inn-and-suites-denver-near-the-tech-center"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Comfort Suites Denver Tech Center",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/hotel-south-clinton-street-englewood.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Year-round",
+        "extras": [
+          "Spa area",
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool with a spa area, at an all-suite hotel in Centennial.",
+      "summary_es": "Piscina cubierta climatizada con zona de spa, en un hotel de suites en Centennial.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Centennial/Hotels/pool",
+        "https://www.choicehotels.com/colorado/englewood/comfort-suites-hotels/co026",
+        "https://www.hotels.com/ho141667/comfort-suites-denver-tech-center-englewood-united-states-of-america/",
+        "https://www.vacationrenter.com/p/4258545",
+        "https://comfort-suites-denver-tech-center-englewood.hotels-colorado.com/en/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

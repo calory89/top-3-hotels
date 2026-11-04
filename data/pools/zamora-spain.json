@@ -1,0 +1,74 @@
+{
+  "slug": "zamora-spain",
+  "city": "Zamora",
+  "country": "Spain",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Large seasonal outdoor pool in the palace gardens, with loungers and views of nearby churches.",
+  "bestReason_es": "Gran piscina exterior de temporada en los jardines del palacio, con tumbonas y vistas a iglesias cercanas.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Parador de Zamora",
+      "stars": 4,
+      "area": "Centro histórico",
+      "bookingUrl": "https://www.booking.com/hotel/es/parador-de-turismo-de-zamora.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Summer season only (seasonal outdoor pool)",
+        "extras": [
+          "Pool bar",
+          "Sun loungers",
+          "Beach umbrellas",
+          "Surrounding garden"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Large outdoor pool surrounded by garden and loungers, in a historic Renaissance palace in the city centre. It is open seasonally, mainly in summer.",
+      "summary_es": "Gran piscina exterior rodeada de jardín y tumbonas, en un antiguo palacio renacentista del centro de la ciudad. Abre por temporada, sobre todo en verano.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Zamora/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/es/parador-de-turismo-de-zamora.html",
+        "https://www.cedd.net/h/parador-de-zamora.html",
+        "https://es.hoteles.com/ho315243/parador-de-zamora-zamora-espana/",
+        "https://mapaypincel.com/el-parador-de-zamora-alojamiento/",
+        "https://parador-de-zamora.hotelmix.es/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Casa Rural CEPA ALTA DEL HOCILLO",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Country house listed in Zamora with an outdoor pool. No further pool details were confirmed.",
+      "summary_es": "Casa rural en Zamora con piscina exterior. No se han confirmado más detalles sobre la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Zamora/Hotels/pool-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

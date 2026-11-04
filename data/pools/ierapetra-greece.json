@@ -1,0 +1,80 @@
+{
+  "slug": "ierapetra-greece",
+  "city": "Ierapetra",
+  "country": "Greece",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor and seasonal outdoor pools at a 5-star resort, with a children's pool and a pool bar.",
+  "bestReason_es": "Piscinas interior y exterior estacional en un resort de 5 estrellas, con piscina infantil y bar junto a la piscina.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Ostria Resort & Spa",
+      "stars": 5,
+      "area": "Koutsounari Long Beach area",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "10:00-18:00",
+        "seasonal": "April to November (outdoor pool)",
+        "extras": [
+          "Children's pool",
+          "Pool bar",
+          "Sun loungers",
+          "Sun umbrellas",
+          "Lifeguard on site"
+        ],
+        "access": "Pool access for hotel guests"
+      },
+      "summary_en": "Resort with an indoor pool, a seasonal outdoor pool, a children's pool and a pool bar. Pool access is listed from 10:00 to 18:00.",
+      "summary_es": "Resort con piscina interior, piscina exterior de temporada, piscina infantil y bar junto a la piscina. El acceso a la piscina figura de 10:00 a 18:00.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ierapetra/Hotels/pool-five_star",
+        "https://www.expedia.com/Ierapetra-Hotels-Ostria-Resort-Spa.h23152468.Hotel-Information",
+        "https://www.thomascook.com/holidays/greece/greek-islands/crete/ierapetra/ostria-resort-spa-1132824/",
+        "https://global.almosafer.com/en/hotel/details/atg/ostria-resort--spa-1654405",
+        "https://zh.hotels.com/ho741878976/ao-si-te-li-ya-du-jia-cun-ji-spa-yi-la-pi-ta-xi-la"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Petra Mare",
+      "stars": 4,
+      "area": "Ierapetra",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Children's pool",
+          "Water slides",
+          "Panoramic view pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Beachfront 4-star hotel listing a heated outdoor pool, a children's pool and water slides.",
+      "summary_es": "Hotel de 4 estrellas frente a la playa con piscina exterior climatizada, piscina infantil y toboganes.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ierapetra/Hotels/pool-four_star",
+        "https://www.hotwire.com/4Star-Ierapetra-Hotels.s40-0-d182094.Travel-Guide-Filter-Hotels"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

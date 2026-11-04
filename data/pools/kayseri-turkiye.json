@@ -1,0 +1,83 @@
+{
+  "slug": "kayseri-turkiye",
+  "city": "Kayseri",
+  "country": "Türkiye",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool with mountain views and a children's pool, open to hotel guests from 08:00 to 22:00.",
+  "bestReason_es": "Piscina cubierta climatizada con vistas a la montaña y piscina infantil, abierta a los huéspedes de 08:00 a 22:00.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Radisson Blu Hotel, Kayseri",
+      "stars": 5,
+      "area": "City Center (Melikgazi)",
+      "bookingUrl": "https://www.booking.com/hotel/tr/radisson-blu-kayseri.html",
+      "website": "https://www.radissonhotels.com/en-us/hotels/radisson-blu-kayseri",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "08:00-22:00",
+        "seasonal": null,
+        "extras": [
+          "Children's pool",
+          "Free pool cabanas",
+          "Pool loungers",
+          "Pool with a view",
+          "Sauna",
+          "Steam room"
+        ],
+        "access": "For hotel guests"
+      },
+      "summary_en": "Heated indoor pool with a separate children's pool and views toward Mount Erciyes. Guests can use the pool from 08:00 to 22:00.",
+      "summary_es": "Piscina cubierta climatizada con piscina infantil separada y vistas al monte Erciyes. Los huéspedes pueden usarla de 08:00 a 22:00.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Kayseri/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Kayseri/Hotels/pool",
+        "https://www.booking.com/fivestars/city/tr/kayseri.html",
+        "https://www.booking.com/hotel/tr/radisson-blu-kayseri.html",
+        "https://www.hotels.com/ho478293",
+        "https://www.expedia.com/Kayseri-Hotels-Radisson-Blu-Hotel.h9032352.Hotel-Information",
+        "https://www.radissonhotels.com/en-us/hotels/radisson-blu-kayseri/fitness-wellness"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "City One Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Health club",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool at this 4-star city hotel, with a health club on site. Opening hours and pool access rules were not confirmed.",
+      "summary_es": "Piscina cubierta climatizada en este hotel de 4 estrellas de la ciudad, con gimnasio en el establecimiento. No se confirmaron el horario ni las normas de acceso a la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Kayseri/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Kayseri/Hotels/pool",
+        "https://www.centralanatoliahotels.com/en/kayseri-hotels-9913/4-stars/",
+        "https://www.kayak.com/Kayseri-Hotels_Kayseri-Kalesi.L63340.44653.hotel.ksp"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

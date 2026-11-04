@@ -1,0 +1,81 @@
+{
+  "slug": "enniskillen-united-kingdom",
+  "city": "Enniskillen",
+  "country": "United Kingdom",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool and infinity pool at a 5-star resort, with lake views and a Thai spa with sauna and steam room.",
+  "bestReason_es": "Piscina cubierta climatizada y piscina infinity en un resort de 5 estrellas, con vistas al lago y un spa tailandés con sauna y baño de vapor.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Lough Erne Resort",
+      "stars": 5,
+      "area": "Belleek Road, Enniskillen",
+      "bookingUrl": "https://www.booking.com/hotel/gb/lough-erne-golf-resort.html",
+      "website": "https://www.lougherneresort.com/",
+      "pool": {
+        "kind": [
+          "infinity",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Thai spa",
+          "Sauna",
+          "Steam room",
+          "Lake views"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool and an infinity pool overlooking Castle Hume Lough. Guests can also use the Thai spa, sauna and steam room. Reviews mention a small pool and no separate children's pool.",
+      "summary_es": "Piscina cubierta climatizada y piscina infinity con vistas al lago Castle Hume. Los huéspedes también pueden usar el spa tailandés, la sauna y el baño de vapor. Algunas opiniones mencionan que la piscina es pequeña y que no hay piscina separada para niños.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Enniskillen/Hotels/pool",
+        "https://www.travelmyth.co.uk/Enniskillen/Hotels/pool-five_star",
+        "https://www.booking.com/hotel/gb/lough-erne-golf-resort.html",
+        "https://www.lougherneresort.com/contact/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Killyhevlin Lakeside Hotel & Lodges",
+      "stars": 4,
+      "area": "Enniskillen lakeside",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Jacuzzi",
+          "Sauna",
+          "Steam room",
+          "Outdoor hot tub",
+          "Gym",
+          "Lake views"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor swimming pool in the Killyhevlin Health Club, with a sauna, jacuzzi and outdoor hot tub overlooking Lough Erne. Guest reviews praise the health club and its lake views.",
+      "summary_es": "Piscina cubierta en el club de salud Killyhevlin, con sauna, jacuzzi y jacuzzi exterior con vistas al lago Erne. Las opiniones de los huéspedes destacan el club de salud y sus vistas al lago.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Enniskillen/Hotels/pool",
+        "https://www.travelmyth.co.uk/Enniskillen/Hotels/pool-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "slug": "leeds-united-kingdom",
+  "city": "Leeds",
+  "country": "United Kingdom",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool in the city centre, with spa and sauna facilities, open to hotel guests.",
+  "bestReason_es": "Piscina cubierta climatizada en el centro de la ciudad, con spa y sauna, abierta a los huéspedes del hotel.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Crowne Plaza Leeds by IHG",
+      "stars": 4,
+      "area": "City Centre",
+      "bookingUrl": "https://www.booking.com/hotel/gb/crowneplazaleeds.html",
+      "website": "https://www.ihg.com/crowneplaza/hotels/gb/en/leeds/leeuk/hoteldetail",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "Under-18s 08:00-18:00 with an adult",
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Steam room",
+          "Spa",
+          "Sun loungers"
+        ],
+        "access": "Open to hotel guests and club members"
+      },
+      "summary_en": "Heated indoor pool in the city centre hotel, part of a health club with a gym, sauna and steam room. Children under 18 may swim from 08:00 to 18:00 with an adult.",
+      "summary_es": "Piscina cubierta climatizada en el hotel del centro de la ciudad, incluida en un club de salud con gimnasio, sauna y baño de vapor. Los menores de 18 años pueden nadar de 08:00 a 18:00 acompañados de un adulto.",
+      "sources": [
+        "https://www.ihg.com/crowneplaza/hotels/gb/en/leeds/leeuk/hoteldetail",
+        "https://www.booking.com/hotel/gb/crowneplazaleeds.en-gb.html",
+        "https://www.hotels.com/ho108307/crowne-plaza-leeds-leeds-united-kingdom/",
+        "https://www.travelmyth.co.uk/Leeds/Hotels/pool-four_star",
+        "https://www.booking.com/pool/city/gb/leeds.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Thorpe Park Hotel and Spa",
+      "stars": 4,
+      "area": "Thorpe Park",
+      "bookingUrl": "https://www.booking.com/hotel/gb/thorpe-park-a-shire-spa.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Steam room",
+          "Hot tub",
+          "Full-service spa"
+        ],
+        "access": "Extra fee reported by some guests"
+      },
+      "summary_en": "Indoor pool in a spa hotel at Thorpe Park, about 6 miles from Leeds city centre. Some guests report that using the pool and spa can carry an extra charge.",
+      "summary_es": "Piscina cubierta en un hotel con spa en Thorpe Park, a unas 6 millas del centro de Leeds. Algunos huéspedes indican que usar la piscina y el spa puede tener un coste adicional.",
+      "sources": [
+        "https://www.hotels.com/ho204267/thorpe-park-hotel-and-spa-leeds-united-kingdom/",
+        "https://www.momondo.com/hotels/leeds/Thorpe-Park-Hotel-Spa.mhd25544.ksp",
+        "https://www.booking.com/hotel/gb/thorpe-park-a-shire-spa.en-gb.html",
+        "https://www.booking.com/reviews/gb/hotel/thorpe-park-a-shire-spa.en-gb.html",
+        "https://www.travelmyth.co.uk/Leeds/Hotels/pool-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "slug": "kingston-jamaica",
+  "city": "Kingston",
+  "country": "Jamaica",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Rooftop infinity pool with city views and a cabana pool bar.",
+  "bestReason_es": "Piscina infinita en la azotea con vistas a la ciudad y bar de piscina con cabañas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "S Hotel Kingston",
+      "stars": 5,
+      "area": "New Kingston",
+      "bookingUrl": "https://www.booking.com/hotel/jm/kingston-5-1-saint-lucia-avenue-spanish-court.html",
+      "website": "https://www.hilton.com/en/hotels/kinshlx-s-hotel-kingston/",
+      "pool": {
+        "kind": [
+          "rooftop",
+          "infinity",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Cabana pool bar",
+          "Hot tub",
+          "Sun deck"
+        ],
+        "access": null
+      },
+      "summary_en": "A rooftop infinity pool, described as 50 feet long, with city views. A cabana pool bar and a hot tub are on the same terrace.",
+      "summary_es": "Piscina infinita en la azotea, de 50 pies de largo según el hotel, con vistas a la ciudad. Junto a ella hay un bar de piscina con cabañas y un jacuzzi.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Kingston/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Kingston/Hotels/pool",
+        "https://www.hilton.com/en/hotels/kinshlx-s-hotel-kingston/",
+        "https://www.booking.com/hotel/jm/kingston-5-1-saint-lucia-avenue-spanish-court.html",
+        "https://www.kayak.com/Kingston-Hotels-S-Hotel-Kingston.308288.ksp",
+        "https://www.expedia.com/Kingston-Hotels-The-Spanish-Court-Hotel.h2450088.Hotel-Information"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Courtyard by Marriott Kingston, Jamaica",
+      "stars": 4,
+      "area": "New Kingston",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Rooftop pool with panoramic city views, located near Emancipation Park.",
+      "summary_es": "Piscina en la azotea con vistas panorámicas de la ciudad, cerca del Emancipation Park.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Kingston/Hotels/pool",
+        "https://www.travelmyth.co.uk/Kingston/Hotels/pool-four_star",
+        "https://www.booking.com/fourstars/city/jm/kingston.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Ultra Luxury Apartment at 20 South",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Outdoor pool at an aparthotel listed in Kingston. No further pool details are published in the sources checked.",
+      "summary_es": "Piscina exterior en un aparthotel de Kingston. Las fuentes consultadas no publican más detalles sobre la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Kingston/Hotels/pool-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

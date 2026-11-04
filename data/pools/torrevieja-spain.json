@@ -1,0 +1,109 @@
+{
+  "slug": "torrevieja-spain",
+  "city": "Torrevieja",
+  "country": "Spain",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Rooftop pool with views over the Torrevieja lagoon; not heated, and guests report a fee for access.",
+  "bestReason_es": "Piscina en la azotea con vistas a la laguna de Torrevieja; no climatizada, y los huéspedes indican que el acceso tiene coste.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Dña Monse Hotel Spa & Golf",
+      "stars": 4,
+      "area": "Los Balcones",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": false,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool bar",
+          "Panoramic lagoon views",
+          "Sun deck"
+        ],
+        "access": "Fee for guests according to one listing"
+      },
+      "summary_en": "The rooftop pool overlooks the Torrevieja lagoon and is rated well for its views and cleanliness. Guests note that the pool is not heated and that the pool bar has limited hours.",
+      "summary_es": "La piscina de la azotea da a la laguna de Torrevieja y recibe buenas valoraciones por sus vistas y su limpieza. Los huéspedes señalan que no está climatizada y que el bar de la piscina tiene horario reducido.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Torrevieja/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Torrevieja/Hotels/pool",
+        "https://www.hotelscombined.com/Hotel/Hotel_Dona_Monse.htm",
+        "https://dna-monse.hotel-in-valencia.com/en/",
+        "https://www.tripadvisor.com/Hotel_Review-g187527-d3244446-Reviews-or60-Dna_Monse_Hotel_Spa_Golf-Torrevieja_Costa_Blanca_Province_of_Alicante_Valencian_C.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel La Laguna Spa & Golf",
+      "stars": 4,
+      "area": "Ciudad Quesada",
+      "bookingUrl": "https://www.booking.com/hotel/es/lagunaspangolf.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": false,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Saltwater pool",
+          "Poolside bar",
+          "Garden surroundings"
+        ],
+        "access": null
+      },
+      "summary_en": "A large outdoor saltwater pool set in gardens near the Torrevieja lagoons. Reviews mention that the water can be cold, that sunbeds are limited and that opening hours are restricted.",
+      "summary_es": "Una piscina exterior grande de agua salada, rodeada de jardines cerca de las lagunas de Torrevieja. Las opiniones señalan que el agua puede estar fría, que hay pocas tumbonas y que el horario es limitado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Torrevieja/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Torrevieja/Hotels/pool",
+        "https://www.ebooking.com/es/hotel-la-laguna-spa-golf/",
+        "https://www.trabber.es/en/hotels/spain-es/torrevieja-2510253/hotel-la-laguna-spa-and-golf-123732043/",
+        "https://www.booking.com/hotel/es/lagunaspangolf.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Madrid",
+      "stars": 3,
+      "area": "Centro",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Children's pool",
+          "Limited seating"
+        ],
+        "access": null
+      },
+      "summary_en": "An outdoor pool across the street from the hotel, described by guests as clean and well kept. Reviews mention limited seating and some maintenance needs.",
+      "summary_es": "Una piscina exterior situada enfrente del hotel, que los huéspedes describen como limpia y bien cuidada. Las opiniones mencionan pocas tumbonas y algunas necesidades de mantenimiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Torrevieja/Hotels/pool-three_star",
+        "https://www.travelmyth.co.uk/Torrevieja/Hotels/pool"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

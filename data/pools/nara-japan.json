@@ -1,0 +1,116 @@
+{
+  "slug": "nara-japan",
+  "city": "Nara",
+  "country": "Japan",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated pool with a jacuzzi, open to guests of this 5-star hotel.",
+  "bestReason_es": "Piscina cubierta climatizada con jacuzzi, disponible para los huéspedes de este hotel de 5 estrellas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "JW Marriott Hotel Nara",
+      "stars": 5,
+      "area": "Sanjo-Oji",
+      "bookingUrl": "https://www.booking.com/hotel/jp/jw-marriott-nara.html",
+      "website": "https://www.marriott.com/en-us/hotels/osajw-jw-marriott-hotel-nara/overview/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Jacuzzi",
+          "Sauna",
+          "Steam room",
+          "Spa",
+          "Fitness center"
+        ],
+        "access": "Included for staying guests"
+      },
+      "summary_en": "Indoor heated pool with a jacuzzi, sauna and steam room. Guests can use it as part of their stay.",
+      "summary_es": "Piscina cubierta climatizada con jacuzzi, sauna y baño de vapor. Los huéspedes pueden usarla durante su estancia.",
+      "sources": [
+        "https://www.booking.com/fivestars/city/jp/nara.html",
+        "https://www.booking.com/hotel/jp/jw-marriott-nara.html",
+        "https://www.marriott.com/en-us/hotels/osajw-jw-marriott-hotel-nara/overview/",
+        "https://www.marriott.com/en-us/hotels/osajw-jw-marriott-hotel-nara/experiences/",
+        "https://us.trip.com/hotels/nara-hotel-detail-53088204/jw-marriott-hotel-nara/",
+        "https://www.jp-nara.com/en/property/jw-marriott-hotel.html",
+        "https://www.visitnara.jp/venues/A00884/"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "ANDO HOTEL NARA Wakakusayama -DLIGHT LIFE & HOTELS-",
+      "stars": 4,
+      "area": "Wakakusayama",
+      "bookingUrl": "https://www.booking.com/hotel/jp/nara-heijo.html",
+      "website": "https://andohotelnara.com/",
+      "pool": {
+        "kind": [
+          "outdoor",
+          "lap"
+        ],
+        "lengthM": 8,
+        "heated": null,
+        "hours": "09:00-21:00",
+        "seasonal": null,
+        "extras": [
+          "Children's pool",
+          "Pool bar",
+          "Pool view"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Outdoor pool, 8 m long, with a children's pool and a pool bar. Open daily from 09:00 to 21:00 for guests.",
+      "summary_es": "Piscina exterior de 8 m, con piscina infantil y bar junto a la piscina. Abierta cada día de 09:00 a 21:00 para los huéspedes.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Nara/Hotels/pool",
+        "https://us.trip.com/hotels/star4/city/jp/nara.html",
+        "https://www.ikyu.com/en-us/00002820/",
+        "https://www.booking.com/hotel/jp/nara-heijo.html",
+        "https://www.kayak.sg/Nara-Hotels-Yu-Kei-No-Yado-Heijo.567731.ksp"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Nara Park Hotel",
+      "stars": 3,
+      "area": "Horai",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "10:00-16:00",
+        "seasonal": "July to August",
+        "extras": [
+          "Children's pool",
+          "Hot spring bath"
+        ],
+        "access": null
+      },
+      "summary_en": "Seasonal heated outdoor pool, open in July and August, with a separate children's pool.",
+      "summary_es": "Piscina exterior climatizada de temporada, abierta en julio y agosto, con piscina infantil aparte.",
+      "sources": [
+        "https://www.hotels.com/de722486-am128/pool-hotels-nara-and-vicinity-japan/",
+        "https://www.hotels.com/ho165338304/nara-park-hotel-nara-japan/",
+        "https://www.expedia.co.uk/Nara-Hotels-Nara-Park-Hotel.h5135572.Hotel-Information",
+        "https://www.jp-nara.com/en/type/ryokans-22/",
+        "https://japanese-onsen.com/ryokans/nara-park-hotel/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

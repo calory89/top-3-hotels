@@ -1,0 +1,105 @@
+{
+  "slug": "lublin-poland",
+  "city": "Lublin",
+  "country": "Poland",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool inside a 5-star hotel's spa area in the Old Town, with reviews praising the pool area.",
+  "bestReason_es": "Piscina cubierta climatizada dentro del spa de un hotel de 5 estrellas en el casco antiguo, con reseñas que elogian la zona de la piscina.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Alter - Adults Only",
+      "stars": 5,
+      "area": "Old Town (Stare Miasto)",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa",
+          "Sauna",
+          "Steam room",
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool in the Old Town, alongside a spa with sauna, steam room and hot tub. Guests praise the warm water and the calm atmosphere of the pool area.",
+      "summary_es": "Piscina cubierta climatizada en el casco antiguo, junto a un spa con sauna, baño de vapor y jacuzzi. Los huéspedes destacan el agua templada y el ambiente tranquilo de la zona.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Lublin/Hotels/pool",
+        "https://www.travelmyth.co.uk/Lublin/Hotels/pool-five_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Korona Spa & Wellness",
+      "stars": 4,
+      "area": "Zemborzyce Tereszyńskie (outside the centre, near the S19)",
+      "bookingUrl": "https://www.booking.com/hotel/pl/korona-lublin.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa and wellness centre",
+          "Sauna",
+          "Children's paddling pool",
+          "Garden"
+        ],
+        "access": "Included in the room price, according to Booking.com guest reviews"
+      },
+      "summary_en": "Indoor pool within the spa and wellness area, with sauna and a children's paddling pool. Guest reviews describe the pool area as well maintained.",
+      "summary_es": "Piscina cubierta dentro de la zona de spa y bienestar, con sauna y piscina infantil. Las reseñas de los huéspedes describen la zona de la piscina como bien cuidada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Lublin/Hotels/pool-four_star",
+        "https://www.google.pl/travel/hotels/entity/CgsIn7aEwcbK8IKvARAB",
+        "https://www.booking.com/reviews/pl/hotel/korona-lublin.html",
+        "https://www.booking.com/hotel/pl/korona-lublin.en-gb.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Royal Botanic",
+      "stars": 3,
+      "area": "Północna, next to the UMCS Botanical Garden",
+      "bookingUrl": "https://www.booking.com/hotel/pl/royal-botanic.html",
+      "website": "https://royalbotanic.lublinyhotel.com/en/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Indoor pool at a 3-star hotel beside the botanic garden. Guest reviews praise the pool's cleanliness, though some mention water temperature and maintenance lapses.",
+      "summary_es": "Piscina cubierta en un hotel de 3 estrellas junto al jardín botánico. Las reseñas destacan la limpieza de la piscina, aunque algunos mencionan la temperatura del agua y fallos de mantenimiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Lublin/Hotels/pool-three_star",
+        "https://royalbotanic.lublinyhotel.com/en/",
+        "https://hotel-royal-botanic-lublin.booked.com.pl/",
+        "https://www.booking.com/hotel/pl/royal-botanic.en-gb.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

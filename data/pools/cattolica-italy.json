@@ -1,0 +1,109 @@
+{
+  "slug": "cattolica-italy",
+  "city": "Cattolica",
+  "country": "Italy",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Heated rooftop pool with panoramic views and hot tubs, praised in guest reviews.",
+  "bestReason_es": "Piscina climatizada en la azotea con vistas panorámicas y jacuzzis, valorada en las opiniones de huéspedes.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Waldorf Palace Hotel",
+      "stars": 4,
+      "area": "Seafront, near the Cattolica Aquarium",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": false,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Whirlpool",
+          "Children's pool services",
+          "Poolside seating",
+          "Lifeguards"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor and outdoor pools, with a whirlpool and lifeguards, across from the sea. Guests report the water is often cold because the pools are not heated.",
+      "summary_es": "Piscinas cubierta y al aire libre, con jacuzzi y socorristas, frente al mar. Varios huéspedes señalan que el agua suele estar fría, ya que las piscinas no están climatizadas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cattolica/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Cattolica/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Carducci 76",
+      "stars": 4,
+      "area": "Lungomare (promenade)",
+      "bookingUrl": "https://www.booking.com/hotel/it/carducci-76.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Seasonal outdoor pool",
+        "extras": [
+          "Pool bar",
+          "Beachfront location"
+        ],
+        "access": null
+      },
+      "summary_en": "Seasonal outdoor pool on the promenade, with a pool bar and direct beach access. Guests on Travelmyth describe the pool as beautiful.",
+      "summary_es": "Piscina exterior de temporada junto al paseo marítimo, con bar de piscina y acceso directo a la playa. Los huéspedes en Travelmyth la describen como bonita.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cattolica/Hotels/pool-four_star",
+        "https://www.hotels.com/ho292430/hotel-carducci-76-cattolica-italy/",
+        "https://www.booking.com/hotel/it/carducci-76.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Embassy Hotel & Spa",
+      "stars": 3,
+      "area": "Centro di Cattolica",
+      "bookingUrl": "https://www.booking.com/hotel/it/embasst-amp-spa.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tubs",
+          "Whirlpool baths",
+          "Spa centre",
+          "Panoramic views"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop pool with panoramic views, plus hot tubs and whirlpool baths in the spa area. Guests describe the pool as small but charming.",
+      "summary_es": "Piscina en la azotea con vistas panorámicas, además de jacuzzis y bañeras de hidromasaje en la zona de spa. Los huéspedes la describen como pequeña pero agradable.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cattolica/Hotels/pool-three_star",
+        "https://www.cattolicaturismo.com/en/hotel-3-stelle-superior-cattolica/hotel-embassy",
+        "https://www.booking.com/hotel/it/embasst-amp-spa.html",
+        "https://www.booking.com/threestars/city/it/cattolica.en-gb.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

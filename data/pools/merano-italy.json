@@ -1,0 +1,107 @@
+{
+  "slug": "merano-italy",
+  "city": "Merano",
+  "country": "Italy",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Rooftop infinity pool with mountain views at the Sky Spa, linked to the Terme Merano thermal baths.",
+  "bestReason_es": "Piscina infinita en la azotea con vistas a las montañas, en el Sky Spa junto a las termas de Terme Merano.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Villa Eden a member of Leading Hotels of the World",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Indoor and outdoor heated pools in a large, quiet park. Listed as a 5-star hotel with a pool on Travelmyth and Booking.com.",
+      "summary_es": "Piscinas interior y exterior climatizadas en un parque amplio y tranquilo. Figura como hotel de 5 estrellas con piscina en Travelmyth y Booking.com.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Merano/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Merano/Hotels/pool",
+        "https://www.booking.com/fivestars/city/it/merano.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Therme Meran - Terme Merano",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "infinity",
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sky Spa with infinity pool",
+          "Garden Spa",
+          "Direct access to Terme Merano thermal baths",
+          "Panoramic mountain views from the rooftop pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop infinity pool with mountain views in the Sky Spa, with direct access to the Terme Merano spa complex. Listed as a 4-star hotel on Travelmyth and Booking.com.",
+      "summary_es": "Piscina infinita en la azotea con vistas a las montañas, en el Sky Spa, con acceso directo al complejo termal Terme Merano. Figura como hotel de 4 estrellas en Travelmyth y Booking.com.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Merano/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Merano/Hotels/pool",
+        "https://www.booking.com/fourstars/city/it/merano.html",
+        "https://www.travelmyth.com/Merano/Hotels/four_star"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Ladurner",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool lap lanes",
+          "Family facilities"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool and outdoor pool, the indoor one with lap lanes, in a quiet residential area above Merano. Listed as a 3-star hotel on Travelmyth.",
+      "summary_es": "Piscina interior climatizada y piscina exterior, con calles para nadar en la interior, en una zona residencial tranquila sobre Merano. Figura como hotel de 3 estrellas en Travelmyth.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Merano/Hotels/pool-three_star",
+        "https://www.travelmyth.co.uk/Merano/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

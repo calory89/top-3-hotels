@@ -1,0 +1,107 @@
+{
+  "slug": "palm-springs-united-states",
+  "city": "Palm Springs",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated outdoor pool with mountain views, cabanas and a pool bar, rated 9.3 on Travelmyth.",
+  "bestReason_es": "Piscina exterior climatizada con vistas a las montañas, cabañas y bar junto a la piscina, con una valoración de 9,3 en Travelmyth.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "L'Horizon Resort & Spa, Hermann Bungalows",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Cabanas",
+          "Pool bar",
+          "Sun loungers",
+          "Outdoor shower"
+        ],
+        "access": "Adults only (21 and older)"
+      },
+      "summary_en": "Heated outdoor pool with stunning mountain views, sun and shade areas, and poolside service. Guest reviews on Travelmyth describe the pool area as one of the property's highlights.",
+      "summary_es": "Piscina exterior climatizada con vistas espectaculares a las montañas, zonas de sol y sombra, y servicio junto a la piscina. Las reseñas de huéspedes en Travelmyth destacan la zona de la piscina como uno de los puntos fuertes del hotel.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Palm-Springs/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Palm-Springs/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Kimpton Rowan Palm Springs Hotel by IHG",
+      "stars": 4,
+      "area": "Downtown Palm Springs",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": "09:00-22:00",
+        "seasonal": null,
+        "extras": [
+          "Pool bar",
+          "Cabanas (surcharge)",
+          "Lounge seating"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop pool with panoramic views of Palm Springs and a bar. Open from 9:00 to 22:00, with cabanas available for a surcharge.",
+      "summary_es": "Piscina en la azotea con vistas panorámicas de Palm Springs y bar. Abre de 9:00 a 22:00, con cabañas disponibles por un suplemento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Palm-Springs/Hotels/pool",
+        "https://www.booking.com/fourstars/city/us/palm-springs.html",
+        "https://www.hotels.com/de1643020-st4/four-star-hotels-palm-springs-and-vicinity-california/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Palm Mountain Resort & Spa",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub",
+          "Sun loungers",
+          "Mountain views"
+        ],
+        "access": null
+      },
+      "summary_en": "Large heated outdoor pool with views of the pool and mountains, plus a hot tub. Some guests report the pool can get crowded at peak times.",
+      "summary_es": "Piscina exterior grande y climatizada con vistas a la piscina y a las montañas, además de jacuzzi. Algunos huéspedes indican que puede llenarse en las horas punta.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Palm-Springs/Hotels/pool",
+        "https://www.hotels.com/de1643020-am128/pool-hotels-palm-springs-and-vicinity-california/",
+        "https://www.travelmyth.co.uk/Palm-Springs/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

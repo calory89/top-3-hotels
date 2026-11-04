@@ -1,0 +1,74 @@
+{
+  "slug": "miskolc-hungary",
+  "city": "Miskolc",
+  "country": "Hungary",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Two indoor pools with sun loungers, a children's pool and a sauna, usable all year.",
+  "bestReason_es": "Dos piscinas cubiertas con tumbonas, piscina infantil y sauna, disponibles todo el año.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Palota Lillafüred",
+      "stars": 4,
+      "area": "Lillafüred",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": "08:00-21:00",
+        "seasonal": null,
+        "extras": [
+          "Children's pool",
+          "Sun loungers",
+          "Sauna",
+          "Steam room",
+          "Full-service spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Two indoor pools and a children's pool at a hotel in Lillafüred, with sun loungers, a sauna and a full-service spa. Listed indoor pool hours are 08:00 to 21:00.",
+      "summary_es": "Dos piscinas cubiertas y una piscina infantil en un hotel de Lillafüred, con tumbonas, sauna y spa completo. El horario indicado de la piscina cubierta es de 08:00 a 21:00.",
+      "sources": [
+        "https://www.expedia.com/Miskolc-Hotels-Hunguest-Hotel-Palota.h18663565.Hotel-Information",
+        "https://www.hotels.com/ho701339/hunguest-hotel-palota-miskolc-hungary/",
+        "https://www.hotel.info/en/hotel/55397"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Baráthegyi Panzió és élménypark",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Dog friendly"
+        ],
+        "access": null
+      },
+      "summary_en": "A 3-star bed and breakfast in Miskolc listed with an outdoor pool. Travelmyth lists it with a 9.5 score.",
+      "summary_es": "Un panzió de 3 estrellas en Miskolc que figura con piscina exterior. Travelmyth le asigna una puntuación de 9,5.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Miskolc/Hotels/pool-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "slug": "roscoff-france",
+  "city": "Roscoff",
+  "country": "France",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated seawater pool with sea views, linked to a thalasso centre and open to hotel guests.",
+  "bestReason_es": "Piscina de agua de mar climatizada con vistas al mar, unida a un centro de talasoterapia y abierta a los huéspedes del hotel.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hôtel Valdys Thalasso & Spa - Beau rivage",
+      "stars": 4,
+      "area": "Rockroum beach",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "lap"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Indoor pools usable year-round",
+        "extras": [
+          "Outdoor hot tubs",
+          "Hammam",
+          "Sauna",
+          "Sea-view pool"
+        ],
+        "access": "Included with the stay for hotel guests"
+      },
+      "summary_en": "Two indoor pools, one a seawater pool heated to 31°C, sit inside a 4,500 m² thalassotherapy area. The pool has sea views and the hotel also has outdoor hot tubs.",
+      "summary_es": "Dos piscinas interiores, una de agua de mar calentada a 31 °C, se encuentran en un espacio de talasoterapia de 4.500 m². La piscina tiene vistas al mar y el hotel también cuenta con jacuzzis exteriores.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Roscoff/Hotels/pool",
+        "https://www.travelmyth.com/Roscoff/Hotels/four_star",
+        "https://www.booking.com/fourstars/city/fr/roscoff.it.html",
+        "https://fr-bretagne.fr/hotel/hotelvaldysthalassospa",
+        "https://fr.mappy.com/poi/5088698784ae5aa9f4dfb51d",
+        "https://en.planetofhotels.com/france/roscoff/valdys-resort-roscoff-thalasstonic",
+        "https://www.travelocity.com/Lampaul-Guimiliau-Hotels-Hotel-Thalasstonic.h6137207.Hotel-Information"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Relais & Châteaux Le Brittany & Spa",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Drinks and snacks by the pool",
+          "Spa massages"
+        ],
+        "access": null
+      },
+      "summary_en": "A small indoor pool sits beside the hotel spa. Guests describe it as pleasant, although some would like it warmer.",
+      "summary_es": "Una pequeña piscina interior se encuentra junto al spa del hotel. Los huéspedes la describen como agradable, aunque algunos la querrían más cálida.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Roscoff/Hotels/pool",
+        "https://www.travelmyth.com/Roscoff/Hotels/four_star",
+        "https://www.booking.com/fourstars/city/fr/roscoff.it.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Résidences Valdys Thalasso & Spa de Rockroum",
+      "stars": null,
+      "area": "Rockroum",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hydrotherapy pool",
+          "Outdoor sea-view jacuzzi",
+          "Aqua relaxation centre"
+        ],
+        "access": "Usually an extra charge, not always included with the stay"
+      },
+      "summary_en": "Indoor and hydrotherapy pools are part of the Rockroum thalasso centre, with an outdoor jacuzzi that has sea views. Guests often pay an extra fee to use the pool.",
+      "summary_es": "Las piscinas interiores y de hidroterapia forman parte del centro de talasoterapia de Rockroum, con un jacuzzi exterior con vistas al mar. Los huéspedes suelen pagar un extra para usar la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Roscoff/Hotels/pool"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

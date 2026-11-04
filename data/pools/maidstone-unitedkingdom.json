@@ -1,0 +1,80 @@
+{
+  "slug": "maidstone-unitedkingdom",
+  "city": "Maidstone",
+  "country": "United Kingdom",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated pool with a dedicated kids pool, sauna and steam room at Delta Hotels by Marriott Tudor Park Country Club.",
+  "bestReason_es": "Piscina cubierta y climatizada con zona infantil, sauna y baño de vapor en el Delta Hotels by Marriott Tudor Park Country Club.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Delta Hotels by Marriott Tudor Park Country Club",
+      "stars": 4,
+      "area": "Bearsted, Ashford Road",
+      "bookingUrl": "https://www.booking.com/hotel/gb/marriott-tudor-park-country-club.html",
+      "website": "https://www.marriott.com/en-gb/hotels/lontp-delta-hotels-tudor-park-country-club/experiences/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Kids pool",
+          "Sauna",
+          "Steam room",
+          "Full-service spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool in the Tudor Park leisure club, with a dedicated kids pool, sauna and steam room. Guest reviews describe it as warm, though it can get crowded during children's sessions.",
+      "summary_es": "Piscina cubierta y climatizada en el club de bienestar de Tudor Park, con piscina infantil, sauna y baño de vapor. Las reseñas la describen como cálida, aunque puede llenarse durante las clases infantiles.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Maidstone/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/gb/marriott-tudor-park-country-club.en-gb.html",
+        "https://www.marriott.com/en-gb/hotels/lontp-delta-hotels-tudor-park-country-club/experiences/",
+        "https://uk.hotels.com/ho141250/tudor-park-marriott-hotel-country-club-maidstone-united-kingdom/",
+        "https://www.booking.com/reviews/gb/hotel/marriott-tudor-park-country-club.en-gb.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Orida Maidstone",
+      "stars": 4,
+      "area": "Weavering, Bearsted Road",
+      "bookingUrl": "https://www.booking.com/hotel/gb/hilton-maidstone.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Jacuzzi",
+          "Steam room",
+          "Sauna",
+          "Children's swimming lessons"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool in the hotel's health club, with a jacuzzi, steam room and sauna. Guest reviews mention long opening hours, though some report occasional closures and crowding.",
+      "summary_es": "Piscina cubierta en el club de salud del hotel, con jacuzzi, baño de vapor y sauna. Según las reseñas, tiene un horario amplio, aunque algunos huéspedes han visto cierres ocasionales y aglomeraciones.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Maidstone/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/gb/hilton-maidstone.html",
+        "https://www.booking.com/reviews/gb/hotel/hilton-maidstone.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

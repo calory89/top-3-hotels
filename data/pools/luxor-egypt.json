@@ -1,0 +1,110 @@
+{
+  "slug": "luxor-egypt",
+  "city": "Luxor",
+  "country": "Egypt",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Infinity and heated pools on the Nile bank, with a swim-up bar.",
+  "bestReason_es": "Piscinas infinitas y climatizadas junto al Nilo, con bar de piscina al que se accede desde el agua.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hilton Luxor Resort & Spa",
+      "stars": 5,
+      "area": "East Bank (Karnak)",
+      "bookingUrl": "https://www.booking.com/hotel/eg/hilton-luxor-resort-spa.html",
+      "website": "https://www.hilton.com/en/hotels/luxhitw-hilton-luxor-resort-and-spa/",
+      "pool": {
+        "kind": [
+          "infinity",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Swim-up bar",
+          "Poolside bar",
+          "Nile views"
+        ],
+        "access": null
+      },
+      "summary_en": "Infinity and heated pools with views of the Nile, plus a swim-up bar. The spa infinity pool is limited to guests aged 16 and over.",
+      "summary_es": "Piscinas infinitas y climatizadas con vistas al Nilo, además de un bar al que se accede desde el agua. La piscina infinita del spa solo admite mayores de 16 años.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Luxor/Hotels/pool",
+        "https://www.travelmyth.co.uk/Luxor/Hotels/pool-five_star",
+        "https://www.booking.com/hotel/eg/hilton-luxor-resort-spa.html",
+        "https://www.hotels.com/ho119167/hilton-luxor-resort-spa-luxor-egypt/",
+        "https://www.hilton.com/en/hotels/luxhitw-hilton-luxor-resort-and-spa/"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Pyramisa Hotel Luxor",
+      "stars": 4,
+      "area": "Central Luxor (Khaled Ibn El Walid St)",
+      "bookingUrl": "https://www.booking.com/hotel/eg/pyramisa-isis-suites-luxor.html",
+      "website": "https://www.pyramisahotels.com/luxor-home",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool bar",
+          "Gardens"
+        ],
+        "access": null
+      },
+      "summary_en": "Two outdoor pools set in gardens with Nile views, plus a poolside bar. Sources differ on whether the pools are heated.",
+      "summary_es": "Dos piscinas exteriores en jardines con vistas al Nilo y bar junto a la piscina. Las fuentes no coinciden sobre si el agua está climatizada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Luxor/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Luxor/Hotels/pool",
+        "https://www.hotels.com/ho297851/pyramisa-hotel-luxor-luxor-egypt/",
+        "https://www.tripadvisor.com/Hotel_Review-g294205-d317343-Reviews-Pyramisa_Hotel_Luxor-Luxor_Nile_River_Valley.html",
+        "https://pyramisa-hotel-luxor.h-rez.com/",
+        "https://www.booking.com/hotel/eg/pyramisa-isis-suites-luxor.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Queens Valley Hotel",
+      "stars": 3,
+      "area": "Central Luxor",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Rooftop bar",
+          "Rooftop restaurant",
+          "Views of Luxor Temple"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop pool and terrace with city views, plus a rooftop bar and restaurant. Reviewers say the water can feel slightly chilly.",
+      "summary_es": "Piscina y terraza en la azotea con vistas a la ciudad, además de bar y restaurante en la azotea. Según los comentarios, el agua puede resultar algo fría.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Luxor/Hotels/pool-three_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

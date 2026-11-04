@@ -1,0 +1,101 @@
+{
+  "slug": "riyadh-saudiarabia",
+  "city": "Riyadh",
+  "country": "Saudi Arabia",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated pool under a domed ceiling with garden views, open all year.",
+  "bestReason_es": "Piscina cubierta y climatizada bajo una cúpula, con vistas a los jardines y abierta todo el año.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Ritz-Carlton, Riyadh",
+      "stars": 5,
+      "area": "Al Hada",
+      "bookingUrl": "https://www.booking.com/hotel/sa/the-ritz-carlton-riyadh.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "06:00-18:00",
+        "seasonal": "Open all year",
+        "extras": [
+          "Sauna",
+          "Steam room",
+          "Jacuzzi",
+          "Garden views"
+        ],
+        "access": "Restricted access for women, per Travelmyth pool reviews"
+      },
+      "summary_en": "Heated indoor pool in a dome with floor-to-ceiling windows over the landscaped gardens. The wellness area adds a sauna, steam room and Jacuzzi.",
+      "summary_es": "Piscina cubierta y climatizada en una cúpula con ventanales de suelo a techo sobre los jardines. La zona de bienestar incluye sauna, baño de vapor y jacuzzi.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Riyadh/Hotels/pool",
+        "https://www.booking.com/hotel/sa/the-ritz-carlton-riyadh.html",
+        "https://theritzcarlton.sa-riyadh.info/",
+        "https://www.fivestaralliance.com/luxury-hotels/riyadh/ritz-carlton-riyadh",
+        "https://www.orbitz.com/Riyadh-Hotels-The-Ritz-Carlton.h4718588.Hotel-Information",
+        "https://www.riyadhhotels.org/en/property/ritz-carlton-riyadh.html",
+        "https://www.tripadvisor.com/Hotel_Feature-g293995-d2366709-zft6217-The_Ritz_Carlton_Riyadh.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Radisson Blu Hotel & Residence, Riyadh Diplomatic Quarter",
+      "stars": 4,
+      "area": "Diplomatic Quarter",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool that guest reviews describe as clean and modern.",
+      "summary_es": "Piscina cubierta y climatizada que los huéspedes describen como limpia y moderna.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Riyadh/Hotels/pool-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Qaser Alhamra Hotel Riyadh",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Family-friendly setting"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool that reviewers call large and clean, though it can get crowded during children's swimming lessons.",
+      "summary_es": "Piscina cubierta y climatizada, descrita como grande y limpia, aunque puede llenarse durante las clases de natación infantiles.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Riyadh/Hotels/pool-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

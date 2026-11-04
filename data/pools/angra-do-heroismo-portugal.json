@@ -1,0 +1,112 @@
+{
+  "slug": "angra-do-heroismo-portugal",
+  "city": "Angra do Heroísmo",
+  "country": "Portugal",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Large saltwater infinity pool with indoor and outdoor options and views over Fanal Bay.",
+  "bestReason_es": "Gran piscina de agua salada de borde infinito, con opciones interior y exterior y vistas a la bahía de Fanal.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Terceira Mar Hotel",
+      "stars": 4,
+      "area": "Fanal Bay, below Monte Brasil",
+      "bookingUrl": "https://www.booking.com/hotel/pt/terceira-mar.html",
+      "website": "https://www.bensaudehotels.com/en/terceiramarhotel",
+      "pool": {
+        "kind": [
+          "infinity",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Poolside bar",
+          "Children's pool",
+          "Sun terrace",
+          "Spa",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Saltwater infinity pool and an indoor pool, both overlooking the Atlantic. A poolside bar and a children's pool are also available.",
+      "summary_es": "Piscina de agua salada de borde infinito y piscina cubierta, ambas con vistas al Atlántico. También hay bar junto a la piscina y piscina infantil.",
+      "sources": [
+        "https://www.booking.com/hotel/pt/terceira-mar.html",
+        "https://www.bensaudehotels.com/en/terceiramarhotel",
+        "https://pt.hoteis.com/ho224947/terceira-mar-hotel-angra-do-heroismo-portugal/",
+        "https://www.hotelterceiramar.com/",
+        "https://terceiramarhotel.com-hotel.com/en/",
+        "https://www.reservations.com/hotels/angra-do-heroismo-portugal/amenity/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel do Caracol",
+      "stars": 4,
+      "area": "Oceanfront, Angra do Heroísmo",
+      "bookingUrl": null,
+      "website": "https://www.bensaudehotels.com/en/hoteldocaracol",
+      "pool": {
+        "kind": [
+          "outdoor",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa",
+          "Sauna",
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool with Atlantic views and a heated indoor pool. The wellness center also has a spa and sauna.",
+      "summary_es": "Piscina exterior con vistas al Atlántico y piscina cubierta climatizada. El centro de bienestar cuenta también con spa y sauna.",
+      "sources": [
+        "https://www.bensaudehotels.com/en/hoteldocaracol",
+        "https://www.reservations.com/hotels/angra-do-heroismo-portugal/amenity/outdoor-pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Angra Marina Hotel",
+      "stars": 3,
+      "area": "Centro Histórico",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Turkish steam bath",
+          "Sauna",
+          "Rooftop terrace"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool and an outdoor pool, with panoramic ocean views. Guests also have a Turkish steam bath and sauna.",
+      "summary_es": "Piscina cubierta climatizada y piscina exterior, con vistas panorámicas al océano. Los huéspedes disponen también de baño turco y sauna.",
+      "sources": [
+        "https://www.kayak.com/Angra-do-Heroismo-Hotels-Angra-Marina-Hotel.492783.ksp",
+        "https://www.reservations.com/hotels/angra-do-heroismo-portugal/amenity/pool"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

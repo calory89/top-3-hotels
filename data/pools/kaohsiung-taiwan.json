@@ -1,0 +1,79 @@
+{
+  "slug": "kaohsiung-taiwan",
+  "city": "Kaohsiung",
+  "country": "Taiwan",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Rooftop infinity pool with city views and a pool bar, listed as open year-round.",
+  "bestReason_es": "Piscina infinita en la azotea con vistas a la ciudad y bar de piscina, indicada como abierta todo el año.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "H2O HOTEL",
+      "stars": 5,
+      "area": "Gushan",
+      "bookingUrl": "https://www.booking.com/hotel/tw/h2o-hotelshui-jing-zhan-guo-ji-jiu-dian.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "infinity"
+        ],
+        "lengthM": null,
+        "heated": false,
+        "hours": null,
+        "seasonal": "Year-round (outdoor)",
+        "extras": [
+          "Pool bar",
+          "Pool/beach towels"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop infinity pool with city views and a pool bar. Guest reviews note that the pool is not heated.",
+      "summary_es": "Piscina infinita en la azotea con vistas a la ciudad y bar de piscina. Según las opiniones de huéspedes, no está climatizada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Kaohsiung/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Kaohsiung/Hotels/pool",
+        "https://www.booking.com/hotel/tw/h2o-hotelshui-jing-zhan-guo-ji-jiu-dian.html",
+        "https://h2ohotel.tw-taiwan.com/en/",
+        "https://en.wikipedia.org/wiki/H%E2%82%82O_Hotel"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Fullon Hotel Kaohsiung",
+      "stars": 4,
+      "area": "Yancheng",
+      "bookingUrl": "https://www.booking.com/hotel/tw/fullon-kaohsiung.html",
+      "website": "https://www.fullon-hotels.com.tw/kh/en/",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "May to October",
+        "extras": [
+          "Hot spring",
+          "Sauna",
+          "Child-friendly design"
+        ],
+        "access": null
+      },
+      "summary_en": "Seasonal outdoor swimming pool, described by guests as large and suited to families. Guests mention hot spring and sauna facilities nearby in the hotel.",
+      "summary_es": "Piscina exterior de temporada, que los huéspedes describen como grande y adecuada para familias. Los clientes mencionan instalaciones de aguas termales y sauna en el hotel.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Kaohsiung/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Kaohsiung/Hotels/pool",
+        "https://www.booking.com/hotel/tw/fullon-kaohsiung.html",
+        "https://fullon.kaohsiungehotel.com/en/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

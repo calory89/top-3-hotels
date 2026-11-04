@@ -1,0 +1,102 @@
+{
+  "slug": "miami-unitedstates",
+  "city": "Miami",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Rooftop infinity pool with panoramic views and heated water, in downtown Miami.",
+  "bestReason_es": "Piscina infinita en la azotea con vistas panorámicas y agua climatizada, en el centro de Miami.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Kimpton EPIC Hotel by IHG",
+      "stars": 5,
+      "area": "Downtown",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Travelmyth lists a rooftop pool and an outdoor pool at this 5-star hotel. Guest reviews on that page focus on the hotel's facilities and service, with no detail on the pool itself.",
+      "summary_es": "Travelmyth registra una piscina en la azotea y una piscina al aire libre en este hotel de 5 estrellas. Las opiniones de los huéspedes en esa página se centran en las instalaciones y el servicio, sin detalles sobre la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Miami/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Miami/Hotels/Kimpton-EPIC-Hotel-by-IHG_tmid212964"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "The Grayson Hotel Miami Downtown",
+      "stars": 4,
+      "area": "Downtown Miami, Biscayne Boulevard",
+      "bookingUrl": "https://www.booking.com/hotel/us/me-miami.html",
+      "website": "https://www.hilton.com/en/hotels/miagmlx-the-grayson-miami/",
+      "pool": {
+        "kind": [
+          "rooftop",
+          "infinity"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Panoramic views"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop infinity pool with a panoramic view, listed as heated. Some guests report that the pool closed early.",
+      "summary_es": "Piscina infinita en la azotea con vistas panorámicas, indicada como climatizada. Algunos huéspedes indican que cerraba pronto.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Miami/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Miami/Hotels/The-Grayson-Hotel-Miami-Downtown_tmid1107841",
+        "https://www.booking.com/hotel/us/me-miami.html",
+        "https://www.hilton.com/en/hotels/miagmlx-the-grayson-miami/",
+        "https://thegabrielhilton.themiamihotels.com/en/"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Staybridge Suites - Miami International Airport by IHG",
+      "stars": 3,
+      "area": "Near Miami International Airport",
+      "bookingUrl": "https://www.booking.com/hotel/us/staybridge-suites-miami-international-airport.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Poolside snack bar"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor heated pool that guests describe as small but clean. Some guests find it lacks sunlight.",
+      "summary_es": "Piscina exterior climatizada que los huéspedes describen como pequeña pero limpia. Algunos señalan que recibe poco sol.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Miami/Hotels/pool-three_star",
+        "https://www.travelmyth.co.uk/Miami/Hotels/Staybridge-Suites-Miami-International-Airport-by-IHG_tmid2522300",
+        "https://www.booking.com/hotel/us/staybridge-suites-miami-international-airport.html",
+        "https://staybridgesuitesihg.miamiflhotel.com/en/"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

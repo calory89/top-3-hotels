@@ -1,0 +1,97 @@
+{
+  "slug": "ottawa-canada",
+  "city": "Ottawa",
+  "country": "Canada",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Large historic indoor pool with lap lanes at Fairmont Château Laurier, open to hotel guests.",
+  "bestReason_es": "Piscina cubierta histórica y amplia con calles de natación en el Fairmont Château Laurier, abierta a los huéspedes del hotel.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Fairmont Château Laurier",
+      "stars": 5,
+      "area": "Downtown",
+      "bookingUrl": null,
+      "website": "https://www.fairmont.com/en/hotels/ottawa/fairmont-chateau-laurier.html",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Lap lanes"
+        ],
+        "access": "Hotel guests; reviews mention that reserving access is sometimes needed"
+      },
+      "summary_en": "Large art-deco indoor pool with lap lanes in the historic Château Laurier. Some guests report cold water and a need for renovation.",
+      "summary_es": "Gran piscina cubierta de estilo art déco con calles de natación en el histórico Château Laurier. Algunos huéspedes señalan agua fría y necesidad de renovación.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ottawa/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Ottawa/Hotels/pool",
+        "https://www.booking.com/fivestars/city/ca/ottawa.html",
+        "https://www.fairmont.com/en/hotels/ottawa/fairmont-chateau-laurier.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Delta Hotels by Marriott Ottawa City Centre",
+      "stars": 4,
+      "area": "Downtown",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Floating devices for children"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool that guests describe as refreshing and suited to families. Floating devices are available for children.",
+      "summary_es": "Piscina cubierta climatizada que los huéspedes describen como refrescante y apta para familias. Hay dispositivos flotantes para niños.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ottawa/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Ottawa/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hilton Garden Inn Ottawa Airport",
+      "stars": 3,
+      "area": "Airport",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool that guest reviews describe as well maintained. Families with children use it often.",
+      "summary_es": "Piscina cubierta climatizada que, según las reseñas de huéspedes, está bien mantenida. Las familias con niños la usan con frecuencia.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ottawa/Hotels/pool-three_star",
+        "https://www.greatottawahotels.com/en/3-stars/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "slug": "bologna-italy",
+  "city": "Bologna",
+  "country": "Italy",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Large outdoor pool in the grounds of an 18th-century villa at Savoia Hotel Regency, seasonal from June to August.",
+  "bestReason_es": "Gran piscina exterior en el parque de una villa del siglo XVIII del Savoia Hotel Regency, abierta de junio a agosto.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Savoia Hotel Regency",
+      "stars": 4,
+      "area": "Fiere District",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "June to August",
+        "extras": [
+          "Sun loungers",
+          "Beach umbrellas",
+          "Garden setting"
+        ],
+        "access": null
+      },
+      "summary_en": "Large outdoor pool in the grounds of an 18th-century villa, with sun loungers and parasols. Open in summer, and guests report occasional closures.",
+      "summary_es": "Gran piscina exterior en los jardines de una villa del siglo XVIII, con tumbonas y sombrillas. Abre en verano, y los huéspedes señalan cierres ocasionales.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bologna/Hotels/pool",
+        "https://www.travelmyth.co.uk/Bologna/Hotels/pool-four_star",
+        "https://www.booking.com/pool/city/it/bologna.html",
+        "https://bologna.hotelswithindoorpool.com/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Relais Bellaria Hotel & Congressi",
+      "stars": 4,
+      "area": "Outskirts of Bologna",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Seasonal opening, dates not confirmed",
+        "extras": [
+          "Pool bar",
+          "Whirlpool",
+          "Sun loungers",
+          "Kids-friendly area"
+        ],
+        "access": "Free pool access; sun loungers reported to cost extra"
+      },
+      "summary_en": "Outdoor pool in a landscaped park setting, with a pool bar and whirlpool. Guests report that seasonal closures sometimes affect access.",
+      "summary_es": "Piscina exterior en un parque ajardinado, con bar junto a la piscina y jacuzzi. Los huéspedes indican que los cierres de temporada a veces afectan al acceso.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bologna/Hotels/pool",
+        "https://www.travelmyth.co.uk/Bologna/Hotels/pool-four_star",
+        "https://www.tripadvisor.com/Hotels-g2481584-zfa3-Province_of_Bologna_Emilia_Romagna-Hotels.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotiday Bologna Arena",
+      "stars": 3,
+      "area": "Fiere District",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Seasonal",
+        "extras": [
+          "Garden",
+          "Free private parking"
+        ],
+        "access": null
+      },
+      "summary_en": "Seasonal outdoor pool in a garden setting, in the Fiere district near Arena Parco Nord.",
+      "summary_es": "Piscina exterior de temporada en un jardín, en la zona de la Fiera, cerca del Arena Parco Nord.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bologna/Hotels/pool-three_star",
+        "https://www.booking.com/pool/city/it/bologna.html",
+        "https://bologna.hotelswithindoorpool.com/"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

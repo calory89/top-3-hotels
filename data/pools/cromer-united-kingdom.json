@@ -1,0 +1,107 @@
+{
+  "slug": "cromer-united-kingdom",
+  "city": "Cromer",
+  "country": "United Kingdom",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool with a jacuzzi, sauna and steam room, praised by guests for warm water.",
+  "bestReason_es": "Piscina cubierta climatizada con jacuzzi, sauna y baño de vapor, elogiada por los huéspedes por su agua templada.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Cromer Country Club",
+      "stars": 4,
+      "area": "Overstrand Road, Cromer",
+      "bookingUrl": "https://www.booking.com/hotel/gb/cromer-country-club.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Jacuzzi",
+          "Sauna",
+          "Steam room",
+          "Pool-side whirlpool"
+        ],
+        "access": "Included in the room price"
+      },
+      "summary_en": "A heated indoor pool beside a jacuzzi, sauna and steam room, at a four-star aparthotel close to Cromer Beach.",
+      "summary_es": "Piscina cubierta climatizada junto a jacuzzi, sauna y baño de vapor, en un aparthotel de cuatro estrellas cerca de la playa de Cromer.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cromer/Hotels/pool",
+        "https://www.travelmyth.co.uk/Cromer/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/gb/cromer-country-club.en-gb.html",
+        "https://www.hotels.com/ho266991/cromer-country-club-by-diamond-resorts-cromer-united-kingdom/",
+        "https://www.kayak.com/Cromer-Hotels.55724.hotel.ksp"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "The Grove Cromer",
+      "stars": 4,
+      "area": "Cromer",
+      "bookingUrl": "https://www.booking.com/hotel/gb/the-grove-cromer.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Open all year",
+        "extras": [
+          "Spa",
+          "Private pool slots"
+        ],
+        "access": "Free"
+      },
+      "summary_en": "A heated indoor pool at a Georgian country house half a mile from Cromer town centre, with the option to book private pool slots.",
+      "summary_es": "Piscina cubierta climatizada en una casa señorial georgiana a media milla del centro de Cromer, con opción de reservar turnos privados.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cromer/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/gb/the-grove-cromer.en-gb.html",
+        "https://www.kayak.com/Cromer-Hotels.55724.hotel.ksp"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Links Country Park Hotel",
+      "stars": 3,
+      "area": "West Runton, Cromer",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Gym",
+          "Nine-hole golf course"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool at a three-star hotel in West Runton, alongside a gym and a nine-hole golf course.",
+      "summary_es": "Piscina cubierta en un hotel de tres estrellas en West Runton, junto a gimnasio y un campo de golf de nueve hoyos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cromer/Hotels/pool-three_star",
+        "https://www.kayak.co.uk/Cromer-Hotels-The-Links-Country-Park-Hotel.253601.ksp",
+        "https://www.top-hotels-uk.com/en/h/linkscountrypark.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

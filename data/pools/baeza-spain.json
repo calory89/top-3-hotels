@@ -1,0 +1,102 @@
+{
+  "slug": "baeza-spain",
+  "city": "Baeza",
+  "country": "Spain",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Rooftop pool with views of the valley and mountains, used mainly in summer.",
+  "bestReason_es": "Piscina en la azotea con vistas al valle y a las montañas, que se usa sobre todo en verano.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Campos de Baeza",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Summer use; reviews mention it was closed at certain times of year",
+        "extras": [
+          "Panoramic valley views",
+          "Next to the restaurant on the upper floor"
+        ],
+        "access": null
+      },
+      "summary_en": "Small rooftop pool on the upper floor, beside the restaurant, with views of the surrounding hills. Reviews mention occasional closures and cleanliness concerns.",
+      "summary_es": "Piscina pequeña en la azotea, en la planta superior junto al restaurante, con vistas a las colinas de alrededor. Algunas opiniones mencionan cierres ocasionales y problemas de limpieza.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Baeza/Hotels/pool",
+        "https://www.travelmyth.co.uk/Baeza/Hotels/pool-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Puerta de la Luna",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/puertadelalunabaeza.html",
+      "website": "https://www.hotelpuertadelaluna.com/",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Cooling jets",
+          "Inner garden and courtyard setting"
+        ],
+        "access": null
+      },
+      "summary_en": "Small outdoor pool set in the inner garden and courtyard of a 16th-century mansion in the old town. Booking.com lists it as an outdoor swimming pool.",
+      "summary_es": "Piscina exterior pequeña situada en el jardín interior y el patio de una casona del siglo XVI en el casco antiguo. Booking.com la indica como piscina exterior.",
+      "sources": [
+        "https://www.booking.com/hotel/es/puertadelalunabaeza.html",
+        "https://www.travelmyth.co.uk/Baeza/Hotels/pool-four_star",
+        "https://www.google.es/travel/hotels/entity/ChgIw4D57PGKyc7gARoLL2cvMXRqOXZwaHAQAQ"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Las 6 llaves",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Seasonal",
+        "extras": [
+          "Garden"
+        ],
+        "access": null
+      },
+      "summary_en": "Guest house in central Baeza with a seasonal outdoor pool and a garden.",
+      "summary_es": "Casa de huéspedes en el centro de Baeza con piscina exterior de temporada y jardín.",
+      "sources": [
+        "https://www.google.es/travel/hotels/entity/CgsI9f-67Ljm_rmHARAB",
+        "https://www.travelmyth.co.uk/Baeza/Hotels/pool-three_star",
+        "https://en.planetofhotels.com/spain/baeza/las-6-llaves"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

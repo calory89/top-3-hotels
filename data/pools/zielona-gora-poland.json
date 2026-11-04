@@ -1,0 +1,76 @@
+{
+  "slug": "zielona-gora-poland",
+  "city": "Zielona Góra",
+  "country": "Poland",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated pool with free access for guests, alongside a sauna and spa.",
+  "bestReason_es": "Piscina cubierta climatizada de acceso gratuito para huéspedes, junto a sauna y spa.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Ruben Hotel Zielona Góra",
+      "stars": 4,
+      "area": "Centrum",
+      "bookingUrl": null,
+      "website": "https://www.rubenhotel.pl/en",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Spa",
+          "Gym",
+          "Hot tub",
+          "Steam room"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Indoor heated pool, listed with a sauna, spa and gym. Some air-conditioned rooms overlook the pool.",
+      "summary_es": "Piscina cubierta climatizada, con sauna, spa y gimnasio. Algunas habitaciones con aire acondicionado tienen vistas a la piscina.",
+      "sources": [
+        "https://us.trip.com/hotels/zielona-gora-hotel-detail-4372890/ruben-hotel-zielona-gra/",
+        "https://www.rubenhotel.pl/en",
+        "https://www.kayak.co.uk/Zielona-Gora-Hotels-Ruben-Hotel.244364.ksp",
+        "https://www.lubuskiepl.com/en/property/rubenzielona-gora.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "ForRest Hotel & Restaurant",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": null,
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Jacuzzi",
+          "Dry sauna",
+          "Steam bath"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Swimming pool and jacuzzi, plus a dry sauna and steam bath, at no extra cost for hotel guests.",
+      "summary_es": "Piscina y jacuzzi, además de sauna seca y baño de vapor, sin coste adicional para los huéspedes del hotel.",
+      "sources": [
+        "https://destinia.com/en/hotels/europe/poland/lubusz/zielona-gora/ht-51173/swimming-pool",
+        "https://www.booking.com/searchresults.html?city=-539726"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

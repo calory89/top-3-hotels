@@ -1,0 +1,105 @@
+{
+  "slug": "gottingen-germany",
+  "city": "Göttingen",
+  "country": "Germany",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor and outdoor pools plus a spa area, the most complete pool setup among the hotels found.",
+  "bestReason_es": "Piscinas cubierta y exterior con zona de spa, la oferta de piscina más completa entre los hoteles encontrados.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel FREIZEIT IN",
+      "stars": 4,
+      "area": "Gross Ellershausen",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa and wellness centre",
+          "Poolside bar"
+        ],
+        "access": null
+      },
+      "summary_en": "Health centre with an indoor pool, plus an outdoor pool and a spa and wellness area. The hotel is rated 4-star superior.",
+      "summary_es": "Centro de salud con piscina cubierta, además de una piscina exterior y una zona de spa y bienestar. El hotel tiene la categoría de 4 estrellas superior.",
+      "sources": [
+        "https://www.booking.com/city/de/gottingen.de.html",
+        "https://www.kayak.com/Goettingen-Hotels-Hotel-Rennschuh.302870.ksp",
+        "https://www.travelocity.com/Goettingen-Hotels.d6337427.Travel-Guide-Hotels"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Eden-Hotel",
+      "stars": 4,
+      "area": "Südstadt",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": "06:00-22:00",
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Steam bath",
+          "Fitness room"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Indoor pool open from 06:00 to 22:00, included for guests, with sauna, steam bath and fitness room.",
+      "summary_es": "Piscina cubierta abierta de 06:00 a 22:00, incluida para los huéspedes, con sauna, baño de vapor y gimnasio.",
+      "sources": [
+        "https://www.hotel.info/en/hotel/12795",
+        "https://www.booking.com/city/de/gottingen.de.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Rennschuh",
+      "stars": 3,
+      "area": "Grone",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "07:00-22:00",
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Foot spa"
+        ],
+        "access": "Facilities fee of EUR 5 per person, which includes the sauna"
+      },
+      "summary_en": "Heated indoor pool in the basement, with a sauna and foot spa, open from 07:00 to 22:00.",
+      "summary_es": "Piscina cubierta climatizada en el sótano, con sauna y baño de pies, abierta de 07:00 a 22:00.",
+      "sources": [
+        "https://www.momondo.ie/hotels/goettingen/Hotel-Rennschuh.mhd302870.ksp",
+        "https://www.trip.com/hotels/gottingen-hotel-detail-7511080/hotel-rennschuh/",
+        "https://www.travelocity.com/es/Goettingen-Hoteles-Hotel-Rennschuh.h4971651.Informacion-Hotel",
+        "https://www.trivago.com/en-US/oar/hotel-rennschuh-goettingen?search=100-6124"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

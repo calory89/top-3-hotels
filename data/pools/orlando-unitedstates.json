@@ -1,0 +1,78 @@
+{
+  "slug": "orlando-unitedstates",
+  "city": "Orlando",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Outdoor lagoon pool with a hot springs area, plus a lazy river and waterslides at the Great Lakes Waterpark.",
+  "bestReason_es": "Piscina exterior tipo laguna con zona de aguas termales, además de río lento y toboganes en el parque acuático Great Lakes.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "JW Marriott Orlando Grande Lakes",
+      "stars": 5,
+      "area": "Disney World Area",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Lazy river",
+          "Waterslides",
+          "Hot springs pool",
+          "SplashCove with playground",
+          "Great Lakes Waterpark"
+        ],
+        "access": null
+      },
+      "summary_en": "The resort has an outdoor lagoon pool with a hot springs section. Its Great Lakes Waterpark adds a lazy river and twisting waterslides.",
+      "summary_es": "El complejo tiene una piscina exterior tipo laguna con una zona de aguas termales. Su parque acuático Great Lakes incluye río lento y toboganes con curvas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Orlando/Hotels/pool",
+        "https://www.booking.com/fivestars/region/us/disneyorlando.en-gb.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Orlando World Center Marriott",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Lazy river",
+          "Pool waterslides",
+          "Children's pool",
+          "Falls Lagoon Pool",
+          "Resort waterpark"
+        ],
+        "access": null
+      },
+      "summary_en": "The resort has a lagoon pool, a lazy river and a children's area. Its waterpark runs activities year-round.",
+      "summary_es": "El complejo cuenta con una piscina tipo laguna, un río lento y una zona infantil. Su parque acuático ofrece actividades todo el año.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Orlando/Hotels/pool",
+        "https://www.hotels.com/de1404711-am128/pool-hotels-orlando-florida/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

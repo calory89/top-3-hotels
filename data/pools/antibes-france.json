@@ -1,0 +1,75 @@
+{
+  "slug": "antibes-france",
+  "city": "Antibes",
+  "country": "France",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated seawater infinity pool carved into the rock, with seafront cabanas, on Cap d'Antibes.",
+  "bestReason_es": "Piscina infinita de agua de mar climatizada, excavada en la roca, con cabañas frente al mar en el Cap d'Antibes.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hôtel du Cap-Eden-Roc",
+      "stars": 5,
+      "area": "Cap d'Antibes",
+      "bookingUrl": null,
+      "website": "https://www.hotel-du-cap-eden-roc.com/",
+      "pool": {
+        "kind": [
+          "infinity"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "33 seafront cabanas",
+          "Drinks served to loungers",
+          "Kids Club in high season"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated infinity pool cut into the rock, set in a nine-hectare park on the tip of Cap d'Antibes. Guests can use 33 seafront cabanas.",
+      "summary_es": "Piscina infinita climatizada excavada en la roca, dentro de un parque de nueve hectáreas en la punta del Cap d'Antibes. Hay 33 cabañas frente al mar.",
+      "sources": [
+        "https://www.antibesjuanlespins.com/en/accomodation/accomodation/hotels/hotel-du-cap-eden-roc-2031637",
+        "https://www.oetkerhotels.com/hotels/hotel-du-cap-eden-roc/the-hotel/",
+        "https://guide.michelin.com/us/en/hotels-stays/antibes/hotel-du-cap-eden-roc-13557",
+        "https://www.hotelierschoice.com/guides/antibes/luxury/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Comfort Aparthotel Antibes Le Maestria",
+      "stars": null,
+      "area": "Antibes",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "infinity",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Children's pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Large outdoor infinity pool with a separate children's pool, at an aparthotel.",
+      "summary_es": "Gran piscina exterior infinita con piscina infantil aparte, en un aparthotel.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Antibes/Hotels/pool",
+        "https://www.booking.com/pool/city/fr/antibes.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

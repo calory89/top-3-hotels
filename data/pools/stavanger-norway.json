@@ -1,0 +1,48 @@
+{
+  "slug": "stavanger-norway",
+  "city": "Stavanger",
+  "country": "Norway",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor pool with jacuzzi and sauna in the spa area, free for hotel guests and open from 07:30 to 22:00.",
+  "bestReason_es": "Piscina cubierta con jacuzzi y sauna en la zona spa, gratuita para huéspedes y abierta de 07:30 a 22:00.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Scandic Royal Stavanger",
+      "stars": 4,
+      "area": "Old town",
+      "bookingUrl": "https://www.booking.com/hotel/no/scandic-royal-stavanger.html",
+      "website": "https://www.scandichotels.com/en/hotels/scandic-royal-stavanger",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "07:30-22:00",
+        "seasonal": null,
+        "extras": [
+          "Jacuzzi",
+          "Sauna",
+          "Full-service spa",
+          "Gym"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Indoor pool in the spa area, with a jacuzzi and sauna. Guests can use it free of charge, and reviews praise the pool for relaxing after a day out.",
+      "summary_es": "Piscina cubierta en la zona spa, con jacuzzi y sauna. Los huéspedes la usan sin coste, y las opiniones destacan que es un buen lugar para relajarse tras un día fuera.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Stavanger/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/no/scandic-royal-stavanger.html",
+        "https://www.scandichotels.com/en/hotels/scandic-royal-stavanger",
+        "https://www.super.com/travel/hotels/scandic-royal-stavanger-stavanger/RGakDDlQ"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

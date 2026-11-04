@@ -1,0 +1,72 @@
+{
+  "slug": "tampa-united-states",
+  "city": "Tampa",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Ninth-floor pool club with cabanas and a pool bar at a five-star hotel downtown.",
+  "bestReason_es": "Club de piscina en la planta nueve, con cabañas y bar, en un hotel de cinco estrellas en el centro.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Tampa EDITION",
+      "stars": 5,
+      "area": "Downtown",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Cabanas",
+          "Pool bar"
+        ],
+        "access": null
+      },
+      "summary_en": "A pool club on the ninth floor has cabanas and a bar, and hosts DJ sets on weekends. The hotel is in downtown Tampa.",
+      "summary_es": "Un club de piscina en la planta nueve cuenta con cabañas y bar, y organiza sesiones de DJ los fines de semana. El hotel está en el centro de Tampa.",
+      "sources": [
+        "https://uk.hotels.com/de1401402-st5/five-star-hotels-tampa-florida/",
+        "https://suitespot.com/en-US/luxury-hotels/united-states/tampa",
+        "https://tampa.fivestarhotels.guide/",
+        "https://www.booking.com/beach/city/us/tampa.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "The CURRENT Hotel, Autograph Collection",
+      "stars": 4,
+      "area": "Tampa Bay Harbor",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor",
+          "beach"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "An outdoor pool sits beside a private beach area at this four-star beachfront hotel.",
+      "summary_es": "Una piscina al aire libre está junto a una zona de playa privada en este hotel de cuatro estrellas frente a la playa.",
+      "sources": [
+        "https://www.booking.com/beach/city/us/tampa.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "slug": "ceske-budejovice-czechia",
+  "city": "Ceske Budejovice",
+  "country": "Czechia",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated 25 m outdoor pool in a park near the old town, open seasonally.",
+  "bestReason_es": "Piscina exterior climatizada de 25 m en un parque cerca del casco antiguo, de temporada.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Villa Resort Dlouhá louka",
+      "stars": 4,
+      "area": "Litvínovická, near the historic centre",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": 25,
+        "heated": true,
+        "hours": null,
+        "seasonal": "1 May to 15 October",
+        "extras": [
+          "Sun loungers",
+          "Parasols",
+          "Children's paddling pool",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "A 25 m heated outdoor pool in a 3-hectare park about 600 m from the historic centre. Sun loungers, parasols and a sauna are listed at the resort.",
+      "summary_es": "Piscina exterior climatizada de 25 m en un parque de 3 hectáreas, a unos 600 m del centro histórico. El complejo ofrece tumbonas, sombrillas y sauna.",
+      "sources": [
+        "https://budejce.cz/en/accommodations/92-villa-resort-dlouha-louka",
+        "https://www.inczech.com/cz/ceske-budejovice/hotel-dlouha-louka/",
+        "https://villa-resort-dlouha-louka-ceske-budejovice.booked.cz/",
+        "https://www.zenhotels.com/hotel/cs-cz/czech_republic/ceske_budejovice/mid8314014/villa_resort_dlouha_louka_/",
+        "https://www.czechcamping.com/south-bohemia/ceske-budejovice/310-villa-resort-dlouha-louka-ceske-budejovice"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Wellness hotel & minipivovar Kněžínek",
+      "stars": 3,
+      "area": "Nové Dvory",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "A small indoor pool that guests describe as clean and warm, at a countryside resort with its own brewery. The listing also mentions a spa and a gym.",
+      "summary_es": "Piscina cubierta pequeña, que los huéspedes describen como limpia y cálida, en un complejo rural con cervecería propia. El anuncio también menciona spa y gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ceske-Budejovice/Hotels/pool-three_star",
+        "https://www.makemytrip.global/hotels-international/en-us/czech_republic/ceske_budejovice-hotels/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

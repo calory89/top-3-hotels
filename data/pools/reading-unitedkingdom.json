@@ -1,0 +1,78 @@
+{
+  "slug": "reading-unitedkingdom",
+  "city": "Reading",
+  "country": "United Kingdom",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool with a sauna and steam room, in central Reading.",
+  "bestReason_es": "Piscina cubierta climatizada con sauna y baño de vapor, en el centro de Reading.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Novotel Reading Centre",
+      "stars": 4,
+      "area": "Reading City Centre",
+      "bookingUrl": null,
+      "website": "https://all.accor.com/hotel/5432/index.en.shtml",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Steam room",
+          "Gym"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool next to a sauna and steam room, in the Reading city-centre hotel. Guests have praised the warm water in reviews.",
+      "summary_es": "Piscina cubierta climatizada junto a sauna y baño de vapor, en el hotel del centro de Reading. Los huéspedes destacan en sus opiniones el agua templada.",
+      "sources": [
+        "https://all.accor.com/hotel/5432/index.en.shtml",
+        "https://www.booking.com/pool/city/gb/reading.html",
+        "https://www.booking.com/fourstars/city/gb/reading.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Crowne Plaza Reading",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool lap lanes",
+          "Sauna",
+          "Steam room",
+          "Jacuzzi",
+          "Pool loungers"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool with lap lanes, plus a sauna, steam room and jacuzzi in the leisure area. Reviewers mention the pool among the leisure facilities.",
+      "summary_es": "Piscina cubierta climatizada con calles para nadar, además de sauna, baño de vapor y jacuzzi en la zona de bienestar. Las opiniones mencionan la piscina entre las instalaciones de ocio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Reading/Hotels/pool-four_star",
+        "https://www.tripadvisor.com/Hotels-g186363-zfa3-Reading_Berkshire_England-Hotels.html",
+        "https://www.booking.com/fourstars/city/gb/reading.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

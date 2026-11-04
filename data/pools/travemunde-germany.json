@@ -1,0 +1,79 @@
+{
+  "slug": "travemunde-germany",
+  "city": "Travemünde",
+  "country": "Germany",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Heated indoor pool plus a 31°C outdoor pool and a children's pool, all within the aja spa.",
+  "bestReason_es": "Piscina interior climatizada, piscina exterior de 31 °C y piscina infantil, todo dentro del spa aja.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "A-ROSA Travemünde",
+      "stars": 5,
+      "area": "Travemünde",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa",
+          "Bar",
+          "Fitness center"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor seawater pool in a 5-star hotel with a spa, a short walk from the sandy beach.",
+      "summary_es": "Piscina interior de agua de mar en un hotel de 5 estrellas con spa, a poca distancia a pie de la playa de arena.",
+      "sources": [
+        "https://www.booking.com/fivestars/city/de/neu-travemunde.html",
+        "https://www.booking.com/pool/city/de/neu-travemunde.html",
+        "https://us.trip.com/hotels/travemunde-hotels-list-31461/",
+        "https://www.travelmyth.com/Travemunde/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "aja Travemünde",
+      "stars": 4,
+      "area": "Travemünde",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Children's pool",
+          "Family bathing area",
+          "Spa with sea views",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool and a 31°C outdoor pool at a spa hotel on the Baltic Sea, with a separate family bathing area.",
+      "summary_es": "Piscina interior climatizada y piscina exterior de 31 °C en un hotel spa junto al mar Báltico, con zona de baño familiar independiente.",
+      "sources": [
+        "https://www.getaroom.co.uk/travemunde/4-star-travemunde-hotels-with-pool.htm",
+        "https://in.trip.com/hotels/travemunde-hotels-list-31461/",
+        "https://www.travelmyth.com/Travemunde/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

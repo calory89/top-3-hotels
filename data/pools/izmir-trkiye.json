@@ -1,0 +1,74 @@
+{
+  "slug": "izmir-trkiye",
+  "city": "Izmir",
+  "country": "Türkiye",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Rooftop pool with sea views plus a heated indoor pool, so swimming is possible through the colder months.",
+  "bestReason_es": "Piscina en la azotea con vistas al mar y piscina cubierta climatizada, por lo que se puede nadar también en los meses más fríos.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Izmir Marriott Hotel",
+      "stars": 5,
+      "area": "Konak",
+      "bookingUrl": "https://www.booking.com/hotel/tr/izmir-marriott.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Rooftop bar",
+          "Sauna",
+          "Sea views"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop pool with sea views and a heated indoor pool. Guests also mention an underground pool that operates in colder seasons.",
+      "summary_es": "Piscina en la azotea con vistas al mar y piscina cubierta climatizada. Los huéspedes también mencionan una piscina subterránea que funciona en las temporadas más frías.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Izmir/Hotels/pool",
+        "https://www.travelmyth.co.uk/Izmir/Hotels/pool-five_star",
+        "https://www.booking.com/hotel/tr/izmir-marriott.html",
+        "https://www.booking.com/fivestars/city/tr/izmir.html",
+        "https://www.hotels.com/de1342706-st5/five-star-hotels-izmir-turkey/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "DoubleTree by Hilton Izmir - Alsancak",
+      "stars": 4,
+      "area": "Alsancak",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Rooftop pool and outdoor pool listed in the Travelmyth 4-star pool category. No pool-specific guest reviews were found.",
+      "summary_es": "Piscina en la azotea y piscina al aire libre incluidas en la categoría de hoteles de 4 estrellas con piscina de Travelmyth. No se encontraron opiniones de huéspedes específicas sobre la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Izmir/Hotels/pool-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

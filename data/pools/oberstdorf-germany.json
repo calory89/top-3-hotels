@@ -1,0 +1,109 @@
+{
+  "slug": "oberstdorf-germany",
+  "city": "Oberstdorf",
+  "country": "Germany",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor, outdoor and heated pools at a 5-star hotel with a large garden.",
+  "bestReason_es": "Piscinas cubierta, exterior y climatizada en un hotel de 5 estrellas con un gran jardín.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Franks",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Wellness centre",
+          "Large garden with a natural pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor, outdoor and heated pools at a 5-star hotel. The large garden also has a natural pool.",
+      "summary_es": "Piscinas cubierta, exterior y climatizada en un hotel de 5 estrellas. El amplio jardín también cuenta con una piscina natural.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Oberstdorf/Hotels/pool-five_star",
+        "https://www.booking.com/fivestars/city/de/oberstdorf.html",
+        "https://www.booking.com/luxury/city/de/oberstdorf.html",
+        "https://www.thehotelguru.com/en-us/best-hotels-in/germany/oberstdorf"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "SCHÜLE'S Gesundheitsresort & SPA",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Saunas",
+          "Spa and relaxation areas"
+        ],
+        "access": "Adults only"
+      },
+      "summary_en": "Adults-only wellness resort with indoor and outdoor pools, plus saunas and relaxation areas.",
+      "summary_es": "Resort de bienestar solo para adultos con piscinas cubierta y exterior, además de saunas y zonas de relax.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Oberstdorf/Hotels/pool",
+        "https://www.travelmyth.co.uk/Oberstdorf/Hotels/pool-four_star",
+        "https://www.travelmyth.com/Oberstdorf/Hotels/four_star-pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Menning ***S",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Jacuzzi",
+          "Whirlpool",
+          "Starry sky ceiling in the pool area"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool kept at 28°C, with a sauna and whirlpool in the spa area.",
+      "summary_es": "Piscina cubierta climatizada a 28 °C, con sauna y jacuzzi en la zona de spa.",
+      "sources": [
+        "https://www.travelmyth.com/Oberstdorf/Hotels/Hotel-Menning-S_tmid1009661",
+        "https://www.travelmyth.co.uk/Oberstdorf/Hotels/pool-three_star",
+        "https://www.hotelscombined.com/Hotel/Hotel_Menning.htm",
+        "https://en.planetofhotels.com/germany/oberstdorf/hotel-menning"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

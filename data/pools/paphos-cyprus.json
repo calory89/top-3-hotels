@@ -1,0 +1,116 @@
+{
+  "slug": "paphos-cyprus",
+  "city": "Paphos",
+  "country": "Cyprus",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Beachfront resort with two outdoor pools, an indoor pool and a lazy river.",
+  "bestReason_es": "Complejo junto a la playa con dos piscinas exteriores, una cubierta y un río lento.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Elysium",
+      "stars": 5,
+      "area": "Paphos beachfront, near the Tombs of the Kings",
+      "bookingUrl": "https://www.booking.com/hotel/cy/elysium-paphos.html",
+      "website": "https://elysium-hotel.com/",
+      "pool": {
+        "kind": [
+          "outdoor",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Seasonal outdoor pool",
+        "extras": [
+          "Swim-up bar",
+          "Children's pool",
+          "Lazy river",
+          "Water slide",
+          "Jacuzzi"
+        ],
+        "access": null
+      },
+      "summary_en": "The hotel's beachfront grounds hold two outdoor pools and an indoor pool, with a lazy river for families. A swim-up bar is available at the pool.",
+      "summary_es": "Los jardines junto a la playa tienen dos piscinas exteriores y una cubierta, además de un río lento para familias. Hay un bar en la piscina al que se accede desde el agua.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Paphos/Hotels/pool-five_star",
+        "https://www.booking.com/hotel/cy/elysium-paphos.en-gb.html",
+        "https://www.loveholidays.com/holidays/cyprus/paphos/elysium-resort-hotel.html",
+        "https://www.paphos-hotels.net/en/property/elysium.html",
+        "https://www.expedia.co.uk/Paphos-Hotels-Elysium.h921802.Hotel-Information",
+        "https://www.thomascook.com/holidays/cyprus/paphos/paphos/elysium-120775/"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Constantinou Bros Athena Royal Beach Hotel",
+      "stars": 4,
+      "area": "Kato Paphos waterfront",
+      "bookingUrl": "https://www.booking.com/hotel/cy/athena-royal-beach.html",
+      "website": "https://www.athenaroyal-cbh.com/",
+      "pool": {
+        "kind": [
+          "outdoor",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Indoor and outdoor jacuzzis",
+          "Heated pool in the spa"
+        ],
+        "access": "Hotel accepts guests aged 16 and over only"
+      },
+      "summary_en": "The seafront grounds include indoor and outdoor pools, and the spa has a heated pool for cooler days. Jacuzzis are available indoors and outdoors.",
+      "summary_es": "Los jardines junto al mar cuentan con piscinas cubiertas y al aire libre, y el spa tiene una piscina climatizada para los días más frescos. Hay jacuzzis tanto en el interior como en el exterior.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Paphos/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/cy/athena-royal-beach.html",
+        "https://www.olympicholidays.com/destinations/cyprus/paphos/constantinou-bros-athena-royal-beach-hotel/",
+        "https://www.athenaroyal-cbh.com/rooms-suites/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Kissos Hotel",
+      "stars": 3,
+      "area": "Paphos centre",
+      "bookingUrl": "https://www.booking.com/hotel/cy/kissos.html",
+      "website": "https://kissoshotel.com/",
+      "pool": {
+        "kind": [
+          "outdoor",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Children's pool",
+          "Lap lanes",
+          "Pool bar"
+        ],
+        "access": null
+      },
+      "summary_en": "The garden setting has two outdoor pools, an indoor pool and a children's pool, a short walk from the centre of Paphos. A bar serves guests at the poolside.",
+      "summary_es": "El jardín reúne dos piscinas exteriores, una cubierta y una infantil, a poca distancia del centro de Paphos. Hay un bar junto a la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Paphos/Hotels/pool-three_star",
+        "https://www.booking.com/hotel/cy/kissos.html",
+        "https://www.cyprus-hotel.com/kissos-hotel",
+        "https://uk.hotels.com/ho310439/kissos-hotel-paphos-cyprus/",
+        "https://www.easyjet.com/en/holidays/cyprus/paphos/paphos/kissos-hotel"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

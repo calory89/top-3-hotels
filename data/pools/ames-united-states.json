@@ -1,0 +1,89 @@
+{
+  "slug": "ames-united-states",
+  "city": "Ames",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Heated indoor pool, usable all year round.",
+  "bestReason_es": "Piscina cubierta climatizada, disponible todo el año.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Sleep Inn & Suites Ames near ISU Campus",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool at a 4-star hotel near the Iowa State University campus.",
+      "summary_es": "Piscina cubierta climatizada en un hotel de 4 estrellas cerca del campus de la Universidad Estatal de Iowa.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ames/Hotels/pool-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Comfort Inn & Suites Ames near ISU Campus",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Indoor pool at a 4-star hotel near the ISU campus that also accepts dogs.",
+      "summary_es": "Piscina cubierta en un hotel de 4 estrellas cerca del campus de la ISU que admite perros.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ames/Hotels/pool-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Gateway Hotel and Conference Center",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool at a 3-star conference hotel in Ames.",
+      "summary_es": "Piscina cubierta climatizada en un hotel de 3 estrellas con centro de conferencias en Ames.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ames/Hotels/pool-three_star",
+        "https://www.booking.com/landmark/us/iowa-state-center.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "slug": "brest-france",
+  "city": "Brest",
+  "country": "France",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Spa hotel pool in central Brest with sauna, hammam and jacuzzi, free for guests.",
+  "bestReason_es": "Piscina de un hotel spa en el centro de Brest, con sauna, hamman y jacuzzi, gratuita para huéspedes.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Oceania Le Conti Brest",
+      "stars": 4,
+      "area": "Brest city centre",
+      "bookingUrl": null,
+      "website": "https://www.oceaniahotels.com/en/oceania-le-conti-brest",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Outdoor pool heated in the summer season",
+        "extras": [
+          "Sauna",
+          "Hammam",
+          "Jacuzzi",
+          "Spa",
+          "Fitness room"
+        ],
+        "access": "Free for hotel guests"
+      },
+      "summary_en": "Art Deco spa hotel in downtown Brest with a pool, sauna, hammam and jacuzzi. Pool and spa access is free for hotel guests.",
+      "summary_es": "Hotel spa de estilo Art Deco en el centro de Brest, con piscina, sauna, hamman y jacuzzi. El acceso a la piscina y al spa es gratuito para los huéspedes del hotel.",
+      "sources": [
+        "https://www.oceaniahotels.com/en/oceania-le-conti-brest",
+        "https://www.staycation.co/fr/hotel-piscine-france/brest",
+        "https://www.travelmyth.fr/brest-finistere/hotels/4_etoiles-piscine_interieure-piscine"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Le Barracuda & SPA",
+      "stars": 4,
+      "area": "Centre Port, Brest",
+      "bookingUrl": null,
+      "website": "https://www.barracuda-spa.com/en/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": 10,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "6-person jacuzzi",
+          "Steam room",
+          "4-person sauna",
+          "Phytomer spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated 10 by 4 metre pool at a 4-star hotel on the Brest port, with a jacuzzi, steam room and sauna.",
+      "summary_es": "Piscina climatizada de 10 por 4 metros en un hotel de 4 estrellas junto al puerto de Brest, con jacuzzi, baño de vapor y sauna.",
+      "sources": [
+        "https://www.barracuda-spa.com/en/",
+        "https://www.hotelsbrest.net/fr/theme/pool-hotels-34/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

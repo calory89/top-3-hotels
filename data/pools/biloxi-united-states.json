@@ -1,0 +1,101 @@
+{
+  "slug": "biloxi-united-states",
+  "city": "Biloxi",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Large heated outdoor pool with Gulf views and beach access, praised in guest reviews.",
+  "bestReason_es": "Piscina exterior climatizada y amplia, con vistas al Golfo y acceso a la playa, muy valorada por los huéspedes.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hard Rock Hotel & Casino Biloxi",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Swim-up bar",
+          "Live entertainment",
+          "Gulf views"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool with a swim-up bar, views of the Gulf and live entertainment. Guests often name the pool as a highlight of the hotel.",
+      "summary_es": "Piscina exterior con bar integrado en el agua, vistas al Golfo y espectáculos en vivo. Los huéspedes suelen destacarla como uno de los puntos fuertes del hotel.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Biloxi/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Biloxi/Hotels/pool",
+        "https://www.biloximshotel.com/en/5-stars/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Beau Rivage Resort & Casino",
+      "stars": 4,
+      "area": "Beach Boulevard",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "Early morning to early evening; guests report it closes around 6:30 to 7pm",
+        "seasonal": null,
+        "extras": [
+          "Poolside bar",
+          "Gulf views",
+          "Direct beach access"
+        ],
+        "access": "Lounge chairs carry an extra charge according to guest reviews"
+      },
+      "summary_en": "Large heated outdoor pool with Gulf views and direct beach access. Lounge chairs cost extra and the pool closes around 6:30 to 7pm.",
+      "summary_es": "Piscina exterior climatizada y amplia, con vistas al Golfo y acceso directo a la playa. Las tumbonas tienen coste extra y la piscina cierra hacia las 18:30 o 19:00.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Biloxi/Hotels/pool-four_star",
+        "https://www.trivago.com/en-US/oar/beau-rivage-resort-casino-biloxi?search=100-61885",
+        "https://www.trip.com/hotels/biloxi-hotel-detail-11231213/beau-rivage/",
+        "https://www.expedia.com/Biloxi-Hotels-Beau-Rivage.h199634.Hotel-Information"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "White House Hotel",
+      "stars": 3,
+      "area": "Beachfront",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Outdoor pool that guests describe as large, set among the hotel's historic grounds. Reviews mention that maintenance is inconsistent.",
+      "summary_es": "Piscina exterior que los huéspedes describen como grande, en los jardines históricos del hotel. Las reseñas señalan que el mantenimiento es irregular.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Biloxi/Hotels/pool-three_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

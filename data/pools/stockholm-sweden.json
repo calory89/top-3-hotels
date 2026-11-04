@@ -1,0 +1,86 @@
+{
+  "slug": "stockholm-sweden",
+  "city": "Stockholm",
+  "country": "Sweden",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Heated rooftop pool with panoramic city views, open year-round, with a reduced spa fee for hotel guests.",
+  "bestReason_es": "Piscina climatizada en la azotea con vistas panorámicas a la ciudad, abierta todo el año, con tarifa reducida del spa para huéspedes del hotel.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Grand Hôtel Stockholm",
+      "stars": 5,
+      "area": "Norrmalm",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Nordic Spa and Fitness Club",
+          "Waterfront location opposite the Royal Palace"
+        ],
+        "access": null
+      },
+      "summary_en": "The hotel lists an indoor heated pool alongside its Nordic Spa and Fitness Club, on the waterfront opposite the Royal Palace. Reviewers note that spa access carries an extra charge.",
+      "summary_es": "El hotel ofrece una piscina cubierta climatizada junto a su Nordic Spa and Fitness Club, a orillas del agua frente al Palacio Real. Algunos huéspedes señalan que el acceso al spa tiene un coste adicional.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Stockholm/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Stockholm/Hotels/pool",
+        "https://www.booking.com/fivestars/city/se/stockholm.html",
+        "https://www.momondo.com/hotels/stockholm/Grand-Hotel-Stockholm.mhd19190.ksp",
+        "https://www.travelocity.com/Stockholm-Hotels-Grand-Hotel-Stockholm.h4218.Hotel-Information",
+        "https://www.tripadvisor.com/Hotel_Review-g189852-d207781-Reviews-Grand_Hotel_Stockholm-Stockholm.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Clarion Hotel Sign",
+      "stars": 4,
+      "area": "Norrmalm",
+      "bookingUrl": "https://www.booking.com/hotel/se/clarion-sign.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Year-round",
+        "extras": [
+          "Sauna",
+          "Panoramic terrace",
+          "Rooftop bar",
+          "Massage",
+          "Open-air bath"
+        ],
+        "access": "Paid entry to the Selma City Spa and pool, reduced fee for hotel guests, reservations needed in advance"
+      },
+      "summary_en": "The heated rooftop pool sits within the eighth-floor Selma City Spa, with panoramic city views. Entry to the spa and pool is charged, with a reduced rate for hotel guests.",
+      "summary_es": "La piscina climatizada de la azotea forma parte del Selma City Spa, en la planta ocho, con vistas panorámicas a la ciudad. La entrada al spa y a la piscina tiene coste, con tarifa reducida para huéspedes del hotel.",
+      "sources": [
+        "https://www.booking.com/hotel/se/clarion-sign.html",
+        "https://www.travelmyth.co.uk/Stockholm/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Stockholm/Hotels/pool",
+        "https://clarion-hotel-sign-stockholm.hotel-ds.com/en/",
+        "https://clarion-hotel-sign.hotelistockholm.com/en/",
+        "https://www.hotels.com/ho264188/clarion-hotel-sign-stockholm-sweden/",
+        "https://www.thehotelguru.com/en-us/hotel/clarion-sign-stockholm",
+        "https://clarionsign.hotellstockholm.net/en/"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "budget": null
+  }
+}

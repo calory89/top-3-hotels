@@ -1,0 +1,109 @@
+{
+  "slug": "casablanca-morocco",
+  "city": "Casablanca",
+  "country": "Morocco",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Rooftop infinity pool with panoramic city views at a 4-star hotel in the Sidi Maarouf business district.",
+  "bestReason_es": "Piscina infinita en la azotea con vistas panorámicas de la ciudad, en un hotel de 4 estrellas del distrito de negocios de Sidi Maarouf.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Art Palace Suites & Spa",
+      "stars": 5,
+      "area": "Gauthier, Sidi Belyout",
+      "bookingUrl": "https://www.booking.com/hotel/ma/art-palace-et-spa.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Whirlpool",
+          "Hammam",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool in the basement spa area, with a sauna and whirlpool. Guests describe the pool as small.",
+      "summary_es": "Piscina interior climatizada en la zona del spa, en el sótano, con sauna y jacuzzi. Los huéspedes la describen como pequeña.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Casablanca/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Casablanca/Hotels/pool",
+        "https://www.booking.com/hotel/ma/art-palace-et-spa.html",
+        "https://casablanca-ma.com/en/p/artpalacesuitesspa.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Kenzi Sidi Maarouf",
+      "stars": 4,
+      "area": "Sidi Maarouf, Ain Chock",
+      "bookingUrl": "https://www.booking.com/hotel/ma/kenzi-sidi-maarouf.html",
+      "website": "https://www.kenzi-hotels.com/en/kenzi-sidi-maarouf",
+      "pool": {
+        "kind": [
+          "rooftop",
+          "infinity"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Panoramic city views",
+          "Spa",
+          "Sauna",
+          "Jacuzzi",
+          "Pool bar"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop infinity pool with panoramic city views, plus a spa with sauna and jacuzzi. A guest review notes that the bar and sun loungers block the sun after mid-afternoon.",
+      "summary_es": "Piscina infinita en la azotea con vistas panorámicas de la ciudad, además de spa con sauna y jacuzzi. Una reseña indica que, después de las 15:00, la bar y las tumbonas bloquean el sol.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Casablanca/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/ma/kenzi-sidi-maarouf.html",
+        "https://www.booking.com/reviews/ma/hotel/kenzi-sidi-maarouf.html",
+        "https://www.kenzi-hotels.com/en/kenzi-sidi-maarouf"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Riad Hamdani",
+      "stars": 3,
+      "area": "Near Casablanca airport",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Garden setting",
+          "Lounge chairs"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool in a garden setting near Casablanca airport. Reviews praise the poolside area and its lounge chairs, though some mention maintenance issues.",
+      "summary_es": "Piscina exterior en un jardín cerca del aeropuerto de Casablanca. Las reseñas destacan la zona de la piscina y sus tumbonas, aunque algunas mencionan problemas de mantenimiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Casablanca/Hotels/pool-three_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

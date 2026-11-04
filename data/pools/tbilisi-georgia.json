@@ -1,0 +1,102 @@
+{
+  "slug": "tbilisi-georgia",
+  "city": "Tbilisi",
+  "country": "Georgia",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Rooftop infinity pool and indoor pool with city views, free for hotel guests.",
+  "bestReason_es": "Piscina infinita en la azotea y piscina cubierta con vistas a la ciudad, gratuita para huéspedes.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Radisson Blu Iveria Hotel",
+      "stars": 5,
+      "area": "City centre (Rose Revolution Square)",
+      "bookingUrl": "https://www.booking.com/hotel/ge/radisson-sas-iveria-tbilisi.html",
+      "website": "https://www.radissonhotels.com/en-us/hotels/radisson-blu-tbilisi",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor",
+          "infinity",
+          "rooftop"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": "06:00-23:00",
+        "seasonal": null,
+        "extras": [
+          "Panoramic city views",
+          "Pool bar",
+          "Children's pool",
+          "Hot tub"
+        ],
+        "access": "Free for hotel guests"
+      },
+      "summary_en": "Indoor pool and a rooftop infinity pool with city views, open daily from early morning to late evening. The swimming pool is complimentary for hotel guests.",
+      "summary_es": "Piscina cubierta y piscina infinita en la azotea con vistas a la ciudad, abierta a diario desde temprano hasta la noche. Es gratuita para los huéspedes del hotel.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Tbilisi/Hotels/pool-five_star",
+        "https://www.radissonhotels.com/en-us/hotels/radisson-blu-tbilisi",
+        "https://radissonblutbilisi.cityhotel.org/"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Courtyard by Marriott Tbilisi",
+      "stars": 4,
+      "area": "Freedom Square",
+      "bookingUrl": "https://www.booking.com/hotel/ge/coutyard-tbilisi.html",
+      "website": "https://www.marriott.com/en-us/hotels/tbscy-courtyard-tbilisi/overview/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool lap lanes"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool with lap lanes, located in the hotel's fitness area on Freedom Square. Guests praise how clean it is.",
+      "summary_es": "Piscina cubierta climatizada con calles para nadar, situada en Freedom Square. Los huéspedes destacan su limpieza.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Tbilisi/Hotels/pool-four_star",
+        "https://www.marriott.com/en-us/hotels/tbscy-courtyard-tbilisi/overview/",
+        "https://www.booking.com/hotel/ge/coutyard-tbilisi.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Sani Hotel",
+      "stars": 3,
+      "area": "Rustaveli",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Heated outdoor pool that guests describe as well maintained and quiet.",
+      "summary_es": "Piscina exterior climatizada que los huéspedes describen como bien cuidada y tranquila.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Tbilisi/Hotels/pool-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

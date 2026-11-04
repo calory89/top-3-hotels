@@ -1,0 +1,110 @@
+{
+  "slug": "chaves-portugal",
+  "city": "Chaves",
+  "country": "Portugal",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Infinity outdoor pool with valley views plus a heated indoor pool and a children's pool.",
+  "bestReason_es": "Piscina infinita exterior con vistas al valle de Chaves, piscina interior climatizada y piscina infantil.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Casino Chaves",
+      "stars": 4,
+      "area": "Valdanta",
+      "bookingUrl": "https://www.booking.com/hotel/pt/casino-chaves.html",
+      "website": "https://www.gruposolverde.pt/en/hotel-casino-chaves/",
+      "pool": {
+        "kind": [
+          "infinity",
+          "outdoor",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Outdoor pool is seasonal (months not published)",
+        "extras": [
+          "Children's pool",
+          "Poolside bar",
+          "Sun loungers",
+          "Spa with sauna and Turkish bath"
+        ],
+        "access": null
+      },
+      "summary_en": "Infinity outdoor pool with views over the Chaves valley, a heated indoor pool and a children's pool. The spa next to the pools adds a sauna and a Turkish bath.",
+      "summary_es": "Piscina infinita exterior con vistas al valle de Chaves, piscina interior climatizada y piscina infantil. El spa junto a las piscinas incluye sauna y baño turco.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Chaves/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Chaves-Madalena/Hotels/Hotel-Casino-Chaves_tmid105081",
+        "https://www.booking.com/fourstars/city/pt/chaves.html",
+        "https://www.booking.com/hotel/pt/casino-chaves.html",
+        "https://www.gruposolverde.pt/en/hotel-casino-chaves/",
+        "https://www.expedia.com/Chaves-Hotels-Hotel-Casino-Chaves.h2202788.Hotel-Information",
+        "https://www.hotels.com/ho273648/hotel-casino-chaves-chaves-portugal/",
+        "https://www.travelated.com/portugal/chaves"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Casas Novas Countryside Hotel Spa & Events",
+      "stars": 4,
+      "area": "Casas Novas",
+      "bookingUrl": "https://www.booking.com/hotel/pt/rural-casas-novas.html",
+      "website": "https://www.hotelcasasnovas.com/en/",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa with sauna, Turkish bath and jacuzzi",
+          "Bar terrace by the outdoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool and outdoor pool with countryside views, next to a spa with sauna, Turkish bath and jacuzzi.",
+      "summary_es": "Piscina interior climatizada y piscina exterior con vistas al campo, junto a un spa con sauna, baño turco y jacuzzi.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Chaves/Hotels/pool",
+        "https://www.travelmyth.co.uk/Chaves/Hotels/pool-four_star",
+        "https://www.booking.com/fourstars/city/pt/chaves.html",
+        "https://www.booking.com/hotel/pt/rural-casas-novas.html",
+        "https://www.hotelcasasnovas.com/en/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Refúgio da Garça",
+      "stars": 3,
+      "area": "Madalena",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed as a bed and breakfast with an outdoor pool in Madalena. No further pool details were published on the source page.",
+      "summary_es": "Alojamiento de tipo bed and breakfast en Madalena con piscina exterior. La página de origen no publica más detalles sobre la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Chaves/Hotels/pool-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

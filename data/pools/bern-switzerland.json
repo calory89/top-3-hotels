@@ -1,0 +1,107 @@
+{
+  "slug": "bern-switzerland",
+  "city": "Bern",
+  "country": "Switzerland",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor and outdoor pools on site, plus guest access to the Bernaqua water park next door.",
+  "bestReason_es": "Piscinas cubiertas y exteriores en el hotel, y acceso para huéspedes al parque acuático Bernaqua, situado al lado.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Holiday Inn Bern Westside by IHG",
+      "stars": 4,
+      "area": "Bern-Brünnen (Westside)",
+      "bookingUrl": "https://www.booking.com/hotel/ch/holiday-inn-bern-westside.html",
+      "website": "https://www.holidayinn.com/hotels/us/en/bern/apysz/hoteldetail",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Children's pool",
+          "Sauna at Bernaqua",
+          "Spa"
+        ],
+        "access": "Sources differ: free or discounted entry to the nearby Bernaqua water park for guests"
+      },
+      "summary_en": "The hotel has one indoor and one outdoor pool, plus a children's pool. Guests can also use the nearby Bernaqua water park, but sources disagree on whether entry is free or discounted.",
+      "summary_es": "El hotel tiene una piscina cubierta, una exterior y una para niños. Los huéspedes también pueden ir al parque acuático Bernaqua cercano, aunque las fuentes no coinciden en si la entrada es gratuita o con descuento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bern/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Bern/Hotels/pool-five_star",
+        "https://www.holidayinn.com/hotels/us/en/bern/apysz/hoteldetail",
+        "https://www.booking.com/hotel/ch/holiday-inn-bern-westside.html",
+        "https://www.google.com/travel/hotels/entity/ChgIs9jfgtOy44bjARoLL2cvMXRnams1dmQQAQ/prices?ei=yBApasvYF8nj8LAPm53ZgAg&sa=X&ts=CAEaBAoCGgAqBAoAGgA&ved=2ahUKEwjbybmFvYaVAxWsBRwAHXkWHIsQrfoIegUIBBC8AQ&ap=ugEGcHJpY2Vz"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Ambassador",
+      "stars": 4,
+      "area": "Mattenhof-Weissenbühl",
+      "bookingUrl": "https://www.booking.com/hotel/ch/fhotelsambassador.html",
+      "website": "https://fassbindhotels.ch/en/hotel-ambassador-a-berne/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa area",
+          "Sauna"
+        ],
+        "access": "Free for hotel guests"
+      },
+      "summary_en": "An indoor pool next to the spa and sauna, free for hotel guests. Reviewers say the water can be cold.",
+      "summary_es": "Piscina cubierta junto al spa y la sauna, de uso gratuito para los huéspedes del hotel. Varios clientes indican que el agua puede estar fría.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bern/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/ch/fhotelsambassador.html",
+        "https://fassbindhotels.ch/en/hotel-ambassador-a-berne/",
+        "https://uk.hotels.com/ho316007/hotel-ambassador-bern-switzerland/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Evi's Home Hotel & Apartments",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Diving boards at the public pool"
+        ],
+        "access": "Public pool across the street, free for guests; indoor section may charge an extra fee"
+      },
+      "summary_en": "The aparthotel has no pool of its own. A large public pool across the street, with indoor and outdoor sections, is a short walk away.",
+      "summary_es": "El aparthotel no tiene piscina propia. Una gran piscina pública con zonas cubierta y exterior está a poca distancia, al otro lado de la calle.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bern/Hotels/pool",
+        "https://www.travelmyth.co.uk/Bern/Hotels/pool-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

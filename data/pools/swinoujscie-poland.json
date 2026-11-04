@@ -1,0 +1,104 @@
+{
+  "slug": "swinoujscie-poland",
+  "city": "Świnoujście",
+  "country": "Poland",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Indoor heated pool free for guests, with a sauna and fitness centre.",
+  "bestReason_es": "Piscina cubierta climatizada, gratuita para huéspedes, con sauna y gimnasio.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Radisson Blu Resort Swinoujscie",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": null,
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub",
+          "Sauna",
+          "Steam room",
+          "Access to aquapark"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated swimming pool with a hot tub and sauna. Guests also get access to the resort's aquapark, about 50 m from the sea beach.",
+      "summary_es": "Piscina climatizada con jacuzzi y sauna. Los huéspedes también tienen acceso al parque acuático del complejo, a unos 50 m de la playa.",
+      "sources": [
+        "https://swinoujscie.fivestarhotels.guide/",
+        "https://www.booking.com/fivestars/city/pl/swinoujscie.en-gb.html",
+        "https://www.sanatoriums.com/en/swinoujscie/search/5-star-hotels"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Interferie Medical SPA",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Fitness centre",
+          "Spa"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Indoor heated swimming pool that guests can use for free. A sauna and fitness centre are also on site.",
+      "summary_es": "Piscina cubierta climatizada, gratuita para huéspedes. El hotel también cuenta con sauna y gimnasio.",
+      "sources": [
+        "https://www.hotelswinoujscie.com/en/4-stars/",
+        "https://www.hotelswinoujscie.com/en/theme/spa-hotels-17/",
+        "https://booking.com/fourstars/city/pl/swinoujscie.pl.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Polaris",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub",
+          "Sauna",
+          "Full-service spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor swimming pool with a hot tub and sauna. A full-service spa offers massages and treatments.",
+      "summary_es": "Piscina cubierta con jacuzzi y sauna. Un spa completo ofrece masajes y tratamientos.",
+      "sources": [
+        "https://www.hotelswinoujscie.com/en/theme/spa-hotels-17/",
+        "https://www.travelmyth.com/Swinoujscie/Hotels/spa"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

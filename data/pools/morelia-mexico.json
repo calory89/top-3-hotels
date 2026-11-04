@@ -1,0 +1,97 @@
+{
+  "slug": "morelia-mexico",
+  "city": "Morelia",
+  "country": "Mexico",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Guitar-shaped heated outdoor pool open year-round, with a pool bar, hot tub and sauna on site.",
+  "bestReason_es": "Piscina exterior climatizada con forma de guitarra, abierta todo el año, con bar junto a la piscina, jacuzzi y sauna.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "HOTEL & SPA MANSION SOLIS by HOTSSON",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/mx/mansion-solis-amp-spa-by-hotsson.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Year-round",
+        "extras": [
+          "Pool bar",
+          "Hot tub",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Guitar-shaped outdoor pool that is heated and open all year. A pool bar, hot tub and sauna are on site.",
+      "summary_es": "Piscina exterior con forma de guitarra, climatizada y abierta todo el año. El hotel cuenta con bar junto a la piscina, jacuzzi y sauna.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Morelia/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Morelia/Hotels/HOTEL-SPA-MANSION-SOLIS-by-HOTSSON_tmid3868225",
+        "https://www.trivago.com/en-US/oar/hotel-spa-mansion-solis-by-hotsson-morelia?search=100-24622476",
+        "https://spamansionhotsson.hotelmorelia.com/en/",
+        "https://www.booking.com/hotel/mx/mansion-solis-amp-spa-by-hotsson.html"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Casa en el Campo",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed by Travelmyth with an indoor pool among its 4-star pool hotels. Heating, hours and access are not confirmed in the sources.",
+      "summary_es": "Aparece en Travelmyth con piscina cubierta entre sus hoteles de 4 estrellas con piscina. Las fuentes no confirman climatización, horarios ni acceso.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Morelia/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Morelia/Hotels/pool"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Cabañas el Chalet",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Guest house listed by Travelmyth with a heated outdoor pool and a 3-star category. Hours and access are not confirmed in the sources.",
+      "summary_es": "Casa de huéspedes listada por Travelmyth con piscina exterior climatizada y categoría de 3 estrellas. Las fuentes no confirman horarios ni acceso.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Morelia/Hotels/pool-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "slug": "copenhagen-denmark",
+  "city": "Copenhagen",
+  "country": "Denmark",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated pool that guests call a standout feature of the hotel.",
+  "bestReason_es": "Piscina cubierta climatizada que los huéspedes destacan como un punto fuerte del hotel.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Manon Les Suites Guldsmeden",
+      "stars": 5,
+      "area": "City centre",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool that guests describe as a standout feature. Reviews mention it can get crowded at times.",
+      "summary_es": "Piscina cubierta climatizada que los huéspedes describen como un punto destacado. Las reseñas indican que a veces se llena de gente.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Copenhagen/Hotels/pool-five_star",
+        "https://www.nosincontournables.com/en/europe/denmark/zealand/copenhagen/5-star-hotels",
+        "https://www.booking.com/fivestars/city/dk/copenhagen.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Bryggen Guldsmeden",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Heated outdoor pool that guests describe as a standout feature of the hotel.",
+      "summary_es": "Piscina exterior climatizada que los huéspedes destacan como un punto fuerte del hotel.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Copenhagen/Hotels/pool-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "CPH Hotel",
+      "stars": 3,
+      "area": "Near Central Station",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Baby area"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool inside a large sports complex, with a baby area. Guests describe the pool as outstanding.",
+      "summary_es": "Piscina cubierta climatizada dentro de un gran complejo deportivo, con zona para bebés. Los huéspedes la describen como excelente.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Copenhagen/Hotels/pool-three_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

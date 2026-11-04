@@ -1,0 +1,84 @@
+{
+  "slug": "swansea-united-kingdom",
+  "city": "Swansea",
+  "country": "United Kingdom",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool with published swim hours, plus sauna and steam room; some pool access costs extra for non-club guests.",
+  "bestReason_es": "Piscina cubierta climatizada con horario publicado, además de sauna y baño de vapor; el acceso a la piscina tiene coste extra para huéspedes sin acceso Club.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Village Hotel Swansea",
+      "stars": 4,
+      "area": "Waterfront, Fabian Way",
+      "bookingUrl": "https://www.booking.com/hotel/gb/village-leisure-club.html",
+      "website": "https://www.village-hotels.co.uk/swansea",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "Swim Mon to Fri 06:00-22:00, weekends 07:00-21:00",
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Steam room",
+          "Hot tub",
+          "Gym",
+          "Family swim sessions"
+        ],
+        "access": "Extra cost for standard guests; free in Club Rooms"
+      },
+      "summary_en": "Heated indoor pool at a waterfront hotel opposite Kings Dock, with a sauna, steam room and gym. Guests in standard rooms pay extra to use the pool facilities.",
+      "summary_es": "Piscina cubierta climatizada en un hotel junto al waterfront, frente a Kings Dock, con sauna, baño de vapor y gimnasio. Los huéspedes de habitaciones estándar pagan un extra para usar las instalaciones de la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Swansea/Hotels/pool-four_star",
+        "https://www.village-hotels.co.uk/swansea",
+        "https://www.booking.com/hotel/gb/village-leisure-club.en-gb.html",
+        "https://hotelclub.net/h/village.html",
+        "https://www.getaroom.co.uk/swansea-gb/swansea-gb-hotels-with-a-swimming-pool.htm",
+        "https://uk.hotels.com/ho248814/village-hotel-swansea-swansea-united-kingdom/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Towers Hotel & Spa",
+      "stars": 3,
+      "area": "Swansea",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa",
+          "Sauna",
+          "Jacuzzi",
+          "Garden"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool at a hotel with a spa, sauna and jacuzzi. The hotel is about a 10-minute drive from the city centre.",
+      "summary_es": "Piscina cubierta climatizada en un hotel con spa, sauna y jacuzzi. Está a unos 10 minutos en coche del centro de la ciudad.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Swansea/Hotels/pool-three_star",
+        "https://hotelswithpool.net/hotels-with-pool-swansea/",
+        "https://www.booking.com/pool/city/gb/swansea.en-gb.html",
+        "https://www.booking.com/city/gb/swansea.en-gb.html",
+        "https://www.hotels.com/de547235-am128/pool-hotels-swansea-united-kingdom/?locale=en_US&pos=HCOM_US&siteid=300000001"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

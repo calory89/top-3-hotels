@@ -1,0 +1,106 @@
+{
+  "slug": "milton-keynes-unitedkingdom",
+  "city": "Milton Keynes",
+  "country": "United Kingdom",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Heated indoor pool with sauna and gym, free for guests, and praised for cleanliness in reviews.",
+  "bestReason_es": "Piscina interior climatizada con sauna y gimnasio, gratuita para huéspedes, y bien valorada por su limpieza en las reseñas.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Horwood House Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "Opens at 09:00",
+        "seasonal": null,
+        "extras": [
+          "Spa",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool at a countryside hotel, with a spa and sauna nearby. Guest reviews are mixed, and some find it crowded and noisy during children's sessions.",
+      "summary_es": "Piscina interior climatizada en un hotel de campo, con spa y sauna. Las opiniones son variadas, y algunos huéspedes la encuentran llena y ruidosa en los horarios infantiles.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Milton-Keynes/Hotels/pool",
+        "https://www.travelmyth.co.uk/Milton-Keynes/Hotels/pool-four_star",
+        "https://www.booking.com/fourstars/city/gb/milton-keynes.en-gb.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Holiday Inn Milton Keynes Central by IHG",
+      "stars": 4,
+      "area": "Central Milton Keynes",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Steam room",
+          "Gym"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool in the city centre, with a steam room and access to the gym. Reviews are mixed, with some guests noting a dated pool and a depth of only 1 m.",
+      "summary_es": "Piscina interior climatizada en el centro de la ciudad, con baño de vapor y acceso al gimnasio. Las reseñas son dispares, y algunos huéspedes señalan que la piscina está anticuada y tiene solo 1 m de profundidad.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Milton-Keynes/Hotels/pool",
+        "https://www.travelmyth.co.uk/Milton-Keynes/Hotels/pool-four_star",
+        "https://www.booking.com/fourstars/city/gb/milton-keynes.en-gb.html",
+        "https://www.expedia.com/Milton-Keynes-Hotels-Hotels-With-Indoor-Pool.0-0-d8370-tHotelswithIndoorPool.Travel-Guide-Filter-Hotels"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Novotel Milton Keynes",
+      "stars": 3,
+      "area": "Heelands",
+      "bookingUrl": null,
+      "website": "https://all.accor.com/hotel/3272/index.en.shtml",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Gym",
+          "Children's pool"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Heated indoor pool with a sauna and gym, free for guests. Reviewers describe the pool as clean and comfortably warm, though some mention strong chlorine.",
+      "summary_es": "Piscina interior climatizada con sauna y gimnasio, gratuita para huéspedes. Los visitantes la describen como limpia y con una temperatura agradable, aunque algunos notan un olor fuerte a cloro.",
+      "sources": [
+        "https://all.accor.com/hotel/3272/index.en.shtml",
+        "https://www.trip.com/hotels/milton-keynes-hotel-detail-1521428/novotel-milton-keynes/",
+        "https://www.booking.com/threestars/city/gb/milton-keynes.en-gb.html",
+        "https://www.travelmyth.co.uk/Milton-Keynes/Hotels/pool"
+      ],
+      "confidence": "high",
+      "photo": null
+    }
+  }
+}

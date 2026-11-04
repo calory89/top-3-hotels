@@ -1,0 +1,49 @@
+{
+  "slug": "kagoshima-japan",
+  "city": "Kagoshima",
+  "country": "Japan",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Seasonal outdoor swimming pool at a 4-star hotel, with day and night pool sessions listed.",
+  "bestReason_es": "Piscina exterior de temporada en un hotel de 4 estrellas, con sesiones de día y de noche.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Art Hotel Kagoshima",
+      "stars": 4,
+      "area": "Kamoike",
+      "bookingUrl": "https://www.booking.com/hotel/jp/kagoshima-tokyu.html",
+      "website": "http://art-kagoshima.com",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Seasonal, dates not confirmed",
+        "extras": [
+          "Day pool",
+          "Night pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Seasonal outdoor swimming pool at this 4-star hotel in the Kamoike area. The hotel runs a day pool and a separate night pool session.",
+      "summary_es": "Piscina exterior de temporada en este hotel de 4 estrellas, en la zona de Kamoike. El hotel ofrece una sesión de piscina diurna y otra nocturna.",
+      "sources": [
+        "https://www.trivago.com/en-US/odr/hotels-kagoshima-japan?search=200-70593",
+        "https://us.trip.com/hotels/star4/city/jp/kagoshima.html",
+        "https://ph.trip.com/hotels/kagoshima-yunoyama/hotels-c735m18057225/",
+        "https://www.booking.com/hotel/jp/kagoshima-tokyu.html",
+        "https://maps.apple.com/place?place-id=I32348706600F18EF",
+        "https://www.travelmyth.co.uk/Kagoshima/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Kagoshima/Hotels/pool-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

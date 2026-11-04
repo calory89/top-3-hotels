@@ -1,0 +1,120 @@
+{
+  "slug": "budapest-hungary",
+  "city": "Budapest",
+  "country": "Hungary",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Indoor and outdoor pools with water slides, a wave pool and lap lanes, free for hotel guests and open year-round.",
+  "bestReason_es": "Piscinas cubiertas y al aire libre con toboganes, piscina de olas y calles para nadar, gratuitas para los huéspedes y abiertas todo el año.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Four Seasons Hotel Gresham Palace Budapest",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/hu/four-seasons-gresham-palace-budapest.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "infinity"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Full-service spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor infinity-edge pool beside the Danube, with views of the Chain Bridge. Part of the hotel's spa facilities.",
+      "summary_es": "Piscina interior de borde infinito junto al Danubio, con vistas al Puente de las Cadenas. Forma parte de las instalaciones del spa del hotel.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Budapest/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Budapest/Hotels/pool",
+        "https://www.booking.com/hotel/hu/four-seasons-gresham-palace-budapest.html",
+        "https://www.hotelscombined.com/Hotel/Four_Seasons_Hotel_Gresham_Palace_Budapest.htm",
+        "https://www.travelocity.com/Budapest-Hotels-Four-Seasons-Gresham-Palace.h974901.Hotel-Information"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Aquaworld Resort Budapest",
+      "stars": 4,
+      "area": "Újpest",
+      "bookingUrl": "https://www.booking.com/hotel/hu/aquaworld-resort-budapest.html",
+      "website": "https://www.aquaworldresort.hu/en",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Water slides",
+          "Wave pool",
+          "Lap lanes",
+          "Children's pool",
+          "Jacuzzi",
+          "Sauna"
+        ],
+        "access": "Free for hotel guests"
+      },
+      "summary_en": "Large indoor and outdoor pool area within a water park, with slides, a wave pool and lap lanes. Guests can access it free of charge.",
+      "summary_es": "Amplia zona de piscinas cubiertas y al aire libre dentro de un parque acuático, con toboganes, piscina de olas y calles para nadar. Los huéspedes acceden sin coste.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Budapest/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Budapest/Hotels/pool",
+        "https://www.booking.com/hotel/hu/aquaworld-resort-budapest.html",
+        "https://www.aquaworldresort.hu/en",
+        "https://uk.hotels.com/ho260261/petnehazy-club-hotel-juliannamajor-hungary/",
+        "https://aquaworld-resort.tophotelsbudapest.com/en/",
+        "https://www.thomascook.com/holidays/hungary/budapest/aquaworld-resort-budapest-187714/",
+        "https://www.tripadvisor.com/Hotel_Review-g274887-d1208160-Reviews-Aquaworld_Resort_Budapest-Budapest_Central_Hungary.html"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Petneházy Aparthotel",
+      "stars": 3,
+      "area": "Rózsadomb",
+      "bookingUrl": "https://www.booking.com/hotel/hu/petnhehazy-clubhotel.html",
+      "website": "https://www.petnehazy-aparthotel.com/en/",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Outdoor pool is seasonal",
+        "extras": [
+          "Children's pool",
+          "Lap lanes",
+          "Pool bar",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor and outdoor pools in a wooded hillside setting, plus a children's pool. The outdoor pool operates seasonally.",
+      "summary_es": "Piscinas cubierta y al aire libre en una zona boscosa de colinas, además de una piscina infantil. La piscina exterior funciona por temporada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Budapest/Hotels/pool-three_star",
+        "https://uk.hotels.com/ho260261/petnehazy-club-hotel-juliannamajor-hungary/",
+        "https://www.booking.com/hotel/hu/petnhehazy-clubhotel.html",
+        "https://www.petnehazy-aparthotel.com/en/",
+        "https://www.agoda.com/hu-hu/petnehazy-club-hotel-superior/hotel/budapest-hu.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

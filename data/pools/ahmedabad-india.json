@@ -1,0 +1,103 @@
+{
+  "slug": "ahmedabad-india",
+  "city": "Ahmedabad",
+  "country": "India",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Outdoor pool with lap lanes and a separate children's pool, listed among Ahmedabad's 5-star hotels with a pool.",
+  "bestReason_es": "Piscina exterior con calles para nadar y piscina infantil, incluida entre los hoteles de 5 estrellas de Ahmedabad con piscina.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Wyndham Ahmedabad Shela",
+      "stars": 5,
+      "area": "Shela",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor",
+          "lap"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Children's pool",
+          "Lap lanes"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool with lap lanes and a children's pool. Guest reviews on Booking.com describe the swimming pool as big.",
+      "summary_es": "Piscina exterior con calles para nadar y piscina infantil. Las opiniones de huéspedes en Booking.com describen la piscina como grande.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ahmedabad/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Ahmedabad/Hotels/pool",
+        "https://www.booking.com/fivestars/city/in/ahmedabad.html",
+        "https://www.booking.com/pool/city/in/ahmedabad.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "The House of MG-A Heritage Hotel, Ahmedabad",
+      "stars": 4,
+      "area": "Lal Darwaja",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Lotus Pool with lotus murals on the ceiling"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool known as the Lotus Pool, with a ceiling decorated with lotus murals. Some guests find the water cold.",
+      "summary_es": "Piscina cubierta conocida como Lotus Pool, con el techo decorado con murales de loto. Algunos huéspedes encuentran el agua fría.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ahmedabad/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Ahmedabad/Hotels/pool",
+        "https://www.booking.com/fourstars/city/in/ahmedabad.html",
+        "https://www.hotel-ahmedabad.net/en/4-stars/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Ibiza Hotel",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Children's pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool with a separate children's pool, listed among the 3-star hotels in Ahmedabad with a pool.",
+      "summary_es": "Piscina exterior con piscina infantil separada, incluido entre los hoteles de 3 estrellas de Ahmedabad con piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ahmedabad/Hotels/pool-three_star",
+        "https://en.planetofhotels.com/india/ahmedabad/3-star-hotels"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

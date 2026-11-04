@@ -1,0 +1,106 @@
+{
+  "slug": "lille-france",
+  "city": "Lille",
+  "country": "France",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool inside a 15th-century building, with a hammam and spa, reserved for hotel and spa customers.",
+  "bestReason_es": "Piscina cubierta climatizada dentro de un edificio del siglo XV, con hammam y spa, reservada a clientes del hotel y del spa.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "L'Hermitage Gantois, Autograph Collection",
+      "stars": 5,
+      "area": "Lille Centre",
+      "bookingUrl": null,
+      "website": "https://www.hotelhermitagegantois.com/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "From 07:00 (closing time not published)",
+        "seasonal": null,
+        "extras": [
+          "Hammam",
+          "Sauna",
+          "Spa treatment rooms"
+        ],
+        "access": "Reserved for hotel and spa customers; included one hour before spa treatments"
+      },
+      "summary_en": "Heated indoor pool inside a 15th-century building, part of the Spa by Hermitage Gantois. Access is reserved for hotel and spa customers.",
+      "summary_es": "Piscina cubierta climatizada en un edificio del siglo XV, parte del Spa by Hermitage Gantois. El acceso está reservado a clientes del hotel y del spa.",
+      "sources": [
+        "https://www.hotelhermitagegantois.com/en/page/spa-lille.14722.html",
+        "https://www.hotelhermitagegantois.com/en/pagex/family-weekend-lille.2367.html",
+        "https://www.booking.com/fivestars/city/fr/lille.html",
+        "https://www.trip.com/hotels/star5/city/fr/lille.html",
+        "https://www.lillefhotel.com/en/5-stars/"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel & Spa Oceania Lille Les Augustins",
+      "stars": 4,
+      "area": "Lille Centre",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Spa and wellness centre",
+          "Fitness centre"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool in the basement, next to a spa and sauna. Guest reviews describe the pool as small.",
+      "summary_es": "Piscina cubierta en el sótano, junto a un spa y una sauna. Los huéspedes la describen como pequeña.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Lille/Hotels/pool-four_star",
+        "https://www.expedia.co.uk/Lille-Hotels-Hotel-Spa-Oceania-Lille-Les-Augustins.h112818805.Hotel-Information",
+        "https://spa-oceania-les-augustins.hotelsinlille.com/en/",
+        "https://www.tripadvisor.co.uk/Hotel_Review-g187178-d32948081-Reviews-Oceania_Les_Augustins_Lille-Lille_Nord_Hauts_de_France.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Domitys L'Agapanthe",
+      "stars": null,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool with sauna and spa, in an aparthotel a short walk from a metro station.",
+      "summary_es": "Piscina cubierta climatizada con sauna y spa, en un aparthotel a poca distancia a pie de una estación de metro.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Lille/Hotels/pool-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

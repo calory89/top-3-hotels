@@ -1,0 +1,115 @@
+{
+  "slug": "samsun-turkiye",
+  "city": "Samsun",
+  "country": "Türkiye",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor pool plus a seasonal infinity pool with sea views and a pool bar, open to guests in summer.",
+  "bestReason_es": "Piscina cubierta y piscina exterior de temporada con vistas al mar y bar de piscina, abierta a huéspedes en verano.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Sheraton Grand Samsun Hotel",
+      "stars": 5,
+      "area": "İlkadım",
+      "bookingUrl": "https://www.booking.com/hotel/tr/sheraton-samsun.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor",
+          "infinity"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "10:30-18:30",
+        "seasonal": "Summer season, June to mid-September (dates vary by source)",
+        "extras": [
+          "Pool bar",
+          "Children's pool",
+          "Sauna",
+          "Steam room",
+          "Sea views"
+        ],
+        "access": "Indoor pool for guests; outdoor pool fee applies"
+      },
+      "summary_en": "Indoor pool and a seasonal outdoor infinity pool with sea views. A poolside bar and a children's pool are on site.",
+      "summary_es": "Piscina cubierta y piscina exterior de temporada tipo infinity, con vistas al mar. El recinto cuenta con bar de piscina y piscina infantil.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Samsun/Hotels/pool-five_star",
+        "https://www.booking.com/hotel/tr/sheraton-samsun.en-gb.html",
+        "https://www.marriott.com/en-us/hotels/szfsi-sheraton-grand-samsun-hotel/overview/",
+        "https://www.hotels.com/ho496053/sheraton-grand-samsun-hotel-samsun-turkey/",
+        "https://www.expedia.co.uk/Samsun-Hotels-Sheraton-Grand-Samsun-Hotel.h9807527.Hotel-Information"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Grand Amisos Hotel",
+      "stars": 4,
+      "area": "Atakum",
+      "bookingUrl": "https://www.booking.com/hotel/tr/grand-amisos.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Turkish bath",
+          "Sauna",
+          "Fitness centre",
+          "Garden"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Heated indoor pool, open all year, with a sauna and Turkish bath. Guests can use the pool free of charge.",
+      "summary_es": "Piscina cubierta climatizada, abierta todo el año, con sauna y baño turco. Los huéspedes pueden usarla sin coste.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Samsun/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/tr/grand-amisos.html",
+        "https://www.booking.com/hotel/tr/grand-amisos.en-gb.html",
+        "https://www.obilet.com/en/hotel/grand-amisos-hotel",
+        "https://www.hotelscombined.com/Hotel/Grand_Amisos_Hotel.htm"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Samsun Airport Resort Hotel",
+      "stars": 2,
+      "area": "Tekkeköy",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": false,
+        "hours": "All week, all day",
+        "seasonal": "May to September",
+        "extras": [
+          "Sauna",
+          "Garden"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Seasonal outdoor pool, open from May to September, with a sauna on site. Pool access is free for guests.",
+      "summary_es": "Piscina exterior de temporada, abierta de mayo a septiembre, con sauna en el hotel. El acceso a la piscina es gratuito para huéspedes.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Samsun/Hotels/pool-three_star",
+        "https://halalbooking.com/en/samsun-airport-resort-hotel/p/128168",
+        "https://global.almosafer.com/en/hotel/details/atg/samsun-airport-resort-hotel-1224889",
+        "https://www.tripbtoz.com/en-US/hotels/10028031"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "slug": "osaka-japan",
+  "city": "Osaka",
+  "country": "Japan",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor 20 m pool with reservations, plus a summer rooftop garden pool with sea views.",
+  "bestReason_es": "Piscina cubierta de 20 m con reserva, y piscina en la azotea con vistas al mar en verano.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Grand Prince Hotel Osaka Bay",
+      "stars": 5,
+      "area": "Suminoe, Osaka Bay",
+      "bookingUrl": null,
+      "website": "https://www.princehotels.com/osakabay/",
+      "pool": {
+        "kind": [
+          "indoor",
+          "rooftop"
+        ],
+        "lengthM": 20,
+        "heated": true,
+        "hours": "06:30-21:30 (indoor pool)",
+        "seasonal": "Rooftop Garden Pool open in summer only; indoor pool open in every season",
+        "extras": [
+          "Pool bar",
+          "Sauna",
+          "Hot tub",
+          "Rooftop sea views"
+        ],
+        "access": "Reservation required; indoor pool for hotel guests and C.C.C. members, rooftop pool for a fee"
+      },
+      "summary_en": "A 20 m indoor pool operates year-round by advance reservation. A rooftop garden pool with sea views opens in summer only.",
+      "summary_es": "Una piscina cubierta de 20 m funciona todo el año con reserva previa. La piscina en la azotea, con vistas al mar, abre solo en verano.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Osaka/Hotels/pool-five_star",
+        "https://www.princehotels.com/osakabay/facilities/pool/",
+        "https://www.princehotels.com/osakabay/experience/",
+        "https://www.princehotels.com/osakabay/",
+        "https://www.hotels.com/ho108322/grand-prince-hotel-osaka-bay-osaka-japan/"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Spa World HOTEL&RESORT",
+      "stars": 4,
+      "area": "Ebisuhigashi, Naniwa-ku",
+      "bookingUrl": "https://www.booking.com/hotel/jp/spa-world.html",
+      "website": "https://spaworldhotelresort.osakajhotel.com/en/",
+      "pool": {
+        "kind": [
+          "indoor",
+          "rooftop"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Aqua park",
+          "Lazy river",
+          "Hot spring bath",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "An indoor swimming pool and a rooftop infinity pool with views, alongside an aqua park and hot spring baths.",
+      "summary_es": "Una piscina cubierta y una piscina infinita en la azotea con vistas, además de un parque acuático y baños termales.",
+      "sources": [
+        "https://www.booking.com/hotel/jp/spa-world.html",
+        "https://spaworldhotelresort.osakajhotel.com/en/",
+        "https://www.travelmyth.co.uk/Osaka/Hotels/pool-four_star",
+        "https://spa-world.besthotelsosaka.com/en/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "APA Hotel & Resort Osaka Umeda Eki Tower",
+      "stars": 3,
+      "area": "Umeda",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Summer months only",
+        "extras": [
+          "City views",
+          "Rooftop restaurant"
+        ],
+        "access": "Paid extra"
+      },
+      "summary_en": "A rooftop outdoor pool with city views that operates only in the summer months, at an additional cost.",
+      "summary_es": "Una piscina exterior en la azotea con vistas a la ciudad, que funciona solo en los meses de verano y tiene un coste adicional.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Osaka/Hotels/pool-three_star",
+        "https://www.travelmyth.co.uk/Osaka/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

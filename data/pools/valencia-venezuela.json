@@ -1,0 +1,73 @@
+{
+  "slug": "valencia-venezuela",
+  "city": "Valencia",
+  "country": "Venezuela",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Outdoor pool at a 5-star hotel, with a spa and children's playground on site.",
+  "bestReason_es": "Piscina exterior en un hotel de 5 estrellas, con spa y parque infantil en las instalaciones.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hesperia WTC Valencia",
+      "stars": 5,
+      "area": "Centro",
+      "bookingUrl": null,
+      "website": "https://www.hesperia.com/en/hotel-hesperia-wtc-valencia/",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa",
+          "Children's playground"
+        ],
+        "access": null
+      },
+      "summary_en": "The hotel describes itself as a 5-star property in the centre of Valencia with an outdoor swimming pool. The spa and a children's playground are also on site.",
+      "summary_es": "El hotel se presenta como un establecimiento de 5 estrellas en el centro de Valencia, con piscina exterior. El spa y un parque infantil también están en las instalaciones.",
+      "sources": [
+        "https://www.hesperia.com/en/hotel-hesperia-wtc-valencia/",
+        "https://www.readytotrip.com/hotels/Venezuela/Valencia/pool/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel GH Guaparo Inn Valencia",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Garden",
+          "Terrace"
+        ],
+        "access": null
+      },
+      "summary_en": "A 4-star hotel in Valencia with an outdoor swimming pool beside a garden and terrace. A guest review calls the pool area wonderful and relaxing.",
+      "summary_es": "Hotel de 4 estrellas en Valencia con piscina exterior junto a un jardín y una terraza. Una reseña de huésped describe la zona de la piscina como agradable y relajante.",
+      "sources": [
+        "https://www.booking.com/city/ve/valencia.en-gb.html",
+        "https://www.trivago.com/en-US/odr/hotels-valencia-venezuela?search=200-67674",
+        "https://www.booking.com/city/ve/valencia.es-ar.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

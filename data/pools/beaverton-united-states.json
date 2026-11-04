@@ -1,0 +1,74 @@
+{
+  "slug": "beaverton-united-states",
+  "city": "Beaverton",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated pool, the only 4-star hotel with a pool confirmed in Beaverton in the sources checked.",
+  "bestReason_es": "Piscina cubierta climatizada, el único hotel de 4 estrellas con piscina confirmado en Beaverton en las fuentes consultadas.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "AC Hotel Portland Beaverton",
+      "stars": 4,
+      "area": "Five Oaks",
+      "bookingUrl": "https://www.booking.com/hotel/us/ac-by-marriott-portland-beaverton.html",
+      "website": "https://www.marriott.com/en-us/hotels/pdxab-ac-hotel-portland-beaverton/overview/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": "Free for guests"
+      },
+      "summary_en": "Indoor heated pool at the hotel on NW Blueridge Drive, listed as free to guests. The pool has a step-free accessible entrance.",
+      "summary_es": "Piscina cubierta climatizada en el hotel de NW Blueridge Drive, incluida para los huéspedes. Tiene acceso adaptado sin escalones.",
+      "sources": [
+        "https://www.google.com.jm/travel/hotels/entity/CgoImf_o6I3z-rUzEAE",
+        "https://www.marriott.com/en-us/hotels/pdxab-ac-hotel-portland-beaverton/overview/",
+        "https://www.marriott.com/en-us/hotels/pdxab-ac-hotel-portland-beaverton/experiences/",
+        "https://us.trip.com/hotels/beaverton-hotel-detail-70166153/ac-by-marriott-portland-beaverton/",
+        "https://www.trip.com/hotels/beaverton-hotel-detail-70166153/ac-hotel-portland-beaverton",
+        "https://www.booking.com/hotel/us/ac-by-marriott-portland-beaverton.html",
+        "https://www.travelmyth.co.uk/Beaverton/Hotels/pool-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Fairfield Inn & Suites Portland West/Beaverton",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": "https://www.marriott.com/en-us/hotels/pdxfh-fairfield-inn-and-suites-portland-west-beaverton/overview/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Whirlpool"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Indoor pool with a whirlpool at the hotel on Northwest Gateway Court. Listed as included with a stay, with an accessible pool entrance.",
+      "summary_es": "Piscina cubierta con jacuzzi en el hotel de Northwest Gateway Court. Figura como incluida en la estancia, con entrada adaptada a la piscina.",
+      "sources": [
+        "https://www.marriott.com/en-us/hotels/pdxfh-fairfield-inn-and-suites-portland-west-beaverton/overview/",
+        "https://www.booking.com/threestars/city/us/beaverton.html",
+        "https://nosincontournables.com/en/north-america/united-states/oregon/beaverton/3-star-hotels"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

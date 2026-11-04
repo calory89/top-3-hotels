@@ -1,0 +1,97 @@
+{
+  "slug": "cologne-germany",
+  "city": "Cologne",
+  "country": "Germany",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor pool at a 5-star hotel on the Rhine bank in Deutz, which guest review summaries single out for praise.",
+  "bestReason_es": "Piscina cubierta de un hotel de 5 estrellas junto a la orilla del Rin, en Deutz, que los comentarios de huéspedes destacan.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hyatt Regency Köln",
+      "stars": 5,
+      "area": "Deutz",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Fitness equipment"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool at a 5-star hotel on the Rhine bank in Deutz. Guest review summaries describe the pool as a highlight of stays, next to a sauna.",
+      "summary_es": "Piscina cubierta en un hotel de 5 estrellas en la orilla del Rin, en Deutz. Los resúmenes de opiniones de huéspedes la citan como uno de los puntos fuertes, junto a la sauna.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cologne/Hotels/pool-five_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Dorint An der Messe Köln",
+      "stars": 4,
+      "area": "Deutz",
+      "bookingUrl": "https://www.booking.com/hotel/de/messe-koeln.html",
+      "website": "https://hotel-koeln-messe.dorint.com/en/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Finnish sauna",
+          "Bio sauna",
+          "Steam room",
+          "Salt grotto",
+          "Relax area"
+        ],
+        "access": "Included in the rate at no extra charge"
+      },
+      "summary_en": "Heated indoor pool inside the 650 m² Vital Spa wellness club. Guests can also use the saunas, steam room and salt grotto.",
+      "summary_es": "Piscina cubierta climatizada dentro del club de bienestar Vital Spa, de 650 m². Los huéspedes también pueden usar las saunas, el baño de vapor y la gruta de sal.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cologne/Hotels/pool-four_star",
+        "https://www.dertour.de/hotel/dorint-hotel-an-der-messe-koeln-1121kU",
+        "https://www.booking.com/hotel/de/messe-koeln.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Adina Apartment Hotel Cologne",
+      "stars": null,
+      "area": "Deutz",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "A pool is listed among the amenities, together with a sauna and a gym. No details on size, heating or opening hours were found.",
+      "summary_es": "La piscina figura entre los servicios, junto con sauna y gimnasio. No se encontraron datos sobre tamaño, climatización ni horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cologne/Hotels/pool-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

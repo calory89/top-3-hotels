@@ -1,0 +1,107 @@
+{
+  "slug": "puerto-vallarta-mexico",
+  "city": "Puerto Vallarta",
+  "country": "Mexico",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Three-pool terrace with infinity and rooftop pools and bay views.",
+  "bestReason_es": "Terraza con tres piscinas, incluidas una infinita y una en azotea, con vistas a la bahía.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Grand Miramar All Luxury Suites & Residences",
+      "stars": 5,
+      "area": "Conchas Chinas",
+      "bookingUrl": "https://www.booking.com/hotel/mx/grand-miramar-club.html",
+      "website": "https://grandmiramar.com/",
+      "pool": {
+        "kind": [
+          "infinity",
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Exterior hot tub",
+          "Panoramic bay views from the pools"
+        ],
+        "access": null
+      },
+      "summary_en": "Three pools on the main terrace, including infinity and rooftop pools, overlooking Banderas Bay. Guest reviews describe the pools as well maintained and kept at a comfortable temperature.",
+      "summary_es": "Tres piscinas en la terraza principal, con una piscina infinita y otra en la azotea, con vistas a la bahía de Banderas. Los huéspedes describen las piscinas como bien mantenidas y a una temperatura agradable.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Puerto-Vallarta/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Puerto-Vallarta/Hotels/pool",
+        "https://www.booking.com/hotel/mx/grand-miramar-club.html",
+        "https://grandmiramar.com/residences.php"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Velas Vallarta Suite Resort All-Inclusive",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Children's pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pools surrounded by gardens, including a children's pool, at this all-inclusive resort.",
+      "summary_es": "Piscinas al aire libre rodeadas de jardines, con piscina para niños, en este resort todo incluido.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Puerto-Vallarta/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Puerto-Vallarta/Hotels/pool"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Villa Lola - Adults Only",
+      "stars": 3,
+      "area": "Romantic Zone",
+      "bookingUrl": "https://www.booking.com/hotel/mx/palacio-199.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Rooftop terrace",
+          "Sun terrace",
+          "Sun loungers"
+        ],
+        "access": "Adults only"
+      },
+      "summary_en": "Rooftop and outdoor pools at this adults-only bed and breakfast in the Romantic Zone. A guest review describes the rooftop pool as lovely and clean.",
+      "summary_es": "Piscinas en la azotea y al aire libre en este bed and breakfast solo para adultos, en la Zona Romántica. Una reseña de huésped describe la piscina de la azotea como bonita y limpia.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Puerto-Vallarta/Hotels/pool-three_star",
+        "https://www.booking.com/hotel/mx/palacio-199.html",
+        "https://palacio-199-adults-only.hotelsofpuertovallarta.com/en/",
+        "https://www.hotels.com/ho629003/villa-lola-an-adults-only-bed-breakfast-puerto-vallarta-mexico/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "slug": "budva-montenegro",
+  "city": "Budva",
+  "country": "Montenegro",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Infinity, heated and indoor pools, with panoramic sea views from the pool area.",
+  "bestReason_es": "Piscina infinita, climatizada e interior, con vistas panorámicas al mar desde la zona de piscinas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Splendid Conference & Spa Resort",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "infinity",
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Panoramic view pool",
+          "Children's pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Several heated pools, including an infinity pool and an indoor pool, with sea views from the pool area. A children's pool is also listed.",
+      "summary_es": "Varias piscinas climatizadas, entre ellas una piscina infinita y una piscina cubierta, con vistas al mar desde la zona de piscinas. También tiene piscina para niños.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Budva/Hotels/pool-five_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Avala Resort & Villas",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/me/avala-resort-villas.html",
+      "website": "https://www.avalaresort.com/",
+      "pool": {
+        "kind": [
+          "rooftop",
+          "infinity",
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Panoramic view pool",
+          "Beachfront location"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop and infinity pools with sea views, plus an all-year indoor pool in the spa area. The resort lists two outdoor pools as well.",
+      "summary_es": "Piscinas en la azotea y piscina infinita con vistas al mar, además de una piscina cubierta abierta todo el año en la zona de spa. El complejo también cuenta con dos piscinas al aire libre.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Budva/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/me/avala-resort-villas.html",
+        "https://www.avalaresort.com/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

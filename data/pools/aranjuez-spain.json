@@ -1,0 +1,76 @@
+{
+  "slug": "aranjuez-spain",
+  "city": "Aranjuez",
+  "country": "Spain",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Large seasonal outdoor pool with sun loungers, next to a spa with a thermal pool.",
+  "bestReason_es": "Gran piscina exterior de temporada con tumbonas, junto a un spa con piscina termal.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Occidental Aranjuez",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/barceloaranjuez.html",
+      "website": "https://www.barcelo.com/en-ww/occidental-aranjuez/",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Summer season only",
+        "extras": [
+          "Sun loungers and shade umbrellas",
+          "Towel service",
+          "Spa with thermal pool and Dead Sea pool"
+        ],
+        "access": "Hotel amenity; one listing notes the pool may carry a fee"
+      },
+      "summary_en": "Outdoor pool open in summer, with sun loungers and umbrellas. The hotel's spa has a separate thermal pool.",
+      "summary_es": "Piscina exterior abierta en verano, con tumbonas y sombrillas. El spa del hotel cuenta con una piscina termal aparte.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Aranjuez/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/es/barceloaranjuez.html",
+        "https://www.hotels.com/ho235120/occidental-aranjuez-aranjuez-spain/",
+        "https://spahotels.es/hotel/occidental-aranjuez",
+        "https://hotelfaro.es/lujo/occidental-aranjuez-precios-servicios/",
+        "https://www.barcelo.com/en-ww/occidental-aranjuez/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Confort Nordico Aranjuez garaje y Netflix",
+      "stars": null,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/alojamientos-bernaldez-aranjuez.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Summer season only",
+        "extras": [],
+        "access": "Shared community pool for guests of the apartment"
+      },
+      "summary_en": "Apartment with a shared outdoor pool that operates in summer. Guests also get free on-site parking.",
+      "summary_es": "Apartamento con piscina exterior comunitaria que funciona en verano. Los huéspedes disponen también de aparcamiento gratuito en el propio alojamiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Aranjuez/Hotels/pool",
+        "https://www.booking.com/hotel/es/alojamientos-bernaldez-aranjuez.html",
+        "https://www.vacationrenter.com/es-es/p/370614378",
+        "https://www.amimir.com/es/hoteles/815747-confort-nordico-aranjuez-garaje-y-netflix/"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "slug": "quebec-city-canada",
+  "city": "Quebec City",
+  "country": "Canada",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated pool with lap lanes and a children's pool area at the Fairmont Le Chateau Frontenac.",
+  "bestReason_es": "Piscina interior climatizada con calles para nadar y zona infantil en el Fairmont Le Chateau Frontenac.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Fairmont Le Chateau Frontenac",
+      "stars": 5,
+      "area": "Old Quebec",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Lap lanes",
+          "Separate shallow children's pool",
+          "Children's area"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool on the 6th floor with lap lanes and a separate shallow children's pool. Reviews describe the area as well appointed, though it can be crowded at times.",
+      "summary_es": "Piscina interior climatizada en la sexta planta, con calles para nadar y una zona poco profunda para niños. Las opiniones describen la zona como bien equipada, aunque a veces hay mucha gente.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Quebec-City/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Quebec-City/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hilton Quebec",
+      "stars": 4,
+      "area": "Old Quebec",
+      "bookingUrl": null,
+      "website": "https://www.hilton.com/en/hotels/yqbhihh-hilton-quebec/",
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Year-round",
+        "extras": [
+          "Pool bar",
+          "City views"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated outdoor rooftop pool open year-round, with a pool bar and city views. Guest reviews mention the water temperature can vary in winter.",
+      "summary_es": "Piscina exterior climatizada en la azotea, abierta todo el año, con bar de piscina y vistas a la ciudad. Algunas opiniones señalan que la temperatura del agua puede variar en invierno.",
+      "sources": [
+        "https://www.hilton.com/en/hotels/yqbhihh-hilton-quebec/",
+        "https://www.booking.com/fourstars/city/ca/quebec.html",
+        "https://www.travelpirates.com/hotels/this-hilton-hotel-in-quebec-city-has-a-heated-rooftop-pool",
+        "https://hotelsdowntown.info/hotel/hiltonquebec",
+        "https://www.trivago.com/en-US/oar/hotel-hilton-quebec-qu%C3%A9bec-city?search=100-43468",
+        "https://www.travelmyth.co.uk/Quebec-City/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel et Motel Le Chateauguay",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa",
+          "Sauna",
+          "Gym"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool next to a spa, sauna and gym. Guests praise its cleanliness, but some would like a warmer pool.",
+      "summary_es": "Piscina interior climatizada junto a spa, sauna y gimnasio. Los huéspedes destacan su limpieza, aunque algunos pedirían agua más caliente.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Quebec-City/Hotels/pool-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

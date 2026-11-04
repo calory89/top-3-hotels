@@ -1,0 +1,101 @@
+{
+  "slug": "jaen-spain",
+  "city": "Jaén",
+  "country": "Spain",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Outdoor hilltop pool with panoramic city views, mentioned positively by guests.",
+  "bestReason_es": "Piscina exterior en lo alto de una colina, con vistas panorámicas a la ciudad, que los huéspedes destacan.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Parador de Jaén",
+      "stars": 4,
+      "area": "Santa Catalina Hill",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Panoramic hilltop setting"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor hotel pool on the Santa Catalina hill, overlooking the city. Guests on Booking.com refer to it in their reviews.",
+      "summary_es": "Piscina exterior del hotel en la colina de Santa Catalina, con vistas sobre la ciudad. Los huéspedes en Booking.com la mencionan en sus opiniones.",
+      "sources": [
+        "https://ar.trivago.com/en-145/odr/hotels-jaen-spain?search=200-13576",
+        "https://www.google.com/travel/hotels/landingpage/ja%C3%A9n-hotels",
+        "https://www.booking.com/pool/region/es/jaen.html",
+        "https://www.cozycozy.com/us/jaen-hotels"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "HO Ciudad de Jaén By Olivencia",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Seasonal",
+        "extras": [
+          "Rooftop terrace with city views",
+          "Restaurant with panoramic views"
+        ],
+        "access": null
+      },
+      "summary_en": "Seasonal outdoor pool, with a rooftop terrace and panoramic city views nearby.",
+      "summary_es": "Piscina exterior de temporada, con una terraza en la azotea y vistas panorámicas de la ciudad.",
+      "sources": [
+        "https://ar.trivago.com/en-145/odr/hotels-jaen-spain?search=200-13576",
+        "https://www.google.com/travel/hotels/landingpage/ja%C3%A9n-hotels",
+        "https://www.cozycozy.com/en-ae/jaen-spain-hotels"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Juleca",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Seasonal",
+        "extras": [
+          "On-site restaurant",
+          "Café-bar"
+        ],
+        "access": null
+      },
+      "summary_en": "Seasonal outdoor pool, with an on-site restaurant and café-bar.",
+      "summary_es": "Piscina exterior de temporada, con restaurante y cafetería-bar en el propio hotel.",
+      "sources": [
+        "https://ar.trivago.com/en-145/odr/hotels-jaen-spain?search=200-13576"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

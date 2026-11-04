@@ -1,0 +1,100 @@
+{
+  "slug": "ann-arbor-united-states",
+  "city": "Ann Arbor",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Indoor heated pool with a hot tub and sauna, rated the strongest pool option among Ann Arbor hotels checked.",
+  "bestReason_es": "Piscina cubierta climatizada con jacuzzi y sauna, la opción de piscina más completa entre los hoteles de Ann Arbor revisados.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Sheraton Ann Arbor Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Full-service 4-star hotel with an indoor pool and an outdoor pool.",
+      "summary_es": "Hotel de servicio completo de 4 estrellas con piscina cubierta y piscina al aire libre.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ann-Arbor/Hotels/pool-four_star",
+        "https://www.booking.com/fourstars/city/us/ann-arbor.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "DoubleTree by Hilton Ann Arbor, MI",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "4-star hotel with an indoor and outdoor pool and a hot tub, mentioned by guests as popular with families.",
+      "summary_es": "Hotel de 4 estrellas con piscina cubierta y al aire libre y jacuzzi, muy apreciada por las familias.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ann-Arbor/Hotels/pool-four_star",
+        "https://www.booking.com/fourstars/city/us/ann-arbor.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "The Kensington Hotel",
+      "stars": 3,
+      "area": "South Side",
+      "bookingUrl": "https://www.booking.com/hotel/us/kensington-court-ann-arbor.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool with a hot tub and sauna, and guests describe the pool area as clean.",
+      "summary_es": "Piscina cubierta climatizada con jacuzzi y sauna; los huéspedes describen la zona de la piscina como limpia.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ann-Arbor/Hotels/pool",
+        "https://www.booking.com/hotel/us/kensington-court-ann-arbor.html",
+        "https://www.momondo.com/hotels/ann-arbor/The-Kensington-Hotel.mhd63468.ksp",
+        "https://hotelbest.net/hotel/thekensington"
+      ],
+      "confidence": "high",
+      "photo": null
+    }
+  }
+}

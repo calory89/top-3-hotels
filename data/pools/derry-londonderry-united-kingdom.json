@@ -1,0 +1,79 @@
+{
+  "slug": "derry-londonderry-united-kingdom",
+  "city": "Derry Londonderry",
+  "country": "United Kingdom",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool with lane swimming, hot tub and sauna at a riverside hotel, usable all year.",
+  "bestReason_es": "Piscina cubierta climatizada con calles para nadar, jacuzzi y sauna en un hotel junto al río, utilizable todo el año.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "City Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": "https://city-derry.hotelsinnorthernireland.com/en/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Children's pool",
+          "Steam room",
+          "Sauna",
+          "Hot tub",
+          "Sun loungers"
+        ],
+        "access": null
+      },
+      "summary_en": "The leisure centre has a heated indoor pool and a separate children's pool. A steam room, sauna and hot tub sit alongside it.",
+      "summary_es": "El centro de ocio tiene una piscina cubierta climatizada y una piscina infantil aparte. Junto a ellas hay baño de vapor, sauna y jacuzzi.",
+      "sources": [
+        "https://city-derry.hotelsinnorthernireland.com/en/",
+        "https://uk.hotels.com/ho333622/city-hotel-derry-londonderry-united-kingdom/",
+        "https://www.visitderry.com/accommodation/the-city-hotel-derry-p681211",
+        "https://www.travelmyth.com/Londonderry/Hotels/pool",
+        "https://www.hotelscombined.com/Place/Londonderry-5-Star-Hotels.5sr.45472.ksp"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Best Western Plus White Horse Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": "https://www.whitehorsehotel.biz/",
+      "pool": {
+        "kind": [],
+        "lengthM": 20,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Children's play pool",
+          "Sauna",
+          "Steam room",
+          "Gym"
+        ],
+        "access": null
+      },
+      "summary_en": "Guests get a 20-metre pool, plus a children's play pool, sauna and steam room in the leisure complex.",
+      "summary_es": "Los huéspedes disponen de una piscina de 20 metros, además de una piscina infantil, sauna y baño de vapor en el complejo de ocio.",
+      "sources": [
+        "https://www.whitehorsehotel.biz/",
+        "https://www.hotelscombined.com/Place/Londonderry-5-Star-Hotels.5sr.45472.ksp",
+        "https://www.travelmyth.com/Londonderry/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "slug": "buffalo-united-states",
+  "city": "Buffalo",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor and outdoor hot springs pool at a 5-star downtown hotel, open year-round with access from 6:00 AM to 11:00 PM.",
+  "bestReason_es": "Piscina de aguas termales interior y exterior en un hotel de 5 estrellas del centro, abierta todo el año con acceso de 6:00 a 23:00.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Curtiss Hotel, an Ascend Collection Hotel",
+      "stars": 5,
+      "area": "Downtown Buffalo",
+      "bookingUrl": null,
+      "website": "https://curtisshotel.com/",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "06:00-23:00",
+        "seasonal": "Year-round",
+        "extras": [
+          "Hot springs",
+          "Hot tub",
+          "Sun loungers",
+          "Rooftop bar"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor and outdoor hot springs pool inside a historic downtown building, open year-round. Pool access runs from 6:00 AM to 11:00 PM.",
+      "summary_es": "Piscina de aguas termales interior y exterior dentro de un edificio histórico del centro, abierta todo el año. El acceso a la piscina va de 6:00 a 23:00.",
+      "sources": [
+        "https://curtisshotel.com/",
+        "https://www.travelmyth.co.uk/Buffalo/Hotels/pool-five_star",
+        "https://www.orbitz.com/Buffalo-Hotels-Curtiss-Hotel.h17038248.Hotel-Information",
+        "https://www.expedia.ca/Buffalo-Hotels-Curtiss-Hotel.h17038248.Hotel-Information",
+        "https://travel.usnews.com/hotels/review-curtiss_hotel_an_ascend_hotel_collection_member-buffalo-new_york-151830/",
+        "https://savesliveswilltravel.com/2023/02/01/the-curtiss-hotel-buffalo-ny/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Comfort Inn & Suites Buffalo Airport",
+      "stars": 4,
+      "area": "Near Buffalo Airport",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Indoor saltwater pool that guests often praise for its temperature, and children enjoy it. Some reviews mention it being too cold or closed at times.",
+      "summary_es": "Piscina interior de agua salada que los huéspedes valoran por su temperatura, y a los niños les encanta. Algunas reseñas mencionan que en ocasiones estaba demasiado fría o cerrada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Buffalo/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Buffalo/Hotels/pool",
+        "https://www.booking.com/fourstars/city/us/buffalo.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hampton Inn & Suites Buffalo/Downtown",
+      "stars": 3,
+      "area": "Downtown Buffalo",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool with a hot tub, which guests describe as a nice size. Reviews say it is open from early morning until late at night.",
+      "summary_es": "Piscina interior climatizada con jacuzzi, que los huéspedes describen como de buen tamaño. Según las reseñas, está abierta desde la mañana temprano hasta tarde en la noche.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Buffalo/Hotels/pool-three_star",
+        "https://www.travelmyth.co.uk/Buffalo/Hotels/pool",
+        "https://www.booking.com/fourstars/region/us/buffalo-niagara.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

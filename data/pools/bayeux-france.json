@@ -1,0 +1,104 @@
+{
+  "slug": "bayeux-france",
+  "city": "Bayeux",
+  "country": "France",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated outdoor pool in a large enclosed garden, praised by families for its warm, clean water.",
+  "bestReason_es": "Piscina exterior climatizada en un amplio jardín cerrado, valorada por las familias por su agua templada y limpia.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Novotel Bayeux",
+      "stars": 4,
+      "area": "Outskirts of Bayeux",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Enclosed garden"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor heated pool in a secured, enclosed garden on the edge of Bayeux. Guests describe the water as clean and warm, although the pool is sometimes reported closed.",
+      "summary_es": "Piscina exterior climatizada en un jardín cerrado y vigilado, a las afueras de Bayeux. Los huéspedes destacan que el agua está limpia y templada, aunque a veces figura como cerrada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bayeux/Hotels/pool",
+        "https://www.travelmyth.co.uk/Bayeux/Hotels/pool-four_star",
+        "https://www.booking.com/fourstars/city/fr/bayeux.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Grand Hôtel du Luxembourg & Spa",
+      "stars": 4,
+      "area": "Centre",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Jacuzzi",
+          "Sauna",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Small outdoor heated pool with a jacuzzi, sauna and full-service spa in the centre of Bayeux. The spa is reported open until 10 PM.",
+      "summary_es": "Pequeña piscina exterior climatizada con jacuzzi, sauna y spa completo en el centro de Bayeux. Según Travelmyth, el spa abre hasta las 22:00.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bayeux/Hotels/pool",
+        "https://www.travelmyth.co.uk/Bayeux/Hotels/pool-four_star",
+        "https://www.booking.com/fourstars/city/fr/bayeux.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hôtel De Brunville & Spa",
+      "stars": 3,
+      "area": "Centre",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Jacuzzi",
+          "Spa",
+          "Kids pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Small outdoor heated pool next to a jacuzzi and spa, reported usable year-round. Guests describe the pool area as clean and well kept.",
+      "summary_es": "Piscina exterior climatizada y pequeña, junto a un jacuzzi y un spa, que según Travelmyth puede usarse todo el año. Los huéspedes la describen como limpia y bien cuidada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bayeux/Hotels/pool",
+        "https://www.travelmyth.co.uk/Bayeux/Hotels/pool-three_star",
+        "https://en.normandie-tourisme.fr/unmissable-sites/bayeux/hotels-bayeux/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

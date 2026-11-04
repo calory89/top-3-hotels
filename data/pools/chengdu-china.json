@@ -1,0 +1,99 @@
+{
+  "slug": "chengdu-china",
+  "city": "Chengdu",
+  "country": "China",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated pool plus a seasonal outdoor pool, with a sauna and a children's splash pool.",
+  "bestReason_es": "Piscina interior climatizada y piscina exterior de temporada, con sauna y piscina infantil.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The St. Regis Chengdu",
+      "stars": 5,
+      "area": "Qingyang District, near Tianfu Square and Taikoo Li",
+      "bookingUrl": "https://www.booking.com/hotel/cn/cheng-du-rui-ji-jiu-dian.html",
+      "website": "https://www.marriott.com/en-us/hotels/ctuxr-the-st-regis-chengdu/overview/",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Outdoor pool May to September",
+        "extras": [
+          "Sauna",
+          "Children's splash pool",
+          "Lounge chairs",
+          "Jacuzzi in the indoor pool area"
+        ],
+        "access": "Free access for guests"
+      },
+      "summary_en": "Heated indoor pool and a seasonal outdoor pool, with a separate children's splash pool. Sauna and lounge chairs are also on site.",
+      "summary_es": "Piscina interior climatizada y piscina exterior de temporada, con piscina infantil separada. También hay sauna y tumbonas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Chengdu/Hotels/pool-five_star",
+        "https://www.marriott.com/en-us/hotels/ctuxr-the-st-regis-chengdu/overview/",
+        "https://www.asmallworld.com/collection/hotels/the-st-regis-chengdu",
+        "https://www.booking.com/hotel/cn/cheng-du-rui-ji-jiu-dian.html",
+        "https://sg.trip.com/hotels/chengdu-hotel-detail-1066373/the-st-regis-chengdu/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Sichuan Hotel Chengdu",
+      "stars": 4,
+      "area": "Zongfu Street, city centre",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Indoor pool listed for this 4-star hotel by two hotel booking sites. No further pool details were found.",
+      "summary_es": "Piscina cubierta según dos sitios de reservas en este hotel de 4 estrellas. No se encontraron más detalles de la piscina.",
+      "sources": [
+        "https://www.atchengduhotels.com/en/4-stars/",
+        "https://www.chengduhotels.net/en/4-stars/"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Chengdu Chengfei Grand Hotel",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Indoor pool listed for this 3-star hotel on Travelmyth. No further pool details were found.",
+      "summary_es": "Piscina interior según Travelmyth en este hotel de 3 estrellas. No se encontraron más detalles de la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Chengdu/Hotels/pool-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

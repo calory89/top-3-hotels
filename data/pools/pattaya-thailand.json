@@ -1,0 +1,52 @@
+{
+  "slug": "pattaya-thailand",
+  "city": "Pattaya",
+  "country": "Thailand",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Infinity pool overlooking Pattaya Bay, with a poolside bar and daybeds, open to hotel guests.",
+  "bestReason_es": "Piscina infinita con vistas a la bahía de Pattaya, con bar junto a la piscina y camas balinesas, abierta a los huéspedes del hotel.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hilton Pattaya",
+      "stars": 5,
+      "area": "Pattaya Beach, above CentralFestival Pattaya Beach",
+      "bookingUrl": "https://www.booking.com/hotel/th/hilton-pattaya.html",
+      "website": "https://www.hilton.com/",
+      "pool": {
+        "kind": [
+          "infinity",
+          "rooftop"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool bar",
+          "Daybeds",
+          "Nearby rooftop restaurant and bar",
+          "Spa with jacuzzi"
+        ],
+        "access": "Open to hotel guests only"
+      },
+      "summary_en": "Infinity pool with panoramic bay views, a poolside bar and daybeds. Sources differ on its floor (16th or 34th) and one review calls it relatively compact.",
+      "summary_es": "Piscina infinita con vistas panorámicas a la bahía, bar junto a la piscina y camas balinesas. Las fuentes difieren sobre su planta (la 16 o la 34) y una reseña la describe como relativamente pequeña.",
+      "sources": [
+        "https://www.booking.com/hotel/th/hilton-pattaya.html",
+        "https://www.expedia.com/Pattaya-Hotels-Hilton-Pattaya.h3909080.Hotel-Information",
+        "https://www.trivago.com/en-US/oar/resort-hilton-pattaya?search=100-1584447",
+        "https://www.therooftopguide.com/rooftop-pools/rooftop-pools-pattaya.html",
+        "https://www.pattaya.love/stay/hilton-pattaya/",
+        "https://islandhotels.net/hotel/hiltonpatt",
+        "https://www.oyster.com/pattaya/hotels/hilton-pattaya/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

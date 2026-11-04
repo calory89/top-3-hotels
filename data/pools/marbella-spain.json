@@ -1,0 +1,102 @@
+{
+  "slug": "marbella-spain",
+  "city": "Marbella",
+  "country": "Spain",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Five outdoor pools, including a heated one, at a beachfront 5-star resort with a pool bar.",
+  "bestReason_es": "Cinco piscinas exteriores, una de ellas climatizada, en un complejo de 5 estrellas frente a la playa con bar en la piscina.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Puente Romano Marbella",
+      "stars": 5,
+      "area": "Golden Mile",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "10:00-19:00",
+        "seasonal": null,
+        "extras": [
+          "Pool bar",
+          "Sun loungers",
+          "Parasols",
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Five outdoor pools, with at least one heated, set in a beachfront resort on the Golden Mile. Guests can order from a pool bar and use sun loungers and parasols.",
+      "summary_es": "Cinco piscinas exteriores, con al menos una climatizada, en un complejo junto a la playa de la Milla de Oro. Los huéspedes pueden pedir en el bar de la piscina y usar tumbonas y sombrillas.",
+      "sources": [
+        "https://www.travelocity.com/Benahavis-Hotels-Puente-Romano-Beach-Resort-And-Spa-Marbella.h522863.Hotel-Information",
+        "https://resortpuenteromanobeach.marbellashotel.com/en/",
+        "https://www.travelmyth.co.uk/Marbella/Hotels/pool",
+        "https://puente-romano-marbella.marbella-hotels.com/en/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Iberostar Selection Marbella Coral Beach",
+      "stars": 4,
+      "area": "Between Marbella and Puerto Banús",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sun loungers",
+          "Private pool area for some rooms"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated outdoor pool that guests describe as clean and large, with plenty of sunbeds. Some rooms open onto a quieter, more private pool area.",
+      "summary_es": "Piscina exterior climatizada que los huéspedes describen como limpia y amplia, con muchas tumbonas. Algunas habitaciones dan a una zona de piscina más tranquila y privada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Marbella/Hotels/pool-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Samara 4 - Modern 2BR in Samara Resort Marbella, Indoor and Outdoor Pools, SPA",
+      "stars": 3,
+      "area": "Samara Resort",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Apartment in the Samara Resort with an indoor pool, an outdoor pool and a spa, listed as 3-star.",
+      "summary_es": "Apartamento en el Samara Resort con piscina cubierta, piscina exterior y spa, con categoría de 3 estrellas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Marbella/Hotels/pool-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

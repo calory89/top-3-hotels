@@ -1,0 +1,104 @@
+{
+  "slug": "newcastle-south-africa",
+  "city": "Newcastle",
+  "country": "South Africa",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Outdoor pool on a sun terrace with views, next to the spa, at a 4-star resort.",
+  "bestReason_es": "Piscina exterior en una terraza soleada con vistas, junto al spa de este complejo de 4 estrellas.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "ANEW Resort Vulintaba Newcastle",
+      "stars": 4,
+      "area": "Vulintaba Estate, Newcastle",
+      "bookingUrl": "https://www.booking.com/hotel/za/vulintaba-country-amp-spa.html",
+      "website": "https://anewhotels.com/hotels/vulintaba/rooms/",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sun terrace",
+          "Garden setting",
+          "Spa on site",
+          "Golf course nearby"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool set on a sun terrace with mountain views. The hotel also has a spa and gardens.",
+      "summary_es": "Piscina exterior situada en una terraza soleada con vistas a las montañas. El hotel también cuenta con spa y jardines.",
+      "sources": [
+        "https://www.booking.com/hotel/za/vulintaba-country-amp-spa.html",
+        "https://za.hotels.com/ho699126/vulintaba-country-hotel-and-spa-newcastle-south-africa/",
+        "https://www.google.com/travel/hotels/entity/ChoIwKGlzoKLscnlARoNL2cvMTFjNTl2N2ZxNhAB?sa=X&ved=2ahUKEwjM27_n8MKSAxUWVqsCHQcxEiAQ9ZESegQIBBAP",
+        "https://anewhotels.com/hotels/vulintaba/rooms/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Tramonto Boutique Hotel",
+      "stars": 4,
+      "area": "Newcastle",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "On-site restaurant"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool at this boutique hotel, which also has an on-site restaurant.",
+      "summary_es": "Piscina exterior en este hotel boutique, que también cuenta con restaurante en el propio edificio.",
+      "sources": [
+        "https://www.booking.com/family/city/za/newcastle.html",
+        "https://www.trivago.co.za/en-ZA/odr/hotels-newcastle-south-africa?search=200-33688"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Blackrock Hotel",
+      "stars": 3,
+      "area": "100 Allen Street, Newcastle",
+      "bookingUrl": "https://www.booking.com/hotel/za/blackrock-newcastle.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Restaurant",
+          "Bar"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool that stays open all year, with a restaurant and bar on site.",
+      "summary_es": "Piscina exterior abierta todo el año, con restaurante y bar en el hotel.",
+      "sources": [
+        "https://www.booking.com/hotel/za/blackrock-newcastle.html",
+        "https://www.trivago.co.za/en-ZA/odr/hotels-newcastle-south-africa?search=200-33688",
+        "https://www.hotelscombined.com/Hotel/Garden_Court_Blackrock_New_Castle.htm"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

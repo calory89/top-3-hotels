@@ -1,0 +1,97 @@
+{
+  "slug": "wellington-newzealand",
+  "city": "Wellington",
+  "country": "New Zealand",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool with sauna and spa at a central 5-star hotel, rated 8.9 on Travelmyth.",
+  "bestReason_es": "Piscina interior climatizada con sauna y spa en un hotel de 5 estrellas en el centro, con valoración de 8,9 en Travelmyth.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "InterContinental Wellington by IHG",
+      "stars": 5,
+      "area": "Central Wellington",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool with a sauna and spa in central Wellington. Some guests say the pool could use a refresh.",
+      "summary_es": "Piscina interior climatizada, con sauna y spa, en el centro de Wellington. Algunos huéspedes opinan que la piscina necesita una renovación.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Wellington/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Wellington/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "QT Wellington",
+      "stars": 4,
+      "area": "Central Wellington",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "lap"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa pool",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor lap pool with a spa pool in central Wellington. Guests report occasional closures and a cold pool on some visits.",
+      "summary_es": "Piscina interior climatizada para nadar, con piscina de hidromasaje, en el centro de Wellington. Algunos huéspedes mencionan cierres temporales y agua fría en ocasiones.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Wellington/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Wellington/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Brentwood Hotel",
+      "stars": 3,
+      "area": "Near Wellington Airport",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Outdoor pool at a hotel near Wellington airport, mentioned by guests as family-friendly. Some guests find the water cold.",
+      "summary_es": "Piscina exterior en un hotel cerca del aeropuerto de Wellington, que los huéspedes mencionan como apta para familias. Algunos huéspedes encuentran el agua fría.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Wellington/Hotels/pool-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

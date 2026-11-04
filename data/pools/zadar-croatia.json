@@ -1,0 +1,112 @@
+{
+  "slug": "zadar-croatia",
+  "city": "Zadar",
+  "country": "Croatia",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Five-star spa hotel with two indoor and two outdoor pools, including a seasonal outdoor pool open April to October.",
+  "bestReason_es": "Hotel spa de cinco estrellas con dos piscinas cubiertas y dos al aire libre, una de ellas de temporada, abierta de abril a octubre.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Falkensteiner Hotel & Spa Iadera",
+      "stars": 5,
+      "area": "Punta Skala, Zadar",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "infinity",
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Seasonal outdoor pool, April to October",
+        "extras": [
+          "Full-service spa",
+          "Sauna",
+          "Hot tub",
+          "Poolside bar",
+          "Sea views"
+        ],
+        "access": null
+      },
+      "summary_en": "A five-star spa hotel on the Punta Skala peninsula with two indoor and two outdoor pools. One of the outdoor pools runs seasonally from April to October.",
+      "summary_es": "Hotel spa de cinco estrellas en la península de Punta Skala, con dos piscinas cubiertas y dos exteriores. Una de las exteriores funciona por temporada, de abril a octubre.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Zadar/Hotels/pool",
+        "https://www.expedia.com/Zadar-Hotels-Falkensteiner-Hotel-Spa-Iadera.h4272916.Hotel-Information",
+        "https://www.travelocity.com/Zadar-Hotels-Falkensteiner-Hotel-Spa-Iadera.h4272916.Hotel-Information",
+        "https://www.momondo.com/hotels/zadar/Falkensteiner-Hotel-Spa-Iadera.mhd608297.ksp"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Falkensteiner Club Funimation Borik",
+      "stars": 4,
+      "area": "Borik, Zadar",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Children's pool",
+          "Pool water slide",
+          "Saunas",
+          "Spa",
+          "Jacuzzi"
+        ],
+        "access": null
+      },
+      "summary_en": "A family hotel in Borik with indoor and outdoor pools, including a heated pool, a children's pool and a water slide.",
+      "summary_es": "Hotel familiar en Borik con piscinas cubiertas y exteriores, incluida una piscina climatizada, una piscina infantil y un tobogán acuático.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Zadar/Hotels/pool",
+        "https://www.booking.com/fourstars/city/hr/zadar.html",
+        "https://www.travelmyth.com/Zadar-Zadar/Hotels/heated_pool-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Donat - All Inclusive",
+      "stars": 3,
+      "area": "Zadar seafront",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sea view",
+          "Beachfront location"
+        ],
+        "access": null
+      },
+      "summary_en": "A beachfront all-inclusive hotel with a large outdoor pool that has a sea view, according to guest reviews.",
+      "summary_es": "Hotel todo incluido frente al mar con una piscina exterior grande y vistas al mar, según las reseñas de los huéspedes.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Zadar/Hotels/pool",
+        "https://www.travelmyth.co.uk/Zadar/Hotels/pool-three_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

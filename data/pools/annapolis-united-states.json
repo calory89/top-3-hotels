@@ -1,0 +1,102 @@
+{
+  "slug": "annapolis-united-states",
+  "city": "Annapolis",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool with a hot tub, so it is not limited to the warm months.",
+  "bestReason_es": "Piscina cubierta climatizada con jacuzzi, que no depende de los meses cálidos.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "The Westin Annapolis",
+      "stars": 4,
+      "area": "Downtown",
+      "bookingUrl": "https://www.booking.com/hotel/us/t-w-annapolis-annapolis-maryland.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool at a downtown 4-star hotel, with a hot tub that guests mention.",
+      "summary_es": "Piscina cubierta climatizada en un hotel de 4 estrellas en el centro, con jacuzzi según los huéspedes.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Annapolis/Hotels/pool-four_star",
+        "https://www.google.com/travel/hotels/entity/ChgIs57dxqyDmZtVGgwvZy8xaGM0amYzY2sQAQ",
+        "https://www.trivago.com/en-US/odr/hotels-annapolis-maryland?search=200-14521",
+        "https://www.booking.com/hotel/us/t-w-annapolis-annapolis-maryland.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "DoubleTree by Hilton Hotel Annapolis",
+      "stars": 4,
+      "area": "Business district",
+      "bookingUrl": "https://www.booking.com/hotel/us/doubletree-annapolis.html",
+      "website": "https://www.hilton.com/en/hotels/anpdtdt-doubletree-annapolis/",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Seasonal (exact months not stated)",
+        "extras": [
+          "Lifeguard on duty"
+        ],
+        "access": null
+      },
+      "summary_en": "Large outdoor pool described as Olympic-size, with a lifeguard on duty; it operates seasonally.",
+      "summary_es": "Piscina exterior grande, descrita como de tamaño olímpico, con socorrista; funciona por temporada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Annapolis/Hotels/pool-four_star",
+        "https://www.trivago.com/en-US/odr/hotels-annapolis-maryland?search=200-14521",
+        "https://www.booking.com/hotel/us/doubletree-annapolis.html",
+        "https://www.hilton.com/en/hotels/anpdtdt-doubletree-annapolis/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "SpringHill Suites by Marriott Annapolis",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/springhill-suites-annapolis.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Open all year",
+        "extras": [
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool open all year, plus a hot tub, at a 3-star hotel.",
+      "summary_es": "Piscina cubierta abierta todo el año, con jacuzzi, en un hotel de 3 estrellas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Annapolis/Hotels/pool-three_star",
+        "https://www.booking.com/hotel/us/springhill-suites-annapolis.html",
+        "https://www.booking.com/reviews/us/hotel/springhill-suites-annapolis.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

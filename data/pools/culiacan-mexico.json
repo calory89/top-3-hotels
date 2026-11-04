@@ -1,0 +1,100 @@
+{
+  "slug": "culiacan-mexico",
+  "city": "Culiacan",
+  "country": "Mexico",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Large outdoor pool with a waterfall and hot tub, most often praised in guest reviews.",
+  "bestReason_es": "Piscina exterior grande con cascada y jacuzzi, la más elogiada en las reseñas de huéspedes.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Lucerna Culiacan",
+      "stars": 4,
+      "area": "Tres Ríos",
+      "bookingUrl": "https://www.booking.com/hotel/mx/lucerna-culiacan.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Waterfall",
+          "Hot tub"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Large outdoor pool with a waterfall and a hot tub, set in a garden with lush greenery.",
+      "summary_es": "Piscina exterior grande con cascada y jacuzzi, en un jardín con abundante vegetación.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Culiacan/Hotels/pool-four_star",
+        "https://www.tripadvisor.com/Hotel_Feature-g150781-d185341-zft6217-Hotel_Lucerna_Culiacan.html",
+        "https://www.booking.com/hotel/mx/lucerna-culiacan.html",
+        "https://www.orbitz.com/Culiacan-Hotels-Hotel-Lucerna-Culiacan.h564386.Hotel-Information",
+        "https://us.trip.com/hotels/culiacan-hotel-detail-3066973/hotel-lucerna-culiacan/",
+        "https://lookup.hotels.com/ho191007/hotel-lucerna-culiacan-culiacan-mexico"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Culiacan Marriott Hotel",
+      "stars": 4,
+      "area": "Tres Ríos",
+      "bookingUrl": "https://www.booking.com/hotel/mx/culiacan-marriott.html",
+      "website": "https://www.marriott.com/en-us/hotels/culmc-culiacan-marriott-hotel/overview/",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Outdoor swimming pool at a Marriott hotel on Blvd Pedro Infante, with a fitness center.",
+      "summary_es": "Piscina exterior en un hotel Marriott del Blvd. Pedro Infante, con gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Culiacan/Hotels/pool",
+        "https://www.booking.com/hotel/mx/culiacan-marriott.html",
+        "https://us.trip.com/hotels/culiacan-hotel-detail-101927371/culiacan-marriott-hotel/",
+        "https://www.marriott.com/en-us/hotels/culmc-culiacan-marriott-hotel/overview/"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "InHouse Select Hacienda Tres Rios Hotel Culiacán",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Large outdoor pool surrounded by gardens; guests mention cleanliness and poolside beds, while some note debris in the water and tile upkeep.",
+      "summary_es": "Piscina exterior amplia rodeada de jardines; los huéspedes destacan su limpieza y las camas junto a la piscina, aunque algunos mencionan restos en el agua y el mantenimiento de las baldosas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Culiacan/Hotels/pool-three_star",
+        "https://www.travelmyth.co.uk/Culiacan/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

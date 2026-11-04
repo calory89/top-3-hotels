@@ -1,0 +1,97 @@
+{
+  "slug": "colombo-srilanka",
+  "city": "Colombo",
+  "country": "Sri Lanka",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Several pools, including an indoor pool, plus a pool bar and a children's pool.",
+  "bestReason_es": "Varias piscinas, entre ellas una cubierta, además de bar de piscina y piscina infantil.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Cinnamon Grand Colombo",
+      "stars": 5,
+      "area": "Kollupitiya",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool bar",
+          "Children's pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Multiple pools, including an indoor pool, with a pool bar and a children's pool. Guest reviews on Travelmyth describe the pool area as clean.",
+      "summary_es": "Varias piscinas, entre ellas una cubierta, con bar de piscina y piscina infantil. Las opiniones de huéspedes en Travelmyth describen la zona de piscinas como limpia.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Colombo/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Colombo/Hotels/Cinnamon-Grand-Colombo_tmid229401",
+        "https://in.hotels.com/de782595-st5/five-star-hotels-in-colombo-sri-lanka/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Cinnamon Red Colombo",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "infinity"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Rooftop infinity pool on the 26th floor with views of the city and the ocean.",
+      "summary_es": "Piscina infinita en la azotea, en la planta 26, con vistas a la ciudad y al océano.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Colombo/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Colombo/Hotels/Cinnamon-Red-Colombo_tmid579149"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Havelock Bungalow",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Outdoor pool set under mango trees. Some guests mention cleanliness issues and a lack of sunbeds.",
+      "summary_es": "Piscina al aire libre bajo los mangos. Algunos huéspedes mencionan problemas de limpieza y falta de tumbonas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Colombo/Hotels/pool-three_star",
+        "https://www.travelmyth.co.uk/Colombo/Hotels/Havelock-Bungalow-Live-Fire-Cooking-Enjoy-10-percent-off-at-GINI-Outdoor-Kitchen_tmid6450231"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

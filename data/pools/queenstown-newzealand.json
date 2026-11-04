@@ -1,0 +1,114 @@
+{
+  "slug": "queenstown-newzealand",
+  "city": "Queenstown",
+  "country": "New Zealand",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated pool beside Lake Wakatipu at a 5-star resort, usable all year for guests.",
+  "bestReason_es": "Piscina cubierta climatizada junto al lago Wakatipu en un hotel de 5 estrellas, utilizable todo el año por los huéspedes.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hilton Queenstown Resort & Spa",
+      "stars": 5,
+      "area": "Kawarau Village, Kelvin Heights",
+      "bookingUrl": "https://www.booking.com/hotel/nz/hilton-queenstown.html",
+      "website": "https://www.hilton.com/en/hotels/zqnhqhi-hilton-queenstown-resort-and-spa/",
+      "pool": {
+        "kind": [
+          "indoor",
+          "lap"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub",
+          "Steam room",
+          "Sauna"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Indoor heated pool beside Lake Wakatipu, with a hot tub, steam room and sauna. Travelmyth lists it as a 5-star hotel, and Booking.com describes a 25-yard heated lap pool.",
+      "summary_es": "Piscina cubierta climatizada junto al lago Wakatipu, con jacuzzi, baño de vapor y sauna. Travelmyth lo clasifica como hotel de 5 estrellas, y Booking.com describe una piscina de calle de 25 yardas climatizada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Queenstown/Hotels/pool",
+        "https://www.travelmyth.co.uk/Queenstown/Hotels/pool-five_star",
+        "https://www.travelmyth.com/Queenstown-Lakes/Hotels/heated_pool",
+        "https://www.booking.com/hotel/nz/hilton-queenstown.html",
+        "https://www.tripadvisor.com/Hotel_Review-g19858883-d2077554-Reviews-Hilton_Queenstown_Resort_Spa-Kawarau_Falls_Otago_Region_South_Island.html",
+        "https://www.hilton.com/en/hotels/zqnhqhi-hilton-queenstown-resort-and-spa/"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Mövenpick Queenstown",
+      "stars": 4,
+      "area": "Fernhill",
+      "bookingUrl": null,
+      "website": "https://all.accor.com/hotel/1994/index.en.shtml",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": false,
+        "hours": null,
+        "seasonal": "Seasonal (dates not published)",
+        "extras": [
+          "Spa pools",
+          "Sauna",
+          "Child-friendly pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Seasonal outdoor pool with spa pools, a sauna and a child-friendly pool. Some reviews say the outdoor pools are unheated.",
+      "summary_es": "Piscina exterior de temporada, con piscinas de hidromasaje, sauna y piscina infantil. Algunas reseñas indican que las piscinas exteriores no están climatizadas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Queenstown/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Queenstown/Hotels/pool",
+        "https://all.accor.com/hotel/1994/index.en.shtml",
+        "https://www.newzealand.com/sg/plan/business/mercure-queenstown-resort-/",
+        "https://www.hotels-queenstown.com/en/"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Rydges Lakeland Resort Queenstown",
+      "stars": 3,
+      "area": "Lake Esplanade",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Spa pool",
+          "Kids pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated outdoor pool with a sauna, spa pool and kids' pool. Guest reviews on Travelmyth report frequent closures.",
+      "summary_es": "Piscina exterior climatizada con sauna, spa y piscina infantil. Las reseñas de Travelmyth señalan cierres frecuentes.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Queenstown/Hotels/pool-three_star",
+        "https://www.travelmyth.com/Queenstown/Hotels/pool-three_star",
+        "https://www.travelmyth.co.uk/Queenstown/Hotels/pool",
+        "https://www.travelmyth.com/Queenstown-Lakes/Hotels/heated_pool",
+        "https://www.hotels-queenstown.com/en/3-stars/"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

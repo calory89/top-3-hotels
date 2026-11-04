@@ -1,0 +1,114 @@
+{
+  "slug": "constanta-romania",
+  "city": "Constanta",
+  "country": "Romania",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated pool open all year at a five-star resort in Mamaia Nord, plus an outdoor infinity pool.",
+  "bestReason_es": "Piscina interior climatizada abierta todo el año en un complejo de cinco estrellas en Mamaia Nord, además de una piscina infinity exterior.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Arena Regia Hotel & Spa - Marina Regia Residence",
+      "stars": 5,
+      "area": "Mamaia Nord",
+      "bookingUrl": "https://www.booking.com/hotel/ro/arena-regia.html",
+      "website": "https://www.marinaregia.com/",
+      "pool": {
+        "kind": [
+          "indoor",
+          "infinity",
+          "outdoor"
+        ],
+        "lengthM": 15,
+        "heated": true,
+        "hours": "09:00-22:00",
+        "seasonal": "Outdoor pool seasonal; indoor pool open all year",
+        "extras": [
+          "Pool bar",
+          "Jacuzzi / hot tub",
+          "Pool fountain",
+          "Sauna",
+          "Children's pool"
+        ],
+        "access": "Children under 16 not allowed without adult supervision"
+      },
+      "summary_en": "Heated indoor pool, 15 m long, open all year from 09:00 to 22:00, with a pool bar and jacuzzi. The resort also has an outdoor infinity pool and a children's pool.",
+      "summary_es": "Piscina interior climatizada de 15 m, abierta todo el año de 09:00 a 22:00, con bar de piscina y jacuzzi. El complejo también tiene una piscina infinity exterior y una piscina infantil.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Constanta/Hotels/pool",
+        "https://www.travelmyth.co.uk/Constanta/Hotels/pool-five_star",
+        "https://www.booking.com/hotel/ro/arena-regia.en-gb.html",
+        "https://www.marinaregia.com/",
+        "https://www.hotelscombined.com/Hotel/Arena_Regia_Hotel_Spa_Marina_Regia_Residence.htm",
+        "https://www.tripoffice.com/romania/mamaia-ro/arena-regia-hotel-spa-marina-regia-residence"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Mera Onix",
+      "stars": 4,
+      "area": "Jupiter (Cap Aurora), Constanța County",
+      "bookingUrl": "https://www.booking.com/hotel/ro/mera-onix.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "infinity",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "08:00-19:00",
+        "seasonal": "1 June to 25 September",
+        "extras": [
+          "Pool bar",
+          "Water slide",
+          "Children's pool",
+          "Sun loungers",
+          "Umbrellas"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated outdoor infinity pool of about 800 m2 with sea views, open from June to late September. It also has a children's pool and a water slide.",
+      "summary_es": "Piscina infinity exterior climatizada de unos 800 m2, con vistas al mar, abierta de junio a finales de septiembre. Cuenta también con piscina infantil y tobogán acuático.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Constanta/Hotels/pool",
+        "https://www.travelmyth.co.uk/Constanta/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/ro/mera-onix.html",
+        "https://www.booking.com/reviews/ro/hotel/mera-onix.html",
+        "https://www.hotels-ro.net/en/h/meraonix.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Vila Sangria",
+      "stars": 3,
+      "area": "Mamaia",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Beach access"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool at a three-star guest house in Mamaia, listed with beach access. Pool size, hours and heating are not confirmed in the sources.",
+      "summary_es": "Piscina exterior en una casa de huéspedes de tres estrellas en Mamaia, con acceso a la playa. El tamaño, el horario y la climatización no están confirmados en las fuentes.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Constanta/Hotels/pool-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

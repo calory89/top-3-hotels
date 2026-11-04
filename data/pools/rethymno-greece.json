@@ -1,0 +1,100 @@
+{
+  "slug": "rethymno-greece",
+  "city": "Rethymno",
+  "country": "Greece",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor and seasonal outdoor pools next to a private beach.",
+  "bestReason_es": "Piscinas cubierta y exterior de temporada junto a una playa privada.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Nautilux Rethymno by Mage Hotels",
+      "stars": 5,
+      "area": "Rethymno Town",
+      "bookingUrl": "https://www.booking.com/hotel/gr/nautilux-by-mage-hotels.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Outdoor pool is seasonal",
+        "extras": [
+          "Pool bar",
+          "Spa",
+          "Private beach access"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool and seasonal outdoor pool, with the pool area connected directly to a private beach. Guests can also use the spa.",
+      "summary_es": "Piscina cubierta y piscina exterior de temporada, con la zona de piscinas conectada directamente a una playa privada. Los huéspedes también pueden usar el spa.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Rethymno/Hotels/pool-five_star",
+        "https://www.booking.com/fivestars/city/gr/rethymno-town.html",
+        "https://www.booking.com/hotel/gr/nautilux-by-mage-hotels.html",
+        "https://www.booking.com/reviews/gr/hotel/nautilux-by-mage-hotels.html",
+        "https://uk.hotels.com/ho2385677664/nautilux-by-mage-hotels-rethymno-greece/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Theartemis Palace",
+      "stars": 4,
+      "area": "Rethymno Town",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor and outdoor pools, with a spa. Guests describe the outdoor pool as a highlight.",
+      "summary_es": "Piscinas cubierta y exterior, con spa. Los huéspedes destacan la piscina exterior.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Rethymno/Hotels/pool-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Ideon",
+      "stars": 3,
+      "area": "Rethymno Town",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Outdoor pool in a seafront hotel. Guests describe the pool area as well maintained.",
+      "summary_es": "Piscina exterior en un hotel frente al mar. Los huéspedes describen la zona de la piscina como bien cuidada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Rethymno/Hotels/pool-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

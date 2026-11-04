@@ -1,0 +1,112 @@
+{
+  "slug": "besancon-france",
+  "city": "Besançon",
+  "country": "France",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated outdoor pool inside a 500 m² wellness area, with hot tubs, a hammam and a sauna.",
+  "bestReason_es": "Piscina exterior climatizada dentro de un espacio de bienestar de 500 m², con jacuzzi, hammam y sauna.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Logis Hôtel Victor Hugo & Spa",
+      "stars": 4,
+      "area": "Viotte",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tubs",
+          "Hammam",
+          "Sauna",
+          "Jacuzzi",
+          "Foot bath"
+        ],
+        "access": "Open from 12 years old"
+      },
+      "summary_en": "Heated outdoor pool in a 500 m² wellness area, with hot tubs, a hammam and a sauna. The pool is open from 12 years old.",
+      "summary_es": "Piscina exterior climatizada en un espacio de bienestar de 500 m², con jacuzzi, hammam y sauna. Se permite el acceso a partir de 12 años.",
+      "sources": [
+        "https://www.hotels-besancon.fr/en/hotelservice-swimming-pool.html",
+        "https://florel.franchecomtehotels.com/en/",
+        "https://www.booking.com/pool/city/fr/besancon.html",
+        "https://www.kayak.com/Besancon-Hotels-Hotel-Victor-Hugo-Spa.198077.ksp"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Mercure Besancon Parc Micaud - Hotel & Bar",
+      "stars": 4,
+      "area": "Parc Micaud",
+      "bookingUrl": "https://www.booking.com/hotel/fr/besancon-parc-micaud.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool and sauna, overlooking Parc Micaud and the Doubs river.",
+      "summary_es": "Piscina interior climatizada y sauna, con vistas al parque Micaud y al río Doubs.",
+      "sources": [
+        "https://hotels-withpool.com/fr/hotels-with-pool-besancon/",
+        "https://www.booking.com/fourstars/city/fr/besancon.html",
+        "https://www.booking.com/hotel/fr/besancon-parc-micaud.html",
+        "https://www.google.fr/travel/hotels/entity/ChgIzbD9_ZyP-_f-ARoLL2cvMXZjNmM4eXMQAQ",
+        "https://www.expedia.co.uk/5Star-Besancon-Hotels.s50-0-d4747.Travel-Guide-Filter-Hotels"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "ibis Styles Besançon",
+      "stars": 3,
+      "area": "Viotte",
+      "bookingUrl": null,
+      "website": "https://all.accor.com/hotel/0400/index.en.shtml",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Shaded terrace",
+          "Garden",
+          "Fitness room"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool in a wooded garden, with a shaded terrace and a sauna. Booking.com describes the pool as seasonal.",
+      "summary_es": "Piscina exterior en un jardín arbolado, con terraza sombreada y sauna. Booking.com indica que la piscina es de temporada.",
+      "sources": [
+        "https://all.accor.com/hotel/0400/index.en.shtml",
+        "https://www.hotels-besancon.fr/en/hotel-besancon.html",
+        "https://www.hrs.com/en/hotel/161835",
+        "https://www.hotels.com/ho180432/ibis-styles-besancon-besancon-france/",
+        "https://www.booking.com/searchresults.html?label=gen173nr-1FCAsoTUIXaG90ZWwtYW1hcmFudGUtYmVzYW5jb25IM1gEaJUCiAEBmAExuAEXyAEM2AEB6AEB-AECiAIBqAIDuALaqaOqBsACAdICJGM2ZGY1NzFkLTkzMjQtNGRjYy1iMGFkLTc2ZjYyNjdlODIxZNgCBeACAQ&sid=9b1f9ce8fe6aaa45e0a786d4a4c403f8&closed_msg=204331&dest_id=-1412198&dest_type=city&hlrd=14"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

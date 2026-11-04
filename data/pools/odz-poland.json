@@ -1,0 +1,106 @@
+{
+  "slug": "odz-poland",
+  "city": "Łódź",
+  "country": "Poland",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Heated indoor pool at DoubleTree by Hilton Lodz, usable year-round, inside a spa with whirlpool and saunas.",
+  "bestReason_es": "Piscina cubierta climatizada del DoubleTree by Hilton Lodz, disponible todo el año, dentro de un spa con jacuzzi y saunas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Grand Hotel",
+      "stars": 5,
+      "area": "Śródmieście",
+      "bookingUrl": null,
+      "website": "https://grand.hotel.com.pl/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool on Piotrkowska Street, with a hot tub and sauna nearby in the same hotel.",
+      "summary_es": "Piscina cubierta en la calle Piotrkowska, con jacuzzi y sauna en el mismo hotel.",
+      "sources": [
+        "https://www.booking.com/fivestars/city/pl/lodz.html",
+        "https://www.hotels.com/de1054670-am128/pool-hotels-lodz-poland/",
+        "https://jp.hotels.com/en/de1054670/hotels-lodz-poland/",
+        "https://www.lodzcenterhotels.com/en/5-stars/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "DoubleTree by Hilton Lodz",
+      "stars": 4,
+      "area": "City centre, beside Poniatowski Park",
+      "bookingUrl": null,
+      "website": "https://www.hilton.com/en/hotels/lcjdldi-doubletree-lodz/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Year-round",
+        "extras": [
+          "Whirlpool",
+          "Saunas",
+          "Spa and health club"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool inside a top-floor spa, with whirlpool and saunas.",
+      "summary_es": "Piscina cubierta climatizada dentro del spa de la última planta, con jacuzzi y saunas.",
+      "sources": [
+        "https://www.hilton.com/en/hotels/lcjdldi-doubletree-lodz/",
+        "https://www.hotels.com/de1054670-am128/pool-hotels-lodz-poland/",
+        "https://www.booking.com/fourstars/city/pl/lodz.html",
+        "https://nosincontournables.com/en/europe/poland/lodz/lodz/4-star-hotels"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "mHotel",
+      "stars": 3,
+      "area": "Baluty",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa",
+          "Sauna",
+          "Steam room",
+          "Terrace"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool in the Baluty district, next to a spa with sauna and steam room.",
+      "summary_es": "Piscina cubierta en el barrio de Baluty, junto a un spa con sauna y baño de vapor.",
+      "sources": [
+        "https://www.hotels.com/ho384771/mhotel-lodz-poland/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

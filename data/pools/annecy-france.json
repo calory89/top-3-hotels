@@ -1,0 +1,81 @@
+{
+  "slug": "annecy-france",
+  "city": "Annecy",
+  "country": "France",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Indoor heated pool in the spa, with sauna, hammam and hot tub, and free access listed for guests.",
+  "bestReason_es": "Piscina cubierta climatizada en el spa, con sauna, hammam y jacuzzi, y acceso gratuito para huéspedes.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Le Clos Des Sens",
+      "stars": 5,
+      "area": "Annecy-le-Vieux",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": 21,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Heated from spring to autumn",
+        "extras": [
+          "Aromatic herb garden",
+          "Terrace"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated outdoor pool of about 21 metres, used from spring to autumn, beside an aromatic herb garden.",
+      "summary_es": "Piscina exterior climatizada de unos 21 metros, con uso de primavera a otoño, junto a un jardín de hierbas aromáticas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Annecy/Hotels/pool-five_star",
+        "https://www.annecy-hotels.com/en/hotel-le-clos-des-sens.html",
+        "https://leclosdessens.hotelannecy.net/en/",
+        "https://fr.gaultmillau.com/en/hotels/hotel-le-clos-des-sens",
+        "https://www.momondo.com/hotels/annecy/Le-Clos-Des-Sens.mhd200240.ksp"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Rivage Hôtel & Spa Annecy",
+      "stars": 4,
+      "area": "Annecy-le-Vieux",
+      "bookingUrl": "https://www.booking.com/hotel/fr/rivage-amp-spa-annecy.html",
+      "website": "https://rivage-hotel.com/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Hammam",
+          "Hot tub",
+          "Children's pool",
+          "Full-service spa"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Indoor heated pool in the spa area, with a sauna, hammam and hot tub. Guest reviews praise the pool's size and cleanliness.",
+      "summary_es": "Piscina cubierta climatizada en la zona spa, con sauna, hammam y jacuzzi. Las opiniones de huéspedes destacan su amplitud y limpieza.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Annecy/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/fr/rivage-amp-spa-annecy.html",
+        "https://www.hotels.com/ho2128770304/rivage-hotel-spa-annecy-annecy-france/",
+        "https://www.travelocity.com/es/Annecy-Hoteles-Rivage-Hotel-Spa-Annecy.h66492822.Informacion-Hotel",
+        "https://rivage-htel-spa.hotelsinannecy.com/en/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

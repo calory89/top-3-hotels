@@ -1,0 +1,105 @@
+{
+  "slug": "leon-nicaragua",
+  "city": "Leon",
+  "country": "Nicaragua",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Outdoor pool open year-round at a central 4-star hotel, free for guests.",
+  "bestReason_es": "Piscina exterior abierta todo el año en un hotel céntrico de 4 estrellas, gratuita para los huéspedes.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel El Convento Leon Nicaragua",
+      "stars": 4,
+      "area": "Centro Histórico",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Open year-round",
+        "extras": [
+          "Spa",
+          "Garden",
+          "Fitness centre"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Outdoor pool open all year at a 4-star hotel next to the San Francisco church, free for guests. Spa and fitness centre are also on site.",
+      "summary_es": "Piscina exterior abierta todo el año en un hotel de 4 estrellas junto a la iglesia de San Francisco, gratuita para los huéspedes. El hotel también tiene spa y gimnasio.",
+      "sources": [
+        "https://www.travelated.com/nicaragua/leon",
+        "https://www.a-hotel.com/es/nicaragua/96583-leon/?alojamiento=piscina",
+        "https://www.ni-hotels.com/en/leon-hotels-40353/hotels/",
+        "https://www.dreambigtravelfarblog.com/where-to-stay/leon-nicaragua-hotels"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel la Perla Leon",
+      "stars": 4,
+      "area": "Centro",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Kids' pool",
+          "Pool bar"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool and a separate kids' pool at a 4-star hotel about 150 metres north of La Merced church. The pool sits in a central courtyard.",
+      "summary_es": "Piscina exterior y piscina infantil en un hotel de 4 estrellas, a unos 150 metros al norte de la iglesia La Merced. La piscina está en el patio central.",
+      "sources": [
+        "https://www.travelated.com/nicaragua/leon",
+        "https://www.dreambigtravelfarblog.com/where-to-stay/leon-nicaragua-hotels",
+        "https://www.tripadvisor.es/Hotel_Review-g424970-d3844457-Reviews-Hotel_Leon_Inn-Leon_Leon_Department.html",
+        "https://www.trivago.com/en-US/odr/hotels-le%C3%B3n-nicaragua?search=200-66243"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Cafe Azul",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Room service"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool at a 3-star hotel in León. Listings also mention a terrace and 24-hour reception.",
+      "summary_es": "Piscina cubierta en un hotel de 3 estrellas en León. Las fichas también mencionan una terraza y recepción las 24 horas.",
+      "sources": [
+        "https://destinia.com/es/hoteles/centroamerica-caribe/nicaragua/leon/leon/ht-61775/piscina",
+        "https://dondedormiren.com/leon-nicaragua/",
+        "https://es.hoteles.com/de10349303-am128/piscina-hoteles-leon-nicaragua/"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

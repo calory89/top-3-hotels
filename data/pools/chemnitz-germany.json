@@ -1,0 +1,82 @@
+{
+  "slug": "chemnitz-germany",
+  "city": "Chemnitz",
+  "country": "Germany",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Indoor pool with sauna and steam room in a 3-star hotel, the best-confirmed pool option in Chemnitz.",
+  "bestReason_es": "Piscina cubierta con sauna y baño de vapor en un hotel de 3 estrellas, la opción de piscina mejor confirmada en Chemnitz.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Co56 Hotel Chemnitz",
+      "stars": 4,
+      "area": "Zentrum",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Hot tub"
+        ],
+        "access": "Reviewer mentions the pool and wellness area as free of charge"
+      },
+      "summary_en": "Indoor pool at a 4-star city-centre hotel, with saunas and a hot tub. Some listings state there is no pool, so the pool is only partly confirmed.",
+      "summary_es": "Piscina cubierta en un hotel de 4 estrellas del centro, con saunas y jacuzzi. Algunos listados indican que no tiene piscina, así que solo está confirmada en parte.",
+      "sources": [
+        "https://reserving.com/hotels/europe/germany/saxony/chemnitz/co56-chemnitz",
+        "https://pentahotel-chemnitz.saxonyhotelsweb.com/en/",
+        "https://hotelpentachemnitz.all-hotels.com/",
+        "https://www.momondo.com/hotels/chemnitz/pentahotel-Chemnitz.mhd45408.ksp",
+        "https://www.hotel.info/en/hotel/50711",
+        "https://www.google.com.jm/travel/hotels/entity/ChcItpO3wpnZkJ9fGgsvZy8xdHBfNWRzNRAB"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Feel Good Hotel",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/sport-am-stadtpark.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Steam room",
+          "Solarium",
+          "Fitness area",
+          "Indoor tennis courts"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Indoor pool in a 3-star hotel beside Chemnitz City Park, with a sauna and steam room in the wellness area. Travelmyth reviews describe the water as about 33 degrees and the pool as free to use.",
+      "summary_es": "Piscina cubierta en un hotel de 3 estrellas junto al Stadtpark de Chemnitz, con sauna y baño de vapor en la zona de bienestar. Según las reseñas de Travelmyth, el agua está a unos 33 grados y la piscina es de uso gratuito.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Chemnitz/Hotels/pool-three_star",
+        "https://www.booking.com/hotel/de/sport-am-stadtpark.html",
+        "https://www.kayak.co.uk/Chemnitz-Hotels-Sport-Hotel-am-Stadtpark.203027.ksp",
+        "https://sport-am-stadtpark.saxonyhotelsweb.com/en/",
+        "https://www.hotels.com/ho68518752"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

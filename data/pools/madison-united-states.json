@@ -1,0 +1,104 @@
+{
+  "slug": "madison-united-states",
+  "city": "Madison",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Downtown indoor pool under a skylight, with a whirlpool and sauna.",
+  "bestReason_es": "Piscina cubierta con techo de claraboya en el centro, con jacuzzi y sauna.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "The Madison Concourse Hotel",
+      "stars": 4,
+      "area": "Downtown",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Whirlpool",
+          "Sauna",
+          "Skylight"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool under a skylight, paired with a hot tub and a sauna. The hotel sits in downtown Madison.",
+      "summary_es": "Piscina cubierta con claraboya, junto a jacuzzi y sauna. El hotel está en el centro de Madison.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Madison/Hotels/pool",
+        "https://www.travelmyth.co.uk/Madison/Hotels/pool-four_star",
+        "https://www.booking.com/fourstars/region/us/wisconsin.en-gb.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Best Western Premier Park Hotel",
+      "stars": 4,
+      "area": "Capitol Square, Downtown",
+      "bookingUrl": "https://www.booking.com/hotel/us/best-western-plus-inn-on-the-park.html",
+      "website": "https://www.bestwestern.com/en_US/book/madison/hotel-rooms/best-western-premier-park-hotel/propertyCode.50061.html",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Lap lanes",
+          "Poolside rooms"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool with lap lanes, next to a fitness center. Some rooms are poolside.",
+      "summary_es": "Piscina cubierta climatizada con calles para nadar, junto a un gimnasio. Algunas habitaciones dan a la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Madison/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/us/best-western-plus-inn-on-the-park.html",
+        "https://bookonline.com/hotel/best-western-premier-park-hotel"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hampton Inn & Suites Madison Downtown",
+      "stars": 2.5,
+      "area": "Downtown",
+      "bookingUrl": "https://www.booking.com/hotel/us/johnson-street-suites-madison-downtown.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub",
+          "Salt water pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool and hot tub at a downtown hotel. Guest reviews are mixed on the water temperature.",
+      "summary_es": "Piscina cubierta y jacuzzi en un hotel del centro. Las opiniones de los huéspedes sobre la temperatura del agua son variadas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Madison/Hotels/pool-three_star",
+        "https://www.booking.com/hotel/us/johnson-street-suites-madison-downtown.html",
+        "https://uk.hotels.com/ho445093/hampton-inn-suites-madison-downtown-madison-united-states-of-america"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "slug": "atlantic-city-united-states",
+  "city": "Atlantic City",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated pool plus a seasonal outdoor pool with cabanas and a pool bar, for guests aged 21 and over.",
+  "bestReason_es": "Piscina cubierta climatizada y piscina exterior de temporada con cabañas y bar de piscina, para huéspedes de 21 años o más.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "MGM Tower at Borgata",
+      "stars": 5,
+      "area": "Midtown North",
+      "bookingUrl": "https://www.booking.com/hotel/us/the-water-club.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Outdoor pool open May to October; indoor pool listed as available",
+        "extras": [
+          "Pool bar",
+          "Cabanas (surcharge)",
+          "Sun loungers",
+          "Hot tub"
+        ],
+        "access": "Pools for guests aged 21 and over; cabanas cost extra"
+      },
+      "summary_en": "Heated indoor and outdoor pools with cabanas and a pool bar. Pools are restricted to guests aged 21 and over.",
+      "summary_es": "Piscinas cubiertas y exteriores climatizadas, con cabañas y bar de piscina. Las piscinas son solo para huéspedes de 21 años o más.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Atlantic-City/Hotels/pool-five_star",
+        "https://www.booking.com/fivestars/region/us/newjersey.html",
+        "https://zh.hotels.com/en/ho268771/the-water-club-atlantic-city-united-states-of-america",
+        "https://thedigestonline.com/travel/borgata-mgm-tower-review-atlantic-city/",
+        "https://travel.usnews.com/hotels/review-the_water_club_at_borgata-atlantic_city-new_jersey-24726/",
+        "https://www.orbitz.com/Atlantic-City-Hotels-The-Water-Club.h2001531.Hotel-Information"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Ocean Casino Resort",
+      "stars": 4,
+      "area": "Boardwalk, south end",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Jacuzzi",
+          "Pool spa",
+          "Ocean views from the 41st floor"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor and outdoor pools with ocean views and a jacuzzi. Some guests find the indoor pool cold.",
+      "summary_es": "Piscinas cubierta y exterior climatizadas, con vistas al océano y jacuzzi. Algunos huéspedes encuentran fría la piscina cubierta.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Atlantic-City/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Atlantic-City/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Boardwalk Resorts - Flagship",
+      "stars": 3,
+      "area": "Boardwalk",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool and hot tub. Reviews say the pool area looks dated and can get crowded.",
+      "summary_es": "Piscina cubierta climatizada y jacuzzi. Las reseñas señalan que la zona de la piscina parece anticuada y puede llenarse.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Atlantic-City/Hotels/pool-three_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

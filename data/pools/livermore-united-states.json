@@ -1,0 +1,76 @@
+{
+  "slug": "livermore-united-states",
+  "city": "Livermore",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Heated indoor pool that can be used regardless of weather, with a whirlpool and dry sauna.",
+  "bestReason_es": "Piscina cubierta climatizada, utilizable independientemente del clima, con jacuzzi y sauna seca.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "DoubleTree by Hilton Livermore, CA",
+      "stars": 4,
+      "area": "Las Flores Road, Livermore",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Outdoor pool on site. One guest review reports that the pool is often closed.",
+      "summary_es": "Piscina exterior en el hotel. Una reseña de huésped indica que la piscina suele estar cerrada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Livermore/Hotels/DoubleTree-by-Hilton-Livermore-CA_tmid55061",
+        "https://www.expedia.com/Livermore-Hotels-GHMG-Hotel-Livermore.h32947732.Hotel-Information",
+        "https://reserve.visittrivalley.com/property/7483/doubletree-by-hilton-livermore",
+        "https://us.trip.com/hotels/livermore-hotel-detail-100371555/doubletree-by-hilton-livermore/"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Hilton Garden Inn Livermore",
+      "stars": 3,
+      "area": "Constitution Drive, Livermore",
+      "bookingUrl": "https://www.booking.com/hotel/us/hilton-garden-inn-livermore.html",
+      "website": "https://www.hilton.com/en/hotels/lvklhgi-hilton-garden-inn-livermore/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "06:00-22:00",
+        "seasonal": null,
+        "extras": [
+          "Whirlpool",
+          "Dry sauna",
+          "Fitness center"
+        ],
+        "access": "Available to hotel guests; children under 18 need adult supervision"
+      },
+      "summary_en": "Heated indoor pool with a whirlpool and dry sauna, available to hotel guests. Pool access is listed from 6:00 AM to 10:00 PM.",
+      "summary_es": "Piscina cubierta climatizada con jacuzzi y sauna seca, de uso para huéspedes del hotel. El acceso a la piscina figura de 6:00 a 22:00.",
+      "sources": [
+        "https://www.hilton.com/en/hotels/lvklhgi-hilton-garden-inn-livermore/",
+        "https://www.booking.com/hotel/us/hilton-garden-inn-livermore.html",
+        "https://us.trip.com/hotels/livermore-hotel-detail-2104763/hilton-garden-inn-livermore/",
+        "https://ca.hotels.com/ho192649/hilton-garden-inn-livermore-livermore-united-states-of-america",
+        "https://www.momondo.com/hotels/livermore/Hilton-Garden-Inn-Livermore.mhd5163.ksp",
+        "https://www.travelmyth.co.uk/Livermore/Hotels/Hilton-Garden-Inn-Livermore_tmid109702"
+      ],
+      "confidence": "high",
+      "photo": null
+    }
+  }
+}

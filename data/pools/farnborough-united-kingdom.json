@@ -1,0 +1,53 @@
+{
+  "slug": "farnborough-united-kingdom",
+  "city": "Farnborough",
+  "country": "United Kingdom",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool with lanes for swimming, plus sauna, steam room and hot tub, open to hotel guests for a fee.",
+  "bestReason_es": "Piscina cubierta climatizada con calles para nadar, además de sauna, baño de vapor y jacuzzi, abierta a los huéspedes mediante pago.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Village Hotel Farnborough",
+      "stars": 4,
+      "area": "Farnborough Business Park",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": 20,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Steam room",
+          "Hot tub",
+          "Pool lap lanes"
+        ],
+        "access": "Facilities fee of GBP 5 per night for standard guests; free for Club Room guests"
+      },
+      "summary_en": "Heated indoor pool, about 20 metres long, with a sauna, steam room and hot tub. Guests pay a nightly facilities fee, while Club Room guests get free pool access.",
+      "summary_es": "Piscina cubierta climatizada, de unos 20 metros, con sauna, baño de vapor y jacuzzi. Los huéspedes pagan una tasa diaria por las instalaciones, mientras que los de la Club Room tienen acceso gratuito a la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Farnborough/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Farnborough/Hotels/pool",
+        "https://www.orbitz.com/Farnborough-Hotels-Village-Hotel-Farnborough.h2499369.Hotel-Information",
+        "https://www.trivago.co.uk/en-GB/oar/village-hotel-farnborough?search=100-1075472",
+        "https://www.google.com.ng/travel/hotels/entity/ChgIr9un77Hp6NnMARoLL2cvMXRmbGZweWcQAQ",
+        "https://www.trip.com/hotels/farnborough-hotel-detail-3440065/village-hotel-farnborough/",
+        "https://uk.hotels.com/ho339439/village-hotel-farnborough-farnborough-united-kingdom/",
+        "https://www.tripadvisor.co.uk/Hotel_Review-g503829-d1216915-Reviews-Village_Hotel_Farnborough-Farnborough_Hampshire_England.html",
+        "https://villagefarnborough.uk-hotel.info/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

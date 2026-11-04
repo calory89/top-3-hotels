@@ -1,0 +1,96 @@
+{
+  "slug": "chula-vista-united-states",
+  "city": "Chula Vista",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Heated outdoor pool with a spa and pool bar, in the Otay Ranch area.",
+  "bestReason_es": "Piscina exterior climatizada con spa y bar de piscina, en la zona de Otay Ranch.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Gaylord Pacific Resort & Convention Center",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Outdoor swimming pool at a convention resort in Chula Vista. Booking.com lists the hotel as 4-star.",
+      "summary_es": "Piscina exterior en un complejo hotelero de convenciones en Chula Vista. Booking.com lo clasifica como hotel de 4 estrellas.",
+      "sources": [
+        "https://www.booking.com/resorts/city/us/chula-vista.html",
+        "https://www.travelmyth.co.uk/Chula-Vista/Hotels/pool-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Comfort Inn Chula Vista San Diego South",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Heated outdoor pool, listed by Travelmyth in the 4-star category. The guest review summary covers breakfast, rooms and staff rather than the pool.",
+      "summary_es": "Piscina exterior climatizada, según Travelmyth, en la categoría de 4 estrellas. El resumen de reseñas de huéspedes trata sobre el desayuno, las habitaciones y el personal, no sobre la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Chula-Vista/Hotels/pool-four_star",
+        "https://www.booking.com/fourstars/city/us/chula-vista.en-gb.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Ayres Hotel San Diego South - Chula Vista",
+      "stars": 3,
+      "area": "Otay Ranch",
+      "bookingUrl": "https://www.booking.com/hotel/us/ayres-chula-vista.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa",
+          "Pool bar"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor heated pool and spa with a pool bar, at a hotel in Otay Ranch. Travelmyth reviewers describe the pool area as large and clean.",
+      "summary_es": "Piscina exterior climatizada y spa, con bar de piscina, en un hotel de Otay Ranch. Según Travelmyth, los huéspedes describen la zona de la piscina como amplia y limpia.",
+      "sources": [
+        "https://www.hotelscombined.com/Hotel/Ayres_Hotel_Chula_Vista.htm",
+        "https://bookonline.com/hotel/ayres-hotel-san-diego-south---chula-vista",
+        "https://www.travelmyth.co.uk/Chula-Vista/Hotels/pool",
+        "https://www.booking.com/hotel/us/ayres-chula-vista.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

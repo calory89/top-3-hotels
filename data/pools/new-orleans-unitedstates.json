@@ -1,0 +1,107 @@
+{
+  "slug": "new-orleans-unitedstates",
+  "city": "New Orleans",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated 75-foot crescent pool on the fifth-floor deck, with Mississippi River views, open year-round for guests.",
+  "bestReason_es": "Piscina curva de 75 pies climatizada en la cubierta de la quinta planta, con vistas al Misisipi, abierta todo el año para huéspedes.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Four Seasons Hotel New Orleans",
+      "stars": 5,
+      "area": "Canal Street riverfront, French Quarter",
+      "bookingUrl": null,
+      "website": "https://www.fourseasons.com/neworleans/",
+      "pool": {
+        "kind": [
+          "outdoor",
+          "rooftop",
+          "lap"
+        ],
+        "lengthM": 23,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Year-round",
+        "extras": [
+          "Private cabanas for daily rental",
+          "Heated spa tub",
+          "Loungers",
+          "Underwater lighting"
+        ],
+        "access": "Hotel guests and residents only"
+      },
+      "summary_en": "A 75-foot crescent-shaped saltwater pool on the fifth-floor deck, heated to about 86°F. It has river views and cabanas that can be rented by the day.",
+      "summary_es": "Piscina de agua salada en forma de media luna, de 75 pies, en la cubierta de la quinta planta, climatizada a unos 30 °C. Tiene vistas al río y cabanas que se alquilan por día.",
+      "sources": [
+        "https://press.fourseasons.com/neworleans/hotel-facts/",
+        "https://www.fourseasons.com/neworleans/services-and-amenities/",
+        "https://www.fourseasons.com/neworleans/services-and-amenities/pools/",
+        "https://www.fourseasons.com/neworleans/",
+        "https://www.neworleans.com/blog/post/kid-friendly-hotel-pools/",
+        "https://www.booking.com/fivestars/city/us/new-orleans.html",
+        "https://www.travelmyth.co.uk/New-Orleans/Hotels/pool-five_star"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Monteleone",
+      "stars": 4,
+      "area": "French Quarter",
+      "bookingUrl": null,
+      "website": "https://www.hotelmonteleone.com/",
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "06:00-22:00",
+        "seasonal": "Year-round",
+        "extras": [
+          "Acqua Bella poolside bar"
+        ],
+        "access": "Hotel guests only"
+      },
+      "summary_en": "A heated rooftop pool open year-round from 6:00 am to 10:00 pm, with a poolside bar. Access is limited to hotel guests.",
+      "summary_es": "Piscina climatizada en la azotea, abierta todo el año de 6:00 a 22:00, con barra junto a la piscina. El acceso es solo para huéspedes del hotel.",
+      "sources": [
+        "https://www.hotelmonteleone.com/faqs/",
+        "https://www.hotelmonteleone.com/dine-drink/acqua-bella/",
+        "https://www.hotelmonteleone.com/our-hotel/amenities/",
+        "https://www.travelmyth.co.uk/New-Orleans/Hotels/pool-four_star"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hyatt House New Orleans Downtown",
+      "stars": 3,
+      "area": "Downtown",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Rooftop pool with city views. Guests have asked for longer pool hours and more frequent cleaning.",
+      "summary_es": "Piscina en la azotea con vistas a la ciudad. Los huéspedes piden más horas de apertura y una limpieza más frecuente.",
+      "sources": [
+        "https://www.travelmyth.co.uk/New-Orleans/Hotels/pool-three_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

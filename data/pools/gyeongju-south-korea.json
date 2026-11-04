@@ -1,0 +1,103 @@
+{
+  "slug": "gyeongju-south-korea",
+  "city": "Gyeongju",
+  "country": "South Korea",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor and seasonal outdoor pools on Lake Bomun, with a children's pool and water slide. An extra charge applies to use the pools.",
+  "bestReason_es": "Piscinas cubierta y exterior estacional junto al lago Bomun, con piscina infantil y tobogán. El uso de las piscinas tiene un coste adicional.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hilton Gyeongju",
+      "stars": 5,
+      "area": "Bomun Tourist Complex",
+      "bookingUrl": "https://www.booking.com/hotel/kr/gyeongju-hilton.html",
+      "website": "https://www.hilton.com/en/hotels/kyohitw-hilton-gyeongju/",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Outdoor pool is seasonal",
+        "extras": [
+          "Children's pool",
+          "Water slide",
+          "Lap lanes",
+          "Private cabanas (outdoor pool)"
+        ],
+        "access": "Extra charge for indoor and outdoor pools, per Booking.com listing"
+      },
+      "summary_en": "Indoor and outdoor pools overlooking Lake Bomun, with a separate children's pool and water slide. Pool use carries an extra charge.",
+      "summary_es": "Piscinas cubierta y exterior junto al lago Bomun, con piscina infantil y tobogán. El uso de las piscinas tiene un coste adicional.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Gyeongju/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Gyeongju/Hotels/pool",
+        "https://www.booking.com/hotel/kr/gyeongju-hilton.en-gb.html",
+        "https://www.hilton.com/en/hotels/kyohitw-hilton-gyeongju/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "The K Hotel Gyeongju",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Hot springs"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor and outdoor pools, plus a sauna and hot springs. Hours and access terms are not stated in the sources checked.",
+      "summary_es": "Piscinas cubierta y exterior, además de sauna y aguas termales. Los horarios y las condiciones de acceso no figuran en las fuentes consultadas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Gyeongju/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Gyeongju/Hotels/pool"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Daramdo Pension",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Indoor and outdoor pools at this 3-star pension. The sources give no further detail on size, hours or access.",
+      "summary_es": "Piscinas cubierta y exterior en esta pensión de 3 estrellas. Las fuentes no dan más detalles sobre tamaño, horario ni acceso.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Gyeongju/Hotels/pool-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "slug": "eskisehir-turkiye",
+  "city": "Eskişehir",
+  "country": "Türkiye",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor and outdoor pools with a full-service spa, in the Odunpazarı district.",
+  "bestReason_es": "Piscinas cubiertas y al aire libre con spa completo, en el distrito de Odunpazarı.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Tasigo Eskisehir",
+      "stars": 5,
+      "area": "Odunpazarı",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Dual pools",
+          "Full-service spa",
+          "Panoramic city views"
+        ],
+        "access": null
+      },
+      "summary_en": "Has both an indoor and an outdoor pool, plus a full-service spa. The hotel sits near the historic Odunpazarı houses.",
+      "summary_es": "Cuenta con una piscina cubierta y otra al aire libre, además de un spa completo. El hotel está cerca de las históricas casas de Odunpazarı.",
+      "sources": [
+        "https://www.expedia.com/Eskisehir.dx7119",
+        "https://www.hotels.com/ho642068672/the-best-residence-eskisehir-turkey/",
+        "https://nosincontournables.com/en/europe/turkey/central-anatolia-region/eskisehir/hotels-with-swimming-pool",
+        "https://www.cozycozy.com/us/eskisehir-hotels",
+        "https://www.cozycozy.com/en-ae/eskisehir-hotels",
+        "https://in.hotels.com/de1335913/hotels-in-eskisehir-turkey/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Grande Arte Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa with massages",
+          "Gym",
+          "Bar"
+        ],
+        "access": null
+      },
+      "summary_en": "Offers an indoor and an outdoor pool, with a spa and gym. The 4-star Art Deco hotel is about 12 minutes from Eskişehir Station.",
+      "summary_es": "Ofrece una piscina cubierta y otra al aire libre, con spa y gimnasio. Este hotel Art Déco de 4 estrellas está a unos 12 minutos de la estación de Eskişehir.",
+      "sources": [
+        "https://nosincontournables.com/en/europe/turkey/central-anatolia-region/eskisehir/hotels-with-swimming-pool",
+        "https://www.hotels.com/ho642068672/the-best-residence-eskisehir-turkey/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

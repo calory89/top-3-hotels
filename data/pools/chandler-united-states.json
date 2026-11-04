@@ -1,0 +1,72 @@
+{
+  "slug": "chandler-united-states",
+  "city": "Chandler",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Golf resort with a large outdoor pool, cabanas and a heated hot tub, and a day pass for non-guests.",
+  "bestReason_es": "Resort de golf con una gran piscina exterior, cabañas y jacuzzi climatizado, con pase de día para quienes no se hospedan.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Crowne Plaza Phoenix - Chandler Golf Resort by IHG",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Cabanas",
+          "Heated hot tub",
+          "Pool day pass"
+        ],
+        "access": "Day pass available"
+      },
+      "summary_en": "Golf resort with a large outdoor pool, cabanas and a heated hot tub. A pool day pass is available.",
+      "summary_es": "Resort de golf con una gran piscina exterior, cabañas y jacuzzi climatizado. Hay pase de día para la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Chandler/Hotels/pool",
+        "https://chandler.boutiquhotels.com/"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Hampton Inn & Suites Phoenix Chandler Fashion Center",
+      "stars": 3,
+      "area": "Fashion Center",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Hotel with a heated outdoor pool open year-round and a hot tub.",
+      "summary_es": "Hotel con piscina exterior climatizada, abierta todo el año, y jacuzzi.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Chandler/Hotels/pool",
+        "https://chandler.boutiquhotels.com/"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

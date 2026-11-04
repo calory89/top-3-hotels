@@ -1,0 +1,106 @@
+{
+  "slug": "portland-unitedstates",
+  "city": "Portland",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor pool with Cascade Mountain views at a 5-star hotel, with sauna, steam room and hot tub nearby.",
+  "bestReason_es": "Piscina cubierta con vistas a la cordillera de las Cascadas, en un hotel de 5 estrellas, con sauna, baño de vapor y jacuzzi cerca.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Ritz-Carlton, Portland",
+      "stars": 5,
+      "area": "Downtown",
+      "bookingUrl": "https://www.booking.com/hotel/us/the-ritz-carlton-portland.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Steam room",
+          "Hot tub",
+          "Spa"
+        ],
+        "access": "Available to guests during their stay"
+      },
+      "summary_en": "Indoor pool with views of the Cascade Mountains, plus a sauna, steam room and hot tub. Guests have access to it during their stay.",
+      "summary_es": "Piscina cubierta con vistas a la cordillera de las Cascadas, además de sauna, baño de vapor y jacuzzi. Los huéspedes pueden usarla durante su estancia.",
+      "sources": [
+        "https://www.booking.com/hotel/us/the-ritz-carlton-portland.html",
+        "https://www.hotels.com/ho2871563328",
+        "https://en.planetofhotels.com/usa/portland-city-oregon/ritz-carlton-portland",
+        "https://www.travelmyth.co.uk/Portland/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Embassy Suites by Hilton Portland Downtown",
+      "stars": 4,
+      "area": "Downtown",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "Open until 22:00",
+        "seasonal": null,
+        "extras": [
+          "Saltwater pool",
+          "Jacuzzi",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor saltwater pool with a jacuzzi and sauna. Families use it often, and it stays open until 10pm.",
+      "summary_es": "Piscina cubierta de agua salada y climatizada, con jacuzzi y sauna. Es muy usada por familias y abre hasta las 22:00.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Portland/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Portland/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hampton Inn And Suites By Hilton Portland-Pearl District",
+      "stars": 3,
+      "area": "Pearl District",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "Open until 22:30",
+        "seasonal": null,
+        "extras": [
+          "Saltwater pool",
+          "Toddler section",
+          "Rooftop patio"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor saltwater pool with a separate toddler area. It is open until 10:30pm.",
+      "summary_es": "Piscina cubierta de agua salada y climatizada, con zona separada para niños pequeños. Abre hasta las 22:30.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Portland/Hotels/pool-three_star",
+        "https://www.travelmyth.co.uk/Portland/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

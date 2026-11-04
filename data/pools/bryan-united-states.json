@@ -1,0 +1,75 @@
+{
+  "slug": "bryan-united-states",
+  "city": "Bryan",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Two outdoor pools with cabanas, a hot tub and a pool bar.",
+  "bestReason_es": "Dos piscinas al aire libre con cabañas, jacuzzi y bar de piscina.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "The Stella Hotel, Autograph Collection",
+      "stars": 4,
+      "area": "Lake Walk, near Lake Atlas",
+      "bookingUrl": null,
+      "website": "https://www.thestellahotel.com/",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Cabanas",
+          "Hot tub",
+          "Pool bar",
+          "Sun loungers"
+        ],
+        "access": "Free for guests; non-guests can buy day passes through ResortPass"
+      },
+      "summary_en": "Two outdoor pools with private cabanas, a hot tub and poolside food and drink service. The Watershed Pool Bar operates seasonally.",
+      "summary_es": "Dos piscinas al aire libre con cabañas privadas, jacuzzi y servicio de comidas y bebidas junto a la piscina. El bar Watershed funciona por temporada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bryan/Hotels/The-Stella-Hotel-Autograph-Collection_tmid1811047",
+        "https://www.momondo.com/hotels/college-station/The-Stella-Hotel.mhd2708922.ksp",
+        "https://www.guestreservations.com/the-stella-hotel/booking",
+        "https://www.marriott.com/en-us/hotels/cllak-the-stella-hotel-autograph-collection/overview/",
+        "https://www.resortpass.com/hotels/the-stella-hotel",
+        "https://www.thestellahotel.com/llm-info/"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Hyatt House Bryan / College Station",
+      "stars": 3,
+      "area": "Near Texas A&M University",
+      "bookingUrl": null,
+      "website": "https://www.hyatt.com/hyatt-house/en-US/iahxb-hyatt-house-bryan-college-station",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Open year-round",
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Outdoor pool that stays open all year at this extended-stay hotel near Texas A&M.",
+      "summary_es": "Piscina al aire libre abierta todo el año en este hotel de estancias prolongadas cerca de Texas A&M.",
+      "sources": [
+        "https://www.hyatt.com/hyatt-house/en-US/iahxb-hyatt-house-bryan-college-station",
+        "https://www.expedia.com/Bryan-Hotels-Hotels-With-Outdoor-Pool.0-0-d10321-tHotelswithOutdoorPool.Travel-Guide-Filter-Hotels"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "slug": "montpellier-france",
+  "city": "Montpellier",
+  "country": "France",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Infinity pool over the vineyards plus a heated indoor pool in the spa, at a 5-star estate hotel.",
+  "bestReason_es": "Piscina infinity con vistas a los viñedos y piscina cubierta climatizada en el spa, en un hotel de 5 estrellas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Domaine de Verchant & Spa - Relais & Châteaux",
+      "stars": 5,
+      "area": "Castelnau-le-Lez (postal address 34000 Montpellier)",
+      "bookingUrl": "https://www.booking.com/hotel/fr/domaine-de-verchant.html",
+      "website": "https://www.domainedeverchant.com/en/",
+      "pool": {
+        "kind": [
+          "infinity",
+          "outdoor",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Vineyard views from the infinity pool",
+          "Countercurrent indoor pool in the spa",
+          "Hot tub",
+          "Sauna and hammam"
+        ],
+        "access": "Online booking for the pool; children under 16 not allowed"
+      },
+      "summary_en": "A 5-star estate hotel with an infinity pool overlooking the vines and an indoor countercurrent pool in the spa. Guests describe the pool area as a highlight of the stay.",
+      "summary_es": "Hotel de 5 estrellas en una finca de viñedos, con piscina infinity con vistas a las cepas y una piscina cubierta de contracorriente en el spa. Los huéspedes destacan la zona de piscinas como uno de los puntos fuertes de la estancia.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Montpellier/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Montpellier/Hotels/pool",
+        "https://www.booking.com/hotel/fr/domaine-de-verchant.html",
+        "https://www.domainedeverchant.com/en/",
+        "https://www.domainedeverchant.com/fr/spa",
+        "https://www.domainedeverchant.com/en/la-plage-restaurant",
+        "https://www.tripadvisor.com/Hotel_Review-g641864-d785910-Reviews-Domaine_De_Verchant-Castelnau_le_Lez_Montpellier_Herault_Occitanie.html"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Pullman La Pléiade Montpellier Centre",
+      "stars": 4,
+      "area": "Centre, near Place de la Comédie",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Rooftop pool open June to September",
+        "extras": [
+          "Rooftop bar and restaurant",
+          "Jacuzzi",
+          "Sauna",
+          "Hammam"
+        ],
+        "access": "Rooftop pool limited to guests aged 16 and over; indoor spa reserved for adults"
+      },
+      "summary_en": "A rooftop pool with city views, open from June to September, and a heated indoor pool with a jacuzzi, sauna and hammam. Guests often mention the rooftop terrace and its bar.",
+      "summary_es": "Piscina en la azotea con vistas a la ciudad, abierta de junio a septiembre, y piscina cubierta climatizada con jacuzzi, sauna y hammam. Los huéspedes suelen mencionar la terraza de la azotea y su bar.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Montpellier/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Montpellier/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Best Western Hotelio Montpellier Sud",
+      "stars": 3,
+      "area": "Montpellier Sud",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "A heated outdoor pool at a 3-star hotel south of the city. Guests praise the pool's cleanliness and comfortable temperature.",
+      "summary_es": "Piscina exterior climatizada en un hotel de 3 estrellas al sur de la ciudad. Los huéspedes elogian su limpieza y su temperatura agradable.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Montpellier/Hotels/pool-three_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

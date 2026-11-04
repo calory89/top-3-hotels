@@ -1,0 +1,107 @@
+{
+  "slug": "skopje-northmacedonia",
+  "city": "Skopje",
+  "country": "North Macedonia",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool with a whirlpool and sauna, which guest reviews praise.",
+  "bestReason_es": "Piscina cubierta climatizada con jacuzzi y sauna, muy valorada en las opiniones de los huéspedes.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "DoubleTree By Hilton Skopje",
+      "stars": 5,
+      "area": "Opposite the Vardar River",
+      "bookingUrl": "https://www.booking.com/hotel/mk/doubletree-by-hilton-skopje.html",
+      "website": "https://www.hilton.com/en/hotels/skpabdi-doubletree-skopje/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Whirlpool",
+          "Sauna",
+          "Steam room",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool with a whirlpool, next to a spa with a sauna and steam room. Guests on Travelmyth praise the pool and the large jacuzzi.",
+      "summary_es": "Piscina cubierta climatizada con jacuzzi, junto a un spa con sauna y baño de vapor. Los huéspedes en Travelmyth elogian la piscina y el jacuzzi grande.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Skopje/Hotels/pool-five_star",
+        "https://www.booking.com/hotel/mk/doubletree-by-hilton-skopje.html",
+        "https://www.hilton.com/en/hotels/skpabdi-doubletree-skopje/",
+        "https://www.hotels.com/ho783806464/doubletree-by-hilton-skopje-skopje-north-macedonia/",
+        "https://www.tripadvisor.com/Hotel_Review-g295110-d14199204-Reviews-Doubletree_by_Hilton_Skopje-Skopje_Skopje_Region.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Solun Hotel & SPA",
+      "stars": 4,
+      "area": "City centre",
+      "bookingUrl": "https://www.booking.com/hotel/mk/solun-hotel-spa.html",
+      "website": "https://hotelsolun.com.mk/location",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Steam room",
+          "Waterfall"
+        ],
+        "access": "Available for an additional charge"
+      },
+      "summary_en": "Heated indoor pool with a sauna and steam room, with use of the pool charged as an extra. Pool-specific guest feedback is limited.",
+      "summary_es": "Piscina cubierta climatizada con sauna y baño de vapor, con cargo adicional por su uso. Hay pocas opiniones específicas sobre la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Skopje/Hotels/pool-four_star",
+        "https://www.viamichelin.com/maps/hotels/poi/skopje-1000-cvaf13kk",
+        "https://hotelsolun.com.mk/location",
+        "https://www.kayak.co.uk/Skopje-Hotels-Solun-Hotel-Spa-Superior.557582.ksp",
+        "https://www.booking.com/hotel/mk/solun-hotel-spa.en-gb.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Centar",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "lap"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": "Access to an adjacent Olympic-sized pool, with limited availability at times"
+      },
+      "summary_en": "Guests can use an adjacent Olympic-sized pool, though it is not always available. Reviewers describe it as well maintained and spacious.",
+      "summary_es": "Los huéspedes pueden usar una piscina olímpica contigua, aunque a veces no está disponible. Las opiniones la describen como bien mantenida y amplia.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Skopje/Hotels/pool-three_star",
+        "https://www.travelmyth.co.uk/Skopje/Hotels/pool"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

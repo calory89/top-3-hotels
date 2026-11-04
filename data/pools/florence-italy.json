@@ -1,0 +1,111 @@
+{
+  "slug": "florence-italy",
+  "city": "Florence",
+  "country": "Italy",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Outdoor pool inside Florence's large private garden, with a hot tub open all year for guests.",
+  "bestReason_es": "Piscina exterior dentro del gran jardín privado de Florencia, con jacuzzi abierto todo el año para huéspedes.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Four Seasons Hotel Firenze",
+      "stars": 5,
+      "area": "Centro Storico",
+      "bookingUrl": "https://www.booking.com/hotel/it/four-seasons-firenze.html",
+      "website": "https://www.fourseasons.com/florence/",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": false,
+        "hours": "10:00-18:00",
+        "seasonal": "May to October",
+        "extras": [
+          "Pool bar",
+          "Pool towels",
+          "Cabanas",
+          "Year-round hot tub"
+        ],
+        "access": "Primarily for hotel guests; external visitors only with a spa treatment and pool fee"
+      },
+      "summary_en": "Outdoor pool set in the hotel's private garden, with views of the grounds. The pool runs seasonally, while the hot tub is open all year.",
+      "summary_es": "Piscina exterior situada en el jardín privado del hotel. Funciona por temporada, mientras que el jacuzzi está abierto todo el año.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Florence/Hotels/pool-five_star",
+        "https://www.fourseasons.com/florence/services-and-amenities/pool/",
+        "https://www.booking.com/hotel/it/four-seasons-firenze.html",
+        "https://www.roomertravel.com/featured/four-seasons-hotel-firenze.h482474",
+        "https://www.florenceaccommodation.com/four-seasons-firenze.html"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Glance In Florence",
+      "stars": 4,
+      "area": "Historic Centre",
+      "bookingUrl": "https://www.booking.com/hotel/it/glance.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "10:00-19:30",
+        "seasonal": "May to September",
+        "extras": [
+          "Pool bar",
+          "Pool with view",
+          "Sun loungers"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop pool with panoramic city views, next to a bar and sun terrace. The pool is seasonal and open from May to September.",
+      "summary_es": "Piscina en la azotea con vistas panorámicas de la ciudad, junto a un bar y una terraza soleada. Funciona de mayo a septiembre.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Florence/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/it/glance.html",
+        "https://hotels.com/ho616190/glance-hotel-in-florence-florence-italy",
+        "https://glance-hotel-florence.italyflorencehotels.com/en/",
+        "https://www.florencehotelsit.com/en/property/glance-in.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Forte16 View & SPA",
+      "stars": null,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "rooftop"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa",
+          "Sauna",
+          "Hammam"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor and rooftop pools, which guests praise for their size and cleanliness. The aparthotel also has a spa with a sauna and hammam.",
+      "summary_es": "Piscinas cubierta y en la azotea, que los huéspedes valoran por su tamaño y limpieza. El aparthotel cuenta además con spa, sauna y hammam.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Florence/Hotels/pool-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

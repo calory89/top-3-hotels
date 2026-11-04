@@ -1,0 +1,74 @@
+{
+  "slug": "bentonville-united-states",
+  "city": "Bentonville",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor and outdoor pools, heated, at a suite hotel whose pool is praised in guest reviews.",
+  "bestReason_es": "Piscinas cubierta y exterior, climatizada, en un hotel de suites cuya piscina recibe buenas valoraciones de los huéspedes.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "DoubleTree Suites by Hilton Bentonville",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Offers both an indoor heated pool and an outdoor pool. Travelmyth lists it among the better-reviewed pool hotels in Bentonville.",
+      "summary_es": "Ofrece una piscina cubierta climatizada y una piscina exterior. Travelmyth lo incluye entre los hoteles de Bentonville con mejores valoraciones de su piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bentonville/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Bentonville/Hotels/pool",
+        "https://www.google.com/travel/hotels/landingpage/bentonville-hotels"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Best Western Plus Castlerock Inn & Suites",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa",
+          "Private restrooms",
+          "Opens to an outdoor patio"
+        ],
+        "access": null
+      },
+      "summary_en": "Large heated indoor pool with a spa, and private restrooms beside the pool area. The pool area opens onto an outdoor patio.",
+      "summary_es": "Piscina cubierta grande y climatizada con spa, y baños privados junto a la zona de la piscina. La zona se abre a un patio exterior.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bentonville/Hotels/pool",
+        "https://www.travelmyth.com/Bentonville/Hotels/indoor_pool-three_star",
+        "https://www.trivago.com/en-US/odr/hotels-bentonville-arkansas?search=200-14232",
+        "https://www.hotelplanner.com/Hotels/3347-Pool-Hotels-in-Bentonville-AR"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "slug": "comitan-mexico",
+  "city": "Comitan",
+  "country": "Mexico",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor pool with all-year access and a children's pool.",
+  "bestReason_es": "Piscina cubierta de acceso todo el año y piscina infantil.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Los Lagos de Montebello",
+      "stars": 4,
+      "area": "Centro, zona comercial",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Children's pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool with all-year access. The hotel also has a children's pool.",
+      "summary_es": "Piscina cubierta con acceso todo el año. El hotel también cuenta con piscina infantil.",
+      "sources": [
+        "https://www.trivago.com/en-US/otr/cheap-hotels-comitan-de-dominguez-mexico?search=200-31936%3Bso-1",
+        "https://www.trip.com/hotels/comitan-de-dominguez-hotels-list-58566/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "City Express by Marriott Comitan",
+      "stars": 3,
+      "area": "Chichima, Comitán de Domínguez",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Children's pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Covered indoor pool and a children's pool, listed for guests. Free parking is also offered.",
+      "summary_es": "Piscina techada y piscina infantil. También ofrece estacionamiento gratuito.",
+      "sources": [
+        "https://www.booking.com/city/mx/comitan-de-dominguez.html",
+        "https://www.expedia.mx/Comitan-De-Dominguez-Hoteles-Hoteles-Con-Alberca.0-0-d6058648-tHotelesconalberca.Guia-Viajes-Filter-Hoteles",
+        "https://us.trip.com/hotels/comitan-de-dominguez-hotels-list-58566/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

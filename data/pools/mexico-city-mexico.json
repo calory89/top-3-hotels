@@ -1,0 +1,105 @@
+{
+  "slug": "mexico-city-mexico",
+  "city": "Mexico City",
+  "country": "Mexico",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated saltwater pool on the 38th floor with city views, open all year.",
+  "bestReason_es": "Piscina climatizada de agua salada en el piso 38, con vistas a la ciudad y abierta todo el año.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Sofitel Mexico City Reforma",
+      "stars": 5,
+      "area": "Cuauhtémoc (Paseo de la Reforma)",
+      "bookingUrl": "https://www.booking.com/hotel/mx/sofitel-mexico-city-reforma.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "rooftop"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "09:00-22:00",
+        "seasonal": "Open all year",
+        "extras": [
+          "Saltwater",
+          "Hot tub",
+          "Sauna",
+          "Cityzen rooftop bar next to the pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated saltwater pool on the 38th floor, in an enclosed area with floor-to-ceiling city views. Open 09:00 to 22:00, with a hot tub and sauna also available to guests.",
+      "summary_es": "Piscina climatizada de agua salada en el piso 38, en un espacio cerrado con ventanales de suelo a techo y vistas a la ciudad. Abre de 9:00 a 22:00, y los huéspedes también tienen jacuzzi y sauna.",
+      "sources": [
+        "https://www.booking.com/hotel/mx/sofitel-mexico-city-reforma.html",
+        "https://luxuryhotels-mexico.com/sofitel-mexico-city-reforma-hotel/",
+        "https://sofitel.accor.com/en/magazine/wellness/rooftop-pool.html",
+        "https://sofitel-mexico-city-reforma.mexico-hotels-mx.com/en/",
+        "https://www.travelmyth.co.uk/Mexico-City/Hotels/pool-five_star"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Sevilla Palace",
+      "stars": 4,
+      "area": "Tabacalera / Paseo de la Reforma",
+      "bookingUrl": "https://www.booking.com/hotel/mx/sevilla-palace.html",
+      "website": "https://www.sevillapalace.com.mx/en/",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sundeck",
+          "Children's pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor and outdoor pools plus a sundeck at this 4-star hotel on Paseo de la Reforma. A children's pool is also listed among the amenities.",
+      "summary_es": "Piscinas cubierta y al aire libre, además de solárium, en este hotel de 4 estrellas sobre Paseo de la Reforma. También figura una piscina para niños entre sus servicios.",
+      "sources": [
+        "https://uk.hotels.com/ho136212/sevilla-palace-hotel-mexico-city-mexico/",
+        "https://sevilla-palace.mexico-hotels-mx.com/en/",
+        "https://www.booking.com/hotel/mx/sevilla-palace.html",
+        "https://www.booking.com/city/mx/mexico.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Ramada by Wyndham CDMX Perinorte",
+      "stars": 3,
+      "area": "Perinorte",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool at this 3-star hotel. Guest reviews describe it as warm and enjoyable for families, though opinions on water temperature and cleanliness vary.",
+      "summary_es": "Piscina cubierta climatizada en este hotel de 3 estrellas. Las opiniones sobre la temperatura del agua y la limpieza son variadas, aunque muchos huéspedes la consideran agradable para familias.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Mexico-City/Hotels/pool-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "slug": "tainan-taiwan",
+  "city": "Tainan",
+  "country": "Taiwan",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated outdoor pool on the fourth floor, usable in winter, with guests praising its cleanliness.",
+  "bestReason_es": "Piscina exterior climatizada en el cuarto piso, utilizable en invierno y con buenas valoraciones por su limpieza.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Silks Place Tainan",
+      "stars": 5,
+      "area": "West Central District",
+      "bookingUrl": null,
+      "website": "https://silksplace.tainanihotel.com/en/",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Outdoor heated pool on the fourth floor, with guest reviews praising its cleanliness and water quality. Some guests mention limited poolside food and beverage service.",
+      "summary_es": "Piscina exterior climatizada en el cuarto piso, con buenas valoraciones por su limpieza y calidad del agua. Algunos huéspedes mencionan que el servicio de comida y bebida junto a la piscina es limitado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Tainan/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Tainan/Hotels/pool",
+        "https://silksplace.tainanihotel.com/en/",
+        "https://www.tripadvisor.com/Hotel_Review-g13808400-d6536694-Reviews-Silks_Place_Tainan-West_Central_District_Tainan.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Lakeshore Hotel Tainan",
+      "stars": 4,
+      "area": "West Central District",
+      "bookingUrl": "https://www.booking.com/hotel/tw/yan-bo-fan-dian-tai-nan-guan.html",
+      "website": "https://tainan.lakeshore.com.tw/en/",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot spring pool",
+          "Shaded sun loungers"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool and a hot spring pool with shaded sun loungers in a quiet area. Some guests find the water too cold.",
+      "summary_es": "Piscina exterior y piscina de aguas termales con tumbonas a la sombra, en una zona tranquila. Algunos huéspedes encuentran el agua demasiado fría.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Tainan/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/tw/yan-bo-fan-dian-tai-nan-guan.html",
+        "https://tainan.lakeshore.com.tw/en/",
+        "https://www.hotelscombined.com/Hotel/Lakeshore_Hotel_Tainan.htm",
+        "https://au.hotels.com/ho1227952064/lakeshore-hotel-tainan-tainan-taiwan/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Yifeng Business Motel",
+      "stars": 3,
+      "area": "Yongkang District",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool umbrellas",
+          "Pool loungers"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor and outdoor pools with pool umbrellas and loungers at a 3-star business motel in Yongkang District.",
+      "summary_es": "Piscinas cubierta y al aire libre, con sombrillas y tumbonas, en un motel de negocios de 3 estrellas en el distrito de Yongkang.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Tainan/Hotels/pool-three_star",
+        "https://www.hotels.com/ho683746816/yifeng-business-motel-tainan-taiwan/"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

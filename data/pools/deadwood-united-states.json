@@ -1,0 +1,105 @@
+{
+  "slug": "deadwood-united-states",
+  "city": "Deadwood",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool with a water playland that is included in the stay.",
+  "bestReason_es": "Piscina cubierta climatizada con zona de juegos acuáticos incluida en la estancia.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "The Lodge at Deadwood",
+      "stars": 4,
+      "area": "Outskirts, a few miles from downtown",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Water playland",
+          "Pool-side dining"
+        ],
+        "access": "Included in the stay"
+      },
+      "summary_en": "Heated indoor pool with a water playland that families use. There is no separate swimming area for adults.",
+      "summary_es": "Piscina cubierta climatizada con zona de juegos acuáticos, muy usada por familias. No hay un espacio separado para adultos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Deadwood/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Deadwood/Hotels/pool",
+        "https://www.booking.com/fourstars/city/us/deadwood.html",
+        "https://deadwood.staywithpool.com/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "DoubleTree by Hilton Deadwood at Cadillac Jack's",
+      "stars": 4,
+      "area": "Downtown Deadwood",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub",
+          "Pool loungers"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool with a hot tub and pool loungers, located in the casino hotel on Main Street.",
+      "summary_es": "Piscina cubierta con jacuzzi y tumbonas, en el hotel con casino de la calle Main.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Deadwood/Hotels/pool-four_star",
+        "https://www.booking.com/fourstars/city/us/deadwood.html",
+        "https://www.hoteles.com/en/de1644843-am128/pool-hotels-deadwood-south-dakota/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Holiday Inn Resort Deadwood Mountain Grand by IHG",
+      "stars": 3,
+      "area": "Downtown Deadwood",
+      "bookingUrl": "https://www.booking.com/hotel/us/holiday-inn-resort-deadwood-mountain-grand.html",
+      "website": "https://www.ihg.com/holidayinnresorts/hotels/us/en/deadwood/ddwrt/hoteldetail",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Open all year",
+        "extras": [
+          "Hot tub",
+          "Spa treatments"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Small heated indoor pool open all year, with a hot tub and spa services.",
+      "summary_es": "Piscina cubierta climatizada y pequeña, abierta todo el año, con jacuzzi y servicios de spa.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Deadwood/Hotels/pool-three_star",
+        "https://www.booking.com/hotel/us/holiday-inn-resort-deadwood-mountain-grand.html",
+        "https://www.oyster.com/deadwood/hotels/deadwood-mountain-grand-hotel/",
+        "https://www.ihg.com/holidayinnresorts/hotels/us/en/deadwood/ddwrt/hoteldetail"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

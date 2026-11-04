@@ -1,0 +1,76 @@
+{
+  "slug": "huesca-spain",
+  "city": "Huesca",
+  "country": "Spain",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Seasonal outdoor pool at a 4-star hotel that guest reviews describe as clean and refreshing.",
+  "bestReason_es": "Piscina exterior de temporada en un hotel de 4 estrellas que los huéspedes describen como limpia y refrescante.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "abba Huesca hotel",
+      "stars": 4,
+      "area": "Barrio de San Lorenzo",
+      "bookingUrl": null,
+      "website": "https://www.abbahoteles.com/en/abba-huesca-hotel/hotel",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Seasonal (opening months not stated in the sources)",
+        "extras": [
+          "Garden setting",
+          "Fitness centre nearby on site"
+        ],
+        "access": null
+      },
+      "summary_en": "Seasonal outdoor pool at this 4-star hotel near the Huesca train station. Reviewers mention it is clean and refreshing on hot days.",
+      "summary_es": "Piscina exterior de temporada en este hotel de 4 estrellas cerca de la estación de tren de Huesca. Los clientes la valoran por su limpieza y por refrescar en los días calurosos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Huesca/Hotels/pool-four_star",
+        "https://www.abbahoteles.com/en/abba-huesca-hotel/hotel",
+        "https://sg.hotels.com/ho250583/abba-huesca-huesca-spain",
+        "https://www.google.com/travel/hotels/huesca-hotels"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Pedro I de Aragón",
+      "stars": 4,
+      "area": "Centro",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": false,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sun loungers",
+          "Pool lap lanes listed"
+        ],
+        "access": null
+      },
+      "summary_en": "Small outdoor pool in the courtyard of a 4-star superior hotel. Reviewers say it is cool and gets little sun, and some report it was closed during their stay.",
+      "summary_es": "Piscina exterior pequeña en el patio de este hotel de 4 estrellas superior. Algunos huéspedes indican que está fría, recibe poco sol y que estaba cerrada durante su estancia.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Huesca/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Huesca/Hotels/pool",
+        "https://www.google.com/travel/hotels/huesca-hotels",
+        "https://www.trivago.com/en-US/oar/hotel-pedro-i-de-aragon-4-estrellas-superior-huesca?search=100-40798"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

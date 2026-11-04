@@ -1,0 +1,114 @@
+{
+  "slug": "brooklyn-united-states",
+  "city": "Brooklyn",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Large heated outdoor pool on a Williamsburg rooftop deck with Manhattan skyline views, free for hotel guests.",
+  "bestReason_es": "Gran piscina exterior climatizada en una terraza de Williamsburg, con vistas al skyline de Manhattan y gratuita para los huéspedes del hotel.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The William Vale",
+      "stars": 5,
+      "area": "Williamsburg",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor",
+          "rooftop"
+        ],
+        "lengthM": 18.3,
+        "heated": true,
+        "hours": "08:00-20:00",
+        "seasonal": "May 22 to September 7",
+        "extras": [
+          "Cabanas (surcharge)",
+          "Pool loungers",
+          "Pool umbrellas",
+          "Pool bar"
+        ],
+        "access": "Free for hotel guests; cabanas cost extra"
+      },
+      "summary_en": "Seasonal heated outdoor pool, about 60 feet long, on a rooftop deck with Manhattan views. Cabanas are available for an extra fee.",
+      "summary_es": "Piscina exterior climatizada de temporada, de unos 18 metros, en una azotea con vistas a Manhattan. Las cabañas tienen un suplemento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Brooklyn/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Brooklyn/Hotels/pool",
+        "https://www.resortpass.com/hotels/the-william-vale",
+        "https://boutiquehotels.org/hotels/the-william-vale/",
+        "https://bookonline.com/hotel/the-william-vale",
+        "https://www.hotels.com/ho556612",
+        "https://www.tripadvisor.com/Hotel_Feature-g60827-d8738248-zft6217-The_William_Vale.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Arlo Williamsburg",
+      "stars": 4,
+      "area": "Williamsburg",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": 12.2,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool bar",
+          "Rooftop deck",
+          "Smaller indoor pool",
+          "DJs on Sundays (guest reviews)"
+        ],
+        "access": "Reservation required; age limits for minors"
+      },
+      "summary_en": "Heated rooftop pool, about 40 feet long, with Manhattan views and a pool bar. Pool time must be reserved, and some reviews mention closures.",
+      "summary_es": "Piscina climatizada en la azotea, de unos 12 metros, con vistas a Manhattan y bar junto a la piscina. Hay que reservar el turno, y algunas reseñas mencionan cierres.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Brooklyn/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Brooklyn/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Brooklyn/Hotels/pool",
+        "https://www.hotwire.com/4Star-Brooklyn-Hotels.s40-0-d177851.Travel-Guide-Filter-Hotels"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Holiday Inn Brooklyn Downtown by IHG",
+      "stars": 3,
+      "area": "Downtown Brooklyn",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Steam room",
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool at this 3-star hotel, with a sauna, steam room and hot tub. Some reviews mention cleanliness issues around the pool area.",
+      "summary_es": "Piscina cubierta climatizada en este hotel de 3 estrellas, con sauna, baño de vapor y jacuzzi. Algunas reseñas señalan problemas de limpieza en la zona de la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Brooklyn/Hotels/pool-three_star",
+        "https://www.travelmyth.co.uk/Brooklyn/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "slug": "manchester-unitedkingdom",
+  "city": "Manchester",
+  "country": "United Kingdom",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "12 m indoor pool with cabanas, open to hotel guests with pre-booking.",
+  "bestReason_es": "Piscina cubierta de 12 m con cabañas, abierta a huéspedes del hotel con reserva previa.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Edwardian Manchester, A Radisson Collection Hotel",
+      "stars": 5,
+      "area": "Free Trade Hall, city centre",
+      "bookingUrl": "https://www.booking.com/hotel/gb/radissonmanchester.html",
+      "website": "https://www.radissonhotels.com/en-us/hotels/radisson-collection-edwardian-manchester",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": 12,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Cabanas",
+          "Sauna",
+          "Steam room",
+          "Hot tub"
+        ],
+        "access": "Complimentary for hotel guests, pre-booking required"
+      },
+      "summary_en": "A 12 m indoor pool in the spa floor, with cabanas, a sauna, a steam room and a hot tub. Guests get it free with pre-booking.",
+      "summary_es": "Piscina cubierta de 12 m en la planta del spa, con cabañas, sauna, baño de vapor y jacuzzi. Es gratuita para huéspedes con reserva previa.",
+      "sources": [
+        "https://www.radissonhotels.com/en-us/hotels/radisson-collection-edwardian-manchester/spa",
+        "https://www.radissonhotels.com/en-us/hotels/radisson-collection-edwardian-manchester",
+        "https://www.booking.com/hotel/gb/radissonmanchester.html",
+        "https://www.travelmyth.co.uk/Manchester/Hotels/pool-five_star",
+        "https://www.hrs.com/en/hotel/164304"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Radisson Hotel Manchester City Centre, A Verified Net Zero Hotel",
+      "stars": 4,
+      "area": "City centre",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "A heated indoor pool in the spa area. Some guests say it can get crowded at times.",
+      "summary_es": "Piscina cubierta climatizada en la zona de spa. Algunos huéspedes dicen que a veces se llena de gente.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Manchester/Hotels/pool-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "CitySuites 2 Aparthotel",
+      "stars": null,
+      "area": "New Kings Head Yard, city centre",
+      "bookingUrl": "https://www.booking.com/hotel/gb/citysuites-2.html",
+      "website": "https://www.citysuites.com/en/citysuites-2/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sun loungers",
+          "Steam room",
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "A heated indoor pool with sun loungers, a steam room and a hot tub.",
+      "summary_es": "Piscina cubierta climatizada con tumbonas, baño de vapor y jacuzzi.",
+      "sources": [
+        "https://www.booking.com/hotel/gb/citysuites-2.html",
+        "https://www.travelmyth.co.uk/Manchester/Hotels/pool",
+        "https://ae.hotels.com/ho2178991104/citysuites-two-aparthotel-salford-united-kingdom",
+        "https://www.tripadvisor.com/Hotel_Review-g187069-d23492750-Reviews-CitySuites_II-Manchester_Greater_Manchester_England.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

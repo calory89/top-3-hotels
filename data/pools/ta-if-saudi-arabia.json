@@ -1,0 +1,75 @@
+{
+  "slug": "ta-if-saudi-arabia",
+  "city": "Ta'if",
+  "country": "Saudi Arabia",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool with lifeguard cover, a children's pool and a whirlpool, listed as open 07:00 to 00:00.",
+  "bestReason_es": "Piscina cubierta climatizada, con socorrista, piscina infantil y jacuzzi, con horario de 07:00 a 00:00.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "InterContinental Taif",
+      "stars": 5,
+      "area": "Airport Road",
+      "bookingUrl": null,
+      "website": "https://www.ihg.com/intercontinental/hotels/us/en/taif/tifha/hoteldetail",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "07:00-00:00",
+        "seasonal": null,
+        "extras": [
+          "Children's pool",
+          "Whirlpool",
+          "Lifeguard on duty",
+          "Poolside loungers",
+          "Towel service"
+        ],
+        "access": "Listed daily fee of 200 SAR for the indoor pool"
+      },
+      "summary_en": "A temperature-controlled indoor pool with a lifeguard on duty, listed as open from 07:00 to midnight. A children's pool and a whirlpool are also available.",
+      "summary_es": "Piscina cubierta con temperatura controlada y socorrista, con horario de 07:00 a medianoche. También hay piscina infantil y jacuzzi.",
+      "sources": [
+        "https://www.ihg.com/intercontinental/hotels/us/en/taif/tifha/hoteldetail",
+        "https://www.ihg.com/intercontinental/hotels/gb/en/taif/tifha/hoteldetail/amenities",
+        "https://intercontinental-taif.hotel-rez.com/",
+        "https://ms.hotels.com/en/de1643863/hotels-taif-saudi-arabia/",
+        "https://www.travelweekly.com/Hotels/Taif-Saudi-Arabia/InterContinental-Taif-p50870078"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Velar Inn Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed among Ta'if hotels with an indoor pool. Pool size, hours and access could not be confirmed.",
+      "summary_es": "Aparece en los listados de hoteles de Ta'if con piscina cubierta. No se han podido confirmar el tamaño, el horario ni el acceso.",
+      "sources": [
+        "https://www.hotels-saudi-arabia.com/en/ta-if-hotels-33290/theme/pool-hotels-34/",
+        "https://www.booking.com/pool/city/sa/taif.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "slug": "mainz-germany",
+  "city": "Mainz",
+  "country": "Germany",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor pool in the spa area with sauna and whirlpool, and guest reviews that mention the pool.",
+  "bestReason_es": "Piscina cubierta en la zona spa, con sauna y jacuzzi, y opiniones de huéspedes que destacan la piscina.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hyatt Regency Mainz",
+      "stars": 5,
+      "area": "Altstadt",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Whirlpool",
+          "Sauna",
+          "Spa area"
+        ],
+        "access": "Free use of the spa area with the indoor pool"
+      },
+      "summary_en": "Indoor pool in the spa area of this Rhine-side hotel, with a whirlpool and sauna. Some guests note that there are only two pools.",
+      "summary_es": "Piscina cubierta en la zona spa de este hotel junto al Rin, con jacuzzi y sauna. Algunos huéspedes señalan que solo hay dos piscinas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Mainz/Hotels/pool",
+        "https://www.booking.com/pool/city/de/mainz.html",
+        "https://www.booking.com/fivestars/city/de/mainz.html",
+        "https://www.trip.com/hotels/mainz-hotels-list-7499/star5/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "FAVORITE Parkhotel",
+      "stars": 4,
+      "area": "Oberstadt",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Rooftop whirlpool",
+          "Sun loungers",
+          "Park setting with Rhine views"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated pool with a sauna and a rooftop whirlpool, set in a park in Oberstadt with Rhine views. Some guests find the pool small or the water cold.",
+      "summary_es": "Piscina climatizada con sauna y jacuzzi en la azotea, en un parque de Oberstadt con vistas al Rin. Algunos huéspedes la encuentran pequeña o con el agua fría.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Mainz/Hotels/pool",
+        "https://www.booking.com/pool/city/de/mainz.html",
+        "https://www.hotel.com.au/mainz/4-star-mainz-hotels-with-pool.htm",
+        "https://www.mainz-hotels.com/en/4-stars/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

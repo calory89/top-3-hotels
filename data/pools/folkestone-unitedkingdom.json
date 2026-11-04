@@ -1,0 +1,50 @@
+{
+  "slug": "folkestone-unitedkingdom",
+  "city": "Folkestone",
+  "country": "United Kingdom",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Indoor heated pool open all year, a short walk from the sandy beaches; paid per session.",
+  "bestReason_es": "Piscina cubierta y climatizada, abierta todo el año, a poca distancia de las playas de arena; se paga por sesión.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": null,
+    "standard": null,
+    "budget": {
+      "hotel": "The Grand Burstin Hotel",
+      "stars": 3,
+      "area": "Harbour",
+      "bookingUrl": "https://www.booking.com/hotel/gb/grandburstinfolkestone.html",
+      "website": "https://www.britanniahotels.com/hotels/england-south/folkestone/hotels-in-folkestone",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Open all year",
+        "extras": [
+          "Sauna",
+          "Steam room",
+          "Solarium",
+          "Fitness centre",
+          "Harbour views"
+        ],
+        "access": "Paid: 4 GBP per adult per use, 2 GBP per child per use (Booking.com)"
+      },
+      "summary_en": "Indoor heated pool, open all year, a short walk from the sandy beaches. Adults pay 4 GBP per session, while the sauna and steam room carry an extra charge.",
+      "summary_es": "Piscina cubierta y climatizada, abierta todo el año, a poca distancia de las playas de arena. Los adultos pagan 4 libras por sesión, y la sauna y el baño de vapor tienen un suplemento.",
+      "sources": [
+        "https://www.booking.com/hotel/gb/grandburstinfolkestone.en-gb.html",
+        "https://www.britanniahotels.com/hotels/england-south/folkestone/hotels-in-folkestone",
+        "https://uk.hotels.com/ho230503/grand-burstin-hotel-folkestone-folkestone-united-kingdom/",
+        "https://britannia-grand-burstin.hotelskent.com/en/",
+        "https://www.expedia.co.uk/Folkestone-Hotels-Hotels-With-Pool.0-0-d4640-tHotelswithPool.Travel-Guide-Filter-Hotels"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

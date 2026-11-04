@@ -1,0 +1,85 @@
+{
+  "slug": "riga-latvia",
+  "city": "Riga",
+  "country": "Latvia",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "16-metre indoor pool in the Kempinski spa, with saunas and a plunge pool.",
+  "bestReason_es": "Piscina cubierta de 16 metros en el spa Kempinski, con saunas y piscina de inmersión fría.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Grand Hotel Kempinski Riga",
+      "stars": 5,
+      "area": "City Centre",
+      "bookingUrl": "https://www.booking.com/hotel/lv/grand-kempinski-riga.html",
+      "website": "https://www.kempinski.com/en/grand-hotel-kempinski-riga/luxury-spa",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": 16,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Saunas",
+          "Steam room",
+          "Plunge pool",
+          "Ice fountain",
+          "Relaxation lounge"
+        ],
+        "access": "Free for hotel guests"
+      },
+      "summary_en": "A 16-metre indoor pool inside Kempinski The Spa, with saunas, a steam room and a plunge pool. Guests praise the spa and its pool.",
+      "summary_es": "Piscina cubierta de 16 metros dentro de Kempinski The Spa, con saunas, baño de vapor y piscina de inmersión fría. Los huéspedes destacan el spa y su piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Riga/Hotels/pool-five_star",
+        "https://www.booking.com/fivestars/city/lv/riga.html",
+        "https://www.kempinski.com/en/grand-hotel-kempinski-riga/luxury-spa/spa-treatments/exclusive-use-of-kempinski-the-spa",
+        "https://www.kempinski.com/en/grand-hotel-kempinski-riga/luxury-spa",
+        "https://www.booking.com/hotel/lv/grand-kempinski-riga.en-gb.html",
+        "https://www.resensespas.com/spa/kempinski-the-spa-at-gran-hotel-kempinski/"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Wellton Riverside SPA Hotel",
+      "stars": 4,
+      "area": "Old Town",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Massage pool",
+          "Jacuzzi",
+          "Cold water tub",
+          "Sauna",
+          "Cedar steam bath",
+          "Herbal sauna"
+        ],
+        "access": "Paid extra"
+      },
+      "summary_en": "Indoor spa pool with a massage pool, jacuzzi, cold tub and several saunas. Guests describe the pool as small and note that it carries an extra fee.",
+      "summary_es": "Piscina cubierta del spa con piscina de masaje, jacuzzi, bañera de agua fría y varias saunas. Los huéspedes la describen como pequeña y señalan que tiene un coste adicional.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Riga/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Riga/Hotels/pool",
+        "https://www.besthotelsriga.com/en/4-stars/",
+        "https://www.booking.com/fourstars/country/lv.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

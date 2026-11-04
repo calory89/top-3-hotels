@@ -1,0 +1,79 @@
+{
+  "slug": "hull-united-kingdom",
+  "city": "Hull",
+  "country": "United Kingdom",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool of about 15 metres with sauna, steam room and jacuzzi, free for guests.",
+  "bestReason_es": "Piscina cubierta climatizada de unos 15 metros con sauna, baño de vapor y jacuzzi, gratuita para los huéspedes.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Mercure Hull Grange Park Hotel",
+      "stars": 4,
+      "area": "Willerby",
+      "bookingUrl": null,
+      "website": "https://all.accor.com/hotel/8331/index.en.shtml",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": 15,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Steam room",
+          "Jacuzzi"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Heated indoor pool of about 15 metres in the Feel Good Health Club, with sauna, steam room and jacuzzi. Access is complimentary for guests.",
+      "summary_es": "Piscina cubierta climatizada de unos 15 metros en el Feel Good Health Club, con sauna, baño de vapor y jacuzzi. El acceso es gratuito para los huéspedes.",
+      "sources": [
+        "https://all.accor.com/hotel/8331/index.en.shtml",
+        "https://www.trivago.co.uk/en-GB/oar/mercure-hull-grange-park-hotel-kingston-upon-hull?search=100-47821",
+        "https://www.booking.com/pool/city/gb/kingston-upon-hull.en-gb.html",
+        "https://mercure-hull-grange-park.yorkshire-hotel.com/en/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Village Hotel Hull",
+      "stars": 4,
+      "area": "Priory Park",
+      "bookingUrl": null,
+      "website": "https://village-hull.yorkshire-hotel.com/en/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Steam room",
+          "Jacuzzi",
+          "Solarium"
+        ],
+        "access": "Paid: facilities fee of GBP 5 per room per night includes pool use"
+      },
+      "summary_en": "Indoor pool with sauna, steam room, jacuzzi and solarium. Pool use is included in a facilities fee of GBP 5 per room per night.",
+      "summary_es": "Piscina cubierta con sauna, baño de vapor, jacuzzi y solárium. El uso de la piscina está incluido en una tasa de instalaciones de 5 GBP por habitación y noche.",
+      "sources": [
+        "https://village-hull.yorkshire-hotel.com/en/",
+        "https://www.travelocity.com/Hull-Hotels-Village-Hotel-Hull.h2635791.Hotel-Information",
+        "https://www.booking.com/fourstars/city/gb/kingston-upon-hull.html",
+        "https://www.booking.com/pool/city/gb/kingston-upon-hull.en-gb.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

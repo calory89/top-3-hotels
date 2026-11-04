@@ -1,0 +1,106 @@
+{
+  "slug": "north-vancouver-canada",
+  "city": "North Vancouver",
+  "country": "Canada",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor 25 m lap pool with a hot tub, sauna and steam room, and views from the pool area.",
+  "bestReason_es": "Piscina cubierta de 25 m con jacuzzi, sauna y baño de vapor, y vistas desde la zona de la piscina.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Pinnacle Hotel at the Pier",
+      "stars": 4,
+      "area": "Lower Lonsdale",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "lap"
+        ],
+        "lengthM": 25,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub",
+          "Sauna",
+          "Steam room",
+          "Sun terrace"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor 25 m lap pool in a waterfront hotel, with a hot tub, sauna and steam room. Guest reviews also mention views from the pool area.",
+      "summary_es": "Piscina cubierta de 25 m en un hotel frente al agua, con jacuzzi, sauna y baño de vapor. Las opiniones de huéspedes también mencionan las vistas desde la zona de la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/North-Vancouver/Hotels/pool-five_star",
+        "https://www.expedia.com/Vancouver-Hotels-Pinnacle-Hotel-At-The-Pier.h3049471.Hotel-Information",
+        "https://www.momondo.com/hotels/north-vancouver/Pinnacle-Hotel-at-the-Pier.mhd324963.ksp",
+        "https://bookonline.com/hotel/pinnacle-hotel-at-the-pier-north-vancouver-bc"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "DoubleTree by Hilton North Vancouver",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": "https://www.doubletreenorthvan.ca/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Open year-round",
+        "extras": [
+          "Sauna",
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor heated saltwater pool next to a sauna, open all year. Guests with children often mention the pool.",
+      "summary_es": "Piscina interior de agua salada calefactada, junto a una sauna, abierta todo el año. Los huéspedes con niños suelen mencionar la piscina.",
+      "sources": [
+        "https://www.doubletreenorthvan.ca/",
+        "https://www.travelmyth.co.uk/North-Vancouver/Hotels/pool-four_star",
+        "https://www.trip.com/hotels/north-vancouver-hotel-detail-133079688/doubletree-by-hilton-north-vancouver/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Grouse Cheerful large private bedroom, bath, shared deck, pool, hot tub",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": "https://www.travelmyth.co.uk/North-Vancouver/Hotels/Grouse-Cheerful-large-private-bedroom-bath-shared-deck-pool-hot-tub_tmid5567390",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub",
+          "Shared deck"
+        ],
+        "access": null
+      },
+      "summary_en": "Private bedroom in a guest house with a shared outdoor pool and hot tub.",
+      "summary_es": "Habitación privada en una casa de huéspedes con piscina exterior compartida y jacuzzi.",
+      "sources": [
+        "https://www.travelmyth.co.uk/North-Vancouver/Hotels/pool-three_star",
+        "https://www.travelmyth.co.uk/North-Vancouver/Hotels/Grouse-Cheerful-large-private-bedroom-bath-shared-deck-pool-hot-tub_tmid5567390"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "slug": "shimla-india",
+  "city": "Shimla",
+  "country": "India",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool and infinity pool with mountain views at a 5-star resort.",
+  "bestReason_es": "Piscina cubierta climatizada y piscina infinity con vistas a las montañas, en un hotel de 5 estrellas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Wildflower Hall, An Oberoi Resort, Shimla",
+      "stars": 5,
+      "area": "Chharabra (Mashobra)",
+      "bookingUrl": "https://www.booking.com/hotel/in/wildflower-hall-shimla.html",
+      "website": "https://www.oberoihotels.com/hotels-in-shimla-wfh/",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor",
+          "infinity"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Outdoor jacuzzi",
+          "Panoramic view pool",
+          "Spa",
+          "Fitness centre"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool, outdoor pool and infinity pool, with mountain views from the pool area. Guest reviews on Travelmyth describe the pool as one of the hotel's main assets.",
+      "summary_es": "Piscina cubierta climatizada, piscina exterior y piscina infinity, con vistas a las montañas desde la zona de la piscina. Las opiniones de huéspedes en Travelmyth destacan la piscina como uno de los principales atractivos del hotel.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Shimla/Hotels/pool-five_star",
+        "https://www.booking.com/hotel/in/wildflower-hall-shimla.html",
+        "https://www.oberoihotels.com/hotels-in-shimla-wfh/",
+        "https://www.expedia.com/Shimla-Hotels-Wildflower-Hall.h902273.Hotel-Information",
+        "https://www.hotelscombined.com/Hotel/Wildflower_Hall_Shimla.htm"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Marigold Sarovar Portico Shimla",
+      "stars": 4,
+      "area": "Naldehra Road",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Full-service spa",
+          "Sauna",
+          "Fitness center",
+          "Restaurant"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool at a resort with a spa and sauna. Listed among the 4-star hotels in Shimla.",
+      "summary_es": "Piscina cubierta climatizada en un resort con spa y sauna. Aparece entre los hoteles de 4 estrellas de Shimla.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Shimla/Hotels/pool",
+        "https://www.hotelscombined.com/Place/Shimla-4-Star-Hotels.4sr.8835.ksp"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "OYO 3372 Hotel Good Luck",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Outdoor pool listed for this 3-star hotel. No further pool details were found.",
+      "summary_es": "Piscina exterior en este hotel de 3 estrellas. No se encontraron más detalles sobre la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Shimla/Hotels/pool-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

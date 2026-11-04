@@ -1,0 +1,105 @@
+{
+  "slug": "atyrau-kazakhstan",
+  "city": "Atyrau",
+  "country": "Kazakhstan",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor pool plus a seasonal rooftop pool with lap lanes.",
+  "bestReason_es": "Piscina cubierta, más una piscina en la azotea de temporada con calles para nadar.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "River Palace Hotel",
+      "stars": 5,
+      "area": "Ural River Embankment",
+      "bookingUrl": "https://www.booking.com/hotel/kz/river-palace.html",
+      "website": "https://www.hotelriverpalace.com/",
+      "pool": {
+        "kind": [
+          "indoor",
+          "rooftop",
+          "lap"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": "09:00-22:00",
+        "seasonal": "Rooftop pool May to September",
+        "extras": [
+          "Sauna",
+          "Solarium"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool in the spa, plus a seasonal outdoor rooftop pool with lap lanes. Pool access is listed from 9:00 to 22:00.",
+      "summary_es": "Piscina cubierta en el spa y piscina exterior en la azotea, de temporada, con calles para nadar. El acceso a la piscina figura de 9:00 a 22:00.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Atyrau/Hotels/pool-five_star",
+        "https://www.booking.com/fivestars/city/kz/atyrau.html",
+        "https://www.booking.com/hotel/kz/river-palace.html",
+        "https://www.hotels.com/ho1418267008/river-palace-hotel-atyrau-kazakhstan/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Infinity Plaza Hotel Block 2",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "lap"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Children's pool",
+          "Lap lanes",
+          "Fitness centre"
+        ],
+        "access": null
+      },
+      "summary_en": "Three pools in the Infinity Fitness area, including a heated indoor pool, a children's pool and lap lanes.",
+      "summary_es": "Tres piscinas en la zona de Infinity Fitness, con una piscina cubierta climatizada, una piscina infantil y calles para nadar.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Atyrau/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Atyrau/Hotels/pool",
+        "https://en.planetofhotels.com/kazakhstan/atyrau/infinity-plaza-hotel"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Chagala Residence Atyrau",
+      "stars": null,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Fitness centre"
+        ],
+        "access": null
+      },
+      "summary_en": "Aparthotel with an indoor pool and a fitness centre. Guest reviews on Travelmyth describe the pool positively.",
+      "summary_es": "Aparthotel con piscina cubierta y gimnasio. Las opiniones de huéspedes en Travelmyth describen la piscina de forma positiva.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Atyrau/Hotels/pool"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

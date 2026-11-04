@@ -1,0 +1,79 @@
+{
+  "slug": "paignton-unitedkingdom",
+  "city": "Paignton",
+  "country": "United Kingdom",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor and seasonal outdoor pools at a lodge in the Hoburne Devon Bay holiday park, with sauna and steam room access.",
+  "bestReason_es": "Piscinas cubierta y exterior de temporada en un chalet del parque Hoburne Devon Bay, con acceso a sauna y baño de vapor.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Luxury Lodge @ Hoburne Devon Bay",
+      "stars": 4,
+      "area": "Hoburne Devon Bay, Grange Road",
+      "bookingUrl": "https://www.booking.com/hotel/gb/luxury-lodge-hoburne-devon-bay.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Outdoor pool is seasonal",
+        "extras": [
+          "Sauna",
+          "Steam room",
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Lodge on the Hoburne Devon Bay holiday park with an indoor pool and a seasonal outdoor pool. Sauna, steam room and hot tub access is also listed.",
+      "summary_es": "Chalet en el parque de vacaciones Hoburne Devon Bay con piscina cubierta y piscina exterior de temporada. También figuran sauna, baño de vapor y jacuzzi.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Paignton/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/gb/luxury-lodge-hoburne-devon-bay.html",
+        "https://www.hotelsinpaignton.com/en/theme/pool-hotels-34/",
+        "https://www.top-hotels-uk.com/en/h/luxurylodgebay.html",
+        "https://www.guestreservations.com/luxury-lodge-hoburne-devon-bay/booking"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "The Queens Hotel",
+      "stars": 3,
+      "area": "Queens Road, near Paignton Beach",
+      "bookingUrl": "https://www.booking.com/hotel/gb/the-queens-paignton12.html",
+      "website": "https://queenspaignton.com/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Towels provided for pool use"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool at a 3-star hotel about 200 metres from Paignton Beach. Guests describe the pool as clean and well kept.",
+      "summary_es": "Piscina cubierta climatizada en un hotel de 3 estrellas a unos 200 metros de la playa de Paignton. Los huéspedes la describen como limpia y bien cuidada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Paignton/Hotels/pool-three_star",
+        "https://queenspaignton.com/",
+        "https://www.booking.com/hotel/gb/the-queens-paignton12.html",
+        "https://www.hotelsinpaignton.com/en/theme/pool-hotels-34/",
+        "https://www.hotelscombined.co.uk/Place/Paignton.htm"
+      ],
+      "confidence": "high",
+      "photo": null
+    }
+  }
+}

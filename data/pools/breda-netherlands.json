@@ -1,0 +1,85 @@
+{
+  "slug": "breda-netherlands",
+  "city": "Breda",
+  "country": "Netherlands",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool in the wellness area, with sauna, steam bath and hot tub, usable all year.",
+  "bestReason_es": "Piscina cubierta climatizada en la zona de bienestar, con sauna, baño de vapor y jacuzzi, disponible todo el año.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Van der Valk Hotel Breda",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/nl/princeville-breda.html",
+      "website": "https://www.vandervalkbreda.com/en",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Turkish steam bath",
+          "Hot tub",
+          "Pool bar"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor swimming pool in the wellness area, with a sauna, Turkish steam bath and hot tub. The hotel is located directly on the A16.",
+      "summary_es": "Piscina cubierta climatizada en la zona de bienestar, con sauna, baño turco de vapor y jacuzzi. El hotel está situado directamente en la A16.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Breda/Hotels/pool-four_star",
+        "https://www.booking.com/fourstars/city/nl/breda.en-gb.html",
+        "https://www.booking.com/hotel/nl/princeville-breda.html",
+        "https://www.vandervalkbreda.com/en",
+        "https://www.vandervalkbreda.com/en/facilities/fitness",
+        "https://www.visitbrabant.com/en/locations/1837386049/van-der-valk-hotel-breda",
+        "https://www.tripadvisor.com/Hotel_Feature-g188580-d1224328-zft6217-Van_der_Valk_Hotel_Breda.html"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Novotel Breda",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/nl/novotel-breda.html",
+      "website": "https://www.novotel-hotel-breda.nl",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": false,
+        "hours": null,
+        "seasonal": "June to September",
+        "extras": [
+          "Sun loungers",
+          "Pool umbrellas",
+          "Pool-view restaurant"
+        ],
+        "access": null
+      },
+      "summary_en": "Seasonal outdoor pool, open from June to September, with sun loungers and umbrellas. The hotel is on the southern edge of Breda, near a forest.",
+      "summary_es": "Piscina exterior de temporada, abierta de junio a septiembre, con tumbonas y sombrillas. El hotel está en el extremo sur de Breda, cerca de un bosque.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Breda/Hotels/pool-four_star",
+        "https://www.booking.com/fourstars/city/nl/breda.en-gb.html",
+        "https://www.booking.com/hotel/nl/novotel-breda.html",
+        "https://www.hotels.au/novotel-breda/hotel/934",
+        "https://www.expedia.co.uk/Breda-Hotels-Novotel-Breda.h934.Hotel-Information",
+        "https://www.momondo.com/hotels/breda/Novotel-Breda.mhd21039.ksp",
+        "https://www.tripadvisor.com/Hotel_Feature-g188580-d231341-zft6217-Novotel_Breda.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

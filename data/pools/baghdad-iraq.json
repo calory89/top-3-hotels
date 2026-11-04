@@ -1,0 +1,79 @@
+{
+  "slug": "baghdad-iraq",
+  "city": "Baghdad",
+  "country": "Iraq",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor and outdoor pools, both temperature-controlled, plus a full-service spa.",
+  "bestReason_es": "Piscinas cubierta y al aire libre, ambas con temperatura controlada, y spa completo.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Babylon Rotana Hotel",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa",
+          "Bar"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor and outdoor pools, both described as Olympic-size and temperature-controlled, plus a full-service spa.",
+      "summary_es": "Dos piscinas de tamaño olímpico y con temperatura controlada, una cubierta y otra al aire libre, además de un spa completo.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Baghdad/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Baghdad/Hotels/pool",
+        "https://us.trip.com/hotels/rooftop-pools/city/iq/baghdad.html",
+        "https://us.trip.com/pool/province/iq-baghdad.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Coral Palace Hotel",
+      "stars": 4,
+      "area": "Jadriya",
+      "bookingUrl": "https://www.booking.com/hotel/iq/coral-palace.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Open all year",
+        "extras": [
+          "Sauna",
+          "Steam room",
+          "Spa and wellness centre"
+        ],
+        "access": "Adults only"
+      },
+      "summary_en": "Indoor pool open all year, with a sauna, steam room and spa centre. Booking.com lists the pool as adults only.",
+      "summary_es": "Piscina cubierta abierta todo el año, con sauna, baño de vapor y centro de spa. Booking.com indica que la piscina es solo para adultos.",
+      "sources": [
+        "https://www.booking.com/hotel/iq/coral-palace.html",
+        "https://www.travelmyth.co.uk/Baghdad/Hotels/pool-four_star",
+        "https://www.readytotrip.com/hotels/Iraq/Baghd%C4%81d/coral-palace-hotel/",
+        "https://trippat.com/en/hotels/coral-palace-hotel-5026364",
+        "https://en.planetofhotels.com/iraq/baghdad/coral-palace-hotel"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

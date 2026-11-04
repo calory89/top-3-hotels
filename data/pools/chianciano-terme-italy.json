@@ -1,0 +1,112 @@
+{
+  "slug": "chianciano-terme-italy",
+  "city": "Chianciano Terme",
+  "country": "Italy",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Two indoor heated pools and an outdoor pool, with indoor pool access until 1 AM for guests.",
+  "bestReason_es": "Dos piscinas cubiertas climatizadas y una al aire libre, con acceso a la piscina cubierta hasta la 1 de la madrugada para los huéspedes.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Grand Hotel Terme & SPA - Chianciano",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "Indoor heated pool open until 01:00 (per guest reviews summary)",
+        "seasonal": null,
+        "extras": [
+          "Thermal pools",
+          "Blue lagoon pool",
+          "Three saunas",
+          "Turkish bath",
+          "Hot tub"
+        ],
+        "access": "Included for guests, no extra charge for indoor pool hours (per guest reviews summary)"
+      },
+      "summary_en": "Two indoor heated pools and one outdoor pool, plus thermal pools and a wellness centre with saunas. Reviews praise the cleanliness and long opening hours.",
+      "summary_es": "Dos piscinas cubiertas climatizadas y una piscina al aire libre, además de piscinas termales y un centro de bienestar con saunas. Las opiniones destacan la limpieza y el horario amplio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Chianciano-Terme/Hotels/pool",
+        "https://www.travelmyth.co.uk/Chianciano-Terme/Hotels/pool-four_star"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Grand Hotel Admiral Palace",
+      "stars": 4,
+      "area": "Centro",
+      "bookingUrl": "https://www.booking.com/hotel/it/grand-admiral-palace.html",
+      "website": "https://www.admiralpalace.it/",
+      "pool": {
+        "kind": [
+          "outdoor",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "Pool area closes at 17:00 (per guest reviews summary)",
+        "seasonal": null,
+        "extras": [
+          "Sunbeds",
+          "Poolside drinks and snacks",
+          "Whirlpool bathtub",
+          "Spa"
+        ],
+        "access": "Guests of the hotel (spa treatments by reservation)"
+      },
+      "summary_en": "Large outdoor pool set in a garden, plus a smaller indoor pool. Guests mention sunbeds, poolside drinks and an early closing time.",
+      "summary_es": "Piscina exterior grande en un jardín, y una piscina cubierta más pequeña. Los huéspedes mencionan las tumbonas, las bebidas junto a la piscina y el cierre temprano.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Chianciano-Terme/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Chianciano-Terme/Hotels/pool",
+        "https://www.booking.com/hotel/it/grand-admiral-palace.html",
+        "https://reserving.com/hotels/europe/italy/tuscany/siena/chianciano-terme/grand-hotel-admiral-palace"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Del Buono Wellness & Medical Spa",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/del-buono-centro-benessere.html",
+      "website": "https://www.hoteldelbuono.it/en/spa-2/",
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Panoramic views",
+          "Spa and wellness centre"
+        ],
+        "access": "Spa entrance fee of EUR 32 per person (per hotel website)"
+      },
+      "summary_en": "Rooftop pool with panoramic views, plus a countryside pool reached from the hotel. The spa has a wellness programme and entry is charged separately.",
+      "summary_es": "Piscina en la azotea con vistas panorámicas, y una piscina en el campo a la que se accede desde el hotel. El spa tiene un programa de bienestar y la entrada se cobra aparte.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Chianciano-Terme/Hotels/pool-three_star",
+        "https://www.booking.com/hotel/it/del-buono-centro-benessere.html",
+        "https://en.planetofhotels.com/italy/chianciano-terme/hotel-del-buono-centro-benessere",
+        "https://www.hoteldelbuono.it/en/spa-2/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

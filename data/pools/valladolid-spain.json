@@ -1,0 +1,75 @@
+{
+  "slug": "valladolid-spain",
+  "city": "Valladolid",
+  "country": "Spain",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool in a five-star hotel, so it can be used all year.",
+  "bestReason_es": "Piscina cubierta climatizada en un hotel de cinco estrellas, utilizable todo el año.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "AC Hotel Palacio de Santa Ana by Marriott",
+      "stars": 5,
+      "area": "Arroyo de la Encomienda",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Turkish bath",
+          "Gym"
+        ],
+        "access": null
+      },
+      "summary_en": "The property occupies a former 18th-century monastery beside the Pisuerga and has a heated indoor pool.",
+      "summary_es": "El establecimiento ocupa un antiguo monasterio del siglo XVIII junto al río Pisuerga y cuenta con piscina cubierta climatizada.",
+      "sources": [
+        "https://www.booking.com/fivestars/region/es/valladolid.html",
+        "https://nosincontournables.com/en/europe/spain/castile-and-leon/valladolid/5-star-hotels",
+        "https://www.trivago.es/es/otr/hoteles-con-piscina-valladolid-espa%C3%B1a?search=101-2%3B200-13806%3B300-658",
+        "https://destinia.com/en/hotels/europe/spain/valladolid/valladolid/ht-31795/swimming-pool",
+        "https://www.hotelescontoboganes.org/hoteles-con-piscina-en-valladolid/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Vincci Frontaura",
+      "stars": 4,
+      "area": "Zona comercial",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa with sports circuit, thermal and thermoludic areas"
+        ],
+        "access": null
+      },
+      "summary_en": "Four-star hotel in Valladolid's commercial district with an outdoor pool and a spa.",
+      "summary_es": "Hotel de cuatro estrellas en la zona comercial de Valladolid, con piscina exterior y spa.",
+      "sources": [
+        "https://www.trivago.es/es/otr/hoteles-con-piscina-valladolid-espa%C3%B1a?search=101-2%3B200-13806%3B300-658",
+        "https://www.hotelescontoboganes.org/hoteles-con-piscina-en-valladolid/",
+        "https://destinia.com/en/hotels/europe/spain/valladolid/valladolid/ht-31795/swimming-pool"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

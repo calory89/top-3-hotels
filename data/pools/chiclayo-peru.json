@@ -1,0 +1,103 @@
+{
+  "slug": "chiclayo-peru",
+  "city": "Chiclayo",
+  "country": "Peru",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Large outdoor pool that guests describe as clean, with sun loungers and poolside service.",
+  "bestReason_es": "Piscina exterior amplia y limpia según los huéspedes, con tumbonas y servicio en la piscina.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Casa Andina Select Chiclayo",
+      "stars": 4,
+      "area": "Centro",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sun loungers",
+          "Poolside service"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool that reviewers call large and clean, with sun loungers and poolside service. Some reviews mention maintenance lapses and times when the pool was under renovation or closed.",
+      "summary_es": "Piscina exterior que las reseñas describen como amplia y limpia, con tumbonas y servicio en la piscina. Algunas opiniones señalan falta de mantenimiento y periodos con la piscina en obras o cerrada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Chiclayo/Hotels/pool",
+        "https://www.travelmyth.co.uk/Chiclayo/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Chiclayo/Hotels/pool-five_star",
+        "https://www.booking.com/fourstars/city/pe/chiclayo.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Sunec Hotel",
+      "stars": 4,
+      "area": "Chiclayo",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "rooftop"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Panoramic view"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor and rooftop pool listed by Travelmyth, with a panoramic view option. No guest reviews about the pool itself were found.",
+      "summary_es": "Piscina cubierta y en la azotea según Travelmyth, con opción de vistas panorámicas. No se encontraron reseñas de huéspedes sobre la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Chiclayo/Hotels/pool",
+        "https://www.travelmyth.co.uk/Chiclayo/Hotels/pool-four_star",
+        "https://www.booking.com/fourstars/city/pe/chiclayo.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel La Posada Del Ingles",
+      "stars": 3,
+      "area": "Chiclayo",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Garden"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool set among gardens, with reviews describing the pool as large. Travelmyth also lists an indoor pool.",
+      "summary_es": "Piscina exterior entre jardines, que las reseñas describen como grande. Travelmyth también indica una piscina cubierta.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Chiclayo/Hotels/pool",
+        "https://www.travelmyth.co.uk/Chiclayo/Hotels/pool-three_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

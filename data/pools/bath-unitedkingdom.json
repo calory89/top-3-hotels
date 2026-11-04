@@ -1,0 +1,76 @@
+{
+  "slug": "bath-unitedkingdom",
+  "city": "Bath",
+  "country": "United Kingdom",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated pool plus an outdoor pool, with sauna and steam room, free for hotel guests.",
+  "bestReason_es": "Piscina interior climatizada y piscina exterior, con sauna y baño de vapor, gratuita para los huéspedes.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Bath Priory Hotel and Spa",
+      "stars": 5,
+      "area": "Weston, Bath",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Steam room",
+          "Garden spa"
+        ],
+        "access": "Complimentary for hotel guests"
+      },
+      "summary_en": "Indoor heated pool beside the gardens, with a pool-side sauna and steam pod. The hotel also has an outdoor pool.",
+      "summary_es": "Piscina interior climatizada junto a los jardines, con sauna y baño de vapor junto a la piscina. El hotel también tiene una piscina exterior.",
+      "sources": [
+        "https://www.hotels.com/de1661173-am128/pool-hotels-bath-and-vicinity-united-kingdom/",
+        "https://www.booking.com/pool/city/gb/bath.en-gb.html",
+        "https://www.tripadvisor.co.uk/Hotels-g186370-zfa3-Bath_Somerset_England-Hotels.html",
+        "https://www.expedia.co.uk/Bath-Hotels-Hotels-With-Pool.0-0-d6084496-tHotelswithPool.Travel-Guide-Filter-Hotels"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Apex City of Bath Hotel",
+      "stars": 4,
+      "area": "City centre",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa",
+          "Sauna",
+          "Steam room"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool in central Bath, with a spa, sauna and steam room. Guest reviews mention the leisure facilities.",
+      "summary_es": "Piscina interior climatizada en el centro de Bath, con spa, sauna y baño de vapor. Los comentarios de los huéspedes mencionan las instalaciones de ocio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bath/Hotels/pool-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

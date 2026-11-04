@@ -1,0 +1,112 @@
+{
+  "slug": "torremolinos-spain",
+  "city": "Torremolinos",
+  "country": "Spain",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor and outdoor pools, one heated, with lap lanes and a beachfront garden setting.",
+  "bestReason_es": "Piscinas interior y exterior, una de ellas climatizada, con calles de natación y un jardín frente a la playa.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "SOL by Meliá Torremolinos Don Pablo",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool lap lanes",
+          "Children's pool",
+          "Beachfront location",
+          "Garden",
+          "Spa area"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor and outdoor pools on the beachfront, with a heated option, lap lanes and a children's pool. Reviewers also mention the garden and the spa area.",
+      "summary_es": "Piscinas interior y exterior en primera línea de playa, con una opción climatizada, calles de natación y piscina infantil. Las opiniones también mencionan el jardín y la zona de spa.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Torremolinos/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Torremolinos/Hotels/pool",
+        "https://www.travelmyth.co.uk/Torremolinos/Hotels/five_star",
+        "https://www.andalucia.com/torremolinos/luxury/hotels.htm"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Essence Hotel Boutique",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Jacuzzi",
+          "Beach nearby"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool and jacuzzi area, a short walk from the beach. Guests praise the pool area in their reviews.",
+      "summary_es": "Piscina exterior y zona de jacuzzi, a poca distancia de la playa. Los huéspedes elogian la zona de la piscina en sus opiniones.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Torremolinos/Hotels/pool-four_star",
+        "https://www.booking.com/city/es/torremolinos.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Ritual Torremolinos - Adults Only",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor",
+          "rooftop",
+          "infinity"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Swim-up bar",
+          "Panoramic view pool",
+          "Sun terrace",
+          "Nudist spa pool",
+          "Beach nearby"
+        ],
+        "access": "Adults only"
+      },
+      "summary_en": "Adults-only hotel with several pools, including a rooftop pool and an infinity pool. Some reviewers say the pool is not heated and that sunbeds are limited.",
+      "summary_es": "Hotel solo para adultos con varias piscinas, entre ellas una en la azotea y una de borde infinito. Algunas opiniones indican que la piscina no está climatizada y que faltan tumbonas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Torremolinos/Hotels/pool-three_star",
+        "https://www.travelmyth.co.uk/Torremolinos/Hotels/pool",
+        "https://www.hotels.com/de1634280-qu4/luxury-hotels-torremolinos-spain/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "slug": "fatima-portugal",
+  "city": "Fátima",
+  "country": "Portugal",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated pool in the Dom Spa wellness centre, with sauna, Turkish bath and hot tub.",
+  "bestReason_es": "Piscina interior climatizada en el centro de bienestar Dom Spa, con sauna, baño turco y jacuzzi.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Dom Goncalo & Spa",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pt/hotel-dom-goncalo-spa.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Turkish bath",
+          "Hot tub",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool in the Dom Spa wellness centre, with sauna, Turkish bath and hot tub. A guest review mentions a reservation system for the pool and spa.",
+      "summary_es": "Piscina interior climatizada en el centro de bienestar Dom Spa, con sauna, baño turco y jacuzzi. Una reseña de huésped menciona un sistema de reserva para la piscina y el spa.",
+      "sources": [
+        "https://www.booking.com/hotel/pt/hotel-dom-goncalo-spa.html",
+        "https://www.hotelscombined.com/Hotel/Hotel_Dom_Goncalo_Spa.htm",
+        "https://www.hotels.com/ho271210/dom-goncalo-hotel-spa-fatima-portugal/",
+        "https://www.kayak.pt/Fatima-Hoteis_Luxo.Hlu.43245.hotel.ksp",
+        "https://www.queroviajarmais.com/hoteis-em-fatima-em-portugal/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Essence Inn Marianos Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pt/marianos-sapso-paulo.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": "Included in the room rate, subject to availability and prior booking"
+      },
+      "summary_en": "Indoor heated pool, included in the room rate subject to availability and prior booking. The hotel also has two bars.",
+      "summary_es": "Piscina interior climatizada, incluida en la tarifa de la habitación sujeta a disponibilidad y reserva previa. El hotel tiene además dos bares.",
+      "sources": [
+        "https://www.booking.com/hotel/pt/marianos-sapso-paulo.html",
+        "https://www.hotels.com/ho720144288/essence-inn-marianos-fatima-portugal/",
+        "https://www.google.com/travel/hotels/entity/ChoIsono4vDDtqawARoNL2cvMTFjMjA5MnhqNxAB?ei=U6OEadTnNPKHtvkP2-WjqAc&sa=X&ei=d7mHaZjxOYOzrcUP8-6f8QQ&ei=QeuHaYSKB9nlrcUP35rzaA&ei=bCmIaYKnFNnlrcUPnczx2AI&ved=2ahUKEwiCjcXQnsmSAxXZcqsCHR1mHCsQkdkIegUIBBD7AQ",
+        "https://www.trivago.com/en-US/odr/hotels-f%C3%A1tima-portugal?search=200-31734"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Rosa Mística by Umbral",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Seasonal (dates not stated)",
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Seasonal outdoor pool. The hotel is an 8-minute walk from the Sanctuary of Our Lady of Fatima.",
+      "summary_es": "Piscina exterior de temporada. El hotel está a 8 minutos a pie del Santuario de Nuestra Señora de Fátima.",
+      "sources": [
+        "https://www.trivago.com/en-US/odr/hotels-f%C3%A1tima-portugal?search=200-31734",
+        "https://www.hotelscombined.com/Place/Fatima.htm"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

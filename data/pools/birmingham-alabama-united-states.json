@@ -1,0 +1,108 @@
+{
+  "slug": "birmingham-alabama-united-states",
+  "city": "Birmingham, Alabama",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated rooftop plunge pool with skyline views, shaded by umbrellas and cabanas, with posted hours of 5 a.m. to 9 p.m.",
+  "bestReason_es": "Piscina climatizada tipo plunge en la azotea, con vistas al skyline, sombrillas y cabañas, y horario de 5 a. m. a 9 p. m.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "The Westin Birmingham",
+      "stars": 4,
+      "area": "Uptown",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "plunge"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "05:00-21:00",
+        "seasonal": null,
+        "extras": [
+          "Cabanas",
+          "Umbrellas",
+          "Chaise lounges",
+          "Room service to the pool",
+          "Views of the downtown skyline"
+        ],
+        "access": null
+      },
+      "summary_en": "A heated rooftop plunge pool with 360-degree downtown skyline views. Umbrellas and cabanas provide shade, and the pool is 3.5 feet deep.",
+      "summary_es": "Piscina de tipo plunge climatizada en la azotea, con vistas de 360 grados al centro. Tiene sombrillas y cabañas, y mide 3,5 pies de profundidad.",
+      "sources": [
+        "https://travel.usnews.com/hotels/review-the_westin_birmingham-birmingham-alabama-131624/",
+        "https://www.travelmyth.com/Birmingham-Jefferson/Hotels/heated_pool",
+        "https://www.hotels.com/de1440841-am128/pool-hotels-birmingham-alabama/",
+        "https://www.marriott.com/en-us/destinations/united-states/alabama/birmingham/pool-hotels.mi",
+        "https://www.reservations.com/Hotels/birmingham-alabama/class/luxury"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Renaissance Birmingham Ross Bridge Golf Resort & Spa",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Waterslide"
+        ],
+        "access": null
+      },
+      "summary_en": "Has both an indoor pool and an outdoor pool, plus a waterslide. It is part of a golf resort.",
+      "summary_es": "Cuenta con una piscina cubierta y otra al aire libre, además de un tobogán acuático. Forma parte de un complejo de golf.",
+      "sources": [
+        "https://www.hotels.com/de1440841-am128/pool-hotels-birmingham-alabama/"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Drury Inn & Suites Birmingham Grandview",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub",
+          "Pool hoist for accessibility"
+        ],
+        "access": null
+      },
+      "summary_en": "Offers an indoor pool and an outdoor pool, with a hot tub and a pool hoist for guests who need help getting in.",
+      "summary_es": "Ofrece una piscina cubierta y otra al aire libre, con jacuzzi y elevador de piscina para huéspedes que necesitan ayuda para entrar.",
+      "sources": [
+        "https://www.hotels.com/de1440841-am128/pool-hotels-birmingham-alabama/",
+        "https://www.expedia.com/Birmingham-Hotels-Hotels-With-Indoor-Pool.0-0-d602981-tHotelswithIndoorPool.Travel-Guide-Filter-Hotels",
+        "https://www.orbitz.com/Birmingham-Hotels-Hotels-With-Indoor-Pools.0-0-d602981-tHotelswithIndoorPool.Travel-Guide-Filter-Hotels"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

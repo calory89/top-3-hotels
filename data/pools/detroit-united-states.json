@@ -1,0 +1,106 @@
+{
+  "slug": "detroit-united-states",
+  "city": "Detroit",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor infinity-edge pool with cabana seating and a spa area in downtown Detroit, open to guests from 9:00 AM to 9:00 PM.",
+  "bestReason_es": "Piscina cubierta de borde infinito con camas de cabaña y zona de spa en el centro de Detroit, abierta a huéspedes de 9:00 a 21:00.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "MGM Grand Detroit",
+      "stars": 4,
+      "area": "Downtown",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "infinity"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": "09:00-21:00",
+        "seasonal": null,
+        "extras": [
+          "Cabana sofa seating",
+          "Hot tub",
+          "Steam room",
+          "Sauna"
+        ],
+        "access": "Included in the resort fee of USD 27.84 per night; guests must be 14 or older, with ages 14 to 17 accompanied by an adult"
+      },
+      "summary_en": "Indoor infinity-edge pool inside the on-site spa, with cabana seating, a hot tub, a steam room and a sauna. Pool access runs from 9:00 AM to 9:00 PM and is covered by the resort fee.",
+      "summary_es": "Piscina cubierta de borde infinito dentro del spa del hotel, con camas de cabaña, jacuzzi, baño de vapor y sauna. El acceso va de 9:00 a 21:00 y está incluido en la tarifa de servicio.",
+      "sources": [
+        "https://www.booking.com/pool/city/us/detroit.html",
+        "https://www.momondo.com/hotels/Detroit-Hotels_Pool.Hpo.27725.hotel.ksp",
+        "https://www.trip.com/hotels/star4/city/us/detroit.html",
+        "https://www.super.com/travel/hotels/mgm-grand-detroit-detroit/YjB1qLBl",
+        "https://www.travelocity.com/Detroit-Hotels-MGM-Grand-Detroit.h1705854.Hotel-Information",
+        "https://www.playmichigan.com/retail/mgm-grand-detroit/",
+        "https://www.priceline.com/hotel-deals/en-us/P3000009942/H8949105/mgm-grand-detroit.ssp"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "The Westin Book Cadillac Detroit",
+      "stars": 4,
+      "area": "Downtown",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool lap lanes"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool with lap lanes in downtown Detroit. Guests can use it for laps as part of the hotel's fitness options.",
+      "summary_es": "Piscina cubierta climatizada con calles para nadar en el centro de Detroit. Los huéspedes pueden usarla para hacer largos junto a las demás instalaciones de fitness del hotel.",
+      "sources": [
+        "https://www.travelmyth.com/Detroit/Hotels/pool-four_star",
+        "https://www.hotels.com/de1538574-am128/pool-hotels-detroit-michigan/",
+        "https://www.booking.com/fourstars/city/us/detroit.html",
+        "https://www.trip.com/hotels/star4/city/us/detroit.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Courtyard by Marriott Detroit Downtown",
+      "stars": 3,
+      "area": "Downtown",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Large indoor pool at a downtown Detroit Courtyard by Marriott, listed as heated.",
+      "summary_es": "Gran piscina cubierta en un Courtyard by Marriott del centro de Detroit, indicada como climatizada.",
+      "sources": [
+        "https://www.booking.com/pool/city/us/detroit.html",
+        "https://www.travelmyth.co.uk/Detroit/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

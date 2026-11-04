@@ -1,0 +1,110 @@
+{
+  "slug": "hyeres-france",
+  "city": "Hyères",
+  "country": "France",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Heated indoor saltwater pool with a skylight, next to a thalasso spa on the Giens peninsula.",
+  "bestReason_es": "Piscina interior de agua salada climatizada con tragaluz, junto a un centro de talasoterapia en la península de Giens.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Le Hameau Des Pesquiers Ecolodge & Spa, Curio Collection By Hilton",
+      "stars": 5,
+      "area": "Route de Giens, Hyères",
+      "bookingUrl": "https://www.booking.com/hotel/fr/le-hameau-des-pesquiers-ecolodge-curio-collection-by-hilton.html",
+      "website": "https://lespesquiers.com/en/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa Nuxe",
+          "Hammam",
+          "Sauna",
+          "Private hot tub in some rooms"
+        ],
+        "access": "Included in the stay for guests"
+      },
+      "summary_en": "Indoor pool within the Spa Nuxe area, included for hotel guests. Sauna and hammam are also available at the spa.",
+      "summary_es": "Piscina cubierta dentro de la zona del spa Nuxe, incluida para los huéspedes. El spa también ofrece sauna y hammam.",
+      "sources": [
+        "https://lespesquiers.com/en/",
+        "https://le-hameau-des-pesquiers-ecolodge-curio-collection-by-hilton.cotedazur-hotels.com/en/",
+        "https://www.staycation.co/en/hotels/ecolodge-le-hameau-des-pesquiers-1724",
+        "https://www.booking.com/hotel/fr/le-hameau-des-pesquiers-ecolodge-curio-collection-by-hilton.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Le Lodge des Îles d'Or",
+      "stars": 4,
+      "area": "Hyères",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Seasonal",
+        "extras": [
+          "Restaurant",
+          "Bar",
+          "Garden"
+        ],
+        "access": null
+      },
+      "summary_en": "Seasonal outdoor swimming pool in a garden setting, with a restaurant and bar on site.",
+      "summary_es": "Piscina exterior de temporada en un entorno ajardinado, con restaurante y bar en el hotel.",
+      "sources": [
+        "https://www.booking.com/luxury/city/fr/hyeres.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "ibis Hyères Plage Thalassa",
+      "stars": 3,
+      "area": "Giens Peninsula, La Capte",
+      "bookingUrl": null,
+      "website": "https://ibisthalassaplage.hotelhyeres.com/en/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "08:30-19:00",
+        "seasonal": null,
+        "extras": [
+          "Saltwater pool",
+          "Skylight",
+          "Hammam",
+          "Steam room",
+          "Thalasso spa"
+        ],
+        "access": "Hammam and indoor pool included in the reservation"
+      },
+      "summary_en": "Heated indoor saltwater pool with a skylight, next to a thalasso spa on the Giens peninsula. Guests also mention the pool in reviews.",
+      "summary_es": "Piscina interior de agua salada climatizada con tragaluz, junto a un centro de talasoterapia en la península de Giens. Varios huéspedes destacan la piscina en sus opiniones.",
+      "sources": [
+        "https://ibisthalassaplage.hotelhyeres.com/en/",
+        "https://www.google.com.jm/travel/hotels/entity/CgoIqKuH6JHG9LQrEAE",
+        "https://www.hotels.com/ho1031168/ibis-hyeres-plage-thalassa-hyeres-france/",
+        "https://reserving.com/hotels/europe/france/provence-alpes-cote-d-azur/var/hyeres/ibis-hyeres-plage-thalassa",
+        "https://www.tripadvisor.com/Hotel_Review-g187226-d197326-Reviews-Ibis_Hyeres_Plage_Thalassa-Hyeres_French_Riviera_Cote_d_Azur_Provence_Alpes_Cote_d_Azur.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

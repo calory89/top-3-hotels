@@ -1,0 +1,107 @@
+{
+  "slug": "victoria-canada",
+  "city": "Victoria",
+  "country": "Canada",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Three heated outdoor mineral pools on the Salish Sea shore, open year-round to overnight guests and pool pass holders.",
+  "bestReason_es": "Tres piscinas minerales exteriores climatizadas junto al mar, abiertas todo el año para huéspedes que se alojan y para quienes compran pase.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Oak Bay Beach Hotel",
+      "stars": 5,
+      "area": "South Oak Bay",
+      "bookingUrl": "https://www.booking.com/hotel/ca/oak-bay-beach.html",
+      "website": "https://www.oakbaybeachhotel.com/",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Open year-round",
+        "extras": [
+          "Two hot tubs",
+          "Stargazing sauna",
+          "Poolside food and beverage service"
+        ],
+        "access": "Overnight hotel guests and spa guests, or with a standalone pool pass; 16 and older"
+      },
+      "summary_en": "Three heated outdoor mineral pools sit on the edge of the Salish Sea and stay open all year. Hot tubs and a sauna are included on the pool deck.",
+      "summary_es": "Tres piscinas minerales exteriores climatizadas se sitúan junto al mar y permanecen abiertas todo el año. El recinto incluye jacuzzis y sauna.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Victoria/Hotels/pool-five_star",
+        "https://www.oakbaybeachhotel.com/relax/mineral-pools/",
+        "https://www.booking.com/hotel/ca/oak-bay-beach.html",
+        "https://www.booking.com/fivestars/city/ca/victoria.html"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Coast Victoria Hotel & Marina by APA",
+      "stars": 4,
+      "area": "Victoria Harbour waterfront",
+      "bookingUrl": null,
+      "website": "https://www.coasthotels.com/coast-victoria-hotel-and-marina-by-apa",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": "06:00-23:00",
+        "seasonal": "Open year-round",
+        "extras": [
+          "Whirlpool",
+          "Sauna",
+          "Fitness centre"
+        ],
+        "access": null
+      },
+      "summary_en": "An indoor and outdoor pool overlooks the harbour, with a whirlpool and sauna on site. Reviewers praise the pool area's setting.",
+      "summary_es": "Una piscina interior y exterior tiene vistas al puerto, con jacuzzi y sauna en el hotel. Los huéspedes destacan la ubicación de la zona de piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Victoria/Hotels/pool-four_star",
+        "https://www.coasthotels.com/coast-victoria-hotel-and-marina-by-apa",
+        "https://www.hotels.com/ho127248",
+        "https://www.hoteltonight.com/hotel/coast-victoria-harbourside-hotel-marina-in-victoria-bc",
+        "https://www.tripadvisor.com/Hotel_Feature-g154945-d182577-zft6217-Coast_Victoria_Hotel_Marina_by_APA.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Days Inn by Wyndham Victoria Uptown",
+      "stars": 3,
+      "area": "Uptown",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Exercise room"
+        ],
+        "access": null
+      },
+      "summary_en": "An indoor heated pool with a sauna and exercise room. Reviewers mention the water temperature and an occasional chlorine smell.",
+      "summary_es": "Piscina interior climatizada con sauna y sala de ejercicio. Algunos huéspedes mencionan la temperatura del agua y un olor ocasional a cloro.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Victoria/Hotels/pool-three_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

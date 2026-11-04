@@ -1,0 +1,110 @@
+{
+  "slug": "santa-fe-united-states",
+  "city": "Santa Fe",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Heated rooftop pool with mountain views and cabanas, at a 4-star hotel in downtown Santa Fe.",
+  "bestReason_es": "Piscina climatizada en la azotea con vistas a las montañas y cabañas, en un hotel de 4 estrellas en el centro de Santa Fe.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Inn of Five Graces",
+      "stars": 5,
+      "area": "Historic district",
+      "bookingUrl": "https://www.booking.com/hotel/us/the-inn-of-five-graces.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor",
+          "plunge"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool bar"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated outdoor pool with a pool bar, listed by Travelmyth and Booking.com. The inn sits in Santa Fe's historic district.",
+      "summary_es": "Piscina exterior climatizada con bar de piscina, según Travelmyth y Booking.com. El hotel está en el distrito histórico de Santa Fe.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Santa-Fe/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Santa-Fe/Hotels/pool",
+        "https://www.booking.com/fivestars/city/us/santa-fe.html",
+        "https://www.booking.com/hotel/us/the-inn-of-five-graces.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Eldorado Hotel and Spa",
+      "stars": 4,
+      "area": "Downtown",
+      "bookingUrl": "https://www.booking.com/hotel/us/eldorado-and-spa.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Cabanas",
+          "Sun loungers",
+          "Umbrellas",
+          "Hot tubs"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated rooftop pool with mountain views, with cabanas, sun loungers and umbrellas. The hotel is a short walk from the Santa Fe Plaza.",
+      "summary_es": "Piscina climatizada en la azotea con vistas a las montañas, con cabañas, tumbonas y sombrillas. El hotel está a poca distancia a pie de la Plaza de Santa Fe.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Santa-Fe/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Santa-Fe/Hotels/pool",
+        "https://expedia.com/affiliate/cbqRxNB",
+        "https://www.booking.com/hotel/us/eldorado-and-spa.html",
+        "https://www.booking.com/reviews/us/hotel/eldorado-and-spa.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hyatt Place Santa Fe",
+      "stars": 3,
+      "area": "Southside",
+      "bookingUrl": "https://www.booking.com/hotel/us/cerrillos-road-santa-fe.html",
+      "website": "https://www.hyatt.com/hyatt-place/en-US/safzs-hyatt-place-santa-fe",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool that can be used all year, with a hot tub on the property. Reviews mention the pool's extended opening hours.",
+      "summary_es": "Piscina cubierta climatizada, utilizable todo el año, con jacuzzi en el hotel. Las reseñas mencionan un horario de apertura amplio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Santa-Fe/Hotels/pool-three_star",
+        "https://www.travelmyth.co.uk/Santa-Fe/Hotels/pool",
+        "https://www.booking.com/hotel/us/cerrillos-road-santa-fe.html",
+        "https://www.expedia.com/Santa-Fe-Hotels-Hyatt-Place-Santa-Fe.h3551403.Hotel-Information",
+        "https://bookonline.com/hotel/hyatt-place-santa-fe"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

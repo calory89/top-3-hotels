@@ -1,0 +1,105 @@
+{
+  "slug": "reno-united-states",
+  "city": "Reno",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor atrium pool open year-round, plus an outdoor whirlpool and a seasonal outdoor pool with cabanas.",
+  "bestReason_es": "Piscina interior tipo atrio abierta todo el año, con jacuzzi exterior y una piscina exterior con cabañas en temporada.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Atlantis Casino Resort Spa",
+      "stars": 4,
+      "area": "South Reno, Virginia Street",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Second outdoor pool with cabanas is seasonal",
+        "extras": [
+          "Whirlpool",
+          "Sun loungers",
+          "Cabanas at the seasonal outdoor pool"
+        ],
+        "access": "Included in the resort fee of USD 45.20 per night"
+      },
+      "summary_en": "Indoor atrium pool open year-round, with an outdoor whirlpool. A second outdoor pool with cabanas operates seasonally.",
+      "summary_es": "Piscina interior tipo atrio abierta todo el año, con jacuzzi exterior. Una segunda piscina exterior con cabañas funciona solo en temporada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Reno/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Reno/Hotels/pool-five_star",
+        "https://travel.usnews.com/hotels/review-atlantis_casino_resort_spa-reno-nevada-71347/",
+        "https://www.travelocity.com/es/Reno-Hoteles-Atlantis-Casino-Resort-Spa.h15566.Opiniones-Hotel",
+        "https://us.trip.com/hotels/reno-hotel-detail-2865114/atlantis-casino-resort-spa/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Peppermill Resort Spa Casino",
+      "stars": 4,
+      "area": "South Virginia Street",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Upper deck pool, cabanas and pool bar are seasonal; lower deck pool is open year-round",
+        "extras": [
+          "Hot tubs",
+          "Cabanas (surcharge)",
+          "Pool bar",
+          "Pool umbrellas"
+        ],
+        "access": null
+      },
+      "summary_en": "Two heated outdoor pools, with the lower deck open year-round. The upper deck pool, cabanas and pool bar run seasonally.",
+      "summary_es": "Dos piscinas exteriores climatizadas: la inferior abre todo el año y la superior, con cabañas y bar, funciona en temporada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Reno/Hotels/pool-four_star",
+        "https://travel.usnews.com/hotels/review-peppermill_resort_spa_casino-reno-nevada-71349/",
+        "https://viatravelers.com/hotels/peppermill-resort-spa-casino/",
+        "https://www.travelocity.com/es/Reno-Hoteles-Peppermill-Resort-Spa-Casino.h1915301.Opiniones-Hotel"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hampton Inn & Suites - Reno West, NV",
+      "stars": 3,
+      "area": "Reno West",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Indoor pool at this three-star hotel in Reno West.",
+      "summary_es": "Piscina cubierta en este hotel de tres estrellas en Reno West.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Reno/Hotels/pool-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

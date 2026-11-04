@@ -1,0 +1,110 @@
+{
+  "slug": "salou-spain",
+  "city": "Salou",
+  "country": "Spain",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Heated rooftop pool with views of the port, covered in winter and open air in summer.",
+  "bestReason_es": "Piscina en la azotea climatizada, cubierta en invierno y al aire libre en verano, con vistas al puerto.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "PortAventura Hotel Lucy's Mansion - Includes unlimited access & Express wristband to PortAventura Park & Ferrari Land",
+      "stars": 5,
+      "area": "PortAventura",
+      "bookingUrl": "https://www.booking.com/hotel/es/lucy-s-mansion.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": false,
+        "hours": null,
+        "seasonal": "Seasonal, months not published",
+        "extras": [
+          "Pool water slide",
+          "Water park access"
+        ],
+        "access": null
+      },
+      "summary_en": "Seasonal outdoor pool at a hotel inside PortAventura Park, listed with a pool water slide. Hotel guests get park access included.",
+      "summary_es": "Piscina exterior de temporada en un hotel dentro del PortAventura Park, con tobogán acuático. Los huéspedes tienen acceso incluido al parque.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Salou/Hotels/pool-five_star",
+        "https://www.hotels.com/ho490148/portaventura-hotel-lucy-s-mansion-park-tickets-included-salou-spain/",
+        "https://www.hotel.info/en/hotel/410056",
+        "https://www.booking.com/hotel/es/lucy-s-mansion.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Num Hotel",
+      "stars": 4,
+      "area": "Salou City Centre",
+      "bookingUrl": "https://www.booking.com/hotel/es/regentearagon.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Jacuzzi",
+          "Sun loungers",
+          "Spa with sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated rooftop pool, covered in winter and open air in summer, with views of the port. Some guests describe the pool as small.",
+      "summary_es": "Piscina en la azotea climatizada, cubierta en invierno y al aire libre en verano, con vistas al puerto. Algunos huéspedes la describen como pequeña.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Salou/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/es/regentearagon.html",
+        "https://num.hotelscatalonia.net/en/",
+        "https://www.tripadvisor.com/Hotel_Review-g562814-d234583-Reviews-Num_Hotel-Salou_Costa_Dorada_Province_of_Tarragona_Catalonia.html",
+        "https://us.trip.com/hotels/reus-hotel-detail-3153429/num-hotel/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "4R Salou Park Resort II",
+      "stars": 3,
+      "area": "Capellans",
+      "bookingUrl": "https://www.booking.com/hotel/es/4-r-salou-park-resort-ii.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool and an outdoor pool, with spa and sauna facilities. Reviews note there is no lifeguard and the pool closes early.",
+      "summary_es": "Piscina interior climatizada y piscina exterior, con spa y sauna. Las opiniones señalan que no hay socorrista y que la piscina cierra temprano.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Salou/Hotels/pool-three_star",
+        "https://www.hotels.com/ho357381/4r-salou-park-resort-ii-salou-spain/",
+        "https://www.booking.com/hotel/es/4-r-salou-park-resort-ii.html",
+        "https://4rparkresortii.atsalouhotels.com/en/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

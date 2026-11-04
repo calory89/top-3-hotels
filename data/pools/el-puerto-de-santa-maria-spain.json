@@ -1,0 +1,77 @@
+{
+  "slug": "el-puerto-de-santa-maria-spain",
+  "city": "El Puerto de Santa María",
+  "country": "Spain",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Heated indoor pool plus an outdoor pool, a children's pool and a pool bar, on the Valdelagrana beachfront.",
+  "bestReason_es": "Piscina cubierta climatizada y piscina exterior, además de piscina infantil y bar junto a la piscina, en el frente de playa de Valdelagrana.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Soho Boutique Duques de Medinaceli",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Seasonal",
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Five-star hotel with a seasonal outdoor swimming pool. Other pool details are not published in the sources found.",
+      "summary_es": "Hotel de cinco estrellas con piscina exterior de temporada. Las fuentes consultadas no publican más detalles sobre la piscina.",
+      "sources": [
+        "https://www.hotelscombined.com/Place/El_Puerto_de_Santa_Maria.htm",
+        "https://www.top-hotels-es.com/en/el-puerto-de-santa-maria-hotels-19348/5-stars/"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Puerto Bahía & Spa",
+      "stars": 4,
+      "area": "Valdelagrana",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Indoor and outdoor pools are both listed as seasonal",
+        "extras": [
+          "Children's pool",
+          "Pool bar",
+          "Hot tub",
+          "Jacuzzi",
+          "Plunge pool"
+        ],
+        "access": "Indoor pool carries an extra charge"
+      },
+      "summary_en": "Hotel with a heated indoor pool and an outdoor pool, plus a children's pool and a pool bar. The indoor pool is an extra-cost option and one guest review mentions the pool opening late in the day.",
+      "summary_es": "Hotel con piscina cubierta climatizada y piscina exterior, además de piscina infantil y bar junto a la piscina. La piscina cubierta tiene un coste adicional y una reseña menciona que la piscina abrió tarde.",
+      "sources": [
+        "https://www.kayak.ie/El-Puerto-de-Santa-Maria-Hotels-Hotel-Puertobahia-Spa.79445.ksp",
+        "https://www.hotels.com/ho315384/hotel-puertobahia-spa-el-puerto-de-santa-maria-spain/",
+        "https://puertobahia-spa.hotels-costadelaluz.net/en/",
+        "https://www.lastminute.com/hotels/spain/el-puerto-de-santa-maria/hotel-puertobahia-spa_hid-649468",
+        "https://reserving.com/hotels/europe/spain/andalusia/cadiz/el-puerto-de-santa-maria/hotel-puerto-bahia-spa",
+        "https://www.amimir.com/en/hoteles/3824-puertobahia-hotel-and-spa/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

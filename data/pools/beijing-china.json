@@ -1,0 +1,107 @@
+{
+  "slug": "beijing-china",
+  "city": "Beijing",
+  "country": "China",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "25-metre indoor infinity pool on the 78th floor with city views, free for hotel guests.",
+  "bestReason_es": "Piscina infinita cubierta de 25 metros en la planta 78, con vistas a la ciudad y gratuita para huéspedes.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "China World Summit Wing, Beijing",
+      "stars": 5,
+      "area": "Chaoyang",
+      "bookingUrl": "https://www.booking.com/hotel/cn/china-world-summit-wing.html",
+      "website": "https://m.en.worldsummitwingbeijing.cn/",
+      "pool": {
+        "kind": [
+          "indoor",
+          "infinity"
+        ],
+        "lengthM": 25,
+        "heated": true,
+        "hours": "06:00-23:00",
+        "seasonal": null,
+        "extras": [
+          "Jacuzzi",
+          "Sauna",
+          "Steam room",
+          "Gym",
+          "Spa (CHI, The Spa)"
+        ],
+        "access": "Free for hotel guests"
+      },
+      "summary_en": "A 25-metre indoor, temperature-controlled infinity pool on the 78th floor overlooking the city. Jacuzzi, sauna and steam rooms are nearby.",
+      "summary_es": "Piscina infinita cubierta de 25 metros, con temperatura controlada, en la planta 78 con vistas a la ciudad. Cerca hay jacuzzi, sauna y baño de vapor.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Beijing/Hotels/pool-five_star",
+        "https://www.booking.com/hotel/cn/china-world-summit-wing.html",
+        "https://www.cwtc.com/en/gmdjd.html",
+        "https://whatahotel.com/hotels/3008/china-world-summit-wing.html",
+        "https://www.hotel.info/en/hotel/451945",
+        "https://m.en.worldsummitwingbeijing.cn/"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Metropark Lido Hotel Beijing",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool listed for this 4-star hotel in Beijing's business area.",
+      "summary_es": "Piscina interior climatizada en este hotel de 4 estrellas situado en una zona de negocios de Pekín.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Beijing/Hotels/pool-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Beijing Summer Palace Hotel",
+      "stars": 3,
+      "area": "Haidian",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": 25,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub",
+          "Sauna",
+          "Spa and wellness centre"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool with a hot tub and sauna, in a historic area near the Summer Palace.",
+      "summary_es": "Piscina cubierta climatizada con jacuzzi y sauna, en una zona histórica cerca del Palacio de Verano.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Beijing/Hotels/pool-three_star",
+        "https://www.tripadvisor.com/Hotel_Review-g294212-d1846201-Reviews-Aman_Summer_Palace-Beijing.html",
+        "https://www.audleytravel.com/us/china/accommodation/the-aman-at-summer-palace",
+        "https://aman-at-summer-palace-beijing.hotels-beijing-ch.com/en/"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

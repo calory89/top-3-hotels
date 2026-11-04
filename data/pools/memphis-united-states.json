@@ -1,0 +1,102 @@
+{
+  "slug": "memphis-united-states",
+  "city": "Memphis",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated pool open daily from 7 a.m. to 7 p.m., with a sauna, steam room and hot tub nearby.",
+  "bestReason_es": "Piscina cubierta climatizada abierta a diario de 7:00 a 19:00, con sauna, baño de vapor y jacuzzi cercanos.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "The Peabody Memphis",
+      "stars": 4,
+      "area": "Downtown",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "07:00-19:00",
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Steam room",
+          "Hot tub",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool open from 7 a.m. to 7 p.m. A hot tub, steam room and sauna are located nearby.",
+      "summary_es": "Piscina cubierta climatizada abierta de 7:00 a 19:00. Cerca hay jacuzzi, baño de vapor y sauna.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Memphis/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Memphis/Hotels/pool",
+        "https://www.travelmag.com/this-tennessee-hotel-marches-ducks-down-a-red-carpet-to-its-lobby-fountain-every-day-0ab8d753/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "DoubleTree by Hilton Memphis",
+      "stars": 4,
+      "area": "Poplar Avenue (East Memphis)",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Indoor and outdoor pool connected"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool connected to an outdoor pool. Guests describe the pool area as popular with families.",
+      "summary_es": "Piscina interior climatizada conectada a una piscina exterior. Los huéspedes describen la zona como muy popular entre familias.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Memphis/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Memphis/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Holiday Inn & Suites Memphis - Wolfchase Galleria by IHG",
+      "stars": 3,
+      "area": "Wolfchase Galleria",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Family pool area"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool that families use often. Some reviews mention crowding and maintenance problems.",
+      "summary_es": "Piscina cubierta climatizada muy usada por familias. Algunas reseñas mencionan aglomeraciones y problemas de mantenimiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Memphis/Hotels/pool-three_star",
+        "https://www.travelmyth.co.uk/Memphis/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

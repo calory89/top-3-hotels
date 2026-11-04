@@ -1,0 +1,70 @@
+{
+  "slug": "bowling-green-united-states",
+  "city": "Bowling Green",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Indoor heated pool that families use often, according to Travelmyth guest review summaries.",
+  "bestReason_es": "Piscina cubierta climatizada que las familias usan con frecuencia, según los resúmenes de reseñas de Travelmyth.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Embassy Suites By Hilton Bowling Green",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Travelmyth lists an indoor pool at this 4-star hotel. No pool-specific details or hours were found in the sources.",
+      "summary_es": "Travelmyth indica que este hotel de 4 estrellas tiene piscina cubierta. No se encontraron detalles específicos de la piscina ni horarios en las fuentes.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bowling-Green/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Bowling-Green/Hotels/pool",
+        "https://www.travelmyth.co.uk/Bowling-Green/Hotels/pool-five_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Comfort Suites Bowling Green Southeast",
+      "stars": 2.5,
+      "area": "Southeast Bowling Green",
+      "bookingUrl": "https://www.booking.com/hotel/us/comfort-suites-bowling-green.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Fitness center"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool that guest reviews describe as popular with families. The hotel also has a fitness center.",
+      "summary_es": "Piscina cubierta climatizada que las reseñas de huéspedes describen como muy popular entre las familias. El hotel también cuenta con gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bowling-Green/Hotels/pool-four_star",
+        "https://www.travelocity.com/Bowling-Green-Hotels-Comfort-Suites.h27336063.Hotel-Information",
+        "https://www.booking.com/hotel/us/comfort-suites-bowling-green.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

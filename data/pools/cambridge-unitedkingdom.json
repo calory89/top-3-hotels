@@ -1,0 +1,78 @@
+{
+  "slug": "cambridge-unitedkingdom",
+  "city": "Cambridge",
+  "country": "United Kingdom",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "15-metre indoor pool with lap lanes, open from 6:30 to 21:00 according to a travel blog.",
+  "bestReason_es": "Piscina cubierta de 15 metros con calles para nado, abierta de 6:30 a 21:00 según un blog de viajes.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Holiday Inn Cambridge by IHG",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "lap"
+        ],
+        "lengthM": 15,
+        "heated": null,
+        "hours": "06:30-21:00",
+        "seasonal": null,
+        "extras": [
+          "Jacuzzi",
+          "Sauna",
+          "Steam room",
+          "Play area by the pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor 15-metre pool with lap lanes, part of the hotel's leisure club. Guests mention the jacuzzi, sauna and steam rooms, though some reported the pool closed for refurbishment or maintenance.",
+      "summary_es": "Piscina cubierta de 15 metros con calles para nado, dentro del club de bienestar del hotel. Los huéspedes mencionan el jacuzzi, la sauna y los baños de vapor, aunque algunos encontraron la piscina cerrada por reformas o mantenimiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cambridge/Hotels/pool",
+        "https://www.travelmyth.co.uk/Cambridge/Hotels/pool-four_star",
+        "https://flipflopsincluded.com/hotels-in-cambridge-with-a-pool/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Graduate by Hilton Cambridge",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "Kids 10:00-18:00; adults 06:30-10:00 and 18:00-21:30",
+        "seasonal": null,
+        "extras": [
+          "Hot tub",
+          "Sauna",
+          "Steam room"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool overlooking the River Cam, with a hot tub, sauna and steam room. Guest reviews praise the pool, though a few mention minor cleanliness issues.",
+      "summary_es": "Piscina cubierta climatizada con vistas al río Cam, con jacuzzi, sauna y baño de vapor. Las opiniones de los huéspedes elogian la piscina, aunque algunos mencionan pequeños problemas de limpieza.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cambridge/Hotels/pool",
+        "https://www.travelmyth.co.uk/Cambridge/Hotels/pool-four_star",
+        "https://flipflopsincluded.com/hotels-in-cambridge-with-a-pool/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

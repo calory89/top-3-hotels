@@ -1,0 +1,113 @@
+{
+  "slug": "bournemouth-united-kingdom",
+  "city": "Bournemouth",
+  "country": "United Kingdom",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated outdoor pool with sea views, plus a heated 15m indoor pool in the spa.",
+  "bestReason_es": "Piscina exterior climatizada con vistas al mar y una piscina cubierta climatizada de 15 m en el spa.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "THE NICI Bournemouth",
+      "stars": 5,
+      "area": "West Cliff",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "08:00-20:00",
+        "seasonal": "April to October (outdoor pool)",
+        "extras": [
+          "Heated 15m indoor pool",
+          "Hydrotherapy pool",
+          "Poolside food and drink service",
+          "Steam room",
+          "Aromatherapy sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated outdoor pool overlooking the sea, open April to October from 8am to 8pm. A 15m heated indoor pool and a hydrotherapy pool sit inside the spa. Some reviews mention cleanliness issues around the outdoor pool area.",
+      "summary_es": "Piscina exterior climatizada con vistas al mar, abierta de abril a octubre de 8:00 a 20:00. El spa cuenta con una piscina cubierta climatizada de 15 m y una piscina de hidroterapia. Algunas opiniones mencionan problemas de limpieza en la zona de la piscina exterior.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bournemouth/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Bournemouth/Hotels/pool",
+        "https://www.booking.com/fivestars/city/gb/bournemouth.html",
+        "https://thenici.bournemouthehotel.com/en/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Bournemouth West Cliff Hotel & Spa",
+      "stars": 4,
+      "area": "West Cliff",
+      "bookingUrl": "https://www.booking.com/hotel/gb/hallmark-west-cliff.html",
+      "website": "https://bournemouthwestcliffhotel.co.uk/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Free-form indoor pool in the spa",
+          "Jacuzzi",
+          "Sauna",
+          "Steam room",
+          "Sun loungers and umbrellas"
+        ],
+        "access": "Spa facilities carry an extra charge (per guest reviews)"
+      },
+      "summary_en": "Two indoor pools: one on the ground floor under a skylit atrium and one in the spa with a free-form shape. The spa area also has a jacuzzi, sauna and steam room. Guests describe the pools as basic and in need of refurbishment in places.",
+      "summary_es": "Dos piscinas cubiertas: una en la planta baja bajo un atrio con luz natural y otra en el spa, de forma irregular. El área del spa incluye jacuzzi, sauna y baño de vapor. Algunos huéspedes consideran que las piscinas son sencillas y necesitan renovación.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bournemouth/Hotels/pool",
+        "https://bournemouthwestcliffhotel.co.uk/",
+        "https://www.booking.com/hotel/gb/hallmark-west-cliff.html",
+        "https://www.booking.com/reviews/gb/hotel/hallmark-west-cliff.en-gb.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Suncliff Hotel - OCEANA COLLECTION",
+      "stars": 3,
+      "area": "East Cliff",
+      "bookingUrl": "https://www.booking.com/hotel/gb/suncliffhotel.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Mini gym",
+          "Day spa"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Heated indoor pool in the leisure complex, free for guests along with a sauna and mini gym. Guests can also use the outdoor pools at neighbouring Oceana hotels.",
+      "summary_es": "Piscina cubierta climatizada en el complejo de ocio, gratuita para los huéspedes, con sauna y gimnasio pequeño. Los clientes también pueden usar las piscinas exteriores de los hoteles Oceana vecinos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bournemouth/Hotels/pool-three_star",
+        "https://www.booking.com/hotel/gb/suncliffhotel.html",
+        "https://www.booking.com/reviews/gb/hotel/suncliffhotel.en-gb.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

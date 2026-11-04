@@ -1,0 +1,111 @@
+{
+  "slug": "amalfi-italy",
+  "city": "Amalfi",
+  "country": "Italy",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated infinity pool built into the cliff above the sea, reached by the hotel's glass elevators.",
+  "bestReason_es": "Piscina infinita climatizada integrada en el acantilado sobre el mar, a la que se accede con los ascensores de cristal del hotel.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Santa Caterina",
+      "stars": 5,
+      "area": "Amalfi (Via S.S. Amalfitana)",
+      "bookingUrl": "https://www.booking.com/hotel/it/santa-caterina-amalfi.html",
+      "website": "https://www.hotelsantacaterina.it/en/",
+      "pool": {
+        "kind": [
+          "infinity",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sun loungers and umbrellas",
+          "Private beach access",
+          "Spa and sauna nearby"
+        ],
+        "access": "For hotel guests"
+      },
+      "summary_en": "Infinity pool built into the rock over the sea, with sun loungers and umbrellas. Guests reach it and the private beach below by glass elevator.",
+      "summary_es": "Piscina infinita integrada en la roca sobre el mar, con tumbonas y sombrillas. Los huéspedes llegan a ella y a la playa privada de abajo en ascensor de cristal.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Amalfi/Hotels/pool-five_star",
+        "https://www.booking.com/hotel/it/santa-caterina-amalfi.html",
+        "https://www.hotelsantacaterina.it/en/",
+        "https://www.fivestaralliance.com/luxury-hotels/amalfi-coast/santa-caterina"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Marina Riviera",
+      "stars": 4,
+      "area": "Amalfi seafront",
+      "bookingUrl": "https://www.booking.com/hotel/it/marina-riviera.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool bar",
+          "Sun loungers",
+          "Sunset views"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop pool with sun loungers and a pool bar, overlooking the town and the sea. The hotel sits on Amalfi's seafront promenade.",
+      "summary_es": "Piscina en la azotea con tumbonas y bar de piscina, con vistas a la localidad y al mar. El hotel está en el paseo marítimo de Amalfi.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Amalfi/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/it/marina-riviera.html",
+        "https://fi.hotels.com/es/ho239072/hotel-marina-riviera-amalfi-italia",
+        "https://marina-riviera.amalfitophotels.com/en/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Tenuta dell'Al.Ma.",
+      "stars": 3,
+      "area": "Pogerola (Salita Spinale)",
+      "bookingUrl": null,
+      "website": "https://tenutadellalma.it/en/",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Seasonal, reopens in May according to the listing",
+        "extras": [
+          "Sun terrace",
+          "Sun loungers",
+          "Pool with a view"
+        ],
+        "access": "For guests"
+      },
+      "summary_en": "Seasonal outdoor pool with a sun terrace and views over the Amalfi coast. It is a 3-star guest house with six rooms.",
+      "summary_es": "Piscina exterior de temporada con solárium y vistas a la costa de Amalfi. Es una casa de huéspedes de 3 estrellas con seis habitaciones.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Amalfi/Hotels/pool-three_star",
+        "https://tenutadellalma.it/en/",
+        "https://tenuta-dellal-ma.amalfitophotels.com/en/",
+        "https://www.bedandbreakfast.eu/en/a/19AgvnUbpL3i/tenuta-dellalma"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "slug": "katowice-poland",
+  "city": "Katowice",
+  "country": "Poland",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Heated indoor pool with lap lanes, jacuzzi and sauna, included in the room rate.",
+  "bestReason_es": "Piscina cubierta climatizada con calles para nadar, jacuzzi y sauna, incluida en la tarifa de la habitación.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Monopol",
+      "stars": 5,
+      "area": "Centre",
+      "bookingUrl": "https://www.booking.com/hotel/pl/hotelmonopolkatowice.html",
+      "website": "https://monopolkatowice.hotel.com.pl/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Dry sauna",
+          "Spa and wellness centre",
+          "Patio with bar"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Indoor pool and dry sauna in the wellness area of this central hotel. Guests describe the pool as small, sometimes crowded, and without a jacuzzi.",
+      "summary_es": "Piscina cubierta y sauna seca en la zona de bienestar de este hotel céntrico. Los huéspedes la describen como pequeña, a veces llena y sin jacuzzi.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Katowice/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Katowice/Hotels/pool",
+        "https://www.booking.com/hotel/pl/hotelmonopolkatowice.html",
+        "https://monopolkatowice.hotel.com.pl/",
+        "https://hotel.com.pl/en/hotel/hotel-monopol-katowice"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Novotel Katowice Centrum",
+      "stars": 4,
+      "area": "Centre",
+      "bookingUrl": "https://www.booking.com/hotel/pl/novotelkatowicecentrumkatowice.html",
+      "website": "https://novotelcentrum.katowicewhotel.com/en/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Jacuzzi",
+          "Towels and robes"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool with sauna and jacuzzi in the In Balance leisure centre. Guests mention a small pool, cool water and limited opening hours.",
+      "summary_es": "Piscina cubierta con sauna y jacuzzi en el centro de ocio In Balance. Los huéspedes mencionan que es pequeña, que el agua está fría y que tiene un horario limitado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Katowice/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/pl/novotelkatowicecentrumkatowice.html",
+        "https://novotelcentrum.katowicewhotel.com/en/",
+        "https://maps.apple.com/place?place-id=IB216226F2A9FABAE"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Bażantowo Sport",
+      "stars": 3,
+      "area": "South Katowice",
+      "bookingUrl": "https://www.booking.com/hotel/pl/baa1-4antowo-sport.html",
+      "website": "https://bazantowo.pl/sport/",
+      "pool": {
+        "kind": [
+          "indoor",
+          "lap"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Jacuzzi",
+          "Sauna",
+          "Salt cave in spa area"
+        ],
+        "access": "Included in room price"
+      },
+      "summary_en": "Heated indoor pool with lap lanes, plus a jacuzzi and sauna, included in the room rate. Some guests find the pool smaller than expected, and it is unavailable at certain times around midday.",
+      "summary_es": "Piscina cubierta climatizada con calles para nadar, además de jacuzzi y sauna, incluida en la tarifa de la habitación. Algunos huéspedes la encuentran más pequeña de lo esperado y en ocasiones no está disponible hacia el mediodía.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Katowice/Hotels/pool-three_star",
+        "https://www.booking.com/hotel/pl/baa1-4antowo-sport.html",
+        "https://bazantowo.pl/sport/",
+        "https://www.booking.com/reviews/pl/hotel/baa1-4antowo-sport.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

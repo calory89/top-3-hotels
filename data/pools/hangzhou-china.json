@@ -1,0 +1,93 @@
+{
+  "slug": "hangzhou-china",
+  "city": "Hangzhou",
+  "country": "China",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor 25 m pool at a 5-star hotel in the downtown Kerry Centre complex.",
+  "bestReason_es": "Piscina cubierta climatizada de 25 m en un hotel de 5 estrellas en el centro, junto al complejo Kerry Centre.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Midtown Shangri-La, Hangzhou",
+      "stars": 5,
+      "area": "Downtown (Kerry Centre, Yan'an Road)",
+      "bookingUrl": null,
+      "website": "https://www.shangri-la.com/hangzhou/midtownshangrila/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": 25,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub",
+          "Steam room",
+          "Spa",
+          "Gym"
+        ],
+        "access": "Available to hotel guests"
+      },
+      "summary_en": "Heated indoor 25 m pool in the health club, next to a spa and gym. The hotel is attached to the Kerry Centre mall.",
+      "summary_es": "Piscina cubierta climatizada de 25 m en el club de salud, junto a un spa y un gimnasio. El hotel está unido al centro comercial Kerry Centre.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Hangzhou/Hotels/pool-five_star",
+        "https://www.shangri-la.com/hangzhou/midtownshangrila/",
+        "https://www.tripadvisor.com/Hotel_Feature-g298559-d9758604-zft6217-Midtown_Shangri_La_Hangzhou.html",
+        "https://www.momondo.com/hotels/hangzhou/Midtown-Shangri-La-Hangzhou.mhd2627910.ksp",
+        "https://midtownshangrilahangzhou.cityhotel.org/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Dc Hotel Hangzhou CBD, Part of JDV by Hyatt",
+      "stars": 4,
+      "area": "CBD business district",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": null,
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Heated pool at a 4-star hotel in the central business district, about 1.4 km from West Lake Culture Square.",
+      "summary_es": "Piscina climatizada en un hotel de 4 estrellas en el distrito empresarial central, a unos 1,4 km de West Lake Culture Square.",
+      "sources": [
+        "https://www.hangzhouhotel.net/en/theme/pool-hotels-34/"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "East King Business Hotel Hangzhou",
+      "stars": 3,
+      "area": "West Lake Hubin district",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": null,
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "3-star business hotel in the West Lake Hubin district with a swimming pool.",
+      "summary_es": "Hotel de negocios de 3 estrellas en el distrito de Hubin, junto al lago Oeste, con piscina.",
+      "sources": [
+        "https://www.hotelsinhangzhou.net/en/"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

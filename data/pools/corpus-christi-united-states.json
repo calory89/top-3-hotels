@@ -1,0 +1,104 @@
+{
+  "slug": "corpus-christi-united-states",
+  "city": "Corpus Christi",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor and outdoor pool with a pool bar, on Corpus Christi Bay near the marina.",
+  "bestReason_es": "Piscina climatizada, cubierta y exterior, con bar de piscina, junto a la bahía y la marina de Corpus Christi.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Omni Corpus Christi Hotel",
+      "stars": 4,
+      "area": "Marina / Corpus Christi Bay",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "Closes 22:00 (per guest reviews)",
+        "seasonal": null,
+        "extras": [
+          "Pool bar",
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor and outdoor pool with a pool bar, located on the bay. Guest reviews describe the pool as small and note a 22:00 closing time.",
+      "summary_es": "Piscina climatizada, cubierta y exterior, con bar de piscina, junto a la bahía. Según las reseñas de huéspedes, es pequeña y cierra a las 22:00.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Corpus-Christi/Hotels/pool",
+        "https://www.travelmyth.co.uk/Corpus-Christi/Hotels/pool-four_star",
+        "https://www.booking.com/fourstars/city/us/corpus-christi.html",
+        "https://hotelswithfourstars.com/corpus-christi/",
+        "https://www.corpuschristi-hotels.com/en/4-stars/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "DoubleTree by Hilton Corpus Christi Beachfront",
+      "stars": 4,
+      "area": "Beachfront",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Swim-up bar",
+          "Kids pool",
+          "Jacuzzi"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor beachfront pool with ocean views, a swim-up bar, a kids pool and a jacuzzi. Guests report closures during construction and maintenance work.",
+      "summary_es": "Piscina exterior junto a la playa, con vistas al océano, bar con acceso desde el agua, piscina infantil y jacuzzi. Algunos huéspedes mencionan cierres por obras y mantenimiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Corpus-Christi/Hotels/pool-four_star",
+        "https://www.booking.com/fourstars/city/us/corpus-christi.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Embassy Suites Corpus Christi",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool with a hot tub, popular with families. Some reviews mention occasional maintenance and temperature issues.",
+      "summary_es": "Piscina cubierta climatizada con jacuzzi, popular entre las familias. Algunas reseñas mencionan problemas ocasionales de mantenimiento y temperatura.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Corpus-Christi/Hotels/pool-three_star",
+        "https://www.travelmyth.co.uk/Corpus-Christi/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

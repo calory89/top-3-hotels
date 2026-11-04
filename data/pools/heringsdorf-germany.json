@@ -1,0 +1,73 @@
+{
+  "slug": "heringsdorf-germany",
+  "city": "Heringsdorf",
+  "country": "Germany",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated outdoor pool and hydrotherapy pool in a spa directly on the beach.",
+  "bestReason_es": "Piscina exterior climatizada y piscina de hidroterapia en un spa junto a la playa.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Steigenberger Grandhotel & Spa Heringsdorf",
+      "stars": 5,
+      "area": "Heringsdorf Beach",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa",
+          "Hydrotherapy pool",
+          "Gym",
+          "Sauna",
+          "Steam room",
+          "Solarium"
+        ],
+        "access": null
+      },
+      "summary_en": "Guests of this beachfront hotel can use a heated outdoor pool and a hydrotherapy pool within the spa area. One listing also mentions an indoor pool.",
+      "summary_es": "Los huéspedes de este hotel junto a la playa pueden usar una piscina exterior climatizada y una piscina de hidroterapia en la zona del spa. Una ficha también menciona una piscina cubierta.",
+      "sources": [
+        "https://www.booking.com/fivestars/region/de/usedomer-kaiserbader.html",
+        "https://heringsdorf.fivestarhotels.guide/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Strandhotel Heringsdorf",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "The hotel's outdoor brine pool is named after a water temperature of 30 degrees. No opening hours or access details were found.",
+      "summary_es": "La piscina exterior de agua salina del hotel lleva en su nombre una temperatura del agua de 30 grados. No se encontraron horarios ni datos de acceso.",
+      "sources": [
+        "https://www.heringsdorf-hotels.com/en/"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

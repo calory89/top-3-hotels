@@ -1,0 +1,106 @@
+{
+  "slug": "gubbio-italy",
+  "city": "Gubbio",
+  "country": "Italy",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated pool up to 20 m long with lap lanes and a children's pool, open all year.",
+  "bestReason_es": "Piscina interior climatizada de hasta 20 m, con calles de natación y piscina infantil, abierta todo el año.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Park Hotel Ai Cappuccini",
+      "stars": 4,
+      "area": "Historic district",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": 20,
+        "heated": true,
+        "hours": "09:30-13:00, 15:30-20:00",
+        "seasonal": "Indoor pool open all year; outdoor pool in summer months",
+        "extras": [
+          "Pool bar",
+          "Jacuzzi",
+          "Lap lanes",
+          "Children's pool",
+          "Pool fountain",
+          "Sauna",
+          "Sun loungers"
+        ],
+        "access": "Included in the price for guests; some spa pools are paid"
+      },
+      "summary_en": "Indoor heated pool up to 20 m long, with lap lanes, a children's pool and a pool bar. Open all year.",
+      "summary_es": "Piscina interior climatizada de hasta 20 m, con calles de natación, piscina infantil y bar junto a la piscina. Abierta todo el año.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Gubbio/Hotels/pool",
+        "https://www.travelmyth.co.uk/Gubbio/Hotels/pool-four_star",
+        "https://www.icastelli.net/en/park-hotel-ai-cappuccini",
+        "https://ie.hotels.com/ho280834/park-hotel-ai-cappuccini-gubbio-italy"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Altra Meta b&b",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Outdoor pool, with a private pool listed as an option, at this bed and breakfast.",
+      "summary_es": "Piscina exterior, con opción de piscina privada, en este B&B.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Gubbio/Hotels/pool-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Villa Montegranelli",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Summer",
+        "extras": [
+          "Whirlpool tub",
+          "Fountain jets",
+          "Garden setting",
+          "Sun loungers"
+        ],
+        "access": null
+      },
+      "summary_en": "Summer outdoor pool in a garden with views over Gubbio, plus a whirlpool tub and fountain jets.",
+      "summary_es": "Piscina exterior de verano en un jardín, con vistas sobre Gubbio, jacuzzi y chorros de fuente.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Gubbio/Hotels/pool",
+        "https://www.travelmyth.co.uk/Gubbio/Hotels/pool-three_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

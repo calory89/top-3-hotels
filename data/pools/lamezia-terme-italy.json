@@ -1,0 +1,104 @@
+{
+  "slug": "lamezia-terme-italy",
+  "city": "Lamezia Terme",
+  "country": "Italy",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Outdoor pool in a garden setting, praised in guest reviews, with an extra charge for access.",
+  "bestReason_es": "Piscina exterior en un jardín, elogiada en las opiniones de huéspedes, con cargo adicional para el acceso.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Villa Grumolara & Spa",
+      "stars": 4,
+      "area": "Località Mura di Grasso",
+      "bookingUrl": "https://www.booking.com/hotel/it/villa-grumolara.html",
+      "website": "https://www.villagrumolara.it/en/index",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Private pool option",
+          "Garden setting",
+          "Spa and wellness centre"
+        ],
+        "access": "Extra cost for pool access"
+      },
+      "summary_en": "Outdoor pool in a garden setting, with a private pool option and a spa. Travelmyth guest review summaries praise the pool area, and pool access carries an extra fee.",
+      "summary_es": "Piscina exterior en un jardín, con opción de piscina privada y spa. Los resúmenes de opiniones de Travelmyth elogian la zona de la piscina, y el acceso tiene un coste extra.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Lamezia-Terme/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Lamezia-Terme/Hotels/pool",
+        "https://www.booking.com/hotel/it/villa-grumolara.en-gb.html",
+        "https://www.expedia.com/Lamezia-Terme-Hotels-Villa-Grumolara-Srls.h96829743.Hotel-Information",
+        "https://www.hotels21.com/italy/lamezia-terme/villa-grumolara-spa",
+        "https://www.villagrumolara.it/en/index"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "THotel Lamezia",
+      "stars": 4,
+      "area": "Località Garrubbe",
+      "bookingUrl": "https://www.booking.com/hotel/it/t-lamezia.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa",
+          "Hillside setting"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor swimming pool in a hillside setting, with a spa listed among its main amenities. Guest reviews on the pool itself were not found.",
+      "summary_es": "Piscina exterior en un entorno de colinas, con spa entre sus servicios principales. No se encontraron opiniones específicas sobre la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Lamezia-Terme/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/it/t-lamezia.html",
+        "https://www.booking.com/fourstars/city/it/nicastro.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Fattoria Il Laghetto",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/fattoriaillaghetto.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Indoor pool, described on Booking.com as a pool with a view. The property is a bed and breakfast.",
+      "summary_es": "Piscina cubierta, descrita en Booking.com como piscina con vistas. El alojamiento es un bed and breakfast.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Lamezia-Terme/Hotels/pool-three_star",
+        "https://www.booking.com/hotel/it/fattoriaillaghetto.html",
+        "https://en.planetofhotels.com/italy/lamezia-terme/fattoria-il-laghetto"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "slug": "dinard-france",
+  "city": "Dinard",
+  "country": "France",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool with bay views and massage jets, usable all year.",
+  "bestReason_es": "Piscina cubierta climatizada con vistas a la bahía y chorros de hidromasaje, disponible todo el año.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hôtel Barrière Le Grand Hôtel Dinard",
+      "stars": 5,
+      "area": "Seafront",
+      "bookingUrl": "https://www.booking.com/hotel/fr/grand-barriere.html",
+      "website": "https://www.hotelsbarriere.com/en/dinard/le-grand-hotel-dinard",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Hammam",
+          "Massage jets",
+          "Sun loungers"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool heated to 29°C, with massage jets and panoramic views of Saint-Malo Bay. Listed as open all year.",
+      "summary_es": "Piscina cubierta climatizada a 29 °C, con chorros de masaje y vistas panorámicas a la bahía de Saint-Malo. Figura como abierta todo el año.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Dinard/Hotels/pool-five_star",
+        "https://www.travelmyth.com/Dinard/Hotels/Hotel-Barriere-Le-Grand-Hotel-Dinard_tmid121662",
+        "https://www.booking.com/hotel/fr/grand-barriere.html",
+        "https://www.hotelsbarriere.com/en/dinard/le-grand-hotel-dinard"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Emeria Dinard Thalasso Spa",
+      "stars": 4,
+      "area": "Avenue du Château Hébert, seafront",
+      "bookingUrl": "https://www.booking.com/hotel/fr/thalassa-dinard.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "08:00-20:00",
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Hammam",
+          "Hydromassage"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor saltwater pool and an outdoor heated seawater pool, within a thalassotherapy spa with sea views. The hotel reopened in April 2024 after renovation.",
+      "summary_es": "Piscina interior de agua salada y piscina exterior climatizada de agua de mar, dentro de un centro de talasoterapia con vistas al mar. El hotel reabrió en abril de 2024 tras una reforma.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Dinard/Hotels/pool",
+        "https://www.booking.com/hotel/fr/thalassa-dinard.html",
+        "https://www.travelocity.com/Rennes-Hotels-Novotel-Thalassa-Dinard-Spa-Experience.h9315.Hotel-Information",
+        "https://www.trip.com/hotels/dinard-hotel-detail-3163816/emeria-dinard-thalasso-spa/",
+        "https://www.hotels.com/ho196213/emeria-dinard-hotel-thalasso-spa-dinard-france/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "A n n e x e",
+      "stars": 3,
+      "area": "Dinard",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Bed and breakfast in Dinard with an outdoor pool. Listed by Travelmyth as a 3-star property.",
+      "summary_es": "Bed and breakfast en Dinard con piscina exterior. Travelmyth lo recoge como alojamiento de 3 estrellas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Dinard/Hotels/pool-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

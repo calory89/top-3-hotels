@@ -1,0 +1,102 @@
+{
+  "slug": "delray-beach-united-states",
+  "city": "Delray Beach",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Four outdoor pools plus a pool at its private beach club.",
+  "bestReason_es": "Cuatro piscinas al aire libre y una piscina en su club de playa privado.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Seagate Hotel, Golf & Beach Club, Autograph Collection",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Private beach club pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Offers four outdoor pools. A separate pool sits at its private beach club.",
+      "summary_es": "Cuenta con cuatro piscinas al aire libre. Una piscina adicional se encuentra en su club de playa privado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Delray-Beach/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Delray-Beach/Hotels/pool"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hyatt Place Delray Beach",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Poolside rooftop setting"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Rooftop pool that guests describe as large, clean and heated. Some reviews mention dated furniture and limited shade.",
+      "summary_es": "Piscina en la azotea que los huéspedes describen como amplia, limpia y climatizada. Algunas reseñas señalan mobiliario anticuado y poca sombra.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Delray-Beach/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Delray-Beach/Hotels/pool"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Crane's Beach House Boutique Hotel & Luxury Villas",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/crane-39-s-beachhouse-amp-tiki-bar.html",
+      "website": "http://cranesbeachhouse.com/",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Tiki bar",
+          "Shaded seating",
+          "Tropical garden setting"
+        ],
+        "access": null
+      },
+      "summary_en": "Two saltwater pools set in a tropical garden, with a tiki bar nearby. Reviewers describe the pools as well kept and rarely crowded.",
+      "summary_es": "Dos piscinas de agua salada en un jardín tropical, con un bar tiki cercano. Las reseñas describen las piscinas como bien cuidadas y rara vez llenas de gente.",
+      "sources": [
+        "https://www.booking.com/hotel/us/crane-39-s-beachhouse-amp-tiki-bar.html",
+        "https://www.kayak.com/Delray-Beach-Hotels-Crane-s-Beach-House-Boutique-Hotel-Luxury-Villas.27410.ksp",
+        "https://www.momondo.com/hotels/delray-beach/Crane-s-Beach-House-Boutique-Hotel-Luxury-Villas.mhd27410.ksp",
+        "https://www.travelmyth.co.uk/Delray-Beach/Hotels/pool-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

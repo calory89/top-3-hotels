@@ -1,0 +1,104 @@
+{
+  "slug": "spokane-united-states",
+  "city": "Spokane",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated pool with a whirlpool and spa, open daily from 5 a.m. to 10 p.m.",
+  "bestReason_es": "Piscina cubierta climatizada con jacuzzi y spa, abierta todos los días de 5:00 a 22:00.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Davenport Hotel, Autograph Collection",
+      "stars": 4,
+      "area": "Downtown Spokane",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "05:00-22:00",
+        "seasonal": "Year-round (indoor)",
+        "extras": [
+          "Whirlpool",
+          "Spa",
+          "Adjacent 24-hour fitness center"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool open daily from 5 a.m. to 10 p.m., next to a whirlpool and the hotel spa. Located in downtown Spokane.",
+      "summary_es": "Piscina cubierta climatizada abierta todos los días de 5:00 a 22:00, junto a un jacuzzi y el spa del hotel. Situada en el centro de Spokane.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Spokane/Hotels/pool-four_star",
+        "https://travel.usnews.com/hotels/review-the_historic_davenport_autograph_collection-spokane-washington-81224/",
+        "https://www.expedia.com/Spokane-Hotels-The-Historic-Davenport.h890637.Hotel-Information",
+        "https://davenport-hotel-spokane.h-rez.com/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "The Davenport Tower, Autograph Collection",
+      "stars": 4,
+      "area": "Downtown Spokane",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub",
+          "Fitness center"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool and hot tub on the ground floor, close to the fitness center. Some reviews say the pool is not heated.",
+      "summary_es": "Piscina cubierta y jacuzzi en la planta baja, cerca del gimnasio. Algunas reseñas indican que la piscina no está climatizada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Spokane/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Spokane/Hotels/pool",
+        "https://travel.usnews.com/hotels/spokane_wa/n-downtown-spokane/"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Oxford Suites Spokane Downtown",
+      "stars": 3,
+      "area": "Downtown Spokane, along the Spokane River",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Year-round (indoor)",
+        "extras": [
+          "Hot tub",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool with a hot tub and sauna, in a riverside downtown setting. Guests say the pool can feel cold at times.",
+      "summary_es": "Piscina cubierta climatizada con jacuzzi y sauna, en una zona céntrica junto al río. Algunos huéspedes dicen que a veces el agua está fría.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Spokane/Hotels/pool-three_star",
+        "https://www.travelmyth.co.uk/Spokane/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

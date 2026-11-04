@@ -1,0 +1,107 @@
+{
+  "slug": "kandy-srilanka",
+  "city": "Kandy",
+  "country": "Sri Lanka",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Infinity pool listed at 50 m, open all year with lifeguard supervision.",
+  "bestReason_es": "Piscina infinita de 50 m según la ficha, abierta todo el año con socorrista.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Kings Pavilion Luxury Hotel",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "infinity",
+          "outdoor"
+        ],
+        "lengthM": 50,
+        "heated": null,
+        "hours": "07:00-18:00",
+        "seasonal": "All year",
+        "extras": [
+          "Lifeguard supervision",
+          "Sunbeds",
+          "Umbrellas",
+          "Showers",
+          "Towels"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor infinity pool listed at 50 m long, open all year from 07:00 to 18:00 with lifeguard supervision. The pool is accessible to people with disabilities according to the hotel questionnaire.",
+      "summary_es": "Piscina infinita al aire libre de 50 m de largo según la ficha, abierta todo el año de 07:00 a 18:00 con socorrista. Según el cuestionario del hotel, es accesible para personas con discapacidad.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Kandy/Hotels/pool",
+        "https://www.travelmyth.co.uk/Kandy/Hotels/pool-five_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Radisson Hotel Kandy",
+      "stars": 4,
+      "area": "Near the city centre",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool bar",
+          "Panoramic city views"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop pool with views over the city centre and lake, next to a rooftop bar. Guest reviews say the pool is smaller than it looks in photos.",
+      "summary_es": "Piscina en la azotea con vistas al centro de la ciudad y al lago, junto a un bar en la azotea. Las reseñas indican que es más pequeña de lo que parece en las fotos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Kandy/Hotels/pool",
+        "https://www.travelmyth.co.uk/Kandy/Hotels/pool-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Sky Lodge",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "infinity",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Panoramic view",
+          "Garden",
+          "Shared lounge"
+        ],
+        "access": null
+      },
+      "summary_en": "Infinity pool with panoramic views, alongside an outdoor swimming pool in a garden setting. Free private parking is available.",
+      "summary_es": "Piscina infinita con vistas panorámicas, junto a una piscina al aire libre en un jardín. Hay aparcamiento privado gratuito.",
+      "sources": [
+        "https://www.travelmyth.com/Kandy/Hotels/infinity_pool-three_star",
+        "https://www.booking.com/threestars/city/lk/kandy.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

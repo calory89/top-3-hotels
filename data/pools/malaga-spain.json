@@ -1,0 +1,101 @@
+{
+  "slug": "malaga-spain",
+  "city": "Málaga",
+  "country": "Spain",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Rooftop pool in central Málaga, with a sauna and mineral-spring facilities on site.",
+  "bestReason_es": "Piscina en la azotea del centro de Málaga, con sauna e instalaciones de aguas minerales.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Vincci Selección Posada del Patio",
+      "stars": 5,
+      "area": "Malaga Centro",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Therapeutic mineral springs",
+          "Pool loungers",
+          "Pool umbrellas"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop swimming pool in the centre of Málaga. The hotel also offers a sauna and mineral-spring treatments.",
+      "summary_es": "Piscina en la azotea en el centro de Málaga. El hotel también ofrece sauna y tratamientos con aguas minerales.",
+      "sources": [
+        "https://www.booking.com/fivestars/city/es/malaga.html",
+        "https://www.booking.com/fivestars/city/es/malaga.en-gb.html",
+        "https://www.hotels.com/nh1907092-am128/pool-hotels-in-malaga-centro-malaga-spain/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "AC Hotel Málaga Palacio by Marriott",
+      "stars": 4,
+      "area": "Centro, between Málaga Cathedral and Paseo del Parque",
+      "bookingUrl": null,
+      "website": "https://www.marriott.com/en-us/hotels/agpmg-ac-hotel-malaga-palacio/overview/",
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Ático bar and restaurant on the 15th-floor terrace",
+          "Fitness center"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop pool on the 15th-floor terrace, with views over the city and the port.",
+      "summary_es": "Piscina en la azotea de la planta 15, con vistas a la ciudad y al puerto.",
+      "sources": [
+        "https://www.travelmyth.com/Malaga/Hotels/four_star-rooftop_pool",
+        "https://www.marriott.com/en-us/hotels/agpmg-ac-hotel-malaga-palacio/overview/",
+        "https://www.all-malaga-hotels.com/en/4-stars/",
+        "https://nosincontournables.com/en/europe/spain/andalucia/malaga/4-star-hotels"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Blue Castle Guesthouse",
+      "stars": 3,
+      "area": "Málaga Centro",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with a pool. No further pool details were confirmed.",
+      "summary_es": "Figura con piscina. No se han confirmado más detalles sobre la piscina.",
+      "sources": [
+        "https://www.hotels.com/nh1907092-am128/pool-hotels-in-malaga-centro-malaga-spain/"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

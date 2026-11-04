@@ -1,0 +1,110 @@
+{
+  "slug": "vodice-croatia",
+  "city": "Vodice",
+  "country": "Croatia",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Rooftop infinity pool on the ninth floor, plus indoor and outdoor pools.",
+  "bestReason_es": "Piscina infinity en la azotea, en la novena planta, además de piscinas cubiertas y al aire libre.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Olympia Sky",
+      "stars": 4,
+      "area": "Vodice",
+      "bookingUrl": "https://www.booking.com/hotel/hr/olympia-sky.html",
+      "website": "https://olympiavodice.hr/en",
+      "pool": {
+        "kind": [
+          "rooftop",
+          "infinity",
+          "outdoor",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Children's pool",
+          "Pool bars",
+          "Sun loungers and umbrellas"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop infinity pool on the ninth floor, alongside indoor and outdoor pools and a children's pool. Two bars are listed by the pool.",
+      "summary_es": "Piscina infinity en la azotea, en la novena planta, junto a piscinas interiores y exteriores y una piscina infantil. Hay dos bares junto a la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Vodice/Hotels/pool-four_star",
+        "https://olympiavodice.hr/en/hotel-olympia",
+        "https://www.travelocity.com/Vodice-Hotels-Hotel-Olympia-Sky.h16775194.Hotel-Information",
+        "https://www.booking.com/hotel/hr/olympia-sky.html",
+        "https://www.kayak.com/Vodice-Hotels-Hotel-Olympia-Sky.4988676.ksp"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Olympia",
+      "stars": 4,
+      "area": "Vodice",
+      "bookingUrl": null,
+      "website": "https://olympiavodice.hr/en/hotel-olympia",
+      "pool": {
+        "kind": [
+          "outdoor",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "24 hours",
+        "seasonal": null,
+        "extras": [
+          "Children's pool",
+          "Pool water slide",
+          "Sun loungers and umbrellas"
+        ],
+        "access": "Included in the room rate for guests"
+      },
+      "summary_en": "Two outdoor pools and an indoor pool, plus a children's pool and a water slide. The pools are reported to be open around the clock.",
+      "summary_es": "Dos piscinas exteriores y una cubierta, además de piscina infantil y tobogán acuático. Según los datos, las piscinas están disponibles las 24 horas.",
+      "sources": [
+        "https://olympiavodice.hr/en/hotel-olympia",
+        "https://www.travelmyth.co.uk/Vodice/Hotels/pool-four_star",
+        "https://www.travelocity.com/Vodice-Hotels-Hotel-Olympia.h1310211.Hotel-Information",
+        "https://www.trip.com/hotels/vodice-hotel-detail-3112119/hotel-olympia/",
+        "https://hoteliocene.com/vodniki/hotel-olympia-vodice-cene-rezervacija/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Orion",
+      "stars": 3,
+      "area": "Centre",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Children's pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool in the centre, described by some guests as spacious and rarely crowded. Other guests mention cold water and cleanliness concerns.",
+      "summary_es": "Piscina exterior en el centro, que algunos huéspedes describen como amplia y poco concurrida. Otros mencionan agua fría y dudas sobre la limpieza.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Vodice/Hotels/pool-three_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

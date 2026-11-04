@@ -1,0 +1,48 @@
+{
+  "slug": "bloomington-united-states",
+  "city": "Bloomington",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Indoor heated pool with sun loungers, usable through the whole year, at a 3-star hotel near Indiana University.",
+  "bestReason_es": "Piscina cubierta climatizada con tumbonas, disponible todo el año, en un hotel de 3 estrellas cerca de la Universidad de Indiana.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": null,
+    "standard": null,
+    "budget": {
+      "hotel": "SpringHill Suites by Marriott Bloomington",
+      "stars": 3,
+      "area": "Near Indiana University",
+      "bookingUrl": "https://www.booking.com/hotel/us/suites-college-avenue-bloomington.html",
+      "website": "https://www.marriott.com/en-us/hotels/bmgsh-springhill-suites-bloomington/overview/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Year-round",
+        "extras": [
+          "Sun loungers"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool that can be used all year. Sun loungers are provided next to the 24/7 fitness center.",
+      "summary_es": "Piscina cubierta climatizada, disponible todo el año. Cuenta con tumbonas y está junto al gimnasio, abierto las 24 horas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bloomington/Hotels/pool-three_star",
+        "https://www.travelmyth.co.uk/Bloomington/Hotels/pool",
+        "https://www.booking.com/hotel/us/suites-college-avenue-bloomington.html",
+        "https://www.booking.com/pool/city/us/bloomington-indiana.html",
+        "https://www.marriott.com/en-us/hotels/bmgsh-springhill-suites-bloomington/overview/",
+        "https://springhill-bloomington.h-rez.com/",
+        "https://springhillsuites.getindianahotels.com/en/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

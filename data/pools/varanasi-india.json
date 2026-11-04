@@ -1,0 +1,99 @@
+{
+  "slug": "varanasi-india",
+  "city": "Varanasi",
+  "country": "India",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Outdoor palace pool in landscaped grounds, with pool views from the rooms and listed as open year-round.",
+  "bestReason_es": "Piscina exterior en los jardines del palacio, con vistas desde las habitaciones y abierta todo el año según las fuentes.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Taj Nadesar Palace",
+      "stars": 5,
+      "area": "Nadesar Palace Grounds",
+      "bookingUrl": "https://www.booking.com/hotel/in/nadesar-palace.html",
+      "website": "https://www.tajhotels.com/en-in/hotels/taj-nadesar-palace-varanasi",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Year-round",
+        "extras": [
+          "Pool with view",
+          "Sun terrace",
+          "Garden setting"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool set in the palace grounds, with views from the rooms and a garden setting. One third-party site describes it as open all year.",
+      "summary_es": "Piscina exterior en los jardines del palacio, con vistas desde las habitaciones. Un sitio de terceros indica que está abierta todo el año.",
+      "sources": [
+        "https://www.tajhotels.com/en-in/hotels/taj-nadesar-palace-varanasi",
+        "https://www.expedia.com/Varanasi-Hotels-Taj-Nadesar-Palace.h2858618.Hotel-Information",
+        "https://www.booking.com/hotel/in/nadesar-palace.html",
+        "https://tajnadesarpalace.hotelvaranasi.net/en/",
+        "https://taj-nadesar-palace.hotelsinuttarpradesh.com/en/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Arcadia Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed on Travelmyth as having an indoor pool and a 4-star rating. No guest reviews about the pool were found.",
+      "summary_es": "Figura en Travelmyth con piscina cubierta y categoría de 4 estrellas. No se encontraron reseñas de huéspedes sobre la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Varanasi/Hotels/pool-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "PRIME LAND",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Children's pool",
+          "Gym"
+        ],
+        "access": null
+      },
+      "summary_en": "Listed on Travelmyth with a heated indoor pool and a children's pool. Guest reviews about the pool were not found.",
+      "summary_es": "Figura en Travelmyth con piscina cubierta climatizada y piscina infantil. No se encontraron reseñas de huéspedes sobre la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Varanasi/Hotels/pool-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

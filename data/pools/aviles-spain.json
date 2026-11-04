@@ -1,0 +1,79 @@
+{
+  "slug": "aviles-spain",
+  "city": "Avilés",
+  "country": "Spain",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor pools inside a thermal spa circuit, with saunas and hot tubs, at a 4-star hotel on the city outskirts.",
+  "bestReason_es": "Piscinas cubiertas dentro de un circuito termal, con saunas y bañeras de hidromasaje, en un hotel de 4 estrellas en las afueras de la ciudad.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "URH Hotel Spa Zen Balagares",
+      "stars": 4,
+      "area": "Overo (afueras de Avilés)",
+      "bookingUrl": "https://www.booking.com/hotel/es/los-balagares.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Thermal circuit",
+          "Sauna",
+          "Hot tubs",
+          "Spa",
+          "Golf course views"
+        ],
+        "access": null
+      },
+      "summary_en": "The indoor pools form part of a spa with a thermal circuit, saunas and hot tubs. The hotel sits in a residential area with a golf course nearby.",
+      "summary_es": "Las piscinas cubiertas forman parte de un spa con circuito termal, saunas y bañeras de hidromasaje. El hotel está en una urbanización con un campo de golf cerca.",
+      "sources": [
+        "https://www.booking.com/hotel/es/los-balagares.html",
+        "https://turismoaviles.com/alojamiento/",
+        "https://www.kayak.com/Aviles-Hotels-Urh-Hotel-Zen-Balagares.189982.ksp",
+        "https://www.hotelscombined.com/Hotel/URH_Hotel_Spa_Zen_Balagares.htm"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Oca Villa de Avilés Hotel",
+      "stars": 4,
+      "area": "Centro histórico",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Full-service spa",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "An indoor pool, a spa and a sauna are listed among the hotel's facilities. The hotel is a short walk from Las Meanas park.",
+      "summary_es": "Entre las instalaciones del hotel figuran una piscina cubierta, un spa y una sauna. Está a poca distancia a pie del parque de Las Meanas.",
+      "sources": [
+        "https://www.expedia.com/cn/Aviles-Hotels-Hotel-With-Pool.0-0-d602406-tHotelwithPool.Travel-Guide-Filter-Hotels",
+        "https://www.hotelscombined.com/Hotel/Hotel_Oca_Villa_de_Aviles.htm",
+        "https://turismoaviles.com/alojamiento/",
+        "https://www.booking.com/accessible-traveling/city/es/el-campo-es.en-gb.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

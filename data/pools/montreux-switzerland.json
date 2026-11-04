@@ -1,0 +1,80 @@
+{
+  "slug": "montreux-switzerland",
+  "city": "Montreux",
+  "country": "Switzerland",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor and outdoor pools on the shore of Lake Geneva at a 5-star Belle Époque hotel.",
+  "bestReason_es": "Piscinas cubierta y exterior junto al lago Lemán, en un hotel Belle Époque de 5 estrellas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Fairmont Le Montreux Palace",
+      "stars": 5,
+      "area": "Lakeside, Montreux centre",
+      "bookingUrl": "https://www.booking.com/hotel/ch/montreuxpalace.html",
+      "website": "https://www.fairmont.com/en/hotels/montreux/fairmont-le-montreux-palace.html",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Jacuzzi",
+          "Turkish steam bath",
+          "Fairmont Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "The hotel lists both an indoor and an outdoor pool, and the outdoor pool is promoted in its summer offers. The Fairmont Spa is included in the room rate.",
+      "summary_es": "El hotel dispone de piscinas cubierta y exterior, y la exterior aparece en sus ofertas de verano. El acceso al Fairmont Spa está incluido en la tarifa de la habitación.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Montreux/Hotels/pool-five_star",
+        "https://www.fairmont.com/en/hotels/montreux/fairmont-le-montreux-palace/offers/family-offer.html",
+        "https://www.fairmont.com/en/hotels/montreux/fairmont-le-montreux-palace.html",
+        "https://fairmont-le-montreux-palace.swissalpshotels.net/en/",
+        "https://www.booking.com/hotel/ch/montreuxpalace.html",
+        "https://fairmont-le-montreux-palace.hotel-rez.com/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hôtel du Grand Lac Excelsior",
+      "stars": 4,
+      "area": "Quai des Fleurs, lakeside",
+      "bookingUrl": "https://www.booking.com/hotel/ch/grandhotelexcelsior.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Lap lanes"
+        ],
+        "access": "Free for guests (wellness area)"
+      },
+      "summary_en": "Indoor heated pool, described as semi-Olympic size, in a wellness area that guests can use for free. Guest reviews mention the pool and sauna positively.",
+      "summary_es": "Piscina cubierta climatizada, de tamaño semiolímpico, en la zona de bienestar, que los huéspedes pueden usar gratis. Las opiniones de huéspedes mencionan de forma positiva la piscina y la sauna.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Montreux/Hotels/pool-four_star",
+        "https://www.frommers.com/destinations/montreux/hotels/htel-du-grand-lac-excelsior",
+        "https://www.tripadvisor.com/Hotel_Review-g188108-d254134-Reviews-Hotel_du_Grand_Lac_Excelsior-Montreux_Canton_of_Vaud.html",
+        "https://www.booking.com/hotel/ch/grandhotelexcelsior.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

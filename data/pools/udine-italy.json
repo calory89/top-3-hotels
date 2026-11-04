@@ -1,0 +1,111 @@
+{
+  "slug": "udine-italy",
+  "city": "Udine",
+  "country": "Italy",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor pool beside a spa with sauna, steam room and hot tub, in north Udine.",
+  "bestReason_es": "Piscina cubierta junto a un spa con sauna, baño de vapor y jacuzzi, en el norte de Udine.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Là di Moret",
+      "stars": 4,
+      "area": "North Udine",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa",
+          "Sauna",
+          "Steam room",
+          "Hot tub",
+          "Fitness centre"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool next to a spa with sauna, steam room and hot tub. Sources also mention an outdoor pool, which could not be confirmed.",
+      "summary_es": "Piscina cubierta junto a un spa con sauna, baño de vapor y jacuzzi. Algunas fuentes también mencionan una piscina exterior, que no se ha podido confirmar.",
+      "sources": [
+        "https://www.travelmyth.com/Udine/Hotels/four_star",
+        "https://in.trip.com/hotels/star4/city/it/udine.html",
+        "https://www.expedia.com/Udine-Hotels-Spa-Hotel.0-0-d10169-tSpaHotel.Travel-Guide-Filter-Hotels",
+        "https://us.trip.com/hotels/swimming-pool/city/it/udine.html",
+        "https://www.booking.com/spa/city/it/udine.it.html",
+        "https://www.expedia.co.uk/Udine-Hotels-Spa-Hotels.0-0-d10169-tSpaHotels.Travel-Guide-Filter-Hotels"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Ambassador Palace Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa",
+          "Sauna",
+          "Turkish bath",
+          "Fitness centre",
+          "Restaurant"
+        ],
+        "access": null
+      },
+      "summary_en": "Swimming pool with a spa that includes a sauna and Turkish bath. Pool type, heating and opening hours are not confirmed.",
+      "summary_es": "Piscina con spa que incluye sauna y baño turco. El tipo de piscina, la calefacción y el horario no están confirmados.",
+      "sources": [
+        "https://www.cozycozy.com/ca/udine-hotels",
+        "https://www.makemytrip.com/hotels-international/italy/udine-hotels/four_star-hotels.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Clocchiatti Next",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Seasonal outdoor pool",
+        "extras": [
+          "Garden setting",
+          "Bar"
+        ],
+        "access": null
+      },
+      "summary_en": "Seasonal outdoor pool set in a garden. Some reviews describe it as small.",
+      "summary_es": "Piscina exterior de temporada situada en un jardín. Algunas opiniones la describen como pequeña.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Udine/Hotels/pool",
+        "https://in.trip.com/hotels/star4/city/it/udine.html",
+        "https://us.trip.com/hotels/swimming-pool/city/it/udine.html",
+        "https://www.tripadvisor.com/Hotels-g187814-zfa3-Udine_Province_of_Udine_Friuli_Venezia_Giulia-Hotels.html",
+        "https://www.cozycozy.com/ca/udine-hotels"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

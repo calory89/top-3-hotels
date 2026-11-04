@@ -1,0 +1,76 @@
+{
+  "slug": "sorrento-italy",
+  "city": "Sorrento",
+  "country": "Italy",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Large heated outdoor pool on a cliff above the Bay of Naples, surrounded by flowers and plants.",
+  "bestReason_es": "Gran piscina exterior climatizada sobre un acantilado con vistas a la bahía de Nápoles, rodeada de flores y plantas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Grand Hotel Excelsior Vittoria",
+      "stars": 5,
+      "area": "Centro, Piazza Tasso",
+      "bookingUrl": null,
+      "website": "https://excelsiorvittoria.com/",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Seasonal outdoor pool (per Hotels.com listing)",
+        "extras": [
+          "Pool bar",
+          "Pool umbrellas",
+          "Pool loungers",
+          "Hot tub at spa",
+          "Panoramic view of the Gulf of Naples"
+        ],
+        "access": null
+      },
+      "summary_en": "Large outdoor heated pool set in gardens with flowers and plants, with views over the Gulf of Naples. Guests can also use a poolside bar and a full-service spa.",
+      "summary_es": "Gran piscina exterior climatizada rodeada de jardines con flores y plantas, con vistas al golfo de Nápoles. También hay un bar junto a la piscina y un spa completo.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Sorrento/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Sorrento/Hotels/pool",
+        "https://sg.hotels.com/ho115291/grand-hotel-excelsior-vittoria-sorrento-italy",
+        "https://excelsiorvittoria.com/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Central Wellness",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool lap lanes",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool with lap lanes, next to a spa area that guests praise. Reviews mention that the pool is a main highlight of the hotel.",
+      "summary_es": "Piscina exterior con calles para nadar, junto a una zona de spa que los huéspedes valoran. Las opiniones destacan la piscina como uno de los principales atractivos del hotel.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Sorrento/Hotels/pool-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

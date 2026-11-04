@@ -1,0 +1,109 @@
+{
+  "slug": "fuengirola-spain",
+  "city": "Fuengirola",
+  "country": "Spain",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Infinity pool with sea views, plus indoor and heated pools, though the infinity pool carries an extra fee.",
+  "bestReason_es": "Piscina infinita con vistas al mar, además de piscinas cubiertas y climatizadas; la piscina infinita tiene un coste adicional.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Higuerón Hotel Málaga, Curio Collection by Hilton",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "infinity",
+          "indoor",
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Panoramic view pool",
+          "Pool lap lanes",
+          "Sun loungers with leather covers"
+        ],
+        "access": "Infinity pool requires an additional fee; two other pools are free for guests"
+      },
+      "summary_en": "Several pools, including an infinity pool with panoramic views, a rooftop pool and an indoor heated pool. Guests report that the infinity pool costs extra to use.",
+      "summary_es": "Varias piscinas, entre ellas una infinita con vistas panorámicas, una en la azotea y una cubierta climatizada. Los huéspedes indican que la piscina infinita tiene un coste adicional.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Fuengirola/Hotels/pool",
+        "https://www.travelmyth.co.uk/Fuengirola/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Fuengirola/Hotels/Higueron-Hotel-Malaga-Curio-Collection-by-Hilton_tmid135286"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Angela - Adults Recommended",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "infinity",
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Poolside bar",
+          "Sun deck",
+          "Sea views"
+        ],
+        "access": "Adults only"
+      },
+      "summary_en": "Adults-only hotel on the Fuengirola seafront with an outdoor infinity pool, an indoor pool and a poolside bar. Guests describe the sea views from the pool area.",
+      "summary_es": "Hotel solo para adultos en el paseo marítimo de Fuengirola, con piscina infinita exterior, piscina cubierta y bar junto a la piscina. Los huéspedes destacan las vistas al mar desde la zona de piscina.",
+      "sources": [
+        "https://www.booking.com/fourstars/city/es/fuengirola.html",
+        "https://www.travelmyth.co.uk/Fuengirola/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Fuengirola Beach Apartamentos Turísticos",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Children's pool",
+          "Pool bar with live music",
+          "Sunbeds"
+        ],
+        "access": null
+      },
+      "summary_en": "Apartments with a large outdoor pool, a separate children's pool and a pool bar. Guests praise the cleanliness of the pool area, though some find the water cold outside peak months.",
+      "summary_es": "Apartamentos con una gran piscina exterior, una piscina infantil independiente y un bar junto a la piscina. Los huéspedes destacan la limpieza de la zona, aunque algunos encuentran el agua fría fuera de temporada alta.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Fuengirola/Hotels/pool-three_star",
+        "https://www.hotelsinfuengirola.com/en/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

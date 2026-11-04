@@ -1,0 +1,104 @@
+{
+  "slug": "nairobi-kenya",
+  "city": "Nairobi",
+  "country": "Kenya",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated rooftop pool with city views at a 5-star hotel in central Nairobi.",
+  "bestReason_es": "Piscina climatizada en la azotea con vistas a la ciudad, en un hotel de 5 estrellas del centro de Nairobi.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Sarova Stanley Hotel, Nairobi",
+      "stars": 5,
+      "area": "City centre",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "City views"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated rooftop pool with city views at a historic hotel in the heart of Nairobi. Guests describe the pool as clean and enjoyable.",
+      "summary_es": "Piscina climatizada en la azotea con vistas a la ciudad, en un hotel histórico en el corazón de Nairobi. Los huéspedes la describen como limpia y agradable.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Nairobi/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Nairobi/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Tamarind Tree Hotel",
+      "stars": 4,
+      "area": "Langata Road, near Wilson Airport",
+      "bookingUrl": "https://www.booking.com/hotel/ke/tamarind-tree.html",
+      "website": "https://www.tamarindtree-hotels.com/",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Children's pool",
+          "Garden pool views from rooms"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated outdoor pool at a 4-star hotel near Wilson Airport. Guest reviews praise the pool area.",
+      "summary_es": "Piscina exterior climatizada en un hotel de 4 estrellas cerca del aeropuerto de Wilson. Las opiniones de los huéspedes destacan la zona de la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Nairobi/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/ke/tamarind-tree.html",
+        "https://www.hotels.com/ho660525696/tamarind-tree-hotel-nairobi-kenya/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hillpark Hotel",
+      "stars": 3,
+      "area": "Upper Hill, Lower Hill Road",
+      "bookingUrl": "https://www.booking.com/hotel/ke/hill-park-nairobi.html",
+      "website": "https://hillparkhotelsandresorts.com/",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool bar",
+          "Sauna",
+          "Garden"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated outdoor pool in a garden setting in Upper Hill, with a pool bar. Guest reviews mention the facilities around the pool.",
+      "summary_es": "Piscina exterior climatizada en un entorno de jardín en Upper Hill, con bar junto a la piscina. Las opiniones de los huéspedes mencionan las instalaciones alrededor de la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Nairobi/Hotels/pool-three_star",
+        "https://www.booking.com/hotel/ke/hill-park-nairobi.html",
+        "https://hillparkhotelsandresorts.com/",
+        "https://uk.hotels.com/ho564877/hillpark-hotel-nairobi-kenya/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "slug": "des-moines-united-states",
+  "city": "Des Moines",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Indoor pool with lap lanes, open from 5 AM to midnight.",
+  "bestReason_es": "Piscina cubierta con calles para nadar, abierta de 5:00 a 00:00.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hilton Des Moines Downtown",
+      "stars": 4,
+      "area": "Downtown",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Indoor pool at this downtown hotel. Pool hours and size are not published in the sources checked.",
+      "summary_es": "Piscina cubierta en este hotel del centro. Las fuentes consultadas no publican el horario ni el tamaño.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Des-Moines/Hotels/pool-four_star",
+        "https://www.booking.com/fourstars/city/us/des-moines.html",
+        "https://nosincontournables.com/en/north-america/united-states/iowa/des-moines/4-star-hotels"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Staybridge Suites Des Moines Downtown by IHG",
+      "stars": 4,
+      "area": "Downtown",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool at this downtown 4-star hotel.",
+      "summary_es": "Piscina cubierta climatizada en este hotel de 4 estrellas del centro.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Des-Moines/Hotels/pool-four_star",
+        "https://nosincontournables.com/en/north-america/united-states/iowa/des-moines/4-star-hotels"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Des Moines Marriott Downtown",
+      "stars": 3,
+      "area": "Downtown",
+      "bookingUrl": null,
+      "website": "https://www.marriott.com/en-us/hotels/dsmia-des-moines-marriott-downtown/overview/",
+      "pool": {
+        "kind": [
+          "indoor",
+          "lap"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": "05:00-00:00",
+        "seasonal": null,
+        "extras": [
+          "Lap lanes",
+          "Sun loungers"
+        ],
+        "access": "On-site pool for hotel guests"
+      },
+      "summary_en": "Indoor pool with lap lanes and sun loungers, open from 5 AM to midnight.",
+      "summary_es": "Piscina cubierta con calles para nadar y tumbonas, abierta de 5:00 a 00:00.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Des-Moines/Hotels/pool-three_star",
+        "https://www.travelocity.com/Polk-City-Hotels-Marriott-Des-Moines.h16933.Hotel-Information",
+        "https://www.orbitz.com/Des-Moines-Hotels-Des-Moines-Marriott-Downtown.h16933.Hotel-Information",
+        "https://www.momondo.com/hotels/des-moines/Des-Moines-Marriott-Downtown.mhd62546.ksp",
+        "https://www.tripadvisor.com/Hotel_Review-g37835-d88353-Reviews-Des_Moines_Marriott_Downtown-Des_Moines_Iowa.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

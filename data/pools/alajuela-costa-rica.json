@@ -1,0 +1,110 @@
+{
+  "slug": "alajuela-costa-rica",
+  "city": "Alajuela",
+  "country": "Costa Rica",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Infinity pool and several other pools overlooking the Central Valley, at the Xandari resort.",
+  "bestReason_es": "Piscina infinita y varias piscinas con vistas al Valle Central, en el resort Xandari.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Xandari Resort & Spa",
+      "stars": 4,
+      "area": "Tacacorí (Alajuela)",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "infinity",
+          "outdoor",
+          "lap"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Multiple pools spread across the grounds",
+          "Heated outdoor Jacuzzi",
+          "Private hot tub",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Infinity pool, lap pool and several other pools spread across a coffee plantation with views of the Central Valley. Guests also have a heated outdoor Jacuzzi and a private hot tub.",
+      "summary_es": "Piscina infinita, piscina de carriles y otras piscinas repartidas por una plantación de café, con vistas al Valle Central. También hay un jacuzzi exterior climatizado y un jacuzzi privado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Alajuela/Hotels/pool-four_star",
+        "https://www.travelmyth.com/Alajuela/Hotels/Xandari-Resort-Spa_tmid318440",
+        "https://www.entercostarica.com/hotels/alajuela-hotels/xandari-resort-and-spa",
+        "https://www.agoda.com/xandari-resort-spa/hotel/alajuela-cr.html",
+        "https://www.booking.com/fourstars/city/cr/alajuela.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hilton Garden Inn San Jose Airport City Mall",
+      "stars": 4,
+      "area": "Alajuela (near the airport and City Mall)",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Terrace",
+          "City views from the rooftop"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop pool with views, at a 4-star hotel next to the City Mall near the airport. Booking also lists an outdoor swimming pool and a terrace.",
+      "summary_es": "Piscina en la azotea con vistas, en un hotel de 4 estrellas junto al City Mall y cerca del aeropuerto. Booking también indica una piscina exterior y una terraza.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Alajuela/Hotels/pool-four_star",
+        "https://www.booking.com/fourstars/city/cr/alajuela.html",
+        "https://www.booking.com/city/cr/alajuela.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Robledal",
+      "stars": 3,
+      "area": "Alajuela",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Jacuzzi",
+          "Loungers",
+          "Garden setting"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool and garden area with loungers and a Jacuzzi, at a family-run hotel 10 to 15 minutes from the airport.",
+      "summary_es": "Piscina exterior y jardín con tumbonas y jacuzzi, en un hotel familiar a 10 o 15 minutos del aeropuerto.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Alajuela/Hotels/pool-three_star",
+        "https://www.reservations.com/hotels/alajuela-costa-rica/star/3"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

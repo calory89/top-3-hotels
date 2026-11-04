@@ -1,0 +1,87 @@
+{
+  "slug": "mahon-spain",
+  "city": "Mahón",
+  "country": "Spain",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Heated rooftop pool open year-round, with city and harbour views, plus a jacuzzi and sauna.",
+  "bestReason_es": "Piscina climatizada en la azotea, abierta todo el año, con vistas a la ciudad y al puerto, además de jacuzzi y sauna.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Cristine Bedfor Mahon Boutique Hotel",
+      "stars": 5,
+      "area": "Centro, Carrer de la Infanta",
+      "bookingUrl": "https://www.booking.com/hotel/es/cristine-bedfor.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor",
+          "plunge"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "April to November",
+        "extras": [
+          "Pool loungers",
+          "Pool umbrellas",
+          "Garden"
+        ],
+        "access": null
+      },
+      "summary_en": "Seasonal outdoor pool with a plunge pool, open April to November. Loungers and umbrellas sit in a garden setting.",
+      "summary_es": "Piscina exterior de temporada con piscina de inmersión, abierta de abril a noviembre. Tiene tumbonas y sombrillas en un jardín.",
+      "sources": [
+        "https://www.booking.com/hotel/es/cristine-bedfor.en-gb.html",
+        "https://www.myboutiquehotel.com/en/boutique-hotels-mahon/cristine-bedfor.html",
+        "https://www.hotels-menorca.com/en/h/cristinebedforboutique.html",
+        "https://www.hotels.com/ho1578342144",
+        "https://cristine-bedfor.hotelsofmenorca.com/en/",
+        "https://www.amimir.com/en/hoteles/127984-cristine-bedfor/"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "ARTIEM Capri",
+      "stars": 4,
+      "area": "Centro, Sant Esteve",
+      "bookingUrl": "https://www.booking.com/hotel/es/capri-le-petit-spa.html",
+      "website": "https://www.artiemhotels.com/en/capri-mahon/gym-swimming-pool.html",
+      "pool": {
+        "kind": [
+          "rooftop",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "09:00-21:00",
+        "seasonal": "Open all year",
+        "extras": [
+          "Jacuzzi",
+          "Sauna",
+          "Steam room",
+          "Sun loungers",
+          "Le Petit Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated rooftop pool open all year, with city and harbour views. The Le Petit Spa area adds a jacuzzi, sauna and steam room.",
+      "summary_es": "Piscina climatizada en la azotea, abierta todo el año, con vistas a la ciudad y al puerto. El área de Le Petit Spa incluye jacuzzi, sauna y baño de vapor.",
+      "sources": [
+        "https://www.artiemhotels.com/en/capri-mahon/gym-swimming-pool.html",
+        "https://www.lastminute.com/hotels/spain/mahon/artiem-capri_hid-17308",
+        "https://www.booking.com/hotel/es/capri-le-petit-spa.html",
+        "https://www.kupi.com/en/explore/spain/mahon/capri-hotel",
+        "https://th.hotels.com/en/ho185051/artiem-capri-mahon-spain",
+        "https://www.turningleftforless.com/artiem-capri-mahon-menorca/",
+        "https://www.booking.com/fourstars/region/es/menorca.en-gb.html"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "budget": null
+  }
+}

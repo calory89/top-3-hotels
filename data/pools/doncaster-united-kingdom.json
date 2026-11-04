@@ -1,0 +1,96 @@
+{
+  "slug": "doncaster-united-kingdom",
+  "city": "Doncaster",
+  "country": "United Kingdom",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Indoor pool at a 3-star hotel near the A1 junction 36, the only pool in the sources described as indoor.",
+  "bestReason_es": "Piscina cubierta en un hotel de 3 estrellas cerca del cruce 36 de la A1, la única piscina de las fuentes descrita como cubierta.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Earl Of Doncaster Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Fitness centre",
+          "Restaurant and bar",
+          "Tennis court"
+        ],
+        "access": null
+      },
+      "summary_en": "Listed with a swimming pool among its facilities, alongside a fitness centre and a tennis court. Rated 4-star on Booking.com.",
+      "summary_es": "Aparece con piscina entre sus instalaciones, junto a un gimnasio y una pista de tenis. Clasificado como 4 estrellas en Booking.com.",
+      "sources": [
+        "https://www.cozycozy.com/gb/doncaster-hotels",
+        "https://www.booking.com/fourstars/city/gb/doncaster.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hilton Garden Inn Doncaster Racecourse",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Restaurant",
+          "Bar"
+        ],
+        "access": null
+      },
+      "summary_en": "Guests can relax by the pool, and the hotel is located just outside Doncaster town centre. Rated 4-star on Booking.com.",
+      "summary_es": "Los huéspedes pueden relajarse junto a la piscina, y el hotel está a las afueras del centro de Doncaster. Clasificado como 4 estrellas en Booking.com.",
+      "sources": [
+        "https://www.cozycozy.com/us/doncaster-hotels",
+        "https://www.booking.com/fourstars/city/gb/doncaster.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Holiday Inn Doncaster A1 M Jct 36 by IHG",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Garden",
+          "Free self-parking"
+        ],
+        "access": null
+      },
+      "summary_en": "Has an indoor pool, which can be used year-round, along with a garden and free self-parking. Rated 3-star.",
+      "summary_es": "Cuenta con una piscina cubierta, utilizable todo el año, además de jardín y aparcamiento gratuito en autoservicio. Clasificado como 3 estrellas.",
+      "sources": [
+        "https://www.expedia.co.uk/Doncaster-Hotels-Hotels-With-Pool.0-0-d6822-tHotelswithPool.Travel-Guide-Filter-Hotels"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

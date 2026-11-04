@@ -1,0 +1,105 @@
+{
+  "slug": "windhoek-namibia",
+  "city": "Windhoek",
+  "country": "Namibia",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Rooftop pool with panoramic city views, plus a heated lap pool of about 18 metres.",
+  "bestReason_es": "Piscina en la azotea con vistas panorámicas de la ciudad y una piscina climatizada para nado de unos 18 metros.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hilton Windhoek",
+      "stars": 5,
+      "area": "Near Klein Windhoek",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "lap"
+        ],
+        "lengthM": 18,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Panoramic city views",
+          "Spa with massages"
+        ],
+        "access": null
+      },
+      "summary_en": "The rooftop pool overlooks the city, and a separate heated lap pool is about 18 metres long. A spa offering massages is also on the property.",
+      "summary_es": "La piscina de la azotea tiene vistas a la ciudad, y una piscina climatizada para nado de unos 18 metros completa la oferta. El hotel también cuenta con spa y masajes.",
+      "sources": [
+        "https://www.trivago.com/en-US/odr/hotels-windhoek-namibia?search=200-66114",
+        "https://www.booking.com/fourstars/city/na/klein-windhoek.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Windhoek Country Club Resort",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool beside a river",
+          "Spa",
+          "Playground",
+          "18-hole golf course"
+        ],
+        "access": null
+      },
+      "summary_en": "Described as an expansive outdoor pool complex, with a river beside the grounds. The resort also has a spa and a playground.",
+      "summary_es": "Se describe como un amplio complejo de piscinas al aire libre, con un río junto a sus terrenos. El resort también cuenta con spa y zona de juegos infantiles.",
+      "sources": [
+        "https://www.trivago.com/en-US/odr/hotels-windhoek-namibia?search=200-66114",
+        "https://www.booking.com/fourstars/city/na/windhoek.html",
+        "https://us.trip.com/hotels/star4/city/na/windhoek.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Belvedere Boutiqe Hotel",
+      "stars": 3,
+      "area": "Klein Windhoek",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool bar",
+          "Mini-golf",
+          "Tennis court",
+          "Lush garden setting"
+        ],
+        "access": null
+      },
+      "summary_en": "Reviewers praise the outdoor pool, which sits in gardens and has a pool bar. Mini-golf and a tennis court are also available at the property.",
+      "summary_es": "Los huéspedes destacan la piscina al aire libre, situada entre jardines y con bar junto a la piscina. El establecimiento también ofrece minigolf y pista de tenis.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Windhoek/Hotels/pool-three_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

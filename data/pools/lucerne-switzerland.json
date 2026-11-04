@@ -1,0 +1,74 @@
+{
+  "slug": "lucerne-switzerland",
+  "city": "Lucerne",
+  "country": "Switzerland",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated pool open all year at a lakefront 5-star hotel with mountain views.",
+  "bestReason_es": "Piscina cubierta climatizada abierta todo el año en un hotel de 5 estrellas a orillas del lago, con vistas a las montañas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Grand Hotel National Luzern",
+      "stars": 5,
+      "area": "Lake Lucerne shore, city centre",
+      "bookingUrl": "https://www.booking.com/hotel/ch/grandhotelnationalluzern.html",
+      "website": "https://www.grandhotel-national.com/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Outside terrace",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool with an outside terrace and mountain views, open all year. The hotel sits directly on the shore of Lake Lucerne.",
+      "summary_es": "Piscina cubierta climatizada con terraza exterior y vistas a las montañas, abierta todo el año. El hotel se encuentra junto a la orilla del lago de Lucerna.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Lucerne/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Lucerne/Hotels/pool",
+        "https://www.booking.com/hotel/ch/grandhotelnationalluzern.html",
+        "https://www.myswitzerland.com/en-us/accommodations/grand-hotel-national-luzern/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "ROESLI Guest House",
+      "stars": 3,
+      "area": "Old Town, Pfistergasse",
+      "bookingUrl": "https://www.booking.com/hotel/ch/pension-rosli.html",
+      "website": "https://roesli.ch/",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Seasonal outdoor pool (opening dates not published)",
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Seasonal outdoor pool at a small guest house with 10 rooms in central Lucerne. Opening dates for the pool are not published.",
+      "summary_es": "Piscina exterior de temporada en una casa de huéspedes de 10 habitaciones en el centro de Lucerna. No se publican las fechas de apertura de la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Lucerne/Hotels/pool-three_star",
+        "https://www.hotel.com.au/lucerne/roesli-guest-house.htm",
+        "https://uk.hotels.com/ho288962/roesli-guest-house-lucerne-switzerland/",
+        "https://reserving.com/hotels/europe/switzerland/lucerne/lucerne/roesli-guest-house",
+        "https://www.myswitzerland.com/en-us/accommodations/roesli-guest-house/"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

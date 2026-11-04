@@ -1,0 +1,110 @@
+{
+  "slug": "muscat-oman",
+  "city": "Muscat",
+  "country": "Oman",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Three outdoor pools, including a heated infinity pool and a long pool, with free cabanas and poolside bars.",
+  "bestReason_es": "Tres piscinas al aire libre, entre ellas una piscina infinita climatizada y una piscina larga, con cabañas gratuitas y barras junto a la piscina.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Chedi Muscat",
+      "stars": 5,
+      "area": "Al Ghubrah",
+      "bookingUrl": "https://www.booking.com/hotel/om/the-chedi-muscat.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor",
+          "infinity"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "08:00-18:00",
+        "seasonal": null,
+        "extras": [
+          "Three poolside bars",
+          "Free cabanas",
+          "Pool umbrellas",
+          "Children's pool",
+          "Long Pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Three outdoor pools, one of them the Long Pool, plus an infinity pool and a children's pool. Free cabanas and three poolside bars sit beside the water.",
+      "summary_es": "Tres piscinas al aire libre, entre ellas la Long Pool, además de una piscina infinita y una piscina infantil. Cabañas gratuitas y tres barras junto al agua.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Muscat/Hotels/pool",
+        "https://www.travelmyth.co.uk/Muscat/Hotels/pool-five_star",
+        "https://www.booking.com/hotel/om/the-chedi-muscat.html",
+        "https://www.expedia.com/Muscat-Hotels-The-Chedi-Muscat.h916380.Hotel-Reviews",
+        "https://www.travelocity.com/es/Muscat-Hoteles-The-Chedi-Muscat.h916380.Informacion-Hotel",
+        "https://thechedi.topomanhotels.com/en/"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Crowne Plaza Muscat by IHG",
+      "stars": 4,
+      "area": "Qurum",
+      "bookingUrl": "https://www.booking.com/hotel/om/crowne-plaza-muscat.html",
+      "website": "https://www.crowneplaza.com/hotels/gb/en/muscat/mschc/hoteldetail",
+      "pool": {
+        "kind": [
+          "outdoor",
+          "infinity"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool bar",
+          "Private beach access",
+          "Pool with sea views"
+        ],
+        "access": null
+      },
+      "summary_en": "Double-deck infinity pool with temperature control and views over the Gulf of Oman. A pool bar and direct access to a private beach are on site.",
+      "summary_es": "Piscina infinita de dos niveles con temperatura controlada y vistas al golfo de Omán. El hotel cuenta con barra junto a la piscina y acceso directo a una playa privada.",
+      "sources": [
+        "https://www.crowneplaza.com/hotels/gb/en/muscat/mschc/hoteldetail",
+        "https://www.booking.com/hotel/om/crowne-plaza-muscat.html",
+        "https://crowneplaza.topomanhotels.com/en/",
+        "https://www.travelmyth.co.uk/Muscat/Hotels/pool-four_star",
+        "https://uk.hotels.com/ho273551/crowne-plaza-muscat-an-ihg-hotel-muscat-oman/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Haffa House Hotel - Experience the Local Hospitality",
+      "stars": 3,
+      "area": "Ruwi",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Rooftop pool that guests describe as clean and relaxing. Occasional closures for maintenance have been reported.",
+      "summary_es": "Piscina en la azotea que los huéspedes describen como limpia y relajante. Se han registrado cierres ocasionales por mantenimiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Muscat/Hotels/pool-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

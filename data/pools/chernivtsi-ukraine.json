@@ -1,0 +1,78 @@
+{
+  "slug": "chernivtsi-ukraine",
+  "city": "Chernivtsi",
+  "country": "Ukraine",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool open all year, with a sauna, at Chernivtsi Apartments.",
+  "bestReason_es": "Piscina cubierta climatizada abierta todo el año, con sauna, en Chernivtsi Apartments.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Chernivtsi Apartments",
+      "stars": 4,
+      "area": "Near Olimpiya Stadium",
+      "bookingUrl": "https://www.booking.com/hotel/ua/apartamienty.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Open all year",
+        "extras": [
+          "Sauna"
+        ],
+        "access": "Additional charge, per Booking.com"
+      },
+      "summary_en": "Heated indoor pool open all year, with a sauna on site. Booking.com lists pool access as an extra charge.",
+      "summary_es": "Piscina cubierta climatizada abierta todo el año, con sauna en el complejo. Booking.com indica que el acceso a la piscina tiene un coste adicional.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Chernivtsi/Hotels/pool-four_star",
+        "https://www.travelmyth.com/Chernivtsi/Hotels/Chernivtsi-Apartments_tmid493485",
+        "https://www.booking.com/hotel/ua/apartamienty.html",
+        "https://www.booking.com/pool/city/ua/chernivtsi.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Navigator",
+      "stars": 3,
+      "area": "Near city center, Kurilskaya St",
+      "bookingUrl": "https://www.booking.com/hotel/ua/navigator.html",
+      "website": "https://navigator.hotels-of-ukraine.com/en/",
+      "pool": {
+        "kind": [
+          "indoor",
+          "plunge"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Steam room",
+          "Sun terrace"
+        ],
+        "access": "Extra charge"
+      },
+      "summary_en": "Indoor pool with a plunge pool, sauna and steam room at a 3-star bed and breakfast. Pool use carries an extra charge.",
+      "summary_es": "Piscina cubierta con piscina de inmersión, sauna y baño de vapor en un bed and breakfast de 3 estrellas. El uso de la piscina tiene un coste adicional.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Chernivtsi/Hotels/pool-three_star",
+        "https://www.travelmyth.co.uk/Chernivtsi-Ukraine/Hotels/indoor_pool",
+        "https://navigator.hotels-of-ukraine.com/en/",
+        "https://www.travelated.com/ukraine/chernivtsi/chernivtsi",
+        "https://www.booking.com/hotel/ua/navigator.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

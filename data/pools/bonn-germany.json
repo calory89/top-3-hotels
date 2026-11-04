@@ -1,0 +1,81 @@
+{
+  "slug": "bonn-germany",
+  "city": "Bonn",
+  "country": "Germany",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated rooftop infinity pool with Rhine views, plus saunas and a steam room in the spa.",
+  "bestReason_es": "Piscina infinity climatizada en la azotea con vistas al Rin, además de saunas y baño de vapor en el spa.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Kameha Grand Bonn",
+      "stars": 5,
+      "area": "Beuel",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "infinity"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "07:00-21:00",
+        "seasonal": null,
+        "extras": [
+          "Two saunas",
+          "Steam room",
+          "Spa",
+          "Sun loungers"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated rooftop infinity pool overlooking the Rhine, with two saunas and a steam room nearby. Guest reviews are mixed, with some reporting cold water or closures.",
+      "summary_es": "Piscina infinity climatizada en la azotea con vistas al Rin, junto a dos saunas y un baño de vapor. Las opiniones de los huéspedes son dispares: algunos mencionan agua fría o cierres.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bonn/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Bonn/Hotels/Kameha-Grand-Bonn_tmid138545",
+        "https://www.trivago.com/en-US/oar/hotel-kameha-grand-bonn?search=100-1215006",
+        "https://www.hoteltonight.com/hotel/kameha-grand-bonn-in-bonn",
+        "https://www.hotelsin-bonn.de/en/property/kameha-grand.html",
+        "https://www.secretescapes.com/5-star-ultra-modern-bonn-hotel-with-rooftop-pool-and-michelin-star-dining-refundable-hotel-kameha-grand-bonn-germany/sale-hotel"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Collegium Leoninum",
+      "stars": 4,
+      "area": "City Centre",
+      "bookingUrl": "https://www.booking.com/hotel/de/collegium-leoninum.html",
+      "website": "https://www.leoninum-bonn.de/gb",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna beside the pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool with a sauna beside it, and guest reviews note its late opening hours. Some guests mention the pool is sometimes used for seniors' aqua gym sessions.",
+      "summary_es": "Piscina cubierta climatizada con una sauna junto a ella, y los huéspedes destacan su horario de apertura hasta tarde. Algunos señalan que a veces la usan grupos de gimnasia acuática para mayores.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bonn/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Bonn/Hotels/Collegium-Leoninum_tmid13154",
+        "https://www.leoninum-bonn.de/gb",
+        "https://www.expedia.com/Bonn-Hotels-Hotel-Collegium-Leoninum.h2774505.Hotel-Information",
+        "https://www.booking.com/hotel/de/collegium-leoninum.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

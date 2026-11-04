@@ -1,0 +1,72 @@
+{
+  "slug": "seminyak-indonesia",
+  "city": "Seminyak",
+  "country": "Indonesia",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "30-metre infinity pool in front of Seminyak Beach, with ocean views and a pool bar.",
+  "bestReason_es": "Piscina infinita de 30 metros frente a la playa de Seminyak, con vistas al océano y bar de piscina.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Legian Seminyak, Bali",
+      "stars": 5,
+      "area": "Seminyak Beach",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "infinity",
+          "outdoor"
+        ],
+        "lengthM": 30,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool bar",
+          "Ocean views"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor infinity pool of about 30 metres set in front of Seminyak Beach, with ocean views. The Pool Bar serves light bites and cocktails.",
+      "summary_es": "Piscina infinita exterior de unos 30 metros frente a la playa de Seminyak, con vistas al océano. El bar de la piscina sirve tapas ligeras y cócteles.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Seminyak/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Seminyak/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Blu-Zea Resort by Double-Six",
+      "stars": 4,
+      "area": "Seminyak",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Swim-up bar",
+          "Beach-style entrance"
+        ],
+        "access": null
+      },
+      "summary_en": "Several outdoor pools with a beach-style entrance and a swim-up bar, described by guests as among the best. The resort is a short walk from Seminyak Beach.",
+      "summary_es": "Varias piscinas exteriores con entrada de estilo playa y bar con acceso desde el agua, que los huéspedes describen entre las mejores. El resort está a poca distancia a pie de la playa de Seminyak.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Seminyak/Hotels/pool-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "slug": "stresa-italy",
+  "city": "Stresa",
+  "country": "Italy",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool and outdoor pool within a large spa, with a 9.1 Travelmyth rating.",
+  "bestReason_es": "Piscina cubierta climatizada y piscina exterior, dentro de un amplio spa.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Grand Hotel des Iles Borromées & SPA",
+      "stars": 5,
+      "area": "Centro",
+      "bookingUrl": null,
+      "website": "https://www.borromees.com/en/",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa with sauna",
+          "Turkish bath",
+          "Whirlpool",
+          "Pool with diving board",
+          "Hydromassage beds"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool and outdoor pool, part of a spa with a sauna and Turkish bath. Families are told the pool closes at 4 pm for children.",
+      "summary_es": "Piscina cubierta climatizada y piscina exterior, dentro de un spa con sauna y baño turco. Las familias deben tener en cuenta que la piscina cierra a las 16:00 para los niños.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Stresa/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Stresa/Hotels/pool",
+        "https://www.borromees.com/en/",
+        "https://www.expedia.com/Stresa-Hotels-Grand-Hotel-Des-Iles-Borromees.h21396.Hotel-Information",
+        "https://www.momondo.com/hotels/stresa/Grand-Hotel-Des-Iles-Borromees.mhd5677.ksp"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel La Palma",
+      "stars": 4,
+      "area": "Centro",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "infinity",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "June to early September for the lakeside pool",
+        "extras": [
+          "Sky Bar on the rooftop",
+          "Hot tub",
+          "Sun loungers and umbrellas",
+          "Pool bar"
+        ],
+        "access": null
+      },
+      "summary_en": "Seventh-floor rooftop infinity pool beside the Sky Bar, with lake views. A lakeside outdoor pool is also available, open from June to September.",
+      "summary_es": "Piscina infinita en la azotea, en la séptima planta, junto al Sky Bar, con vistas al lago. También hay una piscina exterior junto al lago, abierta de junio a septiembre.",
+      "sources": [
+        "https://www.citalia.com/holidays/italy/piedmont/lake-maggiore/stresa/hotels/hotel-la-palma/",
+        "https://www.trip.com/hotels/stresa-hotel-detail-3084154/la-palma/",
+        "https://www.myboutiquehotel.com/en/boutique-hotels-stresa/hotel-la-palma.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

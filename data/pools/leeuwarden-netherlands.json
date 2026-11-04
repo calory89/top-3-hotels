@@ -1,0 +1,74 @@
+{
+  "slug": "leeuwarden-netherlands",
+  "city": "Leeuwarden",
+  "country": "Netherlands",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Swimming pool listed alongside a sauna and spa; the sources give few pool details.",
+  "bestReason_es": "Piscina con sauna y spa; las fuentes ofrecen pocos detalles sobre la piscina.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Leonardo Oranje Hotel Leeuwarden",
+      "stars": 4,
+      "area": "Historic centre, opposite Leeuwarden station",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Spa",
+          "Fitness centre"
+        ],
+        "access": null
+      },
+      "summary_en": "Hotel with a swimming pool, sauna, spa and fitness centre in the historic centre, opposite the station.",
+      "summary_es": "Hotel con piscina, sauna, spa y gimnasio en el centro histórico, frente a la estación.",
+      "sources": [
+        "https://www.booking.com/fourstars/city/nl/leeuwarden.html",
+        "https://www.cozycozy.com/gb/leeuwarden-hotels",
+        "https://in.trip.com/hotels/star4/city/nl/leeuwarden.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Post-Plaza Hotel & Grand Café",
+      "stars": 4,
+      "area": "City centre, Tweebaksmarkt",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa",
+          "Fitness centre",
+          "Restaurant",
+          "Bar",
+          "Terrace"
+        ],
+        "access": null
+      },
+      "summary_en": "Hotel with a swimming pool, spa and fitness centre, on the Tweebaksmarkt in the city centre.",
+      "summary_es": "Hotel con piscina, spa y gimnasio, en la Tweebaksmarkt, en el centro de la ciudad.",
+      "sources": [
+        "https://www.cozycozy.com/gb/leeuwarden-hotels",
+        "https://www.booking.com/fourstars/city/nl/leeuwarden.html",
+        "https://www.hotelleeuwarden.com/en/4-stars/"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

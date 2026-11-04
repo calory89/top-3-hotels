@@ -1,0 +1,80 @@
+{
+  "slug": "regensburg-germany",
+  "city": "Regensburg",
+  "country": "Germany",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor pool open year-round plus a natural garden pool from April to October, in a quiet setting in Wutzlhofen.",
+  "bestReason_es": "Piscina interior abierta todo el año y piscina natural de jardín de abril a octubre, en un entorno tranquilo en Wutzlhofen.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Garden & SPA Hotel Das Götzfried",
+      "stars": 4,
+      "area": "Wutzlhofen",
+      "bookingUrl": null,
+      "website": "https://www.hotel-goetzfried.de/",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Garden natural pool from April to October; indoor pool open year-round",
+        "extras": [
+          "Sun loungers",
+          "Beach umbrellas",
+          "Sauna",
+          "Steam room",
+          "Jacuzzi",
+          "Pool with view"
+        ],
+        "access": null
+      },
+      "summary_en": "Four-star spa hotel in Wutzlhofen with a heated indoor pool that stays open all year and a natural garden pool used from April to October.",
+      "summary_es": "Hotel spa de cuatro estrellas en Wutzlhofen con una piscina interior climatizada abierta todo el año y una piscina natural en el jardín, disponible de abril a octubre.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Regensburg/Hotels/pool-four_star",
+        "https://www.hotel-goetzfried.de/",
+        "https://en.escapio.com/hotel/hotel-das-goetzfried",
+        "https://kultur-spa-das-gotzfried.bavariahotels24.com/en/",
+        "https://kultur-spa-das-gotzfried.hotelregensburg.net/en/",
+        "https://www.kayak.de/Regensburg-Hotels-Kultur-Spa-Hotel-Das-Goetzfried.183109.ksp"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel & Gasthof Richard Held",
+      "stars": 4,
+      "area": "Irl",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Family-run four-star hotel in Irl with a small heated indoor pool that guests describe as clean and well kept.",
+      "summary_es": "Hotel familiar de cuatro estrellas en Irl con una piscina interior climatizada y pequeña, que los huéspedes describen como limpia y bien cuidada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Regensburg/Hotels/pool-four_star",
+        "https://www.booking.com/pool/city/de/regensburg.html",
+        "https://luxuryhotel.guru/regensburg/",
+        "https://www.hotelregensburg.net/en/theme/pool-hotels-34/"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

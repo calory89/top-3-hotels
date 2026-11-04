@@ -1,0 +1,81 @@
+{
+  "slug": "cork-ireland",
+  "city": "Cork",
+  "country": "Ireland",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Indoor heated pool with lap lanes and a children's pool, praised by guests.",
+  "bestReason_es": "Piscina cubierta climatizada con calles de natación y piscina infantil, muy valorada por los huéspedes.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hayfield Manor",
+      "stars": 5,
+      "area": "College Road / Perrott Avenue",
+      "bookingUrl": "https://www.booking.com/hotel/ie/hayfieldmanor.html",
+      "website": "https://www.vertuhotelsandresorts.com/hayfield-manor",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Open all year",
+        "extras": [
+          "Steam room",
+          "Outdoor hot tub",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool, open all year, with a steam room and an outdoor hot tub. Guest reviews of the pool itself are limited.",
+      "summary_es": "Piscina cubierta climatizada, abierta todo el año, con sala de vapor y jacuzzi exterior. Hay pocas opiniones específicas sobre la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cork/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Cork/Hotels/pool",
+        "https://www.booking.com/hotel/ie/hayfieldmanor.html",
+        "https://uk.hotels.com/ho182169/hayfield-manor-cork-ireland",
+        "https://www.vertuhotelsandresorts.com/hayfield-manor"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Clayton Hotel Cork City",
+      "stars": 4,
+      "area": "Lapps Quay, city centre",
+      "bookingUrl": "https://www.booking.com/hotel/ie/claytonhotelcorkcity.html",
+      "website": "https://www.claytonhotels.com/cork-city/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Lap lanes",
+          "Children's pool",
+          "Jacuzzi",
+          "Sauna",
+          "Steam room"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool with lap lanes, a children's pool and a Jacuzzi. Guests often praise the pool area, though it can be busy.",
+      "summary_es": "Piscina cubierta climatizada con calles para nadar, piscina infantil y jacuzzi. Los huéspedes suelen elogiar la zona de piscina, aunque puede llenarse.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cork/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Cork/Hotels/pool",
+        "https://www.booking.com/hotel/ie/claytonhotelcorkcity.html",
+        "https://www.claytonhotels.com/cork-city/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "slug": "charleston-unitedstates",
+  "city": "Charleston",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor pool for year-round swimming plus a rooftop pool with city views.",
+  "bestReason_es": "Piscina cubierta y piscina en la azotea con vistas a la ciudad, que permite nadar todo el año.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Charleston Place",
+      "stars": 5,
+      "area": "Historic District",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool bar",
+          "Pool deck",
+          "Rooftop spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop pool with views over Charleston, plus an indoor pool for year-round swimming. Guests have reported that one of the two pools was under construction during their stay.",
+      "summary_es": "Piscina en la azotea con vistas a Charleston y piscina cubierta para nadar todo el año. Algunos huéspedes encontraron una de las dos piscinas en obras durante su estancia.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Charleston/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Charleston/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Market Pavilion Hotel",
+      "stars": 4,
+      "area": "Downtown",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Rooftop bar",
+          "Lounge chairs"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop pool with panoramic views of downtown Charleston, beside a rooftop bar. Guests have asked for later opening hours.",
+      "summary_es": "Piscina en la azotea con vistas panorámicas del centro de Charleston, junto a un bar en la azotea. Algunos huéspedes desearían un horario de cierre más tardío.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Charleston/Hotels/pool",
+        "https://www.travelmyth.co.uk/Charleston/Hotels/pool-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

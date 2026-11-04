@@ -1,0 +1,82 @@
+{
+  "slug": "lausanne-switzerland",
+  "city": "Lausanne",
+  "country": "Switzerland",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor and outdoor pools on the Lake Geneva shore, part of the Guerlain Spa for guests.",
+  "bestReason_es": "Piscinas cubierta y al aire libre a orillas del lago Lemán, parte del spa Guerlain para huéspedes.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Beau-Rivage Palace",
+      "stars": 5,
+      "area": "Ouchy",
+      "bookingUrl": "https://www.booking.com/hotel/ch/beaurivagepalace.html",
+      "website": "https://www.brp.ch/en/home/",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Steam room",
+          "Jacuzzi",
+          "Hammam"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor and outdoor pools in the Guerlain Spa, with lake views. Reviews praise the heated pool, which stays usable in cooler weather.",
+      "summary_es": "Piscinas cubierta y al aire libre en el spa Guerlain, con vistas al lago. Las reseñas destacan la piscina climatizada, que se puede usar en tiempo más fresco.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Lausanne/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Lausanne/Hotels/pool",
+        "https://www.booking.com/hotel/ch/beaurivagepalace.html",
+        "https://www.brp.ch/en/home/",
+        "https://www.lhw.com/hotel/Beau-Rivage-Palace-Lausanne-Lausanne-Switzerland",
+        "https://www.hotels.com/ho2508032/beau-rivage-palace-lausanne-switzerland/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Château d'Ouchy",
+      "stars": 4,
+      "area": "Ouchy",
+      "bookingUrl": null,
+      "website": "https://www.hilton.com/en/hotels/gvacolx-chateau-d-ouchy/",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Hammam",
+          "Spa",
+          "Lakeside garden setting"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool set in a garden beside Lake Geneva. Reviews mention clean, warm water, but also note its small size and seasonal availability.",
+      "summary_es": "Piscina al aire libre en un jardín junto al lago Lemán. Las reseñas mencionan agua limpia y templada, pero también señalan que es pequeña y que solo está disponible en temporada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Lausanne/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Lausanne/Hotels/pool",
+        "https://www.hilton.com/en/hotels/gvacolx-chateau-d-ouchy/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

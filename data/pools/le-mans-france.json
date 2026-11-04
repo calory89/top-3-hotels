@@ -1,0 +1,98 @@
+{
+  "slug": "le-mans-france",
+  "city": "Le Mans",
+  "country": "France",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool in the old cellars of a 4-star hotel, with guest reviews that discuss the pool specifically.",
+  "bestReason_es": "Piscina cubierta climatizada en las antiguas bodegas de un hotel de 4 estrellas, con opiniones de huéspedes que hablan específicamente de ella.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "L'HOTEL PARTICULIER - LE MANS",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Underground pool in the old cellars",
+          "Next to a fitness area"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool in the cellars, next to the fitness area. Guests mention that it is often used privately, though some note issues with warmth and cleanliness.",
+      "summary_es": "Piscina cubierta climatizada en las bodegas, junto a la zona de fitness. Algunos huéspedes señalan que suele estar disponible en privado, aunque otros mencionan problemas de temperatura y limpieza.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Le-Mans/Hotels/pool",
+        "https://www.travelmyth.co.uk/Le-Mans/Hotels/pool-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Mercure Le Mans Batignolles - Hotel & Spa",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Fitness room",
+          "Sun loungers"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool with sun loungers, next to a sauna and fitness room. Free parking is available at the hotel.",
+      "summary_es": "Piscina cubierta climatizada con tumbonas, junto a una sauna y una sala de fitness. El hotel dispone de aparcamiento gratuito.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Le-Mans/Hotels/pool",
+        "https://www.travelmyth.co.uk/Le-Mans/Hotels/pool-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Chambre d'hôtes de Verdigné Piscine chauffée Parking Wifi",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Heated outdoor swimming pool at a bed and breakfast with free parking. Reviewers describe the pool as lovely.",
+      "summary_es": "Piscina exterior climatizada en una casa de huéspedes con aparcamiento gratuito. Los comentarios describen la piscina como muy agradable.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Le-Mans/Hotels/pool",
+        "https://www.travelmyth.co.uk/Le-Mans/Hotels/pool-three_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

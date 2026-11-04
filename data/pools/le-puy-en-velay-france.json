@@ -1,0 +1,78 @@
+{
+  "slug": "le-puy-en-velay-france",
+  "city": "Le Puy-en-Velay",
+  "country": "France",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated pool with a water slide, usable all year, at a 4-star bed and breakfast.",
+  "bestReason_es": "Piscina cubierta y climatizada con tobogán, disponible todo el año, en una casa de huéspedes de 4 estrellas.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Demeure des Dentelles avec PARKING GRATUIT",
+      "stars": 4,
+      "area": "Centre, 25 rue Émile Reynaud",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Water slide",
+          "Sun loungers",
+          "Sun umbrellas"
+        ],
+        "access": "Adults only (property rule)"
+      },
+      "summary_en": "Indoor heated pool with a water slide, listed as available all year. The bed and breakfast accepts adults only.",
+      "summary_es": "Piscina cubierta y climatizada con tobogán, indicada como disponible todo el año. El alojamiento solo admite adultos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Le-Puy-en-Velay/Hotels/pool-four_star",
+        "https://www.bedandbreakfast.eu/en/a/0a2rp34hbOjV/demeure-des-dentelles",
+        "https://www.chambres-hotes.fr/chambres-hotes_demeure-des-dentelles_le-puy-en-velay_h2048002.htm",
+        "https://www.kayak.fr/Le-Puy-en-Velay-Hotels-Demeure-des-Dentelles.3746602.ksp"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Auberge Laplace",
+      "stars": 4,
+      "area": "Centre historique, Place de la Halle",
+      "bookingUrl": null,
+      "website": "https://www.auberge-laplace.com/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Hot tub",
+          "Apoticari spa"
+        ],
+        "access": "Included with Apoticari spa treatments"
+      },
+      "summary_en": "Indoor pool in the Apoticari spa, next to a sauna and hot tub. Guests reach it through spa treatments.",
+      "summary_es": "Piscina cubierta dentro del spa Apoticari, junto a sauna y jacuzzi. Se accede a través de los tratamientos del spa.",
+      "sources": [
+        "https://www.auberge-laplace.com/",
+        "https://www.apoticari.com/en/pages/visite",
+        "https://fr.mappy.com/poi/6a7f8d2f577b4345abd916d8",
+        "https://www.travelmyth.co.uk/Le-Puy-en-Velay/Hotels/pool-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "arras-france",
+  "city": "Arras",
+  "country": "France",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Heated indoor pool with free access for guests, plus a sauna and hot tub, in an aparthotel a short walk from the centre.",
+  "bestReason_es": "Piscina cubierta climatizada de acceso gratuito para huéspedes, con sauna y jacuzzi, en un aparthotel a poca distancia del centro.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": null,
+    "standard": null,
+    "budget": {
+      "hotel": "Domitys - L'Atlas",
+      "stars": 3,
+      "area": "Centre",
+      "bookingUrl": "https://www.booking.com/hotel/fr/domitys-l-39-atlas.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "plunge"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "06:00-08:00 and 17:00-22:00",
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Hot tub",
+          "Plunge pool",
+          "Gym"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Heated indoor pool with a plunge pool, sauna and hot tub at an aparthotel in Arras. Reviewers describe the pool as clean and well maintained, and guests get free access.",
+      "summary_es": "Piscina cubierta climatizada, con piscina de inmersión, sauna y jacuzzi, en un aparthotel de Arras. Los huéspedes la describen como limpia y bien cuidada, y el acceso es gratuito.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Arras/Hotels/pool-three_star",
+        "https://www.travelmyth.com/Arras/Hotels/Domitys-L-Atlas_tmid3718957",
+        "https://www.gites.fr/gites_domitys---l-atlas_arras_h4309473_en.htm",
+        "https://www.booking.com/hotel/fr/domitys-l-39-atlas.html",
+        "https://www.trip.com/hotels/arras-hotel-detail-102854797/domitys-l-atlas/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

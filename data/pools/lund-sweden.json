@@ -1,0 +1,53 @@
+{
+  "slug": "lund-sweden",
+  "city": "Lund",
+  "country": "Sweden",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "The only hotel in Lund with a confirmed pool: an indoor heated pool with a sauna, but access is limited to pre-booked time slots.",
+  "bestReason_es": "El único hotel de Lund con piscina confirmada: una piscina cubierta y climatizada con sauna, aunque el acceso se limita a franjas horarias reservadas.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Scandic Star Lund",
+      "stars": 4,
+      "area": "Glimmervägen, near the E22 motorway",
+      "bookingUrl": "https://www.booking.com/hotel/se/scandic-star-lund.html",
+      "website": "https://www.scandichotels.com/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Spa lounge",
+          "Kids playroom"
+        ],
+        "access": "Guests only, bookable on arrival or via the hotel app, with limited slots of about 45 minutes and a maximum of eight guests"
+      },
+      "summary_en": "Indoor heated pool with a sauna, open to guests in pre-booked slots. Reviews say it is small, often fully booked, and sometimes closed without notice.",
+      "summary_es": "Piscina cubierta y climatizada con sauna, a la que los huéspedes acceden con horarios reservados. Las opiniones indican que es pequeña, suele estar completa y a veces cierra sin previo aviso.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Lund/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Lund/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Lund/Hotels/pool-three_star",
+        "https://www.travelmyth.co.uk/Lund/Hotels/pool",
+        "https://www.booking.com/fourstars/city/se/lund.html",
+        "https://www.booking.com/hotel/se/scandic-star-lund.html",
+        "https://www.trivago.com/lund-52258/hotel/hotel-scandic-star-lund-41347",
+        "https://scandic-star-lund.swedenhotel24.com/en/",
+        "https://www.j2ski.com/ski_hotels/Sweden/Lund/Scandic_Star_Lund.html",
+        "https://en.planetofhotels.com/sweden/lund/scandic-star-lund"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "slug": "marseille-france",
+  "city": "Marseille",
+  "country": "France",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool in central Marseille that guests rate highly, though it gets busy and needs advance time slots.",
+  "bestReason_es": "Piscina interior climatizada en el centro de Marseille, bien valorada por los huéspedes, aunque se llena y hay que reservar turno con antelación.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "InterContinental Marseille - Hotel Dieu by IHG",
+      "stars": 5,
+      "area": "Heart of Marseille, near Hôtel de Ville",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool in the centre of Marseille, which guests describe as superb. Pool time is limited, so guests need to book slots ahead.",
+      "summary_es": "Piscina interior climatizada en el centro de Marseille, que los huéspedes describen como excelente. El tiempo de uso es limitado, por lo que conviene reservar turno con antelación.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Marseille/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Marseille/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "nhow Marseille",
+      "stars": 4,
+      "area": "Prado Bay (Palm Beach), Corniche J.F. Kennedy",
+      "bookingUrl": "https://www.booking.com/hotel/fr/nhow-marseille.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool bar"
+        ],
+        "access": null
+      },
+      "summary_en": "Large outdoor saltwater pool and an indoor pool with sea and harbour views, plus a pool bar. Some guests report the water is cold and that the outdoor pool sometimes closes for maintenance.",
+      "summary_es": "Gran piscina exterior de agua salada y piscina interior con vistas al mar y al puerto, además de bar de piscina. Algunos huéspedes dicen que el agua está fría y que la piscina exterior a veces cierra por mantenimiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Marseille/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Marseille/Hotels/pool",
+        "https://www.hotels.com/ho115023/nhow-marseille-marseille-france/",
+        "https://www.booking.com/hotel/fr/nhow-marseille.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hôtel 96",
+      "stars": 3,
+      "area": "Edge of Calanques National Park, 9th arrondissement",
+      "bookingUrl": "https://www.booking.com/hotel/fr/ha-tel-96.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Outdoor pool in the garden of a 3-star hotel on the edge of the Calanques, which guests praise for its peaceful setting.",
+      "summary_es": "Piscina exterior en el jardín de un hotel de 3 estrellas en el borde de las Calanques, que los huéspedes valoran por su entorno tranquilo.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Marseille/Hotels/pool-three_star",
+        "https://www.booking.com/city/fr/marseille.html",
+        "https://www.booking.com/hotel/fr/ha-tel-96.html",
+        "https://hotel-96.hotelmarseille.org/en/",
+        "https://www.google.com.jm/travel/hotels/entity/ChgIxsXrpszh4LsGGgwvZy8xMV9yNmowM3kQAQ"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

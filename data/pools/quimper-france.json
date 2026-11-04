@@ -1,0 +1,76 @@
+{
+  "slug": "quimper-france",
+  "city": "Quimper",
+  "country": "France",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool in a vaulted cellar, with a private sauna. Guests can book the pool privately for an hour.",
+  "bestReason_es": "Piscina cubierta climatizada en una bodega abovedada, con sauna privada. Los huéspedes pueden reservarla en privado durante una hora.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Manoir des Indes, The Originals Relais",
+      "stars": 4,
+      "area": "Quimper outskirts (Allée de Prad ar C'hras)",
+      "bookingUrl": "https://www.booking.com/hotel/fr/manoir-des-indes.html",
+      "website": "https://www.theoriginalshotels.com/en/hotels/manoir-des-indes",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "Accessible until midnight",
+        "seasonal": null,
+        "extras": [
+          "Private sauna",
+          "Private one-hour booking"
+        ],
+        "access": "Free for guests, with private one-hour use available"
+      },
+      "summary_en": "An underground indoor pool set in a vaulted cellar, with a private sauna. Guests can book the pool privately for one hour.",
+      "summary_es": "Piscina cubierta en un sótano abovedado, con sauna privada. Los huéspedes pueden reservarla en exclusiva durante una hora.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Quimper/Hotels/pool",
+        "https://www.travelmyth.co.uk/Quimper/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/fr/manoir-des-indes.html",
+        "https://www.hotels.com/ho298262/manoir-des-indes-the-originals-relais-relais-du-silence-quimper-france/",
+        "https://www.theoriginalshotels.com/en/hotels/manoir-des-indes"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Oceania Quimper",
+      "stars": 4,
+      "area": "Quimper, 17 Rue du Poher",
+      "bookingUrl": "https://www.booking.com/hotel/fr/oceaniaquimper.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Summer only",
+        "extras": [
+          "Garden setting"
+        ],
+        "access": null
+      },
+      "summary_en": "A heated outdoor pool that opens in summer, set in a small garden. Some guests report it is closed off-season and needs maintenance.",
+      "summary_es": "Piscina exterior climatizada que abre en verano, en un pequeño jardín. Algunos huéspedes señalan que está cerrada fuera de temporada y que necesita mantenimiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Quimper/Hotels/pool",
+        "https://www.travelmyth.co.uk/Quimper/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/fr/oceaniaquimper.html",
+        "https://www.oceaniahotels.com/en/destinations/quimper"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

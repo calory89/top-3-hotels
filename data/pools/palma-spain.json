@@ -1,0 +1,78 @@
+{
+  "slug": "palma-spain",
+  "city": "Palma",
+  "country": "Spain",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Rooftop pool with bay views and a pool bar at a 5-star hotel in the Old Town.",
+  "bestReason_es": "Piscina en la azotea con vistas a la bahía y bar junto a la piscina, en un hotel de 5 estrellas en el casco antiguo.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Es Princep - The Leading Hotels of the World",
+      "stars": 5,
+      "area": "Old Town",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool bar",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop pool with sea views over the bay, plus a separate outdoor pool and a spa centre. Listed as a 5-star hotel on Booking.com.",
+      "summary_es": "Piscina en la azotea con vistas al mar sobre la bahía, además de una piscina exterior y un centro de spa. Figura como hotel de 5 estrellas en Booking.com.",
+      "sources": [
+        "https://www.booking.com/fivestars/city/es/palma-de-mallorca.html",
+        "https://www.travelmyth.co.uk/Palma-de-Mallorca/Hotels/five_star",
+        "https://www.palma.co.uk/poolwithaview.php"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Nakar Hotel",
+      "stars": 4,
+      "area": "Centre, near Passeig del Born",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "infinity",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Rooftop bar",
+          "Spa with Finnish sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Infinity pool on the 9th floor, plus an indoor pool in the spa. Listed as a 4-star hotel by Travelmyth.",
+      "summary_es": "Piscina infinity en la novena planta, además de una piscina cubierta en el spa. Aparece como hotel de 4 estrellas en Travelmyth.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Palma-de-Mallorca/Hotels/four_star-rooftop_pool-boutique",
+        "https://www.hotels-palmademallorca.com/en/4-stars/",
+        "https://veebrant.com/hotels-rooftop-pools-palma-de-mallorca/",
+        "https://www.dutchbloggeronthemove.com/10-most-luxurious-hotels-in-palma-de-mallorca/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

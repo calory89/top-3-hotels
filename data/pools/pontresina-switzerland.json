@@ -1,0 +1,107 @@
+{
+  "slug": "pontresina-switzerland",
+  "city": "Pontresina",
+  "country": "Switzerland",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Indoor pool plus a heated outdoor pool in the hotel park, which the hotel describes as the highest in the Engadin.",
+  "bestReason_es": "Piscina cubierta y piscina exterior climatizada en el parque del hotel, que el establecimiento presenta como la de mayor altitud de la Engadina.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Grand Hotel Kronenhof",
+      "stars": 5,
+      "area": "Via Maistra",
+      "bookingUrl": "https://www.booking.com/hotel/ch/grand-kronenhof.html",
+      "website": "https://www.kronenhof.com/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Children's pool",
+          "Kronenhof Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Heritage 5-star hotel on Via Maistra with an indoor heated pool and a separate children's pool. The hotel's spa is listed alongside the pool facilities.",
+      "summary_es": "Hotel histórico de 5 estrellas en la Via Maistra con piscina cubierta climatizada y una piscina infantil aparte. El spa del hotel figura junto a las instalaciones de la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Pontresina/Hotels/pool-five_star",
+        "https://www.booking.com/hotel/ch/grand-kronenhof.html",
+        "https://www.travelocity.com/Pontresina-Hotels-Grand-Hotel-Kronenhof.h41155.Hotel-Information",
+        "https://www.kronenhof.com/en/summer/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Saratz Pontresina Mountain Resort & Spa",
+      "stars": 4,
+      "area": "Centre",
+      "bookingUrl": "https://www.booking.com/hotel/ch/saratz.html",
+      "website": "https://www.saratz.ch/",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hamam",
+          "Sauna",
+          "Sun terrace"
+        ],
+        "access": null
+      },
+      "summary_en": "4-star hotel in the centre of Pontresina with an indoor pool and a heated outdoor pool in its park. The hotel says the outdoor pool is the highest heated one in the Engadin.",
+      "summary_es": "Hotel de 4 estrellas en el centro de Pontresina con piscina cubierta y una piscina exterior climatizada en su parque. Según el hotel, la piscina exterior es la climatizada de mayor altitud de la Engadina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Pontresina/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/ch/saratz.html",
+        "https://www.myswitzerland.com/en-us/accommodations/hotel-saratz/",
+        "https://www.tripadvisor.com/Hotel_Review-g198832-d233219-Reviews-Hotel_Saratz-Pontresina_Engadin_St_Moritz_Canton_of_Graubunden_Swiss_Alps.html"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Allegra 3 Stern Superior",
+      "stars": 3,
+      "area": "Centre",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Jacuzzi",
+          "Sauna"
+        ],
+        "access": "Complimentary for guests"
+      },
+      "summary_en": "3-star hotel in Pontresina with indoor and outdoor heated pools, a jacuzzi and a sauna. Guests can use the pool area at no extra charge.",
+      "summary_es": "Hotel de 3 estrellas en Pontresina con piscinas climatizadas interior y exterior, jacuzzi y sauna. Los huéspedes pueden usar la zona de piscina sin coste adicional.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Pontresina/Hotels/pool-three_star",
+        "https://www.travelmyth.co.uk/Pontresina/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

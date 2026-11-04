@@ -1,0 +1,107 @@
+{
+  "slug": "avignon-france",
+  "city": "Avignon",
+  "country": "France",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool open all year, plus a seasonal outdoor pool with cabanas and a spa.",
+  "bestReason_es": "Piscina interior climatizada abierta todo el año, además de una piscina exterior de temporada con cabañas y spa.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Mercure Avignon TGV Hotel & Spa",
+      "stars": 4,
+      "area": "Near Avignon TGV station",
+      "bookingUrl": null,
+      "website": "https://mercuretgvspa.hotelavignon.org/en/",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Outdoor pool seasonal; indoor pool open year-round",
+        "extras": [
+          "Pool cabanas (surcharge)",
+          "Pool loungers",
+          "Pool umbrellas",
+          "Sauna",
+          "Hot tub",
+          "Turkish bath"
+        ],
+        "access": "Pool cabanas carry a surcharge; spa access requires an additional fee"
+      },
+      "summary_en": "Heated indoor pool open all year, with a seasonal outdoor pool next to loungers and umbrellas. A spa with sauna, hot tub and steam bath is on site.",
+      "summary_es": "Piscina interior climatizada abierta todo el año, con una piscina exterior de temporada rodeada de tumbonas y sombrillas. El hotel cuenta con spa, sauna, jacuzzi y baño turco.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Avignon/Hotels/pool-four_star",
+        "https://all.accor.com/hotel/B6F6/index.en.shtml",
+        "https://mercuretgvspa.hotelavignon.org/en/",
+        "https://www.trip.com/hotels/avignon-hotel-detail-68012447/mercure-avignon-tgv-hotel-et-spa/",
+        "https://www.expedia.ca/Avignon-Hotels-Mercure-Avignon-Gare-TGV.h1107751.Hotel-Information"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Avignon Grand Hotel",
+      "stars": 4,
+      "area": "Next to the central train station",
+      "bookingUrl": null,
+      "website": "https://www.avignon-grand-hotel.com/en/",
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Seasonal",
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Seasonal rooftop pool facing the medieval ramparts of Avignon. Guests often describe the pool as small.",
+      "summary_es": "Piscina en la azotea, de temporada, con vistas a las murallas medievales de Aviñón. Los huéspedes suelen describirla como pequeña.",
+      "sources": [
+        "https://www.avignon-grand-hotel.com/en/",
+        "https://www.avignon-tophotels.com/en/4-stars/",
+        "https://www.travelmyth.co.uk/Avignon/Hotels/pool-four_star",
+        "https://www.hotels.com/de542925-st4/four-star-hotels-avignon-france/?pos=HCOM_ME&locale=en_IE&siteid=310000033&posredirect=true"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "ibis Styles Avignon Sud",
+      "stars": 3,
+      "area": "Avignon Sud",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Tiki bar",
+          "Poolside restaurant area"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool with a Tiki bar and a restaurant area beside the water. Reviews mention it as a family-friendly feature.",
+      "summary_es": "Piscina exterior con bar tipo Tiki y zona de restaurante junto al agua. Las reseñas la destacan como un atractivo para familias.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Avignon/Hotels/pool-three_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

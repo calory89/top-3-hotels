@@ -1,0 +1,113 @@
+{
+  "slug": "dijon-france",
+  "city": "Dijon",
+  "country": "France",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Large heated indoor pool inside a spa area, open until 22:00.",
+  "bestReason_es": "Piscina interior climatizada y grande dentro de una zona spa, abierta hasta las 22:00.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Oceania Le Jura Dijon",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "Open until 22:00",
+        "seasonal": null,
+        "extras": [
+          "Jacuzzi",
+          "Sauna",
+          "Steam room",
+          "Garden next to the pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool with a jacuzzi, sauna and steam room, beside a garden. Reviews describe the pool as small, and it is open until 22:00.",
+      "summary_es": "Piscina interior climatizada con jacuzzi, sauna y baño de vapor, junto a un jardín. Las reseñas la describen como pequeña, y está abierta hasta las 22:00.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Dijon/Hotels/pool",
+        "https://www.frcotedor.com/en/dijon-hotels-2671/4-stars/",
+        "https://in.trip.com/hotels/star4/city/fr/dijon.html",
+        "https://www.booking.com/fivestars/city/fr/dijon.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Aloft by Marriott Dijon",
+      "stars": 4,
+      "area": "Dijon Centre Ville",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": "Open until 22:00",
+        "seasonal": null,
+        "extras": [
+          "Wave-generating stream",
+          "Jacuzzi",
+          "Sauna",
+          "Hammam",
+          "Bar"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool with a wave-generating stream, plus a jacuzzi, sauna and hammam. Reviews mention the water temperature and limited space.",
+      "summary_es": "Piscina cubierta con corriente de olas, además de jacuzzi, sauna y hammam. Las reseñas mencionan la temperatura del agua y el poco espacio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Dijon/Hotels/pool",
+        "https://www.booking.com/fourstars/city/fr/dijon.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Kyriad Hotel Dijon Centre Gare",
+      "stars": 3,
+      "area": "Centre Gare",
+      "bookingUrl": null,
+      "website": "https://dijon-gare.kyriad.com/fr-fr/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "Open until 22:00",
+        "seasonal": null,
+        "extras": [
+          "Jacuzzi",
+          "Sauna",
+          "Steam room",
+          "Hammam",
+          "Sensory showers"
+        ],
+        "access": null
+      },
+      "summary_en": "Large heated indoor pool inside a spa area with a jacuzzi, sauna and hammam. Reviews say the pool is open until 22:00.",
+      "summary_es": "Piscina interior climatizada y grande dentro de una zona spa con jacuzzi, sauna y hammam. Según las reseñas, está abierta hasta las 22:00.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Dijon/Hotels/pool",
+        "https://en.destinationdijon.com/hotels/kyriad-dijon-gare/",
+        "https://www.hotels-dijon.fr/en/hotel-kyriad-gare.html",
+        "https://www.tripadvisor.com/Hotel_Review-g187111-d313013-Reviews-Kyriad_Dijon_Gare-Dijon_Cote_d_Or_Bourgogne_Franche_Comte.html",
+        "https://www.momondo.com/hotels/dijon/Hotel-Kyriad-Dijon---Gare.mhd117940.ksp"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

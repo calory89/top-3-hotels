@@ -1,0 +1,117 @@
+{
+  "slug": "hersonissos-greece",
+  "city": "Hersonissos",
+  "country": "Greece",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated pool, Olympic-size pools, lazy river and waterpark at a beachfront 5-star resort.",
+  "bestReason_es": "Piscina cubierta climatizada, piscinas de tamaño olímpico, río lento y parque acuático en un resort de 5 estrellas frente a la playa.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Lyttos Beach",
+      "stars": 5,
+      "area": "Analipsi",
+      "bookingUrl": null,
+      "website": "https://www.lyttosbeach.gr/",
+      "pool": {
+        "kind": [
+          "outdoor",
+          "indoor",
+          "lap"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Waterpark",
+          "Lazy river",
+          "Pool lap lanes",
+          "Pool water slide",
+          "Children's pool"
+        ],
+        "access": "All-inclusive resort guests"
+      },
+      "summary_en": "Resort pool complex on the beach at Analipsi, with an indoor heated pool, an adults-only heated Olympic-size pool, a lazy river and a waterpark.",
+      "summary_es": "Complejo de piscinas de un resort junto a la playa de Analipsi, con piscina cubierta climatizada, piscina olímpica climatizada solo para adultos, río lento y parque acuático.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Hersonissos/Hotels/pool-five_star",
+        "https://www.lyttosbeach.gr/",
+        "https://www.tripadvisor.com/Hotel_Review-g1191367-d663341-Reviews-Lyttos_Beach-Analipsi_Hersonissos_Crete.html",
+        "https://www.loveholidays.com/holidays/crete/hersonissos/lyttos-beach.html",
+        "https://www.onthebeach.co.uk/hotels/greece/crete/hersonissos/lyttos-beach"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Arminda Hotel & Spa",
+      "stars": 4,
+      "area": "Limenas Chersonissou",
+      "bookingUrl": "https://www.booking.com/hotel/gr/arminda.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Water park",
+          "Children's pools",
+          "Pool water slide",
+          "Spa with hot tub and sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Several salt-water pools, two children's pools and a small water park, next to the spa area of a 4-star all-inclusive hotel. Pool counts differ between listings.",
+      "summary_es": "Varias piscinas de agua salada, dos piscinas infantiles y un pequeño parque acuático junto a la zona de spa de un hotel de 4 estrellas todo incluido. El número de piscinas varía según los portales.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Hersonissos/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/gr/arminda.html",
+        "https://www.hotelscombined.com/Hotel/Arminda_Hotel_Spa.htm",
+        "https://reserving.com/hotels/europe/greece/crete/heraklion/hersonissos/arminda-hotel-spa",
+        "https://uk.hotels.com/ho512202"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Agrabella Hotel - Adults Only",
+      "stars": 3,
+      "area": "Limenas Chersonissou",
+      "bookingUrl": "https://www.booking.com/hotel/gr/agrabella.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": false,
+        "hours": null,
+        "seasonal": "Seasonal outdoor pool, closed from late October to mid May in 2025-26",
+        "extras": [
+          "Poolside bar",
+          "Shallow end"
+        ],
+        "access": "Hotel guests, adults only"
+      },
+      "summary_en": "Seasonal outdoor swimming pool with a shallow end and a poolside bar at a 3-star adults-only hotel.",
+      "summary_es": "Piscina exterior de temporada con zona poco profunda y bar junto a la piscina, en un hotel de 3 estrellas solo para adultos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Hersonissos/Hotels/pool-three_star",
+        "https://www.booking.com/hotel/gr/agrabella.html",
+        "https://global.almosafer.com/en/hotel/details/atg/agrabella-hotel-1036911?lang=en",
+        "https://www.aquarama.gr/accommodation/hersonissos/agrabella-hotel-adults-only/377863",
+        "https://www.hersonissoshotels.net/en/property/agrabella-hersonissos.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

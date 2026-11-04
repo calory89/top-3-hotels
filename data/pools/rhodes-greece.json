@@ -1,0 +1,106 @@
+{
+  "slug": "rhodes-greece",
+  "city": "Rhodes",
+  "country": "Greece",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated pool plus outdoor pools and private pools in some suites.",
+  "bestReason_es": "Piscina cubierta climatizada, piscinas al aire libre y piscinas privadas en algunas suites.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "KRESTEN ROYAL Euphoria Resort",
+      "stars": 5,
+      "area": "Kallithea Rhodes",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Two large common pools",
+          "Private pools in certain suites",
+          "Private beach"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool, outdoor pool and two large common pools, with private pools in some suites. Located by the sea in Kallithea.",
+      "summary_es": "Piscina cubierta climatizada, piscina exterior y dos piscinas comunes grandes, con piscinas privadas en algunas suites. Junto al mar, en Kallithea.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Rhodes/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Kallithea-Rhodes/Hotels/KRESTEN-ROYAL-Euphoria-Resort_tmid44987"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Blue Sea Island",
+      "stars": 4,
+      "area": "Kolymbia",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Water park",
+          "Pool water slide",
+          "Children's pool",
+          "Beachfront access"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor and outdoor pools, a water park with a pool water slide, and a heated pool in the spa area. Beachfront in Kolymbia Bay.",
+      "summary_es": "Piscinas cubiertas y al aire libre, parque acuático con tobogán y una piscina climatizada en la zona de spa. Frente a la playa, en la bahía de Kolymbia.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Rhodes/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Kolymbia/Hotels/Blue-Sea-Island_tmid5108750"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Lindos Athena",
+      "stars": 3,
+      "area": "Lindos",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Poolside bar",
+          "Poolside restaurant",
+          "Sun loungers"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool with sun loungers and a poolside bar and restaurant. Located in Lindos, a short walk from the village and beaches.",
+      "summary_es": "Piscina exterior con tumbonas, bar y restaurante junto a la piscina. Situado en Lindos, a poca distancia a pie del pueblo y de las playas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Rhodes/Hotels/pool-three_star",
+        "https://www.travelmyth.co.uk/Lindos/Hotels/Lindos-Athena_tmid396719"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

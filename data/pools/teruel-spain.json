@@ -1,0 +1,78 @@
+{
+  "slug": "teruel-spain",
+  "city": "Teruel",
+  "country": "Spain",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Spacious outdoor pool in the grounds of a historic building, with a separate children's pool. Guest reviews mention the pool often, and it is seasonal.",
+  "bestReason_es": "Piscina exterior amplia en los jardines de un edificio histórico, con piscina infantil aparte. Los huéspedes la mencionan con frecuencia en sus opiniones; es de temporada.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Parador de Teruel",
+      "stars": 4,
+      "area": "Outskirts of Teruel",
+      "bookingUrl": "https://www.booking.com/hotel/es/parador-de-teruel.html",
+      "website": "https://www.paradores.es/en/parador-de-teruel",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Seasonal outdoor pool (season dates not confirmed)",
+        "extras": [
+          "Children's pool",
+          "Sun loungers",
+          "Lifeguard",
+          "Towel service",
+          "Tennis courts",
+          "Garden setting"
+        ],
+        "access": null
+      },
+      "summary_en": "Seasonal outdoor pool with a main pool and a children's pool, set among gardens. Reviewers mention a lifeguard and sunbeds, and some note occasional closures.",
+      "summary_es": "Piscina exterior de temporada, con una piscina principal y otra infantil, rodeadas de jardines. Las opiniones citan socorrista y tumbonas, y algunas mencionan cierres ocasionales.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Teruel/Hotels/pool",
+        "https://www.travelmyth.co.uk/Teruel/Hotels/pool-four_star",
+        "https://www.trivago.com/en-US/opr/hotels-near-parador-de-teruel?search=500-1973243",
+        "https://www.booking.com/hotel/es/parador-de-teruel.html",
+        "https://www.paradores.es/en/parador-de-teruel"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Casa Rural La Guea de Teruel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Parking"
+        ],
+        "access": null
+      },
+      "summary_en": "Small country house in Teruel with an outdoor pool and parking. Travelmyth lists it as a 4-star property; no further pool details were confirmed.",
+      "summary_es": "Pequeña casa rural en Teruel con piscina exterior y aparcamiento. Travelmyth la recoge como alojamiento de 4 estrellas; no se han confirmado más detalles de la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Teruel/Hotels/pool",
+        "https://www.travelmyth.co.uk/Teruel/Hotels/pool-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

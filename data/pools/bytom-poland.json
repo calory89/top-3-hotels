@@ -1,0 +1,73 @@
+{
+  "slug": "bytom-poland",
+  "city": "Bytom",
+  "country": "Poland",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated pool in the spa area, with sauna and jacuzzi, at a 4-star hotel in Bytom.",
+  "bestReason_es": "Piscina cubierta climatizada en la zona de spa, con sauna y jacuzzi, en un hotel de 4 estrellas en Bytom.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Lantier - Basen & Gabinet SPA",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pl/lantier.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Jacuzzi",
+          "Children's pool"
+        ],
+        "access": null
+      },
+      "summary_en": "The spa area has an indoor heated pool alongside a sauna and jacuzzi. Reviewers also mention a children's pool.",
+      "summary_es": "La zona de spa cuenta con una piscina cubierta climatizada, además de sauna y jacuzzi. Los reseñistas también mencionan una piscina infantil.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bytom/Hotels/pool",
+        "https://www.travelmyth.co.uk/Bytom/Hotels/pool-five_star",
+        "https://www.booking.com/hotel/pl/lantier.html",
+        "https://www.trip.com/hotels/bytom-hotel-detail-10074974/lantier/",
+        "https://www.kayak.com/Bytom-Hotels-Lantier.2846559.ksp",
+        "https://www.hotelscombined.com/Hotel/Hotel_Lantier.htm"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Apartamenty Katowice by Lantier - Basen & Gabinet SPA",
+      "stars": null,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Aparthotel listed in Bytom with an indoor pool. No star rating or pool hours were found.",
+      "summary_es": "Aparthotel en Bytom con piscina cubierta según Travelmyth. No se encontraron la categoría de estrellas ni el horario de la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bytom/Hotels/pool"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

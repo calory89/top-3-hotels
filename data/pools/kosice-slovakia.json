@@ -1,0 +1,113 @@
+{
+  "slug": "kosice-slovakia",
+  "city": "Kosice",
+  "country": "Slovakia",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor pool with a jacuzzi, saunas and a children's pool, open all year; guests reserve pool times in advance.",
+  "bestReason_es": "Piscina cubierta con jacuzzi, saunas y piscina infantil, abierta todo el año; los huéspedes reservan horario con antelación.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Bankov Košice",
+      "stars": 4,
+      "area": "Dolný Bankov (5 km from the centre)",
+      "bookingUrl": "https://www.booking.com/hotel/sk/bankov-kosice.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "plunge"
+        ],
+        "lengthM": 15,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool bar",
+          "Jacuzzi",
+          "Sauna",
+          "Children's pool",
+          "Sunbeds",
+          "Umbrellas"
+        ],
+        "access": "Free wellness centre use for guests; pool entry must be booked for set hours"
+      },
+      "summary_en": "Indoor pool in a forest setting, with a separate children's pool and a jacuzzi. Guests must book entry in advance for designated times.",
+      "summary_es": "Piscina cubierta en un entorno de bosque, con piscina infantil y jacuzzi. Los huéspedes deben reservar la entrada con antelación en los horarios establecidos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Kosice/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Kosice/Hotels/Hotel-Bankov-Kosice_tmid245240",
+        "https://www.travelmyth.co.uk/Kosice/Hotels/pool",
+        "https://www.booking.com/hotel/sk/bankov-kosice.html"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Boutique Hotel Bristol",
+      "stars": 4,
+      "area": "Košice city centre",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Turkish steam bath",
+          "Steam room",
+          "Spa treatments"
+        ],
+        "access": "Pool is part of the spa area; access limited to certain hours"
+      },
+      "summary_en": "Indoor pool within the spa area, with a sauna and Turkish steam bath. Guests report the water can be cold and that access is limited to set hours.",
+      "summary_es": "Piscina cubierta dentro de la zona de spa, con sauna y baño de vapor turco. Los huéspedes indican que el agua puede estar fría y que el acceso tiene horarios limitados.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Kosice/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Kosice/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Penzión Hradbová Old Town Residence & SPA",
+      "stars": 3,
+      "area": "Old Town",
+      "bookingUrl": "https://www.booking.com/hotel/sk/penzion-hradbova.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Jacuzzi",
+          "Sauna",
+          "Steam sauna",
+          "Infrared sauna",
+          "Garden"
+        ],
+        "access": "Free access to the wellness area for guests"
+      },
+      "summary_en": "Indoor pool within a small spa area that also has a hot tub and three saunas. Guests describe the wellness area as free to use.",
+      "summary_es": "Piscina cubierta en una pequeña zona de spa que también cuenta con jacuzzi y tres saunas. Los huéspedes describen la zona de bienestar como de uso gratuito.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Kosice/Hotels/pool-three_star",
+        "https://penzion-hradbova.stayinslovakia.com/en/",
+        "https://www.booking.com/hotel/sk/penzion-hradbova.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

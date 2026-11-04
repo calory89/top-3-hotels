@@ -1,0 +1,111 @@
+{
+  "slug": "playa-blanca-spain",
+  "city": "Playa Blanca",
+  "country": "Spain",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Infinity, heated and lap pools plus an indoor pool, with a water park, at a beachside resort in Playa Dorada.",
+  "bestReason_es": "Piscinas infinity, climatizada y de calles, además de una piscina cubierta y un parque acuático, en un complejo junto a la playa de Playa Dorada.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Grand Hyatt Lanzarote Playa Dorada Resort",
+      "stars": 5,
+      "area": "Playa Dorada",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor",
+          "indoor",
+          "infinity",
+          "lap"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Children's pool",
+          "Pool water slide",
+          "Water park",
+          "Pool lap lanes",
+          "Adults-only pool areas"
+        ],
+        "access": "Guest reviews on Travelmyth mention additional charges for the pool and spa"
+      },
+      "summary_en": "Resort in Playa Dorada with infinity, heated and lap pools, a water park area and an indoor pool. Guest review summaries mention extra charges for the pool and spa.",
+      "summary_es": "Complejo en Playa Dorada con piscinas infinity, climatizada y de calles, zona de parque acuático y una piscina cubierta. Los resúmenes de reseñas mencionan cargos adicionales por la piscina y el spa.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Playa-Blanca/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Playa-Blanca/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Sandos Papagayo",
+      "stars": 4,
+      "area": "Las Coloradas",
+      "bookingUrl": "https://www.booking.com/hotel/es/papagayo-arena.html",
+      "website": "https://www.sandos.com/sandos-papagayo/beach-resort-all-inclusive",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool bar overlooking the ocean",
+          "Children's pools",
+          "Snack bar by the pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Beachfront all-inclusive resort at Las Coloradas with three outdoor pools, one of them heated, and a pool bar with ocean views. Children's pools are also available.",
+      "summary_es": "Complejo todo incluido en primera línea de playa en Las Coloradas, con tres piscinas exteriores, una de ellas climatizada, y un bar junto a la piscina con vistas al mar. También hay piscinas infantiles.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Playa-Blanca/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/es/papagayo-arena.html",
+        "https://www.sandos.com/sandos-papagayo/beach-resort-all-inclusive"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Caybeach Sun",
+      "stars": 3,
+      "area": "Las Breñas",
+      "bookingUrl": "https://www.booking.com/hotel/es/cay-beach-sun.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Children's pool",
+          "Pool water slide",
+          "Beach nearby"
+        ],
+        "access": null
+      },
+      "summary_en": "Apartment resort in Playa Blanca with five pools listed on Booking.com, including indoor, outdoor and children's pools, and a water slide. Travelmyth lists heated pools for this hotel.",
+      "summary_es": "Complejo de apartamentos en Playa Blanca con cinco piscinas según Booking.com, entre ellas una cubierta y una infantil, además de tobogán acuático. Travelmyth indica piscinas climatizadas en este hotel.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Playa-Blanca/Hotels/pool-three_star",
+        "https://www.booking.com/hotel/es/cay-beach-sun.en-gb.html",
+        "https://caybeachsunplayablanca.hotelsplayablanca.com/en/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

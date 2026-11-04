@@ -1,0 +1,84 @@
+{
+  "slug": "gothenburg-sweden",
+  "city": "Gothenburg",
+  "country": "Sweden",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Three pools high in Gothia Towers, including a glass-bottomed outdoor pool on the 19th floor, with city views.",
+  "bestReason_es": "Tres piscinas en las plantas altas de Gothia Towers, entre ellas una piscina exterior con fondo de cristal en la planta 19 y vistas a la ciudad.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Upper House",
+      "stars": 5,
+      "area": "Centrum (Gothia Towers)",
+      "bookingUrl": null,
+      "website": "https://upperhouse.se/",
+      "pool": {
+        "kind": [
+          "outdoor",
+          "indoor",
+          "rooftop",
+          "infinity"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hammam",
+          "Saunas",
+          "Pool bar",
+          "Spa"
+        ],
+        "access": "Spa visit included for hotel guests"
+      },
+      "summary_en": "Three pools sit between the 18th and 25th floors of Gothia Towers. The glass-bottomed outdoor pool on the 19th floor is the best-known of them, and its heated water is noted in reviews.",
+      "summary_es": "Tres piscinas se reparten entre las plantas 18 y 25 de Gothia Towers. La piscina exterior con fondo de cristal en la planta 19 es la más conocida, y los comentarios destacan su agua caliente.",
+      "sources": [
+        "https://www.travelmyth.com/Gothenburg/Hotels/Upper-House_tmid330281",
+        "https://www.goteborg.com/en/places/upper-house-2",
+        "https://www.hrs.com/en/hotel/695515",
+        "https://theluxuryeditor.com/accommodation/upper-house-goteborg/"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Clarion Hotel Post",
+      "stars": 4,
+      "area": "Centrum",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa",
+          "Sauna",
+          "City views"
+        ],
+        "access": "Paid, reported at about 250 SEK per person for a two-hour slot"
+      },
+      "summary_en": "A heated rooftop pool on the 13th floor of a former post office building, with views over the city. Guests report an extra charge for pool time and crowding at busy periods.",
+      "summary_es": "Piscina climatizada en la azotea, en la planta 13 de un antiguo edificio de correos, con vistas a la ciudad. Los huéspedes indican un cargo adicional por el uso de la piscina y aglomeraciones en horas punta.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Gothenburg/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Gothenburg/Hotels/pool",
+        "https://www.booking.com/fourstars/city/se/goteborg.html",
+        "https://www.thisisgothenburg.com/spa-hotels-in-gothenburg"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

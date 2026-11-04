@@ -1,0 +1,118 @@
+{
+  "slug": "galway-ireland",
+  "city": "Galway",
+  "country": "Ireland",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "25 m indoor lap pool in the Ocean Fitness leisure centre on Salthill Promenade, free for hotel guests.",
+  "bestReason_es": "Piscina cubierta de 25 m en el centro de fitness Ocean Fitness, en el paseo de Salthill, gratuita para los huéspedes.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Salthill Hotel",
+      "stars": 4,
+      "area": "Salthill",
+      "bookingUrl": null,
+      "website": "https://www.salthillhotel.com/",
+      "pool": {
+        "kind": [
+          "indoor",
+          "lap"
+        ],
+        "lengthM": 25,
+        "heated": true,
+        "hours": "06:00-22:00 weekdays; 08:00-20:00 weekends and bank holidays",
+        "seasonal": null,
+        "extras": [
+          "18 m hydrotherapy pool",
+          "Whirlpool",
+          "Sauna",
+          "Steam room",
+          "Children's pool area"
+        ],
+        "access": "Free for hotel guests"
+      },
+      "summary_en": "A 25 m indoor swimming pool in the Ocean Fitness leisure centre, with an 18 m hydrotherapy pool. The leisure centre is included for hotel guests.",
+      "summary_es": "Piscina cubierta de 25 m en el centro de fitness Ocean Fitness, con una piscina de hidroterapia de 18 m. El centro está incluido para los huéspedes del hotel.",
+      "sources": [
+        "https://www.salthillhotel.com/",
+        "https://www.salthillhotel.com/hotel-salthill-galway/",
+        "https://www.salthillhotel.com/hotels-in-salthill-galway/",
+        "https://www.travelmyth.com/Galway/Hotels/Salthill-Hotel_tmid213507",
+        "https://www.trivago.ie/en-IE/oar/salthill-hotel-galway?search=100-873336"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Galway Bay Hotel Conference & Leisure Centre",
+      "stars": 4,
+      "area": "Salthill",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": 15,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Bubble zone for children",
+          "Kids' pool area",
+          "Sauna",
+          "Steam room",
+          "Massage fountain"
+        ],
+        "access": null
+      },
+      "summary_en": "A 15 m heated indoor pool in the C-Fitness Club on Salthill's waterfront, with a bubble zone for children. Guests describe the pool as small but warm.",
+      "summary_es": "Piscina cubierta de 15 m con calefacción en el C-Fitness Club, en el paseo marítimo de Salthill, con una zona de burbujas para niños. Los huéspedes la describen como pequeña pero cálida.",
+      "sources": [
+        "https://www.galwaytourism.ie/best-hotels-with-pools/",
+        "https://www.travelmyth.ie/Galway-Ireland/Hotels/pool",
+        "https://www.booking.com/pool/city/ie/galway.en-gb.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "The Connacht Hotel",
+      "stars": 3,
+      "area": "Dublin Road",
+      "bookingUrl": "https://www.booking.com/hotel/ie/the-connacht-hotel.html",
+      "website": "https://www.theconnacht.ie/en/family-break-galway/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": 20,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Year-round",
+        "extras": [
+          "Children's pool",
+          "Sauna",
+          "Steam room",
+          "Hot tub",
+          "Gym"
+        ],
+        "access": null
+      },
+      "summary_en": "A heated 20 m indoor pool in the leisure centre, with a separate children's pool. The leisure centre also has a sauna, steam room and hot tub.",
+      "summary_es": "Piscina cubierta de 20 m climatizada en el centro de ocio, con una piscina infantil independiente. El centro también cuenta con sauna, baño de vapor y jacuzzi.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Galway/Hotels/pool",
+        "https://www.kayak.co.uk/Galway-Hotels-The-Connacht-Hotel.315016.ksp",
+        "https://koalahotel.org/reviews/connacht-hotel-galway-review-pricing-amenities/",
+        "https://www.booking.com/hotel/ie/the-connacht-hotel.en-gb.html",
+        "https://the-connacht-galway.hotel-rn.com/",
+        "https://www.theconnacht.ie/en/family-break-galway/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

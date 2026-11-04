@@ -1,0 +1,87 @@
+{
+  "slug": "hakodate-japan",
+  "city": "Hakodate",
+  "country": "Japan",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Indoor pool at Hotel Keipu, the most detailed pool entry found for Hakodate.",
+  "bestReason_es": "Piscina cubierta del Hotel Keipu, la entrada de piscina más detallada encontrada para Hakodate.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Heiseikan Shiosaitei Hanatsuki",
+      "stars": 5,
+      "area": "Yunokawa Onsen",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": null,
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": null,
+        "access": null
+      },
+      "summary_en": "Listed as a Hakodate hotel with a swimming pool, located in Yunokawa Onsen. Pool size, hours and access could not be confirmed.",
+      "summary_es": "Hotel de Hakodate con piscina, situado en Yunokawa Onsen. No se han podido confirmar el tamaño, el horario ni el acceso.",
+      "sources": [
+        "https://us.trip.com/hotels/hakodate-hotel-detail-1488016/heiseikan-shiosaitei/",
+        "https://www.travelmyth.com/Hakodate/Hotels/five_star",
+        "https://selected-ryokan.com/ryokan/location/yunokawa-hot-spring"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Yunokawa Prince Hotel Nagisatei",
+      "stars": 4,
+      "area": "Yunokawa Onsen",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": null,
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": null,
+        "access": null
+      },
+      "summary_en": "Ryokan in the Yunokawa Onsen area that appears in Travelmyth's list of Hakodate hotels with a swimming pool. Pool details could not be confirmed.",
+      "summary_es": "Ryokan de la zona de Yunokawa Onsen que aparece en la lista de Travelmyth de hoteles de Hakodate con piscina. No se han podido confirmar los detalles de la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Hakodate/Hotels/pool",
+        "https://getlostinjapan.com/where-to-stay-in-hakodate/"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Keipu",
+      "stars": 3,
+      "area": "Hakodate",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": null,
+        "access": null
+      },
+      "summary_en": "Three-star hotel with an indoor pool. Hours and access were not confirmed.",
+      "summary_es": "Hotel de tres estrellas con piscina cubierta. No se han confirmado el horario ni el acceso.",
+      "sources": [
+        "https://www.expedia.co.jp/en/Hakodate-Hotels-Hotel-With-Pool.0-0-d6128244-tHotelwithPool.Travel-Guide-Filter-Hotels"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

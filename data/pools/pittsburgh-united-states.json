@@ -1,0 +1,100 @@
+{
+  "slug": "pittsburgh-united-states",
+  "city": "Pittsburgh",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool on the upper floors with panoramic views over downtown Pittsburgh.",
+  "bestReason_es": "Piscina cubierta climatizada en las plantas altas, con vistas panorámicas del centro de Pittsburgh.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Embassy Suites Pittsburgh-Downtown",
+      "stars": 4,
+      "area": "Downtown",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Panoramic views of downtown Pittsburgh"
+        ],
+        "access": null
+      },
+      "summary_en": "Its heated indoor pool sits on the upper floors of a historic building, overlooking downtown Pittsburgh. Kayak lists the hotel as a 4-star property with a pool.",
+      "summary_es": "Su piscina cubierta y climatizada está en las plantas altas de un edificio histórico, con vistas sobre el centro de Pittsburgh. Kayak lo clasifica como hotel de 4 estrellas con piscina.",
+      "sources": [
+        "https://www.travelmyth.com/Pennsylvania/Hotels/indoor_pool",
+        "https://www.kayak.com/Pittsburgh-Hotels_Pool.Hpo.28788.hotel.ksp"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Wyndham Grand Pittsburgh",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub",
+          "Views of the surrounding area"
+        ],
+        "access": null
+      },
+      "summary_en": "An indoor heated pool with a hot tub, and reviewers describe the pool as tidy and suitable for families. The listing shows it in the 4-star category.",
+      "summary_es": "Piscina cubierta climatizada con jacuzzi; los clientes la describen como limpia y apta para familias. El listado la muestra en la categoría de 4 estrellas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Pittsburgh/Hotels/pool-four_star",
+        "https://www.travelmyth.com/Pennsylvania/Hotels/indoor_pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "DoubleTree by Hilton Hotel & Suites Pittsburgh Downtown",
+      "stars": 3,
+      "area": "Downtown",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "lap"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Lap lanes"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool with lap lanes at a downtown hotel rated 3 stars. Some guests report cleanliness issues with the pool.",
+      "summary_es": "Piscina cubierta con calles de natación en un hotel del centro de 3 estrellas. Algunos huéspedes señalan problemas de limpieza en la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Pittsburgh/Hotels/pool-three_star",
+        "https://www.travelmyth.com/Pennsylvania/Hotels/indoor_pool",
+        "https://trip101.com/article/pittsburgh-hotels-with-indoor-pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

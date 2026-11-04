@@ -1,0 +1,74 @@
+{
+  "slug": "hiroshima-japan",
+  "city": "Hiroshima",
+  "country": "Japan",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor lap pool with a jacuzzi and sauna, praised in guest reviews.",
+  "bestReason_es": "Piscina cubierta climatizada para nadar largos, con jacuzzi y sauna, muy valorada en las opiniones de huéspedes.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hilton Hiroshima",
+      "stars": 5,
+      "area": "Naka-ku, City Centre",
+      "bookingUrl": "https://www.booking.com/hotel/jp/hilton-hiroshima.html",
+      "website": "https://www.hilton.com/en/hotels/hijshhi-hilton-hiroshima/",
+      "pool": {
+        "kind": [
+          "indoor",
+          "lap"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub",
+          "Sauna",
+          "Cold bath"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor lap pool with a hot tub, sauna and cold bath. Guests describe it as a highlight of the hotel's facilities.",
+      "summary_es": "Piscina cubierta climatizada para nadar largos, con jacuzzi, sauna y baño frío. Los huéspedes la destacan entre las instalaciones del hotel.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Hiroshima/Hotels/pool-five_star",
+        "https://www.booking.com/fivestars/city/jp/hiroshima.html",
+        "https://www.expedia.com/Hiroshima-Hotels-Hilton-Hiroshima.h75030621.Hotel-Information",
+        "https://www.booking.com/hotel/jp/hilton-hiroshima.html",
+        "https://www.hilton.com/en/hotels/hijshhi-hilton-hiroshima/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Grand Prince Hotel Hiroshima",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Mostly summer",
+        "extras": [],
+        "access": "Additional charge"
+      },
+      "summary_en": "Outdoor pool that is mostly open in summer and closes early in the evening. Guests pay extra to use it.",
+      "summary_es": "Piscina exterior que suele estar abierta en verano y cierra pronto por la tarde. Los huéspedes pagan un suplemento para usarla.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Hiroshima/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Hiroshima/Hotels/pool"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

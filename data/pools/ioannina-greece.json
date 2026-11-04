@@ -1,0 +1,110 @@
+{
+  "slug": "ioannina-greece",
+  "city": "Ioannina",
+  "country": "Greece",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Heated indoor pool plus an outdoor pool at a 4-star hotel in Ioannina, so the indoor pool works in cold months.",
+  "bestReason_es": "Piscina cubierta climatizada y piscina exterior en un hotel de 4 estrellas de Ioannina, por lo que la piscina cubierta se puede usar en los meses fríos.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Epirus Palace Congress & Spa",
+      "stars": 5,
+      "area": "Ioannina Town (7th km National Road Ioannina-Athens)",
+      "bookingUrl": "https://www.booking.com/hotel/gr/epirus-lux-palace.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool bar overlooking the pool",
+          "Garden setting"
+        ],
+        "access": null
+      },
+      "summary_en": "Large outdoor pool that guests describe as the hotel's standout feature, with a pool bar. Some guests report limited opening hours.",
+      "summary_es": "Gran piscina exterior que los huéspedes destacan como el principal atractivo del hotel, con bar junto a la piscina. Algunos huéspedes señalan que el horario de apertura es limitado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ioannina/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Ioannina/Hotels/pool",
+        "https://www.comepirus.com/en/property/epirus-palace-congress-spa.html",
+        "https://www.hotelscombined.com/Hotel/Epirus_Palace_Hotel_Conference_Center.htm",
+        "https://www.booking.com/hotel/gr/epirus-lux-palace.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "AAR Hotel & Spa Ioannina",
+      "stars": 4,
+      "area": "Ioannina (14th km Ioannina-Athens road)",
+      "bookingUrl": "https://www.booking.com/hotel/gr/aar-ioannina.html",
+      "website": "https://www.aarhotel.gr/en",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Children's pool",
+          "Spa",
+          "Free parking"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool and a separate outdoor pool, both listed by the hotel. Guests single out the heated indoor pool as the highlight.",
+      "summary_es": "Piscina cubierta climatizada y piscina exterior independiente, ambas indicadas por el hotel. Los huéspedes destacan la piscina cubierta climatizada como lo mejor.",
+      "sources": [
+        "https://www.aarhotel.gr/en",
+        "https://www.aarhotel.gr/en/ioannina",
+        "https://www.booking.com/hotel/gr/aar-ioannina.html",
+        "https://www.travelmyth.co.uk/Ioannina/Hotels/pool-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Krikonis Hotel",
+      "stars": 3,
+      "area": "Ioannina Town (10 Niarchou Street)",
+      "bookingUrl": "https://www.booking.com/hotel/gr/krikonis-suites.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Children's pool",
+          "Poolside bar",
+          "Hot tub",
+          "Loungers"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool with loungers and a bar, which guests describe as large and suited to children. A separate children's pool is also listed.",
+      "summary_es": "Piscina exterior con tumbonas y bar, que los huéspedes describen como grande y adecuada para niños. También dispone de piscina infantil.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ioannina/Hotels/pool-three_star",
+        "https://au.hotels.com/ho334353/krikonis-suites-hotel-ioannina-greece",
+        "https://www.booking.com/hotel/gr/krikonis-suites.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

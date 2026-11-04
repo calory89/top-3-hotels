@@ -1,0 +1,115 @@
+{
+  "slug": "arcachon-france",
+  "city": "Arcachon",
+  "country": "France",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Heated indoor and outdoor seawater pools with sea views, part of a spa hotel.",
+  "bestReason_es": "Piscinas de agua de mar climatizadas, interior y exterior, con vistas al mar, en un hotel con spa.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Les Vagues Hotel & Spa",
+      "stars": 5,
+      "area": "Plage de Pereire, boulevard de l'Océan",
+      "bookingUrl": "https://www.booking.com/hotel/fr/les-vagues-amp-spa.html",
+      "website": "https://en.hotel-lesvagues-arcachon.com/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": 10,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa",
+          "Sauna",
+          "Hammam",
+          "Steam room"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated 10-metre indoor pool behind large bay windows, in a beachfront hotel with a spa, sauna and hammam.",
+      "summary_es": "Piscina cubierta climatizada de 10 metros, tras grandes ventanales, en un hotel frente a la playa con spa, sauna y hammam.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Arcachon/Hotels/pool-five_star",
+        "https://www.booking.com/hotel/fr/les-vagues-amp-spa.html",
+        "https://www.google.com/travel/hotels/entity/CgoI2e7E7IK2kO9LEAE",
+        "https://les-vagues-amp-spa.villas-arcachon.com/en/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Thalazur Arcachon - Hôtel & Spa",
+      "stars": 4,
+      "area": "Abatilles",
+      "bookingUrl": "https://www.booking.com/hotel/fr/arcachon.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sea view from pool area",
+          "Whirlpools",
+          "Jacuzzi",
+          "Sauna",
+          "Steam room",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor and outdoor seawater pools with sea views, plus whirlpools and a jacuzzi in the spa area.",
+      "summary_es": "Piscinas de agua de mar climatizadas, cubierta y al aire libre, con vistas al mar, además de jacuzzi y bañeras de hidromasaje en la zona de spa.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Arcachon/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Arcachon/Hotels/pool",
+        "https://www.booking.com/hotel/fr/arcachon.html",
+        "https://www.travelocity.com/Cap-Ferret-Hotels-Hotel-Les-Bains-DArguin.h788284.Hotel-Information"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Arc Hôtel Sur Mer",
+      "stars": 3,
+      "area": "Boulevard de la Plage, beachfront",
+      "bookingUrl": "https://www.booking.com/hotel/fr/arc-sur-mer.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": false,
+        "hours": null,
+        "seasonal": "Seasonal",
+        "extras": [
+          "Hammam",
+          "Hot tub",
+          "Sauna",
+          "Direct beach access"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Seasonal outdoor pool with direct beach access, not heated. Sauna, hammam and hot tub are available at extra cost.",
+      "summary_es": "Piscina exterior de temporada con acceso directo a la playa, sin calefacción. La sauna, el hammam y el jacuzzi tienen un coste adicional.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Arcachon/Hotels/pool-three_star",
+        "https://www.booking.com/hotel/fr/arc-sur-mer.html",
+        "https://www.arcachon.com/en/offers/arc-hotel-sur-mer-arcachon-en-2481959/",
+        "https://www.hotels.com/ho454384/arc-hotel-sur-mer-arcachon-france/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

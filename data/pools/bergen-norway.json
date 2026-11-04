@@ -1,0 +1,52 @@
+{
+  "slug": "bergen-norway",
+  "city": "Bergen",
+  "country": "Norway",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool in the Pool & Spa area of a central Bergen hotel, with sauna and steam room.",
+  "bestReason_es": "Piscina cubierta climatizada en el área de piscina y spa de un hotel céntrico de Bergen, con sauna y baño de vapor.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Norge by Scandic",
+      "stars": 4,
+      "area": "City centre, next to Byparken",
+      "bookingUrl": "https://www.booking.com/hotel/no/scandic-hotel-norge.html",
+      "website": "https://www.scandichotels.no/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Steam room",
+          "Cold shower",
+          "Relaxation area with daybeds",
+          "Spa massages at Viva Spa"
+        ],
+        "access": "Extra fee and limited access times per Travelmyth review summary; free with the Scandic spa package"
+      },
+      "summary_en": "A heated indoor pool sits inside the hotel's Pool & Spa area, which also has a sauna, steam room and daybeds. Reviews cited on Travelmyth mention an extra fee and access times that are limited, and that it is mostly adults-only.",
+      "summary_es": "Una piscina cubierta climatizada forma parte del área de piscina y spa del hotel, que también cuenta con sauna, baño de vapor y camas balinesas. Según reseñas recogidas por Travelmyth, tiene un coste adicional, horarios de acceso limitados y es principalmente para adultos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bergen/Hotels/pool",
+        "https://www.travelmyth.co.uk/Bergen/Hotels/pool-five_star",
+        "https://www.scandichotels.com/en/offers/spa-stay-hotel-norge",
+        "https://www.scandichotels.com/en/destinations/norway/bergen",
+        "https://www.booking.com/hotel/no/scandic-hotel-norge.html",
+        "https://www.google.com/travel/hotels/entity/ChkI_Y_Hm-T5-Y9GGg0vZy8xMWdmMGtiNjBuEAE",
+        "https://www.travelocity.com/Bergen-Hotels-Hotel-Norge-By-Scandic.h11360.Hotel-Information"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

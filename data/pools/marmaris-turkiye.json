@@ -1,0 +1,101 @@
+{
+  "slug": "marmaris-turkiye",
+  "city": "Marmaris",
+  "country": "Türkiye",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor and outdoor pools with lap lanes and a children's pool.",
+  "bestReason_es": "Piscinas climatizadas, interior y exterior, con calles para nadar y piscina infantil.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "TUI BLUE Grand Azur",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Children's pool",
+          "Pool lap lanes"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor and outdoor pools, with a children's pool and lap lanes. Guest reviews praise the quality and upkeep of the pool and gym areas.",
+      "summary_es": "Piscinas climatizadas, interior y exterior, con piscina infantil y calles para nadar. Las opiniones de huéspedes destacan la calidad y el mantenimiento de la zona de piscinas y gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Marmaris/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Marmaris/Hotels/TUI-BLUE-Grand-Azur_tmid228790"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Poseidon Hotel - Adult Only",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Beachfront location"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor and outdoor pools at a beachfront hotel. Listed as adult only.",
+      "summary_es": "Piscinas cubierta y exterior en un hotel frente a la playa. Figura como solo para adultos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Marmaris/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Marmaris/Hotels/Poseidon-Hotel-Adult-Only_tmid480002"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "The Beachfront Hotel Adult Only 16 Plus",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa",
+          "Private beach area with sunbeds"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool, spa and a private beach area with sunbeds. Adults only.",
+      "summary_es": "Piscina exterior, spa y playa privada con tumbonas. Solo para adultos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Marmaris/Hotels/pool-three_star",
+        "https://www.travelmyth.co.uk/Marmaris/Hotels/The-Beachfront-Hotel-Adult-Only-16-Plus_tmid79895"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

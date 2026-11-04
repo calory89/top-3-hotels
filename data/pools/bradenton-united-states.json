@@ -1,0 +1,104 @@
+{
+  "slug": "bradenton-united-states",
+  "city": "Bradenton",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated outdoor pool with cabanas and ample seating, praised in guest reviews.",
+  "bestReason_es": "Piscina exterior climatizada con cabañas y amplia zona de descanso, según reseñas de huéspedes.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Legacy Hotel at IMG Academy",
+      "stars": 4,
+      "area": "IMG Academy campus",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Cabanas",
+          "Snack bar",
+          "Ping pong tables",
+          "Ample seating"
+        ],
+        "access": null
+      },
+      "summary_en": "Guest reviews describe a heated outdoor pool with cabanas, a snack bar and ping pong tables. The hotel sits on the IMG Academy campus.",
+      "summary_es": "Según las reseñas de huéspedes, tiene una piscina exterior climatizada con cabañas, bar de tentempiés y mesas de ping pong. El hotel está en el campus de IMG Academy.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bradenton/Hotels/pool",
+        "https://www.hotwire.com/4Star-Bradenton-Hotels.s40-0-d6020.Travel-Guide-Filter-Hotels",
+        "https://www.lodging-world.com/us/florida/fl/bradenton/luxury-hotels"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Compass Hotel by Margaritaville Anna Maria Sound",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": false,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Poolside bar",
+          "Live music"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool with a poolside bar and live music, according to guest reviews. Some reviews say the pool is not heated and can feel small when busy.",
+      "summary_es": "Piscina exterior con bar junto a la piscina y música en directo, según las reseñas de huéspedes. Algunas reseñas indican que no está climatizada y que puede resultar pequeña cuando hay mucha gente.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bradenton/Hotels/pool",
+        "https://www.booking.com/fourstars/city/us/bradenton-beach.html",
+        "https://www.lodging-world.com/us/florida/fl/bradenton/luxury-hotels"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "SpringHill Suites by Marriott Bradenton Downtown/Riverfront",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Riverfront view"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor heated pool with a view of the riverfront, according to Travelmyth. Trivago describes the pool as rooftop, so the pool type is unconfirmed.",
+      "summary_es": "Piscina exterior climatizada con vistas al río, según Travelmyth. Trivago la describe como piscina en la azotea, por lo que el tipo no está confirmado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bradenton/Hotels/pool",
+        "https://www.hotelplanner.com/Hotels/3281-Pool-Hotels-in-Bradenton-FL",
+        "https://www.trivago.com/en-US/odr/hotels-bradenton-florida?search=200-42398"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

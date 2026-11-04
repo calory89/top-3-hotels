@@ -1,0 +1,75 @@
+{
+  "slug": "diyarbakr-turkiye",
+  "city": "Diyarbakır",
+  "country": "Türkiye",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor hotel pool with a sauna and spa facilities at a 5-star hotel.",
+  "bestReason_es": "Piscina cubierta con sauna e instalaciones de spa en un hotel de 5 estrellas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Radisson Blu Hotel, Diyarbakir",
+      "stars": 5,
+      "area": "Kayapınar",
+      "bookingUrl": "https://www.booking.com/hotel/tr/radisson-blu-diyarbakir.html",
+      "website": "https://www.radissonhotels.com/en-us/hotels/radisson-blu-diyarbakir",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Spa facilities",
+          "Fitness center"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor swimming pool at a 5-star hotel, with a sauna and spa facilities. Listed as a 5-star property on Trip.com and Booking.com.",
+      "summary_es": "Piscina cubierta en un hotel de 5 estrellas, con sauna e instalaciones de spa.",
+      "sources": [
+        "https://www.booking.com/hotel/tr/radisson-blu-diyarbakir.html",
+        "https://www.trip.com/hotels/star5/city/tr/diyarbakir.html",
+        "https://www.booking.com/fivestars/city/tr/diyarbakir.nl.html",
+        "https://www.radissonhotels.com/en-us/hotels/radisson-blu-diyarbakir"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Wyndham Garden Diyarbakır",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Seasonal (months not published in sources)",
+        "extras": [
+          "Massage services",
+          "Bar"
+        ],
+        "access": null
+      },
+      "summary_en": "Seasonal outdoor pool at a 4-star hotel, with massage services and a bar.",
+      "summary_es": "Piscina exterior de temporada en un hotel de 4 estrellas, con servicio de masajes y bar.",
+      "sources": [
+        "https://us.trip.com/hotels/star4/city/tr/diyarbakir.html",
+        "https://www.booking.com/pool/city/tr/diyarbakir.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "slug": "ipswich-united-kingdom",
+  "city": "Ipswich",
+  "country": "United Kingdom",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool beside a spa, with guest reviews on Travelmyth praising the pool area. It is the best 4-star pool in Ipswich because no 5-star pool was confirmed.",
+  "bestReason_es": "Piscina cubierta climatizada junto a un spa, que los huéspedes elogian en las reseñas de Travelmyth. Es la mejor piscina de 4 estrellas de Ipswich, ya que no se confirmó ninguna piscina en un hotel de 5 estrellas.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Muthu Belstead Brook Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool with a spa. Travelmyth guest review summaries describe the pool as a good size and a comfortable temperature.",
+      "summary_es": "Piscina cubierta climatizada con spa. Los resúmenes de reseñas de Travelmyth describen la piscina como de buen tamaño y con una temperatura agradable.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ipswich/Hotels/pool",
+        "https://www.travelmyth.co.uk/Ipswich/Hotels/pool-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Holiday Inn Ipswich by IHG",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Lap lanes",
+          "Sauna",
+          "Jacuzzi",
+          "Steam room"
+        ],
+        "access": "Included in the room price, according to guest reviews"
+      },
+      "summary_en": "Indoor heated pool with lap lanes, near a sauna, jacuzzi and steam room. Some guest reviews report cleanliness issues in the pool area.",
+      "summary_es": "Piscina cubierta climatizada con calles para nadar, junto a sauna, jacuzzi y baño de vapor. Algunas reseñas de huéspedes señalan problemas de limpieza en la zona de la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ipswich/Hotels/pool",
+        "https://www.travelmyth.co.uk/Ipswich/Hotels/pool-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

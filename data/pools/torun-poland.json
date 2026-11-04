@@ -1,0 +1,83 @@
+{
+  "slug": "torun-poland",
+  "city": "Toruń",
+  "country": "Poland",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Year-round indoor pool plus an outdoor pool, with lap lanes, a water slide, jacuzzi and saunas.",
+  "bestReason_es": "Piscina cubierta abierta todo el año y piscina exterior, con calles de natación, tobogán, jacuzzi y saunas.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Copernicus Toruń Hotel",
+      "stars": 4,
+      "area": "Old Town, on the Vistula riverfront",
+      "bookingUrl": "https://www.booking.com/hotel/pl/copernicus-torua.html",
+      "website": "https://www.copernicustorunhotel.com/en",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Outdoor pool open when the weather allows; indoor pool open year-round",
+        "extras": [
+          "Lap lanes",
+          "Water slide",
+          "Children's paddling pool",
+          "Jacuzzi",
+          "Saunas",
+          "Pool bar",
+          "Vistula terrace"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool open year-round and an outdoor pool by the Vistula, with lap lanes, a water slide and a children's pool. Jacuzzi and saunas are also on site.",
+      "summary_es": "Piscina cubierta abierta todo el año y piscina exterior junto al Vístula, con calles de natación, tobogán y piscina infantil. El hotel también tiene jacuzzi y saunas.",
+      "sources": [
+        "https://www.booking.com/hotel/pl/copernicus-torua.html",
+        "https://www.copernicustorunhotel.com/en",
+        "https://www.trivago.com/en-US/oar/copernicus-toru%C5%84-hotel?search=100-2366420",
+        "https://www.travelmyth.com/Torun/Hotels/pool",
+        "https://ca.trip.com/hotels/torun-hotels-list-9141/"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Hotel Legenda",
+      "stars": 2,
+      "area": "Stare Miasto",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Steam room",
+          "On-site spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor swimming pool with a sauna and steam room. The hotel also has an on-site spa.",
+      "summary_es": "Piscina cubierta con sauna y baño de vapor. El hotel también cuenta con un spa en las instalaciones.",
+      "sources": [
+        "https://www.trivago.com/en-US/odr/hotels-toru%C5%84-poland?search=200-66678",
+        "https://www.skyscanner.net/hotels/poland/torun-hotels/ci-38779409",
+        "https://www.booking.com/landmark/pl/pkp-torun.pl.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "slug": "bellevue-united-states",
+  "city": "Bellevue",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated pool with a 25 m lap section, open daily from 5 a.m. to 10 p.m.",
+  "bestReason_es": "Piscina cubierta climatizada con una sección de 25 m para nadar, abierta a diario de 5:00 a 22:00.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hyatt Regency Bellevue",
+      "stars": 4,
+      "area": "Downtown Bellevue",
+      "bookingUrl": "https://www.booking.com/hotel/us/hyatt-regency-bellevue.html",
+      "website": "https://www.hyatt.com/hyatt-regency/en-US/belle-hyatt-regency-bellevue-on-seattles-eastside",
+      "pool": {
+        "kind": [
+          "indoor",
+          "lap"
+        ],
+        "lengthM": 25,
+        "heated": true,
+        "hours": "05:00-22:00",
+        "seasonal": null,
+        "extras": [
+          "Dedicated swim lane",
+          "Kids' pool toys",
+          "Next to Bellevue Collection shopping"
+        ],
+        "access": null
+      },
+      "summary_en": "The indoor heated pool has a lane for lap swimming and is open from 5 a.m. to 10 p.m. Children must be accompanied by an adult, and there is no lifeguard on duty.",
+      "summary_es": "La piscina cubierta climatizada tiene un carril para nadar y abre de 5:00 a 22:00. Los menores deben ir acompañados por un adulto y no hay socorrista.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bellevue/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Bellevue/Hotels/pool",
+        "https://www.travelmyth.co.uk/Bellevue/Hotels/pool-five_star",
+        "https://www.booking.com/fourstars/city/us/bellevue.html",
+        "https://www.hyatt.com/hyatt-regency/en-US/belle-hyatt-regency-bellevue-on-seattles-eastside",
+        "https://www.booking.com/hotel/us/hyatt-regency-bellevue.html",
+        "https://www.hotels.com/ho109827/hyatt-regency-bellevue-bellevue-united-states-of-america/"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "The Westin Bellevue",
+      "stars": 4,
+      "area": "Downtown Bellevue",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "lap"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool with lap lanes, at a downtown Bellevue hotel. Reviews on Travelmyth do not single out the pool.",
+      "summary_es": "Piscina cubierta climatizada con calles para nadar, en un hotel del centro de Bellevue. Las reseñas de Travelmyth no destacan la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bellevue/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Bellevue/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hyatt House Seattle Bellevue",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Indoor pool that guest reviews often mention as a family favorite.",
+      "summary_es": "Piscina cubierta que las reseñas de huéspedes suelen mencionar como preferida por las familias.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bellevue/Hotels/pool-three_star",
+        "https://www.travelmyth.co.uk/Bellevue/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "slug": "lima-peru",
+  "city": "Lima",
+  "country": "Peru",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Infinity and heated rooftop pool with panoramic ocean views in Miraflores.",
+  "bestReason_es": "Piscina infinita y climatizada en la azotea, con vistas panorámicas al océano en Miraflores.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Miraflores Park, A Belmond Hotel, Lima",
+      "stars": 5,
+      "area": "Miraflores",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "infinity",
+          "rooftop"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "The pool is listed as infinity and heated, on the roof with panoramic ocean views. The hotel also has a spa.",
+      "summary_es": "La piscina es infinita y climatizada, está en la azotea y tiene vistas panorámicas al océano. El hotel también cuenta con spa.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Lima/Hotels/pool",
+        "https://www.booking.com/luxury/city/pe/lima.html",
+        "https://www.thehotelguru.com/en-us/best-hotels-in/peru/lima",
+        "https://www.booking.com/fivestars/city/pe/lima.en-gb.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Luxury Inkari Hotel",
+      "stars": 4,
+      "area": "Miraflores",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool on the eighth floor with views, and a sauna in the spa area. Some guests note cool pool temperatures.",
+      "summary_es": "Piscina climatizada cubierta en la planta 8, con vistas, y sauna en la zona de spa. Algunos huéspedes mencionan que el agua de la piscina está fría.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Lima/Hotels/pool-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Britania Crystal Collection",
+      "stars": 3,
+      "area": "Miraflores",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": false,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Small rooftop pool with scenic views. It is not heated, so guests mainly use it in warmer weather.",
+      "summary_es": "Piscina pequeña en la azotea con vistas. No está climatizada, por lo que se usa sobre todo en clima cálido.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Lima/Hotels/pool-three_star",
+        "https://www.travelmyth.co.uk/Lima/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

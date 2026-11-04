@@ -1,0 +1,73 @@
+{
+  "slug": "pleasanton-united-states",
+  "city": "Pleasanton",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Heated outdoor pool with lap lanes, a pool bar and cabanas, open to guests.",
+  "bestReason_es": "Piscina exterior climatizada con carriles para nadar, bar junto a la piscina y cabañas, abierta a los huéspedes.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "DoubleTree by Hilton Pleasanton at The Club",
+      "stars": 4,
+      "area": "Pleasanton",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Outdoor pool at a hotel linked to The Club, which offers extra recreational facilities. Pool details are limited in the sources.",
+      "summary_es": "Piscina exterior en un hotel vinculado a The Club, que ofrece instalaciones recreativas adicionales. Los datos de la piscina son limitados en las fuentes.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Pleasanton/Hotels/pool",
+        "https://www.travelmyth.co.uk/Pleasanton/Hotels/pool-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "AC Hotel by Marriott Pleasanton",
+      "stars": 3,
+      "area": "Stoneridge, Pleasanton",
+      "bookingUrl": "https://www.booking.com/hotel/us/ac-marriott-pleasanton.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool bar",
+          "Lap lanes",
+          "Cabanas",
+          "Fire pit"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated outdoor pool with lap lanes and a pool bar. Guests mention cabanas by the pool and a firepit nearby.",
+      "summary_es": "Piscina exterior climatizada con carriles para nadar y bar junto a la piscina. Los huéspedes mencionan cabañas junto a la piscina y un brasero cercano.",
+      "sources": [
+        "https://www.booking.com/hotel/us/ac-marriott-pleasanton.html",
+        "https://www.travelmyth.co.uk/Pleasanton/Hotels/pool-four_star",
+        "https://www.travelocity.com/es/Pleasanton-Hoteles-AC-Hotel-By-Marriott-Pleasanton.h28277.Informacion-Hotel",
+        "https://zh.hotels.com/ho116492/pu-lai-sen-dun-wan-hao-ac-jiu-dian-pu-lie-sen-dun-mei-guo"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

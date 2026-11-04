@@ -1,0 +1,89 @@
+{
+  "slug": "winnipeg-canada",
+  "city": "Winnipeg",
+  "country": "Canada",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Two indoor pools plus a seasonal outdoor pool, with a children's pool and a poolside bar.",
+  "bestReason_es": "Dos piscinas cubiertas y una piscina exterior de temporada, con piscina infantil y bar junto a la piscina.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": null,
+    "standard": {
+      "hotel": "Delta Hotels by Marriott Winnipeg",
+      "stars": 4,
+      "area": "Downtown Winnipeg",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor",
+          "rooftop"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "08:30-23:00 (pool access for guests)",
+        "seasonal": "Outdoor pool open June to September",
+        "extras": [
+          "Children's pool",
+          "Pool bar",
+          "Pool loungers and umbrellas",
+          "Hot tub",
+          "Balcony view from the indoor pool"
+        ],
+        "access": "Registered guests; children under 16 need adult supervision"
+      },
+      "summary_en": "Two indoor pools and a seasonal outdoor pool, plus a children's pool and a poolside bar. Pool access runs from 8:30 to 23:00.",
+      "summary_es": "Dos piscinas cubiertas y una piscina exterior de temporada, además de una piscina infantil y un bar junto a la piscina. El acceso a la piscina va de 8:30 a 23:00.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Winnipeg/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Winnipeg/Hotels/pool",
+        "https://www.orbitz.com/Winnipeg-Hotels-Delta-Hotels-By-Marriott-Winnipeg.h6941.Hotel-Information",
+        "https://ca.hotels.com/ho107049/delta-hotels-by-marriott-winnipeg-winnipeg-canada/",
+        "https://www.hotelplanner.com/Hotels/134619/Reservations-Delta-Hotels-by-Marriott-Winnipeg-Winnipeg-350-St-Mary-Ave-R3C3J2",
+        "https://www.cleartrip.com/hotels/details/delta-hotels-by-marriott-winnipeg-223018",
+        "https://www.travelocity.com/Selkirk-Hotels-Delta-Hotels-By-Marriott-Winnipeg.h6941.Hotel-Information"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Victoria Inn Hotel and Convention Centre Winnipeg",
+      "stars": 3,
+      "area": "St. James",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "plunge"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "08:00-22:00 (Travelmyth lists until 23:00)",
+        "seasonal": null,
+        "extras": [
+          "Waterslide",
+          "Children's pool",
+          "Hot tub",
+          "Free water park access",
+          "Dinosaur-themed water park"
+        ],
+        "access": "Free for guests (water park access included)"
+      },
+      "summary_en": "Indoor pool with a waterslide and a separate children's pool, inside the hotel's water park. A hot tub is also on site.",
+      "summary_es": "Piscina cubierta con tobogán y piscina infantil separada, dentro del parque acuático del hotel. También hay jacuzzi en el recinto.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Winnipeg/Hotels/pool",
+        "https://www.orbitz.com/Winnipeg-Hotels-Victoria-Inn-Hotel-And-Convention-Centre-Winnipeg.h13226.Hotel-Information",
+        "https://www.expedia.com.my/Winnipeg-Hotels-Victoria-Inn-Hotel-And-Convention-Centre-Winnipeg.h13226.Hotel-Information",
+        "https://www.tripadvisor.com/Hotel_Review-g154954-d182059-Reviews-Victoria_Inn_Hotel_Convention_Centre-Winnipeg_Manitoba.html",
+        "https://victoria-inn-and-convention-centre.bestwinnipeghotels.com/en/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

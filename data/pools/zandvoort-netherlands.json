@@ -1,0 +1,51 @@
+{
+  "slug": "zandvoort-netherlands",
+  "city": "Zandvoort",
+  "country": "Netherlands",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated pool with lap lanes and a water slide, plus free access to the Aqua Mundo water park included in the room rate.",
+  "bestReason_es": "Piscina cubierta y climatizada con calles para nadar y tobogán, además de acceso gratuito al parque acuático Aqua Mundo incluido en la tarifa de la habitación.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Beachhotel Zandvoort by Center Parcs",
+      "stars": 4,
+      "area": "Centre",
+      "bookingUrl": "https://www.booking.com/hotel/nl/strandhotelzandvoort.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool water slide",
+          "Lap lanes",
+          "Lazy river",
+          "Children's pool",
+          "Hot tub/Jacuzzi"
+        ],
+        "access": "Aqua Mundo access included in the room rate; other leisure activities cost extra"
+      },
+      "summary_en": "Heated indoor pool with lap lanes and a water slide, plus a lazy river and a children's pool. Guests get free entry to the Aqua Mundo complex.",
+      "summary_es": "Piscina cubierta climatizada con calles para nadar y tobogán, además de río lento y piscina infantil. Los huéspedes tienen entrada gratuita al complejo Aqua Mundo.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Zandvoort/Hotels/pool",
+        "https://www.travelmyth.co.uk/Zandvoort/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Zandvoort/Hotels/pool-five_star",
+        "https://www.booking.com/hotel/nl/strandhotelzandvoort.html",
+        "https://www.zandvoort-hotels.com/en/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

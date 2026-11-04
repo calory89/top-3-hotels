@@ -1,0 +1,107 @@
+{
+  "slug": "thessaloniki-greece",
+  "city": "Thessaloniki",
+  "country": "Greece",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Rooftop pool with sea views at a 5-star hotel, listed as both heated and indoor.",
+  "bestReason_es": "Piscina en la azotea con vistas al mar en un hotel de 5 estrellas, con opción climatizada e interior.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Met Hotel Thessaloniki, a Member of Design Hotels",
+      "stars": 5,
+      "area": "New harbor area",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sky Bar on the seventh floor",
+          "Pool bar",
+          "Panoramic sea views"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop pool on the seventh floor, reached from the Sky Bar with sea views. Travelmyth also lists heated and indoor pool options.",
+      "summary_es": "Piscina en la azotea de la séptima planta, a la que se accede desde el Sky Bar con vistas al mar. Travelmyth también recoge opciones de piscina climatizada e interior.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Thessaloniki/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Thessaloniki/Hotels/The-Met-Hotel-Thessaloniki-a-Member-of-Design-Hotels_tmid229138"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Capsis Hotel Thessaloniki",
+      "stars": 4,
+      "area": "City centre, near Aristotelous Square",
+      "bookingUrl": "https://www.booking.com/hotel/gr/capsis-thessaloniki.html",
+      "website": "https://capsis.thessalonikighotel.com/en/",
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Summer",
+        "extras": [
+          "Pool bar",
+          "Roof garden",
+          "Views of the Upper City"
+        ],
+        "access": null
+      },
+      "summary_en": "Open-air pool in the roof garden with views of the Upper City, plus a pool bar. The pool runs in the summer months.",
+      "summary_es": "Piscina al aire libre en el jardín de la azotea, con vistas a la Ciudad Alta y bar de piscina. Funciona en los meses de verano.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Thessaloniki/Hotels/pool-four_star",
+        "https://id.hotels.com/en/ho160926/capsis-hotel-thessaloniki-thessaloniki-greece/",
+        "https://www.hotelscombined.com/Hotel/Capsis_Hotel_Thessaloniki.htm",
+        "https://www.booking.com/hotel/gr/capsis-thessaloniki.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Philippion",
+      "stars": 3,
+      "area": "Antheon - Lofos Seih Sou (Seich Sou hill)",
+      "bookingUrl": null,
+      "website": "https://philippion.gr/en/",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Summer",
+        "extras": [
+          "Garden setting",
+          "Hotel shuttle bus to the centre"
+        ],
+        "access": "Free for hotel guests"
+      },
+      "summary_en": "Outdoor pool in a hillside garden that operates during the summer, free for hotel guests. Guest reviews mention the pool.",
+      "summary_es": "Piscina exterior en un jardín de la colina que funciona en verano y es gratuita para los huéspedes del hotel. Varias reseñas de huéspedes la mencionan.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Thessaloniki/Hotels/pool-three_star",
+        "https://philippion.gr/en/",
+        "https://philippion.book-hotel-thessaloniki.com/en/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

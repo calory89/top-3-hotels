@@ -1,0 +1,77 @@
+{
+  "slug": "kiel-germany",
+  "city": "Kiel",
+  "country": "Germany",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool of 8 x 12 m with a sauna, in a hotel on the Kiel Fjord.",
+  "bestReason_es": "Piscina cubierta climatizada de 8 x 12 m con sauna, en un hotel junto al fiordo de Kiel.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Maritim Hotel Bellevue Kiel",
+      "stars": 4,
+      "area": "Düsternbrook",
+      "bookingUrl": null,
+      "website": "https://www.maritim.com/en/hotels/germany/hotel-bellevue-kiel/hotel-overview",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": 12,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Finnish sauna",
+          "Sun loungers",
+          "Bar near the pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool measuring 8 x 12 m, with a Finnish sauna. The hotel stands directly on the Kiel Fjord.",
+      "summary_es": "Piscina cubierta climatizada de 8 x 12 m, con sauna finlandesa. El hotel está situado directamente en el fiordo de Kiel.",
+      "sources": [
+        "https://www.maritim.com/en/hotels/germany/hotel-bellevue-kiel/hotel-overview",
+        "https://www.trip.com/hotels/kiel-hotel-detail-716149/maritim-hotel-bellevue-kiel/",
+        "https://www.hotelscombined.com/Hotel/Maritim_Hotel_Bellevue_Kiel.htm",
+        "https://www.kayak.com/Kiel-Hotels-Maritim-Hotel-Bellevue-Kiel.14895.ksp",
+        "https://maritim-hotel-bellevue.schleswigholstein.org/en/",
+        "https://www.travelmyth.co.uk/Kiel/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Hotel Birke - Appartements Waldesruh",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool listed for this family-run hotel, which also has a spa. Star ratings differ between sources.",
+      "summary_es": "Piscina cubierta climatizada en este hotel de gestión familiar, que también cuenta con spa. Las fuentes no coinciden en la categoría de estrellas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Kiel/Hotels/pool",
+        "https://www.booking.com/pool/city/de/kiel.html",
+        "https://ae.trip.com/hotels/star3/city/de/kiel.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

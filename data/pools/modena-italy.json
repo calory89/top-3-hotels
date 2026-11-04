@@ -1,0 +1,74 @@
+{
+  "slug": "modena-italy",
+  "city": "Modena",
+  "country": "Italy",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Large outdoor pool in a green garden, which guests praise for cleanliness and warm water.",
+  "bestReason_es": "Piscina exterior grande en un jardín verde, que los huéspedes destacan por su limpieza y su agua templada.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Le Ville",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Garden setting"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool in a large garden near Modena, which guests describe as clean and with warm water.",
+      "summary_es": "Piscina exterior en un amplio jardín cerca de Módena, que los huéspedes describen como limpia y con agua templada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Modena/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Modena/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Rechigi Park Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/rechigi-park.html",
+      "website": "https://www.rechigiparkhotel.it/en/",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Seasonal (dates not confirmed)",
+        "extras": [
+          "Sun loungers with umbrellas",
+          "Surrounded by greenery"
+        ],
+        "access": null
+      },
+      "summary_en": "Seasonal outdoor pool in a park setting, about 5 km from Modena's historic centre. A guest review calls the pool fantastic.",
+      "summary_es": "Piscina exterior de temporada en un parque, a unos 5 km del centro histórico de Módena. Una reseña de huésped la califica de fantástica.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Modena/Hotels/pool-four_star",
+        "https://www.hotels.com/ho284257/rechigi-park-hotel-modena-italy/",
+        "https://www.tripadvisor.com/Hotel_Review-g187803-d205778-Reviews-Rechigi_Park_Hotel-Modena_Province_of_Modena_Emilia_Romagna.html",
+        "https://www.rechigiparkhotel.it/en/",
+        "https://www.booking.com/hotel/it/rechigi-park.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

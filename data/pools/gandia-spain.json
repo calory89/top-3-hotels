@@ -1,0 +1,104 @@
+{
+  "slug": "gandia-spain",
+  "city": "Gandía",
+  "country": "Spain",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor spa pool and an outdoor pool with a hot tub, on the beachfront at Playa de Gandía.",
+  "bestReason_es": "Piscina cubierta del spa y piscina exterior con jacuzzi, en primera línea de la playa de Gandía.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "RH Bayren Hotel & Spa",
+      "stars": 4,
+      "area": "Playa de Gandía",
+      "bookingUrl": "https://www.booking.com/hotel/es/rh-bayren-i.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub",
+          "Spa",
+          "Lagoon-style pool"
+        ],
+        "access": null
+      },
+      "summary_en": "An indoor pool in the spa area and a second outdoor pool with a hot tub. The hotel sits on Playa de Gandía with sea views.",
+      "summary_es": "Piscina cubierta en la zona del spa y una segunda piscina exterior con jacuzzi. El hotel está junto a la playa de Gandía y tiene vistas al mar.",
+      "sources": [
+        "https://www.booking.com/hotel/es/rh-bayren-i.html",
+        "https://www.booking.com/fourstars/city/es/gandia.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel RH Arena",
+      "stars": 4,
+      "area": "Playa de Gandía",
+      "bookingUrl": null,
+      "website": "https://www.hotelrharena.com/en",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Splash pool with slides",
+          "Poolside bar in high season",
+          "Sun loungers and parasols"
+        ],
+        "access": null
+      },
+      "summary_en": "Two outdoor pools, one with slides and water games for children. A poolside bar operates in high season, and the hotel is about 150 metres from the beach.",
+      "summary_es": "Dos piscinas exteriores, una con toboganes y juegos de agua para niños. Hay un bar junto a la piscina en temporada alta y el hotel está a unos 150 metros de la playa.",
+      "sources": [
+        "https://www.hotelrharena.com/en",
+        "https://www.hotels.com/de1906899-am128/pool-hotels-playa-de-gandia-spain/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel RH Gijón & Spa",
+      "stars": 3,
+      "area": "Playa de Gandía",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor and outdoor pools, with a hot tub. The hotel is about 50 metres from Gandía beach.",
+      "summary_es": "Piscinas cubierta y exterior, con jacuzzi. El hotel está a unos 50 metros de la playa de Gandía.",
+      "sources": [
+        "https://www.booking.com/city/es/gandia.en-gb.html",
+        "https://www.hotels.com/de1906899-am128/pool-hotels-playa-de-gandia-spain/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

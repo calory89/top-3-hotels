@@ -1,0 +1,74 @@
+{
+  "slug": "cambridge-massachusetts-united-states",
+  "city": "Cambridge, Massachusetts",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Large indoor saltwater pool, with a seasonal sundeck that looks out over the Charles River.",
+  "bestReason_es": "Gran piscina interior de agua salada, con solárium estacional con vistas al río Charles.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "The Royal Sonesta Boston",
+      "stars": 4,
+      "area": "East Cambridge",
+      "bookingUrl": null,
+      "website": "https://www.sonesta.com/royal-sonesta/ma/cambridge/royal-sonesta-boston",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": "09:00-21:00",
+        "seasonal": "Outdoor sundeck is seasonal",
+        "extras": [
+          "Seasonal outdoor sundeck",
+          "Lap lanes",
+          "Charles River views"
+        ],
+        "access": "Included in the daily destination fee ($26 plus taxes), per the hotel site"
+      },
+      "summary_en": "Indoor saltwater pool measuring 30 by 45 feet, beside a seasonal sundeck. Guest reviews on Expedia praise the pool.",
+      "summary_es": "Piscina interior de agua salada de 30 por 45 pies, junto a un solárium estacional. Las reseñas de huéspedes en Expedia destacan la piscina.",
+      "sources": [
+        "https://www.sonesta.com/royal-sonesta/ma/cambridge/royal-sonesta-boston",
+        "https://www.resortpass.com/hotels/royal-sonesta-boston",
+        "https://www.expedia.com/Boston-Hotels-The-Royal-Sonesta-Boston.h12244.Hotel-Information",
+        "https://www.momondo.com/hotels/cambridge-massachusetts/Royal-Sonesta-Boston.mhd33544.ksp",
+        "https://www.trip.com/hotels/cambridge-hotel-detail-2646591/royal-sonesta-boston/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hyatt Regency Boston/Cambridge",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Indoor pool at this 4-star Cambridge hotel. One Yelp reviewer notes the pool has no hot tub.",
+      "summary_es": "Piscina interior en este hotel de 4 estrellas en Cambridge. Una reseña de Yelp indica que la piscina no tiene jacuzzi.",
+      "sources": [
+        "https://www.booking.com/fourstars/city/us/cambridge.html",
+        "https://www.reservations.com/hotels/cambridge-massachusetts/amenity/indoor-pool",
+        "https://www.yelp.com/search?find_desc=Hotel+Swimming+Pool&find_loc=Cambridge,+MA"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

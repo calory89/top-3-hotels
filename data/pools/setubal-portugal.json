@@ -1,0 +1,103 @@
+{
+  "slug": "setubal-portugal",
+  "city": "Setúbal",
+  "country": "Portugal",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Heated indoor pool in the city centre, with sauna and hammam on site.",
+  "bestReason_es": "Piscina cubierta climatizada en el centro de la ciudad, con sauna y hammam en el hotel.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Casa Palmela",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Seasonal (dates not published)",
+        "extras": [
+          "Sun terrace overlooking the pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Seasonal outdoor pool at this 5-star hotel in Setúbal, with a bar on site. Guests describe the pool as lovely.",
+      "summary_es": "Piscina exterior de temporada en este hotel de 5 estrellas en Setúbal, con bar en el hotel. Los huéspedes la describen como agradable.",
+      "sources": [
+        "https://nosincontournables.com/en/europe/portugal/portugal-region/setubal/hotels-with-swimming-pool",
+        "https://hand-picked-hotels.com/setubal",
+        "https://www.booking.com/pool/city/pt/setubal.html",
+        "https://www.thehotelguru.com/en-us/best-hotels-in/portugal/setubal"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Meliá Setúbal",
+      "stars": 4,
+      "area": "City centre",
+      "bookingUrl": null,
+      "website": "https://www.melia.com/en/hotels/portugal/setubal/melia-setubal",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Whirlpool",
+          "Sauna",
+          "Hammam"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool in the city centre, alongside a sauna, hammam and whirlpool.",
+      "summary_es": "Piscina cubierta climatizada en el centro de la ciudad, junto a sauna, hamán y jacuzzi.",
+      "sources": [
+        "https://www.melia.com/en/hotels/portugal/setubal/melia-setubal",
+        "https://hand-picked-hotels.com/setubal",
+        "https://www.trivago.com/en-US/odr/hotels-set%C3%BAbal-portugal?search=200-31721"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Campanile Setúbal",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sun loungers",
+          "Large lawn"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool set among a lawn, with loungers supplied for guests.",
+      "summary_es": "Piscina exterior rodeada de césped, con tumbonas para los huéspedes.",
+      "sources": [
+        "https://www.trivago.com/en-US/odr/hotels-set%C3%BAbal-portugal?search=200-31721",
+        "https://www.trip.com/hotels/setubal-hotels-list-10246/"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

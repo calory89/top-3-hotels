@@ -1,0 +1,102 @@
+{
+  "slug": "dresden-germany",
+  "city": "Dresden",
+  "country": "Germany",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool inside the hotel's spa in the Altstadt, free for guests.",
+  "bestReason_es": "Piscina cubierta climatizada dentro del spa del hotel en el Altstadt, gratuita para huéspedes.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Taschenbergpalais Kempinski",
+      "stars": 5,
+      "area": "Altstadt",
+      "bookingUrl": "https://www.booking.com/hotel/de/hoteltaschenbergpalaiskempinski.html",
+      "website": "https://www.kempinski.com/en/hotel-taschenbergpalais",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Spa area",
+          "Health bar"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Heated indoor pool inside the hotel's spa, with a sauna and health bar. Guests can use it at no extra charge.",
+      "summary_es": "Piscina cubierta climatizada dentro del spa del hotel, con sauna y bar saludable. Los huéspedes la usan sin coste adicional.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Dresden/Hotels/pool-five_star",
+        "https://www.frommers.com/destinations/dresden/hotels/hotel-taschenbergpalais-kempinski",
+        "https://www.booking.com/hotel/de/hoteltaschenbergpalaiskempinski.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Radisson Blu Park Hotel & Conference Centre",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Hamam",
+          "Spa area"
+        ],
+        "access": "Extra charges for use reported by some guests"
+      },
+      "summary_en": "Indoor and outdoor pool within the spa area, with saunas and a Hamam. Some guests report extra charges and early closing.",
+      "summary_es": "Piscina cubierta y exterior dentro del área spa, con saunas y hamam. Algunos huéspedes mencionan cargos extra y cierre temprano.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Dresden/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Dresden/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Pension Arcade",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Garden setting"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool in the garden of this guesthouse. Guests describe it as a pleasant spot on hot days.",
+      "summary_es": "Piscina exterior en el jardín de esta pensión. Los huéspedes la describen como un lugar agradable en los días de calor.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Dresden/Hotels/pool-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

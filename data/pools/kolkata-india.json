@@ -1,0 +1,105 @@
+{
+  "slug": "kolkata-india",
+  "city": "Kolkata",
+  "country": "India",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Infinity pool with skyline views at a 5-star hotel, with a pool bar and spa.",
+  "bestReason_es": "Piscina infinita con vistas al skyline en un hotel de 5 estrellas, con bar de piscina y spa.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "JW Marriott Hotel Kolkata",
+      "stars": 5,
+      "area": "Tangra",
+      "bookingUrl": "https://www.booking.com/hotel/in/jw-marriott-kolkata.html",
+      "website": "https://www.marriott.com/en-us/hotels/ccujw-jw-marriott-hotel-kolkata/overview/",
+      "pool": {
+        "kind": [
+          "infinity",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Infinity Pool Bar",
+          "Spa by JW",
+          "Sauna",
+          "Kids pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor infinity pool with views of the city skyline, plus a pool bar and Spa by JW. Some guest reviews mention temperature control problems and occasional closures.",
+      "summary_es": "Piscina infinita exterior con vistas al skyline de la ciudad, además de bar de piscina y Spa by JW. Algunas reseñas de huéspedes mencionan problemas con el control de la temperatura y cierres ocasionales.",
+      "sources": [
+        "https://www.marriott.com/en-us/hotels/ccujw-jw-marriott-hotel-kolkata/overview/",
+        "https://www.booking.com/hotel/in/jw-marriott-kolkata.html",
+        "https://www.travelmyth.com/Kolkata/Hotels/infinity_pool",
+        "https://www.travelmyth.co.uk/Kolkata/Hotels/pool",
+        "https://www.travelmyth.co.uk/Kolkata/Hotels/pool-five_star",
+        "https://www.tripadvisor.in/Hotel_Feature-g304558-d11641664-zft6217-JW_Marriott_Hotel_Kolkata.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Senses",
+      "stars": 4,
+      "area": "Salt Lake",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool swim-up bar"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool and rooftop pool listed, with a swim-up bar.",
+      "summary_es": "Piscina exterior y piscina en la azotea, con bar de piscina en el agua.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Kolkata/Hotels/pool-four_star",
+        "https://www.hotels-kolkata.com/en/4-stars/"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Park Prime Kolkata",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool with a spa on site.",
+      "summary_es": "Piscina exterior con spa en el hotel.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Kolkata/Hotels/pool-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

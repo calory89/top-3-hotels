@@ -1,0 +1,101 @@
+{
+  "slug": "bend-united-states",
+  "city": "Bend",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated outdoor pool open year-round for guests, with cabanas, a hot tub and golf-course views.",
+  "bestReason_es": "Piscina exterior climatizada, abierta todo el año para huéspedes, con cabañas, jacuzzi y vistas al campo de golf.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Tetherow Hotel",
+      "stars": 4,
+      "area": "South Bend",
+      "bookingUrl": null,
+      "website": "https://tetherow.com/",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Year-round",
+        "extras": [
+          "Cabanas",
+          "Hot tub",
+          "Pool loungers",
+          "Pool umbrellas",
+          "Sauna"
+        ],
+        "access": "Free for hotel guests"
+      },
+      "summary_en": "Heated outdoor pool open year-round, with cabanas and a hot tub. Hotel guests have pool access, and the pool has views of the golf course.",
+      "summary_es": "Piscina exterior climatizada, abierta todo el año, con cabañas y jacuzzi. Los huéspedes del hotel tienen acceso, y la piscina tiene vistas al campo de golf.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bend/Hotels/pool-four_star",
+        "https://tetherow.com/",
+        "https://tetherow.com/stay/",
+        "https://www.hotels.com/ho485661/tetherow-hotel-bend-united-states-of-america/",
+        "https://us.trip.com/hotels/bend-hotel-detail-4233593/tetherow/"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "The Newberry Hotel Bend, Tapestry Collection by Hilton",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Indoor pool listed in Travelmyth's Bend 4-star pool category. Further pool details were not confirmed in the sources checked.",
+      "summary_es": "Piscina cubierta incluida en la categoría de hoteles de 4 estrellas con piscina en Bend según Travelmyth. No se han confirmado más detalles de la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bend/Hotels/pool-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Campfire Hotel",
+      "stars": 3,
+      "area": "Central Bend",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Year-round",
+        "extras": [
+          "Hot tub",
+          "Fire pit"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated saltwater outdoor pool, praised by guests for its warmth and cleanliness. A hot tub and fire pit are nearby.",
+      "summary_es": "Piscina exterior climatizada de agua salada, valorada por los huéspedes por su temperatura y limpieza. Cerca hay jacuzzi y área de fogata.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bend/Hotels/pool-three_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

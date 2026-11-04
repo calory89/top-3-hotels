@@ -1,0 +1,49 @@
+{
+  "slug": "opole-poland",
+  "city": "Opole",
+  "country": "Poland",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Indoor pool with a counter-current in a spa area that also has a jacuzzi and saunas.",
+  "bestReason_es": "Piscina cubierta con contracorriente en una zona spa con jacuzzi y saunas.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": null,
+    "standard": null,
+    "budget": {
+      "hotel": "Hotel Weneda",
+      "stars": 3,
+      "area": "City centre",
+      "bookingUrl": "https://www.booking.com/hotel/pl/weneda.html",
+      "website": "https://hotel-weneda.pl",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Counter-current swimming pool",
+          "Jacuzzi",
+          "Four saunas",
+          "Salt wall relaxation room"
+        ],
+        "access": "Spa included in the room price"
+      },
+      "summary_en": "Indoor spa pool with a counter-current, next to a jacuzzi and four saunas. Guests call the pool small and sometimes crowded.",
+      "summary_es": "Piscina cubierta de zona spa con contracorriente, junto a un jacuzzi y cuatro saunas. Los huéspedes la describen como pequeña y a veces llena.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Opole/Hotels/pool-three_star",
+        "https://www.booking.com/hotel/pl/weneda.html",
+        "https://www.booking.com/reviews/pl/hotel/weneda.html",
+        "https://pl.trip.com/hotels/opole-hotel-detail-9865229/weneda-wellness-hotel/",
+        "https://www.google.pl/travel/hotels/entity/CgoI14_V6KrY9o18EAE"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

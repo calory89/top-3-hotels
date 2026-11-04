@@ -1,0 +1,74 @@
+{
+  "slug": "merida-spain",
+  "city": "Mérida",
+  "country": "Spain",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Small seasonal rooftop pool with city views at Hotel Ilunion Mérida Palace.",
+  "bestReason_es": "Pequeña piscina de temporada en la azotea, con vistas a la ciudad, en el Hotel Ilunion Mérida Palace.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Ilunion Mérida Palace",
+      "stars": 5,
+      "area": "Plaza de España",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "plunge"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Seasonal",
+        "extras": [
+          "Rooftop terrace",
+          "City views"
+        ],
+        "access": null
+      },
+      "summary_en": "The hotel has a small seasonal pool on its rooftop terrace, overlooking the city. It sits in a restored 15th-century palace on Plaza de España.",
+      "summary_es": "El hotel tiene una pequeña piscina de temporada en la terraza de la azotea, con vistas a la ciudad. Está en un palacio del siglo XV restaurado en la Plaza de España.",
+      "sources": [
+        "https://www.booking.com/city/es/merida.en-gb.html",
+        "https://www.booking.com/pool/city/es/merida.html",
+        "https://www.kayak.com/Merida-Hotels.45994.hotel.ksp"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Parador de Mérida",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/parador-de-merida.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sun loungers",
+          "Gardens"
+        ],
+        "access": null
+      },
+      "summary_en": "An outdoor pool in the grounds, set among the hotel's gardens, with sun loungers. A sauna and gym are also available on site.",
+      "summary_es": "Piscina exterior en el recinto, rodeada de los jardines del hotel, con tumbonas. El establecimiento también ofrece sauna y gimnasio.",
+      "sources": [
+        "https://www.booking.com/hotel/es/parador-de-merida.html",
+        "https://us.trip.com/hotels/merida-1-hotels-list-41438/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

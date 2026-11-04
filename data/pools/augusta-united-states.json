@@ -1,0 +1,45 @@
+{
+  "slug": "augusta-united-states",
+  "city": "Augusta",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Outdoor pool at a 4-star hotel in Augusta, open seasonally from April to September.",
+  "bestReason_es": "Piscina exterior de un hotel de 4 estrellas en Augusta, abierta de abril a septiembre.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "The Partridge Inn Augusta, Curio Collection by Hilton",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "April to September",
+        "extras": [
+          "Golf privileges at Augusta courses"
+        ],
+        "access": null
+      },
+      "summary_en": "A seasonal outdoor pool that is listed to open in April and close in September. One guest review describes the pool as great.",
+      "summary_es": "Piscina exterior de temporada, que según el listado abre en abril y cierra en septiembre. Una reseña de huésped la describe como muy buena.",
+      "sources": [
+        "https://www.travelocity.com/Augusta-Hotels-The-Partridge-Inn-Augusta.h17065.Hotel-Information",
+        "https://www.momondo.com/hotels/augusta-georgia/The-Partridge-Inn-Augusta-Curio-Collection-by-Hilton.mhd62157.ksp",
+        "https://travel.usnews.com/hotels/review-the_partridge_inn_augusta_curio_collection_by_hilton-augusta-georgia-127436/",
+        "https://www.fivestaralliance.com/4star-hotels/savannah-ga/the-partridge-inn"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

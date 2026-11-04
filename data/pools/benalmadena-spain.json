@@ -1,0 +1,109 @@
+{
+  "slug": "benalmadena-spain",
+  "city": "Benalmádena",
+  "country": "Spain",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Heated indoor pool plus two outdoor pools, with a sauna and steam room, usable across the year.",
+  "bestReason_es": "Piscina interior climatizada y dos piscinas exteriores, con sauna y baño de vapor, disponibles durante todo el año.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Vincci Selección Aleysa",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub",
+          "Sea views"
+        ],
+        "access": null
+      },
+      "summary_en": "Beachfront outdoor pool with a hot tub and sea views, close to Las Gaviotas beach.",
+      "summary_es": "Piscina exterior junto a la playa, con jacuzzi y vistas al mar, a poca distancia de la playa de Las Gaviotas.",
+      "sources": [
+        "https://www.booking.com/fivestars/city/es/benalmadena.html",
+        "https://www.booking.com/beach/city/es/benalmadena.html",
+        "https://benalmadena.boutiquhotels.com/5-star-hotels/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Mac Puerto Marina Benalmádena",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Steam room",
+          "Sundeck",
+          "Sun loungers",
+          "Pool umbrellas"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool plus two outdoor pools, with a sauna and steam room, near the marina.",
+      "summary_es": "Piscina interior climatizada y dos piscinas exteriores, además de sauna y baño de vapor, cerca del puerto deportivo.",
+      "sources": [
+        "https://www.travelmyth.com/Benalmadena/Hotels/four_star",
+        "https://www.hotelsinbenalmadena.com/en/4-stars/",
+        "https://www.hotels.com/de1695082-st4/four-star-hotels-benalmadena-costa-spain/",
+        "https://uk.trip.com/hotels/star4/city/es/benalmadena.html"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Royal Oasis Club at Pueblo Quinta",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub",
+          "Sauna",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool with a hot tub and sauna at this aparthotel, which also has a spa.",
+      "summary_es": "Piscina exterior con jacuzzi y sauna en este aparthotel, que además cuenta con spa.",
+      "sources": [
+        "https://www.booking.com/threestars/city/es/benalmadena.en-gb.html",
+        "https://hotels-benalmadena.org/3-star-hotels-benalmadena/",
+        "https://in.trip.com/hotels/star3/city/es/benalmadena.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "slug": "philadelphia-unitedstates",
+  "city": "Philadelphia",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor infinity pool on the 57th floor with panoramic city views, usable all year.",
+  "bestReason_es": "Piscina infinita cubierta en la planta 57 con vistas panorámicas de la ciudad, disponible todo el año.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Four Seasons Hotel Philadelphia at Comcast Center",
+      "stars": 5,
+      "area": "Center City",
+      "bookingUrl": "https://www.booking.com/hotel/us/four-seasons-philadelphia-at-comcast-center.html",
+      "website": "https://www.fourseasons.com/philadelphia/",
+      "pool": {
+        "kind": [
+          "indoor",
+          "infinity"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Panoramic city views",
+          "Sauna",
+          "Full-service spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor infinity pool on the 57th floor with panoramic city views. Travelmyth also lists it as heated, and the hotel offers a spa and sauna.",
+      "summary_es": "Piscina infinita cubierta en la planta 57, con vistas panorámicas de la ciudad. Travelmyth también la indica como climatizada, y el hotel tiene spa y sauna.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Philadelphia/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Philadelphia/Hotels/pool",
+        "https://www.travelocity.com/Philadelphia-Hotels-Four-Seasons-Hotel-Philadelphia-At-Comcast-Center.h27430045.Hotel-Information",
+        "https://www.booking.com/hotel/us/four-seasons-philadelphia-at-comcast-center.html",
+        "https://www.fourseasons.com/philadelphia/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "W Philadelphia",
+      "stars": 4,
+      "area": "Rittenhouse Row",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Skyline views",
+          "Pool bar",
+          "Spa",
+          "Cabanas"
+        ],
+        "access": "Hotel guests; some days closed for private events"
+      },
+      "summary_en": "Heated rooftop pool with Philadelphia skyline views and a bar, open all year. Some guests report it was closed for private events.",
+      "summary_es": "Piscina climatizada en la azotea, con vistas al skyline de Filadelfia y bar, abierta todo el año. Algunos huéspedes indican que estuvo cerrada por eventos privados.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Philadelphia/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Philadelphia/Hotels/pool",
+        "https://w.hotelsphiladelphiapa.com/en/",
+        "https://www.resortpass.com/hotels/w-philadelphia"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Holiday Inn Express Philadelphia-Midtown",
+      "stars": 3,
+      "area": "Midtown / Center City",
+      "bookingUrl": null,
+      "website": "https://www.ihg.com/holidayinnexpress/hotels/us/en/philadelphia/phlmt/hoteldetail",
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": false,
+        "hours": "09:00-21:00",
+        "seasonal": "Memorial Day to Labor Day, weather permitting",
+        "extras": [
+          "Terrace with tables and chairs",
+          "City views",
+          "Poolside loungers",
+          "Umbrellas"
+        ],
+        "access": null
+      },
+      "summary_en": "Seasonal rooftop pool on the 7th floor with city views, open from Memorial Day to Labor Day. Hours are listed as 9:00 to 21:00, weather permitting.",
+      "summary_es": "Piscina en la azotea, en la planta 7, con vistas a la ciudad, abierta de Memorial Day a Labor Day. El horario indicado es de 9:00 a 21:00, según el tiempo.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Philadelphia/Hotels/pool-three_star",
+        "https://www.ihg.com/holidayinnexpress/hotels/us/en/philadelphia/phlmt/hoteldetail/amenities",
+        "https://www.yelp.com/biz/holiday-inn-express-philadelphia-midtown-philadelphia",
+        "https://www.trivago.com/en-US/oar/hotel-holiday-inn-express-philadelphia-midtown-by-ihg?search=100-56184"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

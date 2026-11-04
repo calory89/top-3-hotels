@@ -1,0 +1,101 @@
+{
+  "slug": "buena-park-united-states",
+  "city": "Buena Park",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated outdoor pool with a jacuzzi, with pool access listed until 10 pm.",
+  "bestReason_es": "Piscina exterior climatizada con jacuzzi, con acceso al agua hasta las 22:00.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Doubletree by Hilton Buena Park",
+      "stars": 4,
+      "area": "7000 Beach Blvd",
+      "bookingUrl": "https://www.booking.com/hotel/us/doubletree-by-hilton-buena-park.html",
+      "website": "https://www.hilton.com/en/hotels/laxbndt-doubletree-buena-park/hotel-info/",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "Access until 22:00",
+        "seasonal": null,
+        "extras": [
+          "Jacuzzi"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated outdoor pool with a nearby jacuzzi, praised by guests for its warm water and spacious deck. Pool access is listed until 10 pm.",
+      "summary_es": "Piscina exterior climatizada con jacuzzi cercano, que los huéspedes destacan por su agua templada y su amplia zona. El acceso a la piscina figura hasta las 22:00.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Buena-Park/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Buena-Park/Hotels/pool",
+        "https://www.booking.com/hotel/us/doubletree-by-hilton-buena-park.html",
+        "https://www.hilton.com/en/hotels/laxbndt-doubletree-buena-park/hotel-info/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hilton Buena Park Anaheim",
+      "stars": 4,
+      "area": "6979 Brenner Ave",
+      "bookingUrl": "https://www.booking.com/hotel/us/hilton-buena-park.html",
+      "website": "https://www.hilton.com/en/hotels/snacshh-hilton-buena-park-anaheim/",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Outdoor heated pool listed by AAA, and a Booking.com reviewer noted the pool looks good at night. No further pool details were confirmed.",
+      "summary_es": "Piscina exterior climatizada según AAA. Un huésped de Booking.com comentó que tiene buen aspecto por la noche. No se han confirmado más detalles de la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Buena-Park/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/us/hilton-buena-park.html",
+        "https://www.aaa.com/tripcanvas/hotel/hilton-buena-park-anaheim-AA130612",
+        "https://www.hilton.com/en/locations/usa/california/buena-park/hilton-hotels/"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hampton Inn & Suites Buena Park",
+      "stars": 3,
+      "area": "7307 Artesia Blvd",
+      "bookingUrl": "https://www.booking.com/hotel/us/hampton-inn-suites-buena-park-ca.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated outdoor pool next to a hot tub, with guests describing the pool area as well maintained. The pool can get crowded at busy times.",
+      "summary_es": "Piscina exterior climatizada junto a un jacuzzi. Los huéspedes describen la zona de la piscina como bien cuidada, aunque puede llenarse en horas punta.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Buena-Park/Hotels/pool-three_star",
+        "https://www.booking.com/hotel/us/hampton-inn-suites-buena-park-ca.html",
+        "https://hampton-inn-suites-ca-90621.orange-county-hotels.com/en/",
+        "https://www.visitbuenapark.com/business/hampton-inn--suites-by-hilton"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "slug": "sopron-hungary",
+  "city": "Sopron",
+  "country": "Hungary",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor pool with warm water and a children's pool, in a forest setting on the Lővérek hills.",
+  "bestReason_es": "Piscina cubierta de agua templada y piscina infantil, en un entorno de bosque en las colinas de Lővérek.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Fagus Hotel Conference & Spa",
+      "stars": 4,
+      "area": "Lővérek forest, near the old town",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Children's pool",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool in a forest setting on the Lővérek hills, with a children's pool and saunas in the spa. Guests praise the warm water, though some find the pool area small.",
+      "summary_es": "Piscina cubierta en un entorno de bosque en las colinas de Lővérek, con piscina infantil y saunas en el spa. Los huéspedes destacan el agua templada, aunque algunos consideran pequeña la zona de la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Sopron/Hotels/pool-four_star",
+        "https://www.atlakeneusiedl.com/en/property/hotel-fagus-conference-spa.html",
+        "https://www.booking.com/fourstars/city/hu/sopron.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Szieszta",
+      "stars": 4,
+      "area": "Lővér Hills, Lővér körút",
+      "bookingUrl": null,
+      "website": "https://hotelszieszta.hu/en/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Jacuzzi",
+          "Sauna",
+          "Steam bath"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool in the renovated spa area, with a jacuzzi, sauna and steam bath. Several guests find the pool water cold and the pool small.",
+      "summary_es": "Piscina cubierta en la zona de spa renovada, con jacuzzi, sauna y baño de vapor. Varios huéspedes consideran fría el agua de la piscina y pequeña.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Sopron/Hotels/pool-four_star",
+        "https://hotelszieszta.hu/en/",
+        "https://www.tripadvisor.com/Hotel_Review-g274909-d301622-Reviews-Hotel_Szieszta-Sopron_Gyor_Moson_Sopron_County_Central_Transdanubia.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Lövér Sopron",
+      "stars": 3,
+      "area": "Lövér nature reserve edge",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Whirlpool",
+          "Sauna",
+          "Massage pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool in the spa area, with a whirlpool, sauna and massage pool, in a forest setting near the Lövér nature reserve. Guests describe the pool as small and sometimes crowded.",
+      "summary_es": "Piscina cubierta en la zona de spa, con jacuzzi, sauna y piscina de masaje, en un entorno forestal junto a la reserva natural de Lövér. Los huéspedes describen la piscina como pequeña y a veces abarrotada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Sopron/Hotels/pool-three_star",
+        "https://loversopron.hu-hotels.com/en/",
+        "https://en.planetofhotels.com/hungary/sopron/hotel-lover-sopron"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

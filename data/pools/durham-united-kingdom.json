@@ -1,0 +1,116 @@
+{
+  "slug": "durham-united-kingdom",
+  "city": "Durham",
+  "country": "United Kingdom",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor 25-metre pool plus infinity and hydrotherapy pools, with spa access included for hotel guests.",
+  "bestReason_es": "Piscina interior de 25 metros, además de piscinas de infinity e hidroterapia, con acceso al spa incluido para huéspedes del hotel.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Ramside Hall Hotel, Golf & Spa",
+      "stars": 4,
+      "area": "Belmont, on the edge of Durham",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor",
+          "infinity",
+          "lap"
+        ],
+        "lengthM": 25,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hydrotherapy pool",
+          "Bubble pool",
+          "Steam room",
+          "Sauna",
+          "Poolside bar"
+        ],
+        "access": "Spa access included for guests; outdoor and hydro pools reserved for spa package guests and members"
+      },
+      "summary_en": "A 25-metre indoor pool with a bubble pool, sauna and steam room, plus hydrotherapy and infinity pools. The outdoor and hydro pools are limited to spa package guests and members.",
+      "summary_es": "Piscina interior de 25 metros con piscina de burbujas, sauna y baño de vapor, además de piscinas de hidroterapia e infinity. La piscina exterior y la de hidroterapia están reservadas a huéspedes con paquete de spa y socios.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Durham-Durham/Hotels/pool-spa-four_star",
+        "https://www.trivago.co.uk/en-GB/otr/spa-hotels-durham-united-kingdom?search=101-2%3B200-17424%3B300-60",
+        "https://spahotelbreak.com/durham/",
+        "https://www.cozycozy.com/gb/durham-hotel-jacuzzi",
+        "https://us.trip.com/hotels/durham-1-hotels-list-9563/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Radisson Blu Hotel, Durham",
+      "stars": 4,
+      "area": "City centre, by the River Wear",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Jacuzzi",
+          "Sauna",
+          "Steam room",
+          "Gym"
+        ],
+        "access": "Free for hotel guests"
+      },
+      "summary_en": "A heated indoor pool with lap lanes, in the hotel's health club with a Jacuzzi, sauna and steam room. Hotel guests can use the pool at no extra cost.",
+      "summary_es": "Piscina interior climatizada con calles para nadar, en el club de salud del hotel junto a jacuzzi, sauna y baño de vapor. Los huéspedes del hotel pueden usar la piscina sin coste adicional.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Durham-England/Hotels/pool",
+        "https://www.travelmyth.co.uk/Durham-Durham/Hotels/pool-spa-four_star",
+        "https://www.spabreaks.com/venues/nuspa-radisson-blu-hotel-durham",
+        "https://www.tripadvisor.com/Hotel_Feature-g190832-d1176110-zft6217-Radisson_Blu_Hotel_Durham.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Bannatyne Hotel Durham",
+      "stars": 3,
+      "area": "Close to the historic city centre",
+      "bookingUrl": null,
+      "website": "https://www.bannatyne.co.uk/hotel/durham",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Steam room",
+          "Free swim facilities for children"
+        ],
+        "access": "Health club and spa access for an additional fee"
+      },
+      "summary_en": "An indoor pool in the adjoining Bannatyne Health Club, with a sauna and steam room. Use of the club and spa costs extra.",
+      "summary_es": "Piscina cubierta en el club de salud Bannatyne contiguo, con sauna y baño de vapor. El uso del club y del spa tiene un coste adicional.",
+      "sources": [
+        "https://www.bannatyne.co.uk/hotel/durham",
+        "https://us.trip.com/hotels/durham-1-hotels-list-9563/",
+        "https://www.travelmyth.co.uk/Durham-England/Hotels/spa",
+        "https://spahotelbreak.com/durham/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

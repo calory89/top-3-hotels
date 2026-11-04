@@ -1,0 +1,97 @@
+{
+  "slug": "oristano-italy",
+  "city": "Oristano",
+  "country": "Italy",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Large outdoor pool at a central 4-star hotel, listed as heated by one source; no 5-star pool confirmed in the city.",
+  "bestReason_es": "Piscina exterior grande en un hotel céntrico de 4 estrellas, que una fuente indica como climatizada; no hay ningún hotel de 5 estrellas con piscina confirmado en la ciudad.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Mistral2 Hotel",
+      "stars": 4,
+      "area": "Centro",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Seasonal according to Hotels.com and KAYAK; Travelmyth lists a heated pool",
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Large outdoor pool at a hotel in central Oristano. Travelmyth guest reviews describe the pool positively.",
+      "summary_es": "Piscina exterior grande en un hotel del centro de Oristano. Las reseñas de huéspedes en Travelmyth la valoran de forma positiva.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Oristano/Hotels/pool-four_star",
+        "https://www.booking.com/city/it/oristano.html",
+        "https://www.hotels.com/de714538/hotels-oristano-italy/",
+        "https://www.kayak.co.uk/Oristano-Hotels.8989.hotel.ksp",
+        "https://nosincontournables.com/en/europe/italy/sardinia/oristano/cheap-hotels"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Lido Beach PHG",
+      "stars": 4,
+      "area": "Torregrande",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Seasonal according to Booking.com",
+        "extras": [
+          "Poolside refreshments"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool near the shore at Torregrande, with sea views noted in guest reviews. Booking.com describes the pool as seasonal.",
+      "summary_es": "Piscina exterior cerca de la costa de Torregrande, con vistas al mar según las reseñas de huéspedes. Booking.com la describe como de temporada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Oristano/Hotels/pool-four_star",
+        "https://www.booking.com/beach/city/it/oristano.html",
+        "https://www.hotels.com/de714538/hotels-oristano-italy/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Rodia Inn",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Seasonal according to Trivago",
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Seasonal outdoor pool at a 3-star hotel. A guest review on Booking.com praises the pool.",
+      "summary_es": "Piscina exterior de temporada en un hotel de 3 estrellas. Una reseña de Booking.com elogia la piscina.",
+      "sources": [
+        "https://www.trivago.com/en-US/odr/hotels-oristano-italy?search=200-26494",
+        "https://www.booking.com/beach/city/it/oristano.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

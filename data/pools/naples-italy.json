@@ -1,0 +1,79 @@
+{
+  "slug": "naples-italy",
+  "city": "Naples",
+  "country": "Italy",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Tenth-floor rooftop infinity pool with loungers and cabanas, the strongest pool among the sourced Naples hotels.",
+  "bestReason_es": "Piscina infinita en la azotea, en la planta diez, con tumbonas y cabañas; la mejor de los hoteles de Nápoles verificados.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "ROMEO Napoli",
+      "stars": 5,
+      "area": "Port of Naples district",
+      "bookingUrl": null,
+      "website": "https://theromeocollection.com/en/romeo-napoli/",
+      "pool": {
+        "kind": [
+          "rooftop",
+          "infinity"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool club LA TERRAZZA Krug",
+          "Loungers and cabanas",
+          "Plunge pool on the ninth floor",
+          "Bay views"
+        ],
+        "access": null
+      },
+      "summary_en": "A rooftop infinity pool on the tenth floor has loungers and cabanas. A plunge pool on the ninth floor offers views over the Gulf of Naples.",
+      "summary_es": "Una piscina infinita en la azotea, en la planta diez, cuenta con tumbonas y cabañas. Una piscina de inmersión en la novena planta ofrece vistas al golfo de Nápoles.",
+      "sources": [
+        "https://theromeocollection.com/en/romeo-napoli/",
+        "https://rooftoppoolguide.com/napoli/",
+        "https://www.travelmyth.co.uk/Naples-Campania/Hotels/rooftop_pool",
+        "https://www.napleshotelitaly.com/en/5-stars/",
+        "https://nosincontournables.com/en/europe/italy/campania/naples/5-star-hotels"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel San Francesco Al Monte",
+      "stars": 4,
+      "area": "Corso Vittorio Emanuele",
+      "bookingUrl": null,
+      "website": "https://sanfrancescoalmonte.it/",
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": "09:00-17:00",
+        "seasonal": "15 May to 25 September",
+        "extras": [
+          "Roof garden",
+          "Views of the Bay of Naples, Vesuvius and Capri"
+        ],
+        "access": null
+      },
+      "summary_en": "The hotel's rooftop pool and garden operate only in summer, from mid-May to late September. The setting overlooks the Bay of Naples, Vesuvius and Capri.",
+      "summary_es": "La piscina y el jardín de la azotea funcionan solo en verano, de mediados de mayo a finales de septiembre. El entorno tiene vistas a la bahía de Nápoles, al Vesubio y a Capri.",
+      "sources": [
+        "https://sanfrancescoalmonte.it/en/pool-and-garden.html",
+        "https://www.tripadvisor.co.uk/Hotels-g187785-zfa3-Naples_Province_of_Naples_Campania-Hotels.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

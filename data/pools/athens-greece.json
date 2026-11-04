@@ -1,0 +1,114 @@
+{
+  "slug": "athens-greece",
+  "city": "Athens",
+  "country": "Greece",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Rooftop and indoor pools with views of the Acropolis.",
+  "bestReason_es": "Piscinas en la azotea y cubierta, con vistas a la Acrópolis.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Electra Palace Athens",
+      "stars": 5,
+      "area": "Plaka",
+      "bookingUrl": "https://www.booking.com/hotel/gr/electrapalacehotelathens.html",
+      "website": "https://electrahotels.gr/",
+      "pool": {
+        "kind": [
+          "rooftop",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool bar",
+          "Sun loungers",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop pool with views of the Acropolis, plus an indoor pool in the spa. A poolside bar and sun loungers are available.",
+      "summary_es": "Piscina en la azotea con vistas a la Acrópolis y piscina cubierta en la zona de spa. Hay bar junto a la piscina y tumbonas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Athens/Hotels/pool-five_star",
+        "https://www.booking.com/hotel/gr/electrapalacehotelathens.html",
+        "https://kr.hotels.com/ho109657",
+        "https://electrahotels.gr/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "The Stanley",
+      "stars": 4,
+      "area": "Karaiskaki Square / Metaxourgeio",
+      "bookingUrl": "https://www.booking.com/hotel/gr/stanleyhotelathens.html",
+      "website": "https://www.thestanley.gr/",
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sun loungers",
+          "Bar",
+          "Sauna",
+          "Massage"
+        ],
+        "access": null
+      },
+      "summary_en": "Cloud 9 rooftop pool on the 9th floor with views of the Acropolis. Sun loungers and a bar are next to the pool.",
+      "summary_es": "Piscina en la azotea Cloud 9, en la planta 9, con vistas a la Acrópolis. Junto a la piscina hay tumbonas y un bar.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Athens/Hotels/The-Stanley_tmid1738",
+        "https://www.thestanley.gr/roof-garden",
+        "https://www.booking.com/hotel/gr/stanleyhotelathens.html",
+        "https://www.top-hotels-gr.com/en/h/thestanley.html"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Dorian Inn - Sure Hotel Collection By Best Western",
+      "stars": 3,
+      "area": "Omonia / Pireos",
+      "bookingUrl": null,
+      "website": "https://www.dorianinnhotel.com/",
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": false,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Poolside bar",
+          "Sun loungers",
+          "Restaurant with Acropolis views"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor rooftop pool on the top floor with city and Acropolis views. A poolside bar is on the same terrace.",
+      "summary_es": "Piscina exterior en la última planta, con vistas a la ciudad y a la Acrópolis. El bar está en la misma terraza.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Athens/Hotels/pool-three_star",
+        "https://surescollection.hotelinn.net/",
+        "https://www.google.com.gi/travel/hotels/entity/ChcI3_qsrrSJmOstGgsvZy8xdGQ1Y2R6axAB",
+        "https://traveltriangle.com/hotel/dorian-inn-hotel-athens-gr"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "slug": "troyes-france",
+  "city": "Troyes",
+  "country": "France",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated outdoor pool in a historic garden in central Troyes, seasonal from April to September.",
+  "bestReason_es": "Piscina exterior climatizada en un jardín histórico del centro de Troyes, de abril a septiembre.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "La Maison de Rhodes Hôtel & Spa",
+      "stars": 5,
+      "area": "Centre historique",
+      "bookingUrl": "https://www.booking.com/hotel/fr/la-maison-de-rhodes.html",
+      "website": "https://www.maisonderhodes.com/en/spa.html",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "April to September",
+        "extras": [
+          "Garden",
+          "Sun loungers",
+          "Sauna and jacuzzi (private booking)"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated outdoor pool in the garden of a 5-star Templar-era house in Troyes' historic centre. Seasonal, open April to September.",
+      "summary_es": "Piscina exterior climatizada en el jardín de un edificio templario de 5 estrellas en el centro histórico de Troyes. Es de temporada, de abril a septiembre.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Troyes/Hotels/pool-five_star",
+        "https://en.troyeslachampagne.com/hotel/la-maison-de-rhodes/",
+        "https://www.booking.com/hotel/fr/la-maison-de-rhodes.html",
+        "https://www.france-hotel-guide.com/en/5060-hotel-la-maison-de-rhodes-spa-troyes-en.php",
+        "https://la-maison-de-rhodes.champagne-hotels.com/en/",
+        "https://guide.michelin.com/us/en/hotels-stays/troyes/hotel-la-maison-de-rhodes-14503",
+        "https://www.maisonderhodes.com/en/spa.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Le Champ des Oiseaux Hôtel & Spa",
+      "stars": 4,
+      "area": "Centre historique",
+      "bookingUrl": "https://www.booking.com/hotel/fr/le-champ-des-oiseaux.html",
+      "website": "http://www.champdesoiseaux.com",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "10:00-21:00",
+        "seasonal": "April to September",
+        "extras": [
+          "Poolside bar",
+          "Sun loungers",
+          "Sauna",
+          "Jacuzzi"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated outdoor pool in the courtyard garden of a 4-star hotel in the historic centre, with a poolside bar and sun loungers. Seasonal, open April to September.",
+      "summary_es": "Piscina exterior climatizada en el jardín interior de un hotel de 4 estrellas en el centro histórico, con bar junto a la piscina y tumbonas. Funciona de abril a septiembre.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Troyes/Hotels/pool-four_star",
+        "https://www.hotels.com/ho370730/le-champ-des-oiseaux-troyes-france/",
+        "https://www.booking.com/hotel/fr/le-champ-des-oiseaux.html",
+        "https://le-champ-des-oiseaux-spa.champagne-hotels.com/en/",
+        "https://www.explore-grandest.com/en/offerings/accommodation/hotels/hotel-le-champ-des-oiseaux-in-troyes/",
+        "https://www.hotel.info/en/hotel/105511",
+        "https://www.aube-champagne.com/en/poi/le-champ-des-oiseaux/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

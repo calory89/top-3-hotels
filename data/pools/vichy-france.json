@@ -1,0 +1,102 @@
+{
+  "slug": "vichy-france",
+  "city": "Vichy",
+  "country": "France",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor and outdoor pools plus a rooftop pool with park views, though reviews say the pool area needs renovation.",
+  "bestReason_es": "Piscinas interior y exterior, además de una piscina en la azotea con vistas, aunque las reseñas indican que la zona de la piscina necesita renovación.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Célestins Spa Thermal & Hôtel by Vy Resort",
+      "stars": 5,
+      "area": "Thermal",
+      "bookingUrl": "https://www.booking.com/hotel/fr/vichy-spa-resort-les-celestins.html",
+      "website": "https://vichy-spa-hotel.fr/en/celestins-spa-thermal-en/",
+      "pool": {
+        "kind": [
+          "rooftop",
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa with saunas and hammam, connected to the hotel"
+        ],
+        "access": null
+      },
+      "summary_en": "The hotel lists an indoor pool, an outdoor pool and a rooftop pool with views. Recent reviews report that the pool areas need renovation and better upkeep.",
+      "summary_es": "El hotel cuenta con una piscina interior, una exterior y una piscina en la azotea con vistas. Opiniones recientes señalan que las zonas de la piscina necesitan renovación y mejor mantenimiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Vichy/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Vichy/Hotels/pool",
+        "https://www.travelocity.com/Thuret-Hotels-VICHY-CELESTINS-Spa-Hotel.h693978.Hotel-Information",
+        "https://resortcelestinsspavy.hotelvichy.net/en/",
+        "https://www.booking.com/hotel/fr/vichy-spa-resort-les-celestins.html",
+        "https://www.booking.com/reviews/fr/hotel/vichy-spa-resort-les-celestins.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hôtel Aletti Palace",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": false,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool loungers under trees"
+        ],
+        "access": null
+      },
+      "summary_en": "An outdoor pool in the garden with loungers and trees, opened to guests from a veranda. The pool is unheated, and reviews mention wear to the façade and the pool terrace.",
+      "summary_es": "Piscina exterior en el jardín, con tumbonas y árboles, a la que se accede desde una galería. No está climatizada, y las opiniones mencionan desgaste en la fachada y en la terraza de la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Vichy/Hotels/pool",
+        "https://www.hotelvichy.net/en/4-stars/",
+        "https://www.tripadvisor.com/Hotels-g187093-zfc4-Vichy_Allier_Auvergne_Rhone_Alpes-Hotels.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Domitys La Fontaine du Roy",
+      "stars": null,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "An aparthotel in Vichy with a heated indoor pool. Travelmyth lists the pool, but no further pool details are published.",
+      "summary_es": "Aparthotel en Vichy con piscina interior climatizada. Travelmyth incluye la piscina, pero no publica más detalles sobre ella.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Vichy/Hotels/pool",
+        "https://www.travelmyth.co.uk/Vichy/Hotels/pool-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "slug": "chandigarh-india",
+  "city": "Chandigarh",
+  "country": "India",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Outdoor pool measured at 25 metres at a 5-star hotel in Sector 17, the only published pool length in the sources.",
+  "bestReason_es": "Piscina exterior de 25 metros en un hotel de 5 estrellas del Sector 17, la única longitud de piscina publicada en las fuentes.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hyatt Centric Sector17 Chandigarh",
+      "stars": 5,
+      "area": "Sector 17",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": 25,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Outdoor pool of 25 metres, according to guest review summaries. Guests say the water is too cold in January and October, and there is no indoor pool.",
+      "summary_es": "Piscina exterior de 25 metros, según los resúmenes de reseñas de huéspedes. Los huéspedes dicen que el agua está muy fría en enero y octubre, y no hay piscina cubierta.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Chandigarh/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Chandigarh/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Lemon Tree Hotel Chandigarh",
+      "stars": 4,
+      "area": "Industrial Area Phase I",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Poolside bar"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool in Industrial Area Phase I, with a poolside bar. Some listings describe it as a rooftop pool.",
+      "summary_es": "Piscina exterior en Industrial Area Phase I, con bar junto a la piscina. Algunos listados la describen como piscina en la azotea.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Chandigarh/Hotels/pool-four_star",
+        "https://in.trip.com/hotels/star4/city/in/chandigarh.html",
+        "https://www.hotel.com.au/chandigarh/4-star-chandigarh-hotels-with-pool.htm",
+        "https://nosincontournables.com/en/asia/india/chandigarh-region/chandigarh/4-star-hotels"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Treebo The Mountain Deer Valley Near PGI",
+      "stars": 3,
+      "area": "Near PGI",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with an outdoor pool. No further pool details were found in the sources.",
+      "summary_es": "Figura con piscina exterior. No se encontraron más detalles sobre la piscina en las fuentes.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Chandigarh/Hotels/pool-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

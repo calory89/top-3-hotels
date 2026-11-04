@@ -1,0 +1,49 @@
+{
+  "slug": "ayr-unitedkingdom",
+  "city": "Ayr",
+  "country": "United Kingdom",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool in a leisure club, open to hotel guests on a daily schedule.",
+  "bestReason_es": "Piscina cubierta climatizada en un club de bienestar, abierta a los huéspedes del hotel a diario.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Fairfield House Hotel",
+      "stars": 4,
+      "area": "Seafront, Fairfield Road",
+      "bookingUrl": "https://www.booking.com/hotel/gb/fairfieldhouse.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "07:00-21:00",
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Steam room",
+          "Spa bath",
+          "Hot tub",
+          "Bar beside the pool"
+        ],
+        "access": "Free for hotel guests"
+      },
+      "summary_en": "A heated indoor pool inside the hotel's leisure club, with a sauna and steam room. Guests can use the club free of charge, and guest reviews describe the pool as small but clean.",
+      "summary_es": "Piscina cubierta climatizada dentro del club de bienestar del hotel, con sauna y baño de vapor. Los huéspedes pueden usar el club sin cargo, y las opiniones describen la piscina como pequeña pero limpia.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ayr/Hotels/pool",
+        "https://www.travelmyth.co.uk/Ayr/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/gb/fairfieldhouse.html",
+        "https://uk-scotland.uk/hotel/fairfieldhouse"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

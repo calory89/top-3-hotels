@@ -1,0 +1,76 @@
+{
+  "slug": "salamanca-spain",
+  "city": "Salamanca",
+  "country": "Spain",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Rooftop pool with city views, though guests describe it as small.",
+  "bestReason_es": "Piscina en la azotea con vistas a la ciudad, aunque los huéspedes la describen como pequeña.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Alameda Palace",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Panoramic city views",
+          "Sun loungers"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop pool with views over the old town and its cathedrals. Guests say it has limited space and few sun loungers, and it is sometimes closed for private events.",
+      "summary_es": "Piscina en la azotea con vistas al casco antiguo y sus catedrales. Los huéspedes indican que tiene poco espacio y pocas tumbonas, y a veces cierra por eventos privados.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Salamanca/Hotels/pool",
+        "https://www.travelmyth.co.uk/Salamanca/Hotels/pool-five_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Parador de Salamanca",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": "https://paradores.es/en/parador-de-salamanca",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Seasonal outdoor pool",
+        "extras": [
+          "Pool with view",
+          "Sauna",
+          "Sun terrace"
+        ],
+        "access": null
+      },
+      "summary_en": "Seasonal outdoor pool overlooking the city skyline, with a sauna nearby. Reviewers often mention its cleanliness and spacious setting.",
+      "summary_es": "Piscina exterior de temporada con vistas sobre el perfil de la ciudad, y sauna en el hotel. Las reseñas destacan su limpieza y amplitud.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Salamanca/Hotels/pool",
+        "https://paradores.es/en/parador-de-salamanca",
+        "https://paradorde.salamancashotel.com/en/",
+        "https://www.trip.com/hotels/salamanca-hotel-detail-3070873/parador-de-salamanca/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

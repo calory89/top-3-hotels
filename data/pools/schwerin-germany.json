@@ -1,0 +1,82 @@
+{
+  "slug": "schwerin-germany",
+  "city": "Schwerin",
+  "country": "Germany",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated pool in a lakeside wellness area with sauna and whirlpool, located beside Lake Schwerin.",
+  "bestReason_es": "Piscina cubierta climatizada en una zona wellness junto al lago Schwerin, con sauna y jacuzzi.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Seehotel Frankenhorst - BW Signature Collection",
+      "stars": 4,
+      "area": "Ziegelsee / Frankenhorst, lakeside park",
+      "bookingUrl": "https://www.booking.com/hotel/de/seehotelfrankenhorst.html",
+      "website": "https://www.seehotelfrankenhorst.de/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Whirlpool",
+          "Lake sauna",
+          "Lakeside setting",
+          "Private beach"
+        ],
+        "access": "Pool access free for guests according to guest review summaries; sauna carries a surcharge according to Booking.com"
+      },
+      "summary_en": "Indoor heated pool inside a wellness area with sauna, whirlpool and a lake sauna. Reviews describe the pool as small but well maintained.",
+      "summary_es": "Piscina cubierta climatizada dentro de una zona wellness con sauna, jacuzzi y sauna junto al lago. Las reseñas la describen como pequeña pero bien cuidada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Schwerin/Hotels/pool",
+        "https://www.travelmyth.co.uk/Schwerin/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Schwerin/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Schwerin/Hotels/pool-three_star",
+        "https://www.booking.com/hotel/de/seehotelfrankenhorst.html",
+        "https://www.bestwestern.com/en_US/book/hotels-in-schwerin/seehotel-frankenhorst-bw-signature-collection/propertyCode.95242.html",
+        "https://best-western-see-frankenhorst-schwerin.schwerinhotel.net/en/",
+        "https://www.travelmyth.com/Schwerin/Hotels/indoor_pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Ferienwohnung am Schweriner Außensee",
+      "stars": null,
+      "area": "Außensee, Seehofer Straße",
+      "bookingUrl": "https://www.booking.com/hotel/de/apartment-oigwe.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Beachfront access",
+          "Sun terrace",
+          "Garden"
+        ],
+        "access": null
+      },
+      "summary_en": "Apartment on the Außensee lake with an outdoor pool and direct beach access.",
+      "summary_es": "Apartamento junto al lago Außensee con piscina al aire libre y acceso directo a la playa.",
+      "sources": [
+        "https://www.booking.com/hotel/de/apartment-oigwe.html",
+        "https://www.travelmyth.co.uk/Schwerin/Hotels/pool"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

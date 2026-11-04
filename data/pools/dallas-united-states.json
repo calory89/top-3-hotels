@@ -1,0 +1,108 @@
+{
+  "slug": "dallas-united-states",
+  "city": "Dallas",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated pool open all year, with a rooftop setting, a pool bar and sunbeds.",
+  "bestReason_es": "Piscina climatizada abierta todo el año, en la azotea, con bar y tumbonas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Crescent Court",
+      "stars": 5,
+      "area": "Uptown",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "06:00-22:00",
+        "seasonal": null,
+        "extras": [
+          "Pool bar",
+          "Pool fountain",
+          "Sunbeds",
+          "Umbrellas",
+          "Showers",
+          "Lockers"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated outdoor rooftop pool with a pool bar, sunbeds and umbrellas. Travelmyth lists the pool as open all year, from 06:00 to 22:00.",
+      "summary_es": "Piscina exterior climatizada en la azotea, con bar, tumbonas y sombrillas. Según Travelmyth está abierta todo el año, de 06:00 a 22:00.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Dallas/Hotels/pool",
+        "https://www.1stdallashotels.com/en/5-stars/",
+        "https://voyza.com/blog/best-five-star-hotels-dallas-2026"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Omni Dallas Hotel",
+      "stars": 4,
+      "area": "Downtown Dallas",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "infinity",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool bar",
+          "Panoramic city views"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated rooftop infinity pool with panoramic city views and a pool bar. Some guest reviews describe the pool as crowded or small.",
+      "summary_es": "Piscina infinita climatizada en la azotea, con vistas panorámicas a la ciudad y bar junto a la piscina. Algunas opiniones la describen como concurrida o pequeña.",
+      "sources": [
+        "https://www.booking.com/fourstars/city/us/dallas.html",
+        "https://www.travelmyth.co.uk/Dallas/Hotels/pool",
+        "https://www.travelmyth.com/Dallas/Hotels/four_star",
+        "https://www.trip.com/hotels/star4/city/us/dallas.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Crowne Plaza Dallas Market Ctr - Love Field, an IHG Hotel",
+      "stars": 3,
+      "area": "Love Field",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Family-friendly facilities"
+        ],
+        "access": null
+      },
+      "summary_en": "Large indoor heated pool at a hotel near Dallas Love Field airport. Guest reviews say the pool needs more attention to cleanliness and maintenance.",
+      "summary_es": "Piscina interior climatizada y de gran tamaño, en un hotel cercano al aeropuerto Love Field de Dallas. Las opiniones indican que la limpieza y el mantenimiento de la piscina necesitan más atención.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Dallas/Hotels/pool-three_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

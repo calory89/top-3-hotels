@@ -1,0 +1,118 @@
+{
+  "slug": "ibiza-spain",
+  "city": "Ibiza",
+  "country": "Spain",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Three pools, including an infinity pool and an indoor heated pool, with panoramic sea views.",
+  "bestReason_es": "Tres piscinas, incluida una piscina infinita y una piscina climatizada interior, con vistas panorámicas al mar.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hacienda Na Xamena, Ibiza",
+      "stars": 5,
+      "area": "Na Xamena (Sant Joan de Labritja)",
+      "bookingUrl": null,
+      "website": "https://www.haciendanaxamena-ibiza.com/",
+      "pool": {
+        "kind": [
+          "infinity",
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Children's pool",
+          "Panoramic sea views",
+          "Pool bar",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "The hotel has three freshwater pools: two outdoor and one indoor, plus an infinity pool. Guests praise the sunset and ocean views from the pool area.",
+      "summary_es": "El hotel tiene tres piscinas de agua dulce: dos al aire libre y una cubierta, además de una piscina infinita. Los huéspedes destacan las vistas del atardecer y del océano desde la zona de la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ibiza/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Ibiza/Hotels/pool",
+        "https://www.hotels.com/ho271382",
+        "https://www.expedia.com/Sant-Joan-De-Labritja-Hotels-Hacienda-Na-Xamena.h7755870.Hotel-Information",
+        "https://www.trivago.com/en-US/oar/hotel-hacienda-na-xamena-ibiza-san-miguel?search=100-38040",
+        "https://www.haciendanaxamena-ibiza.com/en/booking/",
+        "https://www.lastminute.com/hotels/spain/sant-joan-de-labritja/hacienda-na-xamena-ibiza_hid-672654"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "INNSiDE by Meliá Ibiza Beach",
+      "stars": 4,
+      "area": "San Antonio Bay (Cala de Bou)",
+      "bookingUrl": "https://www.booking.com/hotel/es/innside-by-melia-ibiza.html",
+      "website": "https://www.melia.com/en/hotels/spain/ibiza/innside-ibiza",
+      "pool": {
+        "kind": [
+          "rooftop",
+          "infinity",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool bar",
+          "Panoramic bay views",
+          "Beachfront location"
+        ],
+        "access": null
+      },
+      "summary_en": "A rooftop infinity pool beside a bar, with views over the bay and sunsets. The hotel is directly on Cala Pinet beach.",
+      "summary_es": "Una piscina infinita en la azotea, junto a un bar, con vistas a la bahía y a las puestas de sol. El hotel está situado directamente en la playa de Cala Pinet.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ibiza/Hotels/pool-four_star",
+        "https://www.melia.com/en/hotels/spain/ibiza/innside-ibiza",
+        "https://www.booking.com/hotel/es/innside-by-melia-ibiza.html",
+        "https://www.booking.com/reviews/es/hotel/innside-by-melia-ibiza.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Puchet Ibiza",
+      "stars": 3,
+      "area": "San Antonio",
+      "bookingUrl": "https://www.booking.com/hotel/es/puchet.html",
+      "website": "https://www.hotelpuchet.com/en/home/",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Lap lanes",
+          "Poolside terrace",
+          "Children's pool",
+          "Lifeguard"
+        ],
+        "access": null
+      },
+      "summary_en": "An outdoor pool with lap lanes, described by guests as generously sized and well kept. A lifeguard is on duty.",
+      "summary_es": "Piscina exterior con calles para nadar, que los huéspedes describen como de tamaño generoso y bien cuidada. Hay socorrista.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ibiza/Hotels/pool-three_star",
+        "https://www.hotelpuchet.com/en/ibiza-services/",
+        "https://www.hotels.com/ho220996/hotel-puchet-sant-antoni-de-portmany-spain/",
+        "https://www.booking.com/hotel/es/puchet.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

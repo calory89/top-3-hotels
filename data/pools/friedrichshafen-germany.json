@@ -1,0 +1,81 @@
+{
+  "slug": "friedrichshafen-germany",
+  "city": "Friedrichshafen",
+  "country": "Germany",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor and outdoor pools with a sunbathing lawn, in the Schnetzenhausen district.",
+  "bestReason_es": "Piscinas cubierta y exterior climatizadas, con césped para tomar el sol, en el barrio de Schnetzenhausen.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Ringhotel Krone",
+      "stars": 4,
+      "area": "Schnetzenhausen",
+      "bookingUrl": "https://www.booking.com/hotel/de/krone-ringhotel.html",
+      "website": "https://www.ringhotel-krone.de/",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sunbathing lawn",
+          "Sauna and steam bath in the spa",
+          "Whirlpools"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor and outdoor pools, plus a lawn for sunbathing and a spa with saunas and whirlpools.",
+      "summary_es": "Piscinas cubierta y exterior climatizadas, un césped para tomar el sol y un spa con saunas y jacuzzis.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Friedrichshafen/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/de/krone-ringhotel.html",
+        "https://de-baden-wuerttemberg.de/hotel/ringhotelkrone",
+        "https://www.ringhotels.de/de/hotel_detail/ringhotel-krone-in-friedrichshafen_123"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Knoblauch",
+      "stars": 4,
+      "area": "Zentrum",
+      "bookingUrl": "https://www.booking.com/hotel/de/knoblauch.html",
+      "website": "https://knoblauch.hotelfriedrichshafen.com/de/",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Natural outdoor pool",
+          "Swim pond",
+          "Sauna",
+          "Garden terrace"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool and a natural outdoor pool in the spa area, with a swim pond and a garden terrace.",
+      "summary_es": "Piscina cubierta y piscina natural exterior en la zona spa, con estanque para nadar y terraza en el jardín.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Friedrichshafen/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/de/knoblauch.html",
+        "https://reserving.com/hotels/europe/germany/baden-wuerttemberg/friedrichshafen/hotel-knoblauch",
+        "https://knoblauch.hotelfriedrichshafen.com/de/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

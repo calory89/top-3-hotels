@@ -1,0 +1,72 @@
+{
+  "slug": "san-cristobal-de-las-casas-mexico",
+  "city": "San Cristóbal de las Casas",
+  "country": "Mexico",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool in the historic district, usable regardless of weather.",
+  "bestReason_es": "Piscina cubierta y climatizada en el distrito histórico, utilizable sin importar el clima.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Catedral",
+      "stars": 4,
+      "area": "Historic district (centro histórico)",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Gym"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor swimming pool in the historic district. Guest reviews mention the pool and a gym on site.",
+      "summary_es": "Piscina cubierta y climatizada en el centro histórico. Las reseñas de huéspedes mencionan la piscina y un gimnasio en el hotel.",
+      "sources": [
+        "https://www.booking.com/fourstars/city/mx/san-cristobal-de-las-casas.html",
+        "https://www.trivago.com/en-US/odr/hotels-san-cristobal-de-las-casas-mexico?search=200-31942",
+        "https://www.tripadvisor.com/Hotels-g150802-zfa3-San_Cristobal_de_las_Casas_Southern_Mexico-Hotels.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Villa Mercedes San Cristobal",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa",
+          "Restaurant",
+          "Bar",
+          "Fitness centre"
+        ],
+        "access": null
+      },
+      "summary_en": "Swimming pool listed among its amenities, along with a spa and restaurant. No pool details were found in the sources.",
+      "summary_es": "Piscina incluida entre sus servicios, junto con spa y restaurante. No se encontraron más detalles de la piscina en las fuentes.",
+      "sources": [
+        "https://www.trivago.com/en-US/odr/hotels-san-cristobal-de-las-casas-mexico?search=200-31942",
+        "https://www.cozycozy.com/ca/san-cristobal-de-las-casas-hotels"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

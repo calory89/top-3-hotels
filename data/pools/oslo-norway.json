@@ -1,0 +1,80 @@
+{
+  "slug": "oslo-norway",
+  "city": "Oslo",
+  "country": "Norway",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated and rooftop pools in an Art Deco landmark, with spa and sauna; access costs extra.",
+  "bestReason_es": "Piscinas cubierta climatizada y de azotea en un edificio Art Deco, con spa y sauna; el acceso tiene coste adicional.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Sommerro",
+      "stars": 5,
+      "area": "Frogner / Solli plass",
+      "bookingUrl": "https://www.booking.com/hotel/no/sommerro-oslo-kommune1.html",
+      "website": "https://www.sommerrohouse.com/",
+      "pool": {
+        "kind": [
+          "indoor",
+          "rooftop"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Spa",
+          "Pool bar"
+        ],
+        "access": "Extra charge for some room categories; pool time often needs advance booking (per guest reviews)"
+      },
+      "summary_en": "Heated indoor pool in the restored 1932 public bath, plus a rooftop pool with a terrace and bar. Access costs extra for some room categories, and guests are advised to book pool time in advance.",
+      "summary_es": "Piscina cubierta climatizada en el antiguo baño público de 1932, restaurado, y piscina en la azotea con terraza y bar. El acceso tiene coste adicional en algunas categorías de habitación, y se recomienda reservar la hora con antelación.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Oslo/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Oslo/Hotels/pool",
+        "https://www.booking.com/hotel/no/sommerro-oslo-kommune1.html",
+        "https://www.visitoslo.com/accommodation/sommerro",
+        "https://www.tripadvisor.com/Hotel_Review-g190479-d23759813-Reviews-Sommerro-Oslo_Eastern_Norway.html",
+        "https://sommerro.luxury-hotels.com/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Soria Moria Hotell",
+      "stars": 4,
+      "area": "Holmenkollen",
+      "bookingUrl": "https://www.booking.com/hotel/no/soria-moria-hotell-og-konferansesenter.html",
+      "website": "https://www.soriamoria.no/en/hotel/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Lap lanes"
+        ],
+        "access": "Extra charge (per guest reviews)"
+      },
+      "summary_en": "Indoor pool kept at 30 °C, with a sauna, in a hilltop hotel above the fjord. Access carries an extra charge, and guest reviews mention the pool is sometimes closed for maintenance.",
+      "summary_es": "Piscina cubierta a 30 °C con sauna, en un hotel en lo alto de la colina con vistas al fiordo. El acceso tiene coste adicional, y algunas reseñas indican que la piscina a veces está cerrada por mantenimiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Oslo/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Oslo/Hotels/pool",
+        "https://www.soriamoria.no/en/hotel/",
+        "https://www.booking.com/hotel/no/soria-moria-hotell-og-konferansesenter.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

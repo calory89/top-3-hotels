@@ -1,0 +1,70 @@
+{
+  "slug": "dublin-united-states",
+  "city": "Dublin",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Indoor pool at an all-suite 4-star hotel in Dublin, Ohio.",
+  "bestReason_es": "Piscina cubierta en un hotel de suites de 4 estrellas en Dublín, Ohio.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": null,
+    "standard": {
+      "hotel": "Embassy Suites by Hilton Columbus Dublin",
+      "stars": 4,
+      "area": "Dublin, Ohio (Upper Metro Place)",
+      "bookingUrl": null,
+      "website": "https://www.hilton.com/en/hotels/cmheses-embassy-suites-columbus-dublin/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Fitness center"
+        ],
+        "access": null
+      },
+      "summary_en": "The all-suite hotel in Dublin, Ohio has an indoor pool and a fitness center. Travelmyth lists the pool as heated.",
+      "summary_es": "El hotel de suites en Dublín, Ohio cuenta con piscina cubierta y gimnasio. Travelmyth indica que la piscina está climatizada.",
+      "sources": [
+        "https://www.hilton.com/en/hotels/cmheses-embassy-suites-columbus-dublin/hotel-info/",
+        "https://www.travelmyth.com/Dublin-Franklin/Hotels/indoor_pool-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Courtyard by Marriott Columbus Dublin",
+      "stars": 3,
+      "area": "Dublin, Ohio",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Fitness center"
+        ],
+        "access": null
+      },
+      "summary_en": "The Marriott hotel in Dublin, Ohio has an indoor pool and a gym for guests.",
+      "summary_es": "El hotel Marriott de Dublín, Ohio tiene piscina cubierta y gimnasio para los huéspedes.",
+      "sources": [
+        "https://www.orbitz.com/Dublin-Hotels-Hotels-With-Indoor-Pool.0-0-d6888-tHotelswithIndoorPool.Travel-Guide-Filter-Hotels",
+        "https://www.kayak.com/Dublin-Hotels.2852.hotel.ksp"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

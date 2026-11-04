@@ -1,0 +1,99 @@
+{
+  "slug": "burbank-united-states",
+  "city": "Burbank",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated outdoor pool beside a hot tub, with reviewers describing it as a family-friendly spot.",
+  "bestReason_es": "Piscina exterior climatizada junto a un jacuzzi, con reseñas que la describen como un lugar apto para familias.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Amarano Burbank-Hollywood",
+      "stars": 4,
+      "area": "Downtown Burbank",
+      "bookingUrl": "https://www.booking.com/hotel/us/graciela.html",
+      "website": "https://www.hotelamarano.com/",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Small heated outdoor pool next to a hot tub. Guests mention it as a relaxing, family-friendly spot.",
+      "summary_es": "Piscina exterior pequeña y climatizada junto a un jacuzzi. Los huéspedes la describen como un lugar relajante y apto para familias.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Burbank/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Burbank/Hotels/pool",
+        "https://reservations.visitburbank.com/hotel/single/8215/1435",
+        "https://ca.hotels.com/ho201084/hotel-amarano-burbank-hollywood-burbank-united-states-of-america/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Los Angeles Marriott Burbank Airport",
+      "stars": 4,
+      "area": "Airport area",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Poolside bar"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool beside a poolside bar, located near Burbank Airport. Reviewers often name the pool area as a highlight, especially for families.",
+      "summary_es": "Piscina exterior junto a un bar de piscina, cerca del aeropuerto de Burbank. Las reseñas destacan la zona de la piscina, sobre todo para familias.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Burbank/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Burbank/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hampton Inn & Suites Los Angeles Burbank Airport",
+      "stars": null,
+      "area": "Burbank Airport area",
+      "bookingUrl": "https://www.booking.com/hotel/us/hampton-inn-suites-los-angeles-burbank-airport.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Outdoor heated pool at a hotel near Burbank Airport. Guests describe the pool area as pleasant.",
+      "summary_es": "Piscina exterior climatizada en un hotel cercano al aeropuerto de Burbank. Los huéspedes describen la zona de la piscina como agradable.",
+      "sources": [
+        "https://www.hilton.com/en/locations/usa/california/burbank/hampton-by-hilton/",
+        "https://www.booking.com/hotel/us/hampton-inn-suites-los-angeles-burbank-airport.html",
+        "https://www.travelmyth.co.uk/Burbank/Hotels/pool-three_star",
+        "https://www.hotels.com/ho327541/hampton-inn-suites-los-angeles-burbank-airport-burbank-united-states-of-america/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

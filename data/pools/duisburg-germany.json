@@ -1,0 +1,77 @@
+{
+  "slug": "duisburg-germany",
+  "city": "Duisburg",
+  "country": "Germany",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Indoor pool and sauna at a family-run 3-star hotel in southern Duisburg, with guest reviews on the pool.",
+  "bestReason_es": "Piscina cubierta y sauna en un hotel familiar de 3 estrellas al sur de Duisburg, con opiniones de huéspedes sobre la piscina.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Mercure Hotel Duisburg City",
+      "stars": 4,
+      "area": "Altstadt",
+      "bookingUrl": "https://www.booking.com/hotel/de/novotelduisburg.html",
+      "website": "https://www.mercure-duisburg-city.de/en/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Sun loungers"
+        ],
+        "access": "Sometimes requires a separate booking and has limited usage times"
+      },
+      "summary_en": "Indoor pool and sauna at this 4-star hotel in the Altstadt. Guest reviews describe the pool as small and sometimes cold, and mention closures without notice.",
+      "summary_es": "Piscina cubierta y sauna en este hotel de 4 estrellas en el Altstadt. Las opiniones describen la piscina como pequeña y a veces fría, y mencionan cierres sin aviso.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Duisburg/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Duisburg/Hotels/pool",
+        "https://www.booking.com/hotel/de/novotelduisburg.html",
+        "https://www.mercure-duisburg-city.de/en/",
+        "https://mercure-hotel-duisburg-city.h-rez.com/"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Hotel Am Sportpark",
+      "stars": 3,
+      "area": "Wanheimerort",
+      "bookingUrl": "https://www.booking.com/hotel/de/am-sportpark.html",
+      "website": "https://amsportpark.hotelduisburg.net/en/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool and sauna at a family-run 3-star hotel in Wanheimerort, southern Duisburg. Guests report mixed water temperatures and occasional maintenance closures.",
+      "summary_es": "Piscina cubierta y sauna en un hotel familiar de 3 estrellas en Wanheimerort, al sur de Duisburg. Los huéspedes comentan que la temperatura del agua varía y que a veces la piscina está cerrada por mantenimiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Duisburg/Hotels/pool-three_star",
+        "https://www.travelmyth.co.uk/Duisburg/Hotels/pool",
+        "https://www.booking.com/hotel/de/am-sportpark.html",
+        "https://amsportpark.hotelduisburg.net/en/",
+        "https://www.ca.kayak.com/Duisburg-Hotels-Hotel-Am-Sportpark.182540.ksp"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

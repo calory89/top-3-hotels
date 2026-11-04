@@ -1,0 +1,80 @@
+{
+  "slug": "zanzibar-city-tanzania",
+  "city": "Zanzibar City",
+  "country": "Tanzania",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Three outdoor pools, a children's pool and a spa at a historic hotel in central Zanzibar City.",
+  "bestReason_es": "Tres piscinas exteriores, una piscina infantil y spa en un hotel histórico del centro de Zanzibar City.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Zanzibar Serena Hotel",
+      "stars": 5,
+      "area": "Stone Town",
+      "bookingUrl": "https://www.booking.com/hotel/tz/zanzibar-serena-inn.html",
+      "website": "https://www.serenahotels.com/zanzibar",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sun loungers",
+          "Café",
+          "Poolside bar"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool by the sea in Stone Town, with sun loungers and a poolside bar.",
+      "summary_es": "Piscina exterior junto al mar en Stone Town, con tumbonas y barra en la piscina.",
+      "sources": [
+        "https://www.booking.com/fivestars/city/tz/zanzibar.html",
+        "https://www.serenahotels.com/zanzibar",
+        "https://www.serenahotels.com/",
+        "https://www.hotels.com/de1713944-am128/pool-hotels-zanzibar-town-tanzania/",
+        "https://www.booking.com/hotel/tz/zanzibar-serena-inn.en-gb.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Tembo House Hotel",
+      "stars": 4,
+      "area": "Shangani",
+      "bookingUrl": "https://www.booking.com/hotel/tz/tembo-house-and-apartments-zanzibar-city.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Children's pool",
+          "Sun loungers",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Three outdoor pools, a children's pool and a spa, a short walk from the Old Fort.",
+      "summary_es": "Tres piscinas exteriores, piscina infantil y spa, a poca distancia a pie del Old Fort.",
+      "sources": [
+        "https://www.booking.com/hotel/tz/tembo-house-and-apartments-zanzibar-city.html",
+        "https://www.hoteles.com/en/ho471880/tembo-house-hotel-apartments-zanzibar-town-tanzania/",
+        "https://www.hotels.com/ho471880/tembo-house-hotel-apartments-zanzibar-town-tanzania/",
+        "https://reserving.com/hotels/africa/tanzania/zanzibar-urban-west/zanzibar-city/tembo-house-hotel",
+        "https://www.kayak.com/Zanzibar-Stone-Town_Hotels.L161153.1557.hotel.ksp"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

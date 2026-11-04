@@ -1,0 +1,99 @@
+{
+  "slug": "reims-france",
+  "city": "Reims",
+  "country": "France",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Indoor heated pool beside a sauna and spa area, with an extra charge for pool access.",
+  "bestReason_es": "Piscina cubierta climatizada junto a zona de sauna y spa, con cargo adicional para usarla.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "La Caserne Chanzy Hotel & Spa, Autograph Collection",
+      "stars": 5,
+      "area": "Centre",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Five-star hotel opposite Reims Cathedral with an indoor pool and a spa. Pool details such as hours and temperature are not confirmed.",
+      "summary_es": "Hotel de cinco estrellas frente a la catedral de Reims, con piscina cubierta y spa. Horario y temperatura no están confirmados.",
+      "sources": [
+        "https://www.travelmyth.com/Reims-Marne/Hotels/five_star",
+        "https://www.hotel-in-reims.com/en/",
+        "https://www.hotel-in-reims.com/en/5-stars/"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Grand Hôtel des Templiers",
+      "stars": 4,
+      "area": "Centre",
+      "bookingUrl": "https://www.booking.com/hotel/fr/grandhoteldestempliers.html",
+      "website": "https://hotel-templiers-reims.com/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Spa and wellness centre"
+        ],
+        "access": "Extra charge for pool use, booked through a reservation system"
+      },
+      "summary_en": "Indoor heated pool next to a sauna area, with water around 28°C according to guest reviews. Guests pay an extra fee to use it, and access is managed by reservation.",
+      "summary_es": "Piscina cubierta climatizada junto a una zona de sauna, con agua de unos 28 °C según reseñas de huéspedes. El uso tiene un coste adicional y se gestiona con reserva.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Reims/Hotels/pool-four_star",
+        "https://reims-fr.com/en/p/hotelgranddestempliers.html",
+        "https://www.hotels.com/ho239964/grand-hotel-des-templiers-reims-france/",
+        "https://www.booking.com/hotel/fr/grandhoteldestempliers.html",
+        "https://maps.apple.com/place?place-id=IA9E5B8EA843082AA"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Logis Hôtel Au Tambour",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Three-star hotel in a quiet residential area with an outdoor pool that guests describe as modest in size but well kept.",
+      "summary_es": "Hotel de tres estrellas en una zona residencial tranquila, con piscina exterior de tamaño modesto y bien mantenida según los huéspedes.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Reims/Hotels/pool-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

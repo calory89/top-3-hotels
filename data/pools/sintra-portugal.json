@@ -1,0 +1,108 @@
+{
+  "slug": "sintra-portugal",
+  "city": "Sintra",
+  "country": "Portugal",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Several pools, including an infinity pool and an indoor pool, at a 5-star resort inside the Sintra-Cascais Natural Park.",
+  "bestReason_es": "Varias piscinas, entre ellas una infinity y una cubierta, en un resort de 5 estrellas dentro del Parque Natural Sintra-Cascais.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Penha Longa Resort",
+      "stars": 5,
+      "area": "Linho",
+      "bookingUrl": null,
+      "website": "http://www.penhalongahotel.com/",
+      "pool": {
+        "kind": [
+          "infinity",
+          "outdoor",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Poolside bar",
+          "Children's pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Three outdoor pools, an indoor pool and an infinity pool, with a children's pool and a poolside bar. Guests describe the heated pools as warmer than the others.",
+      "summary_es": "Tres piscinas exteriores, una cubierta y una infinity, además de piscina infantil y bar junto a la piscina. Los huéspedes destacan que las piscinas climatizadas están más templadas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Sintra/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Sintra/Hotels/pool",
+        "https://ca.hotels.com/ho145313/penha-longa-resort-sintra-portugal/",
+        "https://www.hotelscombined.com/Hotel/Penha_Longa_Resort.htm",
+        "https://us.trip.com/hotels/sao-pedro-de-penaferrim-hotel-detail-3107316/penha-longa-resort/"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Sintra Marmoris Palace",
+      "stars": 4,
+      "area": "Centro, Sintra",
+      "bookingUrl": null,
+      "website": "http://www.sintramarmoris.com",
+      "pool": {
+        "kind": [
+          "outdoor",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Retractable pool cover"
+        ],
+        "access": null
+      },
+      "summary_en": "A heated outdoor pool with a retractable cover, plus an indoor pool, with views of the Moorish Castle. Some guests find the indoor pool cold.",
+      "summary_es": "Piscina exterior climatizada con cubierta retráctil y piscina cubierta, con vistas al Castelo dos Mouros. Algunos huéspedes encuentran fría la piscina cubierta.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Sintra/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Sintra/Hotels/pool",
+        "https://www.sintrahotels.net/en/property/marmoris-palace.html",
+        "https://www.trip.com/hotels/sintra-hotel-detail-7902469/sintra-marmoris-palace/",
+        "https://www.tripadvisor.com/Hotel_Review-g189164-d7195451-Reviews-Sintra_Marmoris_Palace-Sintra_Sintra_Municipality_Lisbon_District_Central_Portugal.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Azen Cool House",
+      "stars": 3,
+      "area": "Azenhas do Mar",
+      "bookingUrl": "https://www.booking.com/hotel/pt/azen-casa.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "infinity",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "An outdoor infinity pool set among lush gardens and trees, at a bed and breakfast near the coast.",
+      "summary_es": "Piscina exterior infinity rodeada de jardines y árboles, en un bed and breakfast cercano a la costa.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Sintra/Hotels/pool-three_star",
+        "https://www.booking.com/hotel/pt/azen-casa.en-gb.html",
+        "https://www.orbitz.com/Lisbon-District-Hotels-Azen-Cool-House.h22163838.Hotel-Information",
+        "https://www.trip.com/hotels/sintra-hotel-detail-15319955/azen-cool-house/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "slug": "charlottetown-canada",
+  "city": "Charlottetown",
+  "country": "Canada",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool with a sauna and jacuzzi, with guest reviews often praising the water temperature.",
+  "bestReason_es": "Piscina cubierta climatizada con sauna y jacuzzi; las reseñas de huéspedes suelen destacar la temperatura del agua.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Rodd Charlottetown",
+      "stars": 4,
+      "area": "Downtown Charlottetown",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "07:00-22:00",
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Jacuzzi"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool with a sauna and jacuzzi, open from 7 AM to 10 PM according to guest review summaries. Guests describe the water as warm.",
+      "summary_es": "Piscina cubierta climatizada con sauna y jacuzzi, abierta de 7 a 22 h según los resúmenes de reseñas. Los huéspedes describen el agua como cálida.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Charlottetown/Hotels/pool",
+        "https://www.momondo.com/hotels/charlottetown/Rodd-Charlottetown.mhd70993.ksp",
+        "https://www.booking.com/fourstars/city/ca/charlottetown.en-gb.html",
+        "https://www.charlottetownhotels.net/rodd.en.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "The Holman Grand Hotel",
+      "stars": 4,
+      "area": "Historic Charlottetown Waterfront",
+      "bookingUrl": "https://www.booking.com/hotel/ca/holman-grand.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub",
+          "Sauna",
+          "Steam room",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool next to a hot tub, steam room and spa services in downtown Charlottetown. Reviews mention a clean pool area.",
+      "summary_es": "Piscina cubierta junto a jacuzzi, sauna de vapor y servicios de spa en el centro de Charlottetown. Las reseñas mencionan una zona de piscina limpia.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Charlottetown/Hotels/pool",
+        "https://www.charlottetownhotels.net/the-holman-grand.en.html",
+        "https://www.booking.com/hotel/ca/holman-grand.html",
+        "https://us.trip.com/hotels/charlottetown-hotels-list-3869/star4/",
+        "https://www.momondo.ca/hotels/charlottetown/The-Holman-Grand-Hotel.mhd413715.ksp"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hampton Inn & Suites Charlottetown",
+      "stars": 3,
+      "area": "West Royalty",
+      "bookingUrl": "https://www.booking.com/hotel/ca/hampton-inn-suites-charlottetown.html",
+      "website": "https://www.hilton.com/en/hotels/yqmchhx-hampton-suites-charlottetown/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Indoor pool popular with families. Some guests find it small and the water at times cool.",
+      "summary_es": "Piscina cubierta popular entre las familias. Algunos huéspedes la consideran pequeña y dicen que el agua a veces está fría.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Charlottetown/Hotels/pool-three_star",
+        "https://www.hilton.com/en/hotels/yqmchhx-hampton-suites-charlottetown/",
+        "https://bookonline.com/hotel/hampton-inn-suites-charlottetown",
+        "https://www.booking.com/hotel/ca/hampton-inn-suites-charlottetown.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

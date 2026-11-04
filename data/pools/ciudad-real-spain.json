@@ -1,0 +1,105 @@
+{
+  "slug": "ciudad-real-spain",
+  "city": "Ciudad Real",
+  "country": "Spain",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Seasonal outdoor pool set in gardens with a large terrace, praised by guests when open.",
+  "bestReason_es": "Piscina exterior de temporada en un entorno ajardinado con amplia terraza, bien valorada por los huéspedes cuando está abierta.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Parque Real",
+      "stars": 4,
+      "area": "Cruz de los Casados, near Parque Gasset",
+      "bookingUrl": null,
+      "website": "https://paraiso.hotelcastillalamancha.com/en/",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": "Closes at 19:00 (per guest reviews)",
+        "seasonal": "Closed 5 September to 15 June (per Expedia); opens around July per some guest reviews",
+        "extras": [
+          "Sun loungers",
+          "Garden area",
+          "Terrace"
+        ],
+        "access": null
+      },
+      "summary_en": "Seasonal outdoor saltwater pool in a garden setting with a terrace. Guest reviews mention limited sun loungers and little shade, and the pool closes early in the evening.",
+      "summary_es": "Piscina exterior de agua salada de temporada, en un jardín con terraza. Los huéspedes mencionan pocas tumbonas y poca sombra, y el cierre es temprano por la tarde.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ciudad-Real-Ciudad-Real/Hotels/Hotel-Parque-Real_tmid1766517",
+        "https://www.travelmyth.co.uk/Ciudad-Real/Hotels/pool-four_star",
+        "https://www.expedia.com/Ciudad-Real-Hotels-Hotel-Parque-Real.h17671218.Hotel-Information",
+        "https://www.hrs.com/en/hotel/1127598",
+        "https://paraiso.hotelcastillalamancha.com/en/",
+        "https://en.planetofhotels.com/spain/ciudad-real/4-star-hotels",
+        "https://www.google.com/travel/hotels/entity/ChcIkv_SitKMoepWGgsvZy8xdGgwcDdodBAB"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Sercotel Guadiana",
+      "stars": 4,
+      "area": "Ciudad Real centre",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed among Ciudad Real hotels with a swimming pool. No pool type, hours or access details were confirmed.",
+      "summary_es": "Aparece entre los hoteles de Ciudad Real con piscina. No se han confirmado el tipo de piscina, los horarios ni el acceso.",
+      "sources": [
+        "https://www.booking.com/fourstars/city/es/ciudad-real.html",
+        "https://us.trip.com/hotels/swimming-pool/city/es/ciudad-real.html",
+        "https://www.kayak.co.uk/Ciudad-Real-Hotels.42385.hotel.ksp"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Cumbria Spa Hotel 3* Sup",
+      "stars": 3,
+      "area": "Carretera de Toledo, about 1 km from the centre",
+      "bookingUrl": "https://www.booking.com/hotel/es/cumbria.html",
+      "website": "https://www.cumbriahotel.es/EN/hotel.html",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Seasonal (per Booking.com)",
+        "extras": [
+          "Pool with shade (per guest reviews)",
+          "Spa circuit with relaxation pool, sauna and Jacuzzi (reservation needed)"
+        ],
+        "access": "Spa access requires a reservation"
+      },
+      "summary_en": "Seasonal outdoor pool at a 3-star hotel with a spa. Guest reviews describe the pool as small and say it was sometimes closed during stays.",
+      "summary_es": "Piscina exterior de temporada en un hotel de 3 estrellas con spa. Los huéspedes la describen como pequeña y dicen que a veces estaba cerrada durante su estancia.",
+      "sources": [
+        "https://www.booking.com/hotel/es/cumbria.html",
+        "https://www.cumbriahotel.es/EN/hotel.html",
+        "https://www.travelmyth.co.uk/Ciudad-Real/Hotels/pool-three_star",
+        "https://www.travelmyth.co.uk/Ciudad-Real/Hotels/pool",
+        "https://hotelspain.org/guias/hotel-cumbria-ciudad-real/"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

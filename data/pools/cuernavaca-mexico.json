@@ -1,0 +1,104 @@
+{
+  "slug": "cuernavaca-mexico",
+  "city": "Cuernavaca",
+  "country": "Mexico",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Infinity-style heated outdoor pool in a garden setting, with sun loungers and umbrellas.",
+  "bestReason_es": "Piscina exterior tipo infinity y climatizada, en un jardín, con tumbonas y sombrillas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Anticavilla Hotel Restaurante & Spa",
+      "stars": 5,
+      "area": "Vista Hermosa",
+      "bookingUrl": "https://www.booking.com/hotel/mx/anticavilla.html",
+      "website": "https://www.anticavilla.com/",
+      "pool": {
+        "kind": [
+          "infinity",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sun loungers",
+          "Umbrellas",
+          "Tropical gardens"
+        ],
+        "access": "Adults-only hotel"
+      },
+      "summary_en": "Heated infinity-style outdoor pool surrounded by tropical gardens, with sun loungers and umbrellas. The hotel is adults only.",
+      "summary_es": "Piscina exterior tipo infinity y climatizada, rodeada de jardines tropicales, con tumbonas y sombrillas. El hotel solo admite adultos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cuernavaca/Hotels/pool-five_star",
+        "https://www.booking.com/hotel/mx/anticavilla.html",
+        "https://www.booking.com/reviews/mx/hotel/anticavilla.es-mx.html",
+        "https://www.pricetravel.com/en/hotel/anticavilla-restaurant-hotel-spa_a103285",
+        "https://www.hotels.com/es/ho369012/anticavilla-hotel-adults-only-cuernavaca-mexico/",
+        "https://www.expedia.com/Cuernavaca-hotels-Anticavilla-Hotel-restaurante-&-Spa.h4141300.Hotel-information",
+        "https://www.rotamundos.com/ficha/anticavilla-hotel-spa"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Las Casas B&B Boutique Hotel, Spa & Restaurante Cuernavaca",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa",
+          "Restaurant"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated outdoor pool at a boutique hotel that also has a spa and restaurant.",
+      "summary_es": "Piscina exterior climatizada en un hotel boutique que también cuenta con spa y restaurante.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cuernavaca/Hotels/pool-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Il Piccolo Peccato",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Gym"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated outdoor pool at a 3-star hotel in Cuernavaca.",
+      "summary_es": "Piscina exterior climatizada en un hotel de 3 estrellas en Cuernavaca.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cuernavaca/Hotels/pool-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

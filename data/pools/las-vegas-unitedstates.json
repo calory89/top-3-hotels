@@ -1,0 +1,108 @@
+{
+  "slug": "las-vegas-unitedstates",
+  "city": "Las Vegas",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Multi-pool outdoor complex with a wave pool, lazy river and sand beach, reached without walking through the casino.",
+  "bestReason_es": "Complejo de piscinas al aire libre con piscina de olas, río lento y playa de arena, al que se llega sin pasar por el casino.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Wynn Las Vegas",
+      "stars": 5,
+      "area": "Las Vegas Strip",
+      "bookingUrl": "https://www.booking.com/hotel/us/wynn-las-vegas-boulevard.html",
+      "website": "https://www.wynnlasvegas.com/",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Three outdoor pools",
+          "Pool bar",
+          "Hot tub",
+          "Cabanas",
+          "Sun loungers for rent"
+        ],
+        "access": "Cabanas and sun loungers can be rented for a fee"
+      },
+      "summary_en": "Three outdoor pools with a poolside bar and hot tub, plus cabanas and sun loungers available to rent.",
+      "summary_es": "Tres piscinas al aire libre con bar junto a la piscina y jacuzzi, además de cabañas y tumbonas de alquiler.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Las-Vegas/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Las-Vegas/Hotels/pool",
+        "https://www.hotels.com/ho228169/wynn-las-vegas-las-vegas-united-states-of-america/",
+        "https://www.booking.com/hotel/us/wynn-las-vegas-boulevard.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Mandalay Bay",
+      "stars": 4,
+      "area": "Las Vegas Strip (south end)",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor",
+          "beach"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Wave pool",
+          "Lazy river",
+          "Real-sand beach",
+          "Multiple pools"
+        ],
+        "access": "Pool area reached without walking through the casino"
+      },
+      "summary_en": "Outdoor wave pool, lazy river and a real-sand beach across several pools, reached without passing through the casino.",
+      "summary_es": "Piscina de olas al aire libre, río lento y playa de arena real entre varias piscinas, a la que se llega sin pasar por el casino.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Las-Vegas/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Las-Vegas/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hilton Vacation Club Cancun Resort Las Vegas",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Water slides",
+          "Family-friendly pool area"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pools with water slides and family amenities, praised by guests for cleanliness and surroundings.",
+      "summary_es": "Piscinas al aire libre con toboganes y servicios para familias, valoradas por los huéspedes por su limpieza y entorno.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Las-Vegas/Hotels/pool-three_star",
+        "https://www.travelmyth.co.uk/Las-Vegas/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

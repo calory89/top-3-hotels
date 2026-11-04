@@ -1,0 +1,81 @@
+{
+  "slug": "umea-sweden",
+  "city": "Umeå",
+  "country": "Sweden",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor pool with a view, a pool bar and sun loungers, open all year.",
+  "bestReason_es": "Piscina cubierta con vistas, barra de piscina y tumbonas, abierta todo el año.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Clarion Hotel Umeå",
+      "stars": 4,
+      "area": "Centro, Storgatan 36",
+      "bookingUrl": "https://www.booking.com/hotel/se/clarion-umea.html",
+      "website": "https://www.choicehotels.com/en-in/sweden/umea/clarion-hotels/se142",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Open all year",
+        "extras": [
+          "Pool bar",
+          "Sun loungers or beach chairs",
+          "Pool with view"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool with a view, a pool bar and sun loungers, open all year. Some guest reviews describe the pool as small.",
+      "summary_es": "Piscina cubierta con vistas, barra de piscina y tumbonas, abierta todo el año. Algunas reseñas de huéspedes describen la piscina como pequeña.",
+      "sources": [
+        "https://www.booking.com/hotel/se/clarion-umea.en-gb.html",
+        "https://www.choicehotels.com/en-in/sweden/umea/clarion-hotels/se142",
+        "https://us.trip.com/hotels/umea-hotel-detail-96121283/clarion-hotel-ume/",
+        "https://in.hotelin.com/hotel/Sweden/Clarion-Hotel-Umea-1032831",
+        "https://www.vibesgroupuk.com/hotels/ume%C3%A5/clarion-hotel-umea-umea-sweden-688713ccb8f7fbe6998e927a",
+        "https://www.expedia.com.my/Umea-Hotels-Clarion-Hotel-Umea.h78259059.Hotel-Reviews",
+        "https://www.travelmyth.com/Umea-Umea/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Scandic Umeå Syd",
+      "stars": 4,
+      "area": "Umeå Syd",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Fitness centre"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool with a sauna and fitness centre on site. Guest reviews mention the pool and sauna.",
+      "summary_es": "Piscina cubierta climatizada con sauna y gimnasio en el hotel. Algunos huéspedes mencionan la piscina y la sauna en sus reseñas.",
+      "sources": [
+        "https://ar.trivago.com/en-145/odr/hotels-umea-sweden?search=200-33080",
+        "https://us.trip.com/hotels/umea-hotels-list-6188/",
+        "https://www.travelmyth.com/Umea-Umea/Hotels/pool",
+        "https://www.kayak.com/Umea-Hotels.30124.hotel.ksp",
+        "https://www.tripadvisor.ie/Hotels-g189818-Umea_Vasterbotten_County-Hotels.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

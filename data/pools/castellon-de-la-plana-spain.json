@@ -1,0 +1,84 @@
+{
+  "slug": "castellon-de-la-plana-spain",
+  "city": "Castellón de la Plana",
+  "country": "Spain",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Two outdoor pools and an indoor pool in the spa, a short walk from Playa del Pinar.",
+  "bestReason_es": "Dos piscinas exteriores y una piscina cubierta en el spa, a poca distancia de la playa del Pinar.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "RH Silene Hotel & Spa",
+      "stars": 4,
+      "area": "Grao de Castellón",
+      "bookingUrl": "https://www.booking.com/hotel/es/del-golf.html",
+      "website": "https://www.hotelrhsilene.com/en",
+      "pool": {
+        "kind": [
+          "outdoor",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa pool",
+          "Sauna",
+          "Turkish bath",
+          "Pool umbrellas",
+          "Sun loungers"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pools plus an indoor pool in the spa area, about 280 metres from Playa del Pinar. A reviewer on Booking.com noted the heated pool was less warm than expected.",
+      "summary_es": "Piscinas exteriores y una piscina cubierta en la zona del spa, a unos 280 metros de la playa del Pinar. Una reseña de Booking.com indica que la piscina climatizada no estaba tan templada como se esperaba.",
+      "sources": [
+        "https://www.booking.com/hotel/es/del-golf.html",
+        "https://www.booking.com/luxury/region/es/castellon.html",
+        "https://www.hotelrhsilene.com/en",
+        "https://www.trivago.com/en-US/odr/hotels-castell%C3%B3-de-la-plana-spain?search=200-63304",
+        "https://www.travelocity.com/Castello-De-La-Plana-Hotels-Hotel-Del-Golf-Playa.h3737992.Hotel-Information",
+        "https://hotelrincon.es/destinos/rh-silene-hotel-spa-castellon/",
+        "https://www.apple.com/maps/place?place-id=IDDB23335CB293A1B",
+        "https://es.trip.com/hotels/star5/city/es/castellon-de-la-plana.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Intelier Rosa",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "plunge"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Solarium"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop solarium with a small pool, according to hotel listing summaries. Listed as a 4-star hotel on Booking.com.",
+      "summary_es": "Solárium en la azotea con una piscina pequeña, según las descripciones de los hoteles en plataformas de reserva. Figura como hotel de 4 estrellas en Booking.com.",
+      "sources": [
+        "https://www.booking.com/fourstars/city/es/castellon-de-la-plana.html",
+        "https://www.trivago.com/en-US/odr/hotels-castell%C3%B3-de-la-plana-spain?search=200-63304",
+        "https://www.cozycozy.com/en-ae/castellon-de-la-plana-hotels"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

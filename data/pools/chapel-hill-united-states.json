@@ -1,0 +1,80 @@
+{
+  "slug": "chapel-hill-united-states",
+  "city": "Chapel Hill",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Large heated outdoor pool with lap lanes, set on a wooded hilltop estate.",
+  "bestReason_es": "Piscina exterior grande y climatizada con calles para nadar, en una finca arbolada sobre una colina.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Rizzo Center, a Destination by Hyatt Hotel",
+      "stars": 4,
+      "area": "Meadowmont",
+      "bookingUrl": "https://www.booking.com/hotel/us/chapel-hill-150-dubose-house-lane.html",
+      "website": "https://www.hyatt.com/destination-by-hyatt/en-US/rdudh-rizzo-conference-center",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Lap lanes",
+          "Poolside bar service",
+          "Fire pits nearby"
+        ],
+        "access": null
+      },
+      "summary_en": "Large heated outdoor pool with lap lanes and poolside bar service. Located on a wooded 30-acre hilltop in Meadowmont Village.",
+      "summary_es": "Piscina exterior grande y climatizada, con calles para nadar y servicio de bar junto a la piscina. Está en una colina arbolada de 30 acres en Meadowmont Village.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Chapel-Hill/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Chapel-Hill/Hotels/pool",
+        "https://www.travelmyth.co.uk/Chapel-Hill/Hotels/pool-five_star",
+        "https://www.hyatt.com/destination-by-hyatt/en-US/rdudh-rizzo-conference-center",
+        "https://www.booking.com/hotel/us/chapel-hill-150-dubose-house-lane.html",
+        "https://rizzocenter.besthotelsnorthcarolina.com/en/"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Courtyard by Marriott Chapel Hill",
+      "stars": 3,
+      "area": "Meadowmont",
+      "bookingUrl": "https://www.booking.com/hotel/us/courtyard-chapel-hill.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub",
+          "Fitness center"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool with a hot tub, located opposite Meadowmont Village. Guests have described the pool as clean and available, though one review called it small.",
+      "summary_es": "Piscina cubierta con jacuzzi, situada frente a Meadowmont Village. Algunos huéspedes la describen como limpia y disponible, aunque una reseña la considera pequeña.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Chapel-Hill/Hotels/pool-three_star",
+        "https://www.google.com.jm/travel/hotels/entity/ChgImayc5PrJ-s2TARoLL2cvMXRxNmZiX3kQAQ",
+        "https://www.hotels.com/ho223338/courtyard-by-marriott-chapel-hill-chapel-hill-united-states-of-america/",
+        "https://www.booking.com/hotel/us/courtyard-chapel-hill.html",
+        "https://www.expedia.com/Chapel-Hill-Hotels-Hotels-With-Indoor-Pool.0-0-d7163-tHotelswithIndoorPool.Travel-Guide-Filter-Hotels"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

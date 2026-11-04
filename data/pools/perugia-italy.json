@@ -1,0 +1,97 @@
+{
+  "slug": "perugia-italy",
+  "city": "Perugia",
+  "country": "Italy",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated pool under medieval vaults in the Sina Wellness Club.",
+  "bestReason_es": "Piscina cubierta climatizada bajo bóvedas medievales, en el Sina Wellness Club.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Sina Brufani",
+      "stars": 5,
+      "area": "Historic centre",
+      "bookingUrl": null,
+      "website": "https://www.sinahotels.com/en/h/sina-brufani-perugia/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Turkish bath",
+          "Sina Wellness Club"
+        ],
+        "access": null
+      },
+      "summary_en": "The indoor pool sits under medieval vaults in the Sina Wellness Club, next to a sauna and a Turkish bath. Guests report occasional closures for maintenance.",
+      "summary_es": "La piscina cubierta está bajo bóvedas medievales, en el Sina Wellness Club, junto a una sauna y un baño turco. Algunos huéspedes señalan cierres ocasionales por mantenimiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Perugia/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Perugia/Hotels/pool",
+        "https://www.sinahotels.com/en/h/sina-brufani-perugia/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Sangallo Palace",
+      "stars": 4,
+      "area": "Near the historic centre",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hydro massage jets"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool of about 40 m2 with hydro massage jets. Guests find it small and sometimes cold.",
+      "summary_es": "Piscina cubierta climatizada de unos 40 m2 con chorros de hidromasaje. Los huéspedes la encuentran pequeña y a veces fría.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Perugia/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Perugia/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Chocohotel - Isola Dei Golosi",
+      "stars": 3,
+      "area": "Slightly outside the historic centre, near the train station",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Rooftop pool with views that guests describe as lovely, though it can get crowded and has limited shade.",
+      "summary_es": "Piscina en la azotea con vistas agradables, aunque puede llenarse y tiene poca sombra.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Perugia/Hotels/pool-three_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

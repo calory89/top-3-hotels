@@ -1,0 +1,71 @@
+{
+  "slug": "almeria-spain",
+  "city": "Almería",
+  "country": "Spain",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor, outdoor and children's pools at a 5-star hotel in Retamar, near Almería.",
+  "bestReason_es": "Piscinas cubierta, exterior e infantil en un hotel de 5 estrellas en Retamar, cerca de Almería.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Cabogata Beach Hotel",
+      "stars": 5,
+      "area": "Retamar",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Children's pool",
+          "Poolside bar"
+        ],
+        "access": null
+      },
+      "summary_en": "5-star hotel in Retamar with indoor, outdoor and children's pools. A poolside bar is also listed.",
+      "summary_es": "Hotel de 5 estrellas en Retamar con piscinas cubierta, exterior e infantil. También figura un bar junto a la piscina.",
+      "sources": [
+        "https://www.travelmyth.com/Almeria/Hotels/pool-five_star",
+        "https://uk.hotels.com/de462043-qu4/luxury-hotels-almeria-spain/",
+        "https://us.trip.com/hotels/star5/city/es/almeria.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Catedral Almería",
+      "stars": 4,
+      "area": "Centro, Almería",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "4-star hotel in the city centre with a rooftop pool. One source describes the pool as seasonal outdoor.",
+      "summary_es": "Hotel de 4 estrellas en el centro de la ciudad con piscina en la azotea. Una fuente la describe como piscina exterior de temporada.",
+      "sources": [
+        "https://nosincontournables.com/en/europe/spain/andalucia/almeria/4-star-hotels",
+        "https://www.kayak.com/Almeria-Hotels.4357.hotel.ksp"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

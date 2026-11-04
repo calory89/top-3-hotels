@@ -1,0 +1,81 @@
+{
+  "slug": "nagasaki-japan",
+  "city": "Nagasaki",
+  "country": "Japan",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated pool at a 4-star hotel, usable all year, while the other option's pools are seasonal and outdoor.",
+  "bestReason_es": "Piscina cubierta climatizada en un hotel de 4 estrellas, utilizable todo el año, mientras que las piscinas de la otra opción son estacionales y al aire libre.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Stadium City Hotel Nagasaki",
+      "stars": 4,
+      "area": "Takaramachi",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub",
+          "Spa",
+          "Gym"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool at a 4-star hotel in Takaramachi. Guest reviews on Travelmyth mention the hot tub.",
+      "summary_es": "Piscina cubierta climatizada en un hotel de 4 estrellas en Takaramachi. Las opiniones de huéspedes en Travelmyth mencionan el jacuzzi.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Nagasaki/Hotels/pool",
+        "https://www.travelmyth.co.uk/Nagasaki/Hotels/pool-four_star",
+        "https://www.booking.com/fourstars/region/jp/nagasaki.html",
+        "https://www.makemytrip.global/hotels-international/en-us/japan/nagasaki-hotels/four_star-hotels.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Garden Terrace Nagasaki Hotels & Resorts",
+      "stars": 4,
+      "area": "Mount Inasa",
+      "bookingUrl": "https://www.booking.com/hotel/jp/garden-terrace-nagasaki.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor",
+          "infinity"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": "07:00-22:00",
+        "seasonal": "Seasonal outdoor pool",
+        "extras": [
+          "Pool umbrellas",
+          "Poolside bar",
+          "Sauna",
+          "City skyline views"
+        ],
+        "access": null
+      },
+      "summary_en": "Three outdoor pools, including an infinity pool, on Mount Inasa with skyline views. The pool season is limited and umbrellas are provided.",
+      "summary_es": "Tres piscinas al aire libre, entre ellas una piscina infinita, en el monte Inasa con vistas al skyline. La temporada de uso es limitada y hay sombrillas.",
+      "sources": [
+        "https://www.booking.com/hotel/jp/garden-terrace-nagasaki.html",
+        "https://www.booking.com/fourstars/city/jp/nagasaki.html",
+        "https://www.expedia.com/Nagasaki-Hotels-GARDEN-TERRACE-NAGASAKI-HOTELS-RESORTS.h25116785.Hotel-Information",
+        "https://us.trip.com/hotels/nagasaki-hotel-detail-1642091/garden-terrace-nagasaki-hotel-and-resort/",
+        "https://www.guestreservations.com/garden-terrace-nagasaki-hotel-and-resorts/booking"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

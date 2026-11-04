@@ -1,0 +1,99 @@
+{
+  "slug": "krynica-zdroj-poland",
+  "city": "Krynica Zdrój",
+  "country": "Poland",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool with a children's pool and sun loungers, open 7 AM to 11 PM.",
+  "bestReason_es": "Piscina interior climatizada con piscina infantil y tumbonas, abierta de 7:00 a 23:00.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Czarny Potok Resort SPA & Conference",
+      "stars": 5,
+      "area": "Czarny Potok",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "07:00-23:00",
+        "seasonal": null,
+        "extras": [
+          "Children's pool",
+          "Sun loungers",
+          "Hot tub",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool open from 7 AM to 11 PM, with a children's pool and sun loungers. The spa also has a hot tub and a sauna.",
+      "summary_es": "Piscina interior climatizada abierta de 7:00 a 23:00, con piscina infantil y tumbonas. El spa cuenta también con jacuzzi y sauna.",
+      "sources": [
+        "https://www.expedia.com/Krynica-Zdroj-Hotels-Hotel-Czarny-Potok-Resort-SPA-Conference.h5211796.Hotel-Information",
+        "https://www.kayak.com/Krynica-Zdroj-Hotels-Hotel-Czarny-Potok-Resort-Spa-Conference.681108.ksp"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Pegaz",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Mountain views"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor swimming pool with mountain views, at a ski-in/ski-out hotel with 4 stars.",
+      "summary_es": "Piscina cubierta con vistas a las montañas, en un hotel de 4 estrellas con acceso directo a las pistas de esquí.",
+      "sources": [
+        "https://www.trivago.com/en-US/odr/hotels-krynica-zdr%C3%B3j-poland?search=200-91282",
+        "https://www.tripadvisor.com/Hotels-g652070-zfa3-Krynica_Zdroj_Lesser_Poland_Province_Southern_Poland-Hotels.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Geovita Krynica-Zdroj",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Activities in the pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor swimming pool with organised activities, at a 3-star hotel.",
+      "summary_es": "Piscina cubierta con actividades organizadas, en un hotel de 3 estrellas.",
+      "sources": [
+        "https://www.trivago.com/en-US/odr/hotels-krynica-zdr%C3%B3j-poland?search=200-91282"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

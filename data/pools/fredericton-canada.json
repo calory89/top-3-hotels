@@ -1,0 +1,108 @@
+{
+  "slug": "fredericton-canada",
+  "city": "Fredericton",
+  "country": "Canada",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor and outdoor pools on the St. John River waterfront, with a poolside restaurant on site.",
+  "bestReason_es": "Piscinas cubierta y exterior junto al río Saint John, con restaurante junto a la piscina.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Delta Hotels by Marriott Fredericton",
+      "stars": 4,
+      "area": "Riverfront",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Poolside restaurant",
+          "River views"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor and outdoor pools on the St. John River waterfront, with a poolside restaurant on site.",
+      "summary_es": "Piscinas cubierta y exterior junto al río Saint John, con restaurante junto a la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Fredericton/Hotels/pool",
+        "https://www.travelmyth.co.uk/Fredericton/Hotels/pool-four_star",
+        "https://www.gonewbrunswick.com/en/fredericton-hotels-5001/type/hotels-12/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Chateau Fredericton, Trademark Collection by Wyndham",
+      "stars": 4,
+      "area": "Bishop Drive",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "06:00-22:00",
+        "seasonal": "Open all year",
+        "extras": [
+          "Waterslide",
+          "Saltwater pool"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Heated indoor saltwater pool with a waterslide, open to guests year-round.",
+      "summary_es": "Piscina cubierta de agua salada y climatizada, con tobogán, abierta todo el año para huéspedes.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Fredericton/Hotels/pool",
+        "https://www.travelmyth.co.uk/Fredericton/Hotels/pool-four_star",
+        "https://www.kayak.com/Fredericton-Hotels-Hampton-Inn-Suites-by-Hilton-Fredericton.2449331.ksp",
+        "https://www.trivago.ca/en-CA/oar/hotel-chateau-fredericton-trademark-collection-by-wyndham?search=100-4854006",
+        "https://chateau-fredericton-by-wyndham.hotel-rez.com/",
+        "https://www.orbitz.com/Fredericton-Hotels-Hampton-Inn-Suites-By-Hilton-Fredericton.h12485882.Hotel-Information",
+        "https://www.booking.com/hotel/ca/hampton-inn-suites-by-hilton-fredericton.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Ramada by Wyndham Fredericton",
+      "stars": 3,
+      "area": "Riverside Drive",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub",
+          "Pool bar"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool with a hot tub and a pool bar.",
+      "summary_es": "Piscina cubierta climatizada con jacuzzi y bar de piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Fredericton/Hotels/pool-three_star",
+        "https://www.ca-hotels.com/en/fredericton-hotels-5001/hotels/",
+        "https://www.expedia.ca/Fredericton-Hotels.d3935.Travel-Guide-Hotels"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

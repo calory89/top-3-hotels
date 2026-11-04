@@ -1,0 +1,101 @@
+{
+  "slug": "norwich-united-kingdom",
+  "city": "Norwich",
+  "country": "United Kingdom",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool at Dunston Hall, a 4-star spa and golf resort with a basement spa.",
+  "bestReason_es": "Piscina cubierta climatizada en Dunston Hall, un complejo de 4 estrellas con spa en el sótano.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Dunston Hall Hotel, Spa & Golf Resort",
+      "stars": 4,
+      "area": "Dunston, Ipswich Road",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Basement spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool at a 4-star resort hotel with a basement spa. Reviewers say the pool is a good size but can feel cold, and it gets busy at weekends.",
+      "summary_es": "Piscina cubierta climatizada en un hotel resort de 4 estrellas, con spa en el sótano. Según las reseñas, el agua puede resultar fría y la piscina se llena los fines de semana.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Norwich/Hotels/pool",
+        "https://www.travelmyth.co.uk/Norwich/Hotels/pool-four_star",
+        "https://www.booking.com/fourstars/city/gb/norwich.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Sprowston Manor Hotel, Spa & Golf",
+      "stars": 4,
+      "area": "Sprowston",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor swimming pool and hot tub at a 4-star golf and spa hotel. Some reviewers say the pool area is busy and that spa features such as the steam room and jacuzzi were not always working.",
+      "summary_es": "Piscina cubierta y jacuzzi en un hotel de golf y spa de 4 estrellas. Algunas reseñas indican que la zona de la piscina está concurrida y que el spa no siempre estaba operativo.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Norwich/Hotels/pool",
+        "https://www.travelmyth.co.uk/Norwich/Hotels/pool-four_star",
+        "https://www.booking.com/fourstars/city/gb/norwich.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Wensum Valley Hotel Golf and Country Club",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Lap lanes",
+          "Gym",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool with lap lanes at a 3-star golf and country club hotel. Reviewers describe the pool as part of well-maintained leisure facilities.",
+      "summary_es": "Piscina cubierta climatizada con calles de natación en un hotel de golf y club de campo de 3 estrellas. Las reseñas describen la piscina como parte de unas instalaciones de ocio bien mantenidas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Norwich/Hotels/pool-three_star",
+        "https://www.booking.com/threestars/city/gb/norwich.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "slug": "daytona-beach-united-states",
+  "city": "Daytona Beach",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated infinity pool with ocean views, plus cabanas and a pool bar.",
+  "bestReason_es": "Piscina infinita climatizada con vistas al océano, cabañas y bar de piscina.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Daytona Grande Oceanfront Resort",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/daytona-grande.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "infinity",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "Closes 22:00",
+        "seasonal": null,
+        "extras": [
+          "Cabanas",
+          "Pool bar",
+          "Hot tub",
+          "Pool with view"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated infinity pool on the beachfront with ocean views, private cabanas and a pool bar. Guest reviews note the pool closes at 10 pm.",
+      "summary_es": "Piscina infinita climatizada en primera línea de playa, con vistas al océano, cabañas privadas y bar de piscina. Según las reseñas, cierra a las 22:00.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Daytona-Beach/Hotels/pool",
+        "https://www.travelmyth.co.uk/Daytona-Beach/Hotels/Daytona-Grande-Oceanfront-Resort_tmid4060252",
+        "https://www.trivago.com/en-US/oar/hotel-daytona-grande-oceanfront-resort-daytona-beach?search=100-23886740",
+        "https://www.priceline.com/hotel-deals/en-us/P3000003159/H154662704/daytona-grande-oceanfront-resort.ssp",
+        "https://www.booking.com/hotel/us/daytona-grande.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hard Rock Hotel Daytona Beach",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Children's pool",
+          "Pool with ocean-view section",
+          "Live music at the pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Beachfront hotel with several outdoor pools, including a children's pool and one overlooking the beach. Guests mention music around the pool.",
+      "summary_es": "Hotel frente a la playa con varias piscinas exteriores, entre ellas una infantil y otra con vistas a la playa. Los huéspedes mencionan música junto a la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Daytona-Beach/Hotels/pool",
+        "https://www.travelmyth.co.uk/Daytona-Beach/Hotels/pool-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Ocean Walk Resort",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Lazy river",
+          "Pool water slide",
+          "Children's splash area"
+        ],
+        "access": null
+      },
+      "summary_en": "Oceanfront resort with indoor and outdoor pools, a lazy river and a children's splash area. It offers direct beach access.",
+      "summary_es": "Complejo frente al océano con piscinas cubiertas y al aire libre, río lento y zona de juegos acuáticos infantil. Tiene acceso directo a la playa.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Daytona-Beach/Hotels/pool",
+        "https://www.travelmyth.co.uk/Daytona-Beach/Hotels/pool-three_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

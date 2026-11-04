@@ -1,0 +1,102 @@
+{
+  "slug": "ferrara-italy",
+  "city": "Ferrara",
+  "country": "Italy",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Indoor and outdoor heated pools, with a sauna and jacuzzi on the property.",
+  "bestReason_es": "Piscinas interior y exterior climatizadas, con sauna y jacuzzi en el establecimiento.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel & SPA Duchessa Isabella Collection by GSA Hotels",
+      "stars": 5,
+      "area": "Centro Storico, Via Palestro 70",
+      "bookingUrl": "https://www.booking.com/hotel/it/duchessa-isabella.html",
+      "website": "https://duchessaisabellahotels.hotelferrara.org/en/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Open all year",
+        "extras": [
+          "Sauna",
+          "Turkish bath",
+          "Hot tub"
+        ],
+        "access": "Additional charge"
+      },
+      "summary_en": "Indoor pool open all year, next to a spa with a sauna, Turkish bath and hot tub. Booking.com lists the pool as an extra charge.",
+      "summary_es": "Piscina cubierta abierta todo el año, junto a un spa con sauna, baño turco y jacuzzi. Booking.com indica que el uso de la piscina tiene un coste adicional.",
+      "sources": [
+        "https://www.booking.com/hotel/it/duchessa-isabella.html",
+        "https://duchessaisabellahotels.hotelferrara.org/en/",
+        "https://www.travelmyth.co.uk/Ferrara/Hotels/pool-five_star",
+        "https://www.hotelscombined.com/Hotel/Hotel_Duchessa_Isabella.htm"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Il Giardino Di Rebecca",
+      "stars": 4,
+      "area": "Ferrara",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Outdoor pool listed for this bed and breakfast, tagged as a small pool.",
+      "summary_es": "Piscina exterior de este bed and breakfast, catalogada como piscina pequeña.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ferrara/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Ferrara/Hotels/pool"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Agriturismo Lama Di Valle Rosa",
+      "stars": 3,
+      "area": "Ferrara area",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Outdoor pool is seasonal",
+        "extras": [
+          "Sauna",
+          "Jacuzzi"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor and outdoor heated pools on a farm estate, with a sauna and jacuzzi.",
+      "summary_es": "Piscinas interior y exterior climatizadas en una finca agrícola, con sauna y jacuzzi.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ferrara/Hotels/pool",
+        "https://www.travelmyth.co.uk/Ferrara/Hotels/Agriturismo-Lama-Di-Valle-Rosa_tmid259773",
+        "https://www.tripadvisor.com/Hotels-g194760-zfc3-Ferrara_Province_of_Ferrara_Emilia_Romagna-Hotels.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

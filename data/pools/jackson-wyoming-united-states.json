@@ -1,0 +1,69 @@
+{
+  "slug": "jackson-wyoming-united-states",
+  "city": "Jackson, Wyoming",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Infinity pool with views, the most distinctive pool found among Jackson hotels.",
+  "bestReason_es": "Piscina infinita con vistas, la más distintiva entre los hoteles de Jackson encontrados.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Yellowstone at Jackson Hole",
+      "stars": 4,
+      "area": "West of Jackson",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "infinity"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Infinity pool with mountain views, praised by a guest on Tripadvisor. Hotels.com lists the hotel as 4-star.",
+      "summary_es": "Piscina infinita con vistas a las montañas, según la opinión de un huésped en Tripadvisor. Hotels.com la clasifica como de 4 estrellas.",
+      "sources": [
+        "https://www.tripadvisor.com/Hotels-g1798760-zfa3-Jackson_Hole_Wyoming-Hotels.html",
+        "https://www.hotels.com/de1642690-qu4/luxury-hotels-jackson-hole-and-vicinity-wyoming/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "The Lodge at Jackson Hole",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "All season",
+        "extras": [
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Connecting indoor and outdoor heated pool with a hot tub, available all season. Booking.com lists the hotel as 4-star.",
+      "summary_es": "Piscina interior y exterior conectadas, climatizada y con jacuzzi, disponible todo el año. Booking.com la clasifica como de 4 estrellas.",
+      "sources": [
+        "https://www.booking.com/fourstars/city/us/jackson-wyoming.html",
+        "https://www.forbes.com/sites/forbes-personal-shopper/article/best-hotels-in-jackson-hole/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

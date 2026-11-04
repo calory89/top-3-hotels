@@ -1,0 +1,105 @@
+{
+  "slug": "ascona-switzerland",
+  "city": "Ascona",
+  "country": "Switzerland",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Garden with three pools, including heated outdoor pools and an indoor pool, overlooking Lake Maggiore.",
+  "bestReason_es": "Jardín con tres piscinas, exteriores climatizadas y una cubierta, con vistas al lago Maggiore.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Eden Roc - The Leading Hotels of the World",
+      "stars": 5,
+      "area": "Centre of Ascona",
+      "bookingUrl": "https://www.booking.com/hotel/ch/eden-roc.html",
+      "website": "https://www.edenroc.ch/",
+      "pool": {
+        "kind": [
+          "outdoor",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Jacuzzi",
+          "Lake access"
+        ],
+        "access": null
+      },
+      "summary_en": "Garden with three pools, including heated outdoor pools and an indoor pool, overlooking Lake Maggiore. Guests can use the hotel's lakeside beach.",
+      "summary_es": "Jardín con tres piscinas, entre ellas exteriores climatizadas y una cubierta, con vistas al lago Maggiore. Los huéspedes pueden usar la playa del hotel junto al lago.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ascona/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Ascona/Hotels/pool",
+        "https://www.booking.com/hotel/ch/eden-roc.html",
+        "https://hotel-eden-roc-ascona.h-rez.com/",
+        "https://www.swissdeluxehotels.com/luxury-hotels/hotel-eden-roc/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Parkhotel Delta, Wellbeing Resort",
+      "stars": 4,
+      "area": "Between Ascona and Locarno",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Lap lanes",
+          "Spa",
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor and outdoor pools, with lap lanes, set in a large garden. Reviewers describe the pools as older but well kept.",
+      "summary_es": "Piscinas cubierta y exterior, con calles para nadar, en un amplio jardín. Las opiniones las describen como antiguas pero bien cuidadas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ascona/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Ascona/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Collinetta",
+      "stars": 3,
+      "area": "Hilltop just outside Ascona",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Lake views from the pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool with lake views, described by reviewers as aged but spacious and clean.",
+      "summary_es": "Piscina cubierta con vistas al lago, que las opiniones describen como antigua pero amplia y limpia.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ascona/Hotels/pool-three_star",
+        "https://www.travelmyth.co.uk/Ascona/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "grenoble-france",
+  "city": "Grenoble",
+  "country": "France",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated pool with sauna and jacuzzi at a 4-star hotel in Grenoble, the only in-city pool option confirmed in the sources.",
+  "bestReason_es": "Piscina cubierta climatizada con sauna y jacuzzi en un hotel de 4 estrellas de Grenoble, la única opción con piscina confirmada dentro de la ciudad.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Mercure Grenoble Centre Porte des Alpes",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Jacuzzi",
+          "Gym"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool with sauna and jacuzzi, listed among the hotel's wellness facilities. Guest reviews say the pool can be small and sometimes closed for maintenance.",
+      "summary_es": "Piscina cubierta climatizada con sauna y jacuzzi, incluidas entre las instalaciones de bienestar del hotel. Las opiniones de huéspedes indican que la piscina puede ser pequeña y a veces está cerrada por mantenimiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Grenoble/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Grenoble/Hotels/pool",
+        "https://www.hotels.com/de505244-st4/four-star-hotels-grenoble-france/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "slug": "glasgow-unitedkingdom",
+  "city": "Glasgow",
+  "country": "United Kingdom",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Indoor pool with a published 15 m length and lap lanes, plus a jacuzzi and sauna.",
+  "bestReason_es": "Piscina cubierta de 15 m con calles para nadar, además de jacuzzi y sauna.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Kimpton Blythswood Square Hotel",
+      "stars": 5,
+      "area": "Blythswood Square",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool and spa at a five-star hotel on Blythswood Square. Pool details beyond the indoor category are not published in the sources checked.",
+      "summary_es": "Piscina cubierta y spa en un hotel de cinco estrellas en Blythswood Square. Los detalles de la piscina más allá de la categoría cubierta no figuran en las fuentes consultadas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Glasgow/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Glasgow/Hotels/pool",
+        "https://www.booking.com/pool/city/gb/glasgow.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hilton Glasgow",
+      "stars": 4,
+      "area": "City centre, financial district",
+      "bookingUrl": "https://www.booking.com/hotel/gb/hilton-glasgow.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "lap"
+        ],
+        "lengthM": 15,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Jacuzzi",
+          "Sauna",
+          "Steam room",
+          "Livingwell Health Club"
+        ],
+        "access": "Extra charge on top of the room rate, according to guest reviews"
+      },
+      "summary_en": "15 m indoor pool with lap lanes, plus a jacuzzi and sauna, at a four-star hotel in the financial district. Guests report mixed views on the pool, while the recently upgraded pool area is praised.",
+      "summary_es": "Piscina cubierta de 15 m con calles para nadar, además de jacuzzi y sauna, en un hotel de cuatro estrellas en el distrito financiero. Las opiniones de los huéspedes sobre la piscina son mixtas, aunque se elogia la zona recientemente mejorada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Glasgow/Hotels/pool",
+        "https://www.travelmyth.co.uk/Glasgow/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/gb/hilton-glasgow.en-gb.html",
+        "https://hilton.glasgowshotel.com/en/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "slug": "portsmouth-united-kingdom",
+  "city": "Portsmouth",
+  "country": "United Kingdom",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool with lap lanes, plus sauna, steam room and whirlpool, at a 4-star hotel in Portsmouth.",
+  "bestReason_es": "Piscina cubierta climatizada con calles de natación, además de sauna, baño de vapor y jacuzzi, en un hotel de 4 estrellas de Portsmouth.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Village Hotel Portsmouth",
+      "stars": 4,
+      "area": "Lakeshore Drive",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "lap"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Gym",
+          "Sauna",
+          "Steam room",
+          "Whirlpool"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool with lap lanes, next to a gym, sauna, steam room and whirlpool. Guest reviews describe the pool as small and note that it has no deep end.",
+      "summary_es": "Piscina cubierta climatizada con calles de natación, junto a gimnasio, sauna, baño de vapor y jacuzzi. Las reseñas describen la piscina como pequeña y señalan que no tiene zona profunda.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Portsmouth/Hotels/pool",
+        "https://www.travelmyth.co.uk/Portsmouth/Hotels/pool-four_star",
+        "https://www.booking.com/fourstars/city/gb/portsmouth.en-gb.html",
+        "https://the-langstone-portsmouth.ohotel.uk/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Holiday Inn Portsmouth by IHG",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Spa pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool in the You Fit Leisure Club, with a sauna and spa pool. Some guests say the pool and sauna need updating.",
+      "summary_es": "Piscina cubierta climatizada en el club deportivo You Fit, con sauna y spa. Algunos huéspedes indican que la piscina y la sauna necesitan renovación.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Portsmouth/Hotels/pool",
+        "https://www.travelmyth.co.uk/Portsmouth/Hotels/pool-four_star",
+        "https://www.booking.com/fourstars/city/gb/portsmouth.en-gb.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Royal Maritime Hotel, BW Signature Collection",
+      "stars": 3,
+      "area": "Queen Street, near Gunwharf Quays",
+      "bookingUrl": null,
+      "website": "https://royalmaritime.portsmouthehotel.com/en/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool with a sauna and hot tub. Guest reviews mention limited opening hours.",
+      "summary_es": "Piscina cubierta climatizada, con sauna y jacuzzi. Las reseñas de huéspedes mencionan un horario de apertura limitado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Portsmouth/Hotels/pool",
+        "https://www.travelmyth.co.uk/Portsmouth/Hotels/pool-three_star",
+        "https://royalmaritime.portsmouthehotel.com/en/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "slug": "harbin-china",
+  "city": "Harbin",
+  "country": "China",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Infinity pool on the Songhua River bank, with a heated indoor option and a spa.",
+  "bestReason_es": "Piscina infinita en la orilla del río Songhua, con opción cubierta climatizada y spa.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Shangri-La Songbei, Harbin",
+      "stars": 5,
+      "area": "Songbei",
+      "bookingUrl": "https://www.booking.com/hotel/cn/shangri-la-songbei-harbin.html",
+      "website": "https://www.shangri-la.com/harbin/songbeishangrila/",
+      "pool": {
+        "kind": [
+          "infinity",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub",
+          "Sauna",
+          "Spa",
+          "270° river view from the infinity pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Infinity pool set on the north bank of the Songhua River. Spa and sauna facilities are on site.",
+      "summary_es": "Piscina infinita junto a la orilla norte del río Songhua. El hotel cuenta con spa y sauna.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Harbin/Hotels/pool-five_star",
+        "https://www.booking.com/fivestars/city/cn/harbin.html",
+        "https://www.booking.com/hotel/cn/shangri-la-songbei-harbin.html",
+        "https://www.booking.com/hotel/cn/shangri-la-songbei-harbin.ko.html",
+        "https://www.harbinhotels.net/en/property/songbei-shangri-la-harbin.html",
+        "https://www.shangri-la.com/harbin/songbeishangrila/"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Crowne Plaza Harbin Songbei by IHG",
+      "stars": 4,
+      "area": "Songbei",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Fitness center"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor swimming pool, with a fitness center in the same area of the hotel.",
+      "summary_es": "Piscina cubierta, con centro de fitness en el mismo edificio del hotel.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Harbin/Hotels/pool",
+        "https://www.booking.com/pool/city/cn/harbin.html",
+        "https://www.tripadvisor.in/Hotels-g297433-zfc4-Harbin_Heilongjiang-Hotels.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

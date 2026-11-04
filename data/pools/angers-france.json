@@ -1,0 +1,50 @@
+{
+  "slug": "angers-france",
+  "city": "Angers",
+  "country": "France",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Heated seasonal outdoor pool with countryside views and sun loungers at a historic château on the edge of Angers.",
+  "bestReason_es": "Piscina exterior climatizada de temporada, con vistas al campo y tumbonas, en un château histórico a las afueras de Angers.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": null,
+    "standard": null,
+    "budget": {
+      "hotel": "Le Château des Forges",
+      "stars": 2,
+      "area": "Les Hauts de Saint-Aubin",
+      "bookingUrl": "https://www.booking.com/hotel/fr/slow-village-chateau-des-forges.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "10:00-20:00",
+        "seasonal": "Seasonal outdoor pool (exact dates not confirmed in sources)",
+        "extras": [
+          "Pool bar service",
+          "Sun loungers",
+          "Sun terrace",
+          "Garden views"
+        ],
+        "access": "Available to hotel guests; children under 18 need adult supervision"
+      },
+      "summary_en": "A heated outdoor pool on the grounds of a historic château, with views over the countryside. Guests mention sun loungers and bar service by the pool.",
+      "summary_es": "Piscina exterior climatizada en el recinto de un château histórico, con vistas al campo. Los huéspedes mencionan tumbonas y servicio de bar junto a la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Angers/Hotels/pool",
+        "https://www.momondo.com/hotels/angers/Chateau-des-Forges-par-Slow-Village.mhd698885.ksp",
+        "https://www.booking.com/hotel/fr/slow-village-chateau-des-forges.html",
+        "https://www.hotels.com/ho1730365152/slow-village-chateau-des-forges-angers-france/",
+        "https://www.tripadvisor.com/Hotel_Feature-g187197-d4106834-zft6217-Le_Chateau_Des_Forges.html",
+        "https://www.trip.com/hotels/angers-hotel-detail-68091500/le-chteau-des-forges/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

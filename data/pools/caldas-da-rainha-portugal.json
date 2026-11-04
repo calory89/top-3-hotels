@@ -1,0 +1,100 @@
+{
+  "slug": "caldas-da-rainha-portugal",
+  "city": "Caldas da Rainha",
+  "country": "Portugal",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Outdoor pool with a view and a garden, available to guests.",
+  "bestReason_es": "Piscina exterior con vistas y jardín, disponible para los huéspedes.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Casa das Margaridas",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Garden",
+          "Barbecue facilities"
+        ],
+        "access": "For guests"
+      },
+      "summary_en": "Outdoor pool with a view, set in a garden. The guest house is listed as 4 stars.",
+      "summary_es": "Piscina exterior con vistas, situada en un jardín. La casa de huéspedes figura con 4 estrellas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Caldas-da-Rainha/Hotels/pool-four_star",
+        "https://www.booking.com/city/pt/caldas-da-rainha.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "SilverSide Holidays",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Listed as seasonal",
+        "extras": [
+          "Sun loungers",
+          "Garden"
+        ],
+        "access": "For guests"
+      },
+      "summary_en": "Outdoor pool in a garden with sun loungers and views over the pool area. Guest reviews describe the pool as clean and well maintained.",
+      "summary_es": "Piscina exterior en un jardín con tumbonas y vistas a la zona de la piscina. Las reseñas la describen como limpia y bien cuidada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Caldas-da-Rainha/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Caldas-da-Rainha/Hotels/pool",
+        "https://www.travelocity.com/Caldas-Da-Rainha-Hotels.d182221.Travel-Guide-Hotels"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Cristal Caldas",
+      "stars": 3,
+      "area": "City centre",
+      "bookingUrl": "https://www.booking.com/hotel/pt/cristal-caldas.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Listed as seasonal",
+        "extras": [],
+        "access": "For guests"
+      },
+      "summary_en": "Seasonal outdoor pool in the city centre. Guest reviews describe it as clean but small, with cold water.",
+      "summary_es": "Piscina exterior de temporada en el centro de la ciudad. Las reseñas la describen como limpia, pero pequeña y con agua fría.",
+      "sources": [
+        "https://www.kayak.com/Caldas-da-Rainha-Hotels.15390.hotel.ksp",
+        "https://www.booking.com/hotel/pt/cristal-caldas.html",
+        "https://www.travelmyth.co.uk/Caldas-da-Rainha/Hotels/pool",
+        "https://us.trip.com/hotels/star3/city/pt/caldas-da-rainha.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

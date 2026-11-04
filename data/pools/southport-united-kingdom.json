@@ -1,0 +1,50 @@
+{
+  "slug": "southport-united-kingdom",
+  "city": "Southport",
+  "country": "United Kingdom",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated 20-metre indoor pool inside a spa with sauna, steam room and hot tub, open all year.",
+  "bestReason_es": "Piscina cubierta climatizada de 20 metros dentro de un spa con sauna, baño de vapor y jacuzzi, abierta todo el año.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Formby Hall Golf Resort & Spa",
+      "stars": 4,
+      "area": "Southport Old Road (listed under Southport, address in Formby)",
+      "bookingUrl": "https://www.booking.com/hotel/gb/formby-hall-golf-resort-spa.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": 20,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub",
+          "Sauna",
+          "Steam room",
+          "Thermal suite",
+          "Spa treatments"
+        ],
+        "access": "Included for guests in the room rate"
+      },
+      "summary_en": "A 20-metre heated indoor pool sits within the resort spa, which also has a sauna, steam room and hot tub. Booking.com lists the pool as open all year.",
+      "summary_es": "Una piscina cubierta climatizada de 20 metros forma parte del spa del resort, que también cuenta con sauna, baño de vapor y jacuzzi. Booking.com indica que la piscina está abierta todo el año.",
+      "sources": [
+        "https://www.booking.com/hotel/gb/formby-hall-golf-resort-spa.html",
+        "https://www.travelmyth.co.uk/Southport/Hotels/pool",
+        "https://www.top-hotels-uk.com/en/h/resortformbyhallspa.html",
+        "https://www.kayak.com/Formby-Hotels-Formby-Hall-Golf-Resort-Spa.208321.ksp",
+        "https://boutiquehotel.info/hotel/formbyhallgolfspa"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "slug": "gdynia-poland",
+  "city": "Gdynia",
+  "country": "Poland",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool with sauna and jacuzzi at an adults-only 5-star hotel.",
+  "bestReason_es": "Piscina interior climatizada con sauna y jacuzzi, en un hotel de 5 estrellas solo para adultos.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Relais & Châteaux Hotel Quadrille - Adults Only",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "Closes 22:00 (opening time not found)",
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Jacuzzi"
+        ],
+        "access": "Adults-only hotel"
+      },
+      "summary_en": "Heated indoor pool in an adults-only hotel, with a sauna and jacuzzi in the same area. Reviewers praise the upkeep of the pool zone, though the pool and spa close early at 22:00.",
+      "summary_es": "Piscina interior climatizada en un hotel solo para adultos, con sauna y jacuzzi en la misma zona. Los huéspedes destacan lo bien cuidada que está, aunque la piscina y el spa cierran pronto, a las 22:00.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Gdynia/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Gdynia/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Różany Gaj - Destigo Hotels",
+      "stars": 4,
+      "area": "Kamienna Góra",
+      "bookingUrl": "https://www.booking.com/hotel/pl/rozany-gaj-gdynia.html",
+      "website": "https://rozanygajhotels.gdyniahotel.com/en/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Jacuzzi",
+          "Sauna",
+          "Geysers",
+          "Steam bath"
+        ],
+        "access": null
+      },
+      "summary_en": "Small heated indoor pool in the spa zone, with geysers, a jacuzzi and saunas. Guests say it can feel crowded at peak times.",
+      "summary_es": "Pequeña piscina interior climatizada en la zona spa, con géiseres, jacuzzi y saunas. Según los huéspedes, puede llenarse en las horas punta.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Gdynia/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/pl/rozany-gaj-gdynia.html",
+        "https://rozanygajhotels.gdyniahotel.com/en/",
+        "https://hotel-rozany-gaj-gdynia.booked.com.pl/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Antares Gdynia",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pl/antares.html",
+      "website": "https://antares.gdyniahotel.com/en/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "09:00-21:30",
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Changing rooms",
+          "Showers"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool with a sauna, open from 9:00 to 21:30 according to Travelmyth. Reviewers mention it suits toddlers and lap swimming.",
+      "summary_es": "Piscina interior climatizada con sauna, abierta de 9:00 a 21:30 según Travelmyth. Las reseñas indican que es adecuada para niños pequeños y para nadar largos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Gdynia/Hotels/pool-three_star",
+        "https://antares-hotel-gdynia.booked.com.pl/",
+        "https://antares.gdyniahotel.com/en/",
+        "https://www.youtube.com/watch?v=cW0R7-0sn0o"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "slug": "rotterdam-netherlands",
+  "city": "Rotterdam",
+  "country": "Netherlands",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool on the eighth floor with skyline views, plus a sauna and hot tub, free for guests.",
+  "bestReason_es": "Piscina cubierta climatizada en la octava planta, con vistas al skyline, sauna y jacuzzi, gratuita para huéspedes.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Mainport Design Hotel",
+      "stars": 5,
+      "area": "Centrum (Leuvehaven, Maas riverbank)",
+      "bookingUrl": null,
+      "website": "https://www.mainporthotel.com/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Steam room",
+          "Hot tub",
+          "Spa treatments"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Heated indoor pool on the eighth floor, with views over the Rotterdam skyline. The pool area includes a sauna, steam room and hot tub, and it is shared with the sister Inntel Hotels Rotterdam Centre.",
+      "summary_es": "Piscina cubierta climatizada en la octava planta, con vistas al skyline de Rotterdam. La zona incluye sauna, baño de vapor y jacuzzi, y se comparte con el hotel hermano Inntel Hotels Rotterdam Centre.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Rotterdam/Hotels/pool",
+        "https://www.booking.com/fivestars/country/nl.en-gb.html",
+        "https://www.oyster.com/rotterdam/hotels/hotel-mainport-rotterdam/",
+        "https://www.thehotelguru.com/en-us/hotel/mainport-hotel-rotterdam",
+        "https://www.leuketip.com/cities/rotterdam/hotels/mainport-design-hotel/5ec6ce7dce3e8e342af6cae8"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "DoubleTree by Hilton Rotterdam Centre",
+      "stars": 4,
+      "area": "Centrum (Leuvehaven)",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool with a sauna. Reviewers say it can get crowded, and some have complained about water temperature.",
+      "summary_es": "Piscina cubierta climatizada con sauna. Algunas opiniones señalan que puede llenarse y que la temperatura del agua ha sido un problema.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Rotterdam/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Rotterdam/Hotels/pool",
+        "https://www.travelmyth.com/Rotterdam/Hotels/four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "B&B BeautySleep",
+      "stars": null,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed as a bed and breakfast in Rotterdam with an outdoor pool. No other pool details are published on the listing.",
+      "summary_es": "Figura como bed and breakfast en Rotterdam con piscina exterior. La ficha no publica otros detalles de la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Rotterdam/Hotels/pool"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

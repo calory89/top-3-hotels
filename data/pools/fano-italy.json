@@ -1,0 +1,108 @@
+{
+  "slug": "fano-italy",
+  "city": "Fano",
+  "country": "Italy",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Infinity pool with panoramic views over Fano and the Adriatic.",
+  "bestReason_es": "Piscina infinita con vistas panorámicas a Fano y al Adriático.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Castello Montegiove",
+      "stars": 4,
+      "area": "Montegiove hills, above Fano",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "infinity",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Seasonal outdoor pool",
+        "extras": [
+          "Pool umbrellas",
+          "Sun loungers",
+          "Pool bar"
+        ],
+        "access": null
+      },
+      "summary_en": "A seasonal infinity pool with views of Fano, the surrounding hills and the Adriatic Sea.",
+      "summary_es": "Piscina infinita de temporada con vistas a Fano, las colinas cercanas y el mar Adriático.",
+      "sources": [
+        "https://www.trivago.com/en-US/oar/hotel-castello-montegiove-fano?search=100-85132",
+        "https://www.kayak.co.uk/Fano-Hotels-Castello-Montegiove.147843.ksp",
+        "https://www.google.com.jm/travel/hotels/entity/CgoIgOCQzIzpq-taEAE",
+        "https://www.travelmyth.com/Fano-Pesaro-and-Urbino/Hotels/castle",
+        "https://www.travelocity.com/Fano-Hotels-Castello-Montegiove.h2961765.Hotel-Information"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Villa Rinalducci",
+      "stars": 4,
+      "area": "Rosciano, near Fano",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Garden setting"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool with panoramic views over the valley and the sea. One guest review describes the pool as small.",
+      "summary_es": "Piscina exterior con vistas panorámicas al valle y al mar. Una reseña la describe como pequeña.",
+      "sources": [
+        "https://www.trivago.co.uk/en-GB/odr/hotels-fano-italy?search=200-26385",
+        "https://www.trivago.ca/en-CA/odr/hotels-fano-italy?search=200-26385",
+        "https://www.trip.com/hotels/fano-hotels-list-32191/"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Corallo",
+      "stars": 3,
+      "area": "Seafront, Lungomare, Fano",
+      "bookingUrl": null,
+      "website": "https://www.hotelcorallo-fano.it/eng/",
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sun terrace",
+          "Jet massage"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop pool beside a sun terrace, with a jet massage in the swimming pool.",
+      "summary_es": "Piscina en la azotea junto a un solárium, con masaje a chorro en la piscina.",
+      "sources": [
+        "https://www.hotelcorallo-fano.it/eng/",
+        "https://www.cozycozy.com/en-in/fano-hotels",
+        "https://us.trip.com/hotels/rooftop-pools/city/it/fano.html",
+        "https://www.trivago.co.uk/en-GB/odr/hotels-fano-italy?search=200-26385"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

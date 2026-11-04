@@ -1,0 +1,105 @@
+{
+  "slug": "estoril-portugal",
+  "city": "Estoril",
+  "country": "Portugal",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor and outdoor pools on the Estoril coast, with Atlantic views and a quiet outdoor pool area.",
+  "bestReason_es": "Piscinas cubierta climatizada y exterior en la costa de Estoril, con vistas al Atlántico y una zona exterior tranquila.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "InterContinental Cascais-Estoril by IHG",
+      "stars": 5,
+      "area": "Estoril",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa",
+          "Fitness centre"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor and heated indoor pools in front of the Atlantic Ocean. Guest reviews praise the outdoor pool's views and quiet atmosphere.",
+      "summary_es": "Piscinas exterior e interior climatizada frente al océano Atlántico. Las reseñas de huéspedes destacan las vistas y el ambiente tranquilo de la piscina exterior.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Estoril/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Estoril/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Vila Galé Estoril",
+      "stars": 4,
+      "area": "Tamariz Beach, Estoril",
+      "bookingUrl": "https://www.booking.com/hotel/pt/estoril.html",
+      "website": "https://www.vilagale.com/en/hotels-portugal/hotels-lisbon-coast/vila-gale-estoril/",
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sun loungers",
+          "Poolside bar"
+        ],
+        "access": "Adults only"
+      },
+      "summary_en": "Rooftop pool and outdoor pool overlooking Cascais Bay, reserved for adults. Some guests mention limited loungers at busy times.",
+      "summary_es": "Piscina en la azotea y piscina exterior con vistas a la bahía de Cascais, solo para adultos. Algunos huéspedes mencionan pocas tumbonas en las horas punta.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Estoril/Hotels/pool-four_star",
+        "https://www.vilagale.com/en/hotels-portugal/hotels-lisbon-coast/vila-gale-estoril/",
+        "https://www.tripadvisor.com/Hotel_Review-g189156-d206898-Reviews-or180-Vila_Gale_Estoril-Estoril_Cascais_Lisbon_District_Central_Portugal.html",
+        "https://www.hotels.com/ho186468/hotel-vila-gale-estoril-cascais-portugal/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Londres Estoril / Cascais",
+      "stars": 3,
+      "area": "Monte Estoril",
+      "bookingUrl": "https://www.booking.com/hotel/pt/hotellondres.html",
+      "website": "https://www.hotellondresestorilcascais.com/",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sun loungers"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor saltwater pool, listed as heated, a short walk from Tamariz Beach. Guest reviews describe the pool and the area around it as relaxed.",
+      "summary_es": "Piscina exterior de agua salada, indicada como climatizada, a poca distancia de la playa de Tamariz. Las reseñas describen la piscina y su entorno como tranquilos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Estoril/Hotels/pool-three_star",
+        "https://www.booking.com/hotel/pt/hotellondres.html",
+        "https://www.hotels.com/ho216158/hotel-londres-estoril-cascais-cascais-portugal/",
+        "https://www.hotellondresestorilcascais.com/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

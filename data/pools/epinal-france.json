@@ -1,0 +1,81 @@
+{
+  "slug": "epinal-france",
+  "city": "Épinal",
+  "country": "France",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool with spa, sauna and hammam, usable all year.",
+  "bestReason_es": "Piscina cubierta climatizada, con spa, sauna y hamman, disponible todo el año.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Best Western Plus La Fayette Hotel & Spa",
+      "stars": 4,
+      "area": "Route de Jeuxey",
+      "bookingUrl": null,
+      "website": "https://www.epinalhotellafayette.com/en/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub",
+          "Sauna",
+          "Hammam",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "An indoor pool heated by the hotel, next to a spa, sauna and hammam at this 4-star property about 10 minutes from the town centre.",
+      "summary_es": "Piscina cubierta climatizada junto a un spa, sauna y hamman en este hotel de 4 estrellas, a unos 10 minutos del centro.",
+      "sources": [
+        "https://www.epinalhotellafayette.com/en/",
+        "https://www.epinalhotellafayette.com/en/weekend-vosges/discover-the-chateau-d-epinal-14",
+        "https://www.booking.com/fourstars/city/fr/epinal.html",
+        "https://www.bestwestern.com/en_US/book/hotels-in-epinal/best-western-plus-la-fayette-hotel-et-spa/propertyCode.93293.html",
+        "https://gh.wego.com/hotels/france/epinal"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Mercure Épinal Centre Hotel",
+      "stars": 4,
+      "area": "Centre",
+      "bookingUrl": null,
+      "website": "https://all.accor.com/hotel/0831/index.en.shtml",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tubs",
+          "Sauna",
+          "Steam room",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool area with five hot tubs, a sauna and a steam room, in a 4-star riverside hotel in the city centre.",
+      "summary_es": "Zona de piscina cubierta con cinco jacuzzis, sauna y baño de vapor, en un hotel de 4 estrellas junto al río en el centro de la ciudad.",
+      "sources": [
+        "https://www.hotels.com/ho123062/mercure-epinal-centre-epinal-france/",
+        "https://all.accor.com/hotel/0831/index.en.shtml",
+        "https://in.trip.com/hotels/epinal-hotels-list-22401/",
+        "https://www.booking.com/fourstars/city/fr/epinal.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

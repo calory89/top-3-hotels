@@ -1,0 +1,97 @@
+{
+  "slug": "ha-long-vietnam",
+  "city": "Ha Long",
+  "country": "Vietnam",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Rooftop infinity pool on the 40th floor with bay views and a jacuzzi.",
+  "bestReason_es": "Piscina infinita en la azotea, en la planta 40, con vistas a la bahía y jacuzzi.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "A La Carte Ha Long Bay Managed by TASECO",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "infinity"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Jacuzzi",
+          "Second-floor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop infinity pool on the 40th floor with views over the bay, plus a jacuzzi. Travelmyth also lists heated, indoor and outdoor pools at this hotel.",
+      "summary_es": "Piscina infinita en la azotea, en la planta 40, con vistas a la bahía y jacuzzi. Según Travelmyth, el hotel también cuenta con piscinas climatizadas, cubiertas y al aire libre.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ha-Long/Hotels/pool",
+        "https://www.booking.com/fivestars/city/vn/ha-long-vn.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Tuan Chau Resort Ha Long",
+      "stars": 4,
+      "area": "Tuan Chau",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool with a hot tub at a 4-star resort in Tuan Chau. The resort is about 900 metres from a private beach.",
+      "summary_es": "Piscina al aire libre con jacuzzi en un complejo de 4 estrellas en Tuan Chau, a unos 900 metros de una playa privada.",
+      "sources": [
+        "https://www.hotelshalong24.com/en/4-stars/",
+        "https://www.booking.com/fourstars/city/vn/ha-long-vn.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "The Light Hotel",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Rooftop pool with panoramic bay views, which guests praise for its cleanliness. Reviews note that weather occasionally affects its operation.",
+      "summary_es": "Piscina en la azotea con vistas panorámicas a la bahía, que los huéspedes valoran por su limpieza. Las reseñas indican que el clima afecta a veces a su funcionamiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ha-Long/Hotels/pool-three_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

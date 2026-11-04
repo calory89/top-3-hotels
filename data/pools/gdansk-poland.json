@@ -1,0 +1,104 @@
+{
+  "slug": "gdansk-poland",
+  "city": "Gdańsk",
+  "country": "Poland",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor pool on the top floor with Old Town and Motława River views, plus a terrace pool, open all year.",
+  "bestReason_es": "Piscina cubierta en la última planta con vistas al casco antiguo y al río Motława, además de una piscina en la terraza, abierta todo el año.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hilton Gdansk",
+      "stars": 5,
+      "area": "Old Town (Stare Miasto)",
+      "bookingUrl": null,
+      "website": "https://www.hilton.com/en/hotels/gdnhghi-hilton-gdansk/",
+      "pool": {
+        "kind": [
+          "indoor",
+          "rooftop"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Year-round",
+        "extras": [
+          "Terrace bar",
+          "Sunbathing deck",
+          "Spa",
+          "Fitness center"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool on the top floor with views over the Old Town and the Motława River. A terrace bar with a sunbathing deck and pool is also available, and the pool is open all year.",
+      "summary_es": "Piscina cubierta en la última planta con vistas al casco antiguo y al río Motława. También hay una terraza con bar, solárium y piscina, y la piscina está abierta todo el año.",
+      "sources": [
+        "https://www.tripadvisor.com/Hotel_Feature-g274725-d1754683-zft6217-Hilton_Gdansk.html",
+        "https://www.hilton.com/en/hotels/gdnhghi-hilton-gdansk/",
+        "https://www.booking.com/district/pl/gdansk/centrum2.pl.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Radisson Hotel & Apartments Gdansk",
+      "stars": 4,
+      "area": "Śródmieście (City Centre)",
+      "bookingUrl": null,
+      "website": "https://www.radissonhotels.com/en-us/hotels/radisson-gdansk/spa",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": "09:00-21:00",
+        "seasonal": null,
+        "extras": [
+          "Hot tub",
+          "Children's paddling pool",
+          "Sauna",
+          "Salt cave"
+        ],
+        "access": "Included for most room categories; PLN 90 fee for 1.5 hours for guests in Standard, Cozy Rooms and Apartments"
+      },
+      "summary_en": "Indoor pool complex with a hot tub and a children's paddling pool, open daily until 21:00. Guests in Standard, Cozy and apartment rooms pay a fee to use the spa.",
+      "summary_es": "Complejo de piscina cubierta con jacuzzi y piscina infantil, abierto a diario hasta las 21:00. Los huéspedes de habitaciones Standard, Cozy y apartamentos pagan una tarifa para usar el spa.",
+      "sources": [
+        "https://www.radissonhotels.com/en-us/hotels/radisson-gdansk/spa",
+        "https://www.gdanskhotel.net/en/theme/pool-hotels-34/",
+        "https://us.trip.com/hotels/swimming-pool/city/pl/gdansk.html",
+        "https://www.expedia.com.my/ms/Gdansk-Hotels-Hotel-Dengan-Kolam-Renang.0-0-d1296-tHoteldenganKolamRenang.Travel-Guide-Filter-Hotels"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Waterlane Island Hostel&Apartments Gdansk",
+      "stars": null,
+      "area": "Waterlane Island",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Terrace swimming pool at a hostel and apartment property about seven minutes' walk from the Ferris wheel. No other pool details were confirmed.",
+      "summary_es": "Piscina en la terraza de un albergue y apartamentos situado a unos siete minutos a pie de la noria. No se han confirmado otros detalles de la piscina.",
+      "sources": [
+        "https://www.gdanskhotel.net/en/theme/pool-hotels-34/"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

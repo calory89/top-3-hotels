@@ -1,0 +1,103 @@
+{
+  "slug": "astana-kazakhstan",
+  "city": "Astana",
+  "country": "Kazakhstan",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated pool in the spa, with views over the city and the river.",
+  "bestReason_es": "Piscina interior climatizada en el spa, con vistas a la ciudad y al río.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The St. Regis Astana",
+      "stars": 5,
+      "area": "Kabanbay Batyr Avenue",
+      "bookingUrl": "https://www.booking.com/hotel/kz/the-st-regis-astana.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Hammam",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool in the spa, with views over the city and the river. Sauna and hammam are located nearby.",
+      "summary_es": "Piscina interior climatizada en el spa, con vistas a la ciudad y al río. La sauna y el hammam están cerca.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Astana/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Astana/Hotels/pool",
+        "https://www.booking.com/hotel/kz/the-st-regis-astana.html",
+        "https://uk.hotels.com/ho560267616/the-st-regis-astana-nur-sultan-kazakhstan/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Belon Life Hotel",
+      "stars": 4,
+      "area": "Abylai Khana Prospekt",
+      "bookingUrl": "https://www.booking.com/hotel/kz/belon-life.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Gym"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Two swimming pools and four types of sauna, usable by guests at no extra cost.",
+      "summary_es": "Dos piscinas y cuatro tipos de sauna, de uso gratuito para los huéspedes.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Astana/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Astana/Hotels/pool",
+        "https://www.booking.com/hotel/kz/belon-life.html",
+        "https://www.kayak.co.in/Nur-Sultan-Hotels-Belon-Life-Hotel.568259.ksp"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Alatau Hotel",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool and spa, as listed by Travelmyth, with no further details confirmed.",
+      "summary_es": "Piscina cubierta y spa, según Travelmyth, sin más detalles confirmados.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Astana/Hotels/pool-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

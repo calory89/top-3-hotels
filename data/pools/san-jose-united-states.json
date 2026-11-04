@@ -1,0 +1,102 @@
+{
+  "slug": "san-jose-united-states",
+  "city": "San Jose",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Downtown hotel with a heated rooftop pool that is listed as open all year.",
+  "bestReason_es": "Hotel en el centro con piscina climatizada en la azotea, indicada como abierta todo el año.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "San Jose Marriott",
+      "stars": 4,
+      "area": "Downtown San Jose",
+      "bookingUrl": "https://www.booking.com/hotel/us/san-jose-marriott.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Open all year",
+        "extras": [
+          "Hot tub",
+          "Pool loungers"
+        ],
+        "access": null
+      },
+      "summary_en": "Downtown hotel with a heated rooftop pool, listed as open all year. Guests also get pool loungers and a hot tub.",
+      "summary_es": "Hotel en el centro con piscina climatizada en la azotea, indicada como abierta todo el año. Los huéspedes también disponen de tumbonas y jacuzzi.",
+      "sources": [
+        "https://www.booking.com/hotel/us/san-jose-marriott.html",
+        "https://www.marriott.com/en-us/destinations/united-states/california/san-jose/pool-hotels.mi",
+        "https://www.booking.com/fourstars/city/us/san-jose.html",
+        "https://www.hotels.com/de1416752-am128/pool-hotels-san-jose-california/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Valencia Santana Row",
+      "stars": 4,
+      "area": "Santana Row",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool sun loungers",
+          "Pool umbrellas"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor hotel pool on Santana Row, with sun loungers and umbrellas.",
+      "summary_es": "Piscina exterior en un hotel de Santana Row, con tumbonas y sombrillas.",
+      "sources": [
+        "https://www.hotels.com/de1416752-am128/pool-hotels-san-jose-california/",
+        "https://www.san-jose-california.net/en/",
+        "https://nosincontournables.com/en/europe/united-states/california/san-jose/4-star-hotels"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Holiday Inn San Jose - Silicon Valley by IHG",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool loungers"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool with loungers at a 3-star hotel in the Silicon Valley area of San Jose.",
+      "summary_es": "Piscina exterior con tumbonas en un hotel de 3 estrellas en la zona de Silicon Valley, San José.",
+      "sources": [
+        "https://www.hotels.com/de1416752-am128/pool-hotels-san-jose-california/"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

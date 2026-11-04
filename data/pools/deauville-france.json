@@ -1,0 +1,103 @@
+{
+  "slug": "deauville-france",
+  "city": "Deauville",
+  "country": "France",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Heated outdoor pool in a garden setting at a 4-star manor hotel, which guest reviews single out as a standout feature.",
+  "bestReason_es": "Piscina exterior climatizada rodeada de jardines, que las opiniones destacan como un punto fuerte del hotel.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hôtel Barrière Le Royal Deauville",
+      "stars": 5,
+      "area": "Beachfront, city centre",
+      "bookingUrl": "https://www.booking.com/hotel/fr/royal-barriere.html",
+      "website": "https://www.hotelsbarriere.com/en/deauville/le-royal-deauville",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Heated outdoor pool at a beachfront 5-star hotel in central Deauville. Guest reviews note that sunbed availability can be difficult.",
+      "summary_es": "Piscina exterior climatizada en un hotel de 5 estrellas frente a la playa, en el centro de Deauville. Las opiniones señalan que conseguir tumbonas puede ser difícil.",
+      "sources": [
+        "https://www.booking.com/hotel/fr/royal-barriere.html",
+        "https://www.travelmyth.co.uk/Deauville/Hotels/pool-five_star",
+        "https://www.hotelsbarriere.com/en/deauville/le-royal-deauville"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Les Manoirs des Portes de Deauville - Small Luxury Hotel Of The World",
+      "stars": 4,
+      "area": "Canapville, Deauville area",
+      "bookingUrl": "https://www.booking.com/hotel/fr/les-manoirs-des-portes-de-deauville.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Seasonal, according to the Booking.com listing",
+        "extras": [
+          "Garden setting",
+          "Spa",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated outdoor pool surrounded by gardens at a 4-star manor hotel in the Deauville area. Booking.com describes the pool as seasonal.",
+      "summary_es": "Piscina exterior climatizada rodeada de jardines en un hotel de 4 estrellas instalado en una casona, en la zona de Deauville. Booking.com indica que la piscina es de temporada.",
+      "sources": [
+        "https://www.booking.com/hotel/fr/les-manoirs-des-portes-de-deauville.html",
+        "https://www.travelmyth.co.uk/Deauville/Hotels/pool-four_star",
+        "https://www.hotels.com/ho1157059840/les-manoirs-des-portes-de-deauville-canapville-france/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Amirauté Hôtel Golf Deauville",
+      "stars": 3,
+      "area": "Touques",
+      "bookingUrl": "https://www.booking.com/hotel/fr/delamirautedeauville.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Outdoor pools are seasonal, according to Booking.com",
+        "extras": [
+          "Second swimming pool",
+          "Fitness room",
+          "Tennis courts"
+        ],
+        "access": null
+      },
+      "summary_en": "Two outdoor swimming pools in landscaped gardens along the Touques river, at a 3-star hotel about five minutes from Deauville. Booking.com lists the pools as seasonal.",
+      "summary_es": "Dos piscinas exteriores en jardines junto al río Touques, en un hotel de 3 estrellas a unos cinco minutos de Deauville. Booking.com indica que son de temporada.",
+      "sources": [
+        "https://www.booking.com/hotel/fr/delamirautedeauville.html",
+        "https://www.travelmyth.co.uk/Deauville/Hotels/pool-three_star",
+        "https://www.weekendesk.fr/reservation-hotel/11277/Amiraute_Hotel-Normandie-Deauville",
+        "https://amiraute.lower-normandy-hotels.com/en/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

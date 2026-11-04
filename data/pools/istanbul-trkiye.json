@@ -1,0 +1,82 @@
+{
+  "slug": "istanbul-trkiye",
+  "city": "Istanbul",
+  "country": "Türkiye",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated outdoor infinity pool on the Bosphorus, open year-round, with an indoor pool and whirlpool.",
+  "bestReason_es": "Piscina infinita al aire libre y climatizada junto al Bósforo, abierta todo el año, con piscina cubierta y jacuzzi.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Çırağan Palace Kempinski Istanbul",
+      "stars": 5,
+      "area": "Beşiktaş",
+      "bookingUrl": "https://www.booking.com/hotel/tr/ciragan-palace-kempinski-istanbul.html",
+      "website": "https://www.kempinski.com/en/ciragan-palace/overview/hotel-information/our-hotel",
+      "pool": {
+        "kind": [
+          "infinity",
+          "outdoor",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Open year-round",
+        "extras": [
+          "Indoor pool",
+          "Whirlpool",
+          "Pool bar"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated outdoor infinity pool facing the Bosphorus, open all year. An indoor pool and whirlpool are also available.",
+      "summary_es": "Piscina infinita climatizada al aire libre con vistas al Bósforo, abierta todo el año. También hay piscina cubierta y jacuzzi.",
+      "sources": [
+        "https://www.booking.com/hotel/tr/ciragan-palace-kempinski-istanbul.html",
+        "https://www.trivago.com/en-US/oar/hotel-ciragan-palace-kempinski-istanbul?search=100-37534",
+        "https://www.kempinski.com/en/ciragan-palace/press-room/summer-continues-at-ciragan-palace-kempinski-istanbul",
+        "https://www.kempinski.com/en/ciragan-palace/overview/hotel-information/our-hotel",
+        "https://rawnaqtourism.com/rawnaq-collection/ciragan-palace-kempinski-istanbul/",
+        "https://www.vincentvacations.com/luxury-hotels/europe/turkey/ciragan-palace-kempinski-istanbul",
+        "https://www.travelmyth.co.uk/Istanbul/Hotels/pool"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Occidental Taksim",
+      "stars": 4,
+      "area": "Beyoğlu (Taksim)",
+      "bookingUrl": "https://www.booking.com/hotel/tr/occidental-taksim.html",
+      "website": "https://taksimoccidental.com/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": "10:00-23:00",
+        "seasonal": null,
+        "extras": [
+          "Pool bar",
+          "Children's pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool open from 10:00 to 23:00, with a separate children's pool and a pool bar. Some reviews mention temperature control problems.",
+      "summary_es": "Piscina cubierta abierta de 10:00 a 23:00, con piscina infantil separada y bar junto a la piscina. Algunas reseñas mencionan problemas con el control de la temperatura.",
+      "sources": [
+        "https://www.booking.com/hotel/tr/occidental-taksim.en-gb.html",
+        "https://www.barcelo.com/en-gb/occidental-taksim/",
+        "https://taksimoccidental.com/",
+        "https://www.travelmyth.co.uk/Istanbul/Hotels/pool-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

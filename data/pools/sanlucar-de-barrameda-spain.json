@@ -1,0 +1,101 @@
+{
+  "slug": "sanlucar-de-barrameda-spain",
+  "city": "Sanlúcar de Barrameda",
+  "country": "Spain",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Infinity-style seasonal pool with a jacuzzi and spa on site, the strongest pool description found in the sources.",
+  "bestReason_es": "Piscina de estilo infinito de temporada, con jacuzzi y spa en el hotel, la descripción de piscina más completa que encontré en las fuentes.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Palacio Marqués de Arizón",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "infinity",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Seasonal outdoor pool (exact months not confirmed)",
+        "extras": [
+          "Jacuzzi",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Seasonal outdoor pool listed as an infinity pool. The hotel also offers a jacuzzi and a spa.",
+      "summary_es": "Piscina exterior de temporada, descrita como piscina infinita. El hotel también ofrece jacuzzi y spa.",
+      "sources": [
+        "https://callwildhotels.com/es/hotels-with-pool-sanlucar-de-barrameda/",
+        "https://www.hotels.com/de1637763-am128/pool-hotels-sanlucar-de-barrameda-spain/",
+        "https://www.cozycozy.com/us/sanlucar-de-barrameda-hotels"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Best Costa Ballena",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Golf course"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor swimming pool at a 4-star hotel that also has a golf course. It is listed as a family option.",
+      "summary_es": "Piscina cubierta en un hotel de 4 estrellas que también tiene campo de golf. Aparece como opción para familias.",
+      "sources": [
+        "https://www.skyscanner.com.mx/hoteles/espana/sanlucar-de-barrameda-hoteles/ci-29526264"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "La Posada de Menchu",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Seasonal",
+        "extras": [
+          "Garden",
+          "Terrace"
+        ],
+        "access": null
+      },
+      "summary_en": "Seasonal outdoor pool at a 3-star inn, with a garden and a terrace.",
+      "summary_es": "Piscina exterior de temporada en una posada de 3 estrellas, con jardín y terraza.",
+      "sources": [
+        "https://www.cozycozy.com/us/sanlucar-de-barrameda-hotels",
+        "https://www.trip.com/hotels/sanlucar-de-barrameda-hotels-list-41680/",
+        "https://callwildhotels.com/es/hotels-with-pool-sanlucar-de-barrameda/"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

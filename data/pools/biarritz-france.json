@@ -1,0 +1,101 @@
+{
+  "slug": "biarritz-france",
+  "city": "Biarritz",
+  "country": "France",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor and outdoor pools with lap lanes, located directly on the beach.",
+  "bestReason_es": "Piscinas climatizadas, interior y exterior, con calles para nadar, situadas directamente en la playa.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hôtel du Palais Biarritz, in The Unbound Collection by Hyatt",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Hammam",
+          "Pool lap lanes"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor and outdoor pools, with lap lanes, plus sauna and hammam at the spa. The hotel sits directly on the beach in Biarritz.",
+      "summary_es": "Piscinas climatizadas, interior y exterior, con calles para nadar, además de sauna y hammam en el spa. El hotel está situado directamente en la playa de Biarritz.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Biarritz/Hotels/pool-five_star"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Le Talaia Hôtel & Spa Biarritz - MGallery Collection",
+      "stars": 4,
+      "area": "Côte des Basques",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Seasonal outdoor pool",
+        "extras": [
+          "Panoramic ocean views",
+          "Poolside bar"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated rooftop pool with panoramic ocean views, described by guests as small. The hotel lists it as a seasonal outdoor pool.",
+      "summary_es": "Piscina climatizada en la azotea con vistas panorámicas al océano, que los huéspedes describen como pequeña. El hotel la presenta como piscina exterior de temporada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Biarritz/Hotels/pool-four_star",
+        "https://www.travelocity.com/Virgins-Rock-Hotels-Radisson-Blu-Hotel-Biarritz.h798643.Hotel-Information",
+        "https://www.expedia.com/Biarritz-Hotels-Le-Talaia-Hotel-Spa-Biarritz-MGallery-Collection.h798643.Hotel-Information"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Résidence Vacances Bleues Le Grand Large",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Children's pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated outdoor pool, which guests praise for its cleanliness and temperature. A children's pool is also available.",
+      "summary_es": "Piscina exterior climatizada, que los huéspedes valoran por su limpieza y temperatura. También hay piscina infantil.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Biarritz/Hotels/pool-three_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

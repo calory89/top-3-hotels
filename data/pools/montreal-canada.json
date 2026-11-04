@@ -1,0 +1,110 @@
+{
+  "slug": "montreal-canada",
+  "city": "Montreal",
+  "country": "Canada",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor saltwater pool on the 12th floor with city views, plus a hot tub and sauna.",
+  "bestReason_es": "Piscina cubierta de agua salada en la planta 12, con vistas a la ciudad, jacuzzi y sauna.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Warwick Le Crystal - Montréal",
+      "stars": 5,
+      "area": "Golden Square Mile, Downtown",
+      "bookingUrl": "https://www.booking.com/hotel/ca/warwick-le-crystal-montreal.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "rooftop"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "07:00-22:00",
+        "seasonal": null,
+        "extras": [
+          "Hot tub",
+          "Sauna",
+          "Spa",
+          "Sun loungers",
+          "Pool with view"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor saltwater pool on the 12th floor, with city views. A hot tub, sauna and spa sit in the same wellness area.",
+      "summary_es": "Piscina cubierta de agua salada en la planta 12, con vistas a la ciudad. El jacuzzi, la sauna y el spa están en la misma zona de bienestar.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Montreal/Hotels/pool-five_star",
+        "https://www.booking.com/hotel/ca/warwick-le-crystal-montreal.html",
+        "https://montreal-luxuryhotels.com/hotel-le-crystal-montreal/",
+        "https://warwicklecrystal.montrealwhotel.com/en/",
+        "https://www.trivago.com/en-US/oar/hotel-warwick-le-crystal-montr%C3%A9al?search=100-899505"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hôtel Le Cantlie Suites",
+      "stars": 4,
+      "area": "Downtown, near McGill University",
+      "bookingUrl": "https://www.booking.com/hotel/ca/suites-le-cantlie.html",
+      "website": "https://hotelcantlie.com/",
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Heated rooftop pool with views over the city. Guests in reviews single out its cleanliness.",
+      "summary_es": "Piscina climatizada en la azotea con vistas a la ciudad. Las opiniones de huéspedes destacan su limpieza.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Montreal/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/ca/suites-le-cantlie.html",
+        "https://lecantliesuites.hotelmontreal.net/en/",
+        "https://lecantliesuites.hotelmontreal.org/",
+        "https://www.tourismnbcanada.com/h/hotel-le-cantlie-suites.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hyatt Place Montreal - Downtown",
+      "stars": 3,
+      "area": "Downtown",
+      "bookingUrl": "https://www.booking.com/hotel/ca/hyatt-place-montreal-downtown.html",
+      "website": "https://www.hyatt.com/hyatt-place/en-US/yulzm-hyatt-place-montreal-downtown/hotel-info",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Fitness center"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool beside a sauna, open year round. A guest review mentions enjoying the pool and sauna.",
+      "summary_es": "Piscina cubierta climatizada junto a una sauna, abierta todo el año. Una opinión de huésped menciona que disfrutó de la piscina y la sauna.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Montreal/Hotels/pool-three_star",
+        "https://www.booking.com/hotel/ca/hyatt-place-montreal-downtown.html",
+        "https://www.booking.com/reviews/ca/hotel/hyatt-place-montreal-downtown.en-gb.html?page=1",
+        "https://www.hyatt.com/hyatt-place/en-US/yulzm-hyatt-place-montreal-downtown/hotel-info"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

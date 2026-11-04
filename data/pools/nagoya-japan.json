@@ -1,0 +1,80 @@
+{
+  "slug": "nagoya-japan",
+  "city": "Nagoya",
+  "country": "Japan",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor infinity pool of about 18.5 m, heated, with sauna and hot tubs nearby; open to guests over 16.",
+  "bestReason_es": "Piscina infinita cubierta de unos 18,5 m, climatizada, con sauna y jacuzzis cerca; para huéspedes mayores de 16 años.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "TIAD, Autograph Collection",
+      "stars": 5,
+      "area": "Naka Ward (Sakae)",
+      "bookingUrl": "https://www.booking.com/hotel/jp/tiad-autograph-collection.html",
+      "website": "https://www.marriott.com/en-us/hotels/ngoak-tiad-autograph-collection/overview/",
+      "pool": {
+        "kind": [
+          "indoor",
+          "infinity"
+        ],
+        "lengthM": 18.5,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Hot tubs",
+          "Spa",
+          "Japanese-style thermal baths"
+        ],
+        "access": "Complimentary for guests; over-16s only; pool time must be reserved in advance"
+      },
+      "summary_en": "An 18.5 m heated indoor infinity pool on the sixth floor, next to a spa, sauna and hot tubs. Use is limited to guests over 16 and needs advance booking.",
+      "summary_es": "Piscina infinita cubierta de 18,5 m y climatizada, en la sexta planta, junto a un spa, sauna y jacuzzis. Solo puede usarla quien tenga más de 16 años y hay que reservarla con antelación.",
+      "sources": [
+        "https://www.booking.com/hotel/jp/tiad-autograph-collection.html",
+        "https://www.marriott.com/en-us/hotels/ngoak-tiad-autograph-collection/overview/",
+        "https://en.itravelblog.net/tiad-autograph-collection/",
+        "https://tiad-autograph-collection.aichihotels.com/en/",
+        "https://www.travelmyth.co.uk/Nagoya/Hotels/pool-five_star",
+        "https://us.trip.com/hotels/star5/city/jp/nagoya.html",
+        "https://www.classictravel.com/hotels/tiad-autograph-collection"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Mitsui Garden Hotel Nagoya PREMIER",
+      "stars": 4,
+      "area": "Near JR Nagoya Station",
+      "bookingUrl": null,
+      "website": "https://www.gardenhotels.co.jp/nagoya-premier/eng/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa tub",
+          "Large public bath"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool and a spa tub are listed among the facilities of this 4-star hotel. Pool length, heating and hours are not published in the sources checked.",
+      "summary_es": "La piscina cubierta y una bañera de hidromasaje figuran entre las instalaciones de este hotel de 4 estrellas. Las fuentes consultadas no publican la longitud, la climatización ni el horario.",
+      "sources": [
+        "https://www.gardenhotels.co.jp/nagoya-premier/eng/",
+        "https://www.hotels.com/de725228-am128/pool-hotels-nagoya-japan/"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

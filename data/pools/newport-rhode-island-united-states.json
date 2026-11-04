@@ -1,0 +1,98 @@
+{
+  "slug": "newport-rhode-island-united-states",
+  "city": "Newport, Rhode Island",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor and seasonal outdoor pools at a 5-star hotel, with a heated pool and a rooftop bar.",
+  "bestReason_es": "Piscinas interior y exterior de temporada en un hotel de 5 estrellas, con piscina climatizada y bar en la azotea.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Vanderbilt, Auberge Collection",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Outdoor pool is seasonal",
+        "extras": [
+          "Rooftop bar"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool plus a seasonal outdoor pool at this 5-star hotel. A rooftop bar sits alongside the heated pool.",
+      "summary_es": "Piscina interior y piscina exterior de temporada en este hotel de 5 estrellas. Junto a la piscina climatizada hay un bar en la azotea.",
+      "sources": [
+        "https://www.hotels.com/de1643177-am128/pool-hotels-newport-and-vicinity-rhode-island/",
+        "https://www.hotels.com/de1643177-qu4/luxury-hotels-newport-and-vicinity-rhode-island/",
+        "https://newport.fivestarhotels.guide/",
+        "https://www.travelmyth.com/Newport-Rhode-Island/Hotels/five_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Viking",
+      "stars": 4,
+      "area": "Downtown Newport",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Indoor pool at this 4-star hotel in downtown Newport.",
+      "summary_es": "Piscina cubierta en este hotel de 4 estrellas en el centro de Newport.",
+      "sources": [
+        "https://www.hotels.com/de1643177-qu4/luxury-hotels-newport-and-vicinity-rhode-island/",
+        "https://www.hotels.com/de1643177-am128/pool-hotels-newport-and-vicinity-rhode-island/"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Club Wyndham Newport Onshore",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool hoist for accessibility"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor and outdoor pools at this 3-star hotel, with a pool hoist for guests with mobility needs.",
+      "summary_es": "Piscinas interior y exterior en este hotel de 3 estrellas, con elevador de piscina para huéspedes con movilidad reducida.",
+      "sources": [
+        "https://www.hotels.com/de1643177-am128/pool-hotels-newport-and-vicinity-rhode-island/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

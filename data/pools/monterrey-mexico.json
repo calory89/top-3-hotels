@@ -1,0 +1,79 @@
+{
+  "slug": "monterrey-mexico",
+  "city": "Monterrey",
+  "country": "Mexico",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated outdoor pool at a 5-star hotel in Valle Oriente, with a shallow 1.20 m section and guest reviews that praise it.",
+  "bestReason_es": "Piscina exterior climatizada en un hotel de 5 estrellas en Valle Oriente, con una zona poco profunda de 1,20 m y reseñas que la elogian.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Barceló Monterrey Valle",
+      "stars": 5,
+      "area": "Valle Oriente, San Pedro Garza García",
+      "bookingUrl": null,
+      "website": "https://www.barcelo.com/en-us/barcelo-monterrey-valle/",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sun loungers",
+          "Shallow section of 1.20 m"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated outdoor pool with sun loungers and a shallow 1.20 m section. Guest review summaries describe the pool as a highlight of the hotel.",
+      "summary_es": "Piscina exterior climatizada con tumbonas y una zona poco profunda de 1,20 m. Los resúmenes de reseñas de los huéspedes la destacan como uno de los puntos fuertes del hotel.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Monterrey/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Monterrey/Hotels/pool",
+        "https://www.barcelo.com/en-ww/barcelo-monterrey-valle/",
+        "https://www.hotels.com/ho252500/camino-real-monterrey-san-pedro-garza-garcia-mexico/?locale=en_US&siteid=300000001"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "MS Milenium Monterrey Curio Collection by Hilton",
+      "stars": 4,
+      "area": "Residencial San Agustín, San Pedro Garza García",
+      "bookingUrl": "https://www.booking.com/hotel/mx/ms-milenium-monterrey.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Children's pool",
+          "Sauna",
+          "Steam room",
+          "Whirlpool"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool at a 4-star hotel in Residencial San Agustín, with sauna, steam room and whirlpool listed nearby. Some reviews ask for better temperature control and cleanliness.",
+      "summary_es": "Piscina interior climatizada en un hotel de 4 estrellas en Residencial San Agustín, con sauna, baño de vapor y jacuzzi. Algunas reseñas piden mejor control de la temperatura y más limpieza.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Monterrey/Hotels/pool-four_star",
+        "https://www.priceline.com/hotel-deals/en-us/P3000060955/H1542605/ms-milenium-monterrey-curio-collection-by-hilton.ssp",
+        "https://en.planetofhotels.com/mexico/monterrey/ms-milenium",
+        "https://www.hotels.com/ho591825/ms-milenium-monterrey-curio-collection-by-hilton-san-pedro-garza-garcia-mexico/",
+        "https://www.booking.com/hotel/mx/ms-milenium-monterrey.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

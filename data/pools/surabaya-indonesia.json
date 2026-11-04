@@ -1,0 +1,103 @@
+{
+  "slug": "surabaya-indonesia",
+  "city": "Surabaya",
+  "country": "Indonesia",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated outdoor pool with lap lanes, surrounded by greenery at a central resort.",
+  "bestReason_es": "Piscina exterior climatizada con calles para nadar, rodeada de vegetación en un complejo céntrico.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Bumi Surabaya City Resort",
+      "stars": 5,
+      "area": "Central Surabaya",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor",
+          "lap"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Lap lanes",
+          "Jacuzzi",
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated outdoor pool with lap lanes, set among lush greenery. Guest review summaries mention a jacuzzi and hot tub beside the pool.",
+      "summary_es": "Piscina exterior climatizada con calles para nadar, rodeada de vegetación. Los resúmenes de reseñas mencionan un jacuzzi y un hot tub junto a la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Surabaya/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Surabaya/Hotels/Bumi-Surabaya-City-Resort_tmid1039852"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Midtown Residence Surabaya",
+      "stars": 4,
+      "area": "Wonokromo",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Panoramic view",
+          "Children's pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop pool with panoramic city views, plus an outdoor pool and a children's pool. Guest reviews on Hotels.com praise the rooftop view.",
+      "summary_es": "Piscina en la azotea con vistas panorámicas de la ciudad, además de una piscina exterior y una infantil. Las reseñas en Hotels.com destacan la vista desde la azotea.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Surabaya/Hotels/pool-four_star",
+        "https://www.hotels.com/ho671177/midtown-residence-surabaya-surabaya-indonesia/",
+        "https://www.traveloka.com/en-en/hotel/indonesia/midtown-residence-surabaya-3000010033366"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Swiss-Belinn Manyar",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Panoramic view"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop pool with panoramic views, alongside an outdoor pool.",
+      "summary_es": "Piscina en la azotea con vistas panorámicas, junto a una piscina exterior.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Surabaya/Hotels/pool-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

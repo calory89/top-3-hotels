@@ -1,0 +1,87 @@
+{
+  "slug": "bristol-unitedkingdom",
+  "city": "Bristol",
+  "country": "United Kingdom",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool with lap lanes and a children's pool, inside the LivingWell health club.",
+  "bestReason_es": "Piscina cubierta climatizada con calles para nadar y piscina infantil, en el club de salud LivingWell.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "DoubleTree by Hilton Bristol North",
+      "stars": 4,
+      "area": "Bradley Stoke (Woodlands Lane, north Bristol)",
+      "bookingUrl": "https://www.booking.com/hotel/gb/hilton-bristol.html",
+      "website": "https://www.hilton.com/en/hotels/bstbrdi-doubletree-bristol-north/",
+      "pool": {
+        "kind": [
+          "indoor",
+          "lap"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Children's pool",
+          "Sauna",
+          "Steam room",
+          "Whirlpool"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool inside the LivingWell health club, with lap lanes, a children's pool, sauna, steam room and whirlpool. Some guest reviews report the pool being dirty or malfunctioning during their stay.",
+      "summary_es": "Piscina cubierta climatizada en el club de salud LivingWell, con calles para nadar, piscina infantil, sauna, baño de vapor y jacuzzi. Algunas reseñas indican que la piscina estaba sucia o averiada durante su estancia.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bristol/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Bristol/Hotels/pool",
+        "https://www.booking.com/hotel/gb/hilton-bristol.html",
+        "https://www.hilton.com/en/hotels/bstbrdi-doubletree-bristol-north/",
+        "https://doubletreebynorth.bristolehotel.com/en/",
+        "https://uk.hotels.com/ho160738/doubletree-by-hilton-bristol-north-bristol-united-kingdom/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Aztec Hotel and Spa",
+      "stars": 4,
+      "area": "Aztec West, Almondsbury",
+      "bookingUrl": "https://www.booking.com/hotel/gb/aztec-a-shire-spa.html",
+      "website": "http://www.aztechotelbristol.co.uk/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Jacuzzi",
+          "Sauna",
+          "Steam room",
+          "Spa",
+          "Pool bar"
+        ],
+        "access": "Spa and pool use carries a fee for some guests; reviews also mention complimentary use for direct bookings"
+      },
+      "summary_en": "Indoor pool in the on-site spa, with a jacuzzi, sauna and steam room. Some guests mention extra charges for using the pool.",
+      "summary_es": "Piscina cubierta en el spa del hotel, con jacuzzi, sauna y baño de vapor. Algunos huéspedes mencionan cargos adicionales por usar la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bristol/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Bristol/Hotels/pool",
+        "https://www.booking.com/hotel/gb/aztec-a-shire-spa.html",
+        "https://www.booking.com/reviews/gb/hotel/aztec-a-shire-spa.en-gb.html",
+        "https://www.hotelscombined.com/Hotel/Aztec_Hotel_and_Spa.htm",
+        "https://ie.hotels.com/es/ho174294/aztec-hotel-spa-bristol-reino-unido",
+        "https://www.tripadvisor.co.uk/Hotel_Review-g1096430-d192934-Reviews-Aztec_Hotel_Spa-Almondsbury_Gloucestershire_England.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

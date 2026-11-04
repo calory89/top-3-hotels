@@ -1,0 +1,101 @@
+{
+  "slug": "antequera-spain",
+  "city": "Antequera",
+  "country": "Spain",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor and outdoor pools with panoramic views, highly rated by guests.",
+  "bestReason_es": "Piscinas cubierta y exterior con vistas panorámicas, muy valoradas por los huéspedes.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Fuente del Sol",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Panoramic view pool",
+          "Cold jacuzzi"
+        ],
+        "access": null
+      },
+      "summary_en": "Has an indoor pool and an outdoor pool with panoramic views. Some guests mention closures for maintenance and a cold jacuzzi.",
+      "summary_es": "Cuenta con una piscina cubierta y otra exterior con vistas panorámicas. Algunos huéspedes mencionan cierres por mantenimiento y un jacuzzi frío.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Antequera/Hotels/pool",
+        "https://www.booking.com/fourstars/city/es/antequera-ma.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Parador de Antequera",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sun terrace",
+          "Valley views"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool in a garden setting with valley views and sun terraces. Guests praise its cleanliness, though opening hours are tightly managed.",
+      "summary_es": "Piscina exterior en un jardín, con vistas al valle y terrazas de sol. Los huéspedes destacan su limpieza, aunque los horarios están muy controlados.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Antequera/Hotels/pool",
+        "https://www.booking.com/fourstars/city/es/antequera-ma.html",
+        "https://www.spainonfoot.com/where-to-stay-antequera/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Infante Antequera",
+      "stars": 3,
+      "area": "Town centre",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Views of the Old Town"
+        ],
+        "access": null
+      },
+      "summary_en": "Small rooftop pool with views of the Old Town, described by guests as clean and well kept.",
+      "summary_es": "Pequeña piscina en la azotea con vistas al casco antiguo, que los huéspedes describen como limpia y bien cuidada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Antequera/Hotels/pool-three_star",
+        "https://www.booking.com/threestars/city/es/antequera-ma.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

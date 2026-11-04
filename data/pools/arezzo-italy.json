@@ -1,0 +1,110 @@
+{
+  "slug": "arezzo-italy",
+  "city": "Arezzo",
+  "country": "Italy",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated infinity pool with valley views at a five-star abbey estate near Arezzo.",
+  "bestReason_es": "Piscina infinita climatizada con vistas al valle en una abadía de cinco estrellas cerca de Arezzo.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Badia di Pomaio, Tuscan Resort- Small Luxury Hotels of the World",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/badia-di-pomaio.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "infinity",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Listed as seasonal on Booking.com",
+        "extras": [
+          "Sun deck",
+          "Loungers",
+          "Shallow end for families",
+          "Valley views"
+        ],
+        "access": null
+      },
+      "summary_en": "Infinity pool set among the grounds of a restored 17th-century abbey, with wide valley views. Booking.com lists it as heated, but also as a seasonal outdoor pool.",
+      "summary_es": "Piscina infinita en los jardines de una abadía del siglo XVII restaurada, con amplias vistas al valle. Booking.com la indica como climatizada, pero también como piscina exterior estacional.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Arezzo/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Arezzo/Hotels/pool",
+        "https://www.booking.com/hotel/it/badia-di-pomaio.en-gb.html",
+        "https://slh.com/hotels/badia-di-pomaio",
+        "https://www.myboutiquehotel.com/en/boutique-hotels-arezzo/badia-di-pomaio.html",
+        "https://www.mrandmrssmith.com/luxury-hotels/badia-di-pomaio",
+        "https://www.icastelli.net/en/badia-di-pomaio"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "iConic Wellness Resort & Spa",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": false,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Several pools",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Several outdoor pools at a wellness resort close to Arezzo's centre, praised by guests for their size and calm setting. Guests note the pools are not heated.",
+      "summary_es": "Varias piscinas exteriores en un resort de bienestar cercano al centro de Arezzo, valoradas por los huéspedes por su tamaño y su ambiente tranquilo. Los huéspedes señalan que no están climatizadas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Arezzo/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Arezzo/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Arezzo ASC",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor",
+          "lap"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Lap lanes",
+          "Jacuzzi",
+          "Mini spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool with lap lanes at a three-star hotel with its own restaurant and ample parking. Guests report that the pool has been closed at times.",
+      "summary_es": "Piscina exterior con calles para nadar en un hotel de tres estrellas con restaurante propio y amplio aparcamiento. Los huéspedes indican que la piscina ha estado cerrada en algunas ocasiones.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Arezzo/Hotels/pool-three_star",
+        "https://www.travelmyth.co.uk/Arezzo/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

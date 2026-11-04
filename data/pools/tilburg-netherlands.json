@@ -1,0 +1,84 @@
+{
+  "slug": "tilburg-netherlands",
+  "city": "Tilburg",
+  "country": "Netherlands",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated pool open all year to guests, with sauna and steam room.",
+  "bestReason_es": "Piscina cubierta climatizada, abierta todo el año para huéspedes, con sauna y baño de vapor.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Van der Valk Hotel Tilburg",
+      "stars": 4,
+      "area": "Dr. Bloemenlaan",
+      "bookingUrl": "https://www.booking.com/hotel/nl/van-der-valk-tilburg.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Open all year",
+        "extras": [
+          "Sauna",
+          "Steam room",
+          "Hot tub",
+          "Pool with view"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Indoor heated pool, open all year, with sauna and steam room. Guests describe the pool area as clean.",
+      "summary_es": "Piscina cubierta climatizada, abierta todo el año, con sauna y baño de vapor. Los huéspedes describen la zona de la piscina como limpia.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Tilburg/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Tilburg/Hotels/pool-five_star",
+        "https://www.booking.com/hotel/nl/van-der-valk-tilburg.html",
+        "https://www.booking.com/fourstars/city/nl/tilburg.en-gb.html",
+        "https://uk.hotels.com/ho712245312/van-der-valk-hotel-tilburg-tilburg-netherlands/",
+        "https://reserving.com/hotels/europe/netherlands/north-brabant/tilburg/van-der-valk-hotel-tilburg",
+        "https://us.trip.com/hotels/tilburg-hotel-detail-21866770/van-der-valk-hotel-tilburg/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Mercure Hotel Tilburg Centrum",
+      "stars": 4,
+      "area": "Centrum",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "07:00-22:00",
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Steam room",
+          "Pool loungers"
+        ],
+        "access": "Guests only; children under 12 need adult supervision"
+      },
+      "summary_en": "Indoor pool with pool loungers, open to guests from 07:00 to 22:00. A sauna and steam room are also on site.",
+      "summary_es": "Piscina cubierta con tumbonas, abierta a los huéspedes de 07:00 a 22:00. También hay sauna y baño de vapor en el hotel.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Tilburg/Hotels/pool-four_star",
+        "https://www.booking.com/fourstars/city/nl/tilburg.en-gb.html",
+        "https://www.expedia.com/Tilburg-Hotels-Mercure-Hotel-Tilburg-Centrum.h16946.Hotel-Information",
+        "https://hotels.com/ho180916/mercure-hotel-tilburg-centrum-tilburg-netherlands",
+        "https://www.tripadvisor.com/Hotel_Review-g188586-d231412-Reviews-Mercure_Hotel_Tilburg_Centrum-Tilburg_North_Brabant_Province.html",
+        "https://uk.trip.com/hotels/star4/city/nl/tilburg.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

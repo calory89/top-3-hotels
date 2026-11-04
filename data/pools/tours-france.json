@@ -1,0 +1,109 @@
+{
+  "slug": "tours-france",
+  "city": "Tours",
+  "country": "France",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor pool with sauna and hammam at a 5-star hotel in central Tours, open all year.",
+  "bestReason_es": "Piscina cubierta con sauna y hammam en un hotel de 5 estrellas del centro de Tours, abierta todo el año.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Les Trésorières",
+      "stars": 5,
+      "area": "City Centre",
+      "bookingUrl": "https://www.booking.com/hotel/fr/les-tresorieres.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "plunge"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": "Spa area accessible until 21:00",
+        "seasonal": "Open all year",
+        "extras": [
+          "Sauna",
+          "Hammam",
+          "Fitness centre",
+          "Terrace"
+        ],
+        "access": "Free"
+      },
+      "summary_en": "An indoor pool sits in the spa area with a sauna and hammam, close to the city centre. Guest reviews on Travelmyth mention the pool's size and occasional cold water.",
+      "summary_es": "Una piscina cubierta forma parte del espacio spa, junto a sauna y hammam, cerca del centro de la ciudad. Las reseñas de Travelmyth mencionan que su tamaño es reducido y que a veces el agua está fría.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Tours/Hotels/pool-five_star",
+        "https://www.booking.com/hotel/fr/les-tresorieres.html",
+        "https://lestresorieres.fr-indre-et-loire.fr/",
+        "https://lestresorieres.com-hotel.com/"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Château Belmont Tours by The Crest Collection",
+      "stars": 4,
+      "area": "Near city centre, 2.5-hectare park",
+      "bookingUrl": "https://www.booking.com/hotel/fr/clarion-chateau-belmont.html",
+      "website": "https://www.chateaubelmont.com/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "Adult Zen time 18:00-21:00; children admitted 07:00-18:00",
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Steam room",
+          "Hammam",
+          "Jacuzzi",
+          "Fitness room"
+        ],
+        "access": null
+      },
+      "summary_en": "A heated indoor pool is part of the wellness area, with a sauna, steam room and hammam. The hotel sits inside a 2.5-hectare park near the centre.",
+      "summary_es": "La piscina cubierta climatizada forma parte de la zona de bienestar, con sauna, baño de vapor y hammam. El hotel está dentro de un parque de 2,5 hectáreas cerca del centro.",
+      "sources": [
+        "https://www.booking.com/hotel/fr/clarion-chateau-belmont.html",
+        "https://www.travelmyth.co.uk/Tours/Hotels/pool",
+        "https://www.travelocity.com/Tours-Hotels-Chateau-Belmont-Tours-By-The-Crest-Collection.h185449.Hotel-Information",
+        "https://www.dayuse.com/hotels/france/chateau-belmont-tours-by-the-crest-collection",
+        "https://www.momondo.com/hotels/tours/Chateau-Belmont-Tours-by-The-Crest-Collection.mhd8083.ksp"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Nemea Appart Hotel Quai Victor Tours Centre",
+      "stars": null,
+      "area": "Centre",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Fitness room"
+        ],
+        "access": null
+      },
+      "summary_en": "An indoor pool at an aparthotel in central Tours, described by guests as heated. Some reviews mention it can be colder than expected.",
+      "summary_es": "Piscina cubierta en un aparthotel del centro de Tours, que los huéspedes describen como climatizada. Algunas reseñas indican que a veces está más fría de lo esperado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Tours/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

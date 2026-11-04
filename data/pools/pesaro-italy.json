@@ -1,0 +1,110 @@
+{
+  "slug": "pesaro-italy",
+  "city": "Pesaro",
+  "country": "Italy",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool in the spa with sea views, open all year and free for guests.",
+  "bestReason_es": "Piscina cubierta climatizada en el spa, con vistas al mar, abierta todo el año y gratuita para los huéspedes.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Excelsior Hotel, SPA & Lido - Preferred Hotels & Resorts",
+      "stars": 5,
+      "area": "Lungomare Nazario Sauro (seafront)",
+      "bookingUrl": "https://www.booking.com/hotel/it/excelsior-pesaro.html",
+      "website": "https://www.excelsiorpesaro.it/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Open all year",
+        "extras": [
+          "Hydromassage pool",
+          "Whirlpool",
+          "Sauna",
+          "Turkish bath",
+          "Sea view"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Heated indoor pool in the spa, with sea views and hydromassage waterfalls. It is open all year and free for guests.",
+      "summary_es": "Piscina cubierta climatizada en el spa, con vistas al mar y cascadas de hidromasaje. Está abierta todo el año y es gratuita para los huéspedes.",
+      "sources": [
+        "https://www.booking.com/hotel/it/excelsior-pesaro.html",
+        "https://www.booking.com/hotel/it/excelsior-pesaro.en-gb.html",
+        "https://www.excelsiorpesaro.it/en/wellness-stay-pesaro-in-spa",
+        "https://www.travelmyth.co.uk/Pesaro/Hotels/pool-five_star"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Alexander Museum Palace",
+      "stars": 4,
+      "area": "Viale Trieste (seafront)",
+      "bookingUrl": "https://www.booking.com/hotel/it/alexander-museum-palace.html",
+      "website": "https://www.alexandermuseum.it/en/home_3.html",
+      "pool": {
+        "kind": [
+          "infinity",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": "09:00-22:00",
+        "seasonal": "Summer months",
+        "extras": [
+          "Sun terrace",
+          "Sun loungers",
+          "Pool umbrellas"
+        ],
+        "access": null
+      },
+      "summary_en": "Infinity pool with mosaic tiles, located between the hotel and the beach. It is an outdoor pool used mainly in summer.",
+      "summary_es": "Piscina infinita con mosaico, situada entre el hotel y la playa. Es una piscina al aire libre que funciona sobre todo en verano.",
+      "sources": [
+        "https://www.booking.com/hotel/it/alexander-museum-palace.html",
+        "https://www.travelocity.com/es/Pesaro-Hoteles-Alexander-Museum-Palace-Hotel.h2540371.Informacion-Hotel",
+        "https://www.alexandermuseum.it/en/home_3.html",
+        "https://reserving.com/hotels/europe/italy/marche/pesaro-and-urbino/pesaro/alexander-museum-palace-hotel",
+        "https://www.travelmyth.co.uk/Pesaro/Hotels/pool-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Caravelle",
+      "stars": 3,
+      "area": "Viale Trieste (beachfront)",
+      "bookingUrl": "https://www.booking.com/hotel/it/caravelle-pesaro.html",
+      "website": "https://caravelle.allmarchehotels.com/en/",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Seasonal, dates not published",
+        "extras": [
+          "Sun terrace"
+        ],
+        "access": null
+      },
+      "summary_en": "Seasonal outdoor pool with a sun terrace, a short walk from the beach. Dates and hours are not published.",
+      "summary_es": "Piscina exterior de temporada con solárium, a poca distancia de la playa. Las fechas y los horarios no están publicados.",
+      "sources": [
+        "https://www.booking.com/hotel/it/caravelle-pesaro.html",
+        "https://caravelle.allmarchehotels.com/en/",
+        "https://www.travelmyth.co.uk/Pesaro/Hotels/pool-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

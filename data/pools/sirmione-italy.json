@@ -1,0 +1,110 @@
+{
+  "slug": "sirmione-italy",
+  "city": "Sirmione",
+  "country": "Italy",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Heated outdoor thermal pool that stays open all year, plus an indoor pool and lake access.",
+  "bestReason_es": "Piscina termal exterior climatizada que abre todo el año, además de una piscina interior y acceso al lago.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Grand Hotel Terme Sirmione",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/grand-terme-sirmione.html",
+      "website": "https://www.termedisirmione.com/en/hotel/grand-hotel-terme/",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Water massage features",
+          "Poolside bar",
+          "Lake views"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor thermal pool right by the lake, with water massage features and lake views. Guests report limited pool opening hours.",
+      "summary_es": "Piscina termal exterior junto al lago, con chorros de masaje y vistas al agua. Según los huéspedes, el horario de acceso a la piscina es limitado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Sirmione/Hotels/pool",
+        "https://www.booking.com/fivestars/city/it/sirmione.de.html",
+        "https://www.booking.com/hotel/it/grand-terme-sirmione.html",
+        "https://www.expedia.co.uk/5Star-Sirmione-Hotels.s50-0-d11088.Travel-Guide-Filter-Hotels",
+        "https://www.termedisirmione.com/en/hotel/grand-hotel-terme/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Ocelle Thermae & Spa - Adults Only",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Outdoor thermal pool open all year",
+        "extras": [
+          "Sauna",
+          "Hot tub",
+          "Massage services",
+          "Private beach with jetty"
+        ],
+        "access": "Adults only"
+      },
+      "summary_en": "Indoor and outdoor heated thermal pools, plus a private beach with a jetty on the lake. The hotel is adults only.",
+      "summary_es": "Piscinas termales climatizadas, interior y exterior, y playa privada con embarcadero en el lago. El hotel solo admite adultos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Sirmione/Hotels/pool",
+        "https://www.travelmyth.co.uk/Sirmione/Hotels/pool-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Alfieri Sirmione",
+      "stars": 3,
+      "area": "Colombare di Sirmione",
+      "bookingUrl": "https://www.booking.com/hotel/it/alfieri.html",
+      "website": "https://www.internationalsirmione.com/en/hotel-alfieri-sirmione/",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": false,
+        "hours": null,
+        "seasonal": "March to 31 October",
+        "extras": [
+          "Pool bar",
+          "Lake views"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop pool with lake views and a pool bar. It is seasonal, open from March to 31 October, and unheated.",
+      "summary_es": "Piscina en la azotea con vistas al lago y bar junto a la piscina. Es de temporada, abierta de marzo al 31 de octubre, y no está climatizada.",
+      "sources": [
+        "https://www.booking.com/hotel/it/alfieri.en-gb.html",
+        "https://uk.hotels.com/ho314755/hotel-alfieri-sirmione-italy/",
+        "https://www.hotelssirmione.com/en/property/alfieri.html",
+        "https://www.internationalsirmione.com/en/hotel-alfieri-sirmione/",
+        "https://www.travelmyth.co.uk/Sirmione/Hotels/pool-three_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

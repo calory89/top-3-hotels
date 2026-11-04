@@ -1,0 +1,105 @@
+{
+  "slug": "hamburg-germany",
+  "city": "Hamburg",
+  "country": "Germany",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Rooftop infinity pool with views over Hamburg's waterways, indoor and outdoor sections, heated.",
+  "bestReason_es": "Piscina infinita en la azotea con vistas a las aguas de Hamburgo, con zonas interior y exterior y calefactada.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Fontenay Hamburg",
+      "stars": 5,
+      "area": "Rothenbaum",
+      "bookingUrl": "https://www.booking.com/hotel/de/the-fontenay.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "infinity",
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop spa with an indoor and outdoor pool, including an infinity pool with views over the Alster. A sauna and full-service spa are also available.",
+      "summary_es": "Spa en la azotea con piscina interior y exterior, incluida una piscina infinita con vistas al Alster. También dispone de sauna y spa de servicio completo.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Hamburg/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Hamburg/Hotels/pool",
+        "https://www.booking.com/hotel/de/the-fontenay.html",
+        "https://es.hotels.com/ho1770720/"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Kleinhuis Hotel Mellingburger Schleuse",
+      "stars": 4,
+      "area": "Alstertal",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool with a sauna, in the Alstertal nature reserve. Guest reviews describe the pool and sauna as a pleasant addition to the hotel.",
+      "summary_es": "Piscina interior climatizada con sauna, en la reserva natural de Alstertal. Las opiniones de los huéspedes describen la piscina y la sauna como un complemento agradable.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Hamburg/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Hamburg/Hotels/Kleinhuis-Hotel-Mellingburger-Schleuse_tmid1219589"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Adina Apartment Hotel Hamburg Michel",
+      "stars": null,
+      "area": "Neustadt",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Jacuzzi",
+          "Sauna",
+          "Gym"
+        ],
+        "access": null
+      },
+      "summary_en": "Aparthotel with a heated indoor pool, a jacuzzi and a gym, close to the Planten un Blomen gardens. Guest reviews mention occasional maintenance closures of the wellness area.",
+      "summary_es": "Aparthotel con piscina interior climatizada, jacuzzi y gimnasio, cerca de los jardines Planten un Blomen. Algunas opiniones mencionan cierres ocasionales por mantenimiento del área de bienestar.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Hamburg/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Hamburg/Hotels/Adina-Apartment-Hotel-Hamburg-Michel_tmid87504"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

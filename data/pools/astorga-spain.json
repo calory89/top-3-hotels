@@ -1,0 +1,75 @@
+{
+  "slug": "astorga-spain",
+  "city": "Astorga",
+  "country": "Spain",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor pool inside a spa hotel in central Astorga, with a sauna and hot tub.",
+  "bestReason_es": "Piscina cubierta dentro de un hotel con spa en el centro de Astorga, con sauna y jacuzzi.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "U-Hotel Spa Ciudad de Astorga",
+      "stars": 4,
+      "area": "Centro",
+      "bookingUrl": "https://www.booking.com/hotel/es/spa-ciudad-de-astorga.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Finnish sauna",
+          "Hot tub",
+          "Hydrotherapy shower"
+        ],
+        "access": null
+      },
+      "summary_en": "The indoor pool sits within a spa area that also has a sauna and hot tub. The hotel occupies an Art Nouveau mansion close to the cathedral.",
+      "summary_es": "La piscina cubierta forma parte de una zona spa que también incluye sauna y jacuzzi. El hotel ocupa una mansión modernista a poca distancia de la catedral.",
+      "sources": [
+        "https://www.booking.com/hotel/es/spa-ciudad-de-astorga.html",
+        "https://www.booking.com/fourstars/city/es/astorga.html",
+        "https://www.expedia.com/Astorga-Hotels-Hotel-Spa-Ciudad-De-Astorga-By-Portblue-Boutique.h11957862.Hotel-Information"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Eurostars Vía de la Plata",
+      "stars": 4,
+      "area": "Centro",
+      "bookingUrl": null,
+      "website": "https://www.eurostarshotels.us/eurostars-via-de-la-plata.html",
+      "pool": {
+        "kind": [],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Finnish sauna",
+          "Turkish bath",
+          "Waterfalls and water jets",
+          "Heated loungers"
+        ],
+        "access": "Part of a spa circuit that must be added during booking and scheduled with the hotel"
+      },
+      "summary_en": "A heated pool forms part of the hotel's spa circuit, with jets, waterfalls and air loungers. The circuit also includes a Finnish sauna and a Turkish bath.",
+      "summary_es": "Una piscina climatizada forma parte del circuito spa del hotel, con chorros, cascadas y tumbonas de aire. El circuito incluye también sauna finlandesa y baño turco.",
+      "sources": [
+        "https://www.eurostarshotels.us/eurostars-via-de-la-plata.html",
+        "https://www.booking.com/fourstars/city/es/astorga.html",
+        "https://www.cozycozy.com/us/astorga-hotels"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

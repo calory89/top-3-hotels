@@ -1,0 +1,76 @@
+{
+  "slug": "apeldoorn-netherlands",
+  "city": "Apeldoorn",
+  "country": "Netherlands",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Heated indoor pool on the top floor with views and a sauna, reopened after renovation.",
+  "bestReason_es": "Piscina climatizada cubierta en la última planta, con vistas y sauna, reabierta tras la reforma.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Gastronomique de Echoput",
+      "stars": 5,
+      "area": "Royal forest of Paleis Het Loo",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Wellness area"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool in the wellness area, next to a sauna. Reviews mention maintenance lapses and water that could be warmer.",
+      "summary_es": "Piscina cubierta climatizada en la zona de bienestar, junto a una sauna. Las reseñas mencionan descuidos de mantenimiento y agua que podría estar más caliente.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Apeldoorn/Hotels/pool-five_star",
+        "https://www.booking.com/city/nl/apeldoorn.en-gb.html",
+        "https://nosincontournables.com/en/europe/netherlands/gelderland/apeldoorn/5-star-hotels"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Bilderberg Hotel De Keizerskroon",
+      "stars": 4,
+      "area": "Next to Paleis Het Loo, Koningstraat",
+      "bookingUrl": "https://www.booking.com/hotel/nl/keizerskroon.html",
+      "website": "https://www.bilderberg.nl/en/apeldoorn/hotel-de-keizerskroon/",
+      "pool": {
+        "kind": [
+          "indoor",
+          "rooftop"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "Open until 23:00",
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Views over the surroundings"
+        ],
+        "access": "For hotel guests"
+      },
+      "summary_en": "Heated indoor pool on the top floor with views and a sauna. Reviewers call it large, and the official site says it is open again after renovation.",
+      "summary_es": "Piscina cubierta climatizada en la última planta, con vistas y sauna. Los huéspedes la describen como grande, y la web oficial indica que vuelve a estar abierta tras la reforma.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Apeldoorn/Hotels/pool-four_star",
+        "https://www.bilderberg.nl/en/apeldoorn/hotel-de-keizerskroon/",
+        "https://www.booking.com/hotel/nl/keizerskroon.en-gb.html",
+        "https://www.trivago.ie/en-IE/oar/bilderberg-hotel-de-keizerskroon-apeldoorn?search=100-42299"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "slug": "boucherville-canada",
+  "city": "Boucherville",
+  "country": "Canada",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool with a jetted hot tub, sauna and Norwegian bath, singled out in guest reviews.",
+  "bestReason_es": "Piscina cubierta climatizada con jacuzzi de hidromasaje, sauna y baño nórdico, citada en reseñas de huéspedes.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hôtel Mortagne",
+      "stars": 4,
+      "area": "Boucherville business district",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Jacuzzi",
+          "Sauna",
+          "Norwegian bath"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool next to a jetted hot tub, sauna and Norwegian bath. Guest reviews single out the indoor pool.",
+      "summary_es": "Piscina cubierta climatizada junto a un jacuzzi de hidromasaje, sauna y baño nórdico. Las reseñas de huéspedes destacan la piscina interior.",
+      "sources": [
+        "https://mortagne.quebechotels.info/en/",
+        "https://mortagne.hotelsofquebec.com/en/",
+        "https://www.momondo.com/hotels/boucherville/Hotel-Mortagne.mhd47994.ksp",
+        "https://www.kayak.com/Boucherville-Hotels-Hotel-Mortagne.47994.ksp",
+        "https://www.tripadvisor.com/Hotel_Review-g182198-d310978-Reviews-Hotel_Mortagne-Boucherville_Quebec.html",
+        "https://www.trivago.ca/en-CA/odr/hotels-boucherville-canada?search=200-52660"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Imperia Hôtel et Suites Boucherville",
+      "stars": 4,
+      "area": "Boucherville",
+      "bookingUrl": "https://www.booking.com/hotel/ca/imperia-et-suites-boucherville.html",
+      "website": "https://imperiahotel.com/boucherville/en/home/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Steam room",
+          "Fitness centre"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Heated indoor pool with a sauna, steam room and fitness centre. The hotel lists pool access as free.",
+      "summary_es": "Piscina cubierta climatizada con sauna, baño de vapor y gimnasio. El hotel indica que el acceso a la piscina es gratuito.",
+      "sources": [
+        "https://imperia.quebechotels.info/en/",
+        "https://imperiahotel.com/boucherville/en/home/",
+        "https://imperiahotel.com/boucherville/en/chambres/apartment/",
+        "https://www.booking.com/hotel/ca/imperia-et-suites-boucherville.html",
+        "https://www.trivago.ca/en-CA/odr/hotels-boucherville-canada?search=200-52660"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hôtel WelcomInns",
+      "stars": 3,
+      "area": "Boucherville",
+      "bookingUrl": "https://www.booking.com/hotel/ca/welcominns-montreal-quebec.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Jacuzzi"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool with a sauna and hot tub at a 3-star property. Guests describe the pool area as clean and the water as warm.",
+      "summary_es": "Piscina cubierta climatizada con sauna y jacuzzi, en un hotel de 3 estrellas. Los huéspedes describen la zona de piscina como limpia y el agua como templada.",
+      "sources": [
+        "https://welcominns.hotelsofquebec.com/en/",
+        "https://www.quebecvacances.com/en/lodging/hotel-welcominns-montreal-boucherville",
+        "https://www.booking.com/hotel/ca/welcominns-montreal-quebec.html",
+        "https://www.trivago.ca/en-CA/odr/hotels-boucherville-canada?search=200-52660"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

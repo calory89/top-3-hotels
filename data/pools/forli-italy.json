@@ -1,0 +1,50 @@
+{
+  "slug": "forli-italy",
+  "city": "Forlì",
+  "country": "Italy",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Rooftop pool with hill views, usable in summer, with a hot tub and wellness area nearby.",
+  "bestReason_es": "Piscina en la azotea con vistas a las colinas, disponible en verano, con jacuzzi y zona de bienestar cercana.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Grand Hotel Forlì",
+      "stars": 4,
+      "area": "Via Del Partigiano, outside the historic centre",
+      "bookingUrl": "https://www.booking.com/hotel/it/grand-forli.html",
+      "website": "https://www.grandhotelforli.com/",
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": "10:00-23:00",
+        "seasonal": "June to September",
+        "extras": [
+          "Hot tub",
+          "Pool bar",
+          "Sun loungers and umbrellas",
+          "Wellness centre with sauna and steam room"
+        ],
+        "access": "Booking.com lists free pool access; Super.com says a facilities fee applies to pool use"
+      },
+      "summary_en": "The rooftop pool covers 204 square metres and overlooks the hills around Forlì. Sun loungers, umbrellas and a hot tub are available for guests.",
+      "summary_es": "La piscina de la azotea ocupa 204 metros cuadrados y da a las colinas de los alrededores de Forlì. Los huéspedes disponen de tumbonas, sombrillas y jacuzzi.",
+      "sources": [
+        "https://www.booking.com/hotel/it/grand-forli.html",
+        "https://www.super.com/travel/hotels/grand-hotel-forli-forli/LlM4o3pW",
+        "https://www.zenhotels.com/hotel/en-us/italy/forli/mid7806285/grand_hotel_forli/",
+        "https://grand-1.emiliaromagnahotels.com/en/",
+        "https://in.trip.com/hotels/forli-hotel-detail-3150046/grand-hotel-forl/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

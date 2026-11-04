@@ -1,0 +1,109 @@
+{
+  "slug": "falmouth-unitedkingdom",
+  "city": "Falmouth",
+  "country": "United Kingdom",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated 17 m pool with hydrotherapy pool and sauna, open seven days a week.",
+  "bestReason_es": "Piscina cubierta climatizada de 17 m, con piscina de hidroterapia y sauna, abierta siete días a la semana.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "St Michaels Resort",
+      "stars": 4,
+      "area": "Gyllyngvase Beach",
+      "bookingUrl": "https://www.booking.com/hotel/gb/stmichaels.html",
+      "website": "https://stmichaelsresort.com/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": 17,
+        "heated": true,
+        "hours": "Early morning to late evening, seven days a week",
+        "seasonal": null,
+        "extras": [
+          "Hydrotherapy pool",
+          "Sauna",
+          "Steam room",
+          "Outdoor hot tub",
+          "Poolside day beds"
+        ],
+        "access": "Complimentary for guests"
+      },
+      "summary_en": "Indoor heated 17 m pool, heated to 30 °C, with a separate hydrotherapy pool. Some reviewers say it gets busy during family swim times.",
+      "summary_es": "Piscina cubierta climatizada de 17 m, a 30 °C, con una piscina de hidroterapia independiente. Algunos clientes indican que se llena en los horarios de natación familiar.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Falmouth/Hotels/pool",
+        "https://www.travelmyth.co.uk/Falmouth/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/gb/stmichaels.html",
+        "https://stmichaelsresort.com/stay/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "The Royal Duchy Hotel",
+      "stars": 4,
+      "area": "Falmouth",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "07:00-21:00",
+        "seasonal": null,
+        "extras": [
+          "Children's paddle pool",
+          "Cedar sauna",
+          "Heated ceramic beds",
+          "Poolside loungers"
+        ],
+        "access": "For hotel guests"
+      },
+      "summary_en": "Indoor heated pool at 32 °C, open daily from 7am to 9pm, with a children's paddle pool. Some guests find it a little small.",
+      "summary_es": "Piscina cubierta climatizada a 32 °C, abierta a diario de 7:00 a 21:00, con piscina infantil de chapoteo. Algunos huéspedes la encuentran un poco pequeña.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Falmouth/Hotels/pool",
+        "https://www.travelmyth.co.uk/Falmouth/Hotels/pool-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Penmere Manor Hotel",
+      "stars": 3,
+      "area": "Penmere",
+      "bookingUrl": "https://www.booking.com/hotel/gb/penmere-manor.html",
+      "website": "https://www.penmeremanorhotel.co.uk/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "07:00-21:00 (leisure club)",
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Gym"
+        ],
+        "access": "Hotel guests and club members only"
+      },
+      "summary_en": "Indoor heated pool that guests praise for its size and cleanliness. Access is limited to hotel guests and club members.",
+      "summary_es": "Piscina cubierta climatizada que los huéspedes valoran por su tamaño y limpieza. El acceso está limitado a huéspedes del hotel y socios del club.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Falmouth/Hotels/pool-three_star",
+        "https://www.falmouth.co.uk/accommodation/penmere-manor-hotel/",
+        "https://uk.hotels.com/ho1168384/penmere-manor-hotel-falmouth-united-kingdom",
+        "https://www.booking.com/hotel/gb/penmere-manor.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

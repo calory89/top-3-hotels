@@ -1,0 +1,108 @@
+{
+  "slug": "kyoto-japan",
+  "city": "Kyoto",
+  "country": "Japan",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "A 20 m indoor pool with two whirlpools, set within a 5-star hotel's spa area.",
+  "bestReason_es": "Piscina cubierta de 20 m con dos jacuzzis, dentro del área spa de un hotel de 5 estrellas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Four Seasons Hotel Kyoto",
+      "stars": 5,
+      "area": "Higashiyama-ku",
+      "bookingUrl": "https://www.booking.com/hotel/jp/four-seasons-kyoto.html",
+      "website": "https://www.fourseasons.com/kyoto/",
+      "pool": {
+        "kind": [
+          "indoor",
+          "lap"
+        ],
+        "lengthM": 20,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Two whirlpools",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "A 20 m indoor pool with two whirlpools. Spa facilities include a sauna and a Jacuzzi.",
+      "summary_es": "Piscina cubierta de 20 m con dos jacuzzis. El spa cuenta con sauna y jacuzzi.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Kyoto/Hotels/pool",
+        "https://www.travelmyth.co.uk/Kyoto/Hotels/pool-five_star",
+        "https://www.booking.com/hotel/jp/four-seasons-kyoto.html",
+        "https://www.travelocity.com/es/Kyoto-Hoteles-Four-Seasons-Hotel-Kyoto.h15408559.Informacion-Hotel",
+        "https://four-seasons-kyoto.hotels-in-kyoto.com/en/"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Ryokan Nenrinbo",
+      "stars": 4,
+      "area": "Kita-ku",
+      "bookingUrl": "https://www.booking.com/hotel/jp/nenrinbo.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Summer only (July 12 to August 31 in 2025)",
+        "extras": [
+          "Children's pool",
+          "Garden setting"
+        ],
+        "access": null
+      },
+      "summary_en": "Seasonal outdoor pool that opens in summer, set in the ryokan's garden grounds. Guest reviews mention the pool and its views.",
+      "summary_es": "Piscina exterior de temporada que abre en verano, situada en los jardines del ryokan. Las opiniones de huéspedes mencionan la piscina y sus vistas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Kyoto/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/jp/nenrinbo.html",
+        "https://www.travelocity.com/Kyoto-Hotels-Ryokan-Nenrinbo.h5128934.Hotel-Information",
+        "https://www.hotels-of-kyoto.com/en/property/ryokan-nenrinbo.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Rhino Hotel Kyoto",
+      "stars": 3,
+      "area": "Ukyo-ku",
+      "bookingUrl": "https://www.booking.com/hotel/jp/rhino-kyoto.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Lap lanes",
+          "Sauna"
+        ],
+        "access": "A guest comment on the hotel's site says the pool costs extra"
+      },
+      "summary_en": "Indoor pool with lap lanes in a 3-star hotel. A Travelmyth reviewer describes the pool as well maintained.",
+      "summary_es": "Piscina cubierta con calles para nadar en un hotel de 3 estrellas. Una reseña en Travelmyth describe la piscina como bien mantenida.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Kyoto/Hotels/pool-three_star",
+        "https://rhino.hotel-kyoto.com/",
+        "https://rhino.hotels-in-kyoto.com/en/",
+        "https://www.booking.com/hotel/jp/rhino-kyoto.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

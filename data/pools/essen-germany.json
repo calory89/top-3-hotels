@@ -1,0 +1,82 @@
+{
+  "slug": "essen-germany",
+  "city": "Essen",
+  "country": "Germany",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated pool of 18 x 7 m in a 450 m² wellness area, free for hotel guests.",
+  "bestReason_es": "Piscina cubierta climatizada de 18 x 7 m en un área de bienestar de 450 m², gratuita para los huéspedes del hotel.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Bredeney",
+      "stars": 4,
+      "area": "Bredeney",
+      "bookingUrl": null,
+      "website": "https://hotel-bredeney.de/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": 18,
+        "heated": true,
+        "hours": "06:30-21:30",
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Steam bath",
+          "Counter-current system"
+        ],
+        "access": "Free for hotel guests"
+      },
+      "summary_en": "The indoor pool measures 18 x 7 m and is kept at 26 °C. It sits in a 450 m² wellness area with a Finnish sauna and a steam bath.",
+      "summary_es": "La piscina cubierta mide 18 x 7 m y se mantiene a 26 °C. Forma parte de un área de bienestar de 450 m² con sauna finlandesa y baño de vapor.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Essen/Hotels/pool",
+        "https://www.travelmyth.co.uk/Essen/Hotels/pool-four_star",
+        "https://hotel-bredeney.de/wellness/",
+        "https://www.hrs.com/en/hotel/33",
+        "https://www.priceline.com/hotel-deals/en-us/P5000491312/H1761205/hotel-bredeney.ssp",
+        "https://www.google.de/travel/hotels/entity/CgsIzo3vl8z_kJzHARAB"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Mintrops Land Hotel Burgaltendorf",
+      "stars": 4,
+      "area": "Burgaltendorf",
+      "bookingUrl": "https://www.booking.com/hotel/de/mintropslandhotelburgaltendorf.html",
+      "website": "https://mintrops-landhotel.de/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Hydrojet",
+          "Children's play area"
+        ],
+        "access": null
+      },
+      "summary_en": "A heated indoor pool sits beside a sauna and a hydrojet, and robes and towels are included. Reviewers describe the pool as fairly small.",
+      "summary_es": "Una piscina cubierta climatizada se ubica junto a una sauna y un hidromasaje, e incluye albornoces y toallas. Según los comentarios, la piscina es bastante pequeña.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Essen/Hotels/pool",
+        "https://www.travelmyth.co.uk/Essen/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/de/mintropslandhotelburgaltendorf.html",
+        "https://www.booking.com/fourstars/city/de/essen.en-gb.html",
+        "https://www.trivago.com/en-US/odr/hotels-essen-germany?search=200-6634",
+        "https://www.hrs.com/en/hotel/mintrops-land-hotel/a-20636"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "slug": "xian-china",
+  "city": "Xi’an",
+  "country": "China",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor infinity pool with city views, free for guests.",
+  "bestReason_es": "Piscina infinita cubierta y climatizada con vistas a la ciudad, gratuita para huéspedes.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "JW Marriott Hotel Xi'an",
+      "stars": 5,
+      "area": "Weiyang",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "infinity"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "City views"
+        ],
+        "access": "Complimentary indoor heated infinity pool for guests"
+      },
+      "summary_en": "Heated indoor infinity pool with views, included for guests. The hotel is rated 5-star.",
+      "summary_es": "Piscina infinita cubierta y climatizada con vistas, incluida para los huéspedes. El hotel tiene 5 estrellas.",
+      "sources": [
+        "https://us.trip.com/hotels/swimming-pool/city/CN/xi-an.html",
+        "https://www.expedia.com/5Star-Xian-Hotels.s50-0-d3163.Travel-Guide-Filter-Hotels",
+        "https://www.kayak.com/Xi-an-Hotels_5-stars.Hfs.35600.hotel.ksp"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Chateau Star River Xian",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Turkish bath",
+          "Spa and wellness centre",
+          "Garden area"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor and outdoor swimming pools, plus a sauna and Turkish bath. The hotel is rated 4-star.",
+      "summary_es": "Piscinas cubierta y al aire libre, además de sauna y baño turco. El hotel tiene 4 estrellas.",
+      "sources": [
+        "https://www.tophotelsxian.com/en/property/chateau-star-river-xian.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Grand Goodworld Hotel",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Indoor swimming pool at a 3-star hotel in Xi'an.",
+      "summary_es": "Piscina cubierta en un hotel de 3 estrellas en Xi'an.",
+      "sources": [
+        "https://www.travelmyth.com/Xi-an/Hotels/three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

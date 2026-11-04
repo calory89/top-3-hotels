@@ -1,0 +1,104 @@
+{
+  "slug": "toronto-canada",
+  "city": "Toronto",
+  "country": "Canada",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Rooftop pool with lake views, heated and open year round.",
+  "bestReason_es": "Piscina en la azotea con vistas al lago, climatizada y abierta todo el año.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel X Toronto, a Destination by Hyatt Hotel",
+      "stars": 5,
+      "area": "Exhibition Place",
+      "bookingUrl": null,
+      "website": "https://www.hotelxtoronto.com/",
+      "pool": {
+        "kind": [
+          "rooftop",
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Year round",
+        "extras": [
+          "Panoramic city and lake views",
+          "Pool bar"
+        ],
+        "access": "Hotel guests; timed reservations during busier periods"
+      },
+      "summary_en": "Rooftop indoor-outdoor pool with city and lake views, heated and open year round. Guests may need to book a timed slot, and the pool use is limited to two hours.",
+      "summary_es": "Piscina en la azotea, interior y exterior, con vistas a la ciudad y al lago, climatizada y abierta todo el año. Puede ser necesario reservar un turno y el uso está limitado a dos horas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Toronto/Hotels/pool",
+        "https://www.travelmyth.co.uk/Toronto/Hotels/pool-five_star",
+        "https://www.google.com/travel/hotels/entity/CgoIpvudg7O6iugjEAE",
+        "https://www.hotelxtoronto.com/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "InterContinental Toronto Centre by IHG",
+      "stars": 4,
+      "area": "Financial District, downtown",
+      "bookingUrl": "https://www.booking.com/hotel/ca/inter-continental-toronto-centre.html",
+      "website": "https://www.ihg.com/intercontinental/hotels/us/en/toronto/yyztc/hoteldetail",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Whirlpool",
+          "Children's area"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor heated saltwater pool with a whirlpool and a children's area. Guest reviews are mixed, with some describing it as small and crowded.",
+      "summary_es": "Piscina interior climatizada de agua salada, con jacuzzi y zona infantil. Las opiniones de los huéspedes son dispares, y algunos la describen como pequeña y llena de gente.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Toronto/Hotels/pool",
+        "https://www.travelmyth.co.uk/Toronto/Hotels/pool-four_star",
+        "https://www.ihg.com/intercontinental/hotels/us/en/toronto/yyztc/hoteldetail",
+        "https://www.booking.com/hotel/ca/inter-continental-toronto-centre.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Holiday Inn Toronto Downtown Centre by IHG",
+      "stars": 3,
+      "area": "Downtown",
+      "bookingUrl": "https://www.booking.com/hotel/ca/days-inn-toronto-downtown.html",
+      "website": "https://www.ihg.com/holidayinn/hotels/us/en/toronto/yyzct/hoteldetail",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool in downtown Toronto. Some guests report maintenance problems and occasional closures.",
+      "summary_es": "Piscina interior climatizada en el centro de Toronto. Algunos huéspedes mencionan problemas de mantenimiento y cierres ocasionales.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Toronto/Hotels/pool-three_star",
+        "https://www.booking.com/hotel/ca/days-inn-toronto-downtown.html",
+        "https://holiday-inn-toronto-downtown-centre.hotelstorontoontario.com/en/"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

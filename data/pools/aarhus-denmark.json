@@ -1,0 +1,74 @@
+{
+  "slug": "aarhus-denmark",
+  "city": "Aarhus",
+  "country": "Denmark",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor pool with a sauna and steam room, in a seafront hotel with direct beach access.",
+  "bestReason_es": "Piscina cubierta con sauna y baño de vapor, en un hotel junto al mar con acceso directo a la playa.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Marselis",
+      "stars": 4,
+      "area": "Aarhus C",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Steam room",
+          "Fitness center"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool next to a sauna and steam room, at a hotel on the coast with direct beach access. Guest reviews call the water cold and the pool small.",
+      "summary_es": "Piscina cubierta junto a una sauna y un baño de vapor, en un hotel en la costa con acceso directo a la playa. Las opiniones de los huéspedes describen el agua como fría y la piscina como pequeña.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Aarhus/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Aarhus/Hotels/pool",
+        "https://www.hotels.com/ho200505/helnan-marselis-hotel-aarhus-denmark/",
+        "https://us.trip.com/hotels/aarhus-c-hotel-detail-3923811/helnan-marselis-hotel/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Belle Guldsmeden",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Listed with an indoor pool and a spa. Sources give no details on pool size, hours or access.",
+      "summary_es": "Figura con piscina cubierta y spa. Las fuentes no ofrecen datos sobre el tamaño de la piscina, el horario ni el acceso.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Aarhus/Hotels/pool-four_star",
+        "https://za.hotels.com/ho4076233248/"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "slug": "dalian-china",
+  "city": "Dalian",
+  "country": "China",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor pool of about 25 m at a five-star hotel, with spa and steam facilities.",
+  "bestReason_es": "Piscina cubierta de unos 25 m en un hotel de cinco estrellas, con spa y zona de vapor.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Four Seasons Hotel Dalian",
+      "stars": 5,
+      "area": "Zhongshan District",
+      "bookingUrl": "https://www.booking.com/hotel/cn/four-seasons-dalian.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": 25,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa",
+          "Steam room",
+          "Open-air bath"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool of about 25 m, with spa and steam facilities. The hotel sits in Zhongshan District.",
+      "summary_es": "Piscina cubierta de unos 25 m, con spa y zona de vapor. El hotel está en el distrito de Zhongshan.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Dalian/Hotels/pool",
+        "https://www.trivago.com/en-US/odr/hotels-dalian-china?search=200-31519",
+        "https://www.booking.com/hotel/cn/four-seasons-dalian.html",
+        "https://true5stars.com/hotels/four-seasons-hotel-dalian"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Inn Fine Hotel",
+      "stars": 4,
+      "area": "Jinma Road",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Has both an indoor and an outdoor pool, plus sauna and spa facilities. Located on Jinma Road.",
+      "summary_es": "Cuenta con piscina cubierta y piscina al aire libre, además de sauna y spa. Situado en la calle Jinma.",
+      "sources": [
+        "https://www.super.com/travel/hotels/inn-fine-hotel-dalian/MjKB7ZlO",
+        "https://www.trivago.com/en-US/odr/hotels-dalian-china?search=200-31519"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Crowne Plaza Dalian Xinghai by IHG",
+      "stars": 3,
+      "area": "Xinghai",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Indoor swimming pool in a high-rise hotel with sea and mountain views.",
+      "summary_es": "Piscina cubierta en un hotel de gran altura con vistas al mar y a la montaña.",
+      "sources": [
+        "https://www.trivago.com/en-US/odr/hotels-dalian-china?search=200-31519"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "slug": "viterbo-italy",
+  "city": "Viterbo",
+  "country": "Italy",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor and outdoor pools with thermal water in a garden setting, open to guests.",
+  "bestReason_es": "Piscinas interiores y exteriores con agua termal en un jardín, abiertas a los huéspedes.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Salus Terme - Adults Only",
+      "stars": 4,
+      "area": "Strada Tuscanese, outside the centre",
+      "bookingUrl": "https://www.booking.com/hotel/it/grand-salus-e-delle-terme-pianeta-benessere.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool bar",
+          "Hot tub",
+          "Sauna",
+          "Thermal baths"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor and outdoor pools with thermal and saline water, set in a garden. The indoor/outdoor thermal pool is closed on Thursdays and in June.",
+      "summary_es": "Piscinas interiores y exteriores con agua termal y salina, en un jardín. La piscina termal interior/exterior cierra los jueves y en junio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Viterbo/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Viterbo/Hotels/pool",
+        "https://www.travelmyth.co.uk/Viterbo/Hotels/pool-five_star",
+        "https://www.booking.com/fourstars/city/it/viterbo.html",
+        "https://www.booking.com/hotel/it/grand-salus-e-delle-terme-pianeta-benessere.html",
+        "https://www.hotels.com/ho415490/hotel-salus-terme-viterbo-italy/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Niccolo' V - Terme dei Papi",
+      "stars": 4,
+      "area": "Terme dei Papi",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Thermal pool",
+          "Outdoor hot tub",
+          "Pool staff"
+        ],
+        "access": "Outdoor pool costs a small daily fee"
+      },
+      "summary_en": "Large thermal pool with sulfur-rich water, plus a heated outdoor pool and hot tub. Guests reach the pools directly from their rooms.",
+      "summary_es": "Gran piscina termal con agua sulfurosa, además de una piscina exterior climatizada y un jacuzzi. Los huéspedes llegan a las piscinas directamente desde sus habitaciones.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Viterbo/Hotels/pool",
+        "https://www.travelmyth.co.uk/Viterbo/Hotels/pool-four_star",
+        "https://www.booking.com/fourstars/city/it/viterbo.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Il Viterbino Struttura convenzionata con impianti termali",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with heated, indoor and outdoor pools, linked to thermal facilities. Pool details were not confirmed beyond these listed features.",
+      "summary_es": "Figura con piscinas climatizada, interior y exterior, vinculada a instalaciones termales. No se han confirmado más detalles de la piscina más allá de estas características.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Viterbo/Hotels/pool-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

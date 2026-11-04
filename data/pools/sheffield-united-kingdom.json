@@ -1,0 +1,83 @@
+{
+  "slug": "sheffield-united-kingdom",
+  "city": "Sheffield",
+  "country": "United Kingdom",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool with a sauna, steam room and spa, at a 4-star riverside hotel in Victoria Quays.",
+  "bestReason_es": "Piscina interior climatizada con sauna, baño de vapor y spa, en un hotel de 4 estrellas junto al río en Victoria Quays.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Sandman Signature Sheffield Quays Hotel",
+      "stars": 4,
+      "area": "Victoria Quays, riverside",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Steam room",
+          "Spa",
+          "Gym"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool in a leisure area with a sauna, steam room and spa. The hotel sits on the Victoria Quays waterfront.",
+      "summary_es": "Piscina interior climatizada en una zona de bienestar, con sauna, baño de vapor y spa. El hotel está junto al paseo fluvial de Victoria Quays.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Sheffield/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Sheffield/Hotels/pool",
+        "https://www.priceline.com/hotel-deals/en-us/P3000035869/H2729405/sandman-signature-sheffield-quays-hotel.ssp",
+        "https://sandman-signature-quays.yorkshirehotel.net/en/",
+        "https://bestwesternquays.sheffielduhotel.com/en/",
+        "https://us.trip.com/hotels/sheffield-hotel-detail-58106211/sandman-signature-sheffield-quays-hotel/",
+        "https://www.expedia.co.uk/Sheffield-Hotels-The-Quays-Hotel-Sheffield.h46197620.Hotel-Information"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "voco Sheffield by IHG",
+      "stars": 4,
+      "area": "City Centre",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool lap lanes",
+          "Spa",
+          "Sauna",
+          "Steam room"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool with lap lanes, plus a spa with a sauna and steam room in the city centre. Some guest reviews mention the water can feel cool.",
+      "summary_es": "Piscina interior con calles para nadar, además de un spa con sauna y baño de vapor en el centro de la ciudad. Algunas reseñas de huéspedes indican que el agua puede resultar fría.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Sheffield/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Sheffield/Hotels/pool",
+        "https://www.google.com/travel/hotels/sheffield-hotels",
+        "https://ca.trip.com/hotels/star4/city/gb/sheffield.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

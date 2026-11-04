@@ -1,0 +1,108 @@
+{
+  "slug": "southampton-united-kingdom",
+  "city": "Southampton",
+  "country": "United Kingdom",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool with spa, sauna and jacuzzi at a 5-star hotel beside the Southampton waterfront.",
+  "bestReason_es": "Piscina cubierta climatizada con spa, sauna y jacuzzi en un hotel de 5 estrellas junto al puerto de Southampton.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Harbour Hotel & Spa Southampton",
+      "stars": 5,
+      "area": "Ocean Village",
+      "bookingUrl": null,
+      "website": "http://www.harbourhotels.co.uk/southampton",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Jacuzzi",
+          "Sauna",
+          "Steam room",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool at a 5-star hotel on the waterfront, with a spa, sauna, steam room and jacuzzi. Guests praise the view over the docks, though some found the pool small or cold, and Expedia lists the pool as unavailable from 16 to 27 November 2026.",
+      "summary_es": "Piscina cubierta climatizada en un hotel de 5 estrellas junto al agua, con spa, sauna, baño de vapor y jacuzzi. Los huéspedes destacan las vistas a los muelles, aunque algunos la encontraron pequeña o fría, y Expedia indica que la piscina no estará disponible del 16 al 27 de noviembre de 2026.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Southampton/Hotels/pool",
+        "https://harbour-spa.southampton-hotels.co.uk/en/",
+        "https://www.momondo.com/hotels/southampton/Southampton-Harbour-Hotel.mhd3091228.ksp",
+        "https://www.booking.com/fivestars/city/gb/southampton.html",
+        "https://www.expedia.co.uk/Southampton-Hotels-Southampton-Harbour-Hotel.h19504324.Hotel-Information"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Leonardo Royal Southampton Grand Harbour",
+      "stars": 4,
+      "area": "Waterfront",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Jacuzzi",
+          "Spa"
+        ],
+        "access": "Free for hotel guests; children under 17 not allowed"
+      },
+      "summary_en": "Indoor heated pool at a 4-star waterfront hotel with sea views, a spa and a jacuzzi. Reviews are mixed, with some guests finding the pool small, dated or cold and others calling it warm and a welcome extra.",
+      "summary_es": "Piscina cubierta climatizada en un hotel de 4 estrellas frente al mar, con spa y jacuzzi. Las opiniones son variadas: algunos la consideran pequeña, antigua o fría, y otros la describen como cálida y un buen añadido.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Southampton/Hotels/pool",
+        "https://www.travelmyth.co.uk/Southampton/Hotels/pool-four_star",
+        "https://nosincontournables.com/en/europe/united-kingdom/hampshire/southampton/hotels-with-swimming-pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Best Western Chilworth Manor Hotel",
+      "stars": 3,
+      "area": "Chilworth",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub",
+          "Sauna",
+          "Steam room",
+          "Garden"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool with a hot tub, sauna and steam room in the grounds of a 3-star manor hotel. Guests praise the pool, though some mention its size and cleanliness.",
+      "summary_es": "Piscina cubierta con jacuzzi, sauna y baño de vapor en los jardines de un hotel de 3 estrellas en una antigua casa señorial. Los huéspedes elogian la piscina, aunque algunos comentan su tamaño y su limpieza.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Southampton/Hotels/pool",
+        "https://www.travelmyth.co.uk/Southampton/Hotels/pool-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

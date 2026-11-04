@@ -1,0 +1,95 @@
+{
+  "slug": "new-delhi-india",
+  "city": "New Delhi",
+  "country": "India",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Rooftop and infinity pools with city views, and a heated pool among its options.",
+  "bestReason_es": "Piscinas en la azotea y de borde infinito con vistas a la ciudad, y una piscina climatizada entre sus opciones.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Leela Palace New Delhi",
+      "stars": 5,
+      "area": "Diplomatic area",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "infinity",
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Panoramic views of Delhi from the rooftop pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop, infinity and outdoor pools, with a heated pool and panoramic city views, according to guest reviews. Listed as a 5-star hotel.",
+      "summary_es": "Piscinas en la azotea, de borde infinito y al aire libre, con una piscina climatizada y vistas panorámicas de la ciudad, según las reseñas de huéspedes. Figura como hotel de 5 estrellas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/New-Delhi/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/New-Delhi/Hotels/pool",
+        "https://www.booking.com/fivestars/city/in/new-delhi.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hilton Garden Inn New Delhi/Saket",
+      "stars": 4,
+      "area": "Saket",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Rooftop pool that guests describe as a quiet place to relax, though reviews mention occasional maintenance closures.",
+      "summary_es": "Piscina en la azotea que los huéspedes describen como un lugar tranquilo, aunque las reseñas mencionan cierres ocasionales por mantenimiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/New-Delhi/Hotels/pool-four_star",
+        "https://www.hotelscombined.in/Place/New-Delhi-4-Star-Hotels.4sr.32821.ksp"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Green Lotus Airport Hotel",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Indoor pool listed for this 3-star hotel. No guest reviews about the pool were found.",
+      "summary_es": "Piscina cubierta de este hotel de 3 estrellas. No se encontraron reseñas de huéspedes sobre la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/New-Delhi/Hotels/pool-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

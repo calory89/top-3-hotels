@@ -1,0 +1,101 @@
+{
+  "slug": "livorno-italy",
+  "city": "Livorno",
+  "country": "Italy",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Heated indoor pool open 24/7 with sauna and hot tub, praised by guests for its cleanliness.",
+  "bestReason_es": "Piscina cubierta climatizada abierta las 24 horas, con sauna y jacuzzi, bien valorada por los huéspedes por su limpieza.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "GH Palazzo Suite & SPA",
+      "stars": 5,
+      "area": "Terrazza Mascagni",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "infinity"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Panoramic sea views",
+          "Rooftop bar",
+          "Spa with indoor pool, sauna and hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Small rooftop pool with sea views, plus an infinity pool and a rooftop bar. Guests describe it as small and sometimes crowded.",
+      "summary_es": "Piscina pequeña en la azotea con vistas al mar, además de una piscina infinita y un bar en la azotea. Según los huéspedes, es reducida y a veces está llena de gente.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Livorno/Hotels/pool-five_star",
+        "https://www.booking.com/fivestars/region/it/livorno.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Villa Liburnia",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Bed and breakfast in Livorno listed with an outdoor pool. No guest reviews of the pool were found.",
+      "summary_es": "Bed and breakfast en Livorno con piscina exterior. No se encontraron opiniones de huéspedes sobre la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Livorno/Hotels/pool-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Agave in Città",
+      "stars": 3,
+      "area": "Venezia Nuova",
+      "bookingUrl": null,
+      "website": "https://www.agaveflowers.it/location/agave-in-citta/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "24/7",
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Hot tub",
+          "Sun loungers",
+          "Shallow area for children"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Heated indoor pool open 24/7, with a sauna, hot tub and loungers at no extra cost. Guests often praise the pool's cleanliness.",
+      "summary_es": "Piscina cubierta climatizada abierta las 24 horas, con sauna, jacuzzi y tumbonas sin coste adicional. Los huéspedes destacan la limpieza de la piscina.",
+      "sources": [
+        "https://www.agaveflowers.it/location/agave-in-citta/",
+        "https://www.travelmyth.co.uk/Livorno/Hotels/pool",
+        "https://www.trivago.com/en-US/oar/hotel-agave-in-citt%C3%A0-livorno?search=100-10586334"
+      ],
+      "confidence": "high",
+      "photo": null
+    }
+  }
+}

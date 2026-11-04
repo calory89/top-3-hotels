@@ -1,0 +1,113 @@
+{
+  "slug": "atlixco-mexico",
+  "city": "Atlixco",
+  "country": "Mexico",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated and outdoor pools with hot tubs and a sauna, set in a garden.",
+  "bestReason_es": "Piscinas climatizada y al aire libre, con jacuzzis y sauna, en un jardín.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Boutique La Rioja",
+      "stars": 5,
+      "area": "Val de Cristo",
+      "bookingUrl": "https://www.booking.com/hotel/mx/boutique-la-rioja-atlixco.html",
+      "website": "https://www.lariojahb.com.mx/",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tubs",
+          "Sauna",
+          "Pool bar",
+          "Garden"
+        ],
+        "access": null
+      },
+      "summary_en": "A heated pool and an outdoor pool, with two hot tubs and a sauna. The pool bar sits beside the grounds.",
+      "summary_es": "Cuenta con una piscina climatizada y otra al aire libre, además de dos jacuzzis y sauna. Hay un bar junto a la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Atlixco/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Atlixco/Hotels/pool",
+        "https://www.booking.com/fivestars/city/mx/atlixco.html",
+        "https://boutique-la-rioja.puebla-todos-los-hoteles.com/en/",
+        "https://www.hotels.com/ho1254927008/hotel-boutique-la-rioja-atlixco-mexico/",
+        "https://www.booking.com/hotel/mx/boutique-la-rioja-atlixco.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "La Aldea Hotel & Spa",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub",
+          "Two poolside bars",
+          "Spa with temazcal",
+          "Extensive garden"
+        ],
+        "access": null
+      },
+      "summary_en": "Offers both an indoor and an outdoor pool, plus a hot tub. Two poolside bars and a spa with temazcal treatments sit within an extensive garden.",
+      "summary_es": "Dispone de una piscina cubierta y otra al aire libre, además de jacuzzi. Tiene dos bares junto a las piscinas y un spa con temazcal, dentro de un amplio jardín.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Atlixco/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Atlixco/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Casa del Rio",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": "https://www.hotelcasadelrio.com.mx",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Jacuzzi",
+          "Children's pool",
+          "Spa",
+          "Sky bar"
+        ],
+        "access": null
+      },
+      "summary_en": "Has several pools, including outdoor pools and a partly covered one, plus a jacuzzi. A spa is also on site.",
+      "summary_es": "Cuenta con varias albercas, entre ellas al aire libre y una parcialmente techada, además de jacuzzi y spa.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Atlixco/Hotels/pool-three_star",
+        "https://www.mexicodestinos.com/puebla/hoteles/casa-del-rio-hotel-spa.html",
+        "http://www.hotelesdepuebla.com/casadelriohotelspaatlixco.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

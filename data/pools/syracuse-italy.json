@@ -1,0 +1,108 @@
+{
+  "slug": "syracuse-italy",
+  "city": "Syracuse",
+  "country": "Italy",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor and outdoor pools at a 5-star spa hotel in Fanusa, with a slide and a hydro pool for children.",
+  "bestReason_es": "Piscinas cubiertas y al aire libre en un hotel spa de 5 estrellas en Fanusa, con tobogán y piscina de hidromasaje para niños.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Wellness Spa Hotel Principe Fitalia",
+      "stars": 5,
+      "area": "Fanusa",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool bar",
+          "Water slide",
+          "Hydro pool",
+          "Jacuzzi"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor and outdoor pools, with the heated option available in rainy weather. The spa hotel also offers a pool bar and a slide.",
+      "summary_es": "Piscinas cubiertas y al aire libre, con agua climatizada para los días de lluvia. El hotel spa cuenta también con bar en la piscina y tobogán.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Syracuse/Hotels/pool",
+        "https://www.booking.com/fivestars/region/it/sicilia.html",
+        "https://www.booking.com/city/it/siracusa.en-gb.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Borgo Pantano",
+      "stars": 4,
+      "area": "Ciane and Saline Nature Reserve",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": "09:00-19:00",
+        "seasonal": "1 April to 31 October",
+        "extras": [
+          "Pool bar",
+          "Lifeguard supervision",
+          "Children's area",
+          "Sunbeds",
+          "Umbrellas",
+          "Showers"
+        ],
+        "access": null
+      },
+      "summary_en": "A large outdoor pool of about 600 m² set among gardens, with a pool bar and lifeguard supervision. Open from April to October.",
+      "summary_es": "Gran piscina exterior de unos 600 m² rodeada de jardines, con bar y socorrista. Abierta de abril a octubre.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Syracuse/Hotels/pool",
+        "https://www.booking.com/fourstars/city/it/siracusa.html",
+        "https://nosincontournables.com/en/europe/italy/sicily/siracusa/4-star-hotels"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Oasi Del Gabbiano",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Garden"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool set in a garden, with free Wi-Fi. The property is a short walk from rocky beaches.",
+      "summary_es": "Piscina exterior en un jardín, con Wi-Fi gratuito. El establecimiento está a poca distancia de playas de roca.",
+      "sources": [
+        "https://us.trip.com/hotels/star3/city/it/siracusa.html",
+        "https://www.booking.com/pool/city/it/siracusa.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

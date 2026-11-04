@@ -1,0 +1,79 @@
+{
+  "slug": "baden-baden-germany",
+  "city": "Baden-Baden",
+  "country": "Germany",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor pool inside the hotel's spa area, with guests praising the pool and spa facilities.",
+  "bestReason_es": "Piscina cubierta dentro del área de spa del hotel, que los huéspedes destacan junto con las instalaciones de spa.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Brenners Park Hotel & Spa, Oetker Hotels",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/brennersparkhotelspa.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Saunas",
+          "Relaxation rooms",
+          "Full-service spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool in the spa, next to several saunas and relaxation rooms. Hotel reviewers on Travelmyth and Hotels.com single out the pool and spa area for praise.",
+      "summary_es": "Piscina cubierta en el spa, junto a varias saunas y salas de relax. Las reseñas en Travelmyth y Hotels.com destacan la piscina y el área de spa.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Baden-Baden/Hotels/pool-five_star",
+        "https://www.booking.com/hotel/de/brennersparkhotelspa.html",
+        "https://www.hotels.com/ho744775552/brenners-park-hotel-spa-an-oetker-collection-hotel-baden-baden-germany/",
+        "https://www.guestreservations.com/brenners-park-hotel-spa-an-oetker-collection-hotel/booking"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Leonardo Royal Hotel Baden-Baden",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/leonardo-royal-badenbaden.html",
+      "website": "https://www.leonardo-hotels.com/baden-baden/leonardo-royal-hotel-baden-baden/spa",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "07:00-22:00",
+        "seasonal": null,
+        "extras": [
+          "Saunas",
+          "Steam bath",
+          "Float room",
+          "Spa treatment rooms"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool in a wellness area spread over two floors, with saunas and a float room. The hotel was remodelled in 2024.",
+      "summary_es": "Piscina cubierta climatizada en una zona de bienestar de dos plantas, con saunas y sala de flotación. El hotel fue reformado en 2024.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Baden-Baden/Hotels/pool-four_star",
+        "https://www.leonardo-hotels.com/baden-baden/leonardo-royal-hotel-baden-baden/spa",
+        "https://www.baden-baden.com/en/lodging/leonardo-royal-hotel-baden-baden-b60574ee2b",
+        "https://leonardoroyal-baden-baden.h-rez.com/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

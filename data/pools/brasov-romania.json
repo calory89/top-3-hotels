@@ -1,0 +1,109 @@
+{
+  "slug": "brasov-romania",
+  "city": "Brașov",
+  "country": "Romania",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor pool with a sauna, plus a seasonal rooftop pool with city and mountain views.",
+  "bestReason_es": "Piscina cubierta con sauna y una piscina estacional en la azotea con vistas a la ciudad y a las montañas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Radisson Blu Aurum Hotel, Brasov",
+      "stars": 5,
+      "area": "City Centre",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "rooftop"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Outdoor pool is seasonal; months not stated in sources",
+        "extras": [
+          "Sauna",
+          "Pool bar",
+          "Sky bar on the rooftop terrace"
+        ],
+        "access": null
+      },
+      "summary_en": "Offers an indoor pool with a sauna, and a seasonal outdoor rooftop pool with a sky bar. The rooftop area gives panoramic views of the city and the mountains.",
+      "summary_es": "Ofrece una piscina cubierta con sauna y una piscina exterior estacional en la azotea, con bar de cielo abierto. La terraza da vistas panorámicas de la ciudad y de las montañas.",
+      "sources": [
+        "https://www.booking.com/fivestars/city/ro/brasov.html",
+        "https://www.trip.com/hotels/star5/city/ro/brasov.html",
+        "https://www.trivago.com/en-US/oar/radisson-blu-aurum-hotel-brasov",
+        "https://www.travelmyth.co.uk/Brasov-Romania/Hotels/five_star",
+        "https://www.allbrasovhotels.com/en/5-stars/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Kronwell Brasov Hotel",
+      "stars": 4,
+      "area": "Garii Boulevard",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub",
+          "Spa with indoor pool",
+          "Fitness center",
+          "Kids' club"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool inside the Belaqva Spa, with a hot tub. Guests have access to the spa area and a fitness center.",
+      "summary_es": "Piscina cubierta climatizada dentro del Belaqva Spa, con jacuzzi. Los huéspedes tienen acceso a la zona de spa y al gimnasio.",
+      "sources": [
+        "https://brasov.hotelswithindoorpool.com/",
+        "https://www.hotels.com/de1084737-qu4/luxury-hotels-brasov-romania/",
+        "https://www.booking.com/fivestars/region/ro/brasov.html",
+        "https://www.travelmyth.co.uk/Brasov-Romania/Hotels/five_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Esprit Brasov",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Fitness studio"
+        ],
+        "access": null
+      },
+      "summary_en": "A 3-star hotel with an indoor pool and a fitness studio on site.",
+      "summary_es": "Hotel de 3 estrellas con piscina cubierta y estudio de fitness en el propio establecimiento.",
+      "sources": [
+        "https://www.allbrasovhotels.com/en/3-stars/7/",
+        "https://www.brasovhotel.com/3-stars/",
+        "https://brasov.hotelswithindoorpool.com/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

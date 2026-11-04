@@ -1,0 +1,114 @@
+{
+  "slug": "valletta-malta",
+  "city": "Valletta",
+  "country": "Malta",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Infinity pool at the foot of the gardens overlooking the harbour, plus an indoor pool in the spa.",
+  "bestReason_es": "Piscina infinita al pie de los jardines, con vistas al puerto, y piscina cubierta en el spa.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Phoenicia Malta - The Leading Hotels of the World",
+      "stars": 5,
+      "area": "The Mall, Floriana (Valletta)",
+      "bookingUrl": "https://www.booking.com/hotel/mt/the-phoenicia-malta.html",
+      "website": "https://phoeniciamalta.com/",
+      "pool": {
+        "kind": [
+          "infinity",
+          "outdoor",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Outdoor infinity pool usually closed for maintenance in January and February; confirm with the hotel",
+        "extras": [
+          "Poolside restaurant",
+          "Shallow children's pool",
+          "Indoor pool in the spa with saunas and steam room"
+        ],
+        "access": null
+      },
+      "summary_en": "The outdoor infinity pool sits at the bottom of the gardens and overlooks the harbour. An indoor pool is located in the spa.",
+      "summary_es": "La piscina infinita exterior está al pie de los jardines y da al puerto. La piscina cubierta se encuentra en el spa.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Valletta/Hotels/pool-five_star",
+        "https://www.booking.com/hotel/mt/the-phoenicia-malta.html",
+        "https://guide.michelin.com/us/en/hotels-stays/valletta/the-phoenicia-malta-8796",
+        "https://phoeniciamalta.com/"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "The Embassy Valletta Hotel",
+      "stars": 4,
+      "area": "Strait Street, Valletta centre",
+      "bookingUrl": "https://www.booking.com/hotel/mt/the-embassy-valletta.html",
+      "website": "https://embassyvallettahotel.com/",
+      "pool": {
+        "kind": [
+          "rooftop",
+          "infinity",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Poolside bar",
+          "Children's pool",
+          "Rooftop restaurant and bar"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop pool with city and harbour views, listed as heated. A poolside bar and a rooftop restaurant are on site.",
+      "summary_es": "Piscina en la azotea con vistas a la ciudad y al puerto, con calefacción según el listado. El hotel tiene barra junto a la piscina y restaurante en la azotea.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Valletta/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/mt/the-embassy-valletta.html",
+        "https://www.hotels.com/ho1158244224",
+        "https://embassyvallettahotel.com/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Osborne Hotel",
+      "stars": 3,
+      "area": "South Street, Valletta centre",
+      "bookingUrl": "https://www.booking.com/hotel/mt/osborne.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "plunge"
+        ],
+        "lengthM": null,
+        "heated": false,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sun loungers",
+          "Pool with view",
+          "Rooftop terrace"
+        ],
+        "access": null
+      },
+      "summary_en": "Small rooftop pool with views over the city, described by guests as unheated. Sun loungers and a rooftop terrace are provided.",
+      "summary_es": "Piscina pequeña en la azotea con vistas a la ciudad, que los huéspedes describen como no climatizada. Hay tumbonas y una terraza en la azotea.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Valletta/Hotels/pool-three_star",
+        "https://www.booking.com/hotel/mt/osborne.en-gb.html",
+        "https://osbornehotel.com-malta.com/",
+        "https://osborne-hotel.maltahotel24.com/en/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

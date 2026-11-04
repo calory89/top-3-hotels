@@ -1,0 +1,109 @@
+{
+  "slug": "arles-france",
+  "city": "Arles",
+  "country": "France",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Heated pool with a retractable roof and a jacuzzi, usable most of the year, which is more practical than the seasonal outdoor pools in the other tiers.",
+  "bestReason_es": "Piscina climatizada con techo retráctil y jacuzzi, utilizable casi todo el año, más práctica que las piscinas de temporada de las otras categorías.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Jules César Hotel & Spa Arles - MGallery Collection",
+      "stars": 5,
+      "area": "Centre",
+      "bookingUrl": "https://www.booking.com/hotel/fr/jules-cesar.html",
+      "website": "https://mgallery.accor.com/en/hotels/9736.html",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "Closes 20:00",
+        "seasonal": null,
+        "extras": [
+          "Pool bar",
+          "Garden setting",
+          "Spa with sauna and hot tub (extra charge)"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated outdoor pool in the garden of a former Carmelite convent, operated seasonally, with a pool bar. Guests disagree on the water temperature, and the garden closes at 8 pm.",
+      "summary_es": "Piscina exterior climatizada en el jardín de un antiguo convento carmelita, con funcionamiento por temporadas y bar junto a la piscina. Los huéspedes opinan de forma distinta sobre la temperatura del agua, y el jardín cierra a las 20:00.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Arles/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Arles/Hotels/pool",
+        "https://www.booking.com/hotel/fr/jules-cesar.html",
+        "https://www.hotels.com/ho173066/hotel-jules-cesar-spa-mgallery-hotel-collection-arles-france/",
+        "https://mgallery.accor.com/en/hotels/9736.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hôtel Arles Plaza",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Open in summer, covered in winter",
+        "extras": [
+          "Jacuzzi",
+          "Sauna",
+          "Bar with view of the pool",
+          "Sun loungers"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated pool with a retractable roof and a jacuzzi, usable in winter and summer. Guests mention its size and cleanliness, and the hotel also has a sauna.",
+      "summary_es": "Piscina climatizada con techo retráctil y jacuzzi, utilizable en invierno y en verano. Los huéspedes destacan su tamaño y limpieza, y el hotel también cuenta con sauna.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Arles/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Arles/Hotels/pool",
+        "https://www.hotels.com/ho143405/hotel-arles-plaza-arles-france/",
+        "https://us.trip.com/hotels/arles-hotels-list-3524/"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hôtel le Mas des Ponts d'Arles",
+      "stars": 3,
+      "area": "Outside the city centre",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Toddler pool",
+          "Large garden"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool in a large garden setting, praised for its cleanliness, with a toddler pool for young children. Some guests find it smaller than expected.",
+      "summary_es": "Piscina exterior en un jardín amplio, valorada por su limpieza, con piscina infantil para los más pequeños. Algunos huéspedes la encuentran más pequeña de lo esperado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Arles/Hotels/pool-three_star",
+        "https://www.travelmyth.co.uk/Arles/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

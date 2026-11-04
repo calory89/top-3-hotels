@@ -1,0 +1,117 @@
+{
+  "slug": "valencia-spain",
+  "city": "Valencia",
+  "country": "Spain",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool, two seasonal outdoor pools and a children's pool on the beachfront, open to guests.",
+  "bestReason_es": "Piscina cubierta climatizada, dos piscinas exteriores de temporada y piscina infantil en primera línea de playa, para huéspedes.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Las Arenas Balneario Resort",
+      "stars": 5,
+      "area": "El Cabanyal, beachfront",
+      "bookingUrl": "https://www.booking.com/hotel/es/balneariolasarenas.html",
+      "website": "https://las-arenas-balneario-resort.costaazaharhoteles.com/en/",
+      "pool": {
+        "kind": [
+          "outdoor",
+          "indoor",
+          "plunge"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "10:00-20:00",
+        "seasonal": "Outdoor pools May to October; indoor pool year-round",
+        "extras": [
+          "Pool bar",
+          "Sun loungers",
+          "Children's pool",
+          "Sauna",
+          "Steam room"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "A heated indoor pool with garden views sits alongside two seasonal outdoor pools and a children's pool. The resort lies on Las Arenas Beach.",
+      "summary_es": "Una piscina cubierta climatizada con vistas al jardín, junto a dos piscinas exteriores de temporada y una piscina infantil. El complejo está en la playa de Las Arenas.",
+      "sources": [
+        "https://www.booking.com/hotel/es/balneariolasarenas.html",
+        "https://www.booking.com/hotel/es/balneariolasarenas.en-gb.html",
+        "https://www.super.com/travel/hotels/hotel-las-arenas-balneario-resort-valencia/elXBDaDG",
+        "https://www.travelmyth.com/Valencia/Hotels/Las-Arenas-Balneario-Resort_tmid143968",
+        "https://www.travelmyth.co.uk/Valencia/Hotels/pool-five_star",
+        "https://www.hotels.com/ho229448/hotel-las-arenas-balneario-resort-valencia-spain/"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Primus Valencia",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/primus-valencia.html",
+      "website": "https://primus.hotelvalencia.net/en/",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Outdoor pool open all year (per Booking.com)",
+        "extras": [
+          "Pool bar",
+          "Spa",
+          "Hot tub",
+          "Sauna",
+          "Turkish bath"
+        ],
+        "access": "Indoor pool and spa for a surcharge"
+      },
+      "summary_en": "A heated indoor pool sits inside the spa, and there is also an outdoor pool with a bar. Spa access carries an extra charge.",
+      "summary_es": "Una piscina cubierta climatizada se encuentra dentro del spa, y también hay una piscina exterior con bar. El acceso al spa tiene un coste adicional.",
+      "sources": [
+        "https://www.booking.com/hotel/es/primus-valencia.html",
+        "https://www.lastminute.com/hotels/spain/valencia/hotel-primus-valencia_hid-560763",
+        "https://www.valenciahotels.org/primus.en.html",
+        "https://www.valenciahotels365.net/en/property/primus.html",
+        "https://www.travelmyth.com/Valencia-Valencian-Community/Hotels/heated_pool-indoor_pool-pool",
+        "https://primus.hotelvalencia.net/en/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Blanq Carmen Hotel",
+      "stars": 3,
+      "area": "Old town edge",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "plunge"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Rooftop bar",
+          "Sun terrace with old town views"
+        ],
+        "access": null
+      },
+      "summary_en": "A small pool on the rooftop terrace, with views of the old town and a rooftop bar. Guest reviews mention the pool is small and sometimes closed.",
+      "summary_es": "Una pequeña piscina en la terraza de la azotea, con vistas al casco antiguo y un bar en la azotea. Las opiniones de huéspedes indican que la piscina es pequeña y a veces está cerrada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Valencia/Hotels/pool-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

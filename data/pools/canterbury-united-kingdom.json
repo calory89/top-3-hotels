@@ -1,0 +1,105 @@
+{
+  "slug": "canterbury-united-kingdom",
+  "city": "Canterbury",
+  "country": "United Kingdom",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor pool at a Georgian golf resort, usable all year and included in the Signature Rate.",
+  "bestReason_es": "Piscina cubierta en un resort de golf de estilo georgiano, disponible todo el año e incluida en la tarifa Signature.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Broome Park Hotel",
+      "stars": 4,
+      "area": "Barham, Canterbury Road",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Year-round (indoor pool)",
+        "extras": [
+          "Sauna",
+          "Gym",
+          "Golf course"
+        ],
+        "access": "Included for guests on the Signature Rate; surcharge applies on the Basic Rate"
+      },
+      "summary_en": "Indoor pool at a Georgian golf resort, open all year. Guests describe it as warm but small, and one sauna was reported out of order during some stays.",
+      "summary_es": "Piscina cubierta en un resort de golf de estilo georgiano, abierta todo el año. Los huéspedes la describen como cálida pero pequeña, y en algunas estancias la sauna estaba fuera de servicio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Canterbury/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Canterbury/Hotels/pool",
+        "https://www.hotels.com/ho266913/broome-park-hotel-canterbury-united-kingdom/",
+        "https://www.reservationdesk.com/hotel/693dee7/broome-park-hotel",
+        "https://broomeparkclub-canterbury.h-rez.com/",
+        "https://www.hotelscombined.com/Hotel/Broome_Park_Hotel.htm"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Thanington hotel",
+      "stars": 4,
+      "area": "Thanington, Canterbury",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa",
+          "Family friendly"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool in the on-site spa, which guests describe as small and popular with children.",
+      "summary_es": "Piscina cubierta en el spa del hotel, que los huéspedes describen como pequeña y muy popular entre los niños.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Canterbury/Hotels/pool-four_star",
+        "https://www.booking.com/pool/city/gb/canterbury.en-gb.html",
+        "https://sg.trip.com/hotels/star3/city/gb/canterbury.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "The Victoria Hotel",
+      "stars": 3,
+      "area": "Canterbury",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool and sauna listed among its recreational amenities.",
+      "summary_es": "Piscina cubierta y sauna entre sus instalaciones recreativas.",
+      "sources": [
+        "https://www.booking.com/threestars/city/gb/canterbury.fr.html",
+        "https://sg.trip.com/hotels/star3/city/gb/canterbury.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "slug": "macao-macao",
+  "city": "Macao",
+  "country": "Macao",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Londoner Grand has heated rooftop and outdoor pools, and guest reviews mention the pool layout and upkeep.",
+  "bestReason_es": "Londoner Grand tiene piscinas climatizadas en la azotea y al aire libre, y los huéspedes destacan su diseño y mantenimiento.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Londoner Grand, a Luxury Collection Hotel, Macau",
+      "stars": 5,
+      "area": "Cotai",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Travelmyth lists heated rooftop and outdoor pools at this hotel. Guest reviews describe the pools as clean and well kept.",
+      "summary_es": "Travelmyth indica piscinas climatizadas, una en la azotea y otra al aire libre, en este hotel. Los huéspedes las describen como limpias y bien cuidadas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Macao/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Macau/Hotels/Londoner-Grand-a-Luxury-Collection-Hotel-Macau_tmid110542"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Casa Real Hotel",
+      "stars": 4,
+      "area": "Near Macau Ferry Terminal",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": "Swimming cap required"
+      },
+      "summary_en": "Indoor heated pool that guests describe as clean and well maintained. A swimming cap is required.",
+      "summary_es": "Piscina cubierta climatizada que los huéspedes describen como limpia y bien mantenida. Es obligatorio usar gorro de natación.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Macao/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Macau/Hotels/Casa-Real-Hotel_tmid529460"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Inn Hotel Macau",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Outdoor pool listed by Travelmyth for this 3-star hotel. No further pool details were confirmed.",
+      "summary_es": "Piscina al aire libre que Travelmyth indica para este hotel de 3 estrellas. No se han confirmado más detalles de la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Macao/Hotels/pool-three_star",
+        "https://www.travelmyth.co.uk/Macau/Hotels/Inn-Hotel-Macau_tmid480302"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

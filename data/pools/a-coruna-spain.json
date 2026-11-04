@@ -1,0 +1,76 @@
+{
+  "slug": "a-coruna-spain",
+  "city": "A Coruña",
+  "country": "Spain",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Heated indoor pool inside the spa of a central four-star hotel, so it can be used all year.",
+  "bestReason_es": "Piscina cubierta climatizada dentro del spa de un hotel céntrico de cuatro estrellas, utilizable durante todo el año.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "NH Collection A Coruña Finisterre",
+      "stars": 5,
+      "area": "Centro",
+      "bookingUrl": null,
+      "website": "https://www.nh-hotels.com/",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool bar"
+        ],
+        "access": null
+      },
+      "summary_en": "Five-star hotel in central A Coruña with an outdoor pool and a bar beside it. Pool opening details and heating are not confirmed.",
+      "summary_es": "Hotel de cinco estrellas en el centro de A Coruña, con piscina exterior y un bar junto a ella. No se confirman el horario ni la climatización.",
+      "sources": [
+        "https://www.booking.com/fivestars/region/es/la-coruna.en-gb.html",
+        "https://www.budgetyourtrip.com/hotels/spain/a-coruna-3119841-t_luxury",
+        "https://www.kayak.com/A-Coruna-Hotels-Eurostars-Atlantico.75007.ksp"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Plaza",
+      "stars": 4,
+      "area": "Centro",
+      "bookingUrl": null,
+      "website": "https://www.hotelplaza.es/en/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Whirlpool",
+          "Turkish bath (hammam)",
+          "Hydromassage beds",
+          "Waterfall jets"
+        ],
+        "access": null
+      },
+      "summary_en": "Four-star hotel whose spa includes a climate-controlled indoor pool and a hammam. Access terms are reported differently across sources.",
+      "summary_es": "Hotel de cuatro estrellas cuyo spa incluye una piscina cubierta climatizada y un hammam. Las condiciones de acceso varían según las fuentes.",
+      "sources": [
+        "https://www.hotelplaza.es/en/spa-and-wellness-center/",
+        "https://www.turismo.gal/recurso/-/detalle/31/hotel-plaza?langId=en_US&tp=22&ctre=129",
+        "https://reserving.com/hotels/europe/spain/galicia/la-coruna/corunna/hotel-plaza",
+        "https://www.trivago.com/en-US/oar/hotel-plaza-coru%C3%B1a?search=100-40401"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

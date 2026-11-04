@@ -1,0 +1,79 @@
+{
+  "slug": "incheon-south-korea",
+  "city": "Incheon",
+  "country": "South Korea",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor and outdoor pools open all year, with jacuzzis, a sauna and a children's pool.",
+  "bestReason_es": "Piscinas cubierta y al aire libre abiertas todo el año, con jacuzzis, sauna y piscina infantil.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Paradise City",
+      "stars": 5,
+      "area": "Jung-gu",
+      "bookingUrl": "https://www.booking.com/hotel/kr/paradise-city.html",
+      "website": "https://www.p-city.com/front?language=EN",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Open all year (indoor and outdoor pools)",
+        "extras": [
+          "Jacuzzis",
+          "Sauna",
+          "Children's pool",
+          "Pool bar"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor and outdoor pools, with the indoor pool heated and a separate shallow children's pool. Guests mention limited sunbeds and crowding at peak times.",
+      "summary_es": "Piscinas cubierta y exterior; la cubierta está climatizada y cuenta con una zona infantil poco profunda. Los huéspedes señalan que hay pocas tumbonas y aglomeraciones en las horas punta.",
+      "sources": [
+        "https://www.booking.com/hotel/kr/paradise-city.html",
+        "https://www.travelmyth.co.uk/Incheon/Hotels/pool",
+        "https://www.travelmyth.co.uk/Incheon/Hotels/pool-five_star",
+        "https://www.booking.com/fivestars/city/kr/inchon.en-gb.html",
+        "https://www.p-city.com/front?language=EN"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Orakai Songdo Park Hotel, BW Premier Collection",
+      "stars": 4,
+      "area": "Yeonsu-gu",
+      "bookingUrl": null,
+      "website": "https://www.bestwestern.com/en_US/book/incheon/hotel-rooms/orakai-songdo-park-hotel-bw-premier-collection/propertyCode.99538.html",
+      "pool": {
+        "kind": [
+          "indoor",
+          "rooftop"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Lap lanes"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool, with a rooftop pool and lap lanes listed in Travelmyth's pool categories. Review sites also describe the hotel as having an indoor pool.",
+      "summary_es": "Piscina cubierta, además de una piscina en la azotea y calles para nadar según las categorías de piscina de Travelmyth. Otros sitios de reseñas también describen un hotel con piscina cubierta.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Incheon/Hotels/pool-four_star",
+        "https://www.hotels.com/ho327032/orakai-songdo-park-hotel-incheon-south-korea/",
+        "https://orakai-songdo-park-hotel.h-rez.com/"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

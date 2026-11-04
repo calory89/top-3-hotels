@@ -1,0 +1,115 @@
+{
+  "slug": "salt-lake-city-united-states",
+  "city": "Salt Lake City",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor pool open all year plus a seasonal outdoor pool, in a five-star downtown hotel.",
+  "bestReason_es": "Piscina cubierta abierta todo el año y piscina exterior de temporada, en un hotel de cinco estrellas en el centro.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Grand America Hotel",
+      "stars": 5,
+      "area": "Downtown",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Outdoor pool seasonal; indoor pool open all year",
+        "extras": [
+          "Pool bar",
+          "Sun loungers or beach chairs",
+          "Sun umbrellas",
+          "Shallow end",
+          "Hot tub",
+          "Poolside dining seasonally"
+        ],
+        "access": null
+      },
+      "summary_en": "Five-star downtown hotel with an indoor pool open all year and a seasonal outdoor pool with poolside dining.",
+      "summary_es": "Hotel de cinco estrellas en el centro con piscina cubierta abierta todo el año y piscina exterior de temporada con servicio de comida junto a la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Salt-Lake-City/Hotels/Grand-America-Hotel_tmid270152",
+        "https://www.travelmyth.co.uk/Salt-Lake-City/Hotels/pool-five_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Little America Hotel Salt Lake City",
+      "stars": 4,
+      "area": "Downtown",
+      "bookingUrl": null,
+      "website": "https://saltlake.littleamerica.com/",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "07:00-23:00",
+        "seasonal": "Half-indoor, half-outdoor pool open year-round; separate outdoor pool May to September",
+        "extras": [
+          "Poolside food and beverage service",
+          "Lounge chairs",
+          "Hot tub",
+          "Garden pool lounge"
+        ],
+        "access": null
+      },
+      "summary_en": "Downtown four-star hotel with a half-indoor, half-outdoor pool open year-round, plus a separate outdoor pool from May to September.",
+      "summary_es": "Hotel de cuatro estrellas en el centro con una piscina mitad cubierta y mitad al aire libre, abierta todo el año, y una piscina exterior de mayo a septiembre.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Salt-Lake-City/Hotels/pool-four_star",
+        "https://saltlake.littleamerica.com/rooms/amenities",
+        "https://travel.usnews.com/hotels/review-little_america_hotel-salt_lake_city-utah-79805/",
+        "https://little-america.hotels-in-utah.com/en/",
+        "https://www.bookonline.com/hotel/little-america-hotel---salt-lake-city"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hilton Garden Inn Salt Lake City Downtown",
+      "stars": 3,
+      "area": "Downtown",
+      "bookingUrl": "https://www.booking.com/hotel/us/hilton-garden-inn-salt-lake-city-downtown.html",
+      "website": "https://www.hilton.com/en/hotels/slcdwgi-hilton-garden-inn-salt-lake-city-downtown/hotel-info/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "24 hours",
+        "seasonal": "Year-round",
+        "extras": [
+          "Hot tub open 24 hours",
+          "Fitness center"
+        ],
+        "access": null
+      },
+      "summary_en": "Downtown three-star hotel with an indoor pool open 24 hours and a hot tub.",
+      "summary_es": "Hotel de tres estrellas en el centro con piscina cubierta abierta las 24 horas y jacuzzi.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Salt-Lake-City/Hotels/pool-three_star",
+        "https://www.hotels.com/ho245341/hilton-garden-inn-salt-lake-city-downtown-salt-lake-city-united-states-of-america/",
+        "https://id.hotels.com/en/ho245341/hilton-garden-inn-salt-lake-city-downtown-salt-lake-city-united-states-of-america",
+        "https://www.booking.com/hotel/us/hilton-garden-inn-salt-lake-city-downtown.html",
+        "https://hilton-garden-inn-salt-lake-city-downtown.saltlake-city-hotels.com/en/",
+        "https://hiltongarden-saltlake.h-rez.com/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "slug": "altoona-united-states",
+  "city": "Altoona",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Large indoor heated pool with a kids pool and poolside family rooms.",
+  "bestReason_es": "Piscina interior climatizada y amplia, con piscina infantil y habitaciones familiares junto a la piscina.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Comfort Suites Altoona North",
+      "stars": 4,
+      "area": "Altoona North, near Penn State Altoona and Horseshoe Curve",
+      "bookingUrl": null,
+      "website": "https://www.choicehotels.com/pennsylvania/altoona/comfort-suites-hotels/pa587",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool lift for guests with disabilities (per a guest review)"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool at this 4-star hotel, with a pool lift for guests with disabilities mentioned in reviews.",
+      "summary_es": "Piscina interior climatizada en este hotel de 4 estrellas, con elevador para la piscina para huéspedes con discapacidad, según mencionan las reseñas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Altoona/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Altoona/Hotels/pool",
+        "https://www.choicehotels.com/pennsylvania/altoona/comfort-suites-hotels/pa587",
+        "https://www.tripadvisor.com/Hotels-g30034-zfa3-Altoona_Pennsylvania-Hotels.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Altoona Grand Hotel",
+      "stars": 3,
+      "area": "1 Sheraton Drive, Altoona",
+      "bookingUrl": "https://www.booking.com/hotel/us/altoona-grand.html",
+      "website": "https://www.altoonagrandhotel.com/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Kids pool",
+          "Poolside family rooms",
+          "Bar and restaurant on site"
+        ],
+        "access": null
+      },
+      "summary_en": "Large indoor heated pool with a separate kids pool, and some rooms overlook the pool.",
+      "summary_es": "Piscina interior climatizada y amplia, con piscina infantil separada, y algunas habitaciones tienen vistas a la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Altoona/Hotels/pool-three_star",
+        "https://www.altoonagrandhotel.com/",
+        "https://www.booking.com/hotel/us/altoona-grand.html",
+        "https://www.tripadvisor.com/Hotel_Review-g30034-d7194193-Reviews-Altoona_Grand_Hotel-Altoona_Pennsylvania.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

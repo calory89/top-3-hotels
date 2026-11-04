@@ -1,0 +1,100 @@
+{
+  "slug": "nottingham-united-kingdom",
+  "city": "Nottingham",
+  "country": "United Kingdom",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool in the city centre with lap lanes, a spa pool and steam room, free for guests.",
+  "bestReason_es": "Piscina cubierta climatizada en el centro, con calles de natación, jacuzzi y baño de vapor, gratuita para huéspedes.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Crowne Plaza Nottingham by IHG",
+      "stars": 4,
+      "area": "City Centre",
+      "bookingUrl": null,
+      "website": "https://www.ihg.com/crowneplaza/hotels/gb/en/nottingham/notws/hoteldetail",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "Mon-Fri 06:30-22:00, Sat-Sun 07:30-21:00",
+        "seasonal": null,
+        "extras": [
+          "Spa pool",
+          "Steam room",
+          "Jacuzzi",
+          "Lap lanes"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Heated indoor pool in the city centre, with a spa pool and steam room. Guests can use it at no charge, and the hotel publishes its opening hours. Some reviews mention it is busy and the facilities are dated.",
+      "summary_es": "Piscina cubierta climatizada en el centro de la ciudad, con spa y baño de vapor. Los huéspedes pueden usarla sin coste y el hotel publica su horario. Algunas opiniones indican que suele estar llena y que las instalaciones están anticuadas.",
+      "sources": [
+        "https://www.ihg.com/crowneplaza/hotels/gb/en/nottingham/notws/hoteldetail",
+        "https://www.booking.com/fourstars/city/gb/nottingham.html",
+        "https://www.travelmyth.co.uk/Nottingham/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Nottingham Belfry Hotel & Spa",
+      "stars": 4,
+      "area": "Mellor's Way, off Woodhouse Way",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool at a 4-star hotel a short drive from the city centre, with a sauna and spa. Guest reviews describe the pool area as clean, although some found the water cold.",
+      "summary_es": "Piscina cubierta climatizada en un hotel de 4 estrellas a poca distancia en coche del centro, con sauna y spa. Las opiniones describen la zona de la piscina como limpia, aunque algunos encontraron el agua fría.",
+      "sources": [
+        "https://www.nottingham-hotels.org.uk/en/4-stars/",
+        "https://www.travelmyth.co.uk/Nottingham/Hotels/pool",
+        "https://hotelswithfourstars.com/nottingham/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Bonnie's Shepherd's Hut - Wellness & Hot Tub",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Vacation home listed as 3-star with a swimming pool and a hot tub. No further pool details were found in the sources.",
+      "summary_es": "Casa vacacional de 3 estrellas con piscina y jacuzzi según el listado. No se han encontrado más detalles de la piscina en las fuentes.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Nottingham/Hotels/pool"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

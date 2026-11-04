@@ -1,0 +1,119 @@
+{
+  "slug": "nancy-france",
+  "city": "Nancy",
+  "country": "France",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor and outdoor heated pools, one with a waterslide, in a 4-star spa hotel that lists both pools as open all year.",
+  "bestReason_es": "Piscinas climatizadas, interior y exterior, una de ellas con tobogán, en un hotel spa de 4 estrellas que indica que ambas están abiertas todo el año.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Villa Thermae Nancy",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/fr/villa-thermae-nancy.html",
+      "website": "https://villathermae.fr/villa-thermae-de-nancy/",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor",
+          "plunge"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "From 10:00 (closing time not published in sources)",
+        "seasonal": "Open all year (per Booking.com)",
+        "extras": [
+          "Waterslide",
+          "Pool bar",
+          "Sun loungers",
+          "Children's pool",
+          "Hot tub",
+          "Sauna",
+          "Hammam",
+          "Steam room"
+        ],
+        "access": "Included with room price"
+      },
+      "summary_en": "Indoor and outdoor heated pools, with a waterslide and a children's pool. The spa adds a hot tub, sauna, hammam and steam room.",
+      "summary_es": "Piscinas climatizadas, interior y exterior, con tobogán y piscina para niños. El spa incluye jacuzzi, sauna, hammam y baño de vapor.",
+      "sources": [
+        "https://www.booking.com/hotel/fr/villa-thermae-nancy.html",
+        "https://www.travelmyth.co.uk/Nancy/Hotels/pool-four_star",
+        "https://villa-thermae.lorrainehotels.net/en/",
+        "https://spahotels.fr/hotel/villa-thermae-nancy",
+        "https://www.hotels.com/ho3210956576/villa-thermae-nancy-nancy-france/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Best Western Plus Crystal, Hôtel & Spa",
+      "stars": 4,
+      "area": "Centre",
+      "bookingUrl": "https://www.booking.com/hotel/fr/crystal.html",
+      "website": "https://bestwesternspa.nancylhotel.com/fr/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "08:00-22:00 (Monday 10:00-22:00, Saturday 08:00-23:00, per Best Western)",
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Hammam",
+          "Hydromassage benches",
+          "Rooftop bar"
+        ],
+        "access": "Free for guests, 50 minutes per person per night with a booked time slot; children under 16 from 10:00"
+      },
+      "summary_en": "Heated indoor pool inside a spa with sauna and hammam. Guests describe the pool as small, and spa time is capped at 50 minutes per night.",
+      "summary_es": "Piscina interior climatizada dentro de un spa con sauna y hammam. Los huéspedes la describen como pequeña, y el tiempo en el spa está limitado a 50 minutos por noche.",
+      "sources": [
+        "https://www.booking.com/hotel/fr/crystal.html",
+        "https://www.travelmyth.co.uk/Nancy/Hotels/pool-four_star",
+        "https://bestwesternspa.nancylhotel.com/fr/",
+        "https://www.hotel-dune.fr/best-western-plus-crystal-nancy-spa-rooftop/",
+        "https://www.mappy.com/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Nemea Appart Hotel Grand Cœur Nancy Centre",
+      "stars": null,
+      "area": "Centre",
+      "bookingUrl": "https://www.booking.com/hotel/fr/nemea-appart-39-nancy-grand-coeur-nancy.html",
+      "website": "https://en.nemea-appart-hotel.com/france/lorraine/meurthe-et-moselle/nancy/grand-coeur-nancy-centre-4",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "10:00-20:00 (facilities)",
+        "seasonal": "Open all year (per Booking.com)",
+        "extras": [
+          "Hammam",
+          "Steam room",
+          "Fitness room"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Heated indoor pool in an aparthotel, with a hammam and gym. Reviews mention the pool as a plus for families.",
+      "summary_es": "Piscina interior climatizada en un aparthotel, con hammam y gimnasio. Las opiniones mencionan la piscina como un punto a favor para las familias.",
+      "sources": [
+        "https://en.nemea-appart-hotel.com/france/lorraine/meurthe-et-moselle/nancy/grand-coeur-nancy-centre-4",
+        "https://www.booking.com/hotel/fr/nemea-appart-39-nancy-grand-coeur-nancy.html",
+        "https://www.travelmyth.co.uk/Nancy/Hotels/pool",
+        "https://us.trip.com/hotels/nancy-hotel-detail-57330712/nemea-appart-hotel-grand-cur-nancy-centre/review.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

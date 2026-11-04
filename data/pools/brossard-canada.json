@@ -1,0 +1,69 @@
+{
+  "slug": "brossard-canada",
+  "city": "Brossard",
+  "country": "Canada",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Heated indoor pool and sauna, with guest reviews that mention the pool.",
+  "bestReason_es": "Piscina cubierta climatizada y sauna, con opiniones de huéspedes que mencionan la piscina.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Comfort Inn Montreal - South Brossard",
+      "stars": 4,
+      "area": "Taschereau Blvd, Brossard",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed as having a swimming pool. No details on pool type, hours or guest reviews were found.",
+      "summary_es": "Figura con piscina. No se encontraron datos sobre el tipo de piscina, el horario ni las opiniones de huéspedes.",
+      "sources": [
+        "https://www.hotelsofquebec.com/en/brossard-hotels-2023/",
+        "https://www.hotelplanner.com/Hotels/41483-Pool-Hotels-in-Brossard-QC"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Best Western Hotel Brossard",
+      "stars": 3,
+      "area": "Taschereau Blvd, Brossard",
+      "bookingUrl": "https://www.booking.com/hotel/ca/b-w-national-brossard-quebec.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Fitness center"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool and sauna, with a fitness center on site.",
+      "summary_es": "Piscina cubierta climatizada y sauna, además de gimnasio en el hotel.",
+      "sources": [
+        "https://www.google.com/travel/hotels/entity/ChcIpc_c_cKzybYbGgsvZy8xdGg1emRuZxAB/prices?ei=mUxDaufVM8z78LAP3MuaqAY&sa=X&ts=CAEaBAoCGgAqBAoAGgA&ved=2ahUKEwiVk6nntK-VAxUtBRwAHZTTIWAQrfoIegUIBBDjAQ&ap=ugEGcHJpY2Vz",
+        "https://www.trivago.ca/en-CA/odr/hotels-brossard-canada?search=200-52673",
+        "https://www.booking.com/hotel/ca/b-w-national-brossard-quebec.html",
+        "https://www.tripadvisor.com/Hotels-g181733-Brossard_Quebec-Hotels.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

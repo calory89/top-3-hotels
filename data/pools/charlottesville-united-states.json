@@ -1,0 +1,103 @@
+{
+  "slug": "charlottesville-united-states",
+  "city": "Charlottesville",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Infinity pool listed for The Clifton, the highest pool type found in the city; opening status still needs confirmation.",
+  "bestReason_es": "Piscina infinita listada en The Clifton, el tipo de piscina de mayor categoría encontrado en la ciudad; aún hay que confirmar que esté abierta.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Clifton",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "infinity",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Travelmyth lists an infinity pool and an outdoor pool for this hotel. Current opening status and pool hours were not confirmed.",
+      "summary_es": "Travelmyth indica una piscina infinita y una piscina exterior en este hotel. No se han confirmado el estado actual de apertura ni el horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Charlottesville/Hotels/pool-five_star",
+        "https://charlottesville.fivestarhotels.guide/"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Omni Charlottesville Hotel",
+      "stars": 4,
+      "area": "North Downtown",
+      "bookingUrl": null,
+      "website": "https://www.omnihotels.com/hotels/charlottesville",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "07:00-23:00",
+        "seasonal": "Outdoor pool open Memorial Day through September (weather permitting); indoor heated pool open year-round",
+        "extras": [
+          "Hot tub",
+          "Whirlpool",
+          "Sauna",
+          "Lounge chairs"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool with a hot tub, plus a seasonal outdoor pool open from Memorial Day through September. Pool areas are open daily from 7 AM to 11 PM.",
+      "summary_es": "Piscina cubierta climatizada con jacuzzi, y piscina exterior de temporada abierta de Memorial Day a septiembre. Las zonas de piscina abren a diario de 7 a 23 h.",
+      "sources": [
+        "https://www.omnihotels.com/hotels/charlottesville/wellness/pool",
+        "https://www.travelmyth.co.uk/Charlottesville/Hotels/pool-four_star",
+        "https://travel.usnews.com/hotels/review-omni_charlottesville_hotel-charlottesville-virginia-80363/",
+        "https://www.orbitz.com/Charlottesville-Hotels-Omni-Charlottesville-Hotel.h21589.Hotel-Information",
+        "https://omni.virginiabesthotels.com/en/"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hyatt Place Charlottesville",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/hyatt-place-charlottesville.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Heated and open year-round",
+        "extras": [],
+        "access": "Complimentary for guests"
+      },
+      "summary_en": "Heated indoor pool open year-round, which guest reviews describe as clean and popular with families. One review notes the pool is on the smaller side.",
+      "summary_es": "Piscina cubierta climatizada abierta todo el año, que las opiniones de huéspedes describen como limpia y popular entre familias. Una opinión señala que es de tamaño reducido.",
+      "sources": [
+        "https://www.booking.com/hotel/us/hyatt-place-charlottesville.html",
+        "https://hyatt-place-22901.virginiabesthotels.com/en/",
+        "https://charlottesville-bedandbreakfast.com/hyatt-place-charlottesville-hotel/",
+        "https://www.travelmyth.co.uk/Charlottesville/Hotels/pool-three_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

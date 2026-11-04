@@ -1,0 +1,78 @@
+{
+  "slug": "vicenza-italy",
+  "city": "Vicenza",
+  "country": "Italy",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Outdoor pool in a garden setting, well rated by guests, with sun loungers and evening hours.",
+  "bestReason_es": "Piscina exterior en un jardín, bien valorada por los huéspedes, con tumbonas y horario hasta la noche.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Victoria",
+      "stars": 4,
+      "area": "Strada Padana verso Padova, near Centro Commerciale Palladio",
+      "bookingUrl": null,
+      "website": "https://www.hotelvictoriavicenza.com/en/",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": "Until 20:00 (per guest reviews)",
+        "seasonal": "June to mid-September",
+        "extras": [
+          "Sun loungers",
+          "Garden area",
+          "Jacuzzi",
+          "Sunbathing terrace"
+        ],
+        "access": null
+      },
+      "summary_en": "Seasonal outdoor pool set in a large garden, praised by guests for its cleanliness. Reviews mention occasional closures and strict poolside rules such as swim caps.",
+      "summary_es": "Piscina exterior de temporada en un amplio jardín, elogiada por los huéspedes por su limpieza. Las opiniones mencionan cierres ocasionales y normas estrictas, como el uso obligatorio de gorro.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Vicenza/Hotels/pool",
+        "https://www.travelmyth.co.uk/Vicenza/Hotels/pool-four_star",
+        "https://www.hotelvictoriavicenza.com/en/",
+        "https://us.trip.com/hotels/vicenza-hotel-detail-2544068/hotel-victoria/",
+        "https://victoria.hotelinveneto.com/en/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "La Conchiglia d' Oro HOTEL & SPA",
+      "stars": 4,
+      "area": "Vicenza city centre",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Outdoor pool listed as seasonal",
+        "extras": [
+          "Jacuzzi",
+          "Sauna",
+          "Bubble baths"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated and outdoor pool with a small size, according to guest reviews. Guests describe mixed views on its size and cleanliness, and the pool is used by families.",
+      "summary_es": "Piscina climatizada y exterior de tamaño reducido, según las opiniones de los huéspedes. Los clientes tienen valoraciones variadas sobre su tamaño y limpieza, y la usan las familias.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Vicenza/Hotels/pool",
+        "https://www.travelmyth.co.uk/Vicenza/Hotels/pool-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

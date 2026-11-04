@@ -1,0 +1,74 @@
+{
+  "slug": "exeter-united-kingdom",
+  "city": "Exeter",
+  "country": "United Kingdom",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated 15 m pool with a jacuzzi and sauna, in the city centre.",
+  "bestReason_es": "Piscina cubierta climatizada de 15 m, con jacuzzi y sauna, en el centro de la ciudad.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Mercure Exeter Southgate Hotel",
+      "stars": 4,
+      "area": "City centre",
+      "bookingUrl": null,
+      "website": "https://all.accor.com/hotel/6624/index.en.shtml",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": 15,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Jacuzzi",
+          "Sauna",
+          "Lap lanes"
+        ],
+        "access": "Paid, £10 per person (jacuzzi and sauna 16+)"
+      },
+      "summary_en": "Indoor heated 15 m pool with a jacuzzi and sauna, close to the Cathedral. Guests find the pool area a draw, though some wished the water were warmer.",
+      "summary_es": "Piscina cubierta climatizada de 15 m, con jacuzzi y sauna, cerca de la catedral. Algunos huéspedes echaron en falta más calor en el agua.",
+      "sources": [
+        "https://all.accor.com/hotel/6624/index.en.shtml",
+        "https://www.travelmyth.co.uk/Exeter/Hotels/pool-four_star",
+        "https://www.cozycozy.com/gb/exeter-hotels"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel du Vin Exeter",
+      "stars": 4,
+      "area": "City centre",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Walled garden setting"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated outdoor pool in a walled garden in the city centre. Guest reviews of the pool are mixed, and some mention it was closed during a stay.",
+      "summary_es": "Piscina exterior climatizada en un jardín amurallado del centro. Las opiniones sobre la piscina son dispares, y algunos huéspedes la encontraron cerrada durante su estancia.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Exeter/Hotels/pool-four_star",
+        "https://www.kayak.com/Exeter-Hotels.5850.hotel.ksp",
+        "https://www.cozycozy.com/gb/exeter-hotels"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

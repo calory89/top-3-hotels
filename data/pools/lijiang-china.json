@@ -1,0 +1,107 @@
+{
+  "slug": "lijiang-china",
+  "city": "Lijiang",
+  "country": "China",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor 25-metre lap pool inside the spa area, with a sauna and hot tub, available all season.",
+  "bestReason_es": "Piscina cubierta climatizada de 25 metros dentro de la zona de spa, con sauna y jacuzzi, disponible todo el año.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Jinmao Purelax Lijiang, The Unbound Collection By HYATT",
+      "stars": 5,
+      "area": "Gucheng District",
+      "bookingUrl": "https://www.booking.com/hotel/cn/li-jiang-jin-mao-jun-yue-jiu-dian.html",
+      "website": "https://www.hyatt.com/unbound-collection/en-US/ljggh-jinmao-purelax-lijiang",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": 25,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa",
+          "Sauna",
+          "Hot tub",
+          "Lounging deck",
+          "Outdoor terrace"
+        ],
+        "access": null
+      },
+      "summary_en": "A heated indoor 25-metre lap pool sits within the spa area. Swim caps are mandatory.",
+      "summary_es": "Una piscina cubierta climatizada de 25 metros se encuentra en la zona de spa. El gorro de baño es obligatorio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Lijiang/Hotels/pool-five_star",
+        "https://www.hyatt.com/unbound-collection/en-US/ljggh-jinmao-purelax-lijiang",
+        "https://www.booking.com/hotel/cn/li-jiang-jin-mao-jun-yue-jiu-dian.html",
+        "https://jinmaopurelaxlijiang.luxury-hotels.com/",
+        "https://www.travelated.com/china/lijiang/jinmao-hotel-lijiang-unbound-collection-by-hyatt",
+        "https://sg.trip.com/hotels/star5/city/cn/lijiang.html"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hilton Lijiang",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "An indoor heated pool at the hotel, with a spa and a sauna on site.",
+      "summary_es": "Piscina cubierta climatizada en el hotel, con spa y sauna.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Lijiang/Hotels/pool-five_star",
+        "https://nosincontournables.com/en/asia/china/yunnan/lijiang/hotels-with-swimming-pool",
+        "https://www.hotels.com/de204524-qu4/luxury-hotels-lijiang-china/",
+        "https://www.tripadvisor.co.uk/Hotels-g303783-zfc4-Lijiang_Yunnan-Hotels.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "SIXI Conglu Design Aesthetics Hotel",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "An outdoor pool with a spa listed among the hotel's facilities. Travelmyth shows a guest rating of 9.5.",
+      "summary_es": "Piscina al aire libre, con spa entre las instalaciones del hotel. Travelmyth muestra una valoración de 9,5.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Lijiang/Hotels/pool-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

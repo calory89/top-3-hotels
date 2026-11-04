@@ -1,0 +1,102 @@
+{
+  "slug": "minneapolis-united-states",
+  "city": "Minneapolis",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Only Minneapolis hotel listed with both an indoor and an outdoor pool, per Travelmyth.",
+  "bestReason_es": "Único hotel de Minneapolis con piscina interior y exterior, según Travelmyth.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Four Seasons Hotel Minneapolis",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Complimentary towels, ice water and sunscreen at the outdoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Has both an indoor pool and an outdoor pool. The outdoor pool offers complimentary towels, ice water and sunscreen.",
+      "summary_es": "Cuenta con una piscina interior y otra exterior. La piscina exterior ofrece toallas, agua con hielo y protector solar gratuitos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Minneapolis/Hotels/pool",
+        "https://www.travelmyth.co.uk/Minneapolis/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Minneapolis/Hotels/Four-Seasons-Hotel-Minneapolis_tmid4818782"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hilton Minneapolis",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Gym"
+        ],
+        "access": null
+      },
+      "summary_en": "Guest reviews praise the condition of the indoor pool, and the sauna and gym are also rated well. Some guests found the pool hard to locate because rooms lack signage.",
+      "summary_es": "Las opiniones de los huéspedes destacan el buen estado de la piscina cubierta, y la sauna y el gimnasio también reciben buenas valoraciones. Algunos huéspedes tuvieron dificultades para encontrar la piscina, ya que las habitaciones no tienen señalización.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Minneapolis/Hotels/pool",
+        "https://www.travelmyth.co.uk/Minneapolis/Hotels/pool-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Best Western Plus The Normandy Inn & Suites",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Whirlpool",
+          "Sauna",
+          "Garden atrium"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool in a garden atrium, with a whirlpool and sauna. Guests in reviews say the pool and hot tub are well liked, though some found the pool area chilly.",
+      "summary_es": "Piscina cubierta en un atrio ajardinado, con jacuzzi y sauna. Según las opiniones, la piscina y el jacuzzi gustan, aunque algunos huéspedes encontraron la zona de la piscina fría.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Minneapolis/Hotels/pool",
+        "https://www.travelmyth.co.uk/Minneapolis/Hotels/pool-three_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

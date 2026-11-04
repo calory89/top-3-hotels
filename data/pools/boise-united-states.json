@@ -1,0 +1,107 @@
+{
+  "slug": "boise-united-states",
+  "city": "Boise",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Indoor and outdoor heated pools with hot tubs and a sauna, next to the Boise River Greenbelt.",
+  "bestReason_es": "Piscinas cubierta y exterior climatizadas, con jacuzzis y sauna, junto al Boise River Greenbelt.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "The Grove Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "lap"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": "Closes 20:00 on weekdays, 20:30 on Sundays (per guest reviews)",
+        "seasonal": null,
+        "extras": [
+          "Hot tub with a view",
+          "Lap lanes",
+          "Cityscape views"
+        ],
+        "access": "Pool is inside a fitness centre that the public can also use (per guest reviews)"
+      },
+      "summary_en": "Indoor pool with lap lanes and a hot tub that has city views. Guest reviews praise the pool and hot tub.",
+      "summary_es": "Piscina cubierta con calles para nado y jacuzzi con vistas a la ciudad. Las opiniones de los huéspedes elogian la piscina y el jacuzzi.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Boise/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Boise/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Comfort Suites Airport",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool and spa, with late opening hours.",
+      "summary_es": "Piscina cubierta climatizada y spa, con horario de apertura hasta tarde.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Boise/Hotels/pool-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "The Riverside Hotel, BW Premier Collection",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": "https://www.bestwestern.com/en-us/book/hotel-rooms/boise/the-riverside-hotel-bw-premier-collection/13062",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tubs",
+          "Sauna",
+          "Splash pad",
+          "Pool bar"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor saltwater pool and heated outdoor pool, plus hot tubs, a sauna and a splash pad. Guest reviews praise both pools.",
+      "summary_es": "Piscina interior de agua salada y piscina exterior climatizada, además de jacuzzis, sauna y zona de juegos de agua. Las opiniones de los huéspedes elogian ambas piscinas.",
+      "sources": [
+        "https://www.bestwestern.com/en-us/book/hotel-rooms/boise/the-riverside-hotel-bw-premier-collection/13062",
+        "https://www.aaa.com/tripcanvas/hotel/the-riverside-hotel-bw-premier-collection-AA126208",
+        "https://www.hotwire.com/Boise-Hotels-The-Riverside-Hotel.h26431.Hotel-Information",
+        "https://us-pacific-northwest.us/hotel/premiercollection",
+        "https://www.tripadvisor.com/Hotel_Review-g35394-d90256-Reviews-or1150-The_Riverside_Hotel_BW_Premier_Collection-Boise_Idaho.html",
+        "https://www.travelmyth.co.uk/Boise/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "slug": "durban-southafrica",
+  "city": "Durban",
+  "country": "South Africa",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated outdoor pool at a clifftop hotel in Umhlanga, with Indian Ocean views.",
+  "bestReason_es": "Piscina exterior climatizada en un hotel sobre un acantilado en Umhlanga, con vistas al océano Índico.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Beverly Hills",
+      "stars": 5,
+      "area": "Umhlanga",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Gym on site"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated outdoor pool at a clifftop hotel in Umhlanga overlooking the Indian Ocean. A gym is on site.",
+      "summary_es": "Piscina exterior climatizada en un hotel sobre un acantilado en Umhlanga, con vistas al océano Índico. El hotel cuenta con gimnasio.",
+      "sources": [
+        "https://www.booking.com/fivestars/city/za/durban.html",
+        "https://www.travelmyth.co.uk/Durban-KwaZulu-Natal/Hotels/five_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "slug": "richmond-united-states",
+  "city": "Richmond",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Heated indoor pool plus a year-round outdoor sundeck at a downtown 4-star hotel.",
+  "bestReason_es": "Piscina cubierta climatizada y solárium exterior abierto todo el año en un hotel de 4 estrellas del centro.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Jefferson Hotel",
+      "stars": 5,
+      "area": "Downtown",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "An indoor pool is listed for this downtown five-star hotel. Pool details are limited in the sources found.",
+      "summary_es": "Según las fuentes consultadas, tiene una piscina cubierta, aunque se dispone de pocos detalles sobre ella.",
+      "sources": [
+        "https://www.hotelsrichmondva.com/en/5-stars/",
+        "https://www.hotelscombined.com/Place/Richmond-5-Star-Hotels.5sr.30756.ksp"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Omni Richmond Hotel",
+      "stars": 4,
+      "area": "Downtown",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Year-round outdoor sundeck"
+        ],
+        "access": null
+      },
+      "summary_en": "This downtown hotel has a heated indoor pool, with an outdoor sundeck that stays open all year.",
+      "summary_es": "Este hotel del centro dispone de una piscina cubierta climatizada y de un solárium exterior abierto todo el año.",
+      "sources": [
+        "https://www.richmondhotelsmotels.com/en/4-stars/",
+        "https://www.hotelsrichmondva.com/en/4-stars/",
+        "https://www.booking.com/fourstars/city/us/richmond.html",
+        "https://hotelswithfourstars.com/richmond/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

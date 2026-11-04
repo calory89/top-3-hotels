@@ -1,0 +1,101 @@
+{
+  "slug": "accra-ghana",
+  "city": "Accra",
+  "country": "Ghana",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Beachfront hotel with several pools, including a children's pool and a pool bar.",
+  "bestReason_es": "Hotel frente a la playa con varias piscinas, entre ellas una piscina infantil y un bar junto a la piscina.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Labadi Beach Hotel",
+      "stars": 5,
+      "area": "Labadi",
+      "bookingUrl": "https://www.booking.com/hotel/gh/labadi-beach.html",
+      "website": "https://labadibeachhotelgh.com/hotel/",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool bar",
+          "Children's pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Beachfront hotel with several outdoor pools, a children's pool and a pool bar. Guest reviews describe the pool area as clean and relaxing.",
+      "summary_es": "Hotel frente a la playa con varias piscinas exteriores, una piscina infantil y un bar junto a la piscina. Las opiniones de los huéspedes describen la zona de la piscina como limpia y relajante.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Accra/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Accra/Hotels/pool",
+        "https://www.booking.com/hotel/gh/labadi-beach.en-gb.html",
+        "https://us.trip.com/hotels/accra-hotel-detail-2564194/labadi-beach-hotel/",
+        "https://www.hotels.com/ho2220004032/labadi-beach-hotel-accra-ghana/",
+        "https://labadibeachhotelgh.com/hotel/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Alisa Hotel North Ridge",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Waterfall feature"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool with a waterfall feature. Guest reviews say the pool area is kept very clean, though the surroundings are a little worn.",
+      "summary_es": "Piscina exterior con una cascada. Las opiniones de los huéspedes indican que la zona de la piscina se mantiene muy limpia, aunque las instalaciones están algo desgastadas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Accra/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Accra/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Airport View Hotel",
+      "stars": 3,
+      "area": "Airport",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool that guests describe as large and warm, after recent renovations. The hotel is about three minutes from Kotoka International Airport.",
+      "summary_es": "Piscina interior climatizada que los huéspedes describen como grande y cálida, tras reformas recientes. El hotel está a unos tres minutos del aeropuerto internacional Kotoka.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Accra/Hotels/pool-three_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

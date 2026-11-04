@@ -1,0 +1,81 @@
+{
+  "slug": "san-diego-unitedstates",
+  "city": "San Diego",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Third-floor rooftop pool with cabanas and a whirlpool, open daily.",
+  "bestReason_es": "Piscina en la azotea de la tercera planta, con cabañas y jacuzzi, abierta a diario.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Pendry San Diego",
+      "stars": 5,
+      "area": "Gaslamp Quarter",
+      "bookingUrl": "https://www.booking.com/hotel/us/pendry-san-diego.html",
+      "website": "https://www.pendry.com/san-diego/",
+      "pool": {
+        "kind": [
+          "rooftop"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "09:00-21:00",
+        "seasonal": null,
+        "extras": [
+          "Cabanas",
+          "Whirlpool",
+          "Pool House bar and restaurant",
+          "Views over the Gaslamp Quarter"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop pool on the third floor with cabanas and a whirlpool. It is open daily from 9:00am to 9:00pm.",
+      "summary_es": "Piscina en la azotea, en la tercera planta, con cabañas y jacuzzi. Abierta a diario de 9:00 a 21:00.",
+      "sources": [
+        "https://www.booking.com/fivestars/city/us/san-diego.html",
+        "https://www.booking.com/hotel/us/pendry-san-diego.html",
+        "https://www.pendry.com/san-diego/faqs/",
+        "https://www.gosandiego.com/hotels/pendry-hotel-san-diego/",
+        "https://lajollamom.com/pendry-san-diego/",
+        "https://pendry.hotelsofsandiego.com/en/",
+        "https://www.opentable.com/r/the-pool-house-at-pendry-san-diego"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Coronado Island Marriott Resort & Spa",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor",
+          "lap"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Lazy river",
+          "Pool bar",
+          "Grassy play area for families"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated outdoor pool with lap lanes and a lazy river, plus a pool bar. Guest reviews on the pool are mixed.",
+      "summary_es": "Piscina exterior climatizada con calles para nadar y río lento, además de bar de piscina. Las opiniones de los huéspedes sobre la piscina son mixtas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/San-Diego/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/San-Diego/Hotels/Coronado-Island-Marriott-Resort-Spa_tmid208831"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

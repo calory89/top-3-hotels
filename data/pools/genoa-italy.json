@@ -1,0 +1,101 @@
+{
+  "slug": "genoa-italy",
+  "city": "Genoa",
+  "country": "Italy",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Heated indoor pool beside a garden, which guests describe as clean and free to use.",
+  "bestReason_es": "Piscina cubierta climatizada junto a un jardín, que los huéspedes describen como limpia y sin cargo adicional.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Meliá Genova",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Jacuzzi",
+          "Steam bath"
+        ],
+        "access": "Extra charges for pool access, according to guest reviews"
+      },
+      "summary_en": "Indoor heated pool in the YHI Wellness & Fitness centre, with a jacuzzi and steam bath. Guest reviews call the pool small and the water cold.",
+      "summary_es": "Piscina cubierta climatizada en el centro de bienestar YHI, con jacuzzi y baño de vapor. Las opiniones de los huéspedes la describen como pequeña y con agua fría.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Genoa/Hotels/pool",
+        "https://www.travelmyth.co.uk/Genoa/Hotels/pool-five_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Novotel Genova City",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": false,
+        "hours": null,
+        "seasonal": "June 1 to September 22",
+        "extras": [
+          "Solarium",
+          "Towels",
+          "Lifeguard"
+        ],
+        "access": null
+      },
+      "summary_en": "Seasonal outdoor pool with a solarium and views that include the Lanterna lighthouse. Guests mention towels and a lifeguard, but also that the pool is small.",
+      "summary_es": "Piscina exterior de temporada con solárium y vistas que incluyen el faro de la Lanterna. Los huéspedes destacan las toallas y el socorrista, aunque la consideran pequeña.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Genoa/Hotels/pool",
+        "https://www.travelmyth.co.uk/Genoa/Hotels/pool-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Domus Aquae Rooms & Wellness SPA",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Garden",
+          "Jacuzzis (extra fee)"
+        ],
+        "access": "Pool free for guests; jacuzzi and spa services cost extra"
+      },
+      "summary_en": "Small heated indoor pool next to a garden, with jacuzzis for an extra fee. Guests describe the pool as clean and accessible without additional charges.",
+      "summary_es": "Pequeña piscina cubierta climatizada junto a un jardín, con jacuzzis de pago adicional. Los huéspedes la describen como limpia y accesible sin cargos extra.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Genoa/Hotels/pool",
+        "https://www.travelmyth.co.uk/Genoa/Hotels/pool-three_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

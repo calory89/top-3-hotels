@@ -1,0 +1,102 @@
+{
+  "slug": "san-francisco-unitedstates",
+  "city": "San Francisco",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated pool under a glass roof, with skyscraper views, plus a hot tub and sauna.",
+  "bestReason_es": "Piscina cubierta climatizada bajo techo de cristal, con jacuzzi y sauna cercanos.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Nikko San Francisco",
+      "stars": 5,
+      "area": "Union Square",
+      "bookingUrl": "https://www.booking.com/hotel/us/nikko-san-francisco.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "The indoor heated pool sits under a glass roof and overlooks the surrounding skyscrapers. A hot tub and sauna are part of the same wellness area.",
+      "summary_es": "La piscina cubierta y climatizada tiene techo de cristal y vistas a los rascacielos cercanos. El jacuzzi y la sauna forman parte de la misma zona de bienestar.",
+      "sources": [
+        "https://www.travelmyth.co.uk/San-Francisco/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/San-Francisco/Hotels/pool",
+        "https://www.booking.com/hotel/us/nikko-san-francisco.html",
+        "https://uk.hotels.com/ho116987/hotel-nikko-san-francisco-san-francisco-united-states-of-america/"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hyatt Centric Fisherman's Wharf San Francisco",
+      "stars": 4,
+      "area": "Fisherman's Wharf",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated outdoor pool with a hot tub, described by reviewers as enjoyable and well maintained. It is listed as a four-star property.",
+      "summary_es": "Piscina exterior climatizada con jacuzzi, que los huéspedes describen como agradable y bien mantenida. Figura como hotel de cuatro estrellas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/San-Francisco/Hotels/pool-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Marines' Memorial Club & Hotel Union Square",
+      "stars": 3,
+      "area": "Union Square",
+      "bookingUrl": "https://www.booking.com/hotel/us/marine-s-memorial-club-union-square.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "lap"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Gym"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool with lap lanes, located in the hotel's gym area. Reviewers describe it as clean and well maintained.",
+      "summary_es": "Piscina cubierta con calles para nadar, situada en la zona del gimnasio del hotel. Los huéspedes la describen como limpia y bien mantenida.",
+      "sources": [
+        "https://www.travelmyth.co.uk/San-Francisco/Hotels/pool-three_star",
+        "https://www.travelmyth.co.uk/San-Francisco/Hotels/pool",
+        "https://www.booking.com/hotel/us/marine-s-memorial-club-union-square.html",
+        "https://marines-memorial-club-hotel-union-square.san-francisco-hotels-ca.com/en/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

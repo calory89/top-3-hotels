@@ -1,0 +1,45 @@
+{
+  "slug": "alkmaar-netherlands",
+  "city": "Alkmaar",
+  "country": "Netherlands",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor pool with a swim-up bar at a 4-star hotel near the city centre.",
+  "bestReason_es": "Piscina cubierta con bar de nado en un hotel de 4 estrellas cerca del centro.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Amrâth Hotel Alkmaar",
+      "stars": 4,
+      "area": "City centre",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Swim-up bar"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool with a swim-up bar, at a 4-star hotel a short walk from the centre and the train station.",
+      "summary_es": "Piscina cubierta con bar de nado, en un hotel de 4 estrellas a poca distancia del centro y de la estación de tren.",
+      "sources": [
+        "https://amrathalkmaar.nl-hotels.com/en/",
+        "https://www.booking.com/fourstars/city/nl/alkmaar.html",
+        "https://www.kayak.com/Alkmaar-Hotels.15960.hotel.ksp",
+        "https://www.hotel.com.au/alkmaar/4-star-alkmaar-hotels.htm"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

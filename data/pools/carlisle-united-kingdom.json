@@ -1,0 +1,49 @@
+{
+  "slug": "carlisle-united-kingdom",
+  "city": "Carlisle",
+  "country": "United Kingdom",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Indoor pool with a jacuzzi in central Carlisle, free for guests.",
+  "bestReason_es": "Piscina cubierta con jacuzzi en el centro de Carlisle, gratuita para los huéspedes.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": null,
+    "standard": null,
+    "budget": {
+      "hotel": "Crown & Mitre Hotel",
+      "stars": 3,
+      "area": "City centre (English Street)",
+      "bookingUrl": "https://www.booking.com/hotel/gb/crownandmitre.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": "09:00-23:00",
+        "seasonal": null,
+        "extras": [
+          "Jacuzzi",
+          "Whirlpool spa bath"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Indoor pool and jacuzzi at this city-centre hotel on English Street. Guest reviews describe the pool as small.",
+      "summary_es": "Piscina cubierta y jacuzzi en este hotel del centro de la ciudad, en English Street. Las opiniones de los huéspedes describen la piscina como pequeña.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Carlisle/Hotels/pool-three_star",
+        "https://www.booking.com/hotel/gb/crownandmitre.en-gb.html",
+        "https://www.ratedtrips.com/hotels/england/cumbria/carlisle/the-crown-mitre-ca38hz",
+        "https://www.trip.com/hotels/carlisle-hotel-detail-2544459/crown-and-mitre/",
+        "https://www.tripadvisor.com/Hotel_Review-g190736-d192738-Reviews-or460-Crown_Mitre_Hotel-Carlisle_Cumbria_England.html",
+        "https://www.tripadvisor.co.uk/Hotel_Review-g190736-d192738-Reviews-Crown_Mitre_Hotel-Carlisle_Cumbria_England.html",
+        "https://www.hotel.info/en/hotel/42984"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

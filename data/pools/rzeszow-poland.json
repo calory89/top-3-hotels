@@ -1,0 +1,80 @@
+{
+  "slug": "rzeszow-poland",
+  "city": "Rzeszów",
+  "country": "Poland",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Year-round heated outdoor pool with water attractions and a poolside cocktail bar.",
+  "bestReason_es": "Piscina exterior climatizada todo el año, con atracciones acuáticas y bar de cócteles junto a la piscina.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Blue Diamond Active SPA",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": "https://www.bluediamondhotel.pl/en",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Water attractions",
+          "Cocktail bar at the pool",
+          "Saunas and steam baths",
+          "Jacuzzi",
+          "Gym"
+        ],
+        "access": null
+      },
+      "summary_en": "Large swimming pool with water attractions, open year-round and heated according to listings. A cocktail bar is built into the pool area, and saunas and steam baths are nearby.",
+      "summary_es": "Piscina grande con atracciones acuáticas, abierta todo el año y climatizada según los listados. El área de la piscina cuenta con un bar de cócteles integrado, y hay saunas y baños de vapor.",
+      "sources": [
+        "https://www.bluediamondhotel.pl/en",
+        "https://www.trivago.com/en-US/odr/hotels-rzesz%25C3%25B3w-poland?search=200-66673",
+        "https://www.tripadvisor.com/Hotels-g274785-zfa3-Rzeszow_Subcarpathian_Province_Southern_Poland-Hotels.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Apartament CZARNA PERŁA SPA",
+      "stars": null,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "plunge"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Hot tub",
+          "Kids pool",
+          "Terrace",
+          "Garden"
+        ],
+        "access": null
+      },
+      "summary_en": "One-bedroom apartment with an indoor swimming pool, a hot tub and a sauna. A children's pool and a plunge pool are also listed.",
+      "summary_es": "Apartamento de un dormitorio con piscina cubierta, jacuzzi y sauna. También figuran una piscina infantil y una piscina de inmersión.",
+      "sources": [
+        "https://www.booking.com/spa/city/pl/rzeszow.pl.html",
+        "https://www.booking.com/pool/city/pl/rzeszow.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

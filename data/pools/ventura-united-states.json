@@ -1,0 +1,101 @@
+{
+  "slug": "ventura-united-states",
+  "city": "Ventura",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated outdoor pool overlooking the Pacific Ocean, next to Ventura Beach.",
+  "bestReason_es": "Piscina exterior climatizada con vistas al Pacífico, junto a la playa de Ventura.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Crowne Plaza Ventura Beach by IHG",
+      "stars": 4,
+      "area": "Beachfront, downtown Ventura",
+      "bookingUrl": "https://www.booking.com/hotel/us/crowne-plaza-ventura-beach.html",
+      "website": "https://www.ihg.com/crowneplaza/hotels/us/en/ventura/vntca/hoteldetail",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Bar nearby",
+          "Saltwater pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated outdoor pool on the beachfront, with ocean views from the hotel. Reviewers describe the pool area as clean, with seating and a bar close by.",
+      "summary_es": "Piscina exterior climatizada en primera línea de playa, con vistas al océano desde el hotel. Las reseñas describen la zona de la piscina como limpia, con asientos y un bar cercano.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ventura/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/us/crowne-plaza-ventura-beach.html",
+        "https://www.ihg.com/crowneplaza/hotels/us/en/ventura/vntca/hoteldetail"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Four Points by Sheraton Ventura Harbor Resort",
+      "stars": 4,
+      "area": "Ventura Harbor",
+      "bookingUrl": "https://www.booking.com/hotel/us/four-points-by-sheraton-ventura-harbor-resort.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Year-round",
+        "extras": [
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Year-round outdoor pool and hot tub at the resort in Ventura Harbor. Guests also have a tennis court and fitness center.",
+      "summary_es": "Piscina exterior abierta todo el año y jacuzzi en el complejo del puerto de Ventura. Los huéspedes también disponen de pista de tenis y gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ventura/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/us/four-points-by-sheraton-ventura-harbor-resort.html",
+        "https://www.aaa.com/tripcanvas/hotel/four-points-by-sheraton-ventura-harbor-resort-AA128452"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "The Pierpont Inn",
+      "stars": 3,
+      "area": "Sanjon Road, beachfront bluff",
+      "bookingUrl": "https://www.booking.com/hotel/us/pierpont-inn.html",
+      "website": "https://pierpontinn.com/",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Seasonal",
+        "extras": [
+          "Garden setting"
+        ],
+        "access": null
+      },
+      "summary_en": "Historic inn with a seasonal outdoor pool in a landscaped garden setting near the beach. Guests mention freeway noise around the pool area.",
+      "summary_es": "Hotel histórico con piscina exterior de temporada en un jardín ajardinado, cerca de la playa. Los huéspedes mencionan ruido de la autopista en la zona de la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ventura/Hotels/pool-three_star",
+        "https://www.booking.com/hotel/us/pierpont-inn.html",
+        "https://pierpontinn.com/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

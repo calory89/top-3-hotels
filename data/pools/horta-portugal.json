@@ -1,0 +1,116 @@
+{
+  "slug": "horta-portugal",
+  "city": "Horta",
+  "country": "Portugal",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Indoor heated and outdoor pools, including an infinity pool, with views of Pico and the marina.",
+  "bestReason_es": "Piscinas cubierta calefactada y exterior, incluida una de borde infinito, con vistas al Pico y a la marina.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Book Hotel",
+      "stars": 5,
+      "area": "Centro de Horta",
+      "bookingUrl": null,
+      "website": "https://www.thebookhotelfaial.pt/",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Massage rooms",
+          "Pool views toward Pico Island"
+        ],
+        "access": null
+      },
+      "summary_en": "Five-star boutique hotel in a restored 19th-century building, with an outdoor pool facing Pico Island. Sauna and massage rooms are part of the wellness area.",
+      "summary_es": "Hotel boutique de cinco estrellas en un edificio restaurado del siglo XIX, con piscina exterior orientada a la isla del Pico. El área de bienestar incluye sauna y salas de masaje.",
+      "sources": [
+        "https://www.visitazores.com/en/explore/the-book-hotel",
+        "https://www.thebookhotelfaial.pt/",
+        "https://www.staysomedays.com/en/hotel/the-book-hotel",
+        "https://www.travelmyth.co.uk/Horta/Hotels/pool-five_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Azoris Faial Garden – Resort Hotel",
+      "stars": 4,
+      "area": "Horta",
+      "bookingUrl": "https://www.booking.com/hotel/pt/fayal-resort.html",
+      "website": "https://www.azorishotels.com/en/",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor",
+          "infinity"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Poolside bar",
+          "Sauna",
+          "Jacuzzi",
+          "Hammam",
+          "Pool area views of Pico and the marina"
+        ],
+        "access": null
+      },
+      "summary_en": "Resort in gardens near central Horta with indoor, outdoor and infinity pools. The pool area looks out over Pico and the marina, and a bar and spa facilities are on site.",
+      "summary_es": "Complejo en jardines cerca del centro de Horta con piscinas cubierta, exterior y de borde infinito. La zona de la piscina tiene vistas al Pico y a la marina, y cuenta con bar y spa.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Horta/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Horta/Hotels/pool",
+        "https://www.google.com/travel/hotels/entity/ChcIz8jp74yixvRtGgsvZy8xdGY3aHh3chAB",
+        "https://www.hotels.com/ho344207/azoris-faial-garden-horta-portugal/",
+        "https://www.azorishotels.com/en/",
+        "https://www.booking.com/hotel/pt/fayal-resort.html"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Vale dos Cocos",
+      "stars": null,
+      "area": "Flamengos",
+      "bookingUrl": "https://www.booking.com/hotel/pt/vale-dos-cocos.html",
+      "website": "http://www.valedoscocos.com/index.php?lang=en",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Year-round",
+        "extras": [
+          "Saltwater pool",
+          "Swimming pool toys",
+          "Sun loungers"
+        ],
+        "access": null
+      },
+      "summary_en": "Apartments in Flamengos, about 2 km from Horta, with a heated indoor saltwater pool open all year.",
+      "summary_es": "Apartamentos en Flamengos, a unos 2 km de Horta, con piscina cubierta de agua salada y calefactada, abierta todo el año.",
+      "sources": [
+        "https://www.booking.com/hotel/pt/vale-dos-cocos.html",
+        "https://en.planetofhotels.com/portugal/horta/vale-dos-cocos",
+        "https://www.travelmyth.co.uk/Horta-Azores/Hotels/heated_pool",
+        "https://www.gites.fr/gites_vale-dos-cocos_horta_h1747287_en.htm",
+        "https://vale-dos-cocos-apartment-horta.visit-azores.info/en/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

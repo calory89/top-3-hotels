@@ -1,0 +1,76 @@
+{
+  "slug": "oulu-finland",
+  "city": "Oulu",
+  "country": "Finland",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Indoor pool and sauna open until 10 PM, with guest reviews that praise the pool area and its cleanliness.",
+  "bestReason_es": "Piscina cubierta y sauna abiertos hasta las 22:00, con reseñas que destacan la limpieza de la zona de la piscina.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Lapland Hotels Oulu",
+      "stars": 4,
+      "area": "Centre, beside Ainola Park and Oulu Cathedral",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": "05:00-22:00",
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Two private saunas for booking"
+        ],
+        "access": "Open daily for hotel guests"
+      },
+      "summary_en": "Small indoor pool and sauna area open to hotel guests daily, from 5 am to 10 pm. Guests often report the water is too cold.",
+      "summary_es": "Pequeña piscina cubierta y zona de sauna para huéspedes, abierta a diario de 5:00 a 22:00. Muchos huéspedes encuentran el agua demasiado fría.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Oulu/Hotels/pool",
+        "https://www.travelmyth.co.uk/Oulu/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Oulu/Hotels/pool-five_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Scandic Oulu Station",
+      "stars": 4,
+      "area": "Centre, near the railway station",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": "Until 22:00",
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Relaxation suite"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool and sauna in the city centre, open until 10 PM. Guests praise the pool area, though some find the water cold and note it was occasionally out of service.",
+      "summary_es": "Piscina cubierta y sauna en el centro de la ciudad, abierta hasta las 22:00. Los huéspedes valoran la zona de la piscina, aunque algunos encuentran el agua fría y señalan que a veces estuvo fuera de servicio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Oulu/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Oulu/Hotels/pool",
+        "https://www.scandichotels.com/en/destinations/finland/oulu",
+        "https://uk.hotels.com/ho134316/scandic-oulu-station-oulu-finland/",
+        "https://us.trip.com/hotels/oulu-/hotels-c1793b1443/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

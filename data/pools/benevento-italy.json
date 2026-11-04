@@ -1,0 +1,77 @@
+{
+  "slug": "benevento-italy",
+  "city": "Benevento",
+  "country": "Italy",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Seasonal outdoor pool with a poolside bar, the only 4-star pool confirmed inside Benevento in the sources.",
+  "bestReason_es": "Piscina exterior de temporada con bar junto a la piscina, la única piscina de un 4 estrellas confirmada dentro de Benevento en las fuentes.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Antum Hotel",
+      "stars": 4,
+      "area": "Viale Principe di Napoli",
+      "bookingUrl": "https://www.booking.com/hotel/it/antum.html",
+      "website": "https://www.antumhotel.it/",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": "11:00-18:00",
+        "seasonal": "Seasonal, months not published",
+        "extras": [
+          "Pool bar",
+          "Pool loungers and umbrellas",
+          "Pool with a view"
+        ],
+        "access": "Available to hotel guests, check with the front desk"
+      },
+      "summary_en": "Seasonal outdoor pool beside the restaurant, with a poolside bar and loungers. The grounds were rebuilt with a new pool and garden.",
+      "summary_es": "Piscina exterior de temporada junto al restaurante, con bar de piscina y tumbonas. El recinto se reformó y se construyó una piscina nueva con jardín.",
+      "sources": [
+        "https://www.booking.com/hotel/it/antum.html",
+        "https://ie.hotels.com/ho3941778976/",
+        "https://www.momondo.com/hotels/benevento/Grand-Hotel-Italiano.mhd85093.ksp",
+        "https://www.hotel.info/en/hotel/85901",
+        "https://ovres.it/progetto/antum-hotel-ristrutturazione-benevento/",
+        "https://www.tripadvisor.it/Hotel_Feature-g194690-d1077550-zft1-Antum_Hotel.html",
+        "https://www.trip.com/hotels/benevento-hotel-detail-116009067/antum-hotel/",
+        "https://www.booking.com/city/it/benevento.de.html",
+        "https://www.travelmyth.co.uk/Benevento/Hotels/pool-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Agriturismo Alta Collina",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Outdoor pool listed for this 3-star bed and breakfast on Travelmyth. No further pool details were confirmed.",
+      "summary_es": "Piscina exterior incluida en la ficha de este bed and breakfast de 3 estrellas en Travelmyth. No se confirmaron más detalles de la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Benevento/Hotels/pool-three_star",
+        "https://www.travelmyth.co.uk/Benevento/Hotels/pool"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

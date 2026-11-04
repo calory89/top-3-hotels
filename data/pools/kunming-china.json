@@ -1,0 +1,75 @@
+{
+  "slug": "kunming-china",
+  "city": "Kunming",
+  "country": "China",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated pool open all year and free for guests, with a spa and sauna in the hotel.",
+  "bestReason_es": "Piscina cubierta climatizada, abierta todo el año y gratuita para huéspedes, con spa y sauna en el hotel.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Wyndham Grand Plaza Royale Colorful Yunnan",
+      "stars": 5,
+      "area": "Xishan District",
+      "bookingUrl": "https://www.booking.com/hotel/cn/wyndham-grand-plaza-royale-colorful-yunnan.html",
+      "website": "https://en.wyndhamyunnan.cn/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Open all year",
+        "extras": [
+          "Spa",
+          "Sauna",
+          "Hot tub"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Indoor heated pool that stays open all year. Guests can also use the hotel spa, sauna and hot tub.",
+      "summary_es": "Piscina cubierta climatizada que permanece abierta todo el año. Los huéspedes también pueden usar el spa, la sauna y el jacuzzi del hotel.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Kunming/Hotels/pool-five_star",
+        "https://www.booking.com/fivestars/city/cn/kunming.html",
+        "https://www.booking.com/hotel/cn/wyndham-grand-plaza-royale-colorful-yunnan.html",
+        "https://en.wyndhamyunnan.cn/",
+        "https://www.guestreservations.com/wyndham-grand-plaza-royale-colorful-yunnan/booking"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Kunming Dianchi Garden Hotel & Spa",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Hotel listed with both an indoor pool and an outdoor pool, plus a spa.",
+      "summary_es": "Hotel con piscina cubierta y piscina al aire libre, además de spa.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Kunming/Hotels/pool-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

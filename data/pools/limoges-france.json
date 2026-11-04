@@ -1,0 +1,104 @@
+{
+  "slug": "limoges-france",
+  "city": "Limoges",
+  "country": "France",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated pool with sauna and hammam, in a hotel next to the Limoges-Bénédictins station.",
+  "bestReason_es": "Piscina cubierta climatizada con sauna y hammam, en un hotel junto a la estación de Limoges-Bénédictins.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Brit Hotel Limoges Centre Gare - Hôtel & Spa",
+      "stars": 4,
+      "area": "Centre Gare",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Hammam",
+          "Spa area"
+        ],
+        "access": "Not complimentary, reservation may be needed (per guest reviews)"
+      },
+      "summary_en": "Indoor heated pool with sauna and hammam in a renovated hotel opposite the Limoges-Bénédictins station. Guest reviews mention the water can feel cool.",
+      "summary_es": "Piscina cubierta climatizada con sauna y hammam en un hotel renovado frente a la estación de Limoges-Bénédictins. Las opiniones de huéspedes indican que el agua puede resultar fría.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Limoges/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Limoges/Hotels/pool",
+        "https://www.hotelsinlimoges.com/en/",
+        "https://www.hotels-limoges.com/en/hotelservice-swimming-pool.html",
+        "https://www.booking.com/fourstars/city/fr/limoges.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Maison Durieux",
+      "stars": 4,
+      "area": "Landouge",
+      "bookingUrl": null,
+      "website": "https://maisondurieux.hotellimoges.net/en/",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": 15,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Seasonal outdoor pool, dates not published",
+        "extras": [
+          "Hot tub",
+          "Spa and wellness treatments",
+          "Garden"
+        ],
+        "access": "Guests only"
+      },
+      "summary_en": "Heated 15-metre garden pool at a 4-star guest house with four suites. Guests can also use a hot tub and wellness treatments.",
+      "summary_es": "Piscina de jardín climatizada de 15 metros en una casa de huéspedes de 4 estrellas con cuatro suites. Los huéspedes también pueden usar un jacuzzi y tratamientos de bienestar.",
+      "sources": [
+        "https://en.visitlimousin.com/stay/where-to-sleep/gites-and-self-catering-accommodation-in-haute-vienne-in-limousin/maison-durieux-limoges-en-4156084/",
+        "https://maisondurieux.hotellimoges.net/en/",
+        "https://en.planetofhotels.com/france/limoges/maison-durieux",
+        "https://www.trip.com/hotels/gorre-hotel-detail-102799930/maison-durieux/",
+        "https://www.go2haute-vienne.com/en/property/maison-durieux-hotel.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Les carpes à limoges",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Bed and breakfast in Limoges listed on Travelmyth with an outdoor pool and a 3-star category.",
+      "summary_es": "Bed and breakfast en Limoges, listado en Travelmyth con piscina exterior y categoría de 3 estrellas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Limoges/Hotels/pool-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

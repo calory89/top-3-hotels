@@ -1,0 +1,51 @@
+{
+  "slug": "uppsala-sweden",
+  "city": "Uppsala",
+  "country": "Sweden",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool in the city centre, usable all year.",
+  "bestReason_es": "Piscina cubierta climatizada en el centro de la ciudad, utilizable todo el año.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Clarion Hotel Gillet",
+      "stars": 4,
+      "area": "City centre",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Indoor, year-round",
+        "extras": [
+          "Sauna",
+          "Gym",
+          "Hot tub"
+        ],
+        "access": "Extra fee (spa department)"
+      },
+      "summary_en": "Indoor heated pool in the spa department, with a sauna and hot tub. An extra fee applies to use it.",
+      "summary_es": "Piscina cubierta climatizada en el área de spa, con sauna y jacuzzi. Su uso tiene un suplemento.",
+      "sources": [
+        "https://www.agoda.com/clarion-hotel-gillet/hotel/uppsala-se.html",
+        "https://www.hotelplanner.com/Hotels/278187/Reservations-Clarion-Hotel-Gillet-Uppsala-Dragarbrunnsgatan-23-75320",
+        "https://www.frommers.com/destinations/uppsala/hotels/clarion-hotel-gillet/",
+        "https://www.thomascook.com/holidays/sweden/uppsala/uppsala/clarion-hotel-gillet-3295/",
+        "https://www.cvent.com/venues/uppsala/hotel/clarion-hotel-gillet/venue-c2969872-ea68-45f3-834e-a960192db4f6",
+        "https://www.booking.com/fourstars/city/se/uppsala-uppsala-lan.html",
+        "https://www.hotels.com/de1633612-st4/four-star-hotels-uppsala-sweden/",
+        "https://www.momondo.com/hotels/uppsala/Clarion-Hotel-Gillet.mhd38950.ksp"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

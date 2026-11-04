@@ -1,0 +1,98 @@
+{
+  "slug": "turin-italy",
+  "city": "Turin",
+  "country": "Italy",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool with whirlpool options, inside a 5-star hotel spa in central Turin.",
+  "bestReason_es": "Piscina cubierta climatizada con opciones de hidromasaje, dentro del spa de un hotel de 5 estrellas en el centro de Turín.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Principi di Piemonte | UNA Esperienze | Preferred Hotels and Resorts",
+      "stars": 5,
+      "area": "Centro",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Whirlpool",
+          "Relaxation area",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool with whirlpool options and a relaxation area, part of the hotel spa. Guest reviews describe the spa facilities as excellent.",
+      "summary_es": "Piscina cubierta climatizada con zonas de hidromasaje y un área de relajación, integrada en el spa del hotel. Los huéspedes describen las instalaciones del spa como excelentes.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Turin/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Turin/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Victoria & Iside Spa",
+      "stars": 4,
+      "area": "Centro",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hammam",
+          "Jacuzzi",
+          "Spa treatments"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool located in the spa area, which also includes a hammam and a jacuzzi. Reviews mention the pool as a good size.",
+      "summary_es": "Piscina cubierta situada en la zona del spa, que también cuenta con hammam y jacuzzi. Las opiniones mencionan que la piscina es de buen tamaño.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Turin/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Turin/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Elite",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed on Travelmyth as a 3-star hotel in Turin with an outdoor pool. No further pool details were found in the sources.",
+      "summary_es": "Figura en Travelmyth como hotel de 3 estrellas en Turín con piscina exterior. No se encontraron más detalles sobre la piscina en las fuentes.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Turin/Hotels/pool-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

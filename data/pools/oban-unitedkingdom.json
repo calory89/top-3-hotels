@@ -1,0 +1,48 @@
+{
+  "slug": "oban-unitedkingdom",
+  "city": "Oban",
+  "country": "United Kingdom",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "The only pool hotel in Oban confirmed by sources: an indoor pool with a steam room and sauna, with restricted hours and a daily fee.",
+  "bestReason_es": "El único hotel de Oban con piscina confirmado por las fuentes: piscina cubierta con baño de vapor y sauna, con horario restringido y tarifa diaria.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": null,
+    "standard": null,
+    "budget": {
+      "hotel": "Muthu Alexandra Hotel",
+      "stars": 3,
+      "area": "Corran Esplanade",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Steam room",
+          "Sauna"
+        ],
+        "access": "Guests pay a fee of GBP 5 per day"
+      },
+      "summary_en": "Indoor pool with a steam room and sauna on Corran Esplanade, overlooking Oban Bay. Reviews mention restricted opening hours and closures for maintenance.",
+      "summary_es": "Piscina cubierta con baño de vapor y sauna en el Corran Esplanade, con vistas a la bahía de Oban. Las reseñas mencionan horarios restringidos y cierres por mantenimiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Oban/Hotels/pool",
+        "https://www.travelmyth.co.uk/Oban/Hotels/pool-three_star",
+        "https://www.hotelscombined.co.uk/Hotel/Muthu_Alexandra_Hotel.htm",
+        "https://www.booking.com/reviews/gb/hotel/muthu-alexandra.en-gb.html",
+        "https://hotels.com/ho703531/muthu-alexandra-hotel-oban-united-kingdom",
+        "https://www.travelocity.com/Oban-Hotels-Muthu-Alexandra-Hotel.h18732053.Hotel-Reviews"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

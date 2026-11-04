@@ -1,0 +1,111 @@
+{
+  "slug": "nice-france",
+  "city": "Nice",
+  "country": "France",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor spa pool plus a rooftop pool with 360-degree views, free for hotel residents.",
+  "bestReason_es": "Piscina interior climatizada en el spa y piscina en la azotea con vistas de 360 grados, gratuita para los huéspedes del hotel.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Boscolo Nice Hotel & Spa",
+      "stars": 5,
+      "area": "Jean-Médecin, city centre",
+      "bookingUrl": null,
+      "website": "https://www.boscolocollection.com/en/nice",
+      "pool": {
+        "kind": [
+          "rooftop",
+          "indoor"
+        ],
+        "lengthM": 15,
+        "heated": true,
+        "hours": "Rooftop 09:00-18:00; indoor spa pool 09:00-20:00",
+        "seasonal": "Rooftop pool open mid-April to mid-October",
+        "extras": [
+          "Rooftop bar (BClub)",
+          "Sauna",
+          "Hammam"
+        ],
+        "access": "Free for hotel residents; outside guests do not get the rooftop pool in their spa access"
+      },
+      "summary_en": "The hotel has a heated indoor pool inside its 500 m² spa and a seasonal rooftop pool with 360-degree views. Reviews describe the rooftop pool as small and note that it has chairs but few loungers.",
+      "summary_es": "El hotel tiene una piscina interior climatizada dentro de su spa de 500 m² y una piscina en la azotea de temporada con vistas de 360 grados. Las opiniones describen la piscina de la azotea como pequeña y señalan que hay sillas, pero pocas tumbonas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Nice/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Nice/Hotels/pool",
+        "https://www.boscolocollection.com/en/nice",
+        "https://www.boscolocollection.com/en/nice/news/articles/boscolo-nice-hotel-spa-everything-you-need-to-know-before-booking-72959",
+        "https://www.tripadvisor.com/Hotel_Review-g187234-d482672-Reviews-Boscolo_Nice_Hotel_Spa-Nice_French_Riviera_Cote_d_Azur_Provence_Alpes_Cote_d_Azur.html",
+        "https://www.tripadvisor.com/Hotel_Feature-g187234-d482672-zft6217-Boscolo_Nice_Hotel_Spa.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Le Meridien Nice",
+      "stars": 4,
+      "area": "Promenade des Anglais, beachfront",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor",
+          "rooftop"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Rooftop bar",
+          "Solarium",
+          "Poolside terrace"
+        ],
+        "access": null
+      },
+      "summary_en": "The hotel has an outdoor pool and a rooftop pool, both described as heated, with panoramic Mediterranean views from the rooftop. Some guests find the pools small or crowded.",
+      "summary_es": "El hotel cuenta con una piscina exterior y otra en la azotea, que Travelmyth describe como climatizadas, con vistas panorámicas al Mediterráneo desde la terraza. Algunos huéspedes las consideran pequeñas o llenas de gente.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Nice/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Nice/Hotels/pool",
+        "https://www.explorenicecotedazur.com/en/info/hotel-le-meridien-nice-en/",
+        "https://www.trip.com/hotels/nice-hotel-detail-2193958/le-meridien-nice/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Aparthotel Adagio Nice Centre",
+      "stars": 3,
+      "area": "Riquier, near Nice-Riquier station",
+      "bookingUrl": null,
+      "website": "https://www.adagio-city.com/gb/hotel-B2H8-apathotel-adagio-nice-centre/index.shtml",
+      "pool": {
+        "kind": [
+          "rooftop"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Warmer months only",
+        "extras": [
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "The aparthotel has a seasonal rooftop pool with views over the city, plus a sauna and a fitness centre. Sources disagree on whether the pool is heated.",
+      "summary_es": "El aparthotel tiene una piscina en la azotea de temporada con vistas a la ciudad, además de sauna y gimnasio. Las fuentes no coinciden sobre si la piscina está climatizada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Nice/Hotels/pool-three_star",
+        "https://www.trivago.com/en-US/oar/aparthotel-adagio-nice-centre?search=100-1550569",
+        "https://www.google.com.jm/travel/hotels/entity/ChcIvO_qwYfVi7ESGgsvZy8xdG1tYjFuMRAB",
+        "https://www.adagio-city.com/gb/hotel-B2H8-apathotel-adagio-nice-centre/index.shtml"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

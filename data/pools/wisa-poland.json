@@ -1,0 +1,100 @@
+{
+  "slug": "wisa-poland",
+  "city": "Wisła",
+  "country": "Poland",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Infinity pool and indoor pool, with a sauna and sun terrace on site. The outdoor pool is listed as seasonal.",
+  "bestReason_es": "Piscina infinita y piscina cubierta, con sauna y terraza de sol en el hotel. La piscina exterior figura como estacional.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Crystal Mountain Hotel Wisła",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pl/crystal-mountain-wisla.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "infinity",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Outdoor pool listed as seasonal",
+        "extras": [
+          "Sauna",
+          "Sun terrace",
+          "Steam room",
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "An infinity pool and an indoor pool sit alongside a sauna and sun terrace for guests. The outdoor pool is listed as seasonal.",
+      "summary_es": "Piscina infinita y piscina cubierta, junto con sauna y terraza de sol para los huéspedes. La piscina exterior figura como estacional.",
+      "sources": [
+        "https://www.booking.com/hotel/pl/crystal-mountain-wisla.html",
+        "https://www.wislahotels.com/en/5-stars/",
+        "https://www.wislahotels.com/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Gołębiewski Wisła",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "A 4-star hotel near the Vistula River with an indoor pool, about a five-minute walk from the Tropikana Water Park.",
+      "summary_es": "Hotel de 4 estrellas cerca del río Vístula con piscina cubierta, a unos cinco minutos a pie del parque acuático Tropikana.",
+      "sources": [
+        "https://www.wislahotels.com/en/theme/resorts-18/"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Pod Gołębiem",
+      "stars": 2,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Summer",
+        "extras": [
+          "Sauna",
+          "Sun deck"
+        ],
+        "access": null
+      },
+      "summary_en": "A 2-star hotel on Wodna street with a heated summer pool, a sauna and a sun deck.",
+      "summary_es": "Hotel de 2 estrellas en la calle Wodna con piscina climatizada de verano, sauna y solárium.",
+      "sources": [
+        "https://www.wislahotels.com/",
+        "https://www.trivago.com/en-US/odr/hotels-wisla-poland?search=200-96152"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

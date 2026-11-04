@@ -1,0 +1,67 @@
+{
+  "slug": "portsmouth-united-states",
+  "city": "Portsmouth",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool at the Sheraton Portsmouth Harborside Hotel in downtown Portsmouth, New Hampshire, for hotel guests.",
+  "bestReason_es": "Piscina cubierta climatizada del Sheraton Portsmouth Harborside Hotel, en el centro de Portsmouth (Nuevo Hampshire), para huéspedes del hotel.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Sheraton Portsmouth Harborside Hotel",
+      "stars": 4,
+      "area": "Downtown",
+      "bookingUrl": null,
+      "website": "https://www.marriott.com/en-us/hotels/psmsi-sheraton-portsmouth-harborside-hotel/overview/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": "For hotel guests"
+      },
+      "summary_en": "Heated indoor pool at this downtown Portsmouth hotel, available to hotel guests. A fitness center is also on site.",
+      "summary_es": "Piscina cubierta climatizada en este hotel del centro de Portsmouth, disponible para huéspedes. También hay gimnasio en el establecimiento.",
+      "sources": [
+        "https://www.marriott.com/en-us/hotels/psmsi-sheraton-portsmouth-harborside-hotel/overview/",
+        "https://www.marriott.com/en-us/hotels/psmsi-sheraton-portsmouth-harborside-hotel/experiences/",
+        "https://www.trip.com/hotels/star4/city/us/portsmouth.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Courtyard by Marriott Portsmouth",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": "https://www.marriott.com/en-us/hotels/psmcy-courtyard-portsmouth/overview/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Indoor pool at this Marriott property on Market Street in Portsmouth, New Hampshire. The listing gives no further pool details.",
+      "summary_es": "Piscina cubierta en este hotel Marriott de la calle Market, en Portsmouth (Nuevo Hampshire). La ficha no ofrece más detalles de la piscina.",
+      "sources": [
+        "https://www.marriott.com/en-us/hotels/psmcy-courtyard-portsmouth/overview/",
+        "https://www.hotelscombined.com/Place/Portsmouth-4-Star-Hotels.4sr.28466.ksp"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

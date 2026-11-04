@@ -1,0 +1,72 @@
+{
+  "slug": "bismarck-united-states",
+  "city": "Bismarck",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Indoor heated water park with a water slide, the most complete pool setup among the sourced options.",
+  "bestReason_es": "Parque acuático cubierto y climatizado con tobogán, la instalación de piscina más completa entre las opciones verificadas.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Radisson Hotel Bismarck",
+      "stars": 4,
+      "area": "Central Bismarck",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool with a hot tub, with daylight through the windows noted by reviewers. Guests mostly praise the pool, though some ask for more towels and better hot tub upkeep.",
+      "summary_es": "Piscina cubierta climatizada con jacuzzi, con luz natural que los huéspedes destacan. Las reseñas elogian en general la piscina, aunque algunos piden más toallas y mejor mantenimiento del jacuzzi.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bismarck/Hotels/pool-four_star",
+        "https://www.google.com/travel/hotels/bismarck-hotels"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Country Inn & Suites by Radisson Bismarck Waterpark",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Water slide",
+          "Children's pool",
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor water park with a heated pool, a water slide, a children's pool and a hot tub. Guests mainly mention the slides and the kids' area.",
+      "summary_es": "Parque acuático cubierto con piscina climatizada, tobogán, piscina infantil y jacuzzi. Los huéspedes destacan sobre todo los toboganes y la zona para niños.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bismarck/Hotels/pool",
+        "https://www.google.com/travel/hotels/bismarck-hotels"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

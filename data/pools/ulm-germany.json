@@ -1,0 +1,78 @@
+{
+  "slug": "ulm-germany",
+  "city": "Ulm",
+  "country": "Germany",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Heated indoor pool with bubble areas and a counter-current, plus a sauna, open to guests.",
+  "bestReason_es": "Piscina cubierta climatizada con zonas de burbujas y contracorriente, además de sauna, para huéspedes.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": null,
+    "standard": {
+      "hotel": "Maritim Hotel Ulm",
+      "stars": 4,
+      "area": "Oststadt, beside the Danube",
+      "bookingUrl": "https://www.booking.com/hotel/de/maritim-ulm.html",
+      "website": "https://www.maritim.de/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Fitness room"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool in the wellness area, with a sauna and fitness room. The hotel stands beside the Danube.",
+      "summary_es": "Piscina cubierta en la zona de bienestar, con sauna y sala de fitness. El hotel está junto al Danubio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ulm/Hotels/pool-four_star",
+        "https://www.booking.com/fourstars/city/de/ulm.html",
+        "https://www.booking.com/hotel/de/maritim-ulm.html",
+        "https://maps.apple.com/place?place-id=IBF0CD76464DCAB21"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Roter Löwe",
+      "stars": 3,
+      "area": "Stadtmitte, Ulmer Gasse",
+      "bookingUrl": null,
+      "website": "https://akzent-roter-lowe.badenwurtemberghotel.com/en/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "06:00-22:30",
+        "seasonal": null,
+        "extras": [
+          "Two bubble areas",
+          "Counter-current swimming",
+          "Sauna",
+          "Solarium"
+        ],
+        "access": null
+      },
+      "summary_en": "Small heated indoor pool in the wellness area, with a sauna and solarium. Guests describe it as clean and suitable for children.",
+      "summary_es": "Piscina cubierta climatizada y pequeña en la zona de bienestar, con sauna y solárium. Los huéspedes la describen como limpia y apta para niños.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ulm/Hotels/pool",
+        "https://www.hrs.com/en/hotel/18826",
+        "https://www.momondo.com/hotels/ulm/Akzent-Hotel-Roter-Loewe.mhd50602.ksp",
+        "https://akzent-roter-lowe.badenwurtemberghotel.com/en/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

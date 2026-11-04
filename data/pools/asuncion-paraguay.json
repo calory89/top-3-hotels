@@ -1,0 +1,110 @@
+{
+  "slug": "asuncion-paraguay",
+  "city": "Asuncion",
+  "country": "Paraguay",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Rooftop pool with panoramic city views and a poolside bar.",
+  "bestReason_es": "Piscina en la azotea con vistas panorámicas de la ciudad y bar junto a la piscina.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Gran Bourbon Hotel Asuncion",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool bar",
+          "Jacuzzi",
+          "Panoramic view"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop pool with panoramic views, plus an outdoor pool. Guest reviews on Travelmyth describe the pool area as peaceful, though some find it small.",
+      "summary_es": "Piscina en la azotea con vistas panorámicas y una piscina exterior. Las opiniones de los huéspedes describen la zona como tranquila, aunque algunas la consideran pequeña.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Asuncion/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Asuncion/Hotels/pool",
+        "https://asuncion.5starhotelso.com/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Esplendor by Wyndham Asuncion",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": "https://esplendorasuncion.com/en/",
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Snack bar",
+          "Spa with sauna",
+          "Panoramic view"
+        ],
+        "access": null
+      },
+      "summary_en": "Top-floor rooftop pool with panoramic city views, a snack bar and a spa with sauna. Some reviews mention cleanliness and cold water temperatures.",
+      "summary_es": "Piscina en la azotea del último piso, con vistas panorámicas de la ciudad, snack bar y spa con sauna. Algunas opiniones mencionan la limpieza y la temperatura fría del agua.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Asuncion/Hotels/pool-four_star",
+        "https://esplendorasuncion.com/en/the-hotel/",
+        "https://esplendorasuncion.com/en/",
+        "https://www.wyndhamhotels.com/en-uk/esplendor/asuncion-paraguay/esplendor-by-wyndham-asuncion/overview"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hilton Garden Inn Asuncion Aviadores del Chaco",
+      "stars": 3,
+      "area": "Las Lomas",
+      "bookingUrl": "https://www.booking.com/hotel/py/hilton-garden-inn-asuncion-aviadores-del-chaco.html",
+      "website": "https://www.hilton.com/en/hotels/asupygi-hilton-garden-inn-asuncion-aviadores-del-chaco/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Hot tub",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool, usable all year, with a sauna and hot tub in the spa area. Listed as a 3-star hotel.",
+      "summary_es": "Piscina cubierta climatizada, utilizable todo el año, con sauna y jacuzzi en la zona de spa. Hotel de 3 estrellas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Asuncion/Hotels/pool-three_star",
+        "https://www.trip.com/hotels/asuncion-hotel-detail-58272863/hilton-garden-inn-asuncion-aviadores-del-chaco/",
+        "https://www.hilton.com/en/hotels/asupygi-hilton-garden-inn-asuncion-aviadores-del-chaco/",
+        "https://www.booking.com/hotel/py/hilton-garden-inn-asuncion-aviadores-del-chaco.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

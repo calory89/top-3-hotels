@@ -1,0 +1,81 @@
+{
+  "slug": "coimbra-portugal",
+  "city": "Coimbra",
+  "country": "Portugal",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Palace hotel set in gardens, with a large outdoor pool, a separate indoor pool and reviews that praise the pool area.",
+  "bestReason_es": "Hotel palaciego rodeado de jardines, con una piscina exterior grande, una piscina cubierta y reseñas que elogian la zona de piscina.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Quinta das Lagrimas - Small Luxury Hotels",
+      "stars": 5,
+      "area": "Coimbra Almedina",
+      "bookingUrl": "https://www.booking.com/hotel/pt/quinta-das-lagrimas.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Outdoor pool open May to October",
+        "extras": [
+          "Pool bar",
+          "Ample seating",
+          "Sauna",
+          "Gardens around the pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Historic palace hotel with a seasonal outdoor pool open from May to October, plus an indoor pool. The pool area sits among the estate's gardens.",
+      "summary_es": "Hotel en un palacio histórico con piscina exterior de temporada, abierta de mayo a octubre, y una piscina cubierta. La zona de piscina está en los jardines de la finca.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Coimbra/Hotels/pool",
+        "https://www.booking.com/hotel/pt/quinta-das-lagrimas.html",
+        "https://www.booking.com/luxury/city/pt/coimbra.html",
+        "https://www.hotelscoimbra.com/en/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Vila Gale Coimbra",
+      "stars": 4,
+      "area": "Coimbra City Centre",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool bar",
+          "Children's slides",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Riverside hotel with an indoor pool and a large outdoor pool, the outdoor one with children's slides. Guest reviews describe the pool area as clean and well kept.",
+      "summary_es": "Hotel junto al río con piscina cubierta y una gran piscina exterior, que incluye toboganes infantiles. Las opiniones de los huéspedes describen la zona de piscina como limpia y bien cuidada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Coimbra/Hotels/pool",
+        "https://www.booking.com/fourstars/city/pt/coimbra.html",
+        "https://www.travelmyth.com/Coimbra-Portugal/Hotels/four_star",
+        "https://www.trip.com/hotels/coimbra-hotels-list-3731/star4/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

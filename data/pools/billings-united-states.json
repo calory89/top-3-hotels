@@ -1,0 +1,102 @@
+{
+  "slug": "billings-united-states",
+  "city": "Billings",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Heated indoor pool with two water slides and a hot tub, open to hotel guests daily.",
+  "bestReason_es": "Piscina cubierta climatizada con dos toboganes y jacuzzi, abierta a diario para huéspedes del hotel.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Quality Inn Homestead Park",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool with a hot tub and sauna. Guests describe the pool area as family-friendly.",
+      "summary_es": "Piscina cubierta climatizada con jacuzzi y sauna. Los huéspedes describen la zona de la piscina como apta para familias.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Billings/Hotels/pool-four_star",
+        "https://www.tripadvisor.com/Hotels-g45086-zfc4-Billings_Montana-Hotels.html",
+        "https://www.booking.com/fourstars/region/us/montana-state.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Country Inn & Suites by Radisson, Billings, MT",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool with a spa, listed among the hotel's family amenities.",
+      "summary_es": "Piscina cubierta climatizada con spa, incluida entre las comodidades familiares del hotel.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Billings/Hotels/pool-four_star",
+        "https://www.tripadvisor.com/Hotels-g45086-zfc4-Billings_Montana-Hotels.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Billings Hotel & Convention Center",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "08:00-22:00",
+        "seasonal": null,
+        "extras": [
+          "Two water slides",
+          "Hot tub"
+        ],
+        "access": "Hotel guests only"
+      },
+      "summary_en": "Heated indoor pool with two water slides and a hot tub. Open to hotel guests from 8am to 10pm.",
+      "summary_es": "Piscina cubierta climatizada con dos toboganes y jacuzzi. Abierta a los huéspedes del hotel de 8:00 a 22:00.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Billings/Hotels/pool-three_star",
+        "https://www.google.com/travel/hotels/entity/ChgIjaP2g9TAqYbDARoLL2cvMXRkNDI0azQQAQ",
+        "https://www.tripadvisor.com/Hotel_Review-g45086-d91140-Reviews-Billings_Hotel_Convention_Center-Billings_Montana.html",
+        "https://www.hotelplanner.com/Hotels/12700/Reservations-Billings-Hotel-Convention-Center-Billings-1223-Mullowney-Lane-59101"
+      ],
+      "confidence": "high",
+      "photo": null
+    }
+  }
+}

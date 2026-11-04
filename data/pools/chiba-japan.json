@@ -1,0 +1,102 @@
+{
+  "slug": "chiba-japan",
+  "city": "Chiba",
+  "country": "Japan",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor and outdoor pools beside a spa, with heated water listed for the pool, though use carries an extra charge.",
+  "bestReason_es": "Piscinas cubierta y exterior junto a un spa, con agua climatizada según la lista de piscinas, aunque el uso tiene un coste extra.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel New Otani Makuhari",
+      "stars": 5,
+      "area": "Makuhari (Mihama-ku)",
+      "bookingUrl": "https://www.booking.com/hotel/jp/new-otani-makuhari.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa",
+          "Health club"
+        ],
+        "access": "Fee applies, not included for guests"
+      },
+      "summary_en": "Has an indoor pool and an outdoor pool, next to a spa and health club. Using the pool costs extra.",
+      "summary_es": "Dispone de una piscina cubierta y otra exterior, junto a un spa y un club de salud. El uso de la piscina tiene un coste adicional.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Chiba/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Chiba/Hotels/pool",
+        "https://www.booking.com/hotel/jp/new-otani-makuhari.html",
+        "https://www.comchiba.com/en/property/new-otani-makuhari.html",
+        "https://www.kayak.com/Chiba-Hotels-Hotel-New-Otani-Makuhari.87328.ksp"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Springs Makuhari",
+      "stars": 4,
+      "area": "Makuhari (Mihama-ku)",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed among Chiba hotels with a pool on Tripadvisor. Pool type, hours and access are not confirmed.",
+      "summary_es": "Aparece entre los hoteles de Chiba con piscina en Tripadvisor. El tipo de piscina, el horario y el acceso no están confirmados.",
+      "sources": [
+        "https://www.tripadvisor.com/Hotels-g298158-zfa3-Chiba_Chiba_Prefecture_Kanto-Hotels.html",
+        "https://www.booking.com/fourstars/city/jp/chiba.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "APA Hotel & Resort Tokyo Bay Makuhari",
+      "stars": 3,
+      "area": "Makuhari (Mihama-ku)",
+      "bookingUrl": "https://www.booking.com/hotel/jp/apa-tokyobay-makuhari.html",
+      "website": "https://www3.apahotel.com/hotel/shutoken/chiba/makuhari/",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": "Night pool 18:00-21:00",
+        "seasonal": "Outdoor pool reported as open mainly in summer",
+        "extras": [
+          "Large public bath",
+          "Hot tub with open-air bathtub"
+        ],
+        "access": "Fee of 4,000 yen per person, half price for hotel guests"
+      },
+      "summary_en": "Outdoor pool with a night session from 18:00 to 21:00, alongside large public baths. Non-guests pay a fee, and hotel guests pay half.",
+      "summary_es": "Piscina exterior con sesión nocturna de 18:00 a 21:00, junto a grandes baños públicos. Quienes no son huéspedes pagan una tarifa y los huéspedes del hotel pagan la mitad.",
+      "sources": [
+        "https://www3.apahotel.com/hotel/shutoken/chiba/makuhari/",
+        "https://www.travelmyth.co.uk/Chiba/Hotels/pool-three_star",
+        "https://www.booking.com/hotel/jp/apa-tokyobay-makuhari.html",
+        "https://apa-hotel-resort-tokyo-bay-makuhari.h-rez.com/",
+        "https://www.tripadvisor.com/Hotels-g298157-zfa3-Chiba_Prefecture_Kanto-Hotels.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

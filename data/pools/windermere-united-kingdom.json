@@ -1,0 +1,74 @@
+{
+  "slug": "windermere-united-kingdom",
+  "city": "Windermere",
+  "country": "United Kingdom",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Indoor heated pool with a sauna, steam room and hot tubs, at a 4-star hotel with lake views.",
+  "bestReason_es": "Piscina cubierta climatizada con sauna, baño de vapor y jacuzzis, en un hotel de 4 estrellas con vistas al lago.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Windermere Suites",
+      "stars": 5,
+      "area": "Windermere town centre",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Indoor swimming pool. Listed by Booking.com among hotels with pools in Windermere and as a 5-star property.",
+      "summary_es": "Piscina cubierta. Booking.com la incluye entre los hoteles con piscina de Windermere y la clasifica como de 5 estrellas.",
+      "sources": [
+        "https://www.booking.com/pool/city/gb/windermere.en-gb.html",
+        "https://www.booking.com/fivestars/city/gb/windermere.en-gb.html",
+        "https://windermere.fivestarhotels.guide/"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Beech Hill Hotel & Spa",
+      "stars": 4,
+      "area": "Newby Bridge Road, Windermere (lakeside)",
+      "bookingUrl": null,
+      "website": "https://www.beechhillhotel.co.uk/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Steam room",
+          "Two outdoor hot tubs",
+          "Lake views"
+        ],
+        "access": "Conflicting reports: the hotel says spa access is included in every stay, while guest reviews mention separate pool and spa charges."
+      },
+      "summary_en": "Indoor heated pool with a sauna, steam room and two outdoor hot tubs. Guest reviews describe the pool area as clean and mention extra charges for use.",
+      "summary_es": "Piscina cubierta climatizada con sauna, baño de vapor y dos jacuzzis exteriores. Las reseñas de huéspedes describen la zona de la piscina como limpia y mencionan cargos adicionales por su uso.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Windermere/Hotels/pool",
+        "https://www.hotelscombined.com/Hotel/Beech_Hill_Hotel_Spa.htm",
+        "https://www.hoteles.com/en/ho526217/beech-hill-hotel-spa-windermere-united-kingdom/",
+        "https://www.beechhillhotel.co.uk/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

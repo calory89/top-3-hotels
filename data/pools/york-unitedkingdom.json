@@ -1,0 +1,110 @@
+{
+  "slug": "york-unitedkingdom",
+  "city": "York",
+  "country": "United Kingdom",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor hydrotherapy pool within the spa of a 5-star hotel in central York.",
+  "bestReason_es": "Piscina cubierta de hidroterapia dentro del spa de un hotel de 5 estrellas en el centro de York.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Grand, York",
+      "stars": 5,
+      "area": "City Centre",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hydrotherapy pool",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool with hydrotherapy features, part of the spa at this 5-star hotel in the city centre. Guests mention the spa area is not overcrowded.",
+      "summary_es": "Piscina cubierta con equipamiento de hidroterapia, dentro del spa de este hotel de 5 estrellas en el centro. Los huéspedes indican que la zona del spa no se llena en exceso.",
+      "sources": [
+        "https://www.travelmyth.co.uk/York/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/York/Hotels/pool",
+        "https://www.booking.com/fivestars/city/gb/york.html",
+        "https://carsandstays.delta.com/hotels/5489-york"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Delta Hotels by Marriott York",
+      "stars": 4,
+      "area": "York Racecourse",
+      "bookingUrl": "https://www.booking.com/hotel/gb/york-marriott.html",
+      "website": "https://www.marriott.com/en-us/hotels/lbayd-delta-hotels-york/overview/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Children's pool",
+          "Sauna",
+          "Steam room",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool with a small separate pool for children, plus a sauna and steam room in the leisure area.",
+      "summary_es": "Piscina cubierta climatizada con una pequeña piscina independiente para niños, además de sauna y baño de vapor en la zona de bienestar.",
+      "sources": [
+        "https://www.travelmyth.co.uk/York/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/York/Hotels/pool",
+        "https://www.booking.com/reviews/gb/hotel/york-marriott.en-gb.html",
+        "https://www.booking.com/hotel/gb/york-marriott.html",
+        "https://www.marriott.com/en-us/hotels/lbayd-delta-hotels-york/overview/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Best Western Kilima Hotel",
+      "stars": 3,
+      "area": "Holgate",
+      "bookingUrl": "https://www.booking.com/hotel/gb/best-western-kilima.html",
+      "website": "https://www.bestwestern.co.uk/hotels/best-western-kilima-hotel-83712",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "07:00-21:00",
+        "seasonal": null,
+        "extras": [
+          "Steam room",
+          "Sauna"
+        ],
+        "access": "Included with the room rate for guests"
+      },
+      "summary_en": "Heated indoor pool open daily, with a steam room and sauna. Guests describe the pool as clean and well maintained.",
+      "summary_es": "Piscina cubierta climatizada abierta a diario, con baño de vapor y sauna. Los huéspedes describen la piscina como limpia y bien cuidada.",
+      "sources": [
+        "https://www.bestwestern.co.uk/hotels/best-western-kilima-hotel-83712",
+        "https://www.bestwestern.com/en_US/book/hotel-details.83712.html?aff=BFI&ssob=BKR&checkIn=2024-10-19&checkOut=2024-10-20&rooms=1&adults=1",
+        "https://www.travelmyth.co.uk/York/Hotels/pool-three_star",
+        "https://www.travelmyth.co.uk/York/Hotels/pool",
+        "https://www.york-hotels.org/best-western-kilima.en.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

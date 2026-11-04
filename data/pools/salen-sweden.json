@@ -1,0 +1,45 @@
+{
+  "slug": "salen-sweden",
+  "city": "Sälen",
+  "country": "Sweden",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Heated outdoor pool with a poolside bar; the only Sälen pool I could confirm with a star rating.",
+  "bestReason_es": "Piscina exterior climatizada con bar junto a la piscina; es la única piscina de Sälen que pude confirmar con categoría por estrellas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": null,
+    "standard": null,
+    "budget": {
+      "hotel": "Mountain Lodge",
+      "stars": 3,
+      "area": "Stöten",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Seasonal outdoor pool (dates not published)",
+        "extras": [
+          "Poolside bar",
+          "On-site spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool listed as heated to 40 degrees, with a poolside bar and an on-site spa. Sources differ on whether the pool runs all year.",
+      "summary_es": "Piscina exterior que según la ficha se calienta a 40 grados, con bar junto a la piscina y spa en el hotel. Las fuentes no coinciden sobre si funciona todo el año.",
+      "sources": [
+        "https://www.trivago.com/en-US/oar/hotel-mountain-lodge-s%25C3%25A4len?search=100-11356230",
+        "https://www.expedia.co.uk/Salen-Hotels-Mountain-Lodge.h30932865.Hotel-Information",
+        "https://www.traveloka.com/en-th/hotel/sweden/mountain-lodge-1000001618907"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

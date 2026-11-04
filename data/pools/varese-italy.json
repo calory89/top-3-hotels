@@ -1,0 +1,76 @@
+{
+  "slug": "varese-italy",
+  "city": "Varese",
+  "country": "Italy",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor and outdoor pools at a spa resort, with a pool bar and spa access; the outdoor pool has limited hours and seasonal use.",
+  "bestReason_es": "Piscinas interior y exterior en un hotel spa, con bar junto a la piscina y acceso al spa; la piscina exterior tiene horario limitado y uso estacional.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Horizon Wellness & Spa Resort - Best Western Signature Collection",
+      "stars": 4,
+      "area": "Via Giovanni Macchi, Varese",
+      "bookingUrl": "https://www.booking.com/hotel/it/varese-lago-fitness-beauty-spa.html",
+      "website": "https://www.bestwestern.com/en_US/book/hotels-in-varese/hotel-horizon-wellness-spa-resort-bw-signature-collection/propertyCode.98410.html",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "Outdoor pool closes at 19:00; afternoon-only opening on Mondays",
+        "seasonal": "Outdoor pool not always usable; indoor pool is a separate facility",
+        "extras": [
+          "Bar by the outdoor pool",
+          "Spa jacuzzi",
+          "Loungers"
+        ],
+        "access": "Fee of about 20 EUR per person per day for pool and wellness access, according to guest reviews; some room rates include spa access"
+      },
+      "summary_en": "Indoor and outdoor pools at this 4-star spa resort, with a bar beside the outdoor pool and a spa jacuzzi. The outdoor pool has limited hours and is not always open.",
+      "summary_es": "Piscinas interior y exterior en este complejo spa de 4 estrellas, con un bar junto a la piscina exterior y un jacuzzi en el spa. La piscina exterior tiene horario limitado y no siempre está abierta.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Varese/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/it/varese-lago-fitness-beauty-spa.html",
+        "https://www.zenhotels.com/hotel/en-us/italy/varese/mid10005597/hotel_horizon_wellness_spa_resort_bw_signature_collection/",
+        "https://www.tripadvisor.com/Hotel_Review-g194942-d633200-Reviews-Horizon_Wellness_Spa_Resort-Varese_Province_of_Varese_Lombardy.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "UNAHOTELS Varese",
+      "stars": 4,
+      "area": "Outskirts of Varese",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Seasonal outdoor pool",
+        "extras": [
+          "Whirlpool section",
+          "Sun loungers"
+        ],
+        "access": null
+      },
+      "summary_en": "Seasonal outdoor pool with a whirlpool section and views of the Prealps. Guest reviews praise its upkeep, though some mention periods when it was unavailable.",
+      "summary_es": "Piscina exterior de temporada con una zona de hidromasaje y vistas a los Prealpes. Los huéspedes destacan su buen mantenimiento, aunque algunos mencionan periodos en los que no estuvo disponible.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Varese/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Varese/Hotels/pool"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

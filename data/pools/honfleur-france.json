@@ -1,0 +1,106 @@
+{
+  "slug": "honfleur-france",
+  "city": "Honfleur",
+  "country": "France",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Indoor heated pool kept at 29°C, free for guests, with a sauna and hammam.",
+  "bestReason_es": "Piscina cubierta climatizada a 29 °C, gratuita para huéspedes, con sauna y hammam.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "New Cottage & spa de nage Guesthouse",
+      "stars": 4,
+      "area": "Route Adolphe Marais, near the Vieux Bassin",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor",
+          "plunge"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Hot tub / jacuzzi",
+          "Garden",
+          "Terrace"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated outdoor pool with a counter-current swim spa, next to a garden hot tub and sauna. Guest reviews single out the pool as a highlight of the stay.",
+      "summary_es": "Piscina exterior climatizada con spa de nado de contracorriente, junto a un jacuzzi en el jardín y sauna. Las opiniones de los huéspedes destacan la piscina como un punto fuerte de la estancia.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Honfleur/Hotels/pool-four_star",
+        "https://newcottageguesthouse.hotelhonfleur.net/en/",
+        "https://www.viamichelin.com/maps/hotels/poi/Honfleur-14600-_-92cd0145",
+        "https://www.bedandbreakfast.eu/bed-and-breakfast/honfleur/new-cottage-spa-de-nage-guesthouse/4287380/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hôtel La Chaumière",
+      "stars": 4,
+      "area": "Honfleur",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool, listed among the wellness facilities of this 4-star hotel that also has a restaurant.",
+      "summary_es": "Piscina cubierta climatizada, incluida en las instalaciones de bienestar de este hotel de 4 estrellas, que también tiene restaurante.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Honfleur/Hotels/pool-four_star",
+        "https://www.ot-honfleur.fr/en/preparez-votre-sejour/hebergements/hebergements-a-honfleur/hotel-a-honfleur/",
+        "https://www.booking.com/fourstars/city/fr/honfleur.en-gb.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hôtel Antares & Spa",
+      "stars": 3,
+      "area": "La Rivière-Saint-Sauveur, Honfleur (14600)",
+      "bookingUrl": "https://www.booking.com/hotel/fr/hotelantares.html",
+      "website": "https://www.antares-honfleur.com/en/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "08:00-22:00",
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Hammam",
+          "Steam room",
+          "Massage treatments"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Indoor heated pool at 29°C, open daily from 8:00 to 22:00, with a sauna, steam room and hammam. Access is free for hotel guests.",
+      "summary_es": "Piscina cubierta climatizada a 29 °C, abierta a diario de 8:00 a 22:00, con sauna, baño de vapor y hammam. El acceso es gratuito para los huéspedes del hotel.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Honfleur/Hotels/pool-three_star",
+        "https://www.antares-honfleur.com/en/",
+        "https://www.booking.com/hotel/fr/hotelantares.html"
+      ],
+      "confidence": "high",
+      "photo": null
+    }
+  }
+}

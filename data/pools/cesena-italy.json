@@ -1,0 +1,77 @@
+{
+  "slug": "cesena-italy",
+  "city": "Cesena",
+  "country": "Italy",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated outdoor pool on a hillside with panoramic views, the strongest pool found in Cesena.",
+  "bestReason_es": "Piscina exterior climatizada en una ladera con vistas panorámicas, la mejor opción de piscina encontrada en Cesena.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Agri Resort Villa Monty Banks",
+      "stars": 4,
+      "area": "Cesena hillside",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Seasonal, months not confirmed",
+        "extras": [
+          "Panoramic hillside views"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated outdoor pool on a hillside with panoramic views. Listed as seasonal, with no opening months published.",
+      "summary_es": "Piscina exterior climatizada en una ladera con vistas panorámicas. Figura como de temporada, sin meses de apertura publicados.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cesena/Hotels/pool",
+        "https://www.trivago.com/en-US/otr/spa-hotels-cesena-italy?search=101-2%3B200-26114%3B300-60",
+        "https://us.trip.com/hotels/cesena-hotels-list-33290/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "La Pergola B&B",
+      "stars": 3,
+      "area": "Via Castiglione, Cesena",
+      "bookingUrl": "https://www.booking.com/hotel/it/la-pergola-b-amp-b.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Summer season",
+        "extras": [
+          "Garden",
+          "Sauna",
+          "Sun loungers",
+          "Shallow end"
+        ],
+        "access": "Some sources report an extra charge for the pool"
+      },
+      "summary_en": "Seasonal outdoor pool set in a garden, with sun loungers and a sauna on site. Some sources say the pool costs extra.",
+      "summary_es": "Piscina exterior de temporada en un jardín, con tumbonas y sauna en el recinto. Algunas fuentes indican que la piscina tiene un coste adicional.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cesena/Hotels/pool-three_star",
+        "https://www.booking.com/hotel/it/la-pergola-b-amp-b.html",
+        "https://www.hotelscombined.it/Hotel/La_Pergola_BB_Cesena.htm",
+        "https://la-pergola-bb.emilia-romagnahotels.net/en/",
+        "https://cesena.bedandbreakfastt.com/it/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

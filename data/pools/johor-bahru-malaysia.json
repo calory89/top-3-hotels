@@ -1,0 +1,99 @@
+{
+  "slug": "johor-bahru-malaysia",
+  "city": "Johor Bahru",
+  "country": "Malaysia",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Infinity and rooftop pools on the upper floors of a city-centre hotel, with a children's pool and sauna.",
+  "bestReason_es": "Piscinas infinity y en la azotea en las plantas altas de un hotel del centro, con piscina infantil y sauna.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Renaissance Johor Bahru Hotel",
+      "stars": 5,
+      "area": "Permas Jaya",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Children's pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated outdoor pool with a separate children's pool. Guests describe the main pool as fairly small.",
+      "summary_es": "Piscina exterior climatizada con piscina infantil separada. Los huéspedes describen la piscina principal como bastante pequeña.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Johor-Bahru/Hotels/pool-five_star",
+        "https://www.booking.com/fivestars/city/my/johor-bahru.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Holiday Villa Johor Bahru City Centre",
+      "stars": 4,
+      "area": "Taman Abad",
+      "bookingUrl": "https://www.booking.com/hotel/my/holiday-villa-johor-bahru-city-centre.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "infinity",
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Children's pool",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Infinity pool on the 25th floor and a rooftop pool, plus an outdoor pool and a children's pool. A sauna is also on site.",
+      "summary_es": "Piscina infinity en la planta 25 y piscina en la azotea, además de una piscina exterior y una piscina infantil. También hay sauna.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Johor-Bahru/Hotels/pool",
+        "https://www.booking.com/hotel/my/holiday-villa-johor-bahru-city-centre.html",
+        "https://www.kayak.sg/Johor-Bahru-Hotels-Holiday-Villa-Johor-Bahru-City-Centre.2605124.ksp"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hyatt Place Johor Bahru Paradigm Mall",
+      "stars": 3,
+      "area": "Bukit Mewah",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Outdoor swimming pool at this 3-star hotel in Bukit Mewah, near Paradigm Mall.",
+      "summary_es": "Piscina exterior en este hotel de 3 estrellas en Bukit Mewah, cerca de Paradigm Mall.",
+      "sources": [
+        "https://www.booking.com/threestars/city/my/johor-bahru.html",
+        "https://www.hotelsjohorbahru.com/en/3-stars/"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

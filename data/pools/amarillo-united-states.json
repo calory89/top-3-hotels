@@ -1,0 +1,98 @@
+{
+  "slug": "amarillo-united-states",
+  "city": "Amarillo",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Indoor heated pool with a jacuzzi, which guests describe as pleasant for families.",
+  "bestReason_es": "Piscina cubierta climatizada con jacuzzi, que los huéspedes describen como agradable para familias.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Embassy Suites Amarillo Downtown",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Indoor pool listed among the hotel's amenities in downtown Amarillo. Guest reviews focus mainly on breakfast, rooms and location, with little about the pool.",
+      "summary_es": "Piscina cubierta incluida entre los servicios de este hotel del centro de Amarillo. Las opiniones de los huéspedes se centran sobre todo en el desayuno, las habitaciones y la ubicación, y dicen poco de la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Amarillo/Hotels/pool-four_star",
+        "https://www.amarillotxhotel.com/en/4-stars/",
+        "https://www.booking.com/fourstars/city/us/amarillo.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Comfort Inn & Suites Amarillo East",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Jacuzzi"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool with a jacuzzi. Guests describe the pool area as clean and inviting for families, though some report occasional closures.",
+      "summary_es": "Piscina cubierta climatizada con jacuzzi. Los huéspedes describen la zona de la piscina como limpia y agradable para familias, aunque algunos mencionan cierres ocasionales.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Amarillo/Hotels/pool-four_star",
+        "https://www.booking.com/fourstars/city/us/amarillo.html",
+        "https://www.travelmyth.co.uk/Amarillo/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Country Inn & Suites by Radisson, Amarillo Central",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "06:00-22:00",
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool, listed as open daily from 6am to 10pm. Some 2026 guest reviews report the pool was out of service.",
+      "summary_es": "Piscina cubierta climatizada, con horario de 6:00 a 22:00 según un listado del hotel. Algunas opiniones de 2026 indican que la piscina estaba fuera de servicio.",
+      "sources": [
+        "https://hotel-1.amarillo-hotels.com/en/",
+        "https://www.kayak.com/Amarillo-Hotels-Country-Inn-Suites-by-Radisson-Amarillo-Central.1073013614.ksp",
+        "https://www.hotels.com/de1468725-am128/pool-hotels-amarillo-texas/",
+        "https://www.choicehotels.com/texas/amarillo/country-inn-suites-hotels/txq31",
+        "https://www.booking.com/reviews/us/hotel/country-inn-suites-by-radisson-amarillo-central.html?label=gen173nr-10CA0o7AFCL2NvdW50cnktaW5uLXN1aXRlcy1ieS1yYWRpc3Nvbi1hbWFyaWxsby1jZW50cmFsSAlYBGiqAogBAZgBM7gBF8gBDNgBA-gBAfgBAYgCAagCAbgCwcvozwbAAgHSAiRkNjQ5OTRjMy1kNTgyLTQ3MDQtYmY5NS1jZjg4M2MxZWI3YzbYAgHgAgE&sid=9c885033471a88e2e2dcc96714381a8d&customer_type=total&hp_nav=0&keep_landing=1&order=featuredreviews&page=1&r_lang=en&rows=75"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

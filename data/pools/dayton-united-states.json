@@ -1,0 +1,96 @@
+{
+  "slug": "dayton-united-states",
+  "city": "Dayton",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Indoor-outdoor pool with a hot tub, and guests often single it out for families.",
+  "bestReason_es": "Piscina interior y exterior con jacuzzi, que los huéspedes destacan para familias.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Country Inn & Suites by Radisson, Dayton South, OH",
+      "stars": 4,
+      "area": "Dayton South",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool that reviewers describe as small but clean and comfortably warm.",
+      "summary_es": "Piscina interior climatizada que los huéspedes describen como pequeña, pero limpia y con agua templada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Dayton/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Dayton/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Comfort Suites Dayton-Wright Patterson",
+      "stars": 4,
+      "area": "Wright-Patterson",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Indoor pool that reviews describe as small, with some reports of murky water and closures.",
+      "summary_es": "Piscina interior que los huéspedes describen como pequeña, con algunas quejas por agua turbia y cierres.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Dayton/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Dayton/Hotels/pool"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Drury Inn & Suites Dayton North",
+      "stars": 3,
+      "area": "Dayton North",
+      "bookingUrl": "https://www.booking.com/hotel/us/drury-inn-suites-dayton-north.html",
+      "website": "https://druryhotels.com/locations/dayton-oh/drury-inn-and-suites-dayton-north",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor-outdoor pool connected so guests can swim between both areas, plus a hot tub. Reviews often mention it as a family draw.",
+      "summary_es": "Piscina interior y exterior conectadas, para nadar entre ambas zonas, además de jacuzzi. Las reseñas la mencionan a menudo como un atractivo para familias.",
+      "sources": [
+        "https://www.booking.com/hotel/us/drury-inn-suites-dayton-north.html",
+        "https://www.travelmyth.co.uk/Dayton/Hotels/pool-four_star",
+        "https://www.travelocity.com/es/Dayton-Hoteles-Drury-Inn-Suites-Dayton-North.h1151933.Opiniones-Hotel",
+        "https://www.tripadvisor.com/Hotel_Review-g20105019-d518284-Reviews-Drury_Inn_Suites_Dayton_North-Butler_Township_Ohio.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

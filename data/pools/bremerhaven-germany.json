@@ -1,0 +1,49 @@
+{
+  "slug": "bremerhaven-germany",
+  "city": "Bremerhaven",
+  "country": "Germany",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor sea-water pool in the basement, free for guests and open daily until 22:00.",
+  "bestReason_es": "Piscina interior de agua de mar en el sótano, gratuita para huéspedes y abierta a diario hasta las 22:00.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Haverkamp",
+      "stars": 4,
+      "area": "Zentrum (Prager Straße 34)",
+      "bookingUrl": "https://www.booking.com/hotel/de/haverkamp.html",
+      "website": "https://hotel-haverkamp.de/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "06:00-22:00",
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Finnish sauna",
+          "Aroma steam bath",
+          "Relax loungers"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Small indoor pool filled with sea water, in the hotel's basement wellness area with sauna and steam bath. Guests can use it free of charge between 06:00 and 22:00.",
+      "summary_es": "Piscina interior pequeña con agua de mar, en la zona de bienestar del sótano del hotel, con sauna y baño de vapor. Los huéspedes pueden usarla gratis de 06:00 a 22:00.",
+      "sources": [
+        "https://www.booking.com/hotel/de/haverkamp.html",
+        "https://www.booking.com/fourstars/city/de/bremerhaven.html",
+        "https://www.hotel.info/en/hotel/381",
+        "https://hotel-haverkamp.de/wellness/?lang=en",
+        "https://www.tripadvisor.com/Hotel_Review-g187326-d200612-Reviews-Hotel_Haverkamp-Bremerhaven.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

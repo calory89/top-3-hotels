@@ -1,0 +1,102 @@
+{
+  "slug": "cary-united-states",
+  "city": "Cary",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool with a sun terrace at a 4-star hotel in Cary.",
+  "bestReason_es": "Piscina interior climatizada con terraza para tomar el sol, en un hotel de 4 estrellas de Cary.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "DoubleTree by Hilton Raleigh-Cary",
+      "stars": 4,
+      "area": "Crossroads Plaza",
+      "bookingUrl": "https://www.booking.com/hotel/us/cary-500-caitboo.html",
+      "website": "https://www.hilton.com/en/hotels/rduaydt-doubletree-raleigh-cary/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sun terrace",
+          "Outdoor seating area"
+        ],
+        "access": null
+      },
+      "summary_en": "The hotel describes its indoor pool as heated and lists a terrace for relaxation. One Booking.com guest review describes the pool as unheated.",
+      "summary_es": "El hotel describe su piscina interior como climatizada y ofrece una terraza para relajarse. Una reseña de Booking.com indica que la piscina no estaba climatizada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cary/Hotels/pool-four_star",
+        "https://www.hilton.com/en/hotels/rduaydt-doubletree-raleigh-cary/",
+        "https://www.booking.com/hotel/us/cary-500-caitboo.html",
+        "https://www.aaa.com/tripcanvas/hotel/doubletree-by-hilton-raleigh%2Fcary-166154"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Embassy Suites by Hilton Raleigh Durham Research Triangle",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Travelmyth lists an indoor pool at this 4-star all-suite hotel. Size, heating and opening hours were not confirmed.",
+      "summary_es": "Travelmyth indica una piscina interior en este hotel de suites de 4 estrellas. No se confirmaron su tamaño, la climatización ni el horario.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cary/Hotels/pool-four_star",
+        "https://www.booking.com/hilton/city/us/cary.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hilton Garden Inn Raleigh-Cary",
+      "stars": 3,
+      "area": "Crossroads Plaza",
+      "bookingUrl": "https://www.booking.com/hotel/us/cary-131-columbus.html",
+      "website": "https://www.hilton.com/en/hotels/rdurcgi-hilton-garden-inn-raleigh-cary/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "06:00-22:00",
+        "seasonal": null,
+        "extras": [
+          "Sun loungers",
+          "Outdoor patio with fire pit"
+        ],
+        "access": null
+      },
+      "summary_en": "The indoor saltwater pool is open from 6:00 to 22:00 and is described as heated. Guests can also use an outdoor patio with a fire pit.",
+      "summary_es": "La piscina interior de agua salada abre de 6:00 a 22:00 y se describe como climatizada. Los huéspedes también pueden usar un patio exterior con brasero.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cary/Hotels/pool-three_star",
+        "https://www.hilton.com/en/hotels/rdurcgi-hilton-garden-inn-raleigh-cary/",
+        "https://www.priceline.com/hotel-deals/en-us/P3000012863/H21147006/hilton-garden-inn-raleigh-cary.ssp",
+        "https://www.bookonline.com/hotel/hilton-garden-inn-raleigh-cary",
+        "https://ie.hotels.com/ho393497/hilton-garden-inn-raleigh-cary-cary-united-states-of-america"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

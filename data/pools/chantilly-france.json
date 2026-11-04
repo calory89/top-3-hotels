@@ -1,0 +1,105 @@
+{
+  "slug": "chantilly-france",
+  "city": "Chantilly",
+  "country": "France",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Heated indoor and outdoor pools, plus sauna, steam room and hammam, free for guests.",
+  "bestReason_es": "Piscinas cubierta y exterior climatizadas, con sauna, baño de vapor y hammam, gratuitas para los huéspedes.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Auberge du Jeu de Paume",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Health club",
+          "Spa treatments"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool, with a health club and spa treatments on site.",
+      "summary_es": "Piscina cubierta climatizada, con gimnasio y tratamientos de spa en el propio hotel.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Chantilly/Hotels/pool",
+        "https://www.travelmyth.co.uk/Chantilly/Hotels/pool-five_star",
+        "https://www.booking.com/accommodation/city/fr/chantilly.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Mercure Chantilly Resort & Conventions",
+      "stars": 4,
+      "area": "Vineuil-Saint-Firmin (Chantilly)",
+      "bookingUrl": "https://www.booking.com/hotel/fr/mercure-chantilly-resort-conventions.html",
+      "website": "https://all.accor.com/hotel/B4C3/index.en.shtml",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Steam room",
+          "Hammam",
+          "Pool bar"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Heated indoor pool and heated outdoor pool, with sauna, steam room and hammam nearby. Free for guests.",
+      "summary_es": "Piscina cubierta y piscina exterior, ambas climatizadas, con sauna, baño de vapor y hammam. Gratuitas para los huéspedes.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Chantilly/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/fr/mercure-chantilly-resort-conventions.en-gb.html",
+        "https://all.accor.com/hotel/B4C3/index.en.shtml",
+        "https://www.hotels.com/ho126734/mercure-chantilly-resort-conventions-vineuil-saint-firmin-france/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Manoir des Cavaliers - BnB",
+      "stars": 3,
+      "area": "Vineuil-Saint-Firmin (Chantilly)",
+      "bookingUrl": "https://www.booking.com/hotel/fr/maison-du-chevalier-bnb.html",
+      "website": "https://www.manoirdescavaliers.com/",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Seasonal",
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Seasonal heated outdoor pool set among the estate gardens, praised by guests for its upkeep.",
+      "summary_es": "Piscina exterior climatizada de temporada, en los jardines de la finca, valorada por los huéspedes por su mantenimiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Chantilly/Hotels/pool",
+        "https://www.travelmyth.co.uk/Chantilly/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/fr/maison-du-chevalier-bnb.en-gb.html",
+        "https://manoir-des-cavaliers-bnb.allpicardyhotels.com/en/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

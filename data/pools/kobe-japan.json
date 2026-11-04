@@ -1,0 +1,102 @@
+{
+  "slug": "kobe-japan",
+  "city": "Kobe",
+  "country": "Japan",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor 25 m pool that works all year, plus an outdoor pool in summer, at a waterfront hotel by Meriken Park.",
+  "bestReason_es": "Piscina cubierta de 25 m que se usa todo el año, más una piscina exterior en verano, en un hotel junto al parque Meriken.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Okura Kobe",
+      "stars": 5,
+      "area": "Chuo-ku, Meriken Park waterfront",
+      "bookingUrl": "https://www.booking.com/hotel/jp/okura-kobe.html",
+      "website": "https://okura.kobejhotel.com/en/",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": 25,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Outdoor pool open during the summer; indoor pool is all-weather",
+        "extras": [
+          "Pool lap lanes",
+          "Fitness center",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Hotel Okura Kobe has an all-weather 25 m indoor pool and an outdoor pool open in summer. The pool is part of a 5-star hotel on the Kobe waterfront.",
+      "summary_es": "El Hotel Okura Kobe tiene una piscina cubierta de 25 m que funciona todo el año y una piscina exterior abierta en verano. Forma parte de un hotel de 5 estrellas en el frente marítimo de Kobe.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Kobe/Hotels/pool",
+        "https://www.travelmyth.co.uk/Kobe/Hotels/pool-five_star",
+        "https://okura.hotelsofkobe.com/en/",
+        "https://www.booking.com/hotel/jp/okura-kobe.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Kobe Bay Sheraton Hotel & Towers",
+      "stars": 4,
+      "area": "Higashinada-ku, Rokko Island",
+      "bookingUrl": "https://www.booking.com/hotel/jp/kobe-bay-sheraton-hotel-and-towers.html",
+      "website": "https://baysheratontowers.kobejhotel.com/en/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool lap lanes",
+          "Hot tub",
+          "Sauna",
+          "Spa and wellness centre"
+        ],
+        "access": null
+      },
+      "summary_en": "Kobe Bay Sheraton Hotel & Towers has a heated indoor pool with lap lanes. The hotel also offers a hot tub, sauna and spa facilities.",
+      "summary_es": "El Kobe Bay Sheraton Hotel & Towers dispone de una piscina cubierta climatizada con calles para nadar. El hotel también ofrece jacuzzi, sauna y zona de spa.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Kobe/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/jp/kobe-bay-sheraton-hotel-and-towers.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Arima Onsen Motoyu Ryuusenkaku",
+      "stars": 3,
+      "area": "Arima Onsen",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Arima Onsen Motoyu Ryuusenkaku is a ryokan in the Arima hot spring area with an indoor pool. It is listed as a 3-star property.",
+      "summary_es": "Arima Onsen Motoyu Ryuusenkaku es un ryokan en la zona termal de Arima con piscina cubierta. Figura como alojamiento de 3 estrellas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Kobe/Hotels/pool-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

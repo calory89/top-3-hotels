@@ -1,0 +1,114 @@
+{
+  "slug": "gaeta-italy",
+  "city": "Gaeta",
+  "country": "Italy",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Panoramic pool with hydromassage jets on a cliff above the sea, plus a pool bar.",
+  "bestReason_es": "Piscina panorámica con chorros de hidromasaje sobre un acantilado frente al mar, con bar junto a la piscina.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Grand Hotel Le Rocce",
+      "stars": 4,
+      "area": "Riviera di Ulisse, between Gaeta and Sperlonga",
+      "bookingUrl": "https://www.booking.com/hotel/it/grand-le-rocce.html",
+      "website": "https://www.lerocce.com/en/",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Seasonal (exact dates not published)",
+        "extras": [
+          "Hydromassage jets",
+          "Pool bar",
+          "Panoramic sea view",
+          "Private beach nearby"
+        ],
+        "access": null
+      },
+      "summary_en": "Two outdoor pools on the cliffs above the sea, one with hydromassage jets. The pool opens seasonally and the private beach is close by.",
+      "summary_es": "Dos piscinas exteriores sobre los acantilados frente al mar, una con chorros de hidromasaje. La piscina abre por temporada y la playa privada está cerca.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Gaeta/Hotels/pool",
+        "https://www.travelmyth.co.uk/Gaeta/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/it/grand-le-rocce.html",
+        "https://www.lerocce.com/en/",
+        "https://ie.hotels.com/ho2970702464/grand-hotel-le-rocce-gaeta-italy/"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Villa Irlanda Grand Hotel",
+      "stars": 4,
+      "area": "Lungomare Caboto, Gaeta",
+      "bookingUrl": "https://www.booking.com/hotel/it/villa-irlanda-grand.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Two pools",
+          "Children's pool with jacuzzi",
+          "Pool bar service",
+          "Free towels",
+          "Sea access platform"
+        ],
+        "access": null
+      },
+      "summary_en": "Two pools in a large Mediterranean garden overlooking the Gulf of Gaeta, including a children's section. Reviewers single out the pool area for its cleanliness.",
+      "summary_es": "Dos piscinas en un amplio jardín mediterráneo frente al golfo de Gaeta, con zona infantil. Las reseñas destacan la limpieza de la zona de la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Gaeta/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Gaeta/Hotels/pool",
+        "https://www.booking.com/hotel/it/villa-irlanda-grand.html",
+        "https://impt.io/hotels/italy/gaeta/villa-irlanda-grand-hotel/",
+        "https://reserving.com/hotels/europe/italy/lazio/latina/gaeta/villa-irlanda-grand-hotel"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Serapo",
+      "stars": 3,
+      "area": "Serapo beach, Gaeta",
+      "bookingUrl": "https://www.booking.com/hotel/it/hotelserapogaeta.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Shell-shaped heated jacuzzi pool with hydromassage",
+          "Garden setting",
+          "Private beachfront"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool in the garden plus a heated jacuzzi pool, next to the hotel's private beach. Some reviewers found the smaller pools in poorer condition.",
+      "summary_es": "Piscina exterior en el jardín y jacuzzi climatizado con hidromasaje, junto a la playa privada del hotel. Algunos huéspedes encontraron las piscinas pequeñas en peor estado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Gaeta/Hotels/pool-three_star",
+        "https://www.travelmyth.co.uk/Gaeta/Hotels/pool",
+        "https://www.booking.com/hotel/it/hotelserapogaeta.html",
+        "https://www.booking.com/threestars/city/it/serapo.it.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

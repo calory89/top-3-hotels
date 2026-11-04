@@ -1,0 +1,105 @@
+{
+  "slug": "lugano-switzerland",
+  "city": "Lugano",
+  "country": "Switzerland",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor pool open all year with panoramic lake views, a pool bar and a jacuzzi.",
+  "bestReason_es": "Piscina cubierta abierta todo el año, con vistas panorámicas al lago, bar de piscina y jacuzzi.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The View Lugano",
+      "stars": 5,
+      "area": "Paradiso",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": 19,
+        "heated": true,
+        "hours": "09:00-21:00",
+        "seasonal": "Open all year",
+        "extras": [
+          "Pool bar",
+          "Jacuzzi",
+          "Sauna",
+          "Sunbeds"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool on the second floor, open all year from 09:00 to 21:00, with a separate pool bar and jacuzzi. Guests praise the panoramic lake views, though some find the pool lacks atmosphere.",
+      "summary_es": "Piscina cubierta en la segunda planta, abierta todo el año de 09:00 a 21:00, con bar de piscina y jacuzzi. Los huéspedes destacan sus vistas panorámicas del lago, aunque algunos la encuentran poco animada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Lugano/Hotels/pool",
+        "https://www.travelmyth.co.uk/Lugano/Hotels/pool-five_star",
+        "https://www.booking.com/fivestars/city/ch/lugano.html",
+        "https://www.hotels.com/de173238-st5/five-star-hotels-lugano-switzerland/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Lido Seegarten",
+      "stars": 4,
+      "area": "Lakeshore",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor",
+          "beach"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Direct lake access",
+          "Lake views from the pool"
+        ],
+        "access": null
+      },
+      "summary_en": "South-facing outdoor pool with direct access to Lake Lugano, at a family-run 4-star hotel on the shore. Guests mention how scenic the view from the pool is.",
+      "summary_es": "Piscina exterior orientada al sur, con acceso directo al lago Lugano, en un hotel familiar de 4 estrellas a orillas del lago. Los huéspedes mencionan lo bonitas que son las vistas desde la piscina.",
+      "sources": [
+        "https://www.booking.com/beach/city/ch/lugano.html",
+        "https://www.booking.com/pool/city/ch/lugano.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Delfino Lugano",
+      "stars": 3,
+      "area": "Lugano centre",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Garden setting",
+          "Terrace views",
+          "Limited sunbeds"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool in a green setting, with views from the terrace. Guests describe it as clean and well maintained, though sunbeds can be limited.",
+      "summary_es": "Piscina exterior en un entorno verde, con vistas desde la terraza. Los huéspedes la describen como limpia y bien cuidada, aunque las tumbonas son escasas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Lugano/Hotels/pool-three_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

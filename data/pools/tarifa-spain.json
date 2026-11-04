@@ -1,0 +1,106 @@
+{
+  "slug": "tarifa-spain",
+  "city": "Tarifa",
+  "country": "Spain",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Three pools, including a rooftop infinity pool and an indoor pool, on Los Lances beach.",
+  "bestReason_es": "Tres piscinas, entre ellas una infinity en la azotea y otra cubierta, junto a la playa de Los Lances.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Tarifa Lances, a member of Radisson Individuals",
+      "stars": 4,
+      "area": "Playa de Los Lances",
+      "bookingUrl": null,
+      "website": "https://www.radissonhotels.com/en-us/hotels/radisson-individuals-tarifa-lances-cadiz",
+      "pool": {
+        "kind": [
+          "infinity",
+          "rooftop",
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Poolside bar",
+          "Spa",
+          "Cozy seating"
+        ],
+        "access": null
+      },
+      "summary_en": "Three pools in total: an indoor pool, a main outdoor pool and a rooftop infinity pool. Guests describe the pool area as well kept, with a bar and seating.",
+      "summary_es": "Tres piscinas en total: una cubierta, una principal al aire libre y una infinity en la azotea. Los huéspedes describen la zona de piscinas como bien cuidada, con bar y zonas de descanso.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Tarifa/Hotels/pool-four_star",
+        "https://www.radissonhotels.com/en-us/hotels/radisson-individuals-tarifa-lances-cadiz/services",
+        "https://www.kayak.com/Tarifa-Hotels-Hotel-The-Tarifa-Lances.2892537.ksp"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "La Residencia Puerto Hotel & Spa",
+      "stars": 4,
+      "area": "Puerto de Tarifa",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Cocktail bar",
+          "Harbour and Strait views"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop pool with views over the harbour and the Strait of Gibraltar, heated so guests can swim year-round. Reviews mention limited seating around the pool.",
+      "summary_es": "Piscina en la azotea con vistas al puerto y al Estrecho de Gibraltar, climatizada para nadar todo el año. Las opiniones señalan que hay pocas tumbonas alrededor de la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Tarifa/Hotels/pool",
+        "https://www.travelmyth.co.uk/Tarifa/Hotels/pool-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Punta Sur",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Gardens",
+          "Tennis court"
+        ],
+        "access": null
+      },
+      "summary_en": "Large outdoor pool set in gardens, with mountain views, according to guest reviews. Travelmyth shows the listing as currently inactive on its platform.",
+      "summary_es": "Piscina exterior grande en los jardines, con vistas a la montaña según las opiniones de los huéspedes. Travelmyth indica que la ficha del hotel está actualmente inactiva en su plataforma.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Tarifa/Hotels/pool-three_star",
+        "https://www.booking.com/threestars/city/es/tarifa.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

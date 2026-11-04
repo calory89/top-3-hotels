@@ -1,0 +1,70 @@
+{
+  "slug": "ravenna-italy",
+  "city": "Ravenna",
+  "country": "Italy",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Outdoor pool that guests praise for its beauty, cleanliness and quiet, private setting.",
+  "bestReason_es": "Piscina exterior que los huéspedes valoran por su belleza, su limpieza y su entorno tranquilo y privado.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Sei Sequoie Nature & Charme",
+      "stars": 4,
+      "area": "Near Ravenna (countryside)",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Seasonal outdoor pool (exact months not confirmed)",
+        "extras": [
+          "Garden setting",
+          "Private and quiet pool area"
+        ],
+        "access": null
+      },
+      "summary_en": "Seasonal outdoor pool in a garden setting, described by guests as clean, well kept and peaceful. The property is a bed and breakfast rated 4 stars on Travelmyth.",
+      "summary_es": "Piscina exterior de temporada en un entorno de jardín, que los huéspedes describen como limpia, bien cuidada y tranquila. Es un bed and breakfast con 4 estrellas según Travelmyth.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ravenna/Hotels/pool",
+        "https://www.travelmyth.co.uk/Ravenna/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Ravenna/Hotels/pool-five_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Tenuta La Rotta - Rooms & Pool",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Guest house listed by Travelmyth with an outdoor pool and a 9.0 guest score. Pool details beyond the listing are not confirmed.",
+      "summary_es": "Casa de huéspedes listada por Travelmyth con piscina exterior y una puntuación de los huéspedes de 9,0. Otros detalles de la piscina no están confirmados.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ravenna/Hotels/pool",
+        "https://www.travelmyth.co.uk/Ravenna/Hotels/pool-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "slug": "st-albans-unitedkingdom",
+  "city": "St Albans",
+  "country": "United Kingdom",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor pool of about 14 metres in the Cottonmill spa, usable year-round by guests.",
+  "bestReason_es": "Piscina cubierta de unos 14 metros en el spa Cottonmill, disponible todo el año para los huéspedes.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Sopwell House",
+      "stars": 4,
+      "area": "South of St Albans, Cottonmill Lane",
+      "bookingUrl": "https://www.booking.com/hotel/gb/sopwell-house.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": 14,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Year-round",
+        "extras": [
+          "Steam room",
+          "Two vitality pools",
+          "Sauna",
+          "Hot tub",
+          "Outdoor hydrotherapy pool at The Club at Cottonmill"
+        ],
+        "access": "Included for guests (listed as free on Booking.com)"
+      },
+      "summary_en": "Indoor pool of about 14 metres in the Cottonmill spa, next to a steam room, two vitality pools and a sauna. The spa also has a hydrotherapy pool in The Club at Cottonmill.",
+      "summary_es": "Piscina cubierta de unos 14 metros en el spa Cottonmill, junto a un baño de vapor, dos piscinas de vitalidad y una sauna. El club del spa también cuenta con una piscina de hidroterapia.",
+      "sources": [
+        "https://www.booking.com/hotel/gb/sopwell-house.html",
+        "https://www.travelmyth.co.uk/Saint-Albans/Hotels/pool",
+        "https://sopwellhouse.luxury-hotels.com/",
+        "https://www.aladyofleisure.com/sopwell-house-st-albans/",
+        "https://www.hrs.com/en/hotel/46213",
+        "https://www.expedia.com.au/St-Albans-Hotels-Sopwell-House.h18747.Hotel-Information",
+        "https://en.wikipedia.org/wiki/Sopwell_House",
+        "https://sopwell-house.hotelshertfordshire.net/en/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "slug": "nijmegen-netherlands",
+  "city": "Nijmegen",
+  "country": "Netherlands",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor and outdoor pools linked together, with a saltwater pool and a lakeside setting, open to overnight guests.",
+  "bestReason_es": "Piscinas interiores y exteriores conectadas, con una piscina de agua salada y entorno junto a un lago, abiertas a los huéspedes que pernoctan.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Thermen Berendonck",
+      "stars": 5,
+      "area": "Berendonck",
+      "bookingUrl": "https://www.booking.com/hotel/nl/thermen-berendonck.html",
+      "website": "https://thermenberendonck.wellnesshotel.org/en/",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Saltwater pool",
+          "Pool bar",
+          "Pool with lake view",
+          "Lake beach access",
+          "Saunas and hammam"
+        ],
+        "access": "Included with overnight stays"
+      },
+      "summary_en": "Indoor and outdoor pools connect inside the wellness complex, including a saltwater pool with a pool bar. The hotel sits beside a lake and offers a private beach area.",
+      "summary_es": "Las piscinas interiores y exteriores se comunican dentro del complejo de bienestar, con una piscina de agua salada y un bar en la piscina. El hotel está junto a un lago y dispone de playa privada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Nijmegen/Hotels/pool-five_star",
+        "https://thermen-berendonck.gelderlandhotelsweb.com/en/",
+        "https://thermenberendonck.wellnesshotel.org/en/",
+        "https://www.booking.com/hotel/nl/thermen-berendonck.html",
+        "https://www.traveltomtom.net/destinations/europe/netherlands/thermen-hotel-berendonck-review",
+        "https://www.bartsboekje.com/en/thermen-berendonck/",
+        "https://www.hotelcuijk.nl/en/wellness"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Sanadome Hotel & Spa Nijmegen",
+      "stars": 4,
+      "area": "Jonkerbos",
+      "bookingUrl": "https://www.booking.com/hotel/nl/scandic-sanadome-nijmegen.html",
+      "website": "https://sanadome.nl/en/hotel/",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Thermal pools",
+          "Salt bath",
+          "Whirlpools",
+          "Sauna"
+        ],
+        "access": "Included with overnight stays"
+      },
+      "summary_en": "The spa has indoor and outdoor thermal pools, including a salt bath. Access to the thermal baths is included with an overnight stay.",
+      "summary_es": "El spa cuenta con piscinas termales interiores y exteriores, incluido un baño de sal. El acceso a los baños termales va incluido en la estancia.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Nijmegen/Hotels/pool-four_star",
+        "https://sanadome.nl/en/hotel/",
+        "https://www.booking.com/fourstars/city/nl/nijmegen.html",
+        "https://www.hotels.com/ho212682/sanadome-hotel-spa-nijmegen-nijmegen-netherlands/",
+        "https://www.booking.com/hotel/nl/scandic-sanadome-nijmegen.html",
+        "https://www.booking.com/reviews/nl/hotel/scandic-sanadome-nijmegen.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

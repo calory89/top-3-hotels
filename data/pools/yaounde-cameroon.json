@@ -1,0 +1,116 @@
+{
+  "slug": "yaounde-cameroon",
+  "city": "Yaounde",
+  "country": "Cameroon",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Rooftop pool with a bar and sauna, which ranks above outdoor-only pools.",
+  "bestReason_es": "Piscina en la azotea con bar y sauna, por encima de las piscinas solo exteriores.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "KÓLÒ Hôtel",
+      "stars": 5,
+      "area": "Elig Essono",
+      "bookingUrl": null,
+      "website": "https://kolohotel.com/en/",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa",
+          "Garden",
+          "Terrace"
+        ],
+        "access": null
+      },
+      "summary_en": "Boutique hotel in central Yaoundé with an outdoor pool, a spa and a garden terrace.",
+      "summary_es": "Hotel boutique en el centro de Yaundé con piscina exterior, spa y terraza con jardín.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Yaounde/Hotels/pool-five_star",
+        "https://www.booking.com/city/cm/yaounde.html",
+        "https://www.skyscanner.gg/hotels/cameroon/yaounde-hotels/kolo-hotel/ht-226288286",
+        "https://kolohotel.com/en/",
+        "https://kolohotel.com/en/hotel/"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel La Falaise Yaounde",
+      "stars": 4,
+      "area": "Warda",
+      "bookingUrl": "https://www.booking.com/hotel/cm/la-falaise.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": 12,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa",
+          "Sauna",
+          "Steam room",
+          "Hammam",
+          "Hot tub",
+          "Fitness centre"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool in the atrium, with a spa that offers a sauna, steam room and hammam.",
+      "summary_es": "Piscina climatizada interior en el atrio, con spa que incluye sauna, baño de vapor y hammam.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Yaounde/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/cm/la-falaise.html",
+        "https://www.shouthotels.com/hotel-la-falaise-yaounde/",
+        "https://ie.hotels.com/ho531879/hotel-la-falaise-yaounde-cameroon/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Safyad Hotel",
+      "stars": 3,
+      "area": "Odza",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor",
+          "rooftop"
+        ],
+        "lengthM": null,
+        "heated": false,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Rooftop bar",
+          "Bar",
+          "Spa",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop pool at this 3-star hotel in Odza, with a bar and a sauna.",
+      "summary_es": "Piscina en la azotea de este hotel de 3 estrellas en Odza, con bar y sauna.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Yaounde/Hotels/pool-three_star",
+        "https://en.planetofhotels.com/cameroon/yaounde/safyad-hotel",
+        "https://www.tripadvisor.com/Hotel_Review-g293773-d15221414-Reviews-Safyad_Hotel-Yaounde_Centre_Region.html",
+        "https://www.hotelsone.com/yaounde-hotels-cm/safyad-hotel.html",
+        "https://www.hotel.com.au/yaounde/safyad-hotel.htm"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

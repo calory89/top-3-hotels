@@ -1,0 +1,77 @@
+{
+  "slug": "brindisi-italy",
+  "city": "Brindisi",
+  "country": "Italy",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Rooftop pool with city views, the only rooftop pool among the city's 4-star options.",
+  "bestReason_es": "Piscina en la azotea con vistas a la ciudad, la única en azotea entre las opciones de 4 estrellas de la ciudad.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Santo Stefano Raro Rooms Collection",
+      "stars": 4,
+      "area": "Centro, Via Scrasce",
+      "bookingUrl": "https://www.booking.com/hotel/it/santo-stefano-brindisi.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": "Guest reviews report the rooftop pool closes at 19:00",
+        "seasonal": "31 May to 1 October",
+        "extras": [
+          "Sun loungers",
+          "City views from the rooftop"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Small rooftop pool with city views and sun loungers, open seasonally from 31 May to 1 October.",
+      "summary_es": "Pequeña piscina en la azotea con vistas a la ciudad y tumbonas, abierta de temporada del 31 de mayo al 1 de octubre.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Brindisi/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/it/santo-stefano-brindisi.html",
+        "https://www.bedandbreakfast.eu/en/a/tAPrqxkoaHBa/santo-stefano-raro-rooms-collection",
+        "https://www.hotels-apulia.com/en/h/santostefanocollection.html",
+        "https://www.booking.com/reviews/it/hotel/santo-stefano-brindisi.de.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Masseria Marziale",
+      "stars": 4,
+      "area": "Strada Mitrano, about 4 km from the centre",
+      "bookingUrl": "https://www.booking.com/hotel/it/masseria-marziale.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": false,
+        "hours": null,
+        "seasonal": "Seasonal, dates not published in the sources",
+        "extras": [
+          "Sun loungers"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Seasonal outdoor pool with sun loungers at a 4-star hotel that also has a tennis court.",
+      "summary_es": "Piscina exterior de temporada con tumbonas, en un hotel de 4 estrellas que también tiene pista de tenis.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Brindisi/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/it/masseria-marziale.en-gb.html",
+        "https://masseriamarziale.luxury-hotels.com/",
+        "https://www.travelated.com/italy/brindisi/hotel-masseria-marziale"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

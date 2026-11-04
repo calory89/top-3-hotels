@@ -1,0 +1,103 @@
+{
+  "slug": "saarbrucken-germany",
+  "city": "Saarbrücken",
+  "country": "Germany",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor pool in a 400 m² wellness area with sauna and lap lanes, though the hotel site lists renovation work in that area, so check opening before booking.",
+  "bestReason_es": "Piscina cubierta en un área de bienestar de 400 m², con sauna y calles de natación, aunque la web del hotel indica obras de renovación en esa zona, así que conviene confirmar que esté abierta antes de reservar.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Best Western Victor's Residenz-Hotel Rodenhof",
+      "stars": 4,
+      "area": "Rodenhof",
+      "bookingUrl": null,
+      "website": "https://www.victors-rodenhof-saarbruecken.de/en",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Fitness room",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool in a 400 m² wellness area with a sauna and fitness room. The hotel's site also lists renovation work in the wellness area.",
+      "summary_es": "Piscina cubierta en un área de bienestar de 400 m², con sauna y gimnasio. La web del hotel también indica obras de renovación en la zona de bienestar.",
+      "sources": [
+        "https://www.victors-rodenhof-saarbruecken.de/en",
+        "https://www.booking.com/fourstars/city/de/saarbrucken.html",
+        "https://www.travelmyth.com/Saarland/Hotels/four_star-pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Am Triller - Hotel & Serviced Apartments - Pool & Relax Lounge",
+      "stars": 4,
+      "area": "Triller",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Relax lounge"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool and relax lounge at a 4-star aparthotel above Saarbrücken Castle.",
+      "summary_es": "Piscina cubierta climatizada y zona de relax en un aparthotel de 4 estrellas sobre el castillo de Saarbrücken.",
+      "sources": [
+        "https://www.travelmyth.com/Saarland/Hotels/four_star-pool",
+        "https://www.booking.com/fourstars/city/de/saarbrucken.html",
+        "https://www.de-saarland.com/en/saarbruecken-hotels-31068/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Meran Hallenbad & Sauna",
+      "stars": 2,
+      "area": "St. Johann",
+      "bookingUrl": null,
+      "website": "https://www.hotel-meran.de/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Indoor pool and sauna, free for guests, at a 2-star hotel in Saarbrücken-St. Johann.",
+      "summary_es": "Piscina cubierta y sauna, gratuitas para huéspedes, en un hotel de 2 estrellas en Saarbrücken-St. Johann.",
+      "sources": [
+        "https://www.skyscanner.net/hotels/germany/saarbruecken-hotels/hotel-meran-hallenbad-&-sauna/ht-71786295",
+        "https://en.planetofhotels.com/germany/saarbrucken/hotel-meran-hallenbad-sauna",
+        "https://www.hotel-meran.de/zimmer-und-preise",
+        "https://tourismus.saarbruecken.de/uebernachten/unterkunfts_detail/accomodation-532b0cd63d58c"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

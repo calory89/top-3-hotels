@@ -1,0 +1,100 @@
+{
+  "slug": "carmel-united-states",
+  "city": "Carmel",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Outdoor pool and hot tub on a clifftop resort with Pacific views.",
+  "bestReason_es": "Piscina exterior y jacuzzi en un complejo sobre un acantilado, con vistas al Pacífico.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Highlands Inn, a Destination by Hyatt",
+      "stars": 4,
+      "area": "Carmel Highlands",
+      "bookingUrl": "https://www.booking.com/hotel/us/highlands-inn-carmel.html",
+      "website": "https://www.hyatt.com/hyatt-hotels/en-US/higph-hyatt-carmel-highlands",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub",
+          "Spa",
+          "Pacific views from the pool area"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor heated pools on a clifftop with Pacific views, plus a hot tub and spa. Guests often praise the outdoor pool area.",
+      "summary_es": "Piscinas exteriores climatizadas en un acantilado con vistas al Pacífico, además de jacuzzi y spa. Los huéspedes destacan la zona de la piscina exterior.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Carmel/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Carmel/Hotels/pool",
+        "https://www.booking.com/hotel/us/highlands-inn-carmel.html",
+        "https://www.hyatt.com/hyatt-hotels/en-US/higph-hyatt-carmel-highlands"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "La Playa Hotel",
+      "stars": 4,
+      "area": "Carmel",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Hotel listed with an outdoor pool in Carmel. Pool details are not confirmed.",
+      "summary_es": "Hotel con piscina exterior en Carmel. No se han confirmado más detalles de la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Carmel/Hotels/pool-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Carmel Mission Inn",
+      "stars": 3,
+      "area": "Carmel",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub",
+          "Patios with fire pits"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated outdoor pool with a hot tub, set in a garden with patios. Guest reviews praise the pool area.",
+      "summary_es": "Piscina exterior climatizada con jacuzzi, en un jardín con patios. Las opiniones de los huéspedes destacan la zona de la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Carmel/Hotels/pool-three_star",
+        "https://www.travelmyth.co.uk/Carmel/Hotels/pool",
+        "https://www.booking.com/threestars/city/us/carmel-by-the-sea.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

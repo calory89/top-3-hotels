@@ -1,0 +1,74 @@
+{
+  "slug": "arcadia-united-states",
+  "city": "Arcadia",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Year-round outdoor swimming pool in a garden setting, at a hotel with an on-site restaurant.",
+  "bestReason_es": "Piscina exterior abierta todo el año, en un entorno de jardín, en un hotel con restaurante propio.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Le Méridien Pasadena Arcadia",
+      "stars": 4,
+      "area": "Arcadia",
+      "bookingUrl": "https://www.booking.com/hotel/us/le-meridien-pasadena-arcadia.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Year-round",
+        "extras": [
+          "Garden setting",
+          "On-site restaurant"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor swimming pool that operates year-round, set in the hotel's garden. The property also has an on-site restaurant.",
+      "summary_es": "Piscina exterior que funciona todo el año, situada en el jardín del hotel. La propiedad también cuenta con restaurante en el mismo recinto.",
+      "sources": [
+        "https://www.booking.com/hotel/us/le-meridien-pasadena-arcadia.html",
+        "https://www.booking.com/city/us/arcadia.html",
+        "https://www.trivago.com/en-US/odr/hotels-arcadia-california?search=200-41316",
+        "https://www.expedia.com/Los-Angeles-Hotels-Le-Meridien-Pasadena-Arcadia.h170439.Hotel-Information"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Hampton Inn Los Angeles/Arcadia/Pasadena",
+      "stars": 3,
+      "area": "Arcadia",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool loungers"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool with loungers at this three-star hotel in Arcadia. Pool details such as hours and heating are not published in the sources checked.",
+      "summary_es": "Piscina exterior con tumbonas en este hotel de tres estrellas en Arcadia. Las fuentes consultadas no publican horarios ni información sobre calefacción.",
+      "sources": [
+        "https://www.tripadvisor.com/Hotels-g29105-Arcadia_California-Hotels.html",
+        "https://www.kayak.com/Arcadia-Hotels.27461.hotel.ksp",
+        "https://www.trivago.com/en-US/odr/hotels-arcadia-california?search=200-41316"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

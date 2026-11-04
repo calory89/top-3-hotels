@@ -1,0 +1,81 @@
+{
+  "slug": "harrogate-united-kingdom",
+  "city": "Harrogate",
+  "country": "United Kingdom",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor and outdoor pools, some with hydrotherapy features, in the Rudding Park spa.",
+  "bestReason_es": "Piscinas cubiertas y al aire libre, algunas con hidroterapia, en el spa de Rudding Park.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Rudding Park",
+      "stars": 4,
+      "area": "Follifoot, Harrogate",
+      "bookingUrl": "https://www.booking.com/hotel/gb/ruddingpark.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hydrotherapy features",
+          "Juniper log sauna",
+          "Bucket shower"
+        ],
+        "access": "Available to all guests"
+      },
+      "summary_en": "Indoor and outdoor pools, some with hydrotherapy features, on the Rudding Park estate. The spa also has a juniper log sauna and a bucket shower.",
+      "summary_es": "Piscinas cubiertas y al aire libre, algunas con elementos de hidroterapia, en la finca de Rudding Park. El spa también cuenta con sauna de madera de enebro y ducha de cubo.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Harrogate/Hotels/pool",
+        "https://www.travelmyth.co.uk/Harrogate/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/gb/ruddingpark.en-gb.html",
+        "https://www.hotelscombined.com/Hotel/Rudding_Park.htm",
+        "https://visitnorthyorkshire.com/index/rudding-park"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "DoubleTree by Hilton Harrogate Majestic Hotel & Spa",
+      "stars": 4,
+      "area": "Harrogate City Centre",
+      "bookingUrl": "https://www.booking.com/hotel/gb/themajestic.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Steam rooms",
+          "Hot tub",
+          "Family pool sessions"
+        ],
+        "access": "Family pool session included in the stay"
+      },
+      "summary_en": "Indoor pool in the spa of this Victorian hotel in the city centre, with a sauna and steam rooms. Reviews mention family pool sessions included in the stay.",
+      "summary_es": "Piscina cubierta en el spa de este hotel victoriano del centro de la ciudad, con sauna y baños de vapor. Las reseñas mencionan las sesiones familiares en la piscina incluidas en la estancia.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Harrogate/Hotels/pool",
+        "https://www.travelmyth.co.uk/Harrogate/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/gb/themajestic.en-gb.html",
+        "https://www.travelocity.com/es/Harrogate-Hoteles-The-Majestic-Hotel.h601574.Informacion-Hotel"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

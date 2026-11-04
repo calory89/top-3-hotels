@@ -1,0 +1,109 @@
+{
+  "slug": "chicago-unitedstates",
+  "city": "Chicago",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool with panoramic river and lake views, plus saunas and a steam room.",
+  "bestReason_es": "Piscina interior climatizada con vistas panorámicas al río y al lago, además de saunas y baño de vapor.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Trump International Hotel & Tower Chicago",
+      "stars": 5,
+      "area": "River North",
+      "bookingUrl": "https://www.booking.com/hotel/us/trump-international-tower-chicago.html",
+      "website": "https://www.trumphotels.com/chicago",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Two saunas",
+          "Steam room",
+          "Outdoor bar with views"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool measuring 75 by 25 feet, with panoramic views of the Chicago River and Lake Michigan. Guests also have access to saunas and a steam room in the pool area.",
+      "summary_es": "Piscina interior climatizada de 75 por 25 pies, con vistas panorámicas al río Chicago y al lago Míchigan. La zona de la piscina incluye saunas y baño de vapor.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Chicago/Hotels/pool",
+        "https://www.travelmyth.co.uk/Chicago/Hotels/pool-five_star",
+        "https://www.booking.com/hotel/us/trump-international-tower-chicago.html",
+        "https://www.trumphotels.com/chicago"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Radisson Blu Aqua Hotel, Chicago",
+      "stars": 4,
+      "area": "Lakeshore East",
+      "bookingUrl": "https://www.booking.com/hotel/us/radisson-blu-aqua-chicago.html",
+      "website": "https://radissonbluaquahotel.com/",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor",
+          "lap"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Outdoor pool is seasonal",
+        "extras": [
+          "Children's shallow pool",
+          "Sundeck",
+          "Hot tub",
+          "Outdoor BBQ areas and fire pits"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor and outdoor pools, including a 25-yard lap pool and a sundeck. The outdoor pool is seasonal.",
+      "summary_es": "Piscinas interior y exterior, con una piscina de 25 yardas para nadar y una terraza de sol. La piscina exterior es de temporada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Chicago/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Chicago/Hotels/pool",
+        "https://www.booking.com/hotel/us/radisson-blu-aqua-chicago.html",
+        "https://www.booking.com/hotel/us/radisson-blu-aqua-chicago.en-gb.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hyatt House Chicago West Loop-Fulton Market",
+      "stars": 3,
+      "area": "West Loop",
+      "bookingUrl": "https://www.booking.com/hotel/us/hyatt-house-chicago-west-loop.html",
+      "website": "http://www.hyatt.com/en-US/hotel/illinois/hyatt-house-chicago-west-loop-fulton-market/chixl",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Fitness area"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool on the top floor, which guests describe as suitable for families.",
+      "summary_es": "Piscina interior en la última planta, que los huéspedes describen como adecuada para familias.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Chicago/Hotels/pool-three_star",
+        "https://www.booking.com/hotel/us/hyatt-house-chicago-west-loop.html",
+        "https://hyatt-house-chicago-west-loop.hotel-in-chicago.com/en/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

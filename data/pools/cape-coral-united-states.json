@@ -1,0 +1,76 @@
+{
+  "slug": "cape-coral-united-states",
+  "city": "Cape Coral",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Waterfront resort with a lagoon pool and a lap pool, plus cabanas for an extra fee.",
+  "bestReason_es": "Complejo junto al agua con piscina tipo laguna, piscina para nadar en largos y cabañas de pago.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "The Westin Cape Coral Resort at Marina Village",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor",
+          "lap"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Lagoon pool",
+          "Cabanas for a surcharge",
+          "Waterfront location with access to the Gulf of Mexico"
+        ],
+        "access": null
+      },
+      "summary_en": "Waterfront resort on the Gulf of Mexico with a lagoon pool and a lap pool. Cabanas are available for an extra fee.",
+      "summary_es": "Complejo junto al agua con acceso al Golfo de México, piscina tipo laguna y piscina para nadar en largos. Las cabañas tienen un coste adicional.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cape-Coral/Hotels/pool-four_star",
+        "https://www.kayak.com/Cape-Coral-Hotels_Resort.Tresort.7403.hotel.ksp"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Dolphin Key Resort - Cape Coral",
+      "stars": 3,
+      "area": "South Cape Coral Entertainment District",
+      "bookingUrl": "https://www.booking.com/hotel/us/dolphin-key-resort.html",
+      "website": "https://dolphinkeyresort.com/",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Tiki bar next to the pool",
+          "Tiki Hut Bar and Grill on site"
+        ],
+        "access": null
+      },
+      "summary_en": "Resort in the Cape Coral Entertainment District with several outdoor pools set among tropical planting. A Tiki bar sits beside the pool area.",
+      "summary_es": "Complejo en el distrito de entretenimiento de Cape Coral con varias piscinas exteriores rodeadas de vegetación tropical. El bar Tiki está junto a la zona de la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cape-Coral/Hotels/pool-three_star",
+        "https://www.travelmyth.co.uk/Cape-Coral/Hotels/pool",
+        "https://www.booking.com/hotel/us/dolphin-key-resort.html",
+        "https://dolphin-key-resort.south-west-florida.com/en/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "osnabruck-germany",
+  "city": "Osnabrück",
+  "country": "Germany",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor pool in the hotel's wellness area, with Finnish and bio saunas, and a solarium.",
+  "bestReason_es": "Piscina cubierta en la zona de bienestar del hotel, con sauna finlandesa, sauna bio y solárium.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Best Western Hotel Hohenzollern",
+      "stars": 4,
+      "area": "Innenstadt, opposite Osnabrück Main Station",
+      "bookingUrl": "https://www.booking.com/hotel/de/osnabrueck_hohenzollern.html",
+      "website": "https://www.hotel-osnabrueck.de/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Finnish sauna",
+          "Bio sauna",
+          "Solarium",
+          "Quiet room"
+        ],
+        "access": "Spa area for guests; pool use is included in some hotel packages"
+      },
+      "summary_en": "The indoor pool sits in the hotel's spa area beside a Finnish sauna and a bio sauna. The spa is also part of several package offers.",
+      "summary_es": "La piscina cubierta está en el área de spa del hotel, junto a una sauna finlandesa y una sauna bio. El spa también forma parte de varios paquetes de la oferta.",
+      "sources": [
+        "https://www.bestwestern.com/en_US/book/hotels-in-osnabrueck/best-western-hotel-hohenzollern/propertyCode.95525.html",
+        "https://www.hotel-osnabrueck.de/",
+        "https://www.booking.com/hotel/de/osnabrueck_hohenzollern.html",
+        "https://www.bestwestern.de/hotels/Osnabrueck/Best-Western-Hotel-Hohenzollern/angebote",
+        "https://www.prestigia.com/en/best-western-hotel-hohenzollern.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

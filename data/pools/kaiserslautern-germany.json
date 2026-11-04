@@ -1,0 +1,76 @@
+{
+  "slug": "kaiserslautern-germany",
+  "city": "Kaiserslautern",
+  "country": "Germany",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Indoor swimming pool, free for guests, at a 4-star hotel on the Betzenberg.",
+  "bestReason_es": "Piscina cubierta, gratuita para huéspedes, en un hotel de 4 estrellas en el Betzenberg.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": null,
+    "standard": {
+      "hotel": "Novotel Kaiserslautern",
+      "stars": 4,
+      "area": "Betzenberg",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Steam bath",
+          "Thermal bath",
+          "Sunbathing area"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Indoor swimming pool that guests can use free of charge, with a sauna, steam bath and sunbathing area. The hotel is on the Betzenberg, close to the town centre.",
+      "summary_es": "Piscina cubierta de uso gratuito para huéspedes, con sauna, baño de vapor y zona de solárium. El hotel está en el Betzenberg, cerca del centro de la ciudad.",
+      "sources": [
+        "http://www.hotelsingermany.com/Kaiserslautern/DorintKaiserslautern/",
+        "https://www.europelowcost.co.uk/hotels/germany/kaiserslautern/novotel-kaiserslautern.aspx",
+        "https://m.check-rates.com/novotel-hotels-10_607_614-kaiserslautern.html",
+        "https://www.nbportal.com/hotel/novotel-dorint-kaiserslautern-7926614.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Best Western Hotel Kaiserslautern",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Fitness centre"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor swimming pool listed for the hotel, alongside a sauna and fitness centre. This three-star hotel is about 500 metres from the Fritz Walter Stadium.",
+      "summary_es": "Piscina cubierta según un portal de reservas, junto con sauna y gimnasio. Hotel de tres estrellas a unos 500 metros del estadio Fritz Walter.",
+      "sources": [
+        "https://www.reservations.com/hotels/kaiserslautern-germany/amenity/indoor-pool",
+        "https://www.letsbookhotel.com/en/germany/kaiserslautern/hotel/novotel-kaiserslautern.aspx"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

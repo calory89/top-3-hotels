@@ -1,0 +1,109 @@
+{
+  "slug": "beaune-france",
+  "city": "Beaune",
+  "country": "France",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor pool heated all year, a large outdoor pool, and a sauna and jacuzzi.",
+  "bestReason_es": "Piscina interior climatizada todo el año, gran piscina exterior, sauna y jacuzzi.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Les Nomades Beaune",
+      "stars": 4,
+      "area": "Outside the historic centre",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Jacuzzi",
+          "Spa area",
+          "Garden and terrace around the outdoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool heated all year, next to a large outdoor pool with a sauna and jacuzzi. Guests have reported algae and cloudiness in the indoor pool at times.",
+      "summary_es": "Piscina interior climatizada todo el año, junto a una gran piscina exterior con sauna y jacuzzi. Algunos huéspedes han notado algas y turbidez en la piscina interior en ocasiones.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Beaune/Hotels/pool",
+        "https://www.travelmyth.co.uk/Beaune/Hotels/pool-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Château de Challanges",
+      "stars": 4,
+      "area": "Hameau de Challanges",
+      "bookingUrl": "https://www.booking.com/hotel/fr/chateaudechallanges.html",
+      "website": "https://www.chateaudechallanges.com/",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Seasonal (per Hotels.com)",
+        "extras": [
+          "Garden setting",
+          "Sun loungers",
+          "Deep end"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool in the garden of a renovated 19th-century château, with sun loungers and a deep end. Travelmyth lists the pool as heated, while Hotels.com describes it as seasonal.",
+      "summary_es": "Piscina exterior en el jardín de un château del siglo XIX reformado, con tumbonas y zona de aguas profundas. Travelmyth la indica como climatizada, mientras que Hotels.com la describe como estacional.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Beaune/Hotels/pool",
+        "https://www.travelmyth.co.uk/Beaune/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/fr/chateaudechallanges.html",
+        "https://ms.hotels.com/ho286309/chateau-de-challanges-beaune-perancis",
+        "https://www.beaune-tourism.com/organize-your-stay/finding-accomodations-beaune/hotels/chateau-de-challanges-beaune-en-3860888/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Kyriad Prestige Beaune le Panorama",
+      "stars": 3,
+      "area": "Route de Pommard",
+      "bookingUrl": "https://www.booking.com/hotel/fr/panorama.html",
+      "website": "https://beaune-le-panorama.kyriad.com/en-us/",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": "09:00-21:00",
+        "seasonal": "Seasonal",
+        "extras": [
+          "Sun terrace"
+        ],
+        "access": null
+      },
+      "summary_en": "Large seasonal outdoor pool, open from 9 AM to 9 PM, with views that guests mention. Some reviewers note that the water is cold and that the tiles around the pool need repair.",
+      "summary_es": "Gran piscina exterior de temporada, abierta de 9:00 a 21:00, con vistas que mencionan los huéspedes. Algunas reseñas indican que el agua está fría y que las baldosas alrededor de la piscina necesitan reparación.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Beaune/Hotels/pool",
+        "https://www.travelmyth.co.uk/Beaune/Hotels/pool-three_star",
+        "https://www.booking.com/hotel/fr/panorama.html",
+        "https://beaune-le-panorama.kyriad.com/en-us/",
+        "https://kyriadprestigepanorama.beaunebhotel.com/en/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

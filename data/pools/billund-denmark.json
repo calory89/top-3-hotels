@@ -1,0 +1,77 @@
+{
+  "slug": "billund-denmark",
+  "city": "Billund",
+  "country": "Denmark",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Scandinavia's largest indoor water park, with a wave pool, lazy river and heated outdoor pools, free for holiday home guests.",
+  "bestReason_es": "El mayor parque acuático cubierto de Escandinavia, con piscina de olas, río lento y piscinas exteriores climatizadas, gratis para huéspedes de casas de vacaciones.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "The Lodge Billund",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "An indoor pool, with a sauna also mentioned by guests. Some guests found it closed at times for energy saving.",
+      "summary_es": "Piscina cubierta, con una sauna que also mencionan los huéspedes. Algunos la encontraron cerrada en ciertos momentos por ahorro energético.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Billund/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Billund/Hotels/pool"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Lalandia Billund",
+      "stars": null,
+      "area": null,
+      "bookingUrl": null,
+      "website": "https://www.lalandia.dk/en/billund",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Wave pool",
+          "Lazy river",
+          "Pool water slide",
+          "Children's pool",
+          "Jacuzzi bath"
+        ],
+        "access": "Free entry for guests staying in a holiday home; day visitors need admission"
+      },
+      "summary_en": "A large indoor water park with a wave pool, lazy river and heated outdoor pools. Holiday home guests get free entry, and the park closes early in the evening.",
+      "summary_es": "Gran parque acuático cubierto con piscina de olas, río lento y piscinas exteriores climatizadas. Los huéspedes de las casas de vacaciones tienen entrada gratuita, y el parque cierra temprano por la tarde.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Billund/Hotels/pool",
+        "https://legolandbillundresort.com/lalandia-billund/",
+        "https://www.lalandia.dk/en/billund/holiday%20homes",
+        "https://www.lalandia.dk/en"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

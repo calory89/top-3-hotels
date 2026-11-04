@@ -1,0 +1,98 @@
+{
+  "slug": "indianapolis-united-states",
+  "city": "Indianapolis",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Heated indoor pool at a downtown hotel, with guest reviews that discuss the pool.",
+  "bestReason_es": "Piscina cubierta climatizada en un hotel del centro, con reseñas de huéspedes que comentan la piscina.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Conrad Indianapolis",
+      "stars": 5,
+      "area": "Downtown",
+      "bookingUrl": "https://www.booking.com/hotel/us/conrad-indianapolis.html",
+      "website": "https://www.hilton.com/en/hotels/indcici-conrad-indianapolis/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Conrad Spa Indianapolis on site"
+        ],
+        "access": null
+      },
+      "summary_en": "The downtown 5-star hotel lists an indoor swimming pool. Pool hours, heating and access rules are not published in the sources checked.",
+      "summary_es": "El hotel de 5 estrellas del centro cuenta con una piscina cubierta. Los horarios, la climatización y las condiciones de acceso no aparecen en las fuentes consultadas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Indianapolis/Hotels/pool-five_star",
+        "https://conrad.indianapolisinhotel.com/en/",
+        "https://www.booking.com/hotel/us/conrad-indianapolis.html",
+        "https://www.hotels.com/ho233091/conrad-indianapolis-indianapolis-united-states-of-america/"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hyatt Regency Indianapolis",
+      "stars": 4,
+      "area": "Downtown",
+      "bookingUrl": "https://www.booking.com/hotel/us/hyatt-regency-indianapolis-at-state-capitol.html",
+      "website": "https://www.hyatt.com/hyatt-regency/en-US/indri-hyatt-regency-indianapolis",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool at this downtown hotel. Some guests report temperature problems and uneven depth.",
+      "summary_es": "Piscina cubierta climatizada en este hotel del centro. Algunos huéspedes señalan problemas de temperatura y una profundidad uniforme.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Indianapolis/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/us/hyatt-regency-indianapolis-at-state-capitol.html",
+        "https://www.bookonline.com/hotel/hyatt-regency-indianapolis"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Best Western Plus Indianapolis NW Hotel",
+      "stars": 2,
+      "area": "Pike (Northwest)",
+      "bookingUrl": "https://www.booking.com/hotel/us/po-best-western-plus-indianapolis-nw-hotel-indianapolis.html",
+      "website": "https://www.bestwestern.com/en_US/book/hotels-in-indianapolis/best-western-plus-indianapolis-nw-hotel/propertyCode.15116.html",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool that guests praise for its cleanliness. A guest in February 2026 found it closed for maintenance.",
+      "summary_es": "Piscina cubierta climatizada que los huéspedes valoran por su limpieza. Un huésped encontró la piscina cerrada por mantenimiento en febrero de 2026.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Indianapolis/Hotels/pool-three_star",
+        "https://www.booking.com/hotel/us/po-best-western-plus-indianapolis-nw-hotel-indianapolis.html",
+        "https://www.booking.com/reviews/us/hotel/holiday-inn-express-indianapolis-nw-park-100.html",
+        "https://www.google.com.jm/travel/hotels/entity/ChkIwMCirfWJnvpCGg0vZy8xMWduc2ZqNjV0EAE"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

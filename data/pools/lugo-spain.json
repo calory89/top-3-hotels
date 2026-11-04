@@ -1,0 +1,51 @@
+{
+  "slug": "lugo-spain",
+  "city": "Lugo",
+  "country": "Spain",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor pool and heated outdoor pool at a 4-star hotel on the outskirts of Lugo, with spa access included for guests.",
+  "bestReason_es": "Piscina cubierta y piscina exterior climatizada en un hotel de 4 estrellas a las afueras de Lugo, con acceso al spa incluido para los huéspedes.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Auditorio Santiago & Spa",
+      "stars": 4,
+      "area": "Urbanización Bela Vista, outskirts of Lugo",
+      "bookingUrl": "https://www.booking.com/hotel/es/santiago-lugo.html",
+      "website": "https://www.hotelsantiago-sl.es",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Jacuzzi",
+          "Sauna",
+          "Spa area"
+        ],
+        "access": "Spa included for guests"
+      },
+      "summary_en": "Has an indoor pool and a heated outdoor pool, plus a spa area with a jacuzzi and sauna. Guests can use the spa at no extra charge.",
+      "summary_es": "Cuenta con una piscina cubierta y una piscina exterior climatizada, además de una zona de spa con jacuzzi y sauna. Los huéspedes pueden usar el spa sin coste adicional.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Lugo/Hotels/pool",
+        "https://www.travelmyth.co.uk/Lugo/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/es/santiago-lugo.html",
+        "https://www.booking.com/reviews/es/hotel/santiago-lugo.html",
+        "https://www.hotels.com/ho284211/hotel-auditorio-santiago-spa-lugo-spain/?locale=en_US&pos=HCOM_US",
+        "https://www.hotelscombined.com/Hotel/Hotel_Santiago_Spa.htm",
+        "https://www.google.es/travel/hotels/entity/ChcItvSWsufmp79PGgsvZy8xdGh0MnI1ZBAB"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

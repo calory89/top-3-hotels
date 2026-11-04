@@ -1,0 +1,105 @@
+{
+  "slug": "cairo-egypt",
+  "city": "Cairo",
+  "country": "Egypt",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated outdoor pool on the Nile in Garden City, with a hot tub and pool area that guests praise for its size and cleanliness.",
+  "bestReason_es": "Piscina exterior climatizada junto al Nilo, en Garden City, con jacuzzi; los huéspedes destacan su tamaño y limpieza.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hilton Cairo Grand Nile",
+      "stars": 5,
+      "area": "Garden City",
+      "bookingUrl": "https://www.booking.com/hotel/eg/grand-nile-tower.html",
+      "website": "https://www.hilton.com/en/hotels/caignhi-cairo-grand-nile/",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool with heated water and a hot tub, on the Nile in Garden City. Reviewers mention its size and cleanliness.",
+      "summary_es": "Piscina exterior con agua climatizada y jacuzzi, junto al Nilo en Garden City. Las reseñas mencionan su tamaño y limpieza.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cairo/Hotels/pool-five_star",
+        "https://www.kayak.com/Cairo-Hotels-Grand-Nile-Tower.639490.ksp",
+        "https://www.hotels.com/ho114230/grand-nile-tower-cairo-egypt/",
+        "https://www.hilton.com/en/hotels/caignhi-cairo-grand-nile/",
+        "https://www.klook.com/en-US/hotels/detail/392988-hilton-cairo-grand-nile/",
+        "https://www.booking.com/hotel/eg/grand-nile-tower.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Barceló Cairo Pyramids",
+      "stars": 4,
+      "area": "Giza Pyramids area",
+      "bookingUrl": "https://www.booking.com/hotel/eg/barcelo-pyramids-cairo.html",
+      "website": "https://www.barcelo.com/en-ww/barcelo-cairo-pyramids/",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool bar",
+          "Sun beds and umbrellas",
+          "Towels"
+        ],
+        "access": "Sun beds, umbrellas and towels provided at no charge"
+      },
+      "summary_en": "Heated outdoor pool on the 8th floor with a pool bar, near the Pyramids of Giza. Reviewers call the pool area one of the hotel's best features.",
+      "summary_es": "Piscina exterior climatizada en la planta 8, con bar de piscina, cerca de las Pirámides de Giza. Las reseñas la citan como uno de los mejores puntos del hotel.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cairo/Hotels/pool-four_star",
+        "https://www.barcelo.com/en-ww/barcelo-cairo-pyramids/",
+        "https://www.hotelscombined.com/Hotel/Barcelo_Cairo_Pyramids.htm",
+        "https://www.booking.com/hotel/eg/barcelo-pyramids-cairo.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Royal Marshal",
+      "stars": 3,
+      "area": "Heliopolis",
+      "bookingUrl": "https://www.booking.com/hotel/eg/royal-marshal-cairo.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Indoor swimming pool at a 3-star hotel in Heliopolis. No guest reviews about the pool were found.",
+      "summary_es": "Piscina cubierta en un hotel de 3 estrellas en Heliópolis. No se encontraron reseñas de huéspedes sobre la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cairo/Hotels/pool-three_star",
+        "https://www.booking.com/hotel/eg/royal-marshal-cairo.html",
+        "https://www.momondo.in/hotels/cairo/Hotel-Royal-Marshal.mhd140252.ksp",
+        "https://za.hotels.com/ho625666592/royal-marshal-hotel-cairo-egypt/"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

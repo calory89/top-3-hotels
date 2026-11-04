@@ -1,0 +1,75 @@
+{
+  "slug": "berkeley-united-states",
+  "city": "Berkeley",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Large heated outdoor pool with lap lanes and Bay Area views, shared with a local club.",
+  "bestReason_es": "Gran piscina exterior climatizada con calles para nado y vistas a la bahía, compartida con un club local.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Claremont Resort & Club",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Lap lanes",
+          "Children's pool",
+          "Seating with Bay Area views"
+        ],
+        "access": "Shared with a local club; some chairs are reserved for hotel guests"
+      },
+      "summary_en": "Heated outdoor pool with lap lanes and a separate children's pool. Reviewers praise the bay views but mention crowding from club members.",
+      "summary_es": "Piscina exterior climatizada con calles para nado y una piscina infantil aparte. Las reseñas destacan las vistas a la bahía, aunque mencionan aglomeraciones de socios del club.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Berkeley/Hotels/pool",
+        "https://www.travelmyth.co.uk/Berkeley/Hotels/pool-five_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Berkeley City Club Hotel",
+      "stars": 2,
+      "area": "Downtown Berkeley",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "lap"
+        ],
+        "lengthM": 22.9,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Mosaic tiled interior",
+          "Art Deco design"
+        ],
+        "access": "Midday openings only; swim cap required"
+      },
+      "summary_en": "Indoor heated lap pool of about 75 feet inside a historic Julia Morgan building. Access is limited around midday and swim caps are required.",
+      "summary_es": "Piscina cubierta climatizada para largos, de unos 75 pies, dentro de un edificio histórico diseñado por Julia Morgan. El acceso está restringido al mediodía y es obligatorio usar gorro de natación.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Berkeley/Hotels/pool",
+        "https://www.hrs.com/en/hotel/388261",
+        "https://www.momondo.com/hotels/berkeley/Berkeley-City-Club-Hotel.mhd96169.ksp"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

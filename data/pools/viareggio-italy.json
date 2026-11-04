@@ -1,0 +1,83 @@
+{
+  "slug": "viareggio-italy",
+  "city": "Viareggio",
+  "country": "Italy",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated rooftop pool with views over the Versilia coast, at a 5-star hotel.",
+  "bestReason_es": "Piscina climatizada en la azotea con vistas a la costa de Versilia, en un hotel de 5 estrellas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Grand Hotel Principe di Piemonte",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool bar",
+          "Hydromassage",
+          "Sun loungers"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated rooftop pool with hydromassage and sea views, located on the Viareggio seafront. The hotel also has a spa and a rooftop restaurant.",
+      "summary_es": "Piscina climatizada en la azotea, con zona de hidromasaje y vistas al mar, junto al paseo marítimo de Viareggio. El hotel también tiene spa y un restaurante en la azotea.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Viareggio/Hotels/pool-five_star",
+        "https://www.travelmyth.com/Viareggio/Hotels/Grand-Hotel-Principe-Di-Piemonte_tmid162115",
+        "https://www.trivago.com/en-US/oar/grand-hotel-principe-di-piemonte-viareggio?search=100-111991",
+        "https://www.meetselect.com/hotels/booking/vip/grand-hotel-principe-di-piemonte-viareggio",
+        "https://www.fivestaralliance.com/luxury-hotels/pisa/grand-hotel-principe-di-piemonte",
+        "https://www.oyster.com/tuscany/hotels/grand-hotel-principe-di-piemonte/",
+        "https://us.trip.com/hotels/viareggio-hotel-detail-2492017/grand-hotel-principe-di-piemonte"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Grand Hotel Royal",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/grand-hotel-royal-viareggio.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": 25,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Seasonal, months not stated",
+        "extras": [
+          "Pool bar",
+          "Sun loungers",
+          "Pool lap lanes"
+        ],
+        "access": null
+      },
+      "summary_en": "Large seasonal outdoor pool of about 25 m, with lap lanes and sun loungers in a garden. The pool sits across from the beach.",
+      "summary_es": "Piscina exterior grande de unos 25 m, con calles para nadar y tumbonas en un jardín, abierta por temporadas. Está frente a la playa.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Viareggio/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Viareggio/Hotels/pool",
+        "https://www.booking.com/city/it/viareggio.html",
+        "https://www.booking.com/hotel/it/grand-hotel-royal-viareggio.html",
+        "https://www.hotelscombined.com/Hotel/Grand_Hotel_Royal_Viareggio.htm"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "slug": "lyon-france",
+  "city": "Lyon",
+  "country": "France",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated outdoor pool with panoramic views over Lyon, with a jacuzzi and sauna.",
+  "bestReason_es": "Piscina exterior climatizada con vistas panorámicas sobre Lyon, con jacuzzi y sauna.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Villa Florentine, A Beauvallon Hotel & Spa",
+      "stars": 5,
+      "area": "Above Vieux Lyon",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Jacuzzi",
+          "Sauna",
+          "Steam room",
+          "Pool bar on the top floor"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated outdoor pool with a panoramic view of Lyon, plus a jacuzzi. Reviewers say the pool can be used all year.",
+      "summary_es": "Piscina exterior climatizada con vistas panorámicas de Lyon y jacuzzi. Según las reseñas, se puede usar todo el año.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Lyon/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Lyon/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hôtel Lyon Métropole & Spa",
+      "stars": 4,
+      "area": "Croix-Rousse, on the Saône quays",
+      "bookingUrl": null,
+      "website": "https://www.lyonmetropole.com/en/",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Steam room",
+          "Hot tub",
+          "Bar overlooking the pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Olympic-size indoor pool and an outdoor pool in a 4-star hotel on the banks of the Saône, with a 2,500 m² spa area.",
+      "summary_es": "Piscina cubierta de tamaño olímpico y piscina exterior en un hotel de 4 estrellas junto al río Saona, con un spa de 2.500 m².",
+      "sources": [
+        "https://www.lyonmetropole.com/en/",
+        "https://www.hrs.com/en/hotel/18630",
+        "https://www.travelmyth.co.uk/Lyon/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Nemea Appart Hotel So Cloud Lyon Gare Part-Dieu",
+      "stars": null,
+      "area": "Gare Part-Dieu",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "Until 22:00",
+        "seasonal": null,
+        "extras": [
+          "Fitness facilities alongside the pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool at an aparthotel near Gare Part-Dieu, open until 22:00 according to guest reviews.",
+      "summary_es": "Piscina cubierta climatizada en un aparthotel cerca de la estación Part-Dieu, abierta hasta las 22:00 según las reseñas de huéspedes.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Lyon/Hotels/pool",
+        "https://lyon.hotelswithindoorpool.com/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

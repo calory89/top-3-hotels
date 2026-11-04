@@ -1,0 +1,49 @@
+{
+  "slug": "getafe-spain",
+  "city": "Getafe",
+  "country": "Spain",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Only hotel with a confirmed pool in Getafe, an outdoor pool that runs seasonally.",
+  "bestReason_es": "Único hotel con piscina confirmada en Getafe, una piscina exterior que funciona por temporada.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": null,
+    "standard": {
+      "hotel": "Gran Hotel Los Angeles",
+      "stars": 4,
+      "area": "Carretera de Andalucía",
+      "bookingUrl": "https://www.booking.com/hotel/es/los-angeles-getafe.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": "11:00-20:00",
+        "seasonal": "Mid-June to mid-September (per guest reviews)",
+        "extras": [
+          "Poolside bar",
+          "Sun loungers",
+          "Beach umbrellas"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Seasonal outdoor pool at a 4-star hotel on the edge of Getafe, with sun loungers and a poolside bar. Guest reviews mention limited opening times and inconsistent maintenance.",
+      "summary_es": "Piscina exterior de temporada en un hotel de 4 estrellas a las afueras de Getafe, con tumbonas y bar junto a la piscina. Las opiniones de huéspedes mencionan horarios limitados y un mantenimiento irregular.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Getafe/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Getafe/Hotels/pool",
+        "https://www.booking.com/fourstars/city/es/getafe.html",
+        "https://www.booking.com/hotel/es/los-angeles-getafe.html",
+        "https://www.hrs.com/en/hotel/198335",
+        "https://www.hotels.com/ho335690/gran-hotel-los-angeles-getafe-spain/"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

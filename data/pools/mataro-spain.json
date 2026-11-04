@@ -1,0 +1,48 @@
+{
+  "slug": "mataro-spain",
+  "city": "Mataró",
+  "country": "Spain",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Only 4-star hotel with a confirmed pool in Mataró, with an outdoor pool, pool bar and sun loungers.",
+  "bestReason_es": "Único hotel de 4 estrellas con piscina confirmada en Mataró, con piscina exterior, bar de piscina y tumbonas.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Atenea Port Barcelona Mataró",
+      "stars": 4,
+      "area": "Puerto deportivo de Mataró",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": false,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool bar",
+          "Sun loungers or beach chairs",
+          "Pool/beach towels",
+          "Steam room"
+        ],
+        "access": null
+      },
+      "summary_en": "The outdoor pool is located beside the Mataró marina. It has a pool bar and sun loungers, and the hotel lists it as open all year.",
+      "summary_es": "La piscina exterior está junto al puerto deportivo de Mataró. Cuenta con bar de piscina y tumbonas, y el hotel indica que abre todo el año.",
+      "sources": [
+        "https://ateneaportbarcelonamataro.com-hotel.com/en/",
+        "https://www.booking.com/pool/city/es/mataro.html",
+        "https://www.google.es/travel/hotels/matar%C3%B3-hotels",
+        "https://us.trip.com/hotels/mataro-hotels-list-41426/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

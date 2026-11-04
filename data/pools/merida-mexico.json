@@ -1,0 +1,94 @@
+{
+  "slug": "merida-mexico",
+  "city": "Mérida",
+  "country": "Mexico",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Rooftop pool at a 5-star hotel in Mérida, the only luxury-tier pool in these sources described as rooftop.",
+  "bestReason_es": "Piscina en la azotea de un hotel de 5 estrellas en Mérida, la única de la categoría de lujo que las fuentes describen como azotea.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Las Brisas Merida",
+      "stars": 5,
+      "area": "Colón",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Rooftop pool at Hotel Las Brisas Merida, listed as a 5-star hotel. Pool hours and access are not confirmed.",
+      "summary_es": "Piscina en la azotea del Hotel Las Brisas Merida, incluido como hotel de 5 estrellas. Horario y acceso no confirmados.",
+      "sources": [
+        "https://www.hotelsinmerida.com/en/5-stars/"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Mérida Santiago Hotel Boutique",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sun loungers",
+          "Poolside bar"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool with sun loungers and a poolside bar, listed as a 4-star hotel.",
+      "summary_es": "Piscina exterior con tumbonas y bar junto a la piscina, en un hotel de 4 estrellas.",
+      "sources": [
+        "https://www.expedia.co.uk/Merida-Hotels-Hotels-With-Pool.0-0-d6023536-tHotelswithPool.Travel-Guide-Filter-Hotels"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hacienda Maria Elena Yucatán",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Swim-up bar",
+          "Free pool cabanas"
+        ],
+        "access": "Free pool cabanas for guests"
+      },
+      "summary_en": "Outdoor pool with a swim-up bar and complimentary pool cabanas, listed as a 3-star hotel.",
+      "summary_es": "Piscina exterior con bar de acceso desde el agua y cabañas de piscina gratuitas, en un hotel de 3 estrellas.",
+      "sources": [
+        "https://www.expedia.co.uk/Merida-Hotels-Hotels-With-Pool.0-0-d6023536-tHotelswithPool.Travel-Guide-Filter-Hotels"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

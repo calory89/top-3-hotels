@@ -1,0 +1,99 @@
+{
+  "slug": "windsor-canada",
+  "city": "Windsor",
+  "country": "Canada",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor pool with a hot tub and sauna, open to guests aged 19 and over.",
+  "bestReason_es": "Piscina cubierta con jacuzzi y sauna, abierta a huéspedes de 19 años o más.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Caesars Windsor Hotel & Casino - A Caesars Rewards Destination",
+      "stars": 4,
+      "area": "Downtown Windsor",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": "05:00-23:00",
+        "seasonal": null,
+        "extras": [
+          "Hot tub",
+          "Sauna"
+        ],
+        "access": "Guests aged 19 and over only"
+      },
+      "summary_en": "Indoor pool with a hot tub and sauna, located on the second floor of the Forum tower. Access is limited to guests aged 19 and over, from 5:00 AM to 11:00 PM.",
+      "summary_es": "Piscina cubierta con jacuzzi y sauna, situada en la segunda planta de la torre Forum. El acceso está limitado a huéspedes de 19 años o más, de 5:00 a 23:00.",
+      "sources": [
+        "https://www.momondo.com/hotels/windsor/Caesars-Windsor.mhd202136.ksp",
+        "https://www.travelocity.com/Windsor-Hotels-Caesars-Windsor.h2232457.Hotel-Information",
+        "https://www.trivago.com/en-US/oar/caesars-windsor-hotel-casino-a-caesars-rewards-destination?search=100-971303",
+        "https://www.tripadvisor.ca/Hotel_Feature-g155021-d272598-zft6217-Caesars_Windsor.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "DoubleTree by Hilton Windsor Hotel & Suites",
+      "stars": 4,
+      "area": "Downtown Windsor",
+      "bookingUrl": null,
+      "website": "https://www.hilton.com/en/hotels/yqgwidt-doubletree-windsor-hotel-and-suites/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Indoor pool in a downtown high-rise on the Detroit River, with views of both cities. Pool is listed among the hotel's amenities alongside a fitness center.",
+      "summary_es": "Piscina cubierta en un edificio alto del centro, junto al río Detroit, con vistas a ambas ciudades. Aparece en la lista de servicios del hotel junto al gimnasio.",
+      "sources": [
+        "https://www.hilton.com/en/hotels/yqgwidt-doubletree-windsor-hotel-and-suites/",
+        "https://www.hotelscombined.com/Place/Windsor-4-Star-Hotels.4sr.31578.ksp",
+        "https://www.priceline.com/hotel-deals/en-us/P3000033518/H14661505/caesars-windsor-hotel-and-casino.ssp"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hyatt Place Windsor",
+      "stars": 3,
+      "area": "Huron Church Road",
+      "bookingUrl": null,
+      "website": "https://www.hyatt.com/hyatt-place/en-US/yqgzw-hyatt-place-windsor",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Poolside lounge chairs"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool at a hotel on Huron Church Road, with poolside lounge chairs. Guests can use it for laps or to relax.",
+      "summary_es": "Piscina cubierta climatizada en un hotel de Huron Church Road, con tumbonas junto a la piscina para nadar o relajarse.",
+      "sources": [
+        "https://www.hyatt.com/hyatt-place/en-US/yqgzw-hyatt-place-windsor",
+        "https://www.priceline.com/hotel-deals/en-us/P3000033518/H14661505/caesars-windsor-hotel-and-casino.ssp"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

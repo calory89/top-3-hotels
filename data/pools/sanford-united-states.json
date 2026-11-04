@@ -1,0 +1,73 @@
+{
+  "slug": "sanford-united-states",
+  "city": "Sanford",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Outdoor pool that guests describe as clean, well kept and comfortable to swim in, at a 4-star hotel.",
+  "bestReason_es": "Piscina exterior que los huéspedes describen como limpia, bien cuidada y agradable para nadar, en un hotel de 4 estrellas.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Holiday Inn Express & Suites Sanford - Lake Mary by IHG",
+      "stars": 4,
+      "area": "SR 46 W",
+      "bookingUrl": "https://www.booking.com/hotel/us/holiday-inn-express-suites-sanford-sanford.html",
+      "website": "https://www.ihg.com/holidayinnexpress/hotels/us/en/sanford/sfbsf/hoteldetail/rooms",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Outdoor pool that reviewers describe as clean and well kept, with a comfortable water temperature. Guests also mention its view toward the nearby interstate.",
+      "summary_es": "Piscina exterior que las reseñas describen como limpia y bien cuidada, con una temperatura del agua agradable. Los huéspedes también comentan su vista hacia la autopista cercana.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Sanford/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Sanford/Hotels/pool",
+        "https://www.booking.com/fourstars/city/us/sanford-florida.html",
+        "https://www.booking.com/hotel/us/holiday-inn-express-suites-sanford-sanford.html",
+        "https://www.expedia.com/Sanford-Chalets.d9845-aaChalets.Travel-Guide-Accommodation"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "SpringHill Suites by Marriott Orlando North-Sanford",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sundeck"
+        ],
+        "access": null
+      },
+      "summary_en": "Small outdoor pool with a sundeck, which guests describe as well maintained and quiet. Reviews mention it as a relaxing spot for families.",
+      "summary_es": "Piscina exterior pequeña con solárium, que los huéspedes describen como bien cuidada y tranquila. Las reseñas la mencionan como un lugar relajante para las familias.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Sanford/Hotels/pool-three_star",
+        "https://www.travelmyth.co.uk/Sanford/Hotels/pool",
+        "https://www.booking.com/city/us/sanford-florida.en-gb.html",
+        "https://www.expedia.com/Sanford-Chalets.d9845-aaChalets.Travel-Guide-Accommodation"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

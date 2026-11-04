@@ -1,0 +1,118 @@
+{
+  "slug": "tomar-portugal",
+  "city": "Tomar",
+  "country": "Portugal",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated pool plus a large outdoor pool beside the Nabão river, so the pool can be used year-round.",
+  "bestReason_es": "Piscina cubierta climatizada y amplia piscina exterior junto al río Nabão, utilizable todo el año.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Vila Gale Collection Tomar",
+      "stars": 4,
+      "area": "Near the centre of Tomar, on the Nabão river",
+      "bookingUrl": "https://www.booking.com/hotel/pt/vila-gale-collection-tomar.html",
+      "website": "https://www.vilagale.com/en/hotels-portugal/hotels-center-of-portugal/vila-gale-collection-tomar/",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Children's pool with slides",
+          "Pool bar",
+          "Spa with sauna and steam room",
+          "Views of the river and castle"
+        ],
+        "access": "Indoor pool needs a prior booking for a 1-hour slot"
+      },
+      "summary_en": "Outdoor pool beside the Nabão river with castle views, plus a heated indoor pool in the spa. Children's slides and a pool bar are also available.",
+      "summary_es": "Piscina exterior junto al río Nabão con vistas al castillo, y piscina cubierta climatizada en el spa. También hay toboganes infantiles y bar junto a la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Tomar/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Tomar/Hotels/pool",
+        "https://www.vilagale.com/en/hotels-portugal/hotels-center-of-portugal/vila-gale-collection-tomar/",
+        "https://www.hotels.com/ho3029418656/vila-gale-collection-tomar-tomar-portugal/",
+        "https://www.booking.com/hotel/pt/vila-gale-collection-tomar.html",
+        "https://www.booking.com/pool/city/pt/tomar.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Dos Templarios",
+      "stars": 4,
+      "area": "Beside the Nabão river and Mouchão park",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Lagoon-style pool",
+          "Health club",
+          "Spa",
+          "Loungers around the outdoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Large outdoor pool next to the Nabão river, with loungers around it. The smaller indoor pool has cooler water according to guests.",
+      "summary_es": "Amplia piscina exterior junto al río Nabão, con tumbonas alrededor. La piscina interior es más pequeña y, según los huéspedes, tiene el agua más fría.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Tomar/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Tomar/Hotels/pool",
+        "https://www.booking.com/city/pt/tomar.html",
+        "https://www.nosincontournables.com/en/europe/portugal/centro/tomar/hotels"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Vila Pombal Tomar Apartments - Pool & City Views",
+      "stars": null,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/pt/vila-pombal.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool with view",
+          "Sun loungers",
+          "Beach umbrellas",
+          "Garden and sun terrace"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop pool with views over Tomar and the castle, with sun loungers, a garden and a sun terrace. Booking.com lists the pool as heated.",
+      "summary_es": "Piscina en la azotea con vistas a Tomar y al castillo, con tumbonas, jardín y terraza de sol. Booking.com indica que la piscina está climatizada.",
+      "sources": [
+        "https://www.booking.com/hotel/pt/vila-pombal.html",
+        "https://www.booking.com/pool/city/pt/tomar.html",
+        "https://www.pt-santaremdistrict.com/en/property/vila-pombal-apartment.html",
+        "https://www.centro-portugal-hotels.com/en/tomar-hotels-11228/theme/pool-hotels-34/",
+        "https://www.travelmyth.co.uk/Tomar/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

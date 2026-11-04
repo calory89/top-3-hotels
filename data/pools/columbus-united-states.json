@@ -1,0 +1,105 @@
+{
+  "slug": "columbus-united-states",
+  "city": "Columbus",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Heated indoor pool in an atrium, with a hot tub and sundeck, usable regardless of the weather.",
+  "bestReason_es": "Piscina cubierta climatizada en un atrio, con jacuzzi y solárium, disponible sin importar el clima.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Renaissance Columbus Downtown Hotel",
+      "stars": 4,
+      "area": "Downtown",
+      "bookingUrl": "https://www.booking.com/hotel/us/renaissance-columbus-downtown.html",
+      "website": "https://www.marriott.com/en-us/hotels/cmhbr-renaissance-columbus-downtown-hotel/overview/",
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Seasonal",
+        "extras": [
+          "Hot tub",
+          "Sun loungers",
+          "Downtown skyline views"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated rooftop pool with a hot tub and views of the downtown skyline. Booking.com lists it as seasonal, and one guest review calls it basic with limited seating.",
+      "summary_es": "Piscina en la azotea climatizada, con jacuzzi y vistas al skyline del centro. Booking.com la indica como estacional, y una reseña la describe como sencilla y con pocos asientos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Columbus/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/us/renaissance-columbus-downtown.html",
+        "https://www.resortpass.com/hotels/renaissance-columbus-downtown",
+        "https://www.trivago.com/en-US/oar/renaissance-columbus-downtown-hotel?search=100-56770",
+        "https://www.marriott.com/en-us/hotels/cmhbr-renaissance-columbus-downtown-hotel/overview/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hilton Columbus at Easton",
+      "stars": 4,
+      "area": "Easton",
+      "bookingUrl": "https://www.booking.com/hotel/us/hilton-columbus-at-easton.html",
+      "website": "https://www.hilton.com/en/hotels/cmhchhf-hilton-columbus-at-easton/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Whirlpool",
+          "Sundeck",
+          "Atrium setting"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool in an atrium, with a sundeck and hot tub, a short walk from Easton Town Center. Guest reviews often praise it as warm and uncrowded.",
+      "summary_es": "Piscina cubierta climatizada en un atrio, con solárium y jacuzzi, a poca distancia del Easton Town Center. Los huéspedes suelen destacar que está caliente y poco concurrida.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Columbus/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/us/hilton-columbus-at-easton.html",
+        "https://www.hilton.com/en/hotels/cmhchhf-hilton-columbus-at-easton/",
+        "https://www.hiltoncolumbus.com/hotels-columbus-ohio/fitness-recreation.shtml",
+        "https://www.orbitz.com/Columbus-Hotels-Hilton-Columbus-At-Easton.h533205.Hotel-Information"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hyatt House Columbus OSU Short North",
+      "stars": 3,
+      "area": "Short North",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool listed by Travelmyth, which a guest review describes as suited to children.",
+      "summary_es": "Piscina cubierta climatizada según Travelmyth, que una reseña describe como adecuada para niños.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Columbus/Hotels/pool-three_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

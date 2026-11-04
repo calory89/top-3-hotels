@@ -1,0 +1,107 @@
+{
+  "slug": "alpharetta-united-states",
+  "city": "Alpharetta",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Second-floor rooftop pool with cabanas and a seasonal pool bar at The Hotel at Avalon, Autograph Collection.",
+  "bestReason_es": "Piscina en la segunda planta con cabañas y un bar de piscina de temporada en The Hotel at Avalon, Autograph Collection.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "The Hotel at Avalon, Autograph Collection",
+      "stars": 4,
+      "area": "Avalon",
+      "bookingUrl": "https://www.booking.com/hotel/us/the-at-avalon-autograph-collection.html",
+      "website": "https://www.marriott.com/en-us/hotels/atlre-the-hotel-at-avalon-autograph-collection/overview/",
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Seasonal (exact months not published in the sources)",
+        "extras": [
+          "Cabanas",
+          "Pool bar"
+        ],
+        "access": null
+      },
+      "summary_en": "A second-floor pool deck with cabanas and a seasonal pool bar, in the Avalon development. Sources differ on whether the pool is rooftop or ground-level outdoor.",
+      "summary_es": "Zona de piscina en la segunda planta con cabañas y un bar de piscina de temporada, en el complejo Avalon. Las fuentes no coinciden sobre si la piscina es de azotea o al nivel de calle.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Alpharetta/Hotels/pool-four_star",
+        "https://www.google.com.jm/travel/hotels/entity/CgsIiMaNrqPi4ormARAB",
+        "https://www.marriott.com/en-us/hotels/atlre-the-hotel-at-avalon-autograph-collection/overview/",
+        "https://www.booking.com/hotel/us/the-at-avalon-autograph-collection.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Atlanta Marriott Alpharetta",
+      "stars": 4,
+      "area": "Windward Parkway",
+      "bookingUrl": "https://www.booking.com/hotel/us/atlanta-marriott-alpharetta.html",
+      "website": "https://www.marriott.com/en-us/hotels/atlaw-atlanta-marriott-alpharetta/overview/",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Whirlpool"
+        ],
+        "access": null
+      },
+      "summary_en": "Two pools, one indoor and one outdoor, plus a whirlpool at the hotel. Its indoor pool allows swimming in cooler months.",
+      "summary_es": "Dos piscinas, una cubierta y una exterior, además de un jacuzzi en el hotel. La piscina cubierta permite nadar en los meses más fríos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Alpharetta/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Alpharetta/Hotels/pool",
+        "https://www.marriott.com/en-us/hotels/atlaw-atlanta-marriott-alpharetta/overview/",
+        "https://www.booking.com/hotel/us/atlanta-marriott-alpharetta.html",
+        "https://www.hotelscombined.com/Place/Alpharetta-4-Star-Hotels.4sr.12910.ksp"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hilton Garden Inn Atlanta North/Alpharetta",
+      "stars": 3,
+      "area": "Windward",
+      "bookingUrl": "https://www.booking.com/hotel/us/garden-inn-noth-alpharetta.html",
+      "website": "https://www.hilton.com/en/hotels/atlalgi-hilton-garden-inn-atlanta-north-alpharetta/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Indoor pool, which guests mention for its warm water.",
+      "summary_es": "Piscina cubierta, que los huéspedes destacan por su agua templada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Alpharetta/Hotels/pool-three_star",
+        "https://www.travelmyth.co.uk/Alpharetta/Hotels/pool",
+        "https://www.hilton.com/en/hotels/atlalgi-hilton-garden-inn-atlanta-north-alpharetta/",
+        "https://www.booking.com/hotel/us/garden-inn-noth-alpharetta.html",
+        "https://www.hotelscombined.com/Hotel/Hilton_Garden_Inn_Atlanta_North_Alpharetta.htm",
+        "https://www.expedia.com/Alpharetta-Hotels-Hotels-With-Indoor-Pool.0-0-d5944-tHotelswithIndoorPool.Travel-Guide-Filter-Hotels"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

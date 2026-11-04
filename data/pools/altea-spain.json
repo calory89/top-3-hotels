@@ -1,0 +1,108 @@
+{
+  "slug": "altea-spain",
+  "city": "Altea",
+  "country": "Spain",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Lagoon-style heated pools with sea views and a swim-up bar.",
+  "bestReason_es": "Piscinas tipo laguna climatizadas con vistas al mar y barra de piscina con acceso desde el agua.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "SH Villa Gadea",
+      "stars": 5,
+      "area": "La Olla beach",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool bar",
+          "Swim-up bar",
+          "Children's pool",
+          "Sun loungers"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor lagoon-style pools with sea views, including a swim-up bar and a children's pool. Guest reviews on Travelmyth describe the heated pool area as spacious and well kept.",
+      "summary_es": "Piscinas exteriores tipo laguna con vistas al mar, con barra de piscina con acceso desde el agua y zona infantil. Las opiniones de los huéspedes destacan la amplitud y el buen mantenimiento de la zona de la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Altea/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Altea/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Cap Negret",
+      "stars": 4,
+      "area": "Cap Negret beach",
+      "bookingUrl": "https://www.booking.com/hotel/es/cap-negret.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Children's pool",
+          "Panoramic view pool",
+          "Pool bar",
+          "Sun loungers"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pools with water jets, a children's pool and direct access to the pebble beach. The pool bar overlooks the sea.",
+      "summary_es": "Piscinas exteriores con chorros de agua, piscina infantil y acceso directo a la playa de guijarros. El bar de la piscina tiene vistas al mar.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Altea/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/es/cap-negret.html",
+        "https://www.thomascook.com/holidays/spain/costa-blanca/altea/hotel-cap-negret-136270/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Altea Paradise 1917 - Adults Only",
+      "stars": 2,
+      "area": "Hillside above Altea Old Town",
+      "bookingUrl": "https://www.booking.com/hotel/es/altea-paradise.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool bar",
+          "Sun loungers",
+          "Garden"
+        ],
+        "access": "Adults only"
+      },
+      "summary_en": "Adults-only outdoor pool set in a garden with palm and banana trees, with a pool bar and loungers. Reviews often mention how clean and quiet the pool area is.",
+      "summary_es": "Piscina exterior solo para adultos en un jardín con palmeras y plataneros, con bar y tumbonas. Las opiniones suelen destacar la limpieza y la tranquilidad de la zona de la piscina.",
+      "sources": [
+        "https://www.booking.com/hotel/es/altea-paradise.html",
+        "https://www.hotels.com/ho664353/hotel-altea-paradise-1917-altea-spain/",
+        "https://www.hrs.com/en/hotel/1217415",
+        "https://www.travelmyth.co.uk/Altea/Hotels/pool-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

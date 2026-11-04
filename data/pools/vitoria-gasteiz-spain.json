@@ -1,0 +1,84 @@
+{
+  "slug": "vitoria-gasteiz-spain",
+  "city": "Vitoria-Gasteiz",
+  "country": "Spain",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Small rooftop infinity pool with city views; seasonal use.",
+  "bestReason_es": "Pequeña piscina infinity en la azotea con vistas a la ciudad; uso estacional.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": null,
+    "standard": {
+      "hotel": "Hotel Jardines de Uleta Suites",
+      "stars": 4,
+      "area": "Mendizorrotza (Uleta)",
+      "bookingUrl": "https://www.booking.com/hotel/es/jardines-de-uleta.fi.html",
+      "website": "https://www.hoteljardinesdeuleta.com/en/services/",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": "11:00-21:00",
+        "seasonal": null,
+        "extras": [
+          "Sun loungers",
+          "Pool umbrellas",
+          "Hot tub"
+        ],
+        "access": "Guests only"
+      },
+      "summary_en": "Outdoor pool reserved for hotel guests, open from 11:00 to 21:00. Booking lists a hot tub among the amenities.",
+      "summary_es": "Piscina exterior reservada para los huéspedes del hotel, abierta de 11:00 a 21:00. Booking incluye un jacuzzi entre sus servicios.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Vitoria-Gasteiz/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/es/jardines-de-uleta.fi.html",
+        "https://www.hoteljardinesdeuleta.com/en/services/",
+        "https://ie.hotels.com/ho332324/hotel-jardines-de-uleta-suites-vitoria-gasteiz-spain",
+        "https://www.expedia.com/Vitoria-Gasteiz-Hotels-Hotel-Jardines-De-Uleta-Suites.h2994026.Hotel-Information",
+        "https://au.trip.com/hotels/vitoria-1-hotel-detail-3293936/hotel-jardines-de-uleta-suites/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Kora Green City - Aparthotel Passivhaus",
+      "stars": 3,
+      "area": "Centro (Plaza del Renacimiento)",
+      "bookingUrl": "https://www.booking.com/hotel/es/kora-green-city-vitoria.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "infinity"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Seasonal; opening days are announced after booking",
+        "extras": [
+          "Steam room",
+          "Sun terrace",
+          "Sun loungers"
+        ],
+        "access": null
+      },
+      "summary_en": "Small rooftop infinity pool with views over the old town, in a central passive-house aparthotel. Opening is seasonal.",
+      "summary_es": "Pequeña piscina infinity en la azotea con vistas al casco antiguo, en un aparthotel céntrico de casa pasiva. Funciona de forma estacional.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Vitoria-Gasteiz/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/es/kora-green-city-vitoria.html",
+        "https://aparthotel-kora-green-city.basquecountryhotels.org/en/",
+        "https://reserving.com/hotels/europe/spain/basque-country/alava/vitoria-gasteiz/kora-green-city-aparthotel-passivhaus",
+        "https://www.hotel.com.au/vitoria-gasteiz/kora-green-city-aparthotel-passivhaus.htm",
+        "https://us.trip.com/hotels/vitoria-1-hotel-detail-96526634/aparthotel-kora-green-city/",
+        "https://koragreencityaparthotelpassivhaus.com-hotel.com/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

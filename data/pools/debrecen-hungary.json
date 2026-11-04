@@ -1,0 +1,115 @@
+{
+  "slug": "debrecen-hungary",
+  "city": "Debrecen",
+  "country": "Hungary",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated pool of about 25 metres in the spa, with jacuzzis and saunas.",
+  "bestReason_es": "Piscina cubierta climatizada de unos 25 metros en el spa, con jacuzzis y saunas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Divinus",
+      "stars": 5,
+      "area": "Nagyerdei körút, near Great Forest Park",
+      "bookingUrl": "https://www.booking.com/hotel/hu/divinus.html",
+      "website": "https://hoteldivinus.hu/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": 25,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Jacuzzis",
+          "Saunas",
+          "Steam bath",
+          "Lap lanes"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool of about 25 metres in the hotel spa, with jacuzzis, a sauna and a steam bath. Some guests report that the wellness pool was not fully working on their visit.",
+      "summary_es": "Piscina cubierta climatizada de unos 25 metros en el spa del hotel, con jacuzzis, sauna y baño de vapor. Algunos huéspedes indican que la piscina de bienestar no funcionaba del todo durante su visita.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Debrecen/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Debrecen/Hotels/pool",
+        "https://www.booking.com/hotel/hu/divinus.html",
+        "https://in.hotels.com/ho306220/hotel-divinus-debrecen-hungary/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Aquaticum Debrecen Termal & Wellness Hotel",
+      "stars": 4,
+      "area": "Nagyerdei park, leisure area",
+      "bookingUrl": "https://www.booking.com/hotel/hu/aquaticum-debrecen-termal-wellness.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Thermal pools",
+          "Children's pool",
+          "Hot springs",
+          "Sauna",
+          "Aqua park access"
+        ],
+        "access": "Free for hotel guests during opening hours (thermal pools and aqua park)"
+      },
+      "summary_en": "Indoor and outdoor thermal pools, plus a children's pool, above the Debrecen Thermal Spa. Hotel guests can use the thermal pools and aqua park free during opening hours.",
+      "summary_es": "Piscinas termales cubiertas y al aire libre, además de una piscina infantil, situadas sobre el Balneario Termal de Debrecen. Los huéspedes del hotel pueden usar las piscinas termales y el parque acuático gratis durante el horario de apertura.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Debrecen/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/hu/aquaticum-debrecen-termal-wellness.html",
+        "https://ie.hotels.com/ho351035/aquaticum-debrecen-thermal-and-wellness-hotel-debrecen-hungary/",
+        "https://www.hotelscombined.com/Hotel/Aquaticum_Debrecen_Termal_Wellness_Hotel.htm"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Inter Hotel",
+      "stars": 3,
+      "area": "Böszörményi út, near city centre",
+      "bookingUrl": "https://www.booking.com/hotel/hu/inter.html",
+      "website": "https://interhotel.hu/",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": 10,
+        "heated": true,
+        "hours": "Open until after 22:00",
+        "seasonal": null,
+        "extras": [
+          "Two jacuzzis",
+          "Wellness courtyard with sauna",
+          "Garden setting",
+          "Sun loungers"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Heated outdoor garden pool with two jacuzzis and a wellness courtyard with a sauna. Free for guests and open until late in the evening.",
+      "summary_es": "Piscina exterior climatizada en el jardín, con dos jacuzzis y un patio de bienestar con sauna. Gratuita para los huéspedes y abierta hasta bien entrada la noche.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Debrecen/Hotels/pool-three_star",
+        "https://www.travelmyth.co.uk/Debrecen/Hotels/pool",
+        "https://www.booking.com/hotel/hu/inter.html",
+        "https://www.booking.com/hotel/hu/inter.es.html",
+        "https://www.hotel.com.au/debrecen/inter-hotel.htm"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

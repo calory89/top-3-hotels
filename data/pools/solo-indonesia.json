@@ -1,0 +1,79 @@
+{
+  "slug": "solo-indonesia",
+  "city": "Solo",
+  "country": "Indonesia",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "High-floor outdoor pool at Alila Solo, with a rooftop bar and spa on site.",
+  "bestReason_es": "Piscina exterior en una planta alta del Alila Solo, con bar en la azotea y spa en el hotel.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Alila Solo",
+      "stars": 5,
+      "area": "Slamet Riyadi Street",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Rooftop bar",
+          "Luxury spa centre"
+        ],
+        "access": null
+      },
+      "summary_en": "Alila Solo has a high-floor outdoor swimming pool on Slamet Riyadi Street. The hotel also offers a rooftop bar and a spa.",
+      "summary_es": "El Alila Solo tiene una piscina exterior en una planta alta, en la calle Slamet Riyadi. El hotel también cuenta con bar en la azotea y spa.",
+      "sources": [
+        "https://www.booking.com/pool/city/id/surakarta.html",
+        "https://www.booking.com/fivestars/city/id/surakarta.html",
+        "https://nosincontournables.com/en/asia/indonesia/central-java/solo/hotels"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Novotel Solo",
+      "stars": 4,
+      "area": "Historic part of Solo, Jalan Slamet Riyadi",
+      "bookingUrl": null,
+      "website": "https://all.accor.com/hotel/0545/index.en.shtml",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Fitness centre",
+          "Spa",
+          "Whirlpool bath",
+          "Sauna",
+          "Hammam",
+          "Children's facilities"
+        ],
+        "access": null
+      },
+      "summary_en": "Novotel Solo has two large outdoor pools and is described as suited to families. Fitness, spa, sauna and hammam facilities are also available.",
+      "summary_es": "El Novotel Solo dispone de dos piscinas exteriores grandes y se presenta como opción adecuada para familias. También ofrece gimnasio, spa, sauna y hammam.",
+      "sources": [
+        "https://all.accor.com/hotel/0545/index.en.shtml",
+        "https://www.booking.com/pool/city/id/surakarta.html",
+        "https://www.booking.com/fourstars/city/id/surakarta.html",
+        "https://nosincontournables.com/en/asia/indonesia/solo/4-star-hotels"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

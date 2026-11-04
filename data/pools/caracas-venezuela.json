@@ -1,0 +1,102 @@
+{
+  "slug": "caracas-venezuela",
+  "city": "Caracas",
+  "country": "Venezuela",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Top-floor rooftop pool with views of Mount Ávila and the city, listed as heated.",
+  "bestReason_es": "Piscina en la azotea, en la última planta, con vistas al Ávila y a la ciudad, indicada como climatizada.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Eurobuilding Hotel & Suites Caracas",
+      "stars": 5,
+      "area": "Financial district (Final Calle La Guairita)",
+      "bookingUrl": "https://www.booking.com/hotel/ve/eurobuilding-suites-caracas.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Children's pool",
+          "Pool bar",
+          "Sun loungers"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Two outdoor pools plus a children's pool, with a pool bar and sun loungers. Guests can use the pool area at no extra charge.",
+      "summary_es": "Dos piscinas exteriores y una piscina infantil, con bar junto a la piscina y tumbonas. Los huéspedes pueden usar la zona de piscinas sin coste adicional.",
+      "sources": [
+        "https://www.booking.com/hotel/ve/eurobuilding-suites-caracas.html",
+        "https://www.hotels.com/ho144482/eurobuilding-hotel-suites-caracas/",
+        "https://www.travelmyth.co.uk/Caracas/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Pestana Caracas Premium City & Conference Hotel",
+      "stars": 4,
+      "area": "Financial district (near Primera Avenida)",
+      "bookingUrl": null,
+      "website": "https://www.pestana.com/en/hotel/pestana-caracas",
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Jacuzzi"
+        ],
+        "access": null
+      },
+      "summary_en": "Top-floor outdoor rooftop pool with views of Mount Ávila and the city. Listed as heated, and the hotel also has a sauna and jacuzzi.",
+      "summary_es": "Piscina exterior en la azotea, en la última planta, con vistas al Ávila y a la ciudad. Figura como climatizada, y el hotel dispone de sauna y jacuzzi.",
+      "sources": [
+        "https://www.pestana.com/en/hotel/pestana-caracas",
+        "https://www.travelmyth.co.uk/Caracas/Hotels/pool",
+        "https://www.hotelcaracas.net/en/4-stars/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "CONTINENTAL ALTAMIRA",
+      "stars": 3,
+      "area": "Altamira",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Outdoor swimming pool, with free private parking, a fitness centre and a garden.",
+      "summary_es": "Piscina exterior, con aparcamiento privado gratuito, gimnasio y jardín.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Caracas/Hotels/pool",
+        "https://www.expedia.com.my/Chacao-Hotels-Hotels-With-Pools.0-0-d837786955885522944-tHotelswithPools.Travel-Guide-Filter-Hotels",
+        "https://sg.trip.com/hotels/star4/city/ve/caracas.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

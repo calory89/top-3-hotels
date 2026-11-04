@@ -1,0 +1,107 @@
+{
+  "slug": "desenzano-del-garda-italy",
+  "city": "Desenzano del Garda",
+  "country": "Italy",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Heated indoor pool and outdoor pool at a 3-star lakeside hotel, with a rooftop jacuzzi and guest reviews that single out the pools.",
+  "bestReason_es": "Piscina cubierta climatizada y piscina exterior en un hotel de 3 estrellas junto al lago, con jacuzzi en la azotea y reseñas que destacan las piscinas.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Acquaviva Del Garda",
+      "stars": 4,
+      "area": "Lakeshore",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Whirlpools in the spa pool area",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor and outdoor pools with a lakefront terrace and direct lake access. Guests report cold water and limited availability.",
+      "summary_es": "Piscinas cubierta y exterior, con terraza junto al lago y acceso directo a la orilla. Los huéspedes señalan agua fría y disponibilidad limitada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Desenzano-del-Garda/Hotels/pool",
+        "https://www.travelmyth.co.uk/Desenzano-del-Garda/Hotels/pool-four_star",
+        "https://www.booking.com/fourstars/city/it/desenzano-del-garda.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Villa Rosa Hotel Desenzano",
+      "stars": 4,
+      "area": "Lakefront promenade",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub",
+          "Loungers and umbrellas"
+        ],
+        "access": null
+      },
+      "summary_en": "Small outdoor saltwater pool in a garden on the lakefront, with loungers and umbrellas. Guests describe it as well maintained and clean.",
+      "summary_es": "Piscina exterior pequeña de agua salada en un jardín junto al lago, con tumbonas y sombrillas. Los huéspedes la describen como bien cuidada y limpia.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Desenzano-del-Garda/Hotels/pool-four_star",
+        "https://www.booking.com/fourstars/region/it/lake-garda.de.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Admiral Hotel Villa Erme",
+      "stars": 3,
+      "area": "Rivoltella",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Whirlpool",
+          "Rooftop jacuzzi",
+          "Sauna",
+          "Pool bar"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool with a whirlpool, plus an outdoor pool and a rooftop jacuzzi. Guests describe the pools as clean and spacious.",
+      "summary_es": "Piscina cubierta climatizada con hidromasaje, además de una piscina exterior y un jacuzzi en la azotea. Los huéspedes describen las piscinas como limpias y espaciosas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Desenzano-del-Garda/Hotels/pool-three_star",
+        "https://www.hotels.com/ho235318/admiral-hotel-villa-erme-desenzano-del-garda-italy/",
+        "https://admiral-hotel-villa-erme.hotels-lombardy.com/en/",
+        "https://www.booking.com/threestars/city/it/desenzano-del-garda.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "slug": "freetown-sierra-leone",
+  "city": "Freetown",
+  "country": "Sierra Leone",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Rooftop pool at a five-star hotel on Lumley Beach Road.",
+  "bestReason_es": "Piscina en la azotea de un hotel de cinco estrellas en Lumley Beach Road.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "TJ Tower",
+      "stars": 5,
+      "area": "Lumley Beach",
+      "bookingUrl": null,
+      "website": "https://tjtowerr.com/",
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub",
+          "Fitness center"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop swimming pool at a five-star hotel on Lumley Beach Road. The hotel also lists a hot tub and a fitness center.",
+      "summary_es": "Piscina en la azotea de un hotel de cinco estrellas en Lumley Beach Road. El hotel también ofrece jacuzzi y gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Freetown/Hotels/pool-five_star",
+        "https://tjtowerr.com/",
+        "https://tjtowerr.com/about",
+        "https://www.cozycozy.com/us/sierra-leone-hotels"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "The Lead Hotel",
+      "stars": 4,
+      "area": "Lumley Beach",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sea view",
+          "Garden"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool set in gardens with a view of the sea. Guest reviews on Travelmyth praise its length, upkeep and water temperature.",
+      "summary_es": "Piscina exterior rodeada de jardines, con vistas al mar. Las opiniones de huéspedes en Travelmyth destacan su tamaño, mantenimiento y temperatura del agua.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Freetown/Hotels/pool",
+        "https://www.trivago.com/en-US/odr/hotels-freetown-sierra-leone?search=200-435890",
+        "https://tw.hotels.com/en/de1644222-st4/four-star-hotels-freetown-sierra-leone/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Pearl Hotel & Residence",
+      "stars": 3,
+      "area": "Freetown",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Outdoor pool at a three-star aparthotel listed near the beach.",
+      "summary_es": "Piscina exterior en un aparthotel de tres estrellas situado cerca de la playa.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Freetown/Hotels/pool-three_star",
+        "https://www.travelmyth.co.uk/Freetown/Hotels/pool"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

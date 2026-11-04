@@ -1,0 +1,82 @@
+{
+  "slug": "weimar-germany",
+  "city": "Weimar",
+  "country": "Germany",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated pool in a wellness area with sauna and whirlpool, free for guests.",
+  "bestReason_es": "Piscina cubierta climatizada en una zona de bienestar con sauna y jacuzzi, gratuita para huéspedes.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Leonardo Hotel Weimar",
+      "stars": 4,
+      "area": "Park an der Ilm",
+      "bookingUrl": null,
+      "website": "https://www.leonardo-hotels.com/weimar/leonardo-hotel-weimar",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "Mon-Sat 16:00-21:00; Sat-Sun 07:00-12:00 (as listed on the hotel site)",
+        "seasonal": null,
+        "extras": [
+          "Sauna (EUR 5 per day)",
+          "Whirlpool",
+          "Fitness room"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Indoor heated pool in the wellness area, free for guests. A sauna and whirlpool are on site, and the sauna costs EUR 5 per day.",
+      "summary_es": "Piscina cubierta climatizada en la zona de bienestar, gratuita para huéspedes. Cuenta con sauna y jacuzzi; la sauna cuesta 5 € al día.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Weimar/Hotels/pool-four_star",
+        "https://www.booking.com/fourstars/city/de/weimar.html",
+        "https://www.leonardo-hotels.com/weimar/leonardo-hotel-weimar",
+        "https://www.leonardo-hotels.com/weimar/leonardo-hotel-weimar/faq",
+        "https://us.trip.com/hotels/weimar-hotel-detail-714704/leonardo-hotel-weimar/",
+        "https://in.trip.com/hotels/weimar-hotels-list-9222/",
+        "https://www.tripadvisor.com/Hotel_Feature-g187426-d199160-zft6217-Leonardo_Hotel_Weimar.html"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Congress Hotel Weimar by Mercure",
+      "stars": 4,
+      "area": "Legefeld",
+      "bookingUrl": "https://www.booking.com/hotel/de/weimarlegefeld.html",
+      "website": "https://www.gchhotelgroup.com/en/hotel/congress-hotel-weimar-by-mercure-en",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "06:30-22:30",
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Steam room"
+        ],
+        "access": "Listed as free for guests (HRS)"
+      },
+      "summary_en": "Indoor pool with a sauna and steam room in the spa area. Pool access is listed from 06:30 to 22:30.",
+      "summary_es": "Piscina cubierta en la zona de spa, con sauna y baño de vapor. El acceso a la piscina figura de 06:30 a 22:30.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Weimar/Hotels/pool-four_star",
+        "https://it.hotels.com/ho196125/ramada-by-wyndham-weimar-weimar-germany",
+        "https://www.hrs.com/en/hotel/37671",
+        "https://www.momondo.com/hotels/weimar/Ramada-by-Wyndham-Weimar.mhd50623.ksp",
+        "https://www.gchhotelgroup.com/en/hotel/congress-hotel-weimar-by-mercure-en",
+        "https://www.booking.com/hotel/de/weimarlegefeld.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

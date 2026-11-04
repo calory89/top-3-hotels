@@ -1,0 +1,113 @@
+{
+  "slug": "brno-czechia",
+  "city": "Brno",
+  "country": "Czechia",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor and outdoor pool, about 30 m in total length, open year-round by the lake.",
+  "bestReason_es": "Piscina climatizada, interior y exterior, de unos 30 m en total, abierta todo el año junto al lago.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Maximus Resort",
+      "stars": 4,
+      "area": "Brno-Kníničky",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": 30,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Open year-round",
+        "extras": [
+          "Poolside bar",
+          "Sun loungers",
+          "Whirlpool bays",
+          "Outdoor salt whirlpool",
+          "Saunas and thermal pools"
+        ],
+        "access": "Guests; reviews mention extra charges may apply and children must be over 145 cm"
+      },
+      "summary_en": "Heated indoor and outdoor pool area with whirlpool bays and a poolside bar, overlooking a lake. Reviews mention crowding at busy times.",
+      "summary_es": "Zona de piscina climatizada, interior y exterior, con bañeras de hidromasaje y bar junto a la piscina, con vistas al lago. Las reseñas mencionan aglomeraciones en horas punta.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Brno/Hotels/pool",
+        "https://www.travelmyth.com/Brno/Hotels/Maximus-Resort_tmid31281",
+        "https://www.hotels.com/ho412654/maximus-resort-brno-czech-republic/",
+        "https://www.tripadvisor.com/Hotel_Review-g274714-d2663268-Reviews-Maximus_Resort-Brno_South_Moravian_Region_Moravia.html",
+        "https://www.trip.com/hotels/brno-hotel-detail-6213756/maximus-resort/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Atlantis",
+      "stars": 4,
+      "area": "Rozdrojovice",
+      "bookingUrl": "https://www.booking.com/hotel/cz/atlantis.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool bar",
+          "Outdoor cooling pond with waterfall",
+          "Spa with whirlpools, saunas and jacuzzis"
+        ],
+        "access": null
+      },
+      "summary_en": "Large outdoor pool beside a bar, plus an indoor pool with warm water. The outdoor cooling pond has a waterfall.",
+      "summary_es": "Gran piscina exterior junto a un bar y piscina interior de agua templada. El estanque refrescante exterior tiene una cascada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Brno/Hotels/pool",
+        "https://www.travelmyth.co.uk/Brno/Hotels/pool-four_star",
+        "https://atlantis.czechhotels.info/en/",
+        "https://www.booking.com/hotel/cz/atlantis.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Rakovec",
+      "stars": 3,
+      "area": "Brno dam area",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool bar",
+          "Lake view",
+          "Indoor wellness pool with jacuzzi, sauna and bania"
+        ],
+        "access": "Prior reservation needed and an additional charge applies"
+      },
+      "summary_en": "Outdoor saltwater pool with a bar and lake views, plus an indoor wellness pool with a jacuzzi and sauna. Use of the outdoor pool requires a reservation and may cost extra.",
+      "summary_es": "Piscina exterior de agua salada con bar y vistas al lago, además de una zona de bienestar interior con jacuzzi y sauna. El uso de la piscina exterior requiere reserva y puede tener un coste adicional.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Brno/Hotels/pool",
+        "https://www.travelmyth.co.uk/Brno/Hotels/pool-three_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

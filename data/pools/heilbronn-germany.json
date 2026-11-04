@@ -1,0 +1,52 @@
+{
+  "slug": "heilbronn-germany",
+  "city": "Heilbronn",
+  "country": "Germany",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor pool beside a park on a Neckar island, with sauna, steam room and pool use included in room rates.",
+  "bestReason_es": "Piscina cubierta junto a un parque en una isla del Neckar, con sauna y baño de vapor, incluida en la tarifa de la habitación.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Insel-Hotel Heilbronn",
+      "stars": 4,
+      "area": "Neckar island (Willy-Mayer-Brücke)",
+      "bookingUrl": null,
+      "website": "https://insel-hotel.de/en/our-house/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "06:00-22:00",
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Steam room",
+          "Sun loungers",
+          "Garden area"
+        ],
+        "access": "Included in room rates for hotel guests"
+      },
+      "summary_en": "Indoor heated pool in a park setting on the Neckar, with a sauna and steam room in the wellness area. Hotel guests can use it with their room rate.",
+      "summary_es": "Piscina cubierta climatizada en un entorno de parque junto al Neckar, con sauna y baño de vapor en la zona de bienestar. Los huéspedes pueden usarla con la tarifa de la habitación.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Heilbronn/Hotels/pool",
+        "https://www.booking.com/fourstars/city/de/heilbronn.html",
+        "https://insel-hotel.de/en/our-house/",
+        "https://insel.badenwurtemberghotel.com/en/",
+        "https://www.trivago.com/en-US/oar/insel-hotel-heilbronn?search=100-33118",
+        "https://www.momondo.com/hotels/heilbronn/Insel-Hotel-Heilbronn.mhd182863.ksp",
+        "https://www.hotels.com/ho872182816",
+        "https://www.expedia.com/Heilbronn-Hotels-Insel-Hotel-Heilbronn.h27224463.Hotel-Information"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

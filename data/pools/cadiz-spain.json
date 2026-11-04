@@ -1,0 +1,77 @@
+{
+  "slug": "cadiz-spain",
+  "city": "Cádiz",
+  "country": "Spain",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Rooftop pool with city and sea views, open to hotel guests.",
+  "bestReason_es": "Piscina en la azotea con vistas a la ciudad y al mar, de uso para huéspedes del hotel.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Senator Cádiz",
+      "stars": 4,
+      "area": "Casco histórico (Old Town)",
+      "bookingUrl": "https://www.booking.com/hotel/es/spa-senator-cadiz.html",
+      "website": "https://www.senatorhr.com/en/senator-cadiz-spa-hotel/",
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Seasonal outdoor pool",
+        "extras": [
+          "Sun loungers",
+          "City views",
+          "Spa and wellness centre (extra charge)"
+        ],
+        "access": "Hotel guests only"
+      },
+      "summary_en": "Rooftop pool with panoramic views over the city and the ocean, reserved for hotel guests. The pool is seasonal and fairly small.",
+      "summary_es": "Piscina en la azotea con vistas panorámicas a la ciudad y al océano, solo para huéspedes. Es estacional y de tamaño reducido.",
+      "sources": [
+        "https://www.senatorhr.com/en/senator-cadiz-spa-hotel/",
+        "https://www.booking.com/hotel/es/spa-senator-cadiz.html",
+        "https://wherestherooftop.com/cadiz/",
+        "https://www.trivago.com/cadiz-31500/hotel/senator-cadiz-spa-hotel-152136",
+        "https://www.lastminute.com/hotels/spain/cadiz/senator-cadiz-spa-hotel_hid-1026903",
+        "https://www.travelmyth.com/Cadiz/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Goodnight Cádiz Apartments",
+      "stars": null,
+      "area": "Centro (within 500 m of the city centre)",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Fitness room"
+        ],
+        "access": null
+      },
+      "summary_en": "Apartment accommodation near the city centre with a rooftop pool. Pool hours and access conditions are not confirmed.",
+      "summary_es": "Apartamentos cerca del centro de la ciudad con piscina en la azotea. No se han confirmado el horario ni las condiciones de acceso.",
+      "sources": [
+        "https://hotels-with-rooftop.com/cadiz/",
+        "https://www.travelmyth.com/Cadiz/Hotels/pool"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

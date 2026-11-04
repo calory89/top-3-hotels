@@ -1,0 +1,102 @@
+{
+  "slug": "kingston-canada",
+  "city": "Kingston",
+  "country": "Canada",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor rooftop pool with panoramic harbour or lake views, at a 4-star hotel; no 5-star hotel in Kingston has a pool.",
+  "bestReason_es": "Piscina cubierta en la azotea con vistas panorámicas al puerto o al lago, en un hotel de 4 estrellas; en Kingston no hay ningún hotel de 5 estrellas con piscina.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Delta Hotels by Marriott Kingston Waterfront",
+      "stars": 4,
+      "area": "Downtown Kingston",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "rooftop"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor rooftop pool with panoramic harbour or lake views. A hot tub is also available.",
+      "summary_es": "Piscina cubierta en la azotea con vistas panorámicas al puerto o al lago. También hay jacuzzi.",
+      "sources": [
+        "https://www.ca.kayak.com/Kingston-Hotels_Pool.Hpo.17901.hotel.ksp",
+        "https://www.ca.kayak.com/Kingston-Hotels.17901.hotel.ksp",
+        "https://www.booking.com/fourstars/city/ca/kingston.html",
+        "https://www.booking.com/pool/city/ca/kingston.html",
+        "https://www.priceline.com/hotel-deals/en-us/P3000033051/hotels-in-kingston.ssp",
+        "https://trip101.com/article/hotels-with-pools-in-kingston-ontario"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Residence Inn by Marriott Kingston Water's Edge",
+      "stars": 4,
+      "area": "Waterfront",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor saltwater pool with a hot tub, located by the marina.",
+      "summary_es": "Piscina cubierta de agua salada y climatizada, con jacuzzi, junto a la marina.",
+      "sources": [
+        "https://www.booking.com/fourstars/city/ca/kingston.en-gb.html",
+        "https://www.reservations.com/hotels/kingston-ontario-canada/amenity/pool",
+        "https://trip101.com/article/hotels-with-pools-in-kingston-ontario"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Candlewood Suites Kingston West by IHG",
+      "stars": 3,
+      "area": "Kingston West",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "06:00-23:00",
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool on the main level, open from 6 am to 11 pm.",
+      "summary_es": "Piscina cubierta climatizada en la planta principal, abierta de 6:00 a 23:00.",
+      "sources": [
+        "https://www.hotelplanner.com/Hotels/2606-Pool-Hotels-in-Kingston-ON",
+        "https://trip101.com/article/hotels-with-pools-in-kingston-ontario",
+        "https://www.booking.com/pool/city/ca/kingston.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

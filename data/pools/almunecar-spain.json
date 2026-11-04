@@ -1,0 +1,103 @@
+{
+  "slug": "almunecar-spain",
+  "city": "Almuñécar",
+  "country": "Spain",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Infinity pool facing the Mediterranean at a 4-star hotel, with an indoor pool also listed.",
+  "bestReason_es": "Piscina infinita frente al Mediterráneo en un hotel de 4 estrellas, que además tiene piscina cubierta.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Casas Adosadas Lambda",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Year-round",
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listing data shows an outdoor pool that operates all year.",
+      "summary_es": "Según el listado, cuenta con una piscina exterior que funciona todo el año.",
+      "sources": [
+        "https://www.almunecarhotels.com/en/5-stars/",
+        "https://www.almunecarhotels.com/en/"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Playacálida Spa Hotel",
+      "stars": 4,
+      "area": "La Galera",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "infinity",
+          "outdoor",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa",
+          "Water slides"
+        ],
+        "access": null
+      },
+      "summary_en": "Guests can swim in an infinity pool that looks out over the sea. The complex also has an indoor pool and a spa.",
+      "summary_es": "Los huéspedes pueden nadar en una piscina infinita con vistas al mar. El complejo también cuenta con piscina cubierta y spa.",
+      "sources": [
+        "https://www.costatropical.net/hotels/four-star-hotels-almunecar.php",
+        "https://www.lovegranada.com/coast/almunecar/hotels/",
+        "https://www.almunecarhotels.com/en/4-stars/",
+        "https://www.almunecarhotels.com/en/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Helios Costa Tropical",
+      "stars": 3,
+      "area": "Playa San Cristóbal",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor",
+          "rooftop"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Jacuzzi",
+          "Rooftop terrace"
+        ],
+        "access": null
+      },
+      "summary_en": "Reviewers mention a heated pool, and the roof terrace has a jacuzzi next to the outdoor pool.",
+      "summary_es": "Los comentarios de huéspedes mencionan una piscina climatizada, y la terraza de la azotea tiene jacuzzi junto a la piscina exterior.",
+      "sources": [
+        "https://www.lovegranada.com/coast/almunecar/hotels/",
+        "https://www.booking.com/beach/city/es/almunecar.html",
+        "https://www.booking.com/city/es/almunecar.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

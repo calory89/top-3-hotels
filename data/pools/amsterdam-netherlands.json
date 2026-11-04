@@ -1,0 +1,75 @@
+{
+  "slug": "amsterdam-netherlands",
+  "city": "Amsterdam",
+  "country": "Netherlands",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated 18 m pool in the Nagomi spa, included for hotel guests.",
+  "bestReason_es": "Piscina cubierta climatizada de 18 m en el spa Nagomi, incluida para los huéspedes del hotel.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Okura Amsterdam – The Leading Hotels of the World",
+      "stars": 5,
+      "area": "De Pijp",
+      "bookingUrl": null,
+      "website": "https://www.okura.nl/hotel-services",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": 18,
+        "heated": true,
+        "hours": "Mon-Fri 07:00-21:30, Sat-Sun 08:00-21:00 (pool and saunas)",
+        "seasonal": null,
+        "extras": [
+          "Pool bar",
+          "Sauna",
+          "Jacuzzi"
+        ],
+        "access": "Included for hotel guests"
+      },
+      "summary_en": "Heated indoor pool of 18 metres on the third floor of the Nagomi Gym & Wellness area, with saunas and a jacuzzi. Guests of the hotel can use it at no extra charge.",
+      "summary_es": "Piscina cubierta climatizada de 18 metros en la tercera planta del área Nagomi Gym & Wellness, con saunas y jacuzzi. Los huéspedes del hotel la usan sin cargo adicional.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Amsterdam/Hotels/pool-five_star",
+        "https://www.travelmyth.com/Amsterdam/Hotels/Hotel-Okura-Amsterdam-%E2%80%93-The-Leading-Hotels-of-the-World_tmid150939",
+        "https://www.okura.nl/hotel-services",
+        "https://www.okura.nl/faq",
+        "https://www.lhw.com/hotel/Hotel-Okura-Amsterdam-Amsterdam-Netherlands/services-amenities/spa",
+        "https://guide.michelin.com/en/hotels-stays/amsterdam/hotel-okura-amsterdam-12478"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Jakarta Amsterdam",
+      "stars": 4,
+      "area": "Javakade",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool listed with the hotel's spa facilities. Guest reviews describe the spa and pool as good, with mixed opinions on the pool.",
+      "summary_es": "Piscina cubierta climatizada incluida en las instalaciones del spa del hotel. Las opiniones de los huéspedes sobre la piscina son positivas en general, aunque varían.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Amsterdam/Hotels/pool-four_star",
+        "https://www.amsterdam-hotels-nl.com/en/4-stars/",
+        "https://nosincontournables.com/en/europe/netherlands/noord-holland/amsterdam/4-star-hotels"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "slug": "tubingen-germany",
+  "city": "Tübingen",
+  "country": "Germany",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool and rooftop pool for hotel guests, alongside a full-service spa and sauna.",
+  "bestReason_es": "Piscina cubierta climatizada y piscina en la azotea para huéspedes del hotel, junto a un spa completo y sauna.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Boutiquehotel La Casa",
+      "stars": 5,
+      "area": "Near Tübingen train station",
+      "bookingUrl": "https://www.booking.com/hotel/de/la-casa.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "rooftop"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "07:30-19:30",
+        "seasonal": null,
+        "extras": [
+          "Full-service spa",
+          "Sauna",
+          "Sun loungers",
+          "Fitness center"
+        ],
+        "access": "For hotel guests"
+      },
+      "summary_en": "Heated indoor pool and a rooftop pool, used by hotel guests. The spa area also includes a sauna.",
+      "summary_es": "Piscina cubierta climatizada y piscina en la azotea, para los huéspedes del hotel. El área de spa incluye sauna.",
+      "sources": [
+        "https://www.booking.com/hotel/de/la-casa.html",
+        "https://www.momondo.com/hotels/tuebingen/Boutiquehotel-La-Casa.mhd253072.ksp",
+        "https://www.priceline.com/hotel-deals/en-us/P5000239826/H15830404/boutiquehotel-la-casa.ssp",
+        "https://www.trip.com/hotels/tubingen-hotel-detail-3733890/hotel-la-casa-tubingen/",
+        "https://www.travelocity.com/Tuebingen-Hotels-Hospederia-La-Casa.h3584958.Hotel-Information",
+        "https://www.hotelscombined.com/Hotel/Hotel_La_Casa.htm",
+        "https://la-casa.badenwurtemberghotel.com/en/",
+        "https://www.hotels.com/ho347014/hospederia-la-casa-tuebingen-germany/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

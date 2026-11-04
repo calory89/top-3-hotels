@@ -1,0 +1,95 @@
+{
+  "slug": "nimes-france",
+  "city": "Nîmes",
+  "country": "France",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Outdoor pool set in a Mediterranean-style garden at a boutique 5-star hotel.",
+  "bestReason_es": "Piscina exterior en un jardín de estilo mediterráneo, en un hotel boutique de 5 estrellas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Jardins Secrets",
+      "stars": 5,
+      "area": "Centre, near Esplanade Charles-de-Gaulle",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Garden setting"
+        ],
+        "access": null
+      },
+      "summary_en": "Boutique hotel with an outdoor pool in a secret garden lined with olive and orange trees. The 18th-century coaching inn setting is part of the appeal.",
+      "summary_es": "Hotel boutique con piscina exterior en un jardín escondido, rodeado de olivos y naranjos. Ocupa una antigua posada del siglo XVIII.",
+      "sources": [
+        "https://www.travelmyth.com/Nimes/Hotels/pool",
+        "https://www.travelmyth.com/Nimes/Hotels/five_star",
+        "https://www.nimes-top-hotels.com/en/5-stars/",
+        "https://nimes.fivestarhotels.guide/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hôtel & Spa Vatel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Four-star hotel with a spa and an indoor swimming pool that is heated.",
+      "summary_es": "Hotel de cuatro estrellas con spa y una piscina cubierta climatizada.",
+      "sources": [
+        "https://www.trivago.co.uk/en-GB/odr/hotels-n%C3%AEmes-france?search=200-22408"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Campanile PRIME - Nîmes Centre",
+      "stars": 3,
+      "area": "Centre",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Three-star city centre hotel listed with an indoor swimming pool.",
+      "summary_es": "Hotel de tres estrellas en el centro de la ciudad, con piscina cubierta según el listado.",
+      "sources": [
+        "https://www.trivago.co.uk/en-GB/odr/hotels-n%C3%AEmes-france?search=200-22408"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "slug": "malmo-sweden",
+  "city": "Malmö",
+  "country": "Sweden",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Heated indoor pool with a sauna, bookable per stay subject to availability.",
+  "bestReason_es": "Piscina cubierta climatizada con sauna, reservable por estancia según disponibilidad.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": null,
+    "standard": null,
+    "budget": {
+      "hotel": "Scandic Segevång",
+      "stars": 3,
+      "area": "Norr",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna"
+        ],
+        "access": "Bookable once per stay, subject to availability"
+      },
+      "summary_en": "Heated indoor pool with a sauna at a hotel in Norr. Guests book a session once per stay, and availability is not guaranteed.",
+      "summary_es": "Piscina cubierta climatizada y sauna en un hotel de Norr. Los huéspedes pueden reservar una sesión por estancia, sin garantía de disponibilidad.",
+      "sources": [
+        "https://www.trivago.com/en-US/odr/hotels-malm%C3%B6-sweden?search=200-32986",
+        "https://www.priceline.com/hotel-deals/en-us/P3000035951/hotels-in-malmo.ssp",
+        "https://www.a-hotel.com/sweden/30859-malmo/?accommodation=swimming-pool",
+        "https://www.kayak.com/Malmoe-Hotels.34151.hotel.ksp"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

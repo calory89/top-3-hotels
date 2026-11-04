@@ -1,0 +1,106 @@
+{
+  "slug": "puerto-varas-chile",
+  "city": "Puerto Varas",
+  "country": "Chile",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Panoramic indoor pool with sauna, hammam and hot tubs, at a hotel on the shore of Lake Llanquihue.",
+  "bestReason_es": "Piscina interior panorámica con sauna, hamman y jacuzzis, en un hotel a orillas del lago Llanquihue.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel AWA",
+      "stars": 5,
+      "area": "Ruta 225 (Km 27), Los Riscos sector",
+      "bookingUrl": "https://www.booking.com/hotel/cl/awa.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Hammam",
+          "Hot tubs",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Panoramic indoor pool with a sauna, hammam and hot tubs at a lakeside hotel. Guest reviews note that the pool water is sometimes colder than expected.",
+      "summary_es": "Piscina interior panorámica con sauna, hamman y jacuzzis en un hotel junto al lago. Las reseñas indican que el agua a veces está más fría de lo esperado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Puerto-Varas/Hotels/pool-five_star",
+        "https://www.booking.com/hotel/cl/awa.html",
+        "https://www.booking.com/fivestars/city/cl/puerto-varas.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Cabaña Del Lago Puerto Varas",
+      "stars": 4,
+      "area": "Luis Wellmann 195, lakeside",
+      "bookingUrl": "https://www.booking.com/hotel/cl/cabanas-del-lago.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "10:00-22:00",
+        "seasonal": null,
+        "extras": [
+          "Children's pool",
+          "Water slide",
+          "Sun loungers",
+          "Sauna",
+          "Outdoor hot tubs"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool open from 10:00 to 22:00, with a children's pool and water slide. The spa has a sauna and hot tubs.",
+      "summary_es": "Piscina interior climatizada, abierta de 10:00 a 22:00, con piscina infantil y tobogán. El spa cuenta con sauna y jacuzzis.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Puerto-Varas/Hotels/pool-four_star",
+        "https://www.hotels.com/ho221761/hotel-cabana-del-lago-puerto-varas-puerto-varas-chile/?locale=en_US&siteid=300000001",
+        "https://www.booking.com/hotel/cl/cabanas-del-lago.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Borde Lago",
+      "stars": 3,
+      "area": "Ensenada",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Loungers and deck chairs"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated pool at a hotel in the Ensenada area with lake and volcano views. Guests report occasional issues with maintenance and water temperature.",
+      "summary_es": "Piscina climatizada en un hotel del sector Ensenada, con vistas al lago y a los volcanes. Algunos huéspedes señalan problemas ocasionales de mantenimiento y temperatura del agua.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Puerto-Varas/Hotels/pool-three_star",
+        "https://www.travelmyth.co.uk/Puerto-Varas/Hotels/pool"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "slug": "elche-spain",
+  "city": "Elche",
+  "country": "Spain",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Large outdoor pool with lap lanes, set among palm trees near Elche's Palmeral.",
+  "bestReason_es": "Piscina exterior grande con calles para nadar, rodeada de palmeras cerca de la Palmera de Elche.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Port Jardín Milenio",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/milenioelche.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor",
+          "lap"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": "10:00-20:00",
+        "seasonal": null,
+        "extras": [
+          "Pool bar",
+          "Children's pool",
+          "Sun loungers"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool among palm trees, with lap lanes, a children's pool and a pool bar. Travelmyth lists two pools at the hotel.",
+      "summary_es": "Piscina exterior entre palmeras, con calles para nadar, piscina infantil y bar de piscina. Travelmyth indica que el hotel tiene dos piscinas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Elche/Hotels/pool-four_star",
+        "https://www.lastminute.com/hotels/spain/elche/hotel-jardin-milenio_hid-97430",
+        "https://www.booking.com/hotel/es/milenioelche.html",
+        "https://www.hrs.com/en/hotel/181087",
+        "https://www.comunitatvalenciana.com/en/alacant-alicante/elx-elche/accommodation/hotels/port-jardin-milenio"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Huerto del Cura",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": "https://www.hotelhuertodelcura.com/en/",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Solarium",
+          "Pool bar"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool set in the palm gardens of Elche's Palmeral, with a poolside solarium and bar. Travelmyth reviews describe the pool as large and clean, with sunbeds and umbrellas sometimes in short supply.",
+      "summary_es": "Piscina exterior en los jardines de palmeras de la Palmera de Elche, con solárium y bar junto a la piscina. Las reseñas de Travelmyth la describen como grande y limpia, aunque a veces faltan tumbonas y sombrillas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Elche/Hotels/pool-four_star",
+        "https://www.kayak.com/Elche-Hotels-Huerto-Del-Cura.51261.ksp",
+        "https://www.hotelhuertodelcura.com/en/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Deluxe Apartment Arenales del Sol Beach",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Children's pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Apartment listed in Elche with an outdoor pool and a children's pool.",
+      "summary_es": "Apartamento en Elche con piscina exterior y piscina infantil.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Elche/Hotels/pool-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

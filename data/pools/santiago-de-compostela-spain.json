@@ -1,0 +1,106 @@
+{
+  "slug": "santiago-de-compostela-spain",
+  "city": "Santiago de Compostela",
+  "country": "Spain",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated and outdoor pools, plus a sauna and steam room.",
+  "bestReason_es": "Piscinas cubierta climatizada y exterior, con sauna y baño de vapor.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "NH Collection Santiago de Compostela",
+      "stars": 5,
+      "area": "Avenida Burgo das Nacións",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Steam room"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool and an outdoor pool, with a sauna and steam room. Guests mention that the pool hours are convenient.",
+      "summary_es": "Piscina cubierta climatizada y piscina exterior, con sauna y baño de vapor. Los huéspedes destacan que el horario de la piscina es cómodo.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Santiago-de-Compostela/Hotels/pool-five_star",
+        "https://www.booking.com/fivestars/city/es/santiago-de-compostela.html",
+        "https://www.santiagodecompostelahotels.net/en/5-stars/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "San Francisco Hotel Monumento",
+      "stars": 4,
+      "area": "Campillo de San Francisco",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "lap"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Jacuzzi",
+          "Lap lanes"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool with lap lanes and a jacuzzi, housed in a separate building. Some guests find it small or cold at times.",
+      "summary_es": "Piscina cubierta climatizada con calles para nadar y jacuzzi, en un edificio independiente. Algunos huéspedes la encuentran pequeña o fría a veces.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Santiago-de-Compostela/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Santiago-de-Compostela/Hotels/pool",
+        "https://www.galiciatophotels.com/en/santiago-de-compostela-hotels-813/4-stars/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hospedaje Jose Rey",
+      "stars": 3,
+      "area": "Rúa do Tambre",
+      "bookingUrl": null,
+      "website": "https://www.hospedajejoserey.es/",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Garden",
+          "Trampoline",
+          "Football area"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated pool in a glazed section that allows use all year, next to the garden. Guests with children mention the trampoline and football facilities.",
+      "summary_es": "Piscina climatizada en una zona acristalada que permite usarla todo el año, junto al jardín. Las familias con niños mencionan el trampolín y las instalaciones de fútbol.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Santiago-de-Compostela/Hotels/pool-three_star",
+        "https://www.centraldereservas.com/hoteles/espana/galicia/la-coruna/santiago-de-compostela/hospedaje-jose-rey",
+        "https://www.hotel.com.au/santiago-de-compostela/hospedaje-joserey.htm"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

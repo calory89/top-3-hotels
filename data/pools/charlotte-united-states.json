@@ -1,0 +1,100 @@
+{
+  "slug": "charlotte-united-states",
+  "city": "Charlotte",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated pool with a rooftop setting and poolside cabanas in Uptown Charlotte.",
+  "bestReason_es": "Piscina climatizada con ambiente de azotea y cabañas junto a la piscina, en el centro de Charlotte.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "JW Marriott Charlotte",
+      "stars": 5,
+      "area": "Uptown",
+      "bookingUrl": "https://www.booking.com/hotel/us/jw-marriott-charlotte.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor",
+          "rooftop"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Rooftop bar",
+          "Poolside cabanas"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated outdoor pool with a rooftop setting, poolside cabanas and a rooftop bar in Uptown Charlotte. Listed by Travelmyth among 5-star pool hotels.",
+      "summary_es": "Piscina exterior climatizada con ambiente de azotea, cabañas junto a la piscina y bar en la azotea, en el centro de Charlotte. Travelmyth la incluye entre los hoteles 5 estrellas con piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Charlotte/Hotels/pool-five_star",
+        "https://www.booking.com/hotel/us/jw-marriott-charlotte.html",
+        "https://www.booking.com/hotel/us/jw-marriott-charlotte.en-gb.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Sonesta Charlotte Lower South End",
+      "stars": 4,
+      "area": "Lower South End",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool plus an outdoor pool, with guest reviews singling out the indoor pool. Listed by Travelmyth among 4-star pool hotels in Charlotte.",
+      "summary_es": "Piscina cubierta climatizada y piscina exterior; los comentarios de huéspedes destacan la piscina cubierta. Travelmyth la incluye entre los hoteles de 4 estrellas con piscina en Charlotte.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Charlotte/Hotels/pool-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Courtyard by Marriott Charlotte Ballantyne",
+      "stars": 3,
+      "area": "Ballantyne",
+      "bookingUrl": "https://www.booking.com/hotel/us/courtyard-charlotte-ballantyne.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "06:00-23:00",
+        "seasonal": "Year-round",
+        "extras": [
+          "Whirlpool"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool open year-round, with a whirlpool. The pool is listed as open from 6:00am to 11:00pm with limited capacity.",
+      "summary_es": "Piscina cubierta climatizada abierta todo el año, con jacuzzi. Según el hotel, el horario es de 6:00 a 23:00, con aforo limitado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Charlotte/Hotels/pool-three_star",
+        "https://www.booking.com/hotel/us/courtyard-charlotte-ballantyne.html",
+        "https://www.booking.com/hotel/us/courtyard-charlotte-ballantyne.en-gb.html",
+        "https://www.trivago.com/en-US/oar/hotel-courtyard-by-marriott-charlotte-ballantyne?search=100-60196"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

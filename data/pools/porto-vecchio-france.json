@@ -1,0 +1,87 @@
+{
+  "slug": "porto-vecchio-france",
+  "city": "Porto-Vecchio",
+  "country": "France",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Infinity pool with sea views over the Gulf, plus a heated 20 m lap pool, open to guests.",
+  "bestReason_es": "Piscina infinita con vistas al golfo, además de una piscina cubierta de 20 m para nadar, abierta a huéspedes.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Don Cesar",
+      "stars": 5,
+      "area": "Waterfront, pine forest on the bay",
+      "bookingUrl": "https://www.booking.com/hotel/fr/don-cesar.html",
+      "website": "https://www.hoteldoncesar.com/en/",
+      "pool": {
+        "kind": [
+          "infinity",
+          "outdoor",
+          "indoor",
+          "lap"
+        ],
+        "lengthM": 20,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Adults-only pool",
+          "Children's pool",
+          "Poolside bar",
+          "Pool with view"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Sea-view infinity pool beside a heated lap pool, with an indoor pool and a separate adults-only pool. Pool towels and loungers are provided.",
+      "summary_es": "Piscina infinita con vistas al mar junto a una piscina climatizada para nadar, además de una piscina cubierta y otra solo para adultos. Se ofrecen toallas y tumbonas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Porto-Vecchio/Hotels/pool",
+        "https://www.travelmyth.com/Porto-Vecchio/Hotels/Hotel-Don-Cesar_tmid230927",
+        "https://www.hoteldoncesar.com/en/",
+        "https://www.expedia.com/Porto-Vecchio-Hotels-Hotel-Don-Cesar.h6873834.Hotel-Information",
+        "https://www.booking.com/hotel/fr/don-cesar.html",
+        "https://www.hotels.com/ho445659/hotel-don-cesar-porto-vecchio-france/"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hôtel Le Roi Théodore & Spa",
+      "stars": 4,
+      "area": "Outskirts, Avenue de Bastia",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "09:00-20:00",
+        "seasonal": null,
+        "extras": [
+          "Children's pool",
+          "Hot tub",
+          "Pool bar",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool that can be used year round, plus outdoor pools, a children's pool and a sauna next to the spa. Reviews praise the pool area and garden.",
+      "summary_es": "Piscina cubierta climatizada, utilizable todo el año, además de piscinas exteriores, una piscina infantil y una sauna junto al spa. Las opiniones destacan la zona de piscinas y el jardín.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Porto-Vecchio/Hotels/pool",
+        "https://le-roi-theodore-porto-vecchio.hotelsportovecchio.com/en/",
+        "https://www.hotels.com/ho288145/le-roi-theodore-porto-vecchio-france/",
+        "https://zh.hotels.com/en/ho288145/le-roi-theodore-porto-vecchio-france",
+        "https://www.tripadvisor.com/Hotel_Review-g196484-d313058-Reviews-Hotel_Le_Roi_Theodore_SPA-Porto_Vecchio_Corse_du_Sud_Corsica.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

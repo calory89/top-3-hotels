@@ -1,0 +1,104 @@
+{
+  "slug": "tampico-mexico",
+  "city": "Tampico",
+  "country": "Mexico",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Outdoor pool set in gardens with a sun terrace, which guests often single out for its size and cleanliness.",
+  "bestReason_es": "Piscina exterior en jardines con solárium, que los huéspedes destacan por su tamaño y limpieza.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Arenas del Mar Resort",
+      "stars": 5,
+      "area": "Playa Miramar",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Beach club",
+          "Private beach area"
+        ],
+        "access": null
+      },
+      "summary_en": "Beachfront resort on Playa Miramar with an outdoor pool and access to a beach club. Some guests report cloudy water and cold temperatures, while others describe the pool areas as clean and well kept.",
+      "summary_es": "Complejo frente a la playa en Playa Miramar, con piscina exterior y acceso a un club de playa. Algunos huéspedes mencionan agua turbia y temperatura fría, mientras que otros describen las zonas de piscina como limpias y bien cuidadas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Tampico/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Tampico/Hotels/pool",
+        "https://www.hoteles-en-tampico.com/en/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "HS HOTSSON Hotel Tampico",
+      "stars": 4,
+      "area": "Colonia Smith",
+      "bookingUrl": "https://www.booking.com/hotel/mx/camino-real-tampico.html",
+      "website": "https://www.hotsson.com/en/hotels/tampico-campestre/contact",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": false,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sun terrace",
+          "Garden setting"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool in a garden setting with a sun terrace. Reviewers note that the water is not heated, so it stays cooler.",
+      "summary_es": "Piscina exterior en un jardín, con terraza para tomar el sol. Según las reseñas, el agua no está climatizada, por lo que se mantiene más fría.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Tampico/Hotels/pool",
+        "https://www.travelmyth.co.uk/Tampico/Hotels/pool-five_star",
+        "https://www.booking.com/hotel/mx/camino-real-tampico.html",
+        "https://www.hrs.com/en/hotel/1052405",
+        "https://www.hotels.com/ho1484678304/hs-hotsson-hotel-tampico-tampico-mexico/",
+        "https://hs-hotsson-hotel-tampico.h-rez.com/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Lorencillo Miramar",
+      "stars": 3,
+      "area": "Miramar",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Beachfront location"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool at a beachfront hotel in Miramar, Tampico, listed as a 3-star property. Little guest feedback on the pool was found, so confidence is low.",
+      "summary_es": "Piscina exterior en un hotel frente a la playa en Miramar, Tampico, con clasificación de 3 estrellas. Se encontraron pocas opiniones sobre la piscina, por lo que la confianza es baja.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Tampico/Hotels/pool-three_star",
+        "https://www.travelmyth.co.uk/Tampico/Hotels/pool"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

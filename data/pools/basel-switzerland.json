@@ -1,0 +1,75 @@
+{
+  "slug": "basel-switzerland",
+  "city": "Basel",
+  "country": "Switzerland",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor pool open year-round, with sauna and steam bath, in the city centre.",
+  "bestReason_es": "Piscina cubierta abierta todo el año, con sauna y baño de vapor, en el centro de la ciudad.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Radisson Blu Hotel, Basel",
+      "stars": 4,
+      "area": "City centre",
+      "bookingUrl": null,
+      "website": "https://www.radissonhotels.com/en-us/hotels/radisson-blu-basel/services",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": 20,
+        "heated": true,
+        "hours": "06:30-21:30 Mon-Sat, 08:00-17:00 Sun and public holidays",
+        "seasonal": "Year-round",
+        "extras": [
+          "Sun terrace",
+          "Sauna",
+          "Steam bath",
+          "Massage jets",
+          "Aqua gym classes"
+        ],
+        "access": "Open to hotel guests and to visitors not staying at the hotel"
+      },
+      "summary_en": "Indoor pool with a sun terrace, sauna and steam bath, described as about 20 metres long. Open to hotel guests and to visitors not staying at the hotel.",
+      "summary_es": "Piscina cubierta con terraza para tomar el sol, sauna y baño de vapor, de unos 20 metros. Abierta a huéspedes del hotel y a visitantes externos.",
+      "sources": [
+        "https://www.radissonhotels.com/en-us/hotels/radisson-blu-basel/services",
+        "https://www.radissonhotels.com/en-us/hotels/radisson-blu-basel/fitness-wellness",
+        "https://www.fivestaralliance.com/4star-hotels/basel/radisson-blu-hotel-basel",
+        "https://www.trivago.com/en-US/oar/hotel-radisson-blu-basel?search=100-24717%3B101-53",
+        "https://www.travelmyth.co.uk/Basel/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Basel/Hotels/pool"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "VISIONAPARTMENTS Basel - self check-in",
+      "stars": 3,
+      "area": "Nauenstrasse, city centre",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed on Travelmyth with an outdoor pool. No further pool details were confirmed.",
+      "summary_es": "Figura en Travelmyth con piscina exterior. No se han confirmado más detalles de la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Basel/Hotels/pool-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

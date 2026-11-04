@@ -1,0 +1,107 @@
+{
+  "slug": "lisbon-portugal",
+  "city": "Lisbon",
+  "country": "Portugal",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool and an outdoor pool in gardens, both open all year.",
+  "bestReason_es": "Piscina cubierta climatizada y piscina exterior en los jardines, ambas abiertas todo el año.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Pestana Palace Lisboa Hotel & National Monument",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "06:30-23:00",
+        "seasonal": "None stated, both pools open all year",
+        "extras": [
+          "Pool bar",
+          "Pool fountain",
+          "Sunbeds",
+          "Umbrellas",
+          "Sauna",
+          "Lockers"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool and an outdoor pool set in gardens, both open all year from 06:30 to 23:00. Some guests report closures and a cold indoor pool.",
+      "summary_es": "Piscina cubierta climatizada y piscina exterior en los jardines, ambas abiertas todo el año de 06:30 a 23:00. Algunos huéspedes señalan cierres y una piscina cubierta fría.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Lisbon/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Lisbon/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Jupiter Lisboa Hotel - Rooftop & Spa",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "09:00-19:00 outdoor, 09:00-20:00 indoor",
+        "seasonal": "Rooftop and outdoor pools 15 March to 15 November, indoor pool all year",
+        "extras": [
+          "Pool bar",
+          "Children's pool",
+          "Sunbeds",
+          "Umbrellas",
+          "Spa",
+          "Sauna"
+        ],
+        "access": "Paid access, indoor pool for guests aged 16 and over"
+      },
+      "summary_en": "Rooftop pool with a lovely view, plus a heated indoor pool open all year. Pool use is paid and the indoor pool is restricted to guests aged 16 and over.",
+      "summary_es": "Piscina en la azotea con buenas vistas y piscina cubierta climatizada abierta todo el año. El uso de la piscina tiene coste y la cubierta es solo para mayores de 16 años.",
+      "sources": [
+        "https://www.hotelsoflisbon.com/en/4-stars/",
+        "https://www.travelmyth.com/Lisbon-Portugal/Hotels/four_star",
+        "https://www.travelmyth.co.uk/Lisbon/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "JAM Lisbon",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Heated pool listed for this three-star hotel. Pool type, size and opening hours are not confirmed.",
+      "summary_es": "Piscina climatizada según un listado de terceros. No se confirman el tipo, el tamaño ni el horario de la piscina.",
+      "sources": [
+        "https://www.booking.com/threestars/city/pt/lisbon.en-gb.html",
+        "https://www.bestlisbonhotels.com/en/3-stars/"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

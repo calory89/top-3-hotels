@@ -1,0 +1,108 @@
+{
+  "slug": "zakynthos-greece",
+  "city": "Zakynthos",
+  "country": "Greece",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Infinity pool and indoor pool at an adults-only 5-star beach resort; the outdoor pool is seasonal.",
+  "bestReason_es": "Piscina infinita y piscina cubierta en un complejo de 5 estrellas solo para adultos; la piscina exterior es de temporada.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Lesante Blu - The Leading Hotels of the World, Adults Only",
+      "stars": 5,
+      "area": "Tragaki",
+      "bookingUrl": null,
+      "website": "https://www.lesantecollection.gr/hotels/lesante-blu/",
+      "pool": {
+        "kind": [
+          "infinity",
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Outdoor pool seasonal; resort closes mid-October and reopens in May (confirm before booking)",
+        "extras": [
+          "Private pools in some suites",
+          "Poolside bar",
+          "Free cabanas and sun loungers",
+          "Spa",
+          "Private beach"
+        ],
+        "access": "Adults only"
+      },
+      "summary_en": "Adults-only 5-star resort in Tragaki with an infinity pool, an indoor pool and a private beach. Many suites have their own pool.",
+      "summary_es": "Complejo de 5 estrellas solo para adultos en Tragaki, con piscina infinita, piscina cubierta y playa privada. Muchas suites tienen piscina propia.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Zakynthos/Hotels/pool",
+        "https://www.lesantecollection.gr/hotels/lesante-blu/",
+        "https://www.fivestaralliance.com/luxury-hotels/zakynthos/lesante-blu-exclusive-beach-resort",
+        "https://www.expedia.com/Zakynthos-Hotels-Lesante-Blu.h16109239.Hotel-Information",
+        "https://guide.michelin.com/en/hotels-stays/zakynthos/lesante-blu-9365",
+        "https://www.tripadvisor.com/Hotel_Feature-g663507-d10670887-zft9169-Lesante_Blu_The_Leading_Hotels_of_the_World.html",
+        "https://www.luxurylink.com/5star/hotels/zakynthos-greece/lesante-blu-exclusive-beach-resort"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Tesoro Hotel Zakynthos",
+      "stars": 4,
+      "area": "Tsilivi",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "4-star hotel in Tsilivi with a large outdoor pool and a terrace.",
+      "summary_es": "Hotel de 4 estrellas en Tsilivi con una piscina exterior grande y terraza.",
+      "sources": [
+        "https://www.travelmyth.com/Zakynthos/Hotels/four_star",
+        "https://www.webzakynthoshotels.com/en/4-stars/"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Cactus Hotel",
+      "stars": 3,
+      "area": "Laganas",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Two swimming pools",
+          "Cocktail/snack bar",
+          "Pool sun loungers"
+        ],
+        "access": null
+      },
+      "summary_en": "Family-owned 3-star hotel in Laganas with two outdoor swimming pools and a cocktail and snack bar, a short walk from the beach.",
+      "summary_es": "Hotel de 3 estrellas de gestión familiar en Laganas, con dos piscinas exteriores y un bar de cócteles y aperitivos, a poca distancia de la playa.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Zakynthos/Hotels/pool-three_star",
+        "https://www.travelmyth.co.uk/Laganas/Hotels/Cactus-Hotel_tmid125029"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

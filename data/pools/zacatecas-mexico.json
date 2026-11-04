@@ -1,0 +1,83 @@
+{
+  "slug": "zacatecas-mexico",
+  "city": "Zacatecas",
+  "country": "Mexico",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor pool with a spa tub and steam room nearby, open all year.",
+  "bestReason_es": "Piscina cubierta con jacuzzi y baño de vapor cercanos, abierta todo el año.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel & Spa Hacienda Baruk",
+      "stars": 4,
+      "area": "La Escondida",
+      "bookingUrl": "https://www.booking.com/hotel/mx/hacienda-del-bosque.html",
+      "website": "https://hotel-spa-hacienda-baruk-zacatecas.vivehotels.com/en/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Open all year",
+        "extras": [
+          "Spa",
+          "Spa tub",
+          "Steam room"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool next to spa services, a spa tub and a steam room. Guests describe the pool as clean and spacious, though some find the water not warm enough.",
+      "summary_es": "Piscina cubierta junto a los servicios de spa, con jacuzzi y baño de vapor. Los huéspedes la describen como limpia y amplia, aunque algunos la encuentran poco caliente.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Zacatecas/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Zacatecas/Hotels/pool",
+        "https://www.expedia.com/Zacatecas-Hotels-Hotel-Spa-Hacienda-Baruk.h897047.Hotel-Information",
+        "https://us.trip.com/hotels/zacatecas-hotel-detail-3035289/hotel-spa-hacienda-baruk/",
+        "https://hotel-spa-hacienda-baruk-zacatecas.vivehotels.com/en/",
+        "https://hacienda-baruk-zacatecas.h-rez.com/",
+        "https://www.booking.com/hotel/mx/hacienda-del-bosque.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Don Miguel",
+      "stars": 3,
+      "area": "Centro",
+      "bookingUrl": null,
+      "website": "https://hotel-don-miguel-zacatecas.vivehotels.com/en/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": "Until 22:00",
+        "seasonal": "Open year-round",
+        "extras": [
+          "Two covered pools",
+          "Spa",
+          "Views of Bufa Hill"
+        ],
+        "access": null
+      },
+      "summary_en": "Two covered indoor pools with a view of Bufa Hill, open year-round and until 22:00. A spa and a 24-hour gym are on site.",
+      "summary_es": "Dos piscinas cubiertas con vistas al cerro de la Bufa, abiertas todo el año y hasta las 22:00. El hotel cuenta con spa y gimnasio las 24 horas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Zacatecas/Hotels/pool",
+        "https://www.travelmyth.co.uk/Zacatecas/Hotels/pool-four_star",
+        "https://www.hotels.com/ho310572/hotel-don-miguel-zacatecas-mexico/",
+        "https://www.expedia.com/Zacatecas-Hotels-Hotel-Don-Miguel.h7809781.Hotel-Information",
+        "https://www.trip.com/hotels/zacatecas-hotel-detail-4389824/don-miguel/",
+        "https://hotel-don-miguel-zacatecas.vivehotels.com/en/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

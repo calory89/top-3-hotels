@@ -1,0 +1,72 @@
+{
+  "slug": "oklahoma-city-united-states",
+  "city": "Oklahoma City",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Rooftop pool with cabanas, a pool bar and views of Scissortail Park.",
+  "bestReason_es": "Piscina en la azotea con cabañas, bar de piscina y vistas al Scissortail Park.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": null,
+    "standard": {
+      "hotel": "Omni Oklahoma City Hotel",
+      "stars": 4,
+      "area": "Downtown",
+      "bookingUrl": null,
+      "website": "https://www.omnihotels.com/hotels/oklahoma-city",
+      "pool": {
+        "kind": [
+          "rooftop"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": "06:00-22:00",
+        "seasonal": null,
+        "extras": [
+          "Cabanas",
+          "Pool bar",
+          "Poolside fireplace"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop pool terrace with a private cabana option and a pool bar. Views over Scissortail Park, and the pool is open daily from 6:00 to 22:00.",
+      "summary_es": "Terraza con piscina en la azotea, con opción de cabaña privada y bar de piscina. Tiene vistas al Scissortail Park y abre todos los días de 6:00 a 22:00.",
+      "sources": [
+        "https://www.omnihotels.com/hotels/oklahoma-city",
+        "https://www.google.com/travel/hotels/oklahoma-city-hotels",
+        "https://nosincontournables.com/en/north-america/united-states/oklahoma/oklahoma-city/4-star-hotels",
+        "https://www.booking.com/fourstars/city/us/oklahoma-city.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Homewood Suites by Hilton Oklahoma City-Bricktown",
+      "stars": 3,
+      "area": "Bricktown",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Indoor pool at this 3-star hotel in Bricktown. A guest reviewer noted that the pool was warm on a cold day.",
+      "summary_es": "Piscina cubierta en este hotel de 3 estrellas en Bricktown. Una huésped comentó que el agua estaba templada en un día frío.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Oklahoma-City/Hotels/pool-three_star",
+        "https://www.tripadvisor.com/Hotels-g51560-zfa3-Oklahoma_City_Oklahoma-Hotels.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "slug": "aguascalientes-mexico",
+  "city": "Aguascalientes",
+  "country": "Mexico",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Large outdoor pool set in hotel gardens, with loungers and umbrellas, open to guests from 9:00 to 21:00.",
+  "bestReason_es": "Piscina exterior grande entre los jardines del hotel, con tumbonas y sombrillas, abierta a huéspedes de 9:00 a 21:00.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Gran Hotel Hacienda de la Noria",
+      "stars": 5,
+      "area": "La Salud",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": "09:00-21:00",
+        "seasonal": null,
+        "extras": [
+          "Swim-up bar",
+          "Pool loungers",
+          "Pool umbrellas",
+          "Shallow area for children"
+        ],
+        "access": "Guest access"
+      },
+      "summary_en": "Large outdoor pool in the hotel gardens, with loungers and umbrellas. Several guests report that the water is very cold, and heating is not confirmed.",
+      "summary_es": "Piscina exterior grande en los jardines del hotel, con tumbonas y sombrillas. Varios huéspedes indican que el agua está muy fría, y no se confirma que tenga calefacción.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Aguascalientes/Hotels/pool-five_star",
+        "https://www.booking.com/fivestars/city/mx/aguascalientes.html",
+        "https://at.hotels.com/ho1010288032",
+        "https://www.orbitz.com/Aguascalientes-Hotels-Gran-Hotel-Hacienda-De-La-Noria.h31540251.Hotel-Information",
+        "https://www.trivago.com/en-US/oar/gran-hotel-hacienda-de-la-noria-aguascalientes?search=100-42595"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Aguascalientes Marriott Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Heated outdoor pool with ample space, which guests describe as comfortably warm. Some guests mention that pool maintenance could improve.",
+      "summary_es": "Piscina exterior climatizada con amplio espacio, que los huéspedes describen como de temperatura agradable. Algunos huéspedes comentan que el mantenimiento de la piscina podría mejorar.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Aguascalientes/Hotels/pool-four_star",
+        "https://www.booking.com/fourstars/city/mx/aguascalientes.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hilton Garden Inn Aguascalientes",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Heated outdoor pool. Guest reviews mention cold water and a safety concern about an exposed filter.",
+      "summary_es": "Piscina exterior climatizada. Las reseñas de huéspedes mencionan agua fría y una preocupación de seguridad por un filtro expuesto.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Aguascalientes/Hotels/pool-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

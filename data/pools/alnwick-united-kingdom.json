@@ -1,0 +1,48 @@
+{
+  "slug": "alnwick-united-kingdom",
+  "city": "Alnwick",
+  "country": "United Kingdom",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor pool in the spa of a country house hotel, the only 4-star option with a confirmed pool in Alnwick.",
+  "bestReason_es": "Piscina cubierta en el spa de una casa de campo, la única opción de 4 estrellas con piscina confirmada en Alnwick.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Doxford Hall Hotel & Spa",
+      "stars": 4,
+      "area": "Doxford (Chathill)",
+      "bookingUrl": "https://www.booking.com/hotel/gb/doxford-hall-and-spa.html",
+      "website": "https://www.doxfordhall.com/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa baths",
+          "Sauna",
+          "Steam room"
+        ],
+        "access": "Available to hotel residents"
+      },
+      "summary_en": "Indoor pool in the spa of a country house built in 1818, set in the Northumberland countryside. Guests describe the pool as small and at times too cold, and some ask for longer opening hours.",
+      "summary_es": "Piscina cubierta en el spa de una casa de campo construida en 1818, en la campiña de Northumberland. Algunos huéspedes la describen como pequeña y a veces demasiado fría, y piden un horario más amplio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Alnwick/Hotels/pool",
+        "https://www.travelmyth.co.uk/Alnwick/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/gb/doxford-hall-and-spa.html",
+        "https://www.kayak.co.uk/Alnwick-Hotels-Doxford-Hall-Hotel-And-Spa.254125.ksp",
+        "https://www.visitnorthumberland.com/explore/things-to-do/stay/hotels/doxford-hall-hotel-spa"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

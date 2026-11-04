@@ -1,0 +1,72 @@
+{
+  "slug": "trogir-croatia",
+  "city": "Trogir",
+  "country": "Croatia",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Outdoor pool at a resort with a spa, praised in guest reviews for its length and steady water temperature.",
+  "bestReason_es": "Piscina exterior en un complejo con spa, valorada por los huéspedes por su longitud y su temperatura constante.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Brown Beach House & Spa",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa",
+          "Pool close to a beach club"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool at a spa resort in Trogir. Guests describe its design and steady temperature, and some swim there at sunset.",
+      "summary_es": "Piscina exterior en un complejo con spa en Trogir. Los huéspedes destacan su diseño y su temperatura estable, y algunos nadan en ella al atardecer.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Trogir/Hotels/pool",
+        "https://www.booking.com/fourstars/city/hr/trogir.html",
+        "https://www.travelmyth.co.uk/Trogir/Hotels/pool-five_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Apartments Tomislav",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Private pool option listed"
+        ],
+        "access": null
+      },
+      "summary_en": "Guest house in Trogir listing an indoor pool, a heated pool and an outdoor pool among its pool options.",
+      "summary_es": "Casa de huéspedes en Trogir que ofrece una piscina cubierta, una piscina climatizada y una piscina exterior entre sus opciones de piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Trogir/Hotels/pool-three_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "slug": "le-touquet-paris-plage-france",
+  "city": "Le Touquet-Paris-Plage",
+  "country": "France",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool open all year, free for guests, with sauna and hammam nearby.",
+  "bestReason_es": "Piscina interior climatizada, abierta todo el año y gratuita para huéspedes, con sauna y hammam.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hôtel Barrière Le Westminster",
+      "stars": 5,
+      "area": "Centre",
+      "bookingUrl": "https://www.booking.com/hotel/fr/westminsterhotel.html",
+      "website": "https://www.hotelsbarriere.com/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Open all year",
+        "extras": [
+          "Sauna",
+          "Hammam",
+          "Spa"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Heated indoor pool, open all year, included for guests. The pool sits beside a sauna and hammam, with spa treatments available for an extra charge.",
+      "summary_es": "Piscina interior climatizada, abierta todo el año e incluida para los huéspedes. Está junto a una sauna y un hammam, y los tratamientos del spa tienen un coste adicional.",
+      "sources": [
+        "https://www.booking.com/hotel/fr/westminsterhotel.html",
+        "https://www.hotels.com/ho222090/hotel-barriere-le-westminster-le-touquet-paris-plage-france/",
+        "https://fr.mappy.com/poi/5ee00214ccf78008b607b8f5",
+        "https://www.tourisme-en-hautsdefrance.com/offres/hotel-barriere-le-westminster-le-touquet-paris-plage-fr-3292759/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Mercure Hôtel Le Touquet",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Large heated indoor pool in the hotel spa, next to a sauna. Reviews mention the pool specifically, and the hotel sits among dunes and pine woods.",
+      "summary_es": "Gran piscina interior climatizada en el spa del hotel, junto a una sauna. Las reseñas mencionan la piscina de forma específica, y el hotel está entre dunas y pinos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Le-Touquet-Paris-Plage/Hotels/pool-four_star",
+        "https://www.booking.com/fourstars/city/fr/le-touquet-paris-plage.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "ibis Thalassa Le Touquet",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa",
+          "Beachfront location"
+        ],
+        "access": null
+      },
+      "summary_en": "Beachfront hotel with a heated indoor pool that uses seawater, part of its spa and gym area. Reviews praise the pool, though some guests find saltwater a drawback.",
+      "summary_es": "Hotel frente a la playa con una piscina interior climatizada de agua de mar, situada en la zona del spa y el gimnasio. Las reseñas elogian la piscina, aunque algunos huéspedes no disfrutan del agua salada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Le-Touquet-Paris-Plage/Hotels/pool-three_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

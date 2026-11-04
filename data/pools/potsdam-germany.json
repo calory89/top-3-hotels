@@ -1,0 +1,83 @@
+{
+  "slug": "potsdam-germany",
+  "city": "Potsdam",
+  "country": "Germany",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated pool in a lakeside wellness area with saunas, free for guests and praised in reviews.",
+  "bestReason_es": "Piscina cubierta climatizada en una zona de bienestar junto al lago, con saunas, gratuita para huéspedes y bien valorada en las reseñas.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Kongresshotel Potsdam am Templiner See",
+      "stars": 4,
+      "area": "Westliche Vorstadt, on the shore of Templiner See",
+      "bookingUrl": "https://www.booking.com/hotel/de/kongresshotel-am-templiner-see.html",
+      "website": "https://www.kongresshotel-potsdam.com/hotel/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": 15,
+        "heated": true,
+        "hours": "07:00-22:00 (Monday 07:00-10:00 and 14:00-22:00)",
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Steam room",
+          "Lake view sauna on the roof terrace (fee for non-guests)",
+          "Full-service spa",
+          "Sun loungers"
+        ],
+        "access": "Free for guests; children under 12 have limited pool times"
+      },
+      "summary_en": "Heated indoor pool of about 15 m inside the wellness area, with sauna and steam room. Guests mention the lake setting and the pool's comfortable loungers.",
+      "summary_es": "Piscina cubierta climatizada de unos 15 m dentro de la zona de bienestar, con sauna y baño de vapor. Los huéspedes destacan el entorno junto al lago y las tumbonas de la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Potsdam/Hotels/pool",
+        "https://www.booking.com/hotel/de/kongresshotel-am-templiner-see.html",
+        "https://www.kongresshotel-potsdam.com/hotel/",
+        "https://www.kurzurlaub.de/hotel/havelland/potsdam/kongresshotel-potsdam.html",
+        "https://www.momondo.com/hotels/potsdam/Kongresshotel-Potsdam-am-Templiner-See.mhd126355.ksp",
+        "https://www.super.com/travel/hotels/kongresshotel-potsdam-am-templiner-see-potsdam/1G4NJLlq"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Dorint Hotel Potsdam",
+      "stars": 4,
+      "area": "Nördliche Vorstadt (Jägerallee 20)",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "07:00-22:00",
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Spa area (Aqua Spa)",
+          "Whirlpool"
+        ],
+        "access": "Paid extra, about 5 EUR per day"
+      },
+      "summary_en": "Indoor heated pool inside the hotel spa area, described by reviewers as modern and clean. Use is charged per day on top of the room rate.",
+      "summary_es": "Piscina cubierta climatizada dentro de la zona spa del hotel, que los clientes describen como moderna y limpia. El uso tiene un coste diario aparte de la tarifa de la habitación.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Potsdam/Hotels/pool",
+        "https://www.travelmyth.com/Potsdam/Hotels/pool",
+        "https://www.google.com.jm/travel/hotels/entity/CgsI85Ktv62RqIKIARAB",
+        "https://www.booking.com/pool/city/de/potsdam.html",
+        "https://in.trip.com/hotels/swimming-pool/city/de/potsdam.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

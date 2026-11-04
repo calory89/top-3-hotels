@@ -1,0 +1,107 @@
+{
+  "slug": "como-italy",
+  "city": "Como",
+  "country": "Italy",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor pool in the spa of a 5-star city-centre hotel, usable all year.",
+  "bestReason_es": "Piscina cubierta en el spa de un hotel de 5 estrellas en el centro, utilizable todo el año.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Palazzo San Gottardo Lake Como, A Radisson Collection Hotel",
+      "stars": 5,
+      "area": "City centre",
+      "bookingUrl": null,
+      "website": "https://palazzosangottardo.com/en/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Steam room",
+          "Spa",
+          "Gym"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool in the wellness area, listed as available year-round. Sauna, steam bath and spa are in the same area.",
+      "summary_es": "Piscina cubierta en la zona de bienestar, disponible todo el año. La sauna, el baño de vapor y el spa están en la misma zona.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Como/Hotels/pool-five_star",
+        "https://www.radissonhotels.com/en-us/hotels/radisson-collection-lake-como/services",
+        "https://palazzosangottardo.com/en/",
+        "https://www.trip.com/hotels/como-hotel-detail-132976685/palazzo-san-gottardo-lake-como-a-radisson-collection/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hilton Lake Como",
+      "stars": 4,
+      "area": "Western lakefront, Como",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "infinity",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool bar",
+          "Spa area",
+          "Restaurant"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop infinity pool with lake views, plus a heated outdoor pool according to guest reviews. Some guests found the pool hours limited.",
+      "summary_es": "Piscina infinity en la azotea con vistas al lago, y una piscina exterior climatizada según las opiniones de huéspedes. Algunos huéspedes señalaron que el horario de la piscina es limitado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Como/Hotels/pool",
+        "https://lakecomotravel.com/where-to-stay-in-lake-como/luxury-hotels-resorts/",
+        "https://www.expedia.com/cn/Como-Hotels-Hotel-With-Pool.0-0-d4937-tHotelwithPool.Travel-Guide-Filter-Hotels"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Paradiso Como",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sun terrace",
+          "Lake and mountain views"
+        ],
+        "access": null
+      },
+      "summary_en": "Sun terrace with a swimming pool and views of Lake Como and the mountains.",
+      "summary_es": "Solárium con piscina y vistas al lago Como y a las montañas.",
+      "sources": [
+        "https://www.booking.com/threestars/city/it/como.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "slug": "cesenatico-italy",
+  "city": "Cesenatico",
+  "country": "Italy",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Outdoor garden pool plus an indoor pool, with a private beach service.",
+  "bestReason_es": "Piscina exterior en el jardín y piscina interior, con servicio de playa privada.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Grand Hotel Da Vinci",
+      "stars": 5,
+      "area": "Centro, Porto Canale",
+      "bookingUrl": null,
+      "website": "https://www.grandhoteldavinci.com/en-GB",
+      "pool": {
+        "kind": [
+          "outdoor",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Garden setting",
+          "Waterfalls",
+          "Massage chairs"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool set in a garden, plus an indoor pool that guests describe as less favoured than the outdoor one. Reviews mention the spacious layout and the massage chairs.",
+      "summary_es": "Piscina exterior en un jardín, además de una piscina interior que los huéspedes valoran algo menos. Los comentarios destacan su tamaño y las sillas de masaje.",
+      "sources": [
+        "https://www.booking.com/fivestars/city/it/cesenatico.html",
+        "https://www.travelmyth.co.uk/Cesenatico/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Cesenatico/Hotels/pool",
+        "https://www.grandhoteldavinci.com/en-GB"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Lungomare",
+      "stars": 4,
+      "area": "Lungomare, beachfront",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Children's pool",
+          "Lap lanes",
+          "Hydrotherapy area"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated outdoor pool with a separate children's pool and lap lanes. Guest reviews praise its upkeep and mention a hydrotherapy area.",
+      "summary_es": "Piscina exterior climatizada con piscina infantil y calles para nadar. Los comentarios de los huéspedes destacan su mantenimiento y un área de hidroterapia.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cesenatico/Hotels/pool",
+        "https://www.travelmyth.co.uk/Cesenatico/Hotels/pool-four_star",
+        "https://www.kayak.com/Cesenatico-Hotels.42188.hotel.ksp"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Beau Soleil",
+      "stars": 3,
+      "area": "Via Mosca, next to the pine park",
+      "bookingUrl": "https://www.booking.com/hotel/it/beau-soleil.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Lap lanes separated from children's area",
+          "Children's pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Large heated outdoor pool next to a pine park, with lanes kept apart from the children's area. Reviews call it a favourite with guests; the hotel is a short walk from the beach.",
+      "summary_es": "Piscina exterior grande y climatizada junto a un pinar, con calles separadas de la zona infantil. Los huéspedes la destacan y el hotel está a poca distancia de la playa.",
+      "sources": [
+        "https://www.booking.com/hotel/it/beau-soleil.html",
+        "https://www.booking.com/hotel/it/beau-soleil.en-gb.html",
+        "https://www.travelmyth.co.uk/Cesenatico/Hotels/pool-three_star",
+        "https://www.travelmyth.co.uk/Cesenatico/Hotels/pool",
+        "https://www.hotels-in-it.com/en/h/beausoleil.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

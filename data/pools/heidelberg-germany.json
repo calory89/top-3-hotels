@@ -1,0 +1,80 @@
+{
+  "slug": "heidelberg-germany",
+  "city": "Heidelberg",
+  "country": "Germany",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated pool in a top-floor spa, with a rooftop terrace and castle views.",
+  "bestReason_es": "Piscina climatizada interior en un spa de la última planta, con terraza en la azotea y vistas al castillo.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Europäischer Hof Heidelberg",
+      "stars": 5,
+      "area": "Altstadt (Old Town)",
+      "bookingUrl": "https://www.booking.com/hotel/de/der-europaische-hof-europa.html",
+      "website": "https://www.europaeischerhof.com/en/der-europaeische-hof-heidelberg/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "Opens 09:00 (per guest review)",
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Spa treatments",
+          "Rooftop terrace"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool in the spa on the top floor, next to a rooftop terrace with views of Heidelberg Castle. Guests can also use the spa treatments and sauna.",
+      "summary_es": "Piscina interior climatizada en el spa de la última planta, junto a una terraza en la azotea con vistas al castillo de Heidelberg. Los huéspedes también pueden usar la sauna y los tratamientos del spa.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Heidelberg/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Heidelberg/Hotels/pool",
+        "https://www.booking.com/hotel/de/der-europaische-hof-europa.html",
+        "https://www.europaeischerhof.com/en/der-europaeische-hof-heidelberg/",
+        "https://www.guestreservations.com/hotel-europaischer-hof-heidelberg/booking",
+        "https://www.cleartrip.com/hotels/details/hotel-europaeischer-hof-heidelberg-3991951"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Hotel-Pension Berger",
+      "stars": 3,
+      "area": "Neuenheim",
+      "bookingUrl": "https://www.booking.com/hotel/de/pension-berger-heidelberg.html",
+      "website": "https://hotelpensionberger.hotelheidelberg.info/en/",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Seasonal",
+        "extras": [
+          "Garden setting"
+        ],
+        "access": "Available to hotel guests"
+      },
+      "summary_en": "Small seasonal outdoor pool in the garden of a family-run guesthouse. Guests can use it, and reviews often mention it.",
+      "summary_es": "Pequeña piscina exterior de temporada en el jardín de una pensión familiar. Los huéspedes pueden usarla y las opiniones la mencionan con frecuencia.",
+      "sources": [
+        "https://www.booking.com/hotel/de/pension-berger-heidelberg.html",
+        "https://hotelpensionberger.hotelheidelberg.info/en/",
+        "https://www.travelmyth.co.uk/Heidelberg/Hotels/pool",
+        "https://www.kayak.com/Heidelberg-Hotels-Hotel-Pension-Berger.3376375.ksp",
+        "https://www.momondo.com/hotels/heidelberg/Hotel-Pension-Berger.mhd3376375.ksp",
+        "https://www.tripadvisor.com/Hotel_Review-g187286-d236728-Reviews-Hotel_Pension_Berger-Heidelberg_Baden_Wurttemberg.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

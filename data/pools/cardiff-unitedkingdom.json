@@ -1,0 +1,81 @@
+{
+  "slug": "cardiff-unitedkingdom",
+  "city": "Cardiff",
+  "country": "United Kingdom",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Heated indoor pool of about 20 m with a steam room and jacuzzi, free for guests.",
+  "bestReason_es": "Piscina cubierta climatizada de unos 20 m, con sauna de vapor y jacuzzi, sin cargo para los huéspedes.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "voco St. David's Cardiff by IHG",
+      "stars": 5,
+      "area": "Cardiff Bay (Butetown)",
+      "bookingUrl": "https://www.booking.com/hotel/gb/voco-st-davids-cardiff.html",
+      "website": "https://www.ihg.com/voco/hotels/us/en/cardiff/cwlcd/hoteldetail",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hydrotherapy pools",
+          "Hot tub",
+          "Sauna",
+          "Full-service spa"
+        ],
+        "access": null
+      },
+      "summary_en": "The indoor area holds a training pool and two hydrotherapy basins, beside the Marina Spa on the bay. Guests also have access to a sauna and a hot tub.",
+      "summary_es": "La zona interior cuenta con una piscina de entrenamiento y dos piscinas de hidroterapia, junto al Marina Spa en la bahía. Los huéspedes también pueden usar la sauna y el jacuzzi.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cardiff/Hotels/pool-five_star",
+        "https://www.booking.com/hotel/gb/voco-st-davids-cardiff.en-gb.html",
+        "https://www.travelocity.com/es/Cardiff-Hoteles-Voco-St-Davids-Cardiff.h545633.Informacion-Hotel",
+        "https://www.hotels.com/ho186000/voco-st-david-s-cardiff-cardiff-united-kingdom/",
+        "https://www.ihg.com/voco/hotels/us/en/cardiff/cwlcd/hoteldetail"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Park Plaza Cardiff",
+      "stars": 4,
+      "area": "City centre (Greyfriars Road)",
+      "bookingUrl": "https://www.booking.com/hotel/gb/cardiffparkplaza.html",
+      "website": "https://www.parkplazacardiff.com/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": 20,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Steam room",
+          "Jacuzzi",
+          "Laguna Health Club and Spa"
+        ],
+        "access": "Complimentary for guests"
+      },
+      "summary_en": "A heated indoor pool about 20 m long, located in the Laguna Health Club and Spa. A steam room and jacuzzi are also available to guests at no extra cost.",
+      "summary_es": "Piscina cubierta climatizada de unos 20 m, dentro del Laguna Health Club and Spa. Los huéspedes también pueden usar la sauna de vapor y el jacuzzi sin coste adicional.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cardiff/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Cardiff/Hotels/pool",
+        "https://www.booking.com/hotel/gb/cardiffparkplaza.en-gb.html",
+        "https://www.parkplazacardiff.com/",
+        "https://cardiffhotels.org/park-plaza/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

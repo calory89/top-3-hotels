@@ -1,0 +1,66 @@
+{
+  "slug": "cozumel-mexico",
+  "city": "Cozumel",
+  "country": "Mexico",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Three pools, one with a swim-up bar, and guests describe them as generally uncrowded.",
+  "bestReason_es": "Tres piscinas, una de ellas con barra en el agua, y los huéspedes las describen como generalmente poco concurridas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Cozumel Palace-All Inclusive",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed by Travelmyth among Cozumel hotels with an indoor pool. No pool size, hours or access details were found in the sources.",
+      "summary_es": "Travelmyth lo incluye entre los hoteles de Cozumel con piscina cubierta. No se encontraron en las fuentes datos sobre el tamaño, el horario ni el acceso a la piscina.",
+      "sources": [
+        "https://www.travelmyth.com/Cozumel/Hotels/indoor_pool",
+        "https://www.booking.com/fivestars/city/mx/san-miguel-de-cozumel.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Secrets Aura Cozumel - Adults Only",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Swim-up bar"
+        ],
+        "access": "Adults only"
+      },
+      "summary_en": "The resort has three swimming pools, one with a swim-up bar. Guests report the pools are generally uncrowded, with occasional minor cleanliness issues.",
+      "summary_es": "El complejo tiene tres piscinas, una de ellas con barra en el agua. Los huéspedes indican que las piscinas suelen estar poco concurridas, aunque ocasionalmente se han señalado pequeños problemas de limpieza.",
+      "sources": [
+        "https://www.travelmyth.com/Cozumel/Hotels/pool_water_slide",
+        "https://cozumel.fivestarhotels.guide/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

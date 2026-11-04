@@ -1,0 +1,102 @@
+{
+  "slug": "daegu-south-korea",
+  "city": "Daegu",
+  "country": "South Korea",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Rooftop infinity pool on the 24th floor, 25 metres long, plus an indoor pool; the rooftop pool runs in summer only.",
+  "bestReason_es": "Piscina infinita en la azotea, en la planta 24 y de 25 metros, más una piscina cubierta; la de la azotea solo funciona en verano.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Daegu Marriott Hotel",
+      "stars": 5,
+      "area": "Dong-gu",
+      "bookingUrl": null,
+      "website": "https://www.marriott.com/en-us/hotels/taemc-daegu-marriott-hotel/overview/",
+      "pool": {
+        "kind": [
+          "rooftop",
+          "infinity",
+          "indoor"
+        ],
+        "lengthM": 25,
+        "heated": null,
+        "hours": "14:00-21:00 (rooftop, July to August)",
+        "seasonal": "Rooftop: June to September",
+        "extras": [
+          "Sauna",
+          "Sun loungers"
+        ],
+        "access": "Fee applies for the indoor pool and sauna"
+      },
+      "summary_en": "The rooftop infinity pool sits on the 24th floor and measures 25 metres, open June to September. Indoor pool and sauna access carries an extra fee.",
+      "summary_es": "La piscina infinita de la azotea, en la planta 24 y de 25 metros, abre de junio a septiembre. El acceso a la piscina cubierta y a la sauna tiene un coste adicional.",
+      "sources": [
+        "https://en.travie.com/news/articleView.html?idxno=554",
+        "https://www.marriott.com/en-us/hotels/taemc-daegu-marriott-hotel/overview/",
+        "https://www.marriott.com/en-us/hotels/taemc-daegu-marriott-hotel/experiences/",
+        "https://www.com-daegu.com/en/property/marriott.html",
+        "https://www.travelmyth.co.uk/Daegu/Hotels/pool-five_star"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Susung Spa Resort",
+      "stars": 4,
+      "area": "Suseong-gu",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "infinity",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Seasonal outdoor pool",
+        "extras": [
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "An infinity pool at this 4-star spa resort in Suseong-gu, with a seasonal outdoor pool listed. Hours and access rules are not confirmed.",
+      "summary_es": "Piscina infinita en este complejo spa de 4 estrellas en Suseong-gu, con una piscina exterior de temporada. No se han confirmado horarios ni condiciones de acceso.",
+      "sources": [
+        "https://www.com-daegu.com/en/4-stars/",
+        "https://www.com-daegu.com/en/property/grand-hotel.html",
+        "https://www.travelmyth.co.uk/Daegu/Hotels/pool"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "대구 2월 호텔 동성로점",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "An outdoor pool is listed at this 3-star hotel. Hours, season and access are not confirmed.",
+      "summary_es": "Este hotel de 3 estrellas tiene una piscina exterior. No se han confirmado horarios, temporada ni acceso.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Daegu/Hotels/pool-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

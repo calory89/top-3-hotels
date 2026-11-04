@@ -1,0 +1,116 @@
+{
+  "slug": "naha-japan",
+  "city": "Naha",
+  "country": "Japan",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Heated rooftop infinity pool with city views and a poolside bar, free for daytime use.",
+  "bestReason_es": "Piscina infinita en la azotea, climatizada, con vistas a la ciudad y bar junto a la piscina, de uso diurno gratuito.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Collective",
+      "stars": 5,
+      "area": "Kokusai Dori",
+      "bookingUrl": "https://www.booking.com/hotel/jp/hoterukorekuteibu-na-ba-shi.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "infinity",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Seasonal outdoor pool according to Booking.com",
+        "extras": [
+          "Sauna",
+          "Large bath",
+          "Spa",
+          "Fitness centre"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor infinity pool next to a sauna and a large bath. Guest reviews say the pool is narrow and closes early.",
+      "summary_es": "Piscina exterior de borde infinito junto a una sauna y un baño grande. Según las reseñas, la piscina es estrecha y cierra temprano.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Naha/Hotels/pool-five_star",
+        "https://www.travelmyth.com/Naha/Hotels/Hotel-Collective_tmid3528748",
+        "https://www.booking.com/fivestars/city/jp/naha.html",
+        "https://www.booking.com/hotel/jp/hoterukorekuteibu-na-ba-shi.html",
+        "https://collective-naha.all-hotels.com/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Aqua Citta Naha",
+      "stars": 4,
+      "area": "Maejima",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "infinity"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "10:00-19:00",
+        "seasonal": null,
+        "extras": [
+          "Pool bar",
+          "Jacuzzi",
+          "City views",
+          "Rooftop terrace"
+        ],
+        "access": "Free daytime use, fee for evening access"
+      },
+      "summary_en": "Heated rooftop infinity pool with a see-through wall, city views and a poolside bar. Free use during the day, with a fee after 19:00.",
+      "summary_es": "Piscina infinita climatizada en la azotea, con pared transparente, vistas a la ciudad y bar junto a la piscina. Uso gratuito de día y tarifa después de las 19:00.",
+      "sources": [
+        "https://www.travelmyth.com/Naha/Hotels/Hotel-Aqua-Citta-Naha_tmid1696281",
+        "https://www.travelmyth.com/Naha/Hotels/rooftop_pool",
+        "https://www.nahahotels.net/en/property/aqua-citta.html",
+        "https://us.trip.com/hotels/naha-hotel-detail-8067516/hotel-aqua-citta-naha-by-wbf/",
+        "https://en.planetofhotels.com/japan/naha/hotel-aqua-citta-naha-wbf"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "HOTEL SANSUI NAHA Ryukyu Onsen Naminoue-No-Yu",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "infinity",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot spring",
+          "Sauna",
+          "Jacuzzi",
+          "Rooftop bar"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop infinity pool and a second-floor pool, with hot springs and a sauna on site. Guests report the upper pool was closed at times.",
+      "summary_es": "Piscina infinita en la azotea y otra en la segunda planta, con aguas termales y sauna en el hotel. Algunos huéspedes indican que la piscina superior ha estado cerrada en ocasiones.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Naha/Hotels/pool-three_star",
+        "https://www.travelmyth.co.uk/Naha/Hotels/pool-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

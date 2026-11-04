@@ -1,0 +1,101 @@
+{
+  "slug": "taos-united-states",
+  "city": "Taos",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor saltwater pool with a hot tub beside it, set among foliage, at a 4-star resort with a spa.",
+  "bestReason_es": "Piscina cubierta de agua salada con jacuzzi junto a ella, rodeada de vegetación, en un resort de 4 estrellas con spa.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "El Monte Sagrado Resort & Spa",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/el-monte-sagrado-autograph-collection.html",
+      "website": "https://www.elmontesagrado.com/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub beside the pool",
+          "Spa",
+          "Foliage around the pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor saltwater pool with a hot tub beside it, set among foliage at a 4-star resort with a spa. Some reviews mention unheated water and hot tub maintenance problems.",
+      "summary_es": "Piscina cubierta de agua salada con jacuzzi junto a ella, rodeada de vegetación, en un resort de 4 estrellas con spa. Algunas reseñas mencionan agua sin calentar y problemas de mantenimiento del jacuzzi.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Taos/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Taos/Hotels/pool-five_star",
+        "https://www.elmontesagrado.com/",
+        "https://www.thehotelguru.com/hotel/el-monte-sagrado-taos",
+        "https://www.booking.com/hotel/us/el-monte-sagrado-autograph-collection.html",
+        "https://us.trip.com/hotels/star4/city/us/taos.html",
+        "https://www.google.com/travel/hotels/taos-hotels"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Palacio de Marquesa",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with an indoor pool at this bed and breakfast. No pool hours, access rules or recent guest comments about the pool were found.",
+      "summary_es": "Figura con piscina cubierta en este bed and breakfast. No se encontraron horarios, normas de acceso ni comentarios recientes de huéspedes sobre la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Taos/Hotels/pool-four_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Don Fernando de Taos, Tapestry Collection by Hilton",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Large indoor pool that guests describe as clean and warm. Some reviews mention occasional closures and temperature problems.",
+      "summary_es": "Piscina cubierta grande, que los huéspedes describen como limpia y cálida. Algunas reseñas mencionan cierres ocasionales y problemas de temperatura.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Taos/Hotels/pool",
+        "https://www.travelmyth.co.uk/Taos/Hotels/pool-four_star",
+        "https://www.google.com/travel/hotels/taos-hotels",
+        "https://www.kayak.com/Taos-Hotels.6867.hotel.ksp"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

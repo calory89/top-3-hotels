@@ -1,0 +1,77 @@
+{
+  "slug": "eindhoven-netherlands",
+  "city": "Eindhoven",
+  "country": "Netherlands",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Heated indoor pool with sauna and steam room, open all year.",
+  "bestReason_es": "Piscina cubierta climatizada con sauna y baño de vapor, abierta todo el año.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "NH Collection Eindhoven Centre",
+      "stars": 5,
+      "area": "Eindhoven City Centre",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool and sauna at this 5-star hotel in Eindhoven City Centre.",
+      "summary_es": "Piscina cubierta y sauna en este hotel de 5 estrellas del centro de Eindhoven.",
+      "sources": [
+        "https://www.hotels.com/de936493-qu4/luxury-hotels-eindhoven-netherlands/",
+        "https://www.expedia.com/Eindhoven-Hotels-Hotel-With-Pool.0-0-d1115-tHotelwithPool.Travel-Guide-Filter-Hotels",
+        "https://us.trip.com/hotels/eindhoven-hotels-list-1731/",
+        "https://luxuryhotel.guru/eindhoven/"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Park Plaza Eindhoven",
+      "stars": 4,
+      "area": "Sydenham",
+      "bookingUrl": "https://www.booking.com/hotel/nl/mandarin.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Year-round",
+        "extras": [
+          "Sauna",
+          "Steam room",
+          "Games room"
+        ],
+        "access": "Included in the hotel fee"
+      },
+      "summary_en": "Indoor heated pool beside a sauna and steam room, open all year and included in the hotel fee.",
+      "summary_es": "Piscina cubierta climatizada junto a sauna y baño de vapor, abierta todo el año e incluida en la tarifa del hotel.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Eindhoven/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/nl/mandarin.html",
+        "https://parkplaza.hoteleindhoven.org/en/",
+        "https://www.hrs.com/en/hotel/1573",
+        "https://ar.trivago.com/en-145/oar/hotel-park-plaza-eindhoven?search=100-42261"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "budget": null
+  }
+}

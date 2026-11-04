@@ -1,0 +1,105 @@
+{
+  "slug": "seoul-southkorea",
+  "city": "Seoul",
+  "country": "South Korea",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool plus a seasonal outdoor pool with Han River views and a poolside bar.",
+  "bestReason_es": "Piscina cubierta climatizada y piscina exterior de temporada con vistas al río Han y barra junto a la piscina.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Grand Hyatt Seoul",
+      "stars": 5,
+      "area": "Yongsan-gu",
+      "bookingUrl": "https://www.booking.com/hotel/kr/grand-hyatt-seoul.html",
+      "website": "https://www.hyatt.com/grand-hyatt/en-US/selrs-grand-hyatt-seoul",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Outdoor pool is seasonal",
+        "extras": [
+          "Children's pool",
+          "Poolside bar"
+        ],
+        "access": "Extra fee for the outdoor pool, according to guest reviews"
+      },
+      "summary_en": "Three pools in total, including a heated indoor pool and a seasonal outdoor pool with a poolside bar. The outdoor pool has views toward the Han River.",
+      "summary_es": "Tres piscinas en total: una cubierta climatizada y otra exterior de temporada con barra junto a la piscina. La piscina exterior tiene vistas hacia el río Han.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Seoul/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Seoul/Hotels/pool",
+        "https://www.booking.com/hotel/kr/grand-hyatt-seoul.html",
+        "https://www.hyatt.com/grand-hyatt/en-US/selrs-grand-hyatt-seoul",
+        "https://grand-hyatt.seoultophotels.com/en/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Stanford Hotel Seoul",
+      "stars": 4,
+      "area": "Sangam-dong",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Lap lanes"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool with lap lanes. Reviewers highlight its quality and privacy.",
+      "summary_es": "Piscina cubierta con calles para nadar. Las opiniones destacan su calidad y su privacidad.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Seoul/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Seoul/Hotels/Stanford-Hotel-Seoul_tmid59733"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "LOTTE CITY HOTEL Mapo",
+      "stars": 3,
+      "area": "Mapo-gu",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": "06:30-22:00",
+        "seasonal": "Year-round indoor access",
+        "extras": [
+          "Natural light"
+        ],
+        "access": "Paid for adults, KRW 20,000 per day; swim caps required"
+      },
+      "summary_en": "Indoor pool with natural light, usable all year. Adults pay a daily fee to use it.",
+      "summary_es": "Piscina cubierta con luz natural, disponible todo el año. Los adultos pagan una tarifa diaria para usarla.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Seoul/Hotels/pool-three_star",
+        "https://www.travelocity.com/Seoul-Hotels-Lotte-City-Hotel-Mapo.h2589017.Hotel-Information",
+        "https://www.hrs.com/en/hotel/424952",
+        "https://lottecityhotelmapo-seoul.h-rez.com/",
+        "https://www.momondo.com/hotels/seoul/LOTTE-City-Hotel-Mapo.mhd248873.ksp"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

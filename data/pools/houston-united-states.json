@@ -1,0 +1,112 @@
+{
+  "slug": "houston-united-states",
+  "city": "Houston",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Year-round outdoor pool with a lazy river and cabanas, with the most detailed pool information of the hotels checked.",
+  "bestReason_es": "Piscina exterior abierta todo el año, con río lento y cabañas; la información de piscina más detallada de los hoteles revisados.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Four Seasons Hotel Houston",
+      "stars": 5,
+      "area": "Downtown",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Poolside bar"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop pool with a poolside bar, in the downtown business district. Sources differ on whether the pool is rooftop or outdoor, and no hours or heating are published.",
+      "summary_es": "Piscina en la azotea con bar junto a la piscina, en el centro de negocios. Las fuentes no coinciden sobre si es de azotea o exterior, y no se publican horarios ni calefacción.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Houston/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Houston/Hotels/pool",
+        "https://www.expedia.com/Houston-Hotels-Four-Seasons-Hotel-Houston.h20193.Hotel-Information",
+        "https://www.hotels.com/ho115070/four-seasons-hotel-houston-houston-united-states-of-america/",
+        "https://www.top-hotelshouston-now.com/en/property/four-seasons-hotel-houston.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Marriott Marquis Houston",
+      "stars": 4,
+      "area": "Downtown",
+      "bookingUrl": "https://www.booking.com/hotel/us/marriott-marquis-houston.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor",
+          "infinity"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "Closes 22:00 (per guest reviews)",
+        "seasonal": "Year-round",
+        "extras": [
+          "Lazy river",
+          "Cabanas",
+          "Pool bar",
+          "Hot tub",
+          "Splash pad"
+        ],
+        "access": null
+      },
+      "summary_en": "Year-round outdoor pool with a Texas-shaped lazy river, cabanas and poolside food and drinks. Guests mention early closing at 10 pm and water temperature complaints.",
+      "summary_es": "Piscina exterior abierta todo el año, con río lento con forma de Texas, cabañas y comida y bebidas junto a la piscina. Los huéspedes comentan que cierra a las 22:00 y que la temperatura del agua no siempre gusta.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Houston/Hotels/pool",
+        "https://www.travelmyth.co.uk/Houston/Hotels/pool-five_star",
+        "https://www.booking.com/hotel/us/marriott-marquis-houston.html",
+        "https://www.aaa.com/tripcanvas/hotel/marriott-marquis-houston-AA125423",
+        "https://reserving.com/hotels/america/united-states/texas/harris/houston/marriott-marquis-houston",
+        "https://www.kayak.com/Houston-Hotels-Marriott-Marquis-Houston.2334011.ksp"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Holiday Inn Express - Houston - Galleria Area by IHG",
+      "stars": 3,
+      "area": "Galleria",
+      "bookingUrl": "https://www.booking.com/hotel/us/holiday-inn-express-houston-galleria-area.html",
+      "website": "https://www.ihg.com/holidayinnexpress/hotels/us/en/houston/houra/hoteldetail",
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sun terrace"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop outdoor pool at a 3-star hotel near The Galleria. Guests describe it as clean, though it is sometimes closed.",
+      "summary_es": "Piscina exterior en la azotea de un hotel de 3 estrellas cerca de The Galleria. Los huéspedes la describen como limpia, aunque a veces está cerrada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Houston/Hotels/pool-three_star",
+        "https://www.booking.com/hotel/us/holiday-inn-express-houston-galleria-area.html",
+        "https://holidayexpressgalleriaareabyihginn.houstonohotel.com/en/",
+        "https://travelocity.com/es/Houston-Hoteles-Holiday-Inn-Express-Houston-Galleria-Area.h58322229.Informacion-Hotel"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

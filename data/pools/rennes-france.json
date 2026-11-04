@@ -1,0 +1,79 @@
+{
+  "slug": "rennes-france",
+  "city": "Rennes",
+  "country": "France",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool with sauna and jacuzzi in a 4-star hotel in the city centre.",
+  "bestReason_es": "Piscina cubierta climatizada con sauna y jacuzzi, en un hotel de 4 estrellas en el centro de la ciudad.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Mama Shelter Rennes",
+      "stars": 4,
+      "area": "Place des Lices, city centre",
+      "bookingUrl": "https://www.booking.com/hotel/fr/mama-shelter-rennes.html",
+      "website": "https://mamashelter.com/rennes/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Jacuzzi",
+          "Steam room",
+          "Spa massages"
+        ],
+        "access": "Spa access is usually limited to one-hour slots"
+      },
+      "summary_en": "Heated indoor pool in the spa, with sauna and jacuzzi. Spa visits are usually booked in one-hour slots.",
+      "summary_es": "Piscina cubierta climatizada en el spa, con sauna y jacuzzi. Las visitas al spa suelen reservarse por franjas de una hora.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Rennes/Hotels/pool",
+        "https://all.accor.com/hotel/B9P3/index.en.shtml",
+        "https://suitcase-hospitality.com/en/references/reference/mama-shelter-rennes-place-des-lices-2/",
+        "https://www.trip.com/hotels/rennes-hotel-detail-103355682/mama-shelter-rennes/",
+        "https://www.booking.com/hotel/fr/mama-shelter-rennes.html",
+        "https://mamashelter.com/rennes/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "BW Premier Collection Le Saint Antoine Hotel et Spa",
+      "stars": 4,
+      "area": "Near Rennes train station",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Steam room",
+          "Spa",
+          "Pool deck"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool within the spa, with a steam room. Guest reviews describe the pool as small but well kept.",
+      "summary_es": "Piscina cubierta climatizada dentro del spa, con sala de vapor. Los huéspedes la describen como pequeña pero bien cuidada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Rennes/Hotels/pool",
+        "https://nosincontournables.com/en/europe/france/brittany/rennes/pet-friendly-hotels"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

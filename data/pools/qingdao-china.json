@@ -1,0 +1,105 @@
+{
+  "slug": "qingdao-china",
+  "city": "Qingdao",
+  "country": "China",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor 25-metre pool with a children's pool, sauna and steam room, listed as open from 06:00 to 23:00.",
+  "bestReason_es": "Piscina cubierta de 25 metros con piscina infantil, sauna y baño de vapor, con horario de 06:00 a 23:00.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Shangri-La Qingdao",
+      "stars": 5,
+      "area": "Shinan District",
+      "bookingUrl": "https://www.booking.com/hotel/cn/shangri-la-qingdao.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": 25,
+        "heated": null,
+        "hours": "06:00-23:00",
+        "seasonal": null,
+        "extras": [
+          "Children's pool",
+          "Sauna",
+          "Steam room",
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor 25-metre pool in the Health Club, with a children's pool, sauna and steam room. Guest reviews describe it as clean and spacious, though some find the water cold.",
+      "summary_es": "Piscina cubierta de 25 metros en el club de salud, con piscina infantil, sauna y baño de vapor. Los huéspedes la describen como limpia y amplia, aunque algunos la encuentran fría.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Qingdao/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Qingdao/Hotels/pool",
+        "https://www.booking.com/hotel/cn/shangri-la-qingdao.html",
+        "https://www.hotelsqingdao.com/en/property/shangri-la-hotel-qingdao.html",
+        "https://www.tripmasters.com/asia/china/qingdao/shangri-la_qingdao/hotel-339127",
+        "https://www.trip.com/hotels/qingdao-hotel-detail-371190/shangri-la-hotel-qingdao/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Laoshan Swan Castle Hot Spring Wellness Resort",
+      "stars": 4,
+      "area": "Laoshan District",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "infinity",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot spring pools",
+          "Ocean-view tea pavilions",
+          "Beach access"
+        ],
+        "access": null
+      },
+      "summary_en": "Infinity pool and a seasonal outdoor pool, with indoor and outdoor hot spring pools named in the resort's listing. The resort is at Liuqinghe Community, Laoshan District.",
+      "summary_es": "Piscina infinity y piscina exterior de temporada, además de piscinas de aguas termales interiores y exteriores según su ficha. El complejo está en la comunidad Liuqinghe, distrito de Laoshan.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Qingdao/Hotels/pool-four_star",
+        "https://www.qingdaohotels.org/en/theme/resorts-18/",
+        "https://www.booking.com/district/cn/qingdao/laoshandistrict.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Pusu Will Love Sea Home Qingdao",
+      "stars": 3,
+      "area": "Laoshan District",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "infinity"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "3-star hotel in Laoshan district with an infinity pool, about a 7-minute walk from Shizifeng.",
+      "summary_es": "Hotel de 3 estrellas en el distrito de Laoshan con piscina infinity, a unos 7 minutos a pie de Shizifeng.",
+      "sources": [
+        "https://www.qingdaohotels.org/en/3-stars/"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

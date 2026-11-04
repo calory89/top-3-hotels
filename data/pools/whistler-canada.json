@@ -1,0 +1,76 @@
+{
+  "slug": "whistler-canada",
+  "city": "Whistler",
+  "country": "Canada",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated pool, outdoor heated pool and lap lanes at a 5-star ski-in/ski-out resort at the base of Blackcomb.",
+  "bestReason_es": "Piscina cubierta climatizada, piscina exterior climatizada y calles para nadar en un resort de 5 estrellas con acceso directo a las pistas, al pie del Blackcomb.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Fairmont Chateau Whistler",
+      "stars": 5,
+      "area": "Upper Village, base of Blackcomb Mountain",
+      "bookingUrl": "https://www.booking.com/hotel/ca/fairmont-chateau-whistler.html",
+      "website": "https://www.fairmont.com/en/hotels/whistler/fairmont-chateau-whistler.html",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor",
+          "lap"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Year-round outdoor heated pool",
+        "extras": [
+          "Food and beverage service at the pool area",
+          "Pool lap lanes"
+        ],
+        "access": null
+      },
+      "summary_en": "The pool area pairs an indoor heated pool with an outdoor heated pool that operates year round. Pool lap lanes are also listed among its facilities.",
+      "summary_es": "La zona de piscinas combina una piscina cubierta climatizada con otra exterior climatizada, abierta todo el año. También dispone de calles para nadar.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Whistler/Hotels/pool-five_star",
+        "https://www.fairmont.com/en/hotels/whistler/fairmont-chateau-whistler.html",
+        "https://www.booking.com/hotel/ca/fairmont-chateau-whistler.html",
+        "https://www.aaa.com/travelinfo/BC/whistler/hotels/the-fairmont-chateau-whistler-64572.html"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Pan Pacific Whistler Mountainside",
+      "stars": 4,
+      "area": "Whistler Village, base of Whistler and Blackcomb",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tubs",
+          "Eucalyptus steam room",
+          "Mountain views from the pool area"
+        ],
+        "access": null
+      },
+      "summary_en": "The outdoor heated pool has mountain views and sits alongside hot tubs and a eucalyptus steam room. The hotel is ski-in/ski-out.",
+      "summary_es": "La piscina exterior climatizada tiene vistas a la montaña y está junto a jacuzzis y un baño de vapor de eucalipto. El hotel permite acceder a las pistas directamente desde el edificio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Whistler/Hotels/pool-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

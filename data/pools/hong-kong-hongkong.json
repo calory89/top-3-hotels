@@ -1,0 +1,106 @@
+{
+  "slug": "hong-kong-hongkong",
+  "city": "Hong Kong",
+  "country": "Hong Kong",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor infinity pool on the 118th floor, heated year-round, with harbour views.",
+  "bestReason_es": "Piscina infinita cubierta en la planta 118, climatizada todo el año, con vistas al puerto.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Ritz-Carlton, Hong Kong",
+      "stars": 5,
+      "area": "West Kowloon (International Commerce Centre)",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "infinity",
+          "rooftop"
+        ],
+        "lengthM": 18,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Outdoor jacuzzi",
+          "LED ceiling display",
+          "Cold plunge pool in the spa area"
+        ],
+        "access": "Hotel guests; keycard access applies to the pool floor"
+      },
+      "summary_en": "Indoor infinity pool on the 118th floor, kept at about 27 °C, with views over Victoria Harbour. A jacuzzi and a cold plunge pool sit nearby.",
+      "summary_es": "Piscina infinita cubierta en la planta 118, con agua a unos 27 °C y vistas sobre el puerto Victoria. Cerca hay un jacuzzi y una piscina de inmersión fría.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Hong-Kong/Hotels/pool-five_star",
+        "https://www.fivestaralliance.com/luxury-hotels/hong-kong/ritz-carlton-hong-kong",
+        "https://hotelsforkings.com/best/top-20-rooftop-pool-hotels/ritz-carlton-hong-kong",
+        "https://hotel-scoop.com/luxury-above-the-clouds-at-the-ritz-carlton-hong-kong/",
+        "https://en.wikipedia.org/wiki/International_Commerce_Centre",
+        "https://theluxuryeditor.com/accommodation/the-ritz-carlton-hong-kong/"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Auberge Discovery Bay Hong Kong",
+      "stars": 4,
+      "area": "Discovery Bay, Lantau",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor",
+          "infinity",
+          "lap"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Lap lanes",
+          "Spa"
+        ],
+        "access": "Reservation system mentioned in guest reviews"
+      },
+      "summary_en": "Outdoor infinity pool with lap lanes at this bayside resort. Guest reviews single out the pool as a major draw for families.",
+      "summary_es": "Piscina exterior infinita con calles de natación en este resort junto a la bahía. Las reseñas destacan la piscina como un gran atractivo para familias.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Hong-Kong/Hotels/pool-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Rambler Oasis Hotel",
+      "stars": 3,
+      "area": "Tsing Yi",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Lazy river"
+        ],
+        "access": "Extra fee to use the pool, per guest reviews"
+      },
+      "summary_en": "Large outdoor pool with a lazy river. Guest reviews mention an extra access fee and inconsistent opening days.",
+      "summary_es": "Gran piscina exterior con río lento. Las reseñas mencionan un cargo adicional para usarla y días de apertura irregulares.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Hong-Kong/Hotels/pool-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

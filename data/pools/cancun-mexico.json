@@ -1,0 +1,79 @@
+{
+  "slug": "cancun-mexico",
+  "city": "Cancún",
+  "country": "Mexico",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Beachfront infinity pools in the Hotel Zone, at an adults-only 5-star resort.",
+  "bestReason_es": "Piscinas infinitas frente a la playa en la Zona Hotelera, en un resort de 5 estrellas solo para adultos.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Le Blanc Spa Resort Cancun",
+      "stars": 5,
+      "area": "Hotel Zone",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "infinity",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Beachfront infinity pools"
+        ],
+        "access": "Adults-only resort"
+      },
+      "summary_en": "Adults-only resort in the Hotel Zone with beachfront infinity pools that open onto the Caribbean.",
+      "summary_es": "Resort solo para adultos en la Zona Hotelera, con piscinas infinitas frente a la playa que dan al Caribe.",
+      "sources": [
+        "https://www.travelmyth.com/Cancun/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Cancún/Hotels/pool-five_star",
+        "https://thecancunsun.com/these-are-the-top-3-cancun-oceanfront-resort-pools-for-2026-according-to-travelers/",
+        "https://www.strategistico.com/best-5-star-all-inclusive-resorts-in-cancun/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hyatt Ziva Cancun",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor",
+          "infinity",
+          "rooftop"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Kids water play area",
+          "Adults-only infinity pool",
+          "Adults-only rooftop pool"
+        ],
+        "access": "Several pools adults only, others open to all guests"
+      },
+      "summary_en": "Resort on its own peninsula with oceanfront pools on several sides, a kids water play area and adults-only infinity and rooftop pools.",
+      "summary_es": "Resort en su propia península, con piscinas frente al océano por varios lados, una zona de juegos acuáticos para niños y piscinas infinitas y en la azotea solo para adultos.",
+      "sources": [
+        "https://www.travelawaits.com/3027846/best-hotel-pools-in-cancun-available-on-resort-pass-for-day-passes/",
+        "https://travel.usnews.com/hotels/pools-cancun_mexico/",
+        "https://thecancunsun.com/these-are-the-top-3-cancun-oceanfront-resort-pools-for-2026-according-to-travelers/",
+        "https://www.strategistico.com/best-5-star-all-inclusive-resorts-in-cancun/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "slug": "medellin-colombia",
+  "city": "Medellín",
+  "country": "Colombia",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated outdoor pool with city views, a pool bar and a jacuzzi, for hotel guests.",
+  "bestReason_es": "Piscina exterior climatizada con vistas a la ciudad, barra de piscina y jacuzzi, para huéspedes del hotel.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "NH Collection Medellín Royal",
+      "stars": 5,
+      "area": "El Poblado",
+      "bookingUrl": "https://www.booking.com/hotel/co/medellin-royal.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor",
+          "rooftop"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool bar",
+          "Jacuzzi",
+          "Spa",
+          "Pool umbrellas and sun loungers"
+        ],
+        "access": "Hotel guests; no day-pass service in a Tripadvisor Q&A"
+      },
+      "summary_en": "Heated outdoor pool with a pool bar, jacuzzi and sun loungers. The hotel is beside Santafé Mall in El Poblado.",
+      "summary_es": "Piscina exterior climatizada con barra de piscina, jacuzzi y tumbonas. El hotel está junto al centro comercial Santafé, en El Poblado.",
+      "sources": [
+        "https://www.trivago.com/en-US/oar/hotel-nh-collection-medell%C3%ADn-royal?search=100-955149",
+        "https://www.booking.com/hotel/co/medellin-royal.html",
+        "https://www.hotels.com/ho267262/nh-collection-medellin-royal-medellin-colombia/",
+        "https://www.hrs.com/en/hotel/417310",
+        "https://www.tripadvisor.com/Hotel_Feature-g297478-d1116522-zft6217-NH_Collection_Medellin_Royal.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Landmark Hotel",
+      "stars": 4,
+      "area": "El Poblado",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Jacuzzi",
+          "Sun loungers",
+          "Pool with view"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated rooftop pool with a sauna and jacuzzi, in El Poblado.",
+      "summary_es": "Piscina en la azotea climatizada, con sauna y jacuzzi, en El Poblado.",
+      "sources": [
+        "https://landmark-hotel.medellinhotels.org/en/",
+        "https://www.trivago.com/en-US/otr/hotels-with-pools-medell%C3%ADn-colombia?search=101-2%3B200-65524%3B300-658"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Apartahotel Medellin",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Terrace",
+          "On-site restaurant",
+          "Bar"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop swimming pool and terrace, with an on-site restaurant and bar.",
+      "summary_es": "Piscina en la azotea y terraza, con restaurante y bar en el propio hotel.",
+      "sources": [
+        "https://www.trivago.com/en-US/otr/hotels-with-pools-medell%C3%ADn-colombia?search=101-2%3B200-65524%3B300-658"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

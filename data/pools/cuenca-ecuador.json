@@ -1,0 +1,81 @@
+{
+  "slug": "cuenca-ecuador",
+  "city": "Cuenca",
+  "country": "Ecuador",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool and a rooftop pool with city views, plus sauna and Turkish bath access.",
+  "bestReason_es": "Piscina cubierta climatizada y piscina en la azotea con vistas a la ciudad, además de sauna y baño turco.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Four Points by Sheraton Cuenca",
+      "stars": 5,
+      "area": "Yanuncay, Circunvalación Sur",
+      "bookingUrl": "https://www.booking.com/hotel/ec/four-points-by-sheraton-cuenca.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "rooftop"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Panoramic city views",
+          "Sauna",
+          "Turkish bath",
+          "Whirlpool"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool and a heated rooftop pool with panoramic city views. The hotel also has a sauna, Turkish baths and a whirlpool.",
+      "summary_es": "Piscina cubierta y piscina climatizada en la azotea con vistas panorámicas de la ciudad. El hotel también tiene sauna, baños turcos y jacuzzi.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cuenca/Hotels/pool-five_star",
+        "https://www.booking.com/hotel/ec/four-points-by-sheraton-cuenca.html",
+        "https://four-points-by-sheraton.cuenca-hotels.com/en/",
+        "https://www.hotels.com/ho631175456/four-points-by-sheraton-cuenca-cuenca-ecuador/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hosteria Duran",
+      "stars": 4,
+      "area": "Av. Ricardo Durán",
+      "bookingUrl": "https://www.booking.com/hotel/ec/hosteria-duran.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Poolside bar",
+          "Thermal water",
+          "Spa",
+          "Tennis court"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool with a poolside bar, set in a hotel that also has thermal waters and a spa.",
+      "summary_es": "Piscina al aire libre con bar junto a la piscina, en un hotel que también ofrece aguas termales y spa.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Cuenca/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/ec/hosteria-duran.html",
+        "https://hosteria-duran.cuenca-hotels.com/en/",
+        "https://www.hotelscombined.com/Hotel/Hosteria_Duran.htm"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

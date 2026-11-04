@@ -1,0 +1,75 @@
+{
+  "slug": "wurzburg-germany",
+  "city": "Würzburg",
+  "country": "Germany",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool in the spa, with river views of Marienberg Fortress.",
+  "bestReason_es": "Piscina interior climatizada en el spa, con vistas al río y a la fortaleza de Marienberg.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Maritim Hotel Würzburg",
+      "stars": 4,
+      "area": "Würzburg City Centre",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa",
+          "Sauna",
+          "Pool bar"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool in the hotel spa, beside the River Main. Guests see the Marienberg Fortress from the pool area.",
+      "summary_es": "Piscina interior climatizada en el spa del hotel, junto al río Main. Desde la zona de la piscina se ve la fortaleza de Marienberg.",
+      "sources": [
+        "https://www.trivago.de/de/otr/hotels-mit-pool-w%C3%BCrzburg-deutschland?search=101-2%3B200-1812%3B300-658",
+        "https://www.booking.com/district/de/wurzburg/citycentrewurzburg.de.html",
+        "https://www.hotel.com.au/wurzburg/4-star-wurzburg-hotels-with-pool.htm",
+        "https://4-sternehotels.com/wuerzburg/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Schlosshotel Steinburg",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Panoramic view over Würzburg"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool and sauna at a 4-star hotel about 1.6 km from the city centre, with a view over the pool area.",
+      "summary_es": "Piscina cubierta y sauna en un hotel de 4 estrellas situado a unos 1,6 km del centro, con vistas desde la zona de la piscina.",
+      "sources": [
+        "https://www.trivago.de/de/otr/hotels-mit-pool-w%C3%BCrzburg-deutschland?search=101-2%3B200-1812%3B300-658",
+        "https://hotel-mit-schwimmbad.com/wuerzburg/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

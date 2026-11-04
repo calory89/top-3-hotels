@@ -1,0 +1,111 @@
+{
+  "slug": "bari-italy",
+  "city": "Bari",
+  "country": "Italy",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated rooftop infinity pool with sea views, usable all year according to the hotel.",
+  "bestReason_es": "Piscina infinity en la azotea con vistas al mar, climatizada en los meses fríos y disponible todo el año según el hotel.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "JR Hotels Bari Grande Albergo delle Nazioni",
+      "stars": 5,
+      "area": "Madonnella",
+      "bookingUrl": "https://www.booking.com/hotel/it/albergo-delle-nazioni.html",
+      "website": "https://jr-hotels.com/en/collection/jr-hotels-grande-albergo-delle-nazioni-bari",
+      "pool": {
+        "kind": [
+          "rooftop",
+          "infinity"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sun loungers and towels",
+          "Whirlpool",
+          "Poolside bar",
+          "Sauna and fitness area"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop infinity pool with sea views, heated in the colder months and surrounded by sunbeds. Some guests describe it as small and busy at times.",
+      "summary_es": "Piscina infinity en la azotea con vistas al mar, climatizada en los meses fríos y rodeada de tumbonas. Algunos huéspedes la describen como pequeña y a veces concurrida.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bari/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Bari/Hotels/pool",
+        "https://jr-hotels.com/en/collection/jr-hotels-grande-albergo-delle-nazioni-bari/spa-wellness",
+        "https://www.booking.com/hotel/it/albergo-delle-nazioni.html"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Mercure Villa Romanazzi Carducci Bari",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sun loungers",
+          "Lifeguards",
+          "Garden setting",
+          "Indoor pool in the spa area"
+        ],
+        "access": null
+      },
+      "summary_en": "Large outdoor pool set in a garden park, with an indoor pool in the spa area. Reviewers mention the warm water and cleanliness, but some find the pool noisy or short of sunbeds.",
+      "summary_es": "Piscina exterior grande en un jardín con parque, y piscina cubierta en la zona de spa. Las opiniones destacan el agua templada y la limpieza, aunque algunos la encuentran ruidosa o con pocas tumbonas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bari/Hotels/pool",
+        "https://www.travelmyth.co.uk/Bari/Hotels/pool-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "B&B Villa Grace",
+      "stars": 3,
+      "area": "Bari Palese",
+      "bookingUrl": "https://www.booking.com/hotel/it/b-amp-b-villa-grace-bari.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Seasonal, mainly summer",
+        "extras": [
+          "Kids pool",
+          "Solarium",
+          "Sun loungers",
+          "Rooms with pool views"
+        ],
+        "access": null
+      },
+      "summary_en": "Seasonal outdoor pool with a solarium and a children's pool, a few steps from Palese Beach. Some rooms have pool views.",
+      "summary_es": "Piscina exterior de temporada con solárium y piscina infantil, a pocos pasos de la playa de Palese. Algunas habitaciones tienen vistas a la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bari/Hotels/pool-three_star",
+        "https://www.booking.com/hotel/it/b-amp-b-villa-grace-bari.html",
+        "https://www.hotels-apulia.com/en/h/villabbgrace.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

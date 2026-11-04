@@ -1,0 +1,83 @@
+{
+  "slug": "porec-croatia",
+  "city": "Poreč",
+  "country": "Croatia",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor 25 m pool usable all year, plus an infinity pool by the sea and a pool bar.",
+  "bestReason_es": "Piscina interior de 25 m utilizable todo el año, además de una piscina infinita junto al mar y un bar de piscina.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Pical Resort, Valamar Collection",
+      "stars": 5,
+      "area": "Pical 2, beachfront near the old town",
+      "bookingUrl": null,
+      "website": "https://www.valamar.com/en/hotels-porec/pical-resort/suites",
+      "pool": {
+        "kind": [
+          "indoor",
+          "infinity",
+          "outdoor"
+        ],
+        "lengthM": 25,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Indoor pool open year-round; outdoor pools seasonal",
+        "extras": [
+          "Infinity pool by the sea",
+          "Pool bar (Bonaca)",
+          "Children's pool",
+          "Outdoor V Level pool"
+        ],
+        "access": null
+      },
+      "summary_en": "The resort has a 25 m indoor pool that stays usable through the year. Guests also have an infinity pool by the sea and a children's pool.",
+      "summary_es": "El complejo cuenta con una piscina interior de 25 m que se puede usar durante todo el año. Los huéspedes también disponen de una piscina infinita junto al mar y de una piscina infantil.",
+      "sources": [
+        "https://www.valamar.com/en/hotels-porec/pical-resort/suites",
+        "https://www.valamar.com/en/hotels-porec/pical-resort/family-hotel",
+        "https://pical-resort-valamar-collection.porec-hotel.com/en/",
+        "https://pical-resort-valamar-collection.porectophotels.com/en/",
+        "https://www.tripadvisor.com/Hotel_Review-g303829-d33367954-Reviews-Pical_Resort_Valamar_Collection-Porec_Istria.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Valamar Tamaris Resort",
+      "stars": 4,
+      "area": "Lanterna",
+      "bookingUrl": "https://www.booking.com/hotel/hr/valamar-tamaris-resort.html",
+      "website": "https://www.valamar.com/en/hotels-porec/valamar-tamaris-resort",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Activity pool with water slide and whirlpool",
+          "Relaxation pool",
+          "Children's pool",
+          "Pool bar"
+        ],
+        "access": null
+      },
+      "summary_en": "The resort has outdoor pools, including an activity pool with a water slide and a quieter relaxation pool. A children's pool and a pool bar are also available.",
+      "summary_es": "El complejo tiene piscinas al aire libre, entre ellas una piscina de actividades con tobogán y otra de relax más tranquila. También cuenta con piscina infantil y bar junto a la piscina.",
+      "sources": [
+        "https://www.booking.com/hotel/hr/valamar-tamaris-resort.html",
+        "https://www.hotelsinporec.com/en/property/valamar-tamaris-residence.html",
+        "https://www.trivago.co.uk/en-GB/oar/hotel-valamar-tamaris-resort-porec?search=100-1729263",
+        "https://www.jet2holidays.com/croatia/pula-and-istrian-coast/lanterna/valamar-tamaris-resort"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

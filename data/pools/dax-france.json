@@ -1,0 +1,110 @@
+{
+  "slug": "dax-france",
+  "city": "Dax",
+  "country": "France",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Heated indoor pool at a central spa hotel, with sauna and steam room access.",
+  "bestReason_es": "Piscina cubierta climatizada en un hotel con spa en el centro, con acceso a sauna y baño de vapor.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Le Clos des Mylandes SPA & YOGA",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/fr/le-clos-des-mylandes-dax.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub",
+          "Spa facilities"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool at a 4-star guest house in Dax that also offers spa and yoga. Guests can use a hot tub.",
+      "summary_es": "Piscina exterior en una casa de huéspedes de 4 estrellas en Dax, que también ofrece spa y yoga. Los huéspedes pueden usar un jacuzzi.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Dax/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/fr/le-clos-des-mylandes-dax.html",
+        "https://en.planetofhotels.com/france/dax/le-clos-des-mylandes",
+        "https://guesthouseleclosdesmylandesbedbreakfastdax.ohotel.fr/"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "La Croix Blanche",
+      "stars": 4,
+      "area": "Centre",
+      "bookingUrl": "https://www.booking.com/hotel/fr/la-croix-blanche-dax.html",
+      "website": "https://www.daxlacroixblanche.fr/",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Outdoor pool listed as seasonal",
+        "extras": [
+          "Sun terrace",
+          "Garden"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool listed as seasonal at a 4-star bed and breakfast in Dax, next to a sun terrace and garden. One listing says the property has no pool, so the pool status should be confirmed before booking.",
+      "summary_es": "Piscina exterior de temporada en un bed and breakfast de 4 estrellas en Dax, junto a una terraza soleada y un jardín. Un listado indica que no tiene piscina, así que conviene confirmarlo antes de reservar.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Dax/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/fr/la-croix-blanche-dax.html",
+        "https://en.planetofhotels.com/france/dax/la-croix-blanche",
+        "https://www.viamichelin.fr/cartes-plans/hotels/poi/dax-40100-7a421851",
+        "https://www.trivago.fr/fr/oar/b-b-la-croix-blanche-dax?search=100-18972632"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "The Originals City, Hôtel Les Thermes de l'Avenue, Dax",
+      "stars": 3,
+      "area": "Centre",
+      "bookingUrl": "https://www.booking.com/hotel/fr/inter-les-thermes-de-l-avenue.html",
+      "website": "https://www.thermes-avenue.com/en/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Steam room",
+          "Hot tub",
+          "Aqua gym and aqua bike lessons"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool at a 3-star hotel in central Dax, next to a spa with sauna and steam room. Aqua gym and aqua bike sessions are offered.",
+      "summary_es": "Piscina cubierta climatizada en un hotel de 3 estrellas en el centro de Dax, junto a un spa con sauna y baño de vapor. Se ofrecen clases de aquagym y aquabike.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Dax/Hotels/pool-three_star",
+        "https://www.booking.com/hotel/fr/inter-les-thermes-de-l-avenue.html",
+        "https://www.hotels.com/ho357801/the-originals-city-hotel-les-thermes-de-l-avenue-dax-inter-hotel-dax-france/",
+        "https://www.google.com.jm/travel/hotels/entity/ChcIlsLspMm_gLJFGgsvZy8xdHFubXo4NBAB",
+        "https://www.thermes-avenue.com/en/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

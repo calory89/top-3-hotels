@@ -1,0 +1,78 @@
+{
+  "slug": "milan-italy",
+  "city": "Milan",
+  "country": "Italy",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Rooftop outdoor pool with 360-degree skyline views, reserved for hotel guests.",
+  "bestReason_es": "Piscina exterior en la azotea con vistas panorámicas de 360 grados sobre el skyline de Milán, reservada a huéspedes del hotel.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel VIU Milan, a Member of Design Hotels",
+      "stars": 5,
+      "area": "Porta Volta / Paolo Sarpi",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": false,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sun loungers",
+          "Beach umbrellas",
+          "Sun terrace"
+        ],
+        "access": "Hotel guests only"
+      },
+      "summary_en": "The VIU Terrace holds an outdoor rooftop pool with 360-degree views of the Milan skyline. A hotel reply states the pool is not heated.",
+      "summary_es": "La terraza VIU alberga una piscina exterior en la azotea con vistas de 360 grados al skyline de Milán. Según una respuesta del hotel, la piscina no está climatizada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Milan/Hotels/pool-five_star",
+        "https://www.fivestaralliance.com/luxury-hotels/milan/hotel-viu-milan",
+        "https://www.icastelli.net/en/hotel-viu-milan",
+        "https://us.trip.com/hotels/milan-hotel-detail-7237208/hotel-viu-milan/",
+        "https://viu.hotels-milan.net/en/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "UNA Hotels Galles Milano",
+      "stars": 4,
+      "area": "Corso Buenos Aires",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Turkish bath",
+          "Wellness centre"
+        ],
+        "access": null
+      },
+      "summary_en": "An indoor heated pool sits in the hotel's wellness area, alongside a sauna and a Turkish bath.",
+      "summary_es": "Una piscina cubierta climatizada se encuentra en la zona de bienestar del hotel, junto a una sauna y un baño turco.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Milan/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Milan/Hotels/UNA-Hotels-Galles-Milano_tmid245122"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

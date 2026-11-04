@@ -1,0 +1,82 @@
+{
+  "slug": "burnley-united-kingdom",
+  "city": "Burnley",
+  "country": "United Kingdom",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor pool with sauna and hot tub at a spa resort, though guest reviews of the pool are mixed.",
+  "bestReason_es": "Piscina cubierta con sauna y jacuzzi en un complejo spa, aunque las opiniones de los huéspedes sobre la piscina son dispares.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Crow Wood Hotel & Spa Resort",
+      "stars": 4,
+      "area": "Holme Road, Burnley",
+      "bookingUrl": "https://www.booking.com/hotel/gb/crow-wood.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Hot tub",
+          "Steam room",
+          "Health club",
+          "Woodland Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool at a 4-star spa resort, with a sauna and hot tub. Guest reviews of the pool are mixed.",
+      "summary_es": "Piscina cubierta en un complejo spa de 4 estrellas, con sauna y jacuzzi. Las opiniones de los huéspedes sobre la piscina son dispares.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Burnley/Hotels/pool",
+        "https://www.booking.com/hotel/gb/crow-wood.en-gb.html",
+        "https://www.ratedtrips.com/hotels/england/lancashire/burnley/crow-wood-hotel-spa-resort-bb120rt",
+        "https://crow-wood.hotelslancashire.com/en/",
+        "https://www.secretescapes.com/stunning-hotel-in-the-beautiful-lancashire-countryside-refundable-hotel-crow-wood-hotel-and-spa-resort-burnley/sale-hotel"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Oaks Hotel and Leisure Club",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Two jacuzzis",
+          "Sauna",
+          "Steam room",
+          "Solarium",
+          "Garden"
+        ],
+        "access": "Indoor pool available for an extra charge"
+      },
+      "summary_en": "Heated indoor pool with two jacuzzis, a sauna and a steam room. The pool is available for an extra charge.",
+      "summary_es": "Piscina cubierta climatizada con dos jacuzzis, sauna y baño de vapor. La piscina tiene un coste adicional.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Burnley/Hotels/pool",
+        "https://lancashire-hotels.com/burnley-north-oaks-hotel-and-leisure-club/",
+        "https://best-western-oaks-hotel-leisure-club.lancashireonly.co.uk/en/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

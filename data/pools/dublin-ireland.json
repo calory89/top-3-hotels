@@ -1,0 +1,85 @@
+{
+  "slug": "dublin-ireland",
+  "city": "Dublin",
+  "country": "Ireland",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated pool with lap lanes and a spa with sauna, set in landscaped gardens in Ballsbridge.",
+  "bestReason_es": "Piscina cubierta climatizada con calles para nadar y spa con sauna, en jardines paisajísticos de Ballsbridge.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "InterContinental Dublin",
+      "stars": 5,
+      "area": "Ballsbridge",
+      "bookingUrl": "https://www.booking.com/hotel/ie/four-seasons.html",
+      "website": "https://www.intercontinentaldublin.ie/",
+      "pool": {
+        "kind": [
+          "indoor",
+          "lap"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool loungers",
+          "Whirlpool spa tub",
+          "Steam room",
+          "Sauna",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool with lap lanes, loungers and a whirlpool, plus steam room and sauna. Sources give its length as 14 m or 18 m.",
+      "summary_es": "Piscina cubierta climatizada con calles para nadar, tumbonas y jacuzzi, además de baño de vapor y sauna. Las fuentes indican una longitud de 14 o 18 m.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Dublin/Hotels/pool-five_star",
+        "https://www.hotels.com/ho181999/intercontinental-dublin-an-ihg-hotel-dublin-ireland/",
+        "https://www.ihg.com/intercontinental/hotels/gb/en/dublin/dblic/hoteldetail",
+        "https://www.booking.com/hotel/ie/four-seasons.html",
+        "https://www.intercontinentaldublin.ie/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Camden Court Hotel",
+      "stars": 4,
+      "area": "Camden Street",
+      "bookingUrl": "https://www.booking.com/hotel/ie/camdencourt.html",
+      "website": "https://www.camdencourthotel.com/en/dublin-ireland-hotel-usa-canada/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": 16,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Children's pool",
+          "Jacuzzi",
+          "Sauna",
+          "Steam room"
+        ],
+        "access": "Included in the stay, according to a listing that describes the health club as included"
+      },
+      "summary_en": "16 m heated indoor pool in the leisure centre, with a children's pool, jacuzzi, sauna and steam room. Reviewers mention the leisure centre as a highlight.",
+      "summary_es": "Piscina cubierta climatizada de 16 m en el centro de bienestar, con piscina infantil, jacuzzi, sauna y baño de vapor. Los huéspedes destacan el centro de bienestar.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Dublin/Hotels/pool-four_star",
+        "https://www.camdencourthotel.com/en/dublin-ireland-hotel-usa-canada/",
+        "https://www.booking.com/hotel/ie/camdencourt.html",
+        "https://www.hotelclub.net/h/camden-court.html",
+        "https://www.tripadvisor.com/Hotel_Review-g186605-d212678-Reviews-Camden_Court_Hotel-Dublin_County_Dublin.html",
+        "https://ie.hotels.com/ho144011/camden-court-hotel-dublin-ireland/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

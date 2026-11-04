@@ -1,0 +1,108 @@
+{
+  "slug": "bratislava-slovakia",
+  "city": "Bratislava",
+  "country": "Slovakia",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated pool on the 11th floor with a Danube view, plus a pool bar, jacuzzi and sauna.",
+  "bestReason_es": "Piscina cubierta y climatizada en la planta 11, con vistas al Danubio, bar junto a la piscina, jacuzzi y sauna.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Grand Hotel River Park, a Luxury Collection Hotel, Bratislava",
+      "stars": 5,
+      "area": "Staré Mesto",
+      "bookingUrl": null,
+      "website": "https://grandriverhotel.bratislavashotel.com/en/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool bar",
+          "Jacuzzi",
+          "Sauna",
+          "Turkish bath",
+          "Steam room"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool on the 11th floor overlooking the Danube. The spa also has a sauna, Turkish bath and jacuzzi.",
+      "summary_es": "Piscina cubierta y climatizada en la planta 11, con vistas al Danubio. El spa incluye sauna, baño turco y jacuzzi.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bratislava/Hotels/pool-five_star",
+        "https://grandriverhotel.bratislavashotel.com/en/",
+        "https://www.marriott.com/en-us/hotels/btslc-grand-hotel-river-park-a-luxury-collection-hotel-bratislava/experiences/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "NH Bratislava Gate One",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Children's pool",
+          "Jacuzzi",
+          "Sauna",
+          "Steam room",
+          "Rooftop terrace"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool with a jacuzzi and a separate children's pool. Guests can also use the sauna and steam room.",
+      "summary_es": "Piscina cubierta climatizada con jacuzzi y una piscina infantil independiente. Los huéspedes también pueden usar la sauna y el baño de vapor.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bratislava/Hotels/pool-four_star",
+        "https://www.hotels.com/ho336758/nh-bratislava-gate-one-bratislava-slovakia/",
+        "https://nh-bratislava-gate-one.hotel-rn.com/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "WX Hotel",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Jacuzzi",
+          "Wellness centre"
+        ],
+        "access": "Surcharge applies"
+      },
+      "summary_en": "Heated indoor pool in the wellness centre, with a sauna and jacuzzi. The pool closes early and carries a surcharge.",
+      "summary_es": "Piscina cubierta climatizada en el centro de bienestar, con sauna y jacuzzi. La piscina cierra temprano y tiene un suplemento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bratislava/Hotels/pool-three_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

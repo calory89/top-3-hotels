@@ -1,0 +1,67 @@
+{
+  "slug": "st-augustine-united-states",
+  "city": "St. Augustine",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Outdoor pool with a security gate and sun loungers, at a 3-star hotel.",
+  "bestReason_es": "Piscina exterior con puerta de seguridad y tumbonas, en un hotel de 3 estrellas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": null,
+    "standard": {
+      "hotel": "DoubleTree by Hilton St. Augustine Historic District",
+      "stars": 4,
+      "area": "Historic District",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Outdoor pool at a 4-star hotel in the Historic District. Guests in the source rate the hotel 8.6 out of 10.",
+      "summary_es": "Piscina exterior en un hotel de 4 estrellas en el Distrito Histórico. La fuente le da una puntuación de 8,6 sobre 10.",
+      "sources": [
+        "https://www.hotels.com/de1642979-am128/pool-hotels-st-augustine-and-vicinity-florida/"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "The Ponce St. Augustine Hotel",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool gate",
+          "Sun loungers"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool with a security gate and sun loungers at a 3-star hotel. The guest rating cited is 8.2 out of 10.",
+      "summary_es": "Piscina exterior con puerta de seguridad y tumbonas, en un hotel de 3 estrellas. La puntuación de huéspedes citada es 8,2 sobre 10.",
+      "sources": [
+        "https://www.hotels.com/de1642979-am128/pool-hotels-st-augustine-and-vicinity-florida/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

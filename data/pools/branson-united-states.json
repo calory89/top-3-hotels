@@ -1,0 +1,100 @@
+{
+  "slug": "branson-united-states",
+  "city": "Branson",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Indoor pool open 24 hours plus a lakeside outdoor pool, with a whirlpool and views over Table Rock Lake.",
+  "bestReason_es": "Piscina cubierta abierta las 24 horas y piscina exterior junto al lago, con jacuzzi y vistas al lago Table Rock.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Links at Thousand Hills",
+      "stars": 5,
+      "area": "Thousand Hills",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with an indoor swimming pool at a hotel that several Branson listings describe as 5-star. Pool hours, heating and access are not confirmed.",
+      "summary_es": "Consta con piscina cubierta en un hotel que varios listados de Branson describen como de 5 estrellas. No se confirman horario, calefacción ni acceso a la piscina.",
+      "sources": [
+        "https://www.hotels-branson.com/en/5-stars/",
+        "https://www.expedia-aarp.com/5Star-Branson-Hotels.s50-0-d6058734.Travel-Guide-Filter-Hotels"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Chateau on the Lake Resort Spa and Convention Center",
+      "stars": 4,
+      "area": "Table Rock Lake",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "Indoor pool open 24 hours",
+        "seasonal": "Lakeside outdoor pool is seasonal",
+        "extras": [
+          "Whirlpool",
+          "Hot tub",
+          "Lake views",
+          "Spa"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Two pools: an indoor heated pool open 24 hours and a seasonal lakeside outdoor pool. Guests also have a whirlpool, a hot tub and spa access.",
+      "summary_es": "Dos piscinas: una cubierta y climatizada abierta las 24 horas y otra exterior junto al lago, de temporada. Los huéspedes también tienen jacuzzi, bañera de hidromasaje y acceso al spa.",
+      "sources": [
+        "https://travel.usnews.com/hotels/review-chateau_on_the_lake_resort_spa_convention_center-branson-missouri-67193/",
+        "https://www.travelmyth.co.uk/Branson/Hotels/pool-four_star",
+        "https://luxuryhealinghotels.com/hotels/chateau-on-the-lake-resort-spa-and-convention-cent/",
+        "https://www.hotelplanner.com/Hotels/330073/Reservations-Chateau-on-the-Lake-Branson-415-North-State-Highway-265-65616",
+        "https://www.bransonmohotels.net/resort-chateau-on-the-lake-spa-and-convention-center.en.html"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Holiday Inn Club Vacations Holiday Hills Resort at Branson",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Large indoor and outdoor pools at a family resort with villas and condos. Guests report occasional pool closures.",
+      "summary_es": "Piscinas grandes, cubierta y exterior, en un complejo familiar con villas y apartamentos. Los huéspedes mencionan cierres ocasionales de las piscinas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Branson/Hotels/pool-three_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

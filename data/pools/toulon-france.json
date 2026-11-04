@@ -1,0 +1,112 @@
+{
+  "slug": "toulon-france",
+  "city": "Toulon",
+  "country": "France",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Rooftop pool with views over Toulon, open in season in the city centre.",
+  "bestReason_es": "Piscina en la azotea con vistas a Toulon, abierta en temporada en pleno centro.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "L'Eautel Toulon Centre Port",
+      "stars": 4,
+      "area": "City centre",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Rooftop terrace with panoramic views",
+          "Bar"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop pool and terrace with panoramic views, in central Toulon near the port.",
+      "summary_es": "Piscina y terraza en la azotea con vistas panorámicas, en el centro de Toulon junto al puerto.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Toulon/Hotels/pool",
+        "https://www.travelmyth.co.uk/Toulon/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Toulon/Hotels/pool-five_star",
+        "https://www.booking.com/fivestars/city/fr/toulon.html",
+        "https://www.booking.com/fourstars/city/fr/toulon.html",
+        "https://www.booking.com/pool/city/fr/toulon.en-gb.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Holiday Inn Toulon City Centre by IHG",
+      "stars": 4,
+      "area": "City centre",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Greenery and a relaxed setting around the pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool surrounded by greenery, used often by families, though guests describe it as small.",
+      "summary_es": "Piscina exterior rodeada de vegetación, muy usada por familias, aunque los huéspedes la describen como pequeña.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Toulon/Hotels/pool-four_star",
+        "https://www.booking.com/fourstars/city/fr/toulon.html",
+        "https://www.booking.com/pool/city/fr/toulon.en-gb.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Grand Hôtel Dauphiné Toulon, Boutique Hôtel & Suites",
+      "stars": 3,
+      "area": "City centre",
+      "bookingUrl": null,
+      "website": "https://www.grandhoteldauphine.com/en/home/",
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": "Until 20:00 (per guest reviews)",
+        "seasonal": "Open in season; pool bar open in July and August only",
+        "extras": [
+          "Rooftop terrace with city views",
+          "Pool bar (July and August)",
+          "Dinner options around the pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop pool with city views, open in season, with a pool bar that runs only in July and August.",
+      "summary_es": "Piscina en la azotea con vistas a la ciudad, abierta en temporada, con bar de piscina solo en julio y agosto.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Toulon/Hotels/pool-three_star",
+        "https://www.travelmyth.co.uk/Toulon/Hotels/pool",
+        "https://www.booking.com/threestars/city/fr/toulon.html",
+        "https://www.grandhoteldauphine.com/en/home/",
+        "https://www.grandhoteldauphine.com/en/rooms-and-suites/",
+        "https://au.hotels.com/es/ho250661/grand-hotel-dauphine-boutique-hotel-suites-tolon-francia",
+        "https://www.booking.com/pool/city/fr/toulon.en-gb.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

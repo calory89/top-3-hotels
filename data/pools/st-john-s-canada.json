@@ -1,0 +1,102 @@
+{
+  "slug": "st-john-s-canada",
+  "city": "St. John's",
+  "country": "Canada",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool with a whirlpool, sauna and spa; the strongest pool option among the city's 4-star hotels.",
+  "bestReason_es": "Piscina cubierta climatizada con jacuzzi, sauna y spa; la mejor opción de piscina entre los hoteles de 4 estrellas de la ciudad.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Sheraton Hotel Newfoundland",
+      "stars": 4,
+      "area": "Downtown",
+      "bookingUrl": "https://www.booking.com/hotel/ca/sheraton-newfoundland.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Whirlpool",
+          "Sauna",
+          "Spa",
+          "Fitness center"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool with a shallow end and a whirlpool. The hotel also has a sauna, spa and fitness centre on site.",
+      "summary_es": "Piscina cubierta climatizada con zona poco profunda y jacuzzi. El hotel también cuenta con sauna, spa y gimnasio.",
+      "sources": [
+        "https://www.booking.com/hotel/ca/sheraton-newfoundland.html",
+        "https://www.ca.kayak.com/St-John-s-Hotels_Pool.Hpo.26730.hotel.ksp",
+        "https://www.ca.kayak.com/St-John-s-Hotels.26730.hotel.ksp"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Fairfield Inn & Suites St. John's Newfoundland",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Water slide"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool with a water slide, which guests describe as suited to families.",
+      "summary_es": "Piscina cubierta con tobogán, que los huéspedes describen como apta para familias.",
+      "sources": [
+        "https://www.trivago.com/en-US/odr/hotels-st-john-s-canada?search=200-36162",
+        "https://www.tripadvisor.ca/Hotels-g154964-zfa3-St_John_s_Newfoundland_Newfoundland_and_Labrador-Hotels.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hilton Garden Inn St. John's Newfoundland",
+      "stars": 3,
+      "area": "Downtown, near George Street",
+      "bookingUrl": null,
+      "website": "https://www.hilton.com/en/hotels/ysjfdgi-hilton-garden-inn-st-johns-newfoundland/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Fitness center"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool in the downtown core, a short walk from George Street.",
+      "summary_es": "Piscina cubierta climatizada en el centro, a poca distancia de George Street.",
+      "sources": [
+        "https://www.hilton.com/en/hotels/ysjfdgi-hilton-garden-inn-st-johns-newfoundland/",
+        "https://www.trivago.com/en-US/odr/hotels-st-john-s-canada?search=200-36162",
+        "https://www.hotels.com/ho1196276256"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

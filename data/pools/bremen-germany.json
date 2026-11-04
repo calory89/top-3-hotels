@@ -1,0 +1,80 @@
+{
+  "slug": "bremen-germany",
+  "city": "Bremen",
+  "country": "Germany",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Five-star hotel with a heated outdoor pool, a pool bar, a hot tub and a sauna.",
+  "bestReason_es": "Hotel de cinco estrellas con piscina exterior climatizada, bar de piscina, jacuzzi y sauna.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Parkhotel Bremen – ein Mitglied der Hommage Luxury Hotels Collection",
+      "stars": 5,
+      "area": "Schwachhausen (Im Bürgerpark)",
+      "bookingUrl": "https://www.booking.com/hotel/de/bremenparkhotel.html",
+      "website": "https://www.hommage-hotels.com/parkhotel-bremen/unser-hotel",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool bar",
+          "Hot tub",
+          "Sauna",
+          "Steam rooms"
+        ],
+        "access": null
+      },
+      "summary_en": "The wellness area pairs a heated outdoor pool with a pool bar, a hot tub and a sauna. The hotel sits near the Bürgerpark.",
+      "summary_es": "El área de bienestar combina una piscina exterior climatizada con bar de piscina, jacuzzi y sauna. El hotel está cerca del Bürgerpark.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bremen/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Bremen/Hotels/pool",
+        "https://www.booking.com/hotel/de/bremenparkhotel.html",
+        "https://parkhoteleincollection.bremenehotel.com/en/",
+        "https://us.trip.com/hotels/star3/city/de/bremen.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Nena Hotel Bremen by LESA",
+      "stars": 4,
+      "area": "Mitte (Langenstraße, Weser)",
+      "bookingUrl": null,
+      "website": "https://nena.bremenehotel.com/en/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Spa",
+          "Gym"
+        ],
+        "access": null
+      },
+      "summary_en": "The indoor pool is in the basement spa area, next to a sauna. The hotel stands on the Weser riverside.",
+      "summary_es": "La piscina cubierta está en la zona de spa del sótano, junto a la sauna. El hotel se encuentra a orillas del Weser.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bremen/Hotels/pool-four_star",
+        "https://nena.bremenehotel.com/en/",
+        "https://nenabremen.luxury-hotels.com/",
+        "https://sg.hotels.com/ho4098780480/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

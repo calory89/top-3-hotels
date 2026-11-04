@@ -1,0 +1,45 @@
+{
+  "slug": "great-yarmouth-united-kingdom",
+  "city": "Great Yarmouth",
+  "country": "United Kingdom",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Indoor heated pool for guests, with reviews praising its warmth and cleanliness.",
+  "bestReason_es": "Piscina cubierta y climatizada para huéspedes, con reseñas que destacan su temperatura y limpieza.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": null,
+    "standard": null,
+    "budget": {
+      "hotel": "Palm Court Hotel",
+      "stars": 3,
+      "area": "Seafront",
+      "bookingUrl": "https://www.booking.com/hotel/gb/burlington-palm.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "08:00-20:00",
+        "seasonal": null,
+        "extras": [
+          "Steam room"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Indoor heated pool at a seafront hotel opposite the beach. Guests mention the water is warm and clean, and a Booking.com Q&A gives opening hours of 8am to 8pm.",
+      "summary_es": "Piscina cubierta y climatizada en un hotel frente al mar, enfrente de la playa. Los huéspedes destacan que el agua está templada y limpia, y según una pregunta en Booking.com el horario es de 8:00 a 20:00.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Great-Yarmouth/Hotels/pool-three_star",
+        "https://www.travelmyth.co.uk/Great-Yarmouth/Hotels/pool",
+        "https://www.booking.com/hotel/gb/burlington-palm.en-gb.html",
+        "https://www.tripadvisor.com/HotelsList-Great_Yarmouth-Hotels-With-Heated-Pool-zfp18519361.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

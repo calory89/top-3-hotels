@@ -1,0 +1,114 @@
+{
+  "slug": "asti-italy",
+  "city": "Asti",
+  "country": "Italy",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Infinity and outdoor pool at a 5-star relais in Valleandona, with a pool bar and spa access, open seasonally.",
+  "bestReason_es": "Piscina infinita y piscina exterior en un relais de 5 estrellas en Valleandona, con bar junto a la piscina y acceso al spa, abierta por temporada.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Le Cattedrali Relais by Laqua Collection",
+      "stars": 5,
+      "area": "Valleandona (Asti)",
+      "bookingUrl": "https://www.booking.com/hotel/it/le-cattedrali-luxury-relais.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor",
+          "infinity"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": "09:00-19:30",
+        "seasonal": "Seasonal outdoor pool",
+        "extras": [
+          "Pool bar",
+          "Sun loungers",
+          "Pool with view",
+          "Spa",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Infinity pool and outdoor pool at a 5-star relais in Valleandona, with a pool bar, sun loungers and a spa. The pool is seasonal, and sources disagree on whether it is heated.",
+      "summary_es": "Piscina infinita y piscina exterior en un relais de 5 estrellas en Valleandona, con bar junto a la piscina, tumbonas y spa. La piscina es de temporada y las fuentes no coinciden sobre si está climatizada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Asti/Hotels/pool-five_star",
+        "https://www.travelmyth.com/Asti/Hotels/Le-Cattedrali-Relais-by-Laqua-Collection_tmid6728318",
+        "https://www.booking.com/hotel/it/le-cattedrali-luxury-relais.html",
+        "https://le-cattedrali-luxury-relais.hotelspiedmont.com/en/",
+        "https://www.hotelspiedmont.com/en/asti-hotels-27014/5-stars/",
+        "https://ae.hotels.com/ho3334994016/le-cattedrali-relais-by-laqua-collection",
+        "https://us.trip.com/hotels/asti-hotel-detail-119124685/le-cattedrali-relais-by-laqua-collection/",
+        "https://www.tripadvisor.com/Hotel_Review-g3645420-d27424773-Reviews-Le_Cattedrali_Relais_By_Laqua_Collection-Valleandona_Asti_Province_of_Asti_Piedmont.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Cascina Ghitin Relais",
+      "stars": 4,
+      "area": "Località Variglie (Asti countryside)",
+      "bookingUrl": "https://www.booking.com/hotel/it/cascina-ghitin-relais.html",
+      "website": "https://cascinaghitin.com/en/",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Seasonal outdoor swimming pool",
+        "extras": [
+          "Open-air bath",
+          "Hot tub",
+          "Hydro jets",
+          "Garden",
+          "Evening lighting"
+        ],
+        "access": null
+      },
+      "summary_en": "Seasonal outdoor pool at a 4-star country house near Asti, with a garden, open-air bath and hot tub. Guest reviews describe the pool area as clean and peaceful.",
+      "summary_es": "Piscina exterior de temporada en una casa rural de 4 estrellas cerca de Asti, con jardín, baño al aire libre y jacuzzi. Los huéspedes describen la zona de la piscina como limpia y tranquila.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Asti/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Asti/Hotels/pool",
+        "https://www.booking.com/hotel/it/cascina-ghitin-relais.html",
+        "https://cascinaghitin.com/en/",
+        "https://www.hotel.com.au/asti/cascina-ghitin-relais.htm",
+        "https://www.google.com.gh/travel/hotels/entity/CgsIsfPEsu-g5dHyARAB"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "La Crota",
+      "stars": 3,
+      "area": "Asti",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Outdoor pool at a 3-star guest house in Asti. Heating, opening hours and access rules were not confirmed.",
+      "summary_es": "Piscina exterior en una casa de huéspedes de 3 estrellas en Asti. No se han confirmado la climatización, el horario ni las condiciones de acceso.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Asti/Hotels/pool-three_star",
+        "https://www.travelmyth.co.uk/Asti/Hotels/pool"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "slug": "forte-dei-marmi-italy",
+  "city": "Forte dei Marmi",
+  "country": "Italy",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool in the spa and a garden outdoor pool with a pool bar.",
+  "bestReason_es": "Piscina interior climatizada en el spa y piscina exterior en el jardín con bar junto a la piscina.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Principe Forte Dei Marmi - Resort & Spa",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool bar",
+          "Balinese tents",
+          "Whirlpool",
+          "Sauna",
+          "Turkish bath"
+        ],
+        "access": null
+      },
+      "summary_en": "The outdoor pool sits in a private garden with Balinese tents and a pool bar. A heated indoor pool is located inside the spa, which also offers a whirlpool, sauna and Turkish bath.",
+      "summary_es": "La piscina exterior está en un jardín privado, con tiendas balinesas y bar junto a la piscina. La piscina interior climatizada está en el spa, que también ofrece jacuzzi, sauna y baño turco.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Forte-dei-Marmi/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Forte-dei-Marmi/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "California Park Hotel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor",
+          "lap"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Outdoor pool with lap lanes, listed among the 4-star hotels with a pool in Forte dei Marmi.",
+      "summary_es": "Piscina exterior con calles para nadar, según el listado de hoteles de 4 estrellas con piscina en Forte dei Marmi.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Forte-dei-Marmi/Hotels/pool-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Tarabella",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Outdoor pool at a family-run 3-star hotel, with guests describing the pool area as inviting.",
+      "summary_es": "Piscina exterior en un hotel familiar de 3 estrellas, cuyos huéspedes describen la zona de la piscina como acogedora.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Forte-dei-Marmi/Hotels/pool-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

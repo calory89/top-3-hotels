@@ -1,0 +1,104 @@
+{
+  "slug": "santiago-chile",
+  "city": "Santiago",
+  "country": "Chile",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool plus a rooftop pool that guests praise for its views.",
+  "bestReason_es": "Piscina cubierta climatizada y piscina en la azotea que los huéspedes destacan por sus vistas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Ritz-Carlton, Santiago",
+      "stars": 5,
+      "area": "El Golf",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Jacuzzi",
+          "Poolside dining"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool and a rooftop pool that guests praise for its views. A jacuzzi and poolside meals are also available.",
+      "summary_es": "Piscina cubierta climatizada y piscina en la azotea, muy valorada por sus vistas. También hay jacuzzi y comidas junto a la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Santiago/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Santiago/Hotels/The-Ritz-Carlton-Santiago_tmid248573",
+        "https://www.travelmyth.co.uk/Santiago/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Holiday Inn Santiago - Airport Terminal by IHG",
+      "stars": 4,
+      "area": "Airport area",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "24-hour access",
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Hot tub",
+          "Jacuzzi",
+          "Kids pool area"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool with 24-hour access, plus a sauna, hot tub and jacuzzi. Reviews describe the pool and gym as clean and well maintained.",
+      "summary_es": "Piscina cubierta climatizada con acceso las 24 horas, además de sauna, bañera de hidromasaje y jacuzzi. Las reseñas describen la piscina y el gimnasio como limpios y bien mantenidos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Santiago/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Santiago/Hotels/Holiday-Inn-Santiago-Airport-Terminal-by-IHG_tmid116408"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hilton Garden Inn Santiago Airport",
+      "stars": 3,
+      "area": "Near Santiago airport",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Jacuzzi"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool, with a sauna and jacuzzi listed among the hotel's facilities.",
+      "summary_es": "Piscina cubierta climatizada, con sauna y jacuzzi entre sus instalaciones.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Santiago/Hotels/pool-three_star",
+        "https://www.travelmyth.co.uk/Santiago/Hotels/Hilton-Garden-Inn-Santiago-Airport_tmid127016"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

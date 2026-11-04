@@ -1,0 +1,105 @@
+{
+  "slug": "rochefort-france",
+  "city": "Rochefort",
+  "country": "France",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated outdoor pool in a large garden in central Rochefort, open to guests in season.",
+  "bestReason_es": "Piscina exterior climatizada en un gran jardín del centro de Rochefort, abierta a los huéspedes en temporada.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "L'Esprit du 8",
+      "stars": 4,
+      "area": "Centre historique",
+      "bookingUrl": null,
+      "website": "https://www.lespritdu8.com/en/",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": 10,
+        "heated": true,
+        "hours": "10:00-19:00",
+        "seasonal": "Late May to early September",
+        "extras": [
+          "Sunbeds",
+          "Pool towels",
+          "Large garden"
+        ],
+        "access": "For guests"
+      },
+      "summary_en": "Heated outdoor pool, 5 m by 10 m, in a large garden in the historic centre of Rochefort. Open from late May to early September.",
+      "summary_es": "Piscina exterior climatizada, de 5 por 10 m, en un gran jardín del centro histórico de Rochefort. Abierta de finales de mayo a principios de septiembre.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Rochefort/Hotels/pool",
+        "https://www.travelmyth.co.uk/Rochefort/Hotels/pool-four_star",
+        "https://www.francevelotourisme.com/hebergements/chambres-d-hotes/l-esprit-du-8",
+        "https://www.lespritdu8.com/en/chambres-hotes-charme-avec-piscine-charente-maritime-rochefort-item-25.html",
+        "https://www.ebookers.fr/Rochefort-Hotel-Chambre-Dhotes-Lesprit-Du-8.h26704576.Description-Hotel",
+        "https://hotels-fr.org/rochefort-charente-maritime/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hôtel Mercure Rochefort La Corderie Royale",
+      "stars": 4,
+      "area": "Centre-ville",
+      "bookingUrl": "https://www.booking.com/hotel/fr/corderie-royale.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": false,
+        "hours": null,
+        "seasonal": "Summer season",
+        "extras": [
+          "Garden setting"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool in the wooded garden, with views over the Charente. Guest reviews describe it as unheated, and one reports it out of use during a warm spell.",
+      "summary_es": "Piscina exterior en el jardín arbolado, con vistas al Charente. Según reseñas de huéspedes no está climatizada, y una indica que estuvo fuera de uso durante una ola de calor.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Rochefort/Hotels/pool-four_star",
+        "https://www.guide-charente-maritime.com/en/tourism/accommodation/hotels/rochefort-411/mercure-rochefort-la-corderie-royale-12963.html",
+        "https://www.momondo.com/hotels/rochefort/Hotel-Mercure-Rochefort-La-Corderie-Royale.mhd53458.ksp",
+        "https://www.tripadvisor.com/Hotel_Review-g196668-d483028-Reviews-Mercure_Rochefort_La_Corderie_Royale-Rochefort_Charente_Maritime_Nouvelle_Aquitaine.html",
+        "https://www.booking.com/hotel/fr/corderie-royale.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "The Originals Boutique, Hôtel Roca-Fortis, Rochefort",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Garden",
+          "Restaurant",
+          "Fitness centre"
+        ],
+        "access": null
+      },
+      "summary_en": "Listed with a swimming pool next to a garden, restaurant and fitness centre. Pool type, heating and hours are not confirmed.",
+      "summary_es": "Figura con piscina, junto a un jardín, restaurante y gimnasio. No se confirman el tipo de piscina, la climatización ni el horario.",
+      "sources": [
+        "https://www.cozycozy.com/us/charente-maritime-hotels"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

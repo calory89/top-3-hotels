@@ -1,0 +1,74 @@
+{
+  "slug": "vancouver-canada",
+  "city": "Vancouver",
+  "country": "Canada",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Large heated indoor pool inside the hotel's spa area, with guest reviews praising its size.",
+  "bestReason_es": "Gran piscina cubierta y climatizada dentro de la zona de spa del hotel, con reseñas que destacan su tamaño.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Rosewood Hotel Georgia",
+      "stars": 5,
+      "area": "Downtown",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa and wellness centre"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool that guests describe as large, salt water and heated. It sits within the hotel's spa and wellness centre.",
+      "summary_es": "Piscina cubierta que los huéspedes describen como grande, de agua salada y climatizada. Se encuentra dentro del centro de spa y bienestar del hotel.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Vancouver/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Vancouver/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel BLU",
+      "stars": 4,
+      "area": "Downtown (Robson Street)",
+      "bookingUrl": null,
+      "website": "http://www.hotelbluvancouver.com",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool with a hot tub and sauna, in a downtown hotel on Robson Street.",
+      "summary_es": "Piscina cubierta climatizada con jacuzzi y sauna, en un hotel del centro de la ciudad en la calle Robson.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Vancouver/Hotels/pool",
+        "https://www.tripadvisor.com/Hotel_Review-g154943-d6621137-Reviews-or40-Hotel_BLU_Vancouver-Vancouver_British_Columbia.html",
+        "https://www.priceline.com/hotel-deals/en-us/P3000030999/H56945305/hotel-blu.ssp",
+        "https://www.momondo.com/hotels/vancouver/Hotel-Blu-Vancouver.mhd746506.ksp",
+        "https://www.super.com/travel/hotels/hotel-blu-vancouver-vancouver/Nj9Jz6LG"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

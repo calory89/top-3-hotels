@@ -1,0 +1,106 @@
+{
+  "slug": "huntsville-united-states",
+  "city": "Huntsville",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated pool plus a seasonal outdoor pool with a pool bar and cabanas, beside a lakeside setting.",
+  "bestReason_es": "Piscina cubierta climatizada y piscina exterior de temporada con bar y cabañas, junto a un entorno lacustre.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "The Westin Huntsville",
+      "stars": 4,
+      "area": "Cummings Research Park / Bridge Street Town Centre",
+      "bookingUrl": "https://www.booking.com/hotel/us/westin-huntsville.html",
+      "website": "https://www.marriott.com/en-us/hotels/hsvwi-the-westin-huntsville/experiences/",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Outdoor pool seasonal; indoor pool open year-round",
+        "extras": [
+          "Pool bar",
+          "Pool cabanas",
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool and a seasonal outdoor pool with a shaded pool bar and reservable cabanas. Reviewers note scenic views around the pool area.",
+      "summary_es": "Piscina cubierta climatizada y piscina exterior de temporada, con bar a la sombra y cabañas reservables. Los huéspedes destacan las vistas del entorno de la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Huntsville/Hotels/pool-four_star",
+        "https://www.marriott.com/en-us/hotels/hsvwi-the-westin-huntsville/experiences/",
+        "https://www.booking.com/hotel/us/westin-huntsville.html",
+        "https://westinhuntsville.luxury-hotels.com/",
+        "https://the-westin-huntsville.hotel-rez.com/"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Embassy Suites Huntsville",
+      "stars": 4,
+      "area": "Downtown Huntsville",
+      "bookingUrl": "https://www.booking.com/hotel/us/embassy-suites-huntsville.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Indoor heated saltwater pool, open all year. Reviewers praise its cleanliness and temperature, though unexpected closures have been reported.",
+      "summary_es": "Piscina cubierta climatizada de agua salada, abierta todo el año. Los huéspedes valoran su limpieza y temperatura, aunque se han mencionado cierres imprevistos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Huntsville/Hotels/pool-four_star",
+        "https://www.hotelhuntsville.com/en/",
+        "https://www.booking.com/hotel/us/embassy-suites-huntsville.html",
+        "https://embassysuites.hotelhuntsville.com/en/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Holiday Inn Huntsville - Research Park by IHG",
+      "stars": 3,
+      "area": "MidCity District",
+      "bookingUrl": "https://www.booking.com/hotel/us/holiday-inn-huntsville-research-park.html",
+      "website": "https://www.ihg.com/holidayinn/hotels/us/en/huntsville/hsvrp/hoteldetail",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "09:00-22:00",
+        "seasonal": "Outdoor pool May to September, weather permitting",
+        "extras": [
+          "Hot tub",
+          "Sun terrace"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool open year-round and a seasonal outdoor pool, both open from 9 AM to 10 PM. Reviewers describe the pool area as well maintained.",
+      "summary_es": "Piscina cubierta abierta todo el año y piscina exterior de temporada, ambas de 9:00 a 22:00. Los huéspedes describen la zona de la piscina como bien mantenida.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Huntsville/Hotels/pool-three_star",
+        "https://www.ihg.com/holidayinn/hotels/us/en/huntsville/hsvrp/hoteldetail",
+        "https://www.booking.com/hotel/us/holiday-inn-huntsville-research-park.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

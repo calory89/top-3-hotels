@@ -1,0 +1,100 @@
+{
+  "slug": "fukuoka-japan",
+  "city": "Fukuoka",
+  "country": "Japan",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated outdoor rooftop pool on the 13th floor with an adjacent bar and restaurant, praised by guests.",
+  "bestReason_es": "Piscina exterior climatizada en la azotea, en la planta 13, con bar y restaurante adyacentes, muy valorada por los huéspedes.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Miyako Hotel Hakata",
+      "stars": 5,
+      "area": "Hakata",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Adjacent bar",
+          "Adjacent restaurant"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated outdoor pool on the 13th floor, with a bar and restaurant next to it. Guests describe the pool as a highlight of the hotel.",
+      "summary_es": "Piscina exterior climatizada en la planta 13, con bar y restaurante junto a ella. Los huéspedes destacan la piscina como uno de los puntos fuertes del hotel.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Fukuoka/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Fukuoka/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hilton Fukuoka Sea Hawk",
+      "stars": 4,
+      "area": "Chuo Ward, Jigyohama",
+      "bookingUrl": "https://www.booking.com/hotel/jp/hilton-fukuoka-sea-hawk.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": "Extra fee of 2200 yen per person"
+      },
+      "summary_en": "Indoor and outdoor swimming pools, with an extra fee of 2200 yen per person. Some guests with children say the pool was a highlight of their stay.",
+      "summary_es": "Piscinas interior y exterior, con un suplemento de 2200 yenes por persona. Algunos huéspedes con niños dicen que la piscina fue lo mejor de su estancia.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Fukuoka/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Fukuoka/Hotels/pool",
+        "https://hilton-fukuoka-sea-hawk.hotels-fukuoka.com/en/",
+        "https://www.booking.com/hotel/jp/hilton-fukuoka-sea-hawk.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "The Residential Suites Fukuoka",
+      "stars": 3,
+      "area": "Near JR Nishijin Station",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Outdoor pool connected to a restaurant"
+        ],
+        "access": "Guests mention access and fee drawbacks"
+      },
+      "summary_en": "Indoor and outdoor pools, with the outdoor pool connected to a restaurant. Guests note access and fees as drawbacks.",
+      "summary_es": "Piscinas interior y exterior, con la piscina exterior conectada a un restaurante. Los huéspedes señalan el acceso y las tarifas como inconvenientes.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Fukuoka/Hotels/pool-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

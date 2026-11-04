@@ -1,0 +1,80 @@
+{
+  "slug": "bucharest-romania",
+  "city": "Bucharest",
+  "country": "Romania",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated pool on the 22nd floor with panoramic city views, included for guests.",
+  "bestReason_es": "Piscina climatizada en la planta 22, con vistas panorámicas a la ciudad e incluida para los huéspedes.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Grand Hotel Bucharest",
+      "stars": 5,
+      "area": "Centru (University Square)",
+      "bookingUrl": "https://www.booking.com/hotel/ro/grand-hotel-bucharest.html",
+      "website": "https://www.grandhotelbucharest.ro/",
+      "pool": {
+        "kind": [
+          "rooftop",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "07:00-21:00",
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Hot tub",
+          "Gym",
+          "Panoramic city views"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Indoor pool on the 22nd floor of a high-rise tower, with views over the city. Sauna and hot tub are on the same level and included for guests.",
+      "summary_es": "Piscina cubierta en la planta 22 de una torre de gran altura, con vistas sobre la ciudad. La sauna y el jacuzzi están en la misma planta y son gratuitos para los huéspedes.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bucharest/Hotels/pool",
+        "https://www.booking.com/hotel/ro/grand-hotel-bucharest.html",
+        "https://www.grandhotelbucharest.ro/facilities/",
+        "https://www.grandhotelbucharest.com/about-us/",
+        "https://www.tripadvisor.com/Hotel_Feature-g294458-d304878-zft6217-Grand_Hotel_Bucharest.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Crowne Plaza Bucharest by IHG",
+      "stars": 4,
+      "area": "Sector 1",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": "Until 22:00",
+        "seasonal": null,
+        "extras": [
+          "Hot tub",
+          "Ana Spa",
+          "Garden setting"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool within the Ana Spa area, surrounded by a pine garden. Some guests find the water cool, and the pool closes at 22:00.",
+      "summary_es": "Piscina cubierta dentro de la zona del Ana Spa, rodeada de un jardín de pinos. Algunos huéspedes notan que el agua está algo fría, y la piscina cierra a las 22:00.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bucharest/Hotels/pool",
+        "https://www.tripadvisor.co.uk/Hotels-g294458-zfc4-Bucharest-Hotels.html",
+        "https://www.trip.com/hotels/bucharest-hotels-list-674/star4/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

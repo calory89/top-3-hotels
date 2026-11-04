@@ -1,0 +1,108 @@
+{
+  "slug": "cordoba-mexico",
+  "city": "Cordoba",
+  "country": "Mexico",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated outdoor pool with sun loungers, next to a hot tub, at a 4-star hotel. It is the strongest pool found in the city.",
+  "bestReason_es": "Piscina exterior climatizada con tumbonas, junto a un jacuzzi, en un hotel de 4 estrellas. Es la mejor piscina encontrada en la ciudad.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Suites Layfer, Córdoba, Veracruz, México",
+      "stars": 4,
+      "area": "Alameda",
+      "bookingUrl": "https://www.booking.com/hotel/mx/suites-layfer.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sun loungers",
+          "Beach umbrellas",
+          "Pool towels",
+          "Hot tub",
+          "Sun terrace"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Heated outdoor pool with sun loungers and beach umbrellas. The hotel also has a hot tub and a sun terrace.",
+      "summary_es": "Piscina exterior climatizada con tumbonas y sombrillas. El hotel también cuenta con jacuzzi y solárium.",
+      "sources": [
+        "https://www.booking.com/hotel/mx/suites-layfer.html",
+        "https://reserving.com/hotels/america/mexico/veracruz/cordoba/suites-layfer-cordoba-veracruz-mexico",
+        "https://suites-layfer.hotelesdeveracruzmexico.com/en/",
+        "https://www.google.com/travel/hotels/entity/CgsImN75rKqU1KnyARAB?ei=zTxraobNH6br5LcPibvTiQY&sa=X&ts=CAEaBAoCGgAqBAoAGgA&ap=ugEGcHJpY2Vz&ei=Z5FtavO9HqCp5LcP9uPOuAs&ei=U2hvar6BB6fq5LcPorPFyAY&ei=NTdxasLUCtKp5LcP-uOIoQc&ved=2ahUKEwiCw5zF4IWWAxXSFPkAHfoxInQQkP8FegUIBBDNAQ"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Layfer Del Centro, Cordoba, Ver",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sun terrace",
+          "Garden area",
+          "Massage"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop pool with a sun terrace and a garden area. The 4-star hotel is about a 6-minute walk from 21 de Mayo Park.",
+      "summary_es": "Piscina en la azotea con terraza solárium y zona de jardín. El hotel de 4 estrellas está a unos 6 minutos a pie del Parque 21 de Mayo.",
+      "sources": [
+        "https://layfer.hotelesdeveracruzmexico.com/en/",
+        "https://layferdelvercordoba.mx-hotels.net/en/"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Comfort Inn Cordoba",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Garden",
+          "Terrace",
+          "Restaurant"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool set in a garden with a terrace. Sources list the hotel as 3-star, although Booking.com shows 4-star.",
+      "summary_es": "Piscina exterior en un jardín con terraza. Las fuentes indican 3 estrellas, aunque Booking.com la muestra con 4.",
+      "sources": [
+        "https://www.hotels.com/de1644950-am128/pool-hotels-cordoba-and-vicinity-mexico/?locale=en_US&pos=HCOM_US&siteid=300000001",
+        "https://www.booking.com/city/mx/cordoba.html",
+        "https://www.trivago.com/en-US/odr/hotels-cordoba-mexico?search=200-32272"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

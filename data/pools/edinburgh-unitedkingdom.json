@@ -1,0 +1,106 @@
+{
+  "slug": "edinburgh-unitedkingdom",
+  "city": "Edinburgh",
+  "country": "United Kingdom",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated 15-metre indoor lap pool in the spa facilities.",
+  "bestReason_es": "Piscina de calle cubierta y climatizada de 15 metros en las instalaciones del spa.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Balmoral Hotel",
+      "stars": 5,
+      "area": "Old Town",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "lap"
+        ],
+        "lengthM": 15,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa",
+          "Loungers"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor heated lap pool of 15 metres in the hotel spa, with loungers around it. Listed among Edinburgh's pool hotels with a 5-star rating.",
+      "summary_es": "Piscina cubierta y climatizada de 15 metros en el spa del hotel, con tumbonas alrededor. Figura entre los hoteles de 5 estrellas de Edimburgo con piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Edinburgh/Hotels/pool",
+        "https://everythingedinburgh.com/edinburgh-hotels-with-pools/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Village Hotel Edinburgh",
+      "stars": 4,
+      "area": "Crewe Toll",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": 20,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Jacuzzi",
+          "Sauna",
+          "Steam room",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool of 20 metres with a hot tub, sauna and steam room in the leisure club. Listed with a 4-star rating.",
+      "summary_es": "Piscina cubierta de 20 metros con jacuzzi, sauna y baño de vapor en el club de bienestar. Tiene una clasificación de 4 estrellas.",
+      "sources": [
+        "https://everythingedinburgh.com/edinburgh-hotels-with-pools/",
+        "https://www.travelmyth.co.uk/Edinburgh/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Edinburgh/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Best Western Kings Manor",
+      "stars": 3,
+      "area": "Portobello",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Steam room",
+          "Spa",
+          "Free parking"
+        ],
+        "access": null
+      },
+      "summary_en": "Pool with a spa area, sauna and steam room, in Portobello near the beach. Listed as a 3-star hotel.",
+      "summary_es": "Piscina con zona de spa, sauna y baño de vapor, en Portobello, cerca de la playa. Figura como hotel de 3 estrellas.",
+      "sources": [
+        "https://everythingedinburgh.com/edinburgh-hotels-with-pools/",
+        "https://www.getaroom.co.uk/edinburgh-gb/edinburgh-gb-hotels-with-a-swimming-pool.htm"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

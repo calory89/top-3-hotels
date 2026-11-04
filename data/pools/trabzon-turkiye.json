@@ -1,0 +1,104 @@
+{
+  "slug": "trabzon-turkiye",
+  "city": "Trabzon",
+  "country": "Türkiye",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor pool plus a seasonal outdoor pool, with a children's pool and a poolside bar, at a 5-star hotel in the city centre.",
+  "bestReason_es": "Piscina cubierta y piscina exterior de temporada, con piscina infantil y bar junto a la piscina, en un hotel de 5 estrellas en el centro de la ciudad.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Radisson Blu Hotel Trabzon",
+      "stars": 5,
+      "area": "City centre",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": "07:00-11:00",
+        "seasonal": "Outdoor pool open June to September",
+        "extras": [
+          "Children's pool",
+          "Pool bar"
+        ],
+        "access": null
+      },
+      "summary_en": "Has an indoor pool and a seasonal outdoor pool, open June to September. A children's pool and a pool bar are also available.",
+      "summary_es": "Tiene piscina cubierta y piscina exterior de temporada, abierta de junio a septiembre. También cuenta con piscina infantil y bar junto a la piscina.",
+      "sources": [
+        "https://www.travelmyth.com/Trabzon-Turkey/Hotels/five_star",
+        "https://www.hotels.com/ho863583104",
+        "https://www.trip.com/hotels/trabzon-hotel-detail-24309112/radisson-blu-hotel-trabzon/",
+        "https://id.hotels.com/en/ho863583104/radisson-blu-hotel-trabzon-trabzon-turkey/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Anemon Kent Trabzon Otel",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Children's pool",
+          "Full-service spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Offers an indoor pool and a children's pool, along with a full-service spa.",
+      "summary_es": "Ofrece piscina cubierta y piscina infantil, además de un spa con servicio completo.",
+      "sources": [
+        "https://www.expedia.com.my/Trabzon-Hotels-Hotels-With-Pools.0-0-d3597-tHotelswithPools.Travel-Guide-Filter-Hotels",
+        "https://www.expedia.com.my/ms/Trabzon-Hotels-Hotel-Dengan-Kolam-Renang.0-0-d3597-tHoteldenganKolamRenang.Travel-Guide-Filter-Hotels"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Vela Blu Hotel",
+      "stars": 3,
+      "area": "Degirmen, Ortahisar",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa",
+          "Sauna",
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool at a 3-star hotel in the Degirmen area of Ortahisar, with a spa, sauna and hot tub.",
+      "summary_es": "Piscina cubierta en un hotel de 3 estrellas en la zona de Değirmen, en Ortahisar, con spa, sauna y jacuzzi.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Trabzon/Hotels/pool-three_star",
+        "https://www.viamichelin.com/maps/hotels/poi/degirmen-61040-282d63ac"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "slug": "olsztyn-poland",
+  "city": "Olsztyn",
+  "country": "Poland",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor and outdoor heated pools with free access for guests, set in a lakeside setting with lake views.",
+  "bestReason_es": "Piscinas cubierta y exterior climatizadas, de acceso gratuito para huéspedes, en un entorno junto al lago con vistas al agua.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Marina Club",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Kids pool with warm water",
+          "Sauna",
+          "Steam bath",
+          "Hot tub",
+          "Spa area",
+          "Private beach"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Indoor pool and a heated outdoor mini pool, both free for guests. Saunas, steam baths, a hot tub and a children's pool are also available.",
+      "summary_es": "Piscina cubierta y una mini piscina exterior climatizada, ambas gratuitas para los huéspedes. También hay saunas, baños de vapor, jacuzzi y una piscina infantil.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Olsztyn/Hotels/pool",
+        "https://www.travelmyth.co.uk/Olsztyn/Hotels/pool-five_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Przystań Hotel&Restaurants",
+      "stars": 4,
+      "area": "Lake Ukiel",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Glass-enclosed pool with lake views",
+          "Saunas",
+          "Hot tub",
+          "Gym",
+          "Private beach",
+          "Floating toys for children"
+        ],
+        "access": "Free for guests (Wellness Centre)"
+      },
+      "summary_en": "Glass-enclosed heated pool overlooking Lake Ukiel, included in the free Wellness Centre with saunas, a hot tub and a gym.",
+      "summary_es": "Piscina climatizada acristalada con vistas al lago Ukiel, incluida en el centro de bienestar gratuito con saunas, jacuzzi y gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Olsztyn/Hotels/pool",
+        "https://www.booking.com/fourstars/city/pl/olsztyn.html",
+        "https://ca.trip.com/hotels/star4/city/pl/olsztyn.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

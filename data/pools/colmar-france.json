@@ -1,0 +1,105 @@
+{
+  "slug": "colmar-france",
+  "city": "Colmar",
+  "country": "France",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool with a lap pool inside the spa, plus a hot tub and sauna.",
+  "bestReason_es": "Piscina cubierta climatizada con piscina de natación dentro del spa, además de jacuzzi y sauna.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "L'Esquisse Hotel & Spa Colmar - MGallery Collection",
+      "stars": 5,
+      "area": "Champ de Mars",
+      "bookingUrl": "https://www.booking.com/hotel/fr/colmar-champ-de-mars.html",
+      "website": "https://www.lesquisse-colmar.com/",
+      "pool": {
+        "kind": [
+          "indoor",
+          "lap"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub",
+          "Sauna",
+          "Spa with massages and treatments"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool listed among the spa facilities of this 5-star hotel in central Colmar. Travelmyth describes a lap pool alongside a jacuzzi and steam room.",
+      "summary_es": "Piscina cubierta climatizada incluida en las instalaciones del spa de este hotel de 5 estrellas en el centro de Colmar. Travelmyth menciona una piscina de natación junto a un jacuzzi y una sala de vapor.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Colmar/Hotels/pool-five_star",
+        "https://www.booking.com/hotel/fr/colmar-champ-de-mars.html",
+        "https://www.lesquisse-colmar.com/en/page/spa-5-star-spa-hotel-alsace.21449.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hôtel Le Rapp",
+      "stars": 4,
+      "area": "Old Town",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa",
+          "Children's pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool and spa at this 4-star hotel in Colmar's Old Town. Travelmyth also lists a separate children's pool.",
+      "summary_es": "Piscina cubierta y spa en este hotel de 4 estrellas en el casco antiguo de Colmar. Travelmyth también indica una piscina infantil aparte.",
+      "sources": [
+        "https://www.travelmyth.com/Colmar/Hotels/four_star",
+        "https://www.colmar-hotels.com/en/theme/pool-hotels-34/"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Résidence Pierre & Vacances La Petite Venise",
+      "stars": 3,
+      "area": "Little Venice",
+      "bookingUrl": "https://www.booking.com/hotel/fr/la-petite-venise.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Paddling pool",
+          "Garden",
+          "Children's play area"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool with a paddling pool at this 3-star aparthotel near Little Venice. The residence also has a garden with a children's play area.",
+      "summary_es": "Piscina cubierta climatizada con piscina infantil en este aparthotel de 3 estrellas cerca de la Petite Venise. La residencia también tiene un jardín con zona de juegos infantil.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Colmar/Hotels/pool-three_star",
+        "https://www.booking.com/hotel/fr/la-petite-venise.html",
+        "https://www.pierreetvacances.com/gb-en/de_holidays-colmar"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

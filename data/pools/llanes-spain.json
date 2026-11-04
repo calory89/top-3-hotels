@@ -1,0 +1,107 @@
+{
+  "slug": "llanes-spain",
+  "city": "Llanes",
+  "country": "Spain",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Heated indoor pool inside a rural apartment spa complex in Cué, usable all year.",
+  "bestReason_es": "Piscina interior climatizada dentro de un complejo de apartamentos rurales con spa en Cué, utilizable todo el año.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel La Palma de Llanes by gaiarooms",
+      "stars": 4,
+      "area": "Outskirts of Llanes",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Two pools",
+          "Solarium and terrace",
+          "Sun loungers and umbrellas",
+          "Children's pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Two outdoor pools with a garden setting and mountain views. Guests praise the sun loungers and the cleanliness, though some mention cold water.",
+      "summary_es": "Dos piscinas exteriores en un entorno de jardín con vistas a las montañas. Los huéspedes valoran las tumbonas y la limpieza, aunque algunos mencionan que el agua está fría.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Llanes/Hotels/pool",
+        "https://www.travelmyth.co.uk/Llanes/Hotels/pool-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Finca La Mansión",
+      "stars": 4,
+      "area": "Bo La Arquera",
+      "bookingUrl": "https://www.booking.com/hotel/es/finca-la-mansion.html",
+      "website": "https://www.fincalamansion.net/",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Garden",
+          "Sun terrace",
+          "Rooms with pool views"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool in a garden and sun terrace setting in a quiet rural area. Guests describe the pool as clean and visually appealing.",
+      "summary_es": "Piscina exterior en un jardín con terraza de sol, en una zona rural tranquila. Los huéspedes describen la piscina como limpia y atractiva.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Llanes/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/es/finca-la-mansion.html",
+        "https://www.trabber.us/hotels/spain-es/llanes-3118304/finca-la-mansion-173772839/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Apartamentos Rurales & Spa Antilles Playa",
+      "stars": 3,
+      "area": "Cué",
+      "bookingUrl": null,
+      "website": "https://www.antillesplaya.com/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Jacuzzi",
+          "Turkish bath",
+          "Hydrotherapy jet"
+        ],
+        "access": "Private spa circuit available at 40 EUR per hour per apartment"
+      },
+      "summary_en": "Heated indoor hydrotherapy pool inside a spa with a jacuzzi and Turkish bath. The complex is a rural apartment property in Cué, near Llanes.",
+      "summary_es": "Piscina interior climatizada de hidroterapia dentro de un spa con jacuzzi y baño turco. El complejo es de apartamentos rurales en Cué, cerca de Llanes.",
+      "sources": [
+        "https://www.antillesplaya.com/spa.php",
+        "https://www.antillesplaya.com/tarifas-ofertas-fin-semana/",
+        "https://www.travelmyth.co.uk/Llanes/Hotels/pool-three_star",
+        "https://apartamentos-rurales-spa-antilles-playa-cue.hotelmix.es/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "slug": "belgrade-serbia",
+  "city": "Belgrade",
+  "country": "Serbia",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Rooftop pool with city views, heated, plus an indoor pool and spa extras.",
+  "bestReason_es": "Piscina en la azotea con vistas a la ciudad, climatizada, con piscina cubierta y extras de spa.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Prezident Palace Belgrade - Rooftop Pool & Spa Hotel",
+      "stars": 5,
+      "area": "Stari Grad (Dorćol)",
+      "bookingUrl": "https://www.booking.com/hotel/rs/prezident-palace-belgrade.html",
+      "website": "https://www.prezidentpalacehotel.com/",
+      "pool": {
+        "kind": [
+          "rooftop",
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub",
+          "Sauna",
+          "Hammam"
+        ],
+        "access": "Adults only (hotel is listed as Adults Only)"
+      },
+      "summary_en": "Rooftop pool with city views, listed as heated, with an indoor pool as well. The spa includes a hot tub, sauna and hammam.",
+      "summary_es": "Piscina en la azotea con vistas a la ciudad, climatizada, y también una piscina cubierta. El spa incluye jacuzzi, sauna y hammam.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Belgrade/Hotels/pool-five_star",
+        "https://www.booking.com/hotel/rs/prezident-palace-belgrade.html",
+        "https://www.prezidentpalacehotel.com/",
+        "https://prezidentpalaceonly.beogradhotel.com/en/",
+        "https://prezident-palace.visitaserbia.com/en/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Crowne Plaza Belgrade by IHG",
+      "stars": 4,
+      "area": "Novi Beograd (New Belgrade)",
+      "bookingUrl": "https://www.booking.com/hotel/rs/crowne-plaza-belgrade-belgrade.html",
+      "website": "https://crowneplazabelgrade.com/en/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa",
+          "Poolside bar"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool in a New Belgrade business hotel, with a spa and a poolside bar. Guest reviews on Travelmyth call the pool exceptional.",
+      "summary_es": "Piscina cubierta en un hotel de negocios de Novi Beograd, con spa y bar junto a la piscina. Las reseñas en Travelmyth califican la piscina de excepcional.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Belgrade/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/rs/crowne-plaza-belgrade-belgrade.html",
+        "https://www.ihg.com/crowneplaza/hotels/gb/en/belgrade/begcp/hoteldetail",
+        "https://crowneplazabelgrade.com/en/",
+        "https://hotelcrowneplazaihg.beogradhotel.com/en/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Slodes",
+      "stars": 3,
+      "area": "Rakovica",
+      "bookingUrl": "https://www.booking.com/hotel/rs/slodes.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna"
+        ],
+        "access": "Extra cost, by reservation"
+      },
+      "summary_en": "Heated indoor pool at a 3-star hotel in Rakovica, available by reservation for an additional fee. Sauna access is also charged extra.",
+      "summary_es": "Piscina cubierta climatizada en un hotel de 3 estrellas en Rakovica, disponible con reserva y con coste adicional. La sauna también tiene un suplemento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Belgrade/Hotels/pool-three_star",
+        "https://www.booking.com/hotel/rs/slodes.html",
+        "https://slodes.hotels-in-belgrade.com/en/",
+        "https://www.wego.ae/en/hotels/serbia/belgrade-692/hotel-slodes-988210",
+        "https://www.zenhotels.com/hotel/en-us/serbia/belgrade/mid7881482/hotel_slodes/"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

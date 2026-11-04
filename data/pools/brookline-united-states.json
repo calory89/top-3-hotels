@@ -1,0 +1,49 @@
+{
+  "slug": "brookline-united-states",
+  "city": "Brookline",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Heated indoor pool with a whirlpool, usable regardless of the weather, at a 3-star hotel in Coolidge Corner.",
+  "bestReason_es": "Piscina cubierta climatizada con jacuzzi, utilizable con independencia del clima, en un hotel de 3 estrellas en Coolidge Corner.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": null,
+    "standard": null,
+    "budget": {
+      "hotel": "Courtyard by Marriott Boston Brookline",
+      "stars": 3,
+      "area": "Coolidge Corner",
+      "bookingUrl": "https://www.booking.com/hotel/us/courtyard-by-marriott-boston-brookline.html",
+      "website": "https://www.marriott.com/en-us/hotels/bosbl-courtyard-boston-brookline/overview/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Whirlpool",
+          "Pool ramp"
+        ],
+        "access": null
+      },
+      "summary_en": "The heated indoor pool overlooks the landscaped courtyard and was part of a recent hotel renovation. A whirlpool is also available beside the pool.",
+      "summary_es": "La piscina cubierta climatizada tiene vistas al patio ajardinado y forma parte de la reciente renovación del hotel. Junto a ella hay también un jacuzzi.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Brookline/Hotels/pool-three_star",
+        "https://www.booking.com/hotel/us/courtyard-by-marriott-boston-brookline.html",
+        "https://bostonrealestatetimes.com/bre-hotels-resorts-completes-comprehensive-renovation-of-courtyard-by-marriott-boston-brookline/",
+        "https://www.trivago.com/en-US/oar/hotel-courtyard-by-marriott-boston-brookline?search=100-446781",
+        "https://www.trip.com/hotels/brookline-hotel-detail-2193260/courtyard-boston-brookline/",
+        "https://www.hotels.com/ho208286/courtyard-by-marriott-boston-brookline-brookline-united-states-of-america/",
+        "https://www.marriott.com/en-us/hotels/bosbl-courtyard-boston-brookline/overview/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

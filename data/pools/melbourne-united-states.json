@@ -1,0 +1,96 @@
+{
+  "slug": "melbourne-united-states",
+  "city": "Melbourne",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated outdoor pool with a spa at a 4-star hotel in downtown Melbourne, Florida.",
+  "bestReason_es": "Piscina exterior climatizada con spa en un hotel de 4 estrellas en el centro de Melbourne, Florida.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hilton Melbourne, FL",
+      "stars": 4,
+      "area": "Downtown Melbourne",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor heated pool and spa at this 4-star hotel in downtown Melbourne. Listed at 200 Rialto Place.",
+      "summary_es": "Piscina exterior climatizada y spa en este hotel de 4 estrellas en el centro de Melbourne. Situado en Rialto Place, 200.",
+      "sources": [
+        "https://www.hotelplanner.com/Hotels/33670-Pool-Hotels-in-Melbourne-Beach-FL",
+        "https://www.kayak.com/Melbourne-Hotels.15415.hotel.ksp",
+        "https://us.trip.com/hotels/star4/city/us/melbourne-1.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hyatt Place Melbourne Airport",
+      "stars": 4,
+      "area": "Airport area, Melbourne",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [],
+        "lengthM": null,
+        "heated": null,
+        "hours": "08:00-22:00",
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Hotel pool open daily from 8:00 AM to 10:00 PM. Located at 747 Air Terminal Parkway, near Melbourne airport.",
+      "summary_es": "Piscina del hotel abierta todos los días de 8:00 a 22:00. Situado en Air Terminal Parkway, 747, cerca del aeropuerto de Melbourne.",
+      "sources": [
+        "https://www.hotelplanner.com/Hotels/33670-Pool-Hotels-in-Melbourne-Beach-FL",
+        "https://www.travelmyth.com/Melbourne-Brevard/Hotels/four_star",
+        "https://www.exxatel.com/2024/08/4-star-hotels-in-melbourne-fl.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Crowne Plaza Melbourne-Oceanfront",
+      "stars": 3,
+      "area": "Oceanfront, North Highway A1A",
+      "bookingUrl": null,
+      "website": "https://www.ihg.com/crowneplaza/hotels/us/en/melbourne/mlboc/hoteldetail",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "07:00-dusk",
+        "seasonal": null,
+        "extras": [
+          "Beach access"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated outdoor pool at the oceanfront hotel on North Highway A1A, open from 7:00 AM to dusk.",
+      "summary_es": "Piscina exterior climatizada en el hotel frente al océano en North Highway A1A, abierta de 7:00 a la puesta del sol.",
+      "sources": [
+        "https://www.ihg.com/crowneplaza/hotels/us/en/melbourne/mlboc/hoteldetail",
+        "https://www.hotelplanner.com/Hotels/33670-Pool-Hotels-in-Melbourne-Beach-FL",
+        "https://www.hotelscombined.com/Place/Melbourne-4-Star-Hotels.4sr.15415.ksp"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

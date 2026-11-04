@@ -1,0 +1,84 @@
+{
+  "slug": "bilbao-spain",
+  "city": "Bilbao",
+  "country": "Spain",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor and outdoor pools plus lap lanes, the most complete pool setup among the Bilbao hotels found, though guests report paid access and closures.",
+  "bestReason_es": "Piscina cubierta y exterior con calles para nadar, la oferta más completa entre los hoteles de Bilbao encontrados, aunque los huéspedes citan pago por acceso y cierres.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Occidental Bilbao",
+      "stars": 4,
+      "area": "Begoña",
+      "bookingUrl": "https://www.booking.com/hotel/es/occidental-bilbao.html",
+      "website": "https://www.barcelo.com/en-us/occidental-bilbao/",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor",
+          "lap"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Outdoor pool is seasonal",
+        "extras": [
+          "Pool lap lanes",
+          "Spa"
+        ],
+        "access": "Extra fee for pool access, reported at around 20 euros per visit"
+      },
+      "summary_en": "Indoor and outdoor pools with lap lanes, next to the Basílica de Begoña. Guests report extra access fees, restricted hours and occasional closures.",
+      "summary_es": "Piscinas cubierta y exterior con calles para nadar, junto a la Basílica de Begoña. Los huéspedes señalan tasas extra de acceso, horarios limitados y cierres ocasionales.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bilbao/Hotels/pool",
+        "https://www.travelmyth.co.uk/Bilbao/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/es/occidental-bilbao.html",
+        "https://www.barcelo.com/en-us/occidental-bilbao/",
+        "https://www.booking.com/reviews/es/hotel/occidental-bilbao.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Axel Hotel Bilbao - Adults Only",
+      "stars": 4,
+      "area": "Casco Viejo",
+      "bookingUrl": "https://www.booking.com/hotel/es/axel-bilbao-adults-only.html",
+      "website": "https://www.axelhotels.com/en/axel-hotel-bilbao/hotel",
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": "13:00-21:00",
+        "seasonal": "Retractable cover for cold weather; reception advises on seasonal opening",
+        "extras": [
+          "Sun loungers",
+          "Sun terrace",
+          "Sauna",
+          "Jacuzzi",
+          "Skybar"
+        ],
+        "access": "Adults only hotel"
+      },
+      "summary_en": "Rooftop pool with city and estuary views, a retractable cover for cooler weather and a depth of 80 cm. Reviews note it closes in certain seasons.",
+      "summary_es": "Piscina en la azotea con vistas a la ciudad y a la ría, cubierta retráctil para los días fríos y 80 cm de profundidad. Las opiniones indican que cierra en algunas temporadas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bilbao/Hotels/pool",
+        "https://www.travelmyth.co.uk/Bilbao/Hotels/pool-four_star",
+        "https://www.axelhotels.com/en/axel-hotel-bilbao/hotel",
+        "https://axel-adults-only.hotels-bilbao.com/en/",
+        "https://www.booking.com/hotel/es/axel-bilbao-adults-only.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

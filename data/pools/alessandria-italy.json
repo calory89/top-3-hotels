@@ -1,0 +1,77 @@
+{
+  "slug": "alessandria-italy",
+  "city": "Alessandria",
+  "country": "Italy",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Garden outdoor pool with a pool bar, free for guests, and the only 4-star pool I could confirm in the city.",
+  "bestReason_es": "Piscina exterior en un jardín, con bar junto a la piscina y gratuita para los huéspedes; es la única piscina confirmada entre los hoteles de 4 estrellas de la ciudad.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "La Trunera Guest House",
+      "stars": 4,
+      "area": "Porrona (Mandrogne road)",
+      "bookingUrl": "https://www.booking.com/hotel/it/la-trunera-b-amp-b.html",
+      "website": "https://la-trunera-bb.hotelspiedmont.com/en/",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "All year (per Planetofhotels listing)",
+        "extras": [
+          "Pool bar",
+          "Fenced pool",
+          "Pool towels",
+          "Breakfast can be served by the pool"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Outdoor pool set in a garden, with a pool bar and free access for guests. Breakfast can also be taken beside the pool.",
+      "summary_es": "Piscina exterior en un jardín, con bar junto a la piscina y acceso gratuito para los huéspedes. El desayuno también puede tomarse junto a la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Alessandria/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/it/la-trunera-b-amp-b.html",
+        "https://la-trunera-bb.hotelspiedmont.com/en/",
+        "https://en.planetofhotels.com/italy/alessandria/la-trunera-guest-house"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Dormi nella SPA privata con letto ad acqua, sauna, doccia emozionale e kneipp",
+      "stars": null,
+      "area": "Via Isoletta",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Private spa",
+          "Sauna",
+          "Kneipp path",
+          "Water bed"
+        ],
+        "access": null
+      },
+      "summary_en": "Apartment listed with an outdoor pool, plus a private spa with sauna and a Kneipp path.",
+      "summary_es": "Apartamento con piscina exterior, además de un spa privado con sauna y camino Kneipp.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Alessandria/Hotels/pool"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

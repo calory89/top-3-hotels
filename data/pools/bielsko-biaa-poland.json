@@ -1,0 +1,50 @@
+{
+  "slug": "bielsko-biaa-poland",
+  "city": "Bielsko-Biała",
+  "country": "Poland",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool inside the spa area, with saunas and a jacuzzi, open to hotel guests.",
+  "bestReason_es": "Piscina cubierta climatizada dentro de la zona spa, con saunas y jacuzzi, abierta a los huéspedes del hotel.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Papuga Park Hotel Wellness Marrakesz & SPA",
+      "stars": 4,
+      "area": "Zapora",
+      "bookingUrl": "https://www.booking.com/hotel/pl/papuga-park-bielsko-biala.html",
+      "website": "https://www.papuga.pl/en",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "Spa: Mon-Fri 15:00-22:00, Sat 10:00-22:00, Sun 09:00-20:00; guests can use the pool from 07:00 after checking in with reception",
+        "seasonal": null,
+        "extras": [
+          "Jacuzzi",
+          "Saunas",
+          "Tepidarium",
+          "Salt cave",
+          "Spa bath"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Heated indoor swimming pool in the Wellness Marrakesz & SPA area, with saunas, a jacuzzi and a tepidarium. Guests reach the pool from the hotel reception.",
+      "summary_es": "Piscina cubierta y climatizada en la zona Wellness Marrakesz & SPA, con saunas, jacuzzi y tepidarium. Los huéspedes acceden a ella desde la recepción del hotel.",
+      "sources": [
+        "https://www.booking.com/hotel/pl/papuga-park-bielsko-biala.html",
+        "https://papuga-park-wellnessspa.silesiahotelspage.com/en/",
+        "https://www.papuga.pl/en/wellness-spa/spa",
+        "https://hoteleokazje.pl/luksus/papuga-park-hotel-marrakesz-spa/",
+        "https://www.getaroom.co.uk/bielsko-biala/bielsko-biala-hotels-with-a-swimming-pool.htm?tab=4&aid=2190810&label=hotel-reviewscore"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

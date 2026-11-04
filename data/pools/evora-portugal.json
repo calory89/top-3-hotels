@@ -1,0 +1,79 @@
+{
+  "slug": "evora-portugal",
+  "city": "Évora",
+  "country": "Portugal",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor pool, jacuzzi and hammam at a 5-star former convent set in large gardens outside the centre.",
+  "bestReason_es": "Piscina cubierta, jacuzzi y hammam en un antiguo convento de 5 estrellas rodeado de amplios jardines a las afueras.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Convento do Espinheiro, Historic Hotel & Spa",
+      "stars": 5,
+      "area": "Outskirts of Évora, about 2 km from the centre",
+      "bookingUrl": null,
+      "website": "https://www.conventodoespinheiro.com/en/",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Jacuzzi",
+          "Hammam",
+          "Sun loungers",
+          "Garden setting"
+        ],
+        "access": null
+      },
+      "summary_en": "A 15th-century convent hotel with an indoor pool that reviewers rate highly, plus an outdoor pool. The grounds cover about 80,000 m2 of gardens.",
+      "summary_es": "Hotel en un convento del siglo XV con una piscina cubierta muy valorada por los huéspedes y una piscina exterior. Los jardines ocupan unos 80.000 m2.",
+      "sources": [
+        "https://www.conventodoespinheiro.com/en/",
+        "https://www.travelmyth.co.uk/Evora/Hotels/five_star",
+        "https://www.booking.com/fivestars/city/pt/evora.en-gb.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Evora Hotel",
+      "stars": 4,
+      "area": "Edge of Évora, along Av. Túlio Espanca",
+      "bookingUrl": "https://www.booking.com/hotel/pt/evora.html",
+      "website": "https://evorahotelevora.com-hotel.com/",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool bar",
+          "Pool with view",
+          "Sun loungers",
+          "Sun umbrellas"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "A four-star hotel on the edge of Évora with a free heated indoor pool and a free outdoor pool with a pool bar.",
+      "summary_es": "Hotel de cuatro estrellas a las afueras de Évora, con piscina cubierta climatizada y piscina exterior, ambas gratuitas para los huéspedes, y bar junto a la piscina.",
+      "sources": [
+        "https://evorahotelevora.com-hotel.com/",
+        "https://www.booking.com/hotel/pt/evora.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

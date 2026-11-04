@@ -1,0 +1,100 @@
+{
+  "slug": "omaha-united-states",
+  "city": "Omaha",
+  "country": "United States",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Seasonal rooftop outdoor pool at the Omaha Marriott Downtown at the Capitol District, directly across from CHI Health Center.",
+  "bestReason_es": "Piscina exterior en la azotea del Omaha Marriott Downtown at the Capitol District, de temporada y frente al CHI Health Center.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Omaha Marriott Downtown at the Capitol District",
+      "stars": 4,
+      "area": "Downtown",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "10:00-20:00",
+        "seasonal": "Seasonal (exact months not published in sources)",
+        "extras": [
+          "Pool umbrellas"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop outdoor pool at a 4-star downtown hotel, open seasonally. Booking lists it with a guest rating of 9.0.",
+      "summary_es": "Piscina exterior en la azotea de un hotel de 4 estrellas en el centro, abierta por temporada. Booking le asigna una puntuación de 9,0 de los huéspedes.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Omaha/Hotels/pool-four_star",
+        "https://www.booking.com/fourstars/district/us/omaha/downtownomaha.is.html",
+        "https://www.resortpass.com/hotels/omaha-marriott-downtown-capitol-district",
+        "https://www.travelocity.com/es/Omaha-Hoteles-Omaha-Marriott-Downtown-At-The-Capitol-District.h18090243.Informacion-Hotel",
+        "https://www.priceline.com/hotel-deals/en-us/P3000014119/H49352906/omaha-marriott-downtown-at-the-capitol-district.ssp"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Doubletree By Hilton Omaha Southwest, Ne",
+      "stars": 4,
+      "area": "Southwest Omaha",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool that guests describe as large, at a 4-star hotel in southwest Omaha. Reviews also praise the fitness center.",
+      "summary_es": "Piscina cubierta climatizada, descrita por los huéspedes como grande, en un hotel de 4 estrellas del suroeste de Omaha. Las reseñas también destacan el gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Omaha/Hotels/pool-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Holiday Inn Omaha Downtown - Waterpark by IHG",
+      "stars": 3,
+      "area": "Downtown",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool water slide",
+          "Hot tub",
+          "Splash pads"
+        ],
+        "access": "Extra charge for pool access, according to guest reviews"
+      },
+      "summary_en": "Indoor water park with a tall slide, splash pads and a hot tub. Some guests report extra charges for pool access and cold water.",
+      "summary_es": "Parque acuático cubierto con tobogán alto, zonas de juegos de agua y jacuzzi. Algunos huéspedes señalan cargos extra por el acceso a la piscina y agua fría.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Omaha/Hotels/pool-three_star",
+        "https://www.travelmyth.co.uk/Omaha/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

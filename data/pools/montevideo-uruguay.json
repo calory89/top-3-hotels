@@ -1,0 +1,106 @@
+{
+  "slug": "montevideo-uruguay",
+  "city": "Montevideo",
+  "country": "Uruguay",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated pool with lap lanes and a hot tub, open to hotel guests all year.",
+  "bestReason_es": "Piscina cubierta climatizada con calles para nadar y jacuzzi, disponible todo el año para los huéspedes.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Radisson Montevideo Victoria Plaza Hotel",
+      "stars": 5,
+      "area": "Centro",
+      "bookingUrl": null,
+      "website": "https://www.radissonvictoriaplaza.com.uy/",
+      "pool": {
+        "kind": [
+          "indoor",
+          "lap"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub",
+          "Pool bar",
+          "Separate children's pool section"
+        ],
+        "access": "Open to hotel guests"
+      },
+      "summary_en": "Indoor heated pool with lap lanes, a separate section for small children and a hot tub. Reviewers describe it as usable through the whole year.",
+      "summary_es": "Piscina cubierta climatizada con calles para nadar, zona separada para niños pequeños y jacuzzi. Según las reseñas se puede usar durante todo el año.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Montevideo/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Montevideo/Hotels/pool",
+        "https://radisson-victoria-plaza.h-rez.com/",
+        "https://radissonmontevideovictoria.luxury-hotels.com/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Holiday Inn Montevideo by IHG",
+      "stars": 4,
+      "area": "Centro",
+      "bookingUrl": "https://www.booking.com/hotel/uy/holiday-inn.html",
+      "website": "https://www.ihg.com/holidayinn/hotels/us/en/montevideo/mvduy/hoteldetail",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool suitable for children"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool that guests rate for water temperature and upkeep. Reviews also mention a pool area that suits children.",
+      "summary_es": "Piscina cubierta climatizada que los huéspedes valoran por la temperatura del agua y el mantenimiento. Las reseñas también mencionan que la zona es apta para niños.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Montevideo/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/uy/holiday-inn.html",
+        "https://www.ihg.com/holidayinn/hotels/us/en/montevideo/mvduy/hoteldetail"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Bahamas",
+      "stars": 3,
+      "area": "Carrasco",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Jacuzzi on rooftop terrace",
+          "Poolside bar",
+          "Children's pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Small rooftop pool with panoramic views and a jacuzzi on the terrace. Guests describe the water as cool.",
+      "summary_es": "Piscina pequeña en la azotea con vistas panorámicas y jacuzzi en la terraza. Los huéspedes describen el agua como fresca.",
+      "sources": [
+        "https://www.travelmyth.com/Montevideo/Hotels/rooftop_pool",
+        "https://www.hotelscombined.com/Hotel/Hotel_Bahamas.htm"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

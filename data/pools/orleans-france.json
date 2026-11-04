@@ -1,0 +1,76 @@
+{
+  "slug": "orleans-france",
+  "city": "Orléans",
+  "country": "France",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool with sauna and wellness area, in central Orléans.",
+  "bestReason_es": "Piscina cubierta climatizada con sauna y zona de bienestar, en el centro de Orléans.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Novotel Orléans Centre Gare",
+      "stars": 4,
+      "area": "Centre, near the station",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Wellness area"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool kept heated, plus a sauna and wellness area, in central Orléans.",
+      "summary_es": "Piscina cubierta climatizada, con sauna y zona de bienestar, en el centro de Orléans.",
+      "sources": [
+        "https://www.booking.com/fourstars/city/fr/orleans.en-gb.html",
+        "https://www.booking.com/city/fr/orleans.html",
+        "https://www.hotels-orleans.com/en/hotelservice-swimming-pool.html",
+        "https://all.accor.com/a/en/destination/city/hotels-orleans-v2936.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Novotel Orléans Chemins De Sologne Demeures De Campagne",
+      "stars": 4,
+      "area": "Orléans",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Leafy park setting",
+          "Tennis court on site"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool kept heated, in a wooded park near Orléans, with a tennis court on site.",
+      "summary_es": "Piscina exterior climatizada en un parque arbolado cerca de Orléans, con pista de tenis.",
+      "sources": [
+        "https://www.hotels-orleans.com/en/hotelservice-swimming-pool.html",
+        "https://all.accor.com/a/en/destination/city/hotels-orleans-v2936/4-stars.html",
+        "https://www.booking.com/fourstars/city/fr/orleans.en-gb.html",
+        "https://www.trivago.com/en-US/odr/hotels-orl%C3%A9ans-france?search=200-21887"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

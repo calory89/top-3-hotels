@@ -1,0 +1,108 @@
+{
+  "slug": "campeche-mexico",
+  "city": "Campeche",
+  "country": "Mexico",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Indoor and outdoor pools in a restored 17th-century mansion, with a poolside bar and spa.",
+  "bestReason_es": "Piscinas interior y exterior en una mansión del siglo XVII restaurada, con bar junto a la piscina y spa.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Holiday Inn Campeche by IHG",
+      "stars": 5,
+      "area": "Del Prado",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": 15,
+        "heated": false,
+        "hours": null,
+        "seasonal": "Year-round",
+        "extras": [
+          "Pool bar (Aqua Bar)",
+          "Views from the terrace"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool of about 15 by 5 metres and 1.2 metres deep, with views from the terrace. Guest reviews say the pool is not heated.",
+      "summary_es": "Piscina exterior de unos 15 por 5 metros y 1,2 metros de profundidad, con vistas desde la terraza. Según reseñas de huéspedes, no está climatizada.",
+      "sources": [
+        "https://www.booking.com/fivestars/city/mx/campeche.html",
+        "https://www.booking.com/region/mx/campeche.html",
+        "https://www.trivago.com/en-US/odr/hotels-campeche-mexico?search=200-31887",
+        "https://www.travelmyth.co.uk/Campeche/Hotels/pool-five_star",
+        "https://www.campechecom.com/en/5-stars/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hacienda Campeche",
+      "stars": 4,
+      "area": "Centro histórico",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Open all year",
+        "extras": [
+          "Poolside bar",
+          "Spa",
+          "Pool views from the restaurant"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor and outdoor pools in a restored 17th-century mansion, with a poolside bar and spa. Guests report that the outdoor pool water is not heated.",
+      "summary_es": "Piscinas interior y exterior en una mansión del siglo XVII restaurada, con bar junto a la piscina y spa. Según huéspedes, el agua de la piscina exterior no está climatizada.",
+      "sources": [
+        "https://hacienda-puerta-campeche.all-hotels.com/",
+        "https://www.hotels.com/ho221739/hacienda-campeche-campeche-mexico/",
+        "https://www.expedia.com/Campeche-Hotels-Hacienda-Campeche.h1093037.Hotel-Information",
+        "https://www.trivago.com/en-US/oar/hotel-hacienda-campeche?search=100-42666",
+        "https://haciendacampeche.com-hotel.com/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel CEO Group",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Children's pool",
+          "Breakfast on the terrace or by the pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor, outdoor and children's pools, with the pool area set in a leafy courtyard. Guest reviews mention maintenance issues.",
+      "summary_es": "Piscinas interior, exterior y para niños, con la zona de la piscina en un patio arbolado. Las reseñas de huéspedes mencionan problemas de mantenimiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Campeche/Hotels/pool-three_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

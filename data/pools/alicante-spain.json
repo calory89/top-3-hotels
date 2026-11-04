@@ -1,0 +1,107 @@
+{
+  "slug": "alicante-spain",
+  "city": "Alicante",
+  "country": "Spain",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated rooftop pool with city views, part of a free rooftop spa at a 5-star hotel.",
+  "bestReason_es": "Piscina climatizada en la azotea con vistas a la ciudad, incluida en un spa en la azotea gratuito para huéspedes de un hotel de 5 estrellas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hospes Amérigo, Alicante, a Member of Design Hotels",
+      "stars": 5,
+      "area": "Old town (Casco Antiguo)",
+      "bookingUrl": "https://www.booking.com/hotel/es/amerigo.html",
+      "website": "https://www.hospes.com/en/amerigo/",
+      "pool": {
+        "kind": [
+          "rooftop"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Sun lounge area",
+          "Views of Santa Bárbara Castle"
+        ],
+        "access": "Included in the rooftop spa, which Booking.com lists as free"
+      },
+      "summary_en": "Rooftop pool in the spa area, with a sauna and views over Santa Bárbara Castle. Travelmyth describes the pool as heated and reviewers mention the sun lounge area.",
+      "summary_es": "Piscina en la azotea, dentro de la zona de spa, con sauna y vistas al Castillo de Santa Bárbara. Según Travelmyth, la piscina está climatizada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Alicante/Hotels/pool-five_star",
+        "https://www.booking.com/fivestars/city/es/alicante-es.html",
+        "https://www.booking.com/hotel/es/amerigo.html",
+        "https://www.hospes.com/en/amerigo/",
+        "https://www.britishairways.com/en-us/destinations/hotel-information/Alicante/Hospes-Amerigo-Alicante/ES-ALC-5146570"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Port Alicante City & Beach",
+      "stars": 4,
+      "area": "San Juan beach area",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Children's pool",
+          "Sky bar beside the rooftop pool",
+          "Views from the rooftop pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated rooftop pool with views, next to the sky bar. The hotel also has a main pool and a children's pool.",
+      "summary_es": "Piscina climatizada en la azotea con vistas, junto al bar del cielo. El hotel también tiene una piscina principal y una piscina infantil.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Alicante/Hotels/pool-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Albahia Alicante",
+      "stars": 3,
+      "area": "Albufereta",
+      "bookingUrl": "https://www.booking.com/hotel/es/albahia.html",
+      "website": "https://www.barcelo.com/en-gb/hotel-albahia/",
+      "pool": {
+        "kind": [
+          "outdoor",
+          "lap"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Lap lanes"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor swimming pool with lap lanes, listed among the hotel's facilities. Pool details such as hours and heating are not published in the sources.",
+      "summary_es": "Piscina exterior con calles para nadar, incluida entre las instalaciones del hotel. Las fuentes no indican horarios ni si está climatizada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Alicante/Hotels/pool-three_star",
+        "https://albahia.alicanteshotel.com/en/",
+        "https://www.barcelo.com/en-gb/hotel-albahia/",
+        "https://www.hotelscombined.com/Hotel/Hotel_Albahia_Alicante.htm"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

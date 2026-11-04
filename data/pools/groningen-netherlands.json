@@ -1,0 +1,42 @@
+{
+  "slug": "groningen-netherlands",
+  "city": "Groningen",
+  "country": "Netherlands",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Heated indoor pool at a hotel beside Lake Hoornse, south of Groningen city centre.",
+  "bestReason_es": "Piscina cubierta climatizada en un hotel junto al lago Hoornse, al sur del centro de Groningen.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": null,
+    "standard": {
+      "hotel": "Flonk Hotel Groningen Zuid, BW Signature Collection",
+      "stars": 4,
+      "area": "Groningen Zuid",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool at a hotel beside Lake Hoornse. Reviewers describe the pool as clean and pleasant, though somewhat small.",
+      "summary_es": "Piscina cubierta climatizada en un hotel junto al lago Hoornse. Los huéspedes la describen como limpia y agradable, aunque algo pequeña.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Groningen/Hotels/pool-four_star",
+        "https://www.booking.com/pool/city/nl/groningen.html",
+        "https://www.booking.com/city/nl/groningen.nl.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

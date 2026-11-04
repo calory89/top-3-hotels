@@ -1,0 +1,80 @@
+{
+  "slug": "santander-spain",
+  "city": "Santander",
+  "country": "Spain",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Infinity pool with sea views over El Sardinero beach, open to hotel guests from 11:00 to 19:00.",
+  "bestReason_es": "Piscina infinity con vistas al mar sobre la playa de El Sardinero, abierta a los huéspedes de 11:00 a 19:00.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Rhin Garden",
+      "stars": 4,
+      "area": "El Sardinero",
+      "bookingUrl": "https://www.booking.com/hotel/es/rhin-garden.html",
+      "website": "https://rhingarden.com/",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Seasonal, months not published",
+        "extras": [
+          "Garden setting",
+          "Sun terrace"
+        ],
+        "access": "Adults-only hotel"
+      },
+      "summary_en": "Seasonal outdoor pool set among gardens at this adults-only hotel in El Sardinero.",
+      "summary_es": "Piscina exterior de temporada rodeada de jardines, en un hotel solo para adultos en El Sardinero.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Santander/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/es/rhin-garden.html",
+        "https://www.hotel.com.au/santander/hotel-rhin-garden.htm",
+        "https://rhingarden.santandershotel.com/en/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Hotel Chiqui",
+      "stars": 3,
+      "area": "El Sardinero",
+      "bookingUrl": null,
+      "website": "https://www.hotelchiqui.com/en/faqs/",
+      "pool": {
+        "kind": [
+          "infinity",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": false,
+        "hours": "11:00-19:00",
+        "seasonal": "June to September",
+        "extras": [
+          "Sun loungers",
+          "Pool bar",
+          "Saltwater pool",
+          "Free towels"
+        ],
+        "access": "Exclusive use of hotel guests"
+      },
+      "summary_en": "Infinity pool with sea views over El Sardinero beach, unheated and open to hotel guests from 11:00 to 19:00.",
+      "summary_es": "Piscina infinity con vistas al mar sobre la playa de El Sardinero, sin calefacción y abierta a los huéspedes de 11:00 a 19:00.",
+      "sources": [
+        "https://www.hotelchiqui.com/en/faqs/",
+        "https://chiqui.hotelsantander.net/en/",
+        "https://www.travelmyth.co.uk/Santander/Hotels/pool-three_star",
+        "https://us.trip.com/hotels/santander-hotel-detail-2145173/hotel-chiqui/",
+        "https://www.brittany-ferries.co.uk/holidays/details/2727048/hotel-chiqui"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

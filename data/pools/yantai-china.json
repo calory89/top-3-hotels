@@ -1,0 +1,105 @@
+{
+  "slug": "yantai-china",
+  "city": "Yantai",
+  "country": "China",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool at a 5-star hotel, with a spa, sauna and steam room, listed as open all year.",
+  "bestReason_es": "Piscina cubierta climatizada en un hotel de 5 estrellas, con spa, sauna y baño de vapor, y abierta todo el año.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Westin Yantai",
+      "stars": 5,
+      "area": "Economic and Technological Development Zone (238 Haibin Road)",
+      "bookingUrl": "https://www.booking.com/hotel/cn/the-westin-yantai.html",
+      "website": "https://www.marriott.com/en-us/hotels/yntwi-the-westin-yantai/overview/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa",
+          "Sauna",
+          "Steam room",
+          "Fitness center"
+        ],
+        "access": "Complimentary for guests"
+      },
+      "summary_en": "Heated indoor pool with a sea-view setting, next to a full-service spa. Guest reviews on Tripadvisor praise the swimming pool.",
+      "summary_es": "Piscina cubierta climatizada con vistas al mar, junto a un spa completo. Opiniones de huéspedes en Tripadvisor destacan la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Yantai/Hotels/pool-five_star",
+        "https://www.booking.com/hotel/cn/the-westin-yantai.html",
+        "https://www.marriott.com/en-us/hotels/yntwi-the-westin-yantai/overview/",
+        "https://www.tripadvisor.in/Hotel_Review-g641713-d26259374-Reviews-The_Westin_Yantai-Yantai_Shandong.html",
+        "https://www.hotels.com/ho3054797376/the-westin-yantai-dixcove-ghana/",
+        "https://the-westinhotel.allshandonghotels.com/en/"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hilton Yantai",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": "https://www.hilton.com/en/hotels/yntjrhi-hilton-yantai/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Children's pool",
+          "Spa",
+          "Fitness center"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool plus a separate children's pool, with a spa on site. Travelmyth rates it 4-star, while some booking sites list it as 5-star.",
+      "summary_es": "Piscina cubierta climatizada y piscina infantil independiente, con spa en el hotel. Travelmyth lo clasifica como 4 estrellas, mientras que algunos sitios de reservas lo muestran como 5 estrellas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Yantai/Hotels/pool-four_star",
+        "https://www.hilton.com/en/hotels/yntjrhi-hilton-yantai/",
+        "https://www.expedia.com/Yantai-Hotels-Hilton-Yantai.h18571829.Hotel-Information",
+        "https://www.kayak.com/Yantai-Hotels-Hilton-Yantai.3029833.ksp"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "General Blue Bay Resort Hotel",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Outdoor pool listed for this 3-star Yantai resort hotel. Hours, size and opening season have not been confirmed.",
+      "summary_es": "Piscina exterior registrada en este hotel-resort de 3 estrellas en Yantai. No se han confirmado horarios, tamaño ni temporada de apertura.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Yantai/Hotels/pool-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

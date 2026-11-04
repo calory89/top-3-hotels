@@ -1,0 +1,101 @@
+{
+  "slug": "kaunas-lithuania",
+  "city": "Kaunas",
+  "country": "Lithuania",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor pool with sauna and spa facilities at a central 4-star hotel.",
+  "bestReason_es": "Piscina cubierta con sauna y spa en un hotel céntrico de 4 estrellas.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Best Baltic Kaunas Hotel",
+      "stars": 4,
+      "area": "Centre, near Laisvės alėja and the Old Town",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Spa",
+          "Fitness centre"
+        ],
+        "access": null
+      },
+      "summary_en": "A 4-star hotel in central Kaunas with an indoor pool, sauna and spa facilities. Booking.com lists it among the city's hotels with a pool.",
+      "summary_es": "Hotel de 4 estrellas en el centro de Kaunas con piscina cubierta, sauna y spa. Booking.com lo incluye entre los hoteles de la ciudad con piscina.",
+      "sources": [
+        "https://www.kaunashotelsweb.com/en/type/hotels-12/",
+        "https://www.trivago.com/en-US/odr/hotels-kaunas-lithuania?search=200-65744",
+        "https://www.cozycozy.com/us/kaunas-hotels",
+        "https://www.booking.com/pool/city/lt/kaunas.en-gb.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Best Western Santakos Hotel",
+      "stars": 4,
+      "area": "Centre, steps from the Old Town",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna access",
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "A 4-star hotel near the Old Town with an indoor pool and sauna access. Listed with a hot tub and pool on Google Hotels.",
+      "summary_es": "Hotel de 4 estrellas cerca del Casco Antiguo con piscina cubierta y acceso a sauna. Figura con jacuzzi y piscina en Google Hotels.",
+      "sources": [
+        "https://www.trivago.com/en-US/odr/hotels-kaunas-lithuania?search=200-65744",
+        "https://www.google.com/travel/hotels/Kaunas%20Lithuania",
+        "https://www.tripadvisor.co.uk/Hotels-g274948-zfa3-Kaunas_Kaunas_County-Hotels.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Very Bad Hootel",
+      "stars": 3,
+      "area": "Zemaičių gatvė, Kaunas",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "A 3-star hotel in Kaunas with an indoor swimming pool. Listed among the city's hotels with a pool on Booking.com.",
+      "summary_es": "Hotel de 3 estrellas en Kaunas con piscina cubierta. Aparece entre los hoteles de la ciudad con piscina en Booking.com.",
+      "sources": [
+        "https://www.kaunashotelsweb.com/en/type/hotels-12/",
+        "https://www.booking.com/pool/city/lt/kaunas.en-gb.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}
