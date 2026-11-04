@@ -1,0 +1,114 @@
+{
+  "slug": "andorra-la-vella-andorra",
+  "city": "Andorra la Vella",
+  "country": "Andorra",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool plus an outdoor pool in a 5-star hotel with a poolside bar.",
+  "bestReason_es": "Piscina cubierta climatizada y piscina exterior en un hotel de 5 estrellas, con bar junto a la piscina.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Andorra Park Hotel",
+      "stars": 5,
+      "area": "City centre",
+      "bookingUrl": null,
+      "website": "https://andorraparkhotel.com/",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Outdoor pool seasonal",
+        "extras": [
+          "Poolside bar",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool and a seasonal outdoor pool, with a poolside bar and a spa.",
+      "summary_es": "Piscina cubierta climatizada y piscina exterior de temporada, con bar junto a la piscina y spa.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Andorra-la-Vella/Hotels/pool-five_star",
+        "https://www.booking.com/fivestars/city/ad/andorra-la-vella.html",
+        "https://andorraescapes.com/accommodation/hotels/andorra-park/",
+        "https://www.tripadvisor.com/Hotel_Review-g190392-d258692-Reviews-Andorra_Park_Hotel-Andorra_la_Vella_Andorra_la_Vella_Parish.html",
+        "https://en.planetofhotels.com/andorra/andorra-la-vella/andorra-park-hotel"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Mercure Andorra",
+      "stars": 4,
+      "area": "Andorra Shopping Area",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Jacuzzi",
+          "Turkish steam bath",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool with a jacuzzi, a Turkish steam bath and a sauna, part of the hotel spa.",
+      "summary_es": "Piscina cubierta climatizada con jacuzzi, baño turco y sauna, dentro del spa del hotel.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Andorra-la-Vella/Hotels/pool-four_star",
+        "https://mercure.andorra-la-vella-hotels.net/en/",
+        "https://www.travelocity.com/es/Andorra-La-Vella-Hoteles-Mercure-Andorra.h19554.Informacion-Hotel",
+        "https://www.tripadvisor.com/Hotel_Review-g190392-d206588-Reviews-Mercure_Andorra_Hotel-Andorra_la_Vella_Andorra_la_Vella_Parish.html",
+        "https://mercureandorra.hotelandorre.net/en/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Pyrénées",
+      "stars": 3,
+      "area": "Andorra Shopping Area",
+      "bookingUrl": "https://www.booking.com/hotel/ad/pyrenees.html",
+      "website": "https://pyrenees.andorralavellashotel.com/en/",
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "June to September",
+        "extras": [
+          "Panoramic mountain views",
+          "Pool lap lanes"
+        ],
+        "access": "Free for guests per Booking.com listing; adults only per one listing"
+      },
+      "summary_en": "Outdoor rooftop pool in the adjacent building, with mountain views, open during the season.",
+      "summary_es": "Piscina exterior en la azotea del edificio contiguo, con vistas a las montañas y abierta durante la temporada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Andorra-la-Vella/Hotels/pool-three_star",
+        "https://www.booking.com/hotel/ad/pyrenees.html",
+        "https://www.booking.com/city/ad/andorra-la-vella.html",
+        "https://www.travelated.com/andorra/andorra-la-vella-city/hotel-pyrenees",
+        "https://pyrenees.andorralavellashotel.com/en/",
+        "https://pyrenees.hotelandorre.net/en/",
+        "https://www.trip.com/hotels/andorra-la-vella-hotel-detail-3106182/hotel-pyrnes/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

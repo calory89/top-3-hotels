@@ -1,0 +1,80 @@
+{
+  "slug": "london",
+  "city": "London",
+  "country": "United Kingdom",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated infinity Sky Pool on the upper floors of The Shard, with panoramic city views, free for hotel guests with a booking slot.",
+  "bestReason_es": "Sky Pool infinita y climatizada en las plantas altas de The Shard, con vistas panorámicas de la ciudad, gratuita para huéspedes con reserva de turno.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Shangri-La The Shard, London",
+      "stars": 5,
+      "area": "Southwark",
+      "bookingUrl": "https://www.booking.com/hotel/gb/shangri-la-at-the-shard-london.html",
+      "website": "https://www.shangri-la.com/london/shangrila/",
+      "pool": {
+        "kind": [
+          "infinity"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sky Sauna",
+          "Pool attached to restaurant and bar"
+        ],
+        "access": "Booking slot required, free for hotel guests"
+      },
+      "summary_en": "Heated infinity Sky Pool 52 floors above London, with panoramic city views. Guests must book a slot, which is free for hotel guests.",
+      "summary_es": "Sky Pool infinita y climatizada a 52 plantas sobre Londres, con vistas panorámicas de la ciudad. Hay que reservar turno, que es gratuito para huéspedes del hotel.",
+      "sources": [
+        "https://www.travelmyth.co.uk/London/Hotels/pool",
+        "https://www.travelmyth.co.uk/London/Hotels/pool-five_star",
+        "https://www.shangri-la.com/london/shangrila/",
+        "https://shangri-la-at-the-shard.hotels-of-london.com/en/",
+        "https://www.booking.com/hotel/gb/shangri-la-at-the-shard-london.html"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Leonardo Royal London Tower Bridge",
+      "stars": 4,
+      "area": "Tower Hamlets",
+      "bookingUrl": "https://www.booking.com/hotel/gb/leonardo-royal-london-tower-bridge-uk.html",
+      "website": "https://www.leonardo-hotels.com/london/leonardo-royal-hotel-london-tower-bridge",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": 25,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool lap lanes",
+          "Sauna",
+          "Steam room",
+          "Jacuzzi"
+        ],
+        "access": null
+      },
+      "summary_en": "25-metre heated indoor pool with lap lanes, next to a sauna, steam room and jacuzzi. Some guests find the pool chilly.",
+      "summary_es": "Piscina cubierta climatizada de 25 metros con calles para nadar, junto a sauna, baño de vapor y jacuzzi. Algunos huéspedes la encuentran fría.",
+      "sources": [
+        "https://www.travelmyth.co.uk/London/Hotels/pool",
+        "https://www.travelmyth.co.uk/London/Hotels/pool-four_star",
+        "https://uk.hotels.com/ho379048/leonardo-royal-london-tower-bridge-london-united-kingdom/",
+        "https://www.leonardo-hotels.com/london/leonardo-royal-hotel-london-tower-bridge",
+        "https://www.booking.com/hotel/gb/leonardo-royal-london-tower-bridge-uk.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

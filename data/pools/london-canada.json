@@ -1,0 +1,111 @@
+{
+  "slug": "london-canada",
+  "city": "London",
+  "country": "Canada",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor/outdoor pool open year-round, with cabanas and an underwater sound system.",
+  "bestReason_es": "Piscina interior y exterior abierta todo el año, con cabañas y sistema de sonido subacuático.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hard Rock Hotel London Ontario",
+      "stars": 4,
+      "area": "Old East Village",
+      "bookingUrl": "https://www.booking.com/hotel/ca/hard-rock-london-ontario.html",
+      "website": "https://hotel.hardrock.com/london-ontario/",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Cabana seating",
+          "Poolside cocktails",
+          "Underwater sound system",
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor/outdoor pool that operates year-round, with an underwater sound system and cabana seating. Poolside cocktails and food are served beside it.",
+      "summary_es": "Piscina interior y exterior que funciona todo el año, con sistema de sonido subacuático y zona de cabañas. Junto a ella se sirven cócteles y tapas.",
+      "sources": [
+        "https://www.booking.com/fourstars/city/ca/london.html",
+        "https://www.hardrock.com/blog/hard-rock-hotel-london-ontario-officially-opens-its-doors-today-canadas-first-hard-rock-hotel-takes-centre-stage-at-100-kellogg-lane-as-locally-owned-property-celebrates-its-opening-day-and-welcome",
+        "https://www.londontourism.ca/hard-rock-hotel-london-ontario",
+        "https://www.ca.kayak.com/London-Hotels.5341.hotel.ksp",
+        "https://www.hotelscombined.com/Place/London-4-Star-Hotels.4sr.5341.ksp",
+        "https://hotel.hardrock.com/london-ontario/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Delta Hotels by Marriott London Armouries",
+      "stars": 4,
+      "area": "Downtown",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Hot tub",
+          "Splash pool for children",
+          "Fitness centre"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool in a historic 1905 armoury building, open all year. A sauna and a hot tub are nearby.",
+      "summary_es": "Piscina interior climatizada en un antiguo arsenal de 1905, abierta todo el año. Cerca hay sauna y jacuzzi.",
+      "sources": [
+        "https://us.trip.com/hotels/london-1-hotel-detail-2545063/delta-hotels-by-marriott-london-armouries/",
+        "https://delta-hotels-london-armouries.h-rez.com/",
+        "https://delta-armouries.ontariocahotel.com/en/",
+        "https://www.google.com/travel/hotels/entity/CgsIgp_S5NWn3v-6ARAB",
+        "https://www.hotels.com/ho105443/delta-hotels-by-marriott-london-armouries-london-and-vicinity-canada/",
+        "https://www.trivago.ca/en-CA/oar/delta-hotels-london-armouries?search=100-43552"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Four Points by Sheraton London",
+      "stars": 3,
+      "area": "Westminster",
+      "bookingUrl": "https://www.booking.com/hotel/ca/four-points-london.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Indoor swimming pool at a hotel on Wellington Road South, with free Wi-Fi and an on-site restaurant.",
+      "summary_es": "Piscina cubierta en un hotel de Wellington Road South, con Wi-Fi gratuito y restaurante en el propio hotel.",
+      "sources": [
+        "https://www.booking.com/fourstars/city/ca/london.html",
+        "https://www.hotelscombined.com/Place/London-4-Star-Hotels.4sr.5341.ksp",
+        "https://www.ontariocahotel.com/en/london-hotels-2008/4-stars/"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

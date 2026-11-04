@@ -1,0 +1,112 @@
+{
+  "slug": "barcelona",
+  "city": "Barcelona",
+  "country": "Spain",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool plus a rooftop skybar pool with city views.",
+  "bestReason_es": "Piscina cubierta climatizada y piscina en la azotea del skybar con vistas a la ciudad.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The One Barcelona GL",
+      "stars": 5,
+      "area": "Eixample",
+      "bookingUrl": "https://www.booking.com/hotel/es/the-one-barcelona.html",
+      "website": "https://www.hotelstheone.com/en/barcelona-hotels/the-one-barcelona",
+      "pool": {
+        "kind": [
+          "rooftop",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Rooftop pool listed as seasonal on Hotels.com",
+        "extras": [
+          "Jacuzzi on the terrace",
+          "Pool bar",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop skybar pool with city views, plus a heated indoor pool in the spa. Some guests find the pool small, and the rooftop pool has limited opening hours.",
+      "summary_es": "Piscina en el skybar de la azotea con vistas a la ciudad, y piscina cubierta climatizada en el spa. Algunos huéspedes la ven pequeña y la azotea tiene horario limitado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Barcelona/Hotels/pool",
+        "https://www.booking.com/hotel/es/the-one-barcelona.html",
+        "https://www.hotelstheone.com/en/barcelona-hotels/the-one-barcelona",
+        "https://www.hotels.com/ho664555/the-one-barcelona-gl-barcelona-spain/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "H10 Marina Barcelona",
+      "stars": 4,
+      "area": "Vila Olímpica",
+      "bookingUrl": "https://www.booking.com/hotel/es/marinabarcelona.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Bar at the rooftop pool",
+          "Sun terrace",
+          "Sauna"
+        ],
+        "access": "Some guests report an extra charge for pool access"
+      },
+      "summary_en": "Rooftop pool with sea and city views, plus a heated indoor pool in the spa. The outdoor pool is not heated.",
+      "summary_es": "Piscina en la azotea con vistas al mar y a la ciudad, y piscina cubierta climatizada en el spa. La piscina exterior no está climatizada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Barcelona/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Barcelona/Hotels/pool",
+        "https://www.booking.com/hotel/es/marinabarcelona.html",
+        "https://www.hotelsbarcelonaes.com/en/property/h10-marina-barcelona.html",
+        "https://www.timeout.com/barcelona/hotels/h10-marina-barcelona",
+        "https://h10-marina-barcelona.hotelbcn-barcelona.com/en/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Andante Drassanes",
+      "stars": 3,
+      "area": "Ciutat Vella (El Raval)",
+      "bookingUrl": null,
+      "website": "https://andantehotel.com/en/hotel-drassanes/",
+      "pool": {
+        "kind": [
+          "rooftop"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sun loungers"
+        ],
+        "access": null
+      },
+      "summary_en": "Small rooftop pool with panoramic city views. Guests mention the view more than the size of the pool.",
+      "summary_es": "Piscina pequeña en la azotea con vistas panorámicas de la ciudad. Los huéspedes destacan más la vista que el tamaño de la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Barcelona/Hotels/pool-three_star",
+        "https://andantehotel.com/en/hotel-drassanes/habitacion-twin-con-vistas/",
+        "https://www.tripadvisor.com/Hotel_Review-g187497-d2545026-Reviews-Andante_Drassanes-Barcelona_Catalonia.html",
+        "https://andante-hotel-barcelona.h-rez.com/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

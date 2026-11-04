@@ -1,0 +1,106 @@
+{
+  "slug": "paris",
+  "city": "Paris",
+  "country": "France",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor rooftop pool on the top floor with views of Montmartre and the Eiffel Tower, reserved for hotel guests.",
+  "bestReason_es": "Piscina cubierta en la azotea, con vistas a Montmartre y la Torre Eiffel, reservada a los huéspedes del hotel.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Le Bristol Paris, Oetker Hotels",
+      "stars": 5,
+      "area": "8th arrondissement (Faubourg Saint-Honoré)",
+      "bookingUrl": "https://www.booking.com/hotel/fr/le-bristol-paris.html",
+      "website": "https://www.oetkerhotels.com/hotels/le-bristol-paris/",
+      "pool": {
+        "kind": [
+          "rooftop",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": "06:30-22:30",
+        "seasonal": null,
+        "extras": [
+          "Sun terrace with views",
+          "Sauna",
+          "Steam room"
+        ],
+        "access": "Reserved for hotel guests"
+      },
+      "summary_en": "A sixth-floor indoor pool on the rooftop, looking over Montmartre and the Eiffel Tower. It is open daily and only available to hotel guests.",
+      "summary_es": "Piscina cubierta en la sexta planta, con vistas a Montmartre y la Torre Eiffel. Abre todos los días y solo está disponible para los huéspedes del hotel.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Paris/Hotels/pool-five_star",
+        "https://www.oetkerhotels.com/hotels/le-bristol-paris/wellness/",
+        "https://www.oetkerhotels.com/hotels/le-bristol-paris/",
+        "https://www.booking.com/hotel/fr/le-bristol-paris.html",
+        "https://www.oyster.com/paris/hotels/le-bristol-paris/"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Novotel Paris Gare De Lyon",
+      "stars": 4,
+      "area": "12th arrondissement (Gare de Lyon)",
+      "bookingUrl": "https://www.booking.com/hotel/fr/novotel-gare-de-lyon.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "A heated indoor pool that is open seven days a week. The hotel stands opposite Gare de Lyon station.",
+      "summary_es": "Piscina cubierta climatizada, abierta siete días a la semana. El hotel se encuentra frente a la estación de Gare de Lyon.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Paris/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/fr/novotel-gare-de-lyon.html",
+        "https://sg.hotels.com/ho143802/novotel-paris-gare-de-lyon-paris-france/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Maison Gaité",
+      "stars": 3,
+      "area": "14th arrondissement (Montparnasse)",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "plunge"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "10:00-22:00",
+        "seasonal": "Open year-round",
+        "extras": [
+          "Sun loungers"
+        ],
+        "access": null
+      },
+      "summary_en": "A heated indoor pool open all year, with a small plunge pool and sun loungers. Guests have reported that the star rating is questioned for this hotel.",
+      "summary_es": "Piscina cubierta climatizada abierta todo el año, con una pequeña piscina de inmersión y tumbonas. Algunos huéspedes cuestionan la categoría de tres estrellas del hotel.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Paris/Hotels/pool-three_star",
+        "https://www.sleephotelsparis.com/maison-gaite-473659-en",
+        "https://www.top-paris-hotels.com/en/property/de-la-gaite.html",
+        "https://el.hotels.com/ho383773",
+        "https://www.trip.com/hotels/paris-hotel-detail-714589/htel-de-la-gat/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

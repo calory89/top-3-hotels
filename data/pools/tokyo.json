@@ -1,0 +1,113 @@
+{
+  "slug": "tokyo",
+  "city": "Tokyo",
+  "country": "Japan",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated 20-metre indoor pool with a jacuzzi and views toward the Imperial Palace Gardens, open all year.",
+  "bestReason_es": "Piscina cubierta climatizada de 20 metros con jacuzzi y vistas a los Jardines del Palacio Imperial, abierta todo el año.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Peninsula Tokyo",
+      "stars": 5,
+      "area": "Marunouchi / Yurakucho, Chiyoda",
+      "bookingUrl": "https://www.booking.com/hotel/jp/the-peninsula-tokyo.html",
+      "website": "https://www.peninsula.com/en/tokyo",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": 20,
+        "heated": true,
+        "hours": "Dawn until late at night",
+        "seasonal": "Open all year",
+        "extras": [
+          "Jacuzzi",
+          "Adjoining vitality pool with balcony",
+          "Sauna",
+          "Children over 4 allowed"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "A 20-metre heated indoor pool with a jacuzzi and an adjoining vitality pool overlooking the Imperial Palace Gardens. The pool is reported as free to use for hotel guests.",
+      "summary_es": "Piscina cubierta climatizada de 20 metros, con jacuzzi y una piscina de bienestar contigua con vistas a los Jardines del Palacio Imperial. Según los huéspedes, su uso es gratuito para quienes se alojan en el hotel.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Tokyo/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Tokyo/Hotels/pool",
+        "https://www.peninsula.com/en/tokyo/wellness/pool",
+        "https://www.peninsula.com/en/tokyo/wellness/fitness-centre",
+        "https://tokyoluxuryhotels.net/the-peninsula-tokyo-hotel/",
+        "https://www.booking.com/hotel/jp/the-peninsula-tokyo.html"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel East 21 Tokyo",
+      "stars": 4,
+      "area": "Toyo, Koto",
+      "bookingUrl": "https://www.booking.com/hotel/jp/east-21-tokyo.html",
+      "website": "https://www.hotel-east21.co.jp/",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Outdoor pool is seasonal; indoor pool listed as a main amenity",
+        "extras": [
+          "Sauna",
+          "Large outdoor pool",
+          "Pool views from the garden cafe area"
+        ],
+        "access": "Paid pool access with restricted hours, according to guest reviews"
+      },
+      "summary_en": "An indoor pool and a large seasonal outdoor pool. Guest reviews mention high access fees and limited opening hours.",
+      "summary_es": "Piscina cubierta y una gran piscina exterior de temporada. Las opiniones de los huéspedes señalan tarifas de acceso elevadas y horarios limitados.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Tokyo/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Tokyo/Hotels/pool",
+        "https://uk.hotels.com/ho470482/hotel-east-21-tokyo-tokyo-japan/",
+        "https://www.booking.com/hotel/jp/east-21-tokyo.html",
+        "https://www.google.com/travel/hotels/entity/CgoIsYTH4KmG-Z04EAE"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "APA Hotel & Resort Ryogoku Ekimae Tower",
+      "stars": 3,
+      "area": "Ryogoku, Sumida",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Mid-July to mid-September",
+        "extras": [
+          "City views",
+          "Hot spring spa in the same complex"
+        ],
+        "access": "Extra hourly fee, around 1,500 yen on weekdays and up to 2,000 yen on weekends, booking in advance"
+      },
+      "summary_en": "A rooftop outdoor pool on the 31st floor with city views, open seasonally. Access is charged per hour.",
+      "summary_es": "Piscina exterior en la azotea, en la planta 31, con vistas a la ciudad y abierta por temporada. El acceso se cobra por hora.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Tokyo/Hotels/pool-three_star",
+        "https://www.trivago.com/en-US/oar/apa-hotel-resort-ryogoku-ekimae-tower-tokyo?search=100-16915542",
+        "https://www.tripadvisor.com/Hotel_Review-g1066459-d17740523-Reviews-APA_Hotel_Resort_Ryogoku_Ekimae_Tower-Sumida_Tokyo_Tokyo_Prefecture_Kanto.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "slug": "tirana-albania",
+  "city": "Tirana",
+  "country": "Albania",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated pool with sauna, steam room and whirlpool, praised by guests and usable all year.",
+  "bestReason_es": "Piscina cubierta climatizada con sauna, baño de vapor y jacuzzi, muy valorada por los huéspedes y disponible todo el año.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Xheko Imperial Luxury Hotel & SPA",
+      "stars": 5,
+      "area": "Blloku",
+      "bookingUrl": "https://www.booking.com/hotel/al/xheko-imperial.html",
+      "website": "https://xhekoimperialspa.tiranehotel.com/en/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Steam room",
+          "Whirlpool",
+          "Full-service spa"
+        ],
+        "access": "Included in the room rate for guests"
+      },
+      "summary_en": "Indoor heated pool with sauna, steam room and whirlpool on site. Guest reviews describe the pool and spa as a highlight.",
+      "summary_es": "Piscina cubierta climatizada con sauna, baño de vapor y jacuzzi en el hotel. Las opiniones de los huéspedes destacan la piscina y el spa.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Tirana/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Tirana/Hotels/Xheko-Imperial-Luxury-Hotel-SPA_tmid180941",
+        "https://www.travelmyth.co.uk/Tirana/Hotels/pool",
+        "https://www.booking.com/hotel/al/xheko-imperial.html",
+        "https://www.hotels.com/ho1340114944/xheko-imperial-hotel-tirana-albania/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Te Stela Resort & SPA",
+      "stars": 4,
+      "area": "Kashar (Autostrada Tirana-Durrës)",
+      "bookingUrl": "https://www.booking.com/hotel/al/te-stela-resort.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "Outdoor pool closes at 18:00; indoor pool reported open until 23:00",
+        "seasonal": null,
+        "extras": [
+          "Lap lanes",
+          "Children's pool",
+          "Pool bar"
+        ],
+        "access": "Guests get a 20% discount on the indoor pool"
+      },
+      "summary_en": "Two pools, one indoor and heated, plus an outdoor pool with lap lanes and a children's pool. Guest reviews describe the pools as spacious and clean.",
+      "summary_es": "Dos piscinas, una cubierta y climatizada y otra exterior, con calles para nadar y piscina infantil. Las opiniones describen las piscinas como amplias y limpias.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Tirana/Hotels/pool-four_star",
+        "https://www.hotels-al.com/en/h/resorttestelaspa.html",
+        "https://uk.hotels.com/ho562679/te-stela-resort-tirana-albania/",
+        "https://www.booking.com/hotel/al/te-stela-resort.html",
+        "https://uk.trip.com/hotels/tirana-hotel-detail-7860323/te-stela-resort/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Ferrari Hotel",
+      "stars": 3,
+      "area": "Near Skanderbeg Square",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor and outdoor pools listed for this 3-star hotel, along with a sauna. No hours or access rules were found in the sources.",
+      "summary_es": "Piscinas cubierta y exterior en este hotel de 3 estrellas, además de sauna. Las fuentes no indican horarios ni condiciones de acceso.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Tirana/Hotels/pool-three_star",
+        "https://www.hotels.com/ho695394688/hotel-ferrari-tirana-albania/",
+        "https://www.travelocity.com/Tirana-Hotels-Ferrari-Hotel.h6042340.Hotel-Information",
+        "https://ferrari.hotels-albania.net/en/"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "slug": "rome",
+  "city": "Rome",
+  "country": "Italy",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor and outdoor pools in a large hilltop garden, with a pool bar and a children's pool.",
+  "bestReason_es": "Piscinas interior y exterior en un amplio jardín en una colina, con bar de piscina y piscina infantil.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Rome Cavalieri, A Waldorf Astoria Hotel",
+      "stars": 5,
+      "area": "Monte Mario",
+      "bookingUrl": "https://www.booking.com/hotel/it/rome-cavalieri-hilton.html",
+      "website": "https://romecavalieri.com/",
+      "pool": {
+        "kind": [
+          "outdoor",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool bar",
+          "Children's pool",
+          "Water slide",
+          "Sun loungers"
+        ],
+        "access": "Indoor pool carries a fee, according to guest reviews"
+      },
+      "summary_en": "The hotel has three pools in total, including a heated indoor pool, a children's pool and a water slide. Guest reviews say the indoor pool costs extra to use.",
+      "summary_es": "El hotel tiene tres piscinas en total, entre ellas una piscina cubierta climatizada, una piscina infantil y un tobogán. Según las opiniones de los huéspedes, la piscina cubierta tiene un coste adicional.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Rome/Hotels/pool",
+        "https://www.travelmyth.co.uk/Rome/Hotels/pool-five_star",
+        "https://www.booking.com/hotel/it/rome-cavalieri-hilton.html",
+        "https://sg.hotels.com/ho113127/rome-cavalieri-a-waldorf-astoria-hotel-rome-italy",
+        "https://romecavalieri.com/contact-general-information/"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "A.Roma Lifestyle Hotel",
+      "stars": 4,
+      "area": "Gianicolense",
+      "bookingUrl": "https://www.booking.com/hotel/it/aroma-lifestyle.html",
+      "website": "https://hotel-aroma.com/",
+      "pool": {
+        "kind": [
+          "outdoor",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Outdoor pool used in summer",
+        "extras": [
+          "Spa"
+        ],
+        "access": "Outdoor summer pool is free, according to the Booking.com listing"
+      },
+      "summary_en": "The hotel has an indoor pool and an outdoor pool, with the outdoor pool used in summer. Guest reviews note that the indoor pool temperature is comfortable.",
+      "summary_es": "El hotel cuenta con una piscina cubierta y otra exterior, y la exterior se usa en verano. Las opiniones de los huéspedes destacan que la temperatura de la piscina cubierta es agradable.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Rome/Hotels/pool",
+        "https://www.travelmyth.co.uk/Rome/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/it/aroma-lifestyle.html",
+        "https://uk.hotels.com/ho516214/a-roma-lifestyle-hotel-rome-italy/",
+        "https://maps.apple.com/place?auid=13550802197254824192&lsp=9902"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Palm Gallery Hotel",
+      "stars": 3,
+      "area": "Trieste",
+      "bookingUrl": "https://www.booking.com/hotel/it/palm-gallery.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Seasonal",
+        "extras": [
+          "Garden",
+          "Bar"
+        ],
+        "access": null
+      },
+      "summary_en": "Seasonal outdoor pool set among greenery in a quiet residential area. Guest reviews describe it as clean and relaxing.",
+      "summary_es": "Piscina exterior de temporada rodeada de vegetación en una zona residencial tranquila. Los huéspedes la describen como limpia y relajante.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Rome/Hotels/pool-three_star",
+        "https://www.booking.com/hotel/it/palm-gallery.html",
+        "https://au.hotels.com/ho3417382816/",
+        "https://www.tripadvisor.com/Hotel_Review-g187791-d1739663-Reviews-Palm_Gallery_Hotel-Rome_Lazio.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}
