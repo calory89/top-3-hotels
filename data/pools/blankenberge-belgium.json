@@ -1,0 +1,104 @@
+{
+  "slug": "blankenberge-belgium",
+  "city": "Blankenberge",
+  "country": "Belgium",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Indoor heated pool with a jacuzzi, sauna and steam room in a beachfront hotel.",
+  "bestReason_es": "Piscina cubierta climatizada con jacuzzi, sauna y baño de vapor en un hotel en primera línea de playa.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Aazaert by WP Hotels",
+      "stars": 4,
+      "area": "Centre",
+      "bookingUrl": "https://www.booking.com/hotel/be/aazaert.html",
+      "website": "https://aazaertbyhotels.hotelblankenberge.com/nl/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa",
+          "Sauna",
+          "Steam room"
+        ],
+        "access": "Free access to the indoor pool"
+      },
+      "summary_en": "Heated indoor pool with spa, sauna and steam room. The hotel offers free access to the pool and fitness area.",
+      "summary_es": "Piscina cubierta climatizada con spa, sauna y baño de vapor. El hotel ofrece acceso gratuito a la piscina y al gimnasio.",
+      "sources": [
+        "https://www.booking.com/hotel/be/aazaert.html",
+        "https://blankenberge.com/en/hotel/1339/hotel-aazaert.html",
+        "https://www.hotels.com/ho370711/hotel-aazaert-blankenberge-belgium",
+        "https://www.tripadvisor.com/Hotel_Review-g230016-d611280-Reviews-Hotel_Aazaert-Blankenberge_West_Flanders_Province.html",
+        "https://in.trip.com/hotels/star4/city/be/blankenberge.html",
+        "https://ar.trivago.com/en-145/odr/hotels-blankenberge-belgium?search=200-25164"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Beach Palace by CW Hotel Collection",
+      "stars": 4,
+      "area": "Beachfront",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Jacuzzi",
+          "Sauna",
+          "Steam room"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool in the spa area, next to a jacuzzi, sauna and steam room. Reviews describe the pool and spa as in good condition.",
+      "summary_es": "Piscina cubierta climatizada en la zona de spa, junto a un jacuzzi, sauna y baño de vapor. Las reseñas describen la piscina y el spa en buen estado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Blankenberge/Hotels/pool-five_star",
+        "https://us.trip.com/hotels/blankenberge-hotels-list-37517/",
+        "https://in.trip.com/hotels/star4/city/be/blankenberge.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "ibis budget Blankenberge",
+      "stars": 2,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Heated rooftop swimming pool at a 2-star budget hotel.",
+      "summary_es": "Piscina en la azotea climatizada en un hotel económico de 2 estrellas.",
+      "sources": [
+        "https://ar.trivago.com/en-145/odr/hotels-blankenberge-belgium?search=200-25164",
+        "https://us.trip.com/hotels/blankenberge-hotels-list-37517/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

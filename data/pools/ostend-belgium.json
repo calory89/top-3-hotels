@@ -1,0 +1,98 @@
+{
+  "slug": "ostend-belgium",
+  "city": "Ostend",
+  "country": "Belgium",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Indoor pool of 110 m² with a spa bath, beside the beach, free for guests.",
+  "bestReason_es": "Piscina cubierta de 110 m² con bañera de hidromasaje, junto a la playa, gratuita para los huéspedes.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Sable d'O -Vlak aan de zee-",
+      "stars": 5,
+      "area": "Emiel De Smitlaan, Ostend",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": null,
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Small swimming pool at a 5-star bed and breakfast on the coast. Pool type, heating and opening hours are not confirmed.",
+      "summary_es": "Piscina pequeña en un bed and breakfast de 5 estrellas en la costa. El tipo de piscina, la climatización y el horario no están confirmados.",
+      "sources": [
+        "https://www.belgiancoast.net/en/ostend-hotels-30449/5-stars/",
+        "https://www.travelmyth.com/Oostende/Hotels/five_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "C-Hotels Andromeda",
+      "stars": 4,
+      "area": "Beachfront, Ostend",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa bath"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Indoor pool of 110 m² with a spa bath, on the beachfront of Ostend. Guests can use it at no charge.",
+      "summary_es": "Piscina cubierta de 110 m² con bañera de hidromasaje, en el frente marítimo de Ostende. Los huéspedes la usan sin coste.",
+      "sources": [
+        "https://luxuryhotel.guide/ostend/",
+        "https://www.budgetyourtrip.com/hotels/belgium/ostend-p29417-t_onenight",
+        "https://www.tripadvisor.com/HotelsList-Ostend-Hotels-Motels-Indoor-Pool-zfp15644262.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel & Wellness Royal Astrid",
+      "stars": 3,
+      "area": "Wellingtonstraat, Ostend",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Jacuzzi",
+          "Sauna",
+          "Kids pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool with a jacuzzi and sauna in a 3-star hotel near the centre. Guests describe the pool as small.",
+      "summary_es": "Piscina cubierta climatizada, con jacuzzi y sauna, en un hotel de 3 estrellas cerca del centro. Los huéspedes la describen como pequeña.",
+      "sources": [
+        "https://www.tripadvisor.co.uk/Hotel_Review-g188672-d584550-Reviews-Hotel_Wellness_Royal_Astrid-Ostend_West_Flanders_Province.html",
+        "https://www.kayak.co.uk/Ostend-Hotels-Hotel-Royal-Astrid.305532.ksp",
+        "https://www.travelmyth.co.uk/Ostend/Hotels/pool-three_star",
+        "https://www.tripadvisor.co.uk/Hotel_Feature-g188672-d584550-zft6217-Hotel_Wellness_Royal_Astrid.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

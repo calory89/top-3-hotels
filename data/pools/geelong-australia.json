@@ -1,0 +1,82 @@
+{
+  "slug": "geelong-australia",
+  "city": "Geelong",
+  "country": "Australia",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Heated outdoor pool and spa in a botanic garden setting, open year-round, with guest reviews that mention its warmth and cleanliness.",
+  "bestReason_es": "Piscina exterior climatizada y spa en un entorno de jardín botánico, abiertos todo el año, con reseñas que destacan su calidez y limpieza.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": null,
+    "standard": {
+      "hotel": "Eden Oak Geelong",
+      "stars": 4,
+      "area": "East Geelong",
+      "bookingUrl": null,
+      "website": "https://edenoak.com.au/",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Year-round",
+        "extras": [
+          "Spa",
+          "Sun loungers",
+          "Shallow end",
+          "Garden area"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated outdoor pool and spa on the grounds of a 4-star hotel beside the Geelong Botanic Gardens. Guests often describe the pool as clean and spacious, though some would like better upkeep.",
+      "summary_es": "Piscina exterior climatizada y spa en los jardines de un hotel de 4 estrellas junto a los Jardines Botánicos de Geelong. Los huéspedes suelen describirla como limpia y amplia, aunque algunos piden un mejor mantenimiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Geelong/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Geelong/Hotels/pool-five_star",
+        "https://edenoak.com.au/",
+        "https://www.geelonghotels.com/eden-oak.en.html",
+        "https://www.geelongaccommodation.org/hotel-eden-oak.en.html",
+        "https://www.trivago.com.au/en-AU/oar/hotel-eden-oak-geelong?search=100-2941430",
+        "https://edenoakgeelong.cityhotel.org/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Admiralty Inn",
+      "stars": 3,
+      "area": "Central Geelong",
+      "bookingUrl": "https://www.booking.com/hotel/au/admiralty-inn.html",
+      "website": "https://admiraltyinn.com.au/",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Outdoor seasonal pool",
+        "extras": [
+          "Poolside breakfast room"
+        ],
+        "access": null
+      },
+      "summary_en": "Saltwater outdoor pool at a 3-star motel in central Geelong, listed as seasonal. Reviews are mixed, with some guests calling it nice and others reporting it looked green.",
+      "summary_es": "Piscina exterior de agua salada en un motel de 3 estrellas en el centro de Geelong, con uso de temporada. Las opiniones son variadas: algunos huéspedes la encuentran agradable y otros la vieron verdosa.",
+      "sources": [
+        "https://www.booking.com/hotel/au/admiralty-inn.html",
+        "https://www.hotel.com.au/geelong/admiralty-inn.htm",
+        "https://bookonline.com/hotel/admiralty-inn-geelong",
+        "https://admiraltyinn.com.au/",
+        "https://www.travelmyth.co.uk/Geelong/Hotels/pool-three_star",
+        "https://maps.apple.com/place?place-id=I80007B8EEB985DDB"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

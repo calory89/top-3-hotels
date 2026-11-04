@@ -1,0 +1,102 @@
+{
+  "slug": "curitiba-brazil",
+  "city": "Curitiba",
+  "country": "Brazil",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated pool with a kids' pool, sauna and spa, the most pool extras of the three picks.",
+  "bestReason_es": "Piscina cubierta climatizada con piscina infantil, sauna y spa, la que más servicios de piscina ofrece de las tres opciones.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Bourbon Hotel & Suites Curitiba",
+      "stars": 5,
+      "area": "Centro",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Kids pool",
+          "Sauna",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool with a kids' pool, sauna and spa access. Some guests report the water was not always warm enough.",
+      "summary_es": "Piscina cubierta climatizada con piscina infantil, sauna y acceso al spa. Algunos huéspedes indican que el agua no siempre estaba lo suficientemente caliente.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Curitiba/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Curitiba/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Pestana Curitiba",
+      "stars": 4,
+      "area": "Batel",
+      "bookingUrl": "https://www.booking.com/hotel/br/pestana-curitiba-curitiba.html",
+      "website": "https://www.pestana.com/en/hotel/pestana-curitiba",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool with sauna, in the Batel district. Some guest reviews mention heating problems.",
+      "summary_es": "Piscina cubierta climatizada con sauna, en el barrio de Batel. Algunas reseñas mencionan problemas con la calefacción del agua.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Curitiba/Hotels/pool-four_star",
+        "https://www.pestana.com/en/hotel/pestana-curitiba/facilities",
+        "https://www.booking.com/hotel/br/pestana-curitiba-curitiba.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Nacional Inn Curitiba Estação Shopping",
+      "stars": 3,
+      "area": "Centro",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "City views"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop pool with city views. Guest reviews say it needs better maintenance and bar service.",
+      "summary_es": "Piscina en la azotea con vistas a la ciudad. Según reseñas de huéspedes, necesita mejor mantenimiento y servicio de bar.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Curitiba/Hotels/pool-three_star",
+        "https://en.planetofhotels.com/brazil/curitiba/hotel-nacional-inn-curitiba",
+        "https://www.booking.com/landmark/br/estacao-shopping-mall.pt-br.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

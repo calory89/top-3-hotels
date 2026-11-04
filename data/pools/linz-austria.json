@@ -1,0 +1,79 @@
+{
+  "slug": "linz-austria",
+  "city": "Linz",
+  "country": "Austria",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Indoor pool with sauna, not tied to the season, at a 3-star hotel in the Linz area.",
+  "bestReason_es": "Piscina cubierta con sauna, que no depende de la temporada, en un hotel de 3 estrellas en la zona de Linz.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Business-Hotel Stockinger",
+      "stars": 4,
+      "area": "Ansfelden (Linz area)",
+      "bookingUrl": "https://www.booking.com/hotel/at/stockinger.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Seasonal",
+        "extras": [
+          "Sun loungers",
+          "Pool towels",
+          "Pool with view"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Heated outdoor pool with sun loungers, listed as seasonal, at a 4-star hotel in Ansfelden near Linz. Booking lists a sauna and steam bath in the wellness area.",
+      "summary_es": "Piscina exterior climatizada con tumbonas, que figura como de temporada, en un hotel de 4 estrellas en Ansfelden, cerca de Linz. El área de bienestar incluye sauna y baño de vapor según Booking.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Linz/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/at/stockinger.html",
+        "https://www.gohotels.com/en/a/business-hotel-stockinger.htm?pid=2430786",
+        "https://www.travelmyth.de/Linz/Hotels/Business-Hotel-Stockinger_tmid180273"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": {
+      "hotel": "Hotel Alhartinger Hof",
+      "stars": 3,
+      "area": "Leonding (Linz area)",
+      "bookingUrl": "https://www.booking.com/hotel/at/alhartinger-hof.html",
+      "website": "https://www.alhartingerhof.at/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Sun terrace"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Indoor pool and sauna at a 3-star hotel in Leonding, near Linz. One guest review reported water temperature under 15 °C.",
+      "summary_es": "Piscina cubierta y sauna en un hotel de 3 estrellas en Leonding, cerca de Linz. Una reseña de huésped indicó que el agua estaba por debajo de 15 °C.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Linz/Hotels/pool-three_star",
+        "https://www.booking.com/hotel/at/alhartinger-hof.html",
+        "https://www.booking.com/hotel/at/alhartinger-hof.pl.html",
+        "https://www.alhartingerhof.at/",
+        "https://www.momondo.com/hotels/leonding/Hotel-Alhartinger-Hof.mhd2275992.ksp",
+        "https://www.google.com.pk/travel/hotels/entity/CgsInf3PoPm0i5WuARAB"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

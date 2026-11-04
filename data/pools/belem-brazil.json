@@ -1,0 +1,103 @@
+{
+  "slug": "belem-brazil",
+  "city": "Belem",
+  "country": "Brazil",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Two outdoor pools facing Guajará Bay plus a heated indoor pool in the spa, open year-round.",
+  "bestReason_es": "Dos piscinas exteriores frente a la bahía de Guajará y una piscina interior climatizada en el spa, abierta todo el año.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Vila Galé Collection Amazônia",
+      "stars": 5,
+      "area": "Porto Futuro II",
+      "bookingUrl": "https://www.booking.com/hotel/br/vila-gale-collection-amazonia.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Year-round",
+        "extras": [
+          "Two outdoor pools with bay views",
+          "Heated indoor pool in the Satsanga Spa",
+          "Children's pool with water park"
+        ],
+        "access": null
+      },
+      "summary_en": "Two outdoor pools overlook Guajará Bay, and a heated indoor pool is part of the Satsanga Spa. A children's pool includes a water park.",
+      "summary_es": "Dos piscinas exteriores dan a la bahía de Guajará, y una piscina interior climatizada forma parte del spa Satsanga. Hay una piscina infantil con parque acuático.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Belem/Hotels/pool-five_star",
+        "https://www.booking.com/hotel/br/vila-gale-collection-amazonia.html",
+        "https://eliteresorts.com.br/resort/vila-gale-collection-amazonia/",
+        "https://travel.com.br/novidades/vila-gale-collection-amazonia-belem/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Mercure Belem Boulevard",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Panoramic city views"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop pool on the 30th floor with city views and sun most of the day. Reviews describe it as small and mention maintenance needs.",
+      "summary_es": "Piscina en la azotea, en la planta 30, con vistas a la ciudad y sol casi todo el día. Las reseñas la describen como pequeña y señalan que necesita mantenimiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Belem/Hotels/pool-four_star",
+        "https://www.booking.com/fourstars/city/br/belem.en-gb.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "ibis Styles Belem Hangar",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Panoramic city views"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop pool with panoramic city views. Reviews mention occasional closures and a lack of shade.",
+      "summary_es": "Piscina en la azotea con vistas panorámicas a la ciudad. Las reseñas mencionan cierres ocasionales y poca sombra.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Belem/Hotels/pool-three_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

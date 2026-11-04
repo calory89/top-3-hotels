@@ -1,0 +1,74 @@
+{
+  "slug": "antwerp-belgium",
+  "city": "Antwerp",
+  "country": "Belgium",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Heated indoor pool of 72 m2 with sauna and steam bath, which guests often describe as clean.",
+  "bestReason_es": "Piscina cubierta climatizada de 72 m2 con sauna y baño de vapor, que los huéspedes suelen describir como limpia.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Botanic Sanctuary Antwerp - The Leading Hotels of the World",
+      "stars": 5,
+      "area": "Antwerp Center",
+      "bookingUrl": "https://www.booking.com/hotel/be/botanic-sanctuary-antwerp.html",
+      "website": "https://www.botanicantwerp.be/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna and steam (spa)",
+          "Hammam (spa)"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool in a 12th-century monastery complex in the city centre. The sources checked give no pool size and no pool-specific guest reviews.",
+      "summary_es": "Piscina cubierta climatizada en un antiguo monasterio del siglo XII, en el centro de la ciudad. Las fuentes consultadas no indican su tamaño ni opiniones de huéspedes específicas sobre la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Antwerp/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Antwerp/Hotels/pool",
+        "https://www.thehotelguru.com/hotel/botanic-sanctuary-antwerp",
+        "https://www.booking.com/hotel/be/botanic-sanctuary-antwerp.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Crowne Plaza Antwerpen by IHG",
+      "stars": 4,
+      "area": "Antwerp (near Expo and ring road)",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Steam bath"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool of 72 m2 with a sauna and steam bath. Guests often describe the pool as clean, though some report cold water and occasional closures.",
+      "summary_es": "Piscina cubierta climatizada de 72 m2 con sauna y baño de vapor. Los huéspedes suelen describirla como limpia, aunque algunos comentan que el agua estaba fría y que hubo cierres ocasionales.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Antwerp/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Antwerp/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

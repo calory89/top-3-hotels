@@ -1,0 +1,113 @@
+{
+  "slug": "ouro-preto-brazil",
+  "city": "Ouro Preto",
+  "country": "Brazil",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Several outdoor pools, including heated pools and an infinity pool, with mountain views for guests.",
+  "bestReason_es": "Varias piscinas exteriores, entre ellas piscinas climatizadas y una piscina infinita, con vistas a las montañas para los huéspedes.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Recanto do Ouro",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor",
+          "infinity"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Hot tub",
+          "Sun loungers",
+          "Waterfall pools",
+          "Mountain views"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pools include heated pools and an infinity pool overlooking the mountains. Guests also mention the sauna and hot tub, though heating is sometimes inconsistent.",
+      "summary_es": "Las piscinas exteriores incluyen piscinas climatizadas y una piscina infinita con vistas a las montañas. Los huéspedes también mencionan la sauna y el jacuzzi, aunque a veces la calefacción del agua es irregular.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ouro-Preto/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Ouro-Preto/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Solar Das Lajes",
+      "stars": 4,
+      "area": "Centro Histórico",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": "08:00-22:00",
+        "seasonal": null,
+        "extras": [
+          "Pool umbrellas",
+          "Sun loungers",
+          "Panoramic valley views"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool open from 8 AM to 10 PM, with umbrellas, sun loungers and views over the city and valley. Some guests report cold water and debris.",
+      "summary_es": "Piscina exterior abierta de 8 a 22 h, con sombrillas, tumbonas y vistas a la ciudad y al valle. Algunos huéspedes señalan agua fría y restos en la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ouro-Preto/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Ouro-Preto/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Solar do Rosário",
+      "stars": 3,
+      "area": "Centro",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor",
+          "rooftop"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Rooftop terrace views",
+          "Sauna",
+          "Steam room",
+          "Hot tub",
+          "Pool bar"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Indoor heated pool plus outdoor and rooftop pools with views of the Rosário church and mountains. Guests can use the sauna and steam room nearby.",
+      "summary_es": "Piscina climatizada cubierta, además de piscinas exteriores y en la azotea, con vistas a la iglesia del Rosário y a las montañas. Los huéspedes pueden usar la sauna y el baño de vapor.",
+      "sources": [
+        "https://www.momondo.com/hotels/ouro-preto/Hotel-Solar-Do-Rosario.mhd97836.ksp",
+        "https://en.planetofhotels.com/brazil/ouro-preto/hotel-solar-do-rosario",
+        "https://www.trivago.com/en-US/oar/hotel-solar-do-ros%C3%A1rio-ouro-preto?search=100-109328",
+        "https://www.hotels.com/ho446708/hotel-solar-do-rosario-ouro-preto-brazil/",
+        "https://www.tripadvisor.com/Hotel_Review-g303389-d507009-Reviews-Hotel_Solar_Do_Rosario-Ouro_Preto_State_of_Minas_Gerais.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

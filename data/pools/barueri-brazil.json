@@ -1,0 +1,100 @@
+{
+  "slug": "barueri-brazil",
+  "city": "Barueri",
+  "country": "Brazil",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Heated indoor pool with a spa and sauna on site, with guest reviews that are mostly positive about its condition.",
+  "bestReason_es": "Piscina cubierta climatizada con spa y sauna en el hotel, con opiniones de huéspedes mayormente positivas sobre su estado.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Radisson Alphaville",
+      "stars": 5,
+      "area": "Alphaville",
+      "bookingUrl": "https://www.booking.com/hotel/br/radisson-alphaville.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Spa",
+          "Fitness centre"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool with a sauna and spa on the premises. Guest reviews are mixed, with some describing the pool as small.",
+      "summary_es": "Piscina cubierta climatizada, con sauna y spa en el hotel. Las opiniones son variadas y algunos huéspedes la consideran pequeña.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Barueri/Hotels/pool-five_star",
+        "https://www.booking.com/hotel/br/radisson-alphaville.html",
+        "https://www.booking.com/hotel/br/radisson-alphaville.en-gb.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Blue Tree Premium Alphaville",
+      "stars": 4,
+      "area": "Alphaville",
+      "bookingUrl": "https://www.booking.com/hotel/br/blue-tree-premium-alphaville.html",
+      "website": "https://www.bluetree.com.br/en/hotel/blue-tree-premium-alphaville",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa",
+          "Sauna",
+          "Gym"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool next to a spa and sauna. Guests describe it as shallow, better suited to exercise than leisure swimming.",
+      "summary_es": "Piscina cubierta climatizada junto a un spa y una sauna. Los huéspedes la describen poco profunda, más apta para entrenar que para nadar por placer.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Barueri/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/br/blue-tree-premium-alphaville.en-gb.html",
+        "https://www.bluetree.com.br/en/hotel/blue-tree-premium-alphaville"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Prime Flat - Metrópolis Alphaville",
+      "stars": 3,
+      "area": "Alphaville",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Indoor pool listed for this aparthotel. Hours, size and guest access were not confirmed.",
+      "summary_es": "Piscina cubierta en este aparthotel. No se confirmaron el horario, el tamaño ni el acceso para huéspedes.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Barueri/Hotels/pool-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

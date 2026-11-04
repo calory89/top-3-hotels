@@ -1,0 +1,77 @@
+{
+  "slug": "fortaleza-brazil",
+  "city": "Fortaleza",
+  "country": "Brazil",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Large outdoor pool area with a heated pool, a children's pool and pool bar service at Gran Mareiro Hotel.",
+  "bestReason_es": "Amplia zona de piscina al aire libre con piscina climatizada, piscina infantil y servicio de bar junto a la piscina en el Gran Mareiro Hotel.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Gran Mareiro Hotel",
+      "stars": 5,
+      "area": "Praia do Futuro",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Children's pool",
+          "Sun loungers",
+          "Pool bar service",
+          "Pool areas of varying depth"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool area with a heated pool and a separate children's pool, with sun loungers and bar service. Some guests mention loud music and occasional upkeep problems.",
+      "summary_es": "Zona de piscina al aire libre con piscina climatizada y piscina infantil separada, además de tumbonas y servicio de bar. Algunos huéspedes mencionan música alta y problemas puntuales de mantenimiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Fortaleza/Hotels/pool",
+        "https://www.booking.com/fivestars/city/br/fortaleza.html",
+        "https://www.travelmyth.com/Fortaleza/Hotels/five_star",
+        "https://www.trip.com/hotels/star5/city/br/fortaleza.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Brasil Tropical",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Loungers, tables and umbrellas",
+          "Panoramic view"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop pool with panoramic views of the beach and city, plus an outdoor pool. Some guests describe the pool as small for the number of guests.",
+      "summary_es": "Piscina en la azotea con vistas panorámicas a la playa y a la ciudad, además de una piscina al aire libre. Algunos huéspedes la consideran pequeña para el número de personas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Fortaleza/Hotels/pool",
+        "https://www.fortalezahotels.org/en/4-stars/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

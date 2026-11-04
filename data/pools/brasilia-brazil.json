@@ -1,0 +1,92 @@
+{
+  "slug": "brasilia-brazil",
+  "city": "Brasília",
+  "country": "Brazil",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Water complex with five outdoor pools, including a semi-Olympic pool.",
+  "bestReason_es": "Complejo acuático con cinco piscinas al aire libre, entre ellas una semiolímpica.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Jade Hotel Brasília",
+      "stars": 5,
+      "area": "Candangolandia",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna access from one of the pools"
+        ],
+        "access": null
+      },
+      "summary_en": "Water complex with five outdoor pools, one of them semi-Olympic. One pool connects to a sauna.",
+      "summary_es": "Complejo acuático con cinco piscinas al aire libre, una de ellas semiolímpica. Una de las piscinas da acceso a la sauna.",
+      "sources": [
+        "https://www.booking.com/fivestars/city/br/brasilia.en-gb.html",
+        "https://www.brasiliamhotel.com/en/5-stars/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Metropolitan Hotel Brasília",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Heated rooftop pool at a 4-star hotel in Brasília. A guest review mentions that children enjoyed the heated pool on the roof.",
+      "summary_es": "Piscina climatizada en la azotea de un hotel de 4 estrellas en Brasilia. Una reseña de huésped menciona que a los niños les gustó la piscina climatizada del techo.",
+      "sources": [
+        "https://www.brasiliatophotels.com/en/",
+        "https://www.trip.com/hotels/brasilia-hotels-list-1255/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Barreto Apart-Hotel Kubit",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Outdoor swimming pool at an apart-hotel listed as 3-star, with a fitness area. It is about 1.1 km from the Brasília TV Tower.",
+      "summary_es": "Piscina al aire libre en un apart-hotel de 3 estrellas, con zona de gimnasio. Está a unos 1,1 km de la Torre de TV de Brasilia.",
+      "sources": [
+        "https://www.brasiliatophotels.com/en/"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

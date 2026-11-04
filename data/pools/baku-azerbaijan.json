@@ -1,0 +1,102 @@
+{
+  "slug": "baku-azerbaijan",
+  "city": "Baku",
+  "country": "Azerbaijan",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated pool and a rooftop pool with a view, praised in guest reviews.",
+  "bestReason_es": "Piscina cubierta climatizada y piscina en la azotea con vistas, valorada en las opiniones de los huéspedes.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "JW Marriott Absheron Baku Hotel",
+      "stars": 5,
+      "area": "Nasimi",
+      "bookingUrl": "https://www.booking.com/hotel/az/jw-marriott-absheron-baku.html",
+      "website": "https://www.jwmarriottbaku.com",
+      "pool": {
+        "kind": [
+          "indoor",
+          "rooftop"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Poolside bar",
+          "Spa",
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor swimming pool and a rooftop pool with a view, according to guest reviews. The pool sits inside the hotel's spa facilities.",
+      "summary_es": "Piscina cubierta climatizada y piscina en la azotea con vistas, según las opiniones de los huéspedes. La piscina forma parte de las instalaciones del spa del hotel.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Baku/Hotels/pool-five_star",
+        "https://www.booking.com/hotel/az/jw-marriott-absheron-baku.html",
+        "https://zh.hotels.com/ho397297/a-bu-xie-long-qu-ba-ku-jw-wan-hao-jiu-dian-ba-ku-ya-sai-bai-ran"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "FLY INN BAKU",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Outdoor pool is seasonal",
+        "extras": [
+          "Pool bar",
+          "Children's pool",
+          "Sauna",
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool with a sauna, plus a seasonal outdoor pool. A poolside bar and a children's pool are also available.",
+      "summary_es": "Piscina cubierta con sauna y piscina exterior de temporada. También hay bar junto a la piscina y piscina infantil.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Baku/Hotels/pool-four_star",
+        "https://uk.hotels.com/ho1949984512/fly-inn-baku-baku-azerbaijan/"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Golden Coast Hotel",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Indoor pool that guests describe as large, with limited opening hours and cooler water.",
+      "summary_es": "Piscina cubierta que los huéspedes describen como grande, con horario limitado y agua más fría.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Baku/Hotels/pool-three_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

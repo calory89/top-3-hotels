@@ -1,0 +1,101 @@
+{
+  "slug": "adelaide-australia",
+  "city": "Adelaide",
+  "country": "Australia",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated outdoor pool and spa on the leisure deck, with views over the Torrens River.",
+  "bestReason_es": "Piscina exterior climatizada y spa en la cubierta de ocio, con vistas al río Torrens.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Eos by SkyCity",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa",
+          "Dry heat sauna",
+          "Wet steam room"
+        ],
+        "access": "Spa and pool access included in the stay, according to guest review summaries"
+      },
+      "summary_en": "Heated outdoor pool and spa on the leisure deck, with river views. Reviews say the pool is small in places and can feel cool.",
+      "summary_es": "Piscina exterior climatizada y spa en la cubierta de ocio, con vistas al río. Las reseñas indican que la piscina es algo pequeña en algunas zonas y que puede estar fría.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Adelaide/Hotels/pool",
+        "https://www.travelmyth.co.uk/Adelaide/Hotels/pool-five_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Adelaide Rockford",
+      "stars": 4,
+      "area": "West End, Hindley Street",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sun terrace",
+          "Pool with view",
+          "Gym access nearby"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop outdoor pool with views over the Adelaide CBD, recently renovated. Some guests say the water is cold.",
+      "summary_es": "Piscina exterior en la azotea con vistas al centro de Adelaida, recientemente renovada. Algunos huéspedes dicen que el agua está fría.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Adelaide/Hotels/pool-four_star",
+        "https://www.experienceadelaide.com.au/business-listings/adelaide-rockford-hotel/",
+        "https://tohotel.com/hotel/adelaiderockford",
+        "https://make-more-adventures.com/adelaide-hotels-with-rooftop-pools/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Glenelg Motel",
+      "stars": 3,
+      "area": "Glenelg",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Outdoor pool at a 3-star motel in Glenelg, which guests describe as clean and well maintained. The reviews are dated and mention COVID-era closures.",
+      "summary_es": "Piscina exterior en un motel de 3 estrellas en Glenelg, que los huéspedes describen como limpia y bien mantenida. Las reseñas son antiguas y mencionan cierres por la COVID-19.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Adelaide/Hotels/pool-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

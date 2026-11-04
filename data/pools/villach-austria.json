@@ -1,0 +1,110 @@
+{
+  "slug": "villach-austria",
+  "city": "Villach",
+  "country": "Austria",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor and outdoor thermal pools, both heated, with free access for guests.",
+  "bestReason_es": "Piscinas termales cubierta y al aire libre, ambas climatizadas, con acceso gratuito para huéspedes.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Warmbaderhof",
+      "stars": 5,
+      "area": "Warmbad-Villach",
+      "bookingUrl": "https://www.booking.com/hotel/at/warmbaderhof.html",
+      "website": "https://www.warmbaderhof.com/",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Access to KärntenTherme 25-metre sports pool",
+          "Thermal indoor pool with slides",
+          "Thermal outdoor pool with massage beds",
+          "Sauna area",
+          "Pool with a view"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Indoor and outdoor pools at the hotel, both heated, in a park next to the KärntenTherme. Hotel guests also get free access to the thermal spa's pools.",
+      "summary_es": "Piscinas cubierta y al aire libre en el hotel, ambas climatizadas, en un parque junto al KärntenTherme. Los huéspedes también tienen acceso gratuito a las piscinas del balneario termal.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Villach/Hotels/pool",
+        "https://www.travelmyth.com/Villach-Carinthia/Hotels/five_star",
+        "https://www.booking.com/fivestars/region/at/karnten.html",
+        "https://www.booking.com/hotel/at/warmbaderhof.html",
+        "https://www.hotels.com/ho262174/hotel-warmbaderhof-villach-austria/",
+        "https://www.warmbaderhof.com/en/spas-experiences/translate-to-englisch-kaerntentherme"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Thermenhotel Karawankenhof",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Children's pool",
+          "Pool water slide",
+          "Sauna",
+          "Thermal spa access"
+        ],
+        "access": null
+      },
+      "summary_en": "Listed with heated indoor and outdoor pools, a children's pool and a water slide. Travelmyth also notes a direct connection to the Kärnten Therme.",
+      "summary_es": "Aparece con piscinas cubierta y al aire libre climatizadas, piscina infantil y tobogán acuático. Travelmyth también menciona una conexión directa con el Kärnten Therme.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Villach/Hotels/pool",
+        "https://www.booking.com/fourstars/city/at/villach.en-gb.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Jugendhotel Egger",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Children's pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool with a children's pool, listed as a 3-star hotel in Villach.",
+      "summary_es": "Piscina al aire libre con piscina infantil, figura como hotel de 3 estrellas en Villach.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Villach/Hotels/pool",
+        "https://www.travelmyth.co.uk/Villach/Hotels/pool-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

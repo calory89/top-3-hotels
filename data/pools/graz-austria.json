@@ -1,0 +1,80 @@
+{
+  "slug": "graz-austria",
+  "city": "Graz",
+  "country": "Austria",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Indoor pool of 10 metres heated to 28°C, usable all year, at a 4-star hotel in Graz's old town.",
+  "bestReason_es": "Piscina cubierta de 10 metros calefactada a 28 °C, utilizable todo el año, en un hotel de 4 estrellas del casco antiguo de Graz.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Schlossberghotel",
+      "stars": 5,
+      "area": "Innere Stadt",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor",
+          "rooftop"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": "24 hours",
+        "seasonal": "1 May to 15 October",
+        "extras": [
+          "Terrace built into the Schlossberg hillside",
+          "Garden and terrace areas",
+          "Sauna",
+          "24-hour bar"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool on a terrace cut into the Schlossberg hillside, with views over the city. Guests can use it from 1 May to 15 October.",
+      "summary_es": "Piscina exterior en una terraza excavada en la ladera del Schlossberg, con vistas a la ciudad. Los huéspedes pueden usarla del 1 de mayo al 15 de octubre.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Graz/Hotels/pool",
+        "https://www.grazhotelsweb.com/en/5-stars/",
+        "https://www.makemytrip.com/hotels-international/en-us/austria/graz-hotels/five_star-hotels.html",
+        "https://www.booking.com/pool/region/at/region-graz.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Parkhotel Graz - Traditional Luxury",
+      "stars": 4,
+      "area": "St. Leonhard",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": 10,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Finnish bio sauna",
+          "Spa area",
+          "Fitness area"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool of 10 metres heated to 28°C, next to a Finnish bio sauna and a spa area in the old town.",
+      "summary_es": "Piscina cubierta de 10 metros calefactada a 28 °C, junto a una sauna finlandesa biológica y una zona de spa en el casco antiguo.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Graz/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Graz/Hotels/pool",
+        "https://www.grazhotelsweb.com/en/theme/pool-hotels-34/",
+        "https://www.booking.com/pool/city/at/graz.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

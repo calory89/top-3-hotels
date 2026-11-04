@@ -1,0 +1,97 @@
+{
+  "slug": "kortrijk-belgium",
+  "city": "Kortrijk",
+  "country": "Belgium",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor pool in the hotel's wellness area, which can be used all year.",
+  "bestReason_es": "Piscina cubierta en la zona de bienestar del hotel, utilizable todo el año.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Parkhotel Kortrijk",
+      "stars": 4,
+      "area": "Near Kortrijk train station",
+      "bookingUrl": "https://www.booking.com/hotel/be/parkhotel_kortrijk.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": "From 07:00",
+        "seasonal": null,
+        "extras": [
+          "Children's pool",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool in the wellness area, which opens at 07:00 according to guest reviews. A separate children's pool is also available.",
+      "summary_es": "Piscina cubierta en la zona de bienestar, que según los huéspedes abre a las 07:00. También hay una piscina infantil aparte.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Kortrijk/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Kortrijk/Hotels/pool",
+        "https://www.booking.com/hotel/be/parkhotel_kortrijk.en-gb.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "D-Hotel",
+      "stars": 4,
+      "area": "Near Kortrijk Xpo",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "14:00-18:00 (limited, per guest reviews)",
+        "seasonal": "Warmer months (per guest reviews)",
+        "extras": [
+          "Jacuzzi"
+        ],
+        "access": null
+      },
+      "summary_en": "Small heated outdoor pool with a jacuzzi. Guests report limited opening hours and occasional closures.",
+      "summary_es": "Piscina exterior pequeña y climatizada con jacuzzi. Los huéspedes indican horario limitado y cierres ocasionales.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Kortrijk/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Kortrijk/Hotels/pool"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Tuss",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Small outdoor pool at this bed and breakfast in Kortrijk.",
+      "summary_es": "Piscina exterior pequeña en este bed and breakfast de Kortrijk.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Kortrijk/Hotels/pool-three_star",
+        "https://www.travelmyth.co.uk/Kortrijk/Hotels/pool"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

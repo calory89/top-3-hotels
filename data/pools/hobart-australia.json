@@ -1,0 +1,106 @@
+{
+  "slug": "hobart-australia",
+  "city": "Hobart",
+  "country": "Australia",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Indoor heated 25 m infinity lap pool with city and harbour views, plus two saunas.",
+  "bestReason_es": "Piscina cubierta y climatizada de 25 m tipo infinity, con vistas a la ciudad y al puerto, y dos saunas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Pavilions at Mona",
+      "stars": 5,
+      "area": "Riverside, Hobart",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool and sauna at a riverside hotel. Guests mention the views from the pool area and rooms.",
+      "summary_es": "Piscina cubierta climatizada y sauna en un hotel junto al río. Los huéspedes mencionan las vistas desde la zona de la piscina y las habitaciones.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Hobart/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Hobart/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "ibis Styles Hobart",
+      "stars": 4,
+      "area": "Hobart CBD, Macquarie Street",
+      "bookingUrl": null,
+      "website": "https://all.accor.com/hotel/B040/index.en.shtml",
+      "pool": {
+        "kind": [
+          "indoor",
+          "infinity",
+          "lap"
+        ],
+        "lengthM": 25,
+        "heated": true,
+        "hours": "06:00-22:00",
+        "seasonal": null,
+        "extras": [
+          "Two saunas",
+          "Gym",
+          "City views"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor heated 25 m infinity lap pool on the third floor with panoramic windows over the city. Two saunas and a gym are nearby.",
+      "summary_es": "Piscina cubierta y climatizada de 25 m tipo infinity en la tercera planta, con ventanales panorámicos sobre la ciudad. Hay dos saunas y gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Hobart/Hotels/pool-four_star",
+        "https://all.accor.com/hotel/B040/index.en.shtml",
+        "https://www.travelmonitor.com.au/hotel-review-ibis-styles-hobart/",
+        "https://www.hotels.com/ho609199232/ibis-styles-hobart-hobart-australia",
+        "https://www.booking.com/fourstars/city/au/hobart.html"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Salamanca Inn",
+      "stars": null,
+      "area": "Salamanca Place, Battery Point",
+      "bookingUrl": "https://www.booking.com/hotel/au/salamanca-inn.html",
+      "website": "https://www.salamancainn.com.au/",
+      "pool": {
+        "kind": [
+          "rooftop",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Open all year",
+        "extras": [
+          "Spa pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Enclosed rooftop indoor heated pool and spa, open all year. The self-catering suite hotel is near Salamanca Place.",
+      "summary_es": "Piscina climatizada cubierta en la azotea y spa, abierta todo el año. El hotel de suites con cocina está cerca de Salamanca Place.",
+      "sources": [
+        "https://www.booking.com/hotel/au/salamanca-inn.html",
+        "https://www.salamancainn.com.au/",
+        "https://www.travelmyth.co.uk/Hobart/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "slug": "ghent-belgium",
+  "city": "Ghent",
+  "country": "Belgium",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Indoor pool in a spa area with a sauna, the most clearly documented pool option among the three tiers.",
+  "bestReason_es": "Piscina cubierta junto a una zona spa con sauna, la opción con piscina mejor documentada de las tres categorías.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "B&B The Verhaegen",
+      "stars": 5,
+      "area": "Elisabethbegijnhof-Papegaai",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Heated pool at this 5-star bed and breakfast, listed by Travelmyth as an indoor pool. Available reviews do not describe the pool in detail.",
+      "summary_es": "Piscina climatizada en este bed and breakfast de 5 estrellas, que Travelmyth registra como piscina cubierta. Las reseñas consultadas no describen la piscina en detalle.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ghent/Hotels/pool-five_star",
+        "https://www.hotels-gent.net/en/"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Pillows Grand Boutique Hotel Reylof Ghent",
+      "stars": 4,
+      "area": "Elisabethbegijnhof-Papegaai",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa pool",
+          "Finnish sauna",
+          "Sun terrace"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool within a spa area that includes a sauna. Guests describe the pool as small, and some found the water temperature a little low.",
+      "summary_es": "Piscina cubierta dentro de una zona spa que incluye sauna. Los huéspedes la describen como pequeña y algunos encontraron el agua algo fría.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ghent/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Ghent/Hotels/pool",
+        "https://www.hotels-gent.net/en/4-stars/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Orion",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Private use reservation"
+        ],
+        "access": "Free for guests, reserved in advance for exclusive use"
+      },
+      "summary_en": "Heated indoor pool that guests can reserve for private use. It is small, suited to small groups or relaxed swimming.",
+      "summary_es": "Piscina cubierta climatizada que los huéspedes pueden reservar para uso privado. Es pequeña y adecuada para grupos reducidos o para nadar con calma.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ghent/Hotels/pool-three_star",
+        "https://www.travelmyth.co.uk/Ghent/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

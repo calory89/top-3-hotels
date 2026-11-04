@@ -1,0 +1,112 @@
+{
+  "slug": "burgas-bulgaria",
+  "city": "Burgas",
+  "country": "Bulgaria",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor and outdoor pools with a children's pool, a spa and access to a private beach.",
+  "bestReason_es": "Piscinas interior y exterior, con piscina infantil, spa y acceso a una playa privada.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Primoretz Grand Hotel & Spa",
+      "stars": 5,
+      "area": "Burgas Center",
+      "bookingUrl": "https://www.booking.com/hotel/bg/primoretz-grand-spa-grand-khotiel-i-spa-primoriets.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Outdoor pool is seasonal",
+        "extras": [
+          "Children's pool",
+          "Spa",
+          "Sauna",
+          "Private beach"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor and outdoor pools, plus a children's pool, beside a private beach and spa. The outdoor pool operates seasonally.",
+      "summary_es": "Piscinas interior y exterior, además de una piscina infantil, junto a una playa privada y un spa. La piscina exterior funciona por temporada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Burgas/Hotels/pool",
+        "https://www.travelmyth.co.uk/Burgas/Hotels/pool-five_star",
+        "https://www.booking.com/hotel/bg/primoretz-grand-spa-grand-khotiel-i-spa-primoriets.html",
+        "https://www.hotels-burgas.com/en/h/primoretzgrandspa.html",
+        "https://www.google.com/travel/hotels/entity/CgsIrsjRkuGU6by9ARAB?ei=nF9XZvbZHPuGrcUPsqmC8AY&sa=X&ei=7x1mZsmzJvqTrcUProaRyAM&ved=2ahUKEwiJ56byus-GAxX6SasCHS5DBDkQkP8FegUIBBCpAg"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Bulgaria",
+      "stars": 4,
+      "area": "Burgas Center",
+      "bookingUrl": "https://www.booking.com/hotel/bg/bulgaria-burgas.html",
+      "website": "https://www.bulgaria-hotel.com/en-US",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Separate shallow children's pool",
+          "Jacuzzi",
+          "Sauna",
+          "Fitness center"
+        ],
+        "access": "Pool and spa access included in the stay price"
+      },
+      "summary_en": "Heated indoor pool with a separate shallow children's pool, plus a jacuzzi and sauna in the spa area. Guest reviews single out the pool as a standout feature.",
+      "summary_es": "Piscina interior climatizada con una zona infantil separada y poco profunda, además de jacuzzi y sauna en el spa. Según los huéspedes, la piscina es el punto destacado del hotel.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Burgas/Hotels/pool",
+        "https://www.travelmyth.co.uk/Burgas/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/bg/bulgaria-burgas.html",
+        "https://en.wikipedia.org/wiki/Hotel_Bulgaria_Burgas",
+        "https://www.google.com/travel/hotels/burgas-hotels"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Diamond Beach Sarafovo by KP",
+      "stars": null,
+      "area": "Sarafovo",
+      "bookingUrl": "https://www.booking.com/hotel/bg/diamond-beach-by-kp-luxury-collection.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Seasonal outdoor pool",
+        "extras": [
+          "Garden",
+          "Sea views",
+          "Beachfront location"
+        ],
+        "access": null
+      },
+      "summary_en": "Seasonal outdoor pool beside a garden, close to Central Beach Sarafovo. Guest reviews mention the sea views and the pool's cleanliness.",
+      "summary_es": "Piscina exterior de temporada junto a un jardín, cerca de la playa central de Sarafovo. Los huéspedes mencionan las vistas al mar y la limpieza de la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Burgas/Hotels/pool",
+        "https://www.booking.com/hotel/bg/diamond-beach-by-kp-luxury-collection.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

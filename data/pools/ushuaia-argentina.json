@@ -1,0 +1,84 @@
+{
+  "slug": "ushuaia-argentina",
+  "city": "Ushuaia",
+  "country": "Argentina",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor and outdoor pools on Cerro Alarkén, including a 17 m lap pool and an in-out infinity pool with views over the Beagle Channel.",
+  "bestReason_es": "Piscinas climatizadas, cubiertas y al aire libre, en el Cerro Alarkén, con una piscina de 17 m y una piscina infinita con vistas al Canal Beagle.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Arakur Ushuaia Resort & Spa",
+      "stars": 5,
+      "area": "Cerro Alarkén",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "infinity",
+          "lap",
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": 17,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tubs",
+          "Pool bar",
+          "Children's pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor and outdoor pools on Cerro Alarkén, including a 17 m lap pool and a heated infinity pool with hot tubs. A children's pool and a pool bar are also on site.",
+      "summary_es": "Piscinas cubiertas y al aire libre en el Cerro Alarkén, con una piscina de natación de 17 m y una piscina infinita climatizada con jacuzzis. También hay piscina infantil y bar junto a la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ushuaia/Hotels/pool",
+        "https://www.travelmyth.co.uk/Ushuaia/Hotels/pool-five_star",
+        "https://www.booking.com/fivestars/city/ar/ushuaia.html",
+        "https://www.trivago.com/en-US/oar/hotel-arakur-ushuaia-resort-spa?search=100-3140341",
+        "https://visitushuaia.com/hotels/ushuaia/arakur-ushuaia-resort-spa/",
+        "https://www.google.com/travel/hotels/entity/CgsIr4S9lvnR3K2YARAB",
+        "https://www.travelocity.com/Ushuaia-Hotels-Arakur-Ushuaia-Resort-Spa.h8088417.Hotel-Reviews"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Cilene del Fuego Suites & Spa",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": "https://www.booking.com/hotel/ar/cilene-del-fuego.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Shower"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool that guests describe as large, plus a sauna and shower. Some guests would prefer warmer water.",
+      "summary_es": "Piscina cubierta climatizada, descrita por los huéspedes como amplia, con sauna y ducha. Algunos huéspedes preferirían agua más caliente.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Ushuaia/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/ar/cilene-del-fuego.html",
+        "https://www.booking.com/fourstars/region/ar/ushuaia-sky-area.html",
+        "https://www.zenhotels.com/hotel/en-us/argentina/ushuaia/mid10215350/cilene_del_fuego_suites_spa/",
+        "https://cilene-del-fuego.ushuaiahotelspage.com/en/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

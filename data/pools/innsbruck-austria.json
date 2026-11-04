@@ -1,0 +1,108 @@
+{
+  "slug": "innsbruck-austria",
+  "city": "Innsbruck",
+  "country": "Austria",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Panoramic rooftop pool on the 5th floor above the city roofs, heated, open 08:00 to 21:00.",
+  "bestReason_es": "Piscina panorámica en la azotea, en la quinta planta y con climatización, abierta de 08:00 a 21:00.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Grauer Bär",
+      "stars": 4,
+      "area": "Innenstadt",
+      "bookingUrl": null,
+      "website": "https://www.grauer-baer.at/en/hotel/overview/",
+      "pool": {
+        "kind": [
+          "rooftop",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "08:00-21:00",
+        "seasonal": "Summer and winter",
+        "extras": [
+          "Outdoor jacuzzi",
+          "Sauna",
+          "Steam bath"
+        ],
+        "access": null
+      },
+      "summary_en": "A 45 m² panoramic pool on the 5th floor, with views over the Innsbruck rooftops and mountains. It is complemented by an outdoor jacuzzi, a sauna and a steam bath.",
+      "summary_es": "Una piscina panorámica de 45 m² en la quinta planta, con vistas a los tejados y las montañas de Innsbruck. Completan la oferta un jacuzzi exterior, sauna y baño de vapor.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Innsbruck/Hotels/pool",
+        "https://www.grauer-baer.at/en/wellness/",
+        "https://www.grauer-baer.at/en/hotel/overview/",
+        "https://www.travelocity.com/Innsbruck-Hotels-Grauer-Bar.h63251.Hotel-Information",
+        "https://grauerbaer.hotelinnsbruck.net/en/"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Das Innsbruck",
+      "stars": 4,
+      "area": "Altstadt",
+      "bookingUrl": null,
+      "website": "https://www.hotelinnsbruck.com/en/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "24/7, adults only 18:00-00:00",
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Panorama wellness area"
+        ],
+        "access": null
+      },
+      "summary_en": "A heated indoor pool with a gold mosaic surface in the basement, open 24/7 with an adults-only period from 6 pm. A panorama spa area on the 6th floor adds sauna facilities.",
+      "summary_es": "Piscina cubierta climatizada con mosaico dorado en el sótano, abierta las 24 horas con un horario solo para adultos desde las 18:00. Un área de spa panorámica en la sexta planta añade servicios de sauna.",
+      "sources": [
+        "https://www.hotelinnsbruck.com/en/",
+        "https://www.travelmyth.co.uk/Innsbruck/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Innsbruck/Hotels/pool",
+        "https://www.expedia.com.my/Innsbruck-Hotels-Hotels-With-Pools.0-0-d6051204-tHotelswithPools.Travel-Guide-Filter-Hotels"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Bon Alpina",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Turkish bath"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor and outdoor pools, with a sauna and a Turkish bath. Guests praise the pool area in their reviews.",
+      "summary_es": "Piscinas cubiertas y exteriores climatizadas, con sauna y baño turco. Los huéspedes destacan la zona de piscina en sus opiniones.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Innsbruck/Hotels/pool-three_star",
+        "https://www.travelmyth.co.uk/Innsbruck/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

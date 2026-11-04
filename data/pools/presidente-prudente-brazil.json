@@ -1,0 +1,100 @@
+{
+  "slug": "presidente-prudente-brazil",
+  "city": "Presidente Prudente",
+  "country": "Brazil",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool plus outdoor pools and a water slide, the most complete pool listing in the city.",
+  "bestReason_es": "Piscina cubierta climatizada, piscinas al aire libre y tobogán acuático; la oferta de piscina más completa de la ciudad.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Terra Parque Eco Resort",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Children's pool",
+          "Pool water slide"
+        ],
+        "access": null
+      },
+      "summary_en": "Lists an indoor heated pool and an outdoor pool, plus a children's pool and a pool water slide. Travelmyth shows it as a 4-star resort in Presidente Prudente.",
+      "summary_es": "Dispone de una piscina cubierta climatizada y una piscina exterior, además de piscina infantil y tobogán acuático. Travelmyth lo clasifica como resort de 4 estrellas en Presidente Prudente.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Presidente-Prudente/Hotels/pool-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Aruá Hotel, Restaurante e Convenções",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": "https://aruahotel.com.br/",
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Rooftop pool with views that guests praise. Reviews also mention dirt, maintenance problems and days when the pool was not operating.",
+      "summary_es": "Piscina en la azotea con vistas que los huéspedes valoran. Las reseñas también mencionan suciedad, problemas de mantenimiento y días en que la piscina no estaba en funcionamiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Presidente-Prudente/Hotels/pool-four_star",
+        "https://www.hotelscombined.com/Hotel/Arua_Hotel.htm",
+        "https://www.facebook.com/aruahotel/"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "ibis Styles Presidente Prudente Portal D'Oeste",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": "https://all.accor.com/hotel/C0S2/index.en.shtml",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Children's pool",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool with a children's pool area, next to a sauna. Guests report dirt, a shallow depth and birds near the waterfall feature.",
+      "summary_es": "Piscina al aire libre con zona infantil, junto a una sauna. Los huéspedes señalan suciedad, poca profundidad y pájaros cerca de la cascada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Presidente-Prudente/Hotels/pool-three_star",
+        "https://all.accor.com/hotel/C0S2/index.en.shtml",
+        "https://www.google.com/travel/hotels/entity/CgsIiKiXrumu-6_SARAB"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

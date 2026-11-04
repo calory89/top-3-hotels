@@ -1,0 +1,47 @@
+{
+  "slug": "sao-paulo-brazil",
+  "city": "São Paulo",
+  "country": "Brazil",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Rooftop terrace pool with a lounge area at a designer hotel in Jardim Paulista.",
+  "bestReason_es": "Piscina en la terraza de la azotea con zona de descanso, en un hotel de diseño en Jardim Paulista.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Unique",
+      "stars": 5,
+      "area": "Jardim Paulista",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Lounge area",
+          "Spa",
+          "Sun terrace"
+        ],
+        "access": null
+      },
+      "summary_en": "The hotel has a rooftop terrace with a pool and a lounge area. A spa and a gourmet restaurant are also on site.",
+      "summary_es": "El hotel tiene una terraza en la azotea con piscina y zona de descanso. También cuenta con spa y un restaurante gourmet.",
+      "sources": [
+        "https://www.thehotelguru.com/best-hotels-in/brazil/sao-paulo-state",
+        "https://www.travelmyth.com/Sao-Paulo-Brazil/Hotels/outdoor_pool-five_star",
+        "https://www.travelmyth.com/Sao-Paulo/Hotels/five_star-outdoor_pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "slug": "kitzbuhel-austria",
+  "city": "Kitzbühel",
+  "country": "Austria",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor pool plus a heated outdoor pool, with a poolside bar and panoramic views over the town and mountains.",
+  "bestReason_es": "Piscina cubierta y piscina exterior climatizada, con bar junto a la piscina y vistas panorámicas al pueblo y a las montañas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Relais & Châteaux Hotel Tennerhof",
+      "stars": 5,
+      "area": "Kitzbühel",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Outdoor pool is seasonal; months not published",
+        "extras": [
+          "Poolside bar"
+        ],
+        "access": "Outdoor pool and sundeck reported as chargeable"
+      },
+      "summary_en": "Offers an indoor pool and a heated outdoor pool, with a poolside bar. The hotel overlooks Kitzbühel and the surrounding mountains.",
+      "summary_es": "Ofrece una piscina cubierta y una piscina exterior climatizada, con bar junto a la piscina. El hotel tiene vistas sobre Kitzbühel y las montañas que lo rodean.",
+      "sources": [
+        "https://www.hotels.com/de1811916-am128/pool-hotels-kitzbuehel-and-vicinity-austria/",
+        "https://www.booking.com/fivestars/city/at/kitzbuhel.html",
+        "https://luxuryhotel.guru/kitzbuhel/five_star/",
+        "https://kitzbuhel.fivestarhotels.guide/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Kitzhof Mountain Design Resort",
+      "stars": 4,
+      "area": "Kitzbühel",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Finnish sauna",
+          "Steam bath",
+          "Solarium"
+        ],
+        "access": null
+      },
+      "summary_en": "Spa area of about 600 m² with an indoor pool, a Finnish sauna, a steam bath and a solarium. It is a five-minute walk from the town centre.",
+      "summary_es": "Zona de spa de unos 600 m² con piscina cubierta, sauna finlandesa, baño de vapor y solárium. Está a cinco minutos a pie del centro del pueblo.",
+      "sources": [
+        "https://five-star-hotels-guide.com/kitzbuhel/"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": null
+  }
+}

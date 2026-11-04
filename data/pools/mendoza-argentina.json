@@ -1,0 +1,106 @@
+{
+  "slug": "mendoza-argentina",
+  "city": "Mendoza",
+  "country": "Argentina",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Heated indoor 25-metre pool plus an outdoor pool, so it can be used through the cooler months.",
+  "bestReason_es": "Piscina cubierta climatizada de 25 metros más una piscina exterior, por lo que se puede usar también en los meses fríos.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Park Hyatt Mendoza Hotel, Casino & Spa",
+      "stars": 5,
+      "area": "Centro",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": false,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Garden sun deck",
+          "Sun loungers",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool with a garden sun deck in the city centre. Guests report it is not heated and that opening hours are short.",
+      "summary_es": "Piscina exterior con solárium en el jardín, en el centro de la ciudad. Los huéspedes indican que no está climatizada y que el horario es limitado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Mendoza/Hotels/pool",
+        "https://www.welcomeargentina.com/mendoza/4-5-stars-hotels.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Esplendor by Wyndham Mendoza",
+      "stars": 4,
+      "area": "Near Metropolitan Park",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": 25,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Lounge chairs",
+          "Fitness center",
+          "Spa facilities"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool of 25 metres, plus an outdoor pool with lounge chairs. Guests mention the pool area is large and well kept.",
+      "summary_es": "Piscina cubierta climatizada de 25 metros, además de una piscina exterior con tumbonas. Los huéspedes destacan que la zona de la piscina es amplia y está bien cuidada.",
+      "sources": [
+        "https://www.booking.com/fourstars/city/ar/mendoza.html",
+        "https://www.travelmyth.co.uk/Mendoza/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Mendoza",
+      "stars": 3,
+      "area": "Downtown Mendoza, Avenida España 1210",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "rooftop"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Gym",
+          "Rooftop terrace restaurant",
+          "City and Andes views from the top floors"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool, with a smaller rooftop pool on the 10th floor that has city and Andes views. Reviews describe the rooftop pool as modest in size.",
+      "summary_es": "Piscina cubierta climatizada, y una piscina en la azotea de la planta 10 con vistas a la ciudad y a los Andes. Las opiniones describen la piscina de la azotea como de tamaño modesto.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Mendoza/Hotels/pool-three_star",
+        "https://www.travelmyth.co.uk/Mendoza/Hotels/pool",
+        "https://www.hotelsmendoza.com/en/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "slug": "seefeld-in-tirol-austria",
+  "city": "Seefeld in Tirol",
+  "country": "Austria",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Heated 25 m outdoor pool plus a 28 °C indoor pool, with a family water park with slide.",
+  "bestReason_es": "Piscina exterior climatizada de 25 m y piscina cubierta a 28 °C, con parque acuático familiar con tobogán.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Alpin Resort Sacher",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": null,
+      "website": "https://seefeld.sacher.com/en/",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub by the pool",
+          "Spa of 4,700 m²"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor and outdoor heated pools inside a 4,700 m² spa at 1,200 m altitude. Guest reviews on Travelmyth praise the cleanliness and the pool area.",
+      "summary_es": "Piscinas cubierta y exterior climatizadas dentro de un spa de 4.700 m² a 1.200 m de altitud. Las opiniones de Travelmyth destacan la limpieza y la zona de piscinas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Seefeld-in-Tirol/Hotels/pool-five_star",
+        "https://seefeld.sacher.com/en/",
+        "https://www.seefeld-in-tirolhotels.com/en/theme/luxury-hotels-14/",
+        "https://www.booking.com/fivestars/city/at/seefeld-in-tirol.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Alpenpark Resort",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": "https://www.alpenpark-seefeld.com/en/wellness-beauty/pools/",
+      "pool": {
+        "kind": [
+          "outdoor",
+          "indoor"
+        ],
+        "lengthM": 25,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Outdoor pool in summer and winter evenings; indoor pool year-round",
+        "extras": [
+          "Splash World with slide",
+          "Children's pool",
+          "Adults-only spa",
+          "Swim-through channel to outdoor pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated 25 m outdoor sports pool, an indoor pool kept at 28 °C and a family water park with slide. An adults-only spa is also on site.",
+      "summary_es": "Piscina exterior deportiva climatizada de 25 m, piscina cubierta a 28 °C y parque acuático familiar con tobogán. También hay un spa solo para adultos.",
+      "sources": [
+        "https://www.alpenpark-seefeld.com/en/wellness-beauty/pools/",
+        "https://www.travelmyth.co.uk/Seefeld-in-Tirol/Hotels/pool-four_star",
+        "https://www.momondo.com/hotels/seefeld-in-tirol/Alpenpark-Resort-Superior.mhd176287.ksp",
+        "https://www.alpenpark-seefeld.com/en/the-hotel/"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Appartement- und Wellnesshotel Charlotte",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Steam room",
+          "Fitness centre"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool in the spa area, alongside a sauna and steam room.",
+      "summary_es": "Piscina cubierta en la zona spa, junto a sauna y baño de vapor.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Seefeld-in-Tirol/Hotels/pool-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

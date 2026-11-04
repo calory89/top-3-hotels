@@ -1,0 +1,100 @@
+{
+  "slug": "boa-vista-brazil",
+  "city": "Boa Vista",
+  "country": "Brazil",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Outdoor pool listed as year-round and free for guests, with guest reviews that mention the quiet pool area.",
+  "bestReason_es": "Piscina exterior que figura como disponible todo el año y gratuita para huéspedes, con reseñas que destacan su zona tranquila.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Roka Hotel Boutique",
+      "stars": 4,
+      "area": "Calungá",
+      "bookingUrl": "https://www.booking.com/hotel/br/roka-boutique.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool towels",
+          "Pool bar or restaurant nearby"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "An outdoor pool that is free for guests, with reviewers describing the pool area as quiet and well kept. Booking.com lists the pool as available year-round.",
+      "summary_es": "Piscina exterior gratuita para los huéspedes, que las reseñas describen como tranquila y bien cuidada. Booking.com indica que está disponible todo el año.",
+      "sources": [
+        "https://www.booking.com/hotel/br/roka-boutique.html",
+        "https://www.booking.com/city/br/boa-vista.pt-br.html",
+        "https://www.travelmyth.co.uk/Boa-Vista/Hotels/pool-four_star",
+        "https://www.booking.com/reviews/br/hotel/roka-boutique.pt-br.html",
+        "https://in.trip.com/hotels/boa-vista-hotel-detail-123668431/roka-hotel-boutique/",
+        "https://www.hoteles.com/en/ho3421816672/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Hotel Boutique Airla Seu hotel em casa Avenida parelhas 1227",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "A 4-star guest house in Boa Vista listed with an outdoor pool. Travelmyth gives it a guest rating of 9.4.",
+      "summary_es": "Casa de huéspedes de 4 estrellas en Boa Vista con piscina exterior. Travelmyth le asigna una puntuación de huéspedes de 9,4.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Boa-Vista/Hotels/pool-four_star",
+        "https://www.hotels-brazil.net/en/boa-vista-hotels-40973/"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Aipana Plaza Hotel",
+      "stars": 3,
+      "area": "Centro Cívico",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Poolside restaurant"
+        ],
+        "access": null
+      },
+      "summary_en": "An outdoor pool beside a poolside restaurant that serves dishes such as feijoada. Travelmyth gives the hotel a guest rating of 8.2.",
+      "summary_es": "Piscina exterior junto a un restaurante que sirve platos como la feijoada. Travelmyth le asigna una puntuación de huéspedes de 8,2.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Boa-Vista/Hotels/pool-three_star",
+        "https://www.travelmyth.co.uk/Boa-Vista/Hotels/pool"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

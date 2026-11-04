@@ -1,0 +1,80 @@
+{
+  "slug": "bad-ischl-austria",
+  "city": "Bad Ischl",
+  "country": "Austria",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Rooftop infinity pool in the SkyLounge of Hotel Royal, with access to the connected thermal spa.",
+  "bestReason_es": "Piscina infinita en la azotea del SkyLounge del Hotel Royal, con acceso al balneario anexo.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "EurothermenResort Bad Ischl - Hotel Royal 4-Sterne Superior",
+      "stars": 4,
+      "area": "Bad Ischl centre",
+      "bookingUrl": "https://www.booking.com/hotel/at/eurothermen-resort-bad-ischl.html",
+      "website": "https://www.eurothermen.at/bad-ischl/hotel-royal/",
+      "pool": {
+        "kind": [
+          "rooftop",
+          "infinity",
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Large sauna area",
+          "Relaxation area in the SkyLounge with water beds"
+        ],
+        "access": "Free entry to the Salzkammergut-Therme for hotel guests"
+      },
+      "summary_en": "Rooftop infinity pool in the SkyLounge, plus indoor and outdoor pools in the attached thermal spa. Hotel guests get free entry to the Salzkammergut-Therme.",
+      "summary_es": "Piscina infinita en la azotea del SkyLounge y piscinas cubiertas y al aire libre en el balneario anexo. Los huéspedes del hotel tienen entrada gratuita al Salzkammergut-Therme.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bad-Ischl/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Bad-Ischl/Hotels/pool-four_star",
+        "https://www.booking.com/fourstars/city/at/bad-ischl.html",
+        "https://www.booking.com/hotel/at/eurothermen-resort-bad-ischl.html",
+        "https://www.eurothermen.at/bad-ischl/hotel-royal/"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Villa Seilern Vital Resort",
+      "stars": 4,
+      "area": "Bad Ischl centre",
+      "bookingUrl": "https://www.booking.com/hotel/at/villa-seilern-vital-resort-bad-ischl.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Steam bath",
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool inside the spa area, next to a sauna, steam bath and hot tub. Guests describe it as clean and relaxing, though some find it smaller than expected.",
+      "summary_es": "Piscina cubierta dentro de la zona spa, junto a una sauna, un baño de vapor y un jacuzzi. Los huéspedes la describen como limpia y relajante, aunque algunos la encuentran más pequeña de lo esperado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bad-Ischl/Hotels/pool-four_star",
+        "https://www.booking.com/hotel/at/villa-seilern-vital-resort-bad-ischl.html",
+        "https://www.kayak.ie/Bad-Ischl-Hotels-Villa-Seilern-Vital-Resort.483475.ksp"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

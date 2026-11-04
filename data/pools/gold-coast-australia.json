@@ -1,0 +1,111 @@
+{
+  "slug": "gold-coast-australia",
+  "city": "Gold Coast",
+  "country": "Australia",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor and outdoor pools heated all year, with a swim-up bar and direct beach access.",
+  "bestReason_es": "Piscinas interiores y exteriores climatizadas todo el año, con bar de piscina y acceso directo a la playa.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Langham, Gold Coast and Jewel Residences",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Swim-up bar",
+          "Spa",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor and outdoor pools that guests can use year-round, with a swim-up bar. The pool area has direct access to the beach.",
+      "summary_es": "Piscinas interior y exterior que se pueden usar todo el año, con bar de piscina. La zona de la piscina tiene acceso directo a la playa.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Gold-Coast/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Gold-Coast/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Q1 Resort & Spa - Official",
+      "stars": 4,
+      "area": "Surfers Paradise",
+      "bookingUrl": "https://www.booking.com/hotel/au/q1-resort.html",
+      "website": "https://www.q1.com.au/",
+      "pool": {
+        "kind": [
+          "outdoor",
+          "indoor",
+          "lap"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa",
+          "Steam room",
+          "Sauna",
+          "Panoramic view pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Three pools in total: an indoor heated lap pool and two outdoor lagoon pools. Guest reviews describe the pool areas as clean and well maintained.",
+      "summary_es": "Tres piscinas en total: una piscina cubierta climatizada para nado y dos piscinas tipo laguna al aire libre. Los huéspedes describen las zonas de piscina como limpias y bien mantenidas.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Gold-Coast/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Gold-Coast/Hotels/pool",
+        "https://www.booking.com/hotel/au/q1-resort.html",
+        "https://www.hotels.com/ho263829/q1-resort-spa-gold-coast-australia/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Crystal Beachfront Apartments",
+      "stars": 3,
+      "area": "Tugun",
+      "bookingUrl": "https://www.booking.com/hotel/au/crystal-beach-apartments.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa tub",
+          "Hot tub",
+          "Beachfront setting"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated outdoor pool beside a beachfront apartment complex, with a spa tub and ocean views. Guest reviews highlight the pool area's cleanliness and warmth.",
+      "summary_es": "Piscina exterior climatizada junto a un complejo de apartamentos frente a la playa, con bañera de hidromasaje y vistas al océano. Los huéspedes destacan la limpieza y la temperatura de la zona de la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Gold-Coast/Hotels/pool-three_star",
+        "https://www.booking.com/hotel/au/crystal-beach-apartments.html",
+        "https://www.hotel.com.au/gold-coast/crystal-beachfront-apartments.htm",
+        "https://www.google.com.jm/travel/hotels/entity/CgsIwIe8ioe9kdnvARAB"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

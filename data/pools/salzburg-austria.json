@@ -1,0 +1,113 @@
+{
+  "slug": "salzburg-austria",
+  "city": "Salzburg",
+  "country": "Austria",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated infinity pool with views over Salzburg at a 5-star castle hotel, open year-round.",
+  "bestReason_es": "Piscina infinita climatizada con vistas a Salzburgo en un hotel castillo de 5 estrellas, abierta todo el año.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Schloss Mönchstein",
+      "stars": 5,
+      "area": "Mönchsberg / Altstadt",
+      "bookingUrl": "https://www.booking.com/hotel/at/schloss-monchstein.html",
+      "website": "https://monchstein.at/en/",
+      "pool": {
+        "kind": [
+          "infinity",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Open year-round",
+        "extras": [
+          "Panoramic view",
+          "Spa with sauna and gym"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor heated infinity pool on the Mönchsberg, with views over the city. The hotel's spa has a sauna and a gym.",
+      "summary_es": "Piscina infinita al aire libre y climatizada en el Mönchsberg, con vistas sobre la ciudad. El spa del hotel cuenta con sauna y gimnasio.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Salzburg/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Salzburg/Hotels/pool",
+        "https://www.booking.com/hotel/at/schloss-monchstein.html",
+        "https://monchstein.at/en/",
+        "https://kupi.com/en/explore/austria/salzburg/hotel-schloss-monchstein"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Gasthof Hotel Doktorwirt",
+      "stars": 4,
+      "area": "Aigen",
+      "bookingUrl": "https://www.booking.com/hotel/at/gasthof-doktorwirt.html",
+      "website": "http://www.doktorwirt.at",
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Turkish steam bath",
+          "Garden"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor and outdoor pools, with the outdoor pool set in the hotel garden. The spa also offers a sauna and a Turkish steam bath.",
+      "summary_es": "Piscinas cubierta y al aire libre, esta última en el jardín del hotel. El spa también ofrece sauna y baño turco.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Salzburg/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Salzburg/Hotels/pool",
+        "https://www.booking.com/hotel/at/gasthof-doktorwirt.html",
+        "https://www.guestreservations.com/gasthof-hotel-doktorwirt/booking",
+        "https://www.salzburghotels.info/gasthof-doktorwirt.en.html",
+        "https://www.hotelscombined.com/Hotel/Gasthof_Hotel_Doktorwirt.htm"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Schöne Aussicht",
+      "stars": 3,
+      "area": "Gnigl",
+      "bookingUrl": "https://www.booking.com/hotel/at/schone-aussicht.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa",
+          "Hot tub",
+          "Views over Salzburg"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool on a hill in Gnigl, with views over the city. The hotel also has a spa area.",
+      "summary_es": "Piscina al aire libre en una colina de Gnigl, con vistas sobre la ciudad. El hotel también cuenta con zona de spa.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Salzburg/Hotels/pool-three_star",
+        "https://www.travelocity.com/Salzburg-Hotels-Hotel-Schone-Aussicht.h1514951.Hotel-Information",
+        "https://www.booking.com/hotel/at/schone-aussicht.html",
+        "https://schoene-aussicht.hotels-salzburg.org/en/"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

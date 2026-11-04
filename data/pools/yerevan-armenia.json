@@ -1,0 +1,107 @@
+{
+  "slug": "yerevan-armenia",
+  "city": "Yerevan",
+  "country": "Armenia",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor pool on the 11th floor, next to a spa with saunas and hot tubs.",
+  "bestReason_es": "Piscina cubierta en la planta 11, junto a un spa con saunas y jacuzzis.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Alexander, a Luxury Collection Hotel, Yerevan",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Saunas",
+          "Hot tubs",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool on the 11th floor, part of the spa with several saunas and hot tubs. Guest reviews on Travelmyth praise the pool and spa area.",
+      "summary_es": "Piscina cubierta en la planta 11, parte del spa con varias saunas y jacuzzis. Las reseñas en Travelmyth destacan la zona de piscina y spa.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Yerevan/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Yerevan/Hotels/pool"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Ani Plaza Hotel",
+      "stars": 4,
+      "area": "Kentron",
+      "bookingUrl": null,
+      "website": "https://aniplaza.yerevanahotel.com/en/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa",
+          "Gym",
+          "Sauna",
+          "Lounge bar"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor heated pool in the spa and fitness area, with a gym and sauna. The hotel also has a lounge bar.",
+      "summary_es": "Piscina cubierta climatizada en la zona de spa y fitness, con gimnasio y sauna. El hotel también tiene un bar-lounge.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Yerevan/Hotels/pool-four_star",
+        "https://ani-plaza-yerevan.hotel-rn.com/",
+        "https://aniplaza.yerevanahotel.com/en/",
+        "https://www.za.kayak.com/Yerevan-Hotels-Ani-Plaza-Hotel.46416.ksp"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Olympia Garden Hotel",
+      "stars": 3,
+      "area": "Arabkir",
+      "bookingUrl": "https://www.booking.com/hotel/am/olimpia-yerevan.html",
+      "website": "https://olympia.am/en",
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Seasonal, per Booking.com",
+        "extras": [
+          "Sun terrace",
+          "Garden"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor garden pool on the edge of the Hrazdan Gorge, with a view over the gorge. Booking.com describes the pool as seasonal.",
+      "summary_es": "Piscina exterior en el jardín, al borde de la garganta del Hrazdán, con vistas a la garganta. Booking.com indica que la piscina es de temporada.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Yerevan/Hotels/pool-three_star",
+        "https://www.booking.com/hotel/am/olimpia-yerevan.html",
+        "https://olympia-yerevan.com/",
+        "https://reserving.com/hotels/asia/armenia/k-aghak-yerevan/yerevan/olympia-garden-hotel"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

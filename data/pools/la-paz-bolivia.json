@@ -1,0 +1,51 @@
+{
+  "slug": "la-paz-bolivia",
+  "city": "La Paz",
+  "country": "Bolivia",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool in the on-site spa, with sauna and jacuzzi, open all year.",
+  "bestReason_es": "Piscina cubierta climatizada en el spa del hotel, con sauna y jacuzzi, abierta todo el año.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Met Hotel",
+      "stars": 5,
+      "area": "Calacoto",
+      "bookingUrl": null,
+      "website": "https://met.hotellapaz.net/en/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "08:00-21:00",
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Jacuzzi",
+          "Steam room",
+          "Sun loungers",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool inside the spa, open from 08:00 to 21:00. Reviewers describe it as small, and the hotel lists it as open all year.",
+      "summary_es": "Piscina cubierta climatizada dentro del spa, abierta de 08:00 a 21:00. Los huéspedes la describen como pequeña, y el hotel indica que está abierta todo el año.",
+      "sources": [
+        "https://www.booking.com/fivestars/region/bo/departamento-la-paz.html",
+        "https://met.hotellapaz.net/en/",
+        "https://methotellapaz.com-hotel.com/",
+        "https://www.mrandmrssmith.com/luxury-hotels/met-hotel-la-paz",
+        "https://www.travelmyth.com/La-Paz-Bolivia/Hotels/pool",
+        "https://www.expedia.com/La-Paz-Hotels-MET-Hotel.h55513284.Hotel-Information"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": null,
+    "budget": null
+  }
+}

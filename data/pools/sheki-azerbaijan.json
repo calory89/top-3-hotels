@@ -1,0 +1,121 @@
+{
+  "slug": "sheki-azerbaijan",
+  "city": "Sheki",
+  "country": "Azerbaijan",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Two outdoor pools and an indoor pool at a 5-star resort, with a spa, sauna and hot tub.",
+  "bestReason_es": "Dos piscinas al aire libre y una cubierta en un complejo de 5 estrellas, con spa, sauna y jacuzzi.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Marxal Resort & Spa",
+      "stars": 5,
+      "area": "Kish Village",
+      "bookingUrl": "https://www.booking.com/hotel/az/marxal-resort-amp-spa.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor",
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Outdoor pool is seasonal (months not confirmed)",
+        "extras": [
+          "Spa",
+          "Sauna",
+          "Steam room",
+          "Turkish bath",
+          "Hot tub",
+          "Kids activities"
+        ],
+        "access": null
+      },
+      "summary_en": "Resort with two outdoor pools and an indoor pool, one of the outdoor pools seasonal. The spa has a sauna, hot tub, steam room and Turkish bath.",
+      "summary_es": "Complejo con dos piscinas al aire libre y una cubierta, una de las exteriores de temporada. El spa cuenta con sauna, jacuzzi, baño de vapor y baño turco.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Sheki/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Sheki/Hotels/pool",
+        "https://www.booking.com/hotel/az/marxal-resort-amp-spa.html",
+        "https://www.travelocity.com/Sheki-Hotels-Marxal-Resort-SPA.h17158470.Hotel-Reviews",
+        "https://www.hotelscombined.com/Hotel/Marxal_Resort_Spa.htm"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Issam Hotel & Spa Sheki",
+      "stars": 4,
+      "area": "Shahriyar Street, city centre",
+      "bookingUrl": "https://www.booking.com/hotel/az/issam-amp-spa-sheki.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "08:00-00:00",
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Steam room",
+          "Massage",
+          "Turkish bath"
+        ],
+        "access": "Spa entrance free for guests"
+      },
+      "summary_en": "Indoor heated pool at a hotel on Shahriyar Street, with a sauna, steam room and massage. Pool access is listed from 8 AM to midnight.",
+      "summary_es": "Piscina cubierta climatizada en un hotel de la calle Shahriyar, con sauna, baño de vapor y masajes. El acceso a la piscina figura de 8:00 a medianoche.",
+      "sources": [
+        "https://www.booking.com/hotel/az/issam-amp-spa-sheki.en-gb.html",
+        "https://www.kayak.com/Sheki-Hotels-Issam-Hotel-Spa.562155.ksp",
+        "https://en.planetofhotels.com/azerbaijan/sheki/issam-hotel-spa",
+        "https://www.airpaz.com/en/hotel/issam-hotel-spa.1361233",
+        "https://global.almosafer.com/en/hotel/details/atg/issam-hotel--spa-1451879",
+        "https://reserving.com/hotels/asia/azerbaijan/saki/shaki/issam-hotel-spa",
+        "https://www.best-of-caucasus.co.uk/en/issam_hotel_sheki.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Sheki Palace Hotel",
+      "stars": 3,
+      "area": "Akhundzada Avenue, city centre",
+      "bookingUrl": "https://www.booking.com/hotel/az/sheki-palace.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool bar",
+          "Sauna",
+          "Turkish bath",
+          "Hammam",
+          "Spa"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Heated indoor pool with a view of the mountains through a large window. Sauna, Turkish bath and hammam are included for guests at no extra charge.",
+      "summary_es": "Piscina cubierta climatizada con vistas a las montañas desde una gran ventana. Sauna, baño turco y hammam están incluidos para los huéspedes sin coste adicional.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Sheki/Hotels/pool-three_star",
+        "https://www.booking.com/hotel/az/sheki-palace.en-gb.html",
+        "https://www.hotelscombined.com/Hotel/Sheki_Palace_Hotel.htm",
+        "https://us.trip.com/hotels/sheki-city-hotel-detail-5219090/sheki-palace-hotel/",
+        "https://www.tripadvisor.in/Hotel_Review-g666445-d6208041-Reviews-Sheki_Palace_Hotel-Sheki_Shaki_Zaqatala_Region.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

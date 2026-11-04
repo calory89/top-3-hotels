@@ -1,0 +1,106 @@
+{
+  "slug": "vienna-austria",
+  "city": "Vienna",
+  "country": "Austria",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "18 m indoor heated pool in the spa, which guests describe as a highlight of the hotel.",
+  "bestReason_es": "Piscina cubierta climatizada de 18 m en el spa, que los huéspedes citan como uno de los puntos fuertes del hotel.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Sans Souci, Vienna",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": 18,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa",
+          "Sauna",
+          "Fitness centre"
+        ],
+        "access": "Guests can use the pool after checkout at no extra cost"
+      },
+      "summary_en": "Indoor heated pool of 18 metres in the spa area. Reviews praise it, though some guests found the water could be warmer.",
+      "summary_es": "Piscina cubierta climatizada de 18 metros en la zona del spa. Las opiniones la valoran, aunque algunos huéspedes creen que el agua podría estar más caliente.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Vienna/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Vienna/Hotels/pool",
+        "https://www.travelmyth.co.uk/Vienna/Hotels/Hotel-Sans-Souci-Vienna_tmid69086",
+        "https://www.booking.com/fivestars/city/at/vienna.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Imperial Riding School, Autograph Collection",
+      "stars": 4,
+      "area": "Landstraße",
+      "bookingUrl": "https://www.booking.com/hotel/at/the-imperial-riding-school-vienna.html",
+      "website": "https://www.imperialridingschool.com/",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Lap lanes",
+          "Sunbathing lawn",
+          "Sauna",
+          "Steam room"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor pool with lap lanes, part of the health club with a sauna and steam room. Some reviews note the pool is small and the water can be cold.",
+      "summary_es": "Piscina cubierta con calles para nadar, dentro del club de salud con sauna y baño de vapor. Algunas opiniones señalan que la piscina es pequeña y que el agua puede estar fría.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Vienna/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Vienna/Hotels/Imperial-Riding-School-Autograph-Collection_tmid7853",
+        "https://www.booking.com/hotel/at/the-imperial-riding-school-vienna.html",
+        "https://guide.michelin.com/us/en/hotels-stays/vienna/imperial-riding-school-autograph-collection-14946",
+        "https://www.cvent.com/venues/vienna/hotel/imperial-riding-school-autograph-collection-1-top-meeting-hotel-europe-2025/venue-62ac38e0-e86a-4362-8633-24619a21add9",
+        "https://www.wien.info/en/imperial-riding-school-autograph-collection-161578"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Premium Suites Vienna - Schönbrunn",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Aparthotel listed with an indoor pool. No other pool details could be confirmed.",
+      "summary_es": "Aparthotel con piscina cubierta. No se han podido confirmar otros detalles de la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Vienna/Hotels/pool-three_star",
+        "https://www.travelmyth.co.uk/Vienna/Hotels/Premium-Suites-Vienna-Schonbrunn_tmid11603200"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

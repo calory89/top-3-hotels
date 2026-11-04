@@ -1,0 +1,72 @@
+{
+  "slug": "buenos-aires-argentina",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Outdoor heated pool at a 5-star hotel in Recoleta, with a spa and poolside food and drink service.",
+  "bestReason_es": "Piscina exterior climatizada en Recoleta, en un hotel de 5 estrellas con spa y servicio de comidas y bebidas junto a la piscina.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Four Seasons Hotel Buenos Aires",
+      "stars": 5,
+      "area": "Recoleta",
+      "bookingUrl": "https://www.booking.com/hotel/ar/four-seasons-buenos-aires.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Poolside food and beverage service",
+          "Spa"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor heated pool, described as the only one in the Recoleta area. Poolside food and beverage service is available.",
+      "summary_es": "Piscina exterior climatizada, descrita como la única de la zona de Recoleta. Hay servicio de comidas y bebidas junto a la piscina.",
+      "sources": [
+        "https://www.fivestaralliance.com/luxury-hotels/buenos-aires/four-seasons-buenos-aires",
+        "https://www.booking.com/hotel/ar/four-seasons-buenos-aires.html",
+        "https://opinioneshoteles.com/destinos/opiniones-four-seasons-hotel-buenos-aires/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Broadway Hotel & Suites",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sun deck"
+        ],
+        "access": null
+      },
+      "summary_en": "Panoramic rooftop pool with a sun deck area, in a hotel near the Obelisk.",
+      "summary_es": "Piscina panorámica en la azotea con zona de solárium, en un hotel cerca del Obelisco.",
+      "sources": [
+        "https://www.booking.com/fourstars/city/ar/buenos-aires.html",
+        "https://travel.usnews.com/hotels/pools-buenos_aires_argentina/n-core-area-of-buenos-aires/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "slug": "perth-australia",
+  "city": "Perth",
+  "country": "Australia",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Several pools, including heated lagoon-style pools with poolside dining and city views.",
+  "bestReason_es": "Varias piscinas, entre ellas piscinas tipo laguna climatizadas con restaurante junto a la piscina y vistas a la ciudad.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Crown Towers Perth",
+      "stars": 5,
+      "area": "Burswood",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Lagoon-style pool",
+          "Private cabanas",
+          "Children's pool",
+          "Poolside dining"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated lagoon-style pools with cabanas and a separate pool for children. The pool area overlooks the city.",
+      "summary_es": "Piscinas tipo laguna climatizadas, con cabañas privadas y una piscina separada para niños. La zona de la piscina tiene vistas a la ciudad.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Perth/Hotels/pool",
+        "https://www.travelmyth.co.uk/Perth/Hotels/Crown-Towers-Perth_tmid1545200",
+        "https://tessomewhere.com/luxury-accommodation-perth/",
+        "https://nosincontournables.com/en/oceania/australia/western-australia/perth/5-star-hotels"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Doubletree By Hilton Perth Northbridge",
+      "stars": 4,
+      "area": "Northbridge",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Outdoor bar beside the pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated rooftop pool with city views and an outdoor bar next to it. Guest reviews mention the pool is small and closes early.",
+      "summary_es": "Piscina climatizada en la azotea con vistas a la ciudad y un bar exterior junto a ella. Los huéspedes comentan que la piscina es pequeña y cierra temprano.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Perth/Hotels/pool-four_star",
+        "https://tessomewhere.com/perth-hotels-with-pool/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Falls Retreat Bed & Breakfast",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed as a three-star bed and breakfast with a heated outdoor pool. No further pool details were confirmed.",
+      "summary_es": "Figura como un bed and breakfast de tres estrellas con piscina exterior climatizada. No se confirmaron más detalles de la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Perth/Hotels/pool-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

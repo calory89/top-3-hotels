@@ -1,0 +1,79 @@
+{
+  "slug": "bento-goncalves-brazil",
+  "city": "Bento Gonçalves",
+  "country": "Brazil",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Two heated indoor pools open all year, one of them for children, with a pool bar and sauna on site.",
+  "bestReason_es": "Dos piscinas cubiertas y climatizadas abiertas todo el año, una de ellas infantil, con bar de piscina y sauna en el hotel.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Dall'Onder Grande Hotel Bento Gonçalves",
+      "stars": 4,
+      "area": "Town centre",
+      "bookingUrl": "https://www.booking.com/hotel/br/dall-onder-ltda.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Open all year",
+        "extras": [
+          "Pool bar",
+          "Beach chairs and loungers",
+          "Children's pool",
+          "Sauna"
+        ],
+        "access": null
+      },
+      "summary_en": "Two indoor heated pools, one for adults and one with a shallow end for children. Both are open all year and a pool bar is on site.",
+      "summary_es": "Dos piscinas cubiertas y climatizadas, una para adultos y otra con zona poco profunda para niños. Ambas están abiertas todo el año y el hotel tiene bar de piscina.",
+      "sources": [
+        "https://www.booking.com/hotel/br/dall-onder-ltda.html",
+        "https://www.trivago.com/en-US/odr/hotels-bento-gon%C3%A7alves-brazil?search=200-59340",
+        "https://www.cozycozy.com/ie/bento-goncalves-hotels",
+        "https://www.kayak.com/Bento-Goncalves-Hotels.51998.hotel.ksp",
+        "https://wanderlog.com/list/geoCategory/138401/best-hotels-in-bento-goncalves"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Tri Hotel Vittoria Bento",
+      "stars": 4,
+      "area": "Town centre",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": "Open all year",
+        "extras": [
+          "Hot tub"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool for year-round use, alongside an outdoor pool and a hot tub.",
+      "summary_es": "Piscina cubierta climatizada para uso durante todo el año, además de una piscina al aire libre y un jacuzzi.",
+      "sources": [
+        "https://www.trivago.com/en-US/odr/hotels-bento-gon%C3%A7alves-brazil?search=200-59340",
+        "https://www.google.com/travel/hotels/landingpage/bento-gon%C3%A7alves-hotels",
+        "https://www.booking.com/city/br/bento-goncalves.pt-br.html",
+        "https://wanderlog.com/list/geoCategory/138401/best-hotels-in-bento-goncalves"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": null
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "slug": "florianopolis-brazil",
+  "city": "Florianópolis",
+  "country": "Brazil",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated rooftop infinity pool with views, at a 5-star hotel on Avenida Beira-Mar Norte.",
+  "bestReason_es": "Piscina infinita climatizada en la azotea con vistas, en un hotel de 5 estrellas de la Avenida Beira-Mar Norte.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "LK Design Hotel Florianópolis",
+      "stars": 5,
+      "area": "Centro",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "infinity"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Rooftop bar"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop infinity pool with city views, listed as heated, at this 5-star hotel on Avenida Beira-Mar Norte. A rooftop bar is also mentioned in the listings.",
+      "summary_es": "Piscina infinita en la azotea con vistas a la ciudad, indicada como climatizada, en este hotel de 5 estrellas de la Avenida Beira-Mar Norte. Los listados también mencionan un bar en la azotea.",
+      "sources": [
+        "https://www.booking.com/fivestars/city/br/florianopolis.html",
+        "https://www.trivago.com/en-US/odr/hotels-florian%C3%B3polis-brazil?search=200-59824",
+        "https://luxuryhotel.guide/florianopolis/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Novotel Florianopolis",
+      "stars": 4,
+      "area": "Centro",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "infinity"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Infinity pool with views over Baía Norte, at a 4-star hotel in central Florianópolis.",
+      "summary_es": "Piscina infinita con vistas a la Baía Norte, en un hotel de 4 estrellas del centro de Florianópolis.",
+      "sources": [
+        "https://hotelflorianopolis.org/us/",
+        "https://www.trivago.com/en-US/odr/hotels-florian%C3%B3polis-brazil?search=200-59824",
+        "https://www.hotels.com/de159440-am128/pool-hotels-florianopolis-brazil/?pos=HCOM_US&locale=en_US"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Rio Branco Apart Hotel",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Rooftop pool with panoramic views at this 3-star apart hotel.",
+      "summary_es": "Piscina en la azotea con vistas panorámicas en este apart hotel de 3 estrellas.",
+      "sources": [
+        "https://www.trivago.com/en-US/odr/hotels-florian%C3%B3polis-brazil?search=200-59824"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

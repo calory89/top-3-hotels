@@ -1,0 +1,106 @@
+{
+  "slug": "newcastle-australia",
+  "city": "Newcastle",
+  "country": "Australia",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Outdoor pool of about 25 metres on the harbour front, with a water slide.",
+  "bestReason_es": "Piscina exterior de unos 25 metros en el frente marítimo, con tobogán acuático.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Rydges Newcastle",
+      "stars": 4,
+      "area": "Newcastle harbour front",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": 25,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Water slide",
+          "Sun loungers",
+          "Mini playground"
+        ],
+        "access": null
+      },
+      "summary_en": "A 25-metre outdoor pool on the Newcastle harbour front, with a water slide and sun loungers. Reviews mention a broken water slide at times.",
+      "summary_es": "Piscina exterior de 25 metros en el frente marítimo de Newcastle, con tobogán y tumbonas. Algunas reseñas mencionan que el tobogán ha estado averiado.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Newcastle/Hotels/pool",
+        "https://www.travelmyth.co.uk/Newcastle/Hotels/pool-four_star",
+        "https://www.booking.com/fourstars/city/au/newcastle.en-gb.html",
+        "https://www.hotelscombined.com/Place/Newcastle-4-Star-Hotels.4sr.3094.ksp"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Merewether Motel",
+      "stars": 4,
+      "area": "Merewether",
+      "bookingUrl": null,
+      "website": "https://www.merewethermotel.com.au/",
+      "pool": {
+        "kind": [
+          "outdoor",
+          "plunge"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Heated spa",
+          "Poolside BBQ area",
+          "Sun loungers"
+        ],
+        "access": null
+      },
+      "summary_en": "Solar-heated outdoor pool with an adjoining heated spa, beside a poolside BBQ area. Reviewers describe the pool as small but warm.",
+      "summary_es": "Piscina exterior climatizada con solárium y spa caliente contiguo, junto a una zona de barbacoa. Las reseñas describen la piscina como pequeña pero cálida.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Newcastle/Hotels/pool-four_star",
+        "https://www.travelmyth.com/Newcastle/Hotels/Merewether-Motel_tmid570266",
+        "https://www.merewethermotel.com.au/offers/",
+        "https://motelmerewether.newcastleshotel.com/en/",
+        "https://www.trivago.com.au/en-AU/oar/merewether-motel-newcastle?search=100-3372716"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Newcastle Central Plaza Apartment Hotel Official",
+      "stars": null,
+      "area": "Newcastle West",
+      "bookingUrl": "https://www.booking.com/hotel/au/newcastle-central-plaza-apartment.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Heated outdoor pool at an aparthotel on Hunter Street. Reviewers describe it as narrow and shallow, better for leisurely swims.",
+      "summary_es": "Piscina exterior climatizada en un aparthotel de Hunter Street. Las reseñas la describen como estrecha y poco profunda, más adecuada para nadar sin prisa.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Newcastle/Hotels/pool",
+        "https://www.booking.com/hotel/au/newcastle-central-plaza-apartment.en-gb.html",
+        "https://www.hotelscombined.com/Hotel/Newcastle_Central_Plaza_Apartment_Hotel.htm"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

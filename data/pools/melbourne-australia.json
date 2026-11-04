@@ -1,0 +1,96 @@
+{
+  "slug": "melbourne-australia",
+  "city": "Melbourne",
+  "country": "Australia",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Indoor heated 25-metre pool with a spa pool, sauna and steam room in the hotel's wellness centre.",
+  "bestReason_es": "Piscina cubierta climatizada de 25 metros, con piscina de hidromasaje, sauna y baño de vapor en el área de bienestar del hotel.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Park Hyatt Melbourne",
+      "stars": 5,
+      "area": "East Melbourne",
+      "bookingUrl": "https://www.booking.com/hotel/au/park-hyatt-melbourne.html",
+      "website": "https://www.hyatt.com/park-hyatt/en-US/melph-park-hyatt-melbourne",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": 25,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa pool",
+          "Sauna",
+          "Steam room",
+          "Outdoor sun terrace"
+        ],
+        "access": null
+      },
+      "summary_en": "The hotel's wellness centre holds an indoor heated pool of 25 metres. A spa pool, sauna and steam room sit alongside it.",
+      "summary_es": "El centro de bienestar del hotel cuenta con una piscina cubierta climatizada de 25 metros, junto a una piscina de hidromasaje, sauna y baño de vapor.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Melbourne/Hotels/pool-five_star",
+        "https://www.booking.com/hotel/au/park-hyatt-melbourne.en-gb.html",
+        "https://www.timeout.com/melbourne/hotels/park-hyatt-melbourne",
+        "https://www.hyatt.com/park-hyatt/en-US/melph-park-hyatt-melbourne"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Quincy Hotel Melbourne",
+      "stars": 4,
+      "area": "Southern CBD",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Heated rooftop pool at a hotel at the southern end of the CBD. Guests describe the gym as having a sky view.",
+      "summary_es": "Piscina climatizada en la azotea de un hotel en el extremo sur del centro de la ciudad.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Melbourne/Hotels/pool-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Together Co-Living Melbourne",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Outdoor heated pool at this aparthotel. Guest reviews praise its cleanliness and upkeep.",
+      "summary_es": "Piscina exterior climatizada en este aparthotel. Las opiniones de los huéspedes destacan su limpieza y mantenimiento.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Melbourne/Hotels/pool-three_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

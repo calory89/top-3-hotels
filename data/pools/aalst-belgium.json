@@ -1,0 +1,43 @@
+{
+  "slug": "aalst-belgium",
+  "city": "Aalst",
+  "country": "Belgium",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "budget",
+  "bestReason_en": "Private outdoor pool in the garden of a bed and breakfast, listed as seasonal by Booking.com.",
+  "bestReason_es": "Piscina privada al aire libre en el jardín de un bed and breakfast, indicada como de temporada por Booking.com.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": null,
+    "standard": null,
+    "budget": {
+      "hotel": "De linderd",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": "Seasonal, according to Booking.com",
+        "extras": [],
+        "access": "Private pool for guests, according to Trivago"
+      },
+      "summary_en": "Private outdoor pool in the garden of a bed and breakfast in Aalst. Travelmyth also lists a heated pool, which conflicts with the seasonal note on Booking.com.",
+      "summary_es": "Piscina privada al aire libre en el jardín de un bed and breakfast en Aalst. Travelmyth también indica una piscina climatizada, lo que contradice la nota de temporada de Booking.com.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Aalst/Hotels/pool-three_star",
+        "https://www.travelmyth.co.uk/Aalst/Hotels/pool",
+        "https://www.booking.com/city/be/aalst.nl.html",
+        "https://www.trivago.co.uk/en-GB/odr/hotels-aalst-belgium?search=200-25134"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

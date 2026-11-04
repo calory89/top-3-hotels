@@ -1,0 +1,98 @@
+{
+  "slug": "mechelen-belgium",
+  "city": "Mechelen",
+  "country": "Belgium",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool with a hot tub in central Mechelen; guest reviews say access is sometimes limited to mornings.",
+  "bestReason_es": "Piscina cubierta climatizada con jacuzzi en el centro de Mechelen; según las reseñas, el acceso a veces se limita a la mañana.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "tiers": {
+    "luxury": {
+      "hotel": "Hotel Vé",
+      "stars": 4,
+      "area": "City centre (Vismarkt)",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Jacuzzi",
+          "Spa area"
+        ],
+        "access": "Guest reviews say access is sometimes limited to morning hours"
+      },
+      "summary_en": "Heated indoor pool with a hot tub, listed in the 4-star pool category. Guest reviews say access is sometimes limited to mornings.",
+      "summary_es": "Piscina cubierta climatizada con jacuzzi, incluida en la categoría de 4 estrellas con piscina. Según las reseñas de huéspedes, el acceso a veces se limita a la mañana.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Mechelen/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Mechelen/Hotels/pool",
+        "https://www.booking.com/city/be/mechelen.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "B&B Alegría",
+      "stars": 4,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed in Mechelen with an outdoor pool and a 4-star category. No further pool details were found.",
+      "summary_es": "Aparece en Mechelen con piscina exterior y categoría de 4 estrellas. No se han encontrado más detalles sobre la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Mechelen/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Mechelen/Hotels/pool"
+      ],
+      "confidence": "low",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Elisabeth",
+      "stars": 3,
+      "area": "Near city centre",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "Until 23:00 according to guest reviews",
+        "seasonal": null,
+        "extras": [
+          "Saltwater option"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool with a saltwater option, open until 23:00 according to guest reviews. Guests often mention that the water is cold.",
+      "summary_es": "Piscina cubierta climatizada con opción de agua salada, abierta hasta las 23:00 según las reseñas de huéspedes. Varios huéspedes comentan que el agua está fría.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Mechelen/Hotels/pool-three_star",
+        "https://www.travelmyth.co.uk/Mechelen/Hotels/pool",
+        "https://www.booking.com/city/be/mechelen.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

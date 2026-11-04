@@ -1,0 +1,82 @@
+{
+  "slug": "bruges-belgium",
+  "city": "Bruges",
+  "country": "Belgium",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "standard",
+  "bestReason_en": "Heated indoor pool on the 8th floor with city views, usable regardless of the weather.",
+  "bestReason_es": "Piscina cubierta y climatizada en la octava planta, con vistas a la ciudad y disponible sin importar el clima.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "The Notary",
+      "stars": 5,
+      "area": "Historic Centre",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor",
+          "infinity"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": "09:00-20:00",
+        "seasonal": null,
+        "extras": [
+          "Sun terrace",
+          "Beach umbrellas",
+          "Sauna",
+          "Jacuzzi"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Outdoor pool set in the garden, open daily from 9:00 to 20:00. A sauna and jacuzzi are also available in the spa.",
+      "summary_es": "Piscina exterior en el jardín, abierta a diario de 9:00 a 20:00. El spa cuenta también con sauna y jacuzzi.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bruges/Hotels/pool-five_star",
+        "https://www.booking.com/fivestars/city/be/brugge.en-gb.html",
+        "https://the-notary.besthotelsbruges.com/en/",
+        "https://www.mrandmrssmith.com/luxury-hotels/the-notary",
+        "https://us.trip.com/hotels/bruges-hotel-detail-105237705/the-notary/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Crowne Plaza Hotel Brugge by IHG",
+      "stars": 4,
+      "area": "Historic Centre",
+      "bookingUrl": "https://www.booking.com/hotel/be/crowneplazabrugge.html",
+      "website": "https://www.ihg.com/crowneplaza/hotels/gb/en/brugge/ostbe/hoteldetail",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "07:00-23:00",
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "8th-floor location with city views",
+          "Towels and changing rooms on site"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool on the 8th floor with city views, open daily from 7:00 to 23:00. A sauna is also on site.",
+      "summary_es": "Piscina cubierta y climatizada en la octava planta, con vistas a la ciudad, abierta a diario de 7:00 a 23:00. El hotel tiene también sauna.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Bruges/Hotels/pool-four_star",
+        "https://www.ihg.com/crowneplaza/hotels/gb/en/brugge/ostbe/hoteldetail",
+        "https://www.trivago.com/en-US/oar/hotel-crowne-plaza-bruges?search=100-18211",
+        "https://www.hotels.com/ho148753/crowne-plaza-bruges-an-ihg-hotel-bruges-belgium/",
+        "https://www.booking.com/hotel/be/crowneplazabrugge.html"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "budget": null
+  }
+}

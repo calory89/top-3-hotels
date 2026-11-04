@@ -1,0 +1,109 @@
+{
+  "slug": "varna-bulgaria",
+  "city": "Varna",
+  "country": "Bulgaria",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Six indoor pools and a seasonal outdoor pool, with mineral water and a children's pool with a slide.",
+  "bestReason_es": "Seis piscinas cubiertas y una piscina exterior de temporada, con agua mineral y una piscina infantil con tobogán.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Ensana Aquahouse",
+      "stars": 5,
+      "area": "Saints Constantine and Helena (Varna resort area)",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "08:00-20:00",
+        "seasonal": "Outdoor pool is seasonal",
+        "extras": [
+          "Children's pool with slide",
+          "Rehabilitation pool",
+          "Pool bars",
+          "Saunas and steam baths"
+        ],
+        "access": "Free access to the mineral pool and wellness area, according to one listing"
+      },
+      "summary_en": "Beachfront spa hotel with several indoor mineral-water pools, a seasonal outdoor pool and a children's pool with a slide. A listing states that access to the mineral pool and wellness area is free.",
+      "summary_es": "Hotel spa junto a la playa con varias piscinas cubiertas de agua mineral, una piscina exterior de temporada y una piscina infantil con tobogán. Según una ficha, el acceso a la piscina de agua mineral y a la zona de bienestar es gratuito.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Varna/Hotels/pool-five_star",
+        "https://www.sanatoriums.com/en/varna/ensana-aquahouse-hotel-8051",
+        "https://www.hoteles.com/en/ho2436095264/aquahouse-hotel-spa-dixcove-ghana/",
+        "https://www.booking.com/fivestars/city/bg/varna.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Dolce Vita Sunshine Resort",
+      "stars": 4,
+      "area": "Golden Sands",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor",
+          "lap"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Water park",
+          "Children's pool",
+          "Water slide",
+          "Lap lanes"
+        ],
+        "access": null
+      },
+      "summary_en": "Family resort in Golden Sands with a water park, a children's pool and lap lanes. Both indoor and outdoor pools are on site.",
+      "summary_es": "Complejo familiar en Golden Sands con parque acuático, piscina infantil y calles para nadar. Cuenta con piscinas cubiertas y exteriores.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Varna/Hotels/pool-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Motel Hanat",
+      "stars": 3,
+      "area": "Saints Constantine and Helena",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Thermal and mineral water pools",
+          "Garden and terrace overlooking the pool",
+          "Food can be ordered by the pool",
+          "Spa with massages"
+        ],
+        "access": null
+      },
+      "summary_en": "Three-star hotel with thermal and mineral water pools, including a warm outdoor pool. The beach is about a ten-minute walk away.",
+      "summary_es": "Hotel de tres estrellas con piscinas de agua termal y mineral, entre ellas una piscina exterior templada. La playa está a unos diez minutos a pie.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Varna/Hotels/pool-three_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

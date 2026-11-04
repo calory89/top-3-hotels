@@ -1,0 +1,104 @@
+{
+  "slug": "townsville-australia",
+  "city": "Townsville",
+  "country": "Australia",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Rooftop infinity pool with panoramic views and a pool bar, described by guests as heated.",
+  "bestReason_es": "Piscina infinita en la azotea con vistas panorámicas y bar junto a la piscina, descrita por los huéspedes como climatizada.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Ardo",
+      "stars": 5,
+      "area": "Townsville City",
+      "bookingUrl": "https://www.booking.com/hotel/au/ardo.html",
+      "website": "https://ardohotel.au/",
+      "pool": {
+        "kind": [
+          "rooftop",
+          "infinity"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Pool bar",
+          "Poolside dining"
+        ],
+        "access": null
+      },
+      "summary_en": "Rooftop infinity pool with panoramic ocean views. Guests mention the heated water and poolside dining service.",
+      "summary_es": "Piscina infinita en la azotea con vistas panorámicas al mar. Los huéspedes destacan el agua climatizada y el servicio de restauración junto a la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Townsville/Hotels/pool-five_star",
+        "https://www.booking.com/hotel/au/ardo.html",
+        "https://ardohotel.au/book-a-stay/"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Mercure Townsville",
+      "stars": 4,
+      "area": "Townsville CBD",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Children's pool"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool with a separate children's pool. Guest reviews describe the pool area as clean and family-friendly, with some comments on water temperature.",
+      "summary_es": "Piscina exterior con una piscina infantil independiente. Las reseñas describen la zona de la piscina como limpia y apta para familias, aunque algunos comentan la temperatura del agua.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Townsville/Hotels/pool-four_star",
+        "https://www.cozycozy.com/en-sg/townsville-hotels"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Billabong Lodge Motel",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa pool",
+          "Children's pool",
+          "Hot tub",
+          "Waterslide"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool with a spa pool, children's pool, hot tub and waterslide on site.",
+      "summary_es": "Piscina exterior con jacuzzi, piscina infantil, bañera de hidromasaje y tobogán en el recinto.",
+      "sources": [
+        "https://www.booking.com/threestars/city/au/townsville.html",
+        "https://www.kayak.com/Townsville-Hotels.11286.hotel.ksp",
+        "https://www.hoteltownsville.net/en/3-stars/"
+      ],
+      "confidence": "medium",
+      "photo": null
+    }
+  }
+}

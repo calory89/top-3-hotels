@@ -1,0 +1,104 @@
+{
+  "slug": "spa-belgium",
+  "city": "Spa",
+  "country": "Belgium",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool inside a 5-star hotel's spa area, with a sauna, steam room and hot tub.",
+  "bestReason_es": "Piscina interior climatizada dentro del área de spa de un hotel de 5 estrellas, con sauna, baño de vapor y jacuzzi.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Manoir de Lébioles",
+      "stars": 5,
+      "area": "Domaine de Lébioles, Spa",
+      "bookingUrl": "https://www.booking.com/hotel/be/manoir-de-lebioles.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Hot tub",
+          "Sauna",
+          "Steam room"
+        ],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool in the spa area, next to a sauna, steam room and hot tub. Some guests describe the pool as not very large and say it is not always warm enough.",
+      "summary_es": "Piscina interior climatizada en la zona de spa, junto a sauna, baño de vapor y jacuzzi. Algunos huéspedes la describen como poco grande y dicen que no siempre está lo bastante caliente.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Spa/Hotels/pool-five_star",
+        "https://www.travelmyth.co.uk/Spa/Hotels/pool",
+        "https://www.letsgomylove.com/en/place/manoir-de-lebioles/",
+        "https://www.momondo.com/hotels/spa/Manoir-de-Lebioles.mhd356869.ksp"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Radisson BLU Balmoral",
+      "stars": 4,
+      "area": "Spa",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": "Open until 23:00 (per guest reviews)",
+        "seasonal": null,
+        "extras": [
+          "Sauna",
+          "Steam bath"
+        ],
+        "access": "Extra fee for guests, according to guest reviews"
+      },
+      "summary_en": "Heated pool available both indoors and outdoors, with late opening hours and sauna and steam facilities. Guests report an extra access fee, cold water at times, and limited hours for children.",
+      "summary_es": "Piscina climatizada disponible en interior y exterior, con horario hasta tarde y sauna y baño de vapor. Los huéspedes señalan un coste adicional para acceder, agua fría en ocasiones y horarios limitados para los niños.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Spa/Hotels/pool-four_star",
+        "https://www.travelmyth.co.uk/Spa/Hotels/pool",
+        "https://www.booking.com/fourstars/city/be/spa.en-gb.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Au Temps de Spa - La Tour du Tonnelet",
+      "stars": 3,
+      "area": "Spa",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Private pool"
+        ],
+        "access": "Adults only, according to Travelmyth categories"
+      },
+      "summary_en": "Bed and breakfast in Spa listed with an outdoor pool and a private pool. Travelmyth lists the property as adults only.",
+      "summary_es": "Bed and breakfast en Spa con piscina exterior y piscina privada. Travelmyth lo indica como alojamiento solo para adultos.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Spa/Hotels/pool-three_star",
+        "https://www.travelmyth.co.uk/Spa/Hotels/pool"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

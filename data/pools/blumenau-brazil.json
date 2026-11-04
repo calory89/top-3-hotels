@@ -1,0 +1,98 @@
+{
+  "slug": "blumenau-brazil",
+  "city": "Blumenau",
+  "country": "Brazil",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Spacious courtyard pool and sun terrace at a 5-star hotel, the only 5-star pool option confirmed in the city.",
+  "bestReason_es": "Piscina amplia en el patio y terraza para tomar el sol en un hotel de 5 estrellas, la única opción de lujo con piscina confirmada en la ciudad.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Villa do Vale Boutique Hotel",
+      "stars": 5,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Sun terrace"
+        ],
+        "access": null
+      },
+      "summary_en": "Outdoor pool in the courtyard, with a sun terrace that includes the pool. Booking.com reviewers describe the pool as spacious.",
+      "summary_es": "Piscina al aire libre en el patio, con una terraza para tomar el sol que incluye la piscina. Los huéspedes de Booking.com la describen como amplia.",
+      "sources": [
+        "https://www.booking.com/fivestars/region/br/santa-catarina.html",
+        "https://www.booking.com/city/br/blumenau.html",
+        "https://www.trip.com/hotels/star5/city/br/blumenau.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Quality Hotel Blumenau",
+      "stars": 4,
+      "area": "Vila Formosa",
+      "bookingUrl": "https://www.booking.com/hotel/br/quality-blumenau.html",
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Kids' pool",
+          "Poolside bar"
+        ],
+        "access": "Free for guests"
+      },
+      "summary_en": "Outdoor pool with a kids' area and a poolside bar, free for guests. Booking.com lists a pool table and a hot tub among the facilities.",
+      "summary_es": "Piscina al aire libre con zona infantil y bar junto a la piscina, gratuita para huéspedes. Booking.com incluye también mesa de billar y jacuzzi entre las instalaciones.",
+      "sources": [
+        "https://www.booking.com/fourstars/city/br/blumenau.html",
+        "https://www.booking.com/hotel/br/quality-blumenau.html",
+        "https://www.tripadvisor.com/Hotels-g303572-zfa3-Blumenau_State_of_Santa_Catarina-Hotels.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Kloppel",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed with an outdoor pool on Travelmyth. Its guest review summaries mention breakfast and clean rooms, not the pool.",
+      "summary_es": "Figura con piscina al aire libre en Travelmyth. Los resúmenes de opiniones mencionan el desayuno y las habitaciones limpias, pero no la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Blumenau/Hotels/pool-three_star",
+        "https://www.tripadvisor.com/Hotels-g303572-zfa3-Blumenau_State_of_Santa_Catarina-Hotels.html"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

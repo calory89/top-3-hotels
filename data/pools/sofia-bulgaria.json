@@ -1,0 +1,99 @@
+{
+  "slug": "sofia-bulgaria",
+  "city": "Sofia",
+  "country": "Bulgaria",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Heated indoor pool of about 19 m with a children's area and hot tub at this 5-star hotel.",
+  "bestReason_es": "Piscina cubierta climatizada de unos 19 m, con zona infantil y jacuzzi, en este hotel de 5 estrellas.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Crowne Plaza Sofia by IHG",
+      "stars": 5,
+      "area": "Mladost",
+      "bookingUrl": "https://www.booking.com/hotel/bg/crown-plaza-sofia.html",
+      "website": "https://www.ihg.com/crowneplaza/hotels/gb/en/sofia/sofbg/hoteldetail",
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": 19,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Children's pool area",
+          "Hot tub",
+          "Leisure club with gym"
+        ],
+        "access": "Leisure club access, including the pool, is included in the stay"
+      },
+      "summary_en": "A 19-metre indoor pool at this 5-star hotel near Vitosha Mountain. It has a separate children's area and a hot tub.",
+      "summary_es": "Piscina cubierta de 19 metros en este hotel de 5 estrellas, cerca de la montaña Vitosha. Cuenta con zona infantil y jacuzzi.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Sofia/Hotels/pool-five_star",
+        "https://www.booking.com/hotel/bg/crown-plaza-sofia.html",
+        "https://www.ihg.com/crowneplaza/hotels/us/en/sofia/sofbg/hoteldetail/amenities",
+        "https://www.hotelsofiaplaza.com/h/crowne-plaza-by-ihg.html"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Tsarsko Selo Spa Hotel",
+      "stars": 4,
+      "area": "Vitosha foothills",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Spa",
+          "Garden setting"
+        ],
+        "access": null
+      },
+      "summary_en": "Indoor and outdoor pools at this 4-star spa hotel at the foot of Vitosha Mountain. Guests describe the pools as spacious and heated, with some reports of uneven availability.",
+      "summary_es": "Piscinas cubierta y al aire libre en este hotel spa de 4 estrellas, al pie de la montaña Vitosha. Los huéspedes las describen como espaciosas y climatizadas, aunque a veces no están disponibles.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Sofia/Hotels/pool-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Hotel Galant",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Listed as a 3-star hotel in Sofia with an indoor pool. No further pool details were confirmed.",
+      "summary_es": "Hotel de 3 estrellas en Sofia con piscina cubierta. No se han confirmado más detalles sobre la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Sofia/Hotels/pool-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}

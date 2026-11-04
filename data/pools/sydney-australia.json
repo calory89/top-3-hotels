@@ -1,0 +1,98 @@
+{
+  "slug": "sydney-australia",
+  "city": "Sydney",
+  "country": "Australia",
+  "checked": "2026-11-04",
+  "status": "ok",
+  "best": "luxury",
+  "bestReason_en": "Rooftop pool with Sydney Harbour Bridge and Opera House views, open year-round and heated in autumn and winter.",
+  "bestReason_es": "Piscina en la azotea con vistas al puente de la Bahía y a la Ópera, abierta todo el año y climatizada en otoño e invierno.",
+  "luxuryNote": null,
+  "tiers": {
+    "luxury": {
+      "hotel": "Park Hyatt Sydney",
+      "stars": 5,
+      "area": "The Rocks",
+      "bookingUrl": null,
+      "website": "https://www.hyatt.com/park-hyatt/en-US/sydph-park-hyatt-sydney",
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": 10,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [
+          "Jacuzzi",
+          "Cabanas",
+          "Bar service"
+        ],
+        "access": "Exclusively for residing guests"
+      },
+      "summary_en": "Open-air rooftop pool with harbour views, open year-round and heated during autumn and winter. Children under 12 must be accompanied by an adult, and there is no lifeguard on duty.",
+      "summary_es": "Piscina al aire libre en la azotea con vistas al puerto, abierta todo el año y climatizada en otoño e invierno. Los menores de 12 años deben ir acompañados de un adulto y no hay socorrista.",
+      "sources": [
+        "https://www.hyatt.com/park-hyatt/en-US/sydph-park-hyatt-sydney",
+        "https://sydney.park.hyatt.com/en/hotel/our-hotel/pool.html",
+        "https://www.tripadvisor.com/Hotel_Feature-g255060-d256618-zft6217-Park_Hyatt_Sydney.html",
+        "https://true5stars.com/hotels/park-hyatt-sydney",
+        "https://www.timeout.com/sydney/travel/park-hyatt"
+      ],
+      "confidence": "high",
+      "photo": null
+    },
+    "standard": {
+      "hotel": "Mercure Sydney",
+      "stars": 4,
+      "area": "Sydney CBD",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "indoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Heated indoor pool that guests, especially families, describe as clean. Some reviews mention minor maintenance and safety concerns.",
+      "summary_es": "Piscina cubierta climatizada que los huéspedes, sobre todo las familias, describen como limpia. Algunas reseñas mencionan pequeños problemas de mantenimiento y seguridad.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Sydney/Hotels/pool-four_star"
+      ],
+      "confidence": "medium",
+      "photo": null
+    },
+    "budget": {
+      "hotel": "Accommodation Sydney Darling Harbour",
+      "stars": 3,
+      "area": "Darling Harbour",
+      "bookingUrl": null,
+      "website": null,
+      "pool": {
+        "kind": [
+          "rooftop",
+          "outdoor"
+        ],
+        "lengthM": null,
+        "heated": true,
+        "hours": null,
+        "seasonal": null,
+        "extras": [],
+        "access": null
+      },
+      "summary_en": "Heated rooftop pool listed with panoramic views at this aparthotel in Darling Harbour. Guest reviews of the pool were not found.",
+      "summary_es": "Piscina climatizada en la azotea, con vistas panorámicas, en este aparthotel de Darling Harbour. No se encontraron reseñas de huéspedes sobre la piscina.",
+      "sources": [
+        "https://www.travelmyth.co.uk/Sydney/Hotels/pool-three_star"
+      ],
+      "confidence": "low",
+      "photo": null
+    }
+  }
+}
