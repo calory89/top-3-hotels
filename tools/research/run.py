@@ -23,8 +23,8 @@ PRICES = {
 SEARCH_USD = 0.01
 FETCH_DOMAINS = [
     "booking.com", "travelmyth.co.uk", "travelmyth.com", "expedia.com", "expedia.co.uk", "hotels.com",
-    "hotelgyms.com", "trip.com", "tripadvisor.com", "priceline.com", "kayak.com", "cntraveler.com",
-    "timeout.com", "telegraph.co.uk", "fodors.com", "oyster.com",
+    "hotelgyms.com", "trip.com", "tripadvisor.com", "priceline.com", "kayak.com",
+    "timeout.com", "fodors.com", "oyster.com",
 ]
 FEATURE = {"gyms": "gym", "pools": "pool"}
 LOCK = threading.Lock()
@@ -61,6 +61,18 @@ def call(body, key, beta=None):
                 wait = int(e.headers.get("retry-after") or 0) or min(120, 10 * 2 ** attempt)
                 print(f"  http {e.code}, waiting {wait}s", flush=True)
                 time.sleep(wait)
+                continue
+            bad = re.search(r"not accessible to our user agent: \[([^\]]*)\]", msg)
+            if e.code == 400 and bad:
+                drop = set(re.findall(r"'([^']+)'", bad.group(1)))
+                print(f"  dropping refused domains {sorted(drop)}", flush=True)
+                for d in drop:
+                    if d in FETCH_DOMAINS:
+                        FETCH_DOMAINS.remove(d)
+                for t in body.get("tools", []):
+                    if "allowed_domains" in t:
+                        t["allowed_domains"] = [x for x in t["allowed_domains"] if x not in drop]
+                data = json.dumps(body).encode()
                 continue
             raise RuntimeError(f"http {e.code}: {msg}")
         except (urllib.error.URLError, TimeoutError) as e:
