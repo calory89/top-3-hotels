@@ -3,7 +3,12 @@
  * Data: src/generated/gyms.json, built from data/gyms/<slug>.json by tools/gyms/build.py.
  * One hotel per tier (luxury = 5 stars, standard = 4 stars, budget = 3 stars or less), judged on the gym only.
  */
-import GYMS from "../generated/gyms.json";
+import IDX from "../generated/gyms-index.json";
+/** Full data is loaded lazily (keeps the worker startup small); IDX maps id -> city name. */
+const I = IDX as unknown as Record<string, string>;
+let G: Record<string, GymCity> = {};
+let loaded: Promise<void> | null = null;
+const load = () => (loaded ??= import("../generated/gyms.json").then((m) => { G = (m.default ?? m) as unknown as Record<string, GymCity>; }));
 import { CJ_BOOKING, cityData, data, esc, money, P, page, SITE, bkPath, bsSet, fbAttr, gymPhotos, hotelPhotos, isDeadImg } from "./site";
 import { Y } from "./plus";
 import type { Lang } from "./i18n";
@@ -33,19 +38,18 @@ type GymCity = {
   tiers: Record<Tier, GymPick | null>;
 };
 
-const G = GYMS as unknown as Record<string, GymCity>;
 const TIERS: Tier[] = ["luxury", "standard", "budget"];
 export const GYM_LANGS: Lang[] = ["en", "es"];
 /** Gym data is keyed by catalogue id ("madrid-spain"); public URLs use the city slug ("madrid"). */
 async function slugs() {
   const { byId, bySlug } = await data();
   const pub = (id: string) => byId.get(id)?.slug ?? id;
-  const toId = (s: string) => (G[s] ? s : bySlug.get(s)?.id);
+  const toId = (s: string) => (I[s] ? s : bySlug.get(s)?.id);
   return { pub, toId, byId };
 }
 export const gymPaths = async () => {
   const { pub } = await slugs();
-  return ["/gyms", ...Object.keys(G).map((id) => `/gyms/${pub(id)}`)];
+  return ["/gyms", ...Object.keys(I).map((id) => `/gyms/${pub(id)}`)];
 };
 
 const TX = {
@@ -212,6 +216,7 @@ ${ctasFor(p, x, slug, t)}
 export const CARD_CLICK = `<style>article.card,article.gcard:not(.empty){cursor:pointer}</style><script>document.addEventListener('click',function(e){var c=e.target.closest&&e.target.closest('article.card,article.gcard');if(!c||e.defaultPrevented)return;if(e.target.closest('a,button,summary,details,input,select,label,textarea'))return;try{if(String(getSelection()).length>2)return}catch(_){}var b=c.querySelector('a.btn');if(b)b.click()});</script>`;
 
 export async function gymCityPage(urlSlug: string, Lx: Lang) {
+  await load();
   const { pub, toId, byId } = await slugs();
   const id = toId(urlSlug);
   const city = id ? G[id] : undefined;
@@ -276,6 +281,7 @@ ${ic ? `<p><a href="${P(L, `/${slug}`)}">${esc(x.hotels(city.city))} →</a></p>
 }
 
 export async function gymIndexPage(Lx: Lang) {
+  await load();
   const { pub } = await slugs();
   const L: "en" | "es" = Lx === "es" ? "es" : "en";
   const x = TX[L];
@@ -303,4 +309,4 @@ ${countries.map((c) => `<h2 style="font-size:20px;margin:22px 0 6px">${esc(c)}</
 
 /** Small link for the city page. */
 export const gymLink = (id: string, slug: string, L: Lang) =>
-  G[id] ? `<p class="note" style="margin:10px 0"><a href="${P(L === "es" ? "es" : "en", `/gyms/${slug}`)}" data-t="gym_link" data-city="${esc(slug)}">🏋️ ${esc(TX[L === "es" ? "es" : "en"].h1(G[id]!.city))} →</a></p>` : "";
+  I[id] ? `<p class="note" style="margin:10px 0"><a href="${P(L === "es" ? "es" : "en", `/gyms/${slug}`)}" data-t="gym_link" data-city="${esc(slug)}">🏋️ ${esc(TX[L === "es" ? "es" : "en"].h1(I[id]!))} →</a></p>` : "";

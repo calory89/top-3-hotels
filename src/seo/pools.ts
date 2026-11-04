@@ -3,7 +3,12 @@
  * Data: src/generated/pools.json, built from data/pools/<slug>.json by tools/pools/build.py.
  * One hotel per tier (luxury = 5 stars, standard = 4 stars, budget = 3 stars or less), judged on the pool only.
  */
-import POOLS from "../generated/pools.json";
+import IDX from "../generated/pools-index.json";
+/** Full data is loaded lazily (keeps the worker startup small); IDX maps id -> city name. */
+const I = IDX as unknown as Record<string, string>;
+let G: Record<string, GymCity> = {};
+let loaded: Promise<void> | null = null;
+const load = () => (loaded ??= import("../generated/pools.json").then((m) => { G = (m.default ?? m) as unknown as Record<string, GymCity>; }));
 import { CJ_BOOKING, cityData, data, esc, money, P, page, SITE, bkPath, bsSet, fbAttr, hotelPhotos, isDeadImg } from "./site";
 import { Y } from "./plus";
 import { CARD_CLICK } from "./gyms";
@@ -34,19 +39,18 @@ type GymCity = {
   tiers: Record<Tier, GymPick | null>;
 };
 
-const G = POOLS as unknown as Record<string, GymCity>;
 const TIERS: Tier[] = ["luxury", "standard", "budget"];
 export const POOL_LANGS: Lang[] = ["en", "es"];
 /** Gym data is keyed by catalogue id ("madrid-spain"); public URLs use the city slug ("madrid"). */
 async function slugs() {
   const { byId, bySlug } = await data();
   const pub = (id: string) => byId.get(id)?.slug ?? id;
-  const toId = (s: string) => (G[s] ? s : bySlug.get(s)?.id);
+  const toId = (s: string) => (I[s] ? s : bySlug.get(s)?.id);
   return { pub, toId, byId };
 }
 export const poolPaths = async () => {
   const { pub } = await slugs();
-  return ["/pools", ...Object.keys(G).map((id) => `/pools/${pub(id)}`)];
+  return ["/pools", ...Object.keys(I).map((id) => `/pools/${pub(id)}`)];
 };
 
 const TX = {
@@ -216,6 +220,7 @@ ${ctasFor(p, x, slug, t)}
 
 
 export async function poolCityPage(urlSlug: string, Lx: Lang) {
+  await load();
   const { pub, toId, byId } = await slugs();
   const id = toId(urlSlug);
   const city = id ? G[id] : undefined;
@@ -280,6 +285,7 @@ ${ic ? `<p><a href="${P(L, `/${slug}`)}">${esc(x.hotels(city.city))} →</a></p>
 }
 
 export async function poolIndexPage(Lx: Lang) {
+  await load();
   const { pub } = await slugs();
   const L: "en" | "es" = Lx === "es" ? "es" : "en";
   const x = TX[L];
@@ -307,4 +313,4 @@ ${countries.map((c) => `<h2 style="font-size:20px;margin:22px 0 6px">${esc(c)}</
 
 /** Small link for the city page. */
 export const poolLink = (id: string, slug: string, L: Lang) =>
-  G[id] ? `<p class="note" style="margin:10px 0"><a href="${P(L === "es" ? "es" : "en", `/pools/${slug}`)}" data-t="pool_link" data-city="${esc(slug)}">🏊 ${esc(TX[L === "es" ? "es" : "en"].h1(G[id]!.city))} →</a></p>` : "";
+  I[id] ? `<p class="note" style="margin:10px 0"><a href="${P(L === "es" ? "es" : "en", `/pools/${slug}`)}" data-t="pool_link" data-city="${esc(slug)}">🏊 ${esc(TX[L === "es" ? "es" : "en"].h1(I[id]!))} →</a></p>` : "";

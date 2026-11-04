@@ -34,3 +34,4 @@ for p in sorted(SRC.glob("*.json")):
 
 OUT.write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")))
 print(f"{len(out)} cities with pool data -> {OUT.relative_to(ROOT)} ({OUT.stat().st_size // 1024} KB)")
+(OUT.parent / "pools-index.json").write_text(json.dumps({k: v["city"] for k, v in out.items()}, ensure_ascii=False, separators=(",", ":")))
