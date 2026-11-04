@@ -6,7 +6,7 @@
   "status": "ok",
   "best": "budget",
   "bestReason_en": "The only Boa Vista hotel with a confirmed gym; no further gym details are published.",
-  "bestReason_es": "El único hotel de Boa Vista con gimnasio confirmado; no se publican más detalles del gimnasio.",
+  "bestReason_es": "El único hotel de Boa Vista con gimnasio confirmado.",
   "luxuryNote": null,
   "tiers": {
     "luxury": null,
@@ -20,12 +20,14 @@
       "gym": {
         "sizeM2": null,
         "hours": null,
-        "equipment": ["Fitness centre"],
+        "equipment": [
+          "Fitness centre"
+        ],
         "extras": [],
         "access": "Guests"
       },
-      "summary_en": "Fitness centre listed among on-site services. No pool, and size, equipment and hours are not published.",
-      "summary_es": "Centro de fitness incluido entre los servicios del hotel. Sin piscina y no se publican tamaño, equipamiento ni horario.",
+      "summary_en": "Fitness centre listed among on-site services.",
+      "summary_es": "Centro de fitness incluido entre los servicios del hotel.",
       "sources": [
         "https://all.accor.com/hotel/B306/index.en.shtml",
         "https://ph.trip.com/hotels/gym/city/br/boa-vista.html"
