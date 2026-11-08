@@ -45,8 +45,36 @@ function isH3SwallowedErrorBody(body: string): boolean {
   }
 }
 
+/** Browser security headers for every response of the top3hotels worker (8-nov-2026).
+ *  CSP keeps inline scripts (the pages are server-rendered with inline JS) but blocks plugins, <base> hijacking,
+ *  form posts to other sites and framing by other sites. /embed/* is meant to be framed by blogs, so it is the exception. */
+function secure(res: Response, url: URL): Response {
+  const h = new Headers(res.headers);
+  const embed = url.pathname.startsWith("/embed");
+  const ct = h.get("content-type") ?? "";
+  h.set("x-content-type-options", "nosniff");
+  h.set("referrer-policy", "strict-origin-when-cross-origin");
+  h.set("permissions-policy", "camera=(), microphone=(self), geolocation=(self), payment=(), usb=(), serial=(), bluetooth=(), browsing-topics=(), interest-cohort=()");
+  h.set("x-permitted-cross-domain-policies", "none");
+  if (ct.includes("text/html")) {
+    h.set("content-security-policy", `object-src 'none'; base-uri 'self'; form-action 'self' https://www.booking.com; frame-ancestors ${embed ? "*" : "'self'"}; upgrade-insecure-requests`);
+    if (!embed) h.set("x-frame-options", "SAMEORIGIN");
+    h.set("cross-origin-opener-policy", "same-origin-allow-popups");
+  }
+  return new Response(res.body, { status: res.status, statusText: res.statusText, headers: h });
+}
+
 export default {
   async fetch(request: Request, env: unknown, ctx: unknown) {
+    const url = new URL(request.url);
+    const res = await handle(request, env, ctx);
+    // redirects keep their own (immutable) headers object
+    if (res.status >= 300 && res.status < 400) return res;
+    return secure(res, url);
+  },
+};
+
+async function handle(request: Request, env: unknown, ctx: unknown): Promise<Response> {
     try {
       const url = new URL(request.url);
       const readRequest = request.method === "GET" || request.method === "HEAD";
@@ -78,5 +106,5 @@ export default {
         headers: { "content-type": "text/html; charset=utf-8" },
       });
     }
-  },
-};
+}
+

@@ -187,17 +187,28 @@ self.addEventListener('fetch',e=>{const r=e.request;if(r.method!=='GET'||r.mode!
 e.respondWith(fetch(r).then(res=>{if(res.ok){const cp=res.clone();caches.open(C).then(c=>c.put(r,cp))}return res}).catch(()=>caches.match(r).then(m=>m||caches.match('/'))))});`;
 
 export const MANIFEST = JSON.stringify({
-  name: "Top3Hotels",
+  id: "/",
+  name: "Top3Hotels: the 3 best hotels in any city",
   short_name: "Top3Hotels",
   description: "Three hotels per city, chosen by public rules: budget, best value and luxury.",
+  lang: "en",
+  dir: "ltr",
   start_url: "/?source=pwa",
   scope: "/",
   display: "standalone",
-  background_color: "#f7f8fa",
-  theme_color: "#0e1520",
+  orientation: "portrait",
+  background_color: "#faf9f5",
+  theme_color: "#0b1122",
+  categories: ["travel", "lifestyle"],
   icons: [
-    { src: "/icon-192.png", sizes: "192x192", type: "image/png" },
-    { src: "/icon-512.png", sizes: "512x512", type: "image/png" },
-    { src: "/icon-512.png", sizes: "512x512", type: "image/png", purpose: "maskable" },
+    { src: "/brand/icon.svg?v=6", sizes: "any", type: "image/svg+xml" },
+    { src: "/brand/icon-192.png?v=6", sizes: "192x192", type: "image/png", purpose: "any" },
+    { src: "/brand/icon-512.png?v=6", sizes: "512x512", type: "image/png", purpose: "any" },
+    { src: "/brand/icon-maskable-512.png?v=6", sizes: "512x512", type: "image/png", purpose: "maskable" },
+  ],
+  shortcuts: [
+    { name: "All destinations", url: "/destinations?source=pwa" },
+    { name: "Saved hotels", url: "/saved?source=pwa" },
+    { name: "Cheapest cities", url: "/cheap-cities?source=pwa" },
   ],
 });
