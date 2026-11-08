@@ -27,7 +27,7 @@ on:
       max_usd:
         description: "Stop when this run has spent this many USD"
         required: true
-        default: "3"
+        default: "2"
       workers:
         description: "Parallel cities"
         required: true

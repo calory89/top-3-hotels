@@ -21,6 +21,12 @@ PRICES = {
     "claude-opus-5-5": (4.0, 20.0, 4.0, 20.0),
 }
 SEARCH_USD = 0.01
+# Cost caps (8-nov-2026): searches are $10 per 1,000 and were 61% of API spend; one request over 100K prompt
+# tokens makes Haiku 5.5 five times dearer (465 of 1,337 pool cities crossed it). Keep both low.
+MAX_SEARCH = 2
+MAX_FETCH = 3
+FETCH_TOKENS = 2500
+SKIP_AFTER_FAILS = 2  # a city that failed this many times is skipped unless --redo or --slugs
 FETCH_DOMAINS = [
     "booking.com", "travelmyth.co.uk", "travelmyth.com", "expedia.com", "expedia.co.uk", "hotels.com",
     "hotelgyms.com", "trip.com", "tripadvisor.com", "priceline.com", "kayak.com",
@@ -34,13 +40,13 @@ STATE = {"usd": 0.0, "stop": False}
 def tools(variant, kind):
     if variant == "new":
         return [
-            {"type": "web_search_20260318", "name": "web_search", "max_uses": 4, "allowed_callers": ["direct"]},
-            {"type": "web_fetch_20260318", "name": "web_fetch", "max_uses": 4, "max_content_tokens": 4500,
+            {"type": "web_search_20260318", "name": "web_search", "max_uses": MAX_SEARCH, "allowed_callers": ["direct"]},
+            {"type": "web_fetch_20260318", "name": "web_fetch", "max_uses": MAX_FETCH, "max_content_tokens": FETCH_TOKENS,
              "allowed_domains": FETCH_DOMAINS, "allowed_callers": ["direct"]},
         ]
     return [
-        {"type": "web_search_20250305", "name": "web_search", "max_uses": 4},
-        {"type": "web_fetch_20250910", "name": "web_fetch", "max_uses": 4, "max_content_tokens": 4500,
+        {"type": "web_search_20250305", "name": "web_search", "max_uses": MAX_SEARCH},
+        {"type": "web_fetch_20250910", "name": "web_fetch", "max_uses": MAX_FETCH, "max_content_tokens": FETCH_TOKENS,
          "allowed_domains": FETCH_DOMAINS},
     ]
 
@@ -109,12 +115,13 @@ def research(city, kind, model, key, variant, system, total):
         f"https://www.travelmyth.co.uk/{tm}/Hotels/{feat}-three_star\n"
         "Search for the Booking.com star-category pages (fivestars / fourstars / threestars city pages) and the Booking hotel URLs.\n"
         "Tiers are strict: budget is 3 stars or fewer (never 3.5 or 4); if no such hotel qualifies, set budget to null.\n"
-        "Keep it efficient: at most 3 searches and 4 fetches; fetch the Travelmyth pages first, they usually give stars and pools. When done, reply with ONLY the JSON in one ```json block."
+        "Keep it efficient: at most 2 searches and 3 fetches; fetch the Travelmyth pages first, they usually give stars and pools. When done, reply with ONLY the JSON in one ```json block."
     )
     msgs = [{"role": "user", "content": user}]
     beta = None if variant == "new" else "web-fetch-2025-09-10"
     for turn in range(8):
-        body = {"model": model, "max_tokens": 8000, "system": system, "messages": msgs, "tools": tools(variant, kind)}
+        body = {"model": model, "max_tokens": 8000,
+                "system": [{"type": "text", "text": system, "cache_control": {"type": "ephemeral"}}], "messages": msgs, "tools": tools(variant, kind)}
         r = call(body, key, beta)
         c = cost(model, r.get("usage", {}))
         for i, v in enumerate(c):
@@ -160,7 +167,17 @@ def main():
         want = [s.strip() for s in a.slugs.split(",") if s.strip()]
         todo = [c for c in cities if c["slug"] in want]
     else:
-        todo = [c for c in cities if a.redo or not (D / f"{c['slug']}.json").exists()][: a.limit]
+        fails = {}
+        if (D / "_runs.jsonl").exists():
+            for line in open(D / "_runs.jsonl"):
+                try:
+                    r = json.loads(line)
+                except ValueError:
+                    continue
+                if str(r.get("status", "")).startswith("failed"):
+                    fails[r["slug"]] = fails.get(r["slug"], 0) + 1
+        todo = [c for c in cities if a.redo or (not (D / f"{c['slug']}.json").exists()
+                                                and fails.get(c["slug"], 0) < SKIP_AFTER_FAILS)][: a.limit]
     print(f"{len(todo)} cities to research ({a.kind}, {a.model}, cap ${a.max_usd})", flush=True)
     variant = ["new"]
     log = open(D / "_runs.jsonl", "a")
