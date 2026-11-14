@@ -2,6 +2,7 @@
    Everything here is computed from the same catalogue the city pages use. Nothing is invented:
    prices are the stored reference rates (2 nights, 2 adults, 10 to 12 Nov 2026), scores and review counts come from Booking.com snapshots. */
 import { data, cityData, esc, money, P, page, SITE, type Hotel } from "./site";
+import { CONTENT_DATE, NEAR_MAX_KM, countryLocal, plural } from "./organic";
 import type { Lang } from "./i18n";
 
 export type Pick = {
@@ -98,7 +99,7 @@ const TX = {
     press_more: "Datos para periodistas",
     nine_t: "Hoteles con nota 9 o más por menos que un taxi", nine_d: "Todos los hoteles de nuestras elecciones con nota de 9 o más y precio de referencia por debajo de 60 euros la noche.",
     nine_h: "Nota de 9 o más, por menos de 60 euros la noche", nine_lead: "Hoteles con nota de huéspedes de 9/10 o más y precio de referencia por debajo de 60 euros la noche, de nuestras elecciones en 1.295 ciudades.",
-    country_t: (c: string) => `Hoteles con mejor relación calidad-precio en ${c}, ciudad a ciudad`, country_d: (c: string) => `Dónde cuesta menos una buena noche de hotel en ${c}: nuestros hoteles económico, calidad-precio y de lujo en cada ciudad, con precios de referencia.`,
+    country_t: (c: string) => `Hoteles con mejor calidad-precio en ${c}`, country_d: (c: string) => `Dónde cuesta menos una buena noche de hotel en ${c}: nuestros hoteles económico, calidad-precio y de lujo en cada ciudad, con precios de referencia.`,
     country_h: (c: string) => `${c}: dónde cuesta menos un buen hotel`, country_lead: (c: string, n: number) => `${n} ciudades de ${c}, ordenadas por el precio de nuestro hotel calidad-precio.`,
     reviews: "reseñas", stars5: "5 estrellas", more: "Ver los tres hoteles",
   },
@@ -178,9 +179,11 @@ export async function countryValuePage(L: Lang, cslug: string) {
   const st = (await cityStats()).filter((s) => s.cslug === cslug && s.value?.nightly);
   if (st.length < 3) return null;
   st.sort((a, b) => a.value!.nightly! - b.value!.nightly!);
-  const c = st[0]!.country;
-  const body = `${CSS}<main class="gw"><h1>${esc(t.country_h(c))}</h1><p class="lead">${esc(t.country_lead(c, st.length))}</p>${table(L, st, ["budget", "value", "lux"])}<p class="note">${esc(t.od_p3)}</p></main>`;
-  return page({ L, title: `${t.country_t(c)} | Top3Hotels`, description: t.country_d(c), path: `/best-value/${cslug}`, body, alts: GROWTH_LANGS });
+  const c = await countryLocal(cslug, L, st[0]!.country);
+  const body = `${CSS}<main class="gw"><p class="crumbs"><a href="${P(L, "/")}">Top3Hotels</a> › <a href="${P(L, `/country/${cslug}`)}">${esc(c)}</a></p><h1>${esc(t.country_h(c))}</h1><p class="lead">${esc(t.country_lead(c, st.length))}</p>${table(L, st, ["budget", "value", "lux"])}<p><a class="dl" href="${P(L, `/country/${cslug}`)}">${esc(L === "es" ? `Todas las ciudades de ${c}` : `All our cities in ${c}`)}</a></p><p class="note">${esc(t.od_p3)}</p></main>`;
+  const ld = [{ "@context": "https://schema.org", "@type": "ItemList", name: t.country_h(c), itemListElement: st.map((x, i) => ({ "@type": "ListItem", position: i + 1, name: `${x.value!.name}, ${x.city}`, url: SITE + P(L, "/" + x.slug) })) }];
+  const cheapest = st[0]!;
+  return page({ L, title: `${t.country_t(c)} (2026)`, description: `${t.country_d(c)} ${L === "es" ? "Más barato" : "Cheapest"}: ${cheapest.city}, ${fmt(cheapest.value!.nightly)}.`, path: `/best-value/${cslug}`, body, ld, alts: GROWTH_LANGS });
 }
 export async function countryValueSlugs() {
   const st = await cityStats();
@@ -286,7 +289,8 @@ export async function escapePage(L: Lang, q: URLSearchParams) {
 <form method="get" action="${P(L, path)}" style="margin:18px 0"><label>${t.max} <input name="max" type="number" min="20" max="1000" step="5" value="${max}" style="width:110px"></label> <button class="dl" type="submit">${t.spin}</button></form>
 ${r ? `<div style="border:1px solid rgba(127,127,127,.25);border-radius:18px;padding:26px 18px;max-width:560px;margin:10px auto"><p style="font-size:14px;text-transform:uppercase;letter-spacing:.08em;opacity:.7;margin:0">${esc(r.country)}</p><p style="font-size:42px;font-weight:800;margin:4px 0 10px">${esc(r.city)}</p><p style="font-size:18px;margin:0 0 6px"><b>${esc(r.name)}</b></p><p style="margin:0 0 16px">${sc(r.score)}/10 · ${(r.reviews ?? 0).toLocaleString("en-GB")} ${tx(L).reviews} · <b>${fmt(r.nightly)}</b> ${tx(L).night}</p><a class="dl" href="${P(L, "/" + r.slug)}">${t.see}</a></div>${shareBar(url, txt, t.share)}` : ""}
 <p class="note">${esc(tx(L).od_p3)}</p></main>`;
-  return page({ L, title: `${t.e_t} | Top3Hotels`, description: t.e_d, path, body, alts: GROWTH_LANGS, noindex: q.has("max") });
+  // interactive tool with little text: useful for visitors, not as a search landing page
+  return page({ L, title: `${t.e_t} | Top3Hotels`, description: t.e_d, path, body, alts: GROWTH_LANGS, noindex: true });
 }
 
 export function splitPage(L: Lang) {
@@ -295,7 +299,7 @@ export function splitPage(L: Lang) {
 <form id="spl" style="display:flex;gap:12px;flex-wrap:wrap;align-items:end;margin:16px 0"><label>${t.price}<br><input name="p" type="number" min="0" step="1" value="120" style="width:130px"></label><label>${t.nights}<br><input name="n" type="number" min="1" step="1" value="2" style="width:90px"></label><label>${t.people}<br><input name="k" type="number" min="1" step="1" value="2" style="width:90px"></label></form>
 <p style="font-size:30px;font-weight:800;margin:6px 0" id="splA"></p><p style="font-size:18px;margin:0" id="splB"></p>
 <script>(function(){var f=document.getElementById('spl');function u(){var p=+f.p.value||0,n=Math.max(1,+f.n.value||1),k=Math.max(1,+f.k.value||1);var tot=p*n/k;document.getElementById('splA').textContent=tot.toFixed(2).replace('.',${L === "es" ? "','" : "'.'"})+' € ${t.pp}';document.getElementById('splB').textContent=(p/k).toFixed(2).replace('.',${L === "es" ? "','" : "'.'"})+' € ${t.ppn}'}f.addEventListener('input',u);u()})();</script></main>`;
-  return page({ L, title: `${t.s_t} | Top3Hotels`, description: t.s_d, path: "/split", body, alts: GROWTH_LANGS });
+  return page({ L, title: `${t.s_t} | Top3Hotels`, description: t.s_d, path: "/split", body, alts: GROWTH_LANGS, noindex: true });
 }
 
 export async function awardsPage(L: Lang) {
@@ -319,10 +323,10 @@ const km = (a: { lat: number; lng: number }, b: { lat: number; lng: number }) =>
 const TD = {
   en: { cmp_t: (c: string) => `${c} hotels: budget vs mid-range vs luxury compared`, cmp_d: (c: string) => `Our three hotel picks in ${c} side by side: guest score, reviews, stars, area and reference price per night.`, cmp_h: (c: string) => `${c}: our three hotels side by side`, row_score: "Guest score", row_rev: "Reviews", row_stars: "Stars", row_area: "Area", row_price: "Reference price per night", row_pros: "Guests like", row_cons: "Guests mention", row_tags: "Good for", pick: "Which one?",
     pick_p: (b: string, v: string, l: string) => `Choose ${b} if price matters most, ${v} for the best balance of score and price, and ${l} if you want the best-reviewed upscale stay.`,
-    near_t: (s: string, c: string) => `Hotels near ${s}, ${c}: our picks and distances`, near_d: (s: string, c: string) => `How far our three hotel picks in ${c} are from ${s}, with straight-line distance and an estimated walk.`, near_h: (s: string) => `Hotels near ${s}`, near_lead: (s: string, c: string) => `Our three picks in ${c}, sorted by distance to ${s}. Distances are straight-line from map coordinates; real walking routes are longer.`, dist: "Distance", walk: "Walk (estimate)", min: "min", closest: "Closest of our picks", far: "Far on foot: plan public transport or a taxi.", nearby: "Other sights", all: "See all three picks" },
+    near_t: (s: string, c: string) => (s.toLowerCase().includes(c.toLowerCase()) ? `Hotels near ${s}: walking distances` : `Hotels near ${s}, ${c}: walking distances`), near_d: (s: string, c: string) => `How far our three hotel picks in ${c} are from ${s}, with straight-line distance and an estimated walk.`, near_d2: (s: string, h: string, d: string, w: string, c: string) => `Closest of our picks to ${s}: ${h}, ${d}${w ? ` (about ${w} on foot)` : ""}. Budget, best value and luxury hotels in ${c} with guest scores and prices.`, cmp_city: (c: string) => `Hotels in ${c}`, near_h: (s: string) => `Hotels near ${s}`, near_lead: (s: string, c: string) => `Our three picks in ${c}, sorted by distance to ${s}. Distances are straight-line from map coordinates; real walking routes are longer.`, dist: "Distance", walk: "Walk (estimate)", min: "min", closest: "Closest of our picks", far: "Far on foot: plan public transport or a taxi.", nearby: "Other sights", all: "See all three picks" },
   es: { cmp_t: (c: string) => `Hoteles en ${c}: económico, calidad-precio y lujo comparados`, cmp_d: (c: string) => `Nuestros tres hoteles en ${c} uno al lado del otro: nota de huéspedes, reseñas, estrellas, zona y precio de referencia por noche.`, cmp_h: (c: string) => `${c}: nuestros tres hoteles comparados`, row_score: "Nota de huéspedes", row_rev: "Reseñas", row_stars: "Estrellas", row_area: "Zona", row_price: "Precio de referencia por noche", row_pros: "A los huéspedes les gusta", row_cons: "Los huéspedes comentan", row_tags: "Bueno para", pick: "¿Cuál elegir?",
     pick_p: (b: string, v: string, l: string) => `Elige ${b} si lo que más importa es el precio, ${v} para el mejor equilibrio entre nota y precio, y ${l} si quieres la estancia superior mejor valorada.`,
-    near_t: (s: string, c: string) => `Hoteles cerca de ${s}, ${c}: nuestras elecciones y distancias`, near_d: (s: string, c: string) => `A qué distancia están nuestros tres hoteles de ${c} de ${s}, en línea recta y con un paseo estimado.`, near_h: (s: string) => `Hoteles cerca de ${s}`, near_lead: (s: string, c: string) => `Nuestros tres hoteles en ${c}, ordenados por distancia a ${s}. Las distancias son en línea recta según coordenadas; a pie el camino real es más largo.`, dist: "Distancia", walk: "A pie (estimado)", min: "min", closest: "El más cercano de nuestros hoteles", far: "Lejos a pie: mejor transporte público o taxi.", nearby: "Otros lugares", all: "Ver los tres hoteles" },
+    near_t: (s: string, c: string) => (s.toLowerCase().includes(c.toLowerCase()) ? `Hoteles cerca de ${s}: distancias a pie` : `Hoteles cerca de ${s}, ${c}: distancias a pie`), near_d: (s: string, c: string) => `A qué distancia están nuestros tres hoteles de ${c} de ${s}, en línea recta y con un paseo estimado.`, near_d2: (s: string, h: string, d: string, w: string, c: string) => `El más cercano de nuestros hoteles a ${s}: ${h}, a ${d}${w ? ` (unos ${w} a pie)` : ""}. Hoteles económico, calidad-precio y de lujo en ${c} con notas y precios.`, cmp_city: (c: string) => `Hoteles en ${c}`, near_h: (s: string) => `Hoteles cerca de ${s}`, near_lead: (s: string, c: string) => `Nuestros tres hoteles en ${c}, ordenados por distancia a ${s}. Las distancias son en línea recta según coordenadas; a pie el camino real es más largo.`, dist: "Distancia", walk: "A pie (estimado)", min: "min", closest: "El más cercano de nuestros hoteles", far: "Lejos a pie: mejor transporte público o taxi.", nearby: "Otros lugares", all: "Ver los tres hoteles" },
 };
 type TDL = (typeof TD)["en"];
 const td = (L: Lang): TDL => (TD as Record<string, TDL>)[L] ?? TD.en;
@@ -356,35 +360,69 @@ ${row(t.row_cons, (h) => list(h.extras?.cons))}
 ${row(t.row_tags, (h) => esc((h.extras?.tags ?? []).join(", ")))}
 </tbody></table></div><h2>${t.pick}</h2><p>${esc(t.pick_p(hs.find((h) => h.category === "Budget")?.name ?? "", hs.find((h) => h.category === "Best Value")?.name ?? "", hs.find((h) => h.category === "Luxury")?.name ?? ""))}</p>
 <p><a class="dl" href="${P(L, "/" + slug)}">${t.all}</a></p><p class="note">${esc(tx(L).od_p3)}</p></main>`;
-  return page({ L, title: `${t.cmp_t(c)} | Top3Hotels`, description: t.cmp_d(c), path: `/compare-picks/${slug}`, body, alts: GROWTH_LANGS });
+  // Same three hotels as the city page: kept for visitors, out of the index so it never competes with /<city>.
+  return page({ L, title: `${t.cmp_t(c)} | Top3Hotels`, description: t.cmp_d(c), path: `/compare-picks/${slug}`, body, alts: GROWTH_LANGS, noindex: true });
 }
+
+/** Sights of a city, without duplicates (two sights can share a slug). */
+function sightsOf(cd: any) {
+  const seen = new Set<string>();
+  return ((cd?.extras?.sights ?? []) as { name: string; lat: number; lng: number }[]).filter((x) => {
+    const k = slugify(x.name);
+    if (!k || seen.has(k) || typeof x.lat !== "number") return false;
+    seen.add(k);
+    return true;
+  });
+}
+function nearRows(f: { hotels: Hotel[] }, s: { lat: number; lng: number }) {
+  return f.hotels.filter((h) => h.coordinates).map((h) => ({ h, d: km(s, { lat: h.coordinates!.latitude, lng: h.coordinates!.longitude }) })).sort((a, b) => a.d - b.d);
+}
+/** A "hotels near X" page is only worth indexing when one of our picks is really near (walkable). */
+const nearOk = (rows: { d: number }[]) => rows.length > 0 && rows[0]!.d <= NEAR_MAX_KM;
 
 export async function nearPage(L: Lang, slug: string, sight: string) {
   const f = await cityFull(slug);
   if (!f) return null;
-  const sights = (f.cd.extras?.sights ?? []) as { name: string; lat: number; lng: number }[];
+  const sights = sightsOf(f.cd);
   const s = sights.find((x) => slugify(x.name) === sight);
   if (!s) return null;
   const t = td(L); const c = f.ix.city;
-  const rows = f.hotels.filter((h) => h.coordinates).map((h) => ({ h, d: km(s, { lat: h.coordinates!.latitude, lng: h.coordinates!.longitude }) })).sort((a, b) => a.d - b.d);
+  const rows = nearRows(f, s);
   if (!rows.length) return null;
   const walk = (d: number) => Math.round((d * 1.3 * 60) / 4.8);
-  const body = `${CSS}<main class="gw"><h1>${esc(t.near_h(s.name))}</h1><p class="lead">${esc(t.near_lead(s.name, c))}</p>
+  const dist = (d: number) => (d < 1 ? Math.round(d * 1000) + " m" : d.toFixed(1).replace(".", L === "es" ? "," : ".") + " km");
+  const others = sights.filter((x) => x !== s).filter((x) => nearOk(nearRows(f, x)));
+  // Real answers from the distances and picks (nothing invented)
+  const cheapest = [...rows].filter((r) => r.h.offer?.nightly).sort((a, b) => a.h.offer!.nightly! - b.h.offer!.nightly!)[0];
+  const faq: [string, string][] = L === "es"
+    ? [[`¿Qué hotel está más cerca de ${s.name}?`, `De nuestros tres hoteles en ${c}, ${rows[0]!.h.name} es el más cercano, a ${dist(rows[0]!.d)} en línea recta${walk(rows[0]!.d) <= 45 ? ` (unos ${walk(rows[0]!.d)} minutos a pie)` : ""}.`],
+       ...(cheapest ? [[`¿Cuál es el hotel más barato cerca de ${s.name}?`, `${cheapest.h.name}, a ${dist(cheapest.d)}, con un precio de referencia de ${fmt(cheapest.h.offer!.nightly)} la noche.`] as [string, string]] : [])]
+    : [[`Which hotel is closest to ${s.name}?`, `Of our three picks in ${c}, ${rows[0]!.h.name} is the closest, ${dist(rows[0]!.d)} in a straight line${walk(rows[0]!.d) <= 45 ? ` (about ${walk(rows[0]!.d)} minutes on foot)` : ""}.`],
+       ...(cheapest ? [[`What is the cheapest hotel near ${s.name}?`, `${cheapest.h.name}, ${dist(cheapest.d)} away, with a reference price of ${fmt(cheapest.h.offer!.nightly)} a night.`] as [string, string]] : [])];
+  const body = `${CSS}<main class="gw"><p class="crumbs"><a href="${P(L, "/")}">Top3Hotels</a> › <a href="${P(L, "/" + slug)}">${esc(t.cmp_city(c))}</a> › ${esc(s.name)}</p><h1>${esc(t.near_h(s.name))}</h1><p class="lead">${esc(t.near_lead(s.name, c))}</p>
 <div style="overflow-x:auto"><table class="ix"><thead><tr><th>Hotel</th><th>${t.dist}</th><th>${t.walk}</th><th>${tx(L).score}</th><th>${tx(L).night}</th></tr></thead><tbody>${rows
-    .map(({ h, d }) => `<tr><td><b>${esc(h.name)}</b> <small>${esc(CATL(L, h.category))}</small></td><td>${d < 1 ? Math.round(d * 1000) + " m" : d.toFixed(1).replace(".", L === "es" ? "," : ".") + " km"}</td><td>${walk(d) > 45 ? `<small>${t.far}</small>` : `${walk(d)} ${t.min}`}</td><td>${h.booking?.score ? sc(h.booking.score) : ""}</td><td>${h.offer?.nightly ? `<b>${fmt(h.offer.nightly)}</b>` : ""}</td></tr>`)
+    .map(({ h, d }) => `<tr><td><b>${esc(h.name)}</b> <small>${esc(CATL(L, h.category))}</small></td><td>${dist(d)}</td><td>${walk(d) > 45 ? `<small>${t.far}</small>` : `${walk(d)} ${t.min}`}</td><td>${h.booking?.score ? sc(h.booking.score) : ""}</td><td>${h.offer?.nightly ? `<b>${fmt(h.offer.nightly)}</b>` : ""}</td></tr>`)
     .join("")}</tbody></table></div>
-<p>${t.closest}: <b>${esc(rows[0]!.h.name)}</b>.</p>
-<h2>${t.nearby}</h2><p>${sights.filter((x) => x !== s).map((x) => `<a href="${P(L, `/near/${slug}/${slugify(x.name)}`)}">${esc(x.name)}</a>`).join(" · ")}</p>
-<p><a class="dl" href="${P(L, "/" + slug)}">${t.all}</a> <a class="dl" href="${P(L, "/compare-picks/" + slug)}">${td(L).cmp_h(c)}</a></p><p class="note">${esc(tx(L).od_p3)}</p></main>`;
-  return page({ L, title: `${t.near_t(s.name, c)} | Top3Hotels`, description: t.near_d(s.name, c), path: `/near/${slug}/${sight}`, body, alts: GROWTH_LANGS });
+<p>${t.closest}: <b>${esc(rows[0]!.h.name)}</b> (${dist(rows[0]!.d)}). <a href="https://www.google.com/maps/search/?api=1&query=${s.lat},${s.lng}" rel="noopener" target="_blank">${L === "es" ? "Ver en el mapa" : "See on the map"} ↗</a></p>
+${faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join("")}
+${others.length ? `<h2>${t.nearby}</h2><p>${others.map((x) => `<a href="${P(L, `/near/${slug}/${slugify(x.name)}`)}">${esc(t.near_h(x.name))}</a>`).join(" · ")}</p>` : ""}
+<p><a class="dl" href="${P(L, "/" + slug)}">${t.all}</a></p><p class="note">${esc(tx(L).od_p3)}</p></main>`;
+  const w0 = walk(rows[0]!.d);
+  const ld = [
+    { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Top3Hotels", item: SITE + P(L, "/") }, { "@type": "ListItem", position: 2, name: t.cmp_city(c), item: SITE + P(L, "/" + slug) }, { "@type": "ListItem", position: 3, name: t.near_h(s.name), item: SITE + P(L, `/near/${slug}/${sight}`) }] },
+    { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) },
+    { "@context": "https://schema.org", "@type": "ItemList", name: t.near_h(s.name), about: { "@type": "TouristAttraction", name: s.name, geo: { "@type": "GeoCoordinates", latitude: s.lat, longitude: s.lng } }, itemListElement: rows.map(({ h, d }, i) => ({ "@type": "ListItem", position: i + 1, name: `${h.name} (${dist(d)})`, url: SITE + P(L, "/" + slug) })) },
+  ];
+  return page({ L, title: t.near_t(s.name, c), description: t.near_d2(s.name, rows[0]!.h.name, dist(rows[0]!.d), w0 <= 45 ? `${w0} min` : "", c), path: `/near/${slug}/${sight}`, body, ld, alts: GROWTH_LANGS, noindex: !nearOk(rows) });
 }
 
 export async function seoPaths() {
-  const { index, cx } = await data();
+  const { index } = await data();
   const out: string[] = [];
   for (const c of index) {
-    out.push(`/compare-picks/${c.slug}`);
-    for (const s of (cx[c.id]?.sights ?? []) as { name: string }[]) out.push(`/near/${c.slug}/${slugify(s.name)}`);
+    const f = await cityFull(c.slug);
+    if (!f) continue;
+    for (const s of sightsOf(f.cd)) if (nearOk(nearRows(f, s))) out.push(`/near/${c.slug}/${slugify(s.name)}`);
   }
   return out;
 }

@@ -150,9 +150,9 @@ const en: Dict = {
   footer: "Three hotels per city, chosen by public rules.",
   disclaimer:
     "Independent guide. Booking links may earn us a commission at no cost to you. Reference prices, not live quotes.",
-  countryTitle: (c, n) => `Best Hotels in ${c}: ${n} Cities, 3 Picks Each | Top3Hotels`,
+  countryTitle: (c, n) => (n === 1 ? `Best Hotels in ${c} (2026): Our 3 Picks` : `Best Hotels in ${c} (2026): ${n} Cities, 3 Picks Each`),
   countryH1: (c) => `The best hotels in ${c}`,
-  countryLead: (n) => `${n} destinations. Three picks in each: Budget, Best Value and Luxury.`,
+  countryLead: (n) => `${n} ${n === 1 ? "destination" : "destinations"}. Three picks in each: Budget, Best Value and Luxury.`,
   destTitle: (n) => `All ${n} Destinations: Best Hotels by City | Top3Hotels`,
   destH1: (n) => `All ${n} destinations`,
   destLead: (n) =>
@@ -242,8 +242,7 @@ const es: Dict = {
     `${n} destinos con vuelo directo desde el aeropuerto de ${a}. En cada uno: un hotel económico, uno calidad-precio y uno de lujo. Notas con fuente y precios de referencia.`,
   popular: "Destinos populares",
   homeH1: "Los 3 mejores hoteles de cada ciudad",
-  title: (c) =>
-    `Los 3 mejores hoteles de ${c} (2026): económico, calidad-precio y lujo | Top3Hotels`,
+  title: (c) => `Mejores hoteles en ${c} (2026): económico, calidad-precio y lujo`,
   desc: (c, co, b, v, l) =>
     `Los 3 mejores hoteles de ${c}, ${co}: ${b} (económico), ${v} (calidad-precio) y ${l} (lujo). Notas de huéspedes con fuente y precios de referencia.`,
   h1: (c) => `Los 3 mejores hoteles de ${c}`,
@@ -292,10 +291,9 @@ const es: Dict = {
   footer: "Tres hoteles por ciudad, elegidos con reglas públicas.",
   disclaimer:
     "Guía independiente. Los enlaces de reserva pueden darnos una comisión sin coste para ti. Precios de referencia, no en tiempo real.",
-  countryTitle: (c, n) =>
-    `Mejores hoteles de ${c}: ${n} ciudades, 3 opciones en cada una | Top3Hotels`,
+  countryTitle: (c, n) => (n === 1 ? `Mejores hoteles en ${c} (2026): nuestros 3 elegidos` : `Mejores hoteles en ${c} (2026): ${n} ciudades, 3 en cada una`),
   countryH1: (c) => `Los mejores hoteles de ${c}`,
-  countryLead: (n) => `${n} destinos. Tres opciones en cada uno: económico, calidad-precio y lujo.`,
+  countryLead: (n) => `${n} ${n === 1 ? "destino" : "destinos"}. Tres opciones en ${n === 1 ? "él" : "cada uno"}: económico, calidad-precio y lujo.`,
   destTitle: (n) => `Los ${n} destinos: Mejores hoteles por ciudad | Top3Hotels`,
   destH1: (n) => `Los ${n} destinos`,
   destLead: (n) =>
@@ -384,7 +382,7 @@ const de: Dict = {
     `${n} Ziele mit Direktflug ab Flughafen ${a}. Für jedes: ein günstiges Hotel, eines mit bestem Preis-Leistungs-Verhältnis und ein Luxushotel.`,
   popular: "Beliebte Reiseziele",
   homeH1: "Die 3 besten Hotels jeder Stadt",
-  title: (c) => `Die besten Hotels in ${c} (2026): günstig, Preis-Leistung & Luxus | Top3Hotels`,
+  title: (c) => `Beste Hotels in ${c} (2026): günstig, Preis-Leistung, Luxus`,
   desc: (c, co, b, v, l) =>
     `Die 3 besten Hotels in ${c}, ${co}: ${b} (günstig), ${v} (Preis-Leistung) und ${l} (Luxus). Bewertungen mit Quelle und Referenzpreise.`,
   h1: (c) => `Die 3 besten Hotels in ${c}`,
@@ -433,9 +431,9 @@ const de: Dict = {
   footer: "Drei Hotels pro Stadt, nach öffentlichen Regeln gewählt.",
   disclaimer:
     "Unabhängiger Ratgeber. Buchungslinks können uns eine Provision bringen, ohne Kosten für Sie. Referenzpreise, keine Live-Angebote.",
-  countryTitle: (c, n) => `Die besten Hotels in ${c}: ${n} Städte, je 3 Tipps | Top3Hotels`,
+  countryTitle: (c, n) => (n === 1 ? `Beste Hotels in ${c} (2026): unsere 3 Tipps` : `Beste Hotels in ${c} (2026): ${n} Städte, je 3 Tipps`),
   countryH1: (c) => `Die besten Hotels in ${c}`,
-  countryLead: (n) => `${n} Reiseziele. Jeweils drei Tipps: günstig, Preis-Leistung und Luxus.`,
+  countryLead: (n) => `${n} ${n === 1 ? "Reiseziel" : "Reiseziele"}. Jeweils drei Tipps: günstig, Preis-Leistung und Luxus.`,
   destTitle: (n) => `Alle ${n} Reiseziele: die besten Hotels nach Stadt | Top3Hotels`,
   destH1: (n) => `Alle ${n} Reiseziele`,
   destLead: (n) =>
@@ -525,7 +523,7 @@ const fr: Dict = {
     `${n} destinations en vol direct depuis l'aéroport de ${a}. Pour chacune : un hôtel petit budget, un qualité-prix et un luxe.`,
   popular: "Destinations populaires",
   homeH1: "Les 3 meilleurs hôtels de chaque ville",
-  title: (c) => `Meilleurs hôtels à ${c} (2026) : petit budget, qualité-prix et luxe | Top3Hotels`,
+  title: (c) => `Meilleurs hôtels à ${c} (2026) : pas cher, qualité-prix, luxe`,
   desc: (c, co, b, v, l) =>
     `Les 3 meilleurs hôtels à ${c}, ${co} : ${b} (petit budget), ${v} (qualité-prix) et ${l} (luxe). Notes sourcées et prix de référence.`,
   h1: (c) => `Les 3 meilleurs hôtels à ${c}`,
@@ -574,11 +572,11 @@ const fr: Dict = {
   footer: "Trois hôtels par ville, choisis selon des règles publiques.",
   disclaimer:
     "Guide indépendant. Les liens de réservation peuvent nous rapporter une commission, sans frais pour vous. Prix de référence, pas en temps réel.",
-  countryTitle: (c, n) => `Meilleurs hôtels en ${c} : ${n} villes, 3 choix chacune | Top3Hotels`,
+  countryTitle: (c, n) => (n === 1 ? `Meilleurs hôtels en ${c} (2026) : nos 3 choix` : `Meilleurs hôtels en ${c} (2026) : ${n} villes, 3 choix`),
   countryH1: (c) => `Les meilleurs hôtels en ${c}`,
   countryLead: (n) =>
-    `${n} destinations. Trois choix dans chacune : petit budget, qualité-prix et luxe.`,
-  destTitle: (n) => `Les ${n} destinations: meilleurs hôtels par ville | Top3Hotels`,
+    `${n} ${n === 1 ? "destination" : "destinations"}. Trois choix ${n === 1 ? "" : "dans chacune "}: petit budget, qualité-prix et luxe.`,
+  destTitle: (n) => `Les ${n} destinations : meilleurs hôtels par ville | Top3Hotels`,
   destH1: (n) => `Les ${n} destinations`,
   destLead: (n) =>
     `Chaque ville a exactement trois hôtels : petit budget, qualité-prix et luxe. ${n} pays.`,
@@ -666,7 +664,7 @@ const it: Dict = {
     `${n} destinazioni con volo diretto dall'aeroporto di ${a}. Per ognuna: un hotel economico, uno qualità-prezzo e uno di lusso.`,
   popular: "Destinazioni popolari",
   homeH1: "I 3 migliori hotel di ogni città",
-  title: (c) => `I migliori hotel a ${c} (2026): economico, qualità-prezzo e lusso | Top3Hotels`,
+  title: (c) => `Migliori hotel a ${c} (2026): economici, qualità-prezzo, lusso`,
   desc: (c, co, b, v, l) =>
     `I 3 migliori hotel a ${c}, ${co}: ${b} (economico), ${v} (qualità-prezzo) e ${l} (lusso). Punteggi con fonte e prezzi di riferimento.`,
   h1: (c) => `I 3 migliori hotel a ${c}`,
@@ -715,9 +713,9 @@ const it: Dict = {
   footer: "Tre hotel per città, scelti con regole pubbliche.",
   disclaimer:
     "Guida indipendente. I link di prenotazione possono farci guadagnare una commissione senza costi per te. Prezzi di riferimento, non in tempo reale.",
-  countryTitle: (c, n) => `I migliori hotel in ${c}: ${n} città, 3 scelte ciascuna | Top3Hotels`,
+  countryTitle: (c, n) => (n === 1 ? `Migliori hotel in ${c} (2026): le nostre 3 scelte` : `Migliori hotel in ${c} (2026): ${n} città, 3 scelte`),
   countryH1: (c) => `I migliori hotel in ${c}`,
-  countryLead: (n) => `${n} destinazioni. Tre scelte in ognuna: economico, qualità-prezzo e lusso.`,
+  countryLead: (n) => `${n} ${n === 1 ? "destinazione" : "destinazioni"}. Tre scelte in ognuna: economico, qualità-prezzo e lusso.`,
   destTitle: (n) => `Tutte le ${n} destinazioni: i migliori hotel per città | Top3Hotels`,
   destH1: (n) => `Tutte le ${n} destinazioni`,
   destLead: (n) =>
@@ -806,7 +804,7 @@ const pt: Dict = {
     `${n} destinos com voo direto do aeroporto de ${a}. Em cada um: um hotel económico, um de qualidade-preço e um de luxo.`,
   popular: "Destinos populares",
   homeH1: "Os 3 melhores hotéis de cada cidade",
-  title: (c) => `Os melhores hotéis em ${c} (2026): económico, qualidade-preço e luxo | Top3Hotels`,
+  title: (c) => `Melhores hotéis em ${c} (2026): baratos, qualidade-preço, luxo`,
   desc: (c, co, b, v, l) =>
     `Os 3 melhores hotéis em ${c}, ${co}: ${b} (económico), ${v} (qualidade-preço) e ${l} (luxo). Notas com fonte e preços de referência.`,
   h1: (c) => `Os 3 melhores hotéis em ${c}`,
@@ -855,9 +853,9 @@ const pt: Dict = {
   footer: "Três hotéis por cidade, escolhidos com regras públicas.",
   disclaimer:
     "Guia independente. Os links de reserva podem render-nos uma comissão sem custo para si. Preços de referência, não em tempo real.",
-  countryTitle: (c, n) => `Melhores hotéis em ${c}: ${n} cidades, 3 escolhas em cada | Top3Hotels`,
+  countryTitle: (c, n) => (n === 1 ? `Melhores hotéis em ${c} (2026): as nossas 3 escolhas` : `Melhores hotéis em ${c} (2026): ${n} cidades, 3 em cada`),
   countryH1: (c) => `Os melhores hotéis em ${c}`,
-  countryLead: (n) => `${n} destinos. Três escolhas em cada: económico, qualidade-preço e luxo.`,
+  countryLead: (n) => `${n} ${n === 1 ? "destino" : "destinos"}. Três escolhas em cada: económico, qualidade-preço e luxo.`,
   destTitle: (n) => `Os ${n} destinos: melhores hotéis por cidade | Top3Hotels`,
   destH1: (n) => `Os ${n} destinos`,
   destLead: (n) =>
@@ -946,8 +944,7 @@ const da: Dict = {
     `${n} destinationer med direkte fly fra ${a} Lufthavn. For hver: ét budgethotel, ét med mest for pengene og ét luksushotel. Kilder til bedømmelser og referencepriser.`,
   popular: "Populære destinationer",
   homeH1: "De 3 bedste hoteller i hver by",
-  title: (c) =>
-    `De 3 bedste hoteller i ${c} (2026): budget, mest for pengene og luksus | Top3Hotels`,
+  title: (c) => `Bedste hoteller i ${c} (2026): billige, mest for pengene, luksus`,
   desc: (c, co, b, v, l) =>
     `De 3 bedste hoteller i ${c}, ${co}: ${b} (budget), ${v} (mest for pengene) og ${l} (luksus). Gæsteanmeldelser med kilde og referencepriser.`,
   h1: (c) => `De 3 bedste hoteller i ${c}`,
@@ -996,9 +993,9 @@ const da: Dict = {
   footer: "Tre hoteller i hver by, valgt efter offentlige regler.",
   disclaimer:
     "Uafhængig guide. Bookinglinks kan give os en provision uden ekstra omkostning for dig. Referencepriser, ikke live-tilbud.",
-  countryTitle: (c, n) => `De bedste hoteller i ${c}: ${n} byer, 3 valg i hver | Top3Hotels`,
+  countryTitle: (c, n) => (n === 1 ? `Bedste hoteller i ${c} (2026): vores 3 valg` : `Bedste hoteller i ${c} (2026): ${n} byer, 3 i hver`),
   countryH1: (c) => `De bedste hoteller i ${c}`,
-  countryLead: (n) => `${n} destinationer. Tre valg i hver: budget, mest for pengene og luksus.`,
+  countryLead: (n) => `${n} ${n === 1 ? "destination" : "destinationer"}. Tre valg i hver: budget, mest for pengene og luksus.`,
   destTitle: (n) => `Alle ${n} destinationer: de bedste hoteller efter by | Top3Hotels`,
   destH1: (n) => `Alle ${n} destinationer`,
   destLead: (n) =>
