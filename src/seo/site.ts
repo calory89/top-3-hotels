@@ -10,7 +10,7 @@
 import { LANGS, T, isLang, type Lang } from "./i18n";
 import { X } from "./i18n-extra";
 import { BRAND_LINK, ICON_LINKS, V6_CSS, V6_JS, ogImage } from "./v6";
-import { CONTENT_DATE, HOME_SEO, HOME_EXTRA } from "./organic";
+import { CONTENT_DATE, HOME_SEO, HOME_EXTRA, cityName } from "./organic";
 import { Y, CSS_PLUS, JS_PLUS, Z, CSS_TRUST, consentScript, ALIASES } from "./plus";
 import GUIDES from "../generated/guides.json";
 import LIVE from "../generated/live-prices.json";
@@ -926,7 +926,9 @@ function mapScript(hs: Hotel[], sights: Sight[] | undefined) {
 <script>(function(){var P=${json(pts)},S=${json(ss)},el=document.getElementById('map');if(!el)return;var go=function(){var s=document.createElement('script');s.src='https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.js';s.onload=function(){var dark=matchMedia('(prefers-color-scheme: dark)').matches;var m=new maplibregl.Map({container:el,style:'https://tiles.openfreemap.org/styles/'+(dark?'dark':'positron'),center:[P[0].lng,P[0].lat],zoom:12,attributionControl:{compact:true},cooperativeGestures:true});m.addControl(new maplibregl.NavigationControl({showCompass:false}));var b=new maplibregl.LngLatBounds();P.forEach(function(p){var d=document.createElement('div');d.style.cssText='width:30px;height:30px;border-radius:50%;background:'+p.c+';color:#fff;font:700 14px system-ui;display:flex;align-items:center;justify-content:center;border:3px solid #fff;box-shadow:0 3px 10px #0005';d.textContent=p.n;new maplibregl.Marker({element:d}).setLngLat([p.lng,p.lat]).setPopup(new maplibregl.Popup({offset:18}).setText(p.name)).addTo(m);b.extend([p.lng,p.lat])});var cx=P.reduce(function(t,p){return t+p.lng},0)/P.length,cy=P.reduce(function(t,p){return t+p.lat},0)/P.length;S.forEach(function(p){var d=document.createElement('div');d.style.cssText='width:12px;height:12px;border-radius:50%;background:#46566a;border:2px solid #fff';new maplibregl.Marker({element:d}).setLngLat([p.lng,p.lat]).setPopup(new maplibregl.Popup({offset:10}).setText(p.name)).addTo(m);var dk=Math.hypot((p.lng-cx)*Math.cos(cy*Math.PI/180),p.lat-cy)*111;if(dk<=3)b.extend([p.lng,p.lat])});m.fitBounds(b,{padding:50,maxZoom:15,duration:0})};document.head.appendChild(s)};if('IntersectionObserver' in window){var io=new IntersectionObserver(function(e){if(e[0].isIntersecting){io.disconnect();go()}},{rootMargin:'300px'});io.observe(el)}else go()})();</script>`;
 }
 
-async function cityPage(city: IndexCity, L: Lang) {
+async function cityPage(city0: IndexCity, L: Lang) {
+  // City name as people search it in each language (Roma, Londres, München…), from Wikidata labels
+  const city: IndexCity = { ...city0, city: cityName(city0, L) };
   const hpRows = await hotelPagesList();
   const hpLive = new Set(hpRows.map((x) => x.slug));
   const hpL = new Map(hpRows.map((x) => [x.slug, hpLangs(x)]));
@@ -948,7 +950,7 @@ async function cityPage(city: IndexCity, L: Lang) {
   const sample = budget.candidateCount;
   const cname = countryName(city, L);
   // Homonyms (London UK/Canada, Córdoba, Mérida…): add the country so every city has its own title
-  const homonym = (await data()).index.some((x) => x.city === city.city && x.id !== city.id);
+  const homonym = (await data()).index.some((x) => x.city === city0.city && x.id !== city.id);
   const title = t.title(homonym ? `${city.city}, ${cname}` : city.city);
   const description = t.desc(city.city, cname, budget.name, value.name, lux.name);
   const areas = [...new Set(hs.map((h) => h.area).filter(Boolean))].join(", ");
@@ -1172,7 +1174,7 @@ async function countryPage(cslug: string, L: Lang) {
   if (!list?.length) return null;
   const t = T[L];
   const cname = countryName(list[0]!, L);
-  const rows = await Promise.all(list.map(async (c) => ({ c, d: await cityData(c.id) })));
+  const rows = await Promise.all(list.map(async (c) => ({ c: { ...c, city: cityName(c, L) }, d: await cityData(c.id) })));
   const path = `/country/${cslug}`;
   const ld = [
     {
@@ -1191,7 +1193,7 @@ async function countryPage(cslug: string, L: Lang) {
       itemListElement: list.map((c, i) => ({
         "@type": "ListItem",
         position: i + 1,
-        name: t.h1(c.city),
+        name: t.h1(cityName(c, L)),
         url: `${SITE}${P(L, "/" + c.slug)}`,
       })),
     },
@@ -1237,7 +1239,7 @@ async function destinationsPage(L: Lang) {
 <section class="countries">${countries
     .map(
       ([cs, list]) =>
-        `<h2><a href="${P(L, `/country/${cs}`)}">${esc(countryName(list[0]!, L))}</a> <small>${list.length}</small></h2><ul class="grid">${list.map((c) => `<li><a href="${P(L, "/" + c.slug)}">${esc(c.city)}</a></li>`).join("")}</ul>`,
+        `<h2><a href="${P(L, `/country/${cs}`)}">${esc(countryName(list[0]!, L))}</a> <small>${list.length}</small></h2><ul class="grid">${list.map((c) => `<li><a href="${P(L, "/" + c.slug)}">${esc(cityName(c, L))}</a></li>`).join("")}</ul>`,
     )
     .join("")}</section>`;
   return page({
@@ -1832,7 +1834,7 @@ async function homeExtra(L: Lang) {
   const { index, byCountry } = await data();
   const top = [...index].sort((a, b) => (b.pop ?? 0) - (a.pop ?? 0)).slice(0, 36);
   const cs = [...byCountry.entries()].sort((a, b) => b[1].length - a[1].length).slice(0, 24);
-  return `<section><h2>${esc(hx.cities)}</h2><ul class="grid">${top.map((c) => `<li><a href="${P(L, "/" + c.slug)}">${esc(T[L].h1(c.city))}</a></li>`).join("")}</ul></section>
+  return `<section><h2>${esc(hx.cities)}</h2><ul class="grid">${top.map((c) => `<li><a href="${P(L, "/" + c.slug)}">${esc(T[L].h1(cityName(c, L)))}</a></li>`).join("")}</ul></section>
 <section><h2>${esc(hx.countries)}</h2><ul class="grid">${cs.map(([k, v]) => `<li><a href="${P(L, "/country/" + k)}">${esc(countryName(v[0]!, L))} <span>${v.length}</span></a></li>`).join("")}</ul></section>
 <section><h2>${esc(hx.how)}</h2><ol>${hx.steps.map((x) => `<li>${esc(x)}</li>`).join("")}</ol><p><a href="/how-we-choose">→</a></p></section>
 <section><h2>${esc(hx.faqH)}</h2>${hx.faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join("")}</section>`;

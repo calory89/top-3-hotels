@@ -114,3 +114,9 @@ export const HOME_EXTRA: Partial<Record<Lang, { cities: string; countries: strin
       ["Er priserne live?", "Det er referencepriser for 2 nætter og 2 voksne. Den endelige pris ser du på Booking.com før betaling."],
       ["Hvor mange byer?", "1.295 byer i over 120 lande."]] },
 };
+
+/** Localized city names (es/de/fr/it/pt/da) from Wikidata labels, built by tools/city-names/build.py.
+ *  Only stored when different from the English name; anything missing falls back to English. */
+import CITY_NAMES from "../generated/city-names.json";
+const CN = CITY_NAMES as Record<string, Partial<Record<Lang, string>>>;
+export const cityName = (c: { id: string; city: string }, L: Lang) => (L === "en" ? c.city : CN[c.id]?.[L] ?? c.city);

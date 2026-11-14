@@ -14,6 +14,7 @@ import { CJ_BOOKING, cityData, data, esc, money, P, page, SITE, bkPath, bsSet, f
 import { Y } from "./plus";
 import { CARD_CLICK } from "./gyms";
 import type { Lang } from "./i18n";
+import { cityName } from "./organic";
 
 type Tier = "luxury" | "standard" | "budget";
 type GymPick = {
@@ -231,6 +232,7 @@ export async function poolCityPage(urlSlug: string, Lx: Lang) {
   const L: "en" | "es" = Lx === "es" ? "es" : "en";
   const x = TX[L];
   const ic = byId.get(id);
+  const cn = ic ? cityName(ic, L) : city.city;
   const cityImg = ic ? `/api/img/${encodeURIComponent(ic.id)}/mid` : undefined;
   const path = `/pools/${slug}`;
   const picks = TIERS.map((t) => [t, city.tiers[t]] as const);
@@ -245,7 +247,7 @@ export async function poolCityPage(urlSlug: string, Lx: Lang) {
   const bestReason = L === "es" ? city.bestReason_es : city.bestReason_en;
   const bestPick = city.best ? city.tiers[city.best] : null;
   const body = `<style>${CSS_GYM}</style><div class="gym"><nav class="crumbs"><a href="${P(L, "/")}">Top3Hotels</a> › <a href="${P(L, "/pools")}">${esc(x.crumbs)}</a> › ${esc(city.city)}</nav>
-<h1>${esc(x.h1(city.city))}<em>.</em></h1><p class="lead">${esc(x.lead)}</p>${city.checked ? `<p class="upd">${esc(x.checked)}: ${esc(city.checked)}</p>` : ""}
+<h1>${esc(x.h1(cn))}<em>.</em></h1><p class="lead">${esc(x.lead)}</p>${city.checked ? `<p class="upd">${esc(x.checked)}: ${esc(city.checked)}</p>` : ""}
 ${bestPick && bestReason ? `<p class="best"><b>${esc(x.best)}:</b> ${esc(bestPick.hotel)}. ${esc(bestReason)}</p>` : ""}
 <div class="gcards">${picks.map(([t, p]) => card(t, p, city, L, cityImg, slug, p ? priceFor(prices, p) : undefined)).join("")}</div>
 <div class="method"><b>${esc(x.how)}.</b> ${esc(x.howBody)}</div>
@@ -268,8 +270,8 @@ ${ic ? `<p><a href="${P(L, `/${slug}`)}">${esc(x.hotels(city.city))} →</a></p>
   return page({
     L,
     // homonyms (London UK/Canada, Córdoba…) get the country so titles stay unique
-    title: x.title(Object.values(I).filter((o) => o === city.city).length > 1 ? `${city.city}, ${L === "es" && ic?.cc ? new Intl.DisplayNames(["es"], { type: "region" }).of(ic.cc.toUpperCase()) ?? city.country : city.country}` : city.city),
-    description: x.desc(city.city, names),
+    title: x.title(Object.values(I).filter((o) => o === city.city).length > 1 ? `${cn}, ${L === "es" && ic?.cc ? new Intl.DisplayNames(["es"], { type: "region" }).of(ic.cc.toUpperCase()) ?? city.country : city.country}` : cn),
+    description: x.desc(cn, names),
     path,
     body,
     scripts: CARD_CLICK,
@@ -280,7 +282,7 @@ ${ic ? `<p><a href="${P(L, `/${slug}`)}">${esc(x.hotels(city.city))} →</a></p>
       return bi[0] || cityImg ? { image: bi[0] || `${SITE}${cityImg}` } : {};
     })(),
     ld: [
-      { "@context": "https://schema.org", "@type": "ItemList", name: x.h1(city.city), url: `${SITE}${P(L, path)}`, itemListElement: items },
+      { "@context": "https://schema.org", "@type": "ItemList", name: x.h1(cn), url: `${SITE}${P(L, path)}`, itemListElement: items },
       { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Top3Hotels", item: `${SITE}${P(L, "/")}` }, { "@type": "ListItem", position: 2, name: x.crumbs, item: `${SITE}${P(L, "/pools")}` }, { "@type": "ListItem", position: 3, name: city.city, item: `${SITE}${P(L, path)}` }] },
     ],
   });

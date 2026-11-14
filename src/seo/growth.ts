@@ -2,7 +2,7 @@
    Everything here is computed from the same catalogue the city pages use. Nothing is invented:
    prices are the stored reference rates (2 nights, 2 adults, 10 to 12 Nov 2026), scores and review counts come from Booking.com snapshots. */
 import { data, cityData, esc, money, P, page, SITE, type Hotel } from "./site";
-import { CONTENT_DATE, NEAR_MAX_KM, countryLocal, plural } from "./organic";
+import { CONTENT_DATE, NEAR_MAX_KM, countryLocal, plural, cityName } from "./organic";
 import type { Lang } from "./i18n";
 
 export type Pick = {
@@ -344,7 +344,7 @@ async function cityFull(slug: string) {
 export async function comparePicksPage(L: Lang, slug: string) {
   const f = await cityFull(slug);
   if (!f || f.hotels.length < 3) return null;
-  const t = td(L); const c = f.ix.city;
+  const t = td(L); const c = cityName(f.ix, L);
   const hs = f.hotels;
   const row = (label: string, fn: (h: Hotel) => string) => `<tr><th scope="row">${label}</th>${hs.map((h) => `<td>${fn(h)}</td>`).join("")}</tr>`;
   const list = (a?: string[]) => (a?.length ? `<ul style="margin:0;padding-left:18px">${a.slice(0, 3).map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : "");
@@ -386,7 +386,7 @@ export async function nearPage(L: Lang, slug: string, sight: string) {
   const sights = sightsOf(f.cd);
   const s = sights.find((x) => slugify(x.name) === sight);
   if (!s) return null;
-  const t = td(L); const c = f.ix.city;
+  const t = td(L); const c = cityName(f.ix, L);
   const rows = nearRows(f, s);
   if (!rows.length) return null;
   const walk = (d: number) => Math.round((d * 1.3 * 60) / 4.8);
