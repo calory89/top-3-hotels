@@ -94,6 +94,16 @@ Lista completa de ideas: `docs/SEO-1000-ideas.md`. Aquí, lo que ya está implem
 79. Ciudades con el mismo nombre (London UK/Canadá, Córdoba, Mérida, Granada…): el título lleva el país en ciudades, gimnasios y piscinas; antes había 218 títulos duplicados.
 80. Aviso a Bing/Yandex/Seznam por IndexNow de todas las URL cambiadas tras publicar.
 
+## Nombres de ciudad traducidos (15-nov-2026)
+81. Títulos, H1, descripciones y textos de las páginas de ciudad con el nombre que se busca en cada idioma: Roma, Londres, München, Copenhague, Lisbonne… (Wikidata, 6 idiomas).
+82. Páginas de país: ciudades traducidas en tarjetas, tabla, lista y datos estructurados.
+83. Portadas de idioma: "ciudades más buscadas" con el nombre traducido.
+84. "Cerca de" y comparativas en español con la ciudad traducida.
+85. Gimnasios y piscinas en español con la ciudad traducida (Londres, Reino Unido).
+86. Control de calidad: la traducción solo se acepta si la etiqueta inglesa de Wikidata coincide con nuestro nombre; se descartan prefecturas japonesas, regiones, "Palacio de Versalles", etiquetas con paréntesis o en minúscula.
+87. Proceso reproducible en tools/city-names (fuentes crudas en data/city-names), sin datos de pago.
+88. IndexNow de las 8.524 URL de ciudad y país en los 6 idiomas.
+
 ## Comprobación
 - Rastreo local de las 20.239 URL de los sitemaps (7 idiomas + 800 fichas de hotel): todas 200, indexables y con canonical propio.
 - Pruebas en vivo tras publicar: ver bitácora de la sesión.
