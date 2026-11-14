@@ -16,11 +16,17 @@ wd = json.load(open(RAW / "wd.json"))
 names = json.load(open(ROOT / "src/generated/city-names.json"))
 todo = [c for c in cities if c["id"] not in wd or c["id"] not in names and norm((wd.get(c["id"], {}).get("labels") or {}).get("en", "")) != norm(c["city"])]
 print("todo", len(todo), file=sys.stderr)
-cand = {}
-for c in todo:
+CACHE = RAW / "search-cache.json"
+cand = json.load(open(CACHE)) if CACHE.exists() else {}
+todo.sort(key=lambda c: -c.get("pop", 0))  # most important cities first
+for n, c in enumerate(todo):
+    if c["id"] in cand: continue
     j = api({"action": "wbsearchentities", "search": c["city"].replace("’", "'"), "language": "en", "type": "item", "limit": "5"})
     cand[c["id"]] = [r["id"] for r in j.get("search", [])]
-    time.sleep(0.6)
+    if n % 10 == 0:
+        json.dump(cand, open(CACHE, "w")); print("searched", n, flush=True)
+    time.sleep(1.2)
+json.dump(cand, open(CACHE, "w"))
 allq = sorted({q for v in cand.values() for q in v}); ent = {}
 for i in range(0, len(allq), 50):
     j = api({"action": "wbgetentities", "ids": "|".join(allq[i:i + 50]), "props": "labels|claims", "languages": "en|es|de|fr|it|pt|da"})
