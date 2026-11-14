@@ -91,7 +91,7 @@ Lista completa de ideas: `docs/SEO-1000-ideas.md`. Aquí, lo que ya está implem
 76. Pie EN/ES: gimnasios y piscinas.
 77. Fichas de hotel: migas visibles con el país.
 78. Autodescubrimiento del feed (feed.json) en todas las páginas.
-79. Ciudades con el mismo nombre (London UK/Canadá, Córdoba, Mérida, Granada…): el título lleva el país; antes había 218 títulos duplicados entre idiomas.
+79. Ciudades con el mismo nombre (London UK/Canadá, Córdoba, Mérida, Granada…): el título lleva el país en ciudades, gimnasios y piscinas; antes había 218 títulos duplicados.
 80. Aviso a Bing/Yandex/Seznam por IndexNow de todas las URL cambiadas tras publicar.
 
 ## Comprobación
