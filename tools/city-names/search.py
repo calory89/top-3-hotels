@@ -47,5 +47,7 @@ for c in todo:
         cs = {norm(cl.get(p, "")) for p in e["p17"]}
         if want in cs or want2 in cs or (want == "czech republic" and "czech republic" in cs) :
             out[c["id"]] = {"qid": q, "labels": e["labels"]}; break
+prev = json.load(open(RAW / "search.json")) if (RAW / "search.json").exists() else {}
+out = {**prev, **out}  # keep earlier matches when a run loses some to rate limits
 json.dump(out, open(RAW / "search.json", "w"), ensure_ascii=False)
 print("found", len(out), "of", len(todo))
