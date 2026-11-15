@@ -95,7 +95,7 @@ Lista completa de ideas: `docs/SEO-1000-ideas.md`. Aquí, lo que ya está implem
 80. Aviso a Bing/Yandex/Seznam por IndexNow de todas las URL cambiadas tras publicar.
 
 ## Nombres de ciudad traducidos (15-nov-2026)
-81. Títulos, H1, descripciones y textos de las páginas de ciudad con el nombre que se busca en cada idioma: Roma, Londres, München, Copenhague, Lisbonne… (Wikidata, 6 idiomas).
+81. Títulos, H1, descripciones y textos de las páginas de ciudad con el nombre que se busca en cada idioma: Roma, Londres, München, Praga, Estambul, Copenhague, Lisbonne… (Wikidata, 6 idiomas, 467 ciudades).
 82. Páginas de país: ciudades traducidas en tarjetas, tabla, lista y datos estructurados.
 83. Portadas de idioma: "ciudades más buscadas" con el nombre traducido.
 84. "Cerca de" y comparativas en español con la ciudad traducida.
