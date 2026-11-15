@@ -37,7 +37,7 @@ cq = sorted({p for e in ent.values() for p in e["p17"] if p}); cl = {}
 for i in range(0, len(cq), 50):
     j = api({"action": "wbgetentities", "ids": "|".join(cq[i:i + 50]), "props": "labels", "languages": "en"})
     for q, e in j.get("entities", {}).items(): cl[q] = e.get("labels", {}).get("en", {}).get("value", "")
-ALIAS = {"united states": "united states of america", "czech republic": "czech republic", "hongkong": "people s republic of china"}
+ALIAS = {"united states": "united states of america", "czechia": "czech republic", "trkiye": "turkey", "turkiye": "turkey", "hongkong": "people s republic of china", "macau": "people s republic of china", "south korea": "south korea", "russia": "russia", "vietnam": "vietnam", "uk": "united kingdom"}
 out = {}
 for c in todo:
     want = norm(c["country"]); want2 = ALIAS.get(want, want)
