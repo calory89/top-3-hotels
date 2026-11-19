@@ -270,7 +270,7 @@ ${ic ? `<p><a href="${P(L, `/${slug}`)}">${esc(x.hotels(city.city))} →</a></p>
   return page({
     L,
     // homonyms (London UK/Canada, Córdoba…) get the country so titles stay unique
-    title: x.title(Object.values(I).filter((o) => o === city.city).length > 1 ? `${cn}, ${L === "es" && ic?.cc ? new Intl.DisplayNames(["es"], { type: "region" }).of(ic.cc.toUpperCase()) ?? city.country : city.country}` : cn),
+    title: x.title((Object.values(I).filter((o) => o === city.city).length > 1 || Object.entries(I).some(([k, o]) => k !== id && byId.get(k) && cityName(byId.get(k)!, L) === cn)) ? `${cn}, ${L === "es" && ic?.cc ? new Intl.DisplayNames(["es"], { type: "region" }).of(ic.cc.toUpperCase()) ?? city.country : city.country}` : cn),
     description: x.desc(cn, names),
     path,
     body,

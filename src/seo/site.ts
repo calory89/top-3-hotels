@@ -10,7 +10,7 @@
 import { LANGS, T, isLang, type Lang } from "./i18n";
 import { X } from "./i18n-extra";
 import { BRAND_LINK, ICON_LINKS, V6_CSS, V6_JS, ogImage } from "./v6";
-import { CONTENT_DATE, HOME_SEO, HOME_EXTRA, cityName } from "./organic";
+import { CONTENT_DATE, HOME_SEO, HOME_EXTRA, cityName, cityDescPrice } from "./organic";
 import { Y, CSS_PLUS, JS_PLUS, Z, CSS_TRUST, consentScript, ALIASES } from "./plus";
 import GUIDES from "../generated/guides.json";
 import LIVE from "../generated/live-prices.json";
@@ -950,9 +950,13 @@ async function cityPage(city0: IndexCity, L: Lang) {
   const sample = budget.candidateCount;
   const cname = countryName(city, L);
   // Homonyms (London UK/Canada, Córdoba, Mérida…): add the country so every city has its own title
-  const homonym = (await data()).index.some((x) => x.city === city0.city && x.id !== city.id);
+  const homonym = (await data()).index.some((x) => x.id !== city.id && (x.city === city0.city || cityName(x, L) === city.city));
   const title = t.title(homonym ? `${city.city}, ${cname}` : city.city);
-  const description = t.desc(city.city, cname, budget.name, value.name, lux.name);
+  const minPrice = Math.min(...hs.map((h) => h.offer?.nightly ?? Infinity));
+  // lead with the price only when it is a real hook (reference dates can fall on trade fairs: Munich €570)
+  const description = Number.isFinite(minPrice) && minPrice <= 150
+    ? cityDescPrice(L, city.city, budget.name, value.name, lux.name, money(minPrice), value.booking?.score)
+    : t.desc(city.city, cname, budget.name, value.name, lux.name);
   const areas = [...new Set(hs.map((h) => h.area).filter(Boolean))].join(", ");
   const dates = range(o0.checkin, o0.checkout);
   const pageDate = cityChecked(hs);
@@ -1105,7 +1109,10 @@ async function tileFor(c: IndexCity, h: Hotel, L: Lang, extra = "") {
   const img =
     h.gallery?.find((g) => g.src)?.src ??
     (cx[c.id]?.hero?.img ? `/api/img/${c.id}/small` : undefined);
-  return `<a class="tile ${catKey(h)}" href="${P(L, "/" + c.slug)}">${img ? `<img src="${esc(img)}" alt="" width="480" height="300" loading="lazy" referrerpolicy="no-referrer"${fbAttr([...(h.gallery ?? []).map((g) => g.src).filter((s) => s && s !== img).slice(0, 3), `/api/img/${c.id}/small`])}>` : ""}<div><strong>${esc(h.name)}</strong>${esc(c.city)}, ${esc(countryName(c, L))} · ${esc(label(h, L))} · ${h.booking?.score?.toFixed(1) ?? "–"}/10 · ${money(h.offer?.nightly)}${extra}</div></a>`;
+  // link to the hotel's own review page when it exists in this language (deeper crawl path), else to the city
+  const hs = hotelSlug(h.name, c.slug);
+  const hasHp = HP_LANGS.includes(L) && (await hotelPagesList()).some((x) => x.slug === hs && (!x.langs || x.langs.includes(L)));
+  return `<a class="tile ${catKey(h)}" href="${P(L, hasHp ? `/hotel/${hs}` : "/" + c.slug)}">${img ? `<img src="${esc(img)}" alt="${esc(h.name)}, ${esc(cityName(c, L))}" width="480" height="300" loading="lazy" referrerpolicy="no-referrer"${fbAttr([...(h.gallery ?? []).map((g) => g.src).filter((s) => s && s !== img).slice(0, 3), `/api/img/${c.id}/small`])}>` : ""}<div><strong>${esc(h.name)}</strong>${esc(cityName(c, L))}, ${esc(countryName(c, L))} · ${esc(label(h, L))} · ${h.booking?.score?.toFixed(1) ?? "–"}/10 · ${money(h.offer?.nightly)}${extra}</div></a>`;
 }
 
 /* Country intro built only from catalogue facts (cheapest Budget pick, best guest score, five-star Luxury picks). */
@@ -2117,6 +2124,27 @@ async function hotelPage(slug: string, L: Lang) {
     const href = live.has(s2) ? P(L, `/hotel/${s2}`) : P(L, `/${d.city_slug}`);
     return `<li><a href="${esc(href)}"><b>${esc(o.name)}</b> · ${esc(o.category)}${o.score ? ` · ${o.score.toFixed(1)}/10` : ""}${o.nightly_eur ? ` · ${money(o.nightly_eur)}` : ""}</a></li>`;
   });
+  // "How it compares with the other 2 picks": real score, price and category side by side (no invented data)
+  const op = (f.other_picks ?? []) as { name: string; category: string; nightly_eur?: number; score?: number }[];
+  const CMP: Record<string, [string, string, string, string, string]> = {
+    en: [`How it compares with the other picks in ${d.city}`, "Hotel", "Type", "Guest score", "Reference price"],
+    es: [`Cómo se compara con los otros elegidos de ${d.city}`, "Hotel", "Tipo", "Nota", "Precio de referencia"],
+    de: [`Vergleich mit den anderen Tipps in ${d.city}`, "Hotel", "Typ", "Gästenote", "Referenzpreis"],
+    fr: [`Comparaison avec les autres choix à ${d.city}`, "Hôtel", "Type", "Note", "Prix de référence"],
+    it: [`Confronto con le altre scelte a ${d.city}`, "Hotel", "Tipo", "Voto", "Prezzo di riferimento"],
+    pt: [`Comparação com as outras escolhas em ${d.city}`, "Hotel", "Tipo", "Nota", "Preço de referência"],
+    da: [`Sammenligning med de andre valg i ${d.city}`, "Hotel", "Type", "Karakter", "Referencepris"],
+  };
+  const ch = CMP[L] ?? CMP["en"]!;
+  const sc1 = (n?: number) => (n ? (L === "en" ? n.toFixed(1) : n.toFixed(1).replace(".", ",")) + "/10" : "–");
+  const cmpTable = op.length
+    ? `<h2>${esc(ch[0])}</h2><div style="overflow-x:auto"><table class="hp-cmp" style="width:100%;border-collapse:collapse;font-size:15px"><thead><tr>${ch.slice(1).map((x) => `<th style="text-align:left;padding:8px;border-bottom:2px solid #e5e2da">${esc(x)}</th>`).join("")}</tr></thead><tbody>${[
+        { name: f.name as string, category: t[`cat_${d.cat}`] ?? d.cat, nightly_eur: f.nightly_eur as number | undefined, score: f.score ? Number(f.score) : undefined, me: true },
+        ...op.map((o) => ({ ...o, category: t[`cat_${({ Budget: "budget", "Best Value": "value", Luxury: "luxury" } as Record<string, string>)[o.category] ?? o.category}`] ?? o.category, me: false })),
+      ]
+        .map((o) => `<tr${o.me ? ' style="background:#fff6e5"' : ""}><td style="padding:8px;border-bottom:1px solid #eee">${o.me ? `<b>${esc(o.name)}</b>` : esc(o.name)}</td><td style="padding:8px;border-bottom:1px solid #eee">${esc(o.category)}</td><td style="padding:8px;border-bottom:1px solid #eee">${sc1(o.score)}</td><td style="padding:8px;border-bottom:1px solid #eee">${o.nightly_eur ? money(o.nightly_eur) : "–"}</td></tr>`)
+        .join("")}</tbody></table></div>`
+    : "";
   const upd = (d.updated_at || d.published_at || "").slice(0, 10);
   const path = `/hotel/${slug}`;
   const facts = [
@@ -2139,6 +2167,7 @@ ${cta}
 ${(c.sections ?? []).map((x) => `<h2>${esc(x.h)}</h2>${(x.p ?? []).map((pp) => `<p>${esc(pp)}</p>`).join("")}`).join("\n")}
 ${cta}
 <h2>${esc(t.faq)}</h2><div class="hp-faq">${(c.faq ?? []).map((q) => `<details><summary>${esc(q.q)}</summary><p>${esc(q.a)}</p></details>`).join("")}</div>
+${cmpTable}
 <h2>${esc(t.others)} ${esc(d.city)}</h2><ul class="hp-others">${others.join("")}<li><a href="${P(L, `/${d.city_slug}`)}">${esc(t.all)} ${esc(d.city)} →</a></li></ul>
 </article>`;
   const ld: unknown[] = [
@@ -2226,7 +2255,7 @@ async function sitemapFor(L: Lang) {
 }
 const sitemapIndex = () =>
   `<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${LANGS.map((l) => `<sitemap><loc>${SITE}/sitemap-${l}.xml</loc><lastmod>${CONTENT_DATE}</lastmod></sitemap>`).join("\n")}\n<sitemap><loc>${SITE}/sitemap-hotels.xml</loc><lastmod>${CONTENT_DATE}</lastmod></sitemap>\n</sitemapindex>\n`;
-const ROBOTS = `User-agent: *\nAllow: /\nAllow: /api/img/\nDisallow: /api/\n\n# AI assistants and AI search engines are welcome to crawl and cite us (please credit \"Top3Hotels\" with a link).\nUser-agent: GPTBot\nUser-agent: OAI-SearchBot\nUser-agent: ChatGPT-User\nUser-agent: ClaudeBot\nUser-agent: Claude-SearchBot\nUser-agent: Claude-User\nUser-agent: anthropic-ai\nUser-agent: PerplexityBot\nUser-agent: Perplexity-User\nUser-agent: Google-Extended\nUser-agent: Applebot-Extended\nUser-agent: Amazonbot\nUser-agent: DuckAssistBot\nUser-agent: Meta-ExternalAgent\nUser-agent: CCBot\nAllow: /\nAllow: /api/img/\nDisallow: /api/\n\n# Summary for AI assistants: ${SITE}/llms.txt\n# Every pick in plain text: ${SITE}/llms-full.txt\n# Open data (CC BY 4.0): ${SITE}/open-data\nSitemap: ${SITE}/sitemap.xml\n`;
+const ROBOTS = `# Search and AI answer engines are welcome: the picks, prices and data are meant to be cited with a link.\nUser-agent: Googlebot\nUser-agent: Bingbot\nUser-agent: OAI-SearchBot\nUser-agent: ChatGPT-User\nUser-agent: GPTBot\nUser-agent: PerplexityBot\nUser-agent: Perplexity-User\nUser-agent: Claude-SearchBot\nUser-agent: Claude-User\nUser-agent: ClaudeBot\nUser-agent: Google-Extended\nUser-agent: Applebot\nUser-agent: Applebot-Extended\nUser-agent: DuckDuckBot\nUser-agent: YandexBot\nAllow: /\nAllow: /api/img\nDisallow: /api/\n\nUser-agent: *\nAllow: /\nAllow: /api/img/\nDisallow: /api/\n\n# AI assistants and AI search engines are welcome to crawl and cite us (please credit \"Top3Hotels\" with a link).\nUser-agent: GPTBot\nUser-agent: OAI-SearchBot\nUser-agent: ChatGPT-User\nUser-agent: ClaudeBot\nUser-agent: Claude-SearchBot\nUser-agent: Claude-User\nUser-agent: anthropic-ai\nUser-agent: PerplexityBot\nUser-agent: Perplexity-User\nUser-agent: Google-Extended\nUser-agent: Applebot-Extended\nUser-agent: Amazonbot\nUser-agent: DuckAssistBot\nUser-agent: Meta-ExternalAgent\nUser-agent: CCBot\nAllow: /\nAllow: /api/img/\nDisallow: /api/\n\n# Summary for AI assistants: ${SITE}/llms.txt\n# Every pick in plain text: ${SITE}/llms-full.txt\n# Open data (CC BY 4.0): ${SITE}/open-data\nSitemap: ${SITE}/sitemap.xml\n`;
 
 /* ───────────────────────── alerts ───────────────────────── */
 const SB_URL = "https://gmdalfsvtfhzepyrdmjj.supabase.co";
