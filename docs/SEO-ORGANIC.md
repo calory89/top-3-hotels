@@ -104,6 +104,15 @@ Lista completa de ideas: `docs/SEO-1000-ideas.md`. Aquí, lo que ya está implem
 87. Proceso reproducible en tools/city-names (fuentes crudas en data/city-names), sin datos de pago.
 88. IndexNow de las 8.524 URL de ciudad y país en los 6 idiomas.
 
+## Tanda 19-nov-2026
+89. Meta descripción de ciudad que empieza por el precio real ("Desde 40 € la noche: los 3 mejores hoteles de Roma…") con la nota del calidad-precio, en 7 idiomas; solo si el precio desde es de 150 € o menos (en ciudades cuyas fechas de referencia caen en feria, como Múnich, se mantiene la anterior).
+90. Fichas de hotel: tabla "Cómo se compara con los otros elegidos de <ciudad>" con tipo, nota y precio de referencia (7 idiomas).
+91. Tarjetas de listas temáticas, países y eventos enlazan a la ficha del hotel cuando existe en ese idioma (antes solo a la ciudad): más rutas de rastreo a las 3.459 fichas.
+92. Esas tarjetas con texto alternativo "<hotel>, <ciudad>" y ciudad traducida.
+93. robots.txt explícito para Googlebot, Googlebot-Image, Bingbot, OAI-SearchBot, ChatGPT-User, GPTBot, PerplexityBot, Claude-SearchBot, Google-Extended, Applebot y otros; permite /api/img/ (las fotos del sitemap de imágenes).
+94. Homónimos tras traducir (San José, Monterrey/Monterey, Birmingham, Cambridge): título con país; 0 títulos duplicados en las 20.239 URL.
+95. IndexNow de 22.502 URL (ciudades, países, listas y fichas de hotel).
+
 ## Comprobación
 - Rastreo local de las 20.239 URL de los sitemaps (7 idiomas + 800 fichas de hotel): todas 200, indexables y con canonical propio.
 - Pruebas en vivo tras publicar: ver bitácora de la sesión.
