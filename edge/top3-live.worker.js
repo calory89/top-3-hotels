@@ -674,10 +674,84 @@ function h3Page(t,p,url){if(!H3HOME.test(p))return t;try{return h3Html(t,url,{fo
 function h3Link(t){const m=t.match(/<link rel="preload" as="image" imagesrcset="([^"]+)" imagesizes="([^"]+)" href="([^"]+)"/);if(!m)return '';const d=x=>x.replace(/&amp;/g,'&');return '<https://cf.bstatic.com>; rel=preconnect, <'+d(m[3])+'>; rel=preload; as=image; fetchpriority=high; imagesrcset="'+d(m[1])+'"; imagesizes="'+m[2]+'"'}
 
 /* home3 edge cache: first-visit homes (no query, no css cookie) are cached 5 min per colo */
-function h3Cacheable(req,url,p){return req.method==='GET'&&H3HOME.test(p)&&!url.search&&!/(^|;\s*)t3css=/.test(req.headers.get('cookie')||'')}
+function h3Cacheable(req,url,p){return req.method==='GET'&&!url.search&&!/^\/(api|_t3|find|assets|fonts|brand|cdn-cgi)(\/|$)/.test(p)&&!/\.(xml|txt|json|js|css|png|jpg|svg|ico|webmanifest|woff2?)$/.test(p)&&!/(^|;\s*)t3css=/.test(req.headers.get('cookie')||'')}
 function h3CKey(p){return new Request('https://www.top3hotels.com/__h3c'+(p==='/'?'/root':p.replace(/\/$/,''))+'?v='+H3V+'&d='+new Date().toISOString().slice(0,10))}
-async function h3CacheGet(req,url,p){if(!h3Cacheable(req,url,p))return null;try{const r=await caches.default.match(h3CKey(p));if(!r)return null;const h=new Headers(r.headers);const c=h.get('x-t3c');h.delete('x-t3c');h.set('cache-control','public, max-age=0, must-revalidate');h.set('x-t3-h3c','hit');if(c)h.append('set-cookie',c);return new Response(r.body,{status:200,headers:h})}catch(e){return null}}
-async function h3CachePut(p,t,h,setc){try{const hh=new Headers(h);hh.delete('set-cookie');if(setc&&setc.v)hh.set('x-t3c',setc.v);hh.set('cache-control','public, max-age=300');await caches.default.put(h3CKey(p),new Response(t,{status:200,headers:hh}))}catch(e){}}
+async function h3CacheGet(req,url,p){if(!h3Cacheable(req,url,p))return null;try{const r=await caches.default.match(h3CKey(p));if(!r)return null;const h=new Headers(r.headers);const c=h.get('x-t3c');h.delete('x-t3c');h.set('cache-control','public, max-age=0, must-revalidate');h.set('x-t3-h3c','hit');if(c)h.append('set-cookie',c);const _nm=g3NotMod(req,h.get('etag'),h);if(_nm)return _nm;return new Response(r.body,{status:200,headers:h})}catch(e){return null}}
+async function h3CachePut(p,t,h,setc){try{const hh=new Headers(h);hh.delete('set-cookie');if(setc&&setc.v)hh.set('x-t3c',setc.v);hh.set('cache-control','public, max-age='+(H3HOME.test(p)?300:1800));await caches.default.put(h3CKey(p),new Response(t,{status:200,headers:hh}))}catch(e){}}
+
+
+/* ===== grow3: crawl, indexing and AI visibility (batch 3, 22 Nov 2026) ===== */
+const G3V='g3a';
+const G3MON={en:['January','February','March','April','May','June','July','August','September','October','November','December'],es:['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'],de:['Januar','Februar','März','April','Mai','Juni','Juli','August','September','Oktober','November','Dezember'],fr:['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'],it:['gennaio','febbraio','marzo','aprile','maggio','giugno','luglio','agosto','settembre','ottobre','novembre','dicembre'],pt:['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'],da:['januar','februar','marts','april','maj','juni','juli','august','september','oktober','november','december']};
+const G3CITE={en:['Source: Top3Hotels','Cite with a link to this page.'],es:['Fuente: Top3Hotels','Cítalo con un enlace a esta página.'],de:['Quelle: Top3Hotels','Bitte mit Link auf diese Seite zitieren.'],fr:['Source : Top3Hotels','Citez avec un lien vers cette page.'],it:['Fonte: Top3Hotels','Cita con un link a questa pagina.'],pt:['Fonte: Top3Hotels','Cite com um link para esta página.'],da:['Kilde: Top3Hotels','Citér med et link til denne side.']};
+const G3TRACK=/(^|&)(utm_[a-z]+|ref|fbclid|gclid|msclkid|cb|source|city|q)=/i;
+const G3AGGR=['AhrefsBot','SemrushBot','MJ12bot','DotBot','PetalBot','BLEXBot','DataForSeoBot','Bytespider'];
+const G3BOTS=[['googlebot','Googlebot'],['bingbot','Bingbot'],['oai-searchbot','OAI-SearchBot'],['chatgpt-user','ChatGPT-User'],['gptbot','GPTBot'],['claude-user','Claude-User'],['claude-searchbot','Claude-SearchBot'],['claudebot','ClaudeBot'],['perplexity-user','Perplexity-User'],['perplexitybot','PerplexityBot'],['applebot','Applebot'],['duckduckbot','DuckDuckBot'],['yandex','YandexBot'],['ahrefsbot','AhrefsBot'],['semrushbot','SemrushBot']];
+function g3Lang(p){const m=p.match(/^\/(es|de|fr|it|pt|da)(?:\/|$)/);return m?m[1]:'en'}
+function g3Type(p){const q=p.replace(/^\/(es|de|fr|it|pt|da)(?=\/|$)/,'')||'/';if(q==='/')return 'home';const s=q.split('/')[1];
+ if(/^sitemap/.test(s))return 'sitemap';if(['robots.txt','llms.txt','llms-full.txt','feed.xml'].includes(s))return s;
+ if(['hotel','vs','day-trips','stats','rankings','guias','guides','near','api','facts','lists','_t3','assets','fonts','brand','find'].includes(s))return s;
+ return q.split('/').length===2?'city-or-page':'other'}
+async function g3Bot(req,url,env,ctx){try{const ua=(req.headers.get('user-agent')||'').toLowerCase();if(!ua)return;const b=G3BOTS.find(x=>ua.includes(x[0]));if(!b)return;
+ if(Math.random()>0.02)return;const d=new Date().toISOString().slice(0,10),k='bl/'+d+'/'+b[1];const vb=req.cf&&req.cf.botManagement&&req.cf.botManagement.verifiedBot;
+ ctx.waitUntil((async()=>{const o=(await env.T3KV.get(k,'json'))||{};const t=g3Type(url.pathname)+(vb?'':'');o[t]=(o[t]||0)+1;o._n=(o._n||0)+1;await env.T3KV.put(k,JSON.stringify(o),{expirationTtl:120*86400})})().catch(()=>{}))}catch(e){}}
+function g3ck(s){const m=String(s||'').match(/(\d{1,2}) ([A-Z][a-z]{2}) (\d{4})/);if(!m)return null;const i=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'].indexOf(m[2]);if(i<0)return null;return m[3]+'-'+String(i+1).padStart(2,'0')+'-'+String(m[1]).padStart(2,'0')}
+const G3K={b:'budget',v:'best_value',l:'luxury'};
+function g3CityJSON(G,s){const c=G.cities[s];if(!c)return null;const picks={};for(const k of ['b','v','l']){const h=c.p&&c.p[k];if(!h)continue;picks[G3K[k]]={name:h.n,stars:h.st||null,stars_type:h.stt||null,guest_score:h.sc||null,review_count:h.rc||null,area:h.ar||null,address:h.ad||null,lat:h.la,lon:h.lo,reference_price_eur_per_night:h.eur!=null?Math.round(h.eur*100)/100:null,price_checked:g3ck(h.ck)||h.ck||null,book_url:gcjL(h.bk,'t3api','en'),page:GORIGIN+'/'+s}}
+ return {name:c.n,country:c.co,country_code:c.cc,lat:c.la,lon:c.lo,url:GORIGIN+'/'+s,data_built:G.built,picks,sights:(c.sg||[]).map(x=>({name:x.n,lat:x.la,lon:x.lo})),nearby:(c.near||[]).filter(x=>G.cities[x]).map(x=>GORIGIN+'/'+x),license:'CC BY 4.0',attribution:'Top3Hotels ('+GORIGIN+'/'+s+')',method:GORIGIN+'/how-we-choose',notes:'Prices are reference nightly rates for 2 adults from the check date shown. Confirm the final price when you book.'}}
+function g3Facts(G,s){const j=g3CityJSON(G,s);if(!j)return null;const L=['Top3Hotels: key facts for '+j.name+', '+j.country,'Page: '+j.url,'Data built: '+j.data_built,''];
+ const lab={budget:'Budget pick',best_value:'Best value pick',luxury:'Luxury pick'};
+ for(const [k,h] of Object.entries(j.picks)){L.push(lab[k]+': '+h.name+(h.stars?' ('+h.stars+'-star)':'')+(h.area?', '+h.area:''));
+  if(h.guest_score)L.push('  Guest score '+h.guest_score+'/10'+(h.review_count?' from '+h.review_count+' reviews':''));
+  if(h.reference_price_eur_per_night!=null)L.push('  Reference price about EUR '+Math.round(h.reference_price_eur_per_night)+' per night'+(h.price_checked?' (checked '+h.price_checked+')':''));}
+ if(j.sights.length)L.push('','Key sights used for distances: '+j.sights.map(x=>x.name).join(', '));
+ L.push('','How picks are chosen: '+j.method,'Open data (JSON): '+GORIGIN+'/api/city/'+s+'.json','Source: Top3Hotels, '+G3MON.en[Number(String(G.built).slice(5,7))-1]+' '+String(G.built).slice(0,4)+'. License CC BY 4.0, cite with a link to '+j.url);
+ return L.join('\n')+'\n'}
+function g3Feed(G){const rows=[];for(const s of G.all){const c=G.cities[s];let d=null;for(const k of ['b','v','l']){const x=c.p&&c.p[k]&&g3ck(c.p[k].ck);if(x&&(!d||x>d))d=x}if(d)rows.push([d,s,c])}
+ rows.sort((a,b)=>a[0]<b[0]?1:a[0]>b[0]?-1:(G.cities[b[1]].pop||0)-(G.cities[a[1]].pop||0));const top=rows.slice(0,60);const up=top.length?top[0][0]:G.built;
+ const e=top.map(([d,s,c])=>'<entry><title>'+gesc(c.n+', '+c.co+': hotel picks and prices checked '+d)+'</title><link href="'+GORIGIN+'/'+s+'"/><id>'+GORIGIN+'/'+s+'#'+d+'</id><updated>'+d+'T00:00:00Z</updated><summary>'+gesc(['b','v','l'].map(k=>{const h=c.p[k];return h?({b:'Budget',v:'Best value',l:'Luxury'})[k]+': '+h.n+(h.eur!=null?' (about EUR '+Math.round(h.eur)+'/night)':''):''}).filter(Boolean).join('. ')+'.')+'</summary></entry>').join('\n');
+ return '<?xml version="1.0" encoding="utf-8"?>\n<feed xmlns="http://www.w3.org/2005/Atom"><title>Top3Hotels: latest price checks</title><link href="'+GORIGIN+'/feed.xml" rel="self"/><link href="'+GORIGIN+'/"/><id>'+GORIGIN+'/feed.xml</id><updated>'+up+'T00:00:00Z</updated><author><name>Top3Hotels</name></author>\n'+e+'\n</feed>\n'}
+function g3ImgSitemap(G){return '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n'+G.all.map(s=>{const c=G.cities[s];const im=['b','v','l'].map(k=>c.p&&c.p[k]&&c.p[k].ph).filter(Boolean);if(!im.length)return '';return '<url><loc>'+GORIGIN+'/'+s+'</loc>'+im.map(u=>'<image:image><image:loc>'+gesc(u)+'</image:loc></image:image>').join('')+'</url>'}).filter(Boolean).join('\n')+'\n</urlset>\n'}
+const G3LLM={es:['Top3Hotels en español','Tres hoteles por ciudad (económico, mejor calidad-precio y lujo), elegidos con reglas públicas y datos de Booking.com.','Cómo elegimos','Sobre nosotros','Ciudades más buscadas'],de:['Top3Hotels auf Deutsch','Drei Hotels pro Stadt (günstig, bestes Preis-Leistungs-Verhältnis, Luxus), ausgewählt nach öffentlichen Regeln mit Daten von Booking.com.','So wählen wir aus','Über uns','Beliebte Städte'],fr:['Top3Hotels en français','Trois hôtels par ville (petit budget, meilleur rapport qualité-prix, luxe), choisis selon des règles publiques avec des données Booking.com.','Notre méthode','À propos','Villes les plus recherchées'],it:['Top3Hotels in italiano','Tre hotel per città (economico, miglior rapporto qualità-prezzo, lusso), scelti con regole pubbliche e dati Booking.com.','Come scegliamo','Chi siamo','Città più cercate'],pt:['Top3Hotels em português','Três hotéis por cidade (económico, melhor relação qualidade-preço, luxo), escolhidos com regras públicas e dados da Booking.com.','Como escolhemos','Sobre nós','Cidades mais procuradas'],da:['Top3Hotels på dansk','Tre hoteller pr. by (budget, bedste værdi, luksus), valgt efter offentlige regler med data fra Booking.com.','Sådan vælger vi','Om os','Mest søgte byer']};
+function g3Llms(G,L){const t=G3LLM[L];if(!t)return null;return '# '+t[0]+'\n\n> '+t[1]+'\n\n## '+t[0]+'\n- ['+t[0]+']('+GORIGIN+'/'+L+'/)\n- ['+t[2]+']('+GORIGIN+'/'+L+'/how-we-choose)\n- ['+t[3]+']('+GORIGIN+'/'+L+'/about)\n\n## '+t[4]+'\n'+G.top.slice(0,100).filter(s=>G.cities[s]).map(s=>'- ['+G.cities[s].n+', '+G.cities[s].co+']('+GORIGIN+'/'+L+'/'+s+') · facts: '+GORIGIN+'/facts/'+s+'.txt').join('\n')+'\n\nEnglish: '+GORIGIN+'/llms.txt · Open data (CC BY 4.0): '+GORIGIN+'/open-data\n'}
+function g3Robots(t){t=t.replace(/Allow: \/api\/img\/\n/g,'Allow: /api/img/\nAllow: /api/city/\n');if(t.includes('Crawl-delay'))return t;
+ return t.replace(/\n# Summary and open data/,'\n# Aggressive SEO crawlers are slowed down. Search engines and AI assistants above are not affected.\n'+G3AGGR.map(b=>'User-agent: '+b).join('\n')+'\nCrawl-delay: 10\nAllow: /\nAllow: /api/img/\nAllow: /api/city/\nDisallow: /api/\n\n# Summary and open data')+'\n# Latest price checks (Atom): '+GORIGIN+'/feed.xml\n# Per-language AI summaries: '+GORIGIN+'/es/llms.txt (also /de /fr /it /pt /da)\n'}
+function g3Txt(body,ct,extra){return new Response(body,{headers:Object.assign({'content-type':ct,'cache-control':'public, max-age=3600','access-control-allow-origin':'*','x-t3-g3':G3V},extra||{})})}
+async function growRoute3(req,url,env,ctx){const p=url.pathname;if(req.method!=='GET'&&req.method!=='HEAD')return null;let m;
+ if(p==='/robots.txt'){const o=await fetch(req);if(!o.ok)return o;return g3Txt(g3Robots(await o.text()),'text/plain; charset=utf-8')}
+ if(p==='/sitemap.xml'){const o=await fetch(req);if(!o.ok)return o;let t=await o.text();const d=new Date().toISOString().slice(0,10);for(const n of ['sitemap-grow.xml','sitemap-images.xml'])if(!t.includes(n))t=t.replace('</sitemapindex>','<sitemap><loc>'+GORIGIN+'/'+n+'</loc><lastmod>'+d+'</lastmod></sitemap>\n</sitemapindex>');return g3Txt(t,'application/xml; charset=utf-8')}
+ if(p==='/api/bot-log'){if(url.searchParams.get('key')!==WANTED_KEY)return new Response('{}',{status:403});const d=url.searchParams.get('d')||new Date().toISOString().slice(0,10);const l=await env.T3KV.list({prefix:'bl/'+d+'/'});const o={};await Promise.all(l.keys.map(async k=>{o[k.name.split('/')[2]]=await env.T3KV.get(k.name,'json')}));return g3Txt(JSON.stringify({date:d,sample:'2% of verified-UA bot requests',bots:o}),'application/json',{'cache-control':'no-store','x-robots-tag':'noindex'})}
+ if(!(/^\/(feed\.xml|sitemap-images\.xml|(es|de|fr|it|pt|da)\/llms\.txt|facts\/[a-z0-9-]+\.txt|api\/city\/[a-z0-9-]+\.json)$/.test(p)))return null;
+ try{const G=await gData(env);if(!G)return null;
+  if(p==='/feed.xml')return g3Txt(g3Feed(G),'application/atom+xml; charset=utf-8');
+  if(p==='/sitemap-images.xml')return g3Txt(g3ImgSitemap(G),'application/xml; charset=utf-8');
+  if((m=p.match(/^\/(es|de|fr|it|pt|da)\/llms\.txt$/)))return g3Txt(g3Llms(G,m[1]),'text/plain; charset=utf-8');
+  if((m=p.match(/^\/facts\/([a-z0-9-]+)\.txt$/))){const t=g3Facts(G,m[1]);if(!t)return null;return g3Txt(t,'text/plain; charset=utf-8',{'link':'<'+GORIGIN+'/'+m[1]+'>; rel="canonical"'})}
+  if((m=p.match(/^\/api\/city\/([a-z0-9-]+)\.json$/))){const j=g3CityJSON(G,m[1]);if(!j)return new Response('{"error":"unknown city"}',{status:404,headers:{'content-type':'application/json','access-control-allow-origin':'*'}});return g3Txt(JSON.stringify(j,null,1),'application/json; charset=utf-8',{'x-robots-tag':'noindex','link':'<'+GORIGIN+'/'+m[1]+'>; rel="canonical"'})}
+ }catch(e){return new Response('Temporary error',{status:503,headers:{'retry-after':'60'}})}
+ return null}
+/* HTML additions: citation line on every page, TouristDestination on city pages */
+async function g3Inject(t,p,env){try{if(!/<\/body>/i.test(t))return t;const G=await gData(env);const L=g3Lang(p);
+ if(G&&!t.includes('class="g3-cite"')){const b=String(G.built||new Date().toISOString().slice(0,10));const mon=(G3MON[L]||G3MON.en)[Number(b.slice(5,7))-1]+' '+b.slice(0,4);const c=G3CITE[L]||G3CITE.en;
+  const line='<p class="g3-cite" style="font-size:13px;color:inherit;margin:10px auto;max-width:1100px;padding:0 16px">'+c[0]+', '+mon+'. '+c[1]+'</p>';
+  const i=t.lastIndexOf('</footer>');t=i>0?t.slice(0,i)+line+t.slice(i):t.replace(/<\/body>(?![\s\S]*<\/body>)/,line+'</body>')}
+ const cm=p.match(/^\/(?:(?:es|de|fr|it|pt|da)\/)?([a-z0-9-]+)\/?$/);
+ if(G&&cm&&G.cities[cm[1]]&&!t.includes('"TouristDestination"')){const s=cm[1],c=G.cities[s];
+  const ld={'@context':'https://schema.org','@type':'TouristDestination','name':c.n,'url':GORIGIN+(L==='en'?'':'/'+L)+'/'+s,'geo':{'@type':'GeoCoordinates','latitude':c.la,'longitude':c.lo},'containedInPlace':{'@type':'Country','name':c.co},'includesAttraction':(c.sg||[]).map(x=>({'@type':'TouristAttraction','name':x.n,'geo':{'@type':'GeoCoordinates','latitude':x.la,'longitude':x.lo}}))};
+  const wp={'@context':'https://schema.org','@type':'WebPage','url':ld.url,'name':(t.match(/<title>([^<]*)<\/title>/)||[])[1]||c.n,'dateModified':String(G.built),'inLanguage':L,'isPartOf':{'@type':'WebSite','name':'Top3Hotels','url':GORIGIN+'/'}};
+  t=t.replace('</head>','<script type="application/ld+json">'+JSON.stringify(ld).replace(/</g,'\\u003c')+'</script><script type="application/ld+json">'+JSON.stringify(wp).replace(/</g,'\\u003c')+'</script></head>')}
+ if(/^\/(es|de|fr|it|pt|da)\/?$/.test(p)&&!t.includes('"SearchAction"')){const sa={'@context':'https://schema.org','@type':'WebSite','name':'Top3Hotels','url':GORIGIN+'/'+L,'inLanguage':L,'potentialAction':{'@type':'SearchAction','target':{'@type':'EntryPoint','urlTemplate':GORIGIN+'/find?q={search_term_string}'},'query-input':'required name=search_term_string'}};
+  t=t.replace('</head>','<script type="application/ld+json">'+JSON.stringify(sa)+'</script></head>')}
+ }catch(e){}return t}
+/* response headers: security, indexing of parameter variants, ETag */
+function g3Headers(h,p,url){h.set('strict-transport-security','max-age=31536000');h.set('x-content-type-options','nosniff');h.set('referrer-policy','strict-origin-when-cross-origin');
+ h.set('permissions-policy','camera=(), microphone=(), payment=(), usb=()');if(!p.startsWith('/_t3/widget'))h.set('x-frame-options','SAMEORIGIN');
+ h.set('content-security-policy-report-only',"frame-ancestors 'self'; base-uri 'self'; object-src 'none'");
+ if(p==='/find'||p.startsWith('/find/')||G3TRACK.test(url.search.slice(1)))h.set('x-robots-tag','noindex, follow');return h}
+async function g3Etag(t){const b=await crypto.subtle.digest('SHA-1',new TextEncoder().encode(t));return 'W/"'+[...new Uint8Array(b)].slice(0,10).map(x=>x.toString(16).padStart(2,'0')).join('')+'"'}
+function g3Day(){const d=new Date();d.setUTCHours(0,0,0,0);return d}
+function g3NotMod(req,et,h){const inm=req.headers.get('if-none-match');let ok=!!(et&&inm&&inm.split(/\s*,\s*/).includes(et));const ims=req.headers.get('if-modified-since'),lm=h.get('last-modified');if(!ok&&!inm&&ims&&lm){const a=Date.parse(ims),b=Date.parse(lm);ok=!isNaN(a)&&!isNaN(b)&&a>=b}if(ok){const hh=new Headers(h);hh.delete('content-type');return new Response(null,{status:304,headers:hh})}return null}
+/* ===== end grow3 ===== */
 
 /* ===== end g100 ===== */
 
@@ -686,10 +760,12 @@ export default {
   async fetch(req, env, ctx) {
     const url = new URL(req.url); const p = url.pathname;
     { const _hc = await h3CacheGet(req, url, p); if (_hc) return _hc; }
+    g3Bot(req, url, env, ctx);
+    { const _g3 = await growRoute3(req, url, env, ctx); if (_g3) return _g3; }
     if (p.startsWith('/_t3/wm/')) return proxy(req, 'https://upload.wikimedia.org/' + p.slice(8), 'image/svg+xml');
     if (p === '/_t3/timeout.png') return proxy(req, 'https://www.timeout.com/dist/img/TO_logo2x.png', 'image/png');
     if (p === '/api/avail') return avail(url, env);
-    if (p === '/find') return findPage(url, env);
+    if (p === '/find') { const _f = await findPage(url, env); return new Response(_f.body, { status: _f.status, headers: g3Headers(new Headers(_f.headers), p, url) }); }
     if (p === '/api/places') return placesApi(url, env);
     if (p === '/api/hphoto') return hphoto(url, env);
     if (p === '/api/wanted') return wanted(url, env);
@@ -732,12 +808,14 @@ export default {
     const bodyAdd = (t.includes('id="t3x-js"') ? '' : UI_JS) + (t.includes('id="t3x-v4js"') ? '' : V4_JS) + (t.includes('id="t3x-find"') ? '' : FIND_JS);
     if (bodyAdd) t = t.replace(/<\/body>(?![\s\S]*<\/body>)/, bodyAdd + '</body>');
     t = await growInject(t, p, env);
-    t = h3Page(t, p, url); const setc = {}; t = await growInject2(t, p, env, req, ctx, setc);
+    t = h3Page(t, p, url); const setc = {}; t = await growInject2(t, p, env, req, ctx, setc); t = await g3Inject(t, p, env);
     const h = new Headers(res.headers);
     h.delete('content-length'); h.delete('etag');
     h.set('cache-control', 'public, max-age=0, must-revalidate');
-    h.set('x-t3-live', 'v19'); if (p === '/') { const _lk = h3Link(t); if (_lk) h.set('link', _lk); } if (setc.v) h.append('set-cookie', setc.v);
+    h.set('x-t3-live', 'v20c'); if (p === '/') { const _lk = h3Link(t); if (_lk) h.set('link', _lk); } if (setc.v) h.append('set-cookie', setc.v);
+    g3Headers(h, p, url); const _et = await g3Etag(t); h.set('etag', _et); h.set('last-modified', g3Day().toUTCString());
     if (res.status === 200 && h3Cacheable(req, url, p)) ctx.waitUntil(h3CachePut(p, t, h, setc));
+    if (res.status === 200) { const _nm = g3NotMod(req, _et, h); if (_nm) return _nm; }
     return new Response(t, { status: res.status, statusText: res.statusText, headers: h });
   }
 };
