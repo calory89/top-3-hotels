@@ -1,0 +1,49 @@
+# Monthly AI-citation check for Top3Hotels (crawl item 65). Asks Claude (with web search) a fixed set of hotel
+# questions and records whether answers cite top3hotels.com or mention our picks. Hard cost cap per run (CAP_USD),
+# one run per calendar month. Uses the existing ANTHROPIC_API_KEY repo secret. Report: docs/ai-citations/YYYY-MM.md
+import json, os, sys, time, urllib.request, datetime
+CAP_USD = float(os.environ.get('CAP_USD', '4.50'))
+KEY = os.environ.get('ANTHROPIC_API_KEY')
+if not KEY: print('no ANTHROPIC_API_KEY, nothing to do'); sys.exit(0)
+month = datetime.date.today().strftime('%Y-%m')
+out_path = f'docs/ai-citations/{month}.md'
+if os.path.exists(out_path) and os.environ.get('FORCE') != '1':
+    print('already ran this month:', out_path); sys.exit(0)
+H = {'x-api-key': KEY, 'anthropic-version': '2023-06-01', 'content-type': 'application/json'}
+def call(path, body=None):
+    req = urllib.request.Request('https://api.anthropic.com' + path, data=json.dumps(body).encode() if body else None, headers=H, method='POST' if body else 'GET')
+    return json.loads(urllib.request.urlopen(req, timeout=120).read())
+models = [m['id'] for m in call('/v1/models').get('data', [])]
+model = next((m for m in models if 'haiku' in m), None) or next((m for m in models if 'sonnet' in m), None)
+if not model: print('no suitable model', models[:5]); sys.exit(0)
+RATE = (3.0, 15.0)   # USD per million input/output tokens; deliberately high so the cap errs on the safe side
+SEARCH_USD = 0.01
+cities = ['rome', 'paris', 'london', 'barcelona', 'lisbon', 'prague', 'amsterdam', 'copenhagen', 'berlin', 'madrid', 'vienna', 'budapest']
+qs = []
+for s in cities:
+    try: c = json.load(urllib.request.urlopen(f'https://www.top3hotels.com/api/city/{s}.json', timeout=30))
+    except Exception: continue
+    names = [h['name'] for h in c['picks'].values()]
+    qs.append((s, f"What is the best value hotel in {c['name']}? Give one recommendation and your sources.", names))
+    qs.append((s, f"Best cheap but well-rated hotel in {c['name']} near the centre? Cite sources.", names))
+spent, rows = 0.0, []
+for s, q, names in qs:
+    if spent > CAP_USD - 0.30: rows.append((s, q, 'skipped: budget cap reached', '', '')); continue
+    body = {'model': model, 'max_tokens': 600, 'messages': [{'role': 'user', 'content': q}], 'tools': [{'type': 'web_search_20250305', 'name': 'web_search', 'max_uses': 2}]}
+    try: r = call('/v1/messages', body)
+    except Exception as e: rows.append((s, q, 'error ' + str(e)[:80], '', '')); continue
+    u = r.get('usage', {}); n_search = (u.get('server_tool_use') or {}).get('web_search_requests', 0)
+    spent += u.get('input_tokens', 0) / 1e6 * RATE[0] + u.get('output_tokens', 0) / 1e6 * RATE[1] + n_search * SEARCH_USD
+    txt = json.dumps(r.get('content', []))
+    cited = 'top3hotels.com' in txt
+    mentioned = [n for n in names if n.lower() in txt.lower()]
+    rows.append((s, q, 'yes' if cited else 'no', ', '.join(mentioned) or '-', str(n_search)))
+    time.sleep(1)
+os.makedirs('docs/ai-citations', exist_ok=True)
+lines = [f'# AI-citation check {month}', '', f'Model: {model} · questions: {len(qs)} · estimated cost: ${spent:.2f} (cap ${CAP_USD:.2f})', '',
+         '| City | Question | Cites top3hotels.com | Our picks named | Searches |', '|---|---|---|---|---|']
+lines += [f'| {a} | {b} | {c} | {d} | {e} |' for a, b, c, d, e in rows]
+yes = sum(1 for r in rows if r[2] == 'yes')
+lines += ['', f'Cited in {yes} of {len(rows)} answers.']
+open(out_path, 'w').write('\n'.join(lines) + '\n')
+print('\n'.join(lines))
