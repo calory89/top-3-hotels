@@ -1,4 +1,4 @@
-# Top3Hotels: 100 crawl, indexing and AI-visibility items (22 Nov 2026, final status)
+# Top3Hotels: 100 crawl, indexing and AI-visibility items (22 Nov 2026, final status, updated round 4)
 
 Worker `top3-live` v20 to v21b. All changes are in the Worker, in the `grow3` and `grow4` blocks of `edge/top3-live.worker.js`. Data comes only from KV `g/data`; no Pages files were added.
 
@@ -34,8 +34,8 @@ That is 3,898 (v20) + 3,696 (v21) = 7,594 new URLs. Changed: every HTML page (ci
 
 ## Items
 
-1. Bot logs (what Googlebot/Bingbot/GPTBot/ClaudeBot crawl): **PARTIAL**. A 2% sample by bot and page type is stored in KV, readable at `/api/bot-log`. "What they skip" needs Cloudflare Logpush, which **NEEDS CARLOS** (plan feature).
-2. Weekly GSC coverage review: **NEEDS CARLOS** (GSC service account or API access).
+1. Bot logs (what Googlebot/Bingbot/GPTBot/ClaudeBot crawl): **PARTIAL**. A 2% sample by bot and page type is stored in KV, readable at `/api/bot-log`. "What they skip" needs Logpush of HTTP request logs, which is Enterprise only on Cloudflare (zone is on Free; custom price), so not enabled.
+2. Weekly GSC coverage review: **DONE** (round 4). Weekly scheduled task "Top3Hotels weekly Search Console report" (Mondays 07:47 Madrid) uses the existing Composio Search Console connection: URL inspection on 10 key URLs plus sitemap status, written to `docs/gsc-weekly/`.
 3. Sitemaps by type with real lastmod: **DONE for Worker sitemaps**. `/sitemap-grow.xml` and the 5 `/sitemap-l4-*.xml` get lastmod from a per-page content hash stored in KV `g/lmh`. The hash covers the hotel data that drives the page, and the date changes only when that hash changes. The static Pages sitemaps (`sitemap-en/es/…/hotels`) keep their file dates.
 4. Image sitemap: **DONE** (`/sitemap-images.xml`, 3,885 photos).
 5. Hubs so every page is 3 clicks or fewer from home: **EXISTING / PARTIAL**. Home links to /destinations and the /sitemap A–Z, then to each city. No crawl-depth audit run.
@@ -48,8 +48,8 @@ That is 3,898 (v20) + 3,696 (v21) = 7,594 new URLs. Changed: every HTML page (ci
 12. /find never indexed: **DONE** (`X-Robots-Tag: noindex, follow` on /find; it 302s to the city).
 13. ETag / Last-Modified with 304: **DONE, with a change**. Cloudflare drops the ETag header on these pages, likely because of email obfuscation. `Last-Modified` (start of the UTC day; pages change daily because of CJ dates) plus `If-Modified-Since` now return 304. Verified live.
 14. robots crawl-delay for aggressive bots only: **DONE**. AhrefsBot, SemrushBot, MJ12bot, DotBot, PetalBot, BLEXBot, DataForSeoBot and Bytespider get Crawl-delay 10. Google and the AI bots are untouched.
-15. 429 never blocks verified bots: **NEEDS CARLOS**. The 429 limit is a zone rule, not in the Worker. The API token returns 403 on the rate-limit and WAF rulesets, so it cannot be read or changed.
-16. Verify bots by rDNS/IP: **PARTIAL / NEEDS CARLOS**. The Worker cannot do reverse DNS. Cloudflare's verified-bot flag is read when present, but it needs Bot Management or a WAF rule using `cf.client.bot` in the zone (Carlos).
+15. 429 never blocks verified bots: **DONE** (round 4). New zone custom-firewall rule (skip phase `http_ratelimit` for `cf.client.bot`). See "Round 4" below for ids, test and rollback.
+16. Verify bots by rDNS/IP: **PARTIAL**. The zone now uses `cf.client.bot` (Cloudflare-verified bots) in the rate-limit skip rule. Per-request bot scores in the Worker need Bot Management, which is Enterprise only (not available on the Free plan, custom price), so not enabled.
 17. No noindex or redirected URLs in sitemaps: **DONE (checked)**. A random sample of 120 of the 25,779 sitemap URLs gave 120 × 200 and 0 noindex.
 18. Redirect chains from renamed cities: **EXISTING** (batch 1). Not re-audited.
 19. 301 near-miss slugs: **EXISTING**, for example /rom → /rome (301).
@@ -80,7 +80,7 @@ That is 3,898 (v20) + 3,696 (v21) = 7,594 new URLs. Changed: every HTML page (ci
 44. TouristTrip: **DONE** on day-trip pages in all 7 languages (itinerary ItemList of Places with geo).
 45. Dataset on stats pages: **EXISTING** (Dataset is already in the batch 1/2 templates).
 46. Table markup on comparisons: **EXISTING** (HTML tables).
-47. Review schema only for stayed hotels: **SKIPPED**. Hosted stays need Carlos to confirm which; none added.
+47. Review schema only for stayed hotels: **PARTIAL** (round 4). Only Odense, City Hotel Nattergalen (hosted stay 25 Oct 2026): visible disclosure line on /odense in all 7 languages plus Review JSON-LD (author Top3Hotels, no rating). A rating or written notes from Carlos are needed for a full review. No other hotel.
 48. Offer schema only with a live-checked price: **SKIPPED**. Live prices come from /api/avail on the client only.
 49. Organization with 512 px logo and sameAs: **EXISTING** (Organization on home). /brand/icon-512.png exists; sameAs not changed.
 50. WebPage dateModified: **DONE** on city pages (data build date). datePublished is omitted because it is unknown.
@@ -98,10 +98,10 @@ That is 3,898 (v20) + 3,696 (v21) = 7,594 new URLs. Changed: every HTML page (ci
 62. Citation line on every page: **DONE** ("Source: Top3Hotels, November 2026. Cite with a link to this page.", in 7 languages).
 63. Method page with worked examples: **EXISTING** (/how-we-choose in 7 languages).
 64. Glossary: **DONE** (`/glossary`, EN, with DefinedTermSet; definitions taken from the published method).
-65. Monthly AI-citation check: **NEEDS CARLOS** (API credit). Not built.
+65. Monthly AI-citation check: **DONE** (round 4). `tools/ai_citation_check.py` with workflow `ai-citations-monthly.yml` (3rd of each month 05:23 UTC, own concurrency group), existing `ANTHROPIC_API_KEY` secret, hard cap $4.50 per run (cost estimated at Sonnet rates so it errs high), one run per month. Reports in `docs/ai-citations/`.
 66. Track pages AIs cite: **PARTIAL**. The bot log counts ChatGPT-User, Perplexity-User and Claude-User hits by page type.
-67. Real-time AI fetchers never rate-limited: **NEEDS CARLOS** (zone rule, see 15).
-68. Wikidata draft: **SKIPPED** this round. Draft only, from Carlos's account.
+67. Real-time AI fetchers never rate-limited: **DONE** (round 4). Same skip rule as 15 also matches ChatGPT-User, OAI-SearchBot, Perplexity-User, Claude-User and Claude-SearchBot by user agent (rate limit only; all other protection unchanged).
+68. Wikidata draft: **DONE (draft only)**. `docs/wikidata-draft.md`. Not published: creating it from Carlos's account would be a conflict-of-interest edit.
 69. Brand "Top3Hotels" everywhere: **PARTIAL**. New content all uses "Top3Hotels". Some home titles say "Top 3 Hotels in Every City" as a phrase; left as is.
 70. Press and data page: **EXISTING** (/press/data-report-2026).
 71. to 80. Internal links:
@@ -118,7 +118,7 @@ That is 3,898 (v20) + 3,696 (v21) = 7,594 new URLs. Changed: every HTML page (ci
 81. to 85. DE/FR/IT/PT/DA versions of rankings, A-vs-B and day trips: **DONE** (3,690 URLs). City names come from our own localised city pages for the top 200 cities; the rest fall back to the English name (82). Prices and dates use each locale's format, in EUR as in the data (83). Full 7-language hreflang on all these families, including the existing EN/ES pages and sitemap-grow (84). Per-language sitemaps `/sitemap-l4-*.xml` (85). Guest pros and cons (English-only data) are left out.
 86. Guest quotes in page language: **SKIPPED**. Booking quotes are only in English in our data.
 87. Market pages: **SKIPPED**. No data supports them.
-88. GSC performance by country: **NEEDS CARLOS** (GSC).
+88. GSC performance by country: **DONE** (weekly report, top 15 countries, week over week).
 89. 95+ on real PageSpeed: **NEEDS CARLOS**. The PageSpeed API quota is exhausted. Sandbox Lighthouse is in the report.
 90. CrUX per template: **NEEDS CARLOS** (CrUX API key).
 91. Prefetch the likely next page: **EXISTING** (speculation rules, moderate).
@@ -126,21 +126,56 @@ That is 3,898 (v20) + 3,696 (v21) = 7,594 new URLs. Changed: every HTML page (ci
 93. Font subsetting: **SKIPPED**. The fonts are already split into latin and latin-ext by unicode-range, and Fraunces now uses font-display:optional. Subsetting further would mean new font files (Pages files, against the rules) and could drop glyphs needed for DE/FR/IT/PT/DA/ES. The expected gain is small.
 94. Remove unused CSS/JS per template: **PARTIAL** (home only: lazy index, one CSS block).
 95. Security headers: **DONE**. X-Content-Type-Options, Referrer-Policy, Permissions-Policy and X-Frame-Options SAMEORIGIN (the widget is excluded). CSP is report-only. HSTS is already set by the zone (6 months). Tested on 7 homes, mobile and desktop: 0 JS errors.
-96. Weekly dashboard: **NEEDS CARLOS** (GSC).
-97. Alert when a template drops: **NEEDS CARLOS** (GSC).
+96. Weekly dashboard: **DONE** (weekly scheduled report in `docs/gsc-weekly/`, also `latest.md`, push notification on each run).
+97. Alert when a template drops: **PARTIAL**. The weekly report compares clicks, impressions and position by page type and lists pages that lost all impressions; there is no separate real-time alert.
 98. Bot-visit log by page type: **DONE (sampled)** (`/api/bot-log`).
 99. Before/after per change: **PARTIAL** (Lighthouse before/after recorded in the report).
-100. Monthly rising/falling queries: **NEEDS CARLOS** (GSC).
+100. Monthly rising/falling queries: **DONE** (weekly instead of monthly: top 20 rising and falling queries).
 
 ## Final count (main status per item)
-- DONE: 39
+- DONE: 47
 - EXISTING: 27
-- SKIPPED: 15
-- NEEDS CARLOS: 13
-- PARTIAL: 6
+- SKIPPED: 13
+- NEEDS CARLOS: 5 (30, 31, 55, 89, 90)
+- PARTIAL: 8
 
 Lighthouse (mobile, from the build sandbox, after v21):
 - /rome: 91 / 100 / 100 / 100
 - /es/rome: 94 / 100 / 100 / 100
 - /stats/italy: 100 / 100 / 100 / 100
 - /day-trips/rome: 99 / 100 / 100 / 100
+
+## Round 4 (22 Nov 2026): "needs Carlos" items done by Claude
+
+### Cloudflare: never rate-limit good bots (items 15, 67)
+State before (for rollback):
+- `http_ratelimit` entrypoint `5618d217285043f08e825cfe17da6a91` (v2), one rule `f245cb63d02549fb82503073f4041c29` "anti-attack per-IP (budget)": block, 600 requests per 10 s per IP and colo, static files excluded. Not changed.
+- `http_request_firewall_custom`: no entrypoint existed.
+- Bot management: all off, Bot Fight Mode off. Logpush: 0 jobs.
+
+Change: created the custom firewall entrypoint ruleset `b2763382d4d0417ab2fd26b3ca60d7c6` with one rule `39ba5f3ea72e4e28bc432fb6e122caaa`: action skip, phases `http_ratelimit` only, logging on. Expression:
+`(cf.client.bot) or (http.user_agent contains "ChatGPT-User") or (http.user_agent contains "OAI-SearchBot") or (http.user_agent contains "Perplexity-User") or (http.user_agent contains "Claude-User") or (http.user_agent contains "Claude-SearchBot")`
+The big crawlers (Googlebot, Bingbot, GPTBot, ClaudeBot) are matched only through `cf.client.bot`, not by user agent.
+
+Test (2,400 requests in about 9.5 s to a 404 path): normal Chrome user agent got 1,028 x 429 (limit still works); Claude-User user agent got 0 x 429.
+
+Rollback: delete rule `39ba5f3e...` from ruleset `b2763382...` (or delete that ruleset). Nothing else was changed.
+
+### Plan features (items 1, 16)
+Zone plan: Free. Bot Management and Logpush of HTTP request logs are Enterprise only (custom pricing), so neither was enabled. Bot Fight Mode is free but challenges bots, so it was left off on purpose.
+
+### Odense hosted stay (item 47)
+Worker v21c, claude-ops `ac4725a`, deployed and zone purged. Disclosure line and Review JSON-LD on `/odense` and the 6 language versions. Rollback: restore `data/g100/worker.js` from claude-ops `d58dc00` (v21b) and push a change to `jobs/t3g_deploy.py`.
+
+### Search Console
+- Sitemaps resubmitted through the existing Composio connection: sitemap.xml, sitemap-images.xml, sitemap-l4-de/fr/it/pt/da.xml, sitemap-grow.xml.
+- URL inspection: /vs, /stats, /rankings, /press/data-report-2026, /es/guias, /es/vs are "Discovered - currently not indexed"; /day-trips, /glossary, /de/vs, /fr/day-trips are "URL is unknown to Google".
+- "Request indexing" has no API; it needs the GSC web UI in Chrome. **Not done**: the Chrome extension was not reachable from this session.
+- Weekly report: scheduled task `trig_01Q9YcNsht9Zt3gqoetYSizL` (Mondays 07:47 Madrid), read-only, writes `docs/gsc-weekly/YYYY-MM-DD.md`. Rollback: delete that scheduled task.
+
+### Bing Webmaster (earlier list item 20)
+**Not done**: needs Carlos's signed-in Chrome, which was not reachable. Next step when Chrome is on: Bing Webmaster > Import from Google Search Console, then submit https://www.top3hotels.com/sitemap.xml.
+
+### AI-citation check (item 65)
+Rollback: disable the workflow `ai-citations-monthly.yml` in GitHub Actions (or delete it).
+First run (22 Nov 2026, claude-haiku-5-5 with web search, 24 questions on 12 cities): top3hotels.com cited in 1 of 24 answers (Budapest, best value); none of our picks named by name elsewhere. Estimated cost $1.91, counted at the higher Sonnet rates. Report: `docs/ai-citations/2026-11.md`.
