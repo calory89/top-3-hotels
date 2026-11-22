@@ -16,12 +16,13 @@ def call(path, body=None):
 models = [m['id'] for m in call('/v1/models').get('data', [])]
 model = next((m for m in models if 'haiku' in m), None) or next((m for m in models if 'sonnet' in m), None)
 if not model: print('no suitable model', models[:5]); sys.exit(0)
+
 RATE = (3.0, 15.0)   # USD per million input/output tokens; deliberately high so the cap errs on the safe side
 SEARCH_USD = 0.01
 cities = ['rome', 'paris', 'london', 'barcelona', 'lisbon', 'prague', 'amsterdam', 'copenhagen', 'berlin', 'madrid', 'vienna', 'budapest']
 qs = []
 for s in cities:
-    try: c = json.load(urllib.request.urlopen(f'https://www.top3hotels.com/api/city/{s}.json', timeout=30))
+    try: c = json.load(urllib.request.urlopen(urllib.request.Request(f'https://www.top3hotels.com/api/city/{s}.json', headers={'User-Agent': 'Mozilla/5.0 (compatible; Top3Hotels-citation-check)'}), timeout=30))
     except Exception: continue
     names = [h['name'] for h in c['picks'].values()]
     qs.append((s, f"What is the best value hotel in {c['name']}? Give one recommendation and your sources.", names))
