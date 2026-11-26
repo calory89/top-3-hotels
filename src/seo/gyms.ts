@@ -312,5 +312,5 @@ ${countries.map((c) => `<h2 style="font-size:20px;margin:22px 0 6px">${esc(c)}</
 }
 
 /** Small link for the city page. */
-export const gymLink = (id: string, slug: string, L: Lang) =>
-  I[id] ? `<p class="note" style="margin:10px 0"><a href="${P(L === "es" ? "es" : "en", `/gyms/${slug}`)}" data-t="gym_link" data-city="${esc(slug)}">🏋️ ${esc(TX[L === "es" ? "es" : "en"].h1(I[id]!))} →</a></p>` : "";
+export const gymLink = (id: string, slug: string, L: Lang, esName?: string) =>
+  I[id] ? `<p class="note" style="margin:10px 0"><a href="${P(L === "es" ? "es" : "en", `/gyms/${slug}`)}" data-t="gym_link" data-city="${esc(slug)}">🏋️ ${esc(TX[L === "es" ? "es" : "en"].h1(L === "es" && esName ? esName : I[id]!))} →</a></p>` : "";
