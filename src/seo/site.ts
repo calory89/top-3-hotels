@@ -793,7 +793,8 @@ export function page(o: {
   o = { ...o, ...seoNorm(o) };
   const t = T[o.L];
   const url = SITE + P(o.L, o.path);
-  const image = o.image ?? ogImage(o.L);
+  // T3.44: Booking.com photos as og:image in their 1280 px version (the 1024 px one is under the 1200 px social minimum)
+  const image = (o.image ?? ogImage(o.L)).replace(/^(https:\/\/cf\.bstatic\.com\/xdata\/images\/hotel\/)max1024x768\//, "$1max1280x900/");
   const alt = o.altLinks
     ? o.altLinks.map(([l, h]) => `<link rel="alternate" hreflang="${l}" href="${SITE}${h}">`).join("") + (o.altLinks.find(([l]) => l === "en") ? `<link rel="alternate" hreflang="x-default" href="${SITE}${o.altLinks.find(([l]) => l === "en")![1]}">` : "")
     : o.langs
