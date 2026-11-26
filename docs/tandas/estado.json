@@ -3,12 +3,12 @@
  "tandas": [
   {
    "n": 1,
-   "estado": "en_curso",
+   "estado": "parcial",
    "inicio": "2026-11-26T09:16:41Z",
    "sesion": "programada 26-nov 09:16",
-   "fin": "2026-11-26T08:38:25Z",
-   "hechos": 14,
-   "parciales": 6,
+   "fin": "2026-11-26T09:50:06Z",
+   "hechos": 31,
+   "parciales": 8,
    "descartados": 0,
    "commits": {
     "pub/_lovable": "6ab079df",
@@ -17,29 +17,14 @@
      "83aafc7d",
      "0969bf40",
      "8789d7ff"
-    ]
+    ],
+    "retoma1": {
+     "pub/_lovable": "758fe34",
+     "top-3-hotels": "0733778"
+    }
    },
-   "nota": "quedan 30 puntos [ ] y 7 [~]: la próxima ejecución sigue con esta tanda antes de la 2",
-   "antes": {
-    "n": 1,
-    "estado": "parcial",
-    "inicio": "2026-11-26T08:15:29Z",
-    "sesion": "manual 26-nov",
-    "fin": "2026-11-26T08:38:25Z",
-    "hechos": 14,
-    "parciales": 6,
-    "descartados": 0,
-    "commits": {
-     "pub/_lovable": "6ab079df",
-     "top-3-hotels": "7e95339",
-     "claude-ops": [
-      "83aafc7d",
-      "0969bf40",
-      "8789d7ff"
-     ]
-    },
-    "nota": "quedan 30 puntos [ ] y 7 [~]: la próxima ejecución sigue con esta tanda antes de la 2"
-   }
+   "nota": "retoma 1 (programada): solo origen; claude-ops no disponible en la sesión, sin Worker ni coord. Quedan 11 [ ] y 8 [~], casi todos del Worker.",
+   "retomas": 1
   },
   {
    "n": 2,
