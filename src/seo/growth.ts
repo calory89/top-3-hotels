@@ -94,7 +94,7 @@ const TX = {
     idx_t: "Índice de precios de hotel de Top3Hotels", idx_d: "Cuánto cuesta una buena noche de hotel en 1.295 ciudades: las ciudades más baratas y más caras para un hotel económico, de gama media y de lujo bien valorado.",
     idx_h: "Índice de precios de hotel", idx_lead: "Cuánto cuesta una noche en un hotel bien valorado, ciudad a ciudad. Basado en nuestros tres hoteles por ciudad (nota de huéspedes de 8 o más).",
     cheapest: "Ciudades más baratas para un buen hotel económico", priciest: "Ciudades más caras para un buen hotel económico", luxcheap: "Las estancias de cinco estrellas más baratas", luxdear: "Los hoteles de lujo más caros", capitals: "Comparativa de capitales",
-    city: "Ciudad", country: "País", budget: "Económico", value: "Calidad-precio", lux: "Lujo", score: "Nota", night: "por noche",
+    city: "Ciudad", country: "País", budget: "Económico", value: "Mejor calidad-precio", lux: "Lujo", score: "Nota", night: "por noche",
     method: "Cómo funciona el índice", method_p: "En cada ciudad tomamos nuestros tres hoteles: la habitación bien valorada más barata (económico), el mejor equilibrio entre nota y precio (calidad-precio) y el cinco estrellas o superior mejor valorado (lujo). Los precios son tarifas de referencia por noche del 10 al 12 de noviembre de 2026, 2 adultos. Solo aparecen ciudades con al menos un precio.",
     cite: "Periodistas: usad estas cifras libremente con un enlace a top3hotels.com. ¿Necesitas datos de una ciudad o un país? Escribe a press@top3hotels.com.",
     press_more: "Datos para periodistas",
@@ -204,7 +204,27 @@ export async function llmsFullTxt() {
 > Three hotels per city, chosen by public rules (${SITE}/how-we-choose): Budget (cheapest well-rated room), Best Value (best balance of guest score and price) and Luxury (best-reviewed five-star or upscale hotel). Guest scores and review counts are Booking.com snapshots; reference prices are per night for 10 to 12 Nov 2026, 2 adults, not live quotes. Licence CC BY 4.0: credit "Top3Hotels (top3hotels.com)" with a link.
 
 ${rows.map((s) => `## ${s.city}, ${s.country}\n${SITE}/${s.slug}\n${[line("Budget", s.budget), line("Best Value", s.value), line("Luxury", s.lux)].filter(Boolean).join("\n")}`).join("\n\n")}
-`;
+${await filterWinnersTxt().catch(() => "")}`;
+}
+
+/** T6.32: winners of the gym and pool filters, one line per city (pages with 2 or more picks). */
+async function filterWinnersTxt() {
+  const [{ gymAll }, { poolAll }] = await Promise.all([import("./gyms"), import("./pools")]);
+  const { byId } = await data();
+  const out: string[] = [];
+  for (const [k, all] of [["gyms", await gymAll()], ["pools", await poolAll()]] as const) {
+    const G = all.G as Record<string, { city: string; country: string; best?: string | null; tiers: Record<string, { hotel: string; stars?: number | null } | null> }>;
+    const tier = all.TX.en.tier as Record<string, string>;
+    const lines: string[] = [];
+    for (const [id, c] of Object.entries(G).sort((a, b) => a[1].country.localeCompare(b[1].country) || a[1].city.localeCompare(b[1].city))) {
+      const ps = (all.TIERS as string[]).flatMap((t) => (c.tiers[t] ? [`${tier[t]}: ${c.tiers[t]!.hotel}${c.tiers[t]!.stars ? ` (${c.tiers[t]!.stars}-star)` : ""}`] : []));
+      if (ps.length < 2) continue;
+      const slug = byId.get(id)?.slug ?? id;
+      lines.push(`- ${c.city}, ${c.country} (${SITE}/${k}/${slug}): ${ps.join(" · ")}${c.best && c.tiers[c.best] ? `; best ${k === "gyms" ? "gym" : "pool"}: ${c.tiers[c.best]!.hotel}` : ""}`);
+    }
+    out.push(`\n# Filter winners: hotel ${k === "gyms" ? "gyms" : "pools"} (${lines.length} cities)\n\n> One hotel per budget judged only on its ${k === "gyms" ? "gym (size, equipment, hours)" : "pool (type, size, heating, season)"}, with sources on each page. Rules: ${SITE}/how-we-choose#filters\n\n${lines.join("\n")}`);
+  }
+  return out.join("\n") + "\n";
 }
 
 export async function llmsTxt() {
@@ -331,7 +351,7 @@ const TD = {
 };
 type TDL = (typeof TD)["en"];
 const td = (L: Lang): TDL => (TD as Record<string, TDL>)[L] ?? TD.en;
-const CATL = (L: Lang, c: string) => (L === "es" ? ({ Budget: "Económico", "Best Value": "Calidad-precio", Luxury: "Lujo" } as Record<string, string>)[c] ?? c : c);
+const CATL = (L: Lang, c: string) => (L === "es" ? ({ Budget: "Económico", "Best Value": "Mejor calidad-precio", Luxury: "Lujo" } as Record<string, string>)[c] ?? c : c);
 
 async function cityFull(slug: string) {
   const { bySlug } = await data();

@@ -96,15 +96,27 @@
   },
   {
    "n": 6,
-   "estado": "en_curso",
-   "nota": "16 puntos adelantados en la retoma 2 de T4 (8 [x], 8 [~]); quedan 34 [ ].",
-   "antes": "pendiente",
+   "estado": "hecha",
+   "nota": "Programada 26-nov 14:15: los 34 [ ] y 8 [~] que quedaban: 23 [x] nuevos (+8 que ya estaban), 6 [~] (parte spa en el Worker, distancia solo con coordenadas), 13 [-] (Worker sin claude-ops o datos que no existen). Adelantados 7 puntos de T7 (7.1, 7.21, 7.41, 7.47-7.50). Sin Worker ni coord/c.sh.",
    "inicio": "2026-11-26T14:16:00Z",
-   "sesion": "programada 26-nov 14:15"
+   "sesion": "programada 26-nov 14:15",
+   "fin": "2026-11-26T14:42:00Z",
+   "hechos": 31,
+   "parciales": 6,
+   "descartados": 13,
+   "retomas": 0,
+   "commits": {
+    "pub/_lovable": [
+     "06b9cd2",
+     "8c48e49",
+     "a624267"
+    ]
+   }
   },
   {
    "n": 7,
-   "estado": "pendiente"
+   "estado": "pendiente",
+   "nota": "7 puntos adelantados en T6 (26-nov 14:15): 7.1, 7.21, 7.41, 7.47, 7.48, 7.49, 7.50; quedan 43 [ ]."
   },
   {
    "n": 8,

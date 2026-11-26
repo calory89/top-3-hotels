@@ -15,7 +15,9 @@ import { Y } from "./plus";
 import { bkx } from "./bk";
 import type { Lang } from "./i18n";
 import { cityName } from "./organic";
-import { poolLink } from "./pools";
+import { poolLink, poolWinners } from "./pools";
+import { fxBlocks, fxCrumbs, fxIsDuplicate, kmBetween, type FxPick } from "./filterx";
+import { spaLink, icon, ICON_SPRITE, FL } from "./filters";
 
 type Tier = "luxury" | "standard" | "budget";
 type GymPick = {
@@ -55,7 +57,19 @@ export const gymPaths = async () => {
   const { pub } = await slugs();
   await load().catch(() => undefined);
   // T6.44: cities with a single pick are noindex and stay out of the sitemap
-  return ["/gyms", ...Object.keys(I).filter((id) => !G[id] || Object.values(G[id]!.tiers ?? {}).filter(Boolean).length >= 2).map((id) => `/gyms/${pub(id)}`)];
+  // T6.11: a page whose picks are exactly the city's top 3 is noindex too
+  const keep = async (id: string) => {
+    const c = G[id];
+    if (!c) return true;
+    const ps = Object.values(c.tiers ?? {}).filter(Boolean) as GymPick[];
+    if (ps.length < 2) return false;
+    const cd = await cityData(id).catch(() => null);
+    const top = new Set((cd?.hotels ?? []).map((h) => bkPath(h.booking?.url)).filter(Boolean));
+    return !(top.size && ps.length >= top.size && ps.every((p) => top.has(bkPath(p.bookingUrl ?? ""))));
+  };
+  const ids = Object.keys(I);
+  const ok = await Promise.all(ids.map(keep));
+  return ["/gyms", ...ids.filter((_, i) => ok[i]).map((id) => `/gyms/${pub(id)}`)];
 };
 
 const TX = {
@@ -214,7 +228,7 @@ function card(t: Tier, p: GymPick | null, city: GymCity, L: "en" | "es", cityImg
     ? `<span class="pricetag gprice" data-eur="${price.nightly}" title="${esc(Y[L].priceRef(isoOf(price.checked) || "2026"))}"><span class="v">${money(price.nightly)}</span><small> ${esc(x.perNight)}</small></span>`
     : "";
   return `<article class="gcard ${t}" id="${t}"><div class="ph">${chips}${tag}${img ? `<img src="${ESC_URL(img)}"${bsSet(img)} alt="${esc(`${p.hotel}, ${city.city}`)}" width="640" height="480" loading="lazy" referrerpolicy="no-referrer"${fbAttr([...phs.slice(1), cityImg])}><small>${esc(credit)}</small>` : ""}</div>
-<div class="bd"><h2>${esc(p.hotel)}</h2><div class="meta">${stars}${esc(p.area ?? city.city)}</div><p>${esc(L === "es" ? p.summary_es : p.summary_en)}</p>${rows.length ? `<dl>${rows.join("")}</dl>` : ""}${p.confidence === "low" ? `<p class="warn">${esc(x.low)}</p>` : ""}
+<div class="bd"><h2>${esc(p.hotel)}</h2><div class="meta">${stars}${esc(p.area ?? city.city)}</div>${((q) => `${q._also ? `<p class="also"><a href="${esc(q._alsoHref ?? "")}">${esc(q._also)}</a></p>` : ""}${q._spaToo ? `<p class="also">${esc(SPATOO[L])}</p>` : ""}`)(p as GymPick & { _also?: string; _alsoHref?: string; _spaToo?: boolean })}${price ? `<div class="meta pdate">${esc(Y[L].priceRef(isoOf(price.checked) || "2026"))}</div>` : ""}<p>${esc(L === "es" ? p.summary_es : p.summary_en)}</p>${rows.length ? `<dl>${rows.join("")}</dl>` : ""}${p.confidence === "low" ? `<p class="warn">${esc(x.low)}</p>` : ""}
 ${ctasFor(p, x, slug, t)}
 <div class="src">${esc(x.sources)}: ${p.sources.map((s) => srcLink(s)).join("")}</div></div></article>`;
 }
@@ -239,8 +253,8 @@ export async function gymCityPage(urlSlug: string, Lx: Lang) {
   const picks = TIERS.map((t) => [t, city.tiers[t]] as const);
   const prices = await cityPrices(id);
   let top3Box = "";
+  const cd = await cityData(id).catch(() => null);
   {
-    const cd = await cityData(id).catch(() => null);
     const gal = new Map((cd?.hotels ?? []).map((h) => [bkPath(h.booking?.url), (h.gallery ?? []).map((g) => g.src).filter(Boolean) as string[]]));
     const catOf = new Map((cd?.hotels ?? []).map((h) => [bkPath(h.booking?.url), h.category as string]));
     top3Box = cd?.hotels?.length ? `<aside class="t3box"><b>${esc(TOP3H[L](cn))}</b> ${cd.hotels.map((h) => `${esc(h.name)} <small>(${esc(CATN[L][h.category] ?? h.category)})</small>`).join(" · ")} <a href="${P(L, `/${slug}`)}">${esc(TOP3L[L])} →</a></aside>` : "";
@@ -248,16 +262,35 @@ export async function gymCityPage(urlSlug: string, Lx: Lang) {
       // T2.33: flag picks that are also in the city's main top 3
       if (pk) Object.assign(pk, { _gk: `${id}:${t}`, _cat: gal.get(bkPath(pk.bookingUrl)) ?? [], _top: bkPath(pk.bookingUrl) && gal.has(bkPath(pk.bookingUrl)) ? `${cn} · ${CATN[L][catOf.get(bkPath(pk.bookingUrl)) ?? ""] ?? ""}`.replace(/ · $/, "") : undefined });
   }
+  // T6.11 / T6.15 / T6.20 / T6.22 / T6.27: data blocks shared with the pool pages (src/seo/filterx.ts)
+  const otherW = await poolWinners(id, slug, L, cn).catch(() => []);
+  const hByBk = new Map((cd?.hotels ?? []).map((h) => [bkPath(h.booking?.url), h] as const));
+  const fxp: FxPick[] = picks.flatMap(([t, p]) => {
+    if (!p) return [];
+    const k = bkPath(p.bookingUrl ?? "");
+    const h = k ? hByBk.get(k) : undefined;
+    const co = (h as { coordinates?: { latitude?: number; longitude?: number } } | undefined)?.coordinates;
+    const pr = priceFor(prices, p);
+    const ow = otherW.find((w) => (k && w.bk === k) || nameKey(w.hotel) === nameKey(p.hotel));
+    if (ow) Object.assign(p, { _also: `${ALSOW[L]}: ${ow.name} · ${ow.tier}`, _alsoHref: ow.href });
+    
+    return [{ tier: x.tier[t], hotel: p.hotel, stars: p.stars, nightly: pr?.nightly, checked: isoOf(pr?.checked) || undefined, top: (p as GymPick & { _top?: string })._top, detail: [p.gym?.sizeM2 ? `${p.gym.sizeM2.toLocaleString(L === "es" ? "es-ES" : "en-GB")} m²` : "", p.gym?.hours ? (/^24/.test(p.gym.hours) ? x.h24 : p.gym.hours) : "", p.gym?.equipment?.length ? `${p.gym.equipment.length} ${L === "es" ? "tipos de equipo" : "kinds of equipment"}` : ""].filter(Boolean).join(" · "), km: co?.latitude != null && co?.longitude != null && ic ? Math.round(kmBetween({ lat: co.latitude, lng: co.longitude }, { lat: ic.lat, lng: ic.lng }) * 10) / 10 : undefined }];
+  });
+  const cname = ic ? (L === "es" && ic.cc ? new Intl.DisplayNames(["es"], { type: "region" }).of(ic.cc.toUpperCase()) ?? ic.country : ic.country) : undefined;
+  const cr = fxCrumbs({ L, country: ic && cname ? { name: cname, slug: ic.cslug } : undefined, city: { name: cn, slug, inCatalogue: Boolean(ic) }, filter: { name: x.crumbs, path: "/gyms" }, path });
+  const fx = fxBlocks({ kind: "gym", L, city: cn, picks: fxp, best: city.best && city.tiers[city.best] ? { hotel: city.tiers[city.best]!.hotel, reason: L === "es" ? city.bestReason_es : city.bestReason_en } : null });
+  const dup = fxIsDuplicate(fxp, cd?.hotels?.length ?? 0);
   const names = picks.filter(([, p]) => p).map(([t, p]) => `${p!.hotel} (${x.tier[t].toLowerCase()})`);
   const bestReason = L === "es" ? city.bestReason_es : city.bestReason_en;
   const bestPick = city.best ? city.tiers[city.best] : null;
-  const body = `<style>${CSS_GYM}</style><div class="gym"><nav class="crumbs"><a href="${P(L, "/")}">Top3Hotels</a> › <a href="${P(L, "/gyms")}">${esc(x.crumbs)}</a> › ${esc(city.city)}</nav>
+  const body = `<style>${CSS_GYM}</style><div class="gym">${ICON_SPRITE}${cr.html}
 <h1>${esc(x.h1(cn))}<em>.</em></h1><p class="lead">${esc(x.lead)}</p>${city.checked ? `<p class="upd">${esc(x.checked)}: ${esc(city.checked)}</p>` : ""}
 ${top3Box}
 ${bestPick && bestReason ? `<p class="best"><b>${esc(x.best)}:</b> ${esc(bestPick.hotel)}. ${esc(bestReason)}</p>` : ""}
 <div class="gcards">${picks.map(([t, p]) => card(t, p, city, L, cityImg, slug, p ? priceFor(prices, p) : undefined)).join("")}</div>
+${fx.html}
 <div class="method"><b>${esc(x.how)}.</b> ${esc(x.howBody)} <a href="/how-we-choose#filters">${esc(HOWF[L])} →</a></div>
-${poolLink(id, slug, L, cn)}
+${poolLink(id, slug, L, cn)}${spaLink(slug, L, cn)}
 ${ic ? `<p><a href="${P(L, `/${slug}`)}">${esc(x.hotels(city.city))} →</a></p>` : ""}</div>`;
   const items = picks.filter(([, p]) => p).map(([t, p], i) => ({
     "@type": "ListItem",
@@ -283,7 +316,7 @@ ${ic ? `<p><a href="${P(L, `/${slug}`)}">${esc(x.hotels(city.city))} →</a></p>
     body,
     scripts: CARD_CLICK,
     alts: GYM_LANGS,
-    ...(picks.filter(([, p]) => p).length < 2 ? { noindex: true } : {}),
+    ...(picks.filter(([, p]) => p).length < 2 || dup ? { noindex: true } : {}),
     ...(() => {
       const bp = bestPick as (GymPick & { _gk?: string; _cat?: string[] }) | null;
       const bi = bp ? [...hotelPhotos(bp.bookingUrl, [bp.photo?.url, ...(bp._cat ?? [])]), ...gymPhotos(bp._gk ?? "").map(([u]) => u)] : [];
@@ -291,7 +324,8 @@ ${ic ? `<p><a href="${P(L, `/${slug}`)}">${esc(x.hotels(city.city))} →</a></p>
     })(),
     ld: [
       { "@context": "https://schema.org", "@type": "ItemList", name: x.h1(cn), url: `${SITE}${P(L, path)}`, itemListElement: items },
-      { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Top3Hotels", item: `${SITE}${P(L, "/")}` }, { "@type": "ListItem", position: 2, name: x.crumbs, item: `${SITE}${P(L, "/gyms")}` }, { "@type": "ListItem", position: 3, name: city.city, item: `${SITE}${P(L, path)}` }] },
+      cr.ld,
+      ...(fx.faqLd ? [fx.faqLd] : []),
     ],
   });
 }
@@ -310,6 +344,7 @@ export async function gymIndexPage(Lx: Lang) {
   const countries = [...byCountry.keys()].sort((a, b) => a.localeCompare(b));
   const body = `<style>${CSS_GYM}</style><div class="gym"><nav class="crumbs"><a href="${P(L, "/")}">Top3Hotels</a> › ${esc(x.crumbs)}</nav>
 <h1>${esc(x.idxH1)}<em>.</em></h1><p class="lead">${esc(x.idxDesc)}</p><p class="upd">${Object.keys(G).length} ${esc(x.cities)}</p>
+${await import("./filterpages").then((m) => m.filterIndexExtras("gym", L)).catch(() => "")}
 ${countries.map((c) => `<h2 style="font-size:20px;margin:22px 0 6px">${esc(c)}</h2><ul class="clist">${byCountry.get(c)!.sort((a, b) => a[1].city.localeCompare(b[1].city)).map(([s, ci]) => `<li><a href="${P(L, `/gyms/${pub(s)}`)}">${esc(ci.city)}</a></li>`).join("")}</ul>`).join("")}
 <div class="method"><b>${esc(x.how)}.</b> ${esc(x.howBody)}</div></div>`;
   return page({
@@ -325,7 +360,7 @@ ${countries.map((c) => `<h2 style="font-size:20px;margin:22px 0 6px">${esc(c)}</
 
 /** Small link for the city page. */
 export const gymLink = (id: string, slug: string, L: Lang, esName?: string) =>
-  I[id] ? `<p class="note" style="margin:10px 0"><a href="${P(L === "es" ? "es" : "en", `/gyms/${slug}`)}" data-t="gym_link" data-city="${esc(slug)}">🏋️ ${esc(TX[L === "es" ? "es" : "en"].h1(L === "es" && esName ? esName : I[id]!))} →</a></p>` : "";
+  I[id] ? `<p class="note" style="margin:10px 0"><a href="${P(L === "es" ? "es" : "en", `/gyms/${slug}`)}" data-t="gym_link" data-city="${esc(slug)}">${icon("gym")} ${esc(L === "en" || L === "es" ? TX[L].h1(L === "es" && esName ? esName : I[id]!) : `${FL[L].gym}: ${esName ?? I[id]!}`)} →</a></p>` : "";
 
 /** T5.5 / T5.21: winners of this filter in a city, for the hotel page ("Also a winner in" and alternatives). */
 export async function gymWinners(id: string, slug: string, L: Lang, cn?: string): Promise<{ hotel: string; stars?: number | null; bk: string; tier: string; href: string; name: string }[]> {
@@ -337,7 +372,16 @@ export async function gymWinners(id: string, slug: string, L: Lang, cn?: string)
   return TIERS.flatMap((t) => { const p = c.tiers?.[t]; return p ? [{ hotel: p.hotel, stars: p.stars, bk: bkPath(p.bookingUrl ?? "") ?? "", tier: TX[Lx].tier[t], href: P(Lx, `/gyms/${slug}`), name: TX[Lx].h1(cn || c.city) }] : []; });
 }
 
-const CATN: Record<"en" | "es", Record<string, string>> = { en: { Budget: "Budget", "Best Value": "Best Value", Luxury: "Luxury" }, es: { Budget: "Económico", "Best Value": "Calidad-precio", Luxury: "Lujo" } };
+const CATN: Record<"en" | "es", Record<string, string>> = { en: { Budget: "Budget", "Best Value": "Best Value", Luxury: "Luxury" }, es: { Budget: "Económico", "Best Value": "Mejor calidad-precio", Luxury: "Lujo" } };
 const TOP3H: Record<"en" | "es", (c: string) => string> = { en: (c) => `Our top 3 in ${c}:`, es: (c) => `Nuestro top 3 de ${c}:` };
 const TOP3L: Record<"en" | "es", string> = { en: "The main answer for the city", es: "La respuesta principal para la ciudad" };
 const HOWF: Record<"en" | "es", string> = { en: "How we choose filter pages", es: "Cómo elegimos las páginas de filtro" };
+
+const ALSOW: Record<"en" | "es", string> = { en: "Also a winner in", es: "También gana en" };
+const SPATOO: Record<"en" | "es", string> = { en: "Spa and pool in the same hotel", es: "Spa y piscina en el mismo hotel" };
+
+/** T6.23-25: all gym data for the country pages (src/seo/filterpages.ts). */
+export async function gymAll() {
+  await load();
+  return { G, I, TX, TIERS };
+}
