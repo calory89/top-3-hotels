@@ -200,15 +200,26 @@
   },
   {
    "n": 12,
-   "estado": "en_curso",
-   "nota": "12 puntos adelantados en T11 (26-nov 18:15): 12.1, 12.2, 12.5, 12.7, 12.13, 12.17, 12.27, 12.37, 12.38, 12.50 [x]; 12.3, 12.21 [~].",
-   "antes": "pendiente",
+   "estado": "hecha",
+   "nota": "12 puntos adelantados en T11 (26-nov 18:15): 12.1, 12.2, 12.5, 12.7, 12.13, 12.17, 12.27, 12.37, 12.38, 12.50 [x]; 12.3, 12.21 [~]. | Programada 26-nov 19:15: los 38 [ ] y 2 [~] que quedaban: 30 [x] (4 ya estaban), 3 [~] (T12.12 anclas, T12.22 costa con Natural Earth, T12.28 nombres de región en inglés), 7 [-] (Worker sin claude-ops; sin fecha de alta; GSC sin datos por página). Adelantados 10 de T13 (8 [x], 2 [~]). Sin Worker ni coord/c.sh (claude-ops no clonable, add_repo no disponible).",
    "inicio": "2026-11-26T19:15:00Z",
-   "sesion": "programada 26-nov 19:15"
+   "sesion": "programada 26-nov 19:15",
+   "fin": "2026-11-26T20:30:00Z",
+   "hechos": 50,
+   "parciales": 5,
+   "descartados": 7,
+   "retomas": 0,
+   "commits": {
+    "pub/_lovable": "a9683ba",
+    "top-3-hotels": [
+     "91c4c83"
+    ]
+   }
   },
   {
    "n": 13,
-   "estado": "pendiente"
+   "estado": "pendiente",
+   "nota": "10 puntos adelantados en T12 (26-nov 19:15): 13.21, 13.27, 13.34, 13.36, 13.39, 13.42, 13.43, 13.49 [x]; 13.12, 13.48 [~]."
   },
   {
    "n": 14,
