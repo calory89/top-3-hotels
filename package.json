@@ -10,7 +10,9 @@
     "preview": "vite preview",
     "lint": "eslint .",
     "format": "prettier --write .",
-    "lint:guides": "python3 tools/guides_lint.py"
+    "lint:guides": "python3 tools/guides_lint.py",
+    "test:ld13": "node tools/t13/ld13.test.mjs",
+    "check:schema": "python3 docs/tandas/schema13.py"
   },
   "overrides": {
     "rolldown": "1.2.1"

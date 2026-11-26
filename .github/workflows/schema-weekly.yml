@@ -1,0 +1,24 @@
+name: schema-weekly
+# T13.47: weekly JSON-LD check of the live site (types, properties, FAQ visible, breadcrumbs, sizes).
+# The report is kept as a workflow artifact (docs/tandas/schema13-informe.md); the job fails on parse, type, rating, duplicate or FAQ errors.
+on:
+  schedule:
+    - cron: "41 5 * * 2"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python3 docs/tandas/schema13.py https://www.top3hotels.com 150
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: schema13-informe
+          path: docs/tandas/schema13-informe.md

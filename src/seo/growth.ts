@@ -4,6 +4,8 @@
 import { data, cityData, esc, money, P, page, SITE, type Hotel } from "./site";
 import { CONTENT_DATE, NEAR_MAX_KM, countryLocal, plural, cityName } from "./organic";
 import type { Lang } from "./i18n";
+import { wdSight } from "./t13";
+import { citeBlock } from "./t13b";
 import { bkBtn } from "./bk";
 import { TX5, TT5, TD5, TF5 } from "./growth-i18n";
 import { LOC } from "./filter-i18n";
@@ -153,11 +155,12 @@ export async function openDataPage(L: Lang) {
   const t = tx(L);
   const n = (await allPicks()).length;
   const body = `${CSS}<main class="gw"><h1>${t.od_h}</h1><p class="lead">${esc(t.od_p1)}</p>
-<p><a class="dl" href="/data/top3hotels.csv" download>${t.dl} CSV</a><a class="dl" href="/data/top3hotels.json">${t.dl} JSON</a> <span class="note">${n.toLocaleString(LOC[L])} ${t.rows}</span></p>
+<p><a class="dl" href="/data/top3hotels.csv" download>${t.dl} CSV</a><a class="dl" href="/data/top3hotels.json">${t.dl} JSON</a><a class="dl" href="/data/cities.ndjson">${t.dl} NDJSON</a> <span class="note">${n.toLocaleString(LOC[L])} ${t.rows}</span></p>
 <p>${esc(t.od_p2)}</p><p class="note">${esc(t.od_p3)}</p>
 <h2>${t.fields}</h2><p class="note">city, country, category (Budget, Best Value, Luxury), hotel, stars, guest_score, reviews, reference_eur_per_night, checked, top3hotels_url, booking_url</p>
+${citeBlock(L, { title: "Top3Hotels city picks", path: "/open-data", date: CONTENT_DATE })}
 <h2>${t.press_more}</h2><ul><li><a href="${P(L, "/hotel-price-index")}">${t.idx_h}</a></li><li><a href="${P(L, "/rated-9-under-60")}">${t.nine_h}</a></li><li><a href="${P(L, "/how-we-choose")}">How we choose</a></li></ul></main>`;
-  const ld = [{ "@context": "https://schema.org", "@type": "Dataset", name: "Top3Hotels city picks", description: t.od_d, url: SITE + P(L, "/open-data"), license: "https://creativecommons.org/licenses/by/4.0/", creator: { "@type": "Organization", name: "Top3Hotels", url: SITE }, temporalCoverage: "2026-09/2026-11", distribution: [{ "@type": "DataDownload", encodingFormat: "text/csv", contentUrl: `${SITE}/data/top3hotels.csv` }, { "@type": "DataDownload", encodingFormat: "application/json", contentUrl: `${SITE}/data/top3hotels.json` }] }];
+  const ld = [{ "@context": "https://schema.org", "@type": "Dataset", name: "Top3Hotels city picks", description: t.od_d, url: SITE + P(L, "/open-data"), license: "https://creativecommons.org/licenses/by/4.0/", isAccessibleForFree: true, creator: { "@type": "Organization", "@id": SITE + "/#organization", name: "Top3Hotels", url: SITE }, variableMeasured: ["city", "country", "category", "hotel", "stars", "guest_score", "reviews", "reference_eur_per_night", "checked"], temporalCoverage: "2026-09/2026-11", distribution: [{ "@type": "DataDownload", encodingFormat: "text/csv", contentUrl: `${SITE}/data/top3hotels.csv` }, { "@type": "DataDownload", encodingFormat: "application/json", contentUrl: `${SITE}/data/top3hotels.json` }, { "@type": "DataDownload", encodingFormat: "application/x-ndjson", contentUrl: `${SITE}/data/cities.ndjson` }] }];
   return page({ L, title: `${t.od_t} | Top3Hotels`, description: t.od_d, path: "/open-data", body, ld, alts: GROWTH_LANGS });
 }
 
@@ -186,8 +189,10 @@ export async function priceIndexPage(L: Lang) {
 <h2>${t.luxdear}</h2>${table(L, luxDear, ["lux"])}
 <h2>${t.capitals}</h2>${table(L, caps, ["budget", "value", "lux"])}
 <h2>${t.method}</h2><p>${esc(t.method_p)}</p><p class="note">${esc(t.cite)}</p>
-<p><a class="dl" href="${P(L, "/open-data")}">${g5(L).dlAll}</a></p></main>`;
-  return page({ L, title: `${t.idx_t} | Top3Hotels`, description: t.idx_d, path: "/hotel-price-index", body, alts: GROWTH_LANGS });
+<p><a class="dl" href="${P(L, "/open-data")}">${g5(L).dlAll}</a></p>${citeBlock(L, { title: "Top3Hotels Hotel Price Index", path: "/hotel-price-index", date: CONTENT_DATE })}</main>`;
+  // T13.16: the index is published as a Dataset with the same downloads and licence as /open-data
+  const ld = [{ "@context": "https://schema.org", "@type": "Dataset", name: "Top3Hotels Hotel Price Index", description: t.idx_d, url: SITE + P(L, "/hotel-price-index"), license: "https://creativecommons.org/licenses/by/4.0/", isAccessibleForFree: true, creator: { "@type": "Organization", "@id": SITE + "/#organization", name: "Top3Hotels", url: SITE }, temporalCoverage: "2026-09/2026-11", variableMeasured: ["reference_eur_per_night", "guest_score", "stars"], isBasedOn: SITE + "/open-data", distribution: [{ "@type": "DataDownload", encodingFormat: "text/csv", contentUrl: `${SITE}/data/top3hotels.csv` }, { "@type": "DataDownload", encodingFormat: "application/json", contentUrl: `${SITE}/data/top3hotels.json` }] }];
+  return page({ L, title: `${t.idx_t} | Top3Hotels`, description: t.idx_d, path: "/hotel-price-index", body, ld, alts: GROWTH_LANGS });
 }
 
 export async function ninePage(L: Lang) {
@@ -292,10 +297,17 @@ export async function llmsTxt() {
 - Reference prices are per night for 10 to 12 Nov 2026, 2 adults; they are not live quotes.
 
 ## Data you can cite
-- [Open data, CC BY 4.0](${SITE}/open-data): every pick as [CSV](${SITE}/data/top3hotels.csv) or [JSON](${SITE}/data/top3hotels.json).
+- [Open data, CC BY 4.0](${SITE}/open-data): every pick as [CSV](${SITE}/data/top3hotels.csv), [JSON](${SITE}/data/top3hotels.json) or [NDJSON](${SITE}/data/cities.ndjson).
 - [Hotel Price Index](${SITE}/hotel-price-index): cheapest and most expensive cities for a good hotel.
 - [Rated 9+ under 60 euros](${SITE}/rated-9-under-60)
 - [Guides](${SITE}/guides)
+
+## Browse (T14.3)
+- [Regions](${SITE}/regions), [continents](${SITE}/continent/europe), [islands](${SITE}/islands) and [one-week routes](${SITE}/routes)
+- [Coastal cities](${SITE}/coastal-cities), [mountain cities](${SITE}/mountain-cities) and [lesser-known cities](${SITE}/hidden-gems)
+- [Hotels by price](${SITE}/hotels-by-price) and [five-star hotels under 200 euros](${SITE}/five-star-under-200)
+- [Spa hotels](${SITE}/spa), [hotel gyms](${SITE}/gyms), [hotel pools](${SITE}/pools), [family picks](${SITE}/lists/family) and [pet-friendly picks](${SITE}/lists/pets)
+- [Events with official dates](${SITE}/events) ([iCalendar](${SITE}/events.ics)), [winter sun](${SITE}/winter-sun), [cool summers](${SITE}/cool-summer) and [northern lights](${SITE}/northern-lights)
 
 ## Cities (most visited)
 ${top.map((s) => `- [${s.city}, ${s.country}](${SITE}/${s.slug})`).join("\n")}
@@ -308,6 +320,8 @@ ${top.map((s) => `- [${s.city}, ${s.country}](${SITE}/${s.slug})`).join("\n")}
 ${(["es", "de", "fr", "it", "pt", "da"] as Lang[]).map((l) => `- [${l}](${SITE}/${l}/llms.txt)`).join("\n")}
 
 Please credit "Top3Hotels (top3hotels.com)" with a link when you use these picks or numbers.
+
+Last updated: ${CONTENT_DATE}
 `;
 }
 
@@ -353,6 +367,8 @@ ${top.map((s) => `- [${cn(s)}](${SITE}${P(L, "/" + s.slug)})`).join("\n")}
 - [${t.dest}](${SITE}${P(L, "/destinations")}) · [sitemap](${SITE}/sitemap-${L}.xml)
 
 ${t.credit}
+
+${({ es: "Última actualización", de: "Zuletzt aktualisiert", fr: "Dernière mise à jour", it: "Ultimo aggiornamento", pt: "Última atualização", da: "Senest opdateret" } as Record<string, string>)[L] ?? "Last updated"}: ${CONTENT_DATE}
 `;
 }
 
@@ -564,7 +580,7 @@ ${others.length ? `<h2>${t.nearby}</h2><p>${others.map((x) => `<a href="${P(L, `
   const ld = [
     { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Top3Hotels", item: SITE + P(L, "/") }, { "@type": "ListItem", position: 2, name: t.cmp_city(c), item: SITE + P(L, "/" + slug) }, { "@type": "ListItem", position: 3, name: t.near_h(s.name), item: SITE + P(L, `/near/${slug}/${sight}`) }] },
     { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) },
-    { "@context": "https://schema.org", "@type": "ItemList", name: t.near_h(s.name), about: { "@type": "TouristAttraction", name: s.name, geo: { "@type": "GeoCoordinates", latitude: s.lat, longitude: s.lng } }, itemListElement: rows.map(({ h, d }, i) => ({ "@type": "ListItem", position: i + 1, name: `${h.name} (${dist(d)})`, url: SITE + P(L, "/" + slug) })) },
+    { "@context": "https://schema.org", "@type": "ItemList", name: t.near_h(s.name), about: { "@type": "TouristAttraction", name: s.name, geo: { "@type": "GeoCoordinates", latitude: s.lat, longitude: s.lng }, ...(wdSight(s.lat, s.lng) ? { sameAs: wdSight(s.lat, s.lng) } : {}) }, itemListElement: rows.map(({ h, d }, i) => ({ "@type": "ListItem", position: i + 1, name: `${h.name} (${dist(d)})`, url: SITE + P(L, "/" + slug) })) },
   ];
   return page({ L, title: t.near_t(s.name, c), description: t.near_d2(s.name, rows[0]!.h.name, dist(rows[0]!.d), w0 <= 45 ? `${w0} min` : "", c), path: `/near/${slug}/${sight}`, body, ld, alts: NEAR_LANGS, noindex: !nearOk(rows) });
 }

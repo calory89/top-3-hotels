@@ -29,6 +29,8 @@ import { CSS_DP, JS_DP } from "./ux";
 import { gymCityPage, gymIndexPage, gymPaths, gymPathsTr, gymLink, CARD_CLICK } from "./gyms";
 import { poolCityPage, poolIndexPage, poolPaths, poolPathsTr, poolLink } from "./pools";
 import { filterChips, hasSpaPage, spaHref, frTypo, FL, uiL10n } from "./filters";
+import { datasetNdjson } from "./t13b";
+import { ld13, idCity, idCountry, idHotel, wdCity, wdCountry, TAG_AMENITY } from "./t13";
 import { reasonL } from "./reasons-i18n";
 import { filterCountryPage, poolKindPage, filterExtraPaths, countryFilterBlock, filterCounts } from "./filterpages";
 import { bkx, bkBtn, BK_LANG, BK_CSS, bkCityUrl } from "./bk";
@@ -843,7 +845,7 @@ function seoNorm(o: { L: Lang; title: string; description: string; path: string;
       : x,
   ).map((x: any) =>
     // T7.24: page-level nodes say which language they are in
-    x && !x.inLanguage && ["ItemList", "CollectionPage", "Dataset", "WebPage", "Article", "FAQPage", "Collection"].includes(x["@type"]) ? { ...x, inLanguage: o.L } : x,
+    x && !x.inLanguage && [/* T13.44: inLanguage is not a property of ItemList */ "CollectionPage", "Dataset", "WebPage", "Article", "FAQPage", "Collection"].includes(x["@type"]) ? { ...x, inLanguage: o.L } : x,
   );
   const has = JSON.stringify(ld);
   if (o.path === "/") {
@@ -874,6 +876,8 @@ export function page(o: {
   if (!(o.ld ?? []).some((x) => (x as { "@type"?: string })?.["@type"] === "BreadcrumbList")) { const b = crumbsLd(o.body, o.L, o.path); if (b) o = { ...o, ld: [...(o.ld ?? []), b] }; }
   // T13.42/T13.43 (adelantados en T12): WebPage with language, free access and publisher on every indexable page that has none
   if (!o.noindex && !(o.ld ?? []).some((x) => ["WebPage", "CollectionPage", "AboutPage", "ContactPage", "Article", "BlogPosting"].includes(String((x as { "@type"?: string })?.["@type"])))) o = { ...o, ld: [...(o.ld ?? []), { "@context": "https://schema.org", "@type": "WebPage", "@id": SITE + P(o.L, o.path) + "#webpage", url: SITE + P(o.L, o.path), name: o.title, inLanguage: o.L, isAccessibleForFree: true, publisher: { "@type": "Organization", "@id": SITE + "/#organization", name: "Top3Hotels", url: SITE } }] };
+  // T13.45: one shared last step for the JSON-LD of every template (src/seo/t13.ts)
+  o = { ...o, ld: ld13(o.ld ?? [], { L: o.L, path: o.path, body: o.body, ...(o.noindex ? { noindex: true } : {}) }) };
   const t = T[o.L];
   const url = SITE + P(o.L, o.path);
   // T3.44: Booking.com photos as og:image in their 1280 px version (the 1024 px one is under the 1200 px social minimum)
@@ -1324,9 +1328,36 @@ async function cityPage(city0: IndexCity, L: Lang) {
         { "@type": "ListItem", position: reg12 ? 4 : 3, name: city.city, item: SITE + P(L, path) },
       ],
     },
+    // T13.30/T13.25/T13.35/T13.38/T13.20: the page is about the city (localized name, Wikidata, region and country) and its main entity is the list of picks
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "@id": SITE + P(L, path) + "#webpage",
+      url: SITE + P(L, path),
+      name: t.h1(city.city),
+      inLanguage: L,
+      isAccessibleForFree: true,
+      ...(pageDate ? { dateModified: pageDate } : {}),
+      mainEntity: { "@id": SITE + P(L, path) + "#picks" },
+      about: {
+        "@type": "City",
+        "@id": idCity(city.slug),
+        name: cityName(city, L),
+        ...(cityName(city, L) !== city.city ? { alternateName: city.city } : {}),
+        url: SITE + P(L, path),
+        ...(wdCity(city.slug) ? { sameAs: wdCity(city.slug) } : {}),
+        ...(city.lat ? { geo: { "@type": "GeoCoordinates", latitude: city.lat, longitude: city.lng } } : {}),
+        containedInPlace: reg12
+          ? { "@type": "AdministrativeArea", name: reg12.name, url: `${SITE}${P(L, `/regions/${reg12.slug}`)}`, containedInPlace: { "@type": "Country", "@id": idCountry(city.cslug), name: cname, url: `${SITE}${P(L, `/country/${city.cslug}`)}`, ...(wdCountry(city.cc) ? { sameAs: wdCountry(city.cc) } : {}) } }
+          : { "@type": "Country", "@id": idCountry(city.cslug), name: cname, url: `${SITE}${P(L, `/country/${city.cslug}`)}`, ...(wdCountry(city.cc) ? { sameAs: wdCountry(city.cc) } : {}) },
+      },
+      // T13.28: hasPart (the city's filter pages) is filled by ld13 from the "Filter by facility" chips on the page
+      speakable: { "@type": "SpeakableSpecification", cssSelector: ["h1", ".in1"] },
+    },
     {
       "@context": "https://schema.org",
       "@type": "ItemList",
+      "@id": SITE + P(L, path) + "#picks",
       name: t.h1(city.city),
       dateModified: pageDate,
       author: { "@type": "Organization", name: "Top3Hotels", url: SITE },
@@ -1337,7 +1368,11 @@ async function cityPage(city0: IndexCity, L: Lang) {
         name: `${label(h, L)}: ${h.name}`,
         item: {
           "@type": "Hotel",
+          // T13.33: same @id as on the hotel page when it exists
+          ...(hpLive.has(hotelSlug(h.name, city.slug)) ? { "@id": idHotel(hotelSlug(h.name, city.slug)), url: SITE + P(hpL.get(hotelSlug(h.name, city.slug))?.includes(L) ? L : "en", `/hotel/${hotelSlug(h.name, city.slug)}`) } : {}),
           name: h.name,
+          // T13.2/T13.4: facilities the property lists on Booking.com (petsAllowed added in ld13 only when "Pets allowed" is listed)
+          ...((h.extras?.tags ?? []).some((x) => TAG_AMENITY[x]) ? { amenityFeature: (h.extras?.tags ?? []).filter((x) => TAG_AMENITY[x]).map((x) => ({ "@type": "LocationFeatureSpecification", name: TAG_AMENITY[x], value: true })) } : {}),
           address: {
             "@type": "PostalAddress",
             streetAddress: h.address,
@@ -1345,7 +1380,7 @@ async function cityPage(city0: IndexCity, L: Lang) {
             addressCountry: city.cc || city.country,
           },
           // T13.34 (adelantado en T12): the hotel is in the city
-          containedInPlace: { "@type": "City", name: city.city, ...(regionOf(city.slug) ? { containedInPlace: { "@type": "AdministrativeArea", name: regionOf(city.slug)!.name } } : {}) },
+          containedInPlace: { "@id": idCity(city.slug) },
           ...(h.coordinates
             ? {
                 geo: {
@@ -2627,9 +2662,11 @@ ${badge5}${rep5}
       ...(facList.length ? { amenityFeature: [...new Set(facList)].map((x) => ({ "@type": "LocationFeatureSpecification", name: x, value: true })) } : {}),
       ...(f.checkin_time ? { checkinTime: f.checkin_time } : {}),
       ...(f.checkout_time ? { checkoutTime: f.checkout_time } : {}),
-      ...(city ? { containedInPlace: { "@type": "City", name: cityL, url: SITE + P(L, `/${d.city_slug}`) } } : {}),
+      ...(city ? { containedInPlace: { "@type": "City", "@id": idCity(city.slug), name: cityL, url: SITE + P(L, `/${d.city_slug}`), ...(wdCity(city.slug) ? { sameAs: wdCity(city.slug) } : {}), containedInPlace: { "@type": "Country", "@id": idCountry(city.cslug), name: countryName(city, L), ...(wdCountry(city.cc) ? { sameAs: wdCountry(city.cc) } : {}) } } } : {}),
+      "@id": idHotel(slug),
     },
-    ...(upd ? [{ "@context": "https://schema.org", "@type": "WebPage", url: SITE + P(L, path), name: `${f.name}, ${cityL}`, dateModified: upd, inLanguage: L }] : []),
+    // T13.12/T13.20/T13.30: WebPage with the real update date, the hotel as main entity and the verdict as speakable
+    { "@context": "https://schema.org", "@type": "WebPage", "@id": SITE + P(L, path) + "#webpage", url: SITE + P(L, path), name: `${f.name}, ${cityL}`, ...(upd ? { dateModified: upd } : {}), inLanguage: L, isAccessibleForFree: true, mainEntity: { "@id": idHotel(slug) }, speakable: { "@type": "SpeakableSpecification", cssSelector: ["h1", ".hp-verdict"] } },
     { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faqAll.map((q) => ({ "@type": "Question", name: q.q, acceptedAnswer: { "@type": "Answer", text: q.a } })) },
     {
       "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
@@ -2908,8 +2945,10 @@ export async function handleSeo(request: Request, env?: Env): Promise<Response |
   if (p === "/site.webmanifest") return new Response(MANIFEST, { headers: { "content-type": "application/manifest+json", "cache-control": "public, max-age=86400" } });
   if (p === "/manifest.webmanifest") return new Response(MANIFEST, { headers: { "content-type": "application/manifest+json", "cache-control": "public, max-age=86400" } });
   if (p === "/sw.js") return new Response(SW_JS, { headers: { "content-type": "text/javascript; charset=utf-8", "cache-control": "no-cache" } });
-  if (p === "/data/top3hotels.csv") return new Response(await datasetCsv(), { headers: { "content-type": "text/csv; charset=utf-8", "content-disposition": "attachment; filename=top3hotels.csv", "cache-control": "public, max-age=3600, s-maxage=86400", "access-control-allow-origin": "*" } });
-  if (p === "/data/top3hotels.json") return new Response(await datasetJson(), { headers: { "content-type": "application/json; charset=utf-8", "cache-control": "public, max-age=3600, s-maxage=86400", "access-control-allow-origin": "*" } });
+  if (p === "/data/top3hotels.csv") return new Response(await datasetCsv(), { headers: { "content-type": "text/csv; charset=utf-8", "content-disposition": "attachment; filename=top3hotels.csv", "cache-control": "public, max-age=3600, s-maxage=86400", "access-control-allow-origin": "*", link: `<${SITE}/open-data>; rel="describedby", <https://creativecommons.org/licenses/by/4.0/>; rel="license"` } });
+  if (p === "/data/top3hotels.json") return new Response(await datasetJson(), { headers: { "content-type": "application/json; charset=utf-8", "cache-control": "public, max-age=3600, s-maxage=86400", "access-control-allow-origin": "*", link: `<${SITE}/open-data>; rel="describedby", <https://creativecommons.org/licenses/by/4.0/>; rel="license"` } });
+  // T14.15 (adelantado en T13): one JSON object per line (same rows, licence and notes as the JSON download)
+  if (p === "/data/cities.ndjson") return new Response(datasetNdjson(await datasetJson()), { headers: { "content-type": "application/x-ndjson; charset=utf-8", "cache-control": "public, max-age=3600, s-maxage=86400", "access-control-allow-origin": "*", link: `<${SITE}/open-data>; rel="describedby", <https://creativecommons.org/licenses/by/4.0/>; rel="license"` } });
   if (p === "/llms-full.txt") return new Response(await llmsFullTxt(), { headers: { "content-type": "text/plain; charset=utf-8", "cache-control": "public, max-age=3600, s-maxage=86400" } });
   if (p === "/llms.txt") return new Response(await llmsTxt(), { headers: { "content-type": "text/plain; charset=utf-8", "cache-control": "public, max-age=3600, s-maxage=86400" } });
   if (p === "/press") return html(await pressPage());
