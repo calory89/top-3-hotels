@@ -750,61 +750,61 @@ Al terminar cada tanda: actualizar estados aquí, anotar versión del Worker y c
 
 ## Tanda 15: Confianza y E-E-A-T (transparencia, método, correcciones)
 
-- [ ] T15.1 [A] Página /how-we-choose con ejemplo real paso a paso de una ciudad (Roma): hoteles comparados, descartados por nota, cálculo de Budget, Best Value y Luxury con cifras. Comprobación: cifras coinciden con la ciudad.
-- [~] T15.2 [A] Añadir a /how-we-choose la regla Luxury 5 estrellas y la regla de filtros (top 3 principal y filtros que reutilizan). Comprobación: texto en 7 idiomas. **(T14, 26-nov 21:15) (adelantado en T14) la regla Luxury 5 estrellas y la de filtros ya están en /how-we-choose en inglés; las otras 6 lenguas redirigen a la página inglesa (traducir el método completo queda para T15)**
+- [~] T15.1 [A] Página /how-we-choose con ejemplo real paso a paso de una ciudad (Roma): hoteles comparados, descartados por nota, cálculo de Budget, Best Value y Luxury con cifras. Comprobación: cifras coinciden con la ciudad. **(T15, 26-nov 22:15) /how-we-choose#example: Roma con las cifras guardadas (15 hoteles en la muestra; estrellas, nota, reseñas y precio de los 3) y la regla de cada categoría, en 7 idiomas en el origen; el número de descartados por nota necesita la muestra guardada (KV nc/c/*), que no está en el repo** **(T15, 26-nov 22:15) /how-we-choose#example: Roma con las cifras guardadas (15 hoteles en la muestra; estrellas, nota, reseñas y precio de los 3) y la regla de cada categoría, en 7 idiomas en el origen; el número de descartados por nota necesita la muestra guardada (KV nc/c/*), que no está en el repo**
+- [~] T15.2 [A] Añadir a /how-we-choose la regla Luxury 5 estrellas y la regla de filtros (top 3 principal y filtros que reutilizan). Comprobación: texto en 7 idiomas. **(T14, 26-nov 21:15) (adelantado en T14) la regla Luxury 5 estrellas y la de filtros ya están en /how-we-choose en inglés; las otras 6 lenguas redirigen a la página inglesa (traducir el método completo queda para T15)** **(T15, 26-nov 22:15) comprobado en vivo: el Worker ya sirve /<idioma>/how-we-choose en 7 idiomas con la regla Luxury 5 estrellas (ya estaba); la regla de filtros está en inglés y en la versión de respaldo del origen (t15b.ts), pero en las 6 lenguas manda el Worker: añadirla allí necesita claude-ops** **(T15, 26-nov 22:15) comprobado en vivo: el Worker ya sirve /<idioma>/how-we-choose en 7 idiomas con la regla Luxury 5 estrellas (ya estaba); la regla de filtros está en inglés y en la versión de respaldo del origen (t15b.ts), pero en las 6 lenguas manda el Worker: añadirla allí necesita claude-ops**
 - [x] T15.3 [A] Página /corrections con registro público de correcciones (fecha, página, qué cambió) empezando por las de la tanda 1. Comprobación: entradas reales. **(T14, 26-nov 21:15) (adelantado en T14) /corrections: 9 correcciones reales de la tanda 1 (fecha, página, qué cambió)**
-- [ ] T15.4 [A] Enlace "Informar de un error" en todas las plantillas a /contact con la URL. Comprobación: presente.
+- [x] T15.4 [A] Enlace "Informar de un error" en todas las plantillas a /contact con la URL. Comprobación: presente. **(T15, 26-nov 22:15) pie de todas las plantillas (origen y páginas del Worker que usan su cáscara): "Informar de un error en esta página" a /contact?page=<ruta>, que rellena el formulario con la URL; 7 idiomas**
 - [x] T15.5 [A] Línea "No nos hemos alojado en estos hoteles" en ciudad y ficha (salvo Odense), visible y clara. Comprobación: 7 idiomas. **(T14, 26-nov 21:15) (adelantado en T14) línea "No nos hemos alojado en estos hoteles..." en cada ciudad en 7 idiomas (salvo Odense); en fichas ya estaba en la firma**
 - [x] T15.6 [A] Página /sources con todas las fuentes de datos (Booking.com, LiteAPI, OpenStreetMap, OurAirports, Open-Meteo, Wikidata, GeoNames) y su licencia. Comprobación: enlaces. **(T14, 26-nov 21:15) (adelantado en T14) /sources: 11 fuentes (Booking.com, LiteAPI, OpenStreetMap, OurAirports, Wikidata, Wikipedia, Wikimedia Commons, GeoNames, NASA POWER, Natural Earth, BCE) con uso y licencia**
-- [ ] T15.7 [A] Atribución de cada fuente donde se usa (pie de bloque). Comprobación: muestra.
+- [x] T15.7 [A] Atribución de cada fuente donde se usa (pie de bloque). Comprobación: muestra. **(T15, 26-nov 22:15) muestra: ciudad (Wikimedia Commons en la foto, OurAirports, Wikidata en estaciones, OpenStreetMap en el mapa, Booking.com con fecha), ficha (OurAirports, Wikidata, Booking.com), tablas de clima (NASA POWER)**
 - [x] T15.8 [A] Página /editorial-policy con independencia editorial, comisiones y cómo se ordenan las picks. Comprobación: 7 idiomas. **(T14, 26-nov 21:15) (adelantado en T14) /editorial-policy en 7 idiomas: reglas fijas, comisiones, sin estancias, IA y correcciones**
-- [ ] T15.9 [A] Fecha de última revisión visible en todas las plantillas. Comprobación: script.
-- [ ] T15.10 [A] /about con la persona real responsable (bio ya existente) y fecha de fundación real. Comprobación: sin datos inventados.
+- [x] T15.9 [A] Fecha de última revisión visible en todas las plantillas. Comprobación: script. **(T15, 26-nov 22:15) pie de todas las plantillas con "Sitio actualizado: <fecha>" (SITE_UPDATED15, se actualiza en cada publicación según el runbook); ciudad y ficha mantienen su fecha de revisión de datos**
+- [-] T15.10 [A] /about con la persona real responsable (bio ya existente) y fecha de fundación real. Comprobación: sin datos inventados. **(T15, 26-nov 22:15) la fecha de fundación real no consta en el repo ni en los datos; /about ya tiene la bio real. Pasa a Necesita a Carlos**
 - [x] T15.11 [A] Explicar en /how-we-choose qué es el precio de referencia y por qué puede diferir del precio de Booking. Comprobación: texto. **(T14, 26-nov 21:15) (adelantado en T14) sección "What the reference price is" en /how-we-choose**
 - [x] T15.12 [A] Revisar que ninguna página llama "review" a algo que no es una estancia propia. Comprobación: grep en 7 idiomas. **(T14, 26-nov 21:15) (adelantado en T14) auditoría de 112 páginas en 7 idiomas: 0 "honest review", "we stayed" ni equivalentes (solo nuestras frases negativas)**
 - [x] T15.13 [A] Distintivo "Datos de <fecha>" en cada tarjeta. Comprobación: presente. **(T14, 26-nov 21:15) (adelantado en T14) (ya estaba) cada tarjeta lleva "Price checked on Booking.com · <fecha>"**
-- [ ] T15.14 [A] Página /affiliate-disclosure enlazada desde cada botón de Booking (icono i). Comprobación: enlace.
-- [ ] T15.15 [A] Política de fotos (de dónde vienen, por qué no se rehospedan). Comprobación: página.
-- [ ] T15.16 [M] Página /changelog del método con versiones (v1 septiembre, v2 noviembre). Comprobación: fechas reales.
-- [ ] T15.17 [M] Mostrar número de hoteles descartados por nota mínima en la ciudad. Comprobación: cifra.
-- [ ] T15.18 [M] Mostrar en ficha el puesto del hotel en la muestra por nota y por precio. Comprobación: cifras.
+- [x] T15.14 [A] Página /affiliate-disclosure enlazada desde cada botón de Booking (icono i). Comprobación: enlace. **(T15, 26-nov 22:15) ⓘ junto al aviso de cada botón de Booking.com en las tarjetas de ciudad y en la ficha, enlazado a /<idioma>/affiliate-disclosure**
+- [x] T15.15 [A] Política de fotos (de dónde vienen, por qué no se rehospedan). Comprobación: página. **(T15, 26-nov 22:15) /photo-policy en 7 idiomas: fotos de hotel desde Booking.com sin copiarlas, sustitutos del mismo hotel, fotos de ciudad de Commons con enlace, mapas OSM, retirada a petición**
+- [x] T15.16 [M] Página /changelog del método con versiones (v1 septiembre, v2 noviembre). Comprobación: fechas reales. **(T15, 26-nov 22:15) (ya estaba) /changelog con versión 1 (20-sep) y versión 2 (8-oct, fecha real de la v2) y /methodology-data con las dos fórmulas; añadida la entrada de la tanda 15**
+- [-] T15.17 [M] Mostrar número de hoteles descartados por nota mínima en la ciudad. Comprobación: cifra. **(T15, 26-nov 22:15) el número de descartados por nota necesita la muestra completa guardada (KV nc/c/*), que no está en el repo**
+- [-] T15.18 [M] Mostrar en ficha el puesto del hotel en la muestra por nota y por precio. Comprobación: cifras. **(T15, 26-nov 22:15) el puesto en la muestra necesita la muestra completa (KV nc/c/*), que no está en el repo**
 - [x] T15.19 [M] Explicar escalas distintas (10 y 5) en /how-we-choose. Comprobación: texto. **(T14, 26-nov 21:15) (adelantado en T14) sección "Two different scales: guest score and stars" en /how-we-choose**
-- [ ] T15.20 [M] /accessibility revisada (texto preparado para Carlos) y traducida. Comprobación: 7 idiomas.
+- [x] T15.20 [M] /accessibility revisada (texto preparado para Carlos) y traducida. Comprobación: 7 idiomas. **(T15, 26-nov 22:15) /accessibility en 7 idiomas (texto preparado para que Carlos lo revise): objetivo WCAG 2.2 AA, lo que hace cada página, límites conocidos (mapa de terceros, fotos de Booking.com) y cómo avisar**
 - [x] T15.21 [M] Página /contact con tiempo de respuesta realista y sin promesas de correo automático. Comprobación: texto. **(T14, 26-nov 21:15) (adelantado en T14) (ya estaba) /contact: "We usually reply within two working days", sin promesa de respuesta automática**
 - [x] T15.22 [M] security.txt con contacto y caducidad correcta. Comprobación: fecha futura. **(T14, 26-nov 21:15) (adelantado en T14) (ya estaba) security.txt con Expires 2027-11-08**
-- [ ] T15.23 [M] Política de privacidad actualizada con los contadores de clics (sin datos personales). Comprobación: texto.
+- [x] T15.23 [M] Política de privacidad actualizada con los contadores de clics (sin datos personales). Comprobación: texto. **(T15, 26-nov 22:15) /privacy: contador de clics por ciudad, categoría y mes sin IP, cookie ni identificador (el del Worker, /api/click); fecha de actualización 26-nov**
 - [x] T15.24 [M] Mostrar "Cómo ganamos dinero" en el pie de 7 idiomas. Comprobación: enlace. **(T14, 26-nov 21:15) (adelantado en T14) (ya estaba) enlace a la divulgación de afiliados en pie y cabecera de los 7 idiomas**
-- [ ] T15.25 [M] Insignia "Método público" en la cabecera de ciudad que enlaza al método. Comprobación: enlace.
-- [ ] T15.26 [M] Revisar que las cifras de la home (ciudades, hoteles, países) se calculan en vivo. Comprobación: igual que tanda 1.
-- [ ] T15.27 [M] Página /faq global con 20 preguntas sobre el sitio. Comprobación: FAQPage.
-- [ ] T15.28 [M] Estadísticas de calidad públicas: porcentaje de picks con precio actualizado esta semana, fotos verificadas. Comprobación: cifras del job.
-- [ ] T15.29 [M] Página /status con fecha del último refresco de precios y fotos. Comprobación: datos del job.
+- [x] T15.25 [M] Insignia "Método público" en la cabecera de ciudad que enlaza al método. Comprobación: enlace. **(T15, 26-nov 22:15) "Método público →" en la línea de confianza de cada ciudad, a /<idioma>/how-we-choose, 7 idiomas**
+- [x] T15.26 [M] Revisar que las cifras de la home (ciudades, hoteles, países) se calculan en vivo. Comprobación: igual que tanda 1. **(T15, 26-nov 22:15) (ya estaba) la portada del Worker cuenta en vivo 2.788 destinos y 121 países de sus datos; /faq da solo una cifra mínima ("más de 1.000") para no contradecirla y /status separa el catálogo guardado (1.295)**
+- [x] T15.27 [M] Página /faq global con 20 preguntas sobre el sitio. Comprobación: FAQPage. **(T15, 26-nov 22:15) /faq y /es/faq con 20 preguntas sobre el sitio y FAQPage solo con lo visible**
+- [~] T15.28 [M] Estadísticas de calidad públicas: porcentaje de picks con precio actualizado esta semana, fotos verificadas. Comprobación: cifras del job. **(T15, 26-nov 22:15) /status publica el porcentaje de elecciones con fecha de comprobación (100 %) y con foto (100 %) del catálogo guardado; el porcentaje con precio de esta semana sale de px/* del Worker (claude-ops)** **(T15, 26-nov 22:15) /status publica el porcentaje de elecciones con fecha de comprobación (100 %) y con foto (100 %) del catálogo guardado; el porcentaje con precio de esta semana sale de px/* del Worker (claude-ops)**
+- [~] T15.29 [M] Página /status con fecha del último refresco de precios y fotos. Comprobación: datos del job. **(T15, 26-nov 22:15) /status con fecha más antigua y más reciente de comprobación del catálogo guardado (19-sep y 11-nov), ciudades, fichas y fotos, calculado en cada petición; la fecha del refresco semanal del Worker no está en el origen** **(T15, 26-nov 22:15) /status con fecha más antigua y más reciente de comprobación del catálogo guardado (19-sep y 11-nov), ciudades, fichas y fotos, calculado en cada petición; la fecha del refresco semanal del Worker no está en el origen**
 - [x] T15.30 [M] Revisar tono neutro: quitar superlativos sin dato ("increíble", "perfecto") en 7 idiomas. Comprobación: grep. **(T14, 26-nov 21:15) (adelantado en T14) auditoría de 112 páginas: 1 superlativo ("næsten perfekt beliggenhedsscore på 9,9"), lleva su cifra; se deja**
-- [ ] T15.31 [M] Explicar en ficha por qué el hotel no es la pick de otras categorías. Comprobación: cifras.
-- [ ] T15.32 [M] Mostrar en Budget "lo que pierdes" (nota y estrellas frente a Best Value). Comprobación: cifras.
-- [ ] T15.33 [M] Página /for-hotels con cómo pedir correcciones de datos del hotel y cómo usar la insignia. Comprobación: texto.
-- [ ] T15.34 [M] Revisar el texto "chosen from N hotels" con enlace a la muestra explicada. Comprobación: enlace.
+- [x] T15.31 [M] Explicar en ficha por qué el hotel no es la pick de otras categorías. Comprobación: cifras. **(T15, 26-nov 22:15) ficha: "Por qué no es uno de los otros elegidos" con la regla de cada categoría y los datos del otro hotel (nota, reseñas, estrellas; sin precios, que cambian cada semana), 7 idiomas**
+- [x] T15.32 [M] Mostrar en Budget "lo que pierdes" (nota y estrellas frente a Best Value). Comprobación: cifras. **(T15, 26-nov 22:15) tarjeta económica: "Lo que pierdes con el económico" (nota y estrellas frente al calidad-precio, solo si hay diferencia), 7 idiomas**
+- [x] T15.33 [M] Página /for-hotels con cómo pedir correcciones de datos del hotel y cómo usar la insignia. Comprobación: texto. **(T15, 26-nov 22:15) /for-hotels: cómo pedir correcciones, qué no podemos cambiar, uso de la insignia y fotos**
+- [x] T15.34 [M] Revisar el texto "chosen from N hotels" con enlace a la muestra explicada. Comprobación: enlace. **(T15, 26-nov 22:15) "Elegido entre N hoteles" de cada tarjeta enlaza a /<idioma>/how-we-choose#sample**
 - [x] T15.35 [M] Atribución "Puntuaciones de huéspedes de Booking.com" junto a cada nota. Comprobación: presente. **(T14, 26-nov 21:15) (adelantado en T14) (ya estaba) "1,491 Booking.com reviews" junto a la nota en cada tarjeta**
-- [ ] T15.36 [M] Revisar que no hay testimonios ni opiniones inventadas en ninguna página. Comprobación: grep de comillas sin fuente.
-- [ ] T15.37 [M] Revisar que las citas de huéspedes llevan "Booking.com guest" como fuente. Comprobación: muestra.
+- [x] T15.36 [M] Revisar que no hay testimonios ni opiniones inventadas en ninguna página. Comprobación: grep de comillas sin fuente. **(T15, 26-nov 22:15) auditoría de 22 páginas (ciudad en 7 idiomas, ficha, portada, about, prensa, listas, FAQ): 0 citas con nombre de persona, 0 "testimonial" o "nos dijo"; las citas son reseñas de Booking.com o código de insignia**
+- [x] T15.37 [M] Revisar que las citas de huéspedes llevan "Booking.com guest" como fuente. Comprobación: muestra. **(T15, 26-nov 22:15) las citas de las tarjetas llevan "Los huéspedes dicen · Booking.com"; la ficha ya decía "Booking.com guest"**
 - [x] T15.38 [M] Pie con razón social real según /imprint. Comprobación: coincide. **(T14, 26-nov 21:15) (adelantado en T14) (ya estaba) pie con Equinox Investment Group LLC (Wyoming), igual que /imprint**
-- [ ] T15.39 [M] /imprint traducido a 7 idiomas. Comprobación: 200.
-- [ ] T15.40 [M] Página /team solo con personas reales que existen; si solo hay una, no crear. Comprobación: decisión.
+- [x] T15.39 [M] /imprint traducido a 7 idiomas. Comprobación: 200. **(T15, 26-nov 22:15) /imprint en 7 idiomas (titular, responsable, contacto, independencia) con hreflang; la versión inglesa sigue de referencia**
+- [x] T15.40 [M] Página /team solo con personas reales que existen; si solo hay una, no crear. Comprobación: decisión. **(T15, 26-nov 22:15) decisión: no se crea /team; solo hay una persona real (Carlos de Ory), que ya está en /about con bio y perfiles**
 - [x] T15.41 [B] Iconos de fuente (Booking, OSM) como texto, sin logos con derechos. Comprobación: texto. **(T14, 26-nov 21:15) (adelantado en T14) (ya estaba) fuentes como texto, 0 logos de Booking u OSM en 7 idiomas**
-- [ ] T15.42 [B] Versión imprimible del método. Comprobación: vista previa.
+- [x] T15.42 [B] Versión imprimible del método. Comprobación: vista previa. **(T15, 26-nov 22:15) botón Imprimir y estilos de impresión en /how-we-choose (sin cabecera, pie ni barras; URL de los enlaces externos)**
 - [x] T15.43 [B] Revisar fecha de copyright del pie (2026). Comprobación: año actual. **(T14, 26-nov 21:15) (adelantado en T14) (ya estaba) © 2026 en el pie**
 - [x] T15.44 [B] Enlaces a /sources desde llms.txt. Comprobación: enlace. **(T14, 26-nov 21:15) (adelantado en T14) llms.txt enlaza /sources, /editorial-policy y /corrections**
-- [ ] T15.45 [B] Revisar ortografía de páginas legales ES. Comprobación: corrector.
+- [x] T15.45 [B] Revisar ortografía de páginas legales ES. Comprobación: corrector. **(T15, 26-nov 22:15) revisión de /es/affiliate-disclosure, /es/contact, /es/editorial-policy, /es/imprint, /es/accessibility, /es/photo-policy, /es/faq y /es/press: sin errores; el corrector automático (pyspellchecker) no sirve para el español (marca "hoteles" o "precios"), así que la lista de palabras desconocidas se revisó a mano**
 - [x] T15.46 [B] Comprobar que /terms menciona la naturaleza de referencia de los precios. Comprobación: texto. **(T14, 26-nov 21:15) (adelantado en T14) (ya estaba) /terms: "Prices are reference rates for a stated stay and date of checking. They are not offers."**
 - [x] T15.47 [B] Comprobar que no hay "garantía de mejor precio" en ninguna página. Comprobación: grep. **(T14, 26-nov 21:15) (adelantado en T14) auditoría de 112 páginas en 7 idiomas: 0 "garantía de mejor precio" ni escasez**
-- [ ] T15.48 [B] Añadir dateModified a páginas legales. Comprobación: fecha.
+- [x] T15.48 [B] Añadir dateModified a páginas legales. Comprobación: fecha. **(T15, 26-nov 22:15) privacy, cookies, terms e imprint con WebPage.dateModified (26-nov en privacy e imprint, 8-oct en el resto); las nuevas páginas legales y de confianza también**
 - [x] T15.49 [B] Informe trimestral de correcciones. Comprobación: plantilla. **(T14, 26-nov 21:15) (adelantado en T14) plantilla docs/corrections-report-template.md**
 - [x] T15.50 [B] Documentar en docs las reglas editoriales permanentes. Comprobación: documento. **(T14, 26-nov 21:15) (adelantado en T14) docs/editorial-rules.md con 10 reglas permanentes**
 
 ## Tanda 16: Sistema de diseño y visuales "alucinantes"
 
 - [ ] T16.1 [A] Definir tokens de diseño en un único bloque CSS del Worker (colores, tipografía, espaciado, radios, sombras) y sustituir colores sueltos en todas las plantillas. Comprobación: grep de colores hex fuera de tokens menor de 10.
-- [ ] T16.2 [A] Modo oscuro completo con prefers-color-scheme y tokens, sin invertir fotos. Comprobación: capturas en oscuro de 6 plantillas.
+- [x] T16.2 [A] Modo oscuro completo con prefers-color-scheme y tokens, sin invertir fotos. Comprobación: capturas en oscuro de 6 plantillas. **(T15, 26-nov 22:15) (adelantado en T15) (ya estaba) tokens con prefers-color-scheme oscuro sin invertir fotos; capturas en oscuro de 6 plantillas en docs/tandas/t15-capturas/**
 - [ ] T16.3 [A] Tarjeta de hotel rediseñada única para todas las plantillas (foto 4:3, etiqueta de categoría, nombre, barrio, nota, precio, botón). Comprobación: mismo componente en 8 plantillas.
 - [ ] T16.4 [A] Hero de ciudad con foto real de la Best Value a pantalla completa, degradado y H1 legible, con LCP optimizado. Comprobación: LCP menor de 2,5 s en Lighthouse móvil.
 - [ ] T16.5 [A] Etiquetas de categoría con color y icono propios (Budget azul, Best Value coral, Luxury dorado) y contraste AA. Comprobación: ratio 4,5.
@@ -820,39 +820,39 @@ Al terminar cada tanda: actualizar estados aquí, anotar versión del Worker y c
 - [ ] T16.15 [A] Home: mosaico de destinos destacados con foto, ciudad y precio desde. Comprobación: datos reales.
 - [ ] T16.16 [A] Página de país con cabecera visual (mapa SVG del país con ciudades). Comprobación: SVG.
 - [ ] T16.17 [M] Componentes de migas, chips, tablas y FAQ unificados. Comprobación: mismas clases.
-- [ ] T16.18 [M] Animaciones sutiles (aparición de tarjetas) respetando prefers-reduced-motion. Comprobación: sin animación con reducción.
-- [ ] T16.19 [M] Ilustraciones SVG simples para 404 y páginas vacías. Comprobación: SVG ligero.
-- [ ] T16.20 [M] Favicon y manifest con iconos coherentes. Comprobación: validación.
+- [x] T16.18 [M] Animaciones sutiles (aparición de tarjetas) respetando prefers-reduced-motion. Comprobación: sin animación con reducción. **(T15, 26-nov 22:15) (adelantado en T15) (ya estaba) prefers-reduced-motion anula animaciones y transiciones (v6.ts)**
+- [x] T16.19 [M] Ilustraciones SVG simples para 404 y páginas vacías. Comprobación: SVG ligero. **(T15, 26-nov 22:15) (adelantado en T15) SVG propio de 1 KB (puerta con los tres colores) en el 404**
+- [x] T16.20 [M] Favicon y manifest con iconos coherentes. Comprobación: validación. **(T15, 26-nov 22:15) (adelantado en T15) (ya estaba) manifest con icon.svg, 192, 512 y maskable 512, todos 200 en vivo**
 - [ ] T16.21 [M] Badges /badge rediseñados (SVG nítido, 3 tamaños). Comprobación: SVG.
 - [ ] T16.22 [M] Tablas con cabecera fija en escritorio. Comprobación: sticky.
 - [ ] T16.23 [M] Diseño de la tabla de clima con barras de color por temperatura. Comprobación: accesible con texto.
 - [ ] T16.24 [M] Galería con indicador de puntos y flechas visibles en escritorio. Comprobación: navegación.
 - [ ] T16.25 [M] Pie de página rediseñado con columnas (Destinos, Filtros, Datos, Empresa) y 7 idiomas. Comprobación: enlaces.
 - [ ] T16.26 [M] Cabecera compacta al hacer scroll en móvil. Comprobación: altura menor.
-- [ ] T16.27 [M] Selector de idioma con nombres nativos y bandera opcional. Comprobación: nombres nativos.
+- [x] T16.27 [M] Selector de idioma con nombres nativos y bandera opcional. Comprobación: nombres nativos. **(T15, 26-nov 22:15) (adelantado en T15) (ya estaba) selector con nombres nativos (English, Español, Deutsch, Français, Italiano, Português, Dansk)**
 - [ ] T16.28 [M] Diseño de páginas de datos (stats, index) con tarjetas de cifra. Comprobación: capturas.
 - [ ] T16.29 [M] Diseño de /saved con tarjetas y botón vaciar. Comprobación: funciona.
 - [ ] T16.30 [M] Diseño de /compare con columnas lado a lado en escritorio y deslizables en móvil. Comprobación: capturas.
-- [ ] T16.31 [M] Estilos de impresión revisados para ciudad, ficha y guías. Comprobación: vista previa.
-- [ ] T16.32 [M] Página de guía de estilo /_t3/styleguide (noindex) con todos los componentes. Comprobación: página.
+- [x] T16.31 [M] Estilos de impresión revisados para ciudad, ficha y guías. Comprobación: vista previa. **(T15, 26-nov 22:15) (adelantado en T15) impresión de ciudad sin barra de compartir, buscador de fechas, barras fijas, formularios de error ni pie de informe; tarjetas sin partir; captura print_rome.png**
+- [x] T16.32 [M] Página de guía de estilo /_t3/styleguide (noindex) con todos los componentes. Comprobación: página. **(T15, 26-nov 22:15) (adelantado en T15) /_t3/styleguide (noindex): tokens de color, tipografía, botones, chips, pilares, tabla, FAQ**
 - [ ] T16.33 [M] Revisión visual en Safari iOS, Chrome Android, Firefox y Edge mediante capturas de Playwright. Comprobación: capturas en docs.
-- [ ] T16.34 [M] Revisar alineación de precios con cifras tabulares en todas las tablas. Comprobación: estilo.
+- [x] T16.34 [M] Revisar alineación de precios con cifras tabulares en todas las tablas. Comprobación: estilo. **(T15, 26-nov 22:15) (adelantado en T15) cifras tabulares en todas las tablas, precios de tarjeta y resúmenes (CSS15)**
 - [ ] T16.35 [M] Reducir sombras y bordes duplicados. Comprobación: CSS limpio.
 - [ ] T16.36 [M] Estado vacío con mensaje en filtros sin resultados. Comprobación: texto.
 - [ ] T16.37 [M] Tipografía Fraunces solo en H1 y H2 para reducir peso. Comprobación: CSS.
 - [ ] T16.38 [M] Revisar tamaño de foto en tarjetas en pantallas 4K (srcset 1600). Comprobación: nitidez.
 - [ ] T16.39 [M] Diseño de la barra fija de reserva en escritorio (columna lateral). Comprobación: captura.
 - [ ] T16.40 [M] Colores del hero por ciudad generados con contraste comprobado. Comprobación: script.
-- [ ] T16.41 [B] Revisar espaciado vertical uniforme (escala 4/8). Comprobación: tokens.
-- [ ] T16.42 [B] Esquinas y radios coherentes. Comprobación: tokens.
-- [ ] T16.43 [B] Cursor y foco en elementos clicables. Comprobación: inventario.
+- [~] T16.41 [B] Revisar espaciado vertical uniforme (escala 4/8). Comprobación: tokens. **(T15, 26-nov 22:15) (adelantado en T15) inventario de espaciado y radios en docs/design-system.md; falta convertirlo en tokens** **(T15, 26-nov 22:15) (adelantado en T15) inventario de espaciado y radios en docs/design-system.md; falta convertirlo en tokens**
+- [~] T16.42 [B] Esquinas y radios coherentes. Comprobación: tokens. **(T15, 26-nov 22:15) (adelantado en T15) inventario de radios (12 valores) en docs/design-system.md; falta unificarlos en tokens** **(T15, 26-nov 22:15) (adelantado en T15) inventario de radios (12 valores) en docs/design-system.md; falta unificarlos en tokens**
+- [x] T16.43 [B] Cursor y foco en elementos clicables. Comprobación: inventario. **(T15, 26-nov 22:15) (adelantado en T15) cursor de mano en summary, selectores y todos los controles data-* (guardar, compartir, copiar, mapa, fechas rápidas)**
 - [ ] T16.44 [B] Logo SVG optimizado (svgo). Comprobación: peso menor.
-- [ ] T16.45 [B] Revisar iconos emoji residuales y sustituirlos por SVG. Comprobación: grep de emojis en plantillas.
-- [ ] T16.46 [B] Revisar orfandad de palabras en títulos (text-wrap balance ya; revisar 2 líneas). Comprobación: capturas.
-- [ ] T16.47 [B] Colores de enlaces visitados. Comprobación: estilo.
-- [ ] T16.48 [B] Selección de texto con color de marca. Comprobación: estilo.
-- [ ] T16.49 [B] Comprobar que el diseño funciona con zoom al 200 %. Comprobación: sin solapamientos.
-- [ ] T16.50 [B] Documentar el sistema de diseño en docs. Comprobación: documento.
+- [~] T16.45 [B] Revisar iconos emoji residuales y sustituirlos por SVG. Comprobación: grep de emojis en plantillas. **(T15, 26-nov 22:15) (adelantado en T15) inventario de emojis por plantilla en docs/design-system.md; sustituirlos por SVG va con el sprite de T16.10** **(T15, 26-nov 22:15) (adelantado en T15) inventario de emojis por plantilla en docs/design-system.md; sustituirlos por SVG va con el sprite de T16.10**
+- [x] T16.46 [B] Revisar orfandad de palabras en títulos (text-wrap balance ya; revisar 2 líneas). Comprobación: capturas. **(T15, 26-nov 22:15) (adelantado en T15) (ya estaba) text-wrap: balance en títulos y pretty en párrafos (v6.ts)**
+- [x] T16.47 [B] Colores de enlaces visitados. Comprobación: estilo. **(T15, 26-nov 22:15) (adelantado en T15) enlaces visitados en .prose, .faq y el registro de cambios, en claro y oscuro**
+- [x] T16.48 [B] Selección de texto con color de marca. Comprobación: estilo. **(T15, 26-nov 22:15) (adelantado en T15) (ya estaba) ::selection con el coral de marca**
+- [x] T16.49 [B] Comprobar que el diseño funciona con zoom al 200 %. Comprobación: sin solapamientos. **(T15, 26-nov 22:15) (adelantado en T15) zoom al 200 % (683 px de ancho a 2x) en 8 plantillas: 0 scroll horizontal y 0 errores**
+- [x] T16.50 [B] Documentar el sistema de diseño en docs. Comprobación: documento. **(T15, 26-nov 22:15) (adelantado en T15) docs/design-system.md: tokens claro y oscuro, tipografía, colores de categoría, estados, impresión, inventarios**
 
 ## Tanda 17: Rendimiento y Core Web Vitals
 
@@ -1067,6 +1067,10 @@ Al terminar cada tanda: actualizar estados aquí, anotar versión del Worker y c
 - [ ] T20.50 [B] Documentar el proceso de QA en docs. Comprobación: documento.
 
 ## Necesita a Carlos (no cuenta en las 1.000)
+
+- (T15, 26-nov 22:15) Fecha de fundación real de Top3Hotels para /about (T15.10). Revisar el texto de /accessibility (T15.20). Worker top3-live (sin claude-ops en la tarea): regla de filtros en /<idioma>/how-we-choose (T15.2), porcentaje de precios de esta semana y fecha del refresco semanal desde px/* en /status (T15.28, T15.29). La muestra completa de cada ciudad (KV nc/c/*) en el repo o en una API para mostrar descartados por nota y puesto en la muestra (T15.1, T15.17, T15.18).
+
+- (T15, 26-nov 22:15) Fecha de fundación real de Top3Hotels para /about (T15.10). Revisar el texto de /accessibility (T15.20). Worker top3-live (sin claude-ops en la tarea): regla de filtros en /<idioma>/how-we-choose (T15.2), porcentaje de precios de esta semana y fecha del refresco semanal desde px/* en /status (T15.28, T15.29). La muestra completa de cada ciudad (KV nc/c/*) en el repo o en una API para mostrar descartados por nota y puesto en la muestra (T15.1, T15.17, T15.18).
 
 - T12 (26-nov 19:15): por el Worker top3-live (claude-ops fuera del alcance de la tarea programada): enlace a continentes en la portada (T12.6), /sitemap HTML paginado (T12.34), cluster de /vs (T12.35), 404 con regiones (T12.44), /glossary con enlaces a método y filtros (T12.47). T12.40 espera a un informe GSC con datos por página.
 

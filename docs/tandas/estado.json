@@ -255,15 +255,30 @@
   },
   {
    "n": 15,
-   "estado": "en_curso",
-   "nota": "23 puntos adelantados en T14 (26-nov 21:15): 15.3, 15.5, 15.6, 15.8, 15.11, 15.12, 15.13, 15.19, 15.21, 15.22, 15.24, 15.30, 15.35, 15.38, 15.41, 15.43, 15.44, 15.46, 15.47, 15.49, 15.50 [x] (algunos ya estaban), 15.2 [~].",
-   "antes": "pendiente",
+   "estado": "hecha",
+   "nota": "23 puntos adelantados en T14 (26-nov 21:15): 15.3, 15.5, 15.6, 15.8, 15.11, 15.12, 15.13, 15.19, 15.21, 15.22, 15.24, 15.30, 15.35, 15.38, 15.41, 15.43, 15.44, 15.46, 15.47, 15.49, 15.50 [x] (algunos ya estaban), 15.2 [~]. | Programada 26-nov 22:15: los 28 [ ] y 1 [~] que quedaban: 22 [x] (2 ya estaban), 4 [~] (ejemplo de Roma sin descartados, regla de filtros en el Worker, /status sin px/*), 3 [-] (fecha de fundación, descartados y puesto en la muestra: KV nc/c/*). Adelantados 17 de T16 (14 [x], 3 [~]). Sin Worker ni coord/c.sh (claude-ops no clonable, add_repo no disponible).",
    "inicio": "2026-11-26T22:15:00Z",
-   "sesion": "programada 26-nov 22:15"
+   "sesion": "programada 26-nov 22:15",
+   "fin": "2026-11-26T23:05:00Z",
+   "hechos": 43,
+   "parciales": 4,
+   "descartados": 3,
+   "retomas": 0,
+   "commits": {
+    "pub/_lovable": [
+     "8eb5c65",
+     "d173d9b"
+    ],
+    "top-3-hotels": [
+     "dd2777c",
+     "1954cda"
+    ]
+   }
   },
   {
    "n": 16,
-   "estado": "pendiente"
+   "estado": "pendiente",
+   "nota": "17 puntos adelantados en T15 (26-nov 22:15): 16.2, 16.18, 16.19, 16.20, 16.27, 16.31, 16.32, 16.34, 16.43, 16.46, 16.47, 16.48, 16.49, 16.50 [x]; 16.41, 16.42, 16.45 [~]."
   },
   {
    "n": 17,
