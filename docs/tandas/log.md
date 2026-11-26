@@ -72,3 +72,4 @@
 - Comprobado: build, 33.930 URL locales 200/indexables/canonical/0 títulos duplicados (2 rastreos), lint de guías 0 avisos, 0 scroll horizontal y 0 errores de consola en ficha, país y ciudad (móvil y escritorio, docs/tandas/t8-capturas/).
 - Commits: top-3-hotels d84992d y cierre; pub/_lovable da41405 y b1bd190 (rollback: revert de ambos). En vivo: /hotel/le-grand-mazarin-paris, /es/hotel/superbude-hamburg-st-pauli-hamburg, /es/country/spain, /fr/country/france, /paris, /es/madrid, /llms-full.txt; realhunt, jurimatch y kolaboro 200.
 - Sin Worker ni coord/c.sh (claude-ops no clonable, add_repo no disponible). Disco: otra vez un clon completo de webs-estaticas (28 GB, disco al 96 %) sustituido por el disperso we-pub. Praga: no se encontró fecha oficial 2026 del mercado.
+- IndexNow: 21.441 URL (ciudades, países, fichas y eventos en 7 idiomas), 3 lotes con 200. Fechas de mercados en vivo tras ~5 min (/lists/christmas-markets-vienna, /de/nuremberg).
