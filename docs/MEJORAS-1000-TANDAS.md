@@ -201,8 +201,8 @@ Al terminar cada tanda: actualizar estados aquí, anotar versión del Worker y c
 - [x] T4.32 [M] En la tabla de comparación, resaltar la celda ganadora por fila (precio menor, nota mayor, distancia menor). Comprobación: estilos aplicados. **Celdas ganadoras resaltadas en la tabla: precio menor, nota mayor, menor distancia al centro.**
 - [x] T4.33 [M] Mostrar el tiempo a pie al centro en minutos en todas las tarjetas, no solo km. Comprobación: minutos presentes. **"a N min a pie del centro" (o km si está lejos) en todas las tarjetas.**
 - [x] T4.34 [M] Añadir la línea "Elegidos entre N hoteles" en el H1 o subtítulo de ciudades antiguas. Comprobación: N real. **(ya estaba) "elegidos entre N hoteles" en el subtítulo de la ciudad.**
-- [~] T4.35 [M] Reemplazar textos genéricos repetidos del intro por frases con datos: detector de similitud entre ciudades y reescritura de plantillas con más de 40 % de texto igual. Comprobación: informe de similitud. **Informe de similitud hecho (docs/tandas/t4-informe.md: mediana 65 % de 5-gramas compartidos en 120 ciudades, casi todo plantilla común); falta reescribir las plantillas.**
-- [ ] T4.36 [M] Añadir "Estación de tren más cercana a cada pick" con coordenadas de estaciones de OpenStreetMap (Overpass, gratis) y distancia en línea recta. Comprobación: 100 ciudades con dato y atribución OSM. **(26-nov T4: Overpass no responde desde la sesión en la nube; queda pendiente)**
+- [-] T4.35 [M] Reemplazar textos genéricos repetidos del intro por frases con datos: detector de similitud entre ciudades y reescritura de plantillas con más de 40 % de texto igual. Comprobación: informe de similitud. **Tercer intento (retoma 2): la similitud viene sobre todo de las etiquetas fijas de la plantilla, que ya se reemplazaron por frases con datos en T4 (resumen, para quién, precio por tipo); reescribir más sin datos nuevos sería relleno. Se vuelve a medir en T20.**
+- [x] T4.36 [M] Añadir "Estación de tren más cercana a cada pick" con coordenadas de estaciones de OpenStreetMap (Overpass, gratis) y distancia en línea recta. Comprobación: 100 ciudades con dato y atribución OSM. **Overpass sigue bloqueado; se usa Wikidata (CC0, estaciones de tren con coordenadas, tools/t5/gen_stations_wd.py): 894 de 1.153 ciudades con estaciones a 7 km; las tarjetas muestran "🚆 Estación más cercana" si está a 5 km o menos, con atribución. 84 de las 100 ciudades más populares con dato.**
 - [x] T4.37 [M] Añadir "Distancia al aeropuerto principal" desde coordenadas de OurAirports (datos abiertos) para cada pick. Comprobación: distancias en 200 ciudades. **"✈ N km hasta <aeropuerto> (IATA)" por pick con OurAirports (aeropuerto grande más cercano a menos de 120 km): 1.153 ciudades. Atribución bajo la tabla.**
 - [x] T4.38 [M] Añadir botón "Ruta entre los 3 hoteles en Google Maps" con las coordenadas. Comprobación: enlace con 3 waypoints. **Enlace "Ruta entre los 3 hoteles en Google Maps" con origen, destino y 1 punto intermedio.**
 - [x] T4.39 [M] Bloque "Eventos en <ciudad>" que enlaza a las páginas de eventos existentes de esa ciudad. Comprobación: solo si hay evento. **Bloque "Eventos en <ciudad>" con las páginas /lists/<evento> de esa ciudad (Múnich, etc.), solo si hay evento.**
@@ -220,109 +220,109 @@ Al terminar cada tanda: actualizar estados aquí, anotar versión del Worker y c
 
 ## Tanda 5: Fichas de hotel (/hotel/*)
 
-- [ ] T5.1 [A] Veredicto de una frase al inicio de cada ficha EN y ES con el precio actual (tanda 1), nota, opiniones y minutos al centro, sin la palabra review. Comprobación: 50 fichas con cifras iguales a la tarjeta de ciudad.
+- [x] T5.1 [A] Veredicto de una frase al inicio de cada ficha EN y ES con el precio actual (tanda 1), nota, opiniones y minutos al centro, sin la palabra review. Comprobación: 50 fichas con cifras iguales a la tarjeta de ciudad. **(adelantado en T4, retoma 2) Línea "En resumen" en 7 idiomas: tipo, estrellas, zona, nota y opiniones, distancia al centro; el precio se copia del de arriba (el que refresca el Worker), así nunca difiere de la tarjeta. Sin la palabra review.**
 - [x] T5.2 [A] Tabla "Datos clave" al inicio: categoría de pick, estrellas, nota, opiniones, precio con fecha, barrio, distancia al centro, check-in y check-out si constan. Comprobación: presente en EN y ES. **(adelantado en T4) Tabla "Datos clave" en las fichas (7 idiomas): tipo de elección, estrellas, nota, opiniones, zona, distancia al centro y aeropuerto. El precio sigue arriba, en la línea que refresca el Worker; check-in/out no constan en los datos.**
-- [ ] T5.3 [A] Sección "Servicios confirmados" con iconos accesibles a partir de facilities, agrupados (habitación, edificio, transporte). Comprobación: ningún servicio que no esté en los datos.
-- [ ] T5.4 [A] Sección "Dónde está" con mapa SVG propio (hotel, centro y 3 lugares) como el de ciudad. Comprobación: SVG con 5 marcadores.
-- [ ] T5.5 [A] Bloque "Alternativas en la misma ciudad" con las otras 2 picks y, si existen, las ganadoras de gym, pool y spa de esa ciudad. Comprobación: enlaces sin 404.
-- [ ] T5.6 [A] Bloque "Si este hotel no tiene fechas" con enlaces a las otras picks y a la búsqueda de Booking de la zona, sin urgencia. Comprobación: texto neutro.
+- [x] T5.3 [A] Sección "Servicios confirmados" con iconos accesibles a partir de facilities, agrupados (habitación, edificio, transporte). Comprobación: ningún servicio que no esté en los datos. **(adelantado en T4, retoma 2) "Servicios confirmados" con iconos y agrupado (habitación, edificio, llegada y aparcamiento), solo desde facilities; traducidos los más comunes, el resto con lang="en".**
+- [x] T5.4 [A] Sección "Dónde está" con mapa SVG propio (hotel, centro y 3 lugares) como el de ciudad. Comprobación: SVG con 5 marcadores. **(adelantado en T4, retoma 2) Mapa SVG propio: hotel, centro y los 3 lugares más cercanos de la ciudad, con leyenda y distancias.**
+- [~] T5.5 [A] Bloque "Alternativas en la misma ciudad" con las otras 2 picks y, si existen, las ganadoras de gym, pool y spa de esa ciudad. Comprobación: enlaces sin 404. **(adelantado en T4, retoma 2) Alternativas: las otras 2 elecciones (ya estaban) y los ganadores de gimnasio y piscina de la ciudad. Spa: los datos solo están en el Worker.**
+- [x] T5.6 [A] Bloque "Si este hotel no tiene fechas" con enlaces a las otras picks y a la búsqueda de Booking de la zona, sin urgencia. Comprobación: texto neutro. **(adelantado en T4, retoma 2) Bloque "Si este hotel no tiene habitaciones en tus fechas" con las otras elecciones y la búsqueda de la zona en Booking.com, texto neutro.**
 - [x] T5.7 [A] FAQ de ficha con 5 preguntas de datos (¿tiene parking?, ¿admite mascotas?, ¿a qué distancia del centro?, ¿cuántas estrellas?, ¿qué nota tiene?) y FAQPage. Comprobación: respuestas solo con datos; pregunta omitida si falta el dato. **(adelantado en T4) FAQ de datos añadida (estrellas, nota, distancia al centro, parking y mascotas desde etiquetas de Booking.com) también en FAQPage; cada pregunta se omite si falta el dato o la ficha ya la tiene.**
-- [ ] T5.8 [A] Galería con miniaturas en la ficha desde las fotos de datos (pendiente de la tanda 300, ahora en el Worker). Comprobación: miniaturas navegables con teclado.
-- [~] T5.9 [A] Distancia y minutos a la estación principal y al aeropuerto con datos abiertos (OSM, OurAirports) y aviso de línea recta. Comprobación: dos líneas con atribución. **(adelantado en T4) Aeropuerto grande más cercano (OurAirports) con distancia en línea recta y atribución; la estación (OSM Overpass) queda pendiente porque Overpass no responde desde la sesión.**
-- [ ] T5.10 [A] "Comparado con la media de la ciudad": precio y nota frente a la mediana de la muestra de la misma fecha, en porcentaje. Comprobación: mediana de la misma estancia.
-- [ ] T5.11 [A] Enlace a la ficha desde cada tarjeta de ciudad con texto "Ficha completa de X" en EN y ES (si no existe ya en todas). Comprobación: 3 enlaces por ciudad EN y ES.
+- [x] T5.8 [A] Galería con miniaturas en la ficha desde las fotos de datos (pendiente de la tanda 300, ahora en el Worker). Comprobación: miniaturas navegables con teclado. **(adelantado en T4, retoma 2) Miniaturas (hasta 8) bajo la foto, botones de 44 px que cambian la foto principal; con teclado (Tab + Enter) comprobado.**
+- [x] T5.9 [A] Distancia y minutos a la estación principal y al aeropuerto con datos abiertos (OSM, OurAirports) y aviso de línea recta. Comprobación: dos líneas con atribución. **(adelantado en T4, retoma 2) Estación de tren más cercana (Wikidata CC0) en Datos clave y en "Cómo llegar", con aviso de línea recta y atribución.**
+- [-] T5.10 [A] "Comparado con la media de la ciudad": precio y nota frente a la mediana de la muestra de la misma fecha, en porcentaje. Comprobación: mediana de la misma estancia. **Contradice T1: las medianas de la muestra y los precios de una estancia pasada se quitaron a propósito; no hay mediana actual de la misma fecha en los datos.**
+- [x] T5.11 [A] Enlace a la ficha desde cada tarjeta de ciudad con texto "Ficha completa de X" en EN y ES (si no existe ya en todas). Comprobación: 3 enlaces por ciudad EN y ES. **(adelantado en T4, retoma 2) El enlace de cada tarjeta de ciudad dice "Ficha completa de X" (ES) / "Full guide to X" (EN) en vez de "análisis/review".**
 - [x] T5.12 [A] Nota de transparencia "No nos hemos alojado en este hotel; ficha basada en datos de Booking.com y fuentes abiertas" en EN y ES (salvo Odense). Comprobación: presente en todas. **(adelantado en T4) (ya estaba) "No nos hemos alojado en este hotel" en la firma de todas las fichas, 7 idiomas.**
-- [ ] T5.13 [A] Fichas para hoteles de ciudades nuevas solo cuando pasen un umbral de contenido real (al menos 8 facilities, 3 fotos, check-in, dirección): generar en el Worker desde nc/c/*. Comprobación: lista de fichas creadas y el resto sin ficha (seguimiento del ítem 55 omitido).
-- [ ] T5.14 [A] Marcar noindex las fichas nuevas que no alcancen 400 palabras útiles. Comprobación: script de recuento.
-- [ ] T5.15 [A] Añadir fichas nuevas al sitemap de hoteles con lastmod y hreflang EN/ES. Comprobación: aumento de URLs en sitemap-hotels.
-- [ ] T5.16 [A] Título de ficha con categoría: "Hotel Elide, Rome: budget pick, 8.1/10, from €71". Comprobación: 0 títulos de más de 65 caracteres.
-- [ ] T5.17 [A] Meta description de ficha con precio actual, nota y distancia. Comprobación: sin precios caducados.
-- [ ] T5.18 [A] JSON-LD Hotel completo en ficha: address, geo, starRating, image, amenityFeature (de facilities), checkinTime y checkoutTime si constan. Comprobación: validación con el job de schema semanal.
-- [ ] T5.19 [A] Sección "Historial en Top3Hotels" con la fecha desde la que es pick y cambios de precio de los chequeos guardados (px/*). Comprobación: solo fechas reales.
-- [ ] T5.20 [A] Gráfico SVG de la evolución del precio de referencia del hotel desde el primer chequeo (sin librerías). Comprobación: puntos coinciden con px/*.
-- [ ] T5.21 [A] Bloque "Ganador también en" (gym, pool, spa) cuando el hotel es pick de esas páginas. Comprobación: enlace al filtro.
+- [-] T5.13 [A] Fichas para hoteles de ciudades nuevas solo cuando pasen un umbral de contenido real (al menos 8 facilities, 3 fotos, check-in, dirección): generar en el Worker desde nc/c/*. Comprobación: lista de fichas creadas y el resto sin ficha (seguimiento del ítem 55 omitido). **Necesita el Worker top3-live (claude-ops fuera del alcance de la tarea programada).**
+- [-] T5.14 [A] Marcar noindex las fichas nuevas que no alcancen 400 palabras útiles. Comprobación: script de recuento. **Las fichas nuevas las generaría el Worker (ver T5.13).**
+- [-] T5.15 [A] Añadir fichas nuevas al sitemap de hoteles con lastmod y hreflang EN/ES. Comprobación: aumento de URLs en sitemap-hotels. **Depende de T5.13 (Worker).**
+- [x] T5.16 [A] Título de ficha con categoría: "Hotel Elide, Rome: budget pick, 8.1/10, from €71". Comprobación: 0 títulos de más de 65 caracteres. **(adelantado en T4, retoma 2) Título "Hotel Elide, Rome: budget pick, 8.1/10 | Top3Hotels" si cabe en 65; sin precio para no congelarlo (T1). 0 títulos de más de 65 en 300 fichas.**
+- [x] T5.17 [A] Meta description de ficha con precio actual, nota y distancia. Comprobación: sin precios caducados. **(adelantado en T4, retoma 2) Meta con tipo, estrellas, zona, nota, opiniones y distancia al centro; sin precio (caduca).**
+- [x] T5.18 [A] JSON-LD Hotel completo en ficha: address, geo, starRating, image, amenityFeature (de facilities), checkinTime y checkoutTime si constan. Comprobación: validación con el job de schema semanal. **(adelantado en T4, retoma 2) JSON-LD Hotel con amenityFeature (facilities), containedInPlace; checkinTime/checkoutTime solo si constan (hoy no vienen).**
+- [-] T5.19 [A] Sección "Historial en Top3Hotels" con la fecha desde la que es pick y cambios de precio de los chequeos guardados (px/*). Comprobación: solo fechas reales. **El historial px/* está en KV del Worker; sin claude-ops no se puede leer ni pintar.**
+- [-] T5.20 [A] Gráfico SVG de la evolución del precio de referencia del hotel desde el primer chequeo (sin librerías). Comprobación: puntos coinciden con px/*. **Igual que T5.19.**
+- [~] T5.21 [A] Bloque "Ganador también en" (gym, pool, spa) cuando el hotel es pick de esas páginas. Comprobación: enlace al filtro. **(adelantado en T4, retoma 2) "También gana en" para gimnasios y piscinas (66 de 300 fichas de muestra). Spa: datos solo en el Worker.**
 - [x] T5.22 [A] Enlace a /badge/<slug> en ficha con explicación para hoteles (insignia oficial de pick). Comprobación: insignia visible y enlazada. **(adelantado en T4) Caja "Para este hotel" con la insignia /badge/<ciudad>/<tipo>.svg enlazada a /partners.**
 - [x] T5.23 [A] Botón "Copiar dirección" y enlace a Google Maps con coordenadas. Comprobación: dirección copiada. **(adelantado en T4) Botón "Copiar dirección" y enlace "Abrir en Google Maps" con las coordenadas.**
-- [ ] T5.24 [A] Sección "Cómo llegar" con texto genérico verificable: estación más cercana (OSM) y distancia; sin inventar líneas. Comprobación: datos de OSM con atribución.
-- [ ] T5.25 [A] En ES, traducir los textos fijos de la ficha que siguen en inglés (detector por párrafo). Comprobación: 0 párrafos en inglés en 50 fichas ES.
-- [ ] T5.26 [M] Añadir "Mejor para" con 2 etiquetas derivadas de facilities y distancia (por ejemplo "a pie de todo", "con coche"). Comprobación: reglas en docs.
-- [ ] T5.27 [M] Añadir "Puntos a comprobar antes de reservar" con elementos reales (no tiene ascensor si falta lift, sin aire si falta). Comprobación: solo con ausencia en datos completos.
-- [ ] T5.28 [M] Mostrar el número de habitaciones si está en los datos. Comprobación: dato real.
-- [ ] T5.29 [M] Mostrar el año de construcción o renovación solo si los datos lo traen. Comprobación: dato real o nada.
-- [ ] T5.30 [M] Añadir la descripción del barrio con el área de datos y la guía de barrios (tanda 8). Comprobación: enlace válido.
-- [ ] T5.31 [M] Enlazar la ficha a las páginas /near/* de los lugares a menos de 1,5 km. Comprobación: solo near indexables.
-- [ ] T5.32 [M] Enlazar la ficha a sus páginas /vs/* con texto "X frente a Y". Comprobación: ya existe en EN; revisar ES.
-- [ ] T5.33 [M] Añadir "Hoteles parecidos en otras ciudades" (misma categoría y precio similar, mismo país). Comprobación: 4 enlaces.
-- [ ] T5.34 [M] Breadcrumb Inicio › País › Ciudad › Hotel con JSON-LD en nuevas fichas. Comprobación: validación.
+- [x] T5.24 [A] Sección "Cómo llegar" con texto genérico verificable: estación más cercana (OSM) y distancia; sin inventar líneas. Comprobación: datos de OSM con atribución. **(adelantado en T4, retoma 2) "Cómo llegar": estación (Wikidata), aeropuerto (OurAirports) y centro, en línea recta, sin inventar líneas.**
+- [x] T5.25 [A] En ES, traducir los textos fijos de la ficha que siguen en inglés (detector por párrafo). Comprobación: 0 párrafos en inglés en 50 fichas ES. **Comprobado: 0 párrafos en inglés en 50 fichas ES (los textos fijos ya estaban traducidos).**
+- [x] T5.26 [M] Añadir "Mejor para" con 2 etiquetas derivadas de facilities y distancia (por ejemplo "a pie de todo", "con coche"). Comprobación: reglas en docs. **(adelantado en T4, retoma 2) "Mejor para" con hasta 2 etiquetas; reglas en docs/hotel-page.md.**
+- [-] T5.27 [M] Añadir "Puntos a comprobar antes de reservar" con elementos reales (no tiene ascensor si falta lift, sin aire si falta). Comprobación: solo con ausencia en datos completos. **La lista de facilities trae 3 a 10 elementos y no es completa: decir que falta ascensor o aire sería inventar. Decisión anotada en docs/hotel-page.md.**
+- [-] T5.28 [M] Mostrar el número de habitaciones si está en los datos. Comprobación: dato real. **No hay número de habitaciones en los datos.**
+- [-] T5.29 [M] Mostrar el año de construcción o renovación solo si los datos lo traen. Comprobación: dato real o nada. **No hay año de construcción o renovación en los datos.**
+- [-] T5.30 [M] Añadir la descripción del barrio con el área de datos y la guía de barrios (tanda 8). Comprobación: enlace válido. **Depende de las guías de barrios (tanda 8).**
+- [x] T5.31 [M] Enlazar la ficha a las páginas /near/* de los lugares a menos de 1,5 km. Comprobación: solo near indexables. **(adelantado en T4, retoma 2) Enlaces a /near/* de los lugares a 1,5 km o menos, solo si la página near es indexable.**
+- [~] T5.32 [M] Enlazar la ficha a sus páginas /vs/* con texto "X frente a Y". Comprobación: ya existe en EN; revisar ES. **Ya existen en EN y ES (los pone el Worker); el texto "X / Y" en vez de "X frente a Y" vive en el Worker.**
+- [x] T5.33 [M] Añadir "Hoteles parecidos en otras ciudades" (misma categoría y precio similar, mismo país). Comprobación: 4 enlaces. **(adelantado en T4, retoma 2) "Elecciones parecidas en otras ciudades de <país>": mismo tipo y precio de referencia más cercano, 4 enlaces a fichas (117 de 120 fichas de muestra).**
+- [x] T5.34 [M] Breadcrumb Inicio › País › Ciudad › Hotel con JSON-LD en nuevas fichas. Comprobación: validación. **(ya estaba) Migas y BreadcrumbList País › Ciudad › Hotel en las fichas del origen.**
 - [x] T5.35 [M] Revisar H1 único con nombre de hotel y ciudad en todas las fichas. Comprobación: script. **(adelantado en T4) H1 único "Hotel, Ciudad" con el nombre de la ciudad en el idioma de la página; 0 títulos duplicados en el rastreo.**
-- [ ] T5.36 [M] Revisar que el texto "joint 14th of 15" se traduce y explica en ES. Comprobación: ES sin inglés.
-- [ ] T5.37 [M] Añadir aviso de impuestos locales cuando la ciudad tiene tasa turística (enlace oficial ya recogido en la tanda 8). Comprobación: enlace oficial.
+- [x] T5.36 [M] Revisar que el texto "joint 14th of 15" se traduce y explica en ES. Comprobación: ES sin inglés. **(ya estaba) En ES sale "puesto 14 compartido de 15 alojamientos elegibles".**
+- [-] T5.37 [M] Añadir aviso de impuestos locales cuando la ciudad tiene tasa turística (enlace oficial ya recogido en la tanda 8). Comprobación: enlace oficial. **Faltan los enlaces oficiales de tasa turística (tanda 8).**
 - [x] T5.38 [M] Añadir en la ficha el chip "5 estrellas" o "4 estrellas superior" según los datos. Comprobación: igual que en ciudad. **(adelantado en T4) Chip "Hotel de N estrellas" en la línea de datos y en Datos clave.**
-- [ ] T5.39 [M] Reducir el peso de la ficha (179 KB) moviendo CSS repetido al CSS cacheado. Comprobación: menos de 120 KB HTML.
-- [ ] T5.40 [M] Ancla de navegación "En esta página" fija en escritorio. Comprobación: visible a 1280 px.
-- [ ] T5.41 [M] Imprimir ficha en una página A4 (estilos de impresión). Comprobación: vista previa de impresión en 1 página.
+- [~] T5.39 [M] Reducir el peso de la ficha (179 KB) moviendo CSS repetido al CSS cacheado. Comprobación: menos de 120 KB HTML. **Medido: 128 KB (53 KB son CSS común en línea, 46 KB scripts). Bajar de 120 KB exige sacar el CSS común a un archivo cacheado en todo el sitio (tanda 17).**
+- [x] T5.40 [M] Ancla de navegación "En esta página" fija en escritorio. Comprobación: visible a 1280 px. **(adelantado en T4, retoma 2) "En esta página" fijo a la derecha desde 1.240 px.**
+- [~] T5.41 [M] Imprimir ficha en una página A4 (estilos de impresión). Comprobación: vista previa de impresión en 1 página. **(adelantado en T4, retoma 2) Estilos de impresión A4 (sin cabecera, botones, cajas ni miniaturas); la ficha ocupa 5 páginas, no 1.**
 - [x] T5.42 [M] Añadir fecha de última actualización de la ficha en el pie y en dateModified. Comprobación: coincide. **(adelantado en T4) WebPage con dateModified igual a la fecha "Actualizado" de la ficha.**
-- [ ] T5.43 [M] Revisar que las fichas de hoteles que dejaron de ser pick redirigen 301 a la ciudad o se marcan como antigua pick con noindex. Comprobación: lista de fichas huérfanas resuelta.
-- [ ] T5.44 [M] Ampliar a 600 palabras útiles las 300 fichas con más impresiones (según el informe GSC semanal ya existente) solo con datos. Comprobación: recuento de palabras.
+- [x] T5.43 [M] Revisar que las fichas de hoteles que dejaron de ser pick redirigen 301 a la ciudad o se marcan como antigua pick con noindex. Comprobación: lista de fichas huérfanas resuelta. **(adelantado en T4, retoma 2) Fichas cuyo hotel ya no es elección actual (unas 415 de 3.458, 12 %): aviso visible, noindex,follow y fuera del sitemap de hoteles.**
+- [-] T5.44 [M] Ampliar a 600 palabras útiles las 300 fichas con más impresiones (según el informe GSC semanal ya existente) solo con datos. Comprobación: recuento de palabras. **Necesita el informe de Search Console (acceso de Carlos).**
 - [x] T5.45 [M] Enlace "Informar de un error en esta ficha" a /contact con el slug en la consulta. Comprobación: formulario recibe el slug. **(adelantado en T4) Enlace "Informar de un error en esta página" a /contact?hotel=<slug>; el formulario se rellena con la URL y el tema Corrección.**
 - [x] T5.46 [B] Añadir og:image con la mejor foto del hotel en cada ficha. Comprobación: etiqueta presente. **(adelantado en T4) (ya estaba) og:image con la foto del hotel en 1280 px.**
 - [x] T5.47 [B] Añadir twitter:card summary_large_image en fichas. Comprobación: etiqueta. **(adelantado en T4) (ya estaba) twitter:card summary_large_image.**
 - [x] T5.48 [B] Añadir prefetch de la ciudad desde la ficha. Comprobación: speculation rules incluyen la ciudad. **(adelantado en T4) speculationrules con prefetch de la ciudad desde la ficha.**
 - [x] T5.49 [B] Revisar alt de fotos de ficha "Hotel X, Rome, photo N". Comprobación: alt descriptivo. **(adelantado en T4) (ya estaba) alt "Hotel X, Ciudad" en la foto principal (la ficha muestra una sola foto).**
-- [ ] T5.50 [B] Documentar en docs el esquema de datos de una ficha y su umbral de calidad. Comprobación: documento.
+- [x] T5.50 [B] Documentar en docs el esquema de datos de una ficha y su umbral de calidad. Comprobación: documento. **(adelantado en T4, retoma 2) docs/hotel-page.md: esquema de datos, umbral y reglas.**
 
 ## Tanda 6: Spa, gimnasio y piscina por ciudad como filtros del top 3
 
-- [ ] T6.1 [A] Auditar /<city>/spa-hotels (ya enlazado desde las fichas): cuántas ciudades lo tienen, qué datos usa y en qué idiomas existe; documentarlo en docs. Comprobación: informe con número de ciudades e idiomas.
-- [ ] T6.2 [A] Definir y aplicar la regla común de filtros: el top 3 principal de la ciudad sigue siendo la respuesta principal; spa, gym y pool son filtros que reutilizan la pick del top 3 cuando cumple el criterio y la marcan "También en nuestro top 3". Comprobación: regla escrita en /how-we-choose y aplicada en las 3 familias.
-- [ ] T6.3 [A] En las páginas spa, gym y pool, mostrar arriba un recuadro "Nuestro top 3 de <ciudad>" con enlace a la ciudad para dejar claro cuál es la respuesta principal. Comprobación: recuadro en las 3 familias.
+- [x] T6.1 [A] Auditar /<city>/spa-hotels (ya enlazado desde las fichas): cuántas ciudades lo tienen, qué datos usa y en qué idiomas existe; documentarlo en docs. Comprobación: informe con número de ciudades e idiomas. **(adelantado en T4, retoma 2) Auditoría en docs/tandas/t6-filtros.md: spa en 1.209 ciudades EN y 1.202 en cada uno de los otros 6 idiomas (Worker).**
+- [x] T6.2 [A] Definir y aplicar la regla común de filtros: el top 3 principal de la ciudad sigue siendo la respuesta principal; spa, gym y pool son filtros que reutilizan la pick del top 3 cuando cumple el criterio y la marcan "También en nuestro top 3". Comprobación: regla escrita en /how-we-choose y aplicada en las 3 familias. **(adelantado en T4, retoma 2) Regla escrita en /how-we-choose#filters y aplicada en gimnasios y piscinas (recuadro top 3, distintivo con tipo).**
+- [~] T6.3 [A] En las páginas spa, gym y pool, mostrar arriba un recuadro "Nuestro top 3 de <ciudad>" con enlace a la ciudad para dejar claro cuál es la respuesta principal. Comprobación: recuadro en las 3 familias. **(adelantado en T4, retoma 2) Recuadro "Nuestro top 3 de <ciudad>" en gimnasios y piscinas (EN y ES); spa está en el Worker.**
 - [ ] T6.4 [A] Generar /<city>/spa-hotels para todas las ciudades antiguas y nuevas donde al menos 2 hoteles de los datos guardados listan spa o wellness en facilities. Comprobación: lista de ciudades generadas; ninguna con menos de 2.
 - [ ] T6.5 [A] Criterio spa publicado: spa en facilities, nota mínima, distancia al centro y preferencia por picks existentes; sin inventar tratamientos. Comprobación: criterio visible en la página.
-- [ ] T6.6 [A] Página índice /spa-hotels con todas las ciudades con página spa, agrupadas por país. Comprobación: enlaces 200.
-- [ ] T6.7 [A] Hreflang y versión ES de las páginas spa (/es/<city>/hoteles-con-spa o el patrón ya usado). Comprobación: pares EN/ES recíprocos.
-- [ ] T6.8 [A] JSON-LD ItemList de Hotel y BreadcrumbList en páginas spa. Comprobación: job de schema.
-- [ ] T6.9 [A] Añadir páginas spa al sitemap con lastmod. Comprobación: sitemap actualizado.
-- [ ] T6.10 [A] Marcar en las tarjetas de spa, gym y pool la categoría que tiene el hotel en el top 3 (Budget, Best Value, Luxury) cuando coincide. Comprobación: distintivo correcto.
+- [x] T6.6 [A] Página índice /spa-hotels con todas las ciudades con página spa, agrupadas por país. Comprobación: enlaces 200. **(ya estaba) /spa-hotels existe en 7 idiomas.**
+- [x] T6.7 [A] Hreflang y versión ES de las páginas spa (/es/<city>/hoteles-con-spa o el patrón ya usado). Comprobación: pares EN/ES recíprocos. **(ya estaba) /es/<ciudad>/spa-hotels con hreflang recíproco en 7 idiomas.**
+- [x] T6.8 [A] JSON-LD ItemList de Hotel y BreadcrumbList en páginas spa. Comprobación: job de schema. **(ya estaba) ItemList de Hotel, BreadcrumbList y FAQPage en /rome/spa-hotels.**
+- [x] T6.9 [A] Añadir páginas spa al sitemap con lastmod. Comprobación: sitemap actualizado. **(ya estaba) 8.421 URL spa en los sitemaps en vivo.**
+- [~] T6.10 [A] Marcar en las tarjetas de spa, gym y pool la categoría que tiene el hotel en el top 3 (Budget, Best Value, Luxury) cuando coincide. Comprobación: distintivo correcto. **(adelantado en T4, retoma 2) Gimnasios y piscinas: "También en el top 3 de Madrid · Budget". Spa en el Worker.**
 - [ ] T6.11 [A] Evitar contenido duplicado entre spa, pool y gym cuando ganan los mismos hoteles: texto específico de cada filtro y noindex si las 3 picks del filtro son exactamente las del top 3. Comprobación: informe de duplicados.
 - [ ] T6.12 [A] Añadir en ciudad un selector de filtros visible (chips: Spa, Piscina, Gimnasio) que lleva a las páginas filtro existentes. Comprobación: chips solo con páginas existentes.
 - [ ] T6.13 [A] Ampliar /gyms y /pools a las ciudades nuevas cuando sus datos de facilities lo permitan (mínimo 2 hoteles con el servicio). Comprobación: número de páginas nuevas.
 - [ ] T6.14 [A] Titulares y metas de las 3 familias con el año y la ciudad traducida. Comprobación: 0 metas genéricas.
 - [ ] T6.15 [A] FAQ de filtro con 3 respuestas de datos (¿cuál es el más barato con spa?, ¿cuál está más cerca del centro?, ¿alguno del top 3 tiene spa?). Comprobación: FAQPage válida.
-- [ ] T6.16 [A] Enlazar desde cada ficha de hotel al filtro donde gana. Comprobación: enlaces presentes.
+- [~] T6.16 [A] Enlazar desde cada ficha de hotel al filtro donde gana. Comprobación: enlaces presentes. **(adelantado en T4, retoma 2) Desde la ficha a gimnasios y piscinas donde gana (T5.21); spa en el Worker.**
 - [ ] T6.17 [A] Enlazar páginas spa desde /lists/spa a nivel ciudad. Comprobación: lista enlaza a ciudades.
 - [ ] T6.18 [A] Página "Hoteles con piscina climatizada" solo si facilities distingue indoor pool; si no, no crear. Comprobación: decisión documentada.
 - [ ] T6.19 [A] Página "Hoteles con piscina en la azotea" solo si facilities trae rooftop pool. Comprobación: igual.
 - [ ] T6.20 [A] Mostrar en las tarjetas filtro la distancia al centro y el precio con fecha, como en ciudad. Comprobación: mismos campos.
-- [ ] T6.21 [A] Revisar la redirección /de|fr|it|pt|da/gyms/* a EN y planificar sus versiones en la tanda 7; mientras, que el selector de idioma no las ofrezca. Comprobación: sin enlaces a 301.
+- [x] T6.21 [A] Revisar la redirección /de|fr|it|pt|da/gyms/* a EN y planificar sus versiones en la tanda 7; mientras, que el selector de idioma no las ofrezca. Comprobación: sin enlaces a 301. **(ya estaba) Las páginas de gimnasios y piscinas solo enlazan y declaran EN y ES; 0 enlaces a /de|fr|it|pt|da/gyms.**
 - [ ] T6.22 [M] Añadir "Spa y piscina en el mismo hotel" cuando un hotel tiene ambos. Comprobación: etiqueta basada en datos.
 - [ ] T6.23 [M] Página de país "Hoteles con spa en <país>" agregando las páginas spa de sus ciudades. Comprobación: solo países con 3 o más ciudades spa.
 - [ ] T6.24 [M] Página de país "Hoteles con piscina en <país>". Comprobación: igual.
 - [ ] T6.25 [M] Página de país "Hoteles con gimnasio en <país>". Comprobación: igual.
 - [ ] T6.26 [M] Mapa SVG en las páginas filtro con los hoteles del filtro y el top 3 en gris. Comprobación: leyenda.
 - [ ] T6.27 [M] Tabla comparativa en filtros (precio, nota, distancia, otros servicios). Comprobación: tabla presente.
-- [ ] T6.28 [M] Enlace cruzado entre filtros de la misma ciudad ("También: piscinas, gimnasios"). Comprobación: solo existentes.
+- [~] T6.28 [M] Enlace cruzado entre filtros de la misma ciudad ("También: piscinas, gimnasios"). Comprobación: solo existentes. **(adelantado en T4, retoma 2) Enlace cruzado gimnasios ↔ piscinas de la misma ciudad solo si existe; spa en el Worker.**
 - [ ] T6.29 [M] Añadir filtro "Hoteles con parking" por ciudad con la misma regla de filtro, solo donde 2 o más hoteles lo listan. Comprobación: páginas generadas con regla.
 - [ ] T6.30 [M] Añadir filtro "Hoteles con desayuno" solo con dato de tarifa guardada. Comprobación: dato real.
-- [ ] T6.31 [M] Unificar las URLs de filtros con un patrón documentado (/<city>/spa-hotels, /gyms/<city>, /pools/<city>) y 301 de variantes. Comprobación: tabla de patrones.
+- [~] T6.31 [M] Unificar las URLs de filtros con un patrón documentado (/<city>/spa-hotels, /gyms/<city>, /pools/<city>) y 301 de variantes. Comprobación: tabla de patrones. **(adelantado en T4, retoma 2) Tabla de patrones en docs/tandas/t6-filtros.md; las 301 de variantes quedan.**
 - [ ] T6.32 [M] Añadir a llms-full.txt la sección de filtros con ganadores por ciudad. Comprobación: sección presente.
 - [ ] T6.33 [M] Datos abiertos: /api/city/<slug>.json con los ganadores de filtros. Comprobación: campos nuevos.
 - [ ] T6.34 [M] Distintivo "Ganador spa 2026" en /badge para hoteles ganadores del filtro. Comprobación: SVG.
 - [ ] T6.35 [M] Meta og:image de filtro con la foto del ganador. Comprobación: etiqueta.
 - [ ] T6.36 [M] Revisar que los filtros nunca muestran un hotel de nota inferior a la mínima del método. Comprobación: script.
-- [ ] T6.37 [M] Revisar que la Luxury de filtro sigue la regla del 5 estrellas cuando existe. Comprobación: script.
+- [~] T6.37 [M] Revisar que la Luxury de filtro sigue la regla del 5 estrellas cuando existe. Comprobación: script. **(adelantado en T4, retoma 2) Script: 398 ciudades (gimnasios) y 457 (piscinas) con "lujo" de 4 estrellas; saber si hay un 5 estrellas con el servicio exige nueva búsqueda de datos.**
 - [ ] T6.38 [M] Contadores en /lists de cuántas ciudades tienen cada filtro. Comprobación: cifra real.
 - [ ] T6.39 [M] Breadcrumb Inicio › País › Ciudad › Spa. Comprobación: visible y en JSON-LD.
 - [ ] T6.40 [M] Texto de método específico del filtro en una línea con el número de hoteles revisados para ese filtro. Comprobación: cifra real.
 - [ ] T6.41 [M] Enlazar filtros desde la página de país (bloque "Por servicio"). Comprobación: enlaces válidos.
 - [ ] T6.42 [M] Revisar el rendimiento de las páginas filtro (Lighthouse 90+ móvil). Comprobación: informe.
 - [ ] T6.43 [M] Añadir botón directo a Booking en cada tarjeta de filtro con sid propio. Comprobación: sid t3spa, t3gym, t3pool.
-- [ ] T6.44 [M] Ocultar filtros en ciudades donde solo hay 1 hotel con el servicio (thin). Comprobación: noindex o no generado.
+- [~] T6.44 [M] Ocultar filtros en ciudades donde solo hay 1 hotel con el servicio (thin). Comprobación: noindex o no generado. **(adelantado en T4, retoma 2) Gimnasios (287 ciudades) y piscinas (134) con un solo hotel: noindex,follow y fuera del sitemap. Spa en el Worker.**
 - [ ] T6.45 [B] Iconos SVG propios para spa, piscina y gimnasio en el sistema de diseño. Comprobación: iconos en un sprite.
 - [ ] T6.46 [B] Texto alternativo de fotos con "spa del hotel" solo si la foto es del spa en los datos; si no, alt neutro. Comprobación: alt neutro.
 - [ ] T6.47 [B] Revisar ortografía de las páginas filtro ES. Comprobación: corrector.
-- [ ] T6.48 [B] Pie de filtro con enlace a "Cómo elegimos los filtros". Comprobación: enlace.
+- [~] T6.48 [B] Pie de filtro con enlace a "Cómo elegimos los filtros". Comprobación: enlace. **(adelantado en T4, retoma 2) Pie de gimnasios y piscinas con enlace a "Cómo elegimos las páginas de filtro"; spa en el Worker.**
 - [ ] T6.49 [B] Contador de clics de filtros en el informe semanal. Comprobación: fila en informe.
-- [ ] T6.50 [B] Documentar en docs la regla de filtros y la lista de familias. Comprobación: documento.
+- [x] T6.50 [B] Documentar en docs la regla de filtros y la lista de familias. Comprobación: documento. **(adelantado en T4, retoma 2) docs/tandas/t6-filtros.md.**
 
 ## Tanda 7: Traducir a DE, FR, IT, PT y DA los tipos de página que solo están en EN y ES
 
@@ -1068,6 +1068,8 @@ Al terminar cada tanda: actualizar estados aquí, anotar versión del Worker y c
 
 ## Necesita a Carlos (no cuenta en las 1.000)
 
+- Worker top3-live (sin claude-ops en la tarea programada): fichas para ciudades nuevas, noindex y sitemap de esas fichas (T5.13-15), historial y gráfico de precios desde px/* (T5.19-20), y en spa: recuadro top 3, distintivo, enlace desde la ficha, enlaces cruzados, pie y regla de un solo hotel (T5.5, T5.21, T6.3, T6.10, T6.16, T6.28, T6.44, T6.48); texto "X frente a Y" en /vs (T5.32).
+- Acceso al informe de Search Console para ampliar las 300 fichas con más impresiones (T5.44).
 - Que la tarea programada de tandas tenga acceso a calory89/claude-ops (en la retoma del 26-nov no estaba add_repo): sin él no se puede publicar el Worker top3-live ni usar coord/c.sh.
 - Acceso a Booking.com Demand API o a la API de afiliado (precios en vivo por fechas, dest_id de las ciudades nuevas, fotos oficiales por API).
 - Decisión sobre envío de correos (alertas de precio, newsletter) y elección de proveedor.

@@ -16,6 +16,7 @@ import { bkx } from "./bk";
 import { CARD_CLICK } from "./gyms";
 import type { Lang } from "./i18n";
 import { cityName } from "./organic";
+import { gymLink } from "./gyms";
 
 type Tier = "luxury" | "standard" | "budget";
 type GymPick = {
@@ -53,7 +54,9 @@ async function slugs() {
 }
 export const poolPaths = async () => {
   const { pub } = await slugs();
-  return ["/pools", ...Object.keys(I).map((id) => `/pools/${pub(id)}`)];
+  await load().catch(() => undefined);
+  // T6.44: cities with a single pick are noindex and stay out of the sitemap
+  return ["/pools", ...Object.keys(I).filter((id) => !G[id] || Object.values(G[id]!.tiers ?? {}).filter(Boolean).length >= 2).map((id) => `/pools/${pub(id)}`)];
 };
 
 const TX = {
@@ -109,7 +112,7 @@ const TX = {
   },
 };
 
-const CSS_GYM = `.gym{max-width:1100px;margin:0 auto}.gym .crumbs{font-size:13px;color:var(--muted);margin:8px 0 14px}.gym .crumbs a{color:inherit}
+const CSS_GYM = `.t3box{display:block;margin:10px 0 14px;padding:12px 14px;border:1px solid var(--line,#ddd);border-radius:12px;background:var(--pale,#f4f6fa);font-size:15px;line-height:1.5}.gym{max-width:1100px;margin:0 auto}.gym .crumbs{font-size:13px;color:var(--muted);margin:8px 0 14px}.gym .crumbs a{color:inherit}
 .gym h1{font-size:clamp(30px,5vw,46px);line-height:1.08;margin:0 0 10px}.gym .lead{font-size:18px;line-height:1.5;color:var(--muted);margin:0 0 6px;max-width:760px}.gym .upd{font-size:13px;color:var(--muted);margin:0 0 22px}
 .gcards{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));margin:10px 0 26px}
 .gcard{position:relative;display:flex;flex-direction:column;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--card);box-shadow:var(--shadow)}
@@ -239,21 +242,26 @@ export async function poolCityPage(urlSlug: string, Lx: Lang) {
   const path = `/pools/${slug}`;
   const picks = TIERS.map((t) => [t, city.tiers[t]] as const);
   const prices = await cityPrices(id);
+  let top3Box = "";
   {
     const cd = await cityData(id).catch(() => null);
     const gal = new Map((cd?.hotels ?? []).map((h) => [bkPath(h.booking?.url), (h.gallery ?? []).map((g) => g.src).filter(Boolean) as string[]]));
+    const catOf = new Map((cd?.hotels ?? []).map((h) => [bkPath(h.booking?.url), h.category as string]));
+    top3Box = cd?.hotels?.length ? `<aside class="t3box"><b>${esc(TOP3H[L](cn))}</b> ${cd.hotels.map((h) => `${esc(h.name)} <small>(${esc(CATN[L][h.category] ?? h.category)})</small>`).join(" · ")} <a href="${P(L, `/${slug}`)}">${esc(TOP3L[L])} →</a></aside>` : "";
     for (const [t, pk] of picks)
       // T2.33: flag picks that are also in the city's main top 3
-      if (pk) Object.assign(pk, { _gk: `${id}:${t}`, _cat: gal.get(bkPath(pk.bookingUrl)) ?? [], _top: bkPath(pk.bookingUrl) && gal.has(bkPath(pk.bookingUrl)) ? cn : undefined });
+      if (pk) Object.assign(pk, { _gk: `${id}:${t}`, _cat: gal.get(bkPath(pk.bookingUrl)) ?? [], _top: bkPath(pk.bookingUrl) && gal.has(bkPath(pk.bookingUrl)) ? `${cn} · ${CATN[L][catOf.get(bkPath(pk.bookingUrl)) ?? ""] ?? ""}`.replace(/ · $/, "") : undefined });
   }
   const names = picks.filter(([, p]) => p).map(([t, p]) => `${p!.hotel} (${x.tier[t].toLowerCase()})`);
   const bestReason = L === "es" ? city.bestReason_es : city.bestReason_en;
   const bestPick = city.best ? city.tiers[city.best] : null;
   const body = `<style>${CSS_GYM}</style><div class="gym"><nav class="crumbs"><a href="${P(L, "/")}">Top3Hotels</a> › <a href="${P(L, "/pools")}">${esc(x.crumbs)}</a> › ${esc(city.city)}</nav>
 <h1>${esc(x.h1(cn))}<em>.</em></h1><p class="lead">${esc(x.lead)}</p>${city.checked ? `<p class="upd">${esc(x.checked)}: ${esc(city.checked)}</p>` : ""}
+${top3Box}
 ${bestPick && bestReason ? `<p class="best"><b>${esc(x.best)}:</b> ${esc(bestPick.hotel)}. ${esc(bestReason)}</p>` : ""}
 <div class="gcards">${picks.map(([t, p]) => card(t, p, city, L, cityImg, slug, p ? priceFor(prices, p) : undefined)).join("")}</div>
-<div class="method"><b>${esc(x.how)}.</b> ${esc(x.howBody)}</div>
+<div class="method"><b>${esc(x.how)}.</b> ${esc(x.howBody)} <a href="/how-we-choose#filters">${esc(HOWF[L])} →</a></div>
+${gymLink(id, slug, L, cn)}
 ${ic ? `<p><a href="${P(L, `/${slug}`)}">${esc(x.hotels(city.city))} →</a></p>` : ""}</div>`;
   const items = picks.filter(([, p]) => p).map(([t, p], i) => ({
     "@type": "ListItem",
@@ -279,6 +287,7 @@ ${ic ? `<p><a href="${P(L, `/${slug}`)}">${esc(x.hotels(city.city))} →</a></p>
     body,
     scripts: CARD_CLICK,
     alts: POOL_LANGS,
+    ...(picks.filter(([, p]) => p).length < 2 ? { noindex: true } : {}),
     ...(() => {
       const bp = bestPick as (GymPick & { _gk?: string; _cat?: string[] }) | null;
       const bi = bp ? [...hotelPhotos(bp.bookingUrl, [bp.photo?.url, ...(bp._cat ?? [])]), ] : [];
@@ -321,3 +330,18 @@ ${countries.map((c) => `<h2 style="font-size:20px;margin:22px 0 6px">${esc(c)}</
 /** Small link for the city page. */
 export const poolLink = (id: string, slug: string, L: Lang, esName?: string) =>
   I[id] ? `<p class="note" style="margin:10px 0"><a href="${P(L === "es" ? "es" : "en", `/pools/${slug}`)}" data-t="pool_link" data-city="${esc(slug)}">🏊 ${esc(TX[L === "es" ? "es" : "en"].h1(L === "es" && esName ? esName : I[id]!))} →</a></p>` : "";
+
+/** T5.5 / T5.21: winners of this filter in a city, for the hotel page ("Also a winner in" and alternatives). */
+export async function poolWinners(id: string, slug: string, L: Lang, cn?: string): Promise<{ hotel: string; stars?: number | null; bk: string; tier: string; href: string; name: string }[]> {
+  if (!I[id]) return [];
+  try { await load(); } catch { return []; }
+  const c = G[id];
+  if (!c) return [];
+  const Lx = L === "es" ? "es" : "en";
+  return TIERS.flatMap((t) => { const p = c.tiers?.[t]; return p ? [{ hotel: p.hotel, stars: p.stars, bk: bkPath(p.bookingUrl ?? "") ?? "", tier: TX[Lx].tier[t], href: P(Lx, `/pools/${slug}`), name: TX[Lx].h1(cn || c.city) }] : []; });
+}
+
+const CATN: Record<"en" | "es", Record<string, string>> = { en: { Budget: "Budget", "Best Value": "Best Value", Luxury: "Luxury" }, es: { Budget: "Económico", "Best Value": "Calidad-precio", Luxury: "Lujo" } };
+const TOP3H: Record<"en" | "es", (c: string) => string> = { en: (c) => `Our top 3 in ${c}:`, es: (c) => `Nuestro top 3 de ${c}:` };
+const TOP3L: Record<"en" | "es", string> = { en: "The main answer for the city", es: "La respuesta principal para la ciudad" };
+const HOWF: Record<"en" | "es", string> = { en: "How we choose filter pages", es: "Cómo elegimos las páginas de filtro" };
