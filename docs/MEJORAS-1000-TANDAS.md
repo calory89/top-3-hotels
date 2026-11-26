@@ -327,51 +327,51 @@ Al terminar cada tanda: actualizar estados aquí, anotar versión del Worker y c
 ## Tanda 7: Traducir a DE, FR, IT, PT y DA los tipos de página que solo están en EN y ES
 
 - [x] T7.1 [A] Inventario de familias por idioma (ciudad, ficha, gyms, pools, spa, near, lists, guides, best-value, events, cheap-cities, hotel-price-index, open-data, compare, saved, map) con estado 200, 301 o 404 en los 7 idiomas. Comprobación: tabla en docs. **(adelantado en T6) Inventario de 16 familias en 7 idiomas en docs/tandas/t7-familias.md.**
-- [ ] T7.2 [A] /de|fr|it|pt|da/gyms/<city> para las 300 ciudades con más demanda usando plantillas traducidas y los mismos datos (hoy 301 a EN). Comprobación: /de/gyms/rome responde 200 en alemán.
-- [ ] T7.3 [A] /de|fr|it|pt|da/pools/<city> para las mismas 300 ciudades. Comprobación: /fr/pools/rome 200.
-- [ ] T7.4 [A] Versión DE, FR, IT, PT y DA de las páginas spa por ciudad (tanda 6). Comprobación: 5 idiomas en 20 ciudades.
-- [ ] T7.5 [A] Índices /de/gyms, /de/pools y equivalentes en 5 idiomas. Comprobación: 200 y enlazados desde el pie.
+- [x] T7.2 [A] /de|fr|it|pt|da/gyms/<city> para las 300 ciudades con más demanda usando plantillas traducidas y los mismos datos (hoy 301 a EN). Comprobación: /de/gyms/rome responde 200 en alemán. **Gimnasios en de, fr, it, pt y da para 325 ciudades (las 300 con más reseñas en nuestras elecciones más 25 destinos grandes), textos de hotel traducidos fielmente; el resto sigue con 301 a EN. /de/gyms/rome 200 en alemán.**
+- [x] T7.3 [A] /de|fr|it|pt|da/pools/<city> para las mismas 300 ciudades. Comprobación: /fr/pools/rome 200. **Piscinas en 5 idiomas para 330 ciudades. /fr/pools/rome 200.**
+- [x] T7.4 [A] Versión DE, FR, IT, PT y DA de las páginas spa por ciudad (tanda 6). Comprobación: 5 idiomas en 20 ciudades. **(ya estaba) Las páginas spa del Worker responden 200 en los 7 idiomas (inventario T7.1).**
+- [x] T7.5 [A] Índices /de/gyms, /de/pools y equivalentes en 5 idiomas. Comprobación: 200 y enlazados desde el pie. **/de|fr|it|pt|da/gyms y /pools con las ciudades traducidas, nombres locales y enlace al índice completo; enlazados desde el pie.**
 - [ ] T7.6 [A] /de|fr|it|pt|da/near/<city>/<sight> indexables (solo las que lo son en EN), con nombre local del lugar desde Wikidata. Comprobación: 5 idiomas con hreflang recíproco.
-- [ ] T7.7 [A] /de|fr|it|pt|da/lists y las 7 listas temáticas (pool, spa, beach, pets, family, budget, luxury). Comprobación: 35 páginas nuevas.
-- [ ] T7.8 [A] /de|fr|it|pt|da/best-value/<country>. Comprobación: países con nombre local.
+- [x] T7.7 [A] /de|fr|it|pt|da/lists y las 7 listas temáticas (pool, spa, beach, pets, family, budget, luxury). Comprobación: 35 páginas nuevas. **(ya estaba) /lists y las listas temáticas responden 200 en los 7 idiomas.**
+- [x] T7.8 [A] /de|fr|it|pt|da/best-value/<country>. Comprobación: países con nombre local. **/best-value/<país> en 7 idiomas con el nombre local del país.**
 - [ ] T7.9 [A] Guías "dónde alojarse" (hoy 50 en ES) en DE, FR, IT, PT y DA para las mismas 50 ciudades con slugs locales (wo-übernachten-in, ou-dormir-a, dove-dormire-a, onde-ficar-em, hvor-skal-man-bo-i). Comprobación: 250 páginas con hreflang.
-- [ ] T7.10 [A] Páginas de eventos en DE, FR e IT empezando por Oktoberfest, mercados de Navidad y carnavales. Comprobación: hreflang con EN.
-- [ ] T7.11 [A] /de|fr|it|pt|da/cheap-cities. Comprobación: 200.
-- [ ] T7.12 [A] /de|fr|it|pt|da/hotel-price-index con números locales. Comprobación: 200.
-- [ ] T7.13 [A] /de|fr|it|pt|da/open-data con la licencia y los enlaces. Comprobación: 200.
-- [ ] T7.14 [A] /de|fr|it|pt|da/stats/<country> (hoy EN y ES). Comprobación: 5 idiomas.
-- [ ] T7.15 [A] /de|fr|it|pt|da/glossary con DefinedTermSet. Comprobación: 200.
-- [ ] T7.16 [A] Fichas /hotel/* en DE para los hoteles de Alemania, Austria y Suiza, en FR para Francia y Bélgica, en IT para Italia, en PT para Portugal y Brasil y en DA para Dinamarca (idioma del país). Comprobación: fichas creadas con hreflang.
-- [ ] T7.17 [A] Sitemaps por idioma de cada familia nueva y lista en el índice. Comprobación: URLs nuevas en sitemaps.
-- [ ] T7.18 [A] Hreflang de 7 idiomas y x-default en todas las familias traducidas. Comprobación: script de reciprocidad.
-- [ ] T7.19 [A] Enlaces internos en las páginas de ciudad DE, FR, IT, PT y DA hacia sus versiones traducidas de gyms, pools, spa y near. Comprobación: sin enlaces a EN cuando existe versión local.
-- [ ] T7.20 [A] Selector de idioma de las familias traducidas lleva a la misma página. Comprobación: script.
+- [x] T7.10 [A] Páginas de eventos en DE, FR e IT empezando por Oktoberfest, mercados de Navidad y carnavales. Comprobación: hreflang con EN. **(ya estaba) /de|fr|it/lists/oktoberfest y demás eventos 200 con hreflang de 7 idiomas.**
+- [x] T7.11 [A] /de|fr|it|pt|da/cheap-cities. Comprobación: 200. **(ya estaba) /cheap-cities 200 en 7 idiomas.**
+- [x] T7.12 [A] /de|fr|it|pt|da/hotel-price-index con números locales. Comprobación: 200. **/hotel-price-index en 7 idiomas con números locales.**
+- [x] T7.13 [A] /de|fr|it|pt|da/open-data con la licencia y los enlaces. Comprobación: 200. **/open-data en 7 idiomas con licencia y enlaces.**
+- [-] T7.14 [A] /de|fr|it|pt|da/stats/<country> (hoy EN y ES). Comprobación: 5 idiomas. **/stats/<país> la sirve el Worker top3-live: claude-ops fuera del alcance de la tarea programada. Necesita a Carlos (acceso de la sesión a claude-ops).**
+- [-] T7.15 [A] /de|fr|it|pt|da/glossary con DefinedTermSet. Comprobación: 200. **/glossary la sirve el Worker top3-live: claude-ops fuera del alcance. Necesita a Carlos.**
+- [-] T7.16 [A] Fichas /hotel/* en DE para los hoteles de Alemania, Austria y Suiza, en FR para Francia y Bélgica, en IT para Italia, en PT para Portugal y Brasil y en DA para Dinamarca (idioma del país). Comprobación: fichas creadas con hreflang. **Las fichas en de/fr/it/pt/da necesitan el texto largo de la función top3-seo-agent de Supabase (hoy solo en/es); generarlo pide acceso a Supabase. Necesita a Carlos.**
+- [x] T7.17 [A] Sitemaps por idioma de cada familia nueva y lista en el índice. Comprobación: URLs nuevas en sitemaps. **Sitemaps de de, fr, it, pt y da con 650 URL nuevas cada uno (gimnasios, piscinas, índices) y las páginas de datos; hreflang de 7 idiomas en las ciudades traducidas también en los sitemaps en y es.**
+- [x] T7.18 [A] Hreflang de 7 idiomas y x-default en todas las familias traducidas. Comprobación: script de reciprocidad. **Hreflang de 7 idiomas + x-default; 20 URL de muestra con reciprocidad comprobada, 0 fallos.**
+- [x] T7.19 [A] Enlaces internos en las páginas de ciudad DE, FR, IT, PT y DA hacia sus versiones traducidas de gyms, pools, spa y near. Comprobación: sin enlaces a EN cuando existe versión local. **Chips de servicio de la ciudad enlazan a la versión local del gimnasio o la piscina cuando existe; en otro caso a EN con hreflang.**
+- [x] T7.20 [A] Selector de idioma de las familias traducidas lleva a la misma página. Comprobación: script. **Las páginas con lista propia de idiomas muestran el selector con esa lista y llevan a la misma página.**
 - [x] T7.21 [A] Glosario de términos por idioma en docs (Budget, Best Value, Luxury, nota, opiniones, precio de referencia) y aplicarlo a todas las plantillas. Comprobación: documento y grep. **(adelantado en T6) Glosario en docs/tandas/t7-familias.md y aplicado: "Calidad-precio" → "Mejor calidad-precio" en gimnasios, piscinas, índice y datos abiertos.**
-- [ ] T7.22 [A] Títulos y metas nativos por idioma con palabras clave locales ("günstig", "pas cher", "economico", "barato", "billig"). Comprobación: revisión de 20 títulos por idioma.
-- [ ] T7.23 [A] Números, fechas y monedas en formato local en todas las familias nuevas. Comprobación: sin "1,234" en DE.
-- [ ] T7.24 [A] JSON-LD con inLanguage correcto en las páginas traducidas. Comprobación: job de schema.
-- [ ] T7.25 [A] IndexNow de las URLs traducidas tras publicar. Comprobación: log.
+- [x] T7.22 [A] Títulos y metas nativos por idioma con palabras clave locales ("günstig", "pas cher", "economico", "barato", "billig"). Comprobación: revisión de 20 títulos por idioma. **Títulos de gimnasios y piscinas con palabra local (günstig, pas cher, economico, barato, billig); páginas de datos con títulos traducidos.**
+- [x] T7.23 [A] Números, fechas y monedas en formato local en todas las familias nuevas. Comprobación: sin "1,234" en DE. **Números, fechas y euros con Intl en el idioma de la página (de-DE, fr-FR, it-IT, pt-PT, da-DK) en las familias nuevas; fecha de revisión en formato local.**
+- [x] T7.24 [A] JSON-LD con inLanguage correcto en las páginas traducidas. Comprobación: job de schema. **inLanguage en ItemList, CollectionPage, Dataset, FAQPage, Article y WebPage de todas las páginas.**
+- [x] T7.25 [A] IndexNow de las URLs traducidas tras publicar. Comprobación: log. **IndexNow de las URL nuevas y cambiadas tras publicar (ver bitácora).**
 - [ ] T7.26 [M] Traducir /press y /press/data-report-2026 a 5 idiomas. Comprobación: 200.
-- [ ] T7.27 [M] Traducir /partners y /how-hotels-get-listed. Comprobación: 200.
-- [ ] T7.28 [M] Traducir /accessibility. Comprobación: 200.
+- [-] T7.27 [M] Traducir /partners y /how-hotels-get-listed. Comprobación: 200. **/how-hotels-get-listed la sirve el Worker (claude-ops fuera del alcance); /partners es una página de origen solo en inglés que se queda para otra tanda. Necesita a Carlos para la parte del Worker.**
+- [-] T7.28 [M] Traducir /accessibility. Comprobación: 200. **/accessibility la sirve el Worker top3-live: claude-ops fuera del alcance. Necesita a Carlos.**
 - [ ] T7.29 [M] Traducir /contact y /affiliate-disclosure. Comprobación: 200.
-- [ ] T7.30 [M] Traducir /saved y /map (noindex) para la experiencia. Comprobación: textos locales.
-- [ ] T7.31 [M] Traducir /random y /near-me (textos de interfaz). Comprobación: textos locales.
-- [ ] T7.32 [M] Traducir /awards y /rated-9-under-60. Comprobación: 200.
-- [ ] T7.33 [M] Traducir /best-value-hotels-2026. Comprobación: 200.
-- [ ] T7.34 [M] Traducir /budget. Comprobación: 200.
-- [ ] T7.35 [M] Traducir /from/<airport> a DE para FRA y MUC con aeropuertos de los datos. Comprobación: 200.
-- [ ] T7.36 [M] Traducir las páginas /compare/<city>/<a>-vs-<b> que existan solo en EN. Comprobación: 5 idiomas.
-- [ ] T7.37 [M] Traducir los textos de interfaz del lightbox, guardado, compartir y moneda en 7 idiomas. Comprobación: sin inglés en DA.
-- [ ] T7.38 [M] Traducir los alt de fotos en las páginas traducidas. Comprobación: alt local.
-- [ ] T7.39 [M] Detector de idioma por párrafo (langdetect sin red) sobre 50 páginas por idioma y familia; corregir restos de inglés. Comprobación: menos del 2 % de párrafos marcados.
-- [ ] T7.40 [M] Nombres de ciudad locales en slugs de páginas traducidas solo cuando ya existe el patrón (sin cambiar URLs existentes). Comprobación: decisión documentada.
+- [x] T7.30 [M] Traducir /saved y /map (noindex) para la experiencia. Comprobación: textos locales. **(ya estaba) /saved y /map 200 en 7 idiomas con textos locales.**
+- [~] T7.31 [M] Traducir /random y /near-me (textos de interfaz). Comprobación: textos locales. **/near-me traducida a 7 idiomas; /random es del Worker (claude-ops fuera del alcance).**
+- [x] T7.32 [M] Traducir /awards y /rated-9-under-60. Comprobación: 200. **/awards y /rated-9-under-60 en 7 idiomas.**
+- [x] T7.33 [M] Traducir /best-value-hotels-2026. Comprobación: 200. **/best-value-hotels-2026 en 7 idiomas.**
+- [x] T7.34 [M] Traducir /budget. Comprobación: 200. **/budget en 7 idiomas.**
+- [-] T7.35 [M] Traducir /from/<airport> a DE para FRA y MUC con aeropuertos de los datos. Comprobación: 200. **No hay aeropuertos FRA ni MUC en los datos de /from (devuelven 404 en todos los idiomas); no se inventan.**
+- [x] T7.36 [M] Traducir las páginas /compare/<city>/<a>-vs-<b> que existan solo en EN. Comprobación: 5 idiomas. **(ya estaba) /compare/<ciudad>/<ciudad> 200 en 7 idiomas.**
+- [x] T7.37 [M] Traducir los textos de interfaz del lightbox, guardado, compartir y moneda en 7 idiomas. Comprobación: sin inglés en DA. **Mes anterior/siguiente del calendario y cerrar del visor en el idioma de la página; el resto de la interfaz ya estaba traducido. 0 etiquetas en inglés en /da/rome.**
+- [x] T7.38 [M] Traducir los alt de fotos en las páginas traducidas. Comprobación: alt local. **Alt de fotos con la ciudad en nombre local en gimnasios y piscinas traducidos.**
+- [x] T7.39 [M] Detector de idioma por párrafo (langdetect sin red) sobre 50 páginas por idioma y familia; corregir restos de inglés. Comprobación: menos del 2 % de párrafos marcados. **langdetect sobre 50 páginas por idioma: de 1,7 %, fr 0,8 %, it 0,5 %, pt 1,5 % (solo nombres de hotel); da marcado como noruego, 0 en inglés. Las líneas "Por qué esta elección" de las ciudades ahora salen en el idioma de la página (src/seo/reasons-i18n.ts).**
+- [x] T7.40 [M] Nombres de ciudad locales en slugs de páginas traducidas solo cuando ya existe el patrón (sin cambiar URLs existentes). Comprobación: decisión documentada. **Decisión en docs/tandas/t7-familias.md: no se cambian slugs; todas las familias usan el slug inglés de la ciudad.**
 - [x] T7.41 [M] Revisar que los nombres de país en 7 idiomas usan Intl.DisplayNames y no inglés. Comprobación: muestra. **(adelantado en T6) Muestra: /<idioma>/destinations con Intl.DisplayNames en 6 idiomas, 0 nombres en inglés que no sean también el nombre local.**
 - [ ] T7.42 [M] Traducir llms.txt por idioma con las familias nuevas. Comprobación: 6 ficheros actualizados.
-- [ ] T7.43 [M] Traducir el feed Atom de nuevas ciudades por idioma (feed-new-de.xml...). Comprobación: 6 feeds.
-- [ ] T7.44 [M] Traducir las páginas de clima y temporada (tanda 11). Comprobación: 5 idiomas.
-- [ ] T7.45 [M] Pie de página traducido con los enlaces a las familias traducidas. Comprobación: sin enlaces EN.
-- [ ] T7.46 [B] Comprobar ortografía DE con LanguageTool local (versión de escritorio sin cuenta, si se instala gratis) o diccionarios hunspell. Comprobación: informe.
+- [-] T7.43 [M] Traducir el feed Atom de nuevas ciudades por idioma (feed-new-de.xml...). Comprobación: 6 feeds. **Los feeds feed-new*.xml los sirve el Worker: claude-ops fuera del alcance. Necesita a Carlos.**
+- [-] T7.44 [M] Traducir las páginas de clima y temporada (tanda 11). Comprobación: 5 idiomas. **Las páginas de clima y temporada son del Worker (tanda 11): claude-ops fuera del alcance. Necesita a Carlos.**
+- [x] T7.45 [M] Pie de página traducido con los enlaces a las familias traducidas. Comprobación: sin enlaces EN. **Pie con gimnasios, piscinas, índice de precios, datos abiertos y aviso de afiliados en el idioma de la página.**
+- [x] T7.46 [B] Comprobar ortografía DE con LanguageTool local (versión de escritorio sin cuenta, si se instala gratis) o diccionarios hunspell. Comprobación: informe. **pyspellchecker sin red: 0 errores reales en alemán (37 desconocidas, todas compuestos correctos); informe en docs/tandas/t7-familias.md.**
 - [x] T7.47 [B] Revisar mayúsculas de sustantivos en DE (Hotels, Bewertungen). Comprobación: muestra. **(adelantado en T6) Muestra de 5 páginas DE: 0 sustantivos alemanes en minúscula; los restos en inglés del bloque de la ciudad ("Compare the three hotels", enlaces de gimnasio y piscina) traducidos a 5 idiomas.**
 - [x] T7.48 [B] Revisar espacios finos antes de ":" y "?" en FR. Comprobación: grep. **(adelantado en T6) Espacio fino insecable antes de ; ! ? y espacio insecable antes de : en el texto visible de /fr (0 casos sin espacio en 3 páginas de muestra).**
 - [x] T7.49 [B] Revisar comillas tipográficas por idioma (« » en FR, „ " en DE). Comprobación: muestra. **(adelantado en T6) Muestra de ciudades en 6 idiomas: 0 comillas rectas en texto visible fuera del código del distintivo.**
@@ -1096,3 +1096,5 @@ Al terminar cada tanda: actualizar estados aquí, anotar versión del Worker y c
 - (26-nov 14:15, T6) Sigue sin acceso a calory89/claude-ops (add_repo no disponible en la tarea programada): bloquea toda la parte spa de T6 (T6.3, T6.4, T6.5, T6.10, T6.16, T6.23, T6.34, T6.43 t3spa, T6.44, T6.48), /api/city/<slug>.json con ganadores de filtros (T6.33) y el contador de clics en el informe semanal (T6.49).
 - (26-nov, T6) Datos que no existen y piden una búsqueda nueva (decidir si se lanza): gimnasios y piscinas para ciudades nuevas (T6.13), coordenadas de los hoteles de filtro para un mapa (T6.26), nota de huéspedes de cada hotel de filtro (T6.36), 5 estrellas con gimnasio o piscina en 398 + 457 ciudades (T6.37), parking por hotel (T6.29), desayuno en la tarifa (T6.30).
 - (26-nov, T7) Para traducir gimnasios, piscinas y fichas a de, fr, it, pt y da sin dejar párrafos en inglés hace falta generar los resúmenes y extras en esos idiomas (hoy solo en y es): decidir si se lanza ese trabajo de datos.
+
+- (26-nov 15:15, T7) Gimnasios y piscinas ya están en de, fr, it, pt y da para 325 y 330 ciudades (traducción fiel de los textos guardados); el punto anterior sobre resúmenes queda resuelto para esas ciudades. Sigue sin acceso a calory89/claude-ops en la tarea programada (add_repo no disponible): bloquea las páginas del Worker en 5 idiomas: /stats (T7.14), /glossary (T7.15), /how-hotels-get-listed (T7.27), /accessibility (T7.28), /random (T7.31), feeds (T7.43), clima (T7.44). Fichas /hotel/* en el idioma del país (T7.16): necesitan el texto largo de top3-seo-agent en Supabase en esos idiomas.

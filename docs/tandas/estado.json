@@ -115,11 +115,25 @@
   },
   {
    "n": 7,
-   "estado": "en_curso",
-   "nota": "7 puntos adelantados en T6 (26-nov 14:15): 7.1, 7.21, 7.41, 7.47, 7.48, 7.49, 7.50; quedan 43 [ ].",
-   "antes": "pendiente",
+   "estado": "parcial",
+   "nota": "Programada 26-nov 15:15: 26 [x] nuevos (6 ya estaban) + 7 adelantados en T6 = 33 [x]; 1 [~] (T7.31, /random en el Worker); 9 [-] (7 del Worker sin claude-ops, fichas en Supabase, aeropuertos FRA/MUC inexistentes); quedan 5 [ ] (T7.6 near con nombres locales, T7.9 guías, T7.26 press, T7.29 contact/affiliate, T7.42 llms por idioma). Sin Worker ni coord/c.sh: claude-ops no clonable (add_repo no disponible).",
    "inicio": "2026-11-26T15:15:00Z",
-   "sesion": "programada 26-nov 15:15"
+   "sesion": "programada 26-nov 15:15",
+   "fin": "2026-11-26T16:12:00Z",
+   "hechos": 33,
+   "parciales": 1,
+   "descartados": 9,
+   "retomas": 1,
+   "commits": {
+    "pub/_lovable": [
+     "e1df6ab",
+     "7a880e9"
+    ],
+    "top-3-hotels": [
+     "0003e47",
+     "077acdd"
+    ]
+   }
   },
   {
    "n": 8,
