@@ -218,15 +218,27 @@
   },
   {
    "n": 13,
-   "estado": "en_curso",
-   "nota": "10 puntos adelantados en T12 (26-nov 19:15): 13.21, 13.27, 13.34, 13.36, 13.39, 13.42, 13.43, 13.49 [x]; 13.12, 13.48 [~].",
-   "antes": "pendiente",
+   "estado": "hecha",
+   "nota": "10 puntos adelantados en T12 (26-nov 19:15): 13.21, 13.27, 13.34, 13.36, 13.39, 13.42, 13.43, 13.49 [x]; 13.12, 13.48 [~]. | Programada 26-nov 20:15: JSON-LD en una función (ld13) con @id estables, Wikidata verificado (1.010 ciudades, 120 países, 1.976 lugares), Hotel con amenities/petsAllowed/HH:MM/fotos acreditadas, FAQ solo visible, sin AggregateRating ni priceRange, TouristTrip, Dataset del índice, Airport/TrainStation, schema13.py (2.034 páginas, 0 errores), 13 pruebas, workflow semanal. Adelantados 13 de T14 (10 [x], 3 [~]). Sin Worker ni coord/c.sh (claude-ops no clonable, add_repo no disponible).",
    "inicio": "2026-11-26T20:15:00Z",
-   "sesion": "programada 26-nov 20:15"
+   "sesion": "programada 26-nov 20:15",
+   "fin": "2026-11-26T21:05:00Z",
+   "hechos": 43,
+   "parciales": 3,
+   "descartados": 4,
+   "retomas": 0,
+   "commits": {
+    "pub/_lovable": "ed5a249",
+    "top-3-hotels": [
+     "a5aed0b",
+     "57ef0ec"
+    ]
+   }
   },
   {
    "n": 14,
-   "estado": "pendiente"
+   "estado": "pendiente",
+   "nota": "13 puntos adelantados en T13 (26-nov 20:15): 14.3, 14.14, 14.15, 14.26, 14.27, 14.34, 14.43, 14.46, 14.48, 14.49 [x]; 14.17, 14.18, 14.35 [~]."
   },
   {
    "n": 15,

@@ -644,62 +644,62 @@ Al terminar cada tanda: actualizar estados aquí, anotar versión del Worker y c
 
 ## Tanda 13: Datos estructurados (schema.org) completos y validados
 
-- [ ] T13.1 [A] Ampliar jobs/t3_schema_check.py a todas las plantillas nuevas (spa, aeropuerto, estación, familia, mascotas, guías de barrio, regiones). Comprobación: más de 60 páginas validadas.
-- [ ] T13.2 [A] Hotel con amenityFeature (LocationFeatureSpecification) desde facilities en ciudad y ficha. Comprobación: validación.
-- [ ] T13.3 [A] Hotel con checkinTime y checkoutTime cuando constan (ahora sí hay dato en ciudades nuevas; seguimiento del ítem 10 omitido). Comprobación: formato HH:MM.
-- [ ] T13.4 [A] Hotel con petsAllowed solo cuando pets allowed consta. Comprobación: dato real.
-- [ ] T13.5 [A] Hotel con starRating (Rating con ratingValue) en todas las picks con estrellas. Comprobación: validación.
-- [ ] T13.6 [A] Quitar cualquier AggregateRating o Review que marque como propias las notas de Booking.com (Google no admite reseñas de terceros como propias) y dejar la nota solo en texto visible con su fuente. Comprobación: 0 AggregateRating de terceros en 2.000 páginas.
-- [ ] T13.7 [A] Organization en todas las páginas con logo 512 px, url, sameAs solo con perfiles reales existentes. Comprobación: sin perfiles inventados.
-- [ ] T13.8 [A] WebSite con SearchAction en EN apuntando a /find?q=. Comprobación: validación.
-- [ ] T13.9 [A] BreadcrumbList en todas las plantillas sin excepción. Comprobación: script de cobertura.
-- [ ] T13.10 [A] ItemList con position y url en todas las listas y rankings. Comprobación: validación.
-- [ ] T13.11 [A] FAQPage solo en páginas con FAQ visible igual. Comprobación: texto igual al visible.
-- [~] T13.12 [A] WebPage con dateModified real e inLanguage en todas las plantillas. Comprobación: validación. **(adelantado en T12, 26-nov 19:15) inLanguage en el WebPage de todas las páginas indexables; dateModified real sigue solo donde ya estaba (ciudad), no se pone una fecha sin dato**
-- [ ] T13.13 [A] Place y GeoCoordinates en guías de barrio. Comprobación: validación.
-- [ ] T13.14 [A] Airport y TrainStation en las páginas de la tanda 9. Comprobación: validación.
-- [ ] T13.15 [A] Event con eventStatus y eventAttendanceMode en eventos. Comprobación: validación.
-- [ ] T13.16 [A] Dataset en /open-data y /hotel-price-index con distribution (CSV, JSON), license y creator. Comprobación: aparece en Google Dataset Search tras rastreo (comprobable con la herramienta de prueba).
-- [ ] T13.17 [A] DefinedTermSet en /glossary en 7 idiomas. Comprobación: validación.
-- [ ] T13.18 [A] Article con author (Organization o persona real existente), datePublished real y image en guías. Comprobación: sin fechas inventadas.
-- [ ] T13.19 [A] ImageObject con creditText y copyrightNotice en fotos de hotel indicando Booking.com. Comprobación: validación.
-- [ ] T13.20 [A] Speakable en el veredicto de ciudad y ficha. Comprobación: cssSelector válido.
+- [x] T13.1 [A] Ampliar jobs/t3_schema_check.py a todas las plantillas nuevas (spa, aeropuerto, estación, familia, mascotas, guías de barrio, regiones). Comprobación: más de 60 páginas validadas. **(T13, 26-nov 20:15) docs/tandas/schema13.py en este repo (jobs/t3_schema_check.py vive en claude-ops, fuera de alcance): 119 plantillas por idioma + muestra, 2.034 páginas validadas contra el vocabulario de schema.org; `npm run check:schema`**
+- [x] T13.2 [A] Hotel con amenityFeature (LocationFeatureSpecification) desde facilities en ciudad y ficha. Comprobación: validación. **(T13, 26-nov 20:15) amenityFeature en la lista de la ciudad desde las etiquetas de Booking.com (aire, desayuno, familia, gimnasio, mascotas, spa, parking, piscina); en la ficha ya estaba**
+- [x] T13.3 [A] Hotel con checkinTime y checkoutTime cuando constan (ahora sí hay dato en ciudades nuevas; seguimiento del ítem 10 omitido). Comprobación: formato HH:MM. **(T13, 26-nov 20:15) checkinTime/checkoutTime solo en formato HH:MM (ld13 normaliza "From 15:00", "2:00 PM"; lo que no se entiende se quita)**
+- [x] T13.4 [A] Hotel con petsAllowed solo cuando pets allowed consta. Comprobación: dato real. **(T13, 26-nov 20:15) petsAllowed true solo cuando consta "Pets allowed"; si no consta no se pone nada**
+- [x] T13.5 [A] Hotel con starRating (Rating con ratingValue) en todas las picks con estrellas. Comprobación: validación. **(T13, 26-nov 20:15) (ya estaba) starRating con Rating en ciudad, ficha, gimnasios y piscinas**
+- [x] T13.6 [A] Quitar cualquier AggregateRating o Review que marque como propias las notas de Booking.com (Google no admite reseñas de terceros como propias) y dejar la nota solo en texto visible con su fuente. Comprobación: 0 AggregateRating de terceros en 2.000 páginas. **(T13, 26-nov 20:15) 0 AggregateRating/Review en 2.034 páginas; ld13 los borra si llegan (solo sobrevive una reseña propia del fundador con fecha y texto)**
+- [x] T13.7 [A] Organization en todas las páginas con logo 512 px, url, sameAs solo con perfiles reales existentes. Comprobación: sin perfiles inventados. **(T13, 26-nov 20:15) Organization en todas las páginas indexables con @id /#organization y logo ImageObject 512 px; sin sameAs propio porque no consta ningún perfil de la marca**
+- [~] T13.8 [A] WebSite con SearchAction en EN apuntando a /find?q=. Comprobación: validación. **(T13, 26-nov 20:15) WebSite (@id /#website) en todas las páginas del origen, SearchAction a /find?q= en las portadas del origen; la portada EN en vivo es del Worker y su SearchAction apunta a /?city= (Necesita a Carlos: Worker)**
+- [x] T13.9 [A] BreadcrumbList en todas las plantillas sin excepción. Comprobación: script de cobertura. **(T13, 26-nov 20:15) 0 páginas indexables sin BreadcrumbList en 2.034 (excepto portadas)**
+- [x] T13.10 [A] ItemList con position y url en todas las listas y rankings. Comprobación: validación. **(T13, 26-nov 20:15) ld13 numera 1..n todas las ItemList; 0 fallos**
+- [x] T13.11 [A] FAQPage solo en páginas con FAQ visible igual. Comprobación: texto igual al visible. **(T13, 26-nov 20:15) ld13 deja en FAQPage solo las preguntas cuyo texto y respuesta se ven en la página (tipografía francesa incluida); 0 fallos**
+- [~] T13.12 [A] WebPage con dateModified real e inLanguage en todas las plantillas. Comprobación: validación. **(T13, 26-nov 20:15) WebPage con dateModified real en ciudad (fecha de comprobación) y ficha (updated_at) además de inLanguage en todas; en el resto no hay fecha real que poner**
+- [-] T13.13 [A] Place y GeoCoordinates en guías de barrio. Comprobación: validación. **(T13, 26-nov 20:15) no hay guías de barrio publicadas (T8: la muestra guardada está en KV nc/c/*): Necesita a Carlos**
+- [x] T13.14 [A] Airport y TrainStation en las páginas de la tanda 9. Comprobación: validación. **(T13, 26-nov 20:15) Airport (IATA, OurAirports) y TrainStation (Wikidata) como mentions en ciudad y ficha, solo los que se ven en la página; no hay páginas de aeropuerto propias**
+- [x] T13.15 [A] Event con eventStatus y eventAttendanceMode en eventos. Comprobación: validación. **(T13, 26-nov 20:15) Event con eventStatus EventScheduled y OfflineEventAttendanceMode cuando tiene fecha de inicio**
+- [x] T13.16 [A] Dataset en /open-data y /hotel-price-index con distribution (CSV, JSON), license y creator. Comprobación: aparece en Google Dataset Search tras rastreo (comprobable con la herramienta de prueba). **(T13, 26-nov 20:15) Dataset en /open-data y /hotel-price-index (7 idiomas) con CSV, JSON y NDJSON, licencia CC BY 4.0, creator y variableMeasured; Dataset Search depende del rastreo de Google**
+- [-] T13.17 [A] DefinedTermSet en /glossary en 7 idiomas. Comprobación: validación. **(T13, 26-nov 20:15) /glossary lo sirve el Worker top3-live (claude-ops fuera de alcance): Necesita a Carlos**
+- [x] T13.18 [A] Article con author (Organization o persona real existente), datePublished real y image en guías. Comprobación: sin fechas inventadas. **(T13, 26-nov 20:15) (ya estaba) Article de guías con autor real (Carlos de Ory), datePublished de la guía e image; añadido publisher**
+- [x] T13.19 [A] ImageObject con creditText y copyrightNotice en fotos de hotel indicando Booking.com. Comprobación: validación. **(T13, 26-nov 20:15) fotos de Booking.com como ImageObject con creditText "Booking.com" y copyrightNotice**
+- [x] T13.20 [A] Speakable en el veredicto de ciudad y ficha. Comprobación: cssSelector válido. **(T13, 26-nov 20:15) speakable (h1 y veredicto .hp-verdict en ficha; h1 y resumen .in1 en ciudad)**
 - [x] T13.21 [A] Eliminar JSON-LD duplicado (dos Organization o dos BreadcrumbList en la misma página). Comprobación: script. **(adelantado en T12, 26-nov 19:15) docs/tandas/ld12.py sobre 505 páginas: 0 páginas con dos BreadcrumbList, Organization, WebPage o FAQPage**
-- [ ] T13.22 [A] Comprobar que los precios en JSON-LD (priceRange) coinciden con los visibles. Comprobación: script.
-- [ ] T13.23 [M] TouristTrip en rutas de 7 días. Comprobación: validación.
-- [ ] T13.24 [M] TouristAttraction en near con geo y sameAs a Wikidata. Comprobación: QID real.
-- [ ] T13.25 [M] City con sameAs a Wikidata en páginas de ciudad. Comprobación: QID verificado.
-- [ ] T13.26 [M] Country con sameAs a Wikidata en país. Comprobación: QID.
+- [x] T13.22 [A] Comprobar que los precios en JSON-LD (priceRange) coinciden con los visibles. Comprobación: script. **(T13, 26-nov 20:15) priceRange retirado del JSON-LD: el Worker actualiza el precio visible en el borde y un precio fijo podría no coincidir (decisión en docs/tandas/t13-entidades.md)**
+- [x] T13.23 [M] TouristTrip en rutas de 7 días. Comprobación: validación. **(T13, 26-nov 20:15) TouristTrip en las 45 rutas x 7 idiomas con itinerary de City**
+- [x] T13.24 [M] TouristAttraction en near con geo y sameAs a Wikidata. Comprobación: QID real. **(T13, 26-nov 20:15) TouristAttraction en /near/* con geo y sameAs Wikidata en 1.976 de 3.102 lugares (etiqueta exacta y coordenadas a 1,5 km o menos; tools/t13/wikidata_sights.py)**
+- [x] T13.25 [M] City con sameAs a Wikidata en páginas de ciudad. Comprobación: QID verificado. **(T13, 26-nov 20:15) City con sameAs Wikidata en 1.010 de 1.295 ciudades (QID del artículo de Wikipedia ya enlazado, aceptado solo a 40 km o menos; 7 rechazados; tools/t13/wikidata.py)**
+- [x] T13.26 [M] Country con sameAs a Wikidata en país. Comprobación: QID. **(T13, 26-nov 20:15) Country con @id y sameAs Wikidata (P297) en 120 de 121 países; about de la página de país**
 - [x] T13.27 [M] AdministrativeArea en regiones. Comprobación: validación. **(adelantado en T12, 26-nov 19:15) AdministrativeArea en las páginas de región, con containedInPlace (país) y containsPlace (ciudades con geo)**
-- [ ] T13.28 [M] Añadir hasPart en la WebPage de ciudad con los filtros existentes (spa, gym, pool, familia) como WebPage enlazadas. Comprobación: validación.
-- [ ] T13.29 [M] Review solo en Odense; preparar la plantilla de Review con autor y fecha para futuras estancias reales. Comprobación: plantilla sin datos inventados.
-- [ ] T13.30 [M] Añadir mainEntity en las páginas de ciudad apuntando al ItemList de las 3 picks. Comprobación: validación.
-- [ ] T13.31 [M] HowTo en "Cómo elegimos" solo si los pasos son visibles. Comprobación: validación.
-- [ ] T13.32 [M] VideoObject solo cuando haya vídeo real (tanda 16). Comprobación: decisión.
-- [ ] T13.33 [M] Revisar @id estables por entidad (ciudad, hotel) entre páginas. Comprobación: mismos @id.
+- [x] T13.28 [M] Añadir hasPart en la WebPage de ciudad con los filtros existentes (spa, gym, pool, familia) como WebPage enlazadas. Comprobación: validación. **(T13, 26-nov 20:15) hasPart en la WebPage de ciudad con las páginas de filtro enlazadas (spa, piscinas, gimnasios)**
+- [~] T13.29 [M] Review solo en Odense; preparar la plantilla de Review con autor y fecha para futuras estancias reales. Comprobación: plantilla sin datos inventados. **(T13, 26-nov 20:15) plantilla ownReviewLd (autor fundador, fecha real, texto) que no devuelve nada sin datos reales; la reseña de Odense espera fecha y valoración de Carlos (Necesita a Carlos)**
+- [x] T13.30 [M] Añadir mainEntity en las páginas de ciudad apuntando al ItemList de las 3 picks. Comprobación: validación. **(T13, 26-nov 20:15) WebPage de ciudad con mainEntity → ItemList #picks y about → City**
+- [x] T13.31 [M] HowTo en "Cómo elegimos" solo si los pasos son visibles. Comprobación: validación. **(T13, 26-nov 20:15) decisión: sin HowTo (Google dejó de mostrarlo en 2023 y "Cómo elegimos" no son pasos); en t13-entidades.md**
+- [-] T13.32 [M] VideoObject solo cuando haya vídeo real (tanda 16). Comprobación: decisión. **(T13, 26-nov 20:15) no hay vídeo real; decisión: VideoObject solo con vídeo real**
+- [x] T13.33 [M] Revisar @id estables por entidad (ciudad, hotel) entre páginas. Comprobación: mismos @id. **(T13, 26-nov 20:15) @id estables por entidad e iguales en 7 idiomas (/<ciudad>#city, /country/<slug>#country, /hotel/<slug>#hotel); 0 conflictos en 2.034 páginas**
 - [x] T13.34 [M] Conectar Hotel con containedInPlace a City. Comprobación: validación. **(adelantado en T12, 26-nov 19:15) Hotel con containedInPlace City (y su región) en la ItemList de la ciudad**
-- [ ] T13.35 [M] Conectar City con containedInPlace a Country. Comprobación: validación.
+- [x] T13.35 [M] Conectar City con containedInPlace a Country. Comprobación: validación. **(T13, 26-nov 20:15) City containedInPlace AdministrativeArea → Country (o Country directamente) con @id y Wikidata**
 - [x] T13.36 [M] Revisar escapes de caracteres en JSON-LD (comillas, &) en nombres de hotel. Comprobación: parseo de 2.788 ciudades. **(adelantado en T12, 26-nov 19:15) 505 páginas de muestra en 7 idiomas: todo el JSON-LD se parsea sin errores**
-- [ ] T13.37 [M] Probar 30 URLs en la Rich Results Test pública (sin cuenta) y guardar capturas. Comprobación: capturas.
-- [ ] T13.38 [M] JSON-LD en idiomas con name localizado de ciudad. Comprobación: muestra.
+- [-] T13.37 [M] Probar 30 URLs en la Rich Results Test pública (sin cuenta) y guardar capturas. Comprobación: capturas. **(T13, 26-nov 20:15) herramienta de Google interactiva (navegador y captcha), no automatizable sin cuenta; sustituida por validator.schema.org (T13.40) y docs/tandas/schema13.py**
+- [x] T13.38 [M] JSON-LD en idiomas con name localizado de ciudad. Comprobación: muestra. **(T13, 26-nov 20:15) name localizado de la ciudad (alternateName con el inglés) en el JSON-LD de los 7 idiomas**
 - [x] T13.39 [M] Eliminar campos vacíos ("") en JSON-LD. Comprobación: script. **(adelantado en T12, 26-nov 19:15) 0 campos vacíos en el JSON-LD de la muestra de 505 páginas**
-- [ ] T13.40 [M] Validar con el validador de schema.org (validator.schema.org) 20 páginas. Comprobación: 0 errores.
-- [ ] T13.41 [M] Offers solo con precio de referencia y validFrom de la fecha de chequeo, marcado como referencia en texto visible; si Google lo considera engañoso, omitir. Comprobación: decisión documentada.
+- [x] T13.40 [M] Validar con el validador de schema.org (validator.schema.org) 20 páginas. Comprobación: 0 errores. **(T13, 26-nov 20:15) tools/t13/validator.py sobre 20 páginas en vivo (docs/tandas/t13-validator.md): 0 errores en las que ya sirven la versión nueva; las únicas con errores (/hidden-gems; /country/italy no respondió) seguían en la caché de Cloudflare con la versión anterior (inLanguage en ItemList, corregido en esta tanda)**
+- [x] T13.41 [M] Offers solo con precio de referencia y validFrom de la fecha de chequeo, marcado como referencia en texto visible; si Google lo considera engañoso, omitir. Comprobación: decisión documentada. **(T13, 26-nov 20:15) decisión: sin Offers (precio de referencia solo en texto visible); en t13-entidades.md**
 - [x] T13.42 [M] Añadir isAccessibleForFree true en WebPage. Comprobación: validación. **(adelantado en T12, 26-nov 19:15) WebPage con isAccessibleForFree true en toda página indexable que no tenga otro WebPage/Article**
 - [x] T13.43 [M] Añadir publisher en todas las páginas. Comprobación: validación. **(adelantado en T12, 26-nov 19:15) publisher (Organization Top3Hotels) en ese WebPage**
-- [ ] T13.44 [M] Revisar tipos obsoletos o con errores de mayúsculas. Comprobación: script.
-- [ ] T13.45 [B] Generador central de JSON-LD en una función del Worker para todas las plantillas. Comprobación: una sola función.
-- [ ] T13.46 [B] Tests unitarios del generador. Comprobación: tests pasan.
-- [ ] T13.47 [B] Informe semanal de errores de schema en docs. Comprobación: informe.
-- [~] T13.48 [B] Revisar tamaño del JSON-LD (menos de 15 KB por página). Comprobación: medición. **(adelantado en T12, 26-nov 19:15) mediana 3,7 KB por página; 2 de 505 pasan de 15 KB (/es/country/spain 16 KB, /es/country/united-states 23 KB, por la ItemList y la FAQ del país)**
+- [x] T13.44 [M] Revisar tipos obsoletos o con errores de mayúsculas. Comprobación: script. **(T13, 26-nov 20:15) tipos y propiedades contra el vocabulario de schema.org: corregidos ItemList.inLanguage/author/dateModified/about y TouristTrip.inLanguage; 0 errores**
+- [x] T13.45 [B] Generador central de JSON-LD en una función del Worker para todas las plantillas. Comprobación: una sola función. **(T13, 26-nov 20:15) src/seo/t13.ts: ld13() es el último paso de todas las plantillas en page()**
+- [x] T13.46 [B] Tests unitarios del generador. Comprobación: tests pasan. **(T13, 26-nov 20:15) tools/t13/ld13.test.mjs, 13 pruebas (`npm run test:ld13`)**
+- [x] T13.47 [B] Informe semanal de errores de schema en docs. Comprobación: informe. **(T13, 26-nov 20:15) workflow semanal schema-weekly (martes) contra el sitio en vivo, informe como artefacto**
+- [x] T13.48 [B] Revisar tamaño del JSON-LD (menos de 15 KB por página). Comprobación: medición. **(T13, 26-nov 20:15) máximo 14,6 KB en 2.034 páginas (antes 23 KB): listas largas con posición y url**
 - [x] T13.49 [B] Minificar JSON-LD. Comprobación: sin espacios. **(adelantado en T12, 26-nov 19:15) el JSON-LD sale minificado (sin saltos ni espacios) en la muestra**
-- [ ] T13.50 [B] Documentar el modelo de entidades. Comprobación: documento.
+- [x] T13.50 [B] Documentar el modelo de entidades. Comprobación: documento. **(T13, 26-nov 20:15) docs/tandas/t13-entidades.md**
 
 ## Tanda 14: Búsqueda con IA (GEO), llms.txt y datos abiertos
 
 - [ ] T14.1 [A] Párrafo citable de 40 a 60 palabras al inicio de cada ciudad con las 3 picks, precios, notas y fecha ("Según Top3Hotels, noviembre de 2026..."). Comprobación: presente en 7 idiomas.
 - [ ] T14.2 [A] llms-full.txt con las 2.788 ciudades (no solo 2.387) y las 3 picks de cada una con precio y fecha. Comprobación: recuento de líneas.
-- [ ] T14.3 [A] llms.txt con enlaces a todas las familias nuevas (spa, aeropuertos, barrios, familias, regiones). Comprobación: enlaces 200.
+- [x] T14.3 [A] llms.txt con enlaces a todas las familias nuevas (spa, aeropuertos, barrios, familias, regiones). Comprobación: enlaces 200. **(T13, 26-nov 20:15) (adelantado en T13) llms.txt con sección "Browse": regiones, continentes, islas, rutas, costa, montaña, precio, spa, gimnasios, piscinas, familias, mascotas, eventos y clima; 96 enlaces 200 (tools/t13/llms_check.py) En vivo comprobado.**
 - [ ] T14.4 [A] /facts/<slug>.txt para las ciudades nuevas (hoy solo 1.295). Comprobación: 2.788 ficheros.
 - [ ] T14.5 [A] /api/city/<slug>.json con campos nuevos (barrio, aeropuerto, estación, filtros ganadores). Comprobación: JSON válido.
 - [ ] T14.6 [A] Dataset completo descargable /data/top3hotels.csv y .json con ciudades nuevas. Comprobación: 2.788 ciudades.
@@ -710,11 +710,11 @@ Al terminar cada tanda: actualizar estados aquí, anotar versión del Worker y c
 - [ ] T14.11 [A] Revisar en bot-log qué páginas piden ChatGPT-User, Perplexity-User y Claude-User y reforzar las 20 más pedidas con párrafo citable. Comprobación: lista y cambios.
 - [ ] T14.12 [A] Página /methodology-data con la fórmula de puntuación ajustada y de Best Value (de top3hotels-catalogue.md) en texto plano citable. Comprobación: fórmulas visibles.
 - [ ] T14.13 [A] Línea de cita en cada página con fecha del mes real. Comprobación: fecha actual.
-- [ ] T14.14 [A] Añadir "Cómo citar" en /open-data con formato APA y BibTeX. Comprobación: texto.
-- [ ] T14.15 [A] Índice /data/cities.ndjson para descargas grandes. Comprobación: NDJSON válido.
+- [x] T14.14 [A] Añadir "Cómo citar" en /open-data con formato APA y BibTeX. Comprobación: texto. **(T13, 26-nov 20:15) (adelantado en T13) "Cómo citar" con APA y BibTeX en /open-data y /hotel-price-index, 7 idiomas**
+- [x] T14.15 [A] Índice /data/cities.ndjson para descargas grandes. Comprobación: NDJSON válido. **(T13, 26-nov 20:15) (adelantado en T13) /data/cities.ndjson: primera línea con licencia y notas, luego una elección por línea (3.886 líneas válidas) En vivo comprobado.**
 - [ ] T14.16 [A] Feed JSON (/feed.json) con cambios de picks y nuevas ciudades. Comprobación: feed válido.
-- [ ] T14.17 [A] Revisar robots.txt para OAI-SearchBot, PerplexityBot, Claude-SearchBot y Google-Extended en las nuevas rutas. Comprobación: permitido.
-- [ ] T14.18 [A] Asegurar respuestas en menos de 500 ms a bots IA (edge cache). Comprobación: medición.
+- [~] T14.17 [A] Revisar robots.txt para OAI-SearchBot, PerplexityBot, Claude-SearchBot y Google-Extended en las nuevas rutas. Comprobación: permitido. **(T13, 26-nov 20:15) (adelantado en T13) robots.txt en vivo permite a OAI-SearchBot, PerplexityBot, Claude-SearchBot y Google-Extended todo el HTML, pero "Disallow: /api/" bloquea /api/region, /api/airport y /api/events.json; robots.txt lo sirve el Worker: Necesita a Carlos**
+- [~] T14.18 [A] Asegurar respuestas en menos de 500 ms a bots IA (edge cache). Comprobación: medición. **(T13, 26-nov 20:15) (adelantado en T13) medido en vivo con 6 user agents: 0,10 a 0,40 s, salvo una ficha sin caché (1,7 s); la caché del borde es del Worker**
 - [ ] T14.19 [A] Páginas de "mejor hotel X en Y" con H2 en forma de pregunta (¿Cuál es el mejor hotel barato de Roma?) y respuesta en la primera frase. Comprobación: 7 idiomas.
 - [ ] T14.20 [A] Resumen "En pocas palabras" en páginas de país con 3 frases citables. Comprobación: cifras.
 - [ ] T14.21 [M] Resumen citable en listas y rankings. Comprobación: frase con cifras.
@@ -722,16 +722,16 @@ Al terminar cada tanda: actualizar estados aquí, anotar versión del Worker y c
 - [ ] T14.23 [M] Informe mensual "Precio de los hoteles en Europa" como página propia con datos del índice. Comprobación: fecha y cifras.
 - [ ] T14.24 [M] Gráficos SVG del índice con tabla de datos al lado. Comprobación: tabla.
 - [ ] T14.25 [M] Embed /embed/price-index con atribución y enlace. Comprobación: iframe funciona.
-- [ ] T14.26 [M] Licencia CC BY 4.0 visible en todos los datos abiertos. Comprobación: texto.
-- [ ] T14.27 [M] Cabecera Link rel=describedby a /open-data en JSON. Comprobación: curl.
+- [x] T14.26 [M] Licencia CC BY 4.0 visible en todos los datos abiertos. Comprobación: texto. **(T13, 26-nov 20:15) (adelantado en T13) licencia CC BY 4.0 visible con enlace en /open-data y /hotel-price-index; cabecera Link rel=license en CSV, JSON y NDJSON**
+- [x] T14.27 [M] Cabecera Link rel=describedby a /open-data en JSON. Comprobación: curl. **(T13, 26-nov 20:15) (adelantado en T13) cabecera Link rel="describedby" a /open-data en /data/top3hotels.csv, .json y cities.ndjson En vivo comprobado.**
 - [ ] T14.28 [M] Respuestas cortas en FAQ (primera frase de menos de 25 palabras). Comprobación: script.
 - [ ] T14.29 [M] Evitar texto en imágenes o en JS para datos clave. Comprobación: datos en HTML.
 - [ ] T14.30 [M] llms.txt por idioma con 300 ciudades (hoy 100). Comprobación: recuento.
 - [ ] T14.31 [M] Wikidata draft revisado con datos actuales (sin publicar, conflicto de interés). Comprobación: docs/wikidata-draft.md actualizado.
 - [ ] T14.32 [M] Página /changelog pública con cambios de datos y del método por fecha. Comprobación: fechas reales.
 - [ ] T14.33 [M] Prueba con Bing (sin cuenta): buscar site:top3hotels.com en Bing y anotar resultados para 10 consultas. Comprobación: informe.
-- [ ] T14.34 [M] Revisar que Copilot y Perplexity pueden leer las páginas (sin bloqueos de Cloudflare) con sus user agents. Comprobación: 200.
-- [ ] T14.35 [M] Añadir "Última actualización" en llms.txt. Comprobación: fecha.
+- [x] T14.34 [M] Revisar que Copilot y Perplexity pueden leer las páginas (sin bloqueos de Cloudflare) con sus user agents. Comprobación: 200. **(T13, 26-nov 20:15) (adelantado en T13) OAI-SearchBot, PerplexityBot, Perplexity-User, bingbot, ClaudeBot y ChatGPT-User: 200 en ciudad, región y ficha**
+- [~] T14.35 [M] Añadir "Última actualización" en llms.txt. Comprobación: fecha. **(T13, 26-nov 20:15) (adelantado en T13) "Last updated" (y su traducción) en /llms.txt y /<idioma>/llms.txt En vivo en /llms.txt; /<idioma>/llms.txt en vivo lo sirve el Worker top3-live (12 KB, otra versión): Necesita a Carlos (Worker).**
 - [ ] T14.36 [M] Dataset de fichas de hotel en /data/hotels.csv con licencia. Comprobación: CSV válido.
 - [ ] T14.37 [M] Glosario ampliado con términos de filtros y barrios. Comprobación: términos.
 - [ ] T14.38 [M] Página de preguntas por país con respuestas de una frase. Comprobación: 30 países.
@@ -739,13 +739,13 @@ Al terminar cada tanda: actualizar estados aquí, anotar versión del Worker y c
 - [ ] T14.40 [M] Evitar ambigüedad de nombres (Hotel Elide, Roma, Italia) en el párrafo citable. Comprobación: país incluido.
 - [ ] T14.41 [B] Sitemap de /facts. Comprobación: sitemap.
 - [ ] T14.42 [B] Encabezado X-Robots-Tag correcto en /facts (noindex pero legible). Comprobación: curl.
-- [ ] T14.43 [B] Revisar codificación UTF-8 en .txt. Comprobación: caracteres especiales.
+- [x] T14.43 [B] Revisar codificación UTF-8 en .txt. Comprobación: caracteres especiales. **(T13, 26-nov 20:15) (adelantado en T13) .txt con charset=utf-8 y llms-full sin caracteres rotos (ñ, ü correctas, 0 U+FFFD)**
 - [ ] T14.44 [B] Comprimir CSV y JSON grandes con gzip y brotli en el edge. Comprobación: content-encoding.
 - [ ] T14.45 [B] Contador de descargas de datos abiertos. Comprobación: KV.
-- [ ] T14.46 [B] Enlace a datos abiertos desde el pie. Comprobación: enlace.
+- [x] T14.46 [B] Enlace a datos abiertos desde el pie. Comprobación: enlace. **(T13, 26-nov 20:15) (ya estaba) enlace "Datos abiertos" en el pie de todas las páginas**
 - [ ] T14.47 [B] Texto "Cómo usamos la IA" en /about (si se usa en generación de textos). Comprobación: texto honesto.
-- [ ] T14.48 [B] Revisar que llms.txt no supera 100 KB. Comprobación: tamaño.
-- [ ] T14.49 [B] Comprobar formato Markdown válido de llms.txt. Comprobación: linter.
+- [x] T14.48 [B] Revisar que llms.txt no supera 100 KB. Comprobación: tamaño. **(T13, 26-nov 20:15) (adelantado en T13) llms.txt 6,3 KB y por idioma 4,5 a 4,6 KB (menos de 100 KB)**
+- [x] T14.49 [B] Comprobar formato Markdown válido de llms.txt. Comprobación: linter. **(T13, 26-nov 20:15) (adelantado en T13) tools/t13/llms_check.py: H1, un resumen, H2 y listas con corchetes equilibrados en los 7 llms.txt**
 - [ ] T14.50 [B] Documentar la estrategia GEO en docs. Comprobación: documento.
 
 ## Tanda 15: Confianza y E-E-A-T (transparencia, método, correcciones)
@@ -1106,3 +1106,8 @@ Al terminar cada tanda: actualizar estados aquí, anotar versión del Worker y c
 - (26-nov, T8) Informe semanal de clics de guías, aeropuertos y filtros (T8.47, T9.47, T10.45): vive en claude-ops/analítica.
 
 - T11 (26-nov 18:15): T11.46 clics de eventos en el informe (datos de analítica). Por el Worker top3-live (claude-ops fuera del alcance de la tarea programada): T11.2 regla numérica en el bloque de clima de la ciudad, T11.3/T11.23/T11.26 precios por mes (KV px/*), T11.25 gráfico de clima en la ciudad, T11.33 próximos eventos en la portada.
+
+- (T13, 26-nov 20:15) Worker top3-live: /<idioma>/llms.txt, /glossary, la portada y robots.txt no pasan por el origen. Para que lleguen a vivo: "Última actualización" en /<idioma>/llms.txt, DefinedTermSet en /glossary, SearchAction de la portada a /find?q=, y en robots.txt "Allow: /api/region/", "Allow: /api/airport/" y "Allow: /api/events.json" (hoy "Disallow: /api/" los bloquea a los bots de IA).
+- (T13) Reseña propia de Odense: fecha de la estancia, fecha de publicación y valoración de Carlos para usar la plantilla ownReviewLd (sin eso no se publica ninguna Review).
+- (T13) Guías de barrio (T13.13): siguen esperando la muestra guardada de KV nc/c/*.
+- (T13) Rich Results Test de Google (T13.37): pide navegador con captcha; se usó validator.schema.org (tools/t13/validator.py).
