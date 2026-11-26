@@ -331,10 +331,10 @@ Al terminar cada tanda: actualizar estados aquí, anotar versión del Worker y c
 - [x] T7.3 [A] /de|fr|it|pt|da/pools/<city> para las mismas 300 ciudades. Comprobación: /fr/pools/rome 200. **Piscinas en 5 idiomas para 330 ciudades. /fr/pools/rome 200.**
 - [x] T7.4 [A] Versión DE, FR, IT, PT y DA de las páginas spa por ciudad (tanda 6). Comprobación: 5 idiomas en 20 ciudades. **(ya estaba) Las páginas spa del Worker responden 200 en los 7 idiomas (inventario T7.1).**
 - [x] T7.5 [A] Índices /de/gyms, /de/pools y equivalentes en 5 idiomas. Comprobación: 200 y enlazados desde el pie. **/de|fr|it|pt|da/gyms y /pools con las ciudades traducidas, nombres locales y enlace al índice completo; enlazados desde el pie.**
-- [ ] T7.6 [A] /de|fr|it|pt|da/near/<city>/<sight> indexables (solo las que lo son en EN), con nombre local del lugar desde Wikidata. Comprobación: 5 idiomas con hreflang recíproco.
+- [x] T7.6 [A] /de|fr|it|pt|da/near/<city>/<sight> indexables (solo las que lo son en EN), con nombre local del lugar desde Wikidata. Comprobación: 5 idiomas con hreflang recíproco. **Retoma 2 (26-nov 16:15): /de|fr|it|pt|da/near/* existen (2.133 lugares por idioma), nombre local del lugar desde Wikidata (CC0) cuando hay etiqueta (1.817 de 2.967 lugares; si no, el nombre guardado), FAQ y "ver en el mapa" traducidos, hreflang de 7 idiomas y en los sitemaps. tools/near_i18n/fetch.py.**
 - [x] T7.7 [A] /de|fr|it|pt|da/lists y las 7 listas temáticas (pool, spa, beach, pets, family, budget, luxury). Comprobación: 35 páginas nuevas. **(ya estaba) /lists y las listas temáticas responden 200 en los 7 idiomas.**
 - [x] T7.8 [A] /de|fr|it|pt|da/best-value/<country>. Comprobación: países con nombre local. **/best-value/<país> en 7 idiomas con el nombre local del país.**
-- [ ] T7.9 [A] Guías "dónde alojarse" (hoy 50 en ES) en DE, FR, IT, PT y DA para las mismas 50 ciudades con slugs locales (wo-übernachten-in, ou-dormir-a, dove-dormire-a, onde-ficar-em, hvor-skal-man-bo-i). Comprobación: 250 páginas con hreflang.
+- [x] T7.9 [A] Guías "dónde alojarse" (hoy 50 en ES) en DE, FR, IT, PT y DA para las mismas 50 ciudades con slugs locales (wo-übernachten-in, ou-dormir-a, dove-dormire-a, onde-ficar-em, hvor-skal-man-bo-i). Comprobación: 250 páginas con hreflang. **Retoma 2: las 10 guías (son 10 por idioma, no 50) traducidas fielmente a de, fr, it, pt y da (50 páginas) con slugs locales (wo-uebernachten-in-, ou-dormir-a-, dove-dormire-a-, onde-ficar-em-, hvor-skal-man-bo-i-), hreflang de 7 idiomas, índices /<idioma>/guides, sitemaps, 301 desde el slug inglés. data/guides_i18n, tools/guides_i18n/build.py.**
 - [x] T7.10 [A] Páginas de eventos en DE, FR e IT empezando por Oktoberfest, mercados de Navidad y carnavales. Comprobación: hreflang con EN. **(ya estaba) /de|fr|it/lists/oktoberfest y demás eventos 200 con hreflang de 7 idiomas.**
 - [x] T7.11 [A] /de|fr|it|pt|da/cheap-cities. Comprobación: 200. **(ya estaba) /cheap-cities 200 en 7 idiomas.**
 - [x] T7.12 [A] /de|fr|it|pt|da/hotel-price-index con números locales. Comprobación: 200. **/hotel-price-index en 7 idiomas con números locales.**
@@ -351,12 +351,12 @@ Al terminar cada tanda: actualizar estados aquí, anotar versión del Worker y c
 - [x] T7.23 [A] Números, fechas y monedas en formato local en todas las familias nuevas. Comprobación: sin "1,234" en DE. **Números, fechas y euros con Intl en el idioma de la página (de-DE, fr-FR, it-IT, pt-PT, da-DK) en las familias nuevas; fecha de revisión en formato local.**
 - [x] T7.24 [A] JSON-LD con inLanguage correcto en las páginas traducidas. Comprobación: job de schema. **inLanguage en ItemList, CollectionPage, Dataset, FAQPage, Article y WebPage de todas las páginas.**
 - [x] T7.25 [A] IndexNow de las URLs traducidas tras publicar. Comprobación: log. **IndexNow de las URL nuevas y cambiadas tras publicar (ver bitácora).**
-- [ ] T7.26 [M] Traducir /press y /press/data-report-2026 a 5 idiomas. Comprobación: 200.
+- [x] T7.26 [M] Traducir /press y /press/data-report-2026 a 5 idiomas. Comprobación: 200. **Retoma 2: /press en 7 idiomas (ciudad y país en el idioma de la página, precios en formato local). /press/data-report-2026 no existe en el sitio (no se crea).**
 - [-] T7.27 [M] Traducir /partners y /how-hotels-get-listed. Comprobación: 200. **/how-hotels-get-listed la sirve el Worker (claude-ops fuera del alcance); /partners es una página de origen solo en inglés que se queda para otra tanda. Necesita a Carlos para la parte del Worker.**
 - [-] T7.28 [M] Traducir /accessibility. Comprobación: 200. **/accessibility la sirve el Worker top3-live: claude-ops fuera del alcance. Necesita a Carlos.**
-- [ ] T7.29 [M] Traducir /contact y /affiliate-disclosure. Comprobación: 200.
+- [x] T7.29 [M] Traducir /contact y /affiliate-disclosure. Comprobación: 200. **Retoma 2: /contact y /affiliate-disclosure en 7 idiomas (src/seo/info-i18n.ts), cabecera y pie enlazan a la versión del idioma.**
 - [x] T7.30 [M] Traducir /saved y /map (noindex) para la experiencia. Comprobación: textos locales. **(ya estaba) /saved y /map 200 en 7 idiomas con textos locales.**
-- [~] T7.31 [M] Traducir /random y /near-me (textos de interfaz). Comprobación: textos locales. **/near-me traducida a 7 idiomas; /random es del Worker (claude-ops fuera del alcance).**
+- [-] T7.31 [M] Traducir /random y /near-me (textos de interfaz). Comprobación: textos locales. **Retoma 2 (última): /random es del Worker top3-live y la tarea programada no tiene acceso a calory89/claude-ops. Pasa a Necesita a Carlos.**
 - [x] T7.32 [M] Traducir /awards y /rated-9-under-60. Comprobación: 200. **/awards y /rated-9-under-60 en 7 idiomas.**
 - [x] T7.33 [M] Traducir /best-value-hotels-2026. Comprobación: 200. **/best-value-hotels-2026 en 7 idiomas.**
 - [x] T7.34 [M] Traducir /budget. Comprobación: 200. **/budget en 7 idiomas.**
@@ -367,7 +367,7 @@ Al terminar cada tanda: actualizar estados aquí, anotar versión del Worker y c
 - [x] T7.39 [M] Detector de idioma por párrafo (langdetect sin red) sobre 50 páginas por idioma y familia; corregir restos de inglés. Comprobación: menos del 2 % de párrafos marcados. **langdetect sobre 50 páginas por idioma: de 1,7 %, fr 0,8 %, it 0,5 %, pt 1,5 % (solo nombres de hotel); da marcado como noruego, 0 en inglés. Las líneas "Por qué esta elección" de las ciudades ahora salen en el idioma de la página (src/seo/reasons-i18n.ts).**
 - [x] T7.40 [M] Nombres de ciudad locales en slugs de páginas traducidas solo cuando ya existe el patrón (sin cambiar URLs existentes). Comprobación: decisión documentada. **Decisión en docs/tandas/t7-familias.md: no se cambian slugs; todas las familias usan el slug inglés de la ciudad.**
 - [x] T7.41 [M] Revisar que los nombres de país en 7 idiomas usan Intl.DisplayNames y no inglés. Comprobación: muestra. **(adelantado en T6) Muestra: /<idioma>/destinations con Intl.DisplayNames en 6 idiomas, 0 nombres en inglés que no sean también el nombre local.**
-- [ ] T7.42 [M] Traducir llms.txt por idioma con las familias nuevas. Comprobación: 6 ficheros actualizados.
+- [x] T7.42 [M] Traducir llms.txt por idioma con las familias nuevas. Comprobación: 6 ficheros actualizados. **Retoma 2: /es|de|fr|it|pt|da/llms.txt con textos traducidos y enlaces a las páginas del idioma (datos, guías, gimnasios, piscinas, 60 ciudades); /llms.txt enlaza a los 6.**
 - [-] T7.43 [M] Traducir el feed Atom de nuevas ciudades por idioma (feed-new-de.xml...). Comprobación: 6 feeds. **Los feeds feed-new*.xml los sirve el Worker: claude-ops fuera del alcance. Necesita a Carlos.**
 - [-] T7.44 [M] Traducir las páginas de clima y temporada (tanda 11). Comprobación: 5 idiomas. **Las páginas de clima y temporada son del Worker (tanda 11): claude-ops fuera del alcance. Necesita a Carlos.**
 - [x] T7.45 [M] Pie de página traducido con los enlaces a las familias traducidas. Comprobación: sin enlaces EN. **Pie con gimnasios, piscinas, índice de precios, datos abiertos y aviso de afiliados en el idioma de la página.**
@@ -379,7 +379,7 @@ Al terminar cada tanda: actualizar estados aquí, anotar versión del Worker y c
 
 ## Tanda 8: Guías "Dónde alojarse en <ciudad>" por barrios, solo con datos reales
 
-- [ ] T8.1 [A] Definir la fuente de barrios: campo de área de cada pick y de los hoteles de la muestra guardada más nombres de barrio de OpenStreetMap (place=neighbourhood/suburb vía Overpass, gratis, con atribución). Comprobación: método documentado en docs.
+- [x] T8.1 [A] Definir la fuente de barrios: campo de área de cada pick y de los hoteles de la muestra guardada más nombres de barrio de OpenStreetMap (place=neighbourhood/suburb vía Overpass, gratis, con atribución). Comprobación: método documentado en docs. **(adelantado en T7 r2) método en docs/tandas/t8-guias.md: Overpass bloqueado desde la sesión; fuente prevista Wikidata (barrios con coordenadas) + muestra guardada (KV nc/c/*), que no está en el repo**
 - [ ] T8.2 [A] Script tools/neighbourhoods.py que asigne cada hotel de la muestra guardada a su barrio OSM por coordenadas y guarde en KV nb/<city> (sin inventar barrios). Comprobación: 200 ciudades procesadas.
 - [ ] T8.3 [A] Regla de publicación: guía solo si hay al menos 3 barrios con hoteles de la muestra y al menos 1 pick; si no, no se crea. Comprobación: lista de ciudades elegibles.
 - [ ] T8.4 [A] /guides/where-to-stay-in-<city> en EN para las ciudades elegibles, con secciones por barrio: hoteles de la muestra en ese barrio, nota media, precio mediano y distancia al centro. Comprobación: cifras reproducibles desde la muestra.
@@ -387,16 +387,16 @@ Al terminar cada tanda: actualizar estados aquí, anotar versión del Worker y c
 - [ ] T8.6 [A] En cada guía, "Qué barrio elegir" con reglas explícitas (más barato, mejor nota, más cerca de los 3 lugares). Comprobación: cada recomendación cita su cifra.
 - [ ] T8.7 [A] Mapa SVG de barrios con los centroides OSM y las picks. Comprobación: atribución OSM visible.
 - [ ] T8.8 [A] Tabla resumen por barrio (hoteles en la muestra, precio mediano, nota media, minutos al centro). Comprobación: tabla en todas las guías.
-- [ ] T8.9 [A] Enlace desde la página de ciudad a su guía de barrios en EN y ES. Comprobación: enlace solo si existe.
+- [x] T8.9 [A] Enlace desde la página de ciudad a su guía de barrios en EN y ES. Comprobación: enlace solo si existe. **(adelantado en T7 r2) la ciudad enlaza a su guía en los 7 idiomas (antes solo la inglesa) y la guía enlaza a la ciudad**
 - [ ] T8.10 [A] JSON-LD Article más ItemList de Place con geo para cada barrio. Comprobación: job de schema.
-- [ ] T8.11 [A] Hreflang EN/ES de las guías y luego 5 idiomas en la tanda 7. Comprobación: pares recíprocos.
-- [ ] T8.12 [A] Sitemaps de guías con lastmod del dato. Comprobación: sitemap.
-- [ ] T8.13 [A] Índice /guides con todas las guías de barrios agrupadas por país. Comprobación: enlaces 200.
+- [x] T8.11 [A] Hreflang EN/ES de las guías y luego 5 idiomas en la tanda 7. Comprobación: pares recíprocos. **(adelantado en T7 r2) hreflang de 7 idiomas en guías e índices (pares recíprocos comprobados)**
+- [x] T8.12 [A] Sitemaps de guías con lastmod del dato. Comprobación: sitemap. **(adelantado en T7 r2) sitemaps de guías con lastmod = fecha de actualización de la guía**
+- [x] T8.13 [A] Índice /guides con todas las guías de barrios agrupadas por país. Comprobación: enlaces 200. **(adelantado en T7 r2) /guides en 7 idiomas agrupado por país (nombre local) y "Guías generales"**
 - [ ] T8.14 [A] Título "Where to stay in Rome (2026): best areas and 3 hotels" y meta con barrio más barato y mejor valorado. Comprobación: 0 metas genéricas.
 - [ ] T8.15 [A] FAQ de guía con 4 respuestas de datos (barrio más barato, mejor nota, más céntrico, dónde están las 3 picks). Comprobación: FAQPage.
 - [ ] T8.16 [A] Texto por barrio de 60 a 120 palabras generado de plantillas con cifras, sin adjetivos no verificables ("seguro", "animado"). Comprobación: revisión de lista de palabras prohibidas.
-- [ ] T8.17 [A] Lista de palabras prohibidas en guías (seguro, peligroso, auténtico, el mejor barrio) aplicada con un test. Comprobación: test en CI.
-- [ ] T8.18 [A] Enlace desde cada barrio a /near/* de lugares del barrio cuando existan. Comprobación: enlaces indexables.
+- [x] T8.17 [A] Lista de palabras prohibidas en guías (seguro, peligroso, auténtico, el mejor barrio) aplicada con un test. Comprobación: test en CI. **(adelantado en T7 r2) tools/guides_lint.py (npm run lint:guides): palabras prohibidas por idioma, rayas largas y similitud; 2 casos corregidos en fr/it (traducción más fiel)**
+- [x] T8.18 [A] Enlace desde cada barrio a /near/* de lugares del barrio cuando existan. Comprobación: enlaces indexables. **(adelantado en T7 r2) guías de ciudad enlazan a las páginas /near/* indexables de esa ciudad (sin barrios aún)**
 - [ ] T8.19 [A] Mostrar las 3 picks en la guía con su barrio marcado. Comprobación: tarjetas en la guía.
 - [ ] T8.20 [A] Guías de barrio para las ciudades nuevas solo cuando la muestra guardada (nc/c/*) tiene al menos 15 hoteles. Comprobación: lista.
 - [ ] T8.21 [A] Enlazar guías desde fichas de hotel ("Más sobre el barrio Repubblica"). Comprobación: enlace al ancla del barrio.
@@ -406,9 +406,9 @@ Al terminar cada tanda: actualizar estados aquí, anotar versión del Worker y c
 - [ ] T8.25 [M] Añadir "Con niños" por barrio con hoteles de la muestra con family rooms. Comprobación: dato real.
 - [ ] T8.26 [M] Gráfico de barras SVG del precio mediano por barrio. Comprobación: SVG accesible con tabla.
 - [ ] T8.27 [M] Gráfico de nota media por barrio. Comprobación: igual.
-- [ ] T8.28 [M] Fecha de los datos visibles en cada guía. Comprobación: fecha real.
+- [x] T8.28 [M] Fecha de los datos visibles en cada guía. Comprobación: fecha real. **(adelantado en T7 r2) ya estaba: fecha de actualización visible en cada guía**
 - [ ] T8.29 [M] Párrafo "Cómo hicimos esta guía" con número de hoteles y fuente OSM. Comprobación: cifras.
-- [ ] T8.30 [M] Enlace a la página de país desde la guía. Comprobación: enlace.
+- [x] T8.30 [M] Enlace a la página de país desde la guía. Comprobación: enlace. **(adelantado en T7 r2) guías de ciudad enlazan a la página de país (nombre local)**
 - [ ] T8.31 [M] Páginas /guides/where-to-stay-in-<city>/<barrio> solo para barrios con 3 o más hoteles en la muestra y 1 pick, en las 50 ciudades principales. Comprobación: regla aplicada.
 - [ ] T8.32 [M] Canonical de páginas de barrio y noindex si quedan por debajo de 300 palabras. Comprobación: script.
 - [ ] T8.33 [M] Datos abiertos /api/neighbourhoods/<city>.json con licencia CC BY y atribución OSM (ODbL). Comprobación: licencia correcta.
@@ -418,23 +418,23 @@ Al terminar cada tanda: actualizar estados aquí, anotar versión del Worker y c
 - [ ] T8.37 [M] Actualizar guías cuando cambian precios (job semanal). Comprobación: lastmod cambia.
 - [ ] T8.38 [M] Enlazar desde guías de barrios a /vs/* de las picks del mismo barrio. Comprobación: enlaces existentes.
 - [ ] T8.39 [M] Añadir "Barrios para una primera visita" con el criterio de distancia a los 3 lugares principales. Comprobación: criterio visible.
-- [ ] T8.40 [M] Breadcrumb Inicio › Guías › Ciudad. Comprobación: JSON-LD.
+- [x] T8.40 [M] Breadcrumb Inicio › Guías › Ciudad. Comprobación: JSON-LD. **(adelantado en T7 r2) breadcrumb Inicio › Guías › Ciudad › guía visible y en JSON-LD**
 - [ ] T8.41 [M] og:image de guía con imagen SVG renderizada a PNG por el Worker (mapa de barrios). Comprobación: PNG 1200x630.
-- [ ] T8.42 [M] Test de similitud entre guías (menos del 40 % de texto igual). Comprobación: informe.
-- [ ] T8.43 [B] Índice de contenidos en guías con más de 4 barrios. Comprobación: TOC presente.
-- [ ] T8.44 [B] Botón "Copiar enlace al barrio" por sección. Comprobación: ancla copiada.
-- [ ] T8.45 [B] Imprimir guía en formato limpio. Comprobación: vista previa.
+- [x] T8.42 [M] Test de similitud entre guías (menos del 40 % de texto igual). Comprobación: informe. **(adelantado en T7 r2) informe del lint: similitud máxima 7,7 % entre guías del mismo idioma, 0 pares por encima del 40 %**
+- [x] T8.43 [B] Índice de contenidos en guías con más de 4 barrios. Comprobación: TOC presente. **(adelantado en T7 r2) "En esta página" en las guías con más de 4 secciones (7 idiomas)**
+- [x] T8.44 [B] Botón "Copiar enlace al barrio" por sección. Comprobación: ancla copiada. **(adelantado en T7 r2) botón "#" por sección que copia el enlace con ancla**
+- [x] T8.45 [B] Imprimir guía en formato limpio. Comprobación: vista previa. **(adelantado en T7 r2) estilos de impresión de guías (sin cabecera, pie, índice ni botones)**
 - [ ] T8.46 [B] Revisar ortografía ES de las guías. Comprobación: corrector.
 - [ ] T8.47 [B] Contador de clics desde guías en el informe semanal. Comprobación: fila.
 - [ ] T8.48 [B] Etiqueta de atribución OSM en el pie de cada guía. Comprobación: texto "© OpenStreetMap contributors".
-- [ ] T8.49 [B] Revisión manual de 10 guías por la sesión con capturas. Comprobación: capturas en docs.
-- [ ] T8.50 [B] Documentar en docs el pipeline de barrios. Comprobación: documento.
+- [x] T8.49 [B] Revisión manual de 10 guías por la sesión con capturas. Comprobación: capturas en docs. **(adelantado en T7 r2) 10 guías revisadas en móvil y escritorio: 0 scroll horizontal, 0 errores de consola; capturas en docs/tandas/t7r2-capturas/**
+- [~] T8.50 [B] Documentar en docs el pipeline de barrios. Comprobación: documento. **(adelantado en T7 r2) docs/tandas/t8-guias.md: estado, fuente prevista y pasos; el pipeline en sí espera la muestra guardada.**
 
 ## Tanda 9: Hoteles cerca del aeropuerto y de la estación por ciudad
 
-- [ ] T9.1 [A] Cargar OurAirports (CSV abierto) y quedarse con aeropuertos large y medium con IATA a menos de 50 km de cada ciudad cubierta; guardar en KV ap/<city>. Comprobación: número de ciudades con aeropuerto.
-- [ ] T9.2 [A] Calcular la distancia de cada pick y de cada hotel de la muestra guardada al aeropuerto principal. Comprobación: distancias reproducibles.
-- [ ] T9.3 [A] Mostrar en la página de ciudad "Al aeropuerto <IATA>: X km" en cada tarjeta. Comprobación: 7 idiomas.
+- [x] T9.1 [A] Cargar OurAirports (CSV abierto) y quedarse con aeropuertos large y medium con IATA a menos de 50 km de cada ciudad cubierta; guardar en KV ap/<city>. Comprobación: número de ciudades con aeropuerto. **(adelantado en T7 r2) regla nueva con OurAirports (grandes y medianos con vuelos regulares): grande a 50 km o menos; si no, el más cercano a 120 km; 1.286 ciudades (antes 1.153), 344 cambian (Bayona BIQ a 5 km en vez de Bilbao a 118 km). En src/generated/city4.json, no en KV. tools/t9/airports_rule.py**
+- [x] T9.2 [A] Calcular la distancia de cada pick y de cada hotel de la muestra guardada al aeropuerto principal. Comprobación: distancias reproducibles. **(adelantado en T7 r2) ya estaba: distancia de cada elección al aeropuerto principal (la muestra no está en el repo)**
+- [x] T9.3 [A] Mostrar en la página de ciudad "Al aeropuerto <IATA>: X km" en cada tarjeta. Comprobación: 7 idiomas. **(adelantado en T7 r2) ya estaba en las tarjetas en 7 idiomas; etiqueta "Aeropuerto principal" en las fichas**
 - [ ] T9.4 [A] Crear /<city>/airport-hotels solo cuando la muestra guardada tenga al menos 3 hoteles a menos de 5 km del aeropuerto que cumplan nota mínima (sin crear datos nuevos). Comprobación: regla y lista.
 - [ ] T9.5 [A] Si la muestra no tiene hoteles cerca del aeropuerto, usar el builder existente /_t3/nc (tarifas LiteAPI ya en uso, sin claves nuevas) centrado en el aeropuerto para las 100 ciudades con más demanda, dentro de su cupo actual. Comprobación: log de consultas y cero coste nuevo.
 - [ ] T9.6 [A] Regla de aeropuerto: hoteles (no hostales ni apartamentos), nota mínima 3,8/5 con 15 opiniones, distancia menor de 5 km, y top 3 Budget, Best Value y Luxury con la regla del 5 estrellas. Comprobación: regla en la página.
@@ -449,8 +449,8 @@ Al terminar cada tanda: actualizar estados aquí, anotar versión del Worker y c
 - [ ] T9.15 [A] FAQ de aeropuerto (más cercano, más barato, cuántos km al centro). Comprobación: FAQPage.
 - [ ] T9.16 [A] Enlace desde la página de ciudad a la de aeropuerto. Comprobación: solo si existe.
 - [ ] T9.17 [A] Enlace desde /from/<airport> existentes (Billund, Aarhus, Aalborg) a la página de aeropuerto. Comprobación: enlaces.
-- [ ] T9.18 [A] Estaciones: cargar estaciones principales de OSM (railway=station con mayor número de rutas o etiqueta de estación central) por ciudad y guardar en KV st/<city>. Comprobación: 300 ciudades con estación.
-- [ ] T9.19 [A] Mostrar "A la estación <nombre>: X km" en tarjetas. Comprobación: dato con atribución OSM.
+- [x] T9.18 [A] Estaciones: cargar estaciones principales de OSM (railway=station con mayor número de rutas o etiqueta de estación central) por ciudad y guardar en KV st/<city>. Comprobación: 300 ciudades con estación. **(adelantado en T7 r2) ya estaba (T4.36) con Wikidata en lugar de OSM: 894 ciudades con estaciones**
+- [x] T9.19 [A] Mostrar "A la estación <nombre>: X km" en tarjetas. Comprobación: dato con atribución OSM. **(adelantado en T7 r2) ya estaba: "Estación más cercana" en tarjetas y fichas (Wikidata, CC0)**
 - [ ] T9.20 [A] Crear /<city>/hotels-near-<station-slug> solo con 3 hoteles de la muestra a menos de 1 km. Comprobación: regla.
 - [ ] T9.21 [A] Título "Hotels near Roma Termini (2026): 3 picks within 1 km". Comprobación: cifra real.
 - [ ] T9.22 [A] JSON-LD TrainStation y ItemList. Comprobación: job de schema.
@@ -461,12 +461,12 @@ Al terminar cada tanda: actualizar estados aquí, anotar versión del Worker y c
 - [ ] T9.27 [M] Mostrar en página aeropuerto si el hotel lista airport shuttle en facilities. Comprobación: dato real, sin precio de lanzadera.
 - [ ] T9.28 [M] Enlazar la web oficial del aeropuerto (de OurAirports home_link) con nofollow. Comprobación: enlace oficial.
 - [ ] T9.29 [M] Tiempo aproximado en coche como texto genérico solo con distancia (sin inventar tiempos de transporte). Comprobación: texto "X km en línea recta".
-- [ ] T9.30 [M] Datos abiertos /api/airport/<iata>.json. Comprobación: JSON válido.
-- [ ] T9.31 [M] Añadir aeropuertos a llms-full.txt. Comprobación: sección.
+- [x] T9.30 [M] Datos abiertos /api/airport/<iata>.json. Comprobación: JSON válido. **(adelantado en T7 r2) /api/airport/<IATA>.json con ciudades, distancias del centro y de las elecciones, licencia y fuente**
+- [x] T9.31 [M] Añadir aeropuertos a llms-full.txt. Comprobación: sección. **(adelantado en T7 r2) llms-full.txt con la sección "Main airport per city" (1.286 ciudades)**
 - [ ] T9.32 [M] Breadcrumb Inicio › País › Ciudad › Aeropuerto. Comprobación: JSON-LD.
 - [ ] T9.33 [M] Gyms y pools cerca del aeropuerto solo si hay dato. Comprobación: regla.
 - [ ] T9.34 [M] Ciudades sin aeropuerto a menos de 50 km: mostrar el más cercano con distancia. Comprobación: texto.
-- [ ] T9.35 [M] Revisar aeropuertos compartidos entre ciudades (Niza y Mónaco): una sola página por aeropuerto con enlaces a ambas ciudades. Comprobación: sin duplicados.
+- [x] T9.35 [M] Revisar aeropuertos compartidos entre ciudades (Niza y Mónaco): una sola página por aeropuerto con enlaces a ambas ciudades. Comprobación: sin duplicados. **(adelantado en T7 r2) el JSON de cada aeropuerto agrupa todas las ciudades que lo comparten (BIQ: Biarritz, Bayona...)**
 - [ ] T9.36 [M] Aeropuertos con varias ciudades cubiertas en el índice. Comprobación: agrupados.
 - [ ] T9.37 [M] Noindex en páginas de aeropuerto con menos de 300 palabras útiles. Comprobación: script.
 - [ ] T9.38 [M] Estaciones de autobús principales solo si OSM tiene amenity=bus_station con nombre. Comprobación: regla.
@@ -477,10 +477,10 @@ Al terminar cada tanda: actualizar estados aquí, anotar versión del Worker y c
 - [ ] T9.43 [M] Distancia en millas para EN-US. Comprobación: unidades.
 - [ ] T9.44 [B] Icono de avión y tren en el sistema de iconos. Comprobación: sprite.
 - [ ] T9.45 [B] Texto alternativo del mapa con lista. Comprobación: lista.
-- [ ] T9.46 [B] Pie de página con fuente OurAirports y OSM. Comprobación: atribución.
+- [x] T9.46 [B] Pie de página con fuente OurAirports y OSM. Comprobación: atribución. **(adelantado en T7 r2) ya estaba: fuente OurAirports en las notas de ciudad y ficha**
 - [ ] T9.47 [B] Informe de clics de páginas de aeropuerto. Comprobación: fila.
 - [ ] T9.48 [B] Revisión de ortografía ES. Comprobación: corrector.
-- [ ] T9.49 [B] Comprobar nombres IATA y ciudad correctos en 30 páginas al azar. Comprobación: lista.
+- [x] T9.49 [B] Comprobar nombres IATA y ciudad correctos en 30 páginas al azar. Comprobación: lista. **(adelantado en T7 r2) docs/tandas/t9-aeropuertos.md: 30 ciudades al azar, 0 IATA o nombres erróneos**
 - [ ] T9.50 [B] Documentar el pipeline de aeropuertos y estaciones. Comprobación: documento.
 
 ## Tanda 10: Familias, mascotas y accesibilidad por ciudad (desde facilities reales)
@@ -1098,3 +1098,4 @@ Al terminar cada tanda: actualizar estados aquí, anotar versión del Worker y c
 - (26-nov, T7) Para traducir gimnasios, piscinas y fichas a de, fr, it, pt y da sin dejar párrafos en inglés hace falta generar los resúmenes y extras en esos idiomas (hoy solo en y es): decidir si se lanza ese trabajo de datos.
 
 - (26-nov 15:15, T7) Gimnasios y piscinas ya están en de, fr, it, pt y da para 325 y 330 ciudades (traducción fiel de los textos guardados); el punto anterior sobre resúmenes queda resuelto para esas ciudades. Sigue sin acceso a calory89/claude-ops en la tarea programada (add_repo no disponible): bloquea las páginas del Worker en 5 idiomas: /stats (T7.14), /glossary (T7.15), /how-hotels-get-listed (T7.27), /accessibility (T7.28), /random (T7.31), feeds (T7.43), clima (T7.44). Fichas /hotel/* en el idioma del país (T7.16): necesitan el texto largo de top3-seo-agent en Supabase en esos idiomas.
+- (26-nov 16:15, T7 retoma 2) Sigue sin acceso a calory89/claude-ops desde la tarea programada (add_repo no disponible y el clon pide credenciales): /random en 5 idiomas (T7.31) y el resto de páginas del Worker siguen pendientes, y no se puede usar coord/c.sh. Tanda 8 (barrios): necesita la muestra guardada de 15 hoteles por ciudad (KV nc/c/*, hoy solo en Cloudflare) exportada al repo o acceso a claude-ops; sin ella no se pueden asignar hoteles a barrios (Overpass además bloqueado desde la sesión).

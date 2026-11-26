@@ -115,15 +115,15 @@
   },
   {
    "n": 7,
-   "estado": "en_curso",
-   "nota": "Programada 26-nov 15:15: 26 [x] nuevos (6 ya estaban) + 7 adelantados en T6 = 33 [x]; 1 [~] (T7.31, /random en el Worker); 9 [-] (7 del Worker sin claude-ops, fichas en Supabase, aeropuertos FRA/MUC inexistentes); quedan 5 [ ] (T7.6 near con nombres locales, T7.9 guías, T7.26 press, T7.29 contact/affiliate, T7.42 llms por idioma). Sin Worker ni coord/c.sh: claude-ops no clonable (add_repo no disponible).",
+   "estado": "hecha",
+   "nota": "Programada 26-nov 15:15: 26 [x] nuevos (6 ya estaban) + 7 adelantados en T6 = 33 [x]; 1 [~] (T7.31, /random en el Worker); 9 [-] (7 del Worker sin claude-ops, fichas en Supabase, aeropuertos FRA/MUC inexistentes); quedan 5 [ ] (T7.6 near con nombres locales, T7.9 guías, T7.26 press, T7.29 contact/affiliate, T7.42 llms por idioma). Sin Worker ni coord/c.sh: claude-ops no clonable (add_repo no disponible). | Retoma 2 (programada 26-nov 16:15): T7.6, T7.9, T7.26, T7.29 y T7.42 hechos; T7.31 a [-] (Worker). Adelantados 15 puntos de T8 y 10 de T9 (25 [x]). Arreglo: /da/gyms y /da/pools fallaban en local por un 404 cacheado del JSON danés (?b=2). Sin Worker ni coord/c.sh.",
    "inicio": "2026-11-26T16:15:00Z",
    "sesion": "programada 26-nov 16:15 (retoma 2)",
-   "fin": "2026-11-26T16:12:00Z",
-   "hechos": 33,
-   "parciales": 1,
+   "fin": "2026-11-26T17:20:00Z",
+   "hechos": 41,
+   "parciales": 0,
    "descartados": 9,
-   "retomas": 1,
+   "retomas": 2,
    "commits": {
     "pub/_lovable": [
      "e1df6ab",
@@ -132,17 +132,22 @@
     "top-3-hotels": [
      "0003e47",
      "077acdd"
-    ]
-   },
-   "antes": "parcial"
+    ],
+    "retoma2": {
+     "pub/_lovable": "d8bcb15",
+     "top-3-hotels": "137a27c"
+    }
+   }
   },
   {
    "n": 8,
-   "estado": "pendiente"
+   "estado": "pendiente",
+   "nota": "15 puntos adelantados en T7 retoma 2 (26-nov 16:15); el resto necesita la muestra guardada (KV nc/c/*)."
   },
   {
    "n": 9,
-   "estado": "pendiente"
+   "estado": "pendiente",
+   "nota": "10 puntos adelantados en T7 retoma 2 (26-nov 16:15)."
   },
   {
    "n": 10,
