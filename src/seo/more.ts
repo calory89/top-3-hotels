@@ -161,7 +161,11 @@ function ls(k,v){try{if(v===undefined)return JSON.parse(localStorage.getItem(k)|
 var f=document.querySelector('form.plan'),ci=f&&f.querySelector('[name=checkin]');
 if(ci){var co=f.querySelector('[name=checkout]'),ad=f.querySelector('[name=adults]'),ro=f.querySelector('[name=rooms]'),sv=ls('t3-plan'),today=new Date().toISOString().slice(0,10);
 if(sv&&sv.ci>=today&&sv.co>sv.ci&&!ci.value){ci.value=sv.ci;co.value=sv.co;if(ad&&sv.ad)ad.value=sv.ad;if(ro&&sv.ro)ro.value=sv.ro;ci.dispatchEvent(new Event('change',{bubbles:true}))}
-f.addEventListener('change',function(){ls('t3-plan',{ci:ci.value,co:co.value,ad:ad?ad.value:'2',ro:ro?ro.value:'1'})})}
+f.addEventListener('change',function(){ls('t3-plan',{ci:ci.value,co:co.value,ad:ad?ad.value:'2',ro:ro?ro.value:'1'})});
+/* T2.13: quiet note above the cards once dates are chosen (the cards themselves never show dates) */
+var dn=document.querySelector('[data-datesnote]');function dnu(){if(dn)dn.hidden=!(ci.value&&co.value&&co.value>ci.value)}dnu();f.addEventListener('change',dnu);f.addEventListener('input',dnu);document.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('[data-quick]'))setTimeout(dnu,0)})}
+/* T2.14: pages without the date form still pass the saved guests, rooms and dates to Booking.com */
+else{var sp=ls('t3-plan'),td=new Date().toISOString().slice(0,10);if(sp&&(sp.ad||sp.ro)){var okd=sp.ci>=td&&sp.co>sp.ci;document.querySelectorAll('a[href*="booking.com"],a[href*="anrdoezrs.net"]').forEach(function(a){try{var u=new URL(a.href),cj=null;if(/anrdoezrs/.test(u.hostname)){cj=u;u=new URL(cj.searchParams.get('url'))}if(!/booking\.com$/.test(u.hostname))return;if(sp.ad)u.searchParams.set('group_adults',sp.ad);if(sp.ro)u.searchParams.set('no_rooms',sp.ro);if(okd){u.searchParams.set('checkin',sp.ci);u.searchParams.set('checkout',sp.co)}if(cj){cj.searchParams.set('url',u.toString());a.href=cj.toString()}else a.href=u.toString()}catch(_){}})}}
 /* 2. voice search inside the search palette */
 var SR=window.SpeechRecognition||window.webkitSpeechRecognition;
 if(SR&&'MutationObserver' in window){new MutationObserver(function(){var p=document.querySelector('.pal');if(!p||p.querySelector('.mic'))return;var inp=p.querySelector('input');if(!inp)return;var b=document.createElement('button');b.type='button';b.className='mic';b.textContent='🎤';b.setAttribute('aria-label',window.T3V||'Voice');inp.parentNode.appendChild(b);

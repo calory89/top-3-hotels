@@ -12,6 +12,7 @@ let loaded: Promise<void> | null = null;
 const load = () => (loaded ??= fetch(`${SITE}${IX.file}`).then((r) => { if (!r.ok) throw new Error(`data ${r.status}`); return r.json(); }).then((j) => { G = j as Record<string, GymCity>; }).catch((e) => { loaded = null; throw e; }));
 import { CJ_BOOKING, cityData, data, esc, money, P, page, SITE, bkPath, bsSet, fbAttr, hotelPhotos, isDeadImg } from "./site";
 import { Y } from "./plus";
+import { bkx } from "./bk";
 import { CARD_CLICK } from "./gyms";
 import type { Lang } from "./i18n";
 import { cityName } from "./organic";
@@ -60,8 +61,8 @@ const TX = {
     tier: { luxury: "Luxury", standard: "Mid-range", budget: "Budget" } as Record<Tier, string>,
     tierNote: { luxury: "5-star hotels", standard: "4-star hotels", budget: "3 stars or less" } as Record<Tier, string>,
     h1: (c: string) => `The best hotel pools in ${c}`,
-    title: (c: string) => `Best hotel pools in ${c}: luxury, mid-range and budget | Top3Hotels`,
-    desc: (c: string, n: string[]) => `The hotel with the best pool in ${c} at every budget: ${n.join(", ")}. Judged on the pool only: type, size, heating, views and hours.`,
+    title: (c: string) => `Best hotel pools in ${c} (2026): luxury, mid-range and budget | Top3Hotels`,
+    desc: (c: string, n: string[]) => `Best hotel pool in ${c} at every budget, judged on the pool only (type, size, heating, views): ${n.join(", ")}.`,
     lead: "One hotel per budget, picked for its pool. Rooftop, indoor or lap pool, heating, season and extras, with sources.",
     best: "Best pool in the city",
     type: "Pool", length: "Length", heatedT: "Heated", yes: "Yes", season: "Season", hours: "Hours", h24: "Open 24 hours", extras: "Extras", access: "Access",
@@ -85,8 +86,8 @@ const TX = {
     tier: { luxury: "Lujo", standard: "Estándar", budget: "Económico" } as Record<Tier, string>,
     tierNote: { luxury: "Hoteles de 5 estrellas", standard: "Hoteles de 4 estrellas", budget: "3 estrellas o menos" } as Record<Tier, string>,
     h1: (c: string) => `Las mejores piscinas de hotel en ${c}`,
-    title: (c: string) => `Mejores piscinas de hotel en ${c}: lujo, estándar y económico | Top3Hotels`,
-    desc: (c: string, n: string[]) => `El hotel con la mejor piscina de ${c} en cada presupuesto: ${n.join(", ")}. Valoramos solo la piscina: tipo, tamaño, climatización, vistas y horario.`,
+    title: (c: string) => `Mejores piscinas de hotel en ${c} (2026): lujo, estándar y económico | Top3Hotels`,
+    desc: (c: string, n: string[]) => `La mejor piscina de hotel en ${c} en cada presupuesto, valorando solo la piscina (tipo, tamaño, climatización, vistas): ${n.join(", ")}.`,
     lead: "Un hotel por presupuesto, elegido por su piscina. En azotea, cubierta o de nado, climatización, temporada y extras, con fuentes.",
     best: "La mejor piscina de la ciudad",
     type: "Piscina", length: "Largo", heatedT: "Climatizada", yes: "Sí", season: "Temporada", hours: "Horario", h24: "Abierta 24 horas", extras: "Extras", access: "Acceso",
@@ -190,7 +191,8 @@ const srcLink = (s: string) => {
 };
 function card(t: Tier, p: GymPick | null, city: GymCity, L: "en" | "es", cityImg: string | undefined, slug: string, price?: Price) {
   const x = TX[L];
-  const chips = `<div class="gchips"><span>${esc(x.tier[t])}</span>${city.best === t ? `<span class="top">${esc(x.best)}</span>` : ""}</div>`;
+  const top3 = (p as (GymPick & { _top?: string }) | null)?._top;
+  const chips = `<div class="gchips"><span>${esc(x.tier[t])}</span>${city.best === t ? `<span class="top">${esc(x.best)}</span>` : ""}${top3 ? `<span class="top3b">${esc(bkx(L).alsoTop(top3))}</span>` : ""}</div>`;
   if (!p) return `<article class="gcard ${t} empty"><div class="bd">${chips.replace('class="gchips"', 'class="gchips" style="position:static"')}<p>${esc(x.none)}</p><small>${esc(x.tierNote[t])}</small></div></article>`;
   const g = p.pool ?? {};
   const px = p as GymPick & { _gk?: string; _cat?: string[] };
@@ -241,7 +243,8 @@ export async function poolCityPage(urlSlug: string, Lx: Lang) {
     const cd = await cityData(id).catch(() => null);
     const gal = new Map((cd?.hotels ?? []).map((h) => [bkPath(h.booking?.url), (h.gallery ?? []).map((g) => g.src).filter(Boolean) as string[]]));
     for (const [t, pk] of picks)
-      if (pk) Object.assign(pk, { _gk: `${id}:${t}`, _cat: gal.get(bkPath(pk.bookingUrl)) ?? [] });
+      // T2.33: flag picks that are also in the city's main top 3
+      if (pk) Object.assign(pk, { _gk: `${id}:${t}`, _cat: gal.get(bkPath(pk.bookingUrl)) ?? [], _top: bkPath(pk.bookingUrl) && gal.has(bkPath(pk.bookingUrl)) ? cn : undefined });
   }
   const names = picks.filter(([, p]) => p).map(([t, p]) => `${p!.hotel} (${x.tier[t].toLowerCase()})`);
   const bestReason = L === "es" ? city.bestReason_es : city.bestReason_en;

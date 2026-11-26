@@ -26,7 +26,7 @@ import { M, CSS_MORE, JS_MORE, SW_JS, MANIFEST } from "./more";
 import { CSS_DP, JS_DP } from "./ux";
 import { gymCityPage, gymIndexPage, gymPaths, gymLink, CARD_CLICK } from "./gyms";
 import { poolCityPage, poolIndexPage, poolPaths, poolLink } from "./pools";
-import { bkx, bkBtn, BK_LANG, BK_CSS } from "./bk";
+import { bkx, bkBtn, BK_LANG, BK_CSS, bkCityUrl } from "./bk";
 
 type Packed = { dictionary: [string[], string[][]]; cities: Record<string, unknown> };
 type IndexCity = {
@@ -728,6 +728,22 @@ var q=ev.target.closest&&ev.target.closest('[data-quick]');if(q){ev.preventDefau
 function seoNorm(o: { L: Lang; title: string; description: string; path: string; ld?: unknown[]; noindex?: boolean; image?: string }) {
   let title = o.title;
   if (title.length > 60 && title.endsWith(" | Top3Hotels")) title = title.slice(0, -13);
+  // T3.22: hotel page titles stay within 65 characters, cut at the ":" or "(" before the hotel's own suffix
+  if (/^\/hotel\//.test(o.path) && title.length > 65) {
+    const k = title.indexOf(": ");
+    const nm = k > 0 ? title.slice(0, k) : title;
+    let rest = k > 0 ? title.slice(k) : "";
+    while ((nm + rest).length > 65 && /,\s|\sy\s|\sand\s|\sog\s|\set\s|\se\s|\sund\s/.test(rest)) rest = rest.slice(0, Math.max(rest.lastIndexOf(", "), rest.search(/\s(?:y|and|og|et|e|und)\s(?!.*\s(?:y|and|og|et|e|und)\s)/))).replace(/[\s,]+$/, "");
+    title =(nm + rest).length <= 65 ? nm + rest : nm.length <= 65 ? nm : nm.slice(0, 64).replace(/\s+\S*$/, "");
+  }
+  // T3.23: a description that the sentence cut would leave under 110 characters drops its parentheses first
+  if (o.description.length > 160 && o.description.includes(" (")) {
+    const stop = o.description.slice(0, 159).lastIndexOf(". ");
+    if (stop < 109) {
+      const np = o.description.replace(/\s\([^()]{1,60}\)/g, "");
+      if (np.length <= 160 || np.slice(0, 159).lastIndexOf(". ") >= 109) o = { ...o, description: np };
+    }
+  }
   let description = o.description;
   if (description.length > 160) {
     // T1.25: end on a full sentence when one fits, never on a half hotel name ("Harry's Bar Trevi Hotel &…")
@@ -913,6 +929,7 @@ function card(
   sights: Sight[] | undefined,
   cityImg?: string,
   review?: string,
+  extra = "",
 ) {
   const t = T[L];
   const b = h.booking ?? {},
@@ -938,6 +955,8 @@ function card(
     lbl: label(h, L),
     img: img ?? "",
     p: `${b.score ? scoreL(b.score, L) + "/10 · " : ""}${moneyL(o.nightly, L)} ${t.perNight}`,
+    // T2.28: /saved shows a Booking.com button for each saved hotel
+    ...(link ? { u: bookingLink(h, undefined, undefined, "t3saved", L) ?? "" } : {}),
   };
   const y = Y[L];
   const why = [
@@ -952,7 +971,7 @@ function card(
 <div class="body"><h2 class="hname">${link ? `<a href="${esc(link)}" tabindex="-1" rel="sponsored nofollow noopener" target="_blank" data-t="check_availability" data-city="${esc(city.slug)}" data-cat="${k}" data-p="booking-name">${esc(h.name)}</a>` : esc(h.name)}</h2>
 <div class="meta">${b.stars ? `<span class="stars" aria-label="${b.stars} stars">${"★".repeat(b.stars)}</span>` : ""}<span>${esc(h.area ?? city.city)}</span></div>
 <p class="bestfor"><b>${esc(X[L].bestFor)}</b>${esc(bestFor(h, i, L, sights).join(" · "))}</p>
-${why.length ? `<ul class="why">${why.map((w) => `<li>${esc(w)}</li>`).join("")}</ul>` : ""}
+${why.length ? `<ul class="why">${why.map((w) => `<li>${esc(w)}</li>`).join("")}</ul>` : ""}${extra}
 <div class="trust"><span><b>${intL(b.count, L)}</b> Booking.com ${esc(t.reviews)}</span>${ex.loc ? `<span>${esc(t.location)} <b>${ex.loc}</b></span>` : ""}<span class="live">${esc(M[L].live(fmtLiveL(isoDay(b.checked), L)))}</span></div>
 ${ex.pros?.length ? `<ul class="pc"><li class="pro"><small>${esc(t.guestsSay)}</small><span${L === "en" ? "" : ' lang="en"'}>${esc(ex.pros[0])}</span></li>${ex.cons?.[0] ? `<li class="con"${L === "en" ? "" : ' lang="en"'}>${esc(ex.cons[0])}</li>` : ""}</ul>` : `<p style="margin:0;font-size:14px">${esc(h.evidence?.shortReason ?? h.reason ?? "")}</p>`}
 ${tags.length ? `<ul class="chips">${tags.map((x) => `<li>${esc(t.tags[x] ?? x)}</li>`).join("")}</ul>` : ""}
@@ -1015,9 +1034,21 @@ async function cityPage(city0: IndexCity, L: Lang) {
   const title = t.title(homonym ? `${city.city}, ${cname}` : city.city);
   const minPrice = Math.min(...hs.map((h) => h.offer?.nightly ?? Infinity));
   // lead with the price only when it is a real hook (reference dates can fall on trade fairs: Munich €570)
-  const description = Number.isFinite(minPrice) && minPrice <= 150
+  const desc0 = Number.isFinite(minPrice) && minPrice <= 150
     ? cityDescPrice(L, city.city, budget.name, value.name, lux.name, moneyL(minPrice, L), value.booking?.score)
     : t.desc(city.city, cname, budget.name, value.name, lux.name);
+  // T3.23: long hotel names would leave a cut description under 110 characters: use the version without names
+  const from = Number.isFinite(minPrice) && minPrice <= 150 ? moneyL(minPrice, L) : "";
+  const SHORT: Record<Lang, string> = {
+    en: `${from ? `From ${from} a night: t` : "T"}he 3 best hotels in ${city.city}, ${cname}: one Budget, one Best Value and one Luxury pick, with Booking.com guest scores and a map.`,
+    es: `${from ? `Desde ${from} la noche: l` : "L"}os 3 mejores hoteles de ${city.city}, ${cname}: uno económico, uno calidad-precio y uno de lujo, con notas de Booking.com y mapa.`,
+    de: `${from ? `Ab ${from} pro Nacht: d` : "D"}ie 3 besten Hotels in ${city.city}, ${cname}: günstig, Preis-Leistung und Luxus, mit Booking.com-Bewertungen und Karte.`,
+    fr: `${from ? `Dès ${from} la nuit : l` : "L"}es 3 meilleurs hôtels de ${city.city}, ${cname} : petit budget, rapport qualité-prix et luxe, avec notes Booking.com et carte.`,
+    it: `${from ? `Da ${from} a notte: i` : "I"} 3 migliori hotel di ${city.city}, ${cname}: economico, qualità-prezzo e lusso, con voti di Booking.com e mappa.`,
+    pt: `${from ? `Desde ${from} por noite: o` : "O"}s 3 melhores hotéis de ${city.city}, ${cname}: económico, qualidade-preço e luxo, com notas do Booking.com e mapa.`,
+    da: `${from ? `Fra ${from} pr. nat: d` : "D"}e 3 bedste hoteller i ${city.city}, ${cname}: billigt, mest for pengene og luksus, med Booking.com-karakterer og kort.`,
+  };
+  const description = desc0.length > 160 && seoNorm({ L, title: "", description: desc0, path: "/x" }).description.length < 110 ? SHORT[L] : desc0;
   const areas = [...new Set(hs.map((h) => h.area).filter(Boolean))].join(", ");
   const dates = range(o0.checkin, o0.checkout, L);
   const pageDate = cityChecked(hs);
@@ -1030,6 +1061,28 @@ async function cityPage(city0: IndexCity, L: Lang) {
   const in1b = `<p class="in1b">${hs.map((h) => (bks(h, "t3city-g") ? `<a class="bkb ${catKey(h)}" href="${esc(bks(h, "t3city-g")!)}" rel="sponsored nofollow noopener" target="_blank" data-t="check_availability" data-city="${esc(city.slug)}" data-cat="${catKey(h)}" data-p="booking-glance" aria-label="${esc(ariaH(h))}">${esc(label(h, L))}<span aria-hidden="true"> ↗</span></a>` : "")).join("")}</p>`;
   // T2.7: quick booking rows at the end of the page (same reference prices as the cards, no dates)
   const quickBk = `<section class="qbk" aria-labelledby="qbk"><h2 id="qbk">${esc(bx.quick)}</h2><p class="note">${esc(bx.quickLead)}</p><ul>${hs.map((h) => `<li><div><small>${esc(label(h, L))}</small><strong>${esc(h.name)}</strong><span class="m">${h.booking?.score ? `${scoreL(h.booking.score, L)}/10 · ` : ""}${h.offer?.nightly ? `<span data-eur="${h.offer.nightly}"><span class="v">${moneyL(h.offer.nightly, L)}</span></span> ${esc(t.perNight)}` : ""}</span></div>${bks(h, "t3city-q") ? `<a class="bkb" href="${esc(bks(h, "t3city-q")!)}" rel="sponsored nofollow noopener" target="_blank" data-t="check_availability" data-city="${esc(city.slug)}" data-cat="${catKey(h)}" data-p="booking-quick" aria-label="${esc(ariaH(h))}">${esc(h.offer?.nightly ? t.checkPrice : bx.avail)}<span aria-hidden="true"> ↗</span></a>` : ""}</li>`).join("")}</ul></section>`;
+  // T2.19: one link to the whole city on Booking.com (by destination id; no id, no link)
+  const allU = bkCityUrl(BK_DEST[city.id] ?? BK_DEST[city.slug], L);
+  const allBk = allU ? `<p class="allbk"><a href="${esc(CJ_BOOKING(allU, "t3city-all"))}" rel="sponsored nofollow noopener" target="_blank" data-t="check_availability" data-city="${esc(city.slug)}" data-cat="all" data-p="booking-all">${esc(bx.all(city.city))}<span class="sr"> ${esc(bx.newTab)}</span><span aria-hidden="true"> ↗</span></a></p>` : "";
+  // T2.45: what the Luxury pick has that the other two do not (stars, guest score, listed facilities)
+  const payMore = (() => {
+    const others = [budget, value];
+    const lines: string[] = [];
+    const ls = lux.booking?.stars, os = others.map((h) => h.booking?.stars);
+    if (ls && os.every((x) => x && x < ls)) lines.push(bx.stars2(ls, [...new Set(os)].join(` ${({ en: "and", es: "y", de: "und", fr: "et", it: "e", pt: "e", da: "og" } as Record<Lang, string>)[L]} `)));
+    const lsc = lux.booking?.score, osc = others.map((h) => h.booking?.score);
+    if (lsc && osc.every((x) => x && x < lsc)) lines.push(bx.score2(scoreL(lsc, L), osc.map((x) => scoreL(x, L)).join(" / ")));
+    const ot = new Set(others.flatMap((h) => h.extras?.tags ?? []));
+    const only = (lux.extras?.tags ?? []).filter((x) => x !== "ac" && !ot.has(x) && t.tags[x]).map((x) => t.tags[x]!.toLowerCase());
+    if (only.length) lines.push(bx.has(only.slice(0, 3).join(", ")));
+    return lines.length ? `<div class="paymore"><b>${esc(bx.more)}</b>${lines.map((x) => `<p>${esc(x)}</p>`).join("")}</div>` : "";
+  })();
+  // T3.29: previous / next city of the same country (alphabetical), so no city is left without incoming links
+  const sib = [...(byCountry.get(city.cslug) ?? [])].sort((a, b) => cityName(a, L).localeCompare(cityName(b, L), L));
+  const si = sib.findIndex((c) => c.slug === city.slug);
+  const prevC = sib.length > 1 && si >= 0 ? sib[(si - 1 + sib.length) % sib.length] : undefined;
+  const nextC = sib.length > 2 && si >= 0 ? sib[(si + 1) % sib.length] : undefined;
+  const cprev = prevC ? `<nav class="cprev" aria-label="${esc(cname)}"><a href="${P(L, "/" + prevC.slug)}" rel="prev">← ${esc(cityName(prevC, L))}</a>${nextC && nextC.slug !== prevC.slug ? `<a href="${P(L, "/" + nextC.slug)}" rel="next">${esc(cityName(nextC, L))} →</a>` : ""}</nav>` : "";
   const ans = (h: Hotel) =>
     // T1.11-T1.12: local number formats; the English guest quotes stay only on English pages
     `${h.name}${h.area ? ` (${h.area})` : ""}: ${scoreL(h.booking?.score, L)}/10 · ${intL(h.booking?.count, L)} ${t.reviews} · ${moneyL(h.offer?.nightly, L)} ${t.perNight}${L === "en" && h.extras?.pros?.[0] ? ` · ${t.guestsSay}: “${h.extras.pros[0]}”` : ""}`;
@@ -1133,9 +1186,10 @@ async function cityPage(city0: IndexCity, L: Lang) {
   const body = `<p class="crumbs"><a href="${P(L, "/")}">${esc(t.home)}</a> › <a href="${P(L, `/country/${city.cslug}`)}">${esc(cname)}</a> › ${esc(city.city)}</p>
 <div class="hero${hero?.img ? "" : " noimg"}">${hero?.img ? `<img src="/api/img/${esc(city.id)}/big" srcset="/api/img/${esc(city.id)}/small 500w, /api/img/${esc(city.id)}/mid 960w, /api/img/${esc(city.id)}/big 1280w" sizes="(max-width: 960px) 100vw, 1180px" alt="${esc(city.city)}" fetchpriority="high" onerror="this.onerror=null;this.src='/api/img/${esc(city.id)}/orig'">` : ""}
 <div class="in"><p class="eyebrow">${esc(cname)} · Top 3</p><h1>${esc(t.h1(city.city))}<em>.</em></h1><p class="lead">${esc(t.lead(sample))}</p><p class="lead answer">${esc(description)}</p></div>${hero?.page ? `<small>${esc(t.photo)}: <a href="${esc(hero.page)}" rel="nofollow noopener" target="_blank">Wikimedia Commons</a></small>` : ""}</div>
-<p class="byline"><span class="ok">${esc(xt.reviewed(updated))}</span><span class="ok">${esc(xt.independent)}</span><span class="ok">${esc(xt.noPaid)}</span></p>${flights}${in1}${in1b}${jump}<span hidden data-track="${esc(JSON.stringify({ s: city.slug, c: city.city }))}"></span>
+<p class="byline"><span class="ok">${esc(xt.reviewed(updated))}</span><span class="ok">${esc(xt.independent)}</span><span class="ok">${esc(xt.noPaid)}</span></p>${flights}${in1}${in1b}${allBk}${jump}<span hidden data-track="${esc(JSON.stringify({ s: city.slug, c: city.city }))}"></span>
 <form class="plan" action="/" method="get"><input type="hidden" name="city" value="${esc(city.slug)}"><label>${esc(t.checkIn)}<input type="date" name="checkin"></label><label>${esc(t.checkOut)}<input type="date" name="checkout"></label>${guestSel}${curSel}<button class="btn" type="submit" data-t="dates_submit" data-city="${esc(city.slug)}">${esc(t.seeDates)}</button><div class="quick"><span>${esc(xt.quick)}:</span><button type="button" data-quick="-1">${esc(xt.thisWeekend)}</button><button type="button" data-quick="-2">${esc(xt.nextWeekend)}</button><button type="button" data-quick="30">${esc(xt.inAMonth)}</button></div></form>
-<div class="cards" id="hotels">${hs.map((h, i) => card(h, city, i, L, sights, hero?.img ? `/api/img/${city.id}/big` : undefined, hpLive.has(hotelSlug(h.name, city.slug)) ? P(hpL.get(hotelSlug(h.name, city.slug))?.includes(L) ? L : "en", `/hotel/${hotelSlug(h.name, city.slug)}`) : undefined)).join("")}</div>
+<p class="t3dn" hidden data-datesnote role="status">${esc(bx.datesOn)}</p>
+<div class="cards" id="hotels">${hs.map((h, i) => card(h, city, i, L, sights, hero?.img ? `/api/img/${city.id}/big` : undefined, hpLive.has(hotelSlug(h.name, city.slug)) ? P(hpL.get(hotelSlug(h.name, city.slug))?.includes(L) ? L : "en", `/hotel/${hotelSlug(h.name, city.slug)}`) : undefined, h === lux ? payMore : "")).join("")}</div>
 <p class="more-links" style="margin:14px 0 4px;font-size:15px"><a href="${P(GROWTH_LANGS.includes(L) ? L : "en", `/compare-picks/${city.slug}`)}">${L === "es" ? "Comparar los tres hoteles" : "Compare the three hotels side by side"}</a>${(sights ?? []).length ? ` · ${L === "es" ? "Hoteles cerca de" : "Hotels near"}: ${(sights ?? []).slice(0, 6).map((x: { name: string }) => `<a href="${P(GROWTH_LANGS.includes(L) ? L : "en", `/near/${city.slug}/${x.name.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/&/g, " and ").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")}`)}">${esc(x.name)}</a>`).join(", ")}` : ""}</p>${GROWTH_LANGS.includes(L) ? voteWidget(L, city.slug) : ""}
 ${gymLink(city.id, city.slug, L, city.city)}${poolLink(city.id, city.slug, L, city.city)}<aside class="curator"><span class="av" aria-hidden="true">CO</span><div><h3>${esc(M[L].curatorT)}</h3><p>${esc(M[L].curatorB)}</p><p style="margin-top:6px"><a href="/how-we-choose">${esc(M[L].how)} →</a><a href="/affiliate-disclosure">${esc(M[L].money)} →</a></p></div></aside>${guideFor(city.slug) ? `<p class="note" style="margin:14px 0"><a href="/guides/${guideFor(city.slug)!.slug}">📖 ${esc(guideFor(city.slug)!.h1)}: areas, tips and our three picks →</a></p>` : ""}
 <p class="note">${esc(t.refRate)}: ${esc(dates)}, ${esc(({ es: "2 adultos, 1 habitación", de: "2 Erwachsene, 1 Zimmer", fr: "2 adultes, 1 chambre", it: "2 adulti, 1 camera", pt: "2 adultos, 1 quarto", da: "2 voksne, 1 værelse" })[L] || "2 adults, 1 room")} · ${esc(checkedText)}.</p>
@@ -1156,7 +1210,7 @@ ${hotelsBlock(city, L)}
 <section hidden data-recent><h2>${esc(y.js["recent"]!)}</h2><div class="chipsrow"></div></section>
 ${newsBlock(L)}
 ${same.length ? `<section aria-labelledby="more"><h2 id="more">${esc(t.moreIn(cname))}</h2><ul class="grid">${same.map((c) => `<li><a href="${P(L, "/" + c.slug)}">${esc(c.city)}</a></li>`).join("")}</ul><p class="note"><a href="${P(L, `/country/${city.cslug}`)}">${esc(t.allIn(cname))}</a></p></section>` : ""}
-${quickBk}${((g, pl) => (g || pl ? `<div class="notfit"><p>${esc(bx.none(city.city))}</p>${g}${pl}</div>` : ""))(gymLink(city.id, city.slug, L, city.city), poolLink(city.id, city.slug, L, city.city))}
+${cprev}${quickBk}${((g, pl) => (g || pl ? `<div class="notfit"><p>${esc(bx.none(city.city))}</p>${g}${pl}</div>` : ""))(gymLink(city.id, city.slug, L, city.city), poolLink(city.id, city.slug, L, city.city))}
 <div class="sticky">${bks(value, "t3city-s") ? `<a class="btn coral" href="${esc(bks(value, "t3city-s")!)}" rel="sponsored nofollow noopener" target="_blank" data-t="check_availability" data-city="${esc(city.slug)}" data-cat="value" data-p="booking-sticky">★ ${esc(t.checkPrice)}</a>` : ""}</div>
 <nav class="sticky3" aria-label="${esc(bx.quick)}">${hs.map((h) => (bks(h, "t3city-s3") ? `<a class="${catKey(h)}" href="${esc(bks(h, "t3city-s3")!)}" rel="sponsored nofollow noopener" target="_blank" data-t="check_availability" data-city="${esc(city.slug)}" data-cat="${catKey(h)}" data-p="booking-sticky3"><span>${esc(label(h, L))}</span><b data-eur="${h.offer?.nightly ?? ""}"><span class="v">${money(h.offer?.nightly)}</span></b></a>` : "")).join("")}</nav>`;
   return page({
@@ -1317,12 +1371,21 @@ async function destinationsPage(L: Lang) {
   const countries = [...byCountry.entries()].sort((a, b) =>
     countryName(a[1][0]!, L).localeCompare(countryName(b[1][0]!, L), L),
   );
+  // T3.41: A-Z index with an anchor at the first country of each letter
+  const first = new Map<string, string>();
+  const seen = new Set<string>();
+  for (const [cs, list] of countries) {
+    const ch = countryName(list[0]!, L).normalize("NFD").replace(/[̀-ͯ]/g, "").charAt(0).toUpperCase();
+    if (/[A-Z]/.test(ch) && !seen.has(ch)) { seen.add(ch); first.set(cs, ch); }
+  }
+  const azNav = `<nav class="az" aria-label="A-Z">${[...seen].map((ch) => `<a href="#az-${ch.toLowerCase()}">${ch}</a>`).join("")}</nav><style>.az{display:flex;flex-wrap:wrap;gap:6px;margin:16px 0 8px}.az a{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;border:1px solid var(--line);border-radius:10px;font-weight:700;text-decoration:none}.countries h2{scroll-margin-top:90px}.countries h2>span{position:relative;top:-90px}</style>`;
   const body = `<p class="crumbs"><a href="${P(L, "/")}">${esc(t.home)}</a> › ${esc(t.allDest)}</p><h1>${esc(t.destH1(index.length))}<em>.</em></h1>
 <p class="lead">${esc(t.destLead(countries.length))}</p>
+${azNav}
 <section class="countries">${countries
     .map(
       ([cs, list]) =>
-        `<h2><a href="${P(L, `/country/${cs}`)}">${esc(countryName(list[0]!, L))}</a> <small>${list.length}</small></h2><ul class="grid">${list.map((c) => `<li><a href="${P(L, "/" + c.slug)}">${esc(cityName(c, L))}</a></li>`).join("")}</ul>`,
+        `<h2 id="${esc(cs)}"${first.get(cs) ? ` data-az="${first.get(cs)}"` : ""}>${first.get(cs) ? `<span id="az-${first.get(cs)!.toLowerCase()}"></span>` : ""}<a href="${P(L, `/country/${cs}`)}">${esc(countryName(list[0]!, L))}</a> <small>${list.length}</small></h2><ul class="grid">${list.map((c) => `<li><a href="${P(L, "/" + c.slug)}">${esc(cityName(c, L))}</a></li>`).join("")}</ul>`,
     )
     .join("")}</section>`;
   return page({
@@ -2010,7 +2073,7 @@ function savedPage(L: Lang) {
     path: "/saved",
     noindex: true,
     langs: true,
-    body: `<p class="crumbs"><a href="${P(L, "/")}">${esc(T[L].home)}</a> › ${esc(y.js["saved"]!)}</p><h1>${esc(y.savedTitle)}<em>.</em></h1><p class="lead">${esc(y.savedLead)}</p><section style="margin-top:26px"><div class="saved" data-savedpage></div></section><section hidden data-recent><h2>${esc(y.js["recent"]!)}</h2><div class="chipsrow"></div></section>`,
+    body: `<p class="crumbs"><a href="${P(L, "/")}">${esc(T[L].home)}</a> › ${esc(y.js["saved"]!)}</p><h1>${esc(y.savedTitle)}<em>.</em></h1><p class="lead">${esc(y.savedLead)}</p><section style="margin-top:26px"><div class="saved" data-savedpage data-bk="${esc(bkx(L).btn)}"></div></section><section hidden data-recent><h2>${esc(y.js["recent"]!)}</h2><div class="chipsrow"></div></section>`,
   });
 }
 
@@ -2450,6 +2513,12 @@ export async function handleSeo(request: Request, env?: Env): Promise<Response |
   // English lives at the root: /en and /en/... are common guesses and old links, send them home instead of a 404
   const enx = p.match(/^\/en(\/.*)?$/i);
   if (enx) return Response.redirect(`${SITE}${enx[1] && enx[1] !== "/" ? enx[1] : "/"}${url.search}`, 301);
+  // T3.15: one 301 for a trailing slash or repeated slashes, in every family (hotel, country, lists, gyms...)
+  if (p.length > 1 && (p.endsWith("/") || p.includes("//")) && !p.startsWith("/api/")) {
+    const clean = p.replace(/\/{2,}/g, "/").replace(/\/+$/, "") || "/";
+    const low = /^\/(hotel|country|lists|gyms|pools|es|de|fr|it|pt|da)(\/|$)/i.test(clean) ? clean.toLowerCase() : clean;
+    if (low !== p) return Response.redirect(`${SITE}${low}${url.search}`, 301);
+  }
 
   if (p === "/sitemap.xml")
     return new Response(sitemapIndex(), {
@@ -2709,9 +2778,17 @@ export async function handleSeo(request: Request, env?: Env): Promise<Response |
     if (legacy) return Response.redirect(`${SITE}${P(L, "/" + legacy.slug)}${url.search}`, 301);
     // Did-you-mean: closest city slugs by edit distance (typos like /barcelonna, /lisbonn)
     const lev = (a: string, b: string) => { const d = Array.from({ length: a.length + 1 }, (_, i) => [i, ...Array(b.length).fill(0)] as number[]); for (let j = 1; j <= b.length; j++) d[0]![j] = j; for (let i = 1; i <= a.length; i++) for (let j = 1; j <= b.length; j++) d[i]![j] = Math.min(d[i - 1]![j]! + 1, d[i]![j - 1]! + 1, d[i - 1]![j - 1]! + (a[i - 1] === b[j - 1] ? 0 : 1)); return d[a.length]![b.length]!; };
-    const sug = slug.length >= 3 && slug.length <= 40 ? (await data()).index.map((c) => ({ c, s: lev(slug, c.slug) })).filter((x) => x.s <= Math.max(2, Math.floor(slug.length / 4))).sort((a, b) => a.s - b.s || (b.c.pop ?? 0) - (a.c.pop ?? 0)).slice(0, 6).map((x) => x.c) : [];
+    const scored = slug.length >= 3 && slug.length <= 40 ? (await data()).index.map((c) => ({ c, s: lev(slug, c.slug) })).filter((x) => x.s <= Math.max(2, Math.floor(slug.length / 4))).sort((a, b) => a.s - b.s || (b.c.pop ?? 0) - (a.c.pop ?? 0)) : [];
+    // T3.14: a one-letter typo of exactly one city (barcelonna, lisbonn) goes straight to it with a 301
+    const one = scored.filter((x) => x.s === 1);
+    if (slug.length >= 5 && one.length === 1) return Response.redirect(`${SITE}${P(L, "/" + one[0]!.c.slug)}${url.search}`, 301);
+    const sug = scored.slice(0, 6).map((x) => x.c);
     return html(notFoundPage(p, L, sug), 404, "no-store");
   }
   const out = await cityPage(city, L);
-  return out ? html(out) : html(notFoundPage(p, L), 404, "no-store");
+  if (!out) return html(notFoundPage(p, L), 404, "no-store");
+  const r = html(out);
+  // T3.46: machine-readable twin of the city page
+  r.headers.set("link", `<${SITE}/api/city/${city.slug}.json>; rel="alternate"; type="application/json"`);
+  return r;
 }

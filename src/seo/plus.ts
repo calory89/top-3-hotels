@@ -80,9 +80,9 @@ export const Y: Record<Lang, Plus> = {
     all: "All",
     embedTitle: "Add this Top 3 to your blog or website",
     embedHow: "Copy this code. It shows the three picks with photos and links, and stays up to date.",
-    newsTitle: "3 cities, 9 hotels, every Friday",
+    newsTitle: "Join the Top3Hotels email list",
     newsLead:
-      "One short email with three destinations and their Budget, Best Value and Luxury picks. No spam, unsubscribe in one click.",
+      "We have not started sending emails yet. Leave your address and we will write when the newsletter with new picks starts; every email will have a one-click unsubscribe.",
     newsBtn: "Subscribe",
     emailPh: "Your email",
     nfTitle: "This page took a wrong turn",
@@ -134,9 +134,9 @@ export const Y: Record<Lang, Plus> = {
     all: "Todos",
     embedTitle: "Añade este Top 3 a tu blog o web",
     embedHow: "Copia este código. Muestra los tres hoteles con fotos y enlaces, y se actualiza solo.",
-    newsTitle: "3 ciudades, 9 hoteles, cada viernes",
+    newsTitle: "Apúntate a la lista de correo de Top3Hotels",
     newsLead:
-      "Un email corto con tres destinos y sus hoteles Económico, Mejor calidad-precio y Lujo. Sin spam, te das de baja con un clic.",
+      "Todavía no enviamos correos. Deja tu email y te escribiremos cuando empiece el boletín con selecciones nuevas; cada correo tendrá baja con un clic.",
     newsBtn: "Suscribirme",
     emailPh: "Tu email",
     nfTitle: "Esta página se ha perdido",
@@ -188,9 +188,9 @@ export const Y: Record<Lang, Plus> = {
     all: "Alle",
     embedTitle: "Diese Top 3 in deinen Blog oder deine Website einbauen",
     embedHow: "Code kopieren. Zeigt die drei Hotels mit Fotos und Links und bleibt aktuell.",
-    newsTitle: "3 Städte, 9 Hotels, jeden Freitag",
+    newsTitle: "Trag dich in die Top3Hotels-Liste ein",
     newsLead:
-      "Eine kurze E-Mail mit drei Reisezielen und ihren Budget-, Preis-Leistungs- und Luxus-Tipps. Kein Spam, Abmeldung mit einem Klick.",
+      "Wir verschicken noch keine E-Mails. Hinterlass deine Adresse, und wir schreiben dir, sobald der Newsletter mit neuen Tipps startet; jede E-Mail hat eine Abmeldung mit einem Klick.",
     newsBtn: "Abonnieren",
     emailPh: "Deine E-Mail",
     nfTitle: "Diese Seite hat sich verlaufen",
@@ -242,9 +242,9 @@ export const Y: Record<Lang, Plus> = {
     all: "Toutes",
     embedTitle: "Ajoutez ce Top 3 à votre blog ou site",
     embedHow: "Copiez ce code. Il affiche les trois hôtels avec photos et liens, et reste à jour.",
-    newsTitle: "3 villes, 9 hôtels, chaque vendredi",
+    newsTitle: "Inscrivez-vous à la liste Top3Hotels",
     newsLead:
-      "Un e-mail court avec trois destinations et leurs choix Petit budget, Rapport qualité-prix et Luxe. Pas de spam, désinscription en un clic.",
+      "Nous n'envoyons pas encore d'e-mails. Laissez votre adresse et nous vous écrirons au lancement de la newsletter avec de nouveaux choix ; chaque e-mail aura un lien de désinscription en un clic.",
     newsBtn: "S'abonner",
     emailPh: "Votre e-mail",
     nfTitle: "Cette page s'est égarée",
@@ -296,9 +296,9 @@ export const Y: Record<Lang, Plus> = {
     all: "Tutte",
     embedTitle: "Aggiungi questa Top 3 al tuo blog o sito",
     embedHow: "Copia questo codice. Mostra i tre hotel con foto e link, sempre aggiornati.",
-    newsTitle: "3 città, 9 hotel, ogni venerdì",
+    newsTitle: "Iscriviti alla lista di Top3Hotels",
     newsLead:
-      "Una breve email con tre destinazioni e le loro scelte Economico, Qualità-prezzo e Lusso. Niente spam, disiscrizione con un clic.",
+      "Non inviamo ancora email. Lascia il tuo indirizzo e ti scriveremo quando partirà la newsletter con nuove scelte; ogni email avrà la disiscrizione con un clic.",
     newsBtn: "Iscriviti",
     emailPh: "La tua email",
     nfTitle: "Questa pagina si è persa",
@@ -350,9 +350,9 @@ export const Y: Record<Lang, Plus> = {
     all: "Todas",
     embedTitle: "Adicione este Top 3 ao seu blog ou site",
     embedHow: "Copie este código. Mostra os três hotéis com fotos e links, sempre atualizados.",
-    newsTitle: "3 cidades, 9 hotéis, todas as sextas",
+    newsTitle: "Junte-se à lista da Top3Hotels",
     newsLead:
-      "Um email curto com três destinos e as escolhas Económico, Custo-benefício e Luxo. Sem spam, cancele com um clique.",
+      "Ainda não enviamos emails. Deixe o seu endereço e escreveremos quando a newsletter com novas escolhas começar; cada email terá cancelamento com um clique.",
     newsBtn: "Subscrever",
     emailPh: "O seu email",
     nfTitle: "Esta página perdeu-se",
@@ -404,9 +404,9 @@ export const Y: Record<Lang, Plus> = {
     all: "Alle",
     embedTitle: "Tilføj denne Top 3 til din blog eller hjemmeside",
     embedHow: "Kopiér koden. Den viser de tre hoteller med billeder og links og holder sig opdateret.",
-    newsTitle: "3 byer, 9 hoteller, hver fredag",
+    newsTitle: "Skriv dig på Top3Hotels-listen",
     newsLead:
-      "En kort e-mail med tre destinationer og deres Budget-, Værdi- og Luksusvalg. Ingen spam, afmeld med ét klik.",
+      "Vi sender ikke e-mails endnu. Skriv din adresse, så skriver vi, når nyhedsbrevet med nye valg starter; hver e-mail får afmelding med ét klik.",
     newsBtn: "Tilmeld",
     emailPh: "Din e-mail",
     nfTitle: "Denne side er faret vild",
@@ -650,7 +650,7 @@ document.addEventListener('click',function(e){var b=e.target.closest('[data-shar
 var me=document.querySelector('[data-track]');if(me){var r=ls('t3-recent')||[],d=JSON.parse(me.getAttribute('data-track'));r=r.filter(function(x){return x.s!==d.s});r.unshift(d);ls('t3-recent',r.slice(0,10))}
 document.querySelectorAll('[data-recent]').forEach(function(box){var r=(ls('t3-recent')||[]).filter(function(x){return !me||x.s!==JSON.parse(me.getAttribute('data-track')).s}).slice(0,8);if(!r.length)return;box.hidden=false;box.querySelector('.chipsrow').innerHTML=r.map(function(x){return '<a href="'+pre+'/'+x.s+'">'+esc(x.c)+'</a>'}).join('')});
 /* saved page */
-var sv=document.querySelector('[data-savedpage]');if(sv){var draw=function(){var f=favs();sv.innerHTML=f.length?f.map(function(x,i){return '<div class="it '+esc(x.cat)+'">'+(x.img?'<img src="'+esc(x.img)+'" alt="" loading="lazy" referrerpolicy="no-referrer">':'')+'<div><small>'+esc(x.lbl)+' · '+esc(x.c)+'</small><b>'+esc(x.n)+'</b><small>'+esc(x.p||'')+'</small></div><a class="btn ghost" href="'+pre+'/'+esc(x.s)+'#'+esc(x.cat)+'">'+esc(S.open)+'</a><button class="tbtn" data-rm="'+i+'" aria-label="'+esc(S.remove)+'">✕</button></div>'}).join(''):'<p class="lead">'+esc(S.empty)+'</p>'};draw();sv.addEventListener('click',function(e){var b=e.target.closest('[data-rm]');if(!b)return;var f=favs();f.splice(+b.getAttribute('data-rm'),1);ls('t3-fav',f);draw();savedCount()})}
+var sv=document.querySelector('[data-savedpage]');if(sv){var draw=function(){var f=favs();sv.innerHTML=f.length?f.map(function(x,i){return '<div class="it '+esc(x.cat)+'">'+(x.img?'<img src="'+esc(x.img)+'" alt="" loading="lazy" referrerpolicy="no-referrer">':'')+'<div><small>'+esc(x.lbl)+' · '+esc(x.c)+'</small><b>'+esc(x.n)+'</b><small>'+esc(x.p||'')+'</small></div>'+((x.u||'').indexOf('https://www.anrdoezrs.net/')===0||(x.u||'').indexOf('https://www.booking.com/')===0?'<a class="bkb" href="'+esc(x.u)+'" rel="sponsored nofollow noopener" target="_blank" data-t="check_availability" data-city="'+esc(x.s)+'" data-cat="'+esc(x.cat)+'" data-p="booking-saved">'+esc(sv.getAttribute('data-bk')||'Booking.com')+'<span aria-hidden="true"> ↗</span></a>':'')+'<a class="btn ghost" href="'+pre+'/'+esc(x.s)+'#'+esc(x.cat)+'">'+esc(S.open)+'</a><button class="tbtn" data-rm="'+i+'" aria-label="'+esc(S.remove)+'">✕</button></div>'}).join(''):'<p class="lead">'+esc(S.empty)+'</p>'};draw();sv.addEventListener('click',function(e){var b=e.target.closest('[data-rm]');if(!b)return;var f=favs();f.splice(+b.getAttribute('data-rm'),1);ls('t3-fav',f);draw();savedCount()})}
 /* currency */
 var CUR={EUR:1,GBP:.86,USD:1.08,DKK:7.46,SEK:11.4,NOK:11.6,CHF:.94};var cr=ls('t3-rates');if(cr&&Date.now()-cr.t<864e5)Object.assign(CUR,cr.r);else fetch('/api/rates').then(function(r){return r.json()}).then(function(j){if(j&&j.rates){Object.assign(CUR,j.rates);ls('t3-rates',{t:Date.now(),r:j.rates});paint()}}).catch(function(){});
 function guessCur(){var l=(navigator.language||'').toLowerCase();if(/-gb$/.test(l))return'GBP';if(/-us$/.test(l))return'USD';if(/^da/.test(l))return'DKK';if(/^sv/.test(l))return'SEK';if(/^(nb|nn|no)/.test(l))return'NOK';if(/-ch$/.test(l))return'CHF';return'EUR'}

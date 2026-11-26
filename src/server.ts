@@ -56,7 +56,15 @@ function secure(res: Response, url: URL): Response {
   h.set("referrer-policy", "strict-origin-when-cross-origin");
   h.set("permissions-policy", "camera=(), microphone=(self), geolocation=(self), payment=(), usb=(), serial=(), bluetooth=(), browsing-topics=(), interest-cohort=()");
   h.set("x-permitted-cross-domain-policies", "none");
+  // T3.7: API, facts and internal endpoints are never indexed
+  if (/^\/(api|facts|_t3)\//.test(url.pathname) && !h.has("x-robots-tag")) h.set("x-robots-tag", "noindex");
   if (ct.includes("text/html")) {
+    // T3.26: Content-Language from the language prefix (English lives at the root)
+    const lm = url.pathname.match(/^\/(es|de|fr|it|pt|da)(?:\/|$)/);
+    if (!h.has("content-language")) h.set("content-language", lm ? lm[1]! : "en");
+    // T3.8 / T3.33: date, guest and language parameters are views of the clean URL: keep them out of the index
+    if (["checkin", "checkout", "hl", "adults", "group_adults", "rooms", "no_rooms", "children"].some((k) => url.searchParams.has(k)) && !h.has("x-robots-tag"))
+      h.set("x-robots-tag", "noindex, follow");
     h.set("content-security-policy", `object-src 'none'; base-uri 'self'; form-action 'self' https://www.booking.com; frame-ancestors ${embed ? "*" : "'self'"}; upgrade-insecure-requests`);
     if (!embed) h.set("x-frame-options", "SAMEORIGIN");
     h.set("cross-origin-opener-policy", "same-origin-allow-popups");
