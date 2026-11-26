@@ -13,6 +13,11 @@ Cada ejecución programada hace UNA tanda: la de número más bajo con `estado` 
 3. Coordinación con la otra cuenta: en claude-ops `bash coord/c.sh ver`; `bash coord/c.sh coger B top3hotels.com "tanda <n>"`. Si dice OCUPADA, pon la tanda otra vez en `pendiente`, push y termina.
 4. Si ya no queda ninguna tanda pendiente ni parcial: desactiva la tarea programada "Top3Hotels: tandas de 50 mejoras" con update_trigger (enabled=false) y termina.
 
+## Regla de Carlos (26-nov): cada ejecución hace unas 50 cosas que NO le necesiten
+- Nunca te pares en un punto que necesite a Carlos (cuentas, dinero, accesos, decisiones suyas, datos que solo tiene él): márcalo `[-]` con el motivo, cópialo a "Necesita a Carlos" y sigue.
+- Si la tanda en curso se queda sin puntos posibles antes de llegar a ~50 hechos, sigue con los `[ ]` de la siguiente tanda (márcalos con "(adelantado en T<n>)") hasta completar unos 50 o agotar el tiempo.
+- Si sobra tiempo, añade contenido real y verificable (más ciudades traducidas, FAQ con datos, guías por barrio con datos de KV) antes que retoques menores.
+
 ## 1. Trabajo
 - Lee los 50 puntos de la tanda. Hazlos por orden de impacto ([A] primero). Si un punto ya está hecho en vivo, márcalo `[x]` con "(ya estaba)". Si es imposible sin Carlos, dinero o datos inventados, `[-]` con el motivo y pásalo a "Necesita a Carlos".
 - Dónde está cada cosa:
