@@ -9,6 +9,8 @@ import { TX5, TT5, TD5, TF5 } from "./growth-i18n";
 import { LOC } from "./filter-i18n";
 import SIGHTS_I18N from "../generated/sights-i18n.json";
 import { C4DATA } from "./city4";
+import { EVENTS, nextEd } from "./events";
+import { regionsLlms } from "./t12";
 /** T7.8/T7.12/T7.13/T7.32-T7.34: inline labels in every language. */
 const G5: Record<string, { cities: string; median: string; dlAll: string; allIn: (c: string) => string; cheapest: string; hotels: string; esc: (c: string, n: string, s: string, p: string) => string }> = {
   en: { cities: "cities", median: "median budget pick", dlAll: "Download all the data", allIn: (c) => `All our cities in ${c}`, cheapest: "Cheapest", hotels: "hotels", esc: (c, n, s, p) => `Escaping to ${c}: ${n}, rated ${s}, ${p} a night` },
@@ -266,6 +268,12 @@ async function filterWinnersTxt() {
     const note = "Declared by the hotel on Booking.com, not checked by us. Pet policies can have charges or limits.";
     out.push(`\n# Picks that list family rooms (${fam.length} cities)\n\n> ${note}\n\n${fam.join("\n")}`);
     out.push(`\n# Picks that allow pets (${pet.length} cities)\n\n> ${note}\n\n${pet.join("\n")}`);
+  }
+  // T11.37: events with the next official dates (or the usual season when none are published)
+  {
+    const ev = EVENTS.map((e) => { const x = nextEd(e); return `- ${e.name} (${SITE}/lists/${e.slug}): ${x ? `${x.start} to ${x.end}, ${x.place}. Official source: ${x.src}` : `usually ${e.when}; official dates not published yet`}`; });
+    out.push(`\n# Regions with three or more cities (GeoNames first-level divisions)\n\n${(await regionsLlms()).join("\n")}`);
+    out.push(`\n# Events (${ev.length})\n\n> Dates only when the organiser, the city or the official tourism board publishes them (checked 26 November 2026). Calendar: ${SITE}/events.ics · JSON: ${SITE}/api/events.json\n\n${ev.join("\n")}`);
   }
   return out.join("\n") + "\n";
 }

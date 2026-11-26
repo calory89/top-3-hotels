@@ -538,56 +538,56 @@ Al terminar cada tanda: actualizar estados aquí, anotar versión del Worker y c
 
 ## Tanda 11: Temporada, clima y eventos
 
-- [ ] T11.1 [A] Tabla de clima por ciudad desde Open-Meteo Climate API (normales 1991-2020, gratis, sin clave), guardada en KV cl/<city> con fecha de descarga y fuente citada. Comprobación: 2.788 ciudades o las que tengan datos.
-- [ ] T11.2 [A] Bloque "Mejor época para ir" en ciudad con reglas explícitas (máxima entre 18 y 28 °C y lluvia menor de 60 mm) en 7 idiomas. Comprobación: regla visible.
-- [ ] T11.3 [A] Páginas /<city>/in-<month> solo para meses con precio de referencia real guardado en px/* (no estimado); si no hay dato del mes, no se crea. Comprobación: lista de páginas con dato.
-- [ ] T11.4 [A] Calendario de eventos: revisar las páginas de eventos existentes y actualizar fechas 2027 desde webs oficiales enlazadas. Comprobación: cada fecha con enlace oficial.
-- [ ] T11.5 [A] Retirar o 301 a la ciudad las páginas de eventos 2026 ya celebrados si no hay edición 2027 confirmada. Comprobación: sin eventos pasados como futuros.
-- [~] T11.6 [A] Mercados de Navidad 2026: revisar fechas oficiales de las páginas existentes y que las picks de la ciudad están a menos de 2 km del mercado. Comprobación: distancias reales. **(adelantado en T8) fechas oficiales 2026 con enlace: Viena 13 nov-26 dic (christkindlmarkt.at), Estrasburgo y Núremberg 27 nov-24 dic (noel.strasbourg.eu, nuernberg.de); Praga sin fecha oficial localizada; distancias de las elecciones al mercado pendientes**
-- [ ] T11.7 [A] Página "Hoteles para Nochevieja en <ciudad>" para 20 ciudades con evento oficial de fin de año enlazado. Comprobación: fuente oficial.
-- [ ] T11.8 [A] Carnaval 2027 (Venecia, Colonia, Río, Cádiz, Santa Cruz de Tenerife) con fechas oficiales. Comprobación: enlaces oficiales.
-- [ ] T11.9 [A] Semana Santa 2027 en Sevilla y Málaga con fechas oficiales. Comprobación: enlaces.
-- [ ] T11.10 [A] Fallas 2027 en Valencia con fechas oficiales. Comprobación: enlace.
-- [ ] T11.11 [A] Feria de Abril 2027 en Sevilla. Comprobación: enlace.
-- [ ] T11.12 [A] Maratones con fecha confirmada (Berlín, Valencia, Nueva York, Londres) y hoteles de la muestra cerca de la salida. Comprobación: fecha y salida con fuente.
-- [ ] T11.13 [A] Ferias profesionales con fecha oficial (MWC Barcelona, ITB Berlín, Salone del Mobile Milán) y picks cercanas al recinto. Comprobación: fuente oficial.
+- [~] T11.1 [A] Tabla de clima por ciudad desde Open-Meteo Climate API (normales 1991-2020, gratis, sin clave), guardada en KV cl/<city> con fecha de descarga y fuente citada. Comprobación: 2.788 ciudades o las que tengan datos. **(T11, 26-nov 18:15) NASA POWER (misma fuente que el KV cl/* v:2 del Worker) para las 1.295 ciudades del origen en src/generated/climate.json (normales 1991-2020, fuente y fecha citadas). Open-Meteo respondió "Daily API request limit exceeded" y sus datos son modelos, no normales; escribir en KV cl/* necesita el Worker (claude-ops).**
+- [~] T11.2 [A] Bloque "Mejor época para ir" en ciudad con reglas explícitas (máxima entre 18 y 28 °C y lluvia menor de 60 mm) en 7 idiomas. Comprobación: regla visible. **(T11, 26-nov 18:15) ya estaba en el Worker ("Mejor época para visitar", 7 idiomas, tabla NASA POWER); falta mostrar la regla numérica allí: Worker (claude-ops)**
+- [-] T11.3 [A] Páginas /<city>/in-<month> solo para meses con precio de referencia real guardado en px/* (no estimado); si no hay dato del mes, no se crea. Comprobación: lista de páginas con dato. **(T11, 26-nov 18:15) sin precios por mes en el repo (px/* está en KV del Worker); no se crean páginas sin dato real. Necesita el Worker (claude-ops).**
+- [x] T11.4 [A] Calendario de eventos: revisar las páginas de eventos existentes y actualizar fechas 2027 desde webs oficiales enlazadas. Comprobación: cada fecha con enlace oficial. **(T11, 26-nov 18:15) fechas de la próxima edición con enlace oficial (comprobadas el 26-nov) en 22 eventos: Oktoberfest, carnavales de Río, Venecia, Colonia, Cádiz y Santa Cruz, Feria de Abril, Semana Santa de Sevilla, Fringe, Cannes, Salzburgo, Tivoli, Festuge, carnaval de Aalborg, mercados de Praga y Navidad, maratones, ferias. Sin fecha oficial publicada: Fallas, San Fermín, Nochevieja, LEGOLAND, cerezos (texto de temporada). docs/tandas/t11-eventos-clima.md**
+- [x] T11.5 [A] Retirar o 301 a la ciudad las páginas de eventos 2026 ya celebrados si no hay edición 2027 confirmada. Comprobación: sin eventos pasados como futuros. **(T11, 26-nov 18:15) nextEd() ignora ediciones terminadas: la página vuelve sola a la temporada y "fechas aún no publicadas"; títulos con el año de la próxima edición (Oktoberfest 2027, Cannes 2027...); ninguna página de evento pasado como futuro**
+- [x] T11.6 [A] Mercados de Navidad 2026: revisar fechas oficiales de las páginas existentes y que las picks de la ciudad están a menos de 2 km del mercado. Comprobación: distancias reales. **(adelantado en T8) fechas oficiales 2026 con enlace: Viena 13 nov-26 dic (christkindlmarkt.at), Estrasburgo y Núremberg 27 nov-24 dic (noel.strasbourg.eu, nuernberg.de); Praga sin fecha oficial localizada; distancias de las elecciones al mercado pendientes** **(T11, 26-nov 18:15) Praga añadida (28 nov 2026-6 ene 2027, prague.eu); distancias en línea recta de las 3 elecciones al mercado (coordenadas OSM): p. ej. Viena 1,0 / 1,8 / 3,3 km**
+- [-] T11.7 [A] Página "Hoteles para Nochevieja en <ciudad>" para 20 ciudades con evento oficial de fin de año enlazado. Comprobación: fuente oficial. **(T11, 26-nov 18:15) las webs oficiales de Nochevieja (Sídney, Times Square) aún no publican la edición 2026 y no hay 20 eventos oficiales verificables hoy; se reintenta en diciembre**
+- [x] T11.8 [A] Carnaval 2027 (Venecia, Colonia, Río, Cádiz, Santa Cruz de Tenerife) con fechas oficiales. Comprobación: enlaces oficiales. **(T11, 26-nov 18:15) Venecia 23 ene-9 feb 2027, Colonia 4-10 feb, Río 7-9 feb (desfiles), páginas nuevas de Cádiz (4-14 feb) y Santa Cruz de Tenerife (22 ene-28 feb), todas con enlace oficial**
+- [~] T11.9 [A] Semana Santa 2027 en Sevilla y Málaga con fechas oficiales. Comprobación: enlaces. **(T11, 26-nov 18:15) Sevilla 21-28 mar 2027 (visitasevilla.es) con página nueva; Málaga: página nueva con los festivos oficiales (Jueves y Viernes Santo, malaga.eu), sin rango oficial publicado**
+- [~] T11.10 [A] Fallas 2027 en Valencia con fechas oficiales. Comprobación: enlace. **(T11, 26-nov 18:15) Fallas 2027 sin fechas oficiales publicadas (solo la Crida, 28-feb "sujeta a cambios"); la página da la temporada en palabras**
+- [x] T11.11 [A] Feria de Abril 2027 en Sevilla. Comprobación: enlace. **(T11, 26-nov 18:15) 13-18 abr 2027 (visitasevilla.es), JSON-LD Event**
+- [~] T11.12 [A] Maratones con fecha confirmada (Berlín, Valencia, Nueva York, Londres) y hoteles de la muestra cerca de la salida. Comprobación: fecha y salida con fuente. **(T11, 26-nov 18:15) Valencia 6 dic 2026 (salida y meta en la Ciudad de las Artes, distancias de las picks), Berlín 26 sep 2027, Londres 24-25 abr 2027: páginas nuevas. Nueva York 2027 sin fecha oficial; salida de Berlín y Londres no publicada con precisión (sin distancias)**
+- [~] T11.13 [A] Ferias profesionales con fecha oficial (MWC Barcelona, ITB Berlín, Salone del Mobile Milán) y picks cercanas al recinto. Comprobación: fuente oficial. **(T11, 26-nov 18:15) MWC 1-4 mar 2027 (Fira Gran Via), ITB 16-18 mar 2027 (Messe Berlin) con distancias de las picks; Salone del Mobile 13-18 abr 2027 sin coordenadas (Nominatim 629), sin distancias**
 - [x] T11.14 [A] Enlazar cada evento desde la página de su ciudad con fecha. Comprobación: bloque de eventos. **(adelantado en T8) la ciudad ya enlazaba sus eventos; ahora con las fechas oficiales cuando existen (formato local, 7 idiomas) y la temporada en el resto**
-- [~] T11.15 [A] JSON-LD Event con startDate, endDate, location y url oficial. Comprobación: schema. **(adelantado en T8) JSON-LD Event con startDate, endDate, location y url oficial en los 3 mercados con fecha oficial; el resto espera fechas**
-- [ ] T11.16 [A] Índice /events por mes con los próximos 12 meses. Comprobación: orden por fecha.
-- [ ] T11.17 [A] Feed /events.ics (iCalendar) con los eventos y enlaces a las páginas. Comprobación: se importa en un calendario.
-- [ ] T11.18 [A] Hreflang de eventos en 7 idiomas (empezando por los de la tanda 7). Comprobación: pares.
+- [x] T11.15 [A] JSON-LD Event con startDate, endDate, location y url oficial. Comprobación: schema. **(adelantado en T8) JSON-LD Event con startDate, endDate, location y url oficial en los 3 mercados con fecha oficial; el resto espera fechas** **(T11, 26-nov 18:15) JSON-LD Event con startDate, endDate, location (con geo si hay recinto) y url oficial en todos los eventos con fecha (22)**
+- [x] T11.16 [A] Índice /events por mes con los próximos 12 meses. Comprobación: orden por fecha. **(T11, 26-nov 18:15) /events en 7 idiomas: próximos 12 meses agrupados por mes, ordenados por fecha, con enlace oficial; el resto como "temporada habitual"**
+- [x] T11.17 [A] Feed /events.ics (iCalendar) con los eventos y enlaces a las páginas. Comprobación: se importa en un calendario. **(T11, 26-nov 18:15) /events.ics (RFC 5545, eventos de día completo con enlace a la página)**
+- [~] T11.18 [A] Hreflang de eventos en 7 idiomas (empezando por los de la tanda 7). Comprobación: pares. **(T11, 26-nov 18:15) /events en 7 idiomas con hreflang; las páginas de evento siguen solo en inglés (traducirlas queda para otra tanda)**
 - [x] T11.19 [A] Aviso en eventos: "Los precios suben en fechas de evento; el precio mostrado es de otra fecha" cuando el precio no es del evento. Comprobación: texto honesto. **(adelantado en T8) aviso en todas las páginas de evento: los precios mostrados son de referencia para otras fechas (10-12 nov 2026), no del evento**
-- [ ] T11.20 [A] Recordar fechas del evento en los enlaces de Booking de la página del evento (checkin el día anterior). Comprobación: enlaces con fechas del evento.
-- [ ] T11.21 [A] Página "Escapadas de invierno" con ciudades donde la máxima de enero es mayor de 18 °C según clima. Comprobación: regla.
-- [ ] T11.22 [A] Página "Escapadas de verano frescas" con máxima de julio menor de 25 °C. Comprobación: regla.
-- [ ] T11.23 [A] Página "Ciudades más baratas en diciembre" solo con precios de diciembre reales en px/*. Comprobación: dato real.
-- [ ] T11.24 [M] Páginas de puentes y festivos por país emisor (puente de diciembre en ES, Pfingsten en DE, Toussaint en FR) con fechas oficiales y ciudades a menos de 3 h. Comprobación: fuentes oficiales.
-- [ ] T11.25 [M] Gráfico SVG de temperatura y lluvia por mes en ciudad. Comprobación: SVG con tabla.
-- [ ] T11.26 [M] Gráfico SVG de precio de referencia por mes cuando haya 3 o más meses de datos. Comprobación: dato real.
-- [ ] T11.27 [M] Página "Dónde ver auroras" para ciudades cubiertas por encima de 65° N. Comprobación: regla por latitud.
-- [ ] T11.28 [M] Página "Ciudades de esquí" solo para ciudades cubiertas con estación de esquí OSM a menos de 20 km. Comprobación: dato OSM.
-- [ ] T11.29 [M] Página "Ciudades de playa" con playas OSM a menos de 1 km de una pick. Comprobación: dato OSM.
-- [ ] T11.30 [M] Actualizar /lists/beach con la distancia real a la playa OSM. Comprobación: distancias.
-- [ ] T11.31 [M] Mostrar horas de sol por mes desde Open-Meteo si están disponibles. Comprobación: dato.
-- [ ] T11.32 [M] Feed Atom de eventos próximos. Comprobación: feed válido.
-- [ ] T11.33 [M] Bloque en la home "Próximos eventos" con 4 eventos. Comprobación: fechas futuras.
-- [ ] T11.34 [M] Página de evento con "Otros eventos este mes". Comprobación: enlaces.
-- [ ] T11.35 [M] Breadcrumb Inicio › Eventos › Evento. Comprobación: JSON-LD.
-- [ ] T11.36 [M] Datos abiertos /api/events.json. Comprobación: JSON válido.
-- [ ] T11.37 [M] llms-full.txt con eventos y fechas. Comprobación: sección.
-- [ ] T11.38 [M] Job que avisa 30 días antes de que un evento pase para actualizarlo. Comprobación: workflow.
+- [x] T11.20 [A] Recordar fechas del evento en los enlaces de Booking de la página del evento (checkin el día anterior). Comprobación: enlaces con fechas del evento. **(T11, 26-nov 18:15) botón aparte "Buscar en Booking para <fechas>" (entrada el día antes, o mañana si ya empezó, 2 noches); las tarjetas siguen sin fechas (regla de Carlos)**
+- [x] T11.21 [A] Página "Escapadas de invierno" con ciudades donde la máxima de enero es mayor de 18 °C según clima. Comprobación: regla. **(T11, 26-nov 18:15) /winter-sun y /es/winter-sun: máxima media de enero > 18 °C (NASA POWER 1991-2020), regla visible**
+- [x] T11.22 [A] Página "Escapadas de verano frescas" con máxima de julio menor de 25 °C. Comprobación: regla. **(T11, 26-nov 18:15) /cool-summer y /es/cool-summer: hemisferio norte y máxima media de julio < 25 °C, regla visible**
+- [-] T11.23 [A] Página "Ciudades más baratas en diciembre" solo con precios de diciembre reales en px/*. Comprobación: dato real. **(T11, 26-nov 18:15) sin precios de diciembre reales en el repo (px/* en KV del Worker): Worker (claude-ops)**
+- [-] T11.24 [M] Páginas de puentes y festivos por país emisor (puente de diciembre en ES, Pfingsten en DE, Toussaint en FR) con fechas oficiales y ciudades a menos de 3 h. Comprobación: fuentes oficiales. **(T11, 26-nov 18:15) faltan tiempos de viaje reales (3 h) y no se inventan; queda para cuando haya datos de rutas**
+- [-] T11.25 [M] Gráfico SVG de temperatura y lluvia por mes en ciudad. Comprobación: SVG con tabla. **(T11, 26-nov 18:15) la tabla de clima de la ciudad la pinta el Worker (KV cl/*); el gráfico va allí: Worker (claude-ops)**
+- [-] T11.26 [M] Gráfico SVG de precio de referencia por mes cuando haya 3 o más meses de datos. Comprobación: dato real. **(T11, 26-nov 18:15) sin serie de precios por mes en el repo: Worker (claude-ops)**
+- [x] T11.27 [M] Página "Dónde ver auroras" para ciudades cubiertas por encima de 65° N. Comprobación: regla por latitud. **(T11, 26-nov 18:15) /northern-lights (EN/ES): ciudades al norte de 65° N (Tromsø, Rovaniemi, Oulu) con regla y clima de enero**
+- [-] T11.28 [M] Página "Ciudades de esquí" solo para ciudades cubiertas con estación de esquí OSM a menos de 20 km. Comprobación: dato OSM. **(T11, 26-nov 18:15) Overpass (overpass-api.de y kumi) no respondió el 26-nov; sin dato OSM no se crea**
+- [-] T11.29 [M] Página "Ciudades de playa" con playas OSM a menos de 1 km de una pick. Comprobación: dato OSM. **(T11, 26-nov 18:15) Overpass no respondió el 26-nov; sin dato OSM no se crea**
+- [-] T11.30 [M] Actualizar /lists/beach con la distancia real a la playa OSM. Comprobación: distancias. **(T11, 26-nov 18:15) Overpass no respondió el 26-nov; /lists/beach sin cambios**
+- [-] T11.31 [M] Mostrar horas de sol por mes desde Open-Meteo si están disponibles. Comprobación: dato. **(T11, 26-nov 18:15) NASA POWER no da horas de sol y Open-Meteo agotó su cupo diario; sin dato no se muestra**
+- [x] T11.32 [M] Feed Atom de eventos próximos. Comprobación: feed válido. **(T11, 26-nov 18:15) /events.atom**
+- [-] T11.33 [M] Bloque en la home "Próximos eventos" con 4 eventos. Comprobación: fechas futuras. **(T11, 26-nov 18:15) la portada la sirve el Worker top3-live: Worker (claude-ops)**
+- [x] T11.34 [M] Página de evento con "Otros eventos este mes". Comprobación: enlaces. **(T11, 26-nov 18:15) "Otros eventos" pone primero los del mismo mes**
+- [x] T11.35 [M] Breadcrumb Inicio › Eventos › Evento. Comprobación: JSON-LD. **(T11, 26-nov 18:15) Inicio › Eventos › Evento, visible y en JSON-LD**
+- [x] T11.36 [M] Datos abiertos /api/events.json. Comprobación: JSON válido. **(T11, 26-nov 18:15) /api/events.json (próxima edición, fuente oficial, recinto OSM, ics)**
+- [x] T11.37 [M] llms-full.txt con eventos y fechas. Comprobación: sección. **(T11, 26-nov 18:15) sección "Events" en llms-full.txt con fechas y fuente**
+- [x] T11.38 [M] Job que avisa 30 días antes de que un evento pase para actualizarlo. Comprobación: workflow. **(T11, 26-nov 18:15) .github/workflows/events-check.yml (lunes): avisa 30 días antes del fin de cada edición (ejecución en rojo y resumen)**
 - [~] T11.39 [M] Revisión de que las fechas usan formato local en 7 idiomas. Comprobación: muestra. **(adelantado en T8) fechas del bloque de eventos de la ciudad en formato local de los 7 idiomas; las páginas de evento solo existen en inglés**
-- [ ] T11.40 [M] og:image de eventos con PNG del Worker (nombre, fecha, ciudad). Comprobación: PNG.
-- [ ] T11.41 [M] Página Mundial 2030 solo con sedes oficiales confirmadas por FIFA y fuentes enlazadas. Comprobación: fuente.
-- [ ] T11.42 [M] Página de Juegos Olímpicos de invierno 2030 con sedes oficiales confirmadas. Comprobación: fuente.
-- [ ] T11.43 [B] Etiqueta "Este fin de semana" en eventos que empiezan en los próximos 7 días. Comprobación: cálculo con fecha.
+- [x] T11.40 [M] og:image de eventos con PNG del Worker (nombre, fecha, ciudad). Comprobación: PNG. **(T11, 26-nov 18:15) PNG 1200x630 por evento (nombre, fechas, ciudad) en /og/events/<slug>.png generados con tools/t11/event-og.mjs, como og:image**
+- [-] T11.41 [M] Página Mundial 2030 solo con sedes oficiales confirmadas por FIFA y fuentes enlazadas. Comprobación: fuente. **(T11, 26-nov 18:15) FIFA aún no confirma ciudades ni estadios (visitas de inspección nov-dic 2026); sin sedes oficiales no se crea**
+- [x] T11.42 [M] Página de Juegos Olímpicos de invierno 2030 con sedes oficiales confirmadas. Comprobación: fuente. **(T11, 26-nov 18:15) /lists/winter-olympics-2030: 1-17 feb 2030, plan de sedes del COI (hockey en Lyon), picks de Lyon**
+- [x] T11.43 [B] Etiqueta "Este fin de semana" en eventos que empiezan en los próximos 7 días. Comprobación: cálculo con fecha. **(T11, 26-nov 18:15) etiquetas "Ahora" y "Esta semana" (próximos 7 días) calculadas con la fecha del día en /events y en la página del evento**
 - [x] T11.44 [B] Icono de calendario en el sistema de iconos. Comprobación: sprite. **(adelantado en T8) símbolo t3i-calendar en el sprite de iconos**
-- [ ] T11.45 [B] Revisar ortografía ES de eventos. Comprobación: corrector.
-- [ ] T11.46 [B] Clics de eventos en el informe. Comprobación: fila.
-- [ ] T11.47 [B] Botón "Añadir al calendario" (ics de un evento). Comprobación: descarga.
-- [ ] T11.48 [B] Revisar zona horaria de eventos en el ics. Comprobación: TZID.
-- [ ] T11.49 [B] Comprobar enlaces oficiales de eventos mensualmente. Comprobación: job.
-- [ ] T11.50 [B] Documentar fuentes de clima y eventos. Comprobación: documento.
+- [x] T11.45 [B] Revisar ortografía ES de eventos. Comprobación: corrector. **(T11, 26-nov 18:15) textos ES de /events y de clima revisados a mano**
+- [-] T11.46 [B] Clics de eventos en el informe. Comprobación: fila. **(T11, 26-nov 18:15) necesita los datos de clics del informe (analítica): Necesita a Carlos**
+- [x] T11.47 [B] Botón "Añadir al calendario" (ics de un evento). Comprobación: descarga. **(T11, 26-nov 18:15) "Añadir al calendario" en cada evento con fecha (/events/<slug>.ics)**
+- [x] T11.48 [B] Revisar zona horaria de eventos en el ics. Comprobación: TZID. **(T11, 26-nov 18:15) eventos de día completo (VALUE=DATE, flotantes): mismos días en cualquier zona horaria, sin TZID; documentado**
+- [x] T11.49 [B] Comprobar enlaces oficiales de eventos mensualmente. Comprobación: job. **(T11, 26-nov 18:15) el mismo workflow semanal comprueba que cada enlace oficial responde (< 400)**
+- [x] T11.50 [B] Documentar fuentes de clima y eventos. Comprobación: documento. **(T11, 26-nov 18:15) docs/tandas/t11-eventos-clima.md**
 
 ## Tanda 12: Enlazado interno, hubs y arquitectura (región, país, continente)
 

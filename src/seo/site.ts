@@ -36,6 +36,9 @@ import { C4, C4_CSS, C4_JS, C4DATA, H4, localCurrency, flag } from "./city4";
 import { tx5, facilitiesBlock, kpaBlock, kpaH, mapBlock, thumbsBlock, nearestStation, walkMin, bestFor as bestFor5, CSS5, JS5, km2 } from "./hotel5";
 import { gymWinners } from "./gyms";
 import { poolWinners } from "./pools";
+import { EVENTS, nextEd, evState, evYear, kmLine, addDays } from "./events";
+import { handleT11, t11Paths, evRange, EVS } from "./t11";
+import { handleT12, t12Paths, regionLine, countryRegions, hubLinks, regionOf } from "./t12";
 import AIRWEB from "../generated/airport-web.json"; // T9.28: official airport websites (OurAirports home_link)
 
 /** T9.41/T9.36: main airport of each city in a country, grouped by airport (OurAirports, straight-line km). */
@@ -1244,7 +1247,7 @@ async function cityPage(city0: IndexCity, L: Lang) {
   const route4 = co.length === 3 ? `<p class="note"><a href="https://www.google.com/maps/dir/?api=1&amp;origin=${co[0]}&amp;destination=${co[2]}&amp;waypoints=${co[1]}" target="_blank" rel="noopener nofollow">🗺 ${esc(c4.route)}<span aria-hidden="true"> ↗</span></a></p>` : "";
   // T4.39: events in this city
   const ev4 = EVENTS.filter((e) => e.city === city.slug);
-  const events4 = ev4.length ? `<section aria-labelledby="c4ev"><h2 id="c4ev">${esc(c4.eventsH(city.city))}</h2><ul class="grid">${ev4.map((e) => `<li><a href="/lists/${e.slug}">${esc(e.name)} <span>${esc(EVENT_DATES[e.slug] ? `${evDate(EVENT_DATES[e.slug]!.start, L)} – ${evDate(EVENT_DATES[e.slug]!.end, L)}` : e.when)}</span></a></li>`).join("")}</ul></section>` : "";
+  const events4 = ev4.length ? `<section aria-labelledby="c4ev"><h2 id="c4ev">${esc(c4.eventsH(city.city))}</h2><ul class="grid">${ev4.map((e) => `<li><a href="/lists/${e.slug}">${esc(e.name)} <span>${esc(nextEd(e) ? evRange(nextEd(e)!, L) : e.when)}</span></a></li>`).join("")}</ul></section>` : "";
   // T4.42: local currency with the ECB reference rate
   const lc = localCurrency(city.cc);
   const cur4 = lc ? ` ${c4.cur(moneyL(100, L), new Intl.NumberFormat(nl, { style: "currency", currency: lc.cur, maximumFractionDigits: 0 }).format(100 * lc.rate), lc.cur, fmtDate(lc.date, L))}` : "";
@@ -1298,6 +1301,7 @@ async function cityPage(city0: IndexCity, L: Lang) {
   const same = (byCountry.get(city.cslug) ?? []).filter((c) => c.slug !== city.slug).slice(0, 24);
   const path = `/${city.slug}`;
   const image = hero?.img ?? hs.find((h) => h.gallery?.[0]?.src)?.gallery?.[0]?.src;
+  const reg12 = L === "en" || L === "es" ? regionOf(city.slug) : null;
   const ld = [
     {
       "@context": "https://schema.org",
@@ -1310,7 +1314,9 @@ async function cityPage(city0: IndexCity, L: Lang) {
           name: cname,
           item: `${SITE}${P(L, `/country/${city.cslug}`)}`,
         },
-        { "@type": "ListItem", position: 3, name: city.city, item: SITE + P(L, path) },
+        // T12.3: region between country and city (en/es, where the region page exists)
+        ...(reg12 ? [{ "@type": "ListItem", position: 3, name: reg12.name, item: `${SITE}${P(L, `/regions/${reg12.slug}`)}` }] : []),
+        { "@type": "ListItem", position: reg12 ? 4 : 3, name: city.city, item: SITE + P(L, path) },
       ],
     },
     {
@@ -1362,7 +1368,7 @@ async function cityPage(city0: IndexCity, L: Lang) {
       })),
     },
   ];
-  const body = `<style>${C4_CSS}</style><span hidden data-c4live data-s="${esc(c4.saved)}" data-r="${esc(c4.removed)}"></span><p class="crumbs"><a href="${P(L, "/")}">${esc(t.home)}</a> › <a href="${P(L, `/country/${city.cslug}`)}">${flag(city.cc) ? `<span class="c4flag" aria-hidden="true">${flag(city.cc)}</span>` : ""}${esc(cname)}</a> › ${esc(city.city)}</p>${hom4}
+  const body = `<style>${C4_CSS}</style><span hidden data-c4live data-s="${esc(c4.saved)}" data-r="${esc(c4.removed)}"></span><p class="crumbs"><a href="${P(L, "/")}">${esc(t.home)}</a> › <a href="${P(L, `/country/${city.cslug}`)}">${flag(city.cc) ? `<span class="c4flag" aria-hidden="true">${flag(city.cc)}</span>` : ""}${esc(cname)}</a> › ${reg12 ? `<a href="${P(L, `/regions/${reg12.slug}`)}">${esc(reg12.name)}</a> › ` : ""}${esc(city.city)}</p>${hom4}
 <div class="hero${hero?.img ? "" : " noimg"}">${hero?.img ? `<img src="/api/img/${esc(city.id)}/big" srcset="/api/img/${esc(city.id)}/small 500w, /api/img/${esc(city.id)}/mid 960w, /api/img/${esc(city.id)}/big 1280w" sizes="(max-width: 960px) 100vw, 1180px" alt="${esc(city.city)}" fetchpriority="high" onerror="this.onerror=null;this.src='/api/img/${esc(city.id)}/orig'">` : ""}
 <div class="in"><p class="eyebrow">${esc(cname)} · Top 3</p><h1>${esc(t.h1(city.city))}<em>.</em></h1><p class="lead">${esc(t.lead(sample))}</p><p class="lead answer">${esc(description)}</p></div>${hero?.page ? `<small>${esc(t.photo)}: <a href="${esc(hero.page)}" rel="nofollow noopener" target="_blank">Wikimedia Commons</a></small>` : ""}</div>
 <p class="byline"><span class="ok">${esc(xt.reviewed(updated))}</span><span class="ok">${esc(xt.independent)}</span><span class="ok">${esc(xt.noPaid)}</span></p>${sum4}${flights}${in1}${in1b}${how4}${allBk}${jump}<span hidden data-track="${esc(JSON.stringify({ s: city.slug, c: city.city }))}"></span>
@@ -1383,7 +1389,7 @@ ${fw4}${price4}${fac4}${car4}${kids4}
 ${hs.map((h, i) => `<tr><td>${esc(label(h, L))}</td><td>${bks(h, "t3city-t") ? `<a href="${esc(bks(h, "t3city-t")!)}" rel="sponsored nofollow noopener" target="_blank" data-t="check_availability" data-city="${esc(city.slug)}" data-cat="${catKey(h)}" data-p="booking-table" aria-label="${esc(ariaH(h))}">${esc(h.name)}<span aria-hidden="true"> ↗</span></a>` : esc(h.name)}</td><td>${esc(h.area ?? "")}</td><td>${h.booking?.stars ?? "–"}</td><td${i === iTop ? ' class="win"' : ""}>${h.booking?.score != null ? scoreL(h.booking.score, L) : "–"} (${intL(h.booking?.count, L)})</td><td${i === iCheap ? ' class="win"' : ""}>${moneyL(h.offer?.nightly, L)}</td>${allD ? `<td${i === iCentral ? ' class="win"' : ""}>${km1(dC[i]!)} km</td>` : ""}</tr>`).join("")}
 </tbody></table></div><p class="note">${esc(c4.scale)}${ap ? ` ${esc(c4.srcAir)}` : ""}${ap && (AIRWEB as Record<string, string>)[ap.i] ? ` <a href="${esc((AIRWEB as Record<string, string>)[ap.i])}" target="_blank" rel="nofollow noopener">${esc(({ en: "Official website", es: "Web oficial", de: "Offizielle Website", fr: "Site officiel", it: "Sito ufficiale", pt: "Site oficial", da: "Officiel hjemmeside" } as Record<string, string>)[L] ?? "Official website")}: ${esc(ap.n)}<span aria-hidden="true"> ↗</span></a>` : ""}${x4.some((x) => x.dist.includes("🚆")) ? ` ${esc(tx5(L).stNote)}` : ""}</p></section>
 <section aria-labelledby="faq"><h2 id="faq">${esc(t.faqTitle(city.city))}</h2><dl class="faq">${faq.map(([q, a]) => `<dt>${esc(q)}</dt><dd>${esc(a)}</dd>`).join("")}</dl></section>
-${events4}${sim4}${next4}
+${events4}${sim4}${next4}${await regionLine(city.slug, L).catch(() => "")}
 <section aria-labelledby="how"><h2 id="how">${esc(t.howTitle)}</h2><p class="lead">${esc(t.howText)} <a href="/how-we-choose">${esc(t.how)} →</a></p></section>
 <section aria-labelledby="src"><h2 id="src">${esc(xt.sources)}</h2><p class="sources">${esc(xt.sourcesText)} ${esc(checkedText)}.</p>
 <div class="forhotels"><h3 class="serif" style="font-size:22px;margin:0 0 6px">${esc(xt.badgeQ)}</h3><p style="margin:0;font-size:14px;color:var(--muted)">${esc(xt.badgeHow)}</p>${hs.map((h) => `<p style="margin:12px 0 0;font-weight:600">${esc(h.name)}</p><code>${esc(`<a href="${SITE}/${city.slug}" target="_blank" rel="noopener" title="Top3Hotels ${label(h, "en")} pick in ${city.city}"><img src="${SITE}/badge/${city.slug}/${catKey(h)}.svg" width="180" height="60" alt="Top 3 ${label(h, "en")} pick in ${city.city} 2026 · Top3Hotels"></a>`)}</code>`).join("")}<p style="margin:0;font-size:13px"><a href="/partners">${esc(xt.forHotels)} →</a></p><h3 class="serif" style="font-size:22px;margin:22px 0 6px">${esc(y.embedTitle)}</h3><p style="margin:0;font-size:14px;color:var(--muted)">${esc(y.embedHow)} <a href="/embed/${esc(city.slug)}" target="_blank" rel="noopener">Preview ↗</a></p><code>${esc(embed)}</code></div></section>
@@ -1531,7 +1537,7 @@ ${rows
       `<tr><td><a href="${P(L, "/" + c.slug)}"><strong>${esc(c.city)}</strong></a></td>${d!.hotels.map((h) => `<td>${esc(h.name)}<br><small>${h.booking?.score?.toFixed(1) ?? "–"}/10 · ${money(h.offer?.nightly)}</small></td>`).join("")}</tr>`,
   )
   .join("")}
-</tbody></table></div></section>${countryAirports(list, L)}${await countryFilterBlock(cslug, list.map((c) => ({ slug: c.slug, name: cityName(c, L) })), L).catch(() => "")}${GROWTH_LANGS.includes(L) && (await countryValueSlugs()).includes(cslug) ? `<p class="note"><a href="${P(L, `/best-value/${cslug}`)}">${esc(((W: Record<string, (c: string) => string>) => (W[L] ?? W.en!)(cname))({ en: (c) => `Where a good hotel costs least in ${c} →`, es: (c) => `Dónde cuesta menos un buen hotel en ${c} →`, de: (c) => `Wo ein gutes Hotel in ${c} am wenigsten kostet →`, fr: (c) => `Où un bon hôtel coûte le moins cher : ${c} →`, it: (c) => `Dove un buon hotel costa meno: ${c} →`, pt: (c) => `Onde um bom hotel custa menos: ${c} →`, da: (c) => `Hvor et godt hotel koster mindst i ${c} →` }))}</a></p>` : ""}`;
+</tbody></table></div></section>${countryRegions(list[0]!.cc, L)}${countryAirports(list, L)}${await countryFilterBlock(cslug, list.map((c) => ({ slug: c.slug, name: cityName(c, L) })), L).catch(() => "")}${GROWTH_LANGS.includes(L) && (await countryValueSlugs()).includes(cslug) ? `<p class="note"><a href="${P(L, `/best-value/${cslug}`)}">${esc(((W: Record<string, (c: string) => string>) => (W[L] ?? W.en!)(cname))({ en: (c) => `Where a good hotel costs least in ${c} →`, es: (c) => `Dónde cuesta menos un buen hotel en ${c} →`, de: (c) => `Wo ein gutes Hotel in ${c} am wenigsten kostet →`, fr: (c) => `Où un bon hôtel coûte le moins cher : ${c} →`, it: (c) => `Dove un buon hotel costa meno: ${c} →`, pt: (c) => `Onde um bom hotel custa menos: ${c} →`, da: (c) => `Hvor et godt hotel koster mindst i ${c} →` }))}</a></p>` : ""}`;
   const img = rows.find((r) => r.d?.extras?.hero?.img)?.d?.extras?.hero?.img;
   const faq = countryFaq(L, cname, rows);
   if (faq.length) (ld as unknown[]).push({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) });
@@ -1564,6 +1570,7 @@ async function destinationsPage(L: Lang) {
   const body = `<p class="crumbs"><a href="${P(L, "/")}">${esc(t.home)}</a> › ${esc(t.allDest)}</p><h1>${esc(t.destH1(index.length))}<em>.</em></h1>
 <p class="lead">${esc(t.destLead(countries.length))}</p>
 ${azNav}
+${hubLinks(L)}
 <section class="countries">${countries
     .map(
       ([cs, list]) =>
@@ -1584,109 +1591,8 @@ ${azNav}
 
 const THEMES = ["beach", "pool", "pets", "family", "spa", "budget", "luxury"] as const;
 type Theme = (typeof THEMES)[number];
-// T11.6/T11.15: official dates only where the organiser publishes them (checked 26-nov-2026); otherwise the season in words.
-const EVENT_DATES: Record<string, { start: string; end: string; src: string; place: string }> = {
-  "christmas-markets-vienna": { start: "2026-11-13", end: "2026-12-26", src: "https://www.christkindlmarkt.at/", place: "Rathausplatz, Vienna" },
-  "christmas-markets-strasbourg": { start: "2026-11-27", end: "2026-12-24", src: "https://noel.strasbourg.eu/", place: "Strasbourg city centre" },
-  "christkindlesmarkt-nuremberg": { start: "2026-11-27", end: "2026-12-24", src: "https://www.nuernberg.de/internet/stadtportal/christkindlesmarkt.html", place: "Hauptmarkt, Nuremberg" },
-};
-const evDate = (s: string, L: string = "en") => new Date(s + "T12:00:00Z").toLocaleDateString(NLOC[L] ?? "en-GB", { day: "numeric", month: "long", year: "numeric" });
-const EVENTS: { slug: string; city: string; name: string; when: string }[] = [
-  {
-    slug: "oktoberfest",
-    city: "munich",
-    name: "Oktoberfest",
-    when: "late September – early October",
-  },
-  { slug: "rio-carnival", city: "rio-de-janeiro", name: "Rio Carnival", when: "February / March" },
-  { slug: "venice-carnival", city: "venice", name: "Venice Carnival", when: "February" },
-  {
-    slug: "christmas-markets-vienna",
-    city: "vienna",
-    name: "Vienna Christmas markets",
-    when: "mid-November – December",
-  },
-  {
-    slug: "christmas-markets-prague",
-    city: "prague",
-    name: "Prague Christmas markets",
-    when: "late November – early January",
-  },
-  {
-    slug: "christmas-markets-strasbourg",
-    city: "strasbourg",
-    name: "Strasbourg Christmas market",
-    when: "late November – December",
-  },
-  {
-    slug: "christkindlesmarkt-nuremberg",
-    city: "nuremberg",
-    name: "Nuremberg Christkindlesmarkt",
-    when: "late November – December",
-  },
-  { slug: "cologne-carnival", city: "cologne", name: "Cologne Carnival", when: "February" },
-  {
-    slug: "cherry-blossom-tokyo",
-    city: "tokyo",
-    name: "Cherry blossom in Tokyo",
-    when: "late March – early April",
-  },
-  {
-    slug: "cherry-blossom-kyoto",
-    city: "kyoto",
-    name: "Cherry blossom in Kyoto",
-    when: "early April",
-  },
-  { slug: "las-fallas", city: "valencia-spain", name: "Las Fallas", when: "15–19 March" },
-  { slug: "feria-de-abril", city: "seville", name: "Seville April Fair", when: "April" },
-  {
-    slug: "edinburgh-fringe",
-    city: "edinburgh",
-    name: "Edinburgh Festival Fringe",
-    when: "August",
-  },
-  {
-    slug: "new-years-eve-sydney",
-    city: "sydney",
-    name: "New Year's Eve in Sydney",
-    when: "31 December",
-  },
-  {
-    slug: "new-years-eve-new-york",
-    city: "new-york",
-    name: "New Year's Eve in New York",
-    when: "31 December",
-  },
-  { slug: "san-fermin", city: "pamplona", name: "San Fermín", when: "6–14 July" },
-  { slug: "cannes-film-festival", city: "cannes", name: "Cannes Film Festival", when: "May" },
-  {
-    slug: "salzburg-festival",
-    city: "salzburg",
-    name: "Salzburg Festival",
-    when: "late July – August",
-  },
-  { slug: "legoland-billund", city: "billund", name: "LEGOLAND season", when: "April – October" },
-  {
-    slug: "tivoli-christmas",
-    city: "copenhagen",
-    name: "Christmas at Tivoli",
-    when: "mid-November – December",
-  },
-  {
-    slug: "aarhus-festuge",
-    city: "aarhus",
-    name: "Aarhus Festuge",
-    when: "late August – early September",
-  },
-  { slug: "aalborg-carnival", city: "aalborg", name: "Aalborg Carnival", when: "late May" },
-  {
-    slug: "northern-lights-tromso",
-    city: "tromso",
-    name: "Northern lights season",
-    when: "October – March",
-  },
-  { slug: "ski-salen", city: "salen", name: "Ski season in Sälen", when: "December – April" },
-];
+// T11: events and their official next edition live in ./events.ts (dates only with an official source; past editions never shown as future).
+const evDate = (s: string, L: string = "en") => new Date(s + "T12:00:00Z").toLocaleDateString(NLOC[L] ?? "en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
 
 async function themeRows(theme: Theme) {
   const { byId } = await data();
@@ -1709,7 +1615,7 @@ async function listsIndex(L: Lang) {
   const body = `<p class="crumbs"><a href="${P(L, "/")}">${esc(t.home)}</a> › ${esc(t.lists)}</p><h1>${esc(t.listsTitle)}<em>.</em></h1><p class="lead">${esc(t.listsLead)}</p>
 <section><ul class="grid">${THEMES.map((th) => `<li><a href="${P(L, `/lists/${th}`)}">${esc(t.themes[th]!.title)}</a></li>`).join("")}</ul></section>
 ${await filterCounts(L).catch(() => "")}
-<section><h2>${esc(t.fromNav)}</h2><ul class="grid">${["billund", "aalborg", "aarhus"].map((k) => `<li><a href="${P(L, `/from/${k}`)}">${esc(t.fromH1(k[0]!.toUpperCase() + k.slice(1)))}</a></li>`).join("")}</ul></section><section><h2>Events</h2><ul class="grid">${EVENTS.map((e) => `<li><a href="${P(L, `/lists/${e.slug}`)}">${esc(e.name)} <span>${esc(e.when)}</span></a></li>`).join("")}</ul></section>`;
+<section><h2>${esc(t.fromNav)}</h2><ul class="grid">${["billund", "aalborg", "aarhus"].map((k) => `<li><a href="${P(L, `/from/${k}`)}">${esc(t.fromH1(k[0]!.toUpperCase() + k.slice(1)))}</a></li>`).join("")}</ul></section><section><h2>${esc(EVS[L].events)}</h2><ul class="grid">${EVENTS.map((e) => `<li><a href="/lists/${e.slug}">${esc(e.name)} <span>${esc(nextEd(e) ? evRange(nextEd(e)!, L) : e.when)}</span></a></li>`).join("")}</ul><p class="note"><a href="${P(L, "/events")}">${esc(EVS[L].h1)} →</a>${L === "en" || L === "es" ? ` · <a href="${P(L, "/winter-sun")}">${L === "es" ? "Sol de invierno" : "Winter sun"}</a> · <a href="${P(L, "/cool-summer")}">${L === "es" ? "Verano fresco" : "Cool summer"}</a> · <a href="${P(L, "/northern-lights")}">${L === "es" ? "Auroras boreales" : "Northern lights"}</a>` : ""}</p></section>`;
   return page({
     L,
     title: `${t.listsTitle} | Top3Hotels`,
@@ -1773,32 +1679,44 @@ async function eventPage(slug: string, L: Lang) {
   const d = await cityData(c.id);
   if (!d) return null;
   const t = T[L];
-  const title = `Best hotels for ${ev.name} (2026): the 3 to book | Top3Hotels`;
-  const evd = EVENT_DATES[slug];
+  const yr = evYear(ev);
+  const title = `Best hotels for ${ev.name} (${yr}): the 3 to book | Top3Hotels`;
+  // T11.4/T11.5: next official edition only; an edition that has ended is never shown as future
+  const evd = nextEd(ev);
+  const st = evState(evd);
   const tiles = await Promise.all(d.hotels.map((h) => tileFor(c, h, L)));
-  const body = `<p class="crumbs"><a href="${P(L, "/")}">${esc(t.home)}</a> › <a href="${P(L, "/lists")}">${esc(t.lists)}</a> › ${esc(ev.name)}</p>
-<div class="hero${d.extras?.hero?.img ? "" : " noimg"}">${d.extras?.hero?.img ? `<img src="/api/img/${esc(c.id)}/big" alt="${esc(c.city)}">` : ""}<div class="in"><p class="eyebrow">${esc(ev.when)}</p><h1>Best hotels for ${esc(ev.name)}<em>.</em></h1><p class="lead">Three hotels in ${esc(c.city)}: one Budget, one Best Value, one Luxury. Book early: prices rise fast around ${esc(ev.name)}.</p></div></div>
+  // T11.6/T11.12/T11.13: straight-line distance from each pick to the venue (OpenStreetMap coordinates)
+  const dist = ev.venue ? d.hotels.filter((h) => h.coordinates).map((h) => ({ h, k: kmLine({ lat: h.coordinates!.latitude, lng: h.coordinates!.longitude }, ev.venue!) })) : [];
+  const distH = dist.length ? `<h2>Distance to ${esc(ev.venue!.name)}</h2><ul>${dist.map(({ h, k }) => `<li><b>${esc(h.name)}</b> (${esc(t.cat[h.category] ?? h.category)}): ${k.toFixed(1)} km in a straight line${k <= 2 ? ", walkable" : ""}.</li>`).join("")}</ul><p class="note">Straight-line distances between the hotel's coordinates and ${esc(ev.venue!.name)} (OpenStreetMap ${esc(ev.venue!.osm)}); walking routes are longer.</p>` : "";
+  // T11.20: one separate Booking.com search with the event dates (check-in the day before); the hotel cards keep no dates
+  const bkU = evd ? bkCityUrl(BK_DEST[c.id] ?? BK_DEST[c.slug], L) : null;
+  const bkD = bkU && evd ? (() => { const tm = addDays(new Date().toISOString().slice(0, 10), 1); const ci = addDays(evd.start, -1) < tm ? tm : addDays(evd.start, -1); const co = addDays(ci, 2); const u = new URL(bkU); u.searchParams.set("checkin", ci); u.searchParams.set("checkout", co); return `<p><a class="bkb" style="white-space:normal;text-align:center;padding:8px 16px;max-width:100%" href="${esc(CJ_BOOKING(u.toString(), "t3event-dates"))}" rel="sponsored nofollow noopener" target="_blank" data-t="check_availability" data-p="event-dates">Search ${esc(c.city)} on Booking.com for ${esc(evDate(ci))} to ${esc(evDate(co))}<span aria-hidden="true"> ↗</span></a></p>`; })() : "";
+  // T11.34: other events in the same month first
+  const mo = evd ? Number(evd.start.slice(5, 7)) : ev.m[0]!;
+  const others = EVENTS.filter((e) => e.slug !== slug).map((e) => { const x = nextEd(e); return { e, same: x ? Number(x.start.slice(5, 7)) === mo : e.m.includes(mo) }; }).sort((a, b) => Number(b.same) - Number(a.same)).slice(0, 8);
+  const body = `<p class="crumbs"><a href="${P(L, "/")}">${esc(t.home)}</a> › <a href="${P(L, "/events")}">${esc(EVS[L].events)}</a> › ${esc(ev.name)}</p>
+<div class="hero${d.extras?.hero?.img ? "" : " noimg"}">${d.extras?.hero?.img ? `<img src="/api/img/${esc(c.id)}/big" alt="${esc(c.city)}">` : ""}<div class="in"><p class="eyebrow">${esc(evd ? evRange(evd, "en") : ev.when)}${st ? ` · ${st === "on" ? "On now" : "This week"}` : ""}</p><h1>Best hotels for ${esc(ev.name)}<em>.</em></h1><p class="lead">Three hotels in ${esc(c.city)}: one Budget, one Best Value, one Luxury.</p></div></div>
 <div class="tiles">${tiles.join("")}</div>
 <section><h2>Where to stay in ${esc(c.city)} for ${esc(ev.name)}</h2><ul>${d.hotels.map((h) => `<li><b>${esc(h.name)}</b> (${esc(t.cat[h.category] ?? h.category)})${h.area ? `, ${esc(h.area)}` : ""}${h.booking?.score ? `: guest score ${h.booking.score.toFixed(1)}/10` : ""}${h.offer?.nightly ? `, reference ${money(h.offer.nightly)} a night` : ""}.</li>`).join("")}</ul>
-<p>${esc(ev.name)} runs ${esc(ev.when)}. Hotels in ${esc(c.city)} fill up and get more expensive around it, so compare the three early and book the one with free cancellation if your dates may move.</p>
-${evd ? `<p><b>2026 dates:</b> ${esc(evDate(evd.start))} to ${esc(evDate(evd.end))}, ${esc(evd.place)}. Source: <a href="${esc(evd.src)}" target="_blank" rel="nofollow noopener">official website<span aria-hidden="true"> ↗</span></a> (checked 26 November 2026).</p>` : ""}
-<p class="note">Prices rise on event dates. The prices shown are reference prices for other dates (10 to 12 November 2026, 2 adults), not for ${esc(ev.name)}: check the price for your dates on Booking.com.</p>
-<h2>Other events</h2><p>${EVENTS.filter((e) => e.slug !== slug).slice(0, 8).map((e) => `<a href="/lists/${e.slug}">${esc(e.name)}</a>`).join(" · ")}</p></section>
+${evd ? `<p><b>${esc(evd.start.slice(0, 4))} dates:</b> ${esc(evRange(evd, "en"))}, ${esc(evd.place)}.${evd.note ? ` ${esc(evd.note)}` : ""} Source: <a href="${esc(evd.src)}" target="_blank" rel="nofollow noopener">official website<span aria-hidden="true"> ↗</span></a> (checked 26 November 2026).</p><p><a href="/events/${esc(slug)}.ics" download>Add to calendar (.ics)</a></p>${bkD}` : `<p>${esc(ev.name)}: usually ${esc(ev.when)}. The official dates of the next edition are not published yet; we add them when the organiser does.</p>`}
+${distH}
+<p class="note">Prices often rise on event dates. The prices shown are reference prices for other dates (10 to 12 November 2026, 2 adults), not for ${esc(ev.name)}: check the price for your dates on Booking.com.</p>
+<h2>Other events</h2><p>${others.map(({ e }) => `<a href="/lists/${e.slug}">${esc(e.name)}</a>`).join(" · ")} · <a href="${P(L, "/events")}">All events →</a></p></section>
 <p style="margin-top:22px"><a class="btn" href="${P(L, "/" + c.slug)}">${esc(t.h1(c.city))} →</a></p>`;
   const ld = [
-    { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Top3Hotels", item: SITE + "/" }, { "@type": "ListItem", position: 2, name: t.lists, item: SITE + "/lists" }, { "@type": "ListItem", position: 3, name: ev.name, item: `${SITE}/lists/${slug}` }] },
-    ...(evd ? [{ "@context": "https://schema.org", "@type": "Event", name: `${ev.name} 2026`, startDate: evd.start, endDate: evd.end, eventStatus: "https://schema.org/EventScheduled", eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode", url: evd.src, location: { "@type": "Place", name: evd.place, address: { "@type": "PostalAddress", addressLocality: c.city, addressCountry: c.cc ?? c.country } } }] : []),
+    { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Top3Hotels", item: SITE + "/" }, { "@type": "ListItem", position: 2, name: "Events", item: SITE + "/events" }, { "@type": "ListItem", position: 3, name: ev.name, item: `${SITE}/lists/${slug}` }] },
+    ...(evd ? [{ "@context": "https://schema.org", "@type": "Event", name: `${ev.name} ${evd.start.slice(0, 4)}`, startDate: evd.start, endDate: evd.end, eventStatus: "https://schema.org/EventScheduled", eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode", url: evd.src, location: { "@type": "Place", name: evd.place, ...(ev.venue ? { geo: { "@type": "GeoCoordinates", latitude: ev.venue.lat, longitude: ev.venue.lng } } : {}), address: { "@type": "PostalAddress", addressLocality: c.city, addressCountry: c.cc ?? c.country } } }] : []),
     { "@context": "https://schema.org", "@type": "ItemList", name: `Best hotels for ${ev.name}`, itemListElement: d.hotels.map((h, i) => ({ "@type": "ListItem", position: i + 1, name: `${h.name}, ${c.city}`, url: `${SITE}/${c.slug}` })) },
   ];
   return page({
     L,
     title,
-    description: `The three hotels to book in ${c.city} for ${ev.name} (${ev.when}): Budget, Best Value and Luxury, with sourced scores and reference prices.`,
+    description: `The three hotels to book in ${c.city} for ${ev.name} (${evd ? evRange(evd, "en") : ev.when}): Budget, Best Value and Luxury, with sourced scores and reference prices.`,
     path: `/lists/${slug}`,
     body,
     ld,
     ...(L === "en" ? { alts: ["en"] as Lang[] } : { noindex: true }),
-    ...(d.extras?.hero?.img ? { image: d.extras.hero.img } : {}),
+    image: `${SITE}/og/events/${slug}.png`, // T11.40: card with name, dates and city (tools/t11/event-og.mjs)
   });
 }
 
@@ -2740,6 +2658,8 @@ async function sitemapFor(L: Lang) {
     ...Object.keys(await airports()).map((k) => `/from/${k}`),
     ...THEMES.map((t) => `/lists/${t}`),
     ...(L === "en" ? EVENTS.map((e) => `/lists/${e.slug}`) : []),
+    ...t11Paths(L),
+    ...t12Paths(L),
     ...[...byCountry.keys()].map((c) => `/country/${c}`),
     ...index.map((c) => `/${c.slug}`),
   ];
@@ -3038,6 +2958,10 @@ export async function handleSeo(request: Request, env?: Env): Promise<Response |
   const po = p.match(/^\/pools\/([a-z0-9-]+)\/?$/);
   if (po) { const out = await poolCityPage(po[1]!, "en"); return out instanceof Response ? out : out ? html(out) : null; }
 
+  // T11: events index (7 languages), calendar feeds, events JSON and climate lists
+  if (/^(?:\/(?:es|de|fr|it|pt|da))?\/(?:events|winter-sun|cool-summer|northern-lights)$|^\/events(?:\.ics|\.atom|\/[a-z0-9-]+\.ics)$|^\/api\/events\.json$/.test(p)) { const r = await handleT11(p); if (r) return r; }
+  // T12 (adelantado en T11): regions, continents and region JSON
+  if (/^(?:\/(?:es|de|fr|it|pt|da))?\/(?:regions|continent)(?:\/[a-z0-9-]+)?$|^\/api\/region\/[a-z0-9-]+\.json$/.test(p)) { const r = await handleT12(p); if (r) return r; return html(notFoundPage(p, "en"), 404, "no-store"); }
   // Language prefix
   let L: Lang = "en";
   const lm = p.match(/^\/(es|de|fr|it|pt|da)(\/.*)?$/);
