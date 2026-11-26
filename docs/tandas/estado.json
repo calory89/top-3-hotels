@@ -3,13 +3,13 @@
  "tandas": [
   {
    "n": 1,
-   "estado": "en_curso",
+   "estado": "hecha",
    "inicio": "2026-11-26T10:16:00Z",
    "sesion": "programada 26-nov 10:15 (retoma 2)",
-   "fin": "2026-11-26T09:50:06Z",
-   "hechos": 31,
-   "parciales": 8,
-   "descartados": 0,
+   "fin": "2026-11-26T11:20:00Z",
+   "hechos": 32,
+   "parciales": 0,
+   "descartados": 18,
    "commits": {
     "pub/_lovable": "6ab079df",
     "top-3-hotels": "7e95339",
@@ -21,15 +21,19 @@
     "retoma1": {
      "pub/_lovable": "758fe34",
      "top-3-hotels": "0733778"
+    },
+    "retoma2": {
+     "pub/_lovable": "c5b640118",
+     "top-3-hotels": "2c1b9cc"
     }
    },
-   "nota": "retoma 1 (programada): solo origen; claude-ops no disponible en la sesión, sin Worker ni coord. Quedan 11 [ ] y 8 [~], casi todos del Worker.",
-   "retomas": 1,
-   "antes": "parcial"
+   "nota": "retoma 2 (programada 26-nov 10:15): T1.39 cerrado; 18 puntos del Worker pasan a [-] y a Necesita a Carlos (claude-ops fuera del alcance de la tarea). Adelantados 41 puntos de T2: 26 [x], 7 [~], 8 [-]. Sin Worker ni coord.",
+   "retomas": 2
   },
   {
    "n": 2,
-   "estado": "pendiente"
+   "estado": "pendiente",
+   "nota": "26-nov: 41 puntos adelantados en T1 retoma 2 (26 [x], 7 [~], 8 [-]); quedan 9 [ ] y 7 [~]."
   },
   {
    "n": 3,
