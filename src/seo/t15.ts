@@ -1,0 +1,74 @@
+/* Tanda 15 adelantada en T14 (26-nov-2026, programada 21:15): trust pages (sources, corrections, editorial policy)
+   and the "we did not stay" line. Only facts that are in the code, the data or docs/MEJORAS-1000-TANDAS.md. */
+import type { Lang } from "./i18n";
+import { SITE, P, esc, page } from "./site";
+
+/* T15.5: visible line on city pages (Odense is the one city with a filmed stay, so it is left out there) */
+const NOSTAY: Record<Lang, string> = {
+  en: "We have not stayed in these hotels: the picks come from Booking.com guest scores, reviews and reference prices.",
+  es: "No nos hemos alojado en estos hoteles: la elección sale de las notas, reseñas y precios de referencia de Booking.com.",
+  de: "Wir haben nicht in diesen Hotels übernachtet: Die Auswahl beruht auf Gästebewertungen, Rezensionen und Referenzpreisen von Booking.com.",
+  fr: "Nous n'avons pas séjourné dans ces hôtels : le choix repose sur les notes, les avis et les prix de référence de Booking.com.",
+  it: "Non abbiamo soggiornato in questi hotel: la scelta si basa su voti, recensioni e prezzi di riferimento di Booking.com.",
+  pt: "Não ficámos nestes hotéis: a escolha baseia-se nas notas, avaliações e preços de referência do Booking.com.",
+  da: "Vi har ikke boet på disse hoteller: valget bygger på gæstekarakterer, anmeldelser og referencepriser fra Booking.com.",
+};
+export const noStay15 = (L: Lang, slug: string) => (slug === "odense" ? "" : `<p class="note t15nostay" style="margin:6px 0 0">${esc(NOSTAY[L])} <a href="${P(L, "/editorial-policy")}">→</a></p>`);
+
+/* T15.6: every data source with its licence */
+const SOURCES: [string, string, string, string][] = [
+  ["Booking.com", "https://www.booking.com/", "Guest scores, review counts, star ratings, reference prices and hotel photos (shown from Booking.com, not re-hosted).", "Booking.com terms; we are an affiliate (see the affiliate disclosure)."],
+  ["LiteAPI and official hotel websites", "https://www.liteapi.travel/", "Extra hotel photos when a Booking.com photo is missing or broken.", "Photos shown with their source; not re-hosted."],
+  ["OpenStreetMap / OpenFreeMap", "https://www.openstreetmap.org/copyright", "Maps on city and hotel pages.", "Open Database License (ODbL), © OpenStreetMap contributors."],
+  ["OurAirports", "https://ourairports.com/data/", "Airports and straight-line distances from the hotels.", "Public domain."],
+  ["Wikidata", "https://www.wikidata.org/", "Railway stations, city and country identifiers, local city names.", "CC0."],
+  ["Wikipedia", "https://www.wikipedia.org/", "The best-known sights used for walking times.", "CC BY-SA 4.0."],
+  ["Wikimedia Commons", "https://commons.wikimedia.org/", "City photos at the top of city pages, with a link to each file page.", "Licence of each file (shown on its Commons page)."],
+  ["GeoNames", "https://www.geonames.org/", "Regions (first-level administrative divisions) and continents.", "CC BY 4.0."],
+  ["NASA POWER", "https://power.larc.nasa.gov/", "Monthly climate averages for the season and climate pages.", "Public NASA data, free to use with credit."],
+  ["Natural Earth", "https://www.naturalearthdata.com/", "Coastlines for the coastal-city pages.", "Public domain."],
+  ["European Central Bank reference rates (via Frankfurter)", "https://frankfurter.dev/", "Currency conversion of the euro reference prices.", "ECB reference rates, free to reuse."],
+];
+export function sourcesPage15() {
+  const body = `<p class="crumbs"><a href="/">Top3Hotels</a> › Sources</p><h1>Our data sources<em>.</em></h1><p class="lead">Where each piece of data on Top3Hotels comes from, and its licence. Our own picks and summaries are open data under CC BY 4.0 (<a href="/open-data">open data</a>).</p>
+<div class="tablewrap" style="overflow-x:auto"><table class="ix"><thead><tr><th>Source</th><th>What we use it for</th><th>Licence</th></tr></thead><tbody>${SOURCES.map(([n, u, w, l]) => `<tr><td><a href="${esc(u)}" rel="nofollow noopener" target="_blank">${esc(n)}</a></td><td>${esc(w)}</td><td>${esc(l)}</td></tr>`).join("")}</tbody></table></div>
+<p class="note">Method: <a href="/how-we-choose">How we choose</a> · <a href="/methodology-data">Formulas</a> · <a href="/editorial-policy">Editorial policy</a> · <a href="/corrections">Corrections</a></p>`;
+  return page({ L: "en", title: "Data sources and licences | Top3Hotels", description: "Every data source behind Top3Hotels (Booking.com, OpenStreetMap, OurAirports, Wikidata, Wikipedia, GeoNames, NASA POWER, Natural Earth, ECB) and its licence.", path: "/sources", body });
+}
+
+/* T15.3: public corrections log, starting with the corrections of batch 1 (docs/MEJORAS-1000-TANDAS.md) */
+const CORR: [string, string, string][] = [
+  ["2026-11-26", "Hotel pages (/hotel/*)", "The \"Best time to visit\" climate table showed impossible values (for example 41 °C average highs in Rome). Climate now comes from NASA POWER monthly averages; tables that fail the check are hidden."],
+  ["2026-11-26", "Hotel pages (/hotel/*)", "One page could show three different prices (verdict, card and body). Stored prices, past stay dates, sample medians and savings were removed from the text; the price at the top is the only one."],
+  ["2026-11-26", "Hotel pages (/hotel/*)", "Titles said \"honest review\" although we did not stay in the hotels. They now say \"guest scores, price and who it suits\"."],
+  ["2026-11-26", "Hotel pages (/hotel/*)", "Sections saying \"our data has no breakdown of what guests liked\" were removed; a section is shown only when there is data."],
+  ["2026-11-26", "City pages in German, French, Italian, Portuguese and Danish", "English guest quotes inside translated sentences and English number formats (1,857 and €84) fixed to local formats."],
+  ["2026-11-26", "City pages", "Four-star Luxury picks now say that no five-star hotel qualified in the sample, in 7 languages."],
+  ["2026-11-26", "City pages", "Meta descriptions no longer cut a hotel name in half."],
+  ["2026-11-26", "Cards and hotel pages", "\"Chosen from 1 hotels\" and other wrong plurals fixed; a distance of \"0 m\" now reads \"< 50 m\"."],
+  ["2026-11-26", "Pages in all languages", "Dates in English format on non-English pages changed to the local format."],
+];
+export function correctionsPage15() {
+  const body = `<p class="crumbs"><a href="/">Top3Hotels</a> › Corrections</p><h1>Corrections<em>.</em></h1><p class="lead">Errors we found or were told about, what we changed and when. To report one, use the report link on any page or the <a href="/contact">contact page</a>.</p>
+<div class="tablewrap" style="overflow-x:auto"><table class="ix"><thead><tr><th>Date</th><th>Page</th><th>What changed</th></tr></thead><tbody>${CORR.map(([d, p, x]) => `<tr><td><time datetime="${d}">${d}</time></td><td>${esc(p)}</td><td>${esc(x)}</td></tr>`).join("")}</tbody></table></div>
+<p class="note">See also the <a href="/changelog">changelog</a> of data and method.</p>`;
+  return page({ L: "en", title: "Corrections log | Top3Hotels", description: "Public log of corrections on Top3Hotels: date, page and what changed.", path: "/corrections", body });
+}
+
+/* T15.8: editorial policy in 7 languages */
+const ED: Record<Lang, { t: string; d: string; h: string; p: string[] }> = {
+  en: { t: "Editorial policy", d: "How Top3Hotels stays independent: fixed rules for the picks, commissions that never change them and no paid placements.", h: "Editorial policy", p: ["Every city has three picks chosen by the same public rules: Budget, Best Value and Luxury, in that order. The rules and formulas are on How we choose.", "Some booking links earn us a commission at no extra cost to you. Commissions never change which hotels are picked, their order or the text. No hotel can pay to be included, moved up or kept.", "We have not stayed in the hotels. Scores, review counts and prices come from Booking.com and show the date they were checked. Prices are reference rates, not live quotes.", "Some texts are drafted with AI from the data and filtered automatically; the picks are never chosen by AI.", "We correct errors and list them on the corrections page."] },
+  es: { t: "Política editorial de Top3Hotels", d: "Cómo se mantiene independiente Top3Hotels: reglas fijas para elegir, comisiones que nunca cambian la elección y sin posiciones pagadas.", h: "Política editorial", p: ["Cada ciudad tiene tres hoteles elegidos con las mismas reglas públicas: económico, calidad-precio y lujo, en ese orden. Las reglas y fórmulas están en Cómo elegimos.", "Algunos enlaces de reserva nos dan una comisión sin coste extra para ti. Las comisiones nunca cambian qué hoteles elegimos, su orden ni el texto. Ningún hotel puede pagar por entrar, subir o quedarse.", "No nos hemos alojado en los hoteles. Notas, reseñas y precios vienen de Booking.com con la fecha en que se comprobaron. Los precios son de referencia, no en directo.", "Algunos textos se redactan con IA a partir de los datos y se filtran automáticamente; la elección nunca la hace una IA.", "Corregimos los errores y los publicamos en la página de correcciones."] },
+  de: { t: "Redaktionelle Richtlinien", d: "Wie Top3Hotels unabhängig bleibt: feste Regeln für die Auswahl, Provisionen, die sie nie ändern, und keine bezahlten Platzierungen.", h: "Redaktionelle Richtlinien", p: ["Jede Stadt hat drei Empfehlungen nach denselben öffentlichen Regeln: Günstig, Preis-Leistung und Luxus, in dieser Reihenfolge. Regeln und Formeln stehen unter So wählen wir aus.", "Manche Buchungslinks bringen uns eine Provision ohne Mehrkosten für Sie. Provisionen ändern nie, welche Hotels gewählt werden, ihre Reihenfolge oder den Text. Kein Hotel kann für Aufnahme, bessere Position oder Verbleib bezahlen.", "Wir haben nicht in den Hotels übernachtet. Bewertungen, Anzahl der Rezensionen und Preise stammen von Booking.com und zeigen das Prüfdatum. Preise sind Referenzpreise, keine Live-Angebote.", "Manche Texte werden mit KI aus den Daten entworfen und automatisch gefiltert; die Auswahl trifft nie eine KI.", "Wir korrigieren Fehler und listen sie auf der Seite mit Korrekturen."] },
+  fr: { t: "Politique éditoriale", d: "Comment Top3Hotels reste indépendant : des règles fixes pour les choix, des commissions qui ne les changent jamais et aucun placement payant.", h: "Politique éditoriale", p: ["Chaque ville a trois choix faits selon les mêmes règles publiques : petit budget, meilleur rapport qualité-prix et luxe, dans cet ordre. Les règles et formules sont sur Comment nous choisissons.", "Certains liens de réservation nous rapportent une commission sans surcoût pour vous. Les commissions ne changent jamais les hôtels choisis, leur ordre ni le texte. Aucun hôtel ne peut payer pour entrer, monter ou rester.", "Nous n'avons pas séjourné dans ces hôtels. Notes, nombre d'avis et prix viennent de Booking.com avec leur date de vérification. Les prix sont des tarifs de référence, pas des offres en direct.", "Certains textes sont rédigés avec l'IA à partir des données et filtrés automatiquement ; les choix ne sont jamais faits par une IA.", "Nous corrigeons les erreurs et les publions sur la page des corrections."] },
+  it: { t: "Politica editoriale", d: "Come Top3Hotels resta indipendente: regole fisse per le scelte, commissioni che non le cambiano mai e nessun posizionamento a pagamento.", h: "Politica editoriale", p: ["Ogni città ha tre scelte fatte con le stesse regole pubbliche: economico, qualità-prezzo e lusso, in quest'ordine. Regole e formule sono in Come scegliamo.", "Alcuni link di prenotazione ci fanno guadagnare una commissione senza costi extra per te. Le commissioni non cambiano mai quali hotel scegliamo, il loro ordine o il testo. Nessun hotel può pagare per entrare, salire o restare.", "Non abbiamo soggiornato negli hotel. Voti, numero di recensioni e prezzi vengono da Booking.com con la data del controllo. I prezzi sono di riferimento, non offerte in tempo reale.", "Alcuni testi sono scritti con l'IA a partire dai dati e filtrati automaticamente; le scelte non le fa mai un'IA.", "Correggiamo gli errori e li elenchiamo nella pagina delle correzioni."] },
+  pt: { t: "Política editorial da Top3Hotels", d: "Como a Top3Hotels se mantém independente: regras fixas para as escolhas, comissões que nunca as mudam e sem posições pagas.", h: "Política editorial", p: ["Cada cidade tem três escolhas feitas com as mesmas regras públicas: económico, qualidade-preço e luxo, por esta ordem. As regras e fórmulas estão em Como escolhemos.", "Algumas ligações de reserva dão-nos uma comissão sem custo extra para si. As comissões nunca mudam os hotéis escolhidos, a sua ordem nem o texto. Nenhum hotel pode pagar para entrar, subir ou ficar.", "Não ficámos nos hotéis. Notas, número de avaliações e preços vêm do Booking.com com a data em que foram verificados. Os preços são de referência, não ofertas em direto.", "Alguns textos são redigidos com IA a partir dos dados e filtrados automaticamente; as escolhas nunca são feitas por uma IA.", "Corrigimos os erros e publicamo-los na página de correções."] },
+  da: { t: "Redaktionel politik", d: "Sådan forbliver Top3Hotels uafhængig: faste regler for valgene, provision der aldrig ændrer dem og ingen betalte placeringer.", h: "Redaktionel politik", p: ["Hver by har tre valg efter de samme offentlige regler: budget, mest for pengene og luksus, i den rækkefølge. Regler og formler står under Sådan vælger vi.", "Nogle bookinglinks giver os provision uden ekstra omkostning for dig. Provision ændrer aldrig, hvilke hoteller der vælges, deres rækkefølge eller teksten. Intet hotel kan betale for at komme med, rykke op eller blive.", "Vi har ikke boet på hotellerne. Karakterer, antal anmeldelser og priser kommer fra Booking.com med datoen for tjekket. Priserne er referencepriser, ikke aktuelle tilbud.", "Nogle tekster skrives med AI ud fra data og filtreres automatisk; valgene træffes aldrig af en AI.", "Vi retter fejl og viser dem på siden med rettelser."] },
+};
+export const ED_LANGS: Lang[] = ["en", "es", "de", "fr", "it", "pt", "da"];
+export function editorialPage15(L: Lang) {
+  const t = ED[L];
+  const body = `<p class="crumbs"><a href="${P(L, "/")}">Top3Hotels</a> › ${esc(t.h)}</p><h1>${esc(t.h)}<em>.</em></h1><div class="prose">${t.p.map((x) => `<p>${esc(x)}</p>`).join("")}<p><a href="/how-we-choose">How we choose</a> · <a href="/methodology-data">Formulas</a> · <a href="/sources">Sources</a> · <a href="/corrections">Corrections</a> · <a href="${P(L, "/affiliate-disclosure")}">Affiliate disclosure</a></p></div>`;
+  return page({ L, title: `${t.t} | Top3Hotels`, description: t.d, path: "/editorial-policy", body, langs: true });
+}
+export const LLMS15 = `- [Data sources and licences](${SITE}/sources)\n- [Editorial policy](${SITE}/editorial-policy)\n- [Corrections log](${SITE}/corrections)\n`;

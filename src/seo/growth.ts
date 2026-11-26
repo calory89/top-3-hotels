@@ -14,6 +14,7 @@ import { C4DATA } from "./city4";
 import { EVENTS, nextEd } from "./events";
 import { regionsLlms } from "./t12";
 import { t12bLlms } from "./t12b";
+import { LLMS14, countryMedians14 } from "./t14";
 /** T7.8/T7.12/T7.13/T7.32-T7.34: inline labels in every language. */
 const G5: Record<string, { cities: string; median: string; dlAll: string; allIn: (c: string) => string; cheapest: string; hotels: string; esc: (c: string, n: string, s: string, p: string) => string }> = {
   en: { cities: "cities", median: "median budget pick", dlAll: "Download all the data", allIn: (c) => `All our cities in ${c}`, cheapest: "Cheapest", hotels: "hotels", esc: (c, n, s, p) => `Escaping to ${c}: ${n}, rated ${s}, ${p} a night` },
@@ -155,7 +156,7 @@ export async function openDataPage(L: Lang) {
   const t = tx(L);
   const n = (await allPicks()).length;
   const body = `${CSS}<main class="gw"><h1>${t.od_h}</h1><p class="lead">${esc(t.od_p1)}</p>
-<p><a class="dl" href="/data/top3hotels.csv" download>${t.dl} CSV</a><a class="dl" href="/data/top3hotels.json">${t.dl} JSON</a><a class="dl" href="/data/cities.ndjson">${t.dl} NDJSON</a> <span class="note">${n.toLocaleString(LOC[L])} ${t.rows}</span></p>
+<p><a class="dl" href="/data/top3hotels.csv" download>${t.dl} CSV</a><a class="dl" href="/data/top3hotels.json">${t.dl} JSON</a><a class="dl" href="/data/cities.ndjson">${t.dl} NDJSON</a><a class="dl" href="/data/hotels.csv" download>${t.dl} CSV (hotel pages)</a> <span class="note">${n.toLocaleString(LOC[L])} ${t.rows}</span></p>
 <p>${esc(t.od_p2)}</p><p class="note">${esc(t.od_p3)}</p>
 <h2>${t.fields}</h2><p class="note">city, country, category (Budget, Best Value, Luxury), hotel, stars, guest_score, reviews, reference_eur_per_night, checked, top3hotels_url, booking_url</p>
 ${citeBlock(L, { title: "Top3Hotels city picks", path: "/open-data", date: CONTENT_DATE })}
@@ -188,6 +189,7 @@ export async function priceIndexPage(L: Lang) {
 <h2>${t.luxcheap}</h2>${table(L, five, ["lux"])}
 <h2>${t.luxdear}</h2>${table(L, luxDear, ["lux"])}
 <h2>${t.capitals}</h2>${table(L, caps, ["budget", "value", "lux"])}
+${(await countryMedians14(L)).html}
 <h2>${t.method}</h2><p>${esc(t.method_p)}</p><p class="note">${esc(t.cite)}</p>
 <p><a class="dl" href="${P(L, "/open-data")}">${g5(L).dlAll}</a></p>${citeBlock(L, { title: "Top3Hotels Hotel Price Index", path: "/hotel-price-index", date: CONTENT_DATE })}</main>`;
   // T13.16: the index is published as a Dataset with the same downloads and licence as /open-data
@@ -301,7 +303,7 @@ export async function llmsTxt() {
 - [Hotel Price Index](${SITE}/hotel-price-index): cheapest and most expensive cities for a good hotel.
 - [Rated 9+ under 60 euros](${SITE}/rated-9-under-60)
 - [Guides](${SITE}/guides)
-
+${LLMS14}
 ## Browse (T14.3)
 - [Regions](${SITE}/regions), [continents](${SITE}/continent/europe), [islands](${SITE}/islands) and [one-week routes](${SITE}/routes)
 - [Coastal cities](${SITE}/coastal-cities), [mountain cities](${SITE}/mountain-cities) and [lesser-known cities](${SITE}/hidden-gems)

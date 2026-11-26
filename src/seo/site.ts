@@ -30,6 +30,8 @@ import { gymCityPage, gymIndexPage, gymPaths, gymPathsTr, gymLink, CARD_CLICK } 
 import { poolCityPage, poolIndexPage, poolPaths, poolPathsTr, poolLink } from "./pools";
 import { filterChips, hasSpaPage, spaHref, frTypo, FL, uiL10n } from "./filters";
 import { datasetNdjson } from "./t13b";
+import { cite14, answer14, qa14, countryShort14, hotelShort14, answersPage14, methodologyData14, changelog14, hotelsCsv14, AI_ABOUT, europeReport14, listShort14, CHANGES14, type P14 } from "./t14";
+import { noStay15, sourcesPage15, correctionsPage15, editorialPage15 } from "./t15";
 import { ld13, idCity, idCountry, idHotel, wdCity, wdCountry, TAG_AMENITY } from "./t13";
 import { reasonL } from "./reasons-i18n";
 import { filterCountryPage, poolKindPage, filterExtraPaths, countryFilterBlock, filterCounts } from "./filterpages";
@@ -1176,7 +1178,8 @@ async function cityPage(city0: IndexCity, L: Lang) {
   const cprev = prevC ? `<nav class="cprev" aria-label="${esc(cname)}"><a href="${P(L, "/" + prevC.slug)}" rel="prev">← ${esc(cityName(prevC, L))}</a>${nextC && nextC.slug !== prevC.slug ? `<a href="${P(L, "/" + nextC.slug)}" rel="next">${esc(cityName(nextC, L))} →</a>` : ""}</nav>` : "";
   const ans = (h: Hotel) =>
     // T1.11-T1.12: local number formats; the English guest quotes stay only on English pages
-    `${h.name}${h.area ? ` (${h.area})` : ""}: ${scoreL(h.booking?.score, L)}/10 · ${intL(h.booking?.count, L)} ${t.reviews} · ${moneyL(h.offer?.nightly, L)} ${t.perNight}${L === "en" && h.extras?.pros?.[0] ? ` · ${t.guestsSay}: “${h.extras.pros[0]}”` : ""}`;
+    // T14.28: the hotel name is a short first sentence, the figures follow
+    `${h.name}${h.area && h.area.length <= 28 && !/\d/.test(h.area) ? ` (${h.area})` : ""}. ${scoreL(h.booking?.score, L)}/10 ·${intL(h.booking?.count, L)} ${t.reviews} · ${moneyL(h.offer?.nightly, L)} ${t.perNight}${L === "en" && h.extras?.pros?.[0] ? ` · ${t.guestsSay}: “${h.extras.pros[0]}”` : ""}`;
   /* ── Tanda 4: blocks computed from the catalogue only ── */
   const c4 = C4[L];
   const nl = NLOC[L] ?? "en-GB";
@@ -1266,11 +1269,15 @@ async function cityPage(city0: IndexCity, L: Lang) {
   // T4.45: next step
   const next4 = `<section aria-labelledby="c4nx"><h2 id="c4nx">${esc(c4.nextH)}</h2><div class="c4row"><a href="#hotels">♡ ${esc(c4.nextSave)}</a><button type="button" data-copy="${esc(SITE + P(L, `/${city.slug}`))}" data-done="${esc(xt0().copied)}">↗ ${esc(c4.nextShare)}</button><a href="${P(L, `/country/${city.cslug}`)}">${esc(c4.nextCountry(cname))} →</a></div></section>`;
   function xt0() { return X[L]; }
+  // T14.1/T14.19/T14.39/T14.40: quotable paragraph and question headings answered in the first sentence (country and units included)
+  const p14 = hs.map((h) => ({ k: catKey(h) as "budget" | "value" | "lux", lab: label(h, L), name: h.name, ...(h.area ? { area: h.area } : {}), ...(h.booking?.score ? { score: h.booking.score } : {}), ...(h.booking?.count ? { reviews: h.booking.count } : {}), ...(h.booking?.stars ? { stars: h.booking.stars } : {}), ...(h.offer?.nightly ? { nightly: h.offer.nightly } : {}), checked: isoDay(h.booking?.checked) || pageDate }));
+  const cite14b = cite14(L, city.city, cname, p14, pageDate);
   const faq: [string, string][] = [
-    [t.faq.budget(city.city), ans(budget)],
-    [t.faq.value(city.city), ans(value)],
-    [t.faq.lux(city.city), ans(lux)],
-    [t.faq.where(city.city), t.faq.whereA(areas || city.city)],
+    [t.faq.budget(city.city), answer14(L, city.city, cname, p14[0]!)],
+    [t.faq.value(city.city), answer14(L, city.city, cname, p14[1]!)],
+    [t.faq.lux(city.city), answer14(L, city.city, cname, p14[2]!)],
+    // T14.28: street addresses stored as "area" would make a long first sentence; keep only area names
+    [t.faq.where(city.city), t.faq.whereA([...new Set(hs.map((h) => h.area).filter((a): a is string => Boolean(a) && a!.length <= 28 && !/\d/.test(a!)))].join(", ") || city.city)],
     [t.faq.live, t.faq.liveA(dates, `${({ en: "on", es: "el", de: "am", fr: "le", it: "il", pt: "em", da: "den" } as Record<Lang, string>)[L]} ${fmtDate(pageDate, L)}`)],
   ];
   // T4.10: data-only questions (cheapest, best score, five stars, closest to the centre, pool, parking)
@@ -1413,7 +1420,7 @@ async function cityPage(city0: IndexCity, L: Lang) {
   const body = `<style>${C4_CSS}</style><span hidden data-c4live data-s="${esc(c4.saved)}" data-r="${esc(c4.removed)}"></span><p class="crumbs"><a href="${P(L, "/")}">${esc(t.home)}</a> › <a href="${P(L, `/country/${city.cslug}`)}">${flag(city.cc) ? `<span class="c4flag" aria-hidden="true">${flag(city.cc)}</span>` : ""}${esc(cname)}</a> › ${reg12 ? `<a href="${P(L, `/regions/${reg12.slug}`)}">${esc(reg12.name)}</a> › ` : ""}${esc(city.city)}</p>${hom4}
 <div class="hero${hero?.img ? "" : " noimg"}">${hero?.img ? `<img src="/api/img/${esc(city.id)}/big" srcset="/api/img/${esc(city.id)}/small 500w, /api/img/${esc(city.id)}/mid 960w, /api/img/${esc(city.id)}/big 1280w" sizes="(max-width: 960px) 100vw, 1180px" alt="${esc(city.city)}" fetchpriority="high" onerror="this.onerror=null;this.src='/api/img/${esc(city.id)}/orig'">` : ""}
 <div class="in"><p class="eyebrow">${esc(cname)} · Top 3</p><h1>${esc(t.h1(city.city))}<em>.</em></h1><p class="lead">${esc(t.lead(sample))}</p><p class="lead answer">${esc(description)}</p></div>${hero?.page ? `<small>${esc(t.photo)}: <a href="${esc(hero.page)}" rel="nofollow noopener" target="_blank">Wikimedia Commons</a></small>` : ""}</div>
-${await nearIntro(city.slug, L).catch(() => "")}${localLangLink(city.cc, city.slug, L)}<p class="byline"><span class="ok">${esc(xt.reviewed(updated))}</span><span class="ok">${esc(xt.independent)}</span><span class="ok">${esc(xt.noPaid)}</span></p>${sum4}${flights}${in1}${in1b}${how4}${allBk}${jump}<span hidden data-track="${esc(JSON.stringify({ s: city.slug, c: city.city }))}"></span>
+${await nearIntro(city.slug, L).catch(() => "")}${localLangLink(city.cc, city.slug, L)}<p class="byline"><span class="ok">${esc(xt.reviewed(updated))}</span><span class="ok">${esc(xt.independent)}</span><span class="ok">${esc(xt.noPaid)}</span></p>${cite14b}${noStay15(L, city.slug)}${flights}${in1}${in1b}${how4}${allBk}${jump}<span hidden data-track="${esc(JSON.stringify({ s: city.slug, c: city.city }))}"></span>
 <form class="plan" action="/" method="get"><input type="hidden" name="city" value="${esc(city.slug)}"><label>${esc(t.checkIn)}<input type="date" name="checkin"></label><label>${esc(t.checkOut)}<input type="date" name="checkout"></label>${guestSel}${curSel}<button class="btn" type="submit" data-t="dates_submit" data-city="${esc(city.slug)}">${esc(t.seeDates)}</button><div class="quick"><span>${esc(xt.quick)}:</span><button type="button" data-quick="-1">${esc(xt.thisWeekend)}</button><button type="button" data-quick="-2">${esc(xt.nextWeekend)}</button><button type="button" data-quick="30">${esc(xt.inAMonth)}</button></div></form>
 <p class="t3dn" hidden data-datesnote role="status">${esc(bx.datesOn)}</p>
 <div class="cards" id="hotels">${hs.map((h, i) => card(h, city, i, L, sights, hero?.img ? `/api/img/${city.id}/big` : undefined, hpLive.has(hotelSlug(h.name, city.slug)) ? P(hpL.get(hotelSlug(h.name, city.slug))?.includes(L) ? L : "en", `/hotel/${hotelSlug(h.name, city.slug)}`) : undefined, h === lux ? payMore : "", x4[i])).join("")}</div>
@@ -1430,7 +1437,8 @@ ${fw4}${price4}${fac4}${car4}${kids4}
 <section aria-labelledby="cmp"><h2 id="cmp">${esc(t.compared(city.city))}</h2><div class="tablewrap"><table><thead><tr>${t.cols.map((c) => `<th>${esc(c)}</th>`).join("")}${allD ? `<th>${esc(c4.toCentre)}</th>` : ""}</tr></thead><tbody>
 ${hs.map((h, i) => `<tr><td>${esc(label(h, L))}</td><td>${bks(h, "t3city-t") ? `<a href="${esc(bks(h, "t3city-t")!)}" rel="sponsored nofollow noopener" target="_blank" data-t="check_availability" data-city="${esc(city.slug)}" data-cat="${catKey(h)}" data-p="booking-table" aria-label="${esc(ariaH(h))}">${esc(h.name)}<span aria-hidden="true"> ↗</span></a>` : esc(h.name)}</td><td>${esc(h.area ?? "")}</td><td>${h.booking?.stars ?? "–"}</td><td${i === iTop ? ' class="win"' : ""}>${h.booking?.score != null ? scoreL(h.booking.score, L) : "–"} (${intL(h.booking?.count, L)})</td><td${i === iCheap ? ' class="win"' : ""}>${moneyL(h.offer?.nightly, L)}</td>${allD ? `<td${i === iCentral ? ' class="win"' : ""}>${km1(dC[i]!)} km</td>` : ""}</tr>`).join("")}
 </tbody></table></div><p class="note">${esc(c4.scale)}${ap ? ` ${esc(c4.srcAir)}` : ""}${ap && (AIRWEB as Record<string, string>)[ap.i] ? ` <a href="${esc((AIRWEB as Record<string, string>)[ap.i])}" target="_blank" rel="nofollow noopener">${esc(({ en: "Official website", es: "Web oficial", de: "Offizielle Website", fr: "Site officiel", it: "Sito ufficiale", pt: "Site oficial", da: "Officiel hjemmeside" } as Record<string, string>)[L] ?? "Official website")}: ${esc(ap.n)}<span aria-hidden="true"> ↗</span></a>` : ""}${x4.some((x) => x.dist.includes("🚆")) ? ` ${esc(tx5(L).stNote)}` : ""}</p></section>
-<section aria-labelledby="faq"><h2 id="faq">${esc(t.faqTitle(city.city))}</h2><dl class="faq">${faq.map(([q, a]) => `<dt>${esc(q)}</dt><dd>${esc(a)}</dd>`).join("")}</dl></section>
+${qa14(L, faq.slice(0, 3))}
+<section aria-labelledby="faq"><h2 id="faq">${esc(t.faqTitle(city.city))}</h2><dl class="faq">${faq.slice(3).map(([q, a]) => `<dt>${esc(q)}</dt><dd>${esc(a)}</dd>`).join("")}</dl></section>
 ${events4}${sim4}${next4}${await regionLine(city.slug, L).catch(() => "")}${await acrossBorder(city.slug, L).catch(() => "")}
 <section aria-labelledby="how"><h2 id="how">${esc(t.howTitle)}</h2><p class="lead">${esc(t.howText)} <a href="/how-we-choose">${esc(t.how)} →</a></p></section>
 <section aria-labelledby="src"><h2 id="src">${esc(xt.sources)}</h2><p class="sources">${esc(xt.sourcesText)} ${esc(checkedText)}.</p>
@@ -1570,7 +1578,7 @@ async function countryPage(cslug: string, L: Lang) {
   );
   const hh = new Map(await Promise.all(rows.flatMap(({ c, d }) => (d?.hotels ?? []).map(async (h) => [c.slug + "|" + h.name, await hotelHref(h.name, c.slug, L)] as const))));
   const body = `<p class="crumbs"><a href="${P(L, "/")}">${esc(t.home)}</a> › <a href="${P(L, "/destinations")}">${esc(t.allDest)}</a> › ${esc(cname)}</p>
-<h1>${esc(t.countryH1(cname))}<em>.</em></h1><p class="lead">${esc(t.countryLead(list.length))}</p>${countryIntro(rows, cname, L)}
+<h1>${esc(t.countryH1(cname))}<em>.</em></h1><p class="lead">${esc(t.countryLead(list.length))}</p>${countryShort14(L, cname, rows.filter((r) => r.d).map(({ c, d }) => { const v = (d!.hotels as Hotel[]).find((h) => h.category === "Best Value"); const lx = (d!.hotels as Hotel[]).find((h) => h.category === "Luxury"); return { city: c.city, ...(v ? { value: { name: v.name, ...(v.offer?.nightly ? { nightly: v.offer.nightly } : {}) } } : {}), ...(lx?.booking?.stars ? { luxStars: lx.booking.stars } : {}) }; }))}${countryIntro(rows, cname, L)}
 <div class="tiles">${tiles.join("")}</div>
 <section><div class="tablewrap"><table><thead><tr><th>${esc(t.allDest)}</th><th>${esc(t.cat.Budget)}</th><th>${esc(t.cat["Best Value"])}</th><th>${esc(t.cat.Luxury)}</th></tr></thead><tbody>
 ${rows
@@ -1685,7 +1693,7 @@ async function themePage(theme: Theme, L: Lang) {
   const rows = (await themeRows(theme)).slice(0, 60);
   const tiles = await Promise.all(rows.map(({ c, h }) => tileFor(c, h, L)));
   const body = `<p class="crumbs"><a href="${P(L, "/")}">${esc(t.home)}</a> › <a href="${P(L, "/lists")}">${esc(t.lists)}</a> › ${esc(th.title)}</p>
-<h1>${esc(th.h1)}<em>.</em></h1><p class="lead">${esc(th.lead)}</p><div class="tiles">${tiles.join("")}</div>${theme === "spa" ? spaCityLinks(rows.map(({ c }) => c), L) : ""}`;
+<h1>${esc(th.h1)}<em>.</em></h1><p class="lead">${esc(th.lead)}</p>${listShort14(L, rows.map(({ c, h }) => ({ name: h.name, city: cityName(c, L), ...(h.booking?.score ? { score: h.booking.score } : {}), ...(h.offer?.nightly ? { nightly: h.offer.nightly } : {}) })))}<div class="tiles">${tiles.join("")}</div>${theme === "spa" ? spaCityLinks(rows.map(({ c }) => c), L) : ""}`;
   const ld = [
     { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Top3Hotels", item: SITE + P(L, "/") }, { "@type": "ListItem", position: 2, name: t.lists, item: SITE + P(L, "/lists") }, { "@type": "ListItem", position: 3, name: th.title, item: SITE + P(L, `/lists/${theme}`) }] },
     {
@@ -1802,7 +1810,7 @@ ${pillars(n)}
 <h2>Why we exist</h2><p>Booking a hotel should not take an evening. Big booking sites show hundreds of options, sponsored placements and filters. We do the shortlisting for you, with the same rules in every city, so you can decide in seconds and book with confidence.</p>
 <h2>What makes us different</h2><ul><li><b>Three picks, not three hundred.</b> One per budget level, always in the same order.</li><li><b>No paid rankings.</b> A hotel cannot pay to be included, moved up or kept in a list.</li><li><b>Sourced and dated.</b> Guest scores, review counts and reference prices come from Booking.com and show the date we checked them.</li><li><b>Useful context.</b> Walking time to the best-known sights, what guests praise and what they criticise, and who each hotel suits best.</li></ul>
 <h2>Who is behind Top3Hotels</h2><div class="founder"><img src="${esc(FOUNDER.photo)}" alt="Carlos de Ory, founder of Top3Hotels" width="160" height="240" loading="lazy" referrerpolicy="no-referrer" onerror="this.outerHTML='<span class=&quot;fav&quot; aria-hidden=&quot;true&quot;>CO</span>'"><div><p><b>${esc(FOUNDER.name)}, founder.</b> ${esc(FOUNDER.bioEn)}</p><p lang="es"><b>En español.</b> ${esc(FOUNDER.bioEs)}</p><p class="flinks">${FOUNDER.sameAs.map((u) => `<a href="${esc(u)}" rel="me noopener" target="_blank">${esc(u.replace(/^https:\/\/(www\.)?/, "").replace(/\/$/, ""))}</a>`).join(" · ")}</p></div></div><p>Top3Hotels is an independent project of ${esc(BRAND.entity)} (${esc(BRAND.place)}). The editorial rules are public on <a href="/how-we-choose">How we choose</a>.</p><style>.founder{display:flex;gap:20px;align-items:flex-start;margin:8px 0 18px}.founder img,.founder .fav{flex:none;width:120px;height:180px;object-fit:cover;border-radius:16px;background:#e8edf3}.founder .fav{display:grid;place-items:center;font:600 34px Fraunces,Georgia,serif;color:var(--ink)}.founder p{margin:0 0 10px}.flinks{font-size:14px}.flinks a{color:inherit}@media(max-width:560px){.founder{flex-direction:column}}</style>
-<h2>How we make money</h2><p>When you book through some of our links we may earn a commission from the booking site, at no extra cost to you. Commissions never influence which hotels we pick.</p>
+${AI_ABOUT}<h2>How we make money</h2><p>When you book through some of our links we may earn a commission from the booking site, at no extra cost to you. Commissions never influence which hotels we pick.</p>
 <p><a class="btn" href="/how-we-choose">How we choose</a> <a class="btn ghost" href="/partners">For hotels &amp; partners</a></p></div>`;
   return page({
     L: "en",
@@ -1823,6 +1831,8 @@ async function methodPage() {
 <h2>2. Eligibility</h2><p>A hotel needs a real track record: at least 15 guest reviews and a guest score of 7.0 or more (8.0 for large samples). When a city has enough proper hotels, private apartments are left out.</p>
 <h2>3. The three picks</h2><ul><li><b>Budget</b>: the lowest eligible reference price.</li><li><b>Best Value</b>: the strongest review-confidence score at or near the sample's median price. Review confidence weighs the score by the number of reviews, so a 9.4 from 4,000 guests beats a 9.8 from 12.</li><li><b>Luxury</b>: the best-reviewed five-star hotel. If no five-star qualifies, a four-star rated 8.5+ is shown and clearly labelled as an upscale alternative.</li></ul>
 <h2>4. What we show for each hotel</h2><p>Guest score and review count, reference price, star classification, location score, what guests praise and criticise, facilities, walking time to the best-known sights (straight-line estimate) and who the hotel suits best.</p>
+<h2 id="scales">Two different scales: guest score and stars</h2><p>The guest score (0 to 10) is the average that Booking.com guests gave after their stay. Stars (1 to 5) are the hotel's classification: official, declared by the property or estimated by the booking site. They measure different things: a three-star hotel can have a 9.2 guest score and a five-star hotel an 8.1. We never turn one into the other.</p>
+<h2 id="reference-price">What the reference price is</h2><p>The price on a card is the price Booking.com returned for one fixed stay (2 adults, 1 room, 2 nights), divided by two to give a price per night, on the date shown next to it. It is a reference to compare the three picks and the cities, not a quote: the price for your own dates can be higher or lower because of the season, events, the room type, availability and taxes paid at the hotel. The booking link always shows the current price for the dates you choose. The exact formulas are on <a href="/methodology-data">Formulas behind the picks</a>.</p>
 <h2>5. Freshness and corrections</h2><p>Every page shows when prices were checked. Prices are reference rates, not live quotes; the booking link always shows the current price for your dates. Spotted something wrong? ${mail("Correction request")}. We aim to review corrections within a few working days.</p>
 <h2 id="filters">Filter pages: gyms, pools and spas</h2><p>The three picks of a city are always the main answer. Gym, pool and spa pages are filters on top of them: one hotel per budget (luxury = 5 stars, mid-range = 4 stars, budget = 3 stars or less), judged on that facility only, from what the hotel and booking sites publish, with sources on each card. When a filter winner is also one of the city's three picks, the card says so and names its category. A filter page with a single qualifying hotel is kept out of search results (noindex) because it does not compare anything; so is a filter page whose picks are exactly the city's three picks, because it would repeat the city page. Country pages (for example <a href="/pools/in/spain">hotel pools in Spain</a>) only exist for countries with three or more city pages. Pool types are published only when our pool data names them: <a href="/pools/rooftop">rooftop pools</a> and <a href="/pools/indoor">indoor pools</a> (heated ones are marked); there is no page for a pool type the data does not record.</p>
 <h2>6. Independence</h2><p>Some links earn us a commission. That never changes the selection, the order or the text. Hotels cannot buy a place in the three picks, our scores or reviews. A hotel can appear as a clearly labelled <em>Featured partner</em> (for example after a filmed stay); those features are always marked and kept separate from the picks. Read our <a href="/affiliate-disclosure">affiliate disclosure</a>.</p>
@@ -2348,26 +2358,24 @@ async function embedPage(slug: string) {
 
 async function feedJson() {
   const { index } = await data();
-  const top = [...index].sort((a, b) => (b.pop ?? 0) - (a.pop ?? 0)).slice(0, 100);
-  const items = await Promise.all(
-    top.map(async (c) => {
-      const d = await cityData(c.id);
-      return d
-        ? {
-            id: `${SITE}/${c.slug}`,
-            url: `${SITE}/${c.slug}`,
-            title: `The 3 best hotels in ${c.city}`,
-            content_text: d.hotels
-              .map((h) => `${label(h, "en")}: ${h.name} (${h.booking?.score ?? "–"}/10, ${money(h.offer?.nightly)} / night)`)
-              .join(" · "),
-            date_modified: `${SNAPSHOT_DATE}T00:00:00Z`,
-            ...(d.extras?.hero?.img ? { image: d.extras.hero.img } : {}),
-          }
-        : null;
-    }),
-  );
+  // T14.16: the 100 cities whose picks were checked most recently (real check dates), plus the dated changelog entries
+  const all = await Promise.all(index.map(async (c) => ({ c, d: await cityData(c.id) })));
+  const withDay = all.filter((x) => x.d?.hotels?.length).map((x) => ({ ...x, day: [...(x.d!.hotels as Hotel[]).map((h) => isoDay(h.booking?.checked))].filter(Boolean).sort().pop() || SNAPSHOT_DATE }));
+  withDay.sort((a, b) => (a.day < b.day ? 1 : a.day > b.day ? -1 : (b.c.pop ?? 0) - (a.c.pop ?? 0)));
+  const items = withDay.slice(0, 100).map(({ c, d, day }) => ({
+    id: `${SITE}/${c.slug}#${day}`,
+    url: `${SITE}/${c.slug}`,
+    title: `The 3 best hotels in ${c.city}, ${c.country}: picks checked ${day}`,
+    content_text: (d!.hotels as Hotel[])
+      .map((h) => `${label(h, "en")}: ${h.name} (${h.booking?.score ?? "–"}/10, ${money(h.offer?.nightly)} per night for 2 adults, reference price)`)
+      .join(" · "),
+    date_modified: `${day}T00:00:00Z`,
+    tags: ["picks", c.country],
+    ...(d!.extras?.hero?.img ? { image: d!.extras.hero.img } : {}),
+  }));
+  const log = CHANGES14.map(([day, x], i) => ({ id: `${SITE}/changelog#${day}-${i}`, url: `${SITE}/changelog`, title: `Changelog ${day}`, content_text: x, date_modified: `${day}T00:00:00Z`, tags: ["changelog"] }));
   return new Response(
-    JSON.stringify({ version: "https://jsonfeed.org/version/1.1", title: "Top3Hotels", home_page_url: SITE, feed_url: `${SITE}/feed.json`, items: items.filter(Boolean) }),
+    JSON.stringify({ version: "https://jsonfeed.org/version/1.1", title: "Top3Hotels: latest checked picks and changes", home_page_url: SITE, feed_url: `${SITE}/feed.json`, items: [...log.slice(-5).reverse(), ...items] }),
     { headers: { "content-type": "application/feed+json; charset=utf-8", "cache-control": "public, max-age=3600" } },
   );
 }
@@ -2634,6 +2642,7 @@ async function hotelPage(slug: string, L: Lang) {
 <h1>${esc(f.name)}<span class="hp-h1c">, ${esc(cityL)}</span></h1>
 <p class="by">${esc(t.by)} ${esc(t.updated)} ${esc(upd)}.</p>
 ${orphB}${sum5}
+${hh && hcd ? hotelShort14(L, ...((): [P14, P14[]] => { const pk = (h: Hotel): P14 => ({ k: catKey(h) as P14["k"], lab: label(h, L), name: h.name, ...(h.booking?.score ? { score: h.booking.score } : {}), ...(h.booking?.count ? { reviews: h.booking.count } : {}), ...(h.booking?.stars ? { stars: h.booking.stars } : {}), ...(h.offer?.nightly ? { nightly: h.offer.nightly } : {}) }); return [pk(hh), (hcd.hotels as Hotel[]).filter((x) => x !== hh).map(pk)]; })(), dTxt ? `${h5.centre.toLowerCase()}: ${dTxt}` : undefined) : ""}
 ${cta}
 ${hphotos[0] || hfb ? `<img class="hp-hero" width="1280" height="720" fetchpriority="high" src="${esc(hphotos[0] || hfb)}" alt="${esc(f.name)}, ${esc(d.city)}" loading="eager" referrerpolicy="no-referrer"${fbAttr([...hphotos.slice(1), hfb])}>` : ""}
 ${th5}<div class="hp-facts">${facts}</div>${addr5}
@@ -2741,6 +2750,8 @@ async function sitemapFor(L: Lang) {
         .map((x) => `<url><loc>${SITE}${P(L, x)}</loc><lastmod>${CONTENT_DATE}</lastmod>${(x.startsWith("/near/") ? NEAR_LANGS : GROWTH_LANGS).map((l) => `<xhtml:link rel="alternate" hreflang="${l}" href="${SITE}${P(l, x)}"/>`).join("")}<xhtml:link rel="alternate" hreflang="x-default" href="${SITE}${x}"/></url>`)
         .join("\n") + "\n"
     : "";
+  // T14.7/T14.12/T14.32: answers (en, es), formulas and changelog (en)
+  const t14u = (L === "en" ? ["/answers", "/methodology-data", "/changelog", "/reports/hotel-prices-europe", "/sources", "/corrections", "/editorial-policy"] : L === "es" ? ["/answers", "/reports/hotel-prices-europe", "/editorial-policy"] : ["/editorial-policy"]).map((x) => `<url><loc>${SITE}${P(L, x)}</loc><lastmod>2026-11-26</lastmod></url>`).join("\n");
   // Google Images: the city hero photo (served by our own /api/img proxy, allowed in robots.txt)
   const heroImg = new Map<string, string>();
   for (const c of index) {
@@ -2752,7 +2763,7 @@ async function sitemapFor(L: Lang) {
       (p) =>
         `<url><loc>${SITE}${P(L, p)}</loc><lastmod>${CONTENT_DATE}</lastmod>${LANGS.map((l) => `<xhtml:link rel="alternate" hreflang="${l}" href="${SITE}${P(l, p)}"/>`).join("")}<xhtml:link rel="alternate" hreflang="x-default" href="${SITE}${p}"/>${heroImg.has(p) ? `<image:image><image:loc>${heroImg.get(p)}</image:loc></image:image>` : ""}</url>`,
     )
-    .join("\n")}\n${extra}${enes}${growth}</urlset>\n`;
+    .join("\n")}\n${extra}${enes}${growth}${t14u ? t14u + "\n" : ""}</urlset>\n`;
 }
 const sitemapIndex = () =>
   `<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${LANGS.map((l) => `<sitemap><loc>${SITE}/sitemap-${l}.xml</loc><lastmod>${CONTENT_DATE}</lastmod></sitemap>`).join("\n")}\n<sitemap><loc>${SITE}/sitemap-hotels.xml</loc><lastmod>${CONTENT_DATE}</lastmod></sitemap>\n</sitemapindex>\n`;
@@ -2949,6 +2960,15 @@ export async function handleSeo(request: Request, env?: Env): Promise<Response |
   if (p === "/data/top3hotels.json") return new Response(await datasetJson(), { headers: { "content-type": "application/json; charset=utf-8", "cache-control": "public, max-age=3600, s-maxage=86400", "access-control-allow-origin": "*", link: `<${SITE}/open-data>; rel="describedby", <https://creativecommons.org/licenses/by/4.0/>; rel="license"` } });
   // T14.15 (adelantado en T13): one JSON object per line (same rows, licence and notes as the JSON download)
   if (p === "/data/cities.ndjson") return new Response(datasetNdjson(await datasetJson()), { headers: { "content-type": "application/x-ndjson; charset=utf-8", "cache-control": "public, max-age=3600, s-maxage=86400", "access-control-allow-origin": "*", link: `<${SITE}/open-data>; rel="describedby", <https://creativecommons.org/licenses/by/4.0/>; rel="license"` } });
+  // T14 (26-nov 21:15): hotel pages dataset, formulas, changelog and answers
+  if (p === "/data/hotels.csv") return new Response(await hotelsCsv14(), { headers: { "content-type": "text/csv; charset=utf-8", "cache-control": "public, max-age=3600, s-maxage=86400", "access-control-allow-origin": "*", link: `<${SITE}/open-data>; rel="describedby", <https://creativecommons.org/licenses/by/4.0/>; rel="license"` } });
+  if (p === "/methodology-data") return html(methodologyData14());
+  if (p === "/changelog") return html(changelog14());
+  // T15.3/T15.6 (adelantados en T14): corrections log and data sources
+  if (p === "/sources") return html(sourcesPage15());
+  if (p === "/corrections") return html(correctionsPage15());
+  if (p === "/answers" || p === "/es/answers") return html(await answersPage14(p === "/es/answers" ? "es" : "en"));
+  if (p === "/reports/hotel-prices-europe" || p === "/es/reports/hotel-prices-europe") return html(await europeReport14(p.startsWith("/es/") ? "es" : "en"));
   if (p === "/llms-full.txt") return new Response(await llmsFullTxt(), { headers: { "content-type": "text/plain; charset=utf-8", "cache-control": "public, max-age=3600, s-maxage=86400" } });
   if (p === "/llms.txt") return new Response(await llmsTxt(), { headers: { "content-type": "text/plain; charset=utf-8", "cache-control": "public, max-age=3600, s-maxage=86400" } });
   if (p === "/press") return html(await pressPage());
@@ -3071,6 +3091,8 @@ export async function handleSeo(request: Request, env?: Env): Promise<Response |
   }
   // T7.26/T7.29: press, contact and affiliate disclosure in every language
   if (p === "/press") return html(await pressPage(L));
+  // T15.8 (adelantado en T14): editorial policy in 7 languages
+  if (p === "/editorial-policy") return html(editorialPage15(L));
   if (p === "/contact") return html(await contactPage(L));
   if (p === "/affiliate-disclosure") return html(disclosurePage(L));
   const EN_PAGES: Record<string, () => Promise<string> | string> = {
