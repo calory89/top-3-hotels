@@ -5,6 +5,19 @@ import { data, cityData, esc, money, P, page, SITE, type Hotel } from "./site";
 import { CONTENT_DATE, NEAR_MAX_KM, countryLocal, plural, cityName } from "./organic";
 import type { Lang } from "./i18n";
 import { bkBtn } from "./bk";
+import { TX5, TT5, TD5, TF5 } from "./growth-i18n";
+import { LOC } from "./filter-i18n";
+/** T7.8/T7.12/T7.13/T7.32-T7.34: inline labels in every language. */
+const G5: Record<string, { cities: string; median: string; dlAll: string; allIn: (c: string) => string; cheapest: string; hotels: string; esc: (c: string, n: string, s: string, p: string) => string }> = {
+  en: { cities: "cities", median: "median budget pick", dlAll: "Download all the data", allIn: (c) => `All our cities in ${c}`, cheapest: "Cheapest", hotels: "hotels", esc: (c, n, s, p) => `Escaping to ${c}: ${n}, rated ${s}, ${p} a night` },
+  es: { cities: "ciudades", median: "mediana del hotel económico", dlAll: "Descargar todos los datos", allIn: (c) => `Todas las ciudades de ${c}`, cheapest: "Más barato", hotels: "hoteles", esc: (c, n, s, p) => `Me escapo a ${c}: ${n}, nota ${s}, ${p} la noche` },
+  de: { cities: "Städte", median: "Median des günstigen Hotels", dlAll: "Alle Daten herunterladen", allIn: (c) => `Alle unsere Städte in ${c}`, cheapest: "Am günstigsten", hotels: "Hotels", esc: (c, n, s, p) => `Ich fahre nach ${c}: ${n}, Bewertung ${s}, ${p} pro Nacht` },
+  fr: { cities: "villes", median: "médiane de l'hôtel petit budget", dlAll: "Télécharger toutes les données", allIn: (c) => `Toutes nos villes : ${c}`, cheapest: "Le moins cher", hotels: "hôtels", esc: (c, n, s, p) => `Je pars à ${c} : ${n}, note ${s}, ${p} la nuit` },
+  it: { cities: "città", median: "mediana dell'hotel economico", dlAll: "Scarica tutti i dati", allIn: (c) => `Tutte le nostre città: ${c}`, cheapest: "Il più economico", hotels: "hotel", esc: (c, n, s, p) => `Scappo a ${c}: ${n}, voto ${s}, ${p} a notte` },
+  pt: { cities: "cidades", median: "mediana do hotel económico", dlAll: "Descarregar todos os dados", allIn: (c) => `Todas as nossas cidades: ${c}`, cheapest: "O mais barato", hotels: "hotéis", esc: (c, n, s, p) => `Vou fugir para ${c}: ${n}, nota ${s}, ${p} por noite` },
+  da: { cities: "byer", median: "median for budgethotellet", dlAll: "Download alle data", allIn: (c) => `Alle vores byer i ${c}`, cheapest: "Billigst", hotels: "hoteller", esc: (c, n, s, p) => `Jeg tager til ${c}: ${n}, karakter ${s}, ${p} pr. nat` },
+};
+const g5 = (L: Lang) => G5[L] ?? G5.en!;
 
 export type Pick = {
   city: string; country: string; slug: string; cslug: string; cat: "Budget" | "Best Value" | "Luxury";
@@ -106,8 +119,11 @@ const TX = {
   },
 };
 type TXL = (typeof TX)["en"];
+Object.assign(TX, TX5);
 const tx = (L: Lang): TXL => (TX as Record<string, TXL>)[L] ?? TX.en;
-export const GROWTH_LANGS: Lang[] = ["en", "es"];
+export const GROWTH_LANGS: Lang[] = ["en", "es", "de", "fr", "it", "pt", "da"];
+/** /near and /compare-picks stay in EN and ES (sight names and FAQ texts only exist there). */
+export const NEAR_LANGS: Lang[] = ["en", "es"];
 const fmt = (n: number | undefined) => (n == null ? "" : money(n));
 const sc = (n?: number) => (n == null ? "" : n.toFixed(1));
 
@@ -117,7 +133,7 @@ function table(L: Lang, rows: CityStat[], cols: ("budget" | "value" | "lux")[]) 
     .map((r, i) => `<tr><td>${i + 1}</td><td><a href="${P(L, "/" + r.slug)}">${esc(r.city)}</a> <small>${esc(r.country)}</small></td>${cols
       .map((c) => {
         const p = r[c];
-        return `<td>${p?.nightly ? `<b>${fmt(p.nightly)}</b> <small>${esc(p.name)}${p.score ? ` · ${sc(p.score)}` : ""}${p.reviews ? ` (${p.reviews.toLocaleString(L === "en" ? "en-GB" : "es-ES")})` : ""}</small> ${bkBtn(p.booking, "t3bv", L, `${p.name}, ${r.city}`)}` : ""}</td>`;
+        return `<td>${p?.nightly ? `<b>${fmt(p.nightly)}</b> <small>${esc(p.name)}${p.score ? ` · ${sc(p.score)}` : ""}${p.reviews ? ` (${p.reviews.toLocaleString(LOC[L])})` : ""}</small> ${bkBtn(p.booking, "t3bv", L, `${p.name}, ${r.city}`)}` : ""}</td>`;
       })
       .join("")}</tr>`)
     .join("")}</tbody></table></div>`;
@@ -128,7 +144,7 @@ export async function openDataPage(L: Lang) {
   const t = tx(L);
   const n = (await allPicks()).length;
   const body = `${CSS}<main class="gw"><h1>${t.od_h}</h1><p class="lead">${esc(t.od_p1)}</p>
-<p><a class="dl" href="/data/top3hotels.csv" download>${t.dl} CSV</a><a class="dl" href="/data/top3hotels.json">${t.dl} JSON</a> <span class="note">${n.toLocaleString(L === "en" ? "en-GB" : "es-ES")} ${t.rows}</span></p>
+<p><a class="dl" href="/data/top3hotels.csv" download>${t.dl} CSV</a><a class="dl" href="/data/top3hotels.json">${t.dl} JSON</a> <span class="note">${n.toLocaleString(LOC[L])} ${t.rows}</span></p>
 <p>${esc(t.od_p2)}</p><p class="note">${esc(t.od_p3)}</p>
 <h2>${t.fields}</h2><p class="note">city, country, category (Budget, Best Value, Luxury), hotel, stars, guest_score, reviews, reference_eur_per_night, checked, top3hotels_url, booking_url</p>
 <h2>${t.press_more}</h2><ul><li><a href="${P(L, "/hotel-price-index")}">${t.idx_h}</a></li><li><a href="${P(L, "/rated-9-under-60")}">${t.nine_h}</a></li><li><a href="${P(L, "/how-we-choose")}">How we choose</a></li></ul></main>`;
@@ -154,23 +170,23 @@ export async function priceIndexPage(L: Lang) {
   caps.sort((a, b) => (a.value?.nightly ?? 1e9) - (b.value?.nightly ?? 1e9));
   const med = byBudget[Math.floor(byBudget.length / 2)]?.budget?.nightly;
   const body = `${CSS}<main class="gw"><h1>${t.idx_h}</h1><p class="lead">${esc(t.idx_lead)}</p>
-<p class="note">${st.length.toLocaleString(L === "es" ? "es-ES" : "en-GB")} ${L === "es" ? "ciudades" : "cities"} · ${L === "es" ? "mediana del hotel económico" : "median budget pick"}: <b>${fmt(med)}</b> ${t.night}</p>
+<p class="note">${st.length.toLocaleString(LOC[L])} ${g5(L).cities} · ${g5(L).median}: <b>${fmt(med)}</b> ${t.night}</p>
 <h2>${t.cheapest}</h2>${table(L, cheap, ["budget", "value"])}
 <h2>${t.priciest}</h2>${table(L, dear, ["budget", "value"])}
 <h2>${t.luxcheap}</h2>${table(L, five, ["lux"])}
 <h2>${t.luxdear}</h2>${table(L, luxDear, ["lux"])}
 <h2>${t.capitals}</h2>${table(L, caps, ["budget", "value", "lux"])}
 <h2>${t.method}</h2><p>${esc(t.method_p)}</p><p class="note">${esc(t.cite)}</p>
-<p><a class="dl" href="${P(L, "/open-data")}">${L === "es" ? "Descargar todos los datos" : "Download all the data"}</a></p></main>`;
+<p><a class="dl" href="${P(L, "/open-data")}">${g5(L).dlAll}</a></p></main>`;
   return page({ L, title: `${t.idx_t} | Top3Hotels`, description: t.idx_d, path: "/hotel-price-index", body, alts: GROWTH_LANGS });
 }
 
 export async function ninePage(L: Lang) {
   const t = tx(L);
   const rows = (await allPicks()).filter((r) => (r.score ?? 0) >= 9 && r.nightly && r.nightly < 60).sort((a, b) => a.nightly! - b.nightly!);
-  const body = `${CSS}<main class="gw"><h1>${t.nine_h}</h1><p class="lead">${esc(t.nine_lead)}</p><p class="note">${rows.length} hotels</p>
+  const body = `${CSS}<main class="gw"><h1>${t.nine_h}</h1><p class="lead">${esc(t.nine_lead)}</p><p class="note">${rows.length} ${g5(L).hotels}</p>
 <div style="overflow-x:auto"><table class="ix"><thead><tr><th>#</th><th>Hotel</th><th>${t.city}</th><th>${t.score}</th><th>${t.night}</th><th></th></tr></thead><tbody>${rows
-    .map((r, i) => `<tr><td>${i + 1}</td><td>${esc(r.name)} <small>${esc(r.cat)}</small></td><td><a href="${P(L, "/" + r.slug)}">${esc(r.city)}</a> <small>${esc(r.country)}</small></td><td>${sc(r.score)} <small>${(r.reviews ?? 0).toLocaleString("en-GB")} ${t.reviews}</small></td><td><b>${fmt(r.nightly)}</b></td><td>${bkBtn(r.booking, "t3nine", L, `${r.name}, ${r.city}`)}</td></tr>`)
+    .map((r, i) => `<tr><td>${i + 1}</td><td>${esc(r.name)} <small>${esc(r.cat)}</small></td><td><a href="${P(L, "/" + r.slug)}">${esc(r.city)}</a> <small>${esc(r.country)}</small></td><td>${sc(r.score)} <small>${(r.reviews ?? 0).toLocaleString(LOC[L])} ${t.reviews}</small></td><td><b>${fmt(r.nightly)}</b></td><td>${bkBtn(r.booking, "t3nine", L, `${r.name}, ${r.city}`)}</td></tr>`)
     .join("")}</tbody></table></div><p class="note">${esc(t.od_p3)}</p></main>`;
   return page({ L, title: `${t.nine_t} | Top3Hotels`, description: t.nine_d, path: "/rated-9-under-60", body, alts: GROWTH_LANGS });
 }
@@ -181,10 +197,10 @@ export async function countryValuePage(L: Lang, cslug: string) {
   if (st.length < 3) return null;
   st.sort((a, b) => a.value!.nightly! - b.value!.nightly!);
   const c = await countryLocal(cslug, L, st[0]!.country);
-  const body = `${CSS}<main class="gw"><p class="crumbs"><a href="${P(L, "/")}">Top3Hotels</a> › <a href="${P(L, `/country/${cslug}`)}">${esc(c)}</a></p><h1>${esc(t.country_h(c))}</h1><p class="lead">${esc(t.country_lead(c, st.length))}</p>${table(L, st, ["budget", "value", "lux"])}<p><a class="dl" href="${P(L, `/country/${cslug}`)}">${esc(L === "es" ? `Todas las ciudades de ${c}` : `All our cities in ${c}`)}</a></p><p class="note">${esc(t.od_p3)}</p></main>`;
+  const body = `${CSS}<main class="gw"><p class="crumbs"><a href="${P(L, "/")}">Top3Hotels</a> › <a href="${P(L, `/country/${cslug}`)}">${esc(c)}</a></p><h1>${esc(t.country_h(c))}</h1><p class="lead">${esc(t.country_lead(c, st.length))}</p>${table(L, st, ["budget", "value", "lux"])}<p><a class="dl" href="${P(L, `/country/${cslug}`)}">${esc(g5(L).allIn(c))}</a></p><p class="note">${esc(t.od_p3)}</p></main>`;
   const ld = [{ "@context": "https://schema.org", "@type": "ItemList", name: t.country_h(c), itemListElement: st.map((x, i) => ({ "@type": "ListItem", position: i + 1, name: `${x.value!.name}, ${x.city}`, url: SITE + P(L, "/" + x.slug) })) }];
   const cheapest = st[0]!;
-  return page({ L, title: `${t.country_t(c)} (2026)`, description: `${t.country_d(c)} ${L === "es" ? "Más barato" : "Cheapest"}: ${cheapest.city}, ${fmt(cheapest.value!.nightly)}.`, path: `/best-value/${cslug}`, body, ld, alts: GROWTH_LANGS });
+  return page({ L, title: `${t.country_t(c)} (2026)`, description: `${t.country_d(c)} ${g5(L).cheapest}: ${cheapest.city}, ${fmt(cheapest.value!.nightly)}.`, path: `/best-value/${cslug}`, body, ld, alts: GROWTH_LANGS });
 }
 export async function countryValueSlugs() {
   const st = await cityStats();
@@ -277,6 +293,7 @@ const TT = {
   },
 };
 type TTL = (typeof TT)["en"];
+Object.assign(TT, TT5);
 const tt = (L: Lang): TTL => (TT as Record<string, TTL>)[L] ?? TT.en;
 const CATS: [string, Pick["cat"]][] = [["budget", "Budget"], ["value", "Best Value"], ["lux", "Luxury"]];
 const shareBar = (url: string, text: string, label: string) =>
@@ -293,7 +310,7 @@ export async function budgetPage(L: Lang, q: URLSearchParams) {
   const form = `<form method="get" action="${P(L, path)}" class="plan" style="display:flex;gap:10px;flex-wrap:wrap;align-items:end;margin:14px 0 6px"><label>${t.max}<br><input name="max" type="number" min="10" max="1000" step="5" value="${max}" style="width:110px"></label><label>${t.cat}<br><select name="cat"><option value="">${t.any}</option>${CATS.map(([k]) => `<option value="${k}"${q.get("cat") === k ? " selected" : ""}>${tx(L)[k as "budget"]}</option>`).join("")}</select></label><button class="dl" type="submit">${t.go}</button></form>`;
   const body = `${CSS}<main class="gw"><h1>${t.b_h}</h1><p class="lead">${esc(t.b_lead)}</p>${form}<p><b>${esc(t.found(rows.length === 100 ? 100 : rows.length, max))}</b></p>${shareBar(url, t.found(rows.length, max), t.share)}
 <div style="overflow-x:auto"><table class="ix"><thead><tr><th>#</th><th>Hotel</th><th>${tx(L).city}</th><th>${tx(L).score}</th><th>${tx(L).night}</th><th></th></tr></thead><tbody>${rows
-    .map((r, i) => `<tr><td>${i + 1}</td><td>${esc(r.name)} <small>${esc(r.cat)}${r.stars ? ` · ${r.stars}★` : ""}</small></td><td><a href="${P(L, "/" + r.slug)}">${esc(r.city)}</a> <small>${esc(r.country)}</small></td><td>${sc(r.score)} <small>${(r.reviews ?? 0).toLocaleString("en-GB")}</small></td><td><b>${fmt(r.nightly)}</b></td><td>${bkBtn(r.booking, "t3rank", L, `${r.name}, ${r.city}`)}</td></tr>`)
+    .map((r, i) => `<tr><td>${i + 1}</td><td>${esc(r.name)} <small>${esc(r.cat)}${r.stars ? ` · ${r.stars}★` : ""}</small></td><td><a href="${P(L, "/" + r.slug)}">${esc(r.city)}</a> <small>${esc(r.country)}</small></td><td>${sc(r.score)} <small>${(r.reviews ?? 0).toLocaleString(LOC[L])}</small></td><td><b>${fmt(r.nightly)}</b></td><td>${bkBtn(r.booking, "t3rank", L, `${r.name}, ${r.city}`)}</td></tr>`)
     .join("")}</tbody></table></div><p class="note">${esc(tx(L).od_p3)}</p></main>`;
   return page({ L, title: `${t.b_t} | Top3Hotels`, description: t.b_d, path, body, alts: GROWTH_LANGS, noindex: q.has("max") || q.has("cat") });
 }
@@ -305,10 +322,10 @@ export async function escapePage(L: Lang, q: URLSearchParams) {
   const r = pool[Math.floor(Math.random() * pool.length)];
   const path = "/escape";
   const url = r ? `${SITE}${P(L, "/" + r.slug)}` : `${SITE}${P(L, path)}`;
-  const txt = r ? (L === "es" ? `Me escapo a ${r.city}: ${r.name}, nota ${sc(r.score)}, ${fmt(r.nightly)} la noche` : `Escaping to ${r.city}: ${r.name}, rated ${sc(r.score)}, ${fmt(r.nightly)} a night`) : "";
+  const txt = r ? g5(L).esc(r.city, r.name, sc(r.score), fmt(r.nightly)) : "";
   const body = `${CSS}<main class="gw" style="text-align:center"><h1>${t.e_h}</h1><p class="lead" style="margin:0 auto">${esc(t.e_lead)}</p>
 <form method="get" action="${P(L, path)}" style="margin:18px 0"><label>${t.max} <input name="max" type="number" min="20" max="1000" step="5" value="${max}" style="width:110px"></label> <button class="dl" type="submit">${t.spin}</button></form>
-${r ? `<div style="border:1px solid rgba(127,127,127,.25);border-radius:18px;padding:26px 18px;max-width:560px;margin:10px auto"><p style="font-size:14px;text-transform:uppercase;letter-spacing:.08em;opacity:.7;margin:0">${esc(r.country)}</p><p style="font-size:42px;font-weight:800;margin:4px 0 10px">${esc(r.city)}</p><p style="font-size:18px;margin:0 0 6px"><b>${esc(r.name)}</b></p><p style="margin:0 0 16px">${sc(r.score)}/10 · ${(r.reviews ?? 0).toLocaleString("en-GB")} ${tx(L).reviews} · <b>${fmt(r.nightly)}</b> ${tx(L).night}</p><a class="dl" href="${P(L, "/" + r.slug)}">${t.see}</a></div>${shareBar(url, txt, t.share)}` : ""}
+${r ? `<div style="border:1px solid rgba(127,127,127,.25);border-radius:18px;padding:26px 18px;max-width:560px;margin:10px auto"><p style="font-size:14px;text-transform:uppercase;letter-spacing:.08em;opacity:.7;margin:0">${esc(r.country)}</p><p style="font-size:42px;font-weight:800;margin:4px 0 10px">${esc(r.city)}</p><p style="font-size:18px;margin:0 0 6px"><b>${esc(r.name)}</b></p><p style="margin:0 0 16px">${sc(r.score)}/10 · ${(r.reviews ?? 0).toLocaleString(LOC[L])} ${tx(L).reviews} · <b>${fmt(r.nightly)}</b> ${tx(L).night}</p><a class="dl" href="${P(L, "/" + r.slug)}">${t.see}</a></div>${shareBar(url, txt, t.share)}` : ""}
 <p class="note">${esc(tx(L).od_p3)}</p></main>`;
   // interactive tool with little text: useful for visitors, not as a search landing page
   return page({ L, title: `${t.e_t} | Top3Hotels`, description: t.e_d, path, body, alts: GROWTH_LANGS, noindex: true });
@@ -319,7 +336,7 @@ export function splitPage(L: Lang) {
   const body = `${CSS}<main class="gw"><h1>${t.s_h}</h1><p class="lead">${esc(t.s_d)}</p>
 <form id="spl" style="display:flex;gap:12px;flex-wrap:wrap;align-items:end;margin:16px 0"><label>${t.price}<br><input name="p" type="number" min="0" step="1" value="120" style="width:130px"></label><label>${t.nights}<br><input name="n" type="number" min="1" step="1" value="2" style="width:90px"></label><label>${t.people}<br><input name="k" type="number" min="1" step="1" value="2" style="width:90px"></label></form>
 <p style="font-size:30px;font-weight:800;margin:6px 0" id="splA"></p><p style="font-size:18px;margin:0" id="splB"></p>
-<script>(function(){var f=document.getElementById('spl');function u(){var p=+f.p.value||0,n=Math.max(1,+f.n.value||1),k=Math.max(1,+f.k.value||1);var tot=p*n/k;document.getElementById('splA').textContent=tot.toFixed(2).replace('.',${L === "es" ? "','" : "'.'"})+' € ${t.pp}';document.getElementById('splB').textContent=(p/k).toFixed(2).replace('.',${L === "es" ? "','" : "'.'"})+' € ${t.ppn}'}f.addEventListener('input',u);u()})();</script></main>`;
+<script>(function(){var f=document.getElementById('spl');function u(){var p=+f.p.value||0,n=Math.max(1,+f.n.value||1),k=Math.max(1,+f.k.value||1);var tot=p*n/k;document.getElementById('splA').textContent=tot.toFixed(2).replace('.',${L === "en" ? "'.'" : "','"})+' € ${t.pp}';document.getElementById('splB').textContent=(p/k).toFixed(2).replace('.',${L === "en" ? "'.'" : "','"})+' € ${t.ppn}'}f.addEventListener('input',u);u()})();</script></main>`;
   return page({ L, title: `${t.s_t} | Top3Hotels`, description: t.s_d, path: "/split", body, alts: GROWTH_LANGS, noindex: true });
 }
 
@@ -350,8 +367,10 @@ const TD = {
     near_t: (s: string, c: string) => (s.toLowerCase().includes(c.toLowerCase()) ? `Hoteles cerca de ${s}: distancias a pie` : `Hoteles cerca de ${s}, ${c}: distancias a pie`), near_d: (s: string, c: string) => `A qué distancia están nuestros tres hoteles de ${c} de ${s}, en línea recta y con un paseo estimado.`, near_d2: (s: string, h: string, d: string, w: string, c: string) => `El más cercano de nuestros hoteles a ${s}: ${h}, a ${d}${w ? ` (unos ${w} a pie)` : ""}. Hoteles económico, calidad-precio y de lujo en ${c} con notas y precios.`, cmp_city: (c: string) => `Hoteles en ${c}`, near_h: (s: string) => `Hoteles cerca de ${s}`, near_lead: (s: string, c: string) => `Nuestros tres hoteles en ${c}, ordenados por distancia a ${s}. Las distancias son en línea recta según coordenadas; a pie el camino real es más largo.`, dist: "Distancia", walk: "A pie (estimado)", min: "min", closest: "El más cercano de nuestros hoteles", far: "Lejos a pie: mejor transporte público o taxi.", nearby: "Otros lugares", all: "Ver los tres hoteles" },
 };
 type TDL = (typeof TD)["en"];
+Object.assign(TD, TD5);
 const td = (L: Lang): TDL => (TD as Record<string, TDL>)[L] ?? TD.en;
-const CATL = (L: Lang, c: string) => (L === "es" ? ({ Budget: "Económico", "Best Value": "Mejor calidad-precio", Luxury: "Lujo" } as Record<string, string>)[c] ?? c : c);
+const CAT7: Record<string, Record<string, string>> = { es: { Budget: "Económico", "Best Value": "Mejor calidad-precio", Luxury: "Lujo" }, de: { Budget: "Günstig", "Best Value": "Bestes Preis-Leistungs-Verhältnis", Luxury: "Luxus" }, fr: { Budget: "Petit budget", "Best Value": "Meilleur rapport qualité-prix", Luxury: "Luxe" }, it: { Budget: "Economico", "Best Value": "Miglior rapporto qualità-prezzo", Luxury: "Lusso" }, pt: { Budget: "Económico", "Best Value": "Melhor qualidade-preço", Luxury: "Luxo" }, da: { Budget: "Budget", "Best Value": "Mest for pengene", Luxury: "Luksus" } };
+const CATL = (L: Lang, c: string) => CAT7[L]?.[c] ?? c;
 
 async function cityFull(slug: string) {
   const { bySlug } = await data();
@@ -397,7 +416,7 @@ ${row("Booking.com", (h) => bkBtn(h.booking?.url, "t3cmp", L, h.name))}
 </tbody></table></div><h2>${t.pick}</h2>${cmpFacts(L, hs)}<p>${esc(t.pick_p(hs.find((h) => h.category === "Budget")?.name ?? "", hs.find((h) => h.category === "Best Value")?.name ?? "", hs.find((h) => h.category === "Luxury")?.name ?? ""))}</p>
 <p><a class="dl" href="${P(L, "/" + slug)}">${t.all}</a></p><p class="note">${esc(tx(L).od_p3)}</p></main>`;
   // Same three hotels as the city page: kept for visitors, out of the index so it never competes with /<city>.
-  return page({ L, title: `${t.cmp_t(c)} | Top3Hotels`, description: t.cmp_d(c), path: `/compare-picks/${slug}`, body, alts: GROWTH_LANGS, noindex: true });
+  return page({ L, title: `${t.cmp_t(c)} | Top3Hotels`, description: t.cmp_d(c), path: `/compare-picks/${slug}`, body, alts: NEAR_LANGS, noindex: true });
 }
 
 /** Sights of a city, without duplicates (two sights can share a slug). */
@@ -449,7 +468,7 @@ ${others.length ? `<h2>${t.nearby}</h2><p>${others.map((x) => `<a href="${P(L, `
     { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) },
     { "@context": "https://schema.org", "@type": "ItemList", name: t.near_h(s.name), about: { "@type": "TouristAttraction", name: s.name, geo: { "@type": "GeoCoordinates", latitude: s.lat, longitude: s.lng } }, itemListElement: rows.map(({ h, d }, i) => ({ "@type": "ListItem", position: i + 1, name: `${h.name} (${dist(d)})`, url: SITE + P(L, "/" + slug) })) },
   ];
-  return page({ L, title: t.near_t(s.name, c), description: t.near_d2(s.name, rows[0]!.h.name, dist(rows[0]!.d), w0 <= 45 ? `${w0} min` : "", c), path: `/near/${slug}/${sight}`, body, ld, alts: GROWTH_LANGS, noindex: !nearOk(rows) });
+  return page({ L, title: t.near_t(s.name, c), description: t.near_d2(s.name, rows[0]!.h.name, dist(rows[0]!.d), w0 <= 45 ? `${w0} min` : "", c), path: `/near/${slug}/${sight}`, body, ld, alts: NEAR_LANGS, noindex: !nearOk(rows) });
 }
 
 export async function seoPaths() {
@@ -473,6 +492,7 @@ const TF = {
     vote_q: "¿Estás de acuerdo con nuestros tres hoteles?", yes: "Sí", no: "No mucho", thanks: "Gracias, lo tenemos en cuenta." },
 };
 type TFL = (typeof TF)["en"];
+Object.assign(TF, TF5);
 const tf = (L: Lang): TFL => (TF as Record<string, TFL>)[L] ?? TF.en;
 
 export function nearMePage(L: Lang) {
@@ -489,7 +509,7 @@ export async function best100Page(L: Lang) {
     .map((r) => ({ r, v: adj(r) / Math.log(r.nightly! + 20) })).sort((a, b) => b.v - a.v).slice(0, 100).map((x) => x.r);
   const body = `${CSS}<main class="gw"><h1>${t.b100_h}</h1><p class="lead">${esc(t.b100_lead)}</p>
 <div style="overflow-x:auto"><table class="ix"><thead><tr><th>#</th><th>Hotel</th><th>${tx(L).city}</th><th>${tx(L).score}</th><th>${tx(L).night}</th><th></th></tr></thead><tbody>${rows
-    .map((r, i) => `<tr><td>${i + 1}</td><td><b>${esc(r.name)}</b> <small>${esc(CATL(L, r.cat))}${r.stars ? ` · ${r.stars}★` : ""}</small></td><td><a href="${P(L, "/" + r.slug)}">${esc(r.city)}</a> <small>${esc(r.country)}</small></td><td>${sc(r.score)} <small>${(r.reviews ?? 0).toLocaleString("en-GB")}</small></td><td><b>${fmt(r.nightly)}</b></td><td>${bkBtn(r.booking, "t3rank", L, `${r.name}, ${r.city}`)}</td></tr>`)
+    .map((r, i) => `<tr><td>${i + 1}</td><td><b>${esc(r.name)}</b> <small>${esc(CATL(L, r.cat))}${r.stars ? ` · ${r.stars}★` : ""}</small></td><td><a href="${P(L, "/" + r.slug)}">${esc(r.city)}</a> <small>${esc(r.country)}</small></td><td>${sc(r.score)} <small>${(r.reviews ?? 0).toLocaleString(LOC[L])}</small></td><td><b>${fmt(r.nightly)}</b></td><td>${bkBtn(r.booking, "t3rank", L, `${r.name}, ${r.city}`)}</td></tr>`)
     .join("")}</tbody></table></div><p class="note">${esc(tx(L).od_p3)}</p><p class="note">${esc(tx(L).cite)}</p></main>`;
   const ld = [{ "@context": "https://schema.org", "@type": "ItemList", name: t.b100_h, itemListElement: rows.map((r, i) => ({ "@type": "ListItem", position: i + 1, name: `${r.name}, ${r.city}`, url: `${SITE}${P(L, "/" + r.slug)}` })) }];
   return page({ L, title: `${t.b100_t} | Top3Hotels`, description: t.b100_d, path: "/best-value-hotels-2026", body, ld, alts: GROWTH_LANGS });

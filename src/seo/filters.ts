@@ -6,6 +6,7 @@
  */
 import SPA from "../generated/spa-cities.json";
 import type { Lang } from "./i18n";
+import { TR_GYMS, TR_POOLS, isL5 } from "./filter-i18n";
 
 const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const P = (L: Lang, p: string) => (L === "en" ? p : `/${L}${p === "/" ? "" : p}`);
@@ -31,14 +32,17 @@ export const icon = (k: FilterKind) => `<svg class="t3i" width="18" height="18" 
 export const CHIP_CSS = `.t3fchips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 4px;padding:0;list-style:none}.t3fchips a{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:6px 14px;border:1px solid var(--line,#d6dbe3);border-radius:99px;background:var(--card,#fff);color:inherit;text-decoration:none;font-size:15px;font-weight:600}.t3fchips a:hover,.t3fchips a:focus-visible{border-color:currentColor}.t3i{flex:none;vertical-align:-3px}.t3fh{font-size:15px;margin:16px 0 0;color:var(--muted)}`;
 
 /** T6.12: chips on the city page, only for filter pages that exist. Gym and pool pages are in EN and ES. */
-export function filterChips(o: { slug: string; L: Lang; gym: boolean; pool: boolean }) {
+export function filterChips(o: { slug: string; L: Lang; gym: boolean; pool: boolean; id?: string }) {
   const { slug, L } = o;
   const f = FL[L];
   const gp = L === "es" ? "es" : "en";
   const items: string[] = [];
   if (hasSpaPage(slug)) items.push(`<li><a href="${spaHref(slug, L)}" data-t="filter_chip" data-p="spa">${icon("spa")}${esc(f.spa)}</a></li>`);
-  if (o.pool) items.push(`<li><a href="${P(gp, `/pools/${slug}`)}" data-t="filter_chip" data-p="pool"${gp !== L ? ` hreflang="${gp}"` : ""}>${icon("pool")}${esc(f.pool)}</a></li>`);
-  if (o.gym) items.push(`<li><a href="${P(gp, `/gyms/${slug}`)}" data-t="filter_chip" data-p="gym"${gp !== L ? ` hreflang="${gp}"` : ""}>${icon("gym")}${esc(f.gym)}</a></li>`);
+  // T7.19: translated gym and pool pages are linked in the page language
+  const pp = isL5(L) && o.id && TR_POOLS.has(o.id) ? L : gp;
+  const gg = isL5(L) && o.id && TR_GYMS.has(o.id) ? L : gp;
+  if (o.pool) items.push(`<li><a href="${P(pp, `/pools/${slug}`)}" data-t="filter_chip" data-p="pool"${pp !== L ? ` hreflang="${pp}"` : ""}>${icon("pool")}${esc(f.pool)}</a></li>`);
+  if (o.gym) items.push(`<li><a href="${P(gg, `/gyms/${slug}`)}" data-t="filter_chip" data-p="gym"${gg !== L ? ` hreflang="${gg}"` : ""}>${icon("gym")}${esc(f.gym)}</a></li>`);
   if (!items.length) return "";
   return `<style>${CHIP_CSS}</style>${ICON_SPRITE}<p class="t3fh" id="filters">${esc(f.h)}</p><ul class="t3fchips">${items.join("")}</ul>`;
 }

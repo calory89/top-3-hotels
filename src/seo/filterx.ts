@@ -5,6 +5,7 @@
  * is left out when the data is missing.
  */
 import type { Lang } from "./i18n";
+import { FX5, LOC } from "./filter-i18n";
 
 const esc = (s: unknown) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]!);
 const P = (L: Lang, p: string) => (L === "en" ? p : `/${L}${p === "/" ? "" : p}`);
@@ -59,18 +60,19 @@ const TX = {
     priceNote: "Precio de referencia por noche para 2 adultos en Booking.com, con la fecha en que se revisó; vacío cuando el hotel no está en nuestros datos de precios.",
   },
 };
-const fmtDay = (iso: string | undefined, L: "en" | "es") => {
+const TXA = { ...TX, ...FX5 } as unknown as Record<Lang, (typeof TX)["en"]>;
+const fmtDay = (iso: string | undefined, L: Lang) => {
   if (!iso) return "";
   const d = new Date(`${iso}T12:00:00Z`);
-  return Number.isNaN(d.getTime()) ? iso : new Intl.DateTimeFormat(L === "es" ? "es-ES" : "en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }).format(d);
+  return Number.isNaN(d.getTime()) ? iso : new Intl.DateTimeFormat(LOC[L], { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }).format(d);
 };
-const eur = (n: number, L: "en" | "es") => new Intl.NumberFormat(L === "es" ? "es-ES" : "en-GB", { style: "currency", currency: "EUR", maximumFractionDigits: 0 }).format(n);
-const km1 = (n: number, L: "en" | "es") => n.toLocaleString(L === "es" ? "es-ES" : "en-GB", { maximumFractionDigits: 1, minimumFractionDigits: 1 });
+const eur = (n: number, L: Lang) => new Intl.NumberFormat(LOC[L], { style: "currency", currency: "EUR", maximumFractionDigits: 0 }).format(n);
+const km1 = (n: number, L: Lang) => n.toLocaleString(LOC[L], { maximumFractionDigits: 1, minimumFractionDigits: 1 });
 
 export const FX_CSS = `.fxt{width:100%;border-collapse:collapse;font-size:14px;margin:6px 0 4px}.fxt th,.fxt td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line,#ddd);vertical-align:top}.fxt th{font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}.fxwrap{overflow-x:auto;-webkit-overflow-scrolling:touch}.gym .faq dt{font-weight:700;margin:14px 0 4px}.gym .faq dd{margin:0;line-height:1.55}.gym .also{font-size:13px;font-weight:600;margin:0;color:#1f5f8a}.gym .pdate{font-size:12px}.gym h2.fxh{font-size:24px;margin:28px 0 8px}@media(prefers-color-scheme:dark){.gym .also{color:#8cc4ee}}`;
 
 /** Breadcrumb: Top3Hotels › Country › City › <filter>. */
-export function fxCrumbs(o: { L: "en" | "es"; country?: { name: string; slug: string }; city: { name: string; slug: string; inCatalogue: boolean }; filter: { name: string; path: string }; path: string }) {
+export function fxCrumbs(o: { L: Lang; country?: { name: string; slug: string }; city: { name: string; slug: string; inCatalogue: boolean }; filter: { name: string; path: string }; path: string }) {
   const { L } = o;
   const parts = [`<a href="${P(L, "/")}">Top3Hotels</a>`];
   const ld: { name: string; item: string }[] = [{ name: "Top3Hotels", item: SITE + P(L, "/") }];
@@ -93,9 +95,9 @@ export function fxCrumbs(o: { L: "en" | "es"; country?: { name: string; slug: st
 }
 
 /** Comparison table and data FAQ. */
-export function fxBlocks(o: { kind: K; L: "en" | "es"; city: string; picks: FxPick[]; best?: { hotel: string; reason?: string | null } | null }) {
+export function fxBlocks(o: { kind: K; L: Lang; city: string; picks: FxPick[]; best?: { hotel: string; reason?: string | null } | null }) {
   const { kind, L, city, picks } = o;
-  const x = TX[L];
+  const x = TXA[L];
   const anyKm = picks.some((p) => p.km != null);
   const cols = x.cols(kind).filter((_, i) => i !== 5 || anyKm);
   const table = picks.length >= 2
