@@ -3,9 +3,9 @@
  "tandas": [
   {
    "n": 1,
-   "estado": "parcial",
-   "inicio": "2026-11-26T08:15:29Z",
-   "sesion": "manual 26-nov",
+   "estado": "en_curso",
+   "inicio": "2026-11-26T09:16:41Z",
+   "sesion": "programada 26-nov 09:16",
    "fin": "2026-11-26T08:38:25Z",
    "hechos": 14,
    "parciales": 6,
@@ -19,7 +19,27 @@
      "8789d7ff"
     ]
    },
-   "nota": "quedan 30 puntos [ ] y 7 [~]: la próxima ejecución sigue con esta tanda antes de la 2"
+   "nota": "quedan 30 puntos [ ] y 7 [~]: la próxima ejecución sigue con esta tanda antes de la 2",
+   "antes": {
+    "n": 1,
+    "estado": "parcial",
+    "inicio": "2026-11-26T08:15:29Z",
+    "sesion": "manual 26-nov",
+    "fin": "2026-11-26T08:38:25Z",
+    "hechos": 14,
+    "parciales": 6,
+    "descartados": 0,
+    "commits": {
+     "pub/_lovable": "6ab079df",
+     "top-3-hotels": "7e95339",
+     "claude-ops": [
+      "83aafc7d",
+      "0969bf40",
+      "8789d7ff"
+     ]
+    },
+    "nota": "quedan 30 puntos [ ] y 7 [~]: la próxima ejecución sigue con esta tanda antes de la 2"
+   }
   },
   {
    "n": 2,
