@@ -133,5 +133,17 @@ export function cityDescPrice(L: Lang, c: string, b: string, v: string, l: strin
     pt: `Desde ${price} por noite: os 3 melhores hotéis em ${c}. Económico ${b}, qualidade-preço ${v}${s} e luxo ${l}. Notas reais de hóspedes.`,
     da: `Fra ${price} pr. nat: de 3 bedste hoteller i ${c}. Billigt ${b}, mest for pengene ${v}${s} og luksus ${l}. Ægte gæstekarakterer.`,
   };
-  return D[L] ?? D.en;
+  const out = D[L] ?? D.en;
+  if (out.length <= 160) return out;
+  // T1.25: when the luxury name does not fit, name the category instead of cutting the hotel name in half
+  const A: Record<Lang, string> = {
+    en: `From ${price} a night: the 3 best hotels in ${c}. Budget ${b}, best value ${v}${s} and a luxury pick. Real guest scores, no paid rankings.`,
+    es: `Desde ${price} la noche: los 3 mejores hoteles de ${c}. Económico ${b}, calidad-precio ${v}${s} y una opción de lujo. Notas reales, sin rankings pagados.`,
+    de: `Ab ${price} pro Nacht: die 3 besten Hotels in ${c}. Günstig ${b}, Preis-Leistung ${v}${s} und ein Luxushotel. Echte Gästenoten, keine gekauften Rankings.`,
+    fr: `Dès ${price} la nuit : les 3 meilleurs hôtels à ${c}. Petit budget ${b}, qualité-prix ${v}${s} et un hôtel de luxe. Vraies notes clients.`,
+    it: `Da ${price} a notte: i 3 migliori hotel a ${c}. Economico ${b}, qualità-prezzo ${v}${s} e un hotel di lusso. Voti reali degli ospiti.`,
+    pt: `Desde ${price} por noite: os 3 melhores hotéis em ${c}. Económico ${b}, qualidade-preço ${v}${s} e um hotel de luxo. Notas reais de hóspedes.`,
+    da: `Fra ${price} pr. nat: de 3 bedste hoteller i ${c}. Billigt ${b}, mest for pengene ${v}${s} og et luksushotel. Ægte gæstekarakterer.`,
+  };
+  return A[L] ?? A.en;
 }
