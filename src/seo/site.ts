@@ -33,9 +33,22 @@ import { reasonL } from "./reasons-i18n";
 import { filterCountryPage, poolKindPage, filterExtraPaths, countryFilterBlock, filterCounts } from "./filterpages";
 import { bkx, bkBtn, BK_LANG, BK_CSS, bkCityUrl } from "./bk";
 import { C4, C4_CSS, C4_JS, C4DATA, H4, localCurrency, flag } from "./city4";
-import { tx5, facilitiesBlock, mapBlock, thumbsBlock, nearestStation, walkMin, bestFor as bestFor5, CSS5, JS5, km2 } from "./hotel5";
+import { tx5, facilitiesBlock, kpaBlock, kpaH, mapBlock, thumbsBlock, nearestStation, walkMin, bestFor as bestFor5, CSS5, JS5, km2 } from "./hotel5";
 import { gymWinners } from "./gyms";
 import { poolWinners } from "./pools";
+import AIRWEB from "../generated/airport-web.json"; // T9.28: official airport websites (OurAirports home_link)
+
+/** T9.41/T9.36: main airport of each city in a country, grouped by airport (OurAirports, straight-line km). */
+function countryAirports(list: IndexCity[], L: Lang) {
+  const g = new Map<string, { n: string; cs: IndexCity[] }>();
+  for (const c of list) { const a = C4DATA.airports[c.id]; if (!a) continue; if (!g.has(a.i)) g.set(a.i, { n: a.n, cs: [] }); g.get(a.i)!.cs.push(c); }
+  if (!g.size) return "";
+  const T: Record<string, [string, string]> = { en: ["Main airports", "Main airport of each city, from OurAirports (public domain). Distances in a straight line from the city centre."], es: ["Aeropuertos principales", "Aeropuerto principal de cada ciudad, según OurAirports (dominio público). Distancias en línea recta desde el centro."], de: ["Wichtigste Flughäfen", "Hauptflughafen jeder Stadt laut OurAirports (gemeinfrei). Entfernungen in Luftlinie vom Zentrum."], fr: ["Principaux aéroports", "Aéroport principal de chaque ville, d'après OurAirports (domaine public). Distances à vol d'oiseau depuis le centre."], it: ["Aeroporti principali", "Aeroporto principale di ogni città, da OurAirports (pubblico dominio). Distanze in linea d'aria dal centro."], pt: ["Principais aeroportos", "Aeroporto principal de cada cidade, segundo o OurAirports (domínio público). Distâncias em linha reta a partir do centro."], da: ["Vigtigste lufthavne", "Hovedlufthavn for hver by ifølge OurAirports (public domain). Afstande i luftlinje fra centrum."] };
+  const [h, note] = T[L] ?? T.en!;
+  const hv = (a: number, b: number, c: number, d: number) => { const r = Math.PI / 180, x = Math.sin(((c - a) * r) / 2) ** 2 + Math.cos(a * r) * Math.cos(c * r) * Math.sin(((d - b) * r) / 2) ** 2; return 6371 * 2 * Math.asin(Math.sqrt(x)); };
+  const rows = [...g.entries()].sort((a, b) => b[1].cs.length - a[1].cs.length || a[0].localeCompare(b[0])).slice(0, 30);
+  return `<section aria-labelledby="ctyap"><h2 id="ctyap"><span aria-hidden="true">✈</span> ${esc(h)}</h2><ul>${rows.map(([i, a]) => `<li><b>${esc(i)}</b> ${esc(a.n)}: ${a.cs.map((c) => { const ap = C4DATA.airports[c.id]!; return `<a href="${P(L, "/" + c.slug)}">${esc(cityName(c, L))}</a> (${Math.round(hv(c.lat, c.lng, ap.la, ap.lo))} km)`; }).join(", ")}</li>`).join("")}</ul><p class="note">${esc(note)}</p></section>`;
+}
 
 type Packed = { dictionary: [string[], string[][]]; cities: Record<string, unknown> };
 type IndexCity = {
@@ -1368,7 +1381,7 @@ ${fw4}${price4}${fac4}${car4}${kids4}
 <section aria-labelledby="maph"><h2 id="maph">${esc(t.map)}</h2><div id="map" role="img" aria-label="${esc(t.mapHint)}"></div><div class="legend"><span><i style="background:#1f7a5a"></i>${esc(t.cat.Budget)}</span><span><i style="background:#d83b51"></i>${esc(t.cat["Best Value"])}</span><span><i style="background:#b8860b"></i>${esc(label(lux, L))}</span>${sights?.length ? `<span><i style="background:#46566a"></i>${esc(sights.map((s) => s.name).join(" · "))}</span>` : ""}</div>${route4}</section>
 <section aria-labelledby="cmp"><h2 id="cmp">${esc(t.compared(city.city))}</h2><div class="tablewrap"><table><thead><tr>${t.cols.map((c) => `<th>${esc(c)}</th>`).join("")}${allD ? `<th>${esc(c4.toCentre)}</th>` : ""}</tr></thead><tbody>
 ${hs.map((h, i) => `<tr><td>${esc(label(h, L))}</td><td>${bks(h, "t3city-t") ? `<a href="${esc(bks(h, "t3city-t")!)}" rel="sponsored nofollow noopener" target="_blank" data-t="check_availability" data-city="${esc(city.slug)}" data-cat="${catKey(h)}" data-p="booking-table" aria-label="${esc(ariaH(h))}">${esc(h.name)}<span aria-hidden="true"> ↗</span></a>` : esc(h.name)}</td><td>${esc(h.area ?? "")}</td><td>${h.booking?.stars ?? "–"}</td><td${i === iTop ? ' class="win"' : ""}>${h.booking?.score != null ? scoreL(h.booking.score, L) : "–"} (${intL(h.booking?.count, L)})</td><td${i === iCheap ? ' class="win"' : ""}>${moneyL(h.offer?.nightly, L)}</td>${allD ? `<td${i === iCentral ? ' class="win"' : ""}>${km1(dC[i]!)} km</td>` : ""}</tr>`).join("")}
-</tbody></table></div><p class="note">${esc(c4.scale)}${ap ? ` ${esc(c4.srcAir)}` : ""}${x4.some((x) => x.dist.includes("🚆")) ? ` ${esc(tx5(L).stNote)}` : ""}</p></section>
+</tbody></table></div><p class="note">${esc(c4.scale)}${ap ? ` ${esc(c4.srcAir)}` : ""}${ap && (AIRWEB as Record<string, string>)[ap.i] ? ` <a href="${esc((AIRWEB as Record<string, string>)[ap.i])}" target="_blank" rel="nofollow noopener">${esc(({ en: "Official website", es: "Web oficial", de: "Offizielle Website", fr: "Site officiel", it: "Sito ufficiale", pt: "Site oficial", da: "Officiel hjemmeside" } as Record<string, string>)[L] ?? "Official website")}: ${esc(ap.n)}<span aria-hidden="true"> ↗</span></a>` : ""}${x4.some((x) => x.dist.includes("🚆")) ? ` ${esc(tx5(L).stNote)}` : ""}</p></section>
 <section aria-labelledby="faq"><h2 id="faq">${esc(t.faqTitle(city.city))}</h2><dl class="faq">${faq.map(([q, a]) => `<dt>${esc(q)}</dt><dd>${esc(a)}</dd>`).join("")}</dl></section>
 ${events4}${sim4}${next4}
 <section aria-labelledby="how"><h2 id="how">${esc(t.howTitle)}</h2><p class="lead">${esc(t.howText)} <a href="/how-we-choose">${esc(t.how)} →</a></p></section>
@@ -1518,7 +1531,7 @@ ${rows
       `<tr><td><a href="${P(L, "/" + c.slug)}"><strong>${esc(c.city)}</strong></a></td>${d!.hotels.map((h) => `<td>${esc(h.name)}<br><small>${h.booking?.score?.toFixed(1) ?? "–"}/10 · ${money(h.offer?.nightly)}</small></td>`).join("")}</tr>`,
   )
   .join("")}
-</tbody></table></div></section>${await countryFilterBlock(cslug, list.map((c) => ({ slug: c.slug, name: cityName(c, L) })), L).catch(() => "")}${GROWTH_LANGS.includes(L) && (await countryValueSlugs()).includes(cslug) ? `<p class="note"><a href="${P(L, `/best-value/${cslug}`)}">${esc(((W: Record<string, (c: string) => string>) => (W[L] ?? W.en!)(cname))({ en: (c) => `Where a good hotel costs least in ${c} →`, es: (c) => `Dónde cuesta menos un buen hotel en ${c} →`, de: (c) => `Wo ein gutes Hotel in ${c} am wenigsten kostet →`, fr: (c) => `Où un bon hôtel coûte le moins cher : ${c} →`, it: (c) => `Dove un buon hotel costa meno: ${c} →`, pt: (c) => `Onde um bom hotel custa menos: ${c} →`, da: (c) => `Hvor et godt hotel koster mindst i ${c} →` }))}</a></p>` : ""}`;
+</tbody></table></div></section>${countryAirports(list, L)}${await countryFilterBlock(cslug, list.map((c) => ({ slug: c.slug, name: cityName(c, L) })), L).catch(() => "")}${GROWTH_LANGS.includes(L) && (await countryValueSlugs()).includes(cslug) ? `<p class="note"><a href="${P(L, `/best-value/${cslug}`)}">${esc(((W: Record<string, (c: string) => string>) => (W[L] ?? W.en!)(cname))({ en: (c) => `Where a good hotel costs least in ${c} →`, es: (c) => `Dónde cuesta menos un buen hotel en ${c} →`, de: (c) => `Wo ein gutes Hotel in ${c} am wenigsten kostet →`, fr: (c) => `Où un bon hôtel coûte le moins cher : ${c} →`, it: (c) => `Dove un buon hotel costa meno: ${c} →`, pt: (c) => `Onde um bom hotel custa menos: ${c} →`, da: (c) => `Hvor et godt hotel koster mindst i ${c} →` }))}</a></p>` : ""}`;
   const img = rows.find((r) => r.d?.extras?.hero?.img)?.d?.extras?.hero?.img;
   const faq = countryFaq(L, cname, rows);
   if (faq.length) (ld as unknown[]).push({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) });
@@ -2571,6 +2584,11 @@ async function hotelPage(slug: string, L: Lang) {
   const best5 = bestFor5(L, { dCentre: dC5, facilities: facList, tags: [...(tags5 ?? []), ...((f.tags as string[]) ?? [])], station: st5?.d ?? null });
   const bestB = best5.length ? `<p style="margin:0 0 4px"><b>${esc(x5.bestH)}:</b></p><ul class="hp5-chips">${best5.map((b) => `<li>${esc(b)}</li>`).join("")}</ul>` : "";
   const fac5 = facilitiesBlock(L, facList, "hp-fac");
+  // T10.20: declared kids, pets and accessibility features (facility names, tags as fallback)
+  const kpa5 = kpaBlock(L, "hp-kpa", facList, [...(tags5 ?? [])]);
+  // T8.21: link to the city's "where to stay" guide when one exists in this language
+  const gd5 = guideFor(d.city_slug, L);
+  const guideB = gd5 ? `<p class="hp5-near"><a href="${P(L, `/guides/${gd5.slug}`)}">📖 ${esc(gd5.h1)}</a></p>` : "";
   const sights5 = ((hcd?.extras?.sights ?? []) as { name: string; lat: number; lng: number }[]);
   const map5 = hasGeo ? mapBlock(L, "hp-map", { name: String(f.name), lat: la, lng: lo }, city ? { lat: city.lat, lng: city.lng } : null, sights5) : "";
   const th5 = thumbsBlock(L, hphotos, String(f.name));
@@ -2620,7 +2638,7 @@ async function hotelPage(slug: string, L: Lang) {
   // a hotel page whose hotel is no longer among the city's current picks says so (T5.43)
   const orphan = !!(hcd?.hotels?.length && !hh);
   const orphB = orphan ? `<aside class="hp5-box hp5-orph" role="note"><p style="margin:0">${esc(x5.orphan(cityL))} <a href="${P(L, `/${d.city_slug}`)}">${esc(t.all)} ${esc(cityL)} →</a></p></aside>` : "";
-  const toc5 = [[ "hp-key", h5.keyH ], ...(fac5 ? [["hp-fac", x5.facH]] : []), ...(map5 ? [["hp-map", x5.mapH]] : []), ...(howB ? [["hp-how", x5.howH]] : []), ["hp-faq", t.faq], ...(simB ? [["hp-sim", x5.simH(city ? countryName(city, L) : "")]] : [])] as [string, string][];
+  const toc5 = [[ "hp-key", h5.keyH ], ...(fac5 ? [["hp-fac", x5.facH]] : []), ...(kpa5 ? [["hp-kpa", kpaH(L)]] : []), ...(map5 ? [["hp-map", x5.mapH]] : []), ...(howB ? [["hp-how", x5.howH]] : []), ["hp-faq", t.faq], ...(simB ? [["hp-sim", x5.simH(city ? countryName(city, L) : "")]] : [])] as [string, string][];
   const tocB = `<nav class="hp5-toc" aria-label="${esc(x5.toc)}"><b>${esc(x5.toc)}</b>${toc5.map(([i, h]) => `<a href="#${i}">${esc(h)}</a>`).join("")}</nav>`;
   const facts = [
     f.score ? `<span>${esc(t.score)} <b>${Number(f.score).toFixed(1)}</b>/10${f.reviews ? ` · ${fmtInt(f.reviews)} ${esc(t.reviews)}` : ""}</span>` : "",
@@ -2643,7 +2661,8 @@ ${th5}<div class="hp-facts">${facts}</div>${addr5}
 ${bestB}${winB}
 ${key5f()}
 ${fac5}
-${map5}${nearB}
+${kpa5}
+${map5}${nearB}${guideB}
 ${howB}
 ${(c.sections ?? []).map((x) => `<h2>${esc(x.h)}</h2>${(x.p ?? []).map((pp) => `<p>${esc(pp)}</p>`).join("")}`).join("\n")}
 ${cta}

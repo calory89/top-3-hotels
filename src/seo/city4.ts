@@ -132,7 +132,7 @@ export const C4: Record<Lang, S> = {
     twoN: (p, d) => `About ${p} for 2 nights (price checked ${d})`,
     walkC: (m) => `${m} min walk to the centre`,
     kmC: (k) => `${k} km from the centre`,
-    airport: (k, n, i) => `${k} km to ${n} (${i})`,
+    airport: (k, n, i) => `${k} km (${Math.round(Number(k) * 0.621371)} mi) to ${n} (${i})`, // T9.43: miles for US readers on the English page
     route: "Route between the 3 hotels on Google Maps",
     eventsH: (c) => `Events in ${c}`,
     cur: (eur, x, c, d) => `Local currency: ${c}. ${eur} is about ${x} (ECB reference rate of ${d}).`,

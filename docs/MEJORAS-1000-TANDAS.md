@@ -380,53 +380,53 @@ Al terminar cada tanda: actualizar estados aquí, anotar versión del Worker y c
 ## Tanda 8: Guías "Dónde alojarse en <ciudad>" por barrios, solo con datos reales
 
 - [x] T8.1 [A] Definir la fuente de barrios: campo de área de cada pick y de los hoteles de la muestra guardada más nombres de barrio de OpenStreetMap (place=neighbourhood/suburb vía Overpass, gratis, con atribución). Comprobación: método documentado en docs. **(adelantado en T7 r2) método en docs/tandas/t8-guias.md: Overpass bloqueado desde la sesión; fuente prevista Wikidata (barrios con coordenadas) + muestra guardada (KV nc/c/*), que no está en el repo**
-- [ ] T8.2 [A] Script tools/neighbourhoods.py que asigne cada hotel de la muestra guardada a su barrio OSM por coordenadas y guarde en KV nb/<city> (sin inventar barrios). Comprobación: 200 ciudades procesadas.
-- [ ] T8.3 [A] Regla de publicación: guía solo si hay al menos 3 barrios con hoteles de la muestra y al menos 1 pick; si no, no se crea. Comprobación: lista de ciudades elegibles.
-- [ ] T8.4 [A] /guides/where-to-stay-in-<city> en EN para las ciudades elegibles, con secciones por barrio: hoteles de la muestra en ese barrio, nota media, precio mediano y distancia al centro. Comprobación: cifras reproducibles desde la muestra.
-- [ ] T8.5 [A] Ampliar las 50 guías ES existentes (/es/guias/donde-alojarse-en-*) con la sección por barrios del nuevo script. Comprobación: 50 guías con barrios.
-- [ ] T8.6 [A] En cada guía, "Qué barrio elegir" con reglas explícitas (más barato, mejor nota, más cerca de los 3 lugares). Comprobación: cada recomendación cita su cifra.
-- [ ] T8.7 [A] Mapa SVG de barrios con los centroides OSM y las picks. Comprobación: atribución OSM visible.
-- [ ] T8.8 [A] Tabla resumen por barrio (hoteles en la muestra, precio mediano, nota media, minutos al centro). Comprobación: tabla en todas las guías.
+- [-] T8.2 [A] Script tools/neighbourhoods.py que asigne cada hotel de la muestra guardada a su barrio OSM por coordenadas y guarde en KV nb/<city> (sin inventar barrios). Comprobación: 200 ciudades procesadas. **muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
+- [-] T8.3 [A] Regla de publicación: guía solo si hay al menos 3 barrios con hoteles de la muestra y al menos 1 pick; si no, no se crea. Comprobación: lista de ciudades elegibles. **muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
+- [-] T8.4 [A] /guides/where-to-stay-in-<city> en EN para las ciudades elegibles, con secciones por barrio: hoteles de la muestra en ese barrio, nota media, precio mediano y distancia al centro. Comprobación: cifras reproducibles desde la muestra. **muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
+- [-] T8.5 [A] Ampliar las 50 guías ES existentes (/es/guias/donde-alojarse-en-*) con la sección por barrios del nuevo script. Comprobación: 50 guías con barrios. **muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
+- [-] T8.6 [A] En cada guía, "Qué barrio elegir" con reglas explícitas (más barato, mejor nota, más cerca de los 3 lugares). Comprobación: cada recomendación cita su cifra. **depende de los barrios por hotel; muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
+- [-] T8.7 [A] Mapa SVG de barrios con los centroides OSM y las picks. Comprobación: atribución OSM visible. **depende de los barrios por hotel; muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
+- [-] T8.8 [A] Tabla resumen por barrio (hoteles en la muestra, precio mediano, nota media, minutos al centro). Comprobación: tabla en todas las guías. **depende de los barrios por hotel; muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
 - [x] T8.9 [A] Enlace desde la página de ciudad a su guía de barrios en EN y ES. Comprobación: enlace solo si existe. **(adelantado en T7 r2) la ciudad enlaza a su guía en los 7 idiomas (antes solo la inglesa) y la guía enlaza a la ciudad**
-- [ ] T8.10 [A] JSON-LD Article más ItemList de Place con geo para cada barrio. Comprobación: job de schema.
+- [-] T8.10 [A] JSON-LD Article más ItemList de Place con geo para cada barrio. Comprobación: job de schema. **sin barrios no hay Place que marcar; muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
 - [x] T8.11 [A] Hreflang EN/ES de las guías y luego 5 idiomas en la tanda 7. Comprobación: pares recíprocos. **(adelantado en T7 r2) hreflang de 7 idiomas en guías e índices (pares recíprocos comprobados)**
 - [x] T8.12 [A] Sitemaps de guías con lastmod del dato. Comprobación: sitemap. **(adelantado en T7 r2) sitemaps de guías con lastmod = fecha de actualización de la guía**
 - [x] T8.13 [A] Índice /guides con todas las guías de barrios agrupadas por país. Comprobación: enlaces 200. **(adelantado en T7 r2) /guides en 7 idiomas agrupado por país (nombre local) y "Guías generales"**
-- [ ] T8.14 [A] Título "Where to stay in Rome (2026): best areas and 3 hotels" y meta con barrio más barato y mejor valorado. Comprobación: 0 metas genéricas.
-- [ ] T8.15 [A] FAQ de guía con 4 respuestas de datos (barrio más barato, mejor nota, más céntrico, dónde están las 3 picks). Comprobación: FAQPage.
-- [ ] T8.16 [A] Texto por barrio de 60 a 120 palabras generado de plantillas con cifras, sin adjetivos no verificables ("seguro", "animado"). Comprobación: revisión de lista de palabras prohibidas.
+- [-] T8.14 [A] Título "Where to stay in Rome (2026): best areas and 3 hotels" y meta con barrio más barato y mejor valorado. Comprobación: 0 metas genéricas. **el barrio más barato y el mejor valorado salen de la muestra; muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
+- [-] T8.15 [A] FAQ de guía con 4 respuestas de datos (barrio más barato, mejor nota, más céntrico, dónde están las 3 picks). Comprobación: FAQPage. **3 de las 4 respuestas salen de la muestra; muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
+- [-] T8.16 [A] Texto por barrio de 60 a 120 palabras generado de plantillas con cifras, sin adjetivos no verificables ("seguro", "animado"). Comprobación: revisión de lista de palabras prohibidas. **sin cifras por barrio; muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
 - [x] T8.17 [A] Lista de palabras prohibidas en guías (seguro, peligroso, auténtico, el mejor barrio) aplicada con un test. Comprobación: test en CI. **(adelantado en T7 r2) tools/guides_lint.py (npm run lint:guides): palabras prohibidas por idioma, rayas largas y similitud; 2 casos corregidos en fr/it (traducción más fiel)**
 - [x] T8.18 [A] Enlace desde cada barrio a /near/* de lugares del barrio cuando existan. Comprobación: enlaces indexables. **(adelantado en T7 r2) guías de ciudad enlazan a las páginas /near/* indexables de esa ciudad (sin barrios aún)**
-- [ ] T8.19 [A] Mostrar las 3 picks en la guía con su barrio marcado. Comprobación: tarjetas en la guía.
-- [ ] T8.20 [A] Guías de barrio para las ciudades nuevas solo cuando la muestra guardada (nc/c/*) tiene al menos 15 hoteles. Comprobación: lista.
-- [ ] T8.21 [A] Enlazar guías desde fichas de hotel ("Más sobre el barrio Repubblica"). Comprobación: enlace al ancla del barrio.
-- [ ] T8.22 [M] Añadir a cada barrio la distancia a la estación principal (OSM). Comprobación: dato con atribución.
-- [ ] T8.23 [M] Añadir a cada barrio número de lugares turísticos de Wikidata dentro de 1 km. Comprobación: cifra reproducible.
-- [ ] T8.24 [M] Añadir "Si vas con coche" por barrio con hoteles de la muestra que listan parking. Comprobación: dato real.
-- [ ] T8.25 [M] Añadir "Con niños" por barrio con hoteles de la muestra con family rooms. Comprobación: dato real.
-- [ ] T8.26 [M] Gráfico de barras SVG del precio mediano por barrio. Comprobación: SVG accesible con tabla.
-- [ ] T8.27 [M] Gráfico de nota media por barrio. Comprobación: igual.
+- [x] T8.19 [A] Mostrar las 3 picks en la guía con su barrio marcado. Comprobación: tarjetas en la guía. **(ya estaba) las guías de Odense, Hamburgo y Copenhague muestran las 3 elecciones con su zona y precio en los 7 idiomas**
+- [-] T8.20 [A] Guías de barrio para las ciudades nuevas solo cuando la muestra guardada (nc/c/*) tiene al menos 15 hoteles. Comprobación: lista. **muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
+- [~] T8.21 [A] Enlazar guías desde fichas de hotel ("Más sobre el barrio Repubblica"). Comprobación: enlace al ancla del barrio. **la ficha enlaza a la guía de su ciudad en el idioma de la página (7 idiomas); el ancla de barrio espera los barrios**
+- [-] T8.22 [M] Añadir a cada barrio la distancia a la estación principal (OSM). Comprobación: dato con atribución. **Overpass bloqueado y sin barrios; muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
+- [-] T8.23 [M] Añadir a cada barrio número de lugares turísticos de Wikidata dentro de 1 km. Comprobación: cifra reproducible. **sin barrios; muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
+- [-] T8.24 [M] Añadir "Si vas con coche" por barrio con hoteles de la muestra que listan parking. Comprobación: dato real. **muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
+- [-] T8.25 [M] Añadir "Con niños" por barrio con hoteles de la muestra con family rooms. Comprobación: dato real. **muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
+- [-] T8.26 [M] Gráfico de barras SVG del precio mediano por barrio. Comprobación: SVG accesible con tabla. **muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
+- [-] T8.27 [M] Gráfico de nota media por barrio. Comprobación: igual. **muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
 - [x] T8.28 [M] Fecha de los datos visibles en cada guía. Comprobación: fecha real. **(adelantado en T7 r2) ya estaba: fecha de actualización visible en cada guía**
-- [ ] T8.29 [M] Párrafo "Cómo hicimos esta guía" con número de hoteles y fuente OSM. Comprobación: cifras.
+- [-] T8.29 [M] Párrafo "Cómo hicimos esta guía" con número de hoteles y fuente OSM. Comprobación: cifras. **el número de hoteles por barrio sale de la muestra; muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
 - [x] T8.30 [M] Enlace a la página de país desde la guía. Comprobación: enlace. **(adelantado en T7 r2) guías de ciudad enlazan a la página de país (nombre local)**
-- [ ] T8.31 [M] Páginas /guides/where-to-stay-in-<city>/<barrio> solo para barrios con 3 o más hoteles en la muestra y 1 pick, en las 50 ciudades principales. Comprobación: regla aplicada.
-- [ ] T8.32 [M] Canonical de páginas de barrio y noindex si quedan por debajo de 300 palabras. Comprobación: script.
-- [ ] T8.33 [M] Datos abiertos /api/neighbourhoods/<city>.json con licencia CC BY y atribución OSM (ODbL). Comprobación: licencia correcta.
-- [ ] T8.34 [M] Añadir barrios a llms-full.txt con 1 línea por barrio y cifra. Comprobación: sección.
-- [ ] T8.35 [M] Revisar homónimos de barrios entre ciudades. Comprobación: slugs con ciudad.
-- [ ] T8.36 [M] Texto alternativo del mapa de barrios con la lista textual. Comprobación: lista visible bajo el mapa.
-- [ ] T8.37 [M] Actualizar guías cuando cambian precios (job semanal). Comprobación: lastmod cambia.
-- [ ] T8.38 [M] Enlazar desde guías de barrios a /vs/* de las picks del mismo barrio. Comprobación: enlaces existentes.
-- [ ] T8.39 [M] Añadir "Barrios para una primera visita" con el criterio de distancia a los 3 lugares principales. Comprobación: criterio visible.
+- [-] T8.31 [M] Páginas /guides/where-to-stay-in-<city>/<barrio> solo para barrios con 3 o más hoteles en la muestra y 1 pick, en las 50 ciudades principales. Comprobación: regla aplicada. **muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
+- [-] T8.32 [M] Canonical de páginas de barrio y noindex si quedan por debajo de 300 palabras. Comprobación: script. **no hay páginas de barrio; muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
+- [-] T8.33 [M] Datos abiertos /api/neighbourhoods/<city>.json con licencia CC BY y atribución OSM (ODbL). Comprobación: licencia correcta. **no hay datos de barrio; muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
+- [-] T8.34 [M] Añadir barrios a llms-full.txt con 1 línea por barrio y cifra. Comprobación: sección. **no hay datos de barrio; muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
+- [-] T8.35 [M] Revisar homónimos de barrios entre ciudades. Comprobación: slugs con ciudad. **no hay slugs de barrio todavía; muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
+- [-] T8.36 [M] Texto alternativo del mapa de barrios con la lista textual. Comprobación: lista visible bajo el mapa. **no hay mapa de barrios; muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
+- [-] T8.37 [M] Actualizar guías cuando cambian precios (job semanal). Comprobación: lastmod cambia. **job semanal en claude-ops (fuera del alcance de la tarea) y sin barrios: Necesita a Carlos**
+- [-] T8.38 [M] Enlazar desde guías de barrios a /vs/* de las picks del mismo barrio. Comprobación: enlaces existentes. **sin barrios; muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
+- [-] T8.39 [M] Añadir "Barrios para una primera visita" con el criterio de distancia a los 3 lugares principales. Comprobación: criterio visible. **sin barrios; muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
 - [x] T8.40 [M] Breadcrumb Inicio › Guías › Ciudad. Comprobación: JSON-LD. **(adelantado en T7 r2) breadcrumb Inicio › Guías › Ciudad › guía visible y en JSON-LD**
-- [ ] T8.41 [M] og:image de guía con imagen SVG renderizada a PNG por el Worker (mapa de barrios). Comprobación: PNG 1200x630.
+- [-] T8.41 [M] og:image de guía con imagen SVG renderizada a PNG por el Worker (mapa de barrios). Comprobación: PNG 1200x630. **PNG generado por el Worker (claude-ops fuera del alcance): Necesita a Carlos**
 - [x] T8.42 [M] Test de similitud entre guías (menos del 40 % de texto igual). Comprobación: informe. **(adelantado en T7 r2) informe del lint: similitud máxima 7,7 % entre guías del mismo idioma, 0 pares por encima del 40 %**
 - [x] T8.43 [B] Índice de contenidos en guías con más de 4 barrios. Comprobación: TOC presente. **(adelantado en T7 r2) "En esta página" en las guías con más de 4 secciones (7 idiomas)**
 - [x] T8.44 [B] Botón "Copiar enlace al barrio" por sección. Comprobación: ancla copiada. **(adelantado en T7 r2) botón "#" por sección que copia el enlace con ancla**
 - [x] T8.45 [B] Imprimir guía en formato limpio. Comprobación: vista previa. **(adelantado en T7 r2) estilos de impresión de guías (sin cabecera, pie, índice ni botones)**
-- [ ] T8.46 [B] Revisar ortografía ES de las guías. Comprobación: corrector.
-- [ ] T8.47 [B] Contador de clics desde guías en el informe semanal. Comprobación: fila.
-- [ ] T8.48 [B] Etiqueta de atribución OSM en el pie de cada guía. Comprobación: texto "© OpenStreetMap contributors".
+- [-] T8.46 [B] Revisar ortografía ES de las guías. Comprobación: corrector. **sin corrector ES fiable en la sesión (pyspellchecker sin diccionario útil); lint de guías pasa: 0 palabras prohibidas**
+- [-] T8.47 [B] Contador de clics desde guías en el informe semanal. Comprobación: fila. **el informe semanal de clics vive en claude-ops/analítica: Necesita a Carlos**
+- [-] T8.48 [B] Etiqueta de atribución OSM en el pie de cada guía. Comprobación: texto "© OpenStreetMap contributors". **las guías no usan datos de OSM (Overpass bloqueado); se añadirá con el pipeline de barrios**
 - [x] T8.49 [B] Revisión manual de 10 guías por la sesión con capturas. Comprobación: capturas en docs. **(adelantado en T7 r2) 10 guías revisadas en móvil y escritorio: 0 scroll horizontal, 0 errores de consola; capturas en docs/tandas/t7r2-capturas/**
 - [~] T8.50 [B] Documentar en docs el pipeline de barrios. Comprobación: documento. **(adelantado en T7 r2) docs/tandas/t8-guias.md: estado, fuente prevista y pasos; el pipeline en sí espera la muestra guardada.**
 
@@ -435,106 +435,106 @@ Al terminar cada tanda: actualizar estados aquí, anotar versión del Worker y c
 - [x] T9.1 [A] Cargar OurAirports (CSV abierto) y quedarse con aeropuertos large y medium con IATA a menos de 50 km de cada ciudad cubierta; guardar en KV ap/<city>. Comprobación: número de ciudades con aeropuerto. **(adelantado en T7 r2) regla nueva con OurAirports (grandes y medianos con vuelos regulares): grande a 50 km o menos; si no, el más cercano a 120 km; 1.286 ciudades (antes 1.153), 344 cambian (Bayona BIQ a 5 km en vez de Bilbao a 118 km). En src/generated/city4.json, no en KV. tools/t9/airports_rule.py**
 - [x] T9.2 [A] Calcular la distancia de cada pick y de cada hotel de la muestra guardada al aeropuerto principal. Comprobación: distancias reproducibles. **(adelantado en T7 r2) ya estaba: distancia de cada elección al aeropuerto principal (la muestra no está en el repo)**
 - [x] T9.3 [A] Mostrar en la página de ciudad "Al aeropuerto <IATA>: X km" en cada tarjeta. Comprobación: 7 idiomas. **(adelantado en T7 r2) ya estaba en las tarjetas en 7 idiomas; etiqueta "Aeropuerto principal" en las fichas**
-- [ ] T9.4 [A] Crear /<city>/airport-hotels solo cuando la muestra guardada tenga al menos 3 hoteles a menos de 5 km del aeropuerto que cumplan nota mínima (sin crear datos nuevos). Comprobación: regla y lista.
-- [ ] T9.5 [A] Si la muestra no tiene hoteles cerca del aeropuerto, usar el builder existente /_t3/nc (tarifas LiteAPI ya en uso, sin claves nuevas) centrado en el aeropuerto para las 100 ciudades con más demanda, dentro de su cupo actual. Comprobación: log de consultas y cero coste nuevo.
-- [ ] T9.6 [A] Regla de aeropuerto: hoteles (no hostales ni apartamentos), nota mínima 3,8/5 con 15 opiniones, distancia menor de 5 km, y top 3 Budget, Best Value y Luxury con la regla del 5 estrellas. Comprobación: regla en la página.
-- [ ] T9.7 [A] La página aeropuerto enlaza arriba al top 3 de la ciudad como respuesta principal. Comprobación: recuadro.
-- [ ] T9.8 [A] Título "Best airport hotels near <IATA> <ciudad> (2026)". Comprobación: sin duplicados.
-- [ ] T9.9 [A] Meta con el más cercano y su distancia. Comprobación: cifra real.
-- [ ] T9.10 [A] JSON-LD Airport (con iataCode y geo) y ItemList de Hotel. Comprobación: job de schema.
-- [ ] T9.11 [A] Mapa SVG con aeropuerto, hoteles y centro. Comprobación: SVG.
-- [ ] T9.12 [A] Índice /airport-hotels con todos los aeropuertos por país. Comprobación: enlaces 200.
-- [ ] T9.13 [A] Hreflang EN/ES y después 5 idiomas. Comprobación: pares.
-- [ ] T9.14 [A] Sitemap de páginas de aeropuerto. Comprobación: URLs.
-- [ ] T9.15 [A] FAQ de aeropuerto (más cercano, más barato, cuántos km al centro). Comprobación: FAQPage.
-- [ ] T9.16 [A] Enlace desde la página de ciudad a la de aeropuerto. Comprobación: solo si existe.
-- [ ] T9.17 [A] Enlace desde /from/<airport> existentes (Billund, Aarhus, Aalborg) a la página de aeropuerto. Comprobación: enlaces.
+- [-] T9.4 [A] Crear /<city>/airport-hotels solo cuando la muestra guardada tenga al menos 3 hoteles a menos de 5 km del aeropuerto que cumplan nota mínima (sin crear datos nuevos). Comprobación: regla y lista. **muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
+- [-] T9.5 [A] Si la muestra no tiene hoteles cerca del aeropuerto, usar el builder existente /_t3/nc (tarifas LiteAPI ya en uso, sin claves nuevas) centrado en el aeropuerto para las 100 ciudades con más demanda, dentro de su cupo actual. Comprobación: log de consultas y cero coste nuevo. **builder /_t3/nc y cupo LiteAPI en el Worker (claude-ops fuera del alcance): Necesita a Carlos**
+- [-] T9.6 [A] Regla de aeropuerto: hoteles (no hostales ni apartamentos), nota mínima 3,8/5 con 15 opiniones, distancia menor de 5 km, y top 3 Budget, Best Value y Luxury con la regla del 5 estrellas. Comprobación: regla en la página. **sin páginas de aeropuerto; muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
+- [-] T9.7 [A] La página aeropuerto enlaza arriba al top 3 de la ciudad como respuesta principal. Comprobación: recuadro. **sin páginas de aeropuerto; muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
+- [-] T9.8 [A] Título "Best airport hotels near <IATA> <ciudad> (2026)". Comprobación: sin duplicados. **sin páginas de aeropuerto; muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
+- [-] T9.9 [A] Meta con el más cercano y su distancia. Comprobación: cifra real. **sin páginas de aeropuerto; muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
+- [-] T9.10 [A] JSON-LD Airport (con iataCode y geo) y ItemList de Hotel. Comprobación: job de schema. **sin páginas de aeropuerto; muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
+- [-] T9.11 [A] Mapa SVG con aeropuerto, hoteles y centro. Comprobación: SVG. **sin páginas de aeropuerto; muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
+- [~] T9.12 [A] Índice /airport-hotels con todos los aeropuertos por país. Comprobación: enlaces 200. **(adelantado en T8) bloque "Aeropuertos principales" en cada página de país (7 idiomas) agrupado por aeropuerto; el índice /airport-hotels espera las páginas**
+- [-] T9.13 [A] Hreflang EN/ES y después 5 idiomas. Comprobación: pares. **sin páginas de aeropuerto; muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
+- [-] T9.14 [A] Sitemap de páginas de aeropuerto. Comprobación: URLs. **sin páginas de aeropuerto; muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
+- [-] T9.15 [A] FAQ de aeropuerto (más cercano, más barato, cuántos km al centro). Comprobación: FAQPage. **sin páginas de aeropuerto; muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
+- [-] T9.16 [A] Enlace desde la página de ciudad a la de aeropuerto. Comprobación: solo si existe. **sin páginas de aeropuerto; muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
+- [-] T9.17 [A] Enlace desde /from/<airport> existentes (Billund, Aarhus, Aalborg) a la página de aeropuerto. Comprobación: enlaces. **/from/* vive en el Worker y no hay página de aeropuerto: Necesita a Carlos**
 - [x] T9.18 [A] Estaciones: cargar estaciones principales de OSM (railway=station con mayor número de rutas o etiqueta de estación central) por ciudad y guardar en KV st/<city>. Comprobación: 300 ciudades con estación. **(adelantado en T7 r2) ya estaba (T4.36) con Wikidata en lugar de OSM: 894 ciudades con estaciones**
 - [x] T9.19 [A] Mostrar "A la estación <nombre>: X km" en tarjetas. Comprobación: dato con atribución OSM. **(adelantado en T7 r2) ya estaba: "Estación más cercana" en tarjetas y fichas (Wikidata, CC0)**
-- [ ] T9.20 [A] Crear /<city>/hotels-near-<station-slug> solo con 3 hoteles de la muestra a menos de 1 km. Comprobación: regla.
-- [ ] T9.21 [A] Título "Hotels near Roma Termini (2026): 3 picks within 1 km". Comprobación: cifra real.
-- [ ] T9.22 [A] JSON-LD TrainStation y ItemList. Comprobación: job de schema.
-- [ ] T9.23 [A] Índice /station-hotels por país. Comprobación: enlaces.
-- [ ] T9.24 [A] FAQ de estación. Comprobación: FAQPage.
-- [ ] T9.25 [A] Enlaces desde guías de barrio a páginas de estación. Comprobación: enlaces.
-- [ ] T9.26 [M] Página "Hoteles para una noche de escala en <IATA>" solo si la página aeropuerto tiene al menos 1 hotel con recepción 24 h en datos. Comprobación: dato real.
-- [ ] T9.27 [M] Mostrar en página aeropuerto si el hotel lista airport shuttle en facilities. Comprobación: dato real, sin precio de lanzadera.
-- [ ] T9.28 [M] Enlazar la web oficial del aeropuerto (de OurAirports home_link) con nofollow. Comprobación: enlace oficial.
-- [ ] T9.29 [M] Tiempo aproximado en coche como texto genérico solo con distancia (sin inventar tiempos de transporte). Comprobación: texto "X km en línea recta".
+- [-] T9.20 [A] Crear /<city>/hotels-near-<station-slug> solo con 3 hoteles de la muestra a menos de 1 km. Comprobación: regla. **muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
+- [-] T9.21 [A] Título "Hotels near Roma Termini (2026): 3 picks within 1 km". Comprobación: cifra real. **sin páginas de estación; muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
+- [-] T9.22 [A] JSON-LD TrainStation y ItemList. Comprobación: job de schema. **sin páginas de estación; muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
+- [-] T9.23 [A] Índice /station-hotels por país. Comprobación: enlaces. **sin páginas de estación; muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
+- [-] T9.24 [A] FAQ de estación. Comprobación: FAQPage. **sin páginas de estación; muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
+- [-] T9.25 [A] Enlaces desde guías de barrio a páginas de estación. Comprobación: enlaces. **sin guías de barrio ni páginas de estación; muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
+- [-] T9.26 [M] Página "Hoteles para una noche de escala en <IATA>" solo si la página aeropuerto tiene al menos 1 hotel con recepción 24 h en datos. Comprobación: dato real. **sin páginas de aeropuerto; muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
+- [-] T9.27 [M] Mostrar en página aeropuerto si el hotel lista airport shuttle en facilities. Comprobación: dato real, sin precio de lanzadera. **sin páginas de aeropuerto; muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
+- [x] T9.28 [M] Enlazar la web oficial del aeropuerto (de OurAirports home_link) con nofollow. Comprobación: enlace oficial. **(adelantado en T8) web oficial del aeropuerto (OurAirports home_link, 591 de 768) en la nota de fuentes de la ciudad, nofollow, 7 idiomas**
+- [x] T9.29 [M] Tiempo aproximado en coche como texto genérico solo con distancia (sin inventar tiempos de transporte). Comprobación: texto "X km en línea recta". **(adelantado en T8, ya estaba) "en línea recta" en la nota de fuentes, ficha (Cómo llegar), FAQ y llms-full**
 - [x] T9.30 [M] Datos abiertos /api/airport/<iata>.json. Comprobación: JSON válido. **(adelantado en T7 r2) /api/airport/<IATA>.json con ciudades, distancias del centro y de las elecciones, licencia y fuente**
 - [x] T9.31 [M] Añadir aeropuertos a llms-full.txt. Comprobación: sección. **(adelantado en T7 r2) llms-full.txt con la sección "Main airport per city" (1.286 ciudades)**
-- [ ] T9.32 [M] Breadcrumb Inicio › País › Ciudad › Aeropuerto. Comprobación: JSON-LD.
-- [ ] T9.33 [M] Gyms y pools cerca del aeropuerto solo si hay dato. Comprobación: regla.
-- [ ] T9.34 [M] Ciudades sin aeropuerto a menos de 50 km: mostrar el más cercano con distancia. Comprobación: texto.
+- [-] T9.32 [M] Breadcrumb Inicio › País › Ciudad › Aeropuerto. Comprobación: JSON-LD. **sin páginas de aeropuerto; muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
+- [-] T9.33 [M] Gyms y pools cerca del aeropuerto solo si hay dato. Comprobación: regla. **sin páginas de aeropuerto; muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
+- [x] T9.34 [M] Ciudades sin aeropuerto a menos de 50 km: mostrar el más cercano con distancia. Comprobación: texto. **(adelantado en T8, ya estaba) regla T9.1: si no hay grande a 50 km, el más cercano hasta 120 km con su distancia**
 - [x] T9.35 [M] Revisar aeropuertos compartidos entre ciudades (Niza y Mónaco): una sola página por aeropuerto con enlaces a ambas ciudades. Comprobación: sin duplicados. **(adelantado en T7 r2) el JSON de cada aeropuerto agrupa todas las ciudades que lo comparten (BIQ: Biarritz, Bayona...)**
-- [ ] T9.36 [M] Aeropuertos con varias ciudades cubiertas en el índice. Comprobación: agrupados.
-- [ ] T9.37 [M] Noindex en páginas de aeropuerto con menos de 300 palabras útiles. Comprobación: script.
-- [ ] T9.38 [M] Estaciones de autobús principales solo si OSM tiene amenity=bus_station con nombre. Comprobación: regla.
-- [ ] T9.39 [M] Puertos de crucero solo con datos OSM (ferry_terminal o cruise) en ciudades costeras, con la misma regla de 3 hoteles a 2 km. Comprobación: lista.
-- [ ] T9.40 [M] og:image de aeropuerto con mapa PNG del Worker. Comprobación: PNG.
-- [ ] T9.41 [M] Enlazar páginas de aeropuerto desde la página de país. Comprobación: bloque.
-- [ ] T9.42 [M] Revisión del rendimiento de las nuevas páginas. Comprobación: Lighthouse 90+.
-- [ ] T9.43 [M] Distancia en millas para EN-US. Comprobación: unidades.
-- [ ] T9.44 [B] Icono de avión y tren en el sistema de iconos. Comprobación: sprite.
-- [ ] T9.45 [B] Texto alternativo del mapa con lista. Comprobación: lista.
+- [x] T9.36 [M] Aeropuertos con varias ciudades cubiertas en el índice. Comprobación: agrupados. **(adelantado en T8) en la página de país cada aeropuerto agrupa las ciudades que lo comparten, con distancia**
+- [-] T9.37 [M] Noindex en páginas de aeropuerto con menos de 300 palabras útiles. Comprobación: script. **sin páginas de aeropuerto; muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
+- [-] T9.38 [M] Estaciones de autobús principales solo si OSM tiene amenity=bus_station con nombre. Comprobación: regla. **Overpass (OSM) bloqueado desde la sesión y sin páginas de estación**
+- [-] T9.39 [M] Puertos de crucero solo con datos OSM (ferry_terminal o cruise) en ciudades costeras, con la misma regla de 3 hoteles a 2 km. Comprobación: lista. **Overpass bloqueado y muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
+- [-] T9.40 [M] og:image de aeropuerto con mapa PNG del Worker. Comprobación: PNG. **PNG del Worker (claude-ops fuera del alcance): Necesita a Carlos**
+- [x] T9.41 [M] Enlazar páginas de aeropuerto desde la página de país. Comprobación: bloque. **(adelantado en T8) bloque "Aeropuertos principales" en /country/* en 7 idiomas (IATA, nombre, ciudades con km)**
+- [-] T9.42 [M] Revisión del rendimiento de las nuevas páginas. Comprobación: Lighthouse 90+. **no hay páginas nuevas de aeropuerto que medir**
+- [x] T9.43 [M] Distancia en millas para EN-US. Comprobación: unidades. **(adelantado en T8) km y millas en las tarjetas de ciudad en inglés ("14 km (9 mi) to ...")**
+- [x] T9.44 [B] Icono de avión y tren en el sistema de iconos. Comprobación: sprite. **(adelantado en T8) símbolos t3i-plane y t3i-train en el sprite de iconos (src/seo/filters.ts)**
+- [-] T9.45 [B] Texto alternativo del mapa con lista. Comprobación: lista. **sin mapa de aeropuerto**
 - [x] T9.46 [B] Pie de página con fuente OurAirports y OSM. Comprobación: atribución. **(adelantado en T7 r2) ya estaba: fuente OurAirports en las notas de ciudad y ficha**
-- [ ] T9.47 [B] Informe de clics de páginas de aeropuerto. Comprobación: fila.
-- [ ] T9.48 [B] Revisión de ortografía ES. Comprobación: corrector.
+- [-] T9.47 [B] Informe de clics de páginas de aeropuerto. Comprobación: fila. **informe de clics en claude-ops/analítica: Necesita a Carlos**
+- [-] T9.48 [B] Revisión de ortografía ES. Comprobación: corrector. **sin corrector ES fiable en la sesión**
 - [x] T9.49 [B] Comprobar nombres IATA y ciudad correctos en 30 páginas al azar. Comprobación: lista. **(adelantado en T7 r2) docs/tandas/t9-aeropuertos.md: 30 ciudades al azar, 0 IATA o nombres erróneos**
-- [ ] T9.50 [B] Documentar el pipeline de aeropuertos y estaciones. Comprobación: documento.
+- [x] T9.50 [B] Documentar el pipeline de aeropuertos y estaciones. Comprobación: documento. **(adelantado en T8) pipeline de aeropuertos y estaciones en docs/tandas/t9-aeropuertos.md**
 
 ## Tanda 10: Familias, mascotas y accesibilidad por ciudad (desde facilities reales)
 
-- [ ] T10.1 [A] Normalizar en un único diccionario los nombres de facilities de Booking y LiteAPI (family rooms, pets allowed, accessible rooms, lift, kids club, cots) en 7 idiomas. Comprobación: tabla en docs y test.
-- [ ] T10.2 [A] Crear /<city>/family-hotels solo si al menos 2 hoteles de la muestra listan family rooms, con top 3 por la misma regla y enlace arriba al top 3 principal. Comprobación: lista de ciudades.
-- [ ] T10.3 [A] Marcar en familia las picks que también están en el top 3. Comprobación: distintivo.
-- [ ] T10.4 [A] Crear /<city>/pet-friendly-hotels solo si 2 o más hoteles listan pets allowed. Comprobación: lista.
-- [ ] T10.5 [A] Aviso en mascotas: "La política puede tener cargos o límites; confírmalo en Booking", sin inventar cargos. Comprobación: texto presente.
-- [ ] T10.6 [A] Crear /<city>/accessible-hotels solo con facilities de accesibilidad declaradas (accessible rooms, lift, wheelchair). Comprobación: regla.
-- [ ] T10.7 [A] Aviso en accesibilidad: datos declarados por el hotel, no verificados por nosotros. Comprobación: texto presente.
-- [ ] T10.8 [A] Títulos "Best family hotels in Rome (2026): 3 picks with family rooms". Comprobación: cifra.
-- [ ] T10.9 [A] JSON-LD ItemList y BreadcrumbList en las 3 familias. Comprobación: schema.
-- [ ] T10.10 [A] FAQ de familias (más barato con family rooms, más cerca del centro, con piscina). Comprobación: FAQPage.
-- [ ] T10.11 [A] FAQ de mascotas (más barato, más céntrico, con parking). Comprobación: FAQPage.
-- [ ] T10.12 [A] FAQ de accesibilidad (con ascensor, con habitación adaptada). Comprobación: FAQPage.
-- [ ] T10.13 [A] Enlaces desde la página de ciudad a estas páginas en el bloque "Afina la búsqueda". Comprobación: solo existentes.
-- [ ] T10.14 [A] Hreflang EN/ES y 5 idiomas en la tanda siguiente. Comprobación: pares.
-- [ ] T10.15 [A] Sitemaps de las 3 familias. Comprobación: URLs.
-- [ ] T10.16 [A] Actualizar /lists/family y /lists/pets para que enlacen a las páginas de ciudad nuevas. Comprobación: enlaces.
-- [ ] T10.17 [A] Chips "Con niños", "Mascotas", "Accesible" en las tarjetas del top 3 cuando consten. Comprobación: solo con dato.
-- [ ] T10.18 [A] Noindex si una página tiene menos de 3 hoteles o 300 palabras. Comprobación: script.
-- [ ] T10.19 [A] Regla Luxury 5 estrellas aplicada también en estos filtros. Comprobación: script.
-- [ ] T10.20 [A] Ficha de hotel: sección "Con niños, mascotas y accesibilidad" con lo declarado. Comprobación: dato real.
-- [ ] T10.21 [M] Página de país "Hoteles para familias en <país>". Comprobación: 3 o más ciudades.
-- [ ] T10.22 [M] Página de país "Hoteles que admiten mascotas en <país>". Comprobación: igual.
-- [ ] T10.23 [M] Página de país "Hoteles accesibles en <país>". Comprobación: igual.
-- [ ] T10.24 [M] Página "Hoteles con habitaciones familiares y piscina" por ciudad si 2 o más hoteles tienen ambos. Comprobación: regla.
-- [ ] T10.25 [M] Página "Hoteles con mascotas y parking" por ciudad si 2 o más tienen ambos. Comprobación: regla.
-- [ ] T10.26 [M] Datos abiertos con estos campos en /api/city/<slug>.json. Comprobación: campos.
-- [ ] T10.27 [M] llms-full.txt con secciones de familias y mascotas por ciudad. Comprobación: sección.
-- [ ] T10.28 [M] Mapa SVG de las páginas filtro. Comprobación: SVG.
-- [ ] T10.29 [M] Tabla comparativa con columnas de facilities relevantes. Comprobación: tabla.
-- [ ] T10.30 [M] Texto del método específico para cada filtro. Comprobación: cifra.
-- [ ] T10.31 [M] Enlace cruzado entre familia, mascotas y accesibilidad. Comprobación: solo existentes.
-- [ ] T10.32 [M] Breadcrumb y JSON-LD. Comprobación: validación.
-- [ ] T10.33 [M] Lighthouse 90+ en las 3 plantillas. Comprobación: informe.
-- [ ] T10.34 [M] og:image con foto del ganador. Comprobación: etiqueta.
-- [ ] T10.35 [M] Sid propio de cada filtro (t3fam, t3pet, t3acc). Comprobación: enlaces.
-- [ ] T10.36 [M] Evitar que estas páginas dupliquen /lists: canonical propio y texto distinto. Comprobación: similitud menor del 40 %.
-- [ ] T10.37 [M] Página "Hoteles para viajeros con movilidad reducida" con enlace a fuentes oficiales de accesibilidad del país, sin resumirlas. Comprobación: enlaces oficiales.
-- [ ] T10.38 [M] Página "Hoteles adults only" solo si facilities o el nombre lo dice de forma explícita. Comprobación: regla.
-- [ ] T10.39 [M] Revisar que ninguna página promete "ideal para niños" sin dato. Comprobación: grep.
-- [ ] T10.40 [M] Informe de cuántas ciudades tienen cada filtro en docs. Comprobación: tabla.
-- [ ] T10.41 [M] Iconos accesibles para los chips con texto, no solo icono. Comprobación: texto visible.
-- [ ] T10.42 [M] Enlazar desde las guías de barrio. Comprobación: enlaces.
-- [ ] T10.43 [B] Revisar ortografía ES. Comprobación: corrector.
-- [ ] T10.44 [B] Pie con aviso "datos declarados por el hotel". Comprobación: texto.
-- [ ] T10.45 [B] Contador de clics en informe. Comprobación: fila.
-- [ ] T10.46 [B] Texto alternativo de fotos neutro. Comprobación: alt.
-- [ ] T10.47 [B] Comprobar 20 páginas al azar contra los datos. Comprobación: lista.
-- [ ] T10.48 [B] Añadir los filtros al /glossary. Comprobación: términos.
-- [ ] T10.49 [B] Revisar que las palabras "dog friendly" y "pet friendly" se usan en títulos según búsqueda. Comprobación: decisión documentada.
-- [ ] T10.50 [B] Documentar en docs. Comprobación: documento.
+- [~] T10.1 [A] Normalizar en un único diccionario los nombres de facilities de Booking y LiteAPI (family rooms, pets allowed, accessible rooms, lift, kids club, cots) en 7 idiomas. Comprobación: tabla en docs y test. **(adelantado en T8) diccionario KPA en src/seo/hotel5.ts (7 idiomas) y tabla en docs/tandas/t10-familias.md; sin test propio todavía**
+- [-] T10.2 [A] Crear /<city>/family-hotels solo si al menos 2 hoteles de la muestra listan family rooms, con top 3 por la misma regla y enlace arriba al top 3 principal. Comprobación: lista de ciudades. **muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
+- [-] T10.3 [A] Marcar en familia las picks que también están en el top 3. Comprobación: distintivo. **depende de las páginas de familia; muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
+- [-] T10.4 [A] Crear /<city>/pet-friendly-hotels solo si 2 o más hoteles listan pets allowed. Comprobación: lista. **muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
+- [x] T10.5 [A] Aviso en mascotas: "La política puede tener cargos o límites; confírmalo en Booking", sin inventar cargos. Comprobación: texto presente. **(adelantado en T8) aviso de cargos o límites en la ficha cuando admite mascotas y en llms-full**
+- [-] T10.6 [A] Crear /<city>/accessible-hotels solo con facilities de accesibilidad declaradas (accessible rooms, lift, wheelchair). Comprobación: regla. **sin datos de accesibilidad en las etiquetas y muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
+- [x] T10.7 [A] Aviso en accesibilidad: datos declarados por el hotel, no verificados por nosotros. Comprobación: texto presente. **(adelantado en T8) aviso "declarado por el hotel, no verificado" en la ficha cuando hay datos de accesibilidad**
+- [-] T10.8 [A] Títulos "Best family hotels in Rome (2026): 3 picks with family rooms". Comprobación: cifra. **sin páginas de familia; muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
+- [-] T10.9 [A] JSON-LD ItemList y BreadcrumbList en las 3 familias. Comprobación: schema. **sin páginas de familia; muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
+- [-] T10.10 [A] FAQ de familias (más barato con family rooms, más cerca del centro, con piscina). Comprobación: FAQPage. **sin páginas de familia; muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
+- [-] T10.11 [A] FAQ de mascotas (más barato, más céntrico, con parking). Comprobación: FAQPage. **sin páginas de mascotas; muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
+- [-] T10.12 [A] FAQ de accesibilidad (con ascensor, con habitación adaptada). Comprobación: FAQPage. **sin páginas de accesibilidad; muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
+- [-] T10.13 [A] Enlaces desde la página de ciudad a estas páginas en el bloque "Afina la búsqueda". Comprobación: solo existentes. **sin páginas que enlazar; muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
+- [-] T10.14 [A] Hreflang EN/ES y 5 idiomas en la tanda siguiente. Comprobación: pares. **sin páginas; muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
+- [-] T10.15 [A] Sitemaps de las 3 familias. Comprobación: URLs. **sin páginas; muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
+- [-] T10.16 [A] Actualizar /lists/family y /lists/pets para que enlacen a las páginas de ciudad nuevas. Comprobación: enlaces. **/lists/* vive en el Worker y no hay páginas de ciudad nuevas: Necesita a Carlos**
+- [x] T10.17 [A] Chips "Con niños", "Mascotas", "Accesible" en las tarjetas del top 3 cuando consten. Comprobación: solo con dato. **(adelantado en T8, ya estaba) chips de servicios (familias, mascotas...) en las tarjetas del top 3 solo con dato**
+- [-] T10.18 [A] Noindex si una página tiene menos de 3 hoteles o 300 palabras. Comprobación: script. **sin páginas; muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
+- [-] T10.19 [A] Regla Luxury 5 estrellas aplicada también en estos filtros. Comprobación: script. **sin páginas; muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
+- [x] T10.20 [A] Ficha de hotel: sección "Con niños, mascotas y accesibilidad" con lo declarado. Comprobación: dato real. **(adelantado en T8) sección "Con niños, mascotas y accesibilidad" en la ficha (7 idiomas) solo con lo declarado**
+- [-] T10.21 [M] Página de país "Hoteles para familias en <país>". Comprobación: 3 o más ciudades. **muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
+- [-] T10.22 [M] Página de país "Hoteles que admiten mascotas en <país>". Comprobación: igual. **muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
+- [-] T10.23 [M] Página de país "Hoteles accesibles en <país>". Comprobación: igual. **sin datos de accesibilidad; muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
+- [-] T10.24 [M] Página "Hoteles con habitaciones familiares y piscina" por ciudad si 2 o más hoteles tienen ambos. Comprobación: regla. **muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
+- [-] T10.25 [M] Página "Hoteles con mascotas y parking" por ciudad si 2 o más tienen ambos. Comprobación: regla. **muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
+- [-] T10.26 [M] Datos abiertos con estos campos en /api/city/<slug>.json. Comprobación: campos. **/api/city/*.json lo sirve el Worker (claude-ops fuera del alcance): Necesita a Carlos**
+- [x] T10.27 [M] llms-full.txt con secciones de familias y mascotas por ciudad. Comprobación: sección. **(adelantado en T8) llms-full.txt: "Picks that list family rooms" (1.170 ciudades) y "Picks that allow pets" (840)**
+- [-] T10.28 [M] Mapa SVG de las páginas filtro. Comprobación: SVG. **sin páginas filtro; muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
+- [-] T10.29 [M] Tabla comparativa con columnas de facilities relevantes. Comprobación: tabla. **sin páginas filtro; muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
+- [-] T10.30 [M] Texto del método específico para cada filtro. Comprobación: cifra. **sin páginas filtro; muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
+- [-] T10.31 [M] Enlace cruzado entre familia, mascotas y accesibilidad. Comprobación: solo existentes. **sin páginas filtro; muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
+- [-] T10.32 [M] Breadcrumb y JSON-LD. Comprobación: validación. **sin páginas filtro; muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
+- [-] T10.33 [M] Lighthouse 90+ en las 3 plantillas. Comprobación: informe. **sin páginas filtro; muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
+- [-] T10.34 [M] og:image con foto del ganador. Comprobación: etiqueta. **sin páginas filtro; muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
+- [-] T10.35 [M] Sid propio de cada filtro (t3fam, t3pet, t3acc). Comprobación: enlaces. **sin páginas filtro; muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
+- [-] T10.36 [M] Evitar que estas páginas dupliquen /lists: canonical propio y texto distinto. Comprobación: similitud menor del 40 %. **sin páginas filtro; muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
+- [-] T10.37 [M] Página "Hoteles para viajeros con movilidad reducida" con enlace a fuentes oficiales de accesibilidad del país, sin resumirlas. Comprobación: enlaces oficiales. **sin páginas de accesibilidad; muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
+- [-] T10.38 [M] Página "Hoteles adults only" solo si facilities o el nombre lo dice de forma explícita. Comprobación: regla. **sin dato "adults only" en etiquetas; muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
+- [x] T10.39 [M] Revisar que ninguna página promete "ideal para niños" sin dato. Comprobación: grep. **(adelantado en T8) grep en src/seo, guías y traducciones: 0 "ideal para niños" o equivalentes sin dato**
+- [x] T10.40 [M] Informe de cuántas ciudades tienen cada filtro en docs. Comprobación: tabla. **(adelantado en T8) tabla de cobertura en docs/tandas/t10-familias.md (familias 1.170, mascotas 840, accesibilidad 0 de 1.295)**
+- [x] T10.41 [M] Iconos accesibles para los chips con texto, no solo icono. Comprobación: texto visible. **(adelantado en T8, ya estaba) los chips llevan texto, el icono es decorativo**
+- [-] T10.42 [M] Enlazar desde las guías de barrio. Comprobación: enlaces. **sin guías de barrio; muestra guardada (KV nc/c/*) fuera del repo: Necesita a Carlos (exportarla o dar acceso a claude-ops/KV)**
+- [-] T10.43 [B] Revisar ortografía ES. Comprobación: corrector. **sin corrector ES fiable en la sesión**
+- [x] T10.44 [B] Pie con aviso "datos declarados por el hotel". Comprobación: texto. **(adelantado en T8) pie "Solo lo que el hotel declara en Booking.com" en la sección de la ficha (7 idiomas)**
+- [-] T10.45 [B] Contador de clics en informe. Comprobación: fila. **informe de clics en claude-ops/analítica: Necesita a Carlos**
+- [x] T10.46 [B] Texto alternativo de fotos neutro. Comprobación: alt. **(adelantado en T8, ya estaba) alt de fotos "Hotel, Ciudad", sin adjetivos**
+- [x] T10.47 [B] Comprobar 20 páginas al azar contra los datos. Comprobación: lista. **(adelantado en T8) 20 fichas al azar: la sección coincide con la FAQ de mascotas y las etiquetas (docs/tandas/t10-familias.md)**
+- [-] T10.48 [B] Añadir los filtros al /glossary. Comprobación: términos. **/glossary lo sirve el Worker (claude-ops fuera del alcance): Necesita a Carlos**
+- [x] T10.49 [B] Revisar que las palabras "dog friendly" y "pet friendly" se usan en títulos según búsqueda. Comprobación: decisión documentada. **(adelantado en T8) decisión documentada: "pet-friendly"/"que admiten mascotas"; "dog friendly" solo con fuente explícita**
+- [x] T10.50 [B] Documentar en docs. Comprobación: documento. **(adelantado en T8) docs/tandas/t10-familias.md**
 
 ## Tanda 11: Temporada, clima y eventos
 
@@ -1099,3 +1099,6 @@ Al terminar cada tanda: actualizar estados aquí, anotar versión del Worker y c
 
 - (26-nov 15:15, T7) Gimnasios y piscinas ya están en de, fr, it, pt y da para 325 y 330 ciudades (traducción fiel de los textos guardados); el punto anterior sobre resúmenes queda resuelto para esas ciudades. Sigue sin acceso a calory89/claude-ops en la tarea programada (add_repo no disponible): bloquea las páginas del Worker en 5 idiomas: /stats (T7.14), /glossary (T7.15), /how-hotels-get-listed (T7.27), /accessibility (T7.28), /random (T7.31), feeds (T7.43), clima (T7.44). Fichas /hotel/* en el idioma del país (T7.16): necesitan el texto largo de top3-seo-agent en Supabase en esos idiomas.
 - (26-nov 16:15, T7 retoma 2) Sigue sin acceso a calory89/claude-ops desde la tarea programada (add_repo no disponible y el clon pide credenciales): /random en 5 idiomas (T7.31) y el resto de páginas del Worker siguen pendientes, y no se puede usar coord/c.sh. Tanda 8 (barrios): necesita la muestra guardada de 15 hoteles por ciudad (KV nc/c/*, hoy solo en Cloudflare) exportada al repo o acceso a claude-ops; sin ella no se pueden asignar hoteles a barrios (Overpass además bloqueado desde la sesión).
+- (26-nov, T8 programada 17:15) Exportar la muestra guardada de 15 hoteles por ciudad (KV nc/c/*) a data/sample/<ciudad>.json, o dar a la tarea acceso a claude-ops/KV: bloquea las guías por barrios (T8.2-T8.8, T8.10, T8.14-T8.16, T8.20, T8.22-T8.27, T8.29, T8.31-T8.39), las páginas de hoteles de aeropuerto y estación (T9.4, T9.6-T9.16, T9.20-T9.27, T9.32, T9.33, T9.37, T9.39) y las de familias, mascotas y accesibilidad por ciudad y país (T10.2-T10.4, T10.6, T10.8-T10.15, T10.18, T10.19, T10.21-T10.25, T10.28-T10.38, T10.42).
+- (26-nov, T8) Worker top3-live (claude-ops fuera del alcance): job semanal de guías (T8.37), og:image PNG de guías y aeropuertos (T8.41, T9.40), builder /_t3/nc centrado en aeropuertos con el cupo LiteAPI (T9.5), enlaces desde /from/* (T9.17), /lists/family y /lists/pets (T10.16), /api/city/*.json (T10.26), /glossary (T10.48).
+- (26-nov, T8) Informe semanal de clics de guías, aeropuertos y filtros (T8.47, T9.47, T10.45): vive en claude-ops/analítica.

@@ -230,7 +230,44 @@ export function bestFor(L: Lang, o: { dCentre: number | null; facilities: string
   return out.slice(0, 2).map((k) => tx5(L).best[k]!);
 }
 
-export const CSS5 = `.hp5-sum{font-size:16px;margin:0 0 14px}.hp5-sum b{font-weight:700}.hp5-fac{display:grid;gap:4px 22px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}.hp5-fac h3{font-size:15px;margin:10px 0 4px}.hp5-fac ul{list-style:none;margin:0;padding:0}.hp5-fac li{padding:3px 0}
+/* T10.1/T10.20: one dictionary for kids, pets and accessibility facilities (Booking.com and LiteAPI names, lower case).
+   Only what the hotel declares is shown; nothing is inferred (docs/tandas/t10-familias.md). */
+export const KPA: { k: "kids" | "pets" | "acc"; re: RegExp; tag?: string; lab: Record<Lang, string> }[] = [
+  { k: "kids", re: /family rooms?/, tag: "family", lab: { en: "Family rooms", es: "Habitaciones familiares", de: "Familienzimmer", fr: "Chambres familiales", it: "Camere familiari", pt: "Quartos familiares", da: "Familieværelser" } },
+  { k: "kids", re: /kids'? ?club|children'?s club/, lab: { en: "Kids' club", es: "Club infantil", de: "Kinderclub", fr: "Club enfants", it: "Club per bambini", pt: "Clube infantil", da: "Børneklub" } },
+  { k: "kids", re: /\bcots?\b|\bcribs?\b|baby cot/, lab: { en: "Cots", es: "Cunas", de: "Kinderbetten", fr: "Lits bébé", it: "Culle", pt: "Berços", da: "Babysenge" } },
+  { k: "kids", re: /babysitting|child care|childcare/, lab: { en: "Babysitting", es: "Servicio de canguro", de: "Kinderbetreuung", fr: "Baby-sitting", it: "Baby-sitting", pt: "Babysitting", da: "Børnepasning" } },
+  { k: "kids", re: /playground|kids'? pool|children'?s (?:playground|pool|play area)|indoor play area/, lab: { en: "Play area or kids' pool", es: "Zona de juegos o piscina infantil", de: "Spielbereich oder Kinderbecken", fr: "Aire de jeux ou piscine enfants", it: "Area giochi o piscina per bambini", pt: "Parque infantil ou piscina para crianças", da: "Legeområde eller børnepool" } },
+  { k: "pets", re: /pets allowed|pet friendly|pets are allowed/, tag: "pets", lab: { en: "Pets allowed", es: "Se admiten mascotas", de: "Haustiere erlaubt", fr: "Animaux acceptés", it: "Animali ammessi", pt: "Animais permitidos", da: "Kæledyr tilladt" } },
+  { k: "acc", re: /facilities for disabled|disabled guests|accessible rooms?|wheelchair/, lab: { en: "Facilities for disabled guests", es: "Instalaciones para personas con discapacidad", de: "Barrierefreie Einrichtungen", fr: "Équipements pour personnes handicapées", it: "Strutture per ospiti disabili", pt: "Instalações para hóspedes com deficiência", da: "Faciliteter for handicappede" } },
+  { k: "acc", re: /\belevator\b|\blift\b/, lab: { en: "Lift", es: "Ascensor", de: "Aufzug", fr: "Ascenseur", it: "Ascensore", pt: "Elevador", da: "Elevator" } },
+  { k: "acc", re: /walk-in shower|roll-in shower|grab rails|lowered sink|emergency cord/, lab: { en: "Adapted bathroom features", es: "Baño con elementos adaptados", de: "Angepasstes Bad", fr: "Salle de bain adaptée", it: "Bagno con elementi adattati", pt: "Casa de banho adaptada", da: "Tilpasset badeværelse" } },
+];
+const KPA_T: Record<Lang, { h: string; kids: string; pets: string; acc: string; petNote: string; accNote: string; src: string }> = {
+  en: { h: "With kids, pets and accessibility", kids: "Children", pets: "Pets", acc: "Accessibility", petNote: "Pet policies can have charges or limits (size, number, rooms). Check the policy on Booking.com before you book.", accNote: "Declared by the hotel, not checked by us. If you need a specific feature, confirm it with the hotel.", src: "Only what the hotel lists on Booking.com." },
+  es: { h: "Con niños, mascotas y accesibilidad", kids: "Niños", pets: "Mascotas", acc: "Accesibilidad", petNote: "La política de mascotas puede tener cargos o límites (tamaño, número, habitaciones). Confírmala en Booking.com antes de reservar.", accNote: "Datos declarados por el hotel, no verificados por nosotros. Si necesitas algo concreto, confírmalo con el hotel.", src: "Solo lo que el hotel declara en Booking.com." },
+  de: { h: "Mit Kindern, Haustieren und Barrierefreiheit", kids: "Kinder", pets: "Haustiere", acc: "Barrierefreiheit", petNote: "Für Haustiere können Gebühren oder Einschränkungen gelten (Größe, Anzahl, Zimmer). Prüfen Sie die Regeln auf Booking.com vor der Buchung.", accNote: "Angaben des Hotels, nicht von uns geprüft. Wenn Sie etwas Bestimmtes brauchen, fragen Sie beim Hotel nach.", src: "Nur, was das Hotel auf Booking.com angibt." },
+  fr: { h: "Avec enfants, animaux et accessibilité", kids: "Enfants", pets: "Animaux", acc: "Accessibilité", petNote: "L'accueil des animaux peut comporter des frais ou des limites (taille, nombre, chambres). Vérifiez la politique sur Booking.com avant de réserver.", accNote: "Déclaré par l'hôtel, non vérifié par nous. Si vous avez besoin d'un équipement précis, confirmez-le avec l'hôtel.", src: "Uniquement ce que l'hôtel indique sur Booking.com." },
+  it: { h: "Con bambini, animali e accessibilità", kids: "Bambini", pets: "Animali", acc: "Accessibilità", petNote: "Gli animali possono avere costi o limiti (taglia, numero, camere). Controlla le condizioni su Booking.com prima di prenotare.", accNote: "Dichiarato dall'hotel, non verificato da noi. Se ti serve qualcosa di specifico, chiedi conferma all'hotel.", src: "Solo ciò che l'hotel indica su Booking.com." },
+  pt: { h: "Com crianças, animais e acessibilidade", kids: "Crianças", pets: "Animais", acc: "Acessibilidade", petNote: "A política de animais pode ter custos ou limites (tamanho, número, quartos). Confirme-a no Booking.com antes de reservar.", accNote: "Declarado pelo hotel, não verificado por nós. Se precisar de algo específico, confirme com o hotel.", src: "Apenas o que o hotel indica no Booking.com." },
+  da: { h: "Med børn, kæledyr og tilgængelighed", kids: "Børn", pets: "Kæledyr", acc: "Tilgængelighed", petNote: "Kæledyr kan koste ekstra eller have begrænsninger (størrelse, antal, værelser). Tjek reglerne på Booking.com, før du booker.", accNote: "Oplyst af hotellet, ikke kontrolleret af os. Har du brug for noget bestemt, så bekræft det med hotellet.", src: "Kun det, hotellet oplyser på Booking.com." },
+};
+export const kpaH = (L: Lang) => (KPA_T[L] ?? KPA_T.en).h;
+/** Declared kids/pets/accessibility features of one hotel: facility names first, tags (family, pets) as fallback. */
+export function kpaOf(facilities: string[], tags: string[]) {
+  const f = facilities.map((x) => String(x).toLowerCase());
+  const hit = KPA.filter((d) => f.some((x) => d.re.test(x)) || (d.tag ? tags.includes(d.tag) : false));
+  return { kids: hit.filter((d) => d.k === "kids"), pets: hit.filter((d) => d.k === "pets"), acc: hit.filter((d) => d.k === "acc") };
+}
+export function kpaBlock(L: Lang, id: string, facilities: string[], tags: string[]) {
+  const t = KPA_T[L] ?? KPA_T.en;
+  const g = kpaOf(facilities, tags);
+  if (!g.kids.length && !g.pets.length && !g.acc.length) return "";
+  const row = (lab: string, ico: string, xs: typeof KPA) => (xs.length ? `<li><b><span aria-hidden="true">${ico}</span> ${e(lab)}:</b> ${xs.map((d) => e(d.lab[L] ?? d.lab.en)).join(", ")}</li>` : "");
+  return `<h2 id="${id}">${e(t.h)}</h2><ul class="hp5-kpa">${row(t.kids, "👪", g.kids)}${row(t.pets, "🐾", g.pets)}${row(t.acc, "♿", g.acc)}</ul>${g.pets.length ? `<p class="hp-small" style="text-align:left">${e(t.petNote)}</p>` : ""}${g.acc.length ? `<p class="hp-small" style="text-align:left">${e(t.accNote)}</p>` : ""}<p class="hp-small" style="text-align:left">${e(t.src)}</p>`;
+}
+
+export const CSS5 = `.hp5-kpa{list-style:none;padding:0;margin:4px 0 8px}.hp5-kpa li{padding:4px 0}.hp5-sum{font-size:16px;margin:0 0 14px}.hp5-sum b{font-weight:700}.hp5-fac{display:grid;gap:4px 22px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}.hp5-fac h3{font-size:15px;margin:10px 0 4px}.hp5-fac ul{list-style:none;margin:0;padding:0}.hp5-fac li{padding:3px 0}
 .hp5-map{margin:8px 0 16px}.hp5-map svg{max-width:520px;display:block}.hp5-leg{list-style:none;margin:8px 0 4px;padding:0;font-size:14px;display:grid;gap:2px}
 .hp5-th{display:flex;gap:6px;overflow-x:auto;margin:-10px 0 16px;padding:2px}.hp5-th button{flex:0 0 auto;padding:0;border:2px solid transparent;border-radius:8px;background:none;cursor:pointer;line-height:0;min-height:44px}.hp5-th button[aria-current=true]{border-color:#0b3b8c}.hp5-th img{width:96px;height:64px;object-fit:cover;border-radius:6px}.hp5-th button:focus-visible{outline:3px solid #0b3b8c;outline-offset:2px}
 .hp5-chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:6px 0 16px}.hp5-chips li{padding:6px 12px;border-radius:999px;background:var(--pale,#eef3fa);font-size:14px}

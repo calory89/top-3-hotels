@@ -59,3 +59,11 @@ Fuente: OurAirports (dominio público), regla T9.1 (grande a 50 km o menos; si n
 | stamford-united-states | LGA | 41 | HPN | 14 |
 
 Decisión: en estos casos el aeropuerto grande está a 50 km o menos y la regla lo mantiene a propósito (más vuelos); el mediano más cercano queda para las futuras páginas de aeropuerto de la tanda 9.
+
+## Pipeline de aeropuertos y estaciones (T9.50, 26-nov-2026)
+1. Aeropuertos: descargar `airports.csv` de OurAirports (dominio público, davidmegginson.github.io/ourairports-data) y ejecutar `python3 tools/t9/airports_rule.py /ruta/airports.csv`. Regla: grande con vuelos regulares a 50 km o menos del centro; si no, el grande o mediano con vuelos regulares más cercano a 120 km o menos. Escribe `airports` en `src/generated/city4.json` (nombre, IATA, lat, lon). Comprobación: `python3 tools/t9/check_airports.py`.
+2. Webs oficiales (T9.28): de la misma descarga, `home_link` de cada IATA usado en `src/generated/airport-web.json` (591 de 768 aeropuertos tienen enlace). La ciudad lo enlaza con `rel="nofollow noopener"` junto a la nota de fuentes.
+3. Estaciones: extracto de Wikidata (CC0, estaciones de tren con coordenadas por ciudad) en `src/generated/stations.json`; la más cercana se calcula en la ficha y en la tarjeta (máximo 5 km). Overpass (OSM) sigue bloqueado desde la sesión.
+4. Distancias: siempre en línea recta (Haversine), nunca tiempos de viaje inventados; en inglés se añaden millas en las tarjetas (T9.43).
+5. Salidas: tarjetas de ciudad, ficha (Datos clave, Cómo llegar), `/api/airport/<IATA>.json`, llms-full.txt ("Main airport per city").
+6. Pendiente: páginas /<ciudad>/airport-hotels y de estación, que necesitan la muestra guardada (KV nc/c/*) para tener 3 hoteles a menos de 5 km (aeropuerto) o 1 km (estación).

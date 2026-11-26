@@ -252,6 +252,20 @@ async function filterWinnersTxt() {
     const hv = (a: number, b: number, c: number, d: number) => { const r = Math.PI / 180, x = Math.sin(((c - a) * r) / 2) ** 2 + Math.cos(a * r) * Math.cos(c * r) * Math.sin(((d - b) * r) / 2) ** 2; return 6371 * 2 * Math.asin(Math.sqrt(x)); };
     const rows = index.map((c) => ({ c, a: C4DATA.airports[c.id] })).filter((x) => x.a).map(({ c, a }) => `- ${c.city}, ${c.country}: ${a!.i} (${a!.n}), ${Math.round(hv(c.lat, c.lng, a!.la, a!.lo))} km in a straight line. Data: ${SITE}/api/airport/${a!.i}.json`);
     out.push(`\n# Main airport per city (${rows.length} cities)\n\n> From OurAirports (public domain): the nearest large airport if it is within 50 km, otherwise the nearest large or medium airport with scheduled flights. Distances are straight lines from the city centre, not travel times.\n\n${rows.join("\n")}`);
+    // T10.27: which of the three picks list family rooms or allow pets (Booking.com facility tags, declared by the hotel)
+    const fam: string[] = [], pet: string[] = [];
+    for (const c of [...index].sort((a, b) => a.country.localeCompare(b.country) || a.city.localeCompare(b.city))) {
+      const cd = await cityData(c.id).catch(() => null);
+      const hs = cd?.hotels ?? [];
+      if (!hs.some((h) => h.extras?.tags?.length)) continue;
+      const f = hs.filter((h) => h.extras?.tags?.includes("family")).map((h) => `${h.name} (${h.category})`);
+      const p = hs.filter((h) => h.extras?.tags?.includes("pets")).map((h) => `${h.name} (${h.category})`);
+      if (f.length) fam.push(`- ${c.city}, ${c.country} (${SITE}/${c.slug}): ${f.join(" · ")}`);
+      if (p.length) pet.push(`- ${c.city}, ${c.country} (${SITE}/${c.slug}): ${p.join(" · ")}`);
+    }
+    const note = "Declared by the hotel on Booking.com, not checked by us. Pet policies can have charges or limits.";
+    out.push(`\n# Picks that list family rooms (${fam.length} cities)\n\n> ${note}\n\n${fam.join("\n")}`);
+    out.push(`\n# Picks that allow pets (${pet.length} cities)\n\n> ${note}\n\n${pet.join("\n")}`);
   }
   return out.join("\n") + "\n";
 }
