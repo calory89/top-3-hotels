@@ -63,3 +63,15 @@ Sustituirlos por iconos SVG de un sprite es la T16.10; hasta entonces van con `a
 - /gyms/rome: ★×11 ♡×1 ⚑×1 🎲×1 🔍×1 🗺×2
 - /: ★×18 ♡×4 🎲×1
 - /faq: ♡×1 ⚑×1 🎲×1 🔍×1 🗺×2
+
+## Tokens desde la T16 (26-nov-2026, src/seo/t16.ts)
+
+- Color: 84 tokens `--c-*` (familia y luminosidad, por ejemplo `--c-navy`, `--c-coral`, `--c-gray-95`, `--c-black-a20`) con el mismo valor en claro y oscuro; el tema oscuro sigue redefiniendo `--ink`, `--paper`, etc. `tok16()` reescribe el CSS compartido y los bloques `<style>` de cada página: 0 colores hex sueltos en el CSS compartido (antes 206 usos en /rome). Se fundieron 5 tintes casi iguales (#eef2f7 y #eef1f5 en #eef2f8, #9a6f0a en #9a6b00, #0b1122 en #0b1220, #131b27 en #141c28).
+- Radios: `--r-1` (3px) a `--r-11` (26px) y `--r-pill` (999px).
+- Espaciado (escala 4/8): `--s-1` 4px, `--s-2` 8px, `--s-3` 12px, `--s-4` 16px, `--s-6` 24px, `--s-8` 32px (los `gap` ya usan los tokens).
+- Sombras: `--sh-1` a `--sh-4` sustituyen 11 sombras casi iguales; `--shadow` sigue en tarjetas.
+- Iconos: un sprite SVG por página (`<symbol id="t3i-*">`, solo los usados) generado en el servidor desde los emojis; mismos dibujos que los iconos t3x del Worker. Quedan ★ y ✓ como tipografía.
+- Etiquetas de categoría: Económico blanco sobre verde 5,3:1; Calidad-precio blanco sobre `--c-coral-aa` (#c3304a) 5,5:1; Lujo azul marino sobre dorado claro (más de 8:1).
+- Tipografía: Fraunces solo en H1, H2 y el logotipo (h3.serif y las preguntas de FAQ pasan a Inter); H3 fluido 17 a 20 px; párrafos 16 a 17,5 px.
+- Estados: hover con brillo, active con 1 px hacia abajo en botones, chips y tarjetas; foco igual que antes.
+- Tablas: cabecera fija en escritorio dentro de `.tablewrap` (máximo 78vh); barras de temperatura en las listas de clima.
