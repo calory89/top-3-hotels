@@ -593,53 +593,53 @@ Al terminar cada tanda: actualizar estados aquí, anotar versión del Worker y c
 
 - [x] T12.1 [A] Páginas de región administrativa (Toscana, Baviera, Andalucía, California, Florida) donde haya 3 o más ciudades cubiertas, usando la región de GeoNames de cada ciudad. Comprobación: lista de regiones con 3 o más ciudades. **(adelantado en T11, 26-nov 18:15) 121 regiones GeoNames (admin1) con 3 o más ciudades en /regions/<slug> (EN y ES), índice /regions; 1.290 de 1.295 ciudades asignadas (tools/t12/regions_build.py)**
 - [x] T12.2 [A] Contenido de región: tabla con las ciudades, sus 3 picks, precio desde y nota, más mapa SVG. Comprobación: datos reales. **(adelantado en T11, 26-nov 18:15) tabla con ciudad, precio desde (más bajo de las 3 elecciones), Budget/Best Value/Luxury y mejor nota, más mapa SVG por coordenadas**
-- [~] T12.3 [A] Breadcrumb Inicio › País › Región › Ciudad en ciudades con región. Comprobación: JSON-LD. **(adelantado en T11, 26-nov 18:15) migas Inicio › País › Región › Ciudad visibles y en JSON-LD en EN y ES; en de/fr/it/pt/da no (las páginas de región solo existen en en/es)**
-- [ ] T12.4 [A] Páginas de isla (Mallorca, Tenerife, Bali, Creta, Sicilia) agrupando ciudades cubiertas de la isla. Comprobación: 3 o más ciudades.
+- [x] T12.3 [A] Breadcrumb Inicio › País › Región › Ciudad en ciudades con región. Comprobación: JSON-LD. **(adelantado en T11, 26-nov 18:15) migas Inicio › País › Región › Ciudad visibles y en JSON-LD en EN y ES; en de/fr/it/pt/da no (las páginas de región solo existen en en/es)** **(26-nov 19:15) migas Inicio › País › Región › Ciudad visibles y en JSON-LD en los 7 idiomas (las páginas de región ya existen en todos) y región también en las migas de las fichas de hotel**
+- [x] T12.4 [A] Páginas de isla (Mallorca, Tenerife, Bali, Creta, Sicilia) agrupando ciudades cubiertas de la isla. Comprobación: 3 o más ciudades. **(26-nov 19:15) /islands y /islands/<isla> en 7 idiomas: 9 islas con 3 o más ciudades (Sicilia 11, Bali 14, Creta 5, Chipre 4, Tenerife, Lanzarote, Cerdeña, Córcega y Sri Lanka con 3), por caja de coordenadas + país + región GeoNames cuando la isla es la región; Mallorca, Ibiza, Gran Canaria y Malta tienen menos de 3 ciudades y no tienen página**
 - [x] T12.5 [A] Páginas de continente (/region/europe, asia, americas, africa, oceania) con países, número de ciudades y precio mediano. Comprobación: cifras reales. **(adelantado en T11, 26-nov 18:15) /continent/<europe|asia|north-america|south-america|africa|oceania> (EN/ES): países, nº de ciudades, mediana del precio "desde" y regiones**
-- [ ] T12.6 [A] Enlace desde la home a los 5 continentes. Comprobación: bloque.
+- [-] T12.6 [A] Enlace desde la home a los 5 continentes. Comprobación: bloque. **la portada (/ y /es, /de...) la sirve el Worker top3-live; sin claude-ops en la tarea programada no se puede publicar. Los continentes ya se enlazan desde el menú "Explorar" de todas las páginas del origen. Pasa a Necesita a Carlos**
 - [x] T12.7 [A] Páginas de país: bloque "Por región" enlazando las regiones. Comprobación: enlaces. **(adelantado en T11, 26-nov 18:15) bloque "Por región" en /country/* (7 idiomas; en de/fr/it/pt/da enlaza a la versión inglesa)**
-- [ ] T12.8 [A] Páginas de país: bloque "Ciudades más baratas" y "Mejor nota" con 5 ciudades cada uno. Comprobación: cálculo.
-- [ ] T12.9 [A] Páginas de país: tabla completa con todas las ciudades y sus 3 picks (paginada en países grandes). Comprobación: tabla.
-- [ ] T12.10 [A] Páginas de país: enlaces a best-value, stats, gyms, pools, spa y familias del país. Comprobación: solo existentes.
-- [ ] T12.11 [A] Ciudad: enlace contextual en el intro a 2 ciudades cercanas con texto descriptivo. Comprobación: enlaces.
-- [ ] T12.12 [A] Anchor text variado y descriptivo en enlaces a ciudades (no solo el nombre). Comprobación: muestra.
+- [x] T12.8 [A] Páginas de país: bloque "Ciudades más baratas" y "Mejor nota" con 5 ciudades cada uno. Comprobación: cálculo. **(26-nov 19:15) bloques "Ciudades más baratas de <país>" (precio desde) y "Mejores notas en <país>" con 5 ciudades cada uno en países con 6 o más ciudades, 7 idiomas**
+- [x] T12.9 [A] Páginas de país: tabla completa con todas las ciudades y sus 3 picks (paginada en países grandes). Comprobación: tabla. **(ya estaba) la página de país tiene la tabla completa con todas las ciudades y sus 3 picks; el país más grande (España, 113) carga sin problemas, no hizo falta paginar**
+- [x] T12.10 [A] Páginas de país: enlaces a best-value, stats, gyms, pools, spa y familias del país. Comprobación: solo existentes. **(ya estaba) el país enlaza gimnasio, piscina, spa y best-value cuando existen; no existen páginas de estadísticas ni de familias por país, así que no se enlazan**
+- [x] T12.11 [A] Ciudad: enlace contextual en el intro a 2 ciudades cercanas con texto descriptivo. Comprobación: enlaces. **(26-nov 19:15) frase bajo la cabecera de cada ciudad con 2 ciudades cercanas, km en línea recta y texto descriptivo (7 idiomas)**
+- [~] T12.12 [A] Anchor text variado y descriptivo en enlaces a ciudades (no solo el nombre). Comprobación: muestra. **(26-nov 19:15) anclas descriptivas y variadas ("best hotels in X", "where to stay in Y") en la frase de cercanía; el resto de bloques siguen con el nombre de la ciudad**
 - [x] T12.13 [A] Pie de ciudad con "Más ciudades en <región>". Comprobación: enlaces. **(adelantado en T11, 26-nov 18:15) bloque "Más ciudades en <región>" en la página de ciudad (hasta 8 ciudades + enlace a la región)**
-- [ ] T12.14 [A] Enlaces desde fichas de hotel a la región. Comprobación: enlace.
-- [ ] T12.15 [A] Hub /hotels-by-price con bandas (menos de 50, 50-100, 100-200 €) por continente con datos reales. Comprobación: bandas.
-- [ ] T12.16 [A] Hub /five-star-under-<precio> por país con 5 estrellas Luxury por debajo de un precio. Comprobación: datos reales.
+- [x] T12.14 [A] Enlaces desde fichas de hotel a la región. Comprobación: enlace. **(26-nov 19:15) migas de la ficha de hotel con la región enlazada**
+- [x] T12.15 [A] Hub /hotels-by-price con bandas (menos de 50, 50-100, 100-200 €) por continente con datos reales. Comprobación: bandas. **(26-nov 19:15) /hotels-by-price (tabla continente × banda: menos de 50, 50-100, 100-200, más de 200 €) y /hotels-by-price/<banda> con las ciudades por continente, 7 idiomas, precio "desde" real**
+- [x] T12.16 [A] Hub /five-star-under-<precio> por país con 5 estrellas Luxury por debajo de un precio. Comprobación: datos reales. **(26-nov 19:15) /five-star-under-150, -200 y -300: elecciones de lujo de 5 estrellas por debajo del precio de referencia, agrupadas por país, 7 idiomas**
 - [x] T12.17 [A] Enlazar desde /destinations a regiones y continentes. Comprobación: bloques. **(adelantado en T11, 26-nov 18:15) bloque "Por continente" + enlace a regiones en /destinations**
-- [ ] T12.18 [A] Revisar que cada ciudad recibe al menos 5 enlaces internos de otras páginas (excluido menú). Comprobación: informe de rastreo.
-- [ ] T12.19 [A] Ciudades con menos de 5 enlaces internos: añadirlas a bloques de cercanía, país y precio similar. Comprobación: segundo rastreo.
-- [ ] T12.20 [A] Fichas de hotel: al menos 3 enlaces entrantes (ciudad, filtro, vs). Comprobación: rastreo.
-- [~] T12.21 [A] Hreflang y sitemaps para regiones, islas y continentes. Comprobación: sitemap. **(adelantado en T11, 26-nov 18:15) sitemaps en y es con /regions, 121 regiones y 6 continentes, hreflang en/es; sin páginas en los otros 5 idiomas**
-- [ ] T12.22 [M] Páginas "Ciudades costeras de <país>" con distancia OSM a la costa menor de 2 km. Comprobación: regla.
-- [ ] T12.23 [M] Páginas "Ciudades de montaña" por altitud de GeoNames mayor de 800 m. Comprobación: regla.
-- [ ] T12.24 [M] Páginas "Ciudades poco conocidas con buenos hoteles" (población menor de 50.000 y nota Best Value 8,5 o más). Comprobación: regla.
-- [ ] T12.25 [M] Páginas de rutas "7 días por <país>" enlazando 3 a 5 ciudades cubiertas en orden geográfico, sin inventar tiempos. Comprobación: distancias en km.
-- [ ] T12.26 [M] Bloque "Cruzar la frontera" con ciudades de países vecinos a menos de 100 km. Comprobación: cálculo.
+- [x] T12.18 [A] Revisar que cada ciudad recibe al menos 5 enlaces internos de otras páginas (excluido menú). Comprobación: informe de rastreo. **(26-nov 19:15) docs/tandas/links12.py + docs/tandas/t12-enlaces.md: 9.000 URL inglesas; ninguna ciudad con menos de 5 enlaces entrantes desde <main> (mediana 30)**
+- [x] T12.19 [A] Ciudades con menos de 5 enlaces internos: añadirlas a bloques de cercanía, país y precio similar. Comprobación: segundo rastreo. **(26-nov 19:15) no hizo falta: 0 ciudades con menos de 5 (los 3 casos del informe son herramientas, no ciudades)**
+- [x] T12.20 [A] Fichas de hotel: al menos 3 enlaces entrantes (ciudad, filtro, vs). Comprobación: rastreo. **(26-nov 19:15) los nombres de hotel de las tablas de país y región enlazan a su ficha: fichas con menos de 3 entrantes 190 → 13**
+- [x] T12.21 [A] Hreflang y sitemaps para regiones, islas y continentes. Comprobación: sitemap. **(adelantado en T11, 26-nov 18:15) sitemaps en y es con /regions, 121 regiones y 6 continentes, hreflang en/es; sin páginas en los otros 5 idiomas** **(26-nov 19:15) regiones, continentes, islas, bandas de precio, costa, montaña, rutas y "poco conocidas" en los sitemaps de los 7 idiomas con hreflang completo**
+- [~] T12.22 [M] Páginas "Ciudades costeras de <país>" con distancia OSM a la costa menor de 2 km. Comprobación: regla. **(26-nov 19:15) /coastal-cities y /coastal-cities/<país> (países con 3 o más) en 7 idiomas, 472 ciudades. Overpass/OSM sigue sin responder: se usó la costa de Natural Earth 1:10m (dominio público) y un umbral de 5 km, porque con 2 km esa costa deja fuera ciudades de puerto como Barcelona (3,2 km). Rehacer con OSM cuando Overpass funcione**
+- [x] T12.23 [M] Páginas "Ciudades de montaña" por altitud de GeoNames mayor de 800 m. Comprobación: regla. **(26-nov 19:15) /mountain-cities: 106 ciudades a más de 800 m (GeoNames elevation o DEM), 7 idiomas**
+- [x] T12.24 [M] Páginas "Ciudades poco conocidas con buenos hoteles" (población menor de 50.000 y nota Best Value 8,5 o más). Comprobación: regla. **(26-nov 19:15) /hidden-gems: 262 localidades de menos de 50.000 habitantes (GeoNames) con elección calidad-precio de 8,5 o más**
+- [x] T12.25 [M] Páginas de rutas "7 días por <país>" enlazando 3 a 5 ciudades cubiertas en orden geográfico, sin inventar tiempos. Comprobación: distancias en km. **(26-nov 19:15) /routes y /routes/<país>: 45 países, de 3 a 5 ciudades en orden geográfico (vecino más cercano, tramos de 15 a 400 km), km en línea recta, sin tiempos de viaje, mapa SVG**
+- [x] T12.26 [M] Bloque "Cruzar la frontera" con ciudades de países vecinos a menos de 100 km. Comprobación: cálculo. **(26-nov 19:15) bloque "Al otro lado de la frontera" en la ciudad: ciudades de países vecinos (GeoNames countryInfo) a menos de 100 km**
 - [x] T12.27 [M] Página de estados EE. UU. con todas sus ciudades. Comprobación: estados con 3 o más. **(adelantado en T11, 26-nov 18:15) los estados de EE. UU. con 3 o más ciudades son regiones admin1 (California 25, Florida 14...) con su página**
-- [ ] T12.28 [M] Página de provincias de España y regiones de Italia en ES e IT primero. Comprobación: 200.
-- [ ] T12.29 [M] Revisar el menú principal: añadir "Regiones" y "Filtros". Comprobación: menú.
-- [ ] T12.30 [M] Mega menú ligero sin JS (details/summary) con continentes y países principales. Comprobación: funciona sin JS.
-- [ ] T12.31 [M] Enlaces "Ver todas las ciudades de <país>" en el pie de cada ciudad. Comprobación: enlace.
-- [ ] T12.32 [M] Breadcrumb visible en las páginas de lista y rankings. Comprobación: JSON-LD.
-- [ ] T12.33 [M] Página "Nuevas ciudades este mes" por mes de alta. Comprobación: fechas reales del alta.
-- [ ] T12.34 [M] Revisar que /sitemap HTML no supera 1.000 enlaces por página; paginar por país. Comprobación: páginas.
-- [ ] T12.35 [M] Cluster de enlaces entre /vs del mismo hotel. Comprobación: enlaces.
-- [ ] T12.36 [M] Enlazar /day-trips desde regiones. Comprobación: enlaces.
+- [~] T12.28 [M] Página de provincias de España y regiones de Italia en ES e IT primero. Comprobación: 200. **(26-nov 19:15) las páginas de región existen ya en /es/ y /it/ (comunidades autónomas de España y regiones de Italia, primer nivel GeoNames); los nombres de región siguen en inglés (Tuscany) y no hay provincias (segundo nivel)**
+- [x] T12.29 [M] Revisar el menú principal: añadir "Regiones" y "Filtros". Comprobación: menú. **(26-nov 19:15) menú principal con "Explorar" (regiones, islas, costa, montaña, rutas, precio) en todas las páginas del origen; "Regiones" también en el pie**
+- [x] T12.30 [M] Mega menú ligero sin JS (details/summary) con continentes y países principales. Comprobación: funciona sin JS. **(26-nov 19:15) mega menú details/summary sin JS: continentes, 10 países y filtros; oculto en móvil (menos de 900 px)**
+- [x] T12.31 [M] Enlaces "Ver todas las ciudades de <país>" en el pie de cada ciudad. Comprobación: enlace. **(ya estaba) "Todos los hoteles de <país>" al final de "Más en <país>" en cada ciudad**
+- [x] T12.32 [M] Breadcrumb visible en las páginas de lista y rankings. Comprobación: JSON-LD. **(26-nov 19:15) page() genera BreadcrumbList desde las migas visibles cuando la página no tiene uno (listas, /cheap-cities, /lists...); muestra de 505 páginas sin duplicados**
+- [-] T12.33 [M] Página "Nuevas ciudades este mes" por mes de alta. Comprobación: fechas reales del alta. **los datos no guardan la fecha de alta de cada ciudad (seo-data.json no la tiene) y no se inventa; además la portada y /destinations#ncall de ciudades nuevas son del Worker**
+- [-] T12.34 [M] Revisar que /sitemap HTML no supera 1.000 enlaces por página; paginar por país. Comprobación: páginas. **/sitemap (HTML) lo sirve el Worker top3-live; sin claude-ops no se puede tocar. Pasa a Necesita a Carlos**
+- [-] T12.35 [M] Cluster de enlaces entre /vs del mismo hotel. Comprobación: enlaces. **/vs/* lo sirve el Worker top3-live. Pasa a Necesita a Carlos**
+- [x] T12.36 [M] Enlazar /day-trips desde regiones. Comprobación: enlaces. **(26-nov 19:15) las páginas de región enlazan /day-trips/<ciudad> de sus ciudades (133 ciudades con página en vivo, lista en src/generated/daytrips.json)**
 - [x] T12.37 [M] Datos abiertos de regiones /api/region/<slug>.json. Comprobación: JSON. **(adelantado en T11, 26-nov 18:15) /api/region/<slug>.json (ciudades, coordenadas, precio desde, picks; licencia CC BY 4.0 + GeoNames)**
 - [x] T12.38 [M] llms-full.txt con regiones. Comprobación: sección. **(adelantado en T11, 26-nov 18:15) sección de regiones en llms-full.txt**
-- [ ] T12.39 [M] Ciudad: enlace a la página de idioma del país del destino (por ejemplo /it/rome desde /rome para italianos), visible en el selector. Comprobación: selector.
-- [ ] T12.40 [M] Bloque de enlaces "Popular en <país>" basado en el orden de impresiones del informe GSC semanal ya existente (sin datos inventados). Comprobación: lista del informe.
-- [ ] T12.41 [M] Revisar enlaces nofollow internos indebidos. Comprobación: grep = 0.
-- [ ] T12.42 [M] Revisar que el menú no enlaza a páginas noindex salvo utilidades. Comprobación: lista.
-- [ ] T12.43 [B] Script de grafo de enlaces (PageRank interno) y lista de las 50 URLs con menos peso. Comprobación: informe.
-- [ ] T12.44 [B] Enlaces desde 404 a regiones. Comprobación: bloque.
-- [ ] T12.45 [B] Texto de enlace con ciudad traducida en todos los idiomas. Comprobación: muestra.
-- [ ] T12.46 [B] Revisar enlaces a /compare-picks (noindex) y sustituirlos por /compare o ciudad. Comprobación: 0.
-- [ ] T12.47 [B] Enlaces desde /glossary a las páginas de método y filtros. Comprobación: enlaces.
-- [ ] T12.48 [B] Revisar los enlaces del pie para que no superen 100 por página. Comprobación: recuento.
-- [ ] T12.49 [B] Etiquetas title en enlaces solo cuando aportan. Comprobación: muestra.
+- [x] T12.39 [M] Ciudad: enlace a la página de idioma del país del destino (por ejemplo /it/rome desde /rome para italianos), visible en el selector. Comprobación: selector. **(26-nov 19:15) enlace visible "Leggi in italiano", "Leer en español"... en la ciudad cuando el idioma del país es uno de los 7 (además del selector, que ya estaba)**
+- [-] T12.40 [M] Bloque de enlaces "Popular en <país>" basado en el orden de impresiones del informe GSC semanal ya existente (sin datos inventados). Comprobación: lista del informe. **el informe semanal de GSC (docs/gsc-weekly) no tiene impresiones por página y país (248 impresiones en la semana, 0 clics): con esos datos la lista sería ruido. Rehacer cuando el informe tenga datos por página**
+- [x] T12.41 [M] Revisar enlaces nofollow internos indebidos. Comprobación: grep = 0. **(26-nov 19:15) quitado rel="nofollow" de los enlaces internos a /compare en la ciudad; 0 enlaces internos nofollow en la muestra**
+- [x] T12.42 [M] Revisar que el menú no enlaza a páginas noindex salvo utilidades. Comprobación: lista. **(26-nov 19:15) revisado: del menú solo /map y /saved son noindex (utilidades)**
+- [x] T12.43 [B] Script de grafo de enlaces (PageRank interno) y lista de las 50 URLs con menos peso. Comprobación: informe. **(26-nov 19:15) docs/tandas/links12.py (grafo y PageRank interno, enlaces de <main>) y las 50 URL con menos peso en docs/tandas/t12-enlaces.md**
+- [-] T12.44 [B] Enlaces desde 404 a regiones. Comprobación: bloque. **la página 404 la sirve el Worker top3-live. Pasa a Necesita a Carlos**
+- [x] T12.45 [B] Texto de enlace con ciudad traducida en todos los idiomas. Comprobación: muestra. **(26-nov 19:15) los bloques "Cerca de" y "Más en <país>" de la ciudad usaban el nombre inglés: ahora el traducido (Roma, Londres, München...)**
+- [x] T12.46 [B] Revisar enlaces a /compare-picks (noindex) y sustituirlos por /compare o ciudad. Comprobación: 0. **(26-nov 19:15) el enlace "Comparar los tres hoteles" de la ciudad iba a /compare-picks (noindex): ahora a la tabla de la misma página (#cmp); 0 enlaces a /compare-picks en ciudad, país y listas**
+- [-] T12.47 [B] Enlaces desde /glossary a las páginas de método y filtros. Comprobación: enlaces. **/glossary lo sirve el Worker top3-live. Pasa a Necesita a Carlos**
+- [x] T12.48 [B] Revisar los enlaces del pie para que no superen 100 por página. Comprobación: recuento. **(26-nov 19:15) recuento: 30 enlaces en el pie de ciudad, país, listas y /destinations**
+- [x] T12.49 [B] Etiquetas title en enlaces solo cuando aportan. Comprobación: muestra. **(26-nov 19:15) muestra: 0 atributos title en enlaces de ciudad, país y listas; solo el botón de reserva de la ficha lleva title con el atajo de teclado, que aporta**
 - [x] T12.50 [B] Documentar la arquitectura de hubs en docs con diagrama en texto. Comprobación: documento. **(adelantado en T11, 26-nov 18:15) docs/tandas/t12-regiones.md con el diagrama de hubs en texto**
 
 ## Tanda 13: Datos estructurados (schema.org) completos y validados
@@ -655,7 +655,7 @@ Al terminar cada tanda: actualizar estados aquí, anotar versión del Worker y c
 - [ ] T13.9 [A] BreadcrumbList en todas las plantillas sin excepción. Comprobación: script de cobertura.
 - [ ] T13.10 [A] ItemList con position y url en todas las listas y rankings. Comprobación: validación.
 - [ ] T13.11 [A] FAQPage solo en páginas con FAQ visible igual. Comprobación: texto igual al visible.
-- [ ] T13.12 [A] WebPage con dateModified real e inLanguage en todas las plantillas. Comprobación: validación.
+- [~] T13.12 [A] WebPage con dateModified real e inLanguage en todas las plantillas. Comprobación: validación. **(adelantado en T12, 26-nov 19:15) inLanguage en el WebPage de todas las páginas indexables; dateModified real sigue solo donde ya estaba (ciudad), no se pone una fecha sin dato**
 - [ ] T13.13 [A] Place y GeoCoordinates en guías de barrio. Comprobación: validación.
 - [ ] T13.14 [A] Airport y TrainStation en las páginas de la tanda 9. Comprobación: validación.
 - [ ] T13.15 [A] Event con eventStatus y eventAttendanceMode en eventos. Comprobación: validación.
@@ -664,35 +664,35 @@ Al terminar cada tanda: actualizar estados aquí, anotar versión del Worker y c
 - [ ] T13.18 [A] Article con author (Organization o persona real existente), datePublished real y image en guías. Comprobación: sin fechas inventadas.
 - [ ] T13.19 [A] ImageObject con creditText y copyrightNotice en fotos de hotel indicando Booking.com. Comprobación: validación.
 - [ ] T13.20 [A] Speakable en el veredicto de ciudad y ficha. Comprobación: cssSelector válido.
-- [ ] T13.21 [A] Eliminar JSON-LD duplicado (dos Organization o dos BreadcrumbList en la misma página). Comprobación: script.
+- [x] T13.21 [A] Eliminar JSON-LD duplicado (dos Organization o dos BreadcrumbList en la misma página). Comprobación: script. **(adelantado en T12, 26-nov 19:15) docs/tandas/ld12.py sobre 505 páginas: 0 páginas con dos BreadcrumbList, Organization, WebPage o FAQPage**
 - [ ] T13.22 [A] Comprobar que los precios en JSON-LD (priceRange) coinciden con los visibles. Comprobación: script.
 - [ ] T13.23 [M] TouristTrip en rutas de 7 días. Comprobación: validación.
 - [ ] T13.24 [M] TouristAttraction en near con geo y sameAs a Wikidata. Comprobación: QID real.
 - [ ] T13.25 [M] City con sameAs a Wikidata en páginas de ciudad. Comprobación: QID verificado.
 - [ ] T13.26 [M] Country con sameAs a Wikidata en país. Comprobación: QID.
-- [ ] T13.27 [M] AdministrativeArea en regiones. Comprobación: validación.
+- [x] T13.27 [M] AdministrativeArea en regiones. Comprobación: validación. **(adelantado en T12, 26-nov 19:15) AdministrativeArea en las páginas de región, con containedInPlace (país) y containsPlace (ciudades con geo)**
 - [ ] T13.28 [M] Añadir hasPart en la WebPage de ciudad con los filtros existentes (spa, gym, pool, familia) como WebPage enlazadas. Comprobación: validación.
 - [ ] T13.29 [M] Review solo en Odense; preparar la plantilla de Review con autor y fecha para futuras estancias reales. Comprobación: plantilla sin datos inventados.
 - [ ] T13.30 [M] Añadir mainEntity en las páginas de ciudad apuntando al ItemList de las 3 picks. Comprobación: validación.
 - [ ] T13.31 [M] HowTo en "Cómo elegimos" solo si los pasos son visibles. Comprobación: validación.
 - [ ] T13.32 [M] VideoObject solo cuando haya vídeo real (tanda 16). Comprobación: decisión.
 - [ ] T13.33 [M] Revisar @id estables por entidad (ciudad, hotel) entre páginas. Comprobación: mismos @id.
-- [ ] T13.34 [M] Conectar Hotel con containedInPlace a City. Comprobación: validación.
+- [x] T13.34 [M] Conectar Hotel con containedInPlace a City. Comprobación: validación. **(adelantado en T12, 26-nov 19:15) Hotel con containedInPlace City (y su región) en la ItemList de la ciudad**
 - [ ] T13.35 [M] Conectar City con containedInPlace a Country. Comprobación: validación.
-- [ ] T13.36 [M] Revisar escapes de caracteres en JSON-LD (comillas, &) en nombres de hotel. Comprobación: parseo de 2.788 ciudades.
+- [x] T13.36 [M] Revisar escapes de caracteres en JSON-LD (comillas, &) en nombres de hotel. Comprobación: parseo de 2.788 ciudades. **(adelantado en T12, 26-nov 19:15) 505 páginas de muestra en 7 idiomas: todo el JSON-LD se parsea sin errores**
 - [ ] T13.37 [M] Probar 30 URLs en la Rich Results Test pública (sin cuenta) y guardar capturas. Comprobación: capturas.
 - [ ] T13.38 [M] JSON-LD en idiomas con name localizado de ciudad. Comprobación: muestra.
-- [ ] T13.39 [M] Eliminar campos vacíos ("") en JSON-LD. Comprobación: script.
+- [x] T13.39 [M] Eliminar campos vacíos ("") en JSON-LD. Comprobación: script. **(adelantado en T12, 26-nov 19:15) 0 campos vacíos en el JSON-LD de la muestra de 505 páginas**
 - [ ] T13.40 [M] Validar con el validador de schema.org (validator.schema.org) 20 páginas. Comprobación: 0 errores.
 - [ ] T13.41 [M] Offers solo con precio de referencia y validFrom de la fecha de chequeo, marcado como referencia en texto visible; si Google lo considera engañoso, omitir. Comprobación: decisión documentada.
-- [ ] T13.42 [M] Añadir isAccessibleForFree true en WebPage. Comprobación: validación.
-- [ ] T13.43 [M] Añadir publisher en todas las páginas. Comprobación: validación.
+- [x] T13.42 [M] Añadir isAccessibleForFree true en WebPage. Comprobación: validación. **(adelantado en T12, 26-nov 19:15) WebPage con isAccessibleForFree true en toda página indexable que no tenga otro WebPage/Article**
+- [x] T13.43 [M] Añadir publisher en todas las páginas. Comprobación: validación. **(adelantado en T12, 26-nov 19:15) publisher (Organization Top3Hotels) en ese WebPage**
 - [ ] T13.44 [M] Revisar tipos obsoletos o con errores de mayúsculas. Comprobación: script.
 - [ ] T13.45 [B] Generador central de JSON-LD en una función del Worker para todas las plantillas. Comprobación: una sola función.
 - [ ] T13.46 [B] Tests unitarios del generador. Comprobación: tests pasan.
 - [ ] T13.47 [B] Informe semanal de errores de schema en docs. Comprobación: informe.
-- [ ] T13.48 [B] Revisar tamaño del JSON-LD (menos de 15 KB por página). Comprobación: medición.
-- [ ] T13.49 [B] Minificar JSON-LD. Comprobación: sin espacios.
+- [~] T13.48 [B] Revisar tamaño del JSON-LD (menos de 15 KB por página). Comprobación: medición. **(adelantado en T12, 26-nov 19:15) mediana 3,7 KB por página; 2 de 505 pasan de 15 KB (/es/country/spain 16 KB, /es/country/united-states 23 KB, por la ItemList y la FAQ del país)**
+- [x] T13.49 [B] Minificar JSON-LD. Comprobación: sin espacios. **(adelantado en T12, 26-nov 19:15) el JSON-LD sale minificado (sin saltos ni espacios) en la muestra**
 - [ ] T13.50 [B] Documentar el modelo de entidades. Comprobación: documento.
 
 ## Tanda 14: Búsqueda con IA (GEO), llms.txt y datos abiertos
@@ -1067,6 +1067,8 @@ Al terminar cada tanda: actualizar estados aquí, anotar versión del Worker y c
 - [ ] T20.50 [B] Documentar el proceso de QA en docs. Comprobación: documento.
 
 ## Necesita a Carlos (no cuenta en las 1.000)
+
+- T12 (26-nov 19:15): por el Worker top3-live (claude-ops fuera del alcance de la tarea programada): enlace a continentes en la portada (T12.6), /sitemap HTML paginado (T12.34), cluster de /vs (T12.35), 404 con regiones (T12.44), /glossary con enlaces a método y filtros (T12.47). T12.40 espera a un informe GSC con datos por página.
 
 - Worker top3-live (sin claude-ops en la tarea programada): fichas para ciudades nuevas, noindex y sitemap de esas fichas (T5.13-15), historial y gráfico de precios desde px/* (T5.19-20), y en spa: recuadro top 3, distintivo, enlace desde la ficha, enlaces cruzados, pie y regla de un solo hotel (T5.5, T5.21, T6.3, T6.10, T6.16, T6.28, T6.44, T6.48); texto "X frente a Y" en /vs (T5.32).
 - Acceso al informe de Search Console para ampliar las 300 fichas con más impresiones (T5.44).
