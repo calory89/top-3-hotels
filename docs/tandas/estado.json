@@ -64,35 +64,40 @@
   },
   {
    "n": 4,
-   "estado": "en_curso",
+   "estado": "hecha",
    "inicio": "2026-11-26T13:15:00Z",
    "sesion": "programada 26-nov 13:15 (retoma 2)",
-   "fin": "2026-11-26T13:05:00Z",
-   "hechos": 38,
-   "parciales": 1,
-   "descartados": 10,
-   "retomas": 1,
+   "fin": "2026-11-26T13:58:00Z",
+   "hechos": 39,
+   "parciales": 0,
+   "descartados": 11,
+   "retomas": 2,
    "commits": {
     "pub/_lovable": [
      "51f70e4",
      "f9ce87f"
-    ]
+    ],
+    "retoma2": {
+     "pub/_lovable": "3333450",
+     "top-3-hotels": "bdc1bfa"
+    }
    },
-   "nota": "Programada 26-nov 12:15: 38 [x] (4 ya estaban), 1 [~] (T4.35), 10 [-] (Worker sin claude-ops o datos inexistentes), 1 [ ] (T4.36 estaciones: Overpass no responde). Adelantados 14 puntos de T5 (13 [x], 1 [~]). Sin Worker ni coord/c.sh.",
-   "antes": {
-    "estado": "parcial",
-    "inicio": "2026-11-26T12:18:00Z",
-    "sesion": "programada 26-nov 12:15",
-    "fin": "2026-11-26T13:05:00Z"
-   }
+   "nota": "Programada 26-nov 12:15: 38 [x] (4 ya estaban), 1 [~] (T4.35), 10 [-] (Worker sin claude-ops o datos inexistentes), 1 [ ] (T4.36 estaciones: Overpass no responde). Adelantados 14 puntos de T5 (13 [x], 1 [~]). Sin Worker ni coord/c.sh. | Retoma 2 (programada 26-nov 13:15): T4.36 hecho con Wikidata (Overpass bloqueado), T4.35 a [-]. Adelantada la T5 entera (21 [x], 5 [~], 10 [-] contando lo de esta retoma) y 16 puntos de T6 (8 [x], 8 [~]). Sin Worker ni coord/c.sh (claude-ops no clonable)."
   },
   {
    "n": 5,
-   "estado": "pendiente"
+   "estado": "hecha",
+   "fin": "2026-11-26T13:58:00Z",
+   "hechos": 33,
+   "parciales": 5,
+   "descartados": 12,
+   "retomas": 0,
+   "nota": "Adelantada entera en T4 (14 puntos en la ejecución de 12:15, 36 en la retoma 2 de 13:15). Commits pub/_lovable 3333450, top-3-hotels bdc1bfa."
   },
   {
    "n": 6,
-   "estado": "pendiente"
+   "estado": "pendiente",
+   "nota": "16 puntos adelantados en la retoma 2 de T4 (8 [x], 8 [~]); quedan 34 [ ]."
   },
   {
    "n": 7,
