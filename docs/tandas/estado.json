@@ -3,9 +3,9 @@
  "tandas": [
   {
    "n": 1,
-   "estado": "parcial",
-   "inicio": "2026-11-26T09:16:41Z",
-   "sesion": "programada 26-nov 09:16",
+   "estado": "en_curso",
+   "inicio": "2026-11-26T10:16:00Z",
+   "sesion": "programada 26-nov 10:15 (retoma 2)",
    "fin": "2026-11-26T09:50:06Z",
    "hechos": 31,
    "parciales": 8,
@@ -24,7 +24,8 @@
     }
    },
    "nota": "retoma 1 (programada): solo origen; claude-ops no disponible en la sesión, sin Worker ni coord. Quedan 11 [ ] y 8 [~], casi todos del Worker.",
-   "retomas": 1
+   "retomas": 1,
+   "antes": "parcial"
   },
   {
    "n": 2,
