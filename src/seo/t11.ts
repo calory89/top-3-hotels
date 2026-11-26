@@ -72,6 +72,12 @@ ${up.map(({ e, ed }) => `<entry><title>${x(`${e.name} ${ed.start.slice(0, 4)}: $
 
 const icsResp = (body: string, name: string) => new Response(body, { headers: { "content-type": "text/calendar; charset=utf-8", "content-disposition": `attachment; filename=${name}`, "cache-control": "public, max-age=3600, s-maxage=21600" } });
 
+/** T16.23: a colour bar behind each temperature (blue cold, red hot); the number stays as text. */
+const tbar16 = (t: number | undefined) => {
+  if (t == null || !isFinite(t)) return "";
+  const f = Math.max(0, Math.min(1, (t + 10) / 50));
+  return ` class="t16t" style="--t:${Math.round(f * 100)}%;--h:${Math.round(220 - f * 220)}"`;
+};
 /* ───────── climate pages ───────── */
 type CK = "winter-sun" | "cool-summer" | "northern-lights";
 const CT: Record<"en" | "es", Record<CK, { t: string; h1: string; lead: string; rule: string }> & { src: string; hi: string; lo: string; mm: string; jan: string; jul: string; home: string; lists: string; lat: string; none: string; also: string }> = {
@@ -103,7 +109,7 @@ async function climatePage(k: CK, L: "en" | "es") {
   else rows = index.filter((c) => c.lat > 65).map((c) => ({ c, v: (CL[c.id] ?? CL[c.slug]) ?? { hi: [], lo: [], mm: [] } })).sort((a, b) => b.c.lat - a.c.lat);
   rows = rows.slice(0, 120);
   const mon = k === "cool-summer" ? s.jul : s.jan;
-  const table = rows.length ? `<div style="overflow-x:auto"><table class="cltab"><thead><tr><th scope="col">${L === "es" ? "Ciudad" : "City"}</th>${k === "northern-lights" ? `<th scope="col">${s.lat}</th>` : ""}<th scope="col">${s.hi} (${mon})</th><th scope="col">${s.lo} (${mon})</th><th scope="col">${s.mm} (${mon})</th></tr></thead><tbody>${rows.map(({ c, v }) => `<tr><th scope="row"><a href="${P(L, "/" + c.slug)}">${esc(cityName(c, L))}</a>, ${esc(ctry(c))}</th>${k === "northern-lights" ? `<td>${c.lat.toFixed(1)}° N</td>` : ""}<td>${v.hi.length ? n1(v.hi[mi]!) + " °C" : "–"}</td><td>${v.lo.length ? n1(v.lo[mi]!) + " °C" : "–"}</td><td>${v.mm.length ? v.mm[mi] + " mm" : "–"}</td></tr>`).join("")}</tbody></table></div>` : `<p>${esc(s.none)}</p>`;
+  const table = rows.length ? `<div style="overflow-x:auto"><table class="cltab"><thead><tr><th scope="col">${L === "es" ? "Ciudad" : "City"}</th>${k === "northern-lights" ? `<th scope="col">${s.lat}</th>` : ""}<th scope="col">${s.hi} (${mon})</th><th scope="col">${s.lo} (${mon})</th><th scope="col">${s.mm} (${mon})</th></tr></thead><tbody>${rows.map(({ c, v }) => `<tr><th scope="row"><a href="${P(L, "/" + c.slug)}">${esc(cityName(c, L))}</a>, ${esc(ctry(c))}</th>${k === "northern-lights" ? `<td>${c.lat.toFixed(1)}° N</td>` : ""}<td${tbar16(v.hi[mi])}>${v.hi.length ? n1(v.hi[mi]!) + " °C" : "–"}</td><td${tbar16(v.lo[mi])}>${v.lo.length ? n1(v.lo[mi]!) + " °C" : "–"}</td><td>${v.mm.length ? v.mm[mi] + " mm" : "–"}</td></tr>`).join("")}</tbody></table></div>` : `<p>${esc(s.none)}</p>`;
   const aur = k === "northern-lights" ? `<p><a href="/lists/northern-lights-tromso">${L === "es" ? "Temporada de auroras en Tromsø" : "Northern lights season in Tromsø"} →</a></p>` : "";
   const body = `<p class="crumbs"><a href="${P(L, "/")}">${esc(s.home)}</a> › <a href="${P(L, "/lists")}">${esc(s.lists)}</a> › ${esc(t.h1)}</p><h1>${esc(t.h1)}<em>.</em></h1><p class="lead">${esc(t.lead)}</p><p class="note"><b>${esc(t.rule)}</b></p>${table}${aur}
 <p class="note">${esc(s.src)} ${esc(CL._fetched)}. ${L === "es" ? "Los valores locales pueden variar algo (costa, altitud)." : "Local values can differ slightly (coast, altitude)."}</p>
