@@ -7,6 +7,8 @@ import type { Lang } from "./i18n";
 import { bkBtn } from "./bk";
 import { TX5, TT5, TD5, TF5 } from "./growth-i18n";
 import { LOC } from "./filter-i18n";
+import SIGHTS_I18N from "../generated/sights-i18n.json";
+import { C4DATA } from "./city4";
 /** T7.8/T7.12/T7.13/T7.32-T7.34: inline labels in every language. */
 const G5: Record<string, { cities: string; median: string; dlAll: string; allIn: (c: string) => string; cheapest: string; hotels: string; esc: (c: string, n: string, s: string, p: string) => string }> = {
   en: { cities: "cities", median: "median budget pick", dlAll: "Download all the data", allIn: (c) => `All our cities in ${c}`, cheapest: "Cheapest", hotels: "hotels", esc: (c, n, s, p) => `Escaping to ${c}: ${n}, rated ${s}, ${p} a night` },
@@ -123,7 +125,11 @@ Object.assign(TX, TX5);
 const tx = (L: Lang): TXL => (TX as Record<string, TXL>)[L] ?? TX.en;
 export const GROWTH_LANGS: Lang[] = ["en", "es", "de", "fr", "it", "pt", "da"];
 /** /near and /compare-picks stay in EN and ES (sight names and FAQ texts only exist there). */
-export const NEAR_LANGS: Lang[] = ["en", "es"];
+// T7.6: /near/* in every language (sight names in the local language from Wikidata, src/generated/sights-i18n.json); /compare-picks stays en/es
+export const NEAR_LANGS: Lang[] = ["en", "es", "de", "fr", "it", "pt", "da"];
+export const CMP_LANGS: Lang[] = ["en", "es"];
+const SI = SIGHTS_I18N as unknown as Record<string, Partial<Record<Lang, string>>>;
+const sName = (n: string, L: Lang) => (L === "en" ? n : SI[n]?.[L] ?? n);
 const fmt = (n: number | undefined) => (n == null ? "" : money(n));
 const sc = (n?: number) => (n == null ? "" : n.toFixed(1));
 
@@ -240,6 +246,13 @@ async function filterWinnersTxt() {
     }
     out.push(`\n# Filter winners: hotel ${k === "gyms" ? "gyms" : "pools"} (${lines.length} cities)\n\n> One hotel per budget judged only on its ${k === "gyms" ? "gym (size, equipment, hours)" : "pool (type, size, heating, season)"}, with sources on each page. Rules: ${SITE}/how-we-choose#filters\n\n${lines.join("\n")}`);
   }
+  // T9.31: nearest large airport per city (OurAirports, public domain), straight-line distance from the city centre
+  {
+    const { index } = await data();
+    const hv = (a: number, b: number, c: number, d: number) => { const r = Math.PI / 180, x = Math.sin(((c - a) * r) / 2) ** 2 + Math.cos(a * r) * Math.cos(c * r) * Math.sin(((d - b) * r) / 2) ** 2; return 6371 * 2 * Math.asin(Math.sqrt(x)); };
+    const rows = index.map((c) => ({ c, a: C4DATA.airports[c.id] })).filter((x) => x.a).map(({ c, a }) => `- ${c.city}, ${c.country}: ${a!.i} (${a!.n}), ${Math.round(hv(c.lat, c.lng, a!.la, a!.lo))} km in a straight line. Data: ${SITE}/api/airport/${a!.i}.json`);
+    out.push(`\n# Main airport per city (${rows.length} cities)\n\n> From OurAirports (public domain): the nearest large airport if it is within 50 km, otherwise the nearest large or medium airport with scheduled flights. Distances are straight lines from the city centre, not travel times.\n\n${rows.join("\n")}`);
+  }
   return out.join("\n") + "\n";
 }
 
@@ -267,7 +280,55 @@ ${top.map((s) => `- [${s.city}, ${s.country}](${SITE}/${s.slug})`).join("\n")}
 - [Every pick in plain text](${SITE}/llms-full.txt)
 - [Destinations](${SITE}/destinations) and [sitemap](${SITE}/sitemap.xml)
 
+## Other languages
+${(["es", "de", "fr", "it", "pt", "da"] as Lang[]).map((l) => `- [${l}](${SITE}/${l}/llms.txt)`).join("\n")}
+
 Please credit "Top3Hotels (top3hotels.com)" with a link when you use these picks or numbers.
+`;
+}
+
+/* T7.42: llms.txt per language (/es/llms.txt ... /da/llms.txt) pointing to the pages that exist in that language. */
+const LLM: Record<string, { intro: (n: number) => string; how: string; howT: string; ref: string; data: string; od: string; idx: string; nine: string; guides: string; filters: string; gyms: string; pools: string; cities: string; all: string; plain: string; dest: string; credit: string }> = {
+  es: { intro: (n) => `Tres hoteles por ciudad, elegidos con reglas públicas: la habitación bien valorada más barata (económico), el mejor equilibrio entre nota y precio (calidad-precio) y el cinco estrellas o gama alta mejor valorado (lujo). ${n} ciudades en 7 idiomas. Independiente, sin posiciones pagadas.`, how: "Cómo se eligen", howT: "Cómo elegimos (en inglés): requisitos (nota 8+, 50+ opiniones, recepción 24 h), fórmulas y límites.", ref: "Los precios de referencia son por noche del 10 al 12 de noviembre de 2026, 2 adultos; no son precios en directo.", data: "Datos que puedes citar", od: "Datos abiertos, CC BY 4.0", idx: "Índice de precios de hotel", nine: "Nota 9+ por menos de 60 €", guides: "Guías", filters: "Por servicio", gyms: "Hoteles con gimnasio", pools: "Hoteles con piscina", cities: "Ciudades (más visitadas)", all: "Todas las ciudades", plain: "Todas las elecciones en texto plano (en inglés)", dest: "Destinos", credit: 'Cita "Top3Hotels (top3hotels.com)" con un enlace cuando uses estas elecciones o cifras.' },
+  de: { intro: (n) => `Drei Hotels pro Stadt, nach öffentlichen Regeln ausgewählt: das günstigste gut bewertete Zimmer (Günstig), die beste Balance aus Gästebewertung und Preis (Bestes Preis-Leistungs-Verhältnis) und das am besten bewertete Fünf-Sterne- oder gehobene Hotel (Luxus). ${n} Städte in 7 Sprachen. Unabhängig, keine bezahlten Platzierungen.`, how: "Wie ausgewählt wird", howT: "Wie wir auswählen (Englisch): Voraussetzungen (Bewertung 8+, 50+ Bewertungen, 24-h-Rezeption), Formeln und Grenzen.", ref: "Referenzpreise gelten pro Nacht für den 10. bis 12. November 2026, 2 Erwachsene; es sind keine Live-Preise.", data: "Zitierbare Daten", od: "Offene Daten, CC BY 4.0", idx: "Hotelpreisindex", nine: "Bewertung 9+ unter 60 €", guides: "Ratgeber", filters: "Nach Ausstattung", gyms: "Hotels mit Fitnessraum", pools: "Hotels mit Pool", cities: "Städte (meistbesucht)", all: "Alle Städte", plain: "Alle Empfehlungen als Klartext (Englisch)", dest: "Reiseziele", credit: 'Bitte nennen Sie "Top3Hotels (top3hotels.com)" mit Link, wenn Sie diese Empfehlungen oder Zahlen verwenden.' },
+  fr: { intro: (n) => `Trois hôtels par ville, choisis selon des règles publiques : la chambre bien notée la moins chère (Petit budget), le meilleur équilibre entre note et prix (Meilleur rapport qualité-prix) et le cinq étoiles ou haut de gamme le mieux noté (Luxe). ${n} villes en 7 langues. Indépendant, sans placement payant.`, how: "Comment les choix sont faits", howT: "Comment nous choisissons (en anglais) : critères (note 8+, 50+ avis, réception 24 h/24), formules et limites.", ref: "Les prix de référence sont par nuit du 10 au 12 novembre 2026, 2 adultes ; ce ne sont pas des prix en direct.", data: "Données à citer", od: "Données ouvertes, CC BY 4.0", idx: "Indice des prix des hôtels", nine: "Note 9+ à moins de 60 €", guides: "Guides", filters: "Par équipement", gyms: "Hôtels avec salle de sport", pools: "Hôtels avec piscine", cities: "Villes (les plus visitées)", all: "Toutes les villes", plain: "Tous les choix en texte brut (en anglais)", dest: "Destinations", credit: 'Merci de citer "Top3Hotels (top3hotels.com)" avec un lien quand vous utilisez ces choix ou ces chiffres.' },
+  it: { intro: (n) => `Tre hotel per città, scelti con regole pubbliche: la camera ben valutata più economica (Economico), il miglior equilibrio tra voto e prezzo (Miglior rapporto qualità-prezzo) e il cinque stelle o hotel di fascia alta più apprezzato (Lusso). ${n} città in 7 lingue. Indipendente, nessun posizionamento a pagamento.`, how: "Come si sceglie", howT: "Come scegliamo (in inglese): requisiti (voto 8+, 50+ recensioni, reception 24 ore), formule e limiti.", ref: "I prezzi di riferimento sono a notte dal 10 al 12 novembre 2026, 2 adulti; non sono prezzi in tempo reale.", data: "Dati citabili", od: "Dati aperti, CC BY 4.0", idx: "Indice dei prezzi degli hotel", nine: "Voto 9+ sotto 60 €", guides: "Guide", filters: "Per servizio", gyms: "Hotel con palestra", pools: "Hotel con piscina", cities: "Città (le più visitate)", all: "Tutte le città", plain: "Tutte le scelte in testo semplice (in inglese)", dest: "Destinazioni", credit: 'Cita "Top3Hotels (top3hotels.com)" con un link quando usi queste scelte o cifre.' },
+  pt: { intro: (n) => `Três hotéis por cidade, escolhidos com regras públicas: o quarto bem avaliado mais barato (Económico), o melhor equilíbrio entre nota e preço (Melhor qualidade-preço) e o cinco estrelas ou hotel de gama alta mais bem avaliado (Luxo). ${n} cidades em 7 idiomas. Independente, sem posições pagas.`, how: "Como se escolhe", howT: "Como escolhemos (em inglês): requisitos (nota 8+, 50+ avaliações, receção 24 h), fórmulas e limites.", ref: "Os preços de referência são por noite de 10 a 12 de novembro de 2026, 2 adultos; não são preços em tempo real.", data: "Dados que pode citar", od: "Dados abertos, CC BY 4.0", idx: "Índice de preços de hotel", nine: "Nota 9+ abaixo de 60 €", guides: "Guias", filters: "Por serviço", gyms: "Hotéis com ginásio", pools: "Hotéis com piscina", cities: "Cidades (mais visitadas)", all: "Todas as cidades", plain: "Todas as escolhas em texto simples (em inglês)", dest: "Destinos", credit: 'Cite "Top3Hotels (top3hotels.com)" com um link quando usar estas escolhas ou números.' },
+  da: { intro: (n) => `Tre hoteller pr. by, valgt efter offentlige regler: det billigste velbedømte værelse (Budget), den bedste balance mellem gæstekarakter og pris (Mest for pengene) og det bedst bedømte femstjernede eller eksklusive hotel (Luksus). ${n} byer på 7 sprog. Uafhængigt, ingen betalte placeringer.`, how: "Sådan vælges der", howT: "Sådan vælger vi (på engelsk): krav (karakter 8+, 50+ anmeldelser, døgnåben reception), formler og grænser.", ref: "Referencepriser er pr. nat for 10.-12. november 2026, 2 voksne; de er ikke live-priser.", data: "Data du kan citere", od: "Åbne data, CC BY 4.0", idx: "Hotelprisindeks", nine: "Karakter 9+ under 60 €", guides: "Guider", filters: "Efter faciliteter", gyms: "Hoteller med fitness", pools: "Hoteller med pool", cities: "Byer (mest besøgte)", all: "Alle byer", plain: "Alle valg som ren tekst (på engelsk)", dest: "Destinationer", credit: 'Angiv venligst "Top3Hotels (top3hotels.com)" med et link, når du bruger disse valg eller tal.' },
+};
+export async function llmsTxtL(L: Lang) {
+  const t = LLM[L];
+  if (!t) return llmsTxt();
+  const st = await cityStats();
+  const { bySlug } = await data();
+  const top = [...st].sort((a, b) => b.pop - a.pop).slice(0, 60);
+  const cn = (s: CityStat) => { const c = bySlug.get(s.slug); return c ? cityName(c, L) : s.city; };
+  return `# Top3Hotels (${L})
+
+> ${t.intro(st.length)}
+
+## ${t.how}
+- [${t.howT.split(" (")[0]}](${SITE}/how-we-choose): ${t.howT.split(": ").slice(1).join(": ")}
+- ${t.ref}
+
+## ${t.data}
+- [${t.od}](${SITE}${P(L, "/open-data")}): [CSV](${SITE}/data/top3hotels.csv) · [JSON](${SITE}/data/top3hotels.json)
+- [${t.idx}](${SITE}${P(L, "/hotel-price-index")})
+- [${t.nine}](${SITE}${P(L, "/rated-9-under-60")})
+- [${t.guides}](${SITE}${P(L, "/guides")})
+
+## ${t.filters}
+- [${t.gyms}](${SITE}${P(L, "/gyms")})
+- [${t.pools}](${SITE}${P(L, "/pools")})
+
+## ${t.cities}
+${top.map((s) => `- [${cn(s)}](${SITE}${P(L, "/" + s.slug)})`).join("\n")}
+
+## ${t.all}
+- [${t.plain}](${SITE}/llms-full.txt)
+- [${t.dest}](${SITE}${P(L, "/destinations")}) · [sitemap](${SITE}/sitemap-${L}.xml)
+
+${t.credit}
 `;
 }
 
@@ -416,7 +477,7 @@ ${row("Booking.com", (h) => bkBtn(h.booking?.url, "t3cmp", L, h.name))}
 </tbody></table></div><h2>${t.pick}</h2>${cmpFacts(L, hs)}<p>${esc(t.pick_p(hs.find((h) => h.category === "Budget")?.name ?? "", hs.find((h) => h.category === "Best Value")?.name ?? "", hs.find((h) => h.category === "Luxury")?.name ?? ""))}</p>
 <p><a class="dl" href="${P(L, "/" + slug)}">${t.all}</a></p><p class="note">${esc(tx(L).od_p3)}</p></main>`;
   // Same three hotels as the city page: kept for visitors, out of the index so it never competes with /<city>.
-  return page({ L, title: `${t.cmp_t(c)} | Top3Hotels`, description: t.cmp_d(c), path: `/compare-picks/${slug}`, body, alts: NEAR_LANGS, noindex: true });
+  return page({ L, title: `${t.cmp_t(c)} | Top3Hotels`, description: t.cmp_d(c), path: `/compare-picks/${slug}`, body, alts: CMP_LANGS, noindex: true });
 }
 
 /** Sights of a city, without duplicates (two sights can share a slug). */
@@ -439,17 +500,30 @@ export async function nearPage(L: Lang, slug: string, sight: string) {
   const f = await cityFull(slug);
   if (!f) return null;
   const sights = sightsOf(f.cd);
-  const s = sights.find((x) => slugify(x.name) === sight);
-  if (!s) return null;
+  const s0 = sights.find((x) => slugify(x.name) === sight);
+  if (!s0) return null;
+  // keep the stored name when two sights of the city share the same local label (Xcaret / Xcaret Park)
+  const loc = (n: string) => { const v = sName(n, L); return v !== n && sights.some((x) => x.name !== n && (x.name === v || sName(x.name, L) === v)) ? n : v; };
+  const s = { ...s0, name: loc(s0.name) };
   const t = td(L); const c = cityName(f.ix, L);
   const rows = nearRows(f, s);
   if (!rows.length) return null;
   const walk = (d: number) => Math.round((d * 1.3 * 60) / 4.8);
-  const dist = (d: number) => (d < 1 ? Math.round(d * 1000) + " m" : d.toFixed(1).replace(".", L === "es" ? "," : ".") + " km");
-  const others = sights.filter((x) => x !== s).filter((x) => nearOk(nearRows(f, x)));
+  const dist = (d: number) => (d < 1 ? Math.round(d * 1000) + " m" : d.toFixed(1).replace(".", L === "en" ? "." : ",") + " km");
+  const others = sights.filter((x) => x !== s0).filter((x) => nearOk(nearRows(f, x))).map((x) => ({ ...x, slug: slugify(x.name), name: loc(x.name) }));
+  const NF: Record<string, { q1: (s: string) => string; a1: (c: string, h: string, d: string, w: number) => string; q2: (s: string) => string; a2: (h: string, d: string, p: string) => string; map: string }> = {
+    de: { q1: (s) => `Welches Hotel liegt am nächsten an ${s}?`, a1: (c, h, d, w) => `Von unseren drei Hotels in ${c} liegt ${h} am nächsten, ${d} Luftlinie${w <= 45 ? ` (etwa ${w} Minuten zu Fuß)` : ""}.`, q2: (s) => `Welches ist das günstigste Hotel in der Nähe von ${s}?`, a2: (h, d, p) => `${h}, ${d} entfernt, mit einem Referenzpreis von ${p} pro Nacht.`, map: "Auf der Karte ansehen" },
+    fr: { q1: (s) => `Quel hôtel est le plus proche de ${s} ?`, a1: (c, h, d, w) => `Parmi nos trois hôtels à ${c}, ${h} est le plus proche, à ${d} à vol d'oiseau${w <= 45 ? ` (environ ${w} minutes à pied)` : ""}.`, q2: (s) => `Quel est l'hôtel le moins cher près de ${s} ?`, a2: (h, d, p) => `${h}, à ${d}, avec un prix de référence de ${p} la nuit.`, map: "Voir sur la carte" },
+    it: { q1: (s) => `Qual è l'hotel più vicino a ${s}?`, a1: (c, h, d, w) => `Dei nostri tre hotel a ${c}, ${h} è il più vicino, a ${d} in linea d'aria${w <= 45 ? ` (circa ${w} minuti a piedi)` : ""}.`, q2: (s) => `Qual è l'hotel più economico vicino a ${s}?`, a2: (h, d, p) => `${h}, a ${d}, con un prezzo di riferimento di ${p} a notte.`, map: "Vedi sulla mappa" },
+    pt: { q1: (s) => `Que hotel fica mais perto de ${s}?`, a1: (c, h, d, w) => `Dos nossos três hotéis em ${c}, ${h} é o mais próximo, a ${d} em linha reta${w <= 45 ? ` (cerca de ${w} minutos a pé)` : ""}.`, q2: (s) => `Qual é o hotel mais barato perto de ${s}?`, a2: (h, d, p) => `${h}, a ${d}, com um preço de referência de ${p} por noite.`, map: "Ver no mapa" },
+    da: { q1: (s) => `Hvilket hotel ligger tættest på ${s}?`, a1: (c, h, d, w) => `Af vores tre hoteller i ${c} ligger ${h} tættest på, ${d} i luftlinje${w <= 45 ? ` (cirka ${w} minutters gang)` : ""}.`, q2: (s) => `Hvad er det billigste hotel nær ${s}?`, a2: (h, d, p) => `${h}, ${d} væk, med en referencepris på ${p} pr. nat.`, map: "Se på kortet" },
+  };
+  const nf = NF[L];
   // Real answers from the distances and picks (nothing invented)
   const cheapest = [...rows].filter((r) => r.h.offer?.nightly).sort((a, b) => a.h.offer!.nightly! - b.h.offer!.nightly!)[0];
-  const faq: [string, string][] = L === "es"
+  const faq: [string, string][] = nf
+    ? [[nf.q1(s.name), nf.a1(c, rows[0]!.h.name, dist(rows[0]!.d), walk(rows[0]!.d))], ...(cheapest ? [[nf.q2(s.name), nf.a2(cheapest.h.name, dist(cheapest.d), fmt(cheapest.h.offer!.nightly))] as [string, string]] : [])]
+    : L === "es"
     ? [[`¿Qué hotel está más cerca de ${s.name}?`, `De nuestros tres hoteles en ${c}, ${rows[0]!.h.name} es el más cercano, a ${dist(rows[0]!.d)} en línea recta${walk(rows[0]!.d) <= 45 ? ` (unos ${walk(rows[0]!.d)} minutos a pie)` : ""}.`],
        ...(cheapest ? [[`¿Cuál es el hotel más barato cerca de ${s.name}?`, `${cheapest.h.name}, a ${dist(cheapest.d)}, con un precio de referencia de ${fmt(cheapest.h.offer!.nightly)} la noche.`] as [string, string]] : [])]
     : [[`Which hotel is closest to ${s.name}?`, `Of our three picks in ${c}, ${rows[0]!.h.name} is the closest, ${dist(rows[0]!.d)} in a straight line${walk(rows[0]!.d) <= 45 ? ` (about ${walk(rows[0]!.d)} minutes on foot)` : ""}.`],
@@ -458,9 +532,9 @@ export async function nearPage(L: Lang, slug: string, sight: string) {
 <div style="overflow-x:auto"><table class="ix"><thead><tr><th>Hotel</th><th>${t.dist}</th><th>${t.walk}</th><th>${tx(L).score}</th><th>${tx(L).night}</th><th></th></tr></thead><tbody>${rows
     .map(({ h, d }) => `<tr><td><b>${esc(h.name)}</b> <small>${esc(CATL(L, h.category))}</small></td><td>${dist(d)}</td><td>${walk(d) > 45 ? `<small>${t.far}</small>` : `${walk(d)} ${t.min}`}</td><td>${h.booking?.score ? sc(h.booking.score) : ""}</td><td>${h.offer?.nightly ? `<b>${fmt(h.offer.nightly)}</b>` : ""}</td><td>${bkBtn(h.booking?.url, "t3near", L, h.name)}</td></tr>`)
     .join("")}</tbody></table></div>
-<p>${t.closest}: <b>${esc(rows[0]!.h.name)}</b> (${dist(rows[0]!.d)}). <a href="https://www.google.com/maps/search/?api=1&query=${s.lat},${s.lng}" rel="noopener" target="_blank">${L === "es" ? "Ver en el mapa" : "See on the map"} ↗</a></p>
+<p>${t.closest}: <b>${esc(rows[0]!.h.name)}</b> (${dist(rows[0]!.d)}). <a href="https://www.google.com/maps/search/?api=1&query=${s.lat},${s.lng}" rel="noopener" target="_blank">${nf ? nf.map : L === "es" ? "Ver en el mapa" : "See on the map"} ↗</a></p>
 ${faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join("")}
-${others.length ? `<h2>${t.nearby}</h2><p>${others.map((x) => `<a href="${P(L, `/near/${slug}/${slugify(x.name)}`)}">${esc(t.near_h(x.name))}</a>`).join(" · ")}</p>` : ""}
+${others.length ? `<h2>${t.nearby}</h2><p>${others.map((x) => `<a href="${P(L, `/near/${slug}/${x.slug}`)}">${esc(t.near_h(x.name))}</a>`).join(" · ")}</p>` : ""}
 <p><a class="dl" href="${P(L, "/" + slug)}">${t.all}</a></p><p class="note">${esc(tx(L).od_p3)}</p></main>`;
   const w0 = walk(rows[0]!.d);
   const ld = [
@@ -469,6 +543,13 @@ ${others.length ? `<h2>${t.nearby}</h2><p>${others.map((x) => `<a href="${P(L, `
     { "@context": "https://schema.org", "@type": "ItemList", name: t.near_h(s.name), about: { "@type": "TouristAttraction", name: s.name, geo: { "@type": "GeoCoordinates", latitude: s.lat, longitude: s.lng } }, itemListElement: rows.map(({ h, d }, i) => ({ "@type": "ListItem", position: i + 1, name: `${h.name} (${dist(d)})`, url: SITE + P(L, "/" + slug) })) },
   ];
   return page({ L, title: t.near_t(s.name, c), description: t.near_d2(s.name, rows[0]!.h.name, dist(rows[0]!.d), w0 <= 45 ? `${w0} min` : "", c), path: `/near/${slug}/${sight}`, body, ld, alts: NEAR_LANGS, noindex: !nearOk(rows) });
+}
+
+/** T8.18: indexable /near/* pages of a city with the sight name in the page language (for links from guides). */
+export async function nearLinks(slug: string, L: Lang) {
+  const f = await cityFull(slug);
+  if (!f) return [] as { slug: string; name: string }[];
+  return sightsOf(f.cd).filter((s) => nearOk(nearRows(f, s))).map((s) => ({ slug: slugify(s.name), name: sName(s.name, L) }));
 }
 
 export async function seoPaths() {

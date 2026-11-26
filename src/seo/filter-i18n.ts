@@ -20,7 +20,8 @@ export const filterLangs = (kind: "gym" | "pool", id: string): Lang[] => ((kind 
 type TrFile = { t: Record<string, string>; v: Record<string, string> };
 const cache: Partial<Record<L5, Promise<TrFile>>> = {};
 export const trLoad = (L: L5, site: string) =>
-  (cache[L] ??= fetch(`${site}${IX.files[L]}`)
+  // ?b=2: the edge cached an early 404 for the Danish file (26-nov); the query skips that cached answer
+  (cache[L] ??= fetch(`${site}${IX.files[L]}?b=2`)
     .then((r) => {
       if (!r.ok) throw new Error(`tr ${r.status}`);
       return r.json() as Promise<TrFile>;
