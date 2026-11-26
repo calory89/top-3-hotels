@@ -182,15 +182,26 @@
   },
   {
    "n": 11,
-   "estado": "en_curso",
-   "nota": "6 puntos adelantados en T8 (26-nov 17:15): 11.14, 11.19, 11.44 [x]; 11.6, 11.15, 11.39 [~].",
-   "antes": "pendiente",
+   "estado": "hecha",
+   "nota": "6 puntos adelantados en T8 (26-nov 17:15): 11.14, 11.19, 11.44 [x]; 11.6, 11.15, 11.39 [~]. | Programada 26-nov 18:15: 26 [x] nuevos (+3 adelantados en T8), 8 [~], 13 [-] (Worker sin claude-ops, px/* y KV, Overpass caído, FIFA sin sedes, analítica). Adelantados 12 de T12 (10 [x], 2 [~]): regiones GeoNames y continentes.",
    "inicio": "2026-11-26T18:17:00Z",
-   "sesion": "programada 26-nov 18:15"
+   "sesion": "programada 26-nov 18:15",
+   "fin": "2026-11-26T18:55:00Z",
+   "hechos": 29,
+   "parciales": 8,
+   "descartados": 13,
+   "retomas": 0,
+   "commits": {
+    "pub/_lovable": "477e533",
+    "top-3-hotels": [
+     "32e99e2"
+    ]
+   }
   },
   {
    "n": 12,
-   "estado": "pendiente"
+   "estado": "pendiente",
+   "nota": "12 puntos adelantados en T11 (26-nov 18:15): 12.1, 12.2, 12.5, 12.7, 12.13, 12.17, 12.27, 12.37, 12.38, 12.50 [x]; 12.3, 12.21 [~]."
   },
   {
    "n": 13,
