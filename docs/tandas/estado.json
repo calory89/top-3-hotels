@@ -64,10 +64,21 @@
   },
   {
    "n": 4,
-   "estado": "en_curso",
-   "antes": "pendiente",
+   "estado": "parcial",
    "inicio": "2026-11-26T12:18:00Z",
-   "sesion": "programada 26-nov 12:15"
+   "sesion": "programada 26-nov 12:15",
+   "fin": "2026-11-26T13:05:00Z",
+   "hechos": 38,
+   "parciales": 1,
+   "descartados": 10,
+   "retomas": 1,
+   "commits": {
+    "pub/_lovable": [
+     "51f70e4",
+     "f9ce87f"
+    ]
+   },
+   "nota": "Programada 26-nov 12:15: 38 [x] (4 ya estaban), 1 [~] (T4.35), 10 [-] (Worker sin claude-ops o datos inexistentes), 1 [ ] (T4.36 estaciones: Overpass no responde). Adelantados 14 puntos de T5 (13 [x], 1 [~]). Sin Worker ni coord/c.sh."
   },
   {
    "n": 5,

@@ -27,6 +27,7 @@ import { CSS_DP, JS_DP } from "./ux";
 import { gymCityPage, gymIndexPage, gymPaths, gymLink, CARD_CLICK } from "./gyms";
 import { poolCityPage, poolIndexPage, poolPaths, poolLink } from "./pools";
 import { bkx, bkBtn, BK_LANG, BK_CSS, bkCityUrl } from "./bk";
+import { C4, C4_CSS, C4_JS, C4DATA, H4, localCurrency, flag } from "./city4";
 
 type Packed = { dictionary: [string[], string[][]]; cities: Record<string, unknown> };
 type IndexCity = {
@@ -638,7 +639,7 @@ h2{font-size:clamp(26px,3.2vw,38px);margin:0 0 14px}
 .hero{position:relative;margin:16px 0 0;border-radius:26px;overflow:hidden;min-height:clamp(300px,42vw,440px);display:flex;align-items:flex-end;background:#10213a;box-shadow:var(--shadow)}
 .hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:kb 18s ease-out both}
 @keyframes kb{from{transform:scale(1.06)}to{transform:scale(1)}}
-.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0000 25%,#08111ecc 100%)}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#08111e99 0%,#08111ea6 45%,#08111ee0 100%)}
 .hero .in{position:relative;z-index:1;padding:30px 32px;color:#fff;width:100%}.hero .in .eyebrow{color:#e8eef6}.hero .in .lead{color:#e8eef6}
 .hero h1{color:#fff;text-shadow:0 2px 24px #0006}.hero small{position:absolute;right:14px;bottom:10px;z-index:1;font-size:10px;color:#dfe7f1}.hero small a{color:#dfe7f1}
 .noimg{background:linear-gradient(120deg,#13417a,#10213a)}
@@ -931,6 +932,7 @@ function card(
   cityImg?: string,
   review?: string,
   extra = "",
+  x4: { lbl?: string; dist?: string } = {},
 ) {
   const t = T[L];
   const b = h.booking ?? {},
@@ -966,11 +968,11 @@ function card(
     h.candidateCount ? y.whyFrom(h.candidateCount) : "",
   ].filter(Boolean);
   return `<article class="card ${k}" id="${k}">
-<div class="media"${gal.length ? ` data-gallery="${esc(JSON.stringify(gal))}"` : ""}><div class="acts"><button type="button" data-fav="${esc(JSON.stringify(fav))}" aria-pressed="false" aria-label="${esc(y.js["save"]!)}">♡</button><button type="button" data-sharecard="${esc(`${SITE}${P(L, "/" + city.slug)}#${k}`)}" data-title="${esc(`${label(h, L)}: ${h.name} · ${city.city}`)}" aria-label="${esc(y.js["share"]!)}">↗</button></div>${link ? `<a class="mlink" href="${esc(link)}" tabindex="-1" aria-hidden="true" rel="sponsored nofollow noopener" target="_blank" data-t="check_availability" data-city="${esc(city.slug)}" data-cat="${k}" data-p="booking-photo">` : ""}${img ? `<img src="${esc(img)}"${bsSet(img)} alt="${esc(h.name)}, ${esc(city.city)}" width="600" height="400" loading="lazy" decoding="async" referrerpolicy="no-referrer"${fbAttr([...gal.slice(1), cityImg])}>` : cityImg ? `<img src="${esc(cityImg)}" alt="${esc(city.city)}" loading="lazy"><span class="cityphoto">${esc(t.cityPhoto)}</span>` : `<div class="nophoto">${esc(h.name.slice(0, 1))}</div>`}${link ? "</a>" : ""}
+<div class="media"${gal.length ? ` data-gallery="${esc(JSON.stringify(gal))}"` : ""}>${gal.length > 1 ? `<button type="button" class="c4ph" data-c4ph aria-label="${esc(C4[L].photosAria(gal.length, h.name))}">📷 ${esc(C4[L].photos(gal.length))}</button>` : ""}<div class="acts"><button type="button" data-fav="${esc(JSON.stringify(fav))}" aria-pressed="false" aria-label="${esc(y.js["save"]!)}">♡</button><button type="button" data-sharecard="${esc(`${SITE}${P(L, "/" + city.slug)}#${k}`)}" data-title="${esc(`${label(h, L)}: ${h.name} · ${city.city}`)}" aria-label="${esc(y.js["share"]!)}">↗</button></div>${link ? `<a class="mlink" href="${esc(link)}" tabindex="-1" aria-hidden="true" rel="sponsored nofollow noopener" target="_blank" data-t="check_availability" data-city="${esc(city.slug)}" data-cat="${k}" data-p="booking-photo">` : ""}${img ? `<img src="${esc(img)}"${bsSet(img)} alt="${esc(h.name)}, ${esc(city.city)}" width="600" height="400" loading="lazy" decoding="async" referrerpolicy="no-referrer"${fbAttr([...gal.slice(1), cityImg])}>` : cityImg ? `<img src="${esc(cityImg)}" alt="${esc(city.city)}" loading="lazy"><span class="cityphoto">${esc(t.cityPhoto)}</span>` : `<div class="nophoto">${esc(h.name.slice(0, 1))}</div>`}${link ? "</a>" : ""}
 <div class="badge"><span><i class="ico" aria-hidden="true">${k === "budget" ? "€" : k === "value" ? "★" : "♛"}</i>${esc(label(h, L))}</span>${i === 1 ? `<span class="pick">★ ${esc(t.ourPick)}</span>` : ""}${h.deal ? `<span class="pick deal">🔥 ${esc(M[L].deal)}</span>` : ""}</div>
 <div class="over">${b.score ? `<span class="ring" style="--p:${Math.round(b.score * 10)}" title="Booking.com ${scoreL(b.score, L)}/10"><b>${scoreL(b.score, L)}</b></span>` : "<span></span>"}${o.nightly ? `<span class="pricetag" data-eur="${o.nightly}" title="${esc(y.priceRef(fmtDate(isoDay(b.checked), L)))}"><span class="v">${moneyL(o.nightly, L)}</span><small> ${esc(t.perNight)}</small></span>` : ""}</div></div>
-<div class="body"><h2 class="hname">${link ? `<a href="${esc(link)}" tabindex="-1" rel="sponsored nofollow noopener" target="_blank" data-t="check_availability" data-city="${esc(city.slug)}" data-cat="${k}" data-p="booking-name">${esc(h.name)}</a>` : esc(h.name)}</h2>
-<div class="meta">${b.stars ? `<span class="stars" aria-label="${b.stars} stars">${"★".repeat(b.stars)}</span>` : ""}<span>${esc(h.area ?? city.city)}</span></div>
+<div class="body">${x4.lbl ?? ""}<h2 class="hname">${link ? `<a href="${esc(link)}" tabindex="-1" rel="sponsored nofollow noopener" target="_blank" data-t="check_availability" data-city="${esc(city.slug)}" data-cat="${k}" data-p="booking-name">${esc(h.name)}</a>` : esc(h.name)}</h2>
+<div class="meta">${b.stars ? `<span class="stars" aria-label="${b.stars} stars">${"★".repeat(b.stars)}</span>` : ""}<span>${esc(h.area ?? city.city)}</span></div>${x4.dist ?? ""}
 <p class="bestfor"><b>${esc(X[L].bestFor)}</b>${esc(bestFor(h, i, L, sights).join(" · "))}</p>
 ${why.length ? `<ul class="why">${why.map((w) => `<li>${esc(w)}</li>`).join("")}</ul>` : ""}${extra}
 <div class="trust"><span><b>${intL(b.count, L)}</b> Booking.com ${esc(t.reviews)}</span>${ex.loc ? `<span>${esc(t.location)} <b>${ex.loc}</b></span>` : ""}<span class="live">${esc(M[L].live(fmtLiveL(isoDay(b.checked), L)))}</span></div>
@@ -1087,6 +1089,92 @@ async function cityPage(city0: IndexCity, L: Lang) {
   const ans = (h: Hotel) =>
     // T1.11-T1.12: local number formats; the English guest quotes stay only on English pages
     `${h.name}${h.area ? ` (${h.area})` : ""}: ${scoreL(h.booking?.score, L)}/10 · ${intL(h.booking?.count, L)} ${t.reviews} · ${moneyL(h.offer?.nightly, L)} ${t.perNight}${L === "en" && h.extras?.pros?.[0] ? ` · ${t.guestsSay}: “${h.extras.pros[0]}”` : ""}`;
+  /* ── Tanda 4: blocks computed from the catalogue only ── */
+  const c4 = C4[L];
+  const nl = NLOC[L] ?? "en-GB";
+  const km1 = (d: number) => d.toLocaleString(nl, { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+  const ctr = { lat: city.lat, lng: city.lng };
+  const dC = hs.map((h) => (h.coordinates ? km(ctr, { lat: h.coordinates.latitude, lng: h.coordinates.longitude }) : null));
+  const allD = dC.every((d) => d != null);
+  const distTxt = (d: number) => (d * 1.25 <= 3 ? c4.walkC(Math.max(1, Math.round(((d * 1.25) / 4.8) * 60))) : c4.kmC(km1(d)));
+  const ap = C4DATA.airports[city.id];
+  const uniqBest = (v: (number | null | undefined)[], better: (a: number, b: number) => boolean) => {
+    const ok = v.map((x, i) => [x, i] as const).filter((x): x is readonly [number, number] => x[0] != null);
+    if (ok.length < 3) return -1;
+    const b = ok.reduce((a, x) => (better(x[0], a[0]) ? x : a));
+    return ok.filter((x) => x[0] === b[0]).length === 1 ? b[1] : -1;
+  };
+  const iCentral = uniqBest(dC, (a, b) => a < b);
+  const iTop = uniqBest(hs.map((h) => h.booking?.score), (a, b) => a > b);
+  const iCheap = uniqBest(hs.map((h) => h.offer?.nightly), (a, b) => a < b);
+  const x4 = hs.map((h, i) => {
+    const lbl = [i === iCentral ? `<span class="c4lbl">📍 ${esc(c4.central)}</span>` : "", i === iTop ? `<span class="c4lbl sc">★ ${esc(c4.topScore)}</span>` : ""].join("");
+    const parts: string[] = [];
+    if (dC[i] != null) parts.push(distTxt(dC[i]!));
+    if (ap && h.coordinates) parts.push("✈ " + c4.airport(String(Math.round(km({ lat: ap.la, lng: ap.lo }, { lat: h.coordinates.latitude, lng: h.coordinates.longitude }))), ap.n, ap.i));
+    const two = h.offer?.nightly ? `<p class="c4dist">${esc(c4.twoN("§", fmtDate(isoDay(h.booking?.checked), L))).replace("§", `<span data-eur="${h.offer.nightly * 2}"><span class="v">${moneyL(h.offer.nightly * 2, L)}</span></span>`)}</p>` : "";
+    return { lbl, dist: (parts.length ? `<p class="c4dist">${esc(parts.join(" · "))}</p>` : "") + two };
+  });
+  const tagged = hs.some((h) => h.extras?.tags?.length);
+  const withTag = (k: string) => hs.filter((h) => h.extras?.tags?.includes(k));
+  const andL = (xs: string[]) => (xs.length > 1 ? `${xs.slice(0, -1).join(", ")} ${c4.and} ${xs[xs.length - 1]}` : xs[0] ?? "");
+  // T4.1: two-sentence summary
+  const sum4 = `<p class="c4sum">${esc(c4.sum(budget.name, budget.offer?.nightly ? "§" : "", value.name, lux.name, lux.booking?.stars === 5, lux.booking?.stars)).replace("§", `<span data-eur="${budget.offer?.nightly ?? ""}"><span class="v">${moneyL(budget.offer?.nightly, L)}</span></span>`)}</p>`;
+  // T4.14: how these 3 were chosen, with this city's numbers
+  const scs = hs.map((h) => h.booking?.score).filter((x): x is number => x != null);
+  const how4 = sample && sample > 3 && scs.length === 3 ? `<details class="c4how"><summary>${esc(c4.howH)}</summary><p>${esc(c4.how(sample, scoreL(Math.min(...scs), L), scoreL(Math.max(...scs), L)))} <a href="/how-we-choose">${esc(t.how)} →</a></p></details>` : "";
+  // T4.3: who each one is for
+  const fwLine = (h: Hotel, i: number) => {
+    const k = catKey(h);
+    const p: string[] = [c4.fw[k]];
+    if (k === "value" && h.booking?.score && h.booking.count) p.push(c4.fwScore(scoreL(h.booking.score, L), intL(h.booking.count, L)));
+    if (k === "lux" && h.booking?.stars) p.push(c4.fwStars(h.booking.stars));
+    if (k === "budget" && h.offer?.nightly) p.push(`${moneyL(h.offer.nightly, L)} ${t.perNight}`);
+    if (dC[i] != null) p.push(c4.fwCentre(`${km1(dC[i]!)} km`));
+    const fac = ["pool", "spa", "parking", "beach"].find((x) => h.extras?.tags?.includes(x));
+    if (fac && t.tags[fac]) p.push(c4.fwHas(t.tags[fac]!.toLowerCase()));
+    return `<li><b>${esc(label(h, L))}</b><a href="#${k}">${esc(h.name)}</a>: ${esc(p.join(", "))}</li>`;
+  };
+  const fw4 = `<section class="c4fw" aria-labelledby="c4fw"><h2 id="c4fw">${esc(c4.forWhomH)}</h2><ul>${hs.map(fwLine).join("")}</ul></section>`;
+  // T4.7: price by type with the date of the data
+  const pr = hs.map((h) => h.offer?.nightly);
+  const pLine = (a: Hotel, b: Hotel, pa: number, pb: number) => (pb >= pa ? c4.priceUp(label(a, L), label(b, L), moneyL(pb - pa, L)) : c4.priceDown(label(a, L), label(b, L), moneyL(pa - pb, L)));
+  const price4 = pr.every((x) => x) ? `<section aria-labelledby="c4pr"><h2 id="c4pr">${esc(c4.priceH)}</h2><p>${esc(pLine(budget, value, pr[0]!, pr[1]!))} ${esc(pLine(value, lux, pr[1]!, pr[2]!))}</p><p class="note">${esc(c4.priceDate(updated0()))}</p></section>` : "";
+  function updated0() { return fmtDate(pageDate, L); }
+  // T4.8: facilities table, only from listed tags
+  const FAC = ["pool", "spa", "gym", "parking", "breakfast", "pets", "family"];
+  const fac4 = tagged ? `<section aria-labelledby="c4fac"><h2 id="c4fac">${esc(c4.facH)}</h2><div class="tablewrap"><table class="c4fac"><thead><tr><th>${esc(c4.hotel)}</th>${FAC.map((k) => `<th>${esc(t.tags[k] ?? k)}</th>`).join("")}</tr></thead><tbody>${hs.map((h) => `<tr><td><a href="#${catKey(h)}">${esc(h.name)}</a></td>${FAC.map((k) => `<td>${h.extras?.tags?.length ? (h.extras.tags.includes(k) ? '<span aria-label="✓">✓</span>' : "–") : ""}</td>`).join("")}</tr>`).join("")}</tbody></table></div><p class="note">${esc(c4.facNote)}</p></section>` : "";
+  // T4.16 / T4.17: by car, with children
+  const park = withTag("parking"), fam = withTag("family");
+  const car4 = park.length ? `<section aria-labelledby="c4car"><h2 id="c4car">🚗 ${esc(c4.carH)}</h2><p>${esc(c4.car)} ${park.map((h) => `<a href="#${catKey(h)}">${esc(h.name)}</a>`).join(", ")}.</p></section>` : "";
+  const kids4 = fam.length ? `<section aria-labelledby="c4kid"><h2 id="c4kid">👨‍👩‍👧 ${esc(c4.kidsH)}</h2><p>${esc(c4.kids)} ${fam.map((h) => `<a href="#${catKey(h)}">${esc(h.name)}</a>`).join(", ")}.</p><p class="note"><a href="${P(L, "/lists/family")}">${esc(c4.kidsMore)} →</a></p></section>` : "";
+  // T4.21: homonyms
+  const homs = homonym ? (await data()).index.filter((x) => x.id !== city.id && (x.city === city0.city || cityName(x, L) === city.city)) : [];
+  const hom4 = homs.length ? `<p class="c4hom">${homs.map((x) => `<a href="${P(L, "/" + x.slug)}">${esc(c4.homonym(cityName(x, L), countryName(x, L)))}</a>`).join(" · ")}</p>` : "";
+  // T4.23: cities of the same country with a similar Best Value price
+  const vp = value.offer?.nightly;
+  const sim = vp
+    ? (await Promise.all((byCountry.get(city.cslug) ?? []).filter((c) => c.slug !== city.slug).slice(0, 60).map(async (c) => ({ c, p: ((await cityData(c.id))?.hotels as Hotel[] | undefined)?.find((h) => h.category === "Best Value")?.offer?.nightly }))))
+        .filter((x): x is { c: IndexCity; p: number } => Boolean(x.p))
+        .sort((a, b) => Math.abs(a.p - vp) - Math.abs(b.p - vp))
+        .slice(0, 4)
+    : [];
+  const sim4 = sim.length >= 2 ? `<section aria-labelledby="c4sim"><h2 id="c4sim">${esc(c4.similarH(cname))}</h2><ul class="grid">${sim.map((x) => `<li><a href="${P(L, "/" + x.c.slug)}">${esc(cityName(x.c, L))} <span>${esc(label(value, L))} · ${moneyL(x.p, L)}</span></a></li>`).join("")}</ul></section>` : "";
+  // T4.38: route between the three hotels
+  const co = hs.filter((h) => h.coordinates).map((h) => `${h.coordinates!.latitude},${h.coordinates!.longitude}`);
+  const route4 = co.length === 3 ? `<p class="note"><a href="https://www.google.com/maps/dir/?api=1&amp;origin=${co[0]}&amp;destination=${co[2]}&amp;waypoints=${co[1]}" target="_blank" rel="noopener nofollow">🗺 ${esc(c4.route)}<span aria-hidden="true"> ↗</span></a></p>` : "";
+  // T4.39: events in this city
+  const ev4 = EVENTS.filter((e) => e.city === city.slug);
+  const events4 = ev4.length ? `<section aria-labelledby="c4ev"><h2 id="c4ev">${esc(c4.eventsH(city.city))}</h2><ul class="grid">${ev4.map((e) => `<li><a href="/lists/${e.slug}">${esc(e.name)} <span>${esc(e.when)}</span></a></li>`).join("")}</ul></section>` : "";
+  // T4.42: local currency with the ECB reference rate
+  const lc = localCurrency(city.cc);
+  const cur4 = lc ? ` ${c4.cur(moneyL(100, L), new Intl.NumberFormat(nl, { style: "currency", currency: lc.cur, maximumFractionDigits: 0 }).format(100 * lc.rate), lc.cur, fmtDate(lc.date, L))}` : "";
+  // T4.27: copy summary
+  const copyTxt = `${t.h1(city.city)}\n${hs.map((h) => `${label(h, L)}: ${h.name}${h.booking?.score ? ` (${scoreL(h.booking.score, L)}/10)` : ""}${h.offer?.nightly ? `, ${moneyL(h.offer.nightly, L)} ${t.perNight}` : ""}`).join("\n")}\n${SITE}${P(L, `/${city.slug}`)}`;
+  const copy4 = `<button type="button" data-c4copy="${esc(copyTxt)}" data-done="${esc(c4.copied)}">📋 ${esc(c4.copy)}</button>`;
+  // T4.45: next step
+  const next4 = `<section aria-labelledby="c4nx"><h2 id="c4nx">${esc(c4.nextH)}</h2><div class="c4row"><a href="#hotels">♡ ${esc(c4.nextSave)}</a><button type="button" data-copy="${esc(SITE + P(L, `/${city.slug}`))}" data-done="${esc(xt0().copied)}">↗ ${esc(c4.nextShare)}</button><a href="${P(L, `/country/${city.cslug}`)}">${esc(c4.nextCountry(cname))} →</a></div></section>`;
+  function xt0() { return X[L]; }
   const faq: [string, string][] = [
     [t.faq.budget(city.city), ans(budget)],
     [t.faq.value(city.city), ans(value)],
@@ -1094,6 +1182,17 @@ async function cityPage(city0: IndexCity, L: Lang) {
     [t.faq.where(city.city), t.faq.whereA(areas || city.city)],
     [t.faq.live, t.faq.liveA(dates, `${({ en: "on", es: "el", de: "am", fr: "le", it: "il", pt: "em", da: "den" } as Record<Lang, string>)[L]} ${fmtDate(pageDate, L)}`)],
   ];
+  // T4.10: data-only questions (cheapest, best score, five stars, closest to the centre, pool, parking)
+  if (iCheap >= 0 && iCheap !== 0) faq.push([c4.faqCheap(city.city), ans(hs[iCheap]!)]);
+  else if (iCheap === 0) faq.push([c4.faqCheap(city.city), ans(budget)]);
+  if (iTop >= 0) faq.push([c4.faqTop(city.city), ans(hs[iTop]!)]);
+  faq.push([c4.faqFive(city.city), lux.booking?.stars === 5 ? c4.faqFiveA(lux.name) : c4.faqNoFive(city.city)]);
+  if (allD && iCentral >= 0) faq.push([c4.faqCentre(city.city), c4.faqCentreA(hs[iCentral]!.name, `${km1(dC[iCentral]!)} km`)]);
+  if (tagged) {
+    const pool = withTag("pool").map((h) => h.name);
+    faq.push([c4.faqPool(city.city), pool.length ? c4.faqList(andL(pool)) : c4.faqNone]);
+    faq.push([c4.faqPark(city.city), park.length ? c4.faqList(andL(park.map((h) => h.name))) : c4.faqNone]);
+  }
   const xt = X[L];
   const updated = fmtDate(pageDate, L);
   const sameArea = new Set(hs.map((h) => h.area)).size === 1 && Boolean(hs[0]!.area);
@@ -1184,25 +1283,28 @@ async function cityPage(city0: IndexCity, L: Lang) {
       })),
     },
   ];
-  const body = `<p class="crumbs"><a href="${P(L, "/")}">${esc(t.home)}</a> › <a href="${P(L, `/country/${city.cslug}`)}">${esc(cname)}</a> › ${esc(city.city)}</p>
+  const body = `<style>${C4_CSS}</style><span hidden data-c4live data-s="${esc(c4.saved)}" data-r="${esc(c4.removed)}"></span><p class="crumbs"><a href="${P(L, "/")}">${esc(t.home)}</a> › <a href="${P(L, `/country/${city.cslug}`)}">${flag(city.cc) ? `<span class="c4flag" aria-hidden="true">${flag(city.cc)}</span>` : ""}${esc(cname)}</a> › ${esc(city.city)}</p>${hom4}
 <div class="hero${hero?.img ? "" : " noimg"}">${hero?.img ? `<img src="/api/img/${esc(city.id)}/big" srcset="/api/img/${esc(city.id)}/small 500w, /api/img/${esc(city.id)}/mid 960w, /api/img/${esc(city.id)}/big 1280w" sizes="(max-width: 960px) 100vw, 1180px" alt="${esc(city.city)}" fetchpriority="high" onerror="this.onerror=null;this.src='/api/img/${esc(city.id)}/orig'">` : ""}
 <div class="in"><p class="eyebrow">${esc(cname)} · Top 3</p><h1>${esc(t.h1(city.city))}<em>.</em></h1><p class="lead">${esc(t.lead(sample))}</p><p class="lead answer">${esc(description)}</p></div>${hero?.page ? `<small>${esc(t.photo)}: <a href="${esc(hero.page)}" rel="nofollow noopener" target="_blank">Wikimedia Commons</a></small>` : ""}</div>
-<p class="byline"><span class="ok">${esc(xt.reviewed(updated))}</span><span class="ok">${esc(xt.independent)}</span><span class="ok">${esc(xt.noPaid)}</span></p>${flights}${in1}${in1b}${allBk}${jump}<span hidden data-track="${esc(JSON.stringify({ s: city.slug, c: city.city }))}"></span>
+<p class="byline"><span class="ok">${esc(xt.reviewed(updated))}</span><span class="ok">${esc(xt.independent)}</span><span class="ok">${esc(xt.noPaid)}</span></p>${sum4}${flights}${in1}${in1b}${how4}${allBk}${jump}<span hidden data-track="${esc(JSON.stringify({ s: city.slug, c: city.city }))}"></span>
 <form class="plan" action="/" method="get"><input type="hidden" name="city" value="${esc(city.slug)}"><label>${esc(t.checkIn)}<input type="date" name="checkin"></label><label>${esc(t.checkOut)}<input type="date" name="checkout"></label>${guestSel}${curSel}<button class="btn" type="submit" data-t="dates_submit" data-city="${esc(city.slug)}">${esc(t.seeDates)}</button><div class="quick"><span>${esc(xt.quick)}:</span><button type="button" data-quick="-1">${esc(xt.thisWeekend)}</button><button type="button" data-quick="-2">${esc(xt.nextWeekend)}</button><button type="button" data-quick="30">${esc(xt.inAMonth)}</button></div></form>
 <p class="t3dn" hidden data-datesnote role="status">${esc(bx.datesOn)}</p>
-<div class="cards" id="hotels">${hs.map((h, i) => card(h, city, i, L, sights, hero?.img ? `/api/img/${city.id}/big` : undefined, hpLive.has(hotelSlug(h.name, city.slug)) ? P(hpL.get(hotelSlug(h.name, city.slug))?.includes(L) ? L : "en", `/hotel/${hotelSlug(h.name, city.slug)}`) : undefined, h === lux ? payMore : "")).join("")}</div>
-<p class="more-links" style="margin:14px 0 4px;font-size:15px"><a href="${P(GROWTH_LANGS.includes(L) ? L : "en", `/compare-picks/${city.slug}`)}">${L === "es" ? "Comparar los tres hoteles" : "Compare the three hotels side by side"}</a>${(sights ?? []).length ? ` · ${L === "es" ? "Hoteles cerca de" : "Hotels near"}: ${(sights ?? []).slice(0, 6).map((x: { name: string }) => `<a href="${P(GROWTH_LANGS.includes(L) ? L : "en", `/near/${city.slug}/${x.name.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/&/g, " and ").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")}`)}">${esc(x.name)}</a>`).join(", ")}` : ""}</p>${GROWTH_LANGS.includes(L) ? voteWidget(L, city.slug) : ""}
-${gymLink(city.id, city.slug, L, city.city)}${poolLink(city.id, city.slug, L, city.city)}<aside class="curator"><span class="av" aria-hidden="true">CO</span><div><h3>${esc(M[L].curatorT)}</h3><p>${esc(M[L].curatorB)}</p><p style="margin-top:6px"><a href="/how-we-choose">${esc(M[L].how)} →</a><a href="/affiliate-disclosure">${esc(M[L].money)} →</a></p></div></aside>${guideFor(city.slug) ? `<p class="note" style="margin:14px 0"><a href="/guides/${guideFor(city.slug)!.slug}">📖 ${esc(guideFor(city.slug)!.h1)}: areas, tips and our three picks →</a></p>` : ""}
-<p class="note">${esc(t.refRate)}: ${esc(dates)}, ${esc(({ es: "2 adultos, 1 habitación", de: "2 Erwachsene, 1 Zimmer", fr: "2 adultes, 1 chambre", it: "2 adulti, 1 camera", pt: "2 adultos, 1 quarto", da: "2 voksne, 1 værelse" })[L] || "2 adults, 1 room")} · ${esc(checkedText)}.</p>
-<div class="sharebar"><span>${esc(xt.share)}:</span><button type="button" data-shareimg="${esc(JSON.stringify({ slug: city.slug, city: city.city, t1: "Top 3 hotels in", url: `top3hotels.com/${city.slug}`, h: hs.map((h) => ({ k: catKey(h), l: label(h, "en"), n: h.name, s: `${h.booking?.score ? h.booking.score.toFixed(1) + "/10 · " : ""}${money(h.offer?.nightly)} / night` })) }))}">📸 ${esc(M[L].shareImg)}</button><a href="https://wa.me/?text=${encodeURIComponent(t.h1(city.city) + " " + SITE + P(L, path))}" target="_blank" rel="noopener" data-t="share" data-p="whatsapp">WhatsApp</a><a href="https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(SITE + P(L, path))}" target="_blank" rel="noopener" data-t="share" data-p="facebook">Facebook</a><a href="https://x.com/intent/post?url=${encodeURIComponent(SITE + P(L, path))}&amp;text=${encodeURIComponent(t.h1(city.city))}" target="_blank" rel="noopener" data-t="share" data-p="x">X</a><button type="button" data-copy="${esc(SITE + P(L, path))}" data-done="${esc(xt.copied)}">${esc(xt.copyLink)}</button><a href="mailto:?subject=${encodeURIComponent(t.h1(city.city))}&amp;body=${encodeURIComponent(hs.map((h) => `${label(h, L)}: ${h.name} (${h.booking?.score?.toFixed(1) ?? "–"}/10, ${money(h.offer?.nightly)} ${t.perNight})`).join("\n") + "\n\n" + SITE + P(L, path))}" data-t="share" data-p="email">✉ ${esc(xt.emailMe)}</a></div>
+<div class="cards" id="hotels">${hs.map((h, i) => card(h, city, i, L, sights, hero?.img ? `/api/img/${city.id}/big` : undefined, hpLive.has(hotelSlug(h.name, city.slug)) ? P(hpL.get(hotelSlug(h.name, city.slug))?.includes(L) ? L : "en", `/hotel/${hotelSlug(h.name, city.slug)}`) : undefined, h === lux ? payMore : "", x4[i])).join("")}</div>
+<p class="c4row c4cmp"><a href="#cmp">⇄ ${esc(c4.cmp3)}</a></p>
+<section class="c4ref" aria-labelledby="c4ref"><h2 id="c4ref">${esc(c4.refineH)}</h2><p class="more-links" style="margin:14px 0 4px;font-size:15px"><a href="${P(GROWTH_LANGS.includes(L) ? L : "en", `/compare-picks/${city.slug}`)}">${L === "es" ? "Comparar los tres hoteles" : "Compare the three hotels side by side"}</a>${(sights ?? []).length ? ` · ${L === "es" ? "Hoteles cerca de" : "Hotels near"}: ${(sights ?? []).slice(0, 6).map((x: { name: string }) => `<a href="${P(GROWTH_LANGS.includes(L) ? L : "en", `/near/${city.slug}/${x.name.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/&/g, " and ").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")}`)}">${esc(x.name)}</a>`).join(", ")}` : ""}</p>${GROWTH_LANGS.includes(L) ? voteWidget(L, city.slug) : ""}
+${gymLink(city.id, city.slug, L, city.city)}${poolLink(city.id, city.slug, L, city.city)}</section><aside class="curator"><span class="av" aria-hidden="true">CO</span><div><h3>${esc(M[L].curatorT)}</h3><p>${esc(M[L].curatorB)}</p><p style="margin-top:6px"><a href="/how-we-choose">${esc(M[L].how)} →</a><a href="/affiliate-disclosure">${esc(M[L].money)} →</a></p></div></aside>${guideFor(city.slug) ? `<p class="note" style="margin:14px 0"><a href="/guides/${guideFor(city.slug)!.slug}">📖 ${esc(guideFor(city.slug)!.h1)}: areas, tips and our three picks →</a></p>` : ""}
+<p class="note">${esc(t.refRate)}: ${esc(dates)}, ${esc(({ es: "2 adultos, 1 habitación", de: "2 Erwachsene, 1 Zimmer", fr: "2 adultes, 1 chambre", it: "2 adulti, 1 camera", pt: "2 adultos, 1 quarto", da: "2 voksne, 1 værelse" })[L] || "2 adults, 1 room")} · ${esc(checkedText)}.${esc(cur4)}</p>
+<div class="sharebar"><span>${esc(xt.share)}:</span>${copy4}<button type="button" data-shareimg="${esc(JSON.stringify({ slug: city.slug, city: city.city, t1: "Top 3 hotels in", url: `top3hotels.com/${city.slug}`, h: hs.map((h) => ({ k: catKey(h), l: label(h, "en"), n: h.name, s: `${h.booking?.score ? h.booking.score.toFixed(1) + "/10 · " : ""}${money(h.offer?.nightly)} / night` })) }))}">📸 ${esc(M[L].shareImg)}</button><a href="https://wa.me/?text=${encodeURIComponent(t.h1(city.city) + " " + SITE + P(L, path))}" target="_blank" rel="noopener" data-t="share" data-p="whatsapp">WhatsApp</a><a href="https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(SITE + P(L, path))}" target="_blank" rel="noopener" data-t="share" data-p="facebook">Facebook</a><a href="https://x.com/intent/post?url=${encodeURIComponent(SITE + P(L, path))}&amp;text=${encodeURIComponent(t.h1(city.city))}" target="_blank" rel="noopener" data-t="share" data-p="x">X</a><button type="button" data-copy="${esc(SITE + P(L, path))}" data-done="${esc(xt.copied)}">${esc(xt.copyLink)}</button><a href="mailto:?subject=${encodeURIComponent(t.h1(city.city))}&amp;body=${encodeURIComponent(hs.map((h) => `${label(h, L)}: ${h.name} (${h.booking?.score?.toFixed(1) ?? "–"}/10, ${money(h.offer?.nightly)} ${t.perNight})`).join("\n") + "\n\n" + SITE + P(L, path))}" data-t="share" data-p="email">✉ ${esc(xt.emailMe)}</a></div>
 ${filmingBlock(city, L)}
 ${guideBlock(city, L)}
 ${areaBlock}
-<section aria-labelledby="maph"><h2 id="maph">${esc(t.map)}</h2><div id="map" role="img" aria-label="${esc(t.mapHint)}"></div><div class="legend"><span><i style="background:#1f7a5a"></i>${esc(t.cat.Budget)}</span><span><i style="background:#d83b51"></i>${esc(t.cat["Best Value"])}</span><span><i style="background:#b8860b"></i>${esc(label(lux, L))}</span>${sights?.length ? `<span><i style="background:#46566a"></i>${esc(sights.map((s) => s.name).join(" · "))}</span>` : ""}</div></section>
-<section aria-labelledby="cmp"><h2 id="cmp">${esc(t.compared(city.city))}</h2><div class="tablewrap"><table><thead><tr>${t.cols.map((c) => `<th>${esc(c)}</th>`).join("")}</tr></thead><tbody>
-${hs.map((h) => `<tr><td>${esc(label(h, L))}</td><td>${bks(h, "t3city-t") ? `<a href="${esc(bks(h, "t3city-t")!)}" rel="sponsored nofollow noopener" target="_blank" data-t="check_availability" data-city="${esc(city.slug)}" data-cat="${catKey(h)}" data-p="booking-table" aria-label="${esc(ariaH(h))}">${esc(h.name)}<span aria-hidden="true"> ↗</span></a>` : esc(h.name)}</td><td>${esc(h.area ?? "")}</td><td>${h.booking?.stars ?? "–"}</td><td>${h.booking?.score != null ? scoreL(h.booking.score, L) : "–"} (${intL(h.booking?.count, L)})</td><td>${moneyL(h.offer?.nightly, L)}</td></tr>`).join("")}
-</tbody></table></div></section>
+${fw4}${price4}${fac4}${car4}${kids4}
+<section aria-labelledby="maph"><h2 id="maph">${esc(t.map)}</h2><div id="map" role="img" aria-label="${esc(t.mapHint)}"></div><div class="legend"><span><i style="background:#1f7a5a"></i>${esc(t.cat.Budget)}</span><span><i style="background:#d83b51"></i>${esc(t.cat["Best Value"])}</span><span><i style="background:#b8860b"></i>${esc(label(lux, L))}</span>${sights?.length ? `<span><i style="background:#46566a"></i>${esc(sights.map((s) => s.name).join(" · "))}</span>` : ""}</div>${route4}</section>
+<section aria-labelledby="cmp"><h2 id="cmp">${esc(t.compared(city.city))}</h2><div class="tablewrap"><table><thead><tr>${t.cols.map((c) => `<th>${esc(c)}</th>`).join("")}${allD ? `<th>${esc(c4.toCentre)}</th>` : ""}</tr></thead><tbody>
+${hs.map((h, i) => `<tr><td>${esc(label(h, L))}</td><td>${bks(h, "t3city-t") ? `<a href="${esc(bks(h, "t3city-t")!)}" rel="sponsored nofollow noopener" target="_blank" data-t="check_availability" data-city="${esc(city.slug)}" data-cat="${catKey(h)}" data-p="booking-table" aria-label="${esc(ariaH(h))}">${esc(h.name)}<span aria-hidden="true"> ↗</span></a>` : esc(h.name)}</td><td>${esc(h.area ?? "")}</td><td>${h.booking?.stars ?? "–"}</td><td${i === iTop ? ' class="win"' : ""}>${h.booking?.score != null ? scoreL(h.booking.score, L) : "–"} (${intL(h.booking?.count, L)})</td><td${i === iCheap ? ' class="win"' : ""}>${moneyL(h.offer?.nightly, L)}</td>${allD ? `<td${i === iCentral ? ' class="win"' : ""}>${km1(dC[i]!)} km</td>` : ""}</tr>`).join("")}
+</tbody></table></div><p class="note">${esc(c4.scale)}${ap ? ` ${esc(c4.srcAir)}` : ""}</p></section>
 <section aria-labelledby="faq"><h2 id="faq">${esc(t.faqTitle(city.city))}</h2><dl class="faq">${faq.map(([q, a]) => `<dt>${esc(q)}</dt><dd>${esc(a)}</dd>`).join("")}</dl></section>
+${events4}${sim4}${next4}
 <section aria-labelledby="how"><h2 id="how">${esc(t.howTitle)}</h2><p class="lead">${esc(t.howText)} <a href="/how-we-choose">${esc(t.how)} →</a></p></section>
 <section aria-labelledby="src"><h2 id="src">${esc(xt.sources)}</h2><p class="sources">${esc(xt.sourcesText)} ${esc(checkedText)}.</p>
 <div class="forhotels"><h3 class="serif" style="font-size:22px;margin:0 0 6px">${esc(xt.badgeQ)}</h3><p style="margin:0;font-size:14px;color:var(--muted)">${esc(xt.badgeHow)}</p>${hs.map((h) => `<p style="margin:12px 0 0;font-weight:600">${esc(h.name)}</p><code>${esc(`<a href="${SITE}/${city.slug}" target="_blank" rel="noopener" title="Top3Hotels ${label(h, "en")} pick in ${city.city}"><img src="${SITE}/badge/${city.slug}/${catKey(h)}.svg" width="180" height="60" alt="Top 3 ${label(h, "en")} pick in ${city.city} 2026 · Top3Hotels"></a>`)}</code>`).join("")}<p style="margin:0;font-size:13px"><a href="/partners">${esc(xt.forHotels)} →</a></p><h3 class="serif" style="font-size:22px;margin:22px 0 6px">${esc(y.embedTitle)}</h3><p style="margin:0;font-size:14px;color:var(--muted)">${esc(y.embedHow)} <a href="/embed/${esc(city.slug)}" target="_blank" rel="noopener">Preview ↗</a></p><code>${esc(embed)}</code></div></section>
@@ -1223,7 +1325,7 @@ ${cprev}${quickBk}${((g, pl) => (g || pl ? `<div class="notfit"><p>${esc(bx.none
     ld,
     ...(image ? { image } : {}),
     langs: true,
-    scripts: mapScript(hs, sights) + CARD_CLICK,
+    scripts: mapScript(hs, sights) + CARD_CLICK + C4_JS,
   });
 }
 
@@ -1716,7 +1818,7 @@ ${pillars(n)}
 async function contactPage() {
   const body = `${crumbsEn("Contact")}<h1>Contact us<em>.</em></h1><p class="lead">We usually reply within two working days.</p>
 <div class="pillars"><div class="pillar"><b>Partners</b><span>Hotels, destinations, travel brands.<br>${mail("Partnership with Top3Hotels", "Write to partnerships")}</span></div><div class="pillar"><b>Corrections</b><span>Wrong photo, price or detail?<br>${mail("Correction request", "Send a correction")}</span></div><div class="pillar"><b>Press</b><span>Interviews, data and quotes.<br>${mail("Press enquiry", "Press enquiries")}</span></div></div>
-<section aria-labelledby="cform"><h2 id="cform">Write to us</h2><form class="plan" style="max-width:720px;flex-direction:column;align-items:stretch" onsubmit="event.preventDefault();var f=this;location.href='mailto:${BRAND.email}?subject='+encodeURIComponent('['+f.topic.value+'] '+f.name.value)+'&body='+encodeURIComponent(f.msg.value+'\n\n'+f.name.value+' · '+f.email.value)"><label>Your name<input name="name" required autocomplete="name"></label><label>Your email<input name="email" type="email" required autocomplete="email"></label><label>Topic<select name="topic"><option>Hotel partnership</option><option>Correction</option><option>Press</option><option>Other</option></select></label><label>Message<textarea name="msg" rows="5" required style="font:inherit;border:1px solid var(--line);border-radius:12px;padding:10px;background:var(--paper);color:var(--ink)"></textarea></label><button class="btn" type="submit">Send message</button></form></section>
+<section aria-labelledby="cform"><h2 id="cform">Write to us</h2><form class="plan" style="max-width:720px;flex-direction:column;align-items:stretch" onsubmit="event.preventDefault();var f=this;location.href='mailto:${BRAND.email}?subject='+encodeURIComponent('['+f.topic.value+'] '+f.name.value)+'&body='+encodeURIComponent(f.msg.value+'\n\n'+f.name.value+' · '+f.email.value)"><label>Your name<input name="name" required autocomplete="name"></label><label>Your email<input name="email" type="email" required autocomplete="email"></label><label>Topic<select name="topic"><option>Hotel partnership</option><option>Correction</option><option>Press</option><option>Other</option></select></label><label>Message<script>document.addEventListener('DOMContentLoaded',function(){try{var q=new URLSearchParams(location.search),h=q.get('hotel');if(!h||!/^[a-z0-9-]{2,120}$/.test(h))return;var f=document.querySelector('textarea[name=msg]'),s=document.querySelector('select[name=topic]');if(s)s.value='Correction';if(f&&!f.value)f.value='Hotel page: https://www.top3hotels.com/hotel/'+h+'\\n\\n'}catch(_){}})</script><textarea name="msg" rows="5" required style="font:inherit;border:1px solid var(--line);border-radius:12px;padding:10px;background:var(--paper);color:var(--ink)"></textarea></label><button class="btn" type="submit">Send message</button></form></section>
 <div class="prose"><h2>Company</h2><p><strong>${esc(BRAND.entity)}</strong><br>30 N Gould St, Ste N<br>Sheridan, WY 82801<br>United States<br>${mail("Hello Top3Hotels")}</p><p class="muted">Top3Hotels is operated by ${esc(BRAND.entity)}, founded by ${esc(BRAND.founder)}. We reply within two working days.</p></div>`;
   return page({
     L: "en",
@@ -2340,9 +2442,44 @@ async function hotelPage(slug: string, L: Lang) {
     : "";
   const upd = (d.updated_at || d.published_at || "").slice(0, 10);
   const path = `/hotel/${slug}`;
+  /* T5 (adelantado en T4): key data, data-only FAQ, address tools, badge and report link */
+  const h5 = H4[L];
+  const nl5 = NLOC[L] ?? "en-GB";
+  const cityL = city ? cityName(city, L) : d.city;
+  const hh = (hcd?.hotels ?? []).find((h) => bkPath(h.booking?.url) && bkPath(h.booking?.url) === bkPath(f.booking_url)) as Hotel | undefined;
+  const tags5 = hh?.extras?.tags;
+  const la = Number(f.lat), lo = Number(f.lng);
+  const hasGeo = Number.isFinite(la) && Number.isFinite(lo) && (la !== 0 || lo !== 0);
+  const dC5 = city && hasGeo ? km({ lat: city.lat, lng: city.lng }, { lat: la, lng: lo }) : null;
+  const dTxt = dC5 != null ? `${dC5.toLocaleString(nl5, { minimumFractionDigits: 1, maximumFractionDigits: 1 })} km${dC5 * 1.25 <= 3 ? ` (≈ ${Math.max(1, Math.round(((dC5 * 1.25) / 4.8) * 60))} min)` : ""}` : "";
+  const ap5 = city ? C4DATA.airports[city.id] : undefined;
+  const apTxt = ap5 && hasGeo ? `${ap5.n} (${ap5.i}), ${Math.round(km({ lat: ap5.la, lng: ap5.lo }, { lat: la, lng: lo }))} km` : "";
+  const sc5 = f.score ? Number(f.score).toLocaleString(nl5, { minimumFractionDigits: 1, maximumFractionDigits: 1 }) : "";
+  const keyRows: [string, string][] = [
+    [h5.type, t[`cat_${d.cat}`] ?? d.cat],
+    ...(f.stars ? [[h5.stars, h5.starsChip(Number(f.stars))] as [string, string]] : []),
+    ...(sc5 ? [[h5.score, `${sc5}/10`] as [string, string]] : []),
+    ...(f.reviews ? [[h5.reviews, Number(f.reviews).toLocaleString(nl5)] as [string, string]] : []),
+    ...(f.area ? [[h5.area, `${f.area}, ${cityL}`] as [string, string]] : []),
+    ...(dTxt ? [[h5.centre, dTxt] as [string, string]] : []),
+    ...(apTxt ? [[h5.airport, apTxt] as [string, string]] : []),
+  ];
+  const key5 = `<h2>${esc(h5.keyH)}</h2><div style="overflow-x:auto"><table class="hp-key" style="width:100%;border-collapse:collapse;font-size:15px"><tbody>${keyRows.map(([k, v]) => `<tr><th scope="row" style="text-align:left;padding:8px;border-bottom:1px solid #eee;width:42%">${esc(k)}</th><td style="padding:8px;border-bottom:1px solid #eee">${esc(v)}</td></tr>`).join("")}</tbody></table></div>${apTxt || dTxt ? `<p class="hp-small" style="text-align:left">${esc(h5.dataNote)}</p>` : ""}`;
+  const addr5 = f.address || hasGeo ? `<p class="hp-addr">${f.address ? `${esc(f.address)} <button type="button" class="hp-copy" data-copy="${esc(`${f.address}, ${d.city}`)}" data-done="${esc(h5.copied)}">📋 ${esc(h5.copyAddr)}</button>` : ""}${hasGeo ? ` <a href="https://www.google.com/maps/search/?api=1&amp;query=${la},${lo}" target="_blank" rel="noopener nofollow">📍 ${esc(h5.mapOpen)}<span aria-hidden="true"> ↗</span></a>` : ""}</p>` : "";
+  const fq0 = (c.faq ?? []).map((q) => q.q).join(" ");
+  const faq5: { q: string; a: string }[] = [];
+  if (f.stars && !/star|estrell|stern|étoile|stell|estrel|stjern/i.test(fq0)) faq5.push({ q: h5.qStars(f.name), a: h5.aStars(f.name, Number(f.stars)) });
+  if (sc5 && !/score|nota|note|voto|karakter|bewert/i.test(fq0)) faq5.push({ q: h5.qScore(f.name), a: h5.aScore(f.name, sc5, f.reviews ? Number(f.reviews).toLocaleString(nl5) : "") });
+  if (dTxt && city && !/cent(re|er|ro)|zentrum|centrum/i.test(fq0)) faq5.push({ q: h5.qCentre(f.name, cityL), a: h5.aCentre(dTxt) });
+  if (tags5?.length && !/park/i.test(fq0)) faq5.push({ q: h5.qPark(f.name), a: tags5.includes("parking") ? h5.yes((T[L].tags["parking"] ?? "parking").toLowerCase()) : h5.no });
+  if (tags5?.length && !/pet|mascot|haustier|animal|kæledyr/i.test(fq0)) faq5.push({ q: h5.qPets(f.name), a: tags5.includes("pets") ? h5.yes((T[L].tags["pets"] ?? "pets").toLowerCase()) : h5.no });
+  const faqAll = [...(c.faq ?? []), ...faq5];
+  const catK = ({ budget: "budget", value: "value", lux: "lux" } as Record<string, string>)[d.cat] ?? "";
+  const badge5 = city && catK ? `<aside class="hp-badgebox" style="margin:26px 0 0;padding:16px;border:1px dashed rgba(127,127,127,.4);border-radius:12px"><h2 style="margin-top:0">${esc(h5.badgeH)}</h2><p>${esc(h5.badge)}</p><a href="/partners"><img src="/badge/${esc(city.slug)}/${catK}.svg" width="180" height="60" alt="Top 3 ${esc(t[`cat_${d.cat}`] ?? "")} · ${esc(d.city)} · Top3Hotels" loading="lazy"></a></aside>` : "";
+  const rep5 = `<p class="hp-small" style="text-align:left;margin-top:18px"><a href="/contact?hotel=${esc(slug)}">⚑ ${esc(h5.report)}</a></p>`;
   const facts = [
     f.score ? `<span>${esc(t.score)} <b>${Number(f.score).toFixed(1)}</b>/10${f.reviews ? ` · ${fmtInt(f.reviews)} ${esc(t.reviews)}` : ""}</span>` : "",
-    f.stars ? `<span>${"★".repeat(Number(f.stars))}</span>` : "",
+    f.stars ? `<span><span aria-hidden="true">${"★".repeat(Number(f.stars))}</span> ${esc(H4[L].starsChip(Number(f.stars)))}</span>` : "",
     f.nightly_eur ? `<span class="hp-px"><b>${money(f.nightly_eur)}</b> ${esc(t.per)}</span>` : "",
     f.area ? `<span>${esc(f.area)}, ${esc(d.city)}</span>` : "",
     Number(f.candidates_compared) > 1 ? `<span>${esc(t.from)} ${fmtInt(f.candidates_compared)} ${esc(t.hotels)}</span>` : "",
@@ -2351,18 +2488,20 @@ async function hotelPage(slug: string, L: Lang) {
   const body = `<style>${CSS_BLOG}${CSS_HP}</style><article class="post">
 <nav class="crumbs"><a href="${P(L, "/")}">${esc(t.home)}</a> › ${city ? `<a href="${P(L, `/country/${city.cslug}`)}">${esc(countryName(city, L))}</a> › ` : ""}<a href="${P(L, `/${d.city_slug}`)}">${esc(d.city)}</a> › ${esc(f.name)}</nav>
 <span class="hp-badge">${esc(t[`cat_${d.cat}`] ?? d.cat)} · ${esc(d.city)}</span>
-<h1>${esc(f.name)}</h1>
+<h1>${esc(f.name)}<span class="hp-h1c">, ${esc(cityL)}</span></h1>
 <p class="by">${esc(t.by)} ${esc(t.updated)} ${esc(upd)}.</p>
 ${cta}
 ${hphotos[0] || hfb ? `<img class="hp-hero" width="1280" height="720" fetchpriority="high" src="${esc(hphotos[0] || hfb)}" alt="${esc(f.name)}, ${esc(d.city)}" loading="eager" referrerpolicy="no-referrer"${fbAttr([...hphotos.slice(1), hfb])}>` : ""}
-<div class="hp-facts">${facts}</div>
+<div class="hp-facts">${facts}</div>${addr5}
 <p class="hp-verdict">${esc(c.verdict)}</p>
+${key5}
 ${(c.sections ?? []).map((x) => `<h2>${esc(x.h)}</h2>${(x.p ?? []).map((pp) => `<p>${esc(pp)}</p>`).join("")}`).join("\n")}
 ${cta}
-<h2>${esc(t.faq)}</h2><div class="hp-faq">${(c.faq ?? []).map((q) => `<details><summary>${esc(q.q)}</summary><p>${esc(q.a)}</p></details>`).join("")}</div>
+<h2>${esc(t.faq)}</h2><div class="hp-faq">${faqAll.map((q) => `<details><summary>${esc(q.q)}</summary><p>${esc(q.a)}</p></details>`).join("")}</div>
 ${cmpTable}
 <h2>${esc(t.others)} ${esc(d.city)}</h2><ul class="hp-others">${others.join("")}<li><a href="${P(L, `/${d.city_slug}`)}">${esc(t.all)} ${esc(d.city)} →</a></li></ul>
-</article><script>document.addEventListener('keydown',function(e){if(e.key!=='b'&&e.key!=='B')return;if(e.ctrlKey||e.metaKey||e.altKey)return;var g=e.target||{};if(/INPUT|TEXTAREA|SELECT/.test(g.tagName||'')||g.isContentEditable)return;var a=document.querySelector('a.hp-cta');if(!a)return;e.preventDefault();a.scrollIntoView({block:'center'});a.focus()})</script>`;
+${badge5}${rep5}
+</article><script type="speculationrules">${JSON.stringify({ prefetch: [{ source: "list", urls: [P(L, `/${d.city_slug}`)] }] })}</script><script>document.addEventListener('keydown',function(e){if(e.key!=='b'&&e.key!=='B')return;if(e.ctrlKey||e.metaKey||e.altKey)return;var g=e.target||{};if(/INPUT|TEXTAREA|SELECT/.test(g.tagName||'')||g.isContentEditable)return;var a=document.querySelector('a.hp-cta');if(!a)return;e.preventDefault();a.scrollIntoView({block:'center'});a.focus()})</script>`;
   const ld: unknown[] = [
     {
       "@context": "https://schema.org", "@type": "Hotel", name: f.name, url: SITE + P(L, path),
@@ -2371,7 +2510,8 @@ ${cmpTable}
       ...(f.lat ? { geo: { "@type": "GeoCoordinates", latitude: f.lat, longitude: f.lng } } : {}),
       ...(f.stars ? { starRating: { "@type": "Rating", ratingValue: f.stars } } : {}),
     },
-    { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: (c.faq ?? []).map((q) => ({ "@type": "Question", name: q.q, acceptedAnswer: { "@type": "Answer", text: q.a } })) },
+    ...(upd ? [{ "@context": "https://schema.org", "@type": "WebPage", url: SITE + P(L, path), name: `${f.name}, ${cityL}`, dateModified: upd, inLanguage: L }] : []),
+    { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faqAll.map((q) => ({ "@type": "Question", name: q.q, acceptedAnswer: { "@type": "Answer", text: q.a } })) },
     {
       "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
         { "@type": "ListItem", position: 1, name: t.home, item: SITE + P(L, "/") },
