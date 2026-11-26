@@ -543,7 +543,7 @@ Al terminar cada tanda: actualizar estados aquí, anotar versión del Worker y c
 - [ ] T11.3 [A] Páginas /<city>/in-<month> solo para meses con precio de referencia real guardado en px/* (no estimado); si no hay dato del mes, no se crea. Comprobación: lista de páginas con dato.
 - [ ] T11.4 [A] Calendario de eventos: revisar las páginas de eventos existentes y actualizar fechas 2027 desde webs oficiales enlazadas. Comprobación: cada fecha con enlace oficial.
 - [ ] T11.5 [A] Retirar o 301 a la ciudad las páginas de eventos 2026 ya celebrados si no hay edición 2027 confirmada. Comprobación: sin eventos pasados como futuros.
-- [ ] T11.6 [A] Mercados de Navidad 2026: revisar fechas oficiales de las páginas existentes y que las picks de la ciudad están a menos de 2 km del mercado. Comprobación: distancias reales.
+- [~] T11.6 [A] Mercados de Navidad 2026: revisar fechas oficiales de las páginas existentes y que las picks de la ciudad están a menos de 2 km del mercado. Comprobación: distancias reales. **(adelantado en T8) fechas oficiales 2026 con enlace: Viena 13 nov-26 dic (christkindlmarkt.at), Estrasburgo y Núremberg 27 nov-24 dic (noel.strasbourg.eu, nuernberg.de); Praga sin fecha oficial localizada; distancias de las elecciones al mercado pendientes**
 - [ ] T11.7 [A] Página "Hoteles para Nochevieja en <ciudad>" para 20 ciudades con evento oficial de fin de año enlazado. Comprobación: fuente oficial.
 - [ ] T11.8 [A] Carnaval 2027 (Venecia, Colonia, Río, Cádiz, Santa Cruz de Tenerife) con fechas oficiales. Comprobación: enlaces oficiales.
 - [ ] T11.9 [A] Semana Santa 2027 en Sevilla y Málaga con fechas oficiales. Comprobación: enlaces.
@@ -551,12 +551,12 @@ Al terminar cada tanda: actualizar estados aquí, anotar versión del Worker y c
 - [ ] T11.11 [A] Feria de Abril 2027 en Sevilla. Comprobación: enlace.
 - [ ] T11.12 [A] Maratones con fecha confirmada (Berlín, Valencia, Nueva York, Londres) y hoteles de la muestra cerca de la salida. Comprobación: fecha y salida con fuente.
 - [ ] T11.13 [A] Ferias profesionales con fecha oficial (MWC Barcelona, ITB Berlín, Salone del Mobile Milán) y picks cercanas al recinto. Comprobación: fuente oficial.
-- [ ] T11.14 [A] Enlazar cada evento desde la página de su ciudad con fecha. Comprobación: bloque de eventos.
-- [ ] T11.15 [A] JSON-LD Event con startDate, endDate, location y url oficial. Comprobación: schema.
+- [x] T11.14 [A] Enlazar cada evento desde la página de su ciudad con fecha. Comprobación: bloque de eventos. **(adelantado en T8) la ciudad ya enlazaba sus eventos; ahora con las fechas oficiales cuando existen (formato local, 7 idiomas) y la temporada en el resto**
+- [~] T11.15 [A] JSON-LD Event con startDate, endDate, location y url oficial. Comprobación: schema. **(adelantado en T8) JSON-LD Event con startDate, endDate, location y url oficial en los 3 mercados con fecha oficial; el resto espera fechas**
 - [ ] T11.16 [A] Índice /events por mes con los próximos 12 meses. Comprobación: orden por fecha.
 - [ ] T11.17 [A] Feed /events.ics (iCalendar) con los eventos y enlaces a las páginas. Comprobación: se importa en un calendario.
 - [ ] T11.18 [A] Hreflang de eventos en 7 idiomas (empezando por los de la tanda 7). Comprobación: pares.
-- [ ] T11.19 [A] Aviso en eventos: "Los precios suben en fechas de evento; el precio mostrado es de otra fecha" cuando el precio no es del evento. Comprobación: texto honesto.
+- [x] T11.19 [A] Aviso en eventos: "Los precios suben en fechas de evento; el precio mostrado es de otra fecha" cuando el precio no es del evento. Comprobación: texto honesto. **(adelantado en T8) aviso en todas las páginas de evento: los precios mostrados son de referencia para otras fechas (10-12 nov 2026), no del evento**
 - [ ] T11.20 [A] Recordar fechas del evento en los enlaces de Booking de la página del evento (checkin el día anterior). Comprobación: enlaces con fechas del evento.
 - [ ] T11.21 [A] Página "Escapadas de invierno" con ciudades donde la máxima de enero es mayor de 18 °C según clima. Comprobación: regla.
 - [ ] T11.22 [A] Página "Escapadas de verano frescas" con máxima de julio menor de 25 °C. Comprobación: regla.
@@ -576,12 +576,12 @@ Al terminar cada tanda: actualizar estados aquí, anotar versión del Worker y c
 - [ ] T11.36 [M] Datos abiertos /api/events.json. Comprobación: JSON válido.
 - [ ] T11.37 [M] llms-full.txt con eventos y fechas. Comprobación: sección.
 - [ ] T11.38 [M] Job que avisa 30 días antes de que un evento pase para actualizarlo. Comprobación: workflow.
-- [ ] T11.39 [M] Revisión de que las fechas usan formato local en 7 idiomas. Comprobación: muestra.
+- [~] T11.39 [M] Revisión de que las fechas usan formato local en 7 idiomas. Comprobación: muestra. **(adelantado en T8) fechas del bloque de eventos de la ciudad en formato local de los 7 idiomas; las páginas de evento solo existen en inglés**
 - [ ] T11.40 [M] og:image de eventos con PNG del Worker (nombre, fecha, ciudad). Comprobación: PNG.
 - [ ] T11.41 [M] Página Mundial 2030 solo con sedes oficiales confirmadas por FIFA y fuentes enlazadas. Comprobación: fuente.
 - [ ] T11.42 [M] Página de Juegos Olímpicos de invierno 2030 con sedes oficiales confirmadas. Comprobación: fuente.
 - [ ] T11.43 [B] Etiqueta "Este fin de semana" en eventos que empiezan en los próximos 7 días. Comprobación: cálculo con fecha.
-- [ ] T11.44 [B] Icono de calendario en el sistema de iconos. Comprobación: sprite.
+- [x] T11.44 [B] Icono de calendario en el sistema de iconos. Comprobación: sprite. **(adelantado en T8) símbolo t3i-calendar en el sprite de iconos**
 - [ ] T11.45 [B] Revisar ortografía ES de eventos. Comprobación: corrector.
 - [ ] T11.46 [B] Clics de eventos en el informe. Comprobación: fila.
 - [ ] T11.47 [B] Botón "Añadir al calendario" (ics de un evento). Comprobación: descarga.

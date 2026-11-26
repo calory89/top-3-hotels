@@ -1244,7 +1244,7 @@ async function cityPage(city0: IndexCity, L: Lang) {
   const route4 = co.length === 3 ? `<p class="note"><a href="https://www.google.com/maps/dir/?api=1&amp;origin=${co[0]}&amp;destination=${co[2]}&amp;waypoints=${co[1]}" target="_blank" rel="noopener nofollow">🗺 ${esc(c4.route)}<span aria-hidden="true"> ↗</span></a></p>` : "";
   // T4.39: events in this city
   const ev4 = EVENTS.filter((e) => e.city === city.slug);
-  const events4 = ev4.length ? `<section aria-labelledby="c4ev"><h2 id="c4ev">${esc(c4.eventsH(city.city))}</h2><ul class="grid">${ev4.map((e) => `<li><a href="/lists/${e.slug}">${esc(e.name)} <span>${esc(e.when)}</span></a></li>`).join("")}</ul></section>` : "";
+  const events4 = ev4.length ? `<section aria-labelledby="c4ev"><h2 id="c4ev">${esc(c4.eventsH(city.city))}</h2><ul class="grid">${ev4.map((e) => `<li><a href="/lists/${e.slug}">${esc(e.name)} <span>${esc(EVENT_DATES[e.slug] ? `${evDate(EVENT_DATES[e.slug]!.start, L)} – ${evDate(EVENT_DATES[e.slug]!.end, L)}` : e.when)}</span></a></li>`).join("")}</ul></section>` : "";
   // T4.42: local currency with the ECB reference rate
   const lc = localCurrency(city.cc);
   const cur4 = lc ? ` ${c4.cur(moneyL(100, L), new Intl.NumberFormat(nl, { style: "currency", currency: lc.cur, maximumFractionDigits: 0 }).format(100 * lc.rate), lc.cur, fmtDate(lc.date, L))}` : "";
@@ -1584,6 +1584,13 @@ ${azNav}
 
 const THEMES = ["beach", "pool", "pets", "family", "spa", "budget", "luxury"] as const;
 type Theme = (typeof THEMES)[number];
+// T11.6/T11.15: official dates only where the organiser publishes them (checked 26-nov-2026); otherwise the season in words.
+const EVENT_DATES: Record<string, { start: string; end: string; src: string; place: string }> = {
+  "christmas-markets-vienna": { start: "2026-11-13", end: "2026-12-26", src: "https://www.christkindlmarkt.at/", place: "Rathausplatz, Vienna" },
+  "christmas-markets-strasbourg": { start: "2026-11-27", end: "2026-12-24", src: "https://noel.strasbourg.eu/", place: "Strasbourg city centre" },
+  "christkindlesmarkt-nuremberg": { start: "2026-11-27", end: "2026-12-24", src: "https://www.nuernberg.de/internet/stadtportal/christkindlesmarkt.html", place: "Hauptmarkt, Nuremberg" },
+};
+const evDate = (s: string, L: string = "en") => new Date(s + "T12:00:00Z").toLocaleDateString(NLOC[L] ?? "en-GB", { day: "numeric", month: "long", year: "numeric" });
 const EVENTS: { slug: string; city: string; name: string; when: string }[] = [
   {
     slug: "oktoberfest",
@@ -1767,16 +1774,20 @@ async function eventPage(slug: string, L: Lang) {
   if (!d) return null;
   const t = T[L];
   const title = `Best hotels for ${ev.name} (2026): the 3 to book | Top3Hotels`;
+  const evd = EVENT_DATES[slug];
   const tiles = await Promise.all(d.hotels.map((h) => tileFor(c, h, L)));
   const body = `<p class="crumbs"><a href="${P(L, "/")}">${esc(t.home)}</a> › <a href="${P(L, "/lists")}">${esc(t.lists)}</a> › ${esc(ev.name)}</p>
 <div class="hero${d.extras?.hero?.img ? "" : " noimg"}">${d.extras?.hero?.img ? `<img src="/api/img/${esc(c.id)}/big" alt="${esc(c.city)}">` : ""}<div class="in"><p class="eyebrow">${esc(ev.when)}</p><h1>Best hotels for ${esc(ev.name)}<em>.</em></h1><p class="lead">Three hotels in ${esc(c.city)}: one Budget, one Best Value, one Luxury. Book early: prices rise fast around ${esc(ev.name)}.</p></div></div>
 <div class="tiles">${tiles.join("")}</div>
 <section><h2>Where to stay in ${esc(c.city)} for ${esc(ev.name)}</h2><ul>${d.hotels.map((h) => `<li><b>${esc(h.name)}</b> (${esc(t.cat[h.category] ?? h.category)})${h.area ? `, ${esc(h.area)}` : ""}${h.booking?.score ? `: guest score ${h.booking.score.toFixed(1)}/10` : ""}${h.offer?.nightly ? `, reference ${money(h.offer.nightly)} a night` : ""}.</li>`).join("")}</ul>
 <p>${esc(ev.name)} runs ${esc(ev.when)}. Hotels in ${esc(c.city)} fill up and get more expensive around it, so compare the three early and book the one with free cancellation if your dates may move.</p>
+${evd ? `<p><b>2026 dates:</b> ${esc(evDate(evd.start))} to ${esc(evDate(evd.end))}, ${esc(evd.place)}. Source: <a href="${esc(evd.src)}" target="_blank" rel="nofollow noopener">official website<span aria-hidden="true"> ↗</span></a> (checked 26 November 2026).</p>` : ""}
+<p class="note">Prices rise on event dates. The prices shown are reference prices for other dates (10 to 12 November 2026, 2 adults), not for ${esc(ev.name)}: check the price for your dates on Booking.com.</p>
 <h2>Other events</h2><p>${EVENTS.filter((e) => e.slug !== slug).slice(0, 8).map((e) => `<a href="/lists/${e.slug}">${esc(e.name)}</a>`).join(" · ")}</p></section>
 <p style="margin-top:22px"><a class="btn" href="${P(L, "/" + c.slug)}">${esc(t.h1(c.city))} →</a></p>`;
   const ld = [
     { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Top3Hotels", item: SITE + "/" }, { "@type": "ListItem", position: 2, name: t.lists, item: SITE + "/lists" }, { "@type": "ListItem", position: 3, name: ev.name, item: `${SITE}/lists/${slug}` }] },
+    ...(evd ? [{ "@context": "https://schema.org", "@type": "Event", name: `${ev.name} 2026`, startDate: evd.start, endDate: evd.end, eventStatus: "https://schema.org/EventScheduled", eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode", url: evd.src, location: { "@type": "Place", name: evd.place, address: { "@type": "PostalAddress", addressLocality: c.city, addressCountry: c.cc ?? c.country } } }] : []),
     { "@context": "https://schema.org", "@type": "ItemList", name: `Best hotels for ${ev.name}`, itemListElement: d.hotels.map((h, i) => ({ "@type": "ListItem", position: i + 1, name: `${h.name}, ${c.city}`, url: `${SITE}/${c.slug}` })) },
   ];
   return page({

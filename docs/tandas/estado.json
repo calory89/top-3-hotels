@@ -141,24 +141,49 @@
   },
   {
    "n": 8,
-   "estado": "en_curso",
-   "nota": "15 puntos adelantados en T7 retoma 2 (26-nov 16:15); el resto necesita la muestra guardada (KV nc/c/*).",
-   "antes": "pendiente",
+   "estado": "hecha",
+   "nota": "Programada 26-nov 17:15: 1 [x] nuevo (8.19 ya estaba) + 15 adelantados en T7 r2, 2 [~] (8.21, 8.50), 32 [-]: casi todo depende de la muestra guardada (KV nc/c/*), que no está en el repo. Para llegar a ~50 se resolvieron T9 y T10 enteras y 6 puntos de T11. Sin Worker ni coord/c.sh (claude-ops no clonable, add_repo no disponible).",
    "inicio": "2026-11-26T17:16:00Z",
-   "sesion": "programada 26-nov 17:15"
+   "sesion": "programada 26-nov 17:15",
+   "fin": "2026-11-26T17:40:00Z",
+   "hechos": 16,
+   "parciales": 2,
+   "descartados": 32,
+   "retomas": 0,
+   "commits": {
+    "pub/_lovable": [
+     "da41405",
+     "b1bd190"
+    ],
+    "top-3-hotels": [
+     "d84992d"
+    ]
+   }
   },
   {
    "n": 9,
-   "estado": "pendiente",
-   "nota": "10 puntos adelantados en T7 retoma 2 (26-nov 16:15)."
+   "estado": "hecha",
+   "nota": "10 puntos adelantados en T7 retoma 2 (26-nov 16:15). | Resuelta entera en T8 (programada 26-nov 17:15): lo posible hecho, el resto [-] por la muestra guardada o el Worker.",
+   "fin": "2026-11-26T17:40:00Z",
+   "hechos": 18,
+   "parciales": 1,
+   "descartados": 31,
+   "retomas": 0
   },
   {
    "n": 10,
-   "estado": "pendiente"
+   "estado": "hecha",
+   "fin": "2026-11-26T17:40:00Z",
+   "hechos": 13,
+   "parciales": 1,
+   "descartados": 36,
+   "retomas": 0,
+   "nota": "Resuelta entera en T8 (programada 26-nov 17:15): lo posible hecho, el resto [-] por la muestra guardada o el Worker."
   },
   {
    "n": 11,
-   "estado": "pendiente"
+   "estado": "pendiente",
+   "nota": "6 puntos adelantados en T8 (26-nov 17:15): 11.14, 11.19, 11.44 [x]; 11.6, 11.15, 11.39 [~]."
   },
   {
    "n": 12,
