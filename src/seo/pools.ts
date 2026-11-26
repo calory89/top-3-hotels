@@ -236,7 +236,7 @@ function card(t: Tier, p: GymPick | null, city: GymCity, L: Lang, cityImg: strin
   const tag = price
     ? `<span class="pricetag gprice" data-eur="${price.nightly}" title="${esc(Y[L].priceRef(isoOf(price.checked) || "2026"))}"><span class="v">${money(price.nightly)}</span><small> ${esc(x.perNight)}</small></span>`
     : "";
-  return `<article class="gcard ${t}" id="${t}"><div class="ph">${chips}${tag}${img ? `<img src="${ESC_URL(img)}"${bsSet(img)} alt="${esc(`${p.hotel}, ${city.city}`)}" width="640" height="480" loading="lazy" referrerpolicy="no-referrer"${fbAttr([...phs.slice(1), cityImg])}><small>${esc(credit)}</small>` : ""}</div>
+  return `<article class="gcard ${t}" id="${t}"><div class="ph">${chips}${tag}${img ? `<img src="${ESC_URL(img)}"${bsSet(img)} alt="${esc(`${p.hotel}, ${(city as GymCity & { _cn?: string })._cn ?? city.city}`)}" width="640" height="480" loading="lazy" referrerpolicy="no-referrer"${fbAttr([...phs.slice(1), cityImg])}><small>${esc(credit)}</small>` : ""}</div>
 <div class="bd"><h2>${esc(p.hotel)}</h2><div class="meta">${stars}${esc(p.area ?? city.city)}</div>${((q) => `${q._also ? `<p class="also"><a href="${esc(q._alsoHref ?? "")}">${esc(q._also)}</a></p>` : ""}${q._spaToo ? `<p class="also">${esc(SPATOO[L])}</p>` : ""}`)(p as GymPick & { _also?: string; _alsoHref?: string; _spaToo?: boolean })}${price ? `<div class="meta pdate">${esc(Y[L].priceRef(isoOf(price.checked) || "2026"))}</div>` : ""}<p>${esc(L === "es" ? p.summary_es : p.summary_en)}</p>${rows.length ? `<dl>${rows.join("")}</dl>` : ""}${p.confidence === "low" ? `<p class="warn">${esc(x.low)}</p>` : ""}
 ${ctasFor(p, x, slug, t)}
 <div class="src">${esc(x.sources)}: ${p.sources.map((s) => srcLink(s)).join("")}</div></div></article>`;

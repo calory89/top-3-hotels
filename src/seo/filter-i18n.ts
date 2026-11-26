@@ -38,6 +38,8 @@ export function trCity<C extends { bestReason_en?: string | null; luxuryNote?: s
   const V = (s: string) => tr.v[s] ?? s;
   out.bestReason_en = T(`${k}r|${id}`, c.bestReason_en);
   out.luxuryNote = T(`${k}l|${id}`, c.luxuryNote);
+  // T7.38: photo alt texts use the local city name
+  if (cityLocal) (out as C & { _cn?: string })._cn = cityLocal;
   for (const [t, p0] of Object.entries(out.tiers)) {
     const p = p0 as { summary_en?: string; gym?: Record<string, unknown>; pool?: Record<string, unknown> } | null;
     if (!p) continue;

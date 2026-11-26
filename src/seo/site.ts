@@ -26,7 +26,7 @@ import { M, CSS_MORE, JS_MORE, SW_JS, MANIFEST } from "./more";
 import { CSS_DP, JS_DP } from "./ux";
 import { gymCityPage, gymIndexPage, gymPaths, gymPathsTr, gymLink, CARD_CLICK } from "./gyms";
 import { poolCityPage, poolIndexPage, poolPaths, poolPathsTr, poolLink } from "./pools";
-import { filterChips, hasSpaPage, spaHref, frTypo, FL } from "./filters";
+import { filterChips, hasSpaPage, spaHref, frTypo, FL, uiL10n } from "./filters";
 import { reasonL } from "./reasons-i18n";
 import { filterCountryPage, poolKindPage, filterExtraPaths, countryFilterBlock, filterCounts } from "./filterpages";
 import { bkx, bkBtn, BK_LANG, BK_CSS, bkCityUrl } from "./bk";
@@ -851,7 +851,7 @@ ${REPORT_JS}${INSTALL_JS}${VOTE_JS}</script><script>${JS_DP}</script><script>${V
 }
 
 export const html = (body: string, status = 200, cache = "public, max-age=600, s-maxage=86400") =>
-  new Response(frTypo(body), {
+  new Response(uiL10n(frTypo(body)), {
     status,
     headers: { "content-type": "text/html; charset=utf-8", "cache-control": cache },
   });

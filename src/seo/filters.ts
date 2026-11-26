@@ -60,3 +60,22 @@ export function frTypo(h: string) {
     .map((seg, i) => (i % 2 ? seg : seg.replace(/(?<!&#?[\p{L}\p{N}]*)([\p{L}\p{N})»%€]) ?([;!?])(?=\s|$)/gu, "$1 $2").replace(/([\p{L}\p{N})»%€]) ?:(?=\s|$)/gu, "$1 :")))
     .join("");
 }
+
+/** T7.37: English labels left in the shared client scripts (date picker and photo viewer) in the page language. */
+const UI7: Record<string, [string, string, string]> = {
+  es: ["Mes anterior", "Mes siguiente", "Cerrar"],
+  de: ["Vorheriger Monat", "Nächster Monat", "Schließen"],
+  fr: ["Mois précédent", "Mois suivant", "Fermer"],
+  it: ["Mese precedente", "Mese successivo", "Chiudi"],
+  pt: ["Mês anterior", "Mês seguinte", "Fechar"],
+  da: ["Forrige måned", "Næste måned", "Luk"],
+};
+export function uiL10n(h: string) {
+  const m = h.slice(0, 200).match(/<html lang="([a-z]{2})/i);
+  const t = m ? UI7[m[1]!.toLowerCase()] : undefined;
+  if (!t) return h;
+  return h
+    .replace(/aria-label=(\\?)"Previous month(\\?)"/g, `aria-label=$1"${t[0]}$2"`)
+    .replace(/aria-label=(\\?)"Next month(\\?)"/g, `aria-label=$1"${t[1]}$2"`)
+    .replace(/aria-label=(\\?)"Close(\\?)"/g, `aria-label=$1"${t[2]}$2"`);
+}
