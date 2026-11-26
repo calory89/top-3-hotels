@@ -293,6 +293,7 @@ export const CHANGES14: [string, string][] = [
   ["2026-11-26", "Batch 12: regions (GeoNames), continents, islands, coast, mountains and one-week routes."],
   ["2026-11-26", "Batch 13: structured data in one function, Wikidata links checked, no review stars or price ranges in markup."],
   ["2026-11-26", "Batch 14: quotable summaries, answers page, formulas page, hotel dataset and this changelog."],
+  ["2026-11-26", "Batch 15: worked example on How we choose, photo policy, accessibility statement, site FAQ, data status, page for hotels, imprint in 7 languages, a report link and the site date on every page."],
 ];
 export function changelog14() {
   const body = `<p class="crumbs"><a href="/">Top3Hotels</a> › Changelog</p><h1>Changelog<em>.</em></h1><p class="lead">Changes to the data and to the method, by date. Smaller fixes are in the <a href="https://github.com/calory89/top-3-hotels/commits/main" rel="nofollow noopener">public history of the code</a> when it is available.</p>
