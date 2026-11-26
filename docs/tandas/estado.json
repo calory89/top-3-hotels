@@ -32,15 +32,35 @@
   },
   {
    "n": 2,
-   "estado": "en_curso",
-   "nota": "26-nov: 41 puntos adelantados en T1 retoma 2 (26 [x], 7 [~], 8 [-]); quedan 9 [ ] y 7 [~].",
-   "antes": "pendiente",
+   "estado": "hecha",
+   "nota": "26-nov 11:15 (programada): los 16 puntos que quedaban de T2: 8 [x], 8 [-] (partes del Worker y datos de tarifa que no existen). Adelantada la T3 entera: 30 [x] (9 comprobados ya estaban), 20 [-] (Worker, claude-ops o decisión). Sin Worker ni coord/c.sh: claude-ops sigue fuera del alcance (add_repo no disponible).",
    "inicio": "2026-11-26T11:16:00Z",
-   "sesion": "programada 26-nov 11:15"
+   "sesion": "programada 26-nov 11:15",
+   "fin": "2026-11-26T12:40:00Z",
+   "hechos": 34,
+   "parciales": 0,
+   "descartados": 16,
+   "commits": {
+    "pub/_lovable": [
+     "9c0ce08",
+     "3698e89"
+    ],
+    "top-3-hotels": [
+     "ca5300d",
+     "44ef7d8"
+    ]
+   },
+   "retomas": 0
   },
   {
    "n": 3,
-   "estado": "pendiente"
+   "estado": "hecha",
+   "fin": "2026-11-26T12:40:00Z",
+   "hechos": 30,
+   "parciales": 0,
+   "descartados": 20,
+   "nota": "Adelantada entera en la ejecución de T2 (26-nov 11:15). Resultados en docs/tandas/t3-seo-resultados.md.",
+   "retomas": 0
   },
   {
    "n": 4,
