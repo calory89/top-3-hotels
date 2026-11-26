@@ -697,109 +697,109 @@ Al terminar cada tanda: actualizar estados aquí, anotar versión del Worker y c
 
 ## Tanda 14: Búsqueda con IA (GEO), llms.txt y datos abiertos
 
-- [ ] T14.1 [A] Párrafo citable de 40 a 60 palabras al inicio de cada ciudad con las 3 picks, precios, notas y fecha ("Según Top3Hotels, noviembre de 2026..."). Comprobación: presente en 7 idiomas.
-- [ ] T14.2 [A] llms-full.txt con las 2.788 ciudades (no solo 2.387) y las 3 picks de cada una con precio y fecha. Comprobación: recuento de líneas.
+- [x] T14.1 [A] Párrafo citable de 40 a 60 palabras al inicio de cada ciudad con las 3 picks, precios, notas y fecha ("Según Top3Hotels, noviembre de 2026..."). Comprobación: presente en 7 idiomas. **(T14, 26-nov 21:15) párrafo "En pocas palabras" (#answer) en cada ciudad, 7 idiomas: "Según Top3Hotels (noviembre de 2026), los tres mejores hoteles de Roma (Italia) son..." con categoría, nota y precio; tools/t14/geo_check.py: 0 fallos en 161 páginas (23 ciudades × 7 idiomas)**
+- [-] T14.2 [A] llms-full.txt con las 2.788 ciudades (no solo 2.387) y las 3 picks de cada una con precio y fecha. Comprobación: recuento de líneas. **(T14, 26-nov 21:15) las 1.493 ciudades que no están en el origen (2.788 en total) viven solo en el KV del Worker top3-live; llms-full.txt del origen sigue con las 1.295 + regiones: Necesita a Carlos (Worker/claude-ops)**
 - [x] T14.3 [A] llms.txt con enlaces a todas las familias nuevas (spa, aeropuertos, barrios, familias, regiones). Comprobación: enlaces 200. **(T13, 26-nov 20:15) (adelantado en T13) llms.txt con sección "Browse": regiones, continentes, islas, rutas, costa, montaña, precio, spa, gimnasios, piscinas, familias, mascotas, eventos y clima; 96 enlaces 200 (tools/t13/llms_check.py) En vivo comprobado.**
-- [ ] T14.4 [A] /facts/<slug>.txt para las ciudades nuevas (hoy solo 1.295). Comprobación: 2.788 ficheros.
-- [ ] T14.5 [A] /api/city/<slug>.json con campos nuevos (barrio, aeropuerto, estación, filtros ganadores). Comprobación: JSON válido.
-- [ ] T14.6 [A] Dataset completo descargable /data/top3hotels.csv y .json con ciudades nuevas. Comprobación: 2.788 ciudades.
-- [ ] T14.7 [A] Página /answers con preguntas frecuentes globales y respuesta de una frase con enlace (hotel más barato bien valorado de Europa, 5 estrellas más barato del mundo...). Comprobación: cifras desde datos.
-- [ ] T14.8 [A] Bloque "Respuesta corta" en fichas de hotel (¿merece la pena X? sí para..., no para...) con datos. Comprobación: frase con cifras.
-- [ ] T14.9 [A] Tablas HTML simples sin JS en todas las páginas con comparaciones. Comprobación: tabla en el HTML.
-- [ ] T14.10 [A] Ampliar la comprobación mensual de citas IA (tools/ai_citation_check.py) a 48 preguntas y 7 idiomas dentro del tope de coste actual. Comprobación: informe docs/ai-citations con coste menor o igual a 4,50 $.
-- [ ] T14.11 [A] Revisar en bot-log qué páginas piden ChatGPT-User, Perplexity-User y Claude-User y reforzar las 20 más pedidas con párrafo citable. Comprobación: lista y cambios.
-- [ ] T14.12 [A] Página /methodology-data con la fórmula de puntuación ajustada y de Best Value (de top3hotels-catalogue.md) en texto plano citable. Comprobación: fórmulas visibles.
-- [ ] T14.13 [A] Línea de cita en cada página con fecha del mes real. Comprobación: fecha actual.
+- [-] T14.4 [A] /facts/<slug>.txt para las ciudades nuevas (hoy solo 1.295). Comprobación: 2.788 ficheros. **(T14, 26-nov 21:15) /facts/<slug>.txt lo genera el Worker desde su KV (y el origen no tiene las ciudades nuevas): Necesita a Carlos (Worker)**
+- [-] T14.5 [A] /api/city/<slug>.json con campos nuevos (barrio, aeropuerto, estación, filtros ganadores). Comprobación: JSON válido. **(T14, 26-nov 21:15) /api/city/<slug>.json lo sirve el Worker: Necesita a Carlos (Worker)**
+- [-] T14.6 [A] Dataset completo descargable /data/top3hotels.csv y .json con ciudades nuevas. Comprobación: 2.788 ciudades. **(T14, 26-nov 21:15) las ciudades nuevas solo están en el KV del Worker; /data/top3hotels.csv y .json siguen con las 1.295 del origen: Necesita a Carlos (Worker)**
+- [x] T14.7 [A] Página /answers con preguntas frecuentes globales y respuesta de una frase con enlace (hotel más barato bien valorado de Europa, 5 estrellas más barato del mundo...). Comprobación: cifras desde datos. **(T14, 26-nov 21:15) /answers y /es/answers: 10 preguntas globales (9+ más barato, cinco estrellas más barato, Europa, mediana, más reseñas...) y 30 países, una frase cada una calculada de los datos, con FAQPage**
+- [x] T14.8 [A] Bloque "Respuesta corta" en fichas de hotel (¿merece la pena X? sí para..., no para...) con datos. Comprobación: frase con cifras. **(T14, 26-nov 21:15) "¿Merece la pena X?" en las fichas (7 idiomas): sí si..., no si... con nota, reseñas y distancia; sin precio guardado porque el Worker lo refresca**
+- [x] T14.9 [A] Tablas HTML simples sin JS en todas las páginas con comparaciones. Comprobación: tabla en el HTML. **(T14, 26-nov 21:15) tabla HTML sin JS en ciudad (comparativa), país, ficha, índice (mediana por país) y listas; comprobado en geo_check**
+- [~] T14.10 [A] Ampliar la comprobación mensual de citas IA (tools/ai_citation_check.py) a 48 preguntas y 7 idiomas dentro del tope de coste actual. Comprobación: informe docs/ai-citations con coste menor o igual a 4,50 $. **(T14, 26-nov 21:15) tools/ai_citation_check.py ampliado a 48 preguntas (12 ciudades, 2 en inglés + 2 en es/de/fr/it/pt/da) con el mismo tope CAP_USD 4,50 $; no se ejecuta aquí (gasta API): el informe sale en la ejecución mensual de diciembre**
+- [~] T14.11 [A] Revisar en bot-log qué páginas piden ChatGPT-User, Perplexity-User y Claude-User y reforzar las 20 más pedidas con párrafo citable. Comprobación: lista y cambios. **(T14, 26-nov 21:15) bot-log de 7 días en docs/tandas/t14-geo.md: Claude-User 18 y ChatGPT-User 5 peticiones (muestra 2 %), casi todas a páginas de ciudad, que ya llevan párrafo citable; el bot-log no guarda la URL, así que no hay lista de 20 URL: Necesita a Carlos (Worker)**
+- [x] T14.12 [A] Página /methodology-data con la fórmula de puntuación ajustada y de Best Value (de top3hotels-catalogue.md) en texto plano citable. Comprobación: fórmulas visibles. **(T14, 26-nov 21:15) /methodology-data: fórmulas v1 (septiembre, 1.000 ciudades) y v2 (desde octubre, work/build-cities.py) en texto plano, ejemplo y límites**
+- [x] T14.13 [A] Línea de cita en cada página con fecha del mes real. Comprobación: fecha actual. **(T14, 26-nov 21:15) (ya estaba) línea "Source: Top3Hotels, November 2026" del Worker en todas las páginas; además el párrafo citable de ciudad lleva el mes actual**
 - [x] T14.14 [A] Añadir "Cómo citar" en /open-data con formato APA y BibTeX. Comprobación: texto. **(T13, 26-nov 20:15) (adelantado en T13) "Cómo citar" con APA y BibTeX en /open-data y /hotel-price-index, 7 idiomas**
 - [x] T14.15 [A] Índice /data/cities.ndjson para descargas grandes. Comprobación: NDJSON válido. **(T13, 26-nov 20:15) (adelantado en T13) /data/cities.ndjson: primera línea con licencia y notas, luego una elección por línea (3.886 líneas válidas) En vivo comprobado.**
-- [ ] T14.16 [A] Feed JSON (/feed.json) con cambios de picks y nuevas ciudades. Comprobación: feed válido.
-- [~] T14.17 [A] Revisar robots.txt para OAI-SearchBot, PerplexityBot, Claude-SearchBot y Google-Extended en las nuevas rutas. Comprobación: permitido. **(T13, 26-nov 20:15) (adelantado en T13) robots.txt en vivo permite a OAI-SearchBot, PerplexityBot, Claude-SearchBot y Google-Extended todo el HTML, pero "Disallow: /api/" bloquea /api/region, /api/airport y /api/events.json; robots.txt lo sirve el Worker: Necesita a Carlos**
+- [x] T14.16 [A] Feed JSON (/feed.json) con cambios de picks y nuevas ciudades. Comprobación: feed válido. **(T14, 26-nov 21:15) /feed.json: las 100 ciudades con chequeo de precio más reciente (fecha real) y las entradas del changelog**
+- [x] T14.17 [A] Revisar robots.txt para OAI-SearchBot, PerplexityBot, Claude-SearchBot y Google-Extended en las nuevas rutas. Comprobación: permitido. **(T13, 26-nov 20:15) (adelantado en T13) robots.txt en vivo permite a OAI-SearchBot, PerplexityBot, Claude-SearchBot y Google-Extended todo el HTML, pero "Disallow: /api/" bloquea /api/region, /api/airport y /api/events.json; robots.txt lo sirve el Worker: Necesita a Carlos** **(T14, 26-nov 21:15) robots.txt (estático en pub/_lovable) con Allow para /api/region/, /api/airport/, /api/events.json y /api/cities.json antes de Disallow: /api/**
 - [~] T14.18 [A] Asegurar respuestas en menos de 500 ms a bots IA (edge cache). Comprobación: medición. **(T13, 26-nov 20:15) (adelantado en T13) medido en vivo con 6 user agents: 0,10 a 0,40 s, salvo una ficha sin caché (1,7 s); la caché del borde es del Worker**
-- [ ] T14.19 [A] Páginas de "mejor hotel X en Y" con H2 en forma de pregunta (¿Cuál es el mejor hotel barato de Roma?) y respuesta en la primera frase. Comprobación: 7 idiomas.
-- [ ] T14.20 [A] Resumen "En pocas palabras" en páginas de país con 3 frases citables. Comprobación: cifras.
-- [ ] T14.21 [M] Resumen citable en listas y rankings. Comprobación: frase con cifras.
-- [ ] T14.22 [M] Hotel Price Index mensual con número de ciudades, mediana por país y variación (solo con datos reales). Comprobación: tabla.
-- [ ] T14.23 [M] Informe mensual "Precio de los hoteles en Europa" como página propia con datos del índice. Comprobación: fecha y cifras.
-- [ ] T14.24 [M] Gráficos SVG del índice con tabla de datos al lado. Comprobación: tabla.
-- [ ] T14.25 [M] Embed /embed/price-index con atribución y enlace. Comprobación: iframe funciona.
+- [x] T14.19 [A] Páginas de "mejor hotel X en Y" con H2 en forma de pregunta (¿Cuál es el mejor hotel barato de Roma?) y respuesta en la primera frase. Comprobación: 7 idiomas. **(T14, 26-nov 21:15) tres H2 en forma de pregunta en cada ciudad (7 idiomas) con la respuesta en la primera frase, menos de 25 palabras sin contar el nombre del hotel**
+- [x] T14.20 [A] Resumen "En pocas palabras" en páginas de país con 3 frases citables. Comprobación: cifras. **(T14, 26-nov 21:15) "En pocas palabras" en país (7 idiomas): ciudades cubiertas, calidad-precio más barato y más caro, cinco estrellas y mediana**
+- [x] T14.21 [M] Resumen citable en listas y rankings. Comprobación: frase con cifras. **(T14, 26-nov 21:15) resumen citable en las listas temáticas (número de hoteles y ciudades, rango de precio, mejor nota)**
+- [~] T14.22 [M] Hotel Price Index mensual con número de ciudades, mediana por país y variación (solo con datos reales). Comprobación: tabla. **(T14, 26-nov 21:15) tabla de mediana por país (40 países con 5+ ciudades) en /hotel-price-index en 7 idiomas; la variación mensual no se puede calcular: /api/price-history solo tiene un chequeo (21-nov)**
+- [x] T14.23 [M] Informe mensual "Precio de los hoteles en Europa" como página propia con datos del índice. Comprobación: fecha y cifras. **(T14, 26-nov 21:15) /reports/hotel-prices-europe (en, es): mediana europea, ciudad más barata y más cara, mediana por país, con fecha**
+- [x] T14.24 [M] Gráficos SVG del índice con tabla de datos al lado. Comprobación: tabla. **(T14, 26-nov 21:15) gráfico SVG de barras (mediana calidad-precio por país) con la misma tabla al lado en /hotel-price-index y en el informe de Europa**
+- [x] T14.25 [M] Embed /embed/price-index con atribución y enlace. Comprobación: iframe funciona. **(T14, 26-nov 21:15) (ya estaba) /embed/price-index 200 (Worker)**
 - [x] T14.26 [M] Licencia CC BY 4.0 visible en todos los datos abiertos. Comprobación: texto. **(T13, 26-nov 20:15) (adelantado en T13) licencia CC BY 4.0 visible con enlace en /open-data y /hotel-price-index; cabecera Link rel=license en CSV, JSON y NDJSON**
 - [x] T14.27 [M] Cabecera Link rel=describedby a /open-data en JSON. Comprobación: curl. **(T13, 26-nov 20:15) (adelantado en T13) cabecera Link rel="describedby" a /open-data en /data/top3hotels.csv, .json y cities.ndjson En vivo comprobado.**
-- [ ] T14.28 [M] Respuestas cortas en FAQ (primera frase de menos de 25 palabras). Comprobación: script.
-- [ ] T14.29 [M] Evitar texto en imágenes o en JS para datos clave. Comprobación: datos en HTML.
-- [ ] T14.30 [M] llms.txt por idioma con 300 ciudades (hoy 100). Comprobación: recuento.
-- [ ] T14.31 [M] Wikidata draft revisado con datos actuales (sin publicar, conflicto de interés). Comprobación: docs/wikidata-draft.md actualizado.
-- [ ] T14.32 [M] Página /changelog pública con cambios de datos y del método por fecha. Comprobación: fechas reales.
-- [ ] T14.33 [M] Prueba con Bing (sin cuenta): buscar site:top3hotels.com en Bing y anotar resultados para 10 consultas. Comprobación: informe.
+- [x] T14.28 [M] Respuestas cortas en FAQ (primera frase de menos de 25 palabras). Comprobación: script. **(T14, 26-nov 21:15) primera frase de las respuestas FAQ: nombre del hotel (y zona si es corta) y punto; zonas que son direcciones fuera de la primera frase; geo_check 0 respuestas con 25+ palabras**
+- [x] T14.29 [M] Evitar texto en imágenes o en JS para datos clave. Comprobación: datos en HTML. **(T14, 26-nov 21:15) nota, precio y nombre de las tres picks en el texto HTML (párrafo citable, preguntas, tabla); geo_check**
+- [-] T14.30 [M] llms.txt por idioma con 300 ciudades (hoy 100). Comprobación: recuento. **(T14, 26-nov 21:15) /<idioma>/llms.txt lo sirve el Worker (G.top.slice(0,100)): Necesita a Carlos (Worker)**
+- [x] T14.31 [M] Wikidata draft revisado con datos actuales (sin publicar, conflicto de interés). Comprobación: docs/wikidata-draft.md actualizado. **(T14, 26-nov 21:15) docs/wikidata-draft.md revisado: P275 CC BY 4.0, P973 /methodology-data, comprobación en vivo; sigue sin publicar**
+- [x] T14.32 [M] Página /changelog pública con cambios de datos y del método por fecha. Comprobación: fechas reales. **(T14, 26-nov 21:15) /changelog con fechas reales (septiembre, octubre y las tandas del 26-nov)**
+- [~] T14.33 [M] Prueba con Bing (sin cuenta): buscar site:top3hotels.com en Bing y anotar resultados para 10 consultas. Comprobación: informe. **(T14, 26-nov 21:15) 10 consultas a bing.com desde el servidor: Bing devuelve resultados sin relación (respuesta a peticiones automáticas), ninguna URL de top3hotels.com; informe en docs/tandas/t14-geo.md; repetir desde un navegador**
 - [x] T14.34 [M] Revisar que Copilot y Perplexity pueden leer las páginas (sin bloqueos de Cloudflare) con sus user agents. Comprobación: 200. **(T13, 26-nov 20:15) (adelantado en T13) OAI-SearchBot, PerplexityBot, Perplexity-User, bingbot, ClaudeBot y ChatGPT-User: 200 en ciudad, región y ficha**
 - [~] T14.35 [M] Añadir "Última actualización" en llms.txt. Comprobación: fecha. **(T13, 26-nov 20:15) (adelantado en T13) "Last updated" (y su traducción) en /llms.txt y /<idioma>/llms.txt En vivo en /llms.txt; /<idioma>/llms.txt en vivo lo sirve el Worker top3-live (12 KB, otra versión): Necesita a Carlos (Worker).**
-- [ ] T14.36 [M] Dataset de fichas de hotel en /data/hotels.csv con licencia. Comprobación: CSV válido.
-- [ ] T14.37 [M] Glosario ampliado con términos de filtros y barrios. Comprobación: términos.
-- [ ] T14.38 [M] Página de preguntas por país con respuestas de una frase. Comprobación: 30 países.
-- [ ] T14.39 [M] Respuestas con unidades explícitas (€ por noche, 2 adultos). Comprobación: muestra.
-- [ ] T14.40 [M] Evitar ambigüedad de nombres (Hotel Elide, Roma, Italia) en el párrafo citable. Comprobación: país incluido.
-- [ ] T14.41 [B] Sitemap de /facts. Comprobación: sitemap.
-- [ ] T14.42 [B] Encabezado X-Robots-Tag correcto en /facts (noindex pero legible). Comprobación: curl.
+- [x] T14.36 [M] Dataset de fichas de hotel en /data/hotels.csv con licencia. Comprobación: CSV válido. **(T14, 26-nov 21:15) /data/hotels.csv: 3.456 fichas (slug, ciudad, país, categoría, idiomas, fecha, URL), CSV válido, Link rel=license CC BY 4.0 y describedby; enlazado desde /open-data**
+- [-] T14.37 [M] Glosario ampliado con términos de filtros y barrios. Comprobación: términos. **(T14, 26-nov 21:15) /glossary lo sirve el Worker: Necesita a Carlos (Worker)**
+- [x] T14.38 [M] Página de preguntas por país con respuestas de una frase. Comprobación: 30 países. **(T14, 26-nov 21:15) /answers: 30 países con una frase cada uno (buen hotel más barato, nota 8+)**
+- [x] T14.39 [M] Respuestas con unidades explícitas (€ por noche, 2 adultos). Comprobación: muestra. **(T14, 26-nov 21:15) unidades explícitas en párrafo citable y respuestas: "por noche para 2 adultos en 1 habitación", €**
+- [x] T14.40 [M] Evitar ambigüedad de nombres (Hotel Elide, Roma, Italia) en el párrafo citable. Comprobación: país incluido. **(T14, 26-nov 21:15) el párrafo citable y las respuestas llevan siempre ciudad y país (Hotel Elide, Roma, Italia)**
+- [-] T14.41 [B] Sitemap de /facts. Comprobación: sitemap. **(T14, 26-nov 21:15) /facts/* lo sirve el Worker: el sitemap también: Necesita a Carlos (Worker)**
+- [-] T14.42 [B] Encabezado X-Robots-Tag correcto en /facts (noindex pero legible). Comprobación: curl. **(T14, 26-nov 21:15) /facts/rome.txt en vivo lleva Link rel=canonical a la ciudad y no X-Robots-Tag; lo pone el Worker: Necesita a Carlos (Worker)**
 - [x] T14.43 [B] Revisar codificación UTF-8 en .txt. Comprobación: caracteres especiales. **(T13, 26-nov 20:15) (adelantado en T13) .txt con charset=utf-8 y llms-full sin caracteres rotos (ñ, ü correctas, 0 U+FFFD)**
-- [ ] T14.44 [B] Comprimir CSV y JSON grandes con gzip y brotli en el edge. Comprobación: content-encoding.
-- [ ] T14.45 [B] Contador de descargas de datos abiertos. Comprobación: KV.
+- [~] T14.44 [B] Comprimir CSV y JSON grandes con gzip y brotli en el edge. Comprobación: content-encoding. **(T14, 26-nov 21:15) JSON y NDJSON salen con content-encoding br; el CSV (attachment) no sale comprimido: es la caché de Cloudflare/Worker**
+- [-] T14.45 [B] Contador de descargas de datos abiertos. Comprobación: KV. **(T14, 26-nov 21:15) contar descargas necesita escribir en KV desde el Worker: Necesita a Carlos (Worker)**
 - [x] T14.46 [B] Enlace a datos abiertos desde el pie. Comprobación: enlace. **(T13, 26-nov 20:15) (ya estaba) enlace "Datos abiertos" en el pie de todas las páginas**
-- [ ] T14.47 [B] Texto "Cómo usamos la IA" en /about (si se usa en generación de textos). Comprobación: texto honesto.
+- [x] T14.47 [B] Texto "Cómo usamos la IA" en /about (si se usa en generación de textos). Comprobación: texto honesto. **(T14, 26-nov 21:15) "How we use AI" en /about: las picks las eligen reglas; textos largos de fichas y parte de traducciones redactados con IA y filtrados; datos nunca generados**
 - [x] T14.48 [B] Revisar que llms.txt no supera 100 KB. Comprobación: tamaño. **(T13, 26-nov 20:15) (adelantado en T13) llms.txt 6,3 KB y por idioma 4,5 a 4,6 KB (menos de 100 KB)**
 - [x] T14.49 [B] Comprobar formato Markdown válido de llms.txt. Comprobación: linter. **(T13, 26-nov 20:15) (adelantado en T13) tools/t13/llms_check.py: H1, un resumen, H2 y listas con corchetes equilibrados en los 7 llms.txt**
-- [ ] T14.50 [B] Documentar la estrategia GEO en docs. Comprobación: documento.
+- [x] T14.50 [B] Documentar la estrategia GEO en docs. Comprobación: documento. **(T14, 26-nov 21:15) docs/tandas/t14-geo.md: estrategia GEO en 8 puntos, bot-log y prueba de Bing**
 
 ## Tanda 15: Confianza y E-E-A-T (transparencia, método, correcciones)
 
 - [ ] T15.1 [A] Página /how-we-choose con ejemplo real paso a paso de una ciudad (Roma): hoteles comparados, descartados por nota, cálculo de Budget, Best Value y Luxury con cifras. Comprobación: cifras coinciden con la ciudad.
-- [ ] T15.2 [A] Añadir a /how-we-choose la regla Luxury 5 estrellas y la regla de filtros (top 3 principal y filtros que reutilizan). Comprobación: texto en 7 idiomas.
-- [ ] T15.3 [A] Página /corrections con registro público de correcciones (fecha, página, qué cambió) empezando por las de la tanda 1. Comprobación: entradas reales.
+- [~] T15.2 [A] Añadir a /how-we-choose la regla Luxury 5 estrellas y la regla de filtros (top 3 principal y filtros que reutilizan). Comprobación: texto en 7 idiomas. **(T14, 26-nov 21:15) (adelantado en T14) la regla Luxury 5 estrellas y la de filtros ya están en /how-we-choose en inglés; las otras 6 lenguas redirigen a la página inglesa (traducir el método completo queda para T15)**
+- [x] T15.3 [A] Página /corrections con registro público de correcciones (fecha, página, qué cambió) empezando por las de la tanda 1. Comprobación: entradas reales. **(T14, 26-nov 21:15) (adelantado en T14) /corrections: 9 correcciones reales de la tanda 1 (fecha, página, qué cambió)**
 - [ ] T15.4 [A] Enlace "Informar de un error" en todas las plantillas a /contact con la URL. Comprobación: presente.
-- [ ] T15.5 [A] Línea "No nos hemos alojado en estos hoteles" en ciudad y ficha (salvo Odense), visible y clara. Comprobación: 7 idiomas.
-- [ ] T15.6 [A] Página /sources con todas las fuentes de datos (Booking.com, LiteAPI, OpenStreetMap, OurAirports, Open-Meteo, Wikidata, GeoNames) y su licencia. Comprobación: enlaces.
+- [x] T15.5 [A] Línea "No nos hemos alojado en estos hoteles" en ciudad y ficha (salvo Odense), visible y clara. Comprobación: 7 idiomas. **(T14, 26-nov 21:15) (adelantado en T14) línea "No nos hemos alojado en estos hoteles..." en cada ciudad en 7 idiomas (salvo Odense); en fichas ya estaba en la firma**
+- [x] T15.6 [A] Página /sources con todas las fuentes de datos (Booking.com, LiteAPI, OpenStreetMap, OurAirports, Open-Meteo, Wikidata, GeoNames) y su licencia. Comprobación: enlaces. **(T14, 26-nov 21:15) (adelantado en T14) /sources: 11 fuentes (Booking.com, LiteAPI, OpenStreetMap, OurAirports, Wikidata, Wikipedia, Wikimedia Commons, GeoNames, NASA POWER, Natural Earth, BCE) con uso y licencia**
 - [ ] T15.7 [A] Atribución de cada fuente donde se usa (pie de bloque). Comprobación: muestra.
-- [ ] T15.8 [A] Página /editorial-policy con independencia editorial, comisiones y cómo se ordenan las picks. Comprobación: 7 idiomas.
+- [x] T15.8 [A] Página /editorial-policy con independencia editorial, comisiones y cómo se ordenan las picks. Comprobación: 7 idiomas. **(T14, 26-nov 21:15) (adelantado en T14) /editorial-policy en 7 idiomas: reglas fijas, comisiones, sin estancias, IA y correcciones**
 - [ ] T15.9 [A] Fecha de última revisión visible en todas las plantillas. Comprobación: script.
 - [ ] T15.10 [A] /about con la persona real responsable (bio ya existente) y fecha de fundación real. Comprobación: sin datos inventados.
-- [ ] T15.11 [A] Explicar en /how-we-choose qué es el precio de referencia y por qué puede diferir del precio de Booking. Comprobación: texto.
-- [ ] T15.12 [A] Revisar que ninguna página llama "review" a algo que no es una estancia propia. Comprobación: grep en 7 idiomas.
-- [ ] T15.13 [A] Distintivo "Datos de <fecha>" en cada tarjeta. Comprobación: presente.
+- [x] T15.11 [A] Explicar en /how-we-choose qué es el precio de referencia y por qué puede diferir del precio de Booking. Comprobación: texto. **(T14, 26-nov 21:15) (adelantado en T14) sección "What the reference price is" en /how-we-choose**
+- [x] T15.12 [A] Revisar que ninguna página llama "review" a algo que no es una estancia propia. Comprobación: grep en 7 idiomas. **(T14, 26-nov 21:15) (adelantado en T14) auditoría de 112 páginas en 7 idiomas: 0 "honest review", "we stayed" ni equivalentes (solo nuestras frases negativas)**
+- [x] T15.13 [A] Distintivo "Datos de <fecha>" en cada tarjeta. Comprobación: presente. **(T14, 26-nov 21:15) (adelantado en T14) (ya estaba) cada tarjeta lleva "Price checked on Booking.com · <fecha>"**
 - [ ] T15.14 [A] Página /affiliate-disclosure enlazada desde cada botón de Booking (icono i). Comprobación: enlace.
 - [ ] T15.15 [A] Política de fotos (de dónde vienen, por qué no se rehospedan). Comprobación: página.
 - [ ] T15.16 [M] Página /changelog del método con versiones (v1 septiembre, v2 noviembre). Comprobación: fechas reales.
 - [ ] T15.17 [M] Mostrar número de hoteles descartados por nota mínima en la ciudad. Comprobación: cifra.
 - [ ] T15.18 [M] Mostrar en ficha el puesto del hotel en la muestra por nota y por precio. Comprobación: cifras.
-- [ ] T15.19 [M] Explicar escalas distintas (10 y 5) en /how-we-choose. Comprobación: texto.
+- [x] T15.19 [M] Explicar escalas distintas (10 y 5) en /how-we-choose. Comprobación: texto. **(T14, 26-nov 21:15) (adelantado en T14) sección "Two different scales: guest score and stars" en /how-we-choose**
 - [ ] T15.20 [M] /accessibility revisada (texto preparado para Carlos) y traducida. Comprobación: 7 idiomas.
-- [ ] T15.21 [M] Página /contact con tiempo de respuesta realista y sin promesas de correo automático. Comprobación: texto.
-- [ ] T15.22 [M] security.txt con contacto y caducidad correcta. Comprobación: fecha futura.
+- [x] T15.21 [M] Página /contact con tiempo de respuesta realista y sin promesas de correo automático. Comprobación: texto. **(T14, 26-nov 21:15) (adelantado en T14) (ya estaba) /contact: "We usually reply within two working days", sin promesa de respuesta automática**
+- [x] T15.22 [M] security.txt con contacto y caducidad correcta. Comprobación: fecha futura. **(T14, 26-nov 21:15) (adelantado en T14) (ya estaba) security.txt con Expires 2027-11-08**
 - [ ] T15.23 [M] Política de privacidad actualizada con los contadores de clics (sin datos personales). Comprobación: texto.
-- [ ] T15.24 [M] Mostrar "Cómo ganamos dinero" en el pie de 7 idiomas. Comprobación: enlace.
+- [x] T15.24 [M] Mostrar "Cómo ganamos dinero" en el pie de 7 idiomas. Comprobación: enlace. **(T14, 26-nov 21:15) (adelantado en T14) (ya estaba) enlace a la divulgación de afiliados en pie y cabecera de los 7 idiomas**
 - [ ] T15.25 [M] Insignia "Método público" en la cabecera de ciudad que enlaza al método. Comprobación: enlace.
 - [ ] T15.26 [M] Revisar que las cifras de la home (ciudades, hoteles, países) se calculan en vivo. Comprobación: igual que tanda 1.
 - [ ] T15.27 [M] Página /faq global con 20 preguntas sobre el sitio. Comprobación: FAQPage.
 - [ ] T15.28 [M] Estadísticas de calidad públicas: porcentaje de picks con precio actualizado esta semana, fotos verificadas. Comprobación: cifras del job.
 - [ ] T15.29 [M] Página /status con fecha del último refresco de precios y fotos. Comprobación: datos del job.
-- [ ] T15.30 [M] Revisar tono neutro: quitar superlativos sin dato ("increíble", "perfecto") en 7 idiomas. Comprobación: grep.
+- [x] T15.30 [M] Revisar tono neutro: quitar superlativos sin dato ("increíble", "perfecto") en 7 idiomas. Comprobación: grep. **(T14, 26-nov 21:15) (adelantado en T14) auditoría de 112 páginas: 1 superlativo ("næsten perfekt beliggenhedsscore på 9,9"), lleva su cifra; se deja**
 - [ ] T15.31 [M] Explicar en ficha por qué el hotel no es la pick de otras categorías. Comprobación: cifras.
 - [ ] T15.32 [M] Mostrar en Budget "lo que pierdes" (nota y estrellas frente a Best Value). Comprobación: cifras.
 - [ ] T15.33 [M] Página /for-hotels con cómo pedir correcciones de datos del hotel y cómo usar la insignia. Comprobación: texto.
 - [ ] T15.34 [M] Revisar el texto "chosen from N hotels" con enlace a la muestra explicada. Comprobación: enlace.
-- [ ] T15.35 [M] Atribución "Puntuaciones de huéspedes de Booking.com" junto a cada nota. Comprobación: presente.
+- [x] T15.35 [M] Atribución "Puntuaciones de huéspedes de Booking.com" junto a cada nota. Comprobación: presente. **(T14, 26-nov 21:15) (adelantado en T14) (ya estaba) "1,491 Booking.com reviews" junto a la nota en cada tarjeta**
 - [ ] T15.36 [M] Revisar que no hay testimonios ni opiniones inventadas en ninguna página. Comprobación: grep de comillas sin fuente.
 - [ ] T15.37 [M] Revisar que las citas de huéspedes llevan "Booking.com guest" como fuente. Comprobación: muestra.
-- [ ] T15.38 [M] Pie con razón social real según /imprint. Comprobación: coincide.
+- [x] T15.38 [M] Pie con razón social real según /imprint. Comprobación: coincide. **(T14, 26-nov 21:15) (adelantado en T14) (ya estaba) pie con Equinox Investment Group LLC (Wyoming), igual que /imprint**
 - [ ] T15.39 [M] /imprint traducido a 7 idiomas. Comprobación: 200.
 - [ ] T15.40 [M] Página /team solo con personas reales que existen; si solo hay una, no crear. Comprobación: decisión.
-- [ ] T15.41 [B] Iconos de fuente (Booking, OSM) como texto, sin logos con derechos. Comprobación: texto.
+- [x] T15.41 [B] Iconos de fuente (Booking, OSM) como texto, sin logos con derechos. Comprobación: texto. **(T14, 26-nov 21:15) (adelantado en T14) (ya estaba) fuentes como texto, 0 logos de Booking u OSM en 7 idiomas**
 - [ ] T15.42 [B] Versión imprimible del método. Comprobación: vista previa.
-- [ ] T15.43 [B] Revisar fecha de copyright del pie (2026). Comprobación: año actual.
-- [ ] T15.44 [B] Enlaces a /sources desde llms.txt. Comprobación: enlace.
+- [x] T15.43 [B] Revisar fecha de copyright del pie (2026). Comprobación: año actual. **(T14, 26-nov 21:15) (adelantado en T14) (ya estaba) © 2026 en el pie**
+- [x] T15.44 [B] Enlaces a /sources desde llms.txt. Comprobación: enlace. **(T14, 26-nov 21:15) (adelantado en T14) llms.txt enlaza /sources, /editorial-policy y /corrections**
 - [ ] T15.45 [B] Revisar ortografía de páginas legales ES. Comprobación: corrector.
-- [ ] T15.46 [B] Comprobar que /terms menciona la naturaleza de referencia de los precios. Comprobación: texto.
-- [ ] T15.47 [B] Comprobar que no hay "garantía de mejor precio" en ninguna página. Comprobación: grep.
+- [x] T15.46 [B] Comprobar que /terms menciona la naturaleza de referencia de los precios. Comprobación: texto. **(T14, 26-nov 21:15) (adelantado en T14) (ya estaba) /terms: "Prices are reference rates for a stated stay and date of checking. They are not offers."**
+- [x] T15.47 [B] Comprobar que no hay "garantía de mejor precio" en ninguna página. Comprobación: grep. **(T14, 26-nov 21:15) (adelantado en T14) auditoría de 112 páginas en 7 idiomas: 0 "garantía de mejor precio" ni escasez**
 - [ ] T15.48 [B] Añadir dateModified a páginas legales. Comprobación: fecha.
-- [ ] T15.49 [B] Informe trimestral de correcciones. Comprobación: plantilla.
-- [ ] T15.50 [B] Documentar en docs las reglas editoriales permanentes. Comprobación: documento.
+- [x] T15.49 [B] Informe trimestral de correcciones. Comprobación: plantilla. **(T14, 26-nov 21:15) (adelantado en T14) plantilla docs/corrections-report-template.md**
+- [x] T15.50 [B] Documentar en docs las reglas editoriales permanentes. Comprobación: documento. **(T14, 26-nov 21:15) (adelantado en T14) docs/editorial-rules.md con 10 reglas permanentes**
 
 ## Tanda 16: Sistema de diseño y visuales "alucinantes"
 
@@ -1111,3 +1111,6 @@ Al terminar cada tanda: actualizar estados aquí, anotar versión del Worker y c
 - (T13) Reseña propia de Odense: fecha de la estancia, fecha de publicación y valoración de Carlos para usar la plantilla ownReviewLd (sin eso no se publica ninguna Review).
 - (T13) Guías de barrio (T13.13): siguen esperando la muestra guardada de KV nc/c/*.
 - (T13) Rich Results Test de Google (T13.37): pide navegador con captcha; se usó validator.schema.org (tools/t13/validator.py).
+- (T14, 26-nov 21:15) Worker top3-live / KV (claude-ops fuera del alcance de la tarea programada): las 1.493 ciudades que solo están en el KV no llegan a llms-full.txt, /data/top3hotels.csv y .json (T14.2, T14.6); /facts/*.txt, su sitemap y su X-Robots-Tag (T14.4, T14.41, T14.42); /api/city/*.json con barrio, aeropuerto, estación y filtros (T14.5); /<idioma>/llms.txt con 300 ciudades (T14.30); /glossary con términos de filtros y barrios (T14.37); contador de descargas en KV (T14.45); guardar la URL (no solo el tipo) en el bot-log para listar las 20 páginas más pedidas por asistentes (T14.11).
+- (T14) Bing: la prueba sin cuenta desde el servidor no sirve (Bing devuelve resultados sin relación a peticiones automáticas); repetir las 10 consultas de docs/tandas/t14-geo.md desde un navegador normal (T14.33).
+- (T14) Comprobación de citas IA ampliada a 48 preguntas en 7 idiomas: la próxima ejecución mensual (diciembre) gasta hasta 4,50 $ de la clave de API ya configurada; si no se quiere ese gasto, bajar CAP_USD en el workflow (T14.10).
