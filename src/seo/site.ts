@@ -33,6 +33,7 @@ import { filterChips, hasSpaPage, spaHref, frTypo, FL, uiL10n } from "./filters"
 import { datasetNdjson } from "./t13b";
 import { cite14, answer14, qa14, countryShort14, hotelShort14, answersPage14, methodologyData14, changelog14, hotelsCsv14, AI_ABOUT, europeReport14, listShort14, CHANGES14, type P14 } from "./t14";
 import { noStay15, sourcesPage15, correctionsPage15, editorialPage15 } from "./t15";
+import { hash17, dedupeCss17, minCss17, minHtml17, lcpPreload17, SPEC17, CSS17, CSS16B, JS16B, comp16, heroTint16, oneMain17, tables18 } from "./t17";
 import { example15, methodPageL15, METHOD_ALTS15, PRINT15, photoPolicy15, accessibility15, imprintL15, faqPage15, statusPage15, forHotels15, budgetLose15, whyNot15, footLine15, footMore15, CSS15, PATHS15, NF_SVG15, styleguide15 } from "./t15b";
 import { ld13, idCity, idCountry, idHotel, wdCity, wdCountry, TAG_AMENITY } from "./t13";
 import { reasonL } from "./reasons-i18n";
@@ -399,11 +400,11 @@ async function mapJson() {
 }
 function mapPage(L: Lang) {
   const m = M[L];
-  const body = `<h1>${esc(m.mapTitle)}<em>.</em></h1><p class="lead">${esc(m.mapLead)}</p><div id="wmap" role="img" aria-label="${esc(m.mapTitle)}"></div>
+  const body = `<h1>${esc(m.mapTitle)}<em>.</em></h1><p class="lead">${esc(m.mapLead)}</p><div id="wmap" role="region" aria-label="${esc(m.mapTitle)}"></div>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.css"><script src="https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
 <script>(function(){var pre=${json(L === "en" ? "" : "/" + L)},FROM=${json(m.from)},OPEN=${json(m.open)};var map=new maplibregl.Map({container:'wmap',style:'https://tiles.openfreemap.org/styles/positron',center:[12,35],zoom:1.6,attributionControl:true});map.addControl(new maplibregl.NavigationControl({showCompass:false}));
 fetch('/api/map.json').then(function(r){return r.json()}).then(function(rows){var fc={type:'FeatureCollection',features:rows.map(function(c){return{type:'Feature',geometry:{type:'Point',coordinates:[c[4],c[3]]},properties:{s:c[0],c:c[1],k:c[2],p:c[5]||0,l:c[6]}}})};
-map.on('load',function(){map.addSource('c',{type:'geojson',data:fc});map.addLayer({id:'c',type:'circle',source:'c',paint:{'circle-radius':['interpolate',['linear'],['zoom'],1,3.5,6,7],'circle-color':['step',['get','p'],'#1f7a5a',90,'#d83b51',180,'#b8860b'],'circle-stroke-width':1,'circle-stroke-color':'#fff'}});
+map.on('load',function(){map.addSource('c',{type:'geojson',data:fc,cluster:true,clusterRadius:38,clusterMaxZoom:6});map.addLayer({id:'k',type:'circle',source:'c',filter:['has','point_count'],paint:{'circle-color':'#10213a','circle-opacity':.85,'circle-radius':['step',['get','point_count'],13,25,17,100,22],'circle-stroke-width':2,'circle-stroke-color':'#fff'}});map.addLayer({id:'kn',type:'symbol',source:'c',filter:['has','point_count'],layout:{'text-field':['get','point_count_abbreviated'],'text-size':12,'text-font':['Noto Sans Bold']},paint:{'text-color':'#fff'}});map.on('click','k',function(e){var f=e.features[0];map.getSource('c').getClusterExpansionZoom(f.properties.cluster_id).then(function(z){map.easeTo({center:f.geometry.coordinates,zoom:z})})});map.on('mouseenter','k',function(){map.getCanvas().style.cursor='pointer'});map.on('mouseleave','k',function(){map.getCanvas().style.cursor=''});map.addLayer({id:'c',type:'circle',source:'c',filter:['!',['has','point_count']],paint:{'circle-radius':['interpolate',['linear'],['zoom'],1,3.5,6,7],'circle-color':['step',['get','p'],'#1f7a5a',90,'#d83b51',180,'#b8860b'],'circle-stroke-width':1,'circle-stroke-color':'#fff'}});
 map.on('mouseenter','c',function(){map.getCanvas().style.cursor='pointer'});map.on('mouseleave','c',function(){map.getCanvas().style.cursor=''});
 map.on('click','c',function(e){var p=e.features[0].properties,price=p.p?' · '+FROM+' '+new Intl.NumberFormat(document.documentElement.lang,{style:'currency',currency:'EUR',maximumFractionDigits:0}).format(p.p):'';var d=document.createElement('div');d.innerHTML='<strong></strong><br><small></small><br><a></a>';d.querySelector('strong').textContent=p.c;d.querySelector('small').textContent=p.k+price;var a=d.querySelector('a');a.href=pre+'/'+p.s;a.textContent=OPEN+' →';new maplibregl.Popup({offset:8}).setLngLat(e.features[0].geometry.coordinates).setDOMContent(d).addTo(map)})})})})();</script>`;
   // interactive map (almost no text): kept for visitors, out of the index and the sitemaps
@@ -543,7 +544,7 @@ const CSS_SOCIAL = `.t3-sp{display:flex;justify-content:center;margin:10px 0 0}.
 const socialPill = (L: Lang) => {
   if (L !== "es") return "";
   const [a, b] = SOCIAL_TXT[L] ?? SOCIAL_TXT["en"]!;
-  return `<div class="t3-sp"><a class="t3-social" href="https://www.facebook.com/happylowcostofficialpage" target="_blank" rel="noopener" data-t="social_fb"><span class="av" aria-hidden="true"><img src="/social/hlc-logo.webp" alt="" width="24" height="24"><img src="/social/hlc-1.webp" alt="" width="24" height="24" loading="lazy"><img src="/social/hlc-2.webp" alt="" width="24" height="24" loading="lazy"><img src="/social/hlc-3.webp" alt="" width="24" height="24" loading="lazy"></span><span><span class="pre">${esc(a)} </span><b>Happy Low Cost</b> · <b>420K+</b> ${esc(b)} <span class="fb">Facebook</span></span></a></div>`;
+  return `<aside class="t3-sp" aria-label="Facebook"><a class="t3-social" href="https://www.facebook.com/happylowcostofficialpage" target="_blank" rel="noopener" data-t="social_fb"><span class="av" aria-hidden="true"><img src="/social/hlc-logo.webp" alt="" width="24" height="24"><img src="/social/hlc-1.webp" alt="" width="24" height="24" loading="lazy"><img src="/social/hlc-2.webp" alt="" width="24" height="24" loading="lazy"><img src="/social/hlc-3.webp" alt="" width="24" height="24" loading="lazy"></span><span><span class="pre">${esc(a)} </span><b>Happy Low Cost</b> · <b>420K+</b> ${esc(b)} <span class="fb">Facebook</span></span></a></aside>`;
 };
 
 /* ───────────────────────── helpers ───────────────────────── */
@@ -692,8 +693,8 @@ const mapLink = (h: Hotel, city: IndexCity) =>
 /* ───────────────────────── layout ───────────────────────── */
 
 
-const CSS = `@font-face{font-family:Fraunces;font-style:normal;font-weight:300 700;font-display:swap;src:url(/fonts/fraunces-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
-@font-face{font-family:Fraunces;font-style:normal;font-weight:300 700;font-display:swap;src:url(/fonts/fraunces-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+const CSS = `@font-face{font-family:Fraunces;font-style:normal;font-weight:300 700;font-display:optional;src:url(/fonts/fraunces-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Fraunces;font-style:normal;font-weight:300 700;font-display:optional;src:url(/fonts/fraunces-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
 @font-face{font-family:Inter;font-style:normal;font-weight:400 700;font-display:swap;src:url(/fonts/inter-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 @font-face{font-family:Inter;font-style:normal;font-weight:400 700;font-display:swap;src:url(/fonts/inter-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
 @font-face{font-family:"Inter Fallback";src:local("Arial"),local("Liberation Sans"),local("Arimo"),local("Helvetica");ascent-override:90.8%;descent-override:22.61%;line-gap-override:0%;size-adjust:106.69%}@font-face{font-family:"Fraunces Fallback";src:local("Times New Roman"),local("Liberation Serif"),local("Tinos"),local("Times");ascent-override:83.81%;descent-override:21.85%;line-gap-override:0%;size-adjust:116.69%}
@@ -908,39 +909,69 @@ export function page(o: {
 ${o.noindex ? '<meta name="robots" content="noindex,follow">' : `<link rel="canonical" href="${esc(url)}"><meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">`}<link rel="alternate" type="application/feed+json" title="Top3Hotels" href="/feed.json">${alt}
 <meta property="og:site_name" content="Top3Hotels"><meta property="og:type" content="website"><meta property="og:url" content="${esc(url)}"><meta property="og:title" content="${esc(o.title)}"><meta property="og:description" content="${esc(o.description)}"><meta property="og:image" content="${esc(image)}">${image.includes("/og/") || image.endsWith("/og.png") ? '<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:type" content="image/png">' : ""}<meta property="og:image:alt" content="${esc(o.title)}"><meta property="og:locale" content="${({ en: "en_GB", es: "es_ES", de: "de_DE", fr: "fr_FR", it: "it_IT", pt: "pt_PT", da: "da_DK" } as Record<string, string>)[o.L] ?? "en_GB"}">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@mrstartups"><meta name="twitter:creator" content="@mrstartups"><meta name="twitter:title" content="${esc(o.title)}"><meta name="twitter:description" content="${esc(o.description)}"><meta name="twitter:image" content="${esc(image)}"><meta name="twitter:image:alt" content="${esc(o.title)}">
-${GSC_TOKEN ? `<meta name="google-site-verification" content="${GSC_TOKEN}">` : ""}<meta name="theme-color" content="#f7f8fa" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0e1520" media="(prefers-color-scheme: dark)"><meta name="color-scheme" content="light dark"><meta name="application-name" content="Top3Hotels"><meta name="apple-mobile-web-app-title" content="Top3Hotels"><meta name="format-detection" content="telephone=no">${ICON_LINKS}<link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
-<style>${HEAD_CSS16()}</style><link rel="preconnect" href="https://cf.bstatic.com"><link rel="manifest" href="/manifest.webmanifest">
+${GSC_TOKEN ? `<meta name="google-site-verification" content="${GSC_TOKEN}">` : ""}<meta name="theme-color" content="#f7f8fa" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0e1520" media="(prefers-color-scheme: dark)"><meta name="color-scheme" content="light dark"><meta name="application-name" content="Top3Hotels"><meta name="apple-mobile-web-app-title" content="Top3Hotels"><meta name="format-detection" content="telephone=no">${ICON_LINKS}<link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>${HEAD_CSS16()}</style><link rel="preconnect" href="https://cf.bstatic.com">${lcpPreload17(o.body)}<script>${IMGFB17}</script><link rel="manifest" href="/manifest.webmanifest">
 ${(o.ld ?? []).map((x) => `<script type="application/ld+json">${json(x)}</script>`).join("")}
 <script>window.t3track=function(e,p){try{(window.dataLayer=window.dataLayer||[]).push(Object.assign({event:e},p||{}));if(window.gtag)gtag('event',e,p||{});if(window.plausible)plausible(e,{props:p||{}})}catch(_){}};document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('[data-t]');if(a)t3track(a.dataset.t,{city:a.dataset.city,category:a.dataset.cat,provider:a.dataset.p})});</script>
 ${consentScript(Z[o.L])}</head><body><style id="t3-v6">${tok16(V6_CSS)}</style><a class="skip" href="#main">${o.L === "es" ? "Ir al contenido" : o.L === "de" ? "Zum Inhalt" : o.L === "fr" ? "Aller au contenu" : o.L === "it" ? "Vai al contenuto" : o.L === "pt" ? "Ir para o conteúdo" : o.L === "da" ? "Gå til indhold" : "Skip to content"}</a><div class="wrap">
 <header class="top">${BRAND_LINK(P(o.L, "/"))}<nav aria-label="Main"><a href="${P(o.L, "/destinations")}">${t.allDest}</a><a class="hide-sm" href="${P(o.L, "/lists")}">${t.lists}</a>${megaMenu(o.L)}<a class="hide-sm" href="${P(o.L, "/guides")}">${esc((GT[o.L] ?? GT.en).guides)}</a><a class="hide-sm" href="${P(o.L, "/how-we-choose")}">${t.how}</a><a class="hide-sm hide-md" href="${P(o.L, "/map")}"><span aria-hidden="true">🗺</span> ${esc(M[o.L].map)}</a><a class="hide-sm hide-md" href="${P(o.L, "/affiliate-disclosure")}">${esc(M[o.L].money)}</a><a class="cta" href="/partners">${X[o.L].forHotels}</a><button type="button" class="tbtn" data-pal aria-label="${esc(Y[o.L].js["search"]!)}"><span aria-hidden="true">🔍</span> <span class="lbl">${esc(Y[o.L].js["search"]!)}</span> <kbd>/</kbd></button><a class="tbtn" href="${P(o.L, "/saved")}" aria-label="${esc(Y[o.L].js["saved"]!)}">♡<span class="n" data-savedn hidden></span></a>${langSel}</nav></header>
-${socialPill(o.L)}<main id="main" tabindex="-1">${o.body.replace(/<img(?![^>]*\bdecoding=)/g, '<img decoding="async"').replace(/<style>([\s\S]*?)<\/style>/g, (_m, c: string) => `<style>${tok16(c)}</style>`)}</main>
+${socialPill(o.L)}<main id="main" tabindex="-1">${body17(o.body, o.path).replace(/<img(?![^>]*\bdecoding=)/g, '<img decoding="async"').replace(/<style>([\s\S]*?)<\/style>/g, (_m, c: string) => `<style>${tok16(c)}</style>`)}</main>
 <footer><div class="cols"><div>${BRAND_LINK(P(o.L, "/"), "Top3Hotels", 30)}<p style="max-width:340px;margin:12px 0 0">${t.footer} ${X[o.L].independent} · ${X[o.L].noPaid}.</p></div>
-<div><h3>${FT16[o.L][0]}</h3><ul><li><a href="${P(o.L, "/destinations")}">${t.allDest}</a></li><li><a href="${P(o.L, "/regions")}">${esc(({ en: "Regions", es: "Regiones", de: "Regionen", fr: "Régions", it: "Regioni", pt: "Regiões", da: "Regioner" } as Record<string, string>)[o.L] ?? "Regions")}</a></li>${FOOT_COUNTRIES.map(([s, cc]) => `<li><a href="${P(o.L, "/country/" + s)}">${esc(new Intl.DisplayNames([o.L], { type: "region" }).of(cc) ?? s)}</a></li>`).join("")}<li><a href="${P(o.L, "/cheap-cities")}">${esc(Y[o.L].cheapNav)}</a></li><li><a href="${P(o.L, "/map")}"><span aria-hidden="true">🗺</span> ${esc(M[o.L].map)}</a></li><li><a href="/random"><span aria-hidden="true">🎲</span> ${esc(Y[o.L].js["surprise"]!)}</a></li>${o.L === "da" ? `<li><a href="${P(o.L, "/from/billund")}"><span aria-hidden="true">✈</span> Billund</a></li><li><a href="${P(o.L, "/from/aalborg")}"><span aria-hidden="true">✈</span> Aalborg</a></li><li><a href="${P(o.L, "/from/aarhus")}"><span aria-hidden="true">✈</span> Aarhus</a></li>` : ""}</ul></div>
-<div><h3>${FT16[o.L][1]}</h3><ul><li><a href="${P(o.L, "/lists")}">${t.lists}</a></li><li><a href="${P(o.L, "/hotels-by-price")}">${FT16[o.L][3]}</a></li><li><a href="${P(o.L, "/coastal-cities")}">${FT16[o.L][4]}</a></li><li><a href="${P(o.L, "/gyms")}">${o.L === "es" ? "Hoteles con gimnasio" : FL[o.L].gym}</a></li><li><a href="${P(o.L, "/pools")}">${o.L === "es" ? "Hoteles con piscina" : FL[o.L].pool}</a></li><li><a href="${P(o.L, "/guides")}">${esc((GT[o.L] ?? GT.en).guides)}</a></li></ul></div>
-<div><h3>${FT16[o.L][2]}</h3><ul><li><a href="${P(GROWTH_LANGS.includes(o.L) ? o.L : "en", "/hotel-price-index")}">${({ en: "Hotel Price Index", es: "Índice de precios", de: "Hotelpreisindex", fr: "Indice des prix des hôtels", it: "Indice dei prezzi degli hotel", pt: "Índice de preços de hotel", da: "Hotelprisindeks" } as Record<string, string>)[o.L]}</a></li><li><a href="${P(GROWTH_LANGS.includes(o.L) ? o.L : "en", "/open-data")}">${({ en: "Open data", es: "Datos abiertos", de: "Offene Daten", fr: "Données ouvertes", it: "Dati aperti", pt: "Dados abertos", da: "Åbne data" } as Record<string, string>)[o.L]}</a></li><li><a href="${P(o.L, "/press")}">${esc(INFO[o.L].press.title)}</a></li><li><a href="/status">Status</a></li></ul></div>
-<div><h3>${X[o.L].company}</h3><ul><li><a href="/about">${X[o.L].about}</a></li><li><a href="${P(o.L, "/how-we-choose")}">${t.how}</a></li><li><a href="/partners">${X[o.L].forHotels}</a></li><li><a href="${P(o.L, "/contact")}">${X[o.L].contact}</a></li>${footMore15(o.L)}</ul></div>
-<div><h3>${X[o.L].legal}</h3><ul><li><a href="/privacy">${X[o.L].privacy}</a></li><li><a href="/cookies">${X[o.L].cookies}</a></li><li><a href="/terms">${X[o.L].terms}</a></li><li><a href="${P(o.L, "/imprint")}">${X[o.L].imprint}</a></li><li><a href="${P(o.L, "/affiliate-disclosure")}">${({ en: "Affiliate disclosure", es: "Aviso de afiliados", de: "Hinweis zu Partnerlinks", fr: "Liens d'affiliation", it: "Link di affiliazione", pt: "Aviso de afiliados", da: "Om affiliate-links" } as Record<string, string>)[o.L]}</a></li><li><a href="/sitemap.xml">Sitemap</a></li></ul></div></div>
+<div><h2 class="fh">${FT16[o.L][0]}</h2><ul><li><a href="${P(o.L, "/destinations")}">${t.allDest}</a></li><li><a href="${P(o.L, "/regions")}">${esc(({ en: "Regions", es: "Regiones", de: "Regionen", fr: "Régions", it: "Regioni", pt: "Regiões", da: "Regioner" } as Record<string, string>)[o.L] ?? "Regions")}</a></li>${FOOT_COUNTRIES.map(([s, cc]) => `<li><a href="${P(o.L, "/country/" + s)}">${esc(new Intl.DisplayNames([o.L], { type: "region" }).of(cc) ?? s)}</a></li>`).join("")}<li><a href="${P(o.L, "/cheap-cities")}">${esc(Y[o.L].cheapNav)}</a></li><li><a href="${P(o.L, "/map")}"><span aria-hidden="true">🗺</span> ${esc(M[o.L].map)}</a></li><li><a href="/random"><span aria-hidden="true">🎲</span> ${esc(Y[o.L].js["surprise"]!)}</a></li>${o.L === "da" ? `<li><a href="${P(o.L, "/from/billund")}"><span aria-hidden="true">✈</span> Billund</a></li><li><a href="${P(o.L, "/from/aalborg")}"><span aria-hidden="true">✈</span> Aalborg</a></li><li><a href="${P(o.L, "/from/aarhus")}"><span aria-hidden="true">✈</span> Aarhus</a></li>` : ""}</ul></div>
+<div><h2 class="fh">${FT16[o.L][1]}</h2><ul><li><a href="${P(o.L, "/lists")}">${t.lists}</a></li><li><a href="${P(o.L, "/hotels-by-price")}">${FT16[o.L][3]}</a></li><li><a href="${P(o.L, "/coastal-cities")}">${FT16[o.L][4]}</a></li><li><a href="${P(o.L, "/gyms")}">${o.L === "es" ? "Hoteles con gimnasio" : FL[o.L].gym}</a></li><li><a href="${P(o.L, "/pools")}">${o.L === "es" ? "Hoteles con piscina" : FL[o.L].pool}</a></li><li><a href="${P(o.L, "/guides")}">${esc((GT[o.L] ?? GT.en).guides)}</a></li></ul></div>
+<div><h2 class="fh">${FT16[o.L][2]}</h2><ul><li><a href="${P(GROWTH_LANGS.includes(o.L) ? o.L : "en", "/hotel-price-index")}">${({ en: "Hotel Price Index", es: "Índice de precios", de: "Hotelpreisindex", fr: "Indice des prix des hôtels", it: "Indice dei prezzi degli hotel", pt: "Índice de preços de hotel", da: "Hotelprisindeks" } as Record<string, string>)[o.L]}</a></li><li><a href="${P(GROWTH_LANGS.includes(o.L) ? o.L : "en", "/open-data")}">${({ en: "Open data", es: "Datos abiertos", de: "Offene Daten", fr: "Données ouvertes", it: "Dati aperti", pt: "Dados abertos", da: "Åbne data" } as Record<string, string>)[o.L]}</a></li><li><a href="${P(o.L, "/press")}">${esc(INFO[o.L].press.title)}</a></li><li><a href="/status">Status</a></li></ul></div>
+<div><h2 class="fh">${X[o.L].company}</h2><ul><li><a href="/about">${X[o.L].about}</a></li><li><a href="${P(o.L, "/how-we-choose")}">${t.how}</a></li><li><a href="/partners">${X[o.L].forHotels}</a></li><li><a href="${P(o.L, "/contact")}">${X[o.L].contact}</a></li>${footMore15(o.L)}</ul></div>
+<div><h2 class="fh">${X[o.L].legal}</h2><ul><li><a href="/privacy">${X[o.L].privacy}</a></li><li><a href="/cookies">${X[o.L].cookies}</a></li><li><a href="/terms">${X[o.L].terms}</a></li><li><a href="${P(o.L, "/imprint")}">${X[o.L].imprint}</a></li><li><a href="${P(o.L, "/affiliate-disclosure")}">${({ en: "Affiliate disclosure", es: "Aviso de afiliados", de: "Hinweis zu Partnerlinks", fr: "Liens d'affiliation", it: "Link di affiliazione", pt: "Aviso de afiliados", da: "Om affiliate-links" } as Record<string, string>)[o.L]}</a></li><li><a href="/sitemap.xml">Sitemap</a></li></ul></div></div>
 <div class="fine"><span>© 2026 Top3Hotels · ${BRAND.entity} (${BRAND.place})</span><span>${t.disclaimer}</span></div>${footLine15(o.L, o.path)}</footer>
-</div>${o.scripts ?? ""}<script>window.T3L=${json(o.L)};window.T3S=${json(Y[o.L].js)};${GLOBAL_JS}
-${JS_PLUS}
-window.T3V=${json(M[o.L].voice)};${JS_MORE}
-${REPORT_JS}${INSTALL_JS}${VOTE_JS}</script><script>${JS_DP}</script><script>${V6_JS}</script></body></html>`);
+</div>${o.scripts ?? ""}<script>window.T3L=${json(o.L)};window.T3S=${json(Y[o.L].js)};window.T3V=${json(M[o.L].voice)}</script>${JS17().map((x, i) => `<script src="/_t3/js17/${"abc"[i]}.${x.h}.js"></script>`).join("")}${o.noindex ? "" : SPEC17}</body></html>`);
+}
+
+// T17.3/T17.4: the shared scripts (about 40 KB, the same on every page) go to three cached files instead of every HTML
+let js17: { s: string; h: string }[] | null = null;
+export const JS17 = () => js17 || (js17 = [`${GLOBAL_JS}\n${JS_PLUS}\n${JS_MORE}\n${REPORT_JS}${INSTALL_JS}${VOTE_JS}\n${JS16B}`, JS_DP, V6_JS].map((s) => ({ s, h: hash17(s) })));
+export function js17File(p: string): Response | null {
+  const m = p.match(/^\/_t3\/js17\/([abc])\.([0-9a-f]{8})\.js$/);
+  if (!m) return null;
+  const x = JS17()["abc".indexOf(m[1]!)]!;
+  // an old hash (a cached page from before a deploy) still gets the current file, but only for 5 minutes
+  return new Response(x.s, { headers: { "content-type": "text/javascript; charset=utf-8", "cache-control": x.h === m[2] ? "public, max-age=31536000, immutable" : "public, max-age=300", "x-robots-tag": "noindex" } });
+}
+
+// T17.1/T17.19: card photos shown at 500 px or less use Booking's 500 px file (with the large one for 2x screens), and the
+// photo fallback chain runs from one listener in the head instead of the same onerror attribute on every image
+const ONERR17 = ` onerror="var f=(this.dataset.fb||'').split('|').filter(Boolean);this.removeAttribute('srcset');if(f.length){this.dataset.fb=f.slice(1).join('|');this.src=f[0]}else{this.onerror=null}"`;
+const IMGFB17 = `document.addEventListener('error',function(e){var t=e.target;if(!t||t.tagName!=='IMG'||!t.hasAttribute('data-fb17'))return;var f=(t.dataset.fb||'').split('|').filter(Boolean);t.removeAttribute('srcset');if(f.length){t.dataset.fb=f.slice(1).join('|');t.src=f[0]}else t.removeAttribute('data-fb17')},true);`;
+function body17(b: string, path = ""): string {
+  // T16.40: city hero background tinted per city, dark enough for white text (4.5:1, checked by tools/t16/hero_contrast.py)
+  const cs = path.match(/^\/([a-z0-9-]+)$/)?.[1];
+  if (cs && b.includes('<div class="hero">')) b = b.replace('<div class="hero">', `<div class="hero" style="--hero16:${heroTint16(cs).bg}">`);
+  return tables18(comp16(oneMain17(b))).split(ONERR17).join(" data-fb17").replace(/ data-fb="([^"]*)"/g, (m, v: string) => {
+    // keep one other photo of the hotel and the city photo as the last step (the 3 extra photos were 50 KB on a country page)
+    const f = v.split("|").filter(Boolean);
+    return f.length > 2 ? ` data-fb="${[f[0], f[f.length - 1]].join("|").replace(/\/max1024x768\//, "/max500/")}"` : m;
+  }).replace(/<img\b[^>]*>/g, (tag) => {
+    const w = Number(tag.match(/\bwidth="(\d+)"/)?.[1] ?? 0);
+    if (!w || w > 500 || /\bsrcset=/.test(tag) || /fetchpriority="high"/.test(tag)) return tag;
+    const m = tag.match(/\bsrc="(https:\/\/cf\.bstatic\.com\/xdata\/images\/hotel\/)max1024x768\/([^"]+)"/);
+    if (!m) return tag;
+    return tag.replace(m[0], `src="${m[1]}max500/${m[2]}" srcset="${m[1]}max500/${m[2]} 500w, ${m[1]}max1024x768/${m[2]} 1024w" sizes="(max-width: 540px) 92vw, ${w}px"`);
+  });
 }
 
 // T16.1: the shared CSS with its colours, radii and gaps pointing at tokens (built once per isolate)
 let headCss16 = "";
 const HEAD_CSS16 = () =>
   headCss16 ||
-  (headCss16 = ROOT16 + "\n" + tok16(`${CSS}
+  // T17.23/T17.45: earlier exact copies of a block are dropped and the result is minified (built once per isolate)
+  (headCss16 = minCss17(dedupeCss17(ROOT16 + "\n" + tok16(`${CSS}
 ${CSS_PLUS}
 ${CSS_TRUST}${CSS_ALT}${BK_CSS}
 ${CSS_MORE}
 ${CSS_SOCIAL}
-${CSS_DP}${MEGA_CSS}${CSS15}`) + CSS16);
+${CSS_DP}${MEGA_CSS}${CSS15}`) + CSS16 + "\n" + CSS17 + "\n" + CSS16B)));
 
 export const html = (body: string, status = 200, cache = "public, max-age=600, s-maxage=86400") =>
-  new Response(uiL10n(frTypo(body)), {
+  new Response(minHtml17(uiL10n(frTypo(body))), {
     status,
     // T17.17: cached pages may be served stale for a day while the edge fetches a fresh copy
     headers: { "content-type": "text/html; charset=utf-8", "cache-control": /s-maxage=/.test(cache) && !/stale-while-revalidate/.test(cache) ? cache + ", stale-while-revalidate=86400" : cache },
@@ -2576,7 +2607,7 @@ async function hotelPage(slug: string, L: Lang) {
   if (tags5?.length && !/pet|mascot|haustier|animal|kæledyr/i.test(fq0)) faq5.push({ q: h5.qPets(f.name), a: tags5.includes("pets") ? h5.yes((T[L].tags["pets"] ?? "pets").toLowerCase()) : h5.no });
   const faqAll = [...(c.faq ?? []), ...faq5];
   const catK = ({ budget: "budget", value: "value", lux: "lux" } as Record<string, string>)[d.cat] ?? "";
-  const badge5 = city && catK ? `<aside class="hp-badgebox" style="margin:26px 0 0;padding:16px;border:1px dashed rgba(127,127,127,.4);border-radius:12px"><h2 style="margin-top:0">${esc(h5.badgeH)}</h2><p>${esc(h5.badge)}</p><a href="/partners"><img src="/badge/${esc(city.slug)}/${catK}.svg" width="180" height="60" alt="Top 3 ${esc(t[`cat_${d.cat}`] ?? "")} · ${esc(d.city)} · Top3Hotels" loading="lazy"></a></aside>` : "";
+  const badge5 = city && catK ? `<section class="hp-badgebox" style="margin:26px 0 0;padding:16px;border:1px dashed rgba(127,127,127,.4);border-radius:12px"><h2 style="margin-top:0">${esc(h5.badgeH)}</h2><p>${esc(h5.badge)}</p><a href="/partners"><img src="/badge/${esc(city.slug)}/${catK}.svg" width="180" height="60" alt="Top 3 ${esc(t[`cat_${d.cat}`] ?? "")} · ${esc(d.city)} · Top3Hotels" loading="lazy"></a></section>` : "";
   const rep5 = `<p class="hp-small" style="text-align:left;margin-top:18px"><a href="/contact?hotel=${esc(slug)}">⚑ ${esc(h5.report)}</a></p>`;
   /* Tanda 5 (retoma 2 de T4, 26-nov): data-only blocks, see src/seo/hotel5.ts and docs/hotel-page.md */
   const x5 = tx5(L);
@@ -2984,6 +3015,7 @@ export async function handleSeo(request: Request, env?: Env): Promise<Response |
   // T15.3/T15.6 (adelantados en T14): corrections log and data sources
   if (p === "/sources") return html(sourcesPage15());
   if (p === "/_t3/styleguide") return html(styleguide15(), 200, "public, max-age=3600");
+  if (p.startsWith("/_t3/js17/")) return js17File(p);
   if (p === "/corrections") return html(correctionsPage15());
   if (p === "/answers" || p === "/es/answers") return html(await answersPage14(p === "/es/answers" ? "es" : "en"));
   if (p === "/reports/hotel-prices-europe" || p === "/es/reports/hotel-prices-europe") return html(await europeReport14(p.startsWith("/es/") ? "es" : "en"));

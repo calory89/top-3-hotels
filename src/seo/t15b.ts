@@ -333,7 +333,7 @@ const MORE: Record<Lang, [string, string, string]> = {
 };
 export const footMore15 = (L: Lang) => `<li><a href="${P(L === "es" ? "es" : "en", "/faq")}">${esc(MORE[L][0])}</a></li><li><a href="${P(L, "/photo-policy")}">${esc(MORE[L][1])}</a></li><li><a href="${P(L, "/accessibility")}">${esc(MORE[L][2])}</a></li>`;
 /* bump on every publish of the origin (docs/TANDAS-RUNBOOK.md) */
-export const SITE_UPDATED15 = "2026-11-26";
+export const SITE_UPDATED15 = "2026-11-27";
 export function footLine15(L: Lang, path: string, date = SITE_UPDATED15) {
   const pg = P(L, path);
   // the Worker reuses this footer on its own pages: the address is taken from the browser at click time

@@ -183,7 +183,7 @@ export async function priceIndexPage(L: Lang) {
   caps.sort((a, b) => (a.value?.nightly ?? 1e9) - (b.value?.nightly ?? 1e9));
   const med = byBudget[Math.floor(byBudget.length / 2)]?.budget?.nightly;
   const body = `${CSS}<main class="gw"><h1>${t.idx_h}</h1><p class="lead">${esc(t.idx_lead)}</p>
-<p class="note">${st.length.toLocaleString(LOC[L])} ${g5(L).cities} · ${g5(L).median}: <b>${fmt(med)}</b> ${t.night}</p>
+<p class="note">${st.length.toLocaleString(LOC[L])} ${g5(L).cities} · ${g5(L).median}: <b>${fmt(med)}</b> ${t.night}</p>${statCards16(L, st, med, fmt)}
 <h2>${t.cheapest}</h2>${table(L, cheap, ["budget", "value"])}
 <h2>${t.priciest}</h2>${table(L, dear, ["budget", "value"])}
 <h2>${t.luxcheap}</h2>${table(L, five, ["lux"])}
@@ -642,4 +642,30 @@ export async function best100Page(L: Lang) {
 export function voteWidget(L: Lang, slug: string) {
   const t = tf(L);
   return `<div class="vote" data-vote="${esc(slug)}" style="margin:18px 0;padding:14px 16px;border:1px solid rgba(127,127,127,.25);border-radius:14px;display:flex;gap:10px;align-items:center;flex-wrap:wrap"><b style="margin-right:6px">${esc(t.vote_q)}</b><button type="button" class="btn ghost" data-v="1">👍 ${t.yes}</button><button type="button" class="btn ghost" data-v="-1">👎 ${t.no}</button><span class="vmsg" data-ok="${esc(t.thanks)}" role="status"></span></div>`;
+}
+
+// T16.28: figure cards at the top of the price index (every number comes from the same saved picks as the tables)
+const SC16: Record<string, [string, string, string, string, string]> = {
+  en: ["Cities with a budget pick", "Median budget pick", "Median Best Value pick", "Median 5-star Luxury pick", "Cheapest budget pick"],
+  es: ["Ciudades con opción económica", "Mediana de la económica", "Mediana de la mejor calidad-precio", "Mediana del lujo de 5 estrellas", "Económica más barata"],
+  de: ["Städte mit Budget-Tipp", "Median Budget-Tipp", "Median Preis-Leistungs-Tipp", "Median 5-Sterne-Luxus", "Günstigster Budget-Tipp"],
+  fr: ["Villes avec un choix petit budget", "Médiane petit budget", "Médiane meilleur rapport qualité-prix", "Médiane luxe 5 étoiles", "Petit budget le moins cher"],
+  it: ["Città con scelta economica", "Mediana economica", "Mediana miglior rapporto qualità-prezzo", "Mediana lusso 5 stelle", "Economica più conveniente"],
+  pt: ["Cidades com opção económica", "Mediana da económica", "Mediana da melhor relação qualidade-preço", "Mediana do luxo de 5 estrelas", "Económica mais barata"],
+  da: ["Byer med budgetvalg", "Median budgetvalg", "Median bedste værdi", "Median 5-stjernet luksus", "Billigste budgetvalg"],
+};
+function statCards16(L: Lang, st: CityStat[], med: number | undefined, fmt: (n: number | undefined) => string) {
+  const m = (xs: number[]) => { const a = xs.filter((x) => x > 0).sort((p, q) => p - q); return a.length ? a[Math.floor(a.length / 2)] : undefined; };
+  const v = m(st.map((s) => s.value?.nightly ?? 0));
+  const lx = m(st.filter((s) => s.lux?.stars === 5).map((s) => s.lux?.nightly ?? 0));
+  const ch = [...st].sort((a, b) => a.budget!.nightly! - b.budget!.nightly!)[0];
+  const l = SC16[L] ?? SC16.en!;
+  const card = (k: string, n: string, sub = "") => `<div class="sc16"><span>${esc(k)}</span><b>${n}</b>${sub ? `<small>${sub}</small>` : ""}</div>`;
+  return `<style>.sc16w{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:14px 0 22px}.sc16{border:1px solid var(--line,#e3e7ee);border-radius:14px;padding:14px 16px;background:var(--card,#fff)}.sc16 span{display:block;font-size:13px;color:var(--muted,#525d6b)}.sc16 b{display:block;font-size:clamp(22px,3vw,30px);font-variant-numeric:tabular-nums;margin-top:4px}.sc16 small{color:var(--muted,#525d6b)}</style><div class="sc16w" role="list">${[
+    card(l[0], st.length.toLocaleString(LOC[L])),
+    card(l[1], fmt(med)),
+    v ? card(l[2], fmt(v)) : "",
+    lx ? card(l[3], fmt(lx)) : "",
+    ch ? card(l[4], fmt(ch.budget!.nightly!), `<a href="${P(L, "/" + ch.slug)}">${esc(ch.city ?? ch.slug)}</a>`) : "",
+  ].filter(Boolean).map((c) => c.replace('<div class="sc16">', '<div class="sc16" role="listitem">')).join("")}</div>`;
 }

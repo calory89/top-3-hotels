@@ -1,0 +1,31 @@
+name: a11y-weekly
+# T18.40 (adelantado en T16 retoma 2): axe-core with Playwright on the origin build (24 pages, 3+ languages).
+# Fails on serious or critical violations; the JSON report is kept as an artifact.
+on:
+  schedule:
+    - cron: "43 6 * * 4"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  axe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: npm install --no-audit --no-fund
+      - run: NITRO_PRESET=cloudflare-pages npm run build
+      - run: npm install --no-save playwright@1 axe-core@4.10.2 && npx playwright install --with-deps chromium
+      - run: |
+          T3_DIST=$PWD/dist node docs/tandas/serve.mjs &
+          sleep 5
+          node tools/t17/a11y_audit.cjs http://localhost:8787 > a11y-informe.json
+          python3 -c "import json,sys;d=json.load(open('a11y-informe.json'));bad=[(x['p'],v['id'],v['n']) for x in d for v in x.get('axe',[]) if v['impact'] in ('serious','critical')];print(bad);sys.exit(1 if bad else 0)"
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: a11y-informe
+          path: a11y-informe.json

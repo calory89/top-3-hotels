@@ -3,9 +3,9 @@
 Fails (exit 1) when an HTML page goes over its budget. Usage: python3 tools/t16/budget_check.py [base]"""
 import sys, urllib.request, re
 BASE = sys.argv[1] if len(sys.argv) > 1 else "http://localhost:8787"
-# path -> max HTML bytes (uncompressed). City budget from the plan (180 KB); country 380 KB until T17.1 paginates it.
-BUDGET = {"/rome": 180_000, "/es/rome": 180_000, "/hotel/hotel-elide-rome": 150_000, "/country/italy": 380_000,
-          "/lists/spa": 230_000, "/faq": 130_000, "/winter-sun": 150_000}
+# path -> max HTML bytes (uncompressed). Tightened on 27-nov after T17 (shared JS to cached files): city 170 KB, country 340 KB until T17.1 paginates it.
+BUDGET = {"/rome": 170_000, "/es/rome": 170_000, "/hotel/hotel-elide-rome": 125_000, "/country/italy": 340_000,
+          "/lists/spa": 200_000, "/faq": 100_000, "/winter-sun": 120_000}
 LD_MAX = 15_000
 bad = 0
 for p, mx in BUDGET.items():

@@ -1,5 +1,5 @@
 import http from 'http'; import fs from 'fs'; import path from 'path';
-const D='/home/claude/top-3-hotels/dist';
+const D=process.env.T3_DIST||'/home/claude/top-3-hotels/dist';
 const w=(await import(D+'/_worker.js/index.js')).default;
 const types={'.js':'text/javascript','.css':'text/css','.png':'image/png','.svg':'image/svg+xml','.ico':'image/x-icon','.woff2':'font/woff2','.json':'application/json','.webp':'image/webp','.pdf':'application/pdf'};
 const ASSETS={fetch:async(r)=>{const u=new URL(r.url||r);const f=path.join(D,decodeURIComponent(u.pathname));if(fs.existsSync(f)&&fs.statSync(f).isFile())return new Response(fs.readFileSync(f),{headers:{'content-type':types[path.extname(f)]||'application/octet-stream'}});return new Response('nf',{status:404})}};

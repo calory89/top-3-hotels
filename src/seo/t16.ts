@@ -206,7 +206,7 @@ export function countryMap16(cities: { slug: string; name: string; lat: number; 
     .map((c, i) => `<a href="${ex16(c.href)}"><title>${ex16(c.name)}</title><circle cx="${cx(i)}" cy="${cy(i)}" r="${lab.has(c.slug) ? 5 : 3.5}"/>${lab.has(c.slug) ? `<text x="${cx(i) + 8}" y="${cy(i) + 4}">${ex16(c.name)}</text>` : ""}</a>`)
     .join("");
   const t = (MP16[L] ?? MP16.en!)(cname, pts.length);
-  return `<figure class="t16map"><svg viewBox="0 0 ${W} ${h}" width="${W}" height="${h}" role="img" aria-label="${ex16(t)}">${dots}</svg><figcaption>${ex16(t)}</figcaption></figure>`;
+  return `<figure class="t16map"><svg viewBox="0 0 ${W} ${h}" width="${W}" height="${h}" role="group" aria-label="${ex16(t)}">${dots}</svg><figcaption>${ex16(t)}</figcaption></figure>`;
 }
 
 /** T16.29: "clear all" on /saved. */
