@@ -34,6 +34,7 @@ import { datasetNdjson } from "./t13b";
 import { cite14, answer14, qa14, countryShort14, hotelShort14, answersPage14, methodologyData14, changelog14, hotelsCsv14, AI_ABOUT, europeReport14, listShort14, CHANGES14, type P14 } from "./t14";
 import { noStay15, sourcesPage15, correctionsPage15, editorialPage15 } from "./t15";
 import { a11y18, JS18, CSS18 } from "./t18";
+import { handleT19, JS19, rates10 } from "./t19b";
 import { toolsPage19, toolsName19 } from "./t19";
 import { hash17, dedupeCss17, minCss17, minHtml17, lcpPreload17, SPEC17, CSS17, CSS16B, JS16B, comp16, heroTint16, oneMain17, tables18 } from "./t17";
 import { example15, methodPageL15, METHOD_ALTS15, PRINT15, photoPolicy15, accessibility15, imprintL15, faqPage15, statusPage15, forHotels15, budgetLose15, whyNot15, footLine15, footMore15, CSS15, PATHS15, NF_SVG15, styleguide15 } from "./t15b";
@@ -406,7 +407,7 @@ function mapPage(L: Lang) {
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.css"><script src="https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
 <script>(function(){var pre=${json(L === "en" ? "" : "/" + L)},FROM=${json(m.from)},OPEN=${json(m.open)};var map=new maplibregl.Map({container:'wmap',style:'https://tiles.openfreemap.org/styles/positron',center:[12,35],zoom:1.6,attributionControl:true});map.addControl(new maplibregl.NavigationControl({showCompass:false}));
 fetch('/api/map.json').then(function(r){return r.json()}).then(function(rows){var fc={type:'FeatureCollection',features:rows.map(function(c){return{type:'Feature',geometry:{type:'Point',coordinates:[c[4],c[3]]},properties:{s:c[0],c:c[1],k:c[2],p:c[5]||0,l:c[6]}}})};
-map.on('load',function(){map.addSource('c',{type:'geojson',data:fc,cluster:true,clusterRadius:38,clusterMaxZoom:6});map.addLayer({id:'k',type:'circle',source:'c',filter:['has','point_count'],paint:{'circle-color':'#10213a','circle-opacity':.85,'circle-radius':['step',['get','point_count'],13,25,17,100,22],'circle-stroke-width':2,'circle-stroke-color':'#fff'}});map.addLayer({id:'kn',type:'symbol',source:'c',filter:['has','point_count'],layout:{'text-field':['get','point_count_abbreviated'],'text-size':12,'text-font':['Noto Sans Bold']},paint:{'text-color':'#fff'}});map.on('click','k',function(e){var f=e.features[0];map.getSource('c').getClusterExpansionZoom(f.properties.cluster_id).then(function(z){map.easeTo({center:f.geometry.coordinates,zoom:z})})});map.on('mouseenter','k',function(){map.getCanvas().style.cursor='pointer'});map.on('mouseleave','k',function(){map.getCanvas().style.cursor=''});map.addLayer({id:'c',type:'circle',source:'c',filter:['!',['has','point_count']],paint:{'circle-radius':['interpolate',['linear'],['zoom'],1,3.5,6,7],'circle-color':['step',['get','p'],'#1f7a5a',90,'#d83b51',180,'#b8860b'],'circle-stroke-width':1,'circle-stroke-color':'#fff'}});
+window.t3map19={map:map,fc:fc};map.on('load',function(){map.addSource('c',{type:'geojson',data:fc,cluster:true,clusterRadius:38,clusterMaxZoom:6});map.addLayer({id:'k',type:'circle',source:'c',filter:['has','point_count'],paint:{'circle-color':'#10213a','circle-opacity':.85,'circle-radius':['step',['get','point_count'],13,25,17,100,22],'circle-stroke-width':2,'circle-stroke-color':'#fff'}});map.addLayer({id:'kn',type:'symbol',source:'c',filter:['has','point_count'],layout:{'text-field':['get','point_count_abbreviated'],'text-size':12,'text-font':['Noto Sans Bold']},paint:{'text-color':'#fff'}});map.on('click','k',function(e){var f=e.features[0];map.getSource('c').getClusterExpansionZoom(f.properties.cluster_id).then(function(z){map.easeTo({center:f.geometry.coordinates,zoom:z})})});map.on('mouseenter','k',function(){map.getCanvas().style.cursor='pointer'});map.on('mouseleave','k',function(){map.getCanvas().style.cursor=''});map.addLayer({id:'c',type:'circle',source:'c',filter:['!',['has','point_count']],paint:{'circle-radius':['interpolate',['linear'],['zoom'],1,3.5,6,7],'circle-color':['step',['get','p'],'#1f7a5a',90,'#d83b51',180,'#b8860b'],'circle-stroke-width':1,'circle-stroke-color':'#fff'}});
 map.on('mouseenter','c',function(){map.getCanvas().style.cursor='pointer'});map.on('mouseleave','c',function(){map.getCanvas().style.cursor=''});
 map.on('click','c',function(e){var p=e.features[0].properties,price=p.p?' · '+FROM+' '+new Intl.NumberFormat(document.documentElement.lang,{style:'currency',currency:'EUR',maximumFractionDigits:0}).format(p.p):'';var d=document.createElement('div');d.innerHTML='<strong></strong><br><small></small><br><a></a>';d.querySelector('strong').textContent=p.c;d.querySelector('small').textContent=p.k+price;var a=d.querySelector('a');a.href=pre+'/'+p.s;a.textContent=OPEN+' →';new maplibregl.Popup({offset:8}).setLngLat(e.features[0].geometry.coordinates).setDOMContent(d).addTo(map)})})})})();</script>`;
   // interactive map (almost no text): kept for visitors, out of the index and the sitemaps
@@ -930,7 +931,7 @@ ${socialPill(o.L)}<main id="main" tabindex="-1">${a11y18(body17(o.body, o.path),
 
 // T17.3/T17.4: the shared scripts (about 40 KB, the same on every page) go to three cached files instead of every HTML
 let js17: { s: string; h: string }[] | null = null;
-export const JS17 = () => js17 || (js17 = [`${GLOBAL_JS}\n${JS_PLUS}\n${JS_MORE}\n${REPORT_JS}${INSTALL_JS}${VOTE_JS}\n${JS16B}\n${JS18}`, JS_DP, V6_JS].map((s) => ({ s, h: hash17(s) })));
+export const JS17 = () => js17 || (js17 = [`${GLOBAL_JS}\n${JS_PLUS}\n${JS_MORE}\n${REPORT_JS}${INSTALL_JS}${VOTE_JS}\n${JS16B}\n${JS18}\n${JS19}`, JS_DP, V6_JS].map((s) => ({ s, h: hash17(s) })));
 export function js17File(p: string): Response | null {
   const m = p.match(/^\/_t3\/js17\/([abc])\.([0-9a-f]{8})\.js$/);
   if (!m) return null;
@@ -2981,7 +2982,9 @@ export async function handleSeo(request: Request, env?: Env): Promise<Response |
       headers: { "content-type": "application/json; charset=utf-8", "cache-control": "public, max-age=3600, s-maxage=86400", "access-control-allow-origin": "*" },
     });
   }
-  if (p === "/api/rates") {
+  // T19.14: ECB reference rates (via Frankfurter) for 9 currencies besides EUR, with their date
+  if (p === "/api/rates") { const r = await rates10(); return new Response(JSON.stringify(r), { headers: { "content-type": "application/json", "cache-control": "public, max-age=43200" } }); }
+  if (p === "/api/rates-old") {
     const FALLBACK = { GBP: 0.86, USD: 1.08, DKK: 7.46, SEK: 11.4, NOK: 11.6, CHF: 0.94 };
     let rates: Record<string, number> = FALLBACK;
     try {
@@ -2996,6 +2999,8 @@ export async function handleSeo(request: Request, env?: Env): Promise<Response |
       headers: { "content-type": "application/json", "cache-control": "public, max-age=43200" },
     });
   }
+  // T19 (27-nov 02:15): tool pages, tools data, map with filter columns, approximate location, filtered random city
+  { const r19 = await handleT19(p, "en", url, request); if (r19) return r19; }
   if (p === "/random") return randomCity();
   if (p === "/api/map.json") return mapJson();
   if (p === "/.well-known/security.txt" || p === "/security.txt")
@@ -3153,6 +3158,7 @@ export async function handleSeo(request: Request, env?: Env): Promise<Response |
   if (p === "/photo-policy") return html(photoPolicy15(L));
   if (p === "/accessibility") return html(accessibility15(L));
   if (p === "/tools") return html(toolsPage19(L));
+  if (L !== "en") { const r19 = await handleT19(p, L, url, request); if (r19) return r19; }
   if (p === "/faq") return L === "en" || L === "es" ? html(await faqPage15(L)) : Response.redirect(`${SITE}/faq`, 301);
   if (p === "/status") return L === "en" ? html(await statusPage15(), 200, "public, max-age=600, s-maxage=3600") : Response.redirect(`${SITE}/status`, 301);
   if (p === "/for-hotels") return L === "en" ? html(forHotels15()) : Response.redirect(`${SITE}/for-hotels`, 301);

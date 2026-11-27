@@ -185,12 +185,12 @@ if('serviceWorker' in navigator&&location.protocol==='https:')addEventListener('
 })();`;
 
 // T17.26: versioned scripts, the shared stylesheet and the fonts are served from the cache on repeat visits (cache first, no network)
-export const SW_JS = `const C='t3-v2',S='t3-static-v1';
-self.addEventListener('install',e=>self.skipWaiting());
+export const SW_JS = `const C='t3-v3',S='t3-static-v1';
+self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.add('/offline')).catch(()=>{}).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==C&&k!==S).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{const r=e.request;if(r.method!=='GET')return;const u=new URL(r.url);if(u.origin===location.origin&&/^\\/(_t3\\/(js17|css)\\/|fonts\\/)/.test(u.pathname)){e.respondWith(caches.open(S).then(c=>c.match(r).then(m=>m||fetch(r).then(res=>{if(res.ok)c.put(r,res.clone());return res}))));return}});
 self.addEventListener('fetch',e=>{const r=e.request;if(r.method!=='GET'||r.mode!=='navigate'||new URL(r.url).origin!==location.origin)return;
-e.respondWith(fetch(r).then(res=>{if(res.ok){const cp=res.clone();caches.open(C).then(c=>c.put(r,cp))}return res}).catch(()=>caches.match(r).then(m=>m||caches.match('/'))))});`;
+e.respondWith(fetch(r).then(res=>{if(res.ok){const cp=res.clone();caches.open(C).then(c=>c.put(r,cp))}return res}).catch(()=>caches.match(r).then(m=>m||caches.match('/offline').then(o=>o||caches.match('/')))))});`;
 
 export const MANIFEST = JSON.stringify({
   id: "/",

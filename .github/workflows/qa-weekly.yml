@@ -1,0 +1,14 @@
+name: qa-weekly
+# T20.2, T20.26, T20.27, T20.33-T20.35, T20.40, T20.41 (adelantados en T19, 27-nov-2026): live QA of owner rules, sizes, headers, redirects and 404s
+on:
+  schedule: [{ cron: "17 6 * * 1" }]
+  workflow_dispatch: {}
+jobs:
+  qa:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: rule test fails on a bad case
+        run: python3 tools/t20/qa_live.py --self-test
+      - name: live checks
+        run: python3 tools/t20/qa_live.py https://www.top3hotels.com | tee qa.txt; echo '```' >> $GITHUB_STEP_SUMMARY; cat qa.txt >> $GITHUB_STEP_SUMMARY; echo '```' >> $GITHUB_STEP_SUMMARY; grep -q "^FAIL" qa.txt && exit 1 || exit 0
