@@ -277,10 +277,10 @@
   },
   {
    "n": 16,
-   "estado": "parcial",
+   "estado": "en_curso",
    "nota": "programada 26-nov 23:15: T16 19 [x], 3 [~], 10 [-]; quedan 4 [ ] (T16.17, T16.28, T16.39, T16.40) para la retoma. T17 adelantados: 12 [x], 1 [~], 2 [-]. Sin Worker ni coord/c.sh (add_repo no disponible, claude-ops no clonable).",
-   "inicio": "2026-11-26T23:15:00Z",
-   "sesion": "programada 26-nov 23:14",
+   "inicio": "2026-11-27T00:15:00Z",
+   "sesion": "programada 27-nov 00:15 (retoma 2)",
    "fin": "2026-11-27T00:15:00Z",
    "hechos": 31,
    "parciales": 4,
@@ -289,7 +289,8 @@
    "commits": {
     "top-3-hotels": "480b764",
     "pub/_lovable": "1127bc2"
-   }
+   },
+   "antes": "parcial"
   },
   {
    "n": 17,
