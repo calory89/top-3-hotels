@@ -1,0 +1,60 @@
+# Top3Hotels monitor `lang` · https://www.top3hotels.com · 2026-11-27 03:35 UTC
+
+## Paragraph language, 7 languages x 4 pages (T20.11)
+- WARN /about: looks es: En español. Carlos de Ory es un emprendedor español y el fundador de Top3Hotels. Lleva más de 11 años al frent
+- WARN /about: looks pt: carlosdeory.com · linkedin.com/in/carlosdeory · x.com/mrstartups · instagram.com/carlosdeory · youtube.com/@Ca
+- WARN /es/rome: looks pt: Servicios que las otras dos no indican: admite mascotas.
+- WARN /es/rome: looks en: Hotel Elide, a 0,6 km del centro (unos 9 min a pie).
+- WARN /es/lisbon: looks en: The cheapest well-reviewed private room we found in central Lisbon: rated 8.0 from more than 2,800 reviews, a 
+- WARN /es/lisbon: looks en: The cheapest well-reviewed private room we found in central Lisbon: rated 8.0 from more than 2,800 reviews, a 
+- WARN /es/lisbon: looks pt: Servicios que las otras dos no indican: spa, gimnasio.
+- WARN /es/tokyo: looks en: Hotel Chinzanso Tokyo, a 1,4 km del centro (unos 22 min a pie).
+- WARN /es/about: looks pt: carlosdeory.com · linkedin.com/in/carlosdeory · x.com/mrstartups · instagram.com/carlosdeory
+- WARN /de/rome: looks en: In der Nähe haben wir auch Hotels in beste Hotels in Latina (61 km ) und Übernachten in Viterbo (66 km ) ausge
+- WARN /de/rome: looks en: Alle Hotels in Rom auf Booking.com (öffnet Booking.com in einem neuen Tab) ↗
+- WARN /de/rome: looks en: Diese Hotels geben Familienzimmer auf Booking.com an: Hotel Emona Aquaeductus , Harry's Bar Trevi Hotel & Rest
+- WARN /de/rome: looks en: Unsere drei Hotels liegen in Repubblica, Esquilino, Trevi. Öffnen Sie jedes Hotel auf der Karte, bevor Sie buc
+- WARN /de/lisbon: looks en: In der Nähe haben wir auch Hotels in beste Hotels in Estoril (22 km ) und Übernachten in Sintra (23 km ) ausge
+- WARN /de/lisbon: looks en: Alle Hotels in Lissabon auf Booking.com (öffnet Booking.com in einem neuen Tab) ↗
+- WARN /de/lisbon: looks en: The cheapest well-reviewed private room we found in central Lisbon: rated 8.0 from more than 2,800 reviews, a 
+- WARN /de/lisbon: looks en: The cheapest well-reviewed private room we found in central Lisbon: rated 8.0 from more than 2,800 reviews, a 
+- WARN /de/lisbon: looks en: Unsere drei Hotels liegen in Arroios, Santo Antonio. Öffnen Sie jedes Hotel auf der Karte, bevor Sie buchen.
+- WARN /de/tokyo: looks en: In der Nähe haben wir auch Hotels in beste Hotels in Yokohama (28 km ) und Übernachten in Chiba (31 km ) ausge
+- WARN /de/tokyo: looks en: Alle Hotels in Tokio auf Booking.com (öffnet Booking.com in einem neuen Tab) ↗
+- WARN /de/tokyo: looks en: Unsere drei Hotels liegen in Shinjuku Ward, Taito, Bunkyo. Öffnen Sie jedes Hotel auf der Karte, bevor Sie buc
+- WARN /de/about: looks pt: carlosdeory.com · linkedin.com/in/carlosdeory · x.com/mrstartups · instagram.com/carlosdeory
+- WARN /fr/lisbon: looks en: The cheapest well-reviewed private room we found in central Lisbon : rated 8.0 from more than 2,800 reviews, a
+- WARN /fr/lisbon: looks en: The cheapest well-reviewed private room we found in central Lisbon : rated 8.0 from more than 2,800 reviews, a
+- WARN /fr/about: looks pt: carlosdeory.com · linkedin.com/in/carlosdeory · x.com/mrstartups · instagram.com/carlosdeory
+- WARN /it/rome: looks pt: Abbiamo confrontato 15 hotel restituiti da Booking.com per lo stesso soggiorno. 12 sono stati esclusi. I tre s
+- WARN /it/rome: looks pt: a 9 min a piedi dal centro · 14 km da Ciampino–G. B. Pastine International Airport (CIA) · Stazione ferroviari
+- WARN /it/rome: looks pt: a 24 min a piedi dal centro · 12 km da Ciampino–G. B. Pastine International Airport (CIA) · Stazione ferroviar
+- WARN /it/rome: looks pt: a 17 min a piedi dal centro · 15 km da Ciampino–G. B. Pastine International Airport (CIA) · Stazione ferroviar
+- WARN /it/rome: looks en: Confronta i tre hotel · Hotel vicino a: Colosseum , Roman Forum , Trevi Fountain
+- WARN /it/rome: looks en: Miglior rapporto qualità-prezzo costa 114 € in più a notte rispetto a Economico. Lusso costa 498 € in più a no
+- WARN /it/rome: looks en: Hotel Elide, a 0,6 km dal centro in linea d'aria.
+- WARN /it/rome: looks en: Hotel 3 stelle tra le nostre scelte a Roma: Hotel Elide.
+- WARN /it/lisbon: looks pt: Abbiamo confrontato 16 hotel restituiti da Booking.com per lo stesso soggiorno. 13 sono stati esclusi. I tre s
+- WARN /it/lisbon: looks pt: a 16 min a piedi dal centro · 6 km da Lisbon Humberto Delgado Airport (LIS) · Stazione ferroviaria più vicina:
+- WARN /it/lisbon: looks en: The cheapest well-reviewed private room we found in central Lisbon: rated 8.0 from more than 2,800 reviews, a 
+- WARN /it/lisbon: looks en: The cheapest well-reviewed private room we found in central Lisbon: rated 8.0 from more than 2,800 reviews, a 
+- WARN /it/lisbon: looks pt: a 5 min a piedi dal centro · 6 km da Lisbon Humberto Delgado Airport (LIS) · Stazione ferroviaria più vicina: 
+- WARN /it/lisbon: looks pt: a 14 min a piedi dal centro · 7 km da Lisbon Humberto Delgado Airport (LIS) · Stazione ferroviaria più vicina:
+- WARN /it/lisbon: looks en: Miglior rapporto qualità-prezzo costa 80 € in più a notte rispetto a Economico. Lusso costa 60 € in più a nott
+- WARN /it/tokyo: looks pt: Abbiamo confrontato 16 hotel restituiti da Booking.com per lo stesso soggiorno. 13 sono stati esclusi. I tre s
+- WARN /it/tokyo: looks pt: a 22 min a piedi dal centro · 19 km da Tokyo Haneda International Airport (HND) · Stazione ferroviaria più vic
+- WARN /it/tokyo: looks en: Confronta i tre hotel · Hotel vicino a: Tokyo National Museum , Yasukuni Shrine , Tokyo Imperial Palace
+- WARN /it/tokyo: looks en: Miglior rapporto qualità-prezzo costa 253 € in più a notte rispetto a Economico. Lusso costa 120 € in più a no
+- WARN /it/tokyo: looks en: Hotel Chinzanso Tokyo, a 1,4 km dal centro in linea d'aria.
+- WARN /it/tokyo: looks es: Con un animale: Hotel Chinzanso Tokyo accetta animali.
+- WARN /it/tokyo: looks pt: Tokyo National Museum è a circa 28 min a piedi da Onyado Nono Asakusa Annex - Natural Hot Spring, la più vicin
+- WARN /it/about: looks pt: carlosdeory.com · linkedin.com/in/carlosdeory · x.com/mrstartups · instagram.com/carlosdeory
+- WARN /pt/lisbon: looks en: The cheapest well-reviewed private room we found in central Lisbon: rated 8.0 from more than 2,800 reviews, a 
+- WARN /pt/lisbon: looks en: The cheapest well-reviewed private room we found in central Lisbon: rated 8.0 from more than 2,800 reviews, a 
+- WARN /pt/about: looks es: Sem rankings pagos. Um hotel não pode pagar para entrar, subir ou manter-se numa lista.
+- WARN /da/lisbon: looks en: The cheapest well-reviewed private room we found in central Lisbon: rated 8.0 from more than 2,800 reviews, a 
+- WARN /da/lisbon: looks en: The cheapest well-reviewed private room we found in central Lisbon: rated 8.0 from more than 2,800 reviews, a 
+- WARN /da/about: looks pt: carlosdeory.com · linkedin.com/in/carlosdeory · x.com/mrstartups · instagram.com/carlosdeory
+- WARN 1247 paragraphs in their page language: 54 look like another language
+
+**0 failures, 55 warnings**

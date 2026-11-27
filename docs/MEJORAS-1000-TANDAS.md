@@ -1015,59 +1015,65 @@ Al terminar cada tanda: actualizar estados aquí, anotar versión del Worker y c
 
 ## Tanda 20: Monitorización, tests automáticos y calidad de idiomas
 
-- [ ] T20.1 [A] Suite Playwright en claude-ops que visita 30 URLs (todas las plantillas, 7 idiomas) tras cada despliegue y falla con errores de consola, 4xx, 5xx o "NaN/undefined". Comprobación: workflow verde.
+- [x] T20.1 [A] Suite Playwright en claude-ops que visita 30 URLs (todas las plantillas, 7 idiomas) tras cada despliegue y falla con errores de consola, 4xx, 5xx o "NaN/undefined". Comprobación: workflow verde. **(T20, 27-nov 03:15) tools/t20/smoke30.cjs con Playwright en 30 URL (todas las plantillas, 7 idiomas): errores de consola, 4xx/5xx propios y NaN/undefined; en vivo 30/30. Workflow smoke-browser.yml cada 6 h y con repository_dispatch "deployed" (en top-3-hotels: claude-ops no es accesible desde la tarea)**
 - [x] T20.2 [A] Test de reglas del propietario en CI: sin em dashes en HTML generado, Luxury 5 estrellas cuando exista, sin fechas en tarjetas, sin patrones de urgencia. Comprobación: test falla con un caso de prueba. **(T19, 27-nov 02:15) (adelantado en T19) tools/t20/qa_live.py: sin rayas largas, sin urgencia, Lujo solo con 5 estrellas; --self-test falla con un caso malo; .github/workflows/qa-weekly.yml**
-- [ ] T20.3 [A] Test de coherencia de precios entre título, meta, tarjeta, tabla y JSON-LD en 100 ciudades. Comprobación: workflow.
-- [ ] T20.4 [A] Monitor de disponibilidad cada 15 minutos de 10 URLs con alerta en el resumen del job (sin servicios de pago, GitHub Actions). Comprobación: historial.
-- [ ] T20.5 [A] Monitor de enlaces CJ semanal: 50 enlaces al azar con 302 a Booking. Comprobación: informe.
-- [ ] T20.6 [A] Monitor de fotos semanal sobre todas las ciudades (rotación). Comprobación: informe.
-- [ ] T20.7 [A] Monitor de cambios de picks con diferencias diarias guardadas en KV y feed. Comprobación: diff.
-- [ ] T20.8 [A] Test de hreflang recíproco semanal. Comprobación: informe.
-- [ ] T20.9 [A] Test de sitemaps semanal (200, indexable, canonical). Comprobación: informe.
-- [ ] T20.10 [A] Test de schema ampliado (tanda 13). Comprobación: informe.
-- [ ] T20.11 [A] Detector de idioma por párrafo semanal en 7 idiomas. Comprobación: informe.
-- [ ] T20.12 [A] Test visual de regresión con capturas de 8 plantillas y comparación de píxeles. Comprobación: diferencias marcadas.
-- [ ] T20.13 [A] Registro de errores del Worker (excepciones en transformaciones) en KV con contador y muestra. Comprobación: endpoint protegido.
-- [ ] T20.14 [A] Alerta si el número de URLs indexables cae más del 5 %. Comprobación: test.
-- [ ] T20.15 [A] Tablero interno /_t3/status (protegido con la clave existente) con estado de jobs, precios, fotos y errores. Comprobación: página.
-- [ ] T20.16 [M] Revisión de traducciones ES con LanguageTool local o hunspell en 100 páginas. Comprobación: informe.
-- [ ] T20.17 [M] Revisión DE con hunspell. Comprobación: informe.
-- [ ] T20.18 [M] Revisión FR con hunspell. Comprobación: informe.
-- [ ] T20.19 [M] Revisión IT con hunspell. Comprobación: informe.
-- [ ] T20.20 [M] Revisión PT con hunspell. Comprobación: informe.
-- [ ] T20.21 [M] Revisión DA con hunspell. Comprobación: informe.
-- [ ] T20.22 [M] Glosario de traducción aplicado con test (Budget, Best Value, Luxury por idioma). Comprobación: test.
-- [ ] T20.23 [M] Revisar que las cadenas de interfaz no tienen claves sin traducir (t3.xxx). Comprobación: grep.
-- [ ] T20.24 [M] Revisar plurales por idioma con Intl.PluralRules. Comprobación: muestra.
-- [ ] T20.25 [M] Revisar formatos de fecha y número con Intl en 7 idiomas. Comprobación: test.
+- [x] T20.3 [A] Test de coherencia de precios entre título, meta, tarjeta, tabla y JSON-LD en 100 ciudades. Comprobación: workflow. **(T20, 27-nov 03:15) monitors.py prices: título, meta, tarjetas y JSON-LD en 100 ciudades; 99 coherentes, 1 diferencia en /rio-de-janeiro (JSON-LD y FAQ del Worker con €614 para el Lujo, tarjeta €1.334): a Necesita a Carlos**
+- [x] T20.4 [A] Monitor de disponibilidad cada 15 minutos de 10 URLs con alerta en el resumen del job (sin servicios de pago, GitHub Actions). Comprobación: historial. **(T20, 27-nov 03:15) monitor-uptime.yml cada 15 min con monitors.py uptime (10 URL); la alerta es la ejecución en rojo en el historial de Actions**
+- [x] T20.5 [A] Monitor de enlaces CJ semanal: 50 enlaces al azar con 302 a Booking. Comprobación: informe. **(T20, 27-nov 03:15) monitors.py cj: 50 enlaces al azar bien formados (editor, sid, destino Booking.com) y solo 3 saltos reales a la semana (cada petición cuenta como clic): 302 a cj.dotomi.com 3/3**
+- [x] T20.6 [A] Monitor de fotos semanal sobre todas las ciudades (rotación). Comprobación: informe. **(T20, 27-nov 03:15) monitors.py photos: rotación semanal de ciudades, HEAD de la foto de cada tarjeta (200 image/*)**
+- [~] T20.7 [A] Monitor de cambios de picks con diferencias diarias guardadas en KV y feed. Comprobación: diff. **(T20, 27-nov 03:15) monitors.py picks + monitor-data.yml: instantánea diaria de 200 ciudades en rotación, changes.jsonl y feed Atom en la rama monitor-data (primera instantánea e7fedbe); guardarlo en KV necesita el Worker**
+- [x] T20.8 [A] Test de hreflang recíproco semanal. Comprobación: informe. **(T20, 27-nov 03:15) monitors.py hreflang: 10 ciudades x 7 idiomas recíprocas, 0 problemas**
+- [x] T20.9 [A] Test de sitemaps semanal (200, indexable, canonical). Comprobación: informe. **(T20, 27-nov 03:15) monitors.py sitemaps: muestra de cada sitemap hijo (40), 200, indexable y canonical propio; en local los 35.582 URL de los 7 sitemaps y 800 fichas en 200**
+- [x] T20.10 [A] Test de schema ampliado (tanda 13). Comprobación: informe. **(T20, 27-nov 03:15) (ya estaba) schema-weekly.yml ejecuta docs/tandas/schema13.py en vivo sobre 150 páginas**
+- [x] T20.11 [A] Detector de idioma por párrafo semanal en 7 idiomas. Comprobación: informe. **(T20, 27-nov 03:15) monitors.py lang: detector por párrafo con palabras vacías de 7 idiomas. Encontró los 404 motivos propios de src/generated/overrides.json en inglés en todas las versiones: traducidos fielmente a 6 idiomas (src/generated/override-reasons-i18n.json) y las líneas cortas "Lowest eligible reference rate · ..." también; publicado (df6291c)**
+- [x] T20.12 [A] Test visual de regresión con capturas de 8 plantillas y comparación de píxeles. Comprobación: diferencias marcadas. **(T20, 27-nov 03:15) tools/t20/visual.py: 8 plantillas en escritorio y iPhone 13, base en docs/tandas/t20/visual/base, imagen de diferencias en rojo, falla con más del 8 %; segunda pasada 16/16 (máx. 2,3 %)**
+- [-] T20.13 [A] Registro de errores del Worker (excepciones en transformaciones) en KV con contador y muestra. Comprobación: endpoint protegido. **(T20, 27-nov 03:15) registro de excepciones en KV dentro del Worker top3-live (claude-ops no accesible): Necesita a Carlos**
+- [x] T20.14 [A] Alerta si el número de URLs indexables cae más del 5 %. Comprobación: test. **(T20, 27-nov 03:15) monitors.py indexable: 95.460 URL en 40 sitemaps guardadas como base; falla si cae más del 5 % (self-test con 6 %); diario en monitor-data.yml**
+- [-] T20.15 [A] Tablero interno /_t3/status (protegido con la clave existente) con estado de jobs, precios, fotos y errores. Comprobación: página. **(T20, 27-nov 03:15) /_t3/* lo sirve el Worker top3-live (claude-ops no accesible): Necesita a Carlos**
+- [x] T20.16 [M] Revisión de traducciones ES con LanguageTool local o hunspell en 100 páginas. Comprobación: informe. **(T20, 27-nov 03:15) monitors.py spell --lang es con hunspell (es) sobre páginas del sitemap; informe en docs/tandas/t20/spell-es.md; semanal en monitors-weekly.yml**
+- [x] T20.17 [M] Revisión DE con hunspell. Comprobación: informe. **(T20, 27-nov 03:15) monitors.py spell --lang de con hunspell (de) sobre páginas del sitemap; informe en docs/tandas/t20/spell-de.md; semanal en monitors-weekly.yml**
+- [x] T20.18 [M] Revisión FR con hunspell. Comprobación: informe. **(T20, 27-nov 03:15) monitors.py spell --lang fr con hunspell (fr) sobre páginas del sitemap; informe en docs/tandas/t20/spell-fr.md; semanal en monitors-weekly.yml**
+- [x] T20.19 [M] Revisión IT con hunspell. Comprobación: informe. **(T20, 27-nov 03:15) monitors.py spell --lang it con hunspell (it) sobre páginas del sitemap; informe en docs/tandas/t20/spell-it.md; semanal en monitors-weekly.yml**
+- [x] T20.20 [M] Revisión PT con hunspell. Comprobación: informe. **(T20, 27-nov 03:15) monitors.py spell --lang pt con hunspell (pt) sobre páginas del sitemap; informe en docs/tandas/t20/spell-pt.md; semanal en monitors-weekly.yml**
+- [x] T20.21 [M] Revisión DA con hunspell. Comprobación: informe. **(T20, 27-nov 03:15) monitors.py spell --lang da con hunspell (da) sobre páginas del sitemap; informe en docs/tandas/t20/spell-da.md; semanal en monitors-weekly.yml**
+- [x] T20.22 [M] Glosario de traducción aplicado con test (Budget, Best Value, Luxury por idioma). Comprobación: test. **(T20, 27-nov 03:15) monitors.py glossary: etiquetas de las tarjetas de 7 idiomas iguales al glosario de src/seo/i18n.ts (14/14) y test unitario en format.test.mjs**
+- [x] T20.23 [M] Revisar que las cadenas de interfaz no tienen claves sin traducir (t3.xxx). Comprobación: grep. **(T20, 27-nov 03:15) monitors.py keys: 21 páginas sin t3.xxx, NaN, undefined ni [object Object]**
+- [x] T20.24 [M] Revisar plurales por idioma con Intl.PluralRules. Comprobación: muestra. **(T20, 27-nov 03:15) monitors.py plurals en 28 páginas (0 errores) y test con Intl.PluralRules en format.test.mjs**
+- [x] T20.25 [M] Revisar formatos de fecha y número con Intl en 7 idiomas. Comprobación: test. **(T20, 27-nov 03:15) format.test.mjs: moneda, nota, fechas con Intl en 7 idiomas; monitors.py numbers encontró la barra fija del Worker con "9.0/10" y "Calidad-precio" en todos los idiomas: a Necesita a Carlos**
 - [x] T20.26 [M] Revisar longitud de títulos traducidos (menos de 65). Comprobación: script. **(T19, 27-nov 02:15) (adelantado en T19) qa_live.py: títulos de 20 a 65 caracteres en 10 ciudades de 7 idiomas, 10/10**
 - [x] T20.27 [M] Revisar metas traducidas (110 a 158). Comprobación: script. **(T19, 27-nov 02:15) (adelantado en T19) qa_live.py: metas de 110 a 158 caracteres, 10/10**
-- [ ] T20.28 [M] Informe semanal de GSC ampliado con familias nuevas (spa, aeropuertos, barrios). Comprobación: informe.
-- [ ] T20.29 [M] Informe de 404 semanal desde /api/404s con propuestas de 301. Comprobación: informe.
-- [ ] T20.30 [M] Informe de bots semanal desde /api/bot-log. Comprobación: informe.
-- [ ] T20.31 [M] Informe de Web Vitals reales semanal (tanda 17). Comprobación: informe.
-- [ ] T20.32 [M] Informe de clics semanal (tanda 2). Comprobación: informe.
+- [-] T20.28 [M] Informe semanal de GSC ampliado con familias nuevas (spa, aeropuertos, barrios). Comprobación: informe. **(T20, 27-nov 03:15) informe de GSC: necesita acceso a Search Console (Carlos)**
+- [~] T20.29 [M] Informe de 404 semanal desde /api/404s con propuestas de 301. Comprobación: informe. **(T20, 27-nov 03:15) tools/t20/reports.py 404s con propuestas de 301 (difflib contra los slugs) y reports-weekly.yml; /api/404s pide clave: falta el secreto T3_KEY (Carlos)**
+- [~] T20.30 [M] Informe de bots semanal desde /api/bot-log. Comprobación: informe. **(T20, 27-nov 03:15) tools/t20/reports.py bots y reports-weekly.yml; /api/bot-log pide clave: falta el secreto T3_KEY (Carlos)**
+- [-] T20.31 [M] Informe de Web Vitals reales semanal (tanda 17). Comprobación: informe. **(T20, 27-nov 03:15) depende de recoger Web Vitals reales (decisión de Carlos, T17.6)**
+- [-] T20.32 [M] Informe de clics semanal (tanda 2). Comprobación: informe. **(T20, 27-nov 03:15) el contador de clics por plantilla vive en el Worker (T2.22, T2.23)**
 - [~] T20.33 [M] Test de rendimiento: HTML de ciudad menos de 180 KB. Comprobación: test. **(T19, 27-nov 02:15) (adelantado en T19) qa_live.py mide la ciudad en vivo: unos 240 KB tras el Worker (origen ~155 KB); queda como aviso hasta adelgazar el Worker**
 - [x] T20.34 [M] Test de que el Worker responde 200 en /robots.txt, /sitemap.xml y /llms.txt. Comprobación: test. **(T19, 27-nov 02:15) (adelantado en T19) qa_live.py: /robots.txt, /sitemap.xml y /llms.txt en 200**
 - [x] T20.35 [M] Test de seguridad de cabeceras (HSTS, nosniff, referrer, frame). Comprobación: test. **(T19, 27-nov 02:15) (adelantado en T19) qa_live.py: HSTS, nosniff, referrer y protección de marcos presentes**
-- [ ] T20.36 [M] Test de que endpoints protegidos rechazan sin clave. Comprobación: 401 o 403.
-- [ ] T20.37 [M] Test de que el Worker no expone claves en respuestas. Comprobación: grep de patrones de clave.
-- [ ] T20.38 [M] Test de caché: segunda petición HIT en ciudad. Comprobación: test.
-- [ ] T20.39 [M] Test de 304 con If-Modified-Since. Comprobación: test.
+- [x] T20.36 [M] Test de que endpoints protegidos rechazan sin clave. Comprobación: 401 o 403. **(T20, 27-nov 03:15) monitors.py protected: /api/404s y /api/bot-log sin clave o con clave mala dan 403 (4/4)**
+- [x] T20.37 [M] Test de que el Worker no expone claves en respuestas. Comprobación: grep de patrones de clave. **(T20, 27-nov 03:15) monitors.py leaks: 15 respuestas (HTML, JSON, txt, xml, sw) sin patrones de claves**
+- [x] T20.38 [M] Test de caché: segunda petición HIT en ciudad. Comprobación: test. **(T20, 27-nov 03:15) monitors.py cache: segunda petición HIT en /es/paris; /rome dio DYNAMIC una vez (aviso)**
+- [x] T20.39 [M] Test de 304 con If-Modified-Since. Comprobación: test. **(T20, 27-nov 03:15) monitors.py conditional: If-Modified-Since con el Last-Modified de /rome da 304**
 - [x] T20.40 [M] Test de redirecciones (mayúsculas, barra, doble barra). Comprobación: test. **(T19, 27-nov 02:15) (adelantado en T19) qa_live.py: barra final, doble barra, /HOTEL/ y /en/ con 301 al destino correcto**
 - [x] T20.41 [M] Test de 404 reales. Comprobación: test. **(T19, 27-nov 02:15) (adelantado en T19) qa_live.py: 3 URL inexistentes dan 404**
-- [ ] T20.42 [M] Rollback documentado por versión del Worker en docs. Comprobación: tabla.
-- [ ] T20.43 [M] Changelog técnico del Worker en claude-ops. Comprobación: entradas.
-- [ ] T20.44 [B] Versión del Worker en cabecera x-t3 actualizada en cada release. Comprobación: cabecera.
-- [ ] T20.45 [B] Test de tamaño del Worker (límite de Cloudflare). Comprobación: test.
-- [ ] T20.46 [B] Test de tiempo de CPU del Worker por petición. Comprobación: medición.
-- [ ] T20.47 [B] Lint de JS del Worker con eslint. Comprobación: 0 errores.
-- [ ] T20.48 [B] Tests unitarios de funciones de formato. Comprobación: pasan.
+- [x] T20.42 [M] Rollback documentado por versión del Worker en docs. Comprobación: tabla. **(T20, 27-nov 03:15) docs/rollback.md generado por tools/t20/rollback_table.py desde estado.json: 52 commits por tanda y versiones del Worker**
+- [~] T20.43 [M] Changelog técnico del Worker en claude-ops. Comprobación: entradas. **(T20, 27-nov 03:15) docs/worker-changelog.md en top-3-hotels (claude-ops no accesible desde la tarea): v17 y v25t1 y lo pendiente**
+- [-] T20.44 [B] Versión del Worker en cabecera x-t3 actualizada en cada release. Comprobación: cabecera. **(T20, 27-nov 03:15) cabecera x-t3 en el Worker top3-live (claude-ops): Necesita a Carlos**
+- [~] T20.45 [B] Test de tamaño del Worker (límite de Cloudflare). Comprobación: test. **(T20, 27-nov 03:15) tools/t20/worker_size.py en ci-tests.yml: copia del Worker 0,12 MB gzip y bundle del origen bajo el límite; la copia del repo es la v17, la v25t1 está en claude-ops**
+- [x] T20.46 [B] Test de tiempo de CPU del Worker por petición. Comprobación: medición. **(T20, 27-nov 03:15) tools/t20/cpu_origin.mjs: CPU por petición del Worker de origen en 15 rutas; los sitemaps de idioma gastaban 575 ms en cada petición y ahora se guardan por isolate una hora (11 ms), publicado; el Worker top3-live no se puede medir desde aquí**
+- [~] T20.47 [B] Lint de JS del Worker con eslint. Comprobación: 0 errores. **(T20, 27-nov 03:15) tools/t20/eslint.worker.config.mjs (reglas de errores reales): 0 errores en edge/top3-live.worker.js (v17) en ci-tests.yml; la versión en vivo está en claude-ops**
+- [x] T20.48 [B] Tests unitarios de funciones de formato. Comprobación: pasan. **(T20, 27-nov 03:15) tools/t20/format.test.mjs (npm run test:format): 10 pruebas de plural, addDays, hhmm, norm, moneda, nota, fechas, glosario y sin rayas largas; ci-tests.yml en cada push**
 - [x] T20.49 [B] Actualizar este plan con estados [x], [~] y [-] al final de cada tanda. Comprobación: estados al día. **(T19, 27-nov 02:15) (adelantado en T19) plan al día al cerrar cada tanda**
 - [x] T20.50 [B] Documentar el proceso de QA en docs. Comprobación: documento. **(T19, 27-nov 02:15) (adelantado en T19) docs/qa.md**
 
 ## Necesita a Carlos (no cuenta en las 1.000)
 
+- (T20, 27-nov 03:15) Algunas páginas /<idioma>/near/* salen noindex en vivo (el origen las sirve index) pero siguen en sitemap-near-*.xml, que sirve el Worker: p. ej. /es/near/geneva/palace-of-nations y /es/near/honolulu/honolulu-museum-of-art (T20.9).
+- (T20, 27-nov 03:15) Barra fija de móvil del Worker top3-live: nota con punto ("9.0/10") y "Calidad-precio" en todos los idiomas; debería usar la coma y el glosario de cada idioma (T20.25).
+- (T20, 27-nov 03:15) /rio-de-janeiro: el Worker pone €614 para el Lujo en JSON-LD y FAQ mientras la tarjeta dice €1.334 (T20.3); revisar g5HpPx.
+- (T20, 27-nov 03:15) Añadir el secreto T3_KEY al repositorio top-3-hotels para que reports-weekly.yml lea /api/404s y /api/bot-log (T20.29, T20.30).
+- (T20, 27-nov 03:15) Worker top3-live: registro de excepciones en KV (T20.13), tablero /_t3/status (T20.15), cabecera x-t3 con versión (T20.44), y copiar la versión v25t1 a edge/top3-live.worker.js para que lint y tamaño (T20.45, T20.47) miren la de verdad.
+- (T20, 27-nov 03:15) Acceso a Search Console para el informe semanal ampliado (T20.28).
 - T16.4 LCP de ciudad por debajo de 2,5 s y foto de la Best Value en la cabecera de ciudades nuevas (Worker top3-live). (T16 retoma 2, 27-nov)
 - T17.2 Caché en el borde con clave diaria para país, listas, gimnasios, piscinas, spa y fichas (Worker top3-live). (T16 retoma 2, 27-nov)
 - T17.4 y T17.35 Portada: aplazar bloques bajo el pliegue y revisar su bundle (Worker top3-live). (T16 retoma 2, 27-nov)

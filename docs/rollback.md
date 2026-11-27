@@ -68,3 +68,6 @@ La versión en vivo se ve con `curl -sI https://www.top3hotels.com/rome | grep x
 | T17 | 2026-11-27T02:20:00Z | top-3-hotels | `281aa80` | `git revert 281aa80` en main (solo código y documentos; lo que está en vivo sale de pub/_lovable) |
 | T19 | 2026-11-27T03:00:00Z | top-3-hotels | `cbcb07e` | `git revert cbcb07e` en main (solo código y documentos; lo que está en vivo sale de pub/_lovable) |
 | T19 | 2026-11-27T03:00:00Z | pub/_lovable | `417f10f` | `git revert 417f10f` en la rama pub/_lovable de webs-estaticas y push (en vivo en ~2 min) |
+| T20 | 2026-11-27T04:35:00Z | pub/_lovable | `df6291c` | `git revert df6291c` en la rama pub/_lovable de webs-estaticas y push (en vivo en ~2 min) |
+| T20 | 2026-11-27T04:35:00Z | top-3-hotels | `195fe89` | `git revert 195fe89` en main (solo código y documentos; lo que está en vivo sale de pub/_lovable) |
+| T20 | 2026-11-27T04:35:00Z | monitor-data | `e7fedbe` | e7fedbe |

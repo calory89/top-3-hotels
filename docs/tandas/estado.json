@@ -347,11 +347,22 @@
   },
   {
    "n": 20,
-   "estado": "en_curso",
-   "nota": "10 puntos adelantados en T19 (27-nov 02:15): 20.2, 20.26, 20.27, 20.34, 20.35, 20.40, 20.41, 20.49, 20.50 [x]; 20.33 [~].",
-   "antes": "pendiente",
+   "estado": "hecha",
+   "nota": "10 puntos adelantados en T19 (27-nov 02:15): 20.2, 20.26, 20.27, 20.34, 20.35, 20.40, 20.41, 20.49, 20.50 [x]; 20.33 [~]. | Programada 27-nov 03:15: los 40 que quedaban: 28 [x], 6 [~] (picks en KV, informes 404/bots sin T3_KEY, changelog, lint y tamaño sobre la copia v17 del Worker), 6 [-] (Worker y GSC). Extras: 404 motivos propios traducidos a 6 idiomas, líneas cortas de motivo traducidas, sitemaps en caché (CPU 575 a 11 ms). Sin Worker ni coord/c.sh (claude-ops no clonable, add_repo no disponible). Era la última tanda: plan de 1.000 terminado.",
    "inicio": "2026-11-27T03:15:00Z",
-   "sesion": "programada 27-nov 03:15"
+   "sesion": "programada 27-nov 03:15",
+   "fin": "2026-11-27T04:35:00Z",
+   "hechos": 37,
+   "parciales": 7,
+   "descartados": 6,
+   "retomas": 0,
+   "commits": {
+    "pub/_lovable": "df6291c",
+    "top-3-hotels": [
+     "195fe89"
+    ],
+    "monitor-data": "e7fedbe"
+   }
   }
  ]
 }

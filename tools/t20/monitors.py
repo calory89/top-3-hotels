@@ -62,9 +62,10 @@ def get(url, redirect=True, headers=None, sleep=True, method="GET"):
 
 def text(b): return b.decode("utf-8", "replace") if isinstance(b, bytes) else b
 def visible(html):
-    h = re.sub(r"<(script|style|noscript|template|svg)\b.*?</\1>", " ", html, flags=re.S | re.I)
+    h = re.sub(r"<(script|style|noscript|template|svg|textarea|code|pre)\b.*?</\1>", " ", html, flags=re.S | re.I)
     h = re.sub(r"<[^>]+>", " ", h)
-    return re.sub(r"\s+", " ", H.unescape(h)).strip()
+    h = re.sub(r"<[^>]+>", " ", H.unescape(h))  # escaped embed code shown as text
+    return re.sub(r"\s+", " ", h).strip()
 def paragraphs(html):
     h = re.sub(r"<(script|style|noscript|template|svg|nav|footer)\b.*?</\1>", " ", html, flags=re.S | re.I)
     out = []
@@ -327,6 +328,7 @@ def c_spell():
         t = visible(text(b))
         for w in re.findall(r"(?<![\w@./-])[^\W\d_][^\W\d_'’-]{2,}(?![\w@/.-]*\.\w)", t):
             if w[0].isupper() or w.lower() in names: continue  # proper nouns and place names
+            if not re.fullmatch(r"[a-zà-ÿæøåœç]+", w): continue  # other scripts (hotel names in Arabic, Chinese...)
             words[w] += 1; where.setdefault(w, u)
     if not words: ok("pages read", False); return
     proc = subprocess.run(["hunspell", "-d", DICT[L], "-l"], input="\n".join(words), capture_output=True, text=True)
