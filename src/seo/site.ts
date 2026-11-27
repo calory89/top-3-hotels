@@ -33,6 +33,8 @@ import { filterChips, hasSpaPage, spaHref, frTypo, FL, uiL10n } from "./filters"
 import { datasetNdjson } from "./t13b";
 import { cite14, answer14, qa14, countryShort14, hotelShort14, answersPage14, methodologyData14, changelog14, hotelsCsv14, AI_ABOUT, europeReport14, listShort14, CHANGES14, type P14 } from "./t14";
 import { noStay15, sourcesPage15, correctionsPage15, editorialPage15 } from "./t15";
+import { a11y18, JS18, CSS18 } from "./t18";
+import { toolsPage19, toolsName19 } from "./t19";
 import { hash17, dedupeCss17, minCss17, minHtml17, lcpPreload17, SPEC17, CSS17, CSS16B, JS16B, comp16, heroTint16, oneMain17, tables18 } from "./t17";
 import { example15, methodPageL15, METHOD_ALTS15, PRINT15, photoPolicy15, accessibility15, imprintL15, faqPage15, statusPage15, forHotels15, budgetLose15, whyNot15, footLine15, footMore15, CSS15, PATHS15, NF_SVG15, styleguide15 } from "./t15b";
 import { ld13, idCity, idCountry, idHotel, wdCity, wdCountry, TAG_AMENITY } from "./t13";
@@ -915,9 +917,9 @@ ${(o.ld ?? []).map((x) => `<script type="application/ld+json">${json(x)}</script
 <script>window.t3track=function(e,p){try{(window.dataLayer=window.dataLayer||[]).push(Object.assign({event:e},p||{}));if(window.gtag)gtag('event',e,p||{});if(window.plausible)plausible(e,{props:p||{}})}catch(_){}};document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('[data-t]');if(a)t3track(a.dataset.t,{city:a.dataset.city,category:a.dataset.cat,provider:a.dataset.p})});</script>
 ${consentScript(Z[o.L])}</head><body><style id="t3-v6">${tok16(V6_CSS)}</style><a class="skip" href="#main">${o.L === "es" ? "Ir al contenido" : o.L === "de" ? "Zum Inhalt" : o.L === "fr" ? "Aller au contenu" : o.L === "it" ? "Vai al contenuto" : o.L === "pt" ? "Ir para o conteúdo" : o.L === "da" ? "Gå til indhold" : "Skip to content"}</a><div class="wrap">
 <header class="top">${BRAND_LINK(P(o.L, "/"))}<nav aria-label="Main"><a href="${P(o.L, "/destinations")}">${t.allDest}</a><a class="hide-sm" href="${P(o.L, "/lists")}">${t.lists}</a>${megaMenu(o.L)}<a class="hide-sm" href="${P(o.L, "/guides")}">${esc((GT[o.L] ?? GT.en).guides)}</a><a class="hide-sm" href="${P(o.L, "/how-we-choose")}">${t.how}</a><a class="hide-sm hide-md" href="${P(o.L, "/map")}"><span aria-hidden="true">🗺</span> ${esc(M[o.L].map)}</a><a class="hide-sm hide-md" href="${P(o.L, "/affiliate-disclosure")}">${esc(M[o.L].money)}</a><a class="cta" href="/partners">${X[o.L].forHotels}</a><button type="button" class="tbtn" data-pal aria-label="${esc(Y[o.L].js["search"]!)}"><span aria-hidden="true">🔍</span> <span class="lbl">${esc(Y[o.L].js["search"]!)}</span> <kbd>/</kbd></button><a class="tbtn" href="${P(o.L, "/saved")}" aria-label="${esc(Y[o.L].js["saved"]!)}">♡<span class="n" data-savedn hidden></span></a>${langSel}</nav></header>
-${socialPill(o.L)}<main id="main" tabindex="-1">${body17(o.body, o.path).replace(/<img(?![^>]*\bdecoding=)/g, '<img decoding="async"').replace(/<style>([\s\S]*?)<\/style>/g, (_m, c: string) => `<style>${tok16(c)}</style>`)}</main>
+${socialPill(o.L)}<main id="main" tabindex="-1">${a11y18(body17(o.body, o.path), o.L).replace(/<img(?![^>]*\bdecoding=)/g, '<img decoding="async"').replace(/<style>([\s\S]*?)<\/style>/g, (_m, c: string) => `<style>${tok16(c)}</style>`)}</main>
 <footer><div class="cols"><div>${BRAND_LINK(P(o.L, "/"), "Top3Hotels", 30)}<p style="max-width:340px;margin:12px 0 0">${t.footer} ${X[o.L].independent} · ${X[o.L].noPaid}.</p></div>
-<div><h2 class="fh">${FT16[o.L][0]}</h2><ul><li><a href="${P(o.L, "/destinations")}">${t.allDest}</a></li><li><a href="${P(o.L, "/regions")}">${esc(({ en: "Regions", es: "Regiones", de: "Regionen", fr: "Régions", it: "Regioni", pt: "Regiões", da: "Regioner" } as Record<string, string>)[o.L] ?? "Regions")}</a></li>${FOOT_COUNTRIES.map(([s, cc]) => `<li><a href="${P(o.L, "/country/" + s)}">${esc(new Intl.DisplayNames([o.L], { type: "region" }).of(cc) ?? s)}</a></li>`).join("")}<li><a href="${P(o.L, "/cheap-cities")}">${esc(Y[o.L].cheapNav)}</a></li><li><a href="${P(o.L, "/map")}"><span aria-hidden="true">🗺</span> ${esc(M[o.L].map)}</a></li><li><a href="/random"><span aria-hidden="true">🎲</span> ${esc(Y[o.L].js["surprise"]!)}</a></li>${o.L === "da" ? `<li><a href="${P(o.L, "/from/billund")}"><span aria-hidden="true">✈</span> Billund</a></li><li><a href="${P(o.L, "/from/aalborg")}"><span aria-hidden="true">✈</span> Aalborg</a></li><li><a href="${P(o.L, "/from/aarhus")}"><span aria-hidden="true">✈</span> Aarhus</a></li>` : ""}</ul></div>
+<div><h2 class="fh">${FT16[o.L][0]}</h2><ul><li><a href="${P(o.L, "/destinations")}">${t.allDest}</a></li><li><a href="${P(o.L, "/regions")}">${esc(({ en: "Regions", es: "Regiones", de: "Regionen", fr: "Régions", it: "Regioni", pt: "Regiões", da: "Regioner" } as Record<string, string>)[o.L] ?? "Regions")}</a></li>${FOOT_COUNTRIES.map(([s, cc]) => `<li><a href="${P(o.L, "/country/" + s)}">${esc(new Intl.DisplayNames([o.L], { type: "region" }).of(cc) ?? s)}</a></li>`).join("")}<li><a href="${P(o.L, "/cheap-cities")}">${esc(Y[o.L].cheapNav)}</a></li><li><a href="${P(o.L, "/map")}"><span aria-hidden="true">🗺</span> ${esc(M[o.L].map)}</a></li><li><a href="/random"><span aria-hidden="true">🎲</span> ${esc(Y[o.L].js["surprise"]!)}</a></li><li><a href="${P(o.L, "/tools")}">${esc(toolsName19(o.L))}</a></li>${o.L === "da" ? `<li><a href="${P(o.L, "/from/billund")}"><span aria-hidden="true">✈</span> Billund</a></li><li><a href="${P(o.L, "/from/aalborg")}"><span aria-hidden="true">✈</span> Aalborg</a></li><li><a href="${P(o.L, "/from/aarhus")}"><span aria-hidden="true">✈</span> Aarhus</a></li>` : ""}</ul></div>
 <div><h2 class="fh">${FT16[o.L][1]}</h2><ul><li><a href="${P(o.L, "/lists")}">${t.lists}</a></li><li><a href="${P(o.L, "/hotels-by-price")}">${FT16[o.L][3]}</a></li><li><a href="${P(o.L, "/coastal-cities")}">${FT16[o.L][4]}</a></li><li><a href="${P(o.L, "/gyms")}">${o.L === "es" ? "Hoteles con gimnasio" : FL[o.L].gym}</a></li><li><a href="${P(o.L, "/pools")}">${o.L === "es" ? "Hoteles con piscina" : FL[o.L].pool}</a></li><li><a href="${P(o.L, "/guides")}">${esc((GT[o.L] ?? GT.en).guides)}</a></li></ul></div>
 <div><h2 class="fh">${FT16[o.L][2]}</h2><ul><li><a href="${P(GROWTH_LANGS.includes(o.L) ? o.L : "en", "/hotel-price-index")}">${({ en: "Hotel Price Index", es: "Índice de precios", de: "Hotelpreisindex", fr: "Indice des prix des hôtels", it: "Indice dei prezzi degli hotel", pt: "Índice de preços de hotel", da: "Hotelprisindeks" } as Record<string, string>)[o.L]}</a></li><li><a href="${P(GROWTH_LANGS.includes(o.L) ? o.L : "en", "/open-data")}">${({ en: "Open data", es: "Datos abiertos", de: "Offene Daten", fr: "Données ouvertes", it: "Dati aperti", pt: "Dados abertos", da: "Åbne data" } as Record<string, string>)[o.L]}</a></li><li><a href="${P(o.L, "/press")}">${esc(INFO[o.L].press.title)}</a></li><li><a href="/status">Status</a></li></ul></div>
 <div><h2 class="fh">${X[o.L].company}</h2><ul><li><a href="/about">${X[o.L].about}</a></li><li><a href="${P(o.L, "/how-we-choose")}">${t.how}</a></li><li><a href="/partners">${X[o.L].forHotels}</a></li><li><a href="${P(o.L, "/contact")}">${X[o.L].contact}</a></li>${footMore15(o.L)}</ul></div>
@@ -928,7 +930,7 @@ ${socialPill(o.L)}<main id="main" tabindex="-1">${body17(o.body, o.path).replace
 
 // T17.3/T17.4: the shared scripts (about 40 KB, the same on every page) go to three cached files instead of every HTML
 let js17: { s: string; h: string }[] | null = null;
-export const JS17 = () => js17 || (js17 = [`${GLOBAL_JS}\n${JS_PLUS}\n${JS_MORE}\n${REPORT_JS}${INSTALL_JS}${VOTE_JS}\n${JS16B}`, JS_DP, V6_JS].map((s) => ({ s, h: hash17(s) })));
+export const JS17 = () => js17 || (js17 = [`${GLOBAL_JS}\n${JS_PLUS}\n${JS_MORE}\n${REPORT_JS}${INSTALL_JS}${VOTE_JS}\n${JS16B}\n${JS18}`, JS_DP, V6_JS].map((s) => ({ s, h: hash17(s) })));
 export function js17File(p: string): Response | null {
   const m = p.match(/^\/_t3\/js17\/([abc])\.([0-9a-f]{8})\.js$/);
   if (!m) return null;
@@ -968,7 +970,7 @@ ${CSS_PLUS}
 ${CSS_TRUST}${CSS_ALT}${BK_CSS}
 ${CSS_MORE}
 ${CSS_SOCIAL}
-${CSS_DP}${MEGA_CSS}${CSS15}`) + CSS16 + "\n" + CSS17 + "\n" + CSS16B)));
+${CSS_DP}${MEGA_CSS}${CSS15}`) + CSS16 + "\n" + CSS17 + "\n" + CSS16B + "\n" + CSS18)));
 
 export const html = (body: string, status = 200, cache = "public, max-age=600, s-maxage=86400") =>
   new Response(minHtml17(uiL10n(frTypo(body))), {
@@ -3150,6 +3152,7 @@ export async function handleSeo(request: Request, env?: Env): Promise<Response |
   if (p === "/imprint" && L !== "en") return html(imprintL15(L));
   if (p === "/photo-policy") return html(photoPolicy15(L));
   if (p === "/accessibility") return html(accessibility15(L));
+  if (p === "/tools") return html(toolsPage19(L));
   if (p === "/faq") return L === "en" || L === "es" ? html(await faqPage15(L)) : Response.redirect(`${SITE}/faq`, 301);
   if (p === "/status") return L === "en" ? html(await statusPage15(), 200, "public, max-age=600, s-maxage=3600") : Response.redirect(`${SITE}/status`, 301);
   if (p === "/for-hotels") return L === "en" ? html(forHotels15()) : Response.redirect(`${SITE}/for-hotels`, 301);

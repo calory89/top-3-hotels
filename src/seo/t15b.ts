@@ -5,6 +5,7 @@
    Only facts that are in the code or the data: no invented figures, stays or reviews. */
 import type { Lang } from "./i18n";
 import { SITE, P, esc, page, data, cityData, BRAND, hotelPagesList } from "./site";
+import { a11yTests18 } from "./t19";
 
 type H = { name: string; category?: string; area?: string; candidateCount?: number; booking?: { score?: number; count?: number; stars?: number; checked?: string }; offer?: { nightly?: number } };
 const NL: Record<Lang, string> = { en: "en-GB", es: "es-ES", de: "de-DE", fr: "fr-FR", it: "it-IT", pt: "pt-PT", da: "da-DK" };
@@ -154,8 +155,8 @@ const GOAL: Record<Lang, string> = {
 };
 export function accessibility15(L: Lang) {
   const a = AC[L];
-  const body = `${crumbs(L, a.t)}<h1>${esc(a.t)}<em>.</em></h1><div class="prose"><h2>${esc(a.h[0])}</h2><p>${esc(GOAL[L])}</p><h2>${esc(a.h[1])}</h2><ul>${a.does.map((x) => `<li>${esc(x)}</li>`).join("")}</ul><h2>${esc(a.h[2])}</h2><ul>${a.lim.map((x) => `<li>${esc(x)}</li>`).join("")}</ul><h2>${esc(a.h[3])}</h2><p>${esc(a.c)} <a href="${P(L, "/contact")}">→</a></p></div>`;
-  return page({ L, title: `${a.t} | Top3Hotels`, description: a.d, path: "/accessibility", body, langs: true, ld: [{ "@context": "https://schema.org", "@type": "WebPage", "@id": SITE + P(L, "/accessibility") + "#webpage", url: SITE + P(L, "/accessibility"), name: a.t, inLanguage: L, dateModified: "2026-11-26", isAccessibleForFree: true }] });
+  const body = `${crumbs(L, a.t)}<h1>${esc(a.t)}<em>.</em></h1><div class="prose"><h2>${esc(a.h[0])}</h2><p>${esc(GOAL[L])}</p><h2>${esc(a.h[1])}</h2><ul>${a.does.map((x) => `<li>${esc(x)}</li>`).join("")}</ul><h2>${esc(a.h[2])}</h2><ul>${a.lim.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>${a11yTests18(L)}<h2>${esc(a.h[3])}</h2><p>${esc(a.c)} <a href="${P(L, "/contact")}" aria-label="${esc(a.h[3])}">→</a></p></div>`;
+  return page({ L, title: `${a.t} | Top3Hotels`, description: a.d, path: "/accessibility", body, langs: true, ld: [{ "@context": "https://schema.org", "@type": "WebPage", "@id": SITE + P(L, "/accessibility") + "#webpage", url: SITE + P(L, "/accessibility"), name: a.t, inLanguage: L, dateModified: "2026-11-27", isAccessibleForFree: true }] });
 }
 
 /* ── T15.39: imprint in 7 languages (English kept as the legal reference) ── */
@@ -359,4 +360,4 @@ export function styleguide15() {
   return page({ L: "en", title: "Style guide | Top3Hotels", description: "Shared components of Top3Hotels.", path: "/_t3/styleguide", body, noindex: true });
 }
 
-export const PATHS15 = (L: Lang) => [...(L === "en" || L === "es" ? ["/faq"] : []), "/photo-policy", "/accessibility", ...(L === "en" ? ["/status", "/for-hotels"] : ["/imprint"])];
+export const PATHS15 = (L: Lang) => [...(L === "en" || L === "es" ? ["/faq"] : []), "/photo-policy", "/accessibility", "/tools", ...(L === "en" ? ["/status", "/for-hotels"] : ["/imprint"])];

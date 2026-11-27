@@ -428,7 +428,7 @@ export const ALIASES: Record<string, string> = {
   lisboa: "lisbon", lissabon: "lisbon", lisbonne: "lisbon", lisbona: "lisbon",
   copenhague: "copenhagen", kobenhavn: "copenhagen", kopenhagen: "copenhagen", copenaghen: "copenhagen", copenhaga: "copenhagen",
   atenas: "athens", athen: "athens", athenes: "athens", atene: "athens",
-  praga: "prague", prag: "prague",
+  praga: "prague", praha: "prague", beograd: "belgrade", bucuresti: "bucharest", prag: "prague",
   viena: "vienna", wien: "vienna", vienne: "vienna", "viena de austria": "vienna",
   venecia: "venice", venezia: "venice", venedig: "venice", veneza: "venice", venise: "venice",
   florencia: "florence", firenze: "florence", florenz: "florence", florenca: "florence",
@@ -628,7 +628,7 @@ main section>h2:before{content:"";display:block;width:34px;height:3px;border-rad
 /** Client features shared by every server-rendered page. Reads window.T3S (strings) and window.T3L (language). */
 export const JS_PLUS = `(function(){var S=window.T3S||{},L=window.T3L||'en',pre=L==='en'?'':'/'+L;
 function ls(k,v){try{if(v===undefined)return JSON.parse(localStorage.getItem(k)||'null');localStorage.setItem(k,JSON.stringify(v))}catch(_){return null}}
-function norm(s){return String(s||'').normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase().replace(/[^a-z0-9 ]+/g,' ').replace(/\\s+/g,' ').trim()}
+function norm(s){return String(s||'').toLowerCase().replace(/ø/g,'o').replace(/æ/g,'ae').replace(/ß/g,'ss').replace(/ł/g,'l').normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase().replace(/[^a-z0-9 ]+/g,' ').replace(/\\s+/g,' ').trim()}
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function lev(a,b){if(Math.abs(a.length-b.length)>2)return 9;var d=[],i,j;for(i=0;i<=a.length;i++)d[i]=[i];for(j=0;j<=b.length;j++)d[0][j]=j;for(i=1;i<=a.length;i++)for(j=1;j<=b.length;j++)d[i][j]=Math.min(d[i-1][j]+1,d[i][j-1]+1,d[i-1][j-1]+(a[i-1]===b[j-1]?0:1));return d[a.length][b.length]}
 var IDX=null,AL=${JSON.stringify(ALIASES)};function idx(){return IDX?Promise.resolve(IDX):fetch('/api/cities.json').then(function(r){return r.json()}).then(function(j){IDX=j.map(function(c){return{s:c[0],c:c[1],k:c[2],p:c[3],n:norm(c[1]),nk:norm(c[2])}});return IDX})}
