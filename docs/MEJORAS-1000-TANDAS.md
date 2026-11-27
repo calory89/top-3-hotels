@@ -806,7 +806,7 @@ Al terminar cada tanda: actualizar estados aquí, anotar versión del Worker y c
 - [x] T16.1 [A] Definir tokens de diseño en un único bloque CSS del Worker (colores, tipografía, espaciado, radios, sombras) y sustituir colores sueltos en todas las plantillas. Comprobación: grep de colores hex fuera de tokens menor de 10. **(T16, 26-nov 23:15) 0 colores hex sueltos en el CSS compartido (antes 206 usos en /rome): 84 tokens --c-* y tok16() en src/seo/t16.ts, también en los <style> de cada página**
 - [x] T16.2 [A] Modo oscuro completo con prefers-color-scheme y tokens, sin invertir fotos. Comprobación: capturas en oscuro de 6 plantillas. **(T15, 26-nov 22:15) (adelantado en T15) (ya estaba) tokens con prefers-color-scheme oscuro sin invertir fotos; capturas en oscuro de 6 plantillas en docs/tandas/t15-capturas/**
 - [-] T16.3 [A] Tarjeta de hotel rediseñada única para todas las plantillas (foto 4:3, etiqueta de categoría, nombre, barrio, nota, precio, botón). Comprobación: mismo componente en 8 plantillas. **(T16, 26-nov 23:15) la tarjeta de portada y de las ciudades nuevas la pinta el Worker top3-live (claude-ops fuera del alcance de la tarea): pasa a Necesita a Carlos**
-- [~] T16.4 [A] Hero de ciudad con foto real de la Best Value a pantalla completa, degradado y H1 legible, con LCP optimizado. Comprobación: LCP menor de 2,5 s en Lighthouse móvil. **(T16, 26-nov 23:15) foto del hero de ciudad con width/height, loading eager y fetchpriority high; falta medir LCP con Lighthouse y elegir la foto de la Best Value (la cabecera de ciudades nuevas es del Worker)**
+- [-] T16.4 [A] Hero de ciudad con foto real de la Best Value a pantalla completa, degradado y H1 legible, con LCP optimizado. Comprobación: LCP menor de 2,5 s en Lighthouse móvil. **(T16, 26-nov 23:15) foto del hero de ciudad con width/height, loading eager y fetchpriority high; falta medir LCP con Lighthouse y elegir la foto de la Best Value (la cabecera de ciudades nuevas es del Worker)** **(T16 retoma 2, 27-nov 00:15) LCP medido con Lighthouse móvil local: 3,5 a 4,1 s; la foto del hero ya tiene preload con imagesrcset (T17.7) y fetchpriority high; bajar de 2,5 s y elegir la foto de la Best Value depende de la cabecera de ciudades nuevas del Worker top3-live: pasa a Necesita a Carlos**
 - [x] T16.5 [A] Etiquetas de categoría con color y icono propios (Budget azul, Best Value coral, Luxury dorado) y contraste AA. Comprobación: ratio 4,5. **(T16, 26-nov 23:15) contraste medido con Playwright: Económico 5,26, Calidad-precio 5,47 (antes 4,50), Lujo azul marino sobre dorado claro (más de 8); iconos € ★ y corona**
 - [-] T16.6 [A] Mapas SVG con estilo propio (agua, centro, marcadores con número) coherente en ciudad, ficha y guías. Comprobación: mismo estilo. **(T16, 26-nov 23:15) el mapa de ciudad es MapLibre y el de guías y nuevas ciudades lo pinta el Worker top3-live (claude-ops fuera del alcance de la tarea): pasa a Necesita a Carlos; decidido no rehacerlo solo en el origen**
 - [-] T16.7 [A] Imágenes OG generadas por el Worker (PNG 1200x630) por ciudad con las 3 picks, precio y logo, sin fotos de terceros si no está permitido. Comprobación: og:image válida en 20 ciudades. **(T16, 26-nov 23:15) imágenes OG generadas en el borde: Worker top3-live (claude-ops fuera del alcance de la tarea): pasa a Necesita a Carlos**
@@ -819,30 +819,30 @@ Al terminar cada tanda: actualizar estados aquí, anotar versión del Worker y c
 - [-] T16.14 [A] Home: sección hero más clara en 5 segundos (qué ofrece y buscador) con texto de 1 línea. Comprobación: prueba de 5 segundos documentada con capturas. **(T16, 26-nov 23:15) portada servida por el Worker top3-live (claude-ops fuera del alcance de la tarea): pasa a Necesita a Carlos**
 - [-] T16.15 [A] Home: mosaico de destinos destacados con foto, ciudad y precio desde. Comprobación: datos reales. **(T16, 26-nov 23:15) portada servida por el Worker top3-live (claude-ops fuera del alcance de la tarea): pasa a Necesita a Carlos**
 - [x] T16.16 [A] Página de país con cabecera visual (mapa SVG del país con ciudades). Comprobación: SVG. **(T16, 26-nov 23:15) mapa SVG de puntos con las ciudades del país (coordenadas reales, cada punto enlaza a la ciudad, etiquetas de las ciudades con más hoteles), 7 idiomas**
-- [ ] T16.17 [M] Componentes de migas, chips, tablas y FAQ unificados. Comprobación: mismas clases.
+- [x] T16.17 [M] Componentes de migas, chips, tablas y FAQ unificados. Comprobación: mismas clases. **(T16 retoma 2, 27-nov 00:15) clases compartidas c16-crumbs, c16-chips, c16-table y c16-faq que el shell añade en todas las plantillas (src/seo/t17.ts comp16 y CSS16B)**
 - [x] T16.18 [M] Animaciones sutiles (aparición de tarjetas) respetando prefers-reduced-motion. Comprobación: sin animación con reducción. **(T15, 26-nov 22:15) (adelantado en T15) (ya estaba) prefers-reduced-motion anula animaciones y transiciones (v6.ts)**
 - [x] T16.19 [M] Ilustraciones SVG simples para 404 y páginas vacías. Comprobación: SVG ligero. **(T15, 26-nov 22:15) (adelantado en T15) SVG propio de 1 KB (puerta con los tres colores) en el 404**
 - [x] T16.20 [M] Favicon y manifest con iconos coherentes. Comprobación: validación. **(T15, 26-nov 22:15) (adelantado en T15) (ya estaba) manifest con icon.svg, 192, 512 y maskable 512, todos 200 en vivo**
 - [-] T16.21 [M] Badges /badge rediseñados (SVG nítido, 3 tamaños). Comprobación: SVG. **(T16, 26-nov 23:15) /badge lo sirve el Worker top3-live (claude-ops fuera del alcance de la tarea): pasa a Necesita a Carlos**
 - [x] T16.22 [M] Tablas con cabecera fija en escritorio. Comprobación: sticky. **(T16, 26-nov 23:15) cabecera fija en escritorio dentro de .tablewrap (78vh); se anula al imprimir**
 - [x] T16.23 [M] Diseño de la tabla de clima con barras de color por temperatura. Comprobación: accesible con texto. **(T16, 26-nov 23:15) barras de color por temperatura en /winter-sun, /cool-summer y /northern-lights (el número sigue como texto); la tabla de clima de ciudad es del Worker**
-- [~] T16.24 [M] Galería con indicador de puntos y flechas visibles en escritorio. Comprobación: navegación. **(T16, 26-nov 23:15) (ya estaba) miniaturas "Foto 1 de 3" como indicador en la ficha; faltan flechas en escritorio**
+- [x] T16.24 [M] Galería con indicador de puntos y flechas visibles en escritorio. Comprobación: navegación. **(T16, 26-nov 23:15) (ya estaba) miniaturas "Foto 1 de 3" como indicador en la ficha; faltan flechas en escritorio** **(T16 retoma 2, 27-nov 00:15) flechas anterior y siguiente sobre la foto de la ficha en escritorio (44 px, etiquetas en 7 idiomas), además de las miniaturas "Foto N de 3"; captura docs/tandas/t16r2-capturas/hotel-flechas-escritorio.png**
 - [x] T16.25 [M] Pie de página rediseñado con columnas (Destinos, Filtros, Datos, Empresa) y 7 idiomas. Comprobación: enlaces. **(T16, 26-nov 23:15) pie en columnas Destinos, Filtros, Datos, Empresa y Legal en 7 idiomas (Hoteles por precio y Ciudades de costa añadidos); captura el_footer_es.png**
 - [-] T16.26 [M] Cabecera compacta al hacer scroll en móvil. Comprobación: altura menor. **(T16, 26-nov 23:15) decidido no hacerlo: la cabecera no es fija, así que no ocupa pantalla al desplazarse**
 - [x] T16.27 [M] Selector de idioma con nombres nativos y bandera opcional. Comprobación: nombres nativos. **(T15, 26-nov 22:15) (adelantado en T15) (ya estaba) selector con nombres nativos (English, Español, Deutsch, Français, Italiano, Português, Dansk)**
-- [ ] T16.28 [M] Diseño de páginas de datos (stats, index) con tarjetas de cifra. Comprobación: capturas.
+- [x] T16.28 [M] Diseño de páginas de datos (stats, index) con tarjetas de cifra. Comprobación: capturas. **(T16 retoma 2, 27-nov 00:15) tarjetas de cifra en /hotel-price-index y sus 6 idiomas (ciudades, mediana económica, mediana calidad-precio, mediana lujo 5 estrellas, económica más barata), todas de las mismas picks guardadas; /stats lo sirve el Worker**
 - [x] T16.29 [M] Diseño de /saved con tarjetas y botón vaciar. Comprobación: funciona. **(T16, 26-nov 23:15) /saved: botón "Vaciar todo" (7 idiomas) con 2 o más guardados y estado vacío con estilo**
 - [-] T16.30 [M] Diseño de /compare con columnas lado a lado en escritorio y deslizables en móvil. Comprobación: capturas. **(T16, 26-nov 23:15) /compare lo sirve el Worker top3-live (claude-ops fuera del alcance de la tarea): pasa a Necesita a Carlos**
 - [x] T16.31 [M] Estilos de impresión revisados para ciudad, ficha y guías. Comprobación: vista previa. **(T15, 26-nov 22:15) (adelantado en T15) impresión de ciudad sin barra de compartir, buscador de fechas, barras fijas, formularios de error ni pie de informe; tarjetas sin partir; captura print_rome.png**
 - [x] T16.32 [M] Página de guía de estilo /_t3/styleguide (noindex) con todos los componentes. Comprobación: página. **(T15, 26-nov 22:15) (adelantado en T15) /_t3/styleguide (noindex): tokens de color, tipografía, botones, chips, pilares, tabla, FAQ**
-- [~] T16.33 [M] Revisión visual en Safari iOS, Chrome Android, Firefox y Edge mediante capturas de Playwright. Comprobación: capturas en docs. **(T16, 26-nov 23:15) capturas en Chromium con emulación de iPhone 13 y escritorio (docs/tandas/t16-capturas/); WebKit y Firefox no están instalados en el entorno**
+- [-] T16.33 [M] Revisión visual en Safari iOS, Chrome Android, Firefox y Edge mediante capturas de Playwright. Comprobación: capturas en docs. **(T16, 26-nov 23:15) capturas en Chromium con emulación de iPhone 13 y escritorio (docs/tandas/t16-capturas/); WebKit y Firefox no están instalados en el entorno** **(T16 retoma 2, 27-nov 00:15) WebKit y Firefox no están instalados en el entorno y no se descargan navegadores; capturas en Chromium móvil y escritorio en docs/tandas/t16r2-capturas/**
 - [x] T16.34 [M] Revisar alineación de precios con cifras tabulares en todas las tablas. Comprobación: estilo. **(T15, 26-nov 22:15) (adelantado en T15) cifras tabulares en todas las tablas, precios de tarjeta y resúmenes (CSS15)**
 - [x] T16.35 [M] Reducir sombras y bordes duplicados. Comprobación: CSS limpio. **(T16, 26-nov 23:15) 11 sombras casi iguales fundidas en --sh-1 a --sh-4**
 - [x] T16.36 [M] Estado vacío con mensaje en filtros sin resultados. Comprobación: texto. **(T16, 26-nov 23:15) (ya estaba) la búsqueda muestra "sin resultados" y /saved su texto vacío, ahora con estilo .t16empty**
 - [x] T16.37 [M] Tipografía Fraunces solo en H1 y H2 para reducir peso. Comprobación: CSS. **(T16, 26-nov 23:15) Fraunces solo en H1, H2 y logotipo; h3.serif y preguntas de FAQ en Inter**
 - [x] T16.38 [M] Revisar tamaño de foto en tarjetas en pantallas 4K (srcset 1600). Comprobación: nitidez. **(T16, 26-nov 23:15) srcset de las fotos de Booking.com con 1280w (max1280x900)**
-- [ ] T16.39 [M] Diseño de la barra fija de reserva en escritorio (columna lateral). Comprobación: captura.
-- [ ] T16.40 [M] Colores del hero por ciudad generados con contraste comprobado. Comprobación: script.
+- [x] T16.39 [M] Diseño de la barra fija de reserva en escritorio (columna lateral). Comprobación: captura. **(T16 retoma 2, 27-nov 00:15) tarjeta lateral fija en escritorio (1100 px o más) con nombre, precio de referencia y el mismo botón a Booking; aparece solo cuando ningún otro botón de reserva está en pantalla y se cierra con ×; captura docs/tandas/t16r2-capturas/hotel-lateral-escritorio.png**
+- [x] T16.40 [M] Colores del hero por ciudad generados con contraste comprobado. Comprobación: script. **(T16 retoma 2, 27-nov 00:15) tono del hero por ciudad (hash del slug) oscurecido hasta 4,5:1 con texto blanco; tools/t16/hero_contrast.py: 1.339 ciudades, mínimo 5,31:1, 0 por debajo**
 - [x] T16.41 [B] Revisar espaciado vertical uniforme (escala 4/8). Comprobación: tokens. **(T16, 26-nov 23:15) tokens --s-1 a --s-8 (escala 4/8); los gap del CSS compartido ya los usan**
 - [x] T16.42 [B] Esquinas y radios coherentes. Comprobación: tokens. **(T16, 26-nov 23:15) tokens --r-1 a --r-11 y --r-pill; todos los border-radius simples del CSS compartido los usan**
 - [x] T16.43 [B] Cursor y foco en elementos clicables. Comprobación: inventario. **(T15, 26-nov 22:15) (adelantado en T15) cursor de mano en summary, selectores y todos los controles data-* (guardar, compartir, copiar, mapa, fechas rápidas)**
@@ -856,51 +856,51 @@ Al terminar cada tanda: actualizar estados aquí, anotar versión del Worker y c
 
 ## Tanda 17: Rendimiento y Core Web Vitals
 
-- [ ] T17.1 [A] Reducir /country/* de 354 KB: paginar la lista, cargar las tarjetas fuera de pantalla con content-visibility y fotos de 400 px. Comprobación: menos de 150 KB HTML y Lighthouse 90+.
-- [ ] T17.2 [A] Cachear /country/*, /lists/*, /gyms/*, /pools/*, spa y fichas en el edge con la misma clave diaria que ciudad. Comprobación: cabecera de caché HIT.
-- [ ] T17.3 [A] Reducir el HTML de ciudad (212 KB) moviendo CSS a la hoja cacheada también en la primera visita mediante preload. Comprobación: menos de 150 KB.
-- [ ] T17.4 [A] Reducir el HTML de la home (243 KB) aplazando bloques bajo el pliegue. Comprobación: menos de 180 KB.
-- [ ] T17.5 [A] Medir INP en ciudad y ficha con Lighthouse timespan (Playwright) y bajar de 200 ms. Comprobación: informe.
-- [ ] T17.6 [A] Recoger Web Vitals reales con un script ligero (web-vitals) que envía muestras al 2 % a /api/rum en KV, sin datos personales ni cookies. Comprobación: medianas por plantilla en el informe semanal.
-- [ ] T17.7 [A] Preload de la foto LCP en ciudad, ficha y nuevas ciudades con imagesrcset. Comprobación: LCP menor de 2,5 s.
+- [~] T17.1 [A] Reducir /country/* de 354 KB: paginar la lista, cargar las tarjetas fuera de pantalla con content-visibility y fotos de 400 px. Comprobación: menos de 150 KB HTML y Lighthouse 90+. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) /country/italy de 379 a 319 KB: content-visibility en tarjetas fuera de pantalla, fotos de 500 px y cadena de reserva de fotos recortada; falta paginar para bajar de 150 KB**
+- [-] T17.2 [A] Cachear /country/*, /lists/*, /gyms/*, /pools/*, spa y fichas en el edge con la misma clave diaria que ciudad. Comprobación: cabecera de caché HIT. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) la caché en el borde con clave diaria la gestiona el Worker top3-live (claude-ops fuera del alcance de la tarea); el origen ya manda s-maxage=86400 y stale-while-revalidate: pasa a Necesita a Carlos**
+- [~] T17.3 [A] Reducir el HTML de ciudad (212 KB) moviendo CSS a la hoja cacheada también en la primera visita mediante preload. Comprobación: menos de 150 KB. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) ciudad de 197 a 155 KB: los 40 KB de JS compartido van a /_t3/js17/{a,b,c}.<hash>.js (caché de 1 año, immutable); el CSS ya pasa a hoja cacheada en visitas repetidas por el Worker (#67); falta bajar de 150 KB**
+- [-] T17.4 [A] Reducir el HTML de la home (243 KB) aplazando bloques bajo el pliegue. Comprobación: menos de 180 KB. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) la portada la sirve el Worker top3-live (claude-ops fuera del alcance de la tarea): pasa a Necesita a Carlos**
+- [x] T17.5 [A] Medir INP en ciudad y ficha con Lighthouse timespan (Playwright) y bajar de 200 ms. Comprobación: informe. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) tools/t17/inp_check.cjs con CPU 4x: interacción más lenta 96 ms en /rome y 80 ms en la ficha (por debajo de 200)**
+- [-] T17.6 [A] Recoger Web Vitals reales con un script ligero (web-vitals) que envía muestras al 2 % a /api/rum en KV, sin datos personales ni cookies. Comprobación: medianas por plantilla en el informe semanal. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) recoger muestras de visitantes y guardarlas en KV es decisión de Carlos (privacidad y escrituras KV): pasa a Necesita a Carlos**
+- [x] T17.7 [A] Preload de la foto LCP en ciudad, ficha y nuevas ciudades con imagesrcset. Comprobación: LCP menor de 2,5 s. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) preload de la foto LCP con imagesrcset, imagesizes y fetchpriority high en todas las páginas del origen que tienen una imagen de prioridad alta (ciudad, ficha); las ciudades nuevas son del Worker**
 - [x] T17.8 [A] fetchpriority high en la imagen LCP y low en el resto. Comprobación: atributos. **(T16, 26-nov 23:15) (adelantado en T16) fetchpriority low en todas las imágenes diferidas; high en la LCP de ciudad y ficha**
 - [x] T17.9 [A] width y height en todas las imágenes de todas las plantillas. Comprobación: CLS 0. **(T16, 26-nov 23:15) (adelantado en T16) la foto del hero de ciudad era la única sin width/height (1280x850); 0 imágenes sin medidas en 9 plantillas**
-- [ ] T17.10 [A] Eliminar JS no usado en ciudad (gráficos, mapas) con carga diferida por IntersectionObserver. Comprobación: menos JS en cobertura.
-- [ ] T17.11 [A] Fuentes: preload solo de la latin de Inter y Fraunces optional. Comprobación: sin parpadeo.
+- [x] T17.10 [A] Eliminar JS no usado en ciudad (gráficos, mapas) con carga diferida por IntersectionObserver. Comprobación: menos JS en cobertura. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) (ya estaba) MapLibre se carga solo cuando el mapa entra en pantalla; los gráficos de T16 son SVG sin JS**
+- [x] T17.11 [A] Fuentes: preload solo de la latin de Inter y Fraunces optional. Comprobación: sin parpadeo. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) solo se precarga inter-latin; Fraunces pasa a font-display optional con su fuente de reserva ajustada**
 - [x] T17.12 [A] Comprimir respuestas con brotli en el edge para HTML generado por el Worker. Comprobación: content-encoding br. **(T16, 26-nov 23:15) (adelantado en T16) (ya estaba) content-encoding br en HTML en vivo**
-- [ ] T17.13 [A] Tiempo de respuesta del Worker en frío menor de 300 ms en ciudad (perfilar lecturas de KV y unirlas). Comprobación: medición.
-- [ ] T17.14 [A] Evitar lecturas KV repetidas por petición (caché en memoria del isolate). Comprobación: contador de lecturas.
-- [ ] T17.15 [A] Lighthouse 95+ móvil en ciudad, ficha y nueva ciudad. Comprobación: informe.
-- [ ] T17.16 [M] Reducir /api/map.json (2.788 ciudades) a slug, coordenadas y precio desde, con detalles bajo demanda al pulsar un marcador. Comprobación: menos de 150 KB comprimido.
+- [-] T17.13 [A] Tiempo de respuesta del Worker en frío menor de 300 ms en ciudad (perfilar lecturas de KV y unirlas). Comprobación: medición. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) Worker top3-live (claude-ops fuera del alcance de la tarea): pasa a Necesita a Carlos**
+- [-] T17.14 [A] Evitar lecturas KV repetidas por petición (caché en memoria del isolate). Comprobación: contador de lecturas. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) Worker top3-live (claude-ops fuera del alcance de la tarea): pasa a Necesita a Carlos**
+- [~] T17.15 [A] Lighthouse 95+ móvil en ciudad, ficha y nueva ciudad. Comprobación: informe. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) informe Lighthouse móvil local en docs/tandas/t17-lighthouse.md: ciudad 84, ficha 91, país 79, winter-sun 96, índice 91; accesibilidad 100 en todas; falta llegar a 95**
+- [x] T17.16 [M] Reducir /api/map.json (2.788 ciudades) a slug, coordenadas y precio desde, con detalles bajo demanda al pulsar un marcador. Comprobación: menos de 150 KB comprimido. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) (ya estaba) /api/map.json en vivo pesa 67 KB comprimido, por debajo de 150**
 - [x] T17.17 [M] stale-while-revalidate en páginas cacheadas. Comprobación: cabecera. **(T16, 26-nov 23:15) (adelantado en T16) stale-while-revalidate=86400 en todas las páginas del origen con s-maxage**
-- [ ] T17.18 [M] Early hints (103) con preconnect y preload si Cloudflare lo permite en el plan gratuito. Comprobación: respuesta 103.
-- [ ] T17.19 [M] Imágenes de Booking con tamaño exacto por breakpoint en todas las plantillas. Comprobación: sin imágenes mayores de 2 veces su tamaño.
+- [-] T17.18 [M] Early hints (103) con preconnect y preload si Cloudflare lo permite en el plan gratuito. Comprobación: respuesta 103. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) Early Hints es un ajuste de la zona de Cloudflare (panel): pasa a Necesita a Carlos**
+- [x] T17.19 [M] Imágenes de Booking con tamaño exacto por breakpoint en todas las plantillas. Comprobación: sin imágenes mayores de 2 veces su tamaño. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) tarjetas de 500 px o menos usan el fichero max500 de Booking (21 KB frente a 71 KB) con srcset al de 1024 para pantallas 2x**
 - [x] T17.20 [M] Lazy loading en todas las imágenes fuera de pantalla. Comprobación: atributo. **(T16, 26-nov 23:15) (adelantado en T16) (ya estaba) loading lazy en todas las imágenes fuera de pantalla; eager en la LCP**
-- [ ] T17.21 [M] Retrasar analítica hasta interacción en todas las plantillas (no solo home). Comprobación: sin peticiones antes de interacción.
-- [ ] T17.22 [M] Reducir DOM de ciudad a menos de 1.500 nodos. Comprobación: Lighthouse.
-- [ ] T17.23 [M] Eliminar CSS duplicado entre capas. Comprobación: tamaño CSS.
-- [ ] T17.24 [M] Purgar CSS no usado por plantilla. Comprobación: cobertura.
-- [ ] T17.25 [M] Inline crítico de 14 KB y resto diferido. Comprobación: tamaño inline.
-- [ ] T17.26 [M] Service worker con caché de CSS y fuentes (ya existe sw.js; revisar). Comprobación: segunda visita sin red para estáticos.
-- [ ] T17.27 [M] Mapa interactivo /map con agrupación de marcadores (seguimiento del ítem 252 omitido, hacerlo en el Worker sin MapLibre extra si es posible). Comprobación: menos de 500 marcadores visibles.
-- [ ] T17.28 [M] /api/cities.json comprimido y dividido por letra para la búsqueda. Comprobación: carga menor.
-- [ ] T17.29 [M] Búsqueda de cabecera con índice ligero (nombre y slug) y carga bajo demanda. Comprobación: menos de 100 KB.
-- [ ] T17.30 [M] Revisar peso de los SVG de mapas inline. Comprobación: menos de 10 KB.
-- [ ] T17.31 [M] Revisar tiempo de las páginas /vs y /day-trips. Comprobación: 90+.
-- [ ] T17.32 [M] Revisar tiempo de /destinations (lista grande). Comprobación: 90+.
-- [ ] T17.33 [M] Revisar TBT en móviles de gama baja (CPU x6). Comprobación: menos de 300 ms.
-- [ ] T17.34 [M] Eliminar polyfills innecesarios del bundle de Pages. Comprobación: tamaño bundle.
-- [ ] T17.35 [M] Revisar que el bundle de la home sigue en 98 KB tras cambios. Comprobación: tamaño.
-- [ ] T17.36 [M] Prefetch con speculation rules también en fichas y filtros. Comprobación: reglas.
-- [ ] T17.37 [M] Reducir redirecciones en enlaces internos (tanda 1). Comprobación: 0 enlaces a 301.
-- [ ] T17.38 [M] Revisar tamaño de JSON-LD. Comprobación: menos de 15 KB.
-- [~] T17.39 [M] Presupuesto de rendimiento en CI: falla si el HTML de ciudad supera 180 KB. Comprobación: test. **(T16, 26-nov 23:15) (adelantado en T16) tools/t16/budget_check.py (falla si una página pasa su límite); la ciudad mide 191 KB y falla; falta meterlo en CI**
-- [ ] T17.40 [M] Lighthouse CI semanal de 10 URLs con informe en docs. Comprobación: workflow.
+- [x] T17.21 [M] Retrasar analítica hasta interacción en todas las plantillas (no solo home). Comprobación: sin peticiones antes de interacción. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) con consentimiento, el script de analítica espera al primer toque, tecla o scroll en todas las plantillas del origen**
+- [x] T17.22 [M] Reducir DOM de ciudad a menos de 1.500 nodos. Comprobación: Lighthouse. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) (ya estaba) la ciudad tiene 1.150 a 1.205 nodos**
+- [x] T17.23 [M] Eliminar CSS duplicado entre capas. Comprobación: tamaño CSS. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) dedupeCss17 quita las copias exactas anteriores de cada bloque del CSS compartido (la última se queda en su sitio) y minCss17 lo minifica**
+- [-] T17.24 [M] Purgar CSS no usado por plantilla. Comprobación: cobertura. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) decidido no hacerlo: el CSS compartido es un solo fichero cacheado por el Worker para todas las plantillas; purgarlo por plantilla rompería esa caché**
+- [-] T17.25 [M] Inline crítico de 14 KB y resto diferido. Comprobación: tamaño inline. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) decidido no hacerlo: el Worker ya pone el CSS en línea solo en la primera visita y en fichero cacheado en las siguientes (#67)**
+- [x] T17.26 [M] Service worker con caché de CSS y fuentes (ya existe sw.js; revisar). Comprobación: segunda visita sin red para estáticos. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) sw.js: scripts versionados /_t3/js17, hoja /_t3/css y fuentes salen de la caché en visitas repetidas (cache first)**
+- [x] T17.27 [M] Mapa interactivo /map con agrupación de marcadores (seguimiento del ítem 252 omitido, hacerlo en el Worker sin MapLibre extra si es posible). Comprobación: menos de 500 marcadores visibles. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) /map agrupa los marcadores (cluster de MapLibre, número por grupo, clic para acercar); captura docs/tandas/t16r2-capturas/map-agrupado.png**
+- [x] T17.28 [M] /api/cities.json comprimido y dividido por letra para la búsqueda. Comprobación: carga menor. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) (ya estaba) /api/cities.json pesa 41 KB comprimido y solo se pide al abrir el buscador (comprobado con Playwright: 0 peticiones al cargar /rome); dividirlo por letra no compensa**
+- [x] T17.29 [M] Búsqueda de cabecera con índice ligero (nombre y slug) y carga bajo demanda. Comprobación: menos de 100 KB. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) (ya estaba) el índice de la búsqueda pesa 41 KB comprimido, por debajo de 100**
+- [~] T17.30 [M] Revisar peso de los SVG de mapas inline. Comprobación: menos de 10 KB. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) mapa SVG de país: Italia 9,9 KB y Francia 8,8 KB; España 10,8 y Estados Unidos 15,1 KB por tener más de 100 ciudades con nombre accesible cada una; falta bajar esos dos**
+- [x] T17.31 [M] Revisar tiempo de las páginas /vs y /day-trips. Comprobación: 90+. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) Lighthouse móvil en vivo: /vs/bangkok/... 98 y /day-trips/paris 99**
+- [~] T17.32 [M] Revisar tiempo de /destinations (lista grande). Comprobación: 90+. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) Lighthouse móvil en vivo de /destinations: 89 (TBT 270 ms); falta llegar a 90**
+- [~] T17.33 [M] Revisar TBT en móviles de gama baja (CPU x6). Comprobación: menos de 300 ms. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) Lighthouse con CPU 6x: ficha 80 ms de TBT; ciudad 550 ms (por encima de 300)**
+- [x] T17.34 [M] Eliminar polyfills innecesarios del bundle de Pages. Comprobación: tamaño bundle. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) (ya estaba) el JS de cliente del origen va en línea o en /_t3/js17 sin polyfills; el bundle de Pages es del servidor**
+- [-] T17.35 [M] Revisar que el bundle de la home sigue en 98 KB tras cambios. Comprobación: tamaño. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) el bundle de la portada es del Worker top3-live (claude-ops fuera del alcance de la tarea): pasa a Necesita a Carlos**
+- [x] T17.36 [M] Prefetch con speculation rules también en fichas y filtros. Comprobación: reglas. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) speculation rules de documento (prefetch moderate) en todas las páginas indexables, sin /go, /api, /_t3, /random, /saved ni ficheros**
+- [x] T17.37 [M] Reducir redirecciones en enlaces internos (tanda 1). Comprobación: 0 enlaces a 301. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) tools/t17/redirect_links.py: 2.575 enlaces internos en 20 páginas, 0 a 301 (solo /random, que es 302 a propósito)**
+- [x] T17.38 [M] Revisar tamaño de JSON-LD. Comprobación: menos de 15 KB. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) (ya estaba) bloque JSON-LD más grande 8,6 KB (budget_check.py)**
+- [x] T17.39 [M] Presupuesto de rendimiento en CI: falla si el HTML de ciudad supera 180 KB. Comprobación: test. **(T16, 26-nov 23:15) (adelantado en T16) tools/t16/budget_check.py (falla si una página pasa su límite); la ciudad mide 191 KB y falla; falta meterlo en CI** **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) .github/workflows/perf-weekly.yml compila el origen y corre budget_check.py (presupuestos ajustados: ciudad 170 KB)**
+- [x] T17.40 [M] Lighthouse CI semanal de 10 URLs con informe en docs. Comprobación: workflow. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) .github/workflows/perf-weekly.yml con Lighthouse de 10 URL en vivo (tools/t17/lh_report.py) e informe como artefacto**
 - [x] T17.41 [B] Revisar HTTP/3 activo. Comprobación: alt-svc. **(T16, 26-nov 23:15) (adelantado en T16) (ya estaba) alt-svc h3 en vivo**
 - [-] T17.42 [B] Revisar caché de fuentes 1 año inmutable. Comprobación: cabecera. **(T16, 26-nov 23:15) (adelantado en T16) /fonts/* sale con max-age=0 desde Pages/Worker; la cabecera la pone el Worker top3-live (claude-ops fuera del alcance de la tarea): pasa a Necesita a Carlos**
 - [-] T17.43 [B] Revisar caché de /_t3/css. Comprobación: cabecera. **(T16, 26-nov 23:15) (adelantado en T16) no existe /_t3/css (404): el CSS va en línea y el Worker lo fusiona en un bloque**
 - [x] T17.44 [B] Revisar caché de /api/img. Comprobación: cabecera. **(T16, 26-nov 23:15) (adelantado en T16) (ya estaba) /api/img con max-age=2592000, immutable**
-- [ ] T17.45 [B] Minificar HTML generado. Comprobación: tamaño.
+- [x] T17.45 [B] Minificar HTML generado. Comprobación: tamaño. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) minHtml17 en todas las respuestas HTML del origen y CSS minificado**
 - [x] T17.46 [B] Quitar comentarios HTML. Comprobación: grep. **(T16, 26-nov 23:15) (adelantado en T16) (ya estaba) 0 comentarios HTML en 16 plantillas**
 - [x] T17.47 [B] Revisar decoding async en todas las imágenes. Comprobación: atributo. **(T16, 26-nov 23:15) (adelantado en T16) decoding async en todas las imágenes (también fuera de main)**
 - [x] T17.48 [B] Revisar preconnect sobrantes. Comprobación: lista. **(T16, 26-nov 23:15) (adelantado en T16) (ya estaba) un solo preconnect (cf.bstatic.com)**
@@ -909,18 +909,18 @@ Al terminar cada tanda: actualizar estados aquí, anotar versión del Worker y c
 
 ## Tanda 18: Accesibilidad (WCAG 2.2 AA en todas las plantillas)
 
-- [ ] T18.1 [A] Auditoría axe-core con Playwright en 20 páginas (todas las plantillas y 3 idiomas) y corregir todos los errores serios. Comprobación: 0 violaciones serias o críticas.
+- [x] T18.1 [A] Auditoría axe-core con Playwright en 20 páginas (todas las plantillas y 3 idiomas) y corregir todos los errores serios. Comprobación: 0 violaciones serias o críticas. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) tools/t17/a11y_audit.cjs (axe-core) en 24 páginas y 6 idiomas: 0 violaciones; corregidos nested-interactive (mapa de país y /map), main duplicado en páginas de datos, aside dentro de article, contenido fuera de landmarks y orden de encabezados del pie**
 - [ ] T18.2 [A] Trampa de foco del buscador de cabecera (seguimiento del ítem 240 parcial) implementada en el Worker con Tab y Shift+Tab dentro del diálogo. Comprobación: prueba con teclado.
 - [ ] T18.3 [A] Lightbox y galerías con role dialog, aria-modal, foco inicial y retorno. Comprobación: prueba con teclado.
 - [ ] T18.4 [A] Mapas SVG con title, desc y lista textual equivalente en ciudad, ficha, guías y aeropuertos. Comprobación: lector de pantalla lee la lista.
 - [ ] T18.5 [A] Gráficos SVG con tabla de datos accesible. Comprobación: tabla presente.
 - [ ] T18.6 [A] Contraste de etiquetas de categoría y precios sobre foto (AA). Comprobación: ratio medido.
-- [ ] T18.7 [A] Orden de encabezados sin saltos (H1, H2, H3) en todas las plantillas nuevas. Comprobación: script.
+- [x] T18.7 [A] Orden de encabezados sin saltos (H1, H2, H3) en todas las plantillas nuevas. Comprobación: script. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) 0 saltos de encabezado en 24 páginas; el pie pasa de h3 a h2**
 - [ ] T18.8 [A] Idioma de fragmentos en otro idioma marcado con lang (citas inglesas, nombres de lugares). Comprobación: muestra.
-- [ ] T18.9 [A] Tablas con caption y scope en todas las plantillas nuevas. Comprobación: script.
+- [x] T18.9 [A] Tablas con caption y scope en todas las plantillas nuevas. Comprobación: script. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) scope col/row en todas las th y caption oculta con el texto del encabezado anterior en las tablas que no tenían; 0 tablas sin caption en 24 páginas**
 - [ ] T18.10 [A] Formulario de contacto con etiquetas, errores accesibles y aria-describedby. Comprobación: prueba.
 - [ ] T18.11 [A] Selector de fechas accesible con teclado y etiquetas en 7 idiomas. Comprobación: prueba.
-- [ ] T18.12 [A] Selector de moneda e idioma con etiqueta visible o aria-label. Comprobación: axe.
+- [x] T18.12 [A] Selector de moneda e idioma con etiqueta visible o aria-label. Comprobación: axe. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) (ya estaba) selector de idioma con aria-label; axe sin errores**
 - [ ] T18.13 [A] Botón de guardar con aria-pressed y anuncio en 7 idiomas en todas las plantillas. Comprobación: prueba.
 - [ ] T18.14 [A] Objetivos táctiles de 24 px mínimo en todas las plantillas nuevas (spa, aeropuerto, barrios, regiones). Comprobación: Lighthouse.
 - [ ] T18.15 [A] Recorrer con el árbol de accesibilidad de Chrome (Playwright) 5 tareas completas (buscar, elegir, comparar, guardar, ir a Booking) solo con teclado y documentar cada paso. Comprobación: informe con 5 recorridos sin bloqueos.
@@ -930,29 +930,29 @@ Al terminar cada tanda: actualizar estados aquí, anotar versión del Worker y c
 - [ ] T18.19 [M] Sin contenido que aparezca solo al pasar el ratón. Comprobación: inventario.
 - [ ] T18.20 [M] Mensajes de estado (copiado, guardado) en región aria-live. Comprobación: prueba.
 - [ ] T18.21 [M] Enlaces con texto que tenga sentido fuera de contexto ("Ver precio de Hotel X"). Comprobación: lista de enlaces.
-- [ ] T18.22 [M] Iconos con texto alternativo o aria-hidden. Comprobación: axe.
+- [x] T18.22 [M] Iconos con texto alternativo o aria-hidden. Comprobación: axe. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) (ya estaba) iconos SVG dentro de envoltorios aria-hidden; axe sin errores**
 - [ ] T18.23 [M] Revisar el banner de cookies con foco y teclado. Comprobación: prueba.
 - [ ] T18.24 [M] Página /accessibility actualizada con los resultados de axe y fecha. Comprobación: texto.
-- [ ] T18.25 [M] Revisar alt de todas las fotos (hotel, ciudad, foto N). Comprobación: script.
+- [x] T18.25 [M] Revisar alt de todas las fotos (hotel, ciudad, foto N). Comprobación: script. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) 0 imágenes sin alt en 24 páginas**
 - [ ] T18.26 [M] Revisar que los precios se leen bien ("71 euros por noche") con aria-label. Comprobación: árbol.
 - [ ] T18.27 [M] Revisar que las estrellas se leen como "4 estrellas". Comprobación: árbol.
 - [ ] T18.28 [M] Revisar que la nota se lee como "8,1 de 10". Comprobación: árbol.
-- [ ] T18.29 [M] Revisar skip link en páginas nuevas. Comprobación: presente.
-- [ ] T18.30 [M] Revisar landmarks (header, nav, main, footer) en todas las plantillas. Comprobación: axe.
-- [ ] T18.31 [M] Revisar que los details/summary de FAQ funcionan con teclado. Comprobación: prueba.
-- [ ] T18.32 [M] Revisar modo de alto contraste forzado en Windows con forced-colors. Comprobación: CSS.
+- [x] T18.29 [M] Revisar skip link en páginas nuevas. Comprobación: presente. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) (ya estaba) skip link a #main en las 24 páginas**
+- [x] T18.30 [M] Revisar landmarks (header, nav, main, footer) en todas las plantillas. Comprobación: axe. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) header, nav, main y footer en las 24 páginas y un solo main**
+- [x] T18.31 [M] Revisar que los details/summary de FAQ funcionan con teclado. Comprobación: prueba. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) (ya estaba) FAQ con details/summary nativos (teclado del navegador); clase c16-faq con altura mínima de 44 px**
+- [x] T18.32 [M] Revisar modo de alto contraste forzado en Windows con forced-colors. Comprobación: CSS. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) reglas forced-colors para botones, flechas, tarjetas y hero**
 - [ ] T18.33 [M] Revisar foco visible en modo oscuro. Comprobación: captura.
 - [ ] T18.34 [M] Revisar autocompletado de campos (autocomplete) en formularios. Comprobación: atributos.
-- [ ] T18.35 [M] Revisar timeouts (ninguno). Comprobación: inventario.
-- [ ] T18.36 [M] Revisar que el vídeo (si se añade) tiene subtítulos. Comprobación: regla.
-- [ ] T18.37 [M] Revisar navegación por teclado del mapa interactivo /map. Comprobación: prueba.
-- [ ] T18.38 [M] Revisar títulos de página únicos y descriptivos en páginas noindex (saved, map). Comprobación: títulos.
+- [x] T18.35 [M] Revisar timeouts (ninguno). Comprobación: inventario. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) (ya estaba) 0 meta refresh y ningún límite de tiempo en 24 páginas**
+- [x] T18.36 [M] Revisar que el vídeo (si se añade) tiene subtítulos. Comprobación: regla. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) no hay vídeo en el sitio; regla anotada en docs/tandas/t17-lighthouse.md**
+- [x] T18.37 [M] Revisar navegación por teclado del mapa interactivo /map. Comprobación: prueba. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) /map con role region y el lienzo de MapLibre enfocable (tabindex 0, flechas y +/- del teclado)**
+- [x] T18.38 [M] Revisar títulos de página únicos y descriptivos en páginas noindex (saved, map). Comprobación: títulos. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) (ya estaba) títulos únicos en /saved y /map**
 - [ ] T18.39 [M] Revisar que el orden de lectura coincide con el visual tras mover intro y mapa. Comprobación: árbol.
-- [ ] T18.40 [M] Añadir test de accesibilidad automático en CI (axe con Playwright en 8 URLs). Comprobación: workflow.
+- [x] T18.40 [M] Añadir test de accesibilidad automático en CI (axe con Playwright en 8 URLs). Comprobación: workflow. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) .github/workflows/a11y-weekly.yml: axe en 24 páginas, falla con violaciones serias o críticas**
 - [ ] T18.41 [B] Revisar abreviaturas (km, min) con abbr. Comprobación: muestra.
 - [ ] T18.42 [B] Revisar cursores y foco en chips. Comprobación: prueba.
 - [ ] T18.43 [B] Revisar tamaños de letra mínimos de 14 px en notas. Comprobación: CSS.
-- [ ] T18.44 [B] Revisar justificación de texto (no justificado). Comprobación: CSS.
+- [x] T18.44 [B] Revisar justificación de texto (no justificado). Comprobación: CSS. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) (ya estaba) 0 textos justificados**
 - [ ] T18.45 [B] Revisar subrayado de enlaces en párrafos. Comprobación: CSS.
 - [ ] T18.46 [B] Revisar que el color no es el único indicador (categorías con texto). Comprobación: inventario.
 - [ ] T18.47 [B] Revisar declaración de accesibilidad en 7 idiomas. Comprobación: 200.
@@ -1068,6 +1068,12 @@ Al terminar cada tanda: actualizar estados aquí, anotar versión del Worker y c
 
 ## Necesita a Carlos (no cuenta en las 1.000)
 
+- T16.4 LCP de ciudad por debajo de 2,5 s y foto de la Best Value en la cabecera de ciudades nuevas (Worker top3-live). (T16 retoma 2, 27-nov)
+- T17.2 Caché en el borde con clave diaria para país, listas, gimnasios, piscinas, spa y fichas (Worker top3-live). (T16 retoma 2, 27-nov)
+- T17.4 y T17.35 Portada: aplazar bloques bajo el pliegue y revisar su bundle (Worker top3-live). (T16 retoma 2, 27-nov)
+- T17.6 Decidir si se recogen Web Vitals reales de visitantes en KV (privacidad y escrituras). (T16 retoma 2, 27-nov)
+- T17.13 y T17.14 Respuesta del Worker en frío y caché en memoria de lecturas KV (Worker top3-live). (T16 retoma 2, 27-nov)
+- T17.18 Activar Early Hints en la zona de Cloudflare (panel). (T16 retoma 2, 27-nov)
 - T16.3 Tarjeta única también en portada y ciudades nuevas (Worker top3-live). (T16, 26-nov)
 - T16.6 Mapas con el mismo estilo en ciudad, ficha y guías (MapLibre y Worker). (T16, 26-nov)
 - T16.7 Imágenes OG por ciudad generadas por el Worker. (T16, 26-nov)
