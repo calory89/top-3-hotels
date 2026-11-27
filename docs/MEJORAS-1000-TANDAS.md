@@ -932,7 +932,7 @@ Al terminar cada tanda: actualizar estados aquí, anotar versión del Worker y c
 - [x] T18.21 [M] Enlaces con texto que tenga sentido fuera de contexto ("Ver precio de Hotel X"). Comprobación: lista de enlaces. **(T17, 27-nov 01:15) (adelantado en T17) 0 enlaces con texto genérico en 27 páginas; el enlace "→" de /accessibility tiene ahora nombre**
 - [x] T18.22 [M] Iconos con texto alternativo o aria-hidden. Comprobación: axe. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) (ya estaba) iconos SVG dentro de envoltorios aria-hidden; axe sin errores**
 - [x] T18.23 [M] Revisar el banner de cookies con foco y teclado. Comprobación: prueba. **(T17, 27-nov 01:15) (adelantado en T17) el banner de cookies pasa de role dialog (no modal) a role region y se coloca justo después del enlace de salto, así es lo primero que se alcanza con Tab**
-- [x] T18.24 [M] Página /accessibility actualizada con los resultados de axe y fecha. Comprobación: texto. **(T17, 27-nov 01:15) (adelantado en T17) /accessibility (7 idiomas) con "Últimas pruebas (27 de noviembre de 2026)": axe en 27 páginas, teclado, reflow, espaciado y foco; dateModified 2026-11-27**
+- [~] T18.24 [M] Página /accessibility actualizada con los resultados de axe y fecha. Comprobación: texto. **(T17, 27-nov 01:15) (adelantado en T17) /accessibility (7 idiomas) con "Últimas pruebas (27 de noviembre de 2026)": axe en 27 páginas, teclado, reflow, espaciado y foco; dateModified 2026-11-27; en vivo en es, de, fr, it, pt y da; /accessibility en inglés lo sirve el Worker top3-live con su propia versión (pasa a Necesita a Carlos)**
 - [x] T18.25 [M] Revisar alt de todas las fotos (hotel, ciudad, foto N). Comprobación: script. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) 0 imágenes sin alt en 24 páginas**
 - [x] T18.26 [M] Revisar que los precios se leen bien ("71 euros por noche") con aria-label. Comprobación: árbol. **(T17, 27-nov 01:15) (adelantado en T17) la píldora de precio se lee "44 € por noche" (la barra va con aria-hidden y el texto oculto en 7 idiomas)**
 - [x] T18.27 [M] Revisar que las estrellas se leen como "4 estrellas". Comprobación: árbol. **(T17, 27-nov 01:15) (adelantado en T17) estrellas con role img y aria-label en el idioma de la página ("3 estrellas"; antes "3 stars" en todos)**
@@ -1074,6 +1074,7 @@ Al terminar cada tanda: actualizar estados aquí, anotar versión del Worker y c
 - T17.6 Decidir si se recogen Web Vitals reales de visitantes en KV (privacidad y escrituras). (T16 retoma 2, 27-nov)
 - T17.13 y T17.14 Respuesta del Worker en frío y caché en memoria de lecturas KV (Worker top3-live). (T16 retoma 2, 27-nov)
 - T18.2 Buscador de la portada y de las ciudades nuevas con foco atrapado (Worker top3-live, claude-ops fuera del alcance). (T17, 27-nov 01:15)
+- T18.24 /accessibility en inglés: el Worker top3-live sirve su propia versión y tapa la del origen con las pruebas fechadas (quitar esa ruta del Worker o copiar la sección). (T17, 27-nov 01:15)
 - (T17, 27-nov 01:15) coord/c.sh sin ejecutar: claude-ops sigue sin poder clonarse desde la tarea programada (add_repo no disponible).
 - T17.18 Activar Early Hints en la zona de Cloudflare (panel). (T16 retoma 2, 27-nov)
 - T16.3 Tarjeta única también en portada y ciudades nuevas (Worker top3-live). (T16, 26-nov)

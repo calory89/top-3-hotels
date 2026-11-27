@@ -297,18 +297,40 @@
   },
   {
    "n": 17,
-   "estado": "en_curso",
-   "antes": "pendiente",
+   "estado": "hecha",
    "inicio": "2026-11-27T01:15:00Z",
-   "sesion": "programada 27-nov 01:15"
+   "sesion": "programada 27-nov 01:15",
+   "fin": "2026-11-27T02:20:00Z",
+   "hechos": 33,
+   "parciales": 6,
+   "descartados": 11,
+   "retomas": 0,
+   "commits": {
+    "pub/_lovable": [
+     "41e4703",
+     "006801f"
+    ],
+    "top-3-hotels": [
+     "6e98994",
+     "281aa80"
+    ]
+   },
+   "nota": "Programada 27-nov 01:15: T17 no tenía [ ]; sus 6 [~] siguen parciales sin cambios (país, ciudad, Lighthouse, SVG de España y EE. UU., /destinations, TBT). Esta ejecución: 50 puntos tocados, 35 [x] nuevos (28 de T18 y 7 de T19 adelantados), 14 [~] (6 de T17, 5 de T18, 3 de T19), 1 [-] (T18.8). Sin Worker ni coord/c.sh (claude-ops no clonable)."
   },
   {
    "n": 18,
-   "estado": "pendiente"
+   "estado": "hecha",
+   "fin": "2026-11-27T02:20:00Z",
+   "hechos": 44,
+   "parciales": 5,
+   "descartados": 1,
+   "retomas": 0,
+   "nota": "16 puntos adelantados en T16 retoma 2; los 34 restantes adelantados en T17 (programada 27-nov 01:15): 28 [x], 5 [~] (T18.2, T18.4, T18.14, T18.24 por el Worker; T18.48 PDF sin etiquetar), 1 [-] (T18.8). Informe docs/tandas/t18-accesibilidad.md."
   },
   {
    "n": 19,
-   "estado": "pendiente"
+   "estado": "pendiente",
+   "nota": "10 puntos adelantados en T17 (27-nov 01:15): 19.1, 19.18, 19.20, 19.30, 19.40, 19.44, 19.46 [x]; 19.38, 19.45, 19.49 [~]."
   },
   {
    "n": 20,
