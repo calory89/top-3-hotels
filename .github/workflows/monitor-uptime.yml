@@ -1,7 +1,7 @@
 name: monitor-uptime
-# T20.4 (27-nov-2026): 10 URLs every 15 minutes; a red run in the Actions history is the alert (no paid services)
+# T20.4 (27-nov-2026): 10 URLs every 6 hours (was 15 min; lowered 27-nov-2026 to cut Actions minutes); a red run in the Actions history is the alert (no paid services)
 on:
-  schedule: [{ cron: "*/15 * * * *" }]
+  schedule: [{ cron: "23 */6 * * *" }]
   workflow_dispatch: {}
 jobs:
   uptime:
