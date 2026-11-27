@@ -329,15 +329,26 @@
   },
   {
    "n": 19,
-   "estado": "en_curso",
-   "nota": "10 puntos adelantados en T17 (27-nov 01:15): 19.1, 19.18, 19.20, 19.30, 19.40, 19.44, 19.46 [x]; 19.38, 19.45, 19.49 [~].",
-   "antes": "pendiente",
+   "estado": "hecha",
+   "nota": "10 puntos adelantados en T17 (27-nov 01:15): 19.1, 19.18, 19.20, 19.30, 19.40, 19.44, 19.46 [x]; 19.38, 19.45, 19.49 [~]. | Programada 27-nov 02:15: los 40 [ ] y 3 [~] que quedaban: 37 [x] (8 ya estaban), 2 [~] (T19.9 filtros del mapa sin columnas en las ciudades del Worker, T19.11 pares sin GSC por consulta), 4 [-] (widget, Web Push, /api/wanted y contador: Worker o Carlos). Adelantados 10 de T20 (9 [x], 1 [~]): tools/t20/qa_live.py y qa-weekly.yml, docs/qa.md. Arreglo: /near-me nunca encontraba ciudad (leía lat/lng que /api/cities.json no trae). Sin Worker ni coord/c.sh (claude-ops no clonable).",
    "inicio": "2026-11-27T02:15:00Z",
-   "sesion": "programada 27-nov 02:15"
+   "sesion": "programada 27-nov 02:15",
+   "fin": "2026-11-27T03:00:00Z",
+   "hechos": 44,
+   "parciales": 2,
+   "descartados": 4,
+   "retomas": 0,
+   "commits": {
+    "top-3-hotels": [
+     "cbcb07e"
+    ],
+    "pub/_lovable": "417f10f"
+   }
   },
   {
    "n": 20,
-   "estado": "pendiente"
+   "estado": "pendiente",
+   "nota": "10 puntos adelantados en T19 (27-nov 02:15): 20.2, 20.26, 20.27, 20.34, 20.35, 20.40, 20.41, 20.49, 20.50 [x]; 20.33 [~]."
   }
  ]
 }

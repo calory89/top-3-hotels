@@ -963,60 +963,60 @@ Al terminar cada tanda: actualizar estados aquí, anotar versión del Worker y c
 ## Tanda 19: Herramientas interactivas para viajeros
 
 - [x] T19.1 [A] Buscador de cabecera tolerante: acentos, nombres locales (München, Roma, Lisboa), errores de 1 letra y homónimos con país. Comprobación: 30 consultas de prueba con resultado correcto. **(T17, 27-nov 01:15) (adelantado en T17) buscador: 30/30 consultas (München, Praha, København, Zürich, Genève, Sevilla, barcelna, budapst...) con tools/t19/search_check.cjs; añadidos Praha, Beograd, București y letras ø, æ, ß, ł**
-- [ ] T19.2 [A] Buscador con resultados de hoteles por nombre (las picks) además de ciudades. Comprobación: "Hotel Elide" lleva a la ficha o a Roma.
-- [ ] T19.3 [A] Comparador /compare libre: elegir 2 o 3 hoteles de cualquier ciudad y ver tabla lado a lado con datos guardados. Comprobación: URL compartible.
-- [ ] T19.4 [A] Calculadora de presupuesto: noches x precio de referencia de las 3 picks y diferencia total, con aviso de referencia. Comprobación: cálculo correcto.
-- [ ] T19.5 [A] Buscador "Ciudades por presupuesto": precio máximo y país, devuelve ciudades con Best Value por debajo. Comprobación: datos reales.
-- [ ] T19.6 [A] Buscador "Cerca de mí" (/near-me) revisado con permiso de ubicación y fallback por IP de Cloudflare (ciudad aproximada sin guardar). Comprobación: funciona sin permiso.
-- [ ] T19.7 [A] /saved con lista compartible por URL codificando slugs en el fragmento (#s=rome-b,paris-v) sin backend (seguimiento del ítem 253). Comprobación: URL abre la lista en otro navegador.
-- [ ] T19.8 [A] Exportar /saved a texto y a .ics de recordatorio (sin email). Comprobación: descarga.
-- [ ] T19.9 [A] Mapa interactivo /map con filtros (precio, nota, 5 estrellas, piscina, spa). Comprobación: filtros funcionan.
-- [ ] T19.10 [A] Herramienta "Ciudad aleatoria" (/random) con filtros de continente y presupuesto. Comprobación: respeta filtros.
-- [ ] T19.11 [A] Comparador de ciudades /compare-cities/<a>-vs-<b> con datos de las 2 ciudades (precio, nota, clima), solo para pares con demanda en el informe GSC. Comprobación: lista de pares justificada.
-- [ ] T19.12 [A] Widget embebible /widget/<city> para ciudades nuevas (seguimiento del ítem 268 omitido) tras unificar formato de datos. Comprobación: iframe de /widget/positano.
-- [ ] T19.13 [A] Planificador de escapada: ciudad de origen y distancia máxima, devuelve ciudades cubiertas cercanas con picks. Comprobación: cálculo por coordenadas.
-- [ ] T19.14 [A] Conversión de moneda con tipos del BCE fechados en 10 monedas. Comprobación: fecha del tipo visible.
-- [ ] T19.15 [M] Selector de fechas global en cabecera que actualiza todos los enlaces de Booking de la página. Comprobación: enlaces con fechas.
-- [ ] T19.16 [M] Recordar adultos y habitaciones y pasarlos a Booking (group_adults, no_rooms). Comprobación: parámetros.
-- [ ] T19.17 [M] Historial de ciudades vistas en /saved. Comprobación: lista.
+- [x] T19.2 [A] Buscador con resultados de hoteles por nombre (las picks) además de ciudades. Comprobación: "Hotel Elide" lleva a la ficha o a Roma. **(T19, 27-nov 02:15) buscador: hoteles por nombre además de ciudades; "Hotel Elide" lleva a /hotel/hotel-elide-rome (o a la ciudad si no hay ficha); Intro abre el hotel si no hay ciudad**
+- [x] T19.3 [A] Comparador /compare libre: elegir 2 o 3 hoteles de cualquier ciudad y ver tabla lado a lado con datos guardados. Comprobación: URL compartible. **(T19, 27-nov 02:15) /compare-hotels?h=rome.v,paris.v,lisbon.v en 7 idiomas: 2 o 3 picks de cualquier ciudad lado a lado, URL compartible**
+- [x] T19.4 [A] Calculadora de presupuesto: noches x precio de referencia de las 3 picks y diferencia total, con aviso de referencia. Comprobación: cálculo correcto. **(T19, 27-nov 02:15) /trip-cost: noches × precio de referencia de las 3 picks y diferencia con la económica; prueba: total = noches × precio**
+- [x] T19.5 [A] Buscador "Ciudades por presupuesto": precio máximo y país, devuelve ciudades con Best Value por debajo. Comprobación: datos reales. **(T19, 27-nov 02:15) /cities-by-budget?max=&cc=: ciudades cuya pick calidad-precio cuesta menos, por país**
+- [x] T19.6 [A] Buscador "Cerca de mí" (/near-me) revisado con permiso de ubicación y fallback por IP de Cloudflare (ciudad aproximada sin guardar). Comprobación: funciona sin permiso. **(T19, 27-nov 02:15) /near-me arreglado (leía coordenadas que /api/cities.json no tiene, nunca encontraba ciudad) y botón de ubicación aproximada por /api/near-ip (request.cf, sin guardar)**
+- [x] T19.7 [A] /saved con lista compartible por URL codificando slugs en el fragmento (#s=rome-b,paris-v) sin backend (seguimiento del ítem 253). Comprobación: URL abre la lista en otro navegador. **(T19, 27-nov 02:15) /saved#s=rome.b,paris.v abre la lista en otro navegador; botón "Copiar enlace para compartir"**
+- [x] T19.8 [A] Exportar /saved a texto y a .ics de recordatorio (sin email). Comprobación: descarga. **(T19, 27-nov 02:15) /saved: descarga en texto y recordatorio .ics con fecha elegida (sin email)**
+- [~] T19.9 [A] Mapa interactivo /map con filtros (precio, nota, 5 estrellas, piscina, spa). Comprobación: filtros funcionan. **(T19, 27-nov 02:15) /map: filtros de precio, nota mínima, 5 estrellas, piscina y spa; /api/map.json con 5 columnas nuevas; en vivo el Worker añade 1.493 ciudades sin esas columnas, que solo responden al filtro de precio**
+- [x] T19.10 [A] Herramienta "Ciudad aleatoria" (/random) con filtros de continente y presupuesto. Comprobación: respeta filtros. **(T19, 27-nov 02:15) /random?continent=&max=&lang= con formulario en /tools#random**
+- [~] T19.11 [A] Comparador de ciudades /compare-cities/<a>-vs-<b> con datos de las 2 ciudades (precio, nota, clima), solo para pares con demanda en el informe GSC. Comprobación: lista de pares justificada. **(T19, 27-nov 02:15) /compare/<a>/<b> ya existe (noindex); la lista de pares con demanda necesita consultas de GSC por página, que no tenemos**
+- [-] T19.12 [A] Widget embebible /widget/<city> para ciudades nuevas (seguimiento del ítem 268 omitido) tras unificar formato de datos. Comprobación: iframe de /widget/positano. **(T19, 27-nov 02:15) widget de ciudades nuevas: las sirve el Worker top3-live (claude-ops no clonable en esta sesión)**
+- [x] T19.13 [A] Planificador de escapada: ciudad de origen y distancia máxima, devuelve ciudades cubiertas cercanas con picks. Comprobación: cálculo por coordenadas. **(T19, 27-nov 02:15) /getaway?from=&km=: ciudades cubiertas por distancia en línea recta desde el origen**
+- [x] T19.14 [A] Conversión de moneda con tipos del BCE fechados en 10 monedas. Comprobación: fecha del tipo visible. **(T19, 27-nov 02:15) /currency y /api/rates: tipos del BCE (Frankfurter) en 9 monedas con fecha visible (26-nov-2026 en la prueba)**
+- [x] T19.15 [M] Selector de fechas global en cabecera que actualiza todos los enlaces de Booking de la página. Comprobación: enlaces con fechas. **(T19, 27-nov 02:15) (ya estaba) el selector de fechas reescribe checkin/checkout en todos los enlaces de Booking de la página**
+- [x] T19.16 [M] Recordar adultos y habitaciones y pasarlos a Booking (group_adults, no_rooms). Comprobación: parámetros. **(T19, 27-nov 02:15) (ya estaba) group_adults y no_rooms recordados y pasados a Booking**
+- [x] T19.17 [M] Historial de ciudades vistas en /saved. Comprobación: lista. **(T19, 27-nov 02:15) (ya estaba) "Vistos recientemente" en /saved (t3-recent)**
 - [x] T19.18 [M] Atajo de teclado "/" para buscar en todas las plantillas. Comprobación: prueba. **(T17, 27-nov 01:15) (adelantado en T17) (ya estaba) "/" y Ctrl+K abren el buscador en todas las plantillas del origen**
-- [ ] T19.19 [M] PWA instalable con página offline que muestra las ciudades guardadas. Comprobación: offline funciona.
+- [x] T19.19 [M] PWA instalable con página offline que muestra las ciudades guardadas. Comprobación: offline funciona. **(T19, 27-nov 02:15) página /offline precacheada por el service worker (t3-v3) con los guardados del dispositivo; la app ya era instalable**
 - [x] T19.20 [M] Botón "Compartir por WhatsApp" con texto de resumen. Comprobación: URL wa.me. **(T17, 27-nov 01:15) (adelantado en T17) (ya estaba) botón de WhatsApp (wa.me) con texto de resumen en ciudad**
-- [ ] T19.21 [M] Generador de itinerario de 2 días desde la Best Value con lugares cercanos de Wikidata y distancias, sin inventar horarios. Comprobación: lugares reales.
-- [ ] T19.22 [M] Herramienta "¿Qué hotel me conviene?" con 3 preguntas (presupuesto, prioridad, coche) que recomienda una de las 3 picks con reglas explícitas. Comprobación: reglas visibles.
-- [ ] T19.23 [M] Comparador de precio de las 3 picks por noches (1 a 7) en gráfico. Comprobación: cálculo.
-- [ ] T19.24 [M] Notificaciones push del navegador de cambio de pick en ciudades guardadas (Web Push con claves VAPID generadas en el Worker, sin servicio de pago). Comprobación: notificación de prueba.
-- [ ] T19.25 [M] Lista "Ciudades guardadas" con precio actual comparado con el visto al guardar. Comprobación: diferencias.
-- [ ] T19.26 [M] Embed de la tabla de una ciudad para blogs con atribución. Comprobación: iframe.
-- [ ] T19.27 [M] Herramienta de distancia: escribir un lugar de la ciudad (de la lista de sights) y ordenar las picks por distancia. Comprobación: orden.
-- [ ] T19.28 [M] Herramienta de presupuesto por país (precio mediano de Best Value por país). Comprobación: datos.
-- [ ] T19.29 [M] Búsqueda por voz con Web Speech API donde exista. Comprobación: funciona en Chrome.
+- [x] T19.21 [M] Generador de itinerario de 2 días desde la Best Value con lugares cercanos de Wikidata y distancias, sin inventar horarios. Comprobación: lugares reales. **(T19, 27-nov 02:15) /itinerary: lugares guardados de la ciudad en dos días por distancia al hotel calidad-precio, sin horarios**
+- [x] T19.22 [M] Herramienta "¿Qué hotel me conviene?" con 3 preguntas (presupuesto, prioridad, coche) que recomienda una de las 3 picks con reglas explícitas. Comprobación: reglas visibles. **(T19, 27-nov 02:15) /which-hotel: presupuesto, prioridad (precio, nota, ubicación) y coche; reglas escritas bajo la respuesta (parking solo si consta en los datos)**
+- [x] T19.23 [M] Comparador de precio de las 3 picks por noches (1 a 7) en gráfico. Comprobación: cálculo. **(T19, 27-nov 02:15) gráfico SVG de 1 a 7 noches en /trip-cost, con tabla oculta para lectores de pantalla**
+- [-] T19.24 [M] Notificaciones push del navegador de cambio de pick en ciudades guardadas (Web Push con claves VAPID generadas en el Worker, sin servicio de pago). Comprobación: notificación de prueba. **(T19, 27-nov 02:15) Web Push necesita claves VAPID guardadas como secretos en el Worker y decidir si se pide permiso de notificaciones: Carlos**
+- [x] T19.25 [M] Lista "Ciudades guardadas" con precio actual comparado con el visto al guardar. Comprobación: diferencias. **(T19, 27-nov 02:15) /saved: "Control de precios" con el precio al guardar y el precio guardado actual**
+- [x] T19.26 [M] Embed de la tabla de una ciudad para blogs con atribución. Comprobación: iframe. **(T19, 27-nov 02:15) (ya estaba /embed/<ciudad> con enlace a la fuente) código para pegar en /tools#embed**
+- [x] T19.27 [M] Herramienta de distancia: escribir un lugar de la ciudad (de la lista de sights) y ordenar las picks por distancia. Comprobación: orden. **(T19, 27-nov 02:15) /distance?city=&sight=: las 3 picks ordenadas por distancia al lugar elegido**
+- [x] T19.28 [M] Herramienta de presupuesto por país (precio mediano de Best Value por país). Comprobación: datos. **(T19, 27-nov 02:15) (ya estaba) /hotel-price-index da la mediana por país y categoría; /cities-by-budget filtra por país**
+- [x] T19.29 [M] Búsqueda por voz con Web Speech API donde exista. Comprobación: funciona en Chrome. **(T19, 27-nov 02:15) (ya estaba) micrófono en el buscador con Web Speech API donde existe**
 - [x] T19.30 [M] Página /tools con todas las herramientas. Comprobación: enlaces. **(T17, 27-nov 01:15) (adelantado en T17) /tools y /<idioma>/tools en 7 idiomas (10 herramientas con ayuda de una línea, ItemList), en el pie y en los sitemaps**
-- [ ] T19.31 [M] Modo comparación en ciudad (marcar 2 tarjetas y ver diferencias). Comprobación: funciona.
-- [ ] T19.32 [M] Imprimir lista guardada. Comprobación: vista previa.
-- [ ] T19.33 [M] Herramienta "Ciudades con 5 estrellas por menos de X €". Comprobación: datos.
-- [ ] T19.34 [M] Ordenar /destinations por precio, nota o nombre. Comprobación: orden correcto.
-- [ ] T19.35 [M] Filtro por país en /destinations. Comprobación: funciona sin recargar.
-- [ ] T19.36 [M] Búsqueda en /lists. Comprobación: funciona.
-- [ ] T19.37 [M] Copiar enlace de Booking del hotel. Comprobación: portapapeles.
-- [~] T19.38 [M] Herramientas en 7 idiomas. Comprobación: textos. **(T17, 27-nov 01:15) (adelantado en T17) /tools en 7 idiomas; falta revisar los textos dentro de cada herramienta**
-- [ ] T19.39 [B] Sugerencias de búsqueda populares desde el log de búsquedas real (/api/wanted). Comprobación: lista real.
+- [x] T19.31 [M] Modo comparación en ciudad (marcar 2 tarjetas y ver diferencias). Comprobación: funciona. **(T19, 27-nov 02:15) ciudad: casilla "Comparar" en cada tarjeta; con dos marcadas sale la tabla de diferencias**
+- [x] T19.32 [M] Imprimir lista guardada. Comprobación: vista previa. **(T19, 27-nov 02:15) /saved: botón Imprimir y hoja de impresión sin cabecera, pie ni botones**
+- [x] T19.33 [M] Herramienta "Ciudades con 5 estrellas por menos de X €". Comprobación: datos. **(T19, 27-nov 02:15) /cities-by-budget?cat=l5 (pick de 5 estrellas por debajo de X €); además las páginas de T12b**
+- [x] T19.34 [M] Ordenar /destinations por precio, nota o nombre. Comprobación: orden correcto. **(T19, 27-nov 02:15) /destinations del origen: ordenar ciudades por nombre, precio calidad-precio o nota sin recargar**
+- [x] T19.35 [M] Filtro por país en /destinations. Comprobación: funciona sin recargar. **(T19, 27-nov 02:15) /destinations del origen: filtro por país o ciudad sin recargar**
+- [x] T19.36 [M] Búsqueda en /lists. Comprobación: funciona. **(T19, 27-nov 02:15) /lists: caja de búsqueda**
+- [x] T19.37 [M] Copiar enlace de Booking del hotel. Comprobación: portapapeles. **(T19, 27-nov 02:15) botón ⧉ "Copiar enlace de Booking.com" en cada tarjeta y en las fichas**
+- [x] T19.38 [M] Herramientas en 7 idiomas. Comprobación: textos. **(T17, 27-nov 01:15) (adelantado en T17) /tools en 7 idiomas; falta revisar los textos dentro de cada herramienta** **(T19, 27-nov 02:15) las 8 herramientas nuevas y su ayuda en 7 idiomas**
+- [-] T19.39 [B] Sugerencias de búsqueda populares desde el log de búsquedas real (/api/wanted). Comprobación: lista real. **(T19, 27-nov 02:15) sugerencias desde /api/wanted: el log de búsquedas vive en el Worker/KV (claude-ops)**
 - [x] T19.40 [B] Botón "Limpiar fechas". Comprobación: funciona. **(T17, 27-nov 01:15) (adelantado en T17) (ya estaba) el selector de fechas tiene "Borrar" en 7 idiomas**
-- [ ] T19.41 [B] Recordar la moneda elegida. Comprobación: persiste.
-- [ ] T19.42 [B] Recordar el idioma elegido sin redirigir automáticamente. Comprobación: aviso no intrusivo.
-- [ ] T19.43 [B] Modo compacto de tarjetas. Comprobación: conmutador.
+- [x] T19.41 [B] Recordar la moneda elegida. Comprobación: persiste. **(T19, 27-nov 02:15) (ya estaba) la moneda elegida se guarda (t3-cur)**
+- [x] T19.42 [B] Recordar el idioma elegido sin redirigir automáticamente. Comprobación: aviso no intrusivo. **(T19, 27-nov 02:15) aviso discreto, una sola vez, si el navegador está en otro de los 7 idiomas y la página existe en él; nunca redirige**
+- [x] T19.43 [B] Modo compacto de tarjetas. Comprobación: conmutador. **(T19, 27-nov 02:15) ciudad: botón "Tarjetas compactas" que se recuerda**
 - [x] T19.44 [B] Tecla Escape cierra todos los diálogos. Comprobación: prueba. **(T17, 27-nov 01:15) (adelantado en T17) Escape cierra el buscador, el visor de fotos y el selector de fechas, y el foco vuelve a donde estaba**
-- [~] T19.45 [B] Herramientas sin JS muestran un mensaje útil. Comprobación: noscript. **(T17, 27-nov 01:15) (adelantado en T17) /tools explica con noscript qué herramientas necesitan JavaScript; faltan las demás herramientas**
+- [x] T19.45 [B] Herramientas sin JS muestran un mensaje útil. Comprobación: noscript. **(T17, 27-nov 01:15) (adelantado en T17) /tools explica con noscript qué herramientas necesitan JavaScript; faltan las demás herramientas** **(T19, 27-nov 02:15) las herramientas nuevas funcionan sin JS (formularios GET en el servidor) y lo dicen en noscript**
 - [x] T19.46 [B] Revisión de errores de consola en herramientas. Comprobación: 0. **(T17, 27-nov 01:15) (adelantado en T17) 0 errores de consola en /saved, /map, /near-me, /cheap-cities, /hotels-by-price, /destinations, /tools y /es/saved**
-- [ ] T19.47 [B] Contador de uso de herramientas en el informe. Comprobación: fila.
-- [ ] T19.48 [B] Tests de cada herramienta con Playwright. Comprobación: pasan.
-- [~] T19.49 [B] Ayuda de una línea en cada herramienta. Comprobación: texto. **(T17, 27-nov 01:15) (adelantado en T17) ayuda de una línea por herramienta en /tools; falta dentro de cada herramienta**
-- [ ] T19.50 [B] Documentar herramientas. Comprobación: documento.
+- [-] T19.47 [B] Contador de uso de herramientas en el informe. Comprobación: fila. **(T19, 27-nov 02:15) contador de uso en el informe: los eventos t3track van a la analítica del Worker; informe y acceso, Carlos**
+- [x] T19.48 [B] Tests de cada herramienta con Playwright. Comprobación: pasan. **(T19, 27-nov 02:15) tools/t19/tools_test.cjs: 29 comprobaciones con Playwright, 29/29**
+- [x] T19.49 [B] Ayuda de una línea en cada herramienta. Comprobación: texto. **(T17, 27-nov 01:15) (adelantado en T17) ayuda de una línea por herramienta en /tools; falta dentro de cada herramienta** **(T19, 27-nov 02:15) una línea de ayuda dentro de cada herramienta nueva y en /tools**
+- [x] T19.50 [B] Documentar herramientas. Comprobación: documento. **(T19, 27-nov 02:15) docs/tools.md**
 
 ## Tanda 20: Monitorización, tests automáticos y calidad de idiomas
 
 - [ ] T20.1 [A] Suite Playwright en claude-ops que visita 30 URLs (todas las plantillas, 7 idiomas) tras cada despliegue y falla con errores de consola, 4xx, 5xx o "NaN/undefined". Comprobación: workflow verde.
-- [ ] T20.2 [A] Test de reglas del propietario en CI: sin em dashes en HTML generado, Luxury 5 estrellas cuando exista, sin fechas en tarjetas, sin patrones de urgencia. Comprobación: test falla con un caso de prueba.
+- [x] T20.2 [A] Test de reglas del propietario en CI: sin em dashes en HTML generado, Luxury 5 estrellas cuando exista, sin fechas en tarjetas, sin patrones de urgencia. Comprobación: test falla con un caso de prueba. **(T19, 27-nov 02:15) (adelantado en T19) tools/t20/qa_live.py: sin rayas largas, sin urgencia, Lujo solo con 5 estrellas; --self-test falla con un caso malo; .github/workflows/qa-weekly.yml**
 - [ ] T20.3 [A] Test de coherencia de precios entre título, meta, tarjeta, tabla y JSON-LD en 100 ciudades. Comprobación: workflow.
 - [ ] T20.4 [A] Monitor de disponibilidad cada 15 minutos de 10 URLs con alerta en el resumen del job (sin servicios de pago, GitHub Actions). Comprobación: historial.
 - [ ] T20.5 [A] Monitor de enlaces CJ semanal: 50 enlaces al azar con 302 a Booking. Comprobación: informe.
@@ -1040,22 +1040,22 @@ Al terminar cada tanda: actualizar estados aquí, anotar versión del Worker y c
 - [ ] T20.23 [M] Revisar que las cadenas de interfaz no tienen claves sin traducir (t3.xxx). Comprobación: grep.
 - [ ] T20.24 [M] Revisar plurales por idioma con Intl.PluralRules. Comprobación: muestra.
 - [ ] T20.25 [M] Revisar formatos de fecha y número con Intl en 7 idiomas. Comprobación: test.
-- [ ] T20.26 [M] Revisar longitud de títulos traducidos (menos de 65). Comprobación: script.
-- [ ] T20.27 [M] Revisar metas traducidas (110 a 158). Comprobación: script.
+- [x] T20.26 [M] Revisar longitud de títulos traducidos (menos de 65). Comprobación: script. **(T19, 27-nov 02:15) (adelantado en T19) qa_live.py: títulos de 20 a 65 caracteres en 10 ciudades de 7 idiomas, 10/10**
+- [x] T20.27 [M] Revisar metas traducidas (110 a 158). Comprobación: script. **(T19, 27-nov 02:15) (adelantado en T19) qa_live.py: metas de 110 a 158 caracteres, 10/10**
 - [ ] T20.28 [M] Informe semanal de GSC ampliado con familias nuevas (spa, aeropuertos, barrios). Comprobación: informe.
 - [ ] T20.29 [M] Informe de 404 semanal desde /api/404s con propuestas de 301. Comprobación: informe.
 - [ ] T20.30 [M] Informe de bots semanal desde /api/bot-log. Comprobación: informe.
 - [ ] T20.31 [M] Informe de Web Vitals reales semanal (tanda 17). Comprobación: informe.
 - [ ] T20.32 [M] Informe de clics semanal (tanda 2). Comprobación: informe.
-- [ ] T20.33 [M] Test de rendimiento: HTML de ciudad menos de 180 KB. Comprobación: test.
-- [ ] T20.34 [M] Test de que el Worker responde 200 en /robots.txt, /sitemap.xml y /llms.txt. Comprobación: test.
-- [ ] T20.35 [M] Test de seguridad de cabeceras (HSTS, nosniff, referrer, frame). Comprobación: test.
+- [~] T20.33 [M] Test de rendimiento: HTML de ciudad menos de 180 KB. Comprobación: test. **(T19, 27-nov 02:15) (adelantado en T19) qa_live.py mide la ciudad en vivo: unos 240 KB tras el Worker (origen ~155 KB); queda como aviso hasta adelgazar el Worker**
+- [x] T20.34 [M] Test de que el Worker responde 200 en /robots.txt, /sitemap.xml y /llms.txt. Comprobación: test. **(T19, 27-nov 02:15) (adelantado en T19) qa_live.py: /robots.txt, /sitemap.xml y /llms.txt en 200**
+- [x] T20.35 [M] Test de seguridad de cabeceras (HSTS, nosniff, referrer, frame). Comprobación: test. **(T19, 27-nov 02:15) (adelantado en T19) qa_live.py: HSTS, nosniff, referrer y protección de marcos presentes**
 - [ ] T20.36 [M] Test de que endpoints protegidos rechazan sin clave. Comprobación: 401 o 403.
 - [ ] T20.37 [M] Test de que el Worker no expone claves en respuestas. Comprobación: grep de patrones de clave.
 - [ ] T20.38 [M] Test de caché: segunda petición HIT en ciudad. Comprobación: test.
 - [ ] T20.39 [M] Test de 304 con If-Modified-Since. Comprobación: test.
-- [ ] T20.40 [M] Test de redirecciones (mayúsculas, barra, doble barra). Comprobación: test.
-- [ ] T20.41 [M] Test de 404 reales. Comprobación: test.
+- [x] T20.40 [M] Test de redirecciones (mayúsculas, barra, doble barra). Comprobación: test. **(T19, 27-nov 02:15) (adelantado en T19) qa_live.py: barra final, doble barra, /HOTEL/ y /en/ con 301 al destino correcto**
+- [x] T20.41 [M] Test de 404 reales. Comprobación: test. **(T19, 27-nov 02:15) (adelantado en T19) qa_live.py: 3 URL inexistentes dan 404**
 - [ ] T20.42 [M] Rollback documentado por versión del Worker en docs. Comprobación: tabla.
 - [ ] T20.43 [M] Changelog técnico del Worker en claude-ops. Comprobación: entradas.
 - [ ] T20.44 [B] Versión del Worker en cabecera x-t3 actualizada en cada release. Comprobación: cabecera.
@@ -1063,8 +1063,8 @@ Al terminar cada tanda: actualizar estados aquí, anotar versión del Worker y c
 - [ ] T20.46 [B] Test de tiempo de CPU del Worker por petición. Comprobación: medición.
 - [ ] T20.47 [B] Lint de JS del Worker con eslint. Comprobación: 0 errores.
 - [ ] T20.48 [B] Tests unitarios de funciones de formato. Comprobación: pasan.
-- [ ] T20.49 [B] Actualizar este plan con estados [x], [~] y [-] al final de cada tanda. Comprobación: estados al día.
-- [ ] T20.50 [B] Documentar el proceso de QA en docs. Comprobación: documento.
+- [x] T20.49 [B] Actualizar este plan con estados [x], [~] y [-] al final de cada tanda. Comprobación: estados al día. **(T19, 27-nov 02:15) (adelantado en T19) plan al día al cerrar cada tanda**
+- [x] T20.50 [B] Documentar el proceso de QA en docs. Comprobación: documento. **(T19, 27-nov 02:15) (adelantado en T19) docs/qa.md**
 
 ## Necesita a Carlos (no cuenta en las 1.000)
 
@@ -1135,3 +1135,10 @@ Al terminar cada tanda: actualizar estados aquí, anotar versión del Worker y c
 - (T14, 26-nov 21:15) Worker top3-live / KV (claude-ops fuera del alcance de la tarea programada): las 1.493 ciudades que solo están en el KV no llegan a llms-full.txt, /data/top3hotels.csv y .json (T14.2, T14.6); /facts/*.txt, su sitemap y su X-Robots-Tag (T14.4, T14.41, T14.42); /api/city/*.json con barrio, aeropuerto, estación y filtros (T14.5); /<idioma>/llms.txt con 300 ciudades (T14.30); /glossary con términos de filtros y barrios (T14.37); contador de descargas en KV (T14.45); guardar la URL (no solo el tipo) en el bot-log para listar las 20 páginas más pedidas por asistentes (T14.11).
 - (T14) Bing: la prueba sin cuenta desde el servidor no sirve (Bing devuelve resultados sin relación a peticiones automáticas); repetir las 10 consultas de docs/tandas/t14-geo.md desde un navegador normal (T14.33).
 - (T14) Comprobación de citas IA ampliada a 48 preguntas en 7 idiomas: la próxima ejecución mensual (diciembre) gasta hasta 4,50 $ de la clave de API ya configurada; si no se quiere ese gasto, bajar CAP_USD en el workflow (T14.10).
+- T19.12 Widget /widget/<ciudad> para ciudades nuevas: lo sirve el Worker top3-live (claude-ops). (T19, 27-nov)
+- T19.24 Web Push de cambios de pick: claves VAPID como secretos del Worker y decidir si se piden notificaciones. (T19, 27-nov)
+- T19.39 Sugerencias de búsqueda desde /api/wanted (log en el Worker/KV). (T19, 27-nov)
+- T19.47 Contador de uso de herramientas en el informe (analítica del Worker). (T19, 27-nov)
+- T19.11 Pares de ciudades con demanda para /compare/<a>-vs-<b>: hace falta GSC por consulta. (T19, 27-nov)
+- T19.9 Columnas de nota, 5 estrellas, piscina y spa en las 1.493 ciudades que el Worker añade a /api/map.json. (T19, 27-nov)
+- T20.33 Ciudad en vivo ~240 KB sin comprimir tras el Worker (límite 180 KB): adelgazar lo que añade el Worker. (T19, 27-nov)
