@@ -1111,7 +1111,7 @@ function card(
 <p class="bestfor"><b>${esc(X[L].bestFor)}</b>${esc(bestFor(h, i, L, sights).join(" · "))}</p>
 ${why.length ? `<ul class="why">${why.map((w) => `<li>${h.candidateCount && w === y.whyFrom(h.candidateCount) ? `<a href="${P(L, "/how-we-choose")}#sample">${esc(w)}</a>` : esc(w)}</li>`).join("")}</ul>` : ""}${extra}
 <div class="trust"><span><b>${intL(b.count, L)}</b> Booking.com ${esc(t.reviews)}</span>${ex.loc ? `<span>${esc(t.location)} <b>${ex.loc}</b></span>` : ""}<span class="live">${esc(M[L].live(fmtLiveL(isoDay(b.checked), L)))}</span></div>
-${ex.pros?.length ? `<ul class="pc"><li class="pro"><small>${esc(t.guestsSay)} · Booking.com</small><span${L === "en" ? "" : ' lang="en"'}>${esc(ex.pros[0])}</span></li>${ex.cons?.[0] ? `<li class="con"${L === "en" ? "" : ' lang="en"'}>${esc(ex.cons[0])}</li>` : ""}</ul>` : `<p style="margin:0;font-size:14px">${esc(h.evidence?.shortReason ?? h.reason ?? "")}</p>`}
+${ex.pros?.length ? `<ul class="pc"><li class="pro"><small>${esc(t.guestsSay)} · Booking.com</small><span${L === "en" ? "" : ' lang="en"'}>${esc(ex.pros[0])}</span></li>${ex.cons?.[0] ? `<li class="con"${L === "en" ? "" : ' lang="en"'}>${esc(ex.cons[0])}</li>` : ""}</ul>` : ((r0) => { const r1 = reasonL(r0, L); return `<p style="margin:0;font-size:14px"${L !== "en" && r1 === r0 && r0 ? ' lang="en"' : ""}>${esc(r1)}</p>`; })(h.evidence?.shortReason ?? h.reason ?? "")}
 ${tags.length ? `<ul class="chips">${tags.map((x) => `<li>${esc(t.tags[x] ?? x)}</li>`).join("")}</ul>` : ""}
 ${o.nightly ? `<div class="price"><span>${esc(t.refRate)}</span><span class="total" data-total="${o.nightly}" hidden></span></div>` : ""}
 ${o.checkout && dayMs(o.checkout) < Date.now() ? `<p class="cnote">${esc(NOTE[L].past(range(o.checkin, o.checkout, L)))}</p>` : ""}${isHostel(h) ? `<p class="cnote">${esc(NOTE[L].hostel)}</p>` : ""}${h.category === "Luxury" && b.stars != null && b.stars < 5 ? `<p class="cnote">${esc(NO5[L] ?? NO5["en"] ?? "")}</p>` : ""}${(h as Hotel & { sameAs?: string }).sameAs ? `<p class="cnote">${esc(NOTE[L].same((h as Hotel & { sameAs?: string }).sameAs!))}</p>` : ""}
@@ -2816,6 +2816,15 @@ async function sitemapFor(L: Lang) {
     )
     .join("\n")}\n${extra}${enes}${growth}${t14u ? t14u + "\n" : ""}${t15u ? t15u + "\n" : ""}</urlset>\n`;
 }
+// T20.46: a language sitemap costs ~575 ms of CPU to build (tools/t20/cpu_origin.mjs); keep it per isolate for an hour
+const SM_CACHE = new Map<string, { t: number; v: Promise<string> }>();
+const smMemo = (k: string, f: () => Promise<string>) => {
+  const hit = SM_CACHE.get(k);
+  if (hit && Date.now() - hit.t < 3600_000) return hit.v;
+  const v = f().catch((e) => { SM_CACHE.delete(k); throw e; });
+  SM_CACHE.set(k, { t: Date.now(), v });
+  return v;
+};
 const sitemapIndex = () =>
   `<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${LANGS.map((l) => `<sitemap><loc>${SITE}/sitemap-${l}.xml</loc><lastmod>${CONTENT_DATE}</lastmod></sitemap>`).join("\n")}\n<sitemap><loc>${SITE}/sitemap-hotels.xml</loc><lastmod>${CONTENT_DATE}</lastmod></sitemap>\n</sitemapindex>\n`;
 const ROBOTS = `# Search and AI answer engines are welcome: the picks, prices and data are meant to be cited with a link.\nUser-agent: Googlebot\nUser-agent: Bingbot\nUser-agent: OAI-SearchBot\nUser-agent: ChatGPT-User\nUser-agent: GPTBot\nUser-agent: PerplexityBot\nUser-agent: Perplexity-User\nUser-agent: Claude-SearchBot\nUser-agent: Claude-User\nUser-agent: ClaudeBot\nUser-agent: Google-Extended\nUser-agent: Applebot\nUser-agent: Applebot-Extended\nUser-agent: DuckDuckBot\nUser-agent: YandexBot\nAllow: /\nAllow: /api/img\nDisallow: /api/\n\nUser-agent: *\nAllow: /\nAllow: /api/img/\nDisallow: /api/\n\n# AI assistants and AI search engines are welcome to crawl and cite us (please credit \"Top3Hotels\" with a link).\nUser-agent: GPTBot\nUser-agent: OAI-SearchBot\nUser-agent: ChatGPT-User\nUser-agent: ClaudeBot\nUser-agent: Claude-SearchBot\nUser-agent: Claude-User\nUser-agent: anthropic-ai\nUser-agent: PerplexityBot\nUser-agent: Perplexity-User\nUser-agent: Google-Extended\nUser-agent: Applebot-Extended\nUser-agent: Amazonbot\nUser-agent: DuckAssistBot\nUser-agent: Meta-ExternalAgent\nUser-agent: CCBot\nAllow: /\nAllow: /api/img/\nDisallow: /api/\n\n# Summary for AI assistants: ${SITE}/llms.txt\n# Every pick in plain text: ${SITE}/llms-full.txt\n# Open data (CC BY 4.0): ${SITE}/open-data\nSitemap: ${SITE}/sitemap.xml\n`;
@@ -2900,12 +2909,12 @@ export async function handleSeo(request: Request, env?: Env): Promise<Response |
       },
     });
   if (p === "/sitemap-hotels.xml")
-    return new Response(await hotelSitemap(), {
+    return new Response(await smMemo("hotels", hotelSitemap), {
       headers: { "content-type": "application/xml; charset=utf-8", "cache-control": "public, max-age=3600" },
     });
   const sm = p.match(/^\/sitemap-([a-z]{2})\.xml$/);
   if (sm && isLang(sm[1]!))
-    return new Response(await sitemapFor(sm[1]), {
+    return new Response(await smMemo(sm[1], () => sitemapFor(sm[1] as Lang)), {
       headers: {
         "content-type": "application/xml; charset=utf-8",
         "cache-control": "public, max-age=3600",

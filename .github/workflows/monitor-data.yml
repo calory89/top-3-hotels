@@ -1,0 +1,29 @@
+name: monitor-data
+# T20.7 and T20.14 (27-nov-2026): daily pick-change diff (snapshot, changes.jsonl and an Atom feed) and the indexable URL count
+# with a fail when it drops more than 5 %. History lives in the monitor-data branch, not in main (main syncs to Lovable).
+on:
+  schedule: [{ cron: "23 5 * * *" }]
+  workflow_dispatch: {}
+permissions: { contents: write }
+jobs:
+  data:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: restore history
+        run: |
+          git fetch origin monitor-data && git worktree add md origin/monitor-data || (git worktree add --orphan -b monitor-data md)
+          mkdir -p data/t20 md/t20 && cp -r md/t20/. data/t20/ || true
+      - name: picks diff
+        run: python3 tools/t20/monitors.py picks
+      - name: indexable count
+        id: idx
+        continue-on-error: true
+        run: python3 tools/t20/monitors.py indexable
+      - name: save history
+        run: |
+          cp -r data/t20/. md/t20/ && cd md && git add -A && git -c user.name=t3-monitor -c user.email=noreply@github.com commit -qm "monitor data $(date -u +%F)" || exit 0
+          git push origin HEAD:monitor-data
+      - if: steps.idx.outcome == 'failure'
+        run: echo "indexable URLs dropped more than 5 %" && exit 1

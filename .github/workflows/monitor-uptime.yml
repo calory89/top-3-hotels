@@ -1,0 +1,13 @@
+name: monitor-uptime
+# T20.4 (27-nov-2026): 10 URLs every 15 minutes; a red run in the Actions history is the alert (no paid services)
+on:
+  schedule: [{ cron: "*/15 * * * *" }]
+  workflow_dispatch: {}
+jobs:
+  uptime:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: tools/t20 }
+      - run: python3 tools/t20/monitors.py uptime --delay 1.5

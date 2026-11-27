@@ -4,6 +4,9 @@
  * numbers; anything that does not match a pattern is left as it is (never guessed).
  */
 import type { Lang } from "./i18n";
+// T20.11 (27-nov): the 404 hand-written override reasons (src/generated/overrides.json), translated faithfully into 6 languages
+import OVR from "../generated/override-reasons-i18n.json";
+const OV = OVR as Record<string, Partial<Record<Lang, string>>>;
 
 const LOC: Record<string, string> = { es: "es-ES", de: "de-DE", fr: "fr-FR", it: "it-IT", pt: "pt-PT", da: "da-DK" };
 const num = (s: string, L: string) => {
@@ -124,7 +127,34 @@ const T: Record<string, R> = {
   },
 };
 
+// T20.11 (27-nov): short card lines "Lowest eligible reference rate · family rooms, free wi-fi." in the page language
+const SHORT: Record<string, Record<string, string>> = {
+  "Lowest eligible reference rate": { es: "El precio de referencia más bajo entre los elegibles", de: "Niedrigster passender Referenzpreis", fr: "Prix de référence le plus bas parmi les hôtels éligibles", it: "Prezzo di riferimento più basso tra gli hotel idonei", pt: "O preço de referência mais baixo entre os elegíveis", da: "Laveste referencepris blandt de egnede" },
+  "Highest-rated upscale option": { es: "La opción superior mejor valorada", de: "Die am besten bewertete gehobene Option", fr: "L'option haut de gamme la mieux notée", it: "L'opzione di pregio con la valutazione più alta", pt: "A opção superior mais bem avaliada", da: "Det bedst bedømte eksklusive valg" },
+};
+const SFAC: Record<string, Record<string, string>> = {
+  "family rooms": { es: "habitaciones familiares", de: "Familienzimmer", fr: "chambres familiales", it: "camere familiari", pt: "quartos familiares", da: "familieværelser" },
+  "free wi-fi": { es: "wi-fi gratis", de: "kostenloses WLAN", fr: "wi-fi gratuit", it: "wi-fi gratuito", pt: "wi-fi grátis", da: "gratis wi-fi" },
+  "air conditioning": { es: "aire acondicionado", de: "Klimaanlage", fr: "climatisation", it: "aria condizionata", pt: "ar condicionado", da: "aircondition" },
+  "free parking": { es: "aparcamiento gratis", de: "kostenlose Parkplätze", fr: "parking gratuit", it: "parcheggio gratuito", pt: "estacionamento grátis", da: "gratis parkering" },
+  gym: { es: "gimnasio", de: "Fitnessraum", fr: "salle de sport", it: "palestra", pt: "ginásio", da: "fitnessrum" },
+  restaurant: { es: "restaurante", de: "Restaurant", fr: "restaurant", it: "ristorante", pt: "restaurante", da: "restaurant" },
+  beachfront: { es: "frente a la playa", de: "direkt am Strand", fr: "en bord de plage", it: "fronte spiaggia", pt: "em frente à praia", da: "ved stranden" },
+  spa: { es: "spa", de: "Spa", fr: "spa", it: "spa", pt: "spa", da: "spa" },
+  pool: { es: "piscina", de: "Pool", fr: "piscine", it: "piscina", pt: "piscina", da: "pool" },
+  "swimming pool": { es: "piscina", de: "Schwimmbad", fr: "piscine", it: "piscina", pt: "piscina", da: "svømmebassin" },
+  "free airport shuttle": { es: "traslado gratis al aeropuerto", de: "kostenloser Flughafentransfer", fr: "navette aéroport gratuite", it: "navetta aeroportuale gratuita", pt: "transfer gratuito para o aeroporto", da: "gratis lufthavnsbus" },
+  "pets allowed": { es: "se admiten mascotas", de: "Haustiere erlaubt", fr: "animaux acceptés", it: "animali ammessi", pt: "animais permitidos", da: "kæledyr tilladt" },
+  garden: { es: "jardín", de: "Garten", fr: "jardin", it: "giardino", pt: "jardim", da: "have" },
+};
+
 export function reasonL(r: string, L: Lang): string {
+  if (L !== "en" && OV[r]?.[L]) return OV[r]![L]!;
+  const sm = L !== "en" ? r.match(/^(Lowest eligible reference rate|Highest-rated upscale option)(?: · (.+?))?\.?$/) : null;
+  if (sm && SHORT[sm[1]!]?.[L]) {
+    const fs = sm[2] ? sm[2].split(", ") : [];
+    if (fs.every((f) => SFAC[f]?.[L])) return SHORT[sm[1]!]![L]! + (fs.length ? " · " + fs.map((f) => SFAC[f]![L]!).join(", ") : "") + ".";
+  }
   const t = T[L];
   if (!t) return r;
   let m: RegExpMatchArray | null;

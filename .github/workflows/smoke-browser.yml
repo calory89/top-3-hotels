@@ -1,0 +1,21 @@
+name: smoke-browser
+# T20.1 and T20.12 (27-nov-2026): Playwright smoke test of 30 live URLs and visual regression of 8 templates.
+# Runs every 6 hours (a deploy is live within ~2 min, so this catches it the same morning) and on demand;
+# a deploy job can also start it with a repository_dispatch of type "deployed".
+on:
+  schedule: [{ cron: "7 */6 * * *" }]
+  workflow_dispatch: {}
+  repository_dispatch: { types: [deployed] }
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: npm install --no-save --no-audit --no-fund playwright@1.49.1 && npx playwright install --with-deps chromium
+      - run: node tools/t20/smoke30.cjs
+      - run: pip install playwright==1.49.1 pillow && python3 tools/t20/visual.py
+        continue-on-error: true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: visual-diff, path: docs/tandas/t20/visual/diff, if-no-files-found: ignore }

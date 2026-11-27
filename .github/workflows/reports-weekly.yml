@@ -1,0 +1,15 @@
+name: reports-weekly
+# T20.29 and T20.30 (27-nov-2026): 404s with 301 proposals and bot visits, in the job summary.
+# Needs the repository secret T3_KEY (key of the protected Worker endpoints); without it the job says so and passes.
+on:
+  schedule: [{ cron: "53 5 * * 1" }]
+  workflow_dispatch: {}
+jobs:
+  reports:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env: { T3_KEY: "${{ secrets.T3_KEY }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/t20/reports.py 404s
+      - run: python3 tools/t20/reports.py bots

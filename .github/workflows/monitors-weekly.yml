@@ -1,0 +1,33 @@
+name: monitors-weekly
+# T20.3, T20.5, T20.6, T20.8, T20.9, T20.11, T20.16-T20.25, T20.36-T20.39 (27-nov-2026): weekly live reports in the job summary.
+# Checks run one after another (max-parallel 1) because the site answers 429 to fast clients.
+on:
+  schedule: [{ cron: "41 4 * * 2" }]
+  workflow_dispatch: {}
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        check: [all-fast, prices, cj, photos, hreflang, sitemaps, lang]
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/t20/monitors.py self-test
+      - run: python3 tools/t20/monitors.py ${{ matrix.check }}
+  spelling:
+    needs: live
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        lang: [es, de, fr, it, pt, da]
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get install -y -q hunspell hunspell-es hunspell-de-de hunspell-fr hunspell-it hunspell-pt-pt hunspell-da
+      - run: python3 tools/t20/monitors.py spell --lang ${{ matrix.lang }}
