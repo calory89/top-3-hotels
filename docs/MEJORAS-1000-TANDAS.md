@@ -856,9 +856,9 @@ Al terminar cada tanda: actualizar estados aquí, anotar versión del Worker y c
 
 ## Tanda 17: Rendimiento y Core Web Vitals
 
-- [~] T17.1 [A] Reducir /country/* de 354 KB: paginar la lista, cargar las tarjetas fuera de pantalla con content-visibility y fotos de 400 px. Comprobación: menos de 150 KB HTML y Lighthouse 90+. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) /country/italy de 379 a 319 KB: content-visibility en tarjetas fuera de pantalla, fotos de 500 px y cadena de reserva de fotos recortada; falta paginar para bajar de 150 KB**
+- [~] T17.1 [A] Reducir /country/* de 354 KB: paginar la lista, cargar las tarjetas fuera de pantalla con content-visibility y fotos de 400 px. Comprobación: menos de 150 KB HTML y Lighthouse 90+. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) /country/italy de 379 a 319 KB: content-visibility en tarjetas fuera de pantalla, fotos de 500 px y cadena de reserva de fotos recortada; falta paginar para bajar de 150 KB** **(T17, 27-nov 01:15) sin cambios en esta tanda: /country/italy 321,5 KB; bajar de 150 KB exige paginar la lista de ciudades (queda para otra tanda)**
 - [-] T17.2 [A] Cachear /country/*, /lists/*, /gyms/*, /pools/*, spa y fichas en el edge con la misma clave diaria que ciudad. Comprobación: cabecera de caché HIT. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) la caché en el borde con clave diaria la gestiona el Worker top3-live (claude-ops fuera del alcance de la tarea); el origen ya manda s-maxage=86400 y stale-while-revalidate: pasa a Necesita a Carlos**
-- [~] T17.3 [A] Reducir el HTML de ciudad (212 KB) moviendo CSS a la hoja cacheada también en la primera visita mediante preload. Comprobación: menos de 150 KB. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) ciudad de 197 a 155 KB: los 40 KB de JS compartido van a /_t3/js17/{a,b,c}.<hash>.js (caché de 1 año, immutable); el CSS ya pasa a hoja cacheada en visitas repetidas por el Worker (#67); falta bajar de 150 KB**
+- [~] T17.3 [A] Reducir el HTML de ciudad (212 KB) moviendo CSS a la hoja cacheada también en la primera visita mediante preload. Comprobación: menos de 150 KB. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) ciudad de 197 a 155 KB: los 40 KB de JS compartido van a /_t3/js17/{a,b,c}.<hash>.js (caché de 1 año, immutable); el CSS ya pasa a hoja cacheada en visitas repetidas por el Worker (#67); falta bajar de 150 KB** **(T17, 27-nov 01:15) ciudad 157,6 KB (las etiquetas habladas de T18 suman 2,6 KB); sigue por encima de 150**
 - [-] T17.4 [A] Reducir el HTML de la home (243 KB) aplazando bloques bajo el pliegue. Comprobación: menos de 180 KB. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) la portada la sirve el Worker top3-live (claude-ops fuera del alcance de la tarea): pasa a Necesita a Carlos**
 - [x] T17.5 [A] Medir INP en ciudad y ficha con Lighthouse timespan (Playwright) y bajar de 200 ms. Comprobación: informe. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) tools/t17/inp_check.cjs con CPU 4x: interacción más lenta 96 ms en /rome y 80 ms en la ficha (por debajo de 200)**
 - [-] T17.6 [A] Recoger Web Vitals reales con un script ligero (web-vitals) que envía muestras al 2 % a /api/rum en KV, sin datos personales ni cookies. Comprobación: medianas por plantilla en el informe semanal. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) recoger muestras de visitantes y guardarlas en KV es decisión de Carlos (privacidad y escrituras KV): pasa a Necesita a Carlos**
@@ -870,7 +870,7 @@ Al terminar cada tanda: actualizar estados aquí, anotar versión del Worker y c
 - [x] T17.12 [A] Comprimir respuestas con brotli en el edge para HTML generado por el Worker. Comprobación: content-encoding br. **(T16, 26-nov 23:15) (adelantado en T16) (ya estaba) content-encoding br en HTML en vivo**
 - [-] T17.13 [A] Tiempo de respuesta del Worker en frío menor de 300 ms en ciudad (perfilar lecturas de KV y unirlas). Comprobación: medición. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) Worker top3-live (claude-ops fuera del alcance de la tarea): pasa a Necesita a Carlos**
 - [-] T17.14 [A] Evitar lecturas KV repetidas por petición (caché en memoria del isolate). Comprobación: contador de lecturas. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) Worker top3-live (claude-ops fuera del alcance de la tarea): pasa a Necesita a Carlos**
-- [~] T17.15 [A] Lighthouse 95+ móvil en ciudad, ficha y nueva ciudad. Comprobación: informe. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) informe Lighthouse móvil local en docs/tandas/t17-lighthouse.md: ciudad 84, ficha 91, país 79, winter-sun 96, índice 91; accesibilidad 100 en todas; falta llegar a 95**
+- [~] T17.15 [A] Lighthouse 95+ móvil en ciudad, ficha y nueva ciudad. Comprobación: informe. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) informe Lighthouse móvil local en docs/tandas/t17-lighthouse.md: ciudad 84, ficha 91, país 79, winter-sun 96, índice 91; accesibilidad 100 en todas; falta llegar a 95** **(T17, 27-nov 01:15) sin nueva medición Lighthouse en esta tanda; sigue el informe de docs/tandas/t17-lighthouse.md**
 - [x] T17.16 [M] Reducir /api/map.json (2.788 ciudades) a slug, coordenadas y precio desde, con detalles bajo demanda al pulsar un marcador. Comprobación: menos de 150 KB comprimido. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) (ya estaba) /api/map.json en vivo pesa 67 KB comprimido, por debajo de 150**
 - [x] T17.17 [M] stale-while-revalidate en páginas cacheadas. Comprobación: cabecera. **(T16, 26-nov 23:15) (adelantado en T16) stale-while-revalidate=86400 en todas las páginas del origen con s-maxage**
 - [-] T17.18 [M] Early hints (103) con preconnect y preload si Cloudflare lo permite en el plan gratuito. Comprobación: respuesta 103. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) Early Hints es un ajuste de la zona de Cloudflare (panel): pasa a Necesita a Carlos**
@@ -885,10 +885,10 @@ Al terminar cada tanda: actualizar estados aquí, anotar versión del Worker y c
 - [x] T17.27 [M] Mapa interactivo /map con agrupación de marcadores (seguimiento del ítem 252 omitido, hacerlo en el Worker sin MapLibre extra si es posible). Comprobación: menos de 500 marcadores visibles. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) /map agrupa los marcadores (cluster de MapLibre, número por grupo, clic para acercar); captura docs/tandas/t16r2-capturas/map-agrupado.png**
 - [x] T17.28 [M] /api/cities.json comprimido y dividido por letra para la búsqueda. Comprobación: carga menor. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) (ya estaba) /api/cities.json pesa 41 KB comprimido y solo se pide al abrir el buscador (comprobado con Playwright: 0 peticiones al cargar /rome); dividirlo por letra no compensa**
 - [x] T17.29 [M] Búsqueda de cabecera con índice ligero (nombre y slug) y carga bajo demanda. Comprobación: menos de 100 KB. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) (ya estaba) el índice de la búsqueda pesa 41 KB comprimido, por debajo de 100**
-- [~] T17.30 [M] Revisar peso de los SVG de mapas inline. Comprobación: menos de 10 KB. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) mapa SVG de país: Italia 9,9 KB y Francia 8,8 KB; España 10,8 y Estados Unidos 15,1 KB por tener más de 100 ciudades con nombre accesible cada una; falta bajar esos dos**
+- [~] T17.30 [M] Revisar peso de los SVG de mapas inline. Comprobación: menos de 10 KB. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) mapa SVG de país: Italia 9,9 KB y Francia 8,8 KB; España 10,8 y Estados Unidos 15,1 KB por tener más de 100 ciudades con nombre accesible cada una; falta bajar esos dos** **(T17, 27-nov 01:15) sin cambios: España y Estados Unidos siguen por encima de 10 KB porque cada ciudad es un enlace con nombre (accesible)**
 - [x] T17.31 [M] Revisar tiempo de las páginas /vs y /day-trips. Comprobación: 90+. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) Lighthouse móvil en vivo: /vs/bangkok/... 98 y /day-trips/paris 99**
-- [~] T17.32 [M] Revisar tiempo de /destinations (lista grande). Comprobación: 90+. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) Lighthouse móvil en vivo de /destinations: 89 (TBT 270 ms); falta llegar a 90**
-- [~] T17.33 [M] Revisar TBT en móviles de gama baja (CPU x6). Comprobación: menos de 300 ms. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) Lighthouse con CPU 6x: ficha 80 ms de TBT; ciudad 550 ms (por encima de 300)**
+- [~] T17.32 [M] Revisar tiempo de /destinations (lista grande). Comprobación: 90+. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) Lighthouse móvil en vivo de /destinations: 89 (TBT 270 ms); falta llegar a 90** **(T17, 27-nov 01:15) sin cambios: /destinations 89 en la última medición**
+- [~] T17.33 [M] Revisar TBT en móviles de gama baja (CPU x6). Comprobación: menos de 300 ms. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) Lighthouse con CPU 6x: ficha 80 ms de TBT; ciudad 550 ms (por encima de 300)** **(T17, 27-nov 01:15) sin cambios: la ciudad sigue con 550 ms de TBT con CPU 6x**
 - [x] T17.34 [M] Eliminar polyfills innecesarios del bundle de Pages. Comprobación: tamaño bundle. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) (ya estaba) el JS de cliente del origen va en línea o en /_t3/js17 sin polyfills; el bundle de Pages es del servidor**
 - [-] T17.35 [M] Revisar que el bundle de la home sigue en 98 KB tras cambios. Comprobación: tamaño. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) el bundle de la portada es del Worker top3-live (claude-ops fuera del alcance de la tarea): pasa a Necesita a Carlos**
 - [x] T17.36 [M] Prefetch con speculation rules también en fichas y filtros. Comprobación: reglas. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) speculation rules de documento (prefetch moderate) en todas las páginas indexables, sin /go, /api, /_t3, /random, /saved ni ficheros**
@@ -910,59 +910,59 @@ Al terminar cada tanda: actualizar estados aquí, anotar versión del Worker y c
 ## Tanda 18: Accesibilidad (WCAG 2.2 AA en todas las plantillas)
 
 - [x] T18.1 [A] Auditoría axe-core con Playwright en 20 páginas (todas las plantillas y 3 idiomas) y corregir todos los errores serios. Comprobación: 0 violaciones serias o críticas. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) tools/t17/a11y_audit.cjs (axe-core) en 24 páginas y 6 idiomas: 0 violaciones; corregidos nested-interactive (mapa de país y /map), main duplicado en páginas de datos, aside dentro de article, contenido fuera de landmarks y orden de encabezados del pie**
-- [ ] T18.2 [A] Trampa de foco del buscador de cabecera (seguimiento del ítem 240 parcial) implementada en el Worker con Tab y Shift+Tab dentro del diálogo. Comprobación: prueba con teclado.
-- [ ] T18.3 [A] Lightbox y galerías con role dialog, aria-modal, foco inicial y retorno. Comprobación: prueba con teclado.
-- [ ] T18.4 [A] Mapas SVG con title, desc y lista textual equivalente en ciudad, ficha, guías y aeropuertos. Comprobación: lector de pantalla lee la lista.
-- [ ] T18.5 [A] Gráficos SVG con tabla de datos accesible. Comprobación: tabla presente.
-- [ ] T18.6 [A] Contraste de etiquetas de categoría y precios sobre foto (AA). Comprobación: ratio medido.
+- [~] T18.2 [A] Trampa de foco del buscador de cabecera (seguimiento del ítem 240 parcial) implementada en el Worker con Tab y Shift+Tab dentro del diálogo. Comprobación: prueba con teclado. **(T17, 27-nov 01:15) (adelantado en T17) en el origen el buscador (diálogo .pal) atrapa Tab y Shift+Tab, se cierra con Escape y devuelve el foco (tools/t18/a18_check.cjs); el buscador de la portada y de las ciudades nuevas es del Worker top3-live (claude-ops fuera del alcance): esa parte pasa a Necesita a Carlos**
+- [x] T18.3 [A] Lightbox y galerías con role dialog, aria-modal, foco inicial y retorno. Comprobación: prueba con teclado. **(T17, 27-nov 01:15) (adelantado en T17) (ya estaba) el visor de fotos de ciudad tiene role dialog, aria-modal, foco inicial en Cerrar, Tab atrapado y foco devuelto; ahora sus flechas se llaman "Foto siguiente/anterior" en 7 idiomas (antes "›" y "‹")**
+- [~] T18.4 [A] Mapas SVG con title, desc y lista textual equivalente en ciudad, ficha, guías y aeropuertos. Comprobación: lector de pantalla lee la lista. **(T17, 27-nov 01:15) (adelantado en T17) mapas SVG de país con title y desc (cada ciudad es un enlace con nombre, que hace de lista); el mapa de regiones pasa de role img a group para no esconder sus enlaces (axe nested-interactive); los mapas de ciudad y ficha son MapLibre con la lista de hoteles como texto; aeropuertos y guías nuevas son del Worker**
+- [x] T18.5 [A] Gráficos SVG con tabla de datos accesible. Comprobación: tabla presente. **(T17, 27-nov 01:15) (adelantado en T17) cada gráfico de barras lleva una tabla oculta (caption, th scope row) con las mismas cifras**
+- [x] T18.6 [A] Contraste de etiquetas de categoría y precios sobre foto (AA). Comprobación: ratio medido. **(T17, 27-nov 01:15) (adelantado en T17) medido con tools/t18/contrast_photo.cjs: Económico 5,26, Best Value 5,47, anillo de nota y precio 16,15, Lujo azul sobre dorado; la etiqueta de ficha en modo oscuro daba 1,01 (texto claro sobre fondo claro) y ahora es #ecf1f7 sobre #22324a**
 - [x] T18.7 [A] Orden de encabezados sin saltos (H1, H2, H3) en todas las plantillas nuevas. Comprobación: script. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) 0 saltos de encabezado en 24 páginas; el pie pasa de h3 a h2**
-- [ ] T18.8 [A] Idioma de fragmentos en otro idioma marcado con lang (citas inglesas, nombres de lugares). Comprobación: muestra.
+- [-] T18.8 [A] Idioma de fragmentos en otro idioma marcado con lang (citas inglesas, nombres de lugares). Comprobación: muestra. **(T17, 27-nov 01:15) (adelantado en T17) no se marca lang en nombres de hoteles ni lugares: WCAG 3.1.2 exime los nombres propios; los textos largos de fichas los escribe top3-seo-agent en Supabase y no se tocan aquí**
 - [x] T18.9 [A] Tablas con caption y scope en todas las plantillas nuevas. Comprobación: script. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) scope col/row en todas las th y caption oculta con el texto del encabezado anterior en las tablas que no tenían; 0 tablas sin caption en 24 páginas**
-- [ ] T18.10 [A] Formulario de contacto con etiquetas, errores accesibles y aria-describedby. Comprobación: prueba.
-- [ ] T18.11 [A] Selector de fechas accesible con teclado y etiquetas en 7 idiomas. Comprobación: prueba.
+- [x] T18.10 [A] Formulario de contacto con etiquetas, errores accesibles y aria-describedby. Comprobación: prueba. **(T17, 27-nov 01:15) (adelantado en T17) el formulario ya tenía etiquetas y autocomplete; ahora cada campo inválido recibe aria-invalid y un mensaje enlazado con aria-describedby que se limpia al corregir (probado: nombre, email y mensaje vacíos)**
+- [x] T18.11 [A] Selector de fechas accesible con teclado y etiquetas en 7 idiomas. Comprobación: prueba. **(T17, 27-nov 01:15) (adelantado en T17) selector de fechas: Enter lo abre con el foco dentro, Tab queda dentro, Escape lo cierra y el foco vuelve al botón (antes el foco se quedaba fuera); etiquetas ya en 7 idiomas**
 - [x] T18.12 [A] Selector de moneda e idioma con etiqueta visible o aria-label. Comprobación: axe. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) (ya estaba) selector de idioma con aria-label; axe sin errores**
-- [ ] T18.13 [A] Botón de guardar con aria-pressed y anuncio en 7 idiomas en todas las plantillas. Comprobación: prueba.
-- [ ] T18.14 [A] Objetivos táctiles de 24 px mínimo en todas las plantillas nuevas (spa, aeropuerto, barrios, regiones). Comprobación: Lighthouse.
-- [ ] T18.15 [A] Recorrer con el árbol de accesibilidad de Chrome (Playwright) 5 tareas completas (buscar, elegir, comparar, guardar, ir a Booking) solo con teclado y documentar cada paso. Comprobación: informe con 5 recorridos sin bloqueos.
-- [ ] T18.16 [M] Zoom al 400 % sin pérdida de contenido (reflow). Comprobación: capturas a 320 CSS px.
-- [ ] T18.17 [M] Espaciado de texto ajustable (WCAG 1.4.12) sin cortes. Comprobación: bookmarklet de espaciado.
-- [ ] T18.18 [M] Animaciones del carrusel con pausa. Comprobación: botón pausa.
-- [ ] T18.19 [M] Sin contenido que aparezca solo al pasar el ratón. Comprobación: inventario.
-- [ ] T18.20 [M] Mensajes de estado (copiado, guardado) en región aria-live. Comprobación: prueba.
-- [ ] T18.21 [M] Enlaces con texto que tenga sentido fuera de contexto ("Ver precio de Hotel X"). Comprobación: lista de enlaces.
+- [x] T18.13 [A] Botón de guardar con aria-pressed y anuncio en 7 idiomas en todas las plantillas. Comprobación: prueba. **(T17, 27-nov 01:15) (adelantado en T17) (ya estaba aria-pressed) anuncio "Guardado"/"Quitado de guardados" en 7 idiomas en una región role status en todas las plantillas del origen (en ciudad lo hace la región propia de la página)**
+- [~] T18.14 [A] Objetivos táctiles de 24 px mínimo en todas las plantillas nuevas (spa, aeropuerto, barrios, regiones). Comprobación: Lighthouse. **(T17, 27-nov 01:15) (adelantado en T17) regla target-size de axe activada en 27 páginas (lista de spa, regiones, contacto, guardados, herramientas, embed): 0 fallos; las páginas de aeropuerto y barrios son del Worker**
+- [x] T18.15 [A] Recorrer con el árbol de accesibilidad de Chrome (Playwright) 5 tareas completas (buscar, elegir, comparar, guardar, ir a Booking) solo con teclado y documentar cada paso. Comprobación: informe con 5 recorridos sin bloqueos. **(T17, 27-nov 01:15) (adelantado en T17) recorrido solo con teclado (tools/t18/a18_check.cjs, docs/tandas/t18-accesibilidad.md): buscar con / y Enter, llegar a Booking en 24 Tab, guardar con Enter (anunciado), llegar a Comparar en 32 Tab, ir a Booking desde la ficha (pestaña nueva); 0 bloqueos**
+- [x] T18.16 [M] Zoom al 400 % sin pérdida de contenido (reflow). Comprobación: capturas a 320 CSS px. **(T17, 27-nov 01:15) (adelantado en T17) a 320 px CSS /es/rome tenía scroll horizontal (píldora social sin salto de línea y tabla oculta): corregido; 6 plantillas a 320 px sin scroll (capturas docs/tandas/t18-capturas/320_*.png)**
+- [x] T18.17 [M] Espaciado de texto ajustable (WCAG 1.4.12) sin cortes. Comprobación: bookmarklet de espaciado. **(T17, 27-nov 01:15) (adelantado en T17) con el espaciado de WCAG 1.4.12 /rome, /es/rome y /contact se salían (enlace de email largo y píldora social): corregido con overflow-wrap; 6 plantillas sin scroll ni cortes**
+- [x] T18.18 [M] Animaciones del carrusel con pausa. Comprobación: botón pausa. **(T17, 27-nov 01:15) (adelantado en T17) (ya estaba) no hay carruseles automáticos ni animaciones que se muevan solas (0 autoplay); el visor de fotos solo cambia al pulsar**
+- [x] T18.19 [M] Sin contenido que aparezca solo al pasar el ratón. Comprobación: inventario. **(T17, 27-nov 01:15) (adelantado en T17) inventario de reglas CSS :hover que muestran contenido: 0 en 27 páginas**
+- [x] T18.20 [M] Mensajes de estado (copiado, guardado) en región aria-live. Comprobación: prueba. **(T17, 27-nov 01:15) (adelantado en T17) región role status global (#t3live18) para guardado; copiar ya anunciaba en ciudad**
+- [x] T18.21 [M] Enlaces con texto que tenga sentido fuera de contexto ("Ver precio de Hotel X"). Comprobación: lista de enlaces. **(T17, 27-nov 01:15) (adelantado en T17) 0 enlaces con texto genérico en 27 páginas; el enlace "→" de /accessibility tiene ahora nombre**
 - [x] T18.22 [M] Iconos con texto alternativo o aria-hidden. Comprobación: axe. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) (ya estaba) iconos SVG dentro de envoltorios aria-hidden; axe sin errores**
-- [ ] T18.23 [M] Revisar el banner de cookies con foco y teclado. Comprobación: prueba.
-- [ ] T18.24 [M] Página /accessibility actualizada con los resultados de axe y fecha. Comprobación: texto.
+- [x] T18.23 [M] Revisar el banner de cookies con foco y teclado. Comprobación: prueba. **(T17, 27-nov 01:15) (adelantado en T17) el banner de cookies pasa de role dialog (no modal) a role region y se coloca justo después del enlace de salto, así es lo primero que se alcanza con Tab**
+- [x] T18.24 [M] Página /accessibility actualizada con los resultados de axe y fecha. Comprobación: texto. **(T17, 27-nov 01:15) (adelantado en T17) /accessibility (7 idiomas) con "Últimas pruebas (27 de noviembre de 2026)": axe en 27 páginas, teclado, reflow, espaciado y foco; dateModified 2026-11-27**
 - [x] T18.25 [M] Revisar alt de todas las fotos (hotel, ciudad, foto N). Comprobación: script. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) 0 imágenes sin alt en 24 páginas**
-- [ ] T18.26 [M] Revisar que los precios se leen bien ("71 euros por noche") con aria-label. Comprobación: árbol.
-- [ ] T18.27 [M] Revisar que las estrellas se leen como "4 estrellas". Comprobación: árbol.
-- [ ] T18.28 [M] Revisar que la nota se lee como "8,1 de 10". Comprobación: árbol.
+- [x] T18.26 [M] Revisar que los precios se leen bien ("71 euros por noche") con aria-label. Comprobación: árbol. **(T17, 27-nov 01:15) (adelantado en T17) la píldora de precio se lee "44 € por noche" (la barra va con aria-hidden y el texto oculto en 7 idiomas)**
+- [x] T18.27 [M] Revisar que las estrellas se leen como "4 estrellas". Comprobación: árbol. **(T17, 27-nov 01:15) (adelantado en T17) estrellas con role img y aria-label en el idioma de la página ("3 estrellas"; antes "3 stars" en todos)**
+- [x] T18.28 [M] Revisar que la nota se lee como "8,1 de 10". Comprobación: árbol. **(T17, 27-nov 01:15) (adelantado en T17) el anillo de nota se lee "Booking.com: 8,1 de 10" (antes solo "8,1")**
 - [x] T18.29 [M] Revisar skip link en páginas nuevas. Comprobación: presente. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) (ya estaba) skip link a #main en las 24 páginas**
 - [x] T18.30 [M] Revisar landmarks (header, nav, main, footer) en todas las plantillas. Comprobación: axe. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) header, nav, main y footer en las 24 páginas y un solo main**
 - [x] T18.31 [M] Revisar que los details/summary de FAQ funcionan con teclado. Comprobación: prueba. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) (ya estaba) FAQ con details/summary nativos (teclado del navegador); clase c16-faq con altura mínima de 44 px**
 - [x] T18.32 [M] Revisar modo de alto contraste forzado en Windows con forced-colors. Comprobación: CSS. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) reglas forced-colors para botones, flechas, tarjetas y hero**
-- [ ] T18.33 [M] Revisar foco visible en modo oscuro. Comprobación: captura.
-- [ ] T18.34 [M] Revisar autocompletado de campos (autocomplete) en formularios. Comprobación: atributos.
+- [x] T18.33 [M] Revisar foco visible en modo oscuro. Comprobación: captura. **(T17, 27-nov 01:15) (adelantado en T17) foco en modo oscuro: contorno de 3 px rgb(255,77,100), contraste 5,6 sobre el fondo; captura docs/tandas/t18-capturas/dark-focus.png**
+- [x] T18.34 [M] Revisar autocompletado de campos (autocomplete) en formularios. Comprobación: atributos. **(T17, 27-nov 01:15) (adelantado en T17) (ya estaba name y email en contacto, off en el buscador) campos de fecha con autocomplete off**
 - [x] T18.35 [M] Revisar timeouts (ninguno). Comprobación: inventario. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) (ya estaba) 0 meta refresh y ningún límite de tiempo en 24 páginas**
 - [x] T18.36 [M] Revisar que el vídeo (si se añade) tiene subtítulos. Comprobación: regla. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) no hay vídeo en el sitio; regla anotada en docs/tandas/t17-lighthouse.md**
 - [x] T18.37 [M] Revisar navegación por teclado del mapa interactivo /map. Comprobación: prueba. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) /map con role region y el lienzo de MapLibre enfocable (tabindex 0, flechas y +/- del teclado)**
 - [x] T18.38 [M] Revisar títulos de página únicos y descriptivos en páginas noindex (saved, map). Comprobación: títulos. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) (ya estaba) títulos únicos en /saved y /map**
-- [ ] T18.39 [M] Revisar que el orden de lectura coincide con el visual tras mover intro y mapa. Comprobación: árbol.
+- [x] T18.39 [M] Revisar que el orden de lectura coincide con el visual tras mover intro y mapa. Comprobación: árbol. **(T17, 27-nov 01:15) (adelantado en T17) 32 encabezados de /rome en escritorio y móvil: 0 inversiones entre orden del DOM y orden visual**
 - [x] T18.40 [M] Añadir test de accesibilidad automático en CI (axe con Playwright en 8 URLs). Comprobación: workflow. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) .github/workflows/a11y-weekly.yml: axe en 24 páginas, falla con violaciones serias o críticas**
-- [ ] T18.41 [B] Revisar abreviaturas (km, min) con abbr. Comprobación: muestra.
-- [ ] T18.42 [B] Revisar cursores y foco en chips. Comprobación: prueba.
-- [ ] T18.43 [B] Revisar tamaños de letra mínimos de 14 px en notas. Comprobación: CSS.
+- [x] T18.41 [B] Revisar abreviaturas (km, min) con abbr. Comprobación: muestra. **(T17, 27-nov 01:15) (adelantado en T17) km y min en el texto llevan abbr con title en 7 idiomas (hasta 40 por página, nunca dentro de atributos)**
+- [x] T18.42 [B] Revisar cursores y foco en chips. Comprobación: prueba. **(T17, 27-nov 01:15) (adelantado en T17) chips con cursor de mano y foco visible con separación**
+- [x] T18.43 [B] Revisar tamaños de letra mínimos de 14 px en notas. Comprobación: CSS. **(T17, 27-nov 01:15) (adelantado en T17) notas (.note, figcaption.note, in1h) a 14 px como mínimo (antes 11 a 12 px)**
 - [x] T18.44 [B] Revisar justificación de texto (no justificado). Comprobación: CSS. **(T16 retoma 2, 27-nov 00:15) (adelantado en T16) (ya estaba) 0 textos justificados**
-- [ ] T18.45 [B] Revisar subrayado de enlaces en párrafos. Comprobación: CSS.
-- [ ] T18.46 [B] Revisar que el color no es el único indicador (categorías con texto). Comprobación: inventario.
-- [ ] T18.47 [B] Revisar declaración de accesibilidad en 7 idiomas. Comprobación: 200.
-- [ ] T18.48 [B] Revisar accesibilidad del PDF o imprimible si existe. Comprobación: no aplica o etiquetado.
-- [ ] T18.49 [B] Revisar accesibilidad de los widgets embebidos (/embed). Comprobación: axe.
-- [ ] T18.50 [B] Documentar las pruebas y resultados. Comprobación: documento.
+- [x] T18.45 [B] Revisar subrayado de enlaces en párrafos. Comprobación: CSS. **(T17, 27-nov 01:15) (adelantado en T17) enlaces dentro de párrafos y de .prose subrayados (offset 3 px)**
+- [x] T18.46 [B] Revisar que el color no es el único indicador (categorías con texto). Comprobación: inventario. **(T17, 27-nov 01:15) (adelantado en T17) (ya estaba) Económico, Best Value y Lujo llevan texto e icono además del color**
+- [x] T18.47 [B] Revisar declaración de accesibilidad en 7 idiomas. Comprobación: 200. **(T17, 27-nov 01:15) (adelantado en T17) (ya estaba) /accessibility en 7 idiomas en 200 con 0 fallos de axe**
+- [~] T18.48 [B] Revisar accesibilidad del PDF o imprimible si existe. Comprobación: no aplica o etiquetado. **(T17, 27-nov 01:15) (adelantado en T17) no hay imprimibles salvo el media kit PDF (2 páginas), que no está etiquetado (Tagged: no); queda rehacerlo etiquetado**
+- [x] T18.49 [B] Revisar accesibilidad de los widgets embebidos (/embed). Comprobación: axe. **(T17, 27-nov 01:15) (adelantado en T17) /embed/rome con axe: 0 fallos**
+- [x] T18.50 [B] Documentar las pruebas y resultados. Comprobación: documento. **(T17, 27-nov 01:15) (adelantado en T17) docs/tandas/t18-accesibilidad.md y docs/tandas/t18-a11y.json**
 
 ## Tanda 19: Herramientas interactivas para viajeros
 
-- [ ] T19.1 [A] Buscador de cabecera tolerante: acentos, nombres locales (München, Roma, Lisboa), errores de 1 letra y homónimos con país. Comprobación: 30 consultas de prueba con resultado correcto.
+- [x] T19.1 [A] Buscador de cabecera tolerante: acentos, nombres locales (München, Roma, Lisboa), errores de 1 letra y homónimos con país. Comprobación: 30 consultas de prueba con resultado correcto. **(T17, 27-nov 01:15) (adelantado en T17) buscador: 30/30 consultas (München, Praha, København, Zürich, Genève, Sevilla, barcelna, budapst...) con tools/t19/search_check.cjs; añadidos Praha, Beograd, București y letras ø, æ, ß, ł**
 - [ ] T19.2 [A] Buscador con resultados de hoteles por nombre (las picks) además de ciudades. Comprobación: "Hotel Elide" lleva a la ficha o a Roma.
 - [ ] T19.3 [A] Comparador /compare libre: elegir 2 o 3 hoteles de cualquier ciudad y ver tabla lado a lado con datos guardados. Comprobación: URL compartible.
 - [ ] T19.4 [A] Calculadora de presupuesto: noches x precio de referencia de las 3 picks y diferencia total, con aviso de referencia. Comprobación: cálculo correcto.
@@ -979,9 +979,9 @@ Al terminar cada tanda: actualizar estados aquí, anotar versión del Worker y c
 - [ ] T19.15 [M] Selector de fechas global en cabecera que actualiza todos los enlaces de Booking de la página. Comprobación: enlaces con fechas.
 - [ ] T19.16 [M] Recordar adultos y habitaciones y pasarlos a Booking (group_adults, no_rooms). Comprobación: parámetros.
 - [ ] T19.17 [M] Historial de ciudades vistas en /saved. Comprobación: lista.
-- [ ] T19.18 [M] Atajo de teclado "/" para buscar en todas las plantillas. Comprobación: prueba.
+- [x] T19.18 [M] Atajo de teclado "/" para buscar en todas las plantillas. Comprobación: prueba. **(T17, 27-nov 01:15) (adelantado en T17) (ya estaba) "/" y Ctrl+K abren el buscador en todas las plantillas del origen**
 - [ ] T19.19 [M] PWA instalable con página offline que muestra las ciudades guardadas. Comprobación: offline funciona.
-- [ ] T19.20 [M] Botón "Compartir por WhatsApp" con texto de resumen. Comprobación: URL wa.me.
+- [x] T19.20 [M] Botón "Compartir por WhatsApp" con texto de resumen. Comprobación: URL wa.me. **(T17, 27-nov 01:15) (adelantado en T17) (ya estaba) botón de WhatsApp (wa.me) con texto de resumen en ciudad**
 - [ ] T19.21 [M] Generador de itinerario de 2 días desde la Best Value con lugares cercanos de Wikidata y distancias, sin inventar horarios. Comprobación: lugares reales.
 - [ ] T19.22 [M] Herramienta "¿Qué hotel me conviene?" con 3 preguntas (presupuesto, prioridad, coche) que recomienda una de las 3 picks con reglas explícitas. Comprobación: reglas visibles.
 - [ ] T19.23 [M] Comparador de precio de las 3 picks por noches (1 a 7) en gráfico. Comprobación: cálculo.
@@ -991,7 +991,7 @@ Al terminar cada tanda: actualizar estados aquí, anotar versión del Worker y c
 - [ ] T19.27 [M] Herramienta de distancia: escribir un lugar de la ciudad (de la lista de sights) y ordenar las picks por distancia. Comprobación: orden.
 - [ ] T19.28 [M] Herramienta de presupuesto por país (precio mediano de Best Value por país). Comprobación: datos.
 - [ ] T19.29 [M] Búsqueda por voz con Web Speech API donde exista. Comprobación: funciona en Chrome.
-- [ ] T19.30 [M] Página /tools con todas las herramientas. Comprobación: enlaces.
+- [x] T19.30 [M] Página /tools con todas las herramientas. Comprobación: enlaces. **(T17, 27-nov 01:15) (adelantado en T17) /tools y /<idioma>/tools en 7 idiomas (10 herramientas con ayuda de una línea, ItemList), en el pie y en los sitemaps**
 - [ ] T19.31 [M] Modo comparación en ciudad (marcar 2 tarjetas y ver diferencias). Comprobación: funciona.
 - [ ] T19.32 [M] Imprimir lista guardada. Comprobación: vista previa.
 - [ ] T19.33 [M] Herramienta "Ciudades con 5 estrellas por menos de X €". Comprobación: datos.
@@ -999,18 +999,18 @@ Al terminar cada tanda: actualizar estados aquí, anotar versión del Worker y c
 - [ ] T19.35 [M] Filtro por país en /destinations. Comprobación: funciona sin recargar.
 - [ ] T19.36 [M] Búsqueda en /lists. Comprobación: funciona.
 - [ ] T19.37 [M] Copiar enlace de Booking del hotel. Comprobación: portapapeles.
-- [ ] T19.38 [M] Herramientas en 7 idiomas. Comprobación: textos.
+- [~] T19.38 [M] Herramientas en 7 idiomas. Comprobación: textos. **(T17, 27-nov 01:15) (adelantado en T17) /tools en 7 idiomas; falta revisar los textos dentro de cada herramienta**
 - [ ] T19.39 [B] Sugerencias de búsqueda populares desde el log de búsquedas real (/api/wanted). Comprobación: lista real.
-- [ ] T19.40 [B] Botón "Limpiar fechas". Comprobación: funciona.
+- [x] T19.40 [B] Botón "Limpiar fechas". Comprobación: funciona. **(T17, 27-nov 01:15) (adelantado en T17) (ya estaba) el selector de fechas tiene "Borrar" en 7 idiomas**
 - [ ] T19.41 [B] Recordar la moneda elegida. Comprobación: persiste.
 - [ ] T19.42 [B] Recordar el idioma elegido sin redirigir automáticamente. Comprobación: aviso no intrusivo.
 - [ ] T19.43 [B] Modo compacto de tarjetas. Comprobación: conmutador.
-- [ ] T19.44 [B] Tecla Escape cierra todos los diálogos. Comprobación: prueba.
-- [ ] T19.45 [B] Herramientas sin JS muestran un mensaje útil. Comprobación: noscript.
-- [ ] T19.46 [B] Revisión de errores de consola en herramientas. Comprobación: 0.
+- [x] T19.44 [B] Tecla Escape cierra todos los diálogos. Comprobación: prueba. **(T17, 27-nov 01:15) (adelantado en T17) Escape cierra el buscador, el visor de fotos y el selector de fechas, y el foco vuelve a donde estaba**
+- [~] T19.45 [B] Herramientas sin JS muestran un mensaje útil. Comprobación: noscript. **(T17, 27-nov 01:15) (adelantado en T17) /tools explica con noscript qué herramientas necesitan JavaScript; faltan las demás herramientas**
+- [x] T19.46 [B] Revisión de errores de consola en herramientas. Comprobación: 0. **(T17, 27-nov 01:15) (adelantado en T17) 0 errores de consola en /saved, /map, /near-me, /cheap-cities, /hotels-by-price, /destinations, /tools y /es/saved**
 - [ ] T19.47 [B] Contador de uso de herramientas en el informe. Comprobación: fila.
 - [ ] T19.48 [B] Tests de cada herramienta con Playwright. Comprobación: pasan.
-- [ ] T19.49 [B] Ayuda de una línea en cada herramienta. Comprobación: texto.
+- [~] T19.49 [B] Ayuda de una línea en cada herramienta. Comprobación: texto. **(T17, 27-nov 01:15) (adelantado en T17) ayuda de una línea por herramienta en /tools; falta dentro de cada herramienta**
 - [ ] T19.50 [B] Documentar herramientas. Comprobación: documento.
 
 ## Tanda 20: Monitorización, tests automáticos y calidad de idiomas
@@ -1073,6 +1073,8 @@ Al terminar cada tanda: actualizar estados aquí, anotar versión del Worker y c
 - T17.4 y T17.35 Portada: aplazar bloques bajo el pliegue y revisar su bundle (Worker top3-live). (T16 retoma 2, 27-nov)
 - T17.6 Decidir si se recogen Web Vitals reales de visitantes en KV (privacidad y escrituras). (T16 retoma 2, 27-nov)
 - T17.13 y T17.14 Respuesta del Worker en frío y caché en memoria de lecturas KV (Worker top3-live). (T16 retoma 2, 27-nov)
+- T18.2 Buscador de la portada y de las ciudades nuevas con foco atrapado (Worker top3-live, claude-ops fuera del alcance). (T17, 27-nov 01:15)
+- (T17, 27-nov 01:15) coord/c.sh sin ejecutar: claude-ops sigue sin poder clonarse desde la tarea programada (add_repo no disponible).
 - T17.18 Activar Early Hints en la zona de Cloudflare (panel). (T16 retoma 2, 27-nov)
 - T16.3 Tarjeta única también en portada y ciudades nuevas (Worker top3-live). (T16, 26-nov)
 - T16.6 Mapas con el mismo estilo en ciudad, ficha y guías (MapLibre y Worker). (T16, 26-nov)
