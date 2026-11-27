@@ -30,3 +30,9 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# T20: monitor history lives in the monitor-data branch
+data/t20/
+docs/tandas/t20/visual/new/
+docs/tandas/t20/visual/diff/
+package-lock.json
