@@ -1,154 +1,173 @@
-# top3hotels.com · Informe semanal de Google Search Console · 2026-11-23
+# GSC weekly report — top3hotels.com — 2026-11-30
 
-Propiedad: `sc-domain:top3hotels.com` · Tipo de búsqueda: web · Datos: `data_state=all` (pueden incluir días aún no finales)
-- **Semana actual:** 2026-11-14 → 2026-11-20 (termina hace 3 días por el retraso de GSC)
-- **Semana anterior:** 2026-11-07 → 2026-11-13
-- Elementos de crawl: 96, 97, 100. Informe de solo lectura; no se ha cambiado nada en el sitio ni en GSC.
+Property: `sc-domain:top3hotels.com` · search type: web · data state: final
+Current week: **2026-11-21 → 2026-11-27** · Previous week: **2026-11-14 → 2026-11-20** (window ends 3 days ago because of GSC data lag)
+Source: Google Search Console API via Composio. Read-only run. All numbers come straight from the API; nothing is estimated.
 
-## a. Totales
+## a. Totals
 
-| Métrica | Semana actual | Semana anterior | Cambio |
+| Metric | Current | Previous | Change |
 |---|---:|---:|---:|
-| Clics | 0 | 0 | +0 |
-| Impresiones | 248 | 86 | +162 (+188%) |
-| CTR | 0.00% | 0.00% | – |
-| Posición media | 52.1 | 49.7 | +2.4 (más alto = peor) |
+| Clicks | 1 | 0 | +1 (new) |
+| Impressions | 283 | 248 | +35 (+14%) |
+| CTR | 0.35% | 0.00% | +0.35 pp |
+| Avg position | 63.8 | 52.1 | +11.7 (higher = worse) |
 
-## b. Por tipo de página
+Pages with impressions: 123 (current) vs 146 (previous). All page URLs reported by GSC are on the `www.top3hotels.com` host.
 
-Agrupado a partir de las filas por página (agregación `byPage`). La suma por página puede no cuadrar con el total de la propiedad, porque GSC agrega por página y por propiedad de forma distinta. Los tipos sin impresiones en ninguna de las dos semanas (/vs/*, /day-trips/*, /rankings*, /stats*, /glossary, /press/*, /guias) no aparecen en la tabla: **0 impresiones en ambas semanas**.
+## b. By page type
 
-| Tipo de página | Clics act. | Clics ant. | Impr. act. | Impr. ant. | Δ impr. | Pos. act. | Pos. ant. | URLs act./ant. |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| ciudad (/{city}, /{lang}/{city}) | 0 | 0 | 284 | 85 | +199 (+234%) | 42.9 | 49.5 | 131/40 |
-| /country/* (otros) | 0 | 0 | 15 | 0 | +15 (nuevo) | 57.8 | – | 11/0 |
-| /hotel/* | 0 | 0 | 3 | 0 | +3 (nuevo) | 60.3 | – | 3/0 |
-| home (/) | 0 | 0 | 1 | 1 | +0 (+0%) | 7.0 | 69.0 | 1/1 |
+Language prefix is removed before typing, so `/de/vs/...` counts under `/vs/*`. "city pages" = a single slug after the optional language prefix (`/{city}`, `/{lang}/{city}`). `/country/*` is shown separately because it is not in the configured pattern list. Position is impression-weighted. Page-level sums can be slightly lower than property totals (GSC counts per page).
 
-**Grupo /guias + /es/\*:** semana actual 44 impr. / 0 clics / pos. 55.1 (31 URLs); semana anterior 9 impr. / 0 clics / pos. 62.1 (9 URLs). No hubo impresiones en /guias ni en /es/guias.
-
-### Por prefijo de idioma
-
-| Idioma | Clics act. | Clics ant. | Impr. act. | Impr. ant. | Δ impr. | Pos. act. | Pos. ant. | URLs act./ant. |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| en (sin prefijo) | 0 | 0 | 175 | 50 | +125 (+250%) | 41.1 | 43.9 | 64/20 |
-| /de | 0 | 0 | 45 | 18 | +27 (+150%) | 40.0 | 62.2 | 15/7 |
-| /es | 0 | 0 | 44 | 9 | +35 (+389%) | 55.1 | 62.1 | 31/9 |
-| /fr | 0 | 0 | 15 | 2 | +13 (+650%) | 51.1 | 58.5 | 14/2 |
-| /pt | 0 | 0 | 15 | 2 | +13 (+650%) | 38.1 | 94.5 | 14/1 |
-| /da | 0 | 0 | 7 | 5 | +2 (+40%) | 60.3 | 19.2 | 6/2 |
-| /it | 0 | 0 | 2 | 0 | +2 (nuevo) | 31.5 | – | 2/0 |
-
-## c. Por país (top 15 por impresiones de la semana actual)
-
-| País (ISO-3) | Impr. act. | Impr. ant. | Δ impr. | Clics act. | Clics ant. | Pos. act. | Pos. ant. |
+| Group | Clicks (cur) | Clicks (prev) | Impr (cur) | Impr (prev) | Δ impr | Pos (cur) | Pos (prev) |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| DEU | 32 | 14 | +18 (+129%) | 0 | 0 | 33.2 | 55.1 |
-| GBR | 29 | 8 | +21 (+262%) | 0 | 0 | 45.7 | 1.0 |
-| USA | 24 | 10 | +14 (+140%) | 0 | 0 | 58.3 | 41.2 |
-| IND | 19 | 7 | +12 (+171%) | 0 | 0 | 58.9 | 58.0 |
-| CHE | 13 | 6 | +7 (+117%) | 0 | 0 | 54.0 | 71.0 |
-| MEX | 13 | 1 | +12 (+1200%) | 0 | 0 | 49.9 | 29.0 |
-| FRA | 12 | 1 | +11 (+1100%) | 0 | 0 | 76.2 | 90.0 |
-| BRA | 11 | 6 | +5 (+83%) | 0 | 0 | 52.3 | 68.0 |
-| ARG | 10 | 7 | +3 (+43%) | 0 | 0 | 70.0 | 7.9 |
-| SGP | 9 | 0 | +9 (nuevo) | 0 | 0 | 73.0 | – |
-| ESP | 8 | 2 | +6 (+300%) | 0 | 0 | 75.1 | 70.5 |
-| ARM | 6 | 0 | +6 (nuevo) | 0 | 0 | 1.0 | – |
-| COL | 6 | 1 | +5 (+500%) | 0 | 0 | 51.2 | 90.0 |
-| DNK | 6 | 1 | +5 (+500%) | 0 | 0 | 69.5 | 71.0 |
-| CHL | 5 | 1 | +4 (+400%) | 0 | 0 | 15.0 | 51.0 |
+| home | 0 | 0 | 3 | 1 | +200% | 1.3 | 7.0 |
+| city pages | 1 | 0 | 279 | 284 | -2% | 61.1 | 42.9 |
+| /hotel/* | 0 | 0 | 1 | 3 | -67% | 47.0 | 60.3 |
+| /vs/* | 0 | 0 | 2 | 0 | new | 85.0 | – |
+| /country/* (extra) | 0 | 0 | 14 | 15 | -7% | 62.4 | 57.8 |
+| /country/* (extra) | 0 | 0 | 14 | 15 | -7% | 62.4 | 57.8 |
+| /hotel/* | 0 | 0 | 1 | 3 | -67% | 47.0 | 60.3 |
+| /vs/* | 0 | 0 | 2 | 0 | new | 85.0 | – |
+| city pages | 1 | 0 | 279 | 284 | -2% | 61.1 | 42.9 |
+| home | 0 | 0 | 3 | 1 | +200% | 1.3 | 7.0 |
 
-## d. Consultas
+### By language prefix (en = no prefix)
 
-Los clics son prácticamente cero (total de clics en filas de consulta, ambas semanas: 0), así que el orden se hace por **cambio de impresiones**. GSC oculta las consultas anonimizadas, por eso las filas de consulta no suman el total.
-
-### Top 20 consultas en subida
-
-| Consulta | Impr. act. | Impr. ant. | Δ | Clics act. | Clics ant. | Pos. act. | Pos. ant. |
+| Group | Clicks (cur) | Clicks (prev) | Impr (cur) | Impr (prev) | Δ impr | Pos (cur) | Pos (prev) |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| best hotels in medellin | 16 | 6 | +10 | 0 | 0 | 1.0 | 1.0 |
-| hotel kathmandu | 9 | 1 | +8 | 0 | 0 | 1.2 | 94.0 |
-| kathmandu hotel | 7 | 1 | +6 | 0 | 0 | 27.0 | 2.0 |
-| lourdes hotel | 6 | 0 | +6 | 0 | 0 | 55.5 | – |
-| book hotels in geneva | 4 | 0 | +4 | 0 | 0 | 87.0 | – |
-| hotel lourdes | 5 | 1 | +4 | 0 | 0 | 49.8 | 60.0 |
-| hotels in baghdad | 4 | 0 | +4 | 0 | 0 | 68.8 | – |
-| hotels in bath uk | 4 | 0 | +4 | 0 | 0 | 68.5 | – |
-| bath hotels | 3 | 0 | +3 | 0 | 0 | 64.7 | – |
-| hotel jaca | 3 | 0 | +3 | 0 | 0 | 59.3 | – |
-| hotel katmandu | 3 | 0 | +3 | 0 | 0 | 1.0 | – |
-| 3 star hotel in bikaner | 2 | 0 | +2 | 0 | 0 | 2.0 | – |
-| baghdad hotels | 2 | 0 | +2 | 0 | 0 | 59.5 | – |
-| cork hotel | 2 | 0 | +2 | 0 | 0 | 61.0 | – |
-| hotel la paz | 2 | 0 | +2 | 0 | 0 | 73.0 | – |
-| hotel odense | 2 | 0 | +2 | 0 | 0 | 91.0 | – |
-| hoteles bahrein | 2 | 0 | +2 | 0 | 0 | 2.5 | – |
-| hoteles vodice | 2 | 0 | +2 | 0 | 0 | 17.0 | – |
-| hotels in heidelberg | 2 | 0 | +2 | 0 | 0 | 81.0 | – |
-| hotels in reykjavík | 2 | 0 | +2 | 0 | 0 | 91.0 | – |
+| en | 1 | 0 | 153 | 175 | -13% | 52.5 | 41.1 |
+| es | 0 | 0 | 48 | 44 | +9% | 70.9 | 55.1 |
+| de | 0 | 0 | 41 | 45 | -9% | 66.7 | 40.0 |
+| fr | 0 | 0 | 21 | 15 | +40% | 68.4 | 51.1 |
+| it | 0 | 0 | 1 | 2 | -50% | 83.0 | 31.5 |
+| pt | 0 | 0 | 7 | 15 | -53% | 63.1 | 38.1 |
+| da | 0 | 0 | 28 | 7 | +300% | 72.0 | 60.3 |
+| da | 0 | 0 | 28 | 7 | +300% | 72.0 | 60.3 |
+| de | 0 | 0 | 41 | 45 | -9% | 66.7 | 40.0 |
+| en | 1 | 0 | 153 | 175 | -13% | 52.5 | 41.1 |
+| es | 0 | 0 | 48 | 44 | +9% | 70.9 | 55.1 |
+| fr | 0 | 0 | 21 | 15 | +40% | 68.4 | 51.1 |
+| it | 0 | 0 | 1 | 2 | -50% | 83.0 | 31.5 |
+| pt | 0 | 0 | 7 | 15 | -53% | 63.1 | 38.1 |
 
-### Top 20 consultas en bajada
+## c. Top 15 countries by impressions (current week)
 
-| Consulta | Impr. act. | Impr. ant. | Δ | Clics act. | Clics ant. | Pos. act. | Pos. ant. |
+| Country | Clicks (cur) | Clicks (prev) | Impr (cur) | Impr (prev) | Δ impr | Pos (cur) | Pos (prev) |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| hotel chisinau | 1 | 6 | -5 | 0 | 0 | 49.0 | 70.3 |
-| hotels in travemünde | 1 | 4 | -3 | 0 | 0 | 74.0 | 95.5 |
-| hotels boucherville | 0 | 2 | -2 | 0 | 0 | – | 66.5 |
-| hotels in düsseldorf | 0 | 2 | -2 | 0 | 0 | – | 71.0 |
-| thun wellnesshotel | 0 | 2 | -2 | 0 | 0 | – | 90.5 |
-| أفضل فنادق صلالة | 0 | 2 | -2 | 0 | 0 | – | 19.0 |
-| 500 rue d'avaugour boucherville | 0 | 1 | -1 | 0 | 0 | – | 56.0 |
-| alcala de henares booking | 0 | 1 | -1 | 0 | 0 | – | 60.0 |
-| alojamiento en chiclayo | 0 | 1 | -1 | 0 | 0 | – | 90.0 |
-| best hotel hobart | 0 | 1 | -1 | 0 | 0 | – | 92.0 |
-| bikaner 3 star hotels | 0 | 1 | -1 | 0 | 0 | – | 2.0 |
-| boucherville hotel | 0 | 1 | -1 | 0 | 0 | – | 63.0 |
-| boucherville hotels | 0 | 1 | -1 | 0 | 0 | – | 60.0 |
-| budva hotel | 0 | 1 | -1 | 0 | 0 | – | 30.0 |
-| carcassonne hotels | 1 | 2 | -1 | 0 | 0 | 61.0 | 86.0 |
-| darmstadt inn reviews | 0 | 1 | -1 | 0 | 0 | – | 92.0 |
-| hotel a boucherville | 0 | 1 | -1 | 0 | 0 | – | 61.0 |
-| hotel boucherville | 0 | 1 | -1 | 0 | 0 | – | 63.0 |
-| hotel di hangzhou | 0 | 1 | -1 | 0 | 0 | – | 67.0 |
-| hotel dortmund günstig | 0 | 1 | -1 | 0 | 0 | – | 49.0 |
+| DEU | 0 | 0 | 36 | 32 | +12% | 79.6 | 33.2 |
+| GBR | 0 | 0 | 33 | 29 | +14% | 45.8 | 45.7 |
+| DNK | 0 | 0 | 28 | 6 | +367% | 72.0 | 69.5 |
+| USA | 1 | 0 | 28 | 24 | +17% | 50.9 | 58.3 |
+| ESP | 0 | 0 | 13 | 8 | +62% | 70.8 | 75.1 |
+| IND | 0 | 0 | 12 | 19 | -37% | 62.2 | 58.9 |
+| FRA | 0 | 0 | 11 | 12 | -8% | 83.0 | 76.2 |
+| CAN | 0 | 0 | 10 | 2 | +400% | 63.1 | 59.5 |
+| COL | 0 | 0 | 10 | 6 | +67% | 65.8 | 51.2 |
+| NLD | 0 | 0 | 10 | 0 | new | 49.6 | – |
+| PER | 0 | 0 | 9 | 1 | +800% | 84.7 | 76.0 |
+| BRA | 0 | 0 | 9 | 11 | -18% | 83.3 | 52.3 |
+| MEX | 0 | 0 | 7 | 13 | -46% | 49.3 | 49.9 |
+| ARG | 0 | 0 | 6 | 10 | -40% | 73.0 | 70.0 |
+| CHE | 0 | 0 | 6 | 13 | -54% | 45.0 | 54.0 |
 
-## e. Caídas de indexación / visibilidad
+## d. Queries
 
-Páginas con impresiones en la semana anterior y **0** en la actual: **23** (se listan hasta 30).
+Ranked by **impressions** change (clicks are too small to rank on, so impression change is used, clicks as tiebreak). GSC hides anonymized queries, so query sums are lower than totals. Queries returned: 161 (current) vs 137 (previous).
 
-| Página | Impr. ant. | Pos. ant. |
-|---|---:|---:|
-| /de/chisinau | 6 | 70.3 |
-| /da/yangshuo | 4 | 6.2 |
-| /de/larnaca | 2 | 1.5 |
-| /thun | 2 | 90.5 |
-| /da/lubeck | 1 | 71.0 |
-| /darmstadt | 1 | 92.0 |
-| /de/duisburg | 1 | 77.0 |
-| /de/luxor | 1 | 65.0 |
-| /durban | 1 | 49.0 |
-| /es/alcala-de-henares | 1 | 60.0 |
-| /es/dortmund | 1 | 49.0 |
-| /es/iasi | 1 | 51.0 |
-| /es/offenbach | 1 | 67.0 |
-| /es/rapallo | 1 | 58.0 |
-| /es/rovaniemi | 1 | 81.0 |
-| /es/saint-raphael | 1 | 29.0 |
-| /es/windhoek | 1 | 74.0 |
-| /fr/andorra-la-vella | 1 | 90.0 |
-| /fr/riyadh | 1 | 27.0 |
-| /hangzhou | 1 | 67.0 |
-| /hobart | 1 | 92.0 |
-| /leeuwarden | 1 | 81.0 |
-| /osnabruck | 1 | 65.0 |
+### Top rising
+| Query | Clicks cur/prev | Impr cur/prev | Δ impr | Pos cur | Pos prev |
+|---|---:|---:|---:|---:|---:|
+| hotel nuuk | 0/0 | 13/0 | +13 | 74.3 | – |
+| mostar hotel | 0/0 | 7/0 | +7 | 46.9 | – |
+| hotels in guildford | 0/0 | 6/0 | +6 | 49.3 | – |
+| hospedaje en chiclayo | 0/0 | 6/0 | +6 | 82.8 | – |
+| valletta hotels | 0/0 | 6/0 | +6 | 72.7 | – |
+| hotel guildford | 0/0 | 5/0 | +5 | 19.4 | – |
+| best hotels salalah | 0/0 | 6/1 | +5 | 79.0 | 71.0 |
+| best value accommodation leipzig | 0/0 | 4/0 | +4 | 91.0 | – |
+| guildford hotels | 0/0 | 4/0 | +4 | 21.5 | – |
+| hotel nouvelle zelande | 0/0 | 3/0 | +3 | 87.7 | – |
+| hotel | 0/0 | 3/0 | +3 | 73.7 | – |
+| hotels in budva | 0/0 | 3/0 | +3 | 54.7 | – |
+| hotels in opatija | 0/0 | 3/0 | +3 | 64.3 | – |
+| hôtels à casablanca | 0/0 | 3/0 | +3 | 87.7 | – |
+| hotels near guildford | 0/0 | 3/0 | +3 | 27.3 | – |
+| los mejores hoteles de viena | 0/0 | 3/0 | +3 | 71.0 | – |
+| ophold nuuk | 0/0 | 4/1 | +3 | 70.2 | 67.0 |
+| hotels near windhoek | 0/0 | 3/0 | +3 | 57.0 | – |
+| hotel taranto | 0/0 | 3/0 | +3 | 48.3 | – |
+| hotel setúbal | 0/0 | 2/0 | +2 | 81.0 | – |
 
-### Inspección de URLs (host canónico www.top3hotels.com)
+### Top falling
+| Query | Clicks cur/prev | Impr cur/prev | Δ impr | Pos cur | Pos prev |
+|---|---:|---:|---:|---:|---:|
+| best hotels in medellin | 0/0 | 0/16 | -16 | – | 1.0 |
+| hotels in bratislava | 0/0 | 0/9 | -9 | – | 19.9 |
+| kathmandu hotel | 0/0 | 1/7 | -6 | 47.0 | 27.0 |
+| hotel kathmandu | 0/0 | 3/9 | -6 | 83.0 | 1.2 |
+| hotels in baghdad | 0/0 | 0/4 | -4 | – | 68.8 |
+| book hotels in geneva | 0/0 | 0/4 | -4 | – | 87.0 |
+| hotel lourdes | 0/0 | 1/5 | -4 | 49.0 | 49.8 |
+| hotels in bath uk | 0/0 | 0/4 | -4 | – | 68.5 |
+| hotel katmandu | 0/0 | 0/3 | -3 | – | 1.0 |
+| hotels in heidelberg | 0/0 | 0/2 | -2 | – | 81.0 |
+| hotels windhoek | 0/0 | 0/2 | -2 | – | 86.0 |
+| hotel odense | 0/0 | 0/2 | -2 | – | 91.0 |
+| hoteles bahrein | 0/0 | 0/2 | -2 | – | 2.5 |
+| 3 star hotel in bikaner | 0/0 | 0/2 | -2 | – | 2.0 |
+| lourdes hotels | 0/0 | 1/3 | -2 | 56.0 | 52.3 |
+| cork hotel | 0/0 | 0/2 | -2 | – | 61.0 |
+| baghdad hotels | 0/0 | 0/2 | -2 | – | 59.5 |
+| أفضل الفنادق في دبي | 0/0 | 0/2 | -2 | – | 69.5 |
+| recommend hotels in montpellier | 0/0 | 0/2 | -2 | – | 1.0 |
+| hotel jaca | 0/0 | 1/3 | -2 | 99.0 | 59.3 |
 
-| URL | Veredicto | Estado de cobertura | Último rastreo | Canónica de Google |
+## e. Indexing
+
+### Pages with impressions last week and zero this week (top 30 of 96)
+
+| Page | Impr (prev) | Clicks (prev) | Pos (prev) |
+|---|---:|---:|---:|
+| /baghdad | 10 | 0 | 71.1 |
+| /bratislava | 10 | 0 | 27.0 |
+| /johor-bahru | 8 | 0 | 71.9 |
+| /geneva | 5 | 0 | 84.2 |
+| /ahmedabad | 4 | 0 | 70.2 |
+| /montpellier | 4 | 0 | 35.5 |
+| /colima | 3 | 0 | 83.0 |
+| /de/knokke-heist | 3 | 0 | 60.7 |
+| /dubai | 3 | 0 | 69.7 |
+| /es/country/albania | 3 | 0 | 96.7 |
+| /es/country/bahrain | 3 | 0 | 2.7 |
+| /paris | 3 | 0 | 5.0 |
+| /bremerhaven | 2 | 0 | 40.5 |
+| /da/odense | 2 | 0 | 91.0 |
+| /de/colombo | 2 | 0 | 85.5 |
+| /de/travemunde | 2 | 0 | 69.5 |
+| /dusseldorf | 2 | 0 | 36.0 |
+| /es/asti | 2 | 0 | 53.5 |
+| /es/oslo | 2 | 0 | 80.5 |
+| /es/santa-fe-argentina | 2 | 0 | 43.5 |
+| /fr/cork | 2 | 0 | 61.0 |
+| /muscat | 2 | 0 | 91.0 |
+| /salzburg | 2 | 0 | 91.0 |
+| /tallinn | 2 | 0 | 8.5 |
+| /wismar | 2 | 0 | 79.5 |
+| /aqaba | 1 | 0 | 82.0 |
+| /beziers | 1 | 0 | 8.0 |
+| /boston | 1 | 0 | 6.0 |
+| /bristol | 1 | 0 | 2.0 |
+| /bytom | 1 | 0 | 1.0 |
+
+For context: 73 pages had impressions this week but none last week. With 2–18 impressions per page, most of this churn is normal low-volume noise rather than de-indexing.
+
+### URL inspection (10 key URLs, canonical host www.top3hotels.com)
+
+| URL (www) | Verdict | Coverage | Last crawl | Google canonical |
 |---|---|---|---|---|
 | / | PASS | Submitted and indexed | 2026-11-22T06:50:44Z | https://www.top3hotels.com/ |
-| /rome | NEUTRAL | Discovered - currently not indexed | – | – |
+| /rome | PASS | Submitted and indexed | 2026-11-26T21:26:11Z | https://www.top3hotels.com/rome |
 | /paris | PASS | Submitted and indexed | 2026-11-22T18:46:55Z | https://www.top3hotels.com/paris |
 | /vs | PASS | Submitted and indexed | 2026-11-22T11:51:01Z | https://www.top3hotels.com/vs |
 | /stats | NEUTRAL | Discovered - currently not indexed | – | – |
@@ -158,23 +177,52 @@ Páginas con impresiones en la semana anterior y **0** en la actual: **23** (se 
 | /es/guias | NEUTRAL | Discovered - currently not indexed | – | – |
 | /de/vs | NEUTRAL | Discovered - currently not indexed | – | – |
 
-Nota: inspeccionadas también con el host sin www (`https://top3hotels.com/...`): `/` aparece como **Soft 404** (último rastreo 2026-10-08) y las otras 9 como "URL is unknown to Google". Es lo esperable si el host sin www redirige a www, pero conviene confirmar que la raíz sin www devuelve un 301 a www y no una página débil (eso explicaría el Soft 404).
+Note: the same 10 paths were also inspected on the bare `top3hotels.com` host. There, `/` reports "Soft 404" (last crawl 2026-10-08) and the other nine report "URL is unknown to Google". That is expected if the bare domain redirects to www, which is the host in the sitemaps and in all analytics rows.
 
 ## f. Sitemaps
 
-| Sitemap | Índice | Último envío | Última descarga | Errores | Avisos | Enviadas (web) | Indexadas (web)* |
-|---|---|---|---|---:|---:|---:|---:|
-| /sitemap-grow.xml | no | 2026-11-22T02:44:58.233Z | 2026-11-22T02:44:59.156Z | 0 | 0 | 1660 | 0 |
-| /sitemap-l4-da.xml | no | 2026-11-22T02:44:57.557Z | 2026-11-22T02:44:58.790Z | 0 | 0 | 738 | 0 |
-| /sitemap-l4-pt.xml | no | 2026-11-22T02:44:56.388Z | 2026-11-22T02:44:57.250Z | 0 | 0 | 738 | 0 |
-| /sitemap-l4-it.xml | no | 2026-11-22T02:44:55.792Z | 2026-11-22T02:44:56.453Z | 0 | 0 | 738 | 0 |
-| /sitemap-l4-fr.xml | no | 2026-11-22T02:44:54.900Z | 2026-11-22T02:44:55.556Z | 0 | 0 | 738 | 0 |
-| /sitemap-l4-de.xml | no | 2026-11-22T02:44:54.234Z | 2026-11-22T02:44:54.988Z | 0 | 0 | 738 | 0 |
-| /sitemap-images.xml | no | 2026-11-22T02:44:53.871Z | 2026-11-22T02:44:54.867Z | 0 | 0 | 1295 | 0 |
-| /sitemap.xml | sí | 2026-11-22T02:44:52.570Z | 2026-11-22T02:44:53.443Z | 0 | 0 | 38233 | 0 |
-| /sitemap-hotels.xml | no | 2026-10-21T13:22:44.390Z | 2026-11-19T00:21:36.969Z | 0 | 0 | 12464 | 0 |
+41 sitemaps submitted · total errors: 0 · total warnings: 0. The `indexed` counters the API returns are all 0; Google no longer fills that field reliably, so it is not used as an indexing signal here.
 
-*Google dejó de rellenar los recuentos de "indexadas" de la API de sitemaps, así que 0 no significa que no haya nada indexado.
-
----
-Generado automáticamente por la tarea programada semanal de GSC (solo lectura).
+| Sitemap | Index? | Last submitted | Last downloaded | Web URLs submitted | Errors | Warnings | Pending |
+|---|---|---|---|---:|---:|---:|---|
+| /sitemap-hotels-l5.xml | no | 2026-11-27 03:22 | 2026-11-29 01:26 | 15475 | 0 | 0 | False |
+| /sitemap.xml | yes | 2026-11-27 01:34 | 2026-11-27 01:34 | 77720 | 0 | 0 | False |
+| /sitemap-landmarks.xml | no | 2026-11-27 01:34 | 2026-11-28 21:22 | 7084 | 0 | 0 | False |
+| /sitemap-nc-da.xml | no | 2026-11-26 21:24 | 2026-11-29 03:14 | 1493 | 0 | 0 | False |
+| /sitemap-nc-pt.xml | no | 2026-11-26 21:24 | 2026-11-29 03:13 | 1493 | 0 | 0 | False |
+| /sitemap-nc-it.xml | no | 2026-11-26 21:24 | 2026-11-29 00:51 | 1493 | 0 | 0 | False |
+| /sitemap-nc-fr.xml | no | 2026-11-26 21:24 | 2026-11-28 21:40 | 1493 | 0 | 0 | False |
+| /sitemap-nc-de.xml | no | 2026-11-26 21:24 | 2026-11-28 18:31 | 1493 | 0 | 0 | False |
+| /sitemap-nc-es.xml | no | 2026-11-26 21:24 | 2026-11-28 16:11 | 1493 | 0 | 0 | False |
+| /sitemap-nc-en.xml | no | 2026-11-26 21:24 | 2026-11-28 16:29 | 1493 | 0 | 0 | False |
+| /sitemap-l4-da.xml | no | 2026-11-26 21:24 | 2026-11-29 03:28 | 738 | 0 | 0 | False |
+| /sitemap-l4-pt.xml | no | 2026-11-26 21:24 | 2026-11-28 15:13 | 738 | 0 | 0 | False |
+| /sitemap-l4-it.xml | no | 2026-11-26 21:24 | 2026-11-29 00:51 | 738 | 0 | 0 | False |
+| /sitemap-l4-fr.xml | no | 2026-11-26 21:24 | 2026-11-28 15:17 | 738 | 0 | 0 | False |
+| /sitemap-l4-de.xml | no | 2026-11-26 21:24 | 2026-11-28 15:20 | 738 | 0 | 0 | False |
+| /sitemap-images.xml | no | 2026-11-26 21:24 | 2026-11-26 21:24 | 1295 | 0 | 0 | False |
+| /sitemap-amenities-da.xml | no | 2026-11-26 21:24 | 2026-11-29 00:07 | 654 | 0 | 0 | False |
+| /sitemap-amenities-pt.xml | no | 2026-11-26 21:24 | 2026-11-28 15:11 | 654 | 0 | 0 | False |
+| /sitemap-amenities-it.xml | no | 2026-11-26 21:24 | 2026-11-28 17:21 | 654 | 0 | 0 | False |
+| /sitemap-amenities-fr.xml | no | 2026-11-26 21:24 | 2026-11-28 22:12 | 654 | 0 | 0 | False |
+| /sitemap-amenities-de.xml | no | 2026-11-26 21:24 | 2026-11-29 03:05 | 654 | 0 | 0 | False |
+| /sitemap-amenities-es.xml | no | 2026-11-26 21:24 | 2026-11-28 19:39 | 2173 | 0 | 0 | False |
+| /sitemap-amenities-en.xml | no | 2026-11-26 21:24 | 2026-11-28 19:05 | 2173 | 0 | 0 | False |
+| /sitemap-near-da.xml | no | 2026-11-26 21:24 | 2026-11-29 01:53 | 1816 | 0 | 0 | False |
+| /sitemap-near-pt.xml | no | 2026-11-26 21:24 | 2026-11-29 02:01 | 1816 | 0 | 0 | False |
+| /sitemap-near-it.xml | no | 2026-11-26 21:24 | 2026-11-28 22:05 | 1816 | 0 | 0 | False |
+| /sitemap-near-fr.xml | no | 2026-11-26 21:24 | 2026-11-28 22:08 | 1816 | 0 | 0 | False |
+| /sitemap-near-de.xml | no | 2026-11-26 21:24 | 2026-11-28 20:42 | 1816 | 0 | 0 | False |
+| /sitemap-near-es.xml | no | 2026-11-26 21:24 | 2026-11-28 18:55 | 1816 | 0 | 0 | False |
+| /sitemap-near-en.xml | no | 2026-11-26 21:24 | 2026-11-28 20:34 | 1816 | 0 | 0 | False |
+| /sitemap-spa.xml | no | 2026-11-26 21:24 | 2026-11-28 20:14 | 8421 | 0 | 0 | False |
+| /sitemap-guides.xml | no | 2026-11-26 21:24 | 2026-11-28 20:25 | 1204 | 0 | 0 | False |
+| /sitemap-grow.xml | no | 2026-11-26 21:24 | 2026-11-28 18:21 | 1660 | 0 | 0 | False |
+| /sitemap-hotels.xml | no | 2026-11-26 21:24 | 2026-11-26 21:24 | 11398 | 0 | 0 | False |
+| /sitemap-da.xml | no | 2026-11-26 21:24 | 2026-11-26 21:24 | 1735 | 0 | 0 | False |
+| /sitemap-pt.xml | no | 2026-11-26 21:24 | 2026-11-26 21:24 | 1735 | 0 | 0 | False |
+| /sitemap-it.xml | no | 2026-11-26 21:24 | 2026-11-26 21:24 | 1735 | 0 | 0 | False |
+| /sitemap-fr.xml | no | 2026-11-26 21:24 | 2026-11-26 21:24 | 1735 | 0 | 0 | False |
+| /sitemap-de.xml | no | 2026-11-26 21:24 | 2026-11-26 21:24 | 1735 | 0 | 0 | False |
+| /sitemap-es.xml | no | 2026-11-26 21:24 | 2026-11-26 21:24 | 1738 | 0 | 0 | False |
+| /sitemap-en.xml | no | 2026-11-26 21:24 | 2026-11-26 21:24 | 1776 | 0 | 0 | False |
