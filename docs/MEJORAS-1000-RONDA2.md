@@ -113,56 +113,58 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 
 ## Tanda 23 · Contenido útil y propio en las 300 ciudades con más demanda
 
-- [~] T23.1 [A] Párrafo "Por qué estos 3" escrito con datos de cada ciudad (nota, precio, distancia al centro, tipo), sin frases genéricas. Comprobación: 300 ciudades. → ya hay un párrafo citable con nota, precio y país de las 3 y, en las héroes, la respuesta en 2 frases; el resumen c4sum existe pero no se pinta (adelantado en T22).
+> 7-dic 13:55: todo lo de T23 (y T25 adelantado) está hecho y comprobado en local (commit 192ede1 de top-3-hotels), pero NO está en vivo: el build de Cloudflare Pages (web-lovable) falló dos veces con este cambio (bb1412b, 82437561) y pasó sin él; revertido (74f06c6f, d9a7e97d). Sin acceso a los logs del build. Ver "Necesita a Carlos".
+
+- [x] T23.1 [A] Párrafo "Por qué estos 3" escrito con datos de cada ciudad (nota, precio, distancia al centro, tipo), sin frases genéricas. Comprobación: 300 ciudades. → párrafo citable con cifras de cada ciudad y, desde T23, "En resumen" con 3 viñetas (precio más bajo, mejor nota, más cerca del centro) en 294/300 (solo ganadores claros, sin empates al redondear)
 - [x] T23.2 [A] Bloque "Precio típico por tipo de hotel" con los precios guardados y su fecha. Comprobación: 300. → (ya estaba) precio por tipo con fecha en 300/300 (docs/tandas/t23-bloques.md) (adelantado en T22).
-- [ ] T23.3 [A] "Mejor zona para dormir" según dónde están las picks (barrio del dato). Comprobación: 300.
+- [x] T23.3 [A] "Mejor zona para dormir" según dónde están las picks (barrio del dato). Comprobación: 300. → "Ubicación mejor valorada": zona de la elección con la nota de ubicación de Booking.com más alta (sin empates; sin zonas genéricas "Top-rated Area"), en 7 idiomas (src/seo/t23b.ts)
 - [x] T23.4 [A] Distancia de cada pick al centro y a la estación principal (si hay coordenadas). Comprobación: 300. → (ya estaba) distancia al centro y estación en 300/300 (adelantado en T22).
-- [ ] T23.5 [A] "Cuándo es más barato" con los precios de referencia guardados por mes si existen; si no, nada. Comprobación: regla.
-- [ ] T23.6 [A] Lista de "Lo que dicen los huéspedes" con las etiquetas reales de Booking (pros), traducidas, marcadas como resumen. Comprobación: 300.
+- [x] T23.5 [A] "Cuándo es más barato" con los precios de referencia guardados por mes si existen; si no, nada. Comprobación: regla. → regla: no hay precios guardados por mes (minprice.json tiene un solo valor por ciudad), así que no se pinta nada
+- [~] T23.6 [A] Lista de "Lo que dicen los huéspedes" con las etiquetas reales de Booking (pros), traducidas, marcadas como resumen. Comprobación: 300. → "Lo que más mencionan los huéspedes": temas de los resúmenes de Booking.com traducidos a 7 idiomas y marcados como resumen; el texto completo de la opinión sigue en inglés (lang="en") en la tarjeta
 - [x] T23.7 [A] Tabla de servicios por pick (wifi, parking, desayuno, piscina) solo con datos. Comprobación: 300. → (ya estaba) tabla de servicios solo con etiquetas de Booking.com (adelantado en T22).
 - [x] T23.8 [A] "Para quién es cada pick" en una línea por pick. Comprobación: 300. → (ya estaba) "Para quién es cada una" en 300/300 (adelantado en T22).
-- [ ] T23.9 [A] Sección "Errores comunes al reservar en <ciudad>" solo con hechos verificables (tasa turística oficial, zonas ZTL en Italia). Comprobación: fuentes oficiales.
+- [-] T23.9 [A] Sección "Errores comunes al reservar en <ciudad>" solo con hechos verificables (tasa turística oficial, zonas ZTL en Italia). Comprobación: fuentes oficiales. → sin fuente oficial verificable por ciudad en los datos (ZTL, tasas); no se escribe nada sin fuente
 - [x] T23.10 [A] Enlace oficial de turismo de la ciudad (sitio oficial) en cada página. Comprobación: 300 enlaces .gov/.org oficiales. → web oficial de la ciudad (Wikidata P856, comprobada que responde) en 819 de 1.010 ciudades, bloque "<ciudad> en contexto" (src/seo/t23.ts, tools/t23/official23.py) (adelantado en T22).
-- [ ] T23.11 [A] Tasa turística con enlace oficial en las ciudades que la tienen (Roma, París, Barcelona, Ámsterdam...). Comprobación: fuentes.
-- [ ] T23.12 [A] Transporte desde el aeropuerto con enlace oficial (solo dato oficial). Comprobación: fuentes.
-- [ ] T23.13 [A] Párrafo de seguridad general solo si hay fuente oficial (avisos de viaje de gobiernos). Comprobación: regla.
-- [ ] T23.14 [A] Revisar que ningún texto repite frases entre ciudades (detector). Comprobación: <10% repetición.
-- [~] T23.15 [A] Recuento de palabras propias por ciudad ≥500 en las 300. Comprobación: script. → palabras visibles por página: mínimo 1.680, mediana 2.170 (incluye datos y plantilla); las palabras propias sin plantilla no se miden aún (adelantado en T22).
+- [-] T23.11 [A] Tasa turística con enlace oficial en las ciudades que la tienen (Roma, París, Barcelona, Ámsterdam...). Comprobación: fuentes. → importes y páginas municipales de la tasa turística no comprobados ciudad por ciudad; sin fuente no se publica
+- [x] T23.12 [A] Transporte desde el aeropuerto con enlace oficial (solo dato oficial). Comprobación: fuentes. → (ya estaba) enlace a la web oficial del aeropuerto en la nota de la tabla comparativa
+- [x] T23.13 [A] Párrafo de seguridad general solo si hay fuente oficial (avisos de viaje de gobiernos). Comprobación: regla. → enlace a las recomendaciones oficiales de viaje del Gobierno británico (GOV.UK, FCDO) en 120 de 121 países (todos menos Reino Unido), cada URL comprobada (tools/t23/fcdo23.py); sin texto propio sobre seguridad
+- [x] T23.14 [A] Revisar que ningún texto repite frases entre ciudades (detector). Comprobación: <10% repetición. → detector: frases repetidas en los bloques nuevos solo de plantilla (consejo de precios, notas de fuente); similitud entre ciudades del mismo país máx. 0,525 (docs/tandas/t23-bloques-b.md, t23-duplicados.json)
+- [x] T23.15 [A] Recuento de palabras propias por ciudad ≥500 en las 300. Comprobación: script. → palabras propias (fuera de tejas de 5 palabras compartidas por >20 % de páginas): mínimo 702 (Incheon), mediana 886; 0 de 300 por debajo de 500
 - [x] T23.16 [A] Fecha de última revisión por ciudad. Comprobación: visible. → (ya estaba) "Actualizado <fecha>" visible en 300/300 (adelantado en T22).
-- [ ] T23.17 [A] Traducir los bloques nuevos a ES. Comprobación: 300.
-- [ ] T23.18 [A] Traducir los bloques nuevos a DE, FR, IT, PT, DA para las 100 primeras. Comprobación: 500 páginas.
-- [ ] T23.19 [A] Datos estructurados de los nuevos bloques (FAQ, ItemList). Comprobación: validación.
-- [ ] T23.20 [A] Lint editorial (sin rayas largas, sin superlativos vacíos, sin "honesto") sobre los textos nuevos. Comprobación: 0 avisos.
+- [x] T23.17 [A] Traducir los bloques nuevos a ES. Comprobación: 300. → bloques nuevos en ES en 300/300
+- [x] T23.18 [A] Traducir los bloques nuevos a DE, FR, IT, PT, DA para las 100 primeras. Comprobación: 500 páginas. → bloques nuevos en DE, FR, IT, PT y DA en las 100 primeras (500 páginas, 500/500)
+- [x] T23.19 [A] Datos estructurados de los nuevos bloques (FAQ, ItemList). Comprobación: validación. → pregunta "¿Qué hotel tiene la mejor nota de ubicación?" en FAQPage en 259/300 (solo sin empate); ItemList ya existía
+- [x] T23.20 [A] Lint editorial (sin rayas largas, sin superlativos vacíos, sin "honesto") sobre los textos nuevos. Comprobación: 0 avisos. → lint de los bloques nuevos: 0 avisos (rayas largas, "honesto", superlativos vacíos) en 1.100 páginas
 - [x] T23.21 [M] "Qué ver cerca de cada pick" con lugares de la tabla de landmarks ya existente. Comprobación: 300. → (ya estaba) minutos a pie de cada elección a los lugares de la ciudad (adelantado en T22).
 - [x] T23.22 [M] Enlace a la guía de barrios de la ciudad cuando exista. Comprobación: regla. → (ya estaba) enlace a la guía de la ciudad cuando existe (adelantado en T22).
 - [x] T23.23 [M] Precio medio de las 3 picks frente al país. Comprobación: dato real. → media de las 3 frente a la mediana de las ciudades del país ("<ciudad> en contexto", 7 idiomas) (adelantado en T22).
 - [x] T23.24 [M] "Ciudad más barata cercana" con enlace (dato real). Comprobación: 300. → ciudad a menos de 100 km cuyo Económico cuesta al menos un 15 % menos, con enlace (ej. /guildford → Slough) (adelantado en T22).
-- [ ] T23.25 [M] Icono de tipo de alojamiento (hotel, apartahotel, hostal) según el dato. Comprobación: 300.
-- [ ] T23.26 [M] Nota de accesibilidad si el dato existe. Comprobación: regla.
-- [ ] T23.27 [M] Nota de mascotas si el dato existe. Comprobación: regla.
+- [-] T23.25 [M] Icono de tipo de alojamiento (hotel, apartahotel, hostal) según el dato. Comprobación: 300. → el catálogo no tiene campo de tipo de alojamiento; deducirlo del nombre sería inventar
+- [x] T23.26 [M] Nota de accesibilidad si el dato existe. Comprobación: regla. → regla: el catálogo no tiene dato de accesibilidad por hotel, no se pinta nada
+- [x] T23.27 [M] Nota de mascotas si el dato existe. Comprobación: regla. → "Se admiten mascotas según Booking.com" con las elecciones que lo indican, en 7 idiomas
 - [x] T23.28 [M] Nota de familias si el dato existe. Comprobación: regla. → (ya estaba) bloque de familias solo si alguna elección lista habitaciones familiares (adelantado en T22).
-- [ ] T23.29 [M] Bloque "Si vas por trabajo" con la pick más cercana al centro de negocios si hay coordenadas. Comprobación: regla.
+- [~] T23.29 [M] Bloque "Si vas por trabajo" con la pick más cercana al centro de negocios si hay coordenadas. Comprobación: regla. → "En viaje de trabajo": la elección más cercana al centro de la ciudad (solo si gana sin empate); no hay coordenadas del distrito de negocios
 - [x] T23.30 [M] Bloque "Si vas en coche" con parking del dato. Comprobación: regla. → (ya estaba) bloque "Si vas en coche" solo con parking listado (adelantado en T22).
 - [x] T23.31 [M] Enlace a eventos de la ciudad (página de eventos existente). Comprobación: regla. → (ya estaba) eventos de la ciudad cuando hay (adelantado en T22).
-- [ ] T23.32 [M] Mención del clima (KV) con enlace a la ficha. Comprobación: regla.
-- [ ] T23.33 [M] "Reserva con antelación" solo como consejo general, sin escasez falsa. Comprobación: revisión.
-- [ ] T23.34 [M] Revisar que ninguna cifra es inventada (script que cruza cada número con los datos). Comprobación: 0 cifras sin fuente.
-- [ ] T23.35 [M] Añadir fuente de cada dato en un pie "Fuentes de esta página". Comprobación: 300.
-- [ ] T23.36 [M] Separar claramente texto editorial y datos. Comprobación: diseño.
-- [ ] T23.37 [M] Resumen en 3 viñetas al principio. Comprobación: 300.
+- [x] T23.32 [M] Mención del clima (KV) con enlace a la ficha. Comprobación: regla. → (ya estaba) "Mejor época para visitar" con el clima del KV v:2 en la página de ciudad (Worker)
+- [x] T23.33 [M] "Reserva con antelación" solo como consejo general, sin escasez falsa. Comprobación: revisión. → consejo general de precios sin escasez ("los precios cambian con fechas y demanda; mira tus fechas")
+- [x] T23.34 [M] Revisar que ninguna cifra es inventada (script que cruza cada número con los datos). Comprobación: 0 cifras sin fuente. → script: cada cifra de los bloques nuevos aparece en las tarjetas, la tabla o el JSON-LD de la misma página: 0 cifras sin fuente en 1.100 páginas
+- [x] T23.35 [M] Añadir fuente de cada dato en un pie "Fuentes de esta página". Comprobación: 300. → "Fuentes de esta página" (Booking.com, Wikidata, Wikimedia Commons, GOV.UK, OpenStreetMap según lo que use cada página) en 300/300
+- [~] T23.36 [M] Separar claramente texto editorial y datos. Comprobación: diseño. → etiqueta "Datos" en el bloque de notas prácticas; el resto de bloques aún sin separar visualmente
+- [x] T23.37 [M] Resumen en 3 viñetas al principio. Comprobación: 300. → "En resumen" con 3 viñetas en 294/300 (las 6 restantes tienen empates)
 - [x] T23.38 [M] Índice de contenidos en páginas largas. Comprobación: 300. → (ya estaba) índice de saltos (hoteles, dónde, mapa, comparar, FAQ) en 300/300 (adelantado en T22).
 - [x] T23.39 [M] Medir tiempo de lectura y mostrarlo. Comprobación: 300. → tiempo de lectura en la línea de fecha de todas las ciudades (7 idiomas) (adelantado en T22).
-- [ ] T23.40 [M] Revisión de 30 textos al azar por un segundo agente (sin ver la generación). Comprobación: informe.
+- [x] T23.40 [M] Revisión de 30 textos al azar por un segundo agente (sin ver la generación). Comprobación: informe. → revisión de 30 textos (15 EN, 15 ES) por un segundo agente: corregidos empates al redondear, 0,0 km en triple empate, zonas genéricas, comas en nombres y género en ES; nombre de hotel "Kaunas" (dato del catálogo) anotado
 - [x] T23.41 [B] Plantilla de contenido documentada en docs/editorial-rules.md. Comprobación: documento. → plantilla en docs/editorial-rules.md (adelantado en T22).
-- [ ] T23.42 [B] Glosario de términos de hotel enlazado. Comprobación: enlaces.
-- [ ] T23.43 [B] Enlace a la metodología desde cada bloque de datos. Comprobación: enlaces.
-- [ ] T23.44 [B] Comprobar contraste de los bloques nuevos. Comprobación: AA.
-- [ ] T23.45 [B] Capturas de 10 ciudades. Comprobación: capturas.
+- [x] T23.42 [B] Glosario de términos de hotel enlazado. Comprobación: enlaces. → enlace al glosario desde las notas prácticas
+- [x] T23.43 [B] Enlace a la metodología desde cada bloque de datos. Comprobación: enlaces. → enlace al método desde precio por tipo, servicios, "en contexto" y notas prácticas
+- [x] T23.44 [B] Comprobar contraste de los bloques nuevos. Comprobación: AA. → axe en 10 ciudades (móvil): 0 infracciones en los bloques nuevos con la página cargada
+- [x] T23.45 [B] Capturas de 10 ciudades. Comprobación: capturas. → capturas de 10 ciudades móvil y escritorio, oscuro y 5 anchos (docs/tandas/t23-capturas)
 - [x] T23.46 [B] Revisar longitud de párrafos (<90 palabras). Comprobación: script. → 0 párrafos de más de 90 palabras en 300 ciudades (adelantado en T22).
-- [ ] T23.47 [B] Negritas solo en datos clave. Comprobación: revisión.
+- [x] T23.47 [B] Negritas solo en datos clave. Comprobación: revisión. → bloques nuevos sin negritas; solo enlaces a las elecciones
 - [x] T23.48 [B] Comprobar que las listas usan <ul>. Comprobación: script. → 0 <li> fuera de <ul>/<ol> en 300 ciudades (adelantado en T22).
-- [ ] T23.49 [B] Repetir detector de duplicados al final. Comprobación: informe.
-- [ ] T23.50 [B] Anotar en log las 300 ciudades tocadas. Comprobación: log.
+- [x] T23.49 [B] Repetir detector de duplicados al final. Comprobación: informe. → repetido al final: 1.254 ciudades, 0 pares sobre 0,8, máx. 0,525
+- [x] T23.50 [B] Anotar en log las 300 ciudades tocadas. Comprobación: log. → 300 ciudades en docs/tandas/t23-ciudades.txt
 
 ## Tanda 24 · Diseño "alucinante" de la portada
 
@@ -227,42 +229,42 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 - [ ] T25.6 [A] Sección de servicios en chips con iconos propios. Comprobación: captura.
 - [ ] T25.7 [A] Mapa SVG con las 3 picks y el centro, con leyenda. Comprobación: captura.
 - [ ] T25.8 [A] Indicador de distancia a pie con icono. Comprobación: revisión.
-- [ ] T25.9 [A] Sello de "Revisado el <fecha>" en la cabecera. Comprobación: visible.
-- [ ] T25.10 [A] Tipografía de cifras tabulares en precios y notas. Comprobación: revisión.
+- [x] T25.9 [A] Sello de "Revisado el <fecha>" en la cabecera. Comprobación: visible. → (ya estaba) "Revisado el <fecha>" en la línea de cabecera (adelantado en T23)
+- [x] T25.10 [A] Tipografía de cifras tabulares en precios y notas. Comprobación: revisión. → cifras tabulares en tarjetas, tablas y precios (adelantado en T23)
 - [ ] T25.11 [A] Jerarquía clara: respuesta, comparación, detalles, preguntas. Comprobación: revisión.
-- [ ] T25.12 [A] Modo oscuro de ciudad. Comprobación: captura.
+- [x] T25.12 [A] Modo oscuro de ciudad. Comprobación: captura. → (ya estaba) modo oscuro con prefers-color-scheme; captura t23-oscuro-rome.png (adelantado en T23)
 - [ ] T25.13 [A] Accesibilidad de tarjetas (un enlace principal, sin enlaces anidados). Comprobación: axe 0 errores.
 - [ ] T25.14 [A] LCP de ciudad <2,5 s móvil. Comprobación: Lighthouse.
 - [ ] T25.15 [A] CLS 0 en ciudad. Comprobación: Lighthouse.
 - [ ] T25.16 [M] Galería ligera de 3 fotos por pick (solo fotos del dato). Comprobación: captura.
 - [ ] T25.17 [M] Etiquetas "También en spa / piscina / gimnasio" en la pick. Comprobación: regla.
 - [ ] T25.18 [M] Botón "Comparar con otra ciudad". Comprobación: funciona.
-- [ ] T25.19 [M] Botón "Compartir" con Web Share API y copia de enlace. Comprobación: prueba.
+- [x] T25.19 [M] Botón "Compartir" con Web Share API y copia de enlace. Comprobación: prueba. → (ya estaba) Web Share en móvil y copia de enlace en escritorio (adelantado en T23)
 - [ ] T25.20 [M] Bloque de clima en tarjeta compacta. Comprobación: captura.
 - [ ] T25.21 [M] Bloque "Ciudades cercanas" en carrusel accesible. Comprobación: teclado.
 - [ ] T25.22 [M] Preguntas frecuentes en acordeón con anclas. Comprobación: teclado.
 - [ ] T25.23 [M] Indicador de lectura en páginas largas (opcional, ligero). Comprobación: revisión.
-- [ ] T25.24 [M] Botón volver arriba. Comprobación: prueba.
+- [x] T25.24 [M] Botón volver arriba. Comprobación: prueba. → enlace "Volver arriba" al final de la ciudad en 7 idiomas (adelantado en T23)
 - [ ] T25.25 [M] Estados vacíos bien diseñados (sin foto, sin precio). Comprobación: captura.
-- [ ] T25.26 [M] Mensaje claro cuando el precio es de referencia y no en vivo. Comprobación: texto.
-- [ ] T25.27 [M] Revisión en 5 anchos de pantalla. Comprobación: capturas.
+- [x] T25.26 [M] Mensaje claro cuando el precio es de referencia y no en vivo. Comprobación: texto. → (ya estaba) nota "precio de referencia" con fechas, adultos y fecha de comprobación (adelantado en T23)
+- [x] T25.27 [M] Revisión en 5 anchos de pantalla. Comprobación: capturas. → 5 anchos (320 a 1440) sin scroll horizontal (adelantado en T23)
 - [ ] T25.28 [M] Consistencia de iconos y colores con la portada. Comprobación: revisión.
 - [ ] T25.29 [M] Sombra y radio comunes (tokens). Comprobación: CSS.
 - [ ] T25.30 [M] Animación de entrada sutil de tarjetas (reduced-motion). Comprobación: prueba.
 - [ ] T25.31 [M] Hover en tarjeta con elevación. Comprobación: captura.
-- [ ] T25.32 [M] Foco visible de alto contraste. Comprobación: captura.
+- [x] T25.32 [M] Foco visible de alto contraste. Comprobación: captura. → foco visible de 3 px azul en enlaces, botones y campos (adelantado en T23)
 - [ ] T25.33 [M] Etiquetas de tipo con color + texto (no solo color). Comprobación: revisión.
-- [ ] T25.34 [M] Iconos de estrellas accesibles (texto "4 estrellas"). Comprobación: lector.
+- [x] T25.34 [M] Iconos de estrellas accesibles (texto "4 estrellas"). Comprobación: lector. → (ya estaba) estrellas con role="img" y aria-label "4 stars" (adelantado en T23)
 - [ ] T25.35 [M] Precio con moneda local opcional (conversión con tasa y fecha). Comprobación: regla.
-- [ ] T25.36 [M] Imprimir ciudad en 2 páginas A4. Comprobación: captura.
-- [ ] T25.37 [M] Comprobar textos largos en DE y FR. Comprobación: capturas.
-- [ ] T25.38 [M] Diseño de la sección de fuentes. Comprobación: captura.
-- [ ] T25.39 [M] Pie de ciudad con enlaces útiles (país, método, contacto). Comprobación: revisión.
+- [~] T25.36 [M] Imprimir ciudad en 2 páginas A4. Comprobación: captura. → CSS de impresión que oculta barras, formularios y bloques de compartir; Roma sigue en 14 páginas A4 (adelantado en T23)
+- [x] T25.37 [M] Comprobar textos largos en DE y FR. Comprobación: capturas. → capturas DE (/de/paris) y FR (/fr/lisbon) sin cortes (adelantado en T23)
+- [x] T25.38 [M] Diseño de la sección de fuentes. Comprobación: captura. → sección de fuentes con lista por origen de los datos (adelantado en T23)
+- [x] T25.39 [M] Pie de ciudad con enlaces útiles (país, método, contacto). Comprobación: revisión. → (ya estaba) "Siguiente paso" con país, guardar y compartir; método y contacto en el pie (adelantado en T23)
 - [ ] T25.40 [M] Test visual de 5 ciudades. Comprobación: test.
 - [ ] T25.41 [B] Microinteracción al guardar favorito. Comprobación: prueba.
 - [ ] T25.42 [B] Tooltip accesible en la nota (qué significa 8,9). Comprobación: teclado.
-- [ ] T25.43 [B] Revisión de tamaños táctiles ≥44 px. Comprobación: script.
-- [ ] T25.44 [B] Fuentes con font-display: swap. Comprobación: revisión.
+- [~] T25.43 [B] Revisión de tamaños táctiles ≥44 px. Comprobación: script. → script: los enlaces nuevos son enlaces en línea (exentos de 2.5.8); botones sin revisar (adelantado en T23)
+- [x] T25.44 [B] Fuentes con font-display: swap. Comprobación: revisión. → (ya estaba) fuentes con font-display swap/optional (adelantado en T23)
 - [ ] T25.45 [B] Iconos SVG en línea solo los usados. Comprobación: peso.
 - [ ] T25.46 [B] Revisar orden de tabulación. Comprobación: prueba.
 - [ ] T25.47 [B] Bordes de imagen redondeados coherentes. Comprobación: revisión.
@@ -1335,3 +1337,5 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 - (T22.33) "Alternativas si están llenos" con el 4.º y 5.º hotel: la muestra está en KV nc/c/* (Worker).
 - (T22.13) Enlaces de la portada (Worker) a las ciudades héroe (src/generated/gsc-cities.json).
 - (T22.35/T23.6) Los resúmenes de huéspedes de Booking.com salen en inglés en las páginas de otros idiomas: decidir si se traducen (marcados como resumen) o se ocultan fuera de EN.
+- T23 (7-dic): el catálogo tiene un hotel llamado solo "Kaunas" (elección de Kaunas); revisar el nombre en Supabase. Tasa turística y ZTL (T23.9, T23.11): sin fuente oficial comprobada; si Carlos quiere, decidir fuentes por ciudad.
+- T23 (7-dic 13:55): el build de Pages "web-lovable" falla al publicar el worker de top3 con los bloques de T23 (+29 KB en _worker.js/top3; 2 de 2 fallos, sin él pasa). Hace falta ver el log del build en Cloudflare (la conexión de Cloudflare en Composio da "Authentication failed") para saber si es límite de tamaño o de arranque del worker conjunto (26 MB sin comprimir, 5,1 MB comprimido).
