@@ -113,7 +113,7 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 
 ## Tanda 23 · Contenido útil y propio en las 300 ciudades con más demanda
 
-> 7-dic 13:55: todo lo de T23 (y T25 adelantado) está hecho y comprobado en local (commit 192ede1 de top-3-hotels), pero NO está en vivo: el build de Cloudflare Pages (web-lovable) falló dos veces con este cambio (bb1412b, 82437561) y pasó sin él; revertido (74f06c6f, d9a7e97d). Sin acceso a los logs del build. Ver "Necesita a Carlos".
+> 7-dic 13:55: el build de Cloudflare Pages (web-lovable) falló dos veces con este cambio (bb1412b, 82437561). 7-dic 21:35 (retoma 2): causa encontrada, el `_worker.js` de todas las webs pasaba de 25 MiB sin comprimir (25.607 KiB con T23; 25.578 KiB sin él). El SSR de top3 ahora sale sin espacios (tools/minify-worker.mjs, 1,9 MiB menos, HTML idéntico en 320 URL) y T23 está EN VIVO desde pub/_lovable 86525173.
 
 - [x] T23.1 [A] Párrafo "Por qué estos 3" escrito con datos de cada ciudad (nota, precio, distancia al centro, tipo), sin frases genéricas. Comprobación: 300 ciudades. → párrafo citable con cifras de cada ciudad y, desde T23, "En resumen" con 3 viñetas (precio más bajo, mejor nota, más cerca del centro) en 294/300 (solo ganadores claros, sin empates al redondear)
 - [x] T23.2 [A] Bloque "Precio típico por tipo de hotel" con los precios guardados y su fecha. Comprobación: 300. → (ya estaba) precio por tipo con fecha en 300/300 (docs/tandas/t23-bloques.md) (adelantado en T22).
@@ -168,56 +168,56 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 
 ## Tanda 24 · Diseño "alucinante" de la portada
 
-- [ ] T24.1 [A] Nueva cabecera de portada con buscador grande, frase de valor y 3 ciudades destacadas con foto real. Comprobación: captura móvil y escritorio.
-- [ ] T24.2 [A] Buscador con autocompletado en el idioma (nombres traducidos), teclado y lector de pantalla. Comprobación: prueba con teclado.
-- [ ] T24.3 [A] Mosaico de "Ciudades más buscadas" con fotos de las picks, precio desde y nota. Comprobación: 12 tarjetas.
-- [ ] T24.4 [A] Sección "Cómo elegimos" en 3 pasos con iconos propios. Comprobación: visible.
-- [ ] T24.5 [A] Prueba social honesta: número real de ciudades, hoteles comparados y precios revisados (contadores del dato). Comprobación: cifras reales.
-- [ ] T24.6 [A] Mapa del mundo SVG con puntos de ciudades cubiertas, clicable por continente. Comprobación: funciona.
-- [ ] T24.7 [A] Selector de continente con pestañas accesibles. Comprobación: teclado.
-- [ ] T24.8 [A] Tarjetas con hover suave y foco visible. Comprobación: revisión.
-- [ ] T24.9 [A] Tipografía: escala modular y una sola familia variable autoalojada. Comprobación: peso <40 KB.
-- [ ] T24.10 [A] Paleta de color con tokens (claro y oscuro) en el sistema de diseño. Comprobación: docs/design-system.md.
-- [ ] T24.11 [A] Modo oscuro automático con prefers-color-scheme. Comprobación: captura.
-- [ ] T24.12 [A] Animaciones solo con prefers-reduced-motion respetado. Comprobación: prueba.
-- [ ] T24.13 [A] Imagen principal en AVIF/WebP con tamaños responsivos. Comprobación: Lighthouse.
-- [ ] T24.14 [A] LCP de portada <2 s en móvil. Comprobación: Lighthouse.
-- [ ] T24.15 [A] CLS 0 en portada. Comprobación: Lighthouse.
-- [ ] T24.16 [M] Bloque "Escapadas de fin de semana" desde las 10 ciudades con más demanda (datos de distancia). Comprobación: regla.
-- [ ] T24.17 [M] Bloque "Más baratas este mes" con precios guardados y fecha. Comprobación: dato real.
-- [ ] T24.18 [M] Bloque "Lujo asequible" (5 estrellas con menor precio guardado). Comprobación: dato real.
-- [ ] T24.19 [M] Bloque "Por servicio" (spa, piscina, gimnasio) con contadores. Comprobación: enlaces válidos.
-- [ ] T24.20 [M] Bloque "Por país" con banderas SVG propias (sin emojis). Comprobación: 24 países.
-- [ ] T24.21 [M] Pie rediseñado en 4 columnas con idioma y moneda. Comprobación: captura.
-- [ ] T24.22 [M] Selector de idioma con nombres nativos. Comprobación: revisión.
-- [ ] T24.23 [M] Selector de moneda accesible y recordado (localStorage con try/catch). Comprobación: prueba.
-- [ ] T24.24 [M] Microcopias revisadas en 7 idiomas. Comprobación: revisión.
-- [ ] T24.25 [M] Iconografía coherente (sprite único). Comprobación: sprite.
-- [ ] T24.26 [M] Espaciado con escala de 4/8 px. Comprobación: revisión.
-- [ ] T24.27 [M] Botones con estados (hover, activo, foco, deshabilitado). Comprobación: captura.
-- [ ] T24.28 [M] Esqueletos de carga en bloques diferidos. Comprobación: captura.
-- [ ] T24.29 [M] Imágenes con bordes y sombras suaves coherentes. Comprobación: revisión.
-- [ ] T24.30 [M] Sección de preguntas frecuentes con acordeón accesible. Comprobación: teclado.
-- [ ] T24.31 [M] Enlace "Sorpréndeme" a una ciudad al azar con buen precio. Comprobación: funciona.
-- [ ] T24.32 [M] Banner de cookies mínimo y no intrusivo (solo si hay cookies). Comprobación: revisión.
-- [ ] T24.33 [M] Fotos con lazy-loading salvo la primera. Comprobación: revisión.
-- [ ] T24.34 [M] Revisión en pantallas 320, 375, 768, 1024, 1440. Comprobación: capturas.
-- [ ] T24.35 [M] Prueba de usabilidad con 5 tareas en Playwright (buscar ciudad, cambiar idioma...). Comprobación: 5/5.
-- [ ] T24.36 [B] Favicon y apple-touch-icon revisados en modo oscuro. Comprobación: captura.
-- [ ] T24.37 [B] Página de portada en impresión limpia. Comprobación: captura.
-- [ ] T24.38 [B] Revisar alt de todas las imágenes de portada. Comprobación: 0 vacíos.
-- [ ] T24.39 [B] Comprobar textos cortados en DE (palabras largas) con hyphens:auto. Comprobación: captura.
-- [ ] T24.40 [B] Ajustar interlineado 1,5 en texto corrido. Comprobación: revisión.
-- [ ] T24.41 [B] Comprobar que el buscador funciona sin JavaScript (formulario a /search). Comprobación: prueba.
-- [ ] T24.42 [B] Documentar componentes de portada. Comprobación: docs.
-- [ ] T24.43 [B] Comparar antes/después con capturas. Comprobación: capturas.
-- [ ] T24.44 [B] Test visual automático de la portada (captura de referencia). Comprobación: test.
-- [ ] T24.45 [B] Anotar decisiones de diseño en log. Comprobación: log.
-- [ ] T24.46 [M] Bloque "Novedades" con las últimas ciudades añadidas y su fecha real. Comprobación: dato real.
-- [ ] T24.47 [M] Bloque "Así cambian los precios" con un gráfico SVG de precio medio por mes si hay histórico; si no, nada. Comprobación: regla.
-- [ ] T24.48 [M] Enlace destacado a /tools y /open-data en portada. Comprobación: enlaces 200.
-- [ ] T24.49 [B] Portada en 7 idiomas revisada tras el rediseño (sin restos en inglés). Comprobación: detector de idioma.
-- [ ] T24.50 [B] Comprobar que el rediseño no baja la puntuación de accesibilidad. Comprobación: axe 0.
+- [-] T24.1 [A] Nueva cabecera de portada con buscador grande, frase de valor y 3 ciudades destacadas con foto real. Comprobación: captura móvil y escritorio. → Worker: la portada la pinta el Worker top3-live (docs/home-components.md); sin claude-ops en esta tarea y W en curso en la sesión interactiva (adelantado en T23)
+- [-] T24.2 [A] Buscador con autocompletado en el idioma (nombres traducidos), teclado y lector de pantalla. Comprobación: prueba con teclado. → Worker: la portada la pinta el Worker top3-live (docs/home-components.md); sin claude-ops en esta tarea y W en curso en la sesión interactiva (adelantado en T23)
+- [-] T24.3 [A] Mosaico de "Ciudades más buscadas" con fotos de las picks, precio desde y nota. Comprobación: 12 tarjetas. → Worker: la portada la pinta el Worker top3-live (docs/home-components.md); sin claude-ops en esta tarea y W en curso en la sesión interactiva (adelantado en T23)
+- [-] T24.4 [A] Sección "Cómo elegimos" en 3 pasos con iconos propios. Comprobación: visible. → Worker: la portada la pinta el Worker top3-live (docs/home-components.md); sin claude-ops en esta tarea y W en curso en la sesión interactiva (adelantado en T23)
+- [-] T24.5 [A] Prueba social honesta: número real de ciudades, hoteles comparados y precios revisados (contadores del dato). Comprobación: cifras reales. → Worker: la portada la pinta el Worker top3-live (docs/home-components.md); sin claude-ops en esta tarea y W en curso en la sesión interactiva; las cifras de cobertura ("2,788 cities") ya salen de los datos del Worker (adelantado en T23)
+- [-] T24.6 [A] Mapa del mundo SVG con puntos de ciudades cubiertas, clicable por continente. Comprobación: funciona. → Worker: la portada la pinta el Worker top3-live (docs/home-components.md); sin claude-ops en esta tarea y W en curso en la sesión interactiva (adelantado en T23)
+- [-] T24.7 [A] Selector de continente con pestañas accesibles. Comprobación: teclado. → Worker: la portada la pinta el Worker top3-live (docs/home-components.md); sin claude-ops en esta tarea y W en curso en la sesión interactiva (adelantado en T23)
+- [-] T24.8 [A] Tarjetas con hover suave y foco visible. Comprobación: revisión. → Worker: la portada la pinta el Worker top3-live (docs/home-components.md); sin claude-ops en esta tarea y W en curso en la sesión interactiva (adelantado en T23)
+- [-] T24.9 [A] Tipografía: escala modular y una sola familia variable autoalojada. Comprobación: peso <40 KB. → hoy se cargan Inter dos veces (36 KB y 48 KB) y Fraunces (67 KB); unificar es cambio del Worker (adelantado en T23)
+- [x] T24.10 [A] Paleta de color con tokens (claro y oscuro) en el sistema de diseño. Comprobación: docs/design-system.md. → (ya estaba) tokens claro/oscuro en docs/design-system.md (adelantado en T23)
+- [x] T24.11 [A] Modo oscuro automático con prefers-color-scheme. Comprobación: captura. → (ya estaba) modo oscuro con prefers-color-scheme; captura docs/tandas/t24-ref/home-390-dark.png (adelantado en T23)
+- [x] T24.12 [A] Animaciones solo con prefers-reduced-motion respetado. Comprobación: prueba. → (ya estaba) con prefers-reduced-motion: reduce quedan 0 animaciones activas (Playwright) (adelantado en T23)
+- [-] T24.13 [A] Imagen principal en AVIF/WebP con tamaños responsivos. Comprobación: Lighthouse. → Worker: la portada la pinta el Worker top3-live (docs/home-components.md); sin claude-ops en esta tarea y W en curso en la sesión interactiva (adelantado en T23)
+- [~] T24.14 [A] LCP de portada <2 s en móvil. Comprobación: Lighthouse. → LCP 0,8 s medido con Playwright (iPhone 13, sin limitar red); no es Lighthouse y en T22 el vivo sin caché dio 2,2 a 4,9 s por el TTFB del borde (Worker) (adelantado en T23)
+- [x] T24.15 [A] CLS 0 en portada. Comprobación: Lighthouse. → (ya estaba) CLS 0 en móvil (PerformanceObserver en Playwright) (adelantado en T23)
+- [-] T24.16 [M] Bloque "Escapadas de fin de semana" desde las 10 ciudades con más demanda (datos de distancia). Comprobación: regla. → Worker: la portada la pinta el Worker top3-live (docs/home-components.md); sin claude-ops en esta tarea y W en curso en la sesión interactiva (adelantado en T23)
+- [-] T24.17 [M] Bloque "Más baratas este mes" con precios guardados y fecha. Comprobación: dato real. → Worker: la portada la pinta el Worker top3-live (docs/home-components.md); sin claude-ops en esta tarea y W en curso en la sesión interactiva; además no hay precios por mes guardados (adelantado en T23)
+- [-] T24.18 [M] Bloque "Lujo asequible" (5 estrellas con menor precio guardado). Comprobación: dato real. → Worker: la portada la pinta el Worker top3-live (docs/home-components.md); sin claude-ops en esta tarea y W en curso en la sesión interactiva (adelantado en T23)
+- [-] T24.19 [M] Bloque "Por servicio" (spa, piscina, gimnasio) con contadores. Comprobación: enlaces válidos. → Worker: la portada la pinta el Worker top3-live (docs/home-components.md); sin claude-ops en esta tarea y W en curso en la sesión interactiva (adelantado en T23)
+- [-] T24.20 [M] Bloque "Por país" con banderas SVG propias (sin emojis). Comprobación: 24 países. → Worker: la portada la pinta el Worker top3-live (docs/home-components.md); sin claude-ops en esta tarea y W en curso en la sesión interactiva (adelantado en T23)
+- [-] T24.21 [M] Pie rediseñado en 4 columnas con idioma y moneda. Comprobación: captura. → Worker: la portada la pinta el Worker top3-live (docs/home-components.md); sin claude-ops en esta tarea y W en curso en la sesión interactiva (adelantado en T23)
+- [x] T24.22 [M] Selector de idioma con nombres nativos. Comprobación: revisión. → (ya estaba) selector #v3-lang-sel con English, Español, Deutsch, Français, Italiano, Português, Dansk (adelantado en T23)
+- [-] T24.23 [M] Selector de moneda accesible y recordado (localStorage con try/catch). Comprobación: prueba. → Worker: la portada la pinta el Worker top3-live (docs/home-components.md); sin claude-ops en esta tarea y W en curso en la sesión interactiva (adelantado en T23)
+- [-] T24.24 [M] Microcopias revisadas en 7 idiomas. Comprobación: revisión. → Worker: la portada la pinta el Worker top3-live (docs/home-components.md); sin claude-ops en esta tarea y W en curso en la sesión interactiva (adelantado en T23)
+- [-] T24.25 [M] Iconografía coherente (sprite único). Comprobación: sprite. → Worker: la portada la pinta el Worker top3-live (docs/home-components.md); sin claude-ops en esta tarea y W en curso en la sesión interactiva (adelantado en T23)
+- [-] T24.26 [M] Espaciado con escala de 4/8 px. Comprobación: revisión. → Worker: la portada la pinta el Worker top3-live (docs/home-components.md); sin claude-ops en esta tarea y W en curso en la sesión interactiva (adelantado en T23)
+- [-] T24.27 [M] Botones con estados (hover, activo, foco, deshabilitado). Comprobación: captura. → Worker: la portada la pinta el Worker top3-live (docs/home-components.md); sin claude-ops en esta tarea y W en curso en la sesión interactiva (adelantado en T23)
+- [-] T24.28 [M] Esqueletos de carga en bloques diferidos. Comprobación: captura. → Worker: la portada la pinta el Worker top3-live (docs/home-components.md); sin claude-ops en esta tarea y W en curso en la sesión interactiva (adelantado en T23)
+- [-] T24.29 [M] Imágenes con bordes y sombras suaves coherentes. Comprobación: revisión. → Worker: la portada la pinta el Worker top3-live (docs/home-components.md); sin claude-ops en esta tarea y W en curso en la sesión interactiva (adelantado en T23)
+- [-] T24.30 [M] Sección de preguntas frecuentes con acordeón accesible. Comprobación: teclado. → la portada no tiene sección de preguntas frecuentes (sus <details> son "Por qué esta elección" y se abren con teclado); añadirla es cambio del Worker (adelantado en T23)
+- [-] T24.31 [M] Enlace "Sorpréndeme" a una ciudad al azar con buen precio. Comprobación: funciona. → Worker: la portada la pinta el Worker top3-live (docs/home-components.md); sin claude-ops en esta tarea y W en curso en la sesión interactiva (adelantado en T23)
+- [-] T24.32 [M] Banner de cookies mínimo y no intrusivo (solo si hay cookies). Comprobación: revisión. → hay aviso de cookies y una cookie técnica (t3css); decidir si se quita el aviso es de Carlos (adelantado en T23)
+- [-] T24.33 [M] Fotos con lazy-loading salvo la primera. Comprobación: revisión. → la primera imagen (héroe /api/img/rome/small) lleva loading=lazy y las 37 siguientes también; poner eager en la primera es cambio del Worker (adelantado en T23)
+- [x] T24.34 [M] Revisión en pantallas 320, 375, 768, 1024, 1440. Comprobación: capturas. → capturas a 320, 375, 768, 1024 y 1440 px y móvil oscuro, 0 scroll horizontal (docs/tandas/t24-ref, tools/t24/visual.cjs) (adelantado en T23)
+- [x] T24.35 [M] Prueba de usabilidad con 5 tareas en Playwright (buscar ciudad, cambiar idioma...). Comprobación: 5/5. → tools/t24/usab.cjs: buscar ciudad con teclado, cambiar idioma, abrir desplegable con teclado, tarjeta a Booking.com sin fechas, llegar a datos abiertos: 5/5 en vivo (adelantado en T23)
+- [-] T24.36 [B] Favicon y apple-touch-icon revisados en modo oscuro. Comprobación: captura. → icon.svg no cambia en modo oscuro; los colores del logo en oscuro son decisión de marca (Carlos) (adelantado en T23)
+- [~] T24.37 [B] Página de portada en impresión limpia. Comprobación: captura. → hay CSS de impresión; la portada sale en 7 páginas A4 (Playwright pdf), sin revisar a fondo (adelantado en T23)
+- [x] T24.38 [B] Revisar alt de todas las imágenes de portada. Comprobación: 0 vacíos. → 0 imágenes sin alt de 38; las 14 con alt="" son miniaturas de vídeo dentro de botones con nombre ("Watch the video tour of ...") (adelantado en T23)
+- [-] T24.39 [B] Comprobar textos cortados en DE (palabras largas) con hyphens:auto. Comprobación: captura. → 0 de 30 títulos y párrafos con hyphens:auto en /de/ (sin cortes ni scroll a 1280 px); el CSS de portada es del Worker (adelantado en T23)
+- [x] T24.40 [B] Ajustar interlineado 1,5 en texto corrido. Comprobación: revisión. → (ya estaba) interlineado del texto corrido 1,62 (adelantado en T23)
+- [-] T24.41 [B] Comprobar que el buscador funciona sin JavaScript (formulario a /search). Comprobación: prueba. → el buscador no tiene <form action>, sin JavaScript no hace nada; Worker: la portada la pinta el Worker top3-live (docs/home-components.md); sin claude-ops en esta tarea y W en curso en la sesión interactiva (adelantado en T23)
+- [x] T24.42 [B] Documentar componentes de portada. Comprobación: docs. → docs/home-components.md: 14 bloques con selector, función y fuente de datos, más lo pendiente en el Worker (adelantado en T23)
+- [-] T24.43 [B] Comparar antes/después con capturas. Comprobación: capturas. → sin rediseño publicado no hay antes/después; la referencia de "antes" queda en docs/tandas/t24-ref (adelantado en T23)
+- [x] T24.44 [B] Test visual automático de la portada (captura de referencia). Comprobación: test. → tools/t24/visual.cjs: compara 6 capturas con docs/tandas/t24-ref (ImageMagick, fuzz 8 %, máx. 25 % de píxeles): 6/6 (adelantado en T23)
+- [x] T24.45 [B] Anotar decisiones de diseño en log. Comprobación: log. → decisiones anotadas en docs/tandas/log.md (T23 retoma 2) y en docs/home-components.md (adelantado en T23)
+- [-] T24.46 [M] Bloque "Novedades" con las últimas ciudades añadidas y su fecha real. Comprobación: dato real. → Worker: la portada la pinta el Worker top3-live (docs/home-components.md); sin claude-ops en esta tarea y W en curso en la sesión interactiva (adelantado en T23)
+- [x] T24.47 [M] Bloque "Así cambian los precios" con un gráfico SVG de precio medio por mes si hay histórico; si no, nada. Comprobación: regla. → regla: no hay histórico de precios por mes (minprice.json, un valor por ciudad), así que la portada no pinta gráfico (adelantado en T23)
+- [~] T24.48 [M] Enlace destacado a /tools y /open-data en portada. Comprobación: enlaces 200. → enlace a /open-data en el pie (200); /tools existe (200) pero no está enlazado en la portada (Worker) (adelantado en T23)
+- [~] T24.49 [B] Portada en 7 idiomas revisada tras el rediseño (sin restos en inglés). Comprobación: detector de idioma. → detector en /es, /de, /fr, /it, /pt y /da: solo nombres propios de hotel en inglés; comprobado antes de cualquier rediseño (adelantado en T23)
+- [x] T24.50 [B] Comprobar que el rediseño no baja la puntuación de accesibilidad. Comprobación: axe 0. → axe (wcag2a y aa) en la portada móvil: 0 infracciones (adelantado en T23)
 
 ## Tanda 25 · Diseño de la página de ciudad v2
 
@@ -233,16 +233,16 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 - [x] T25.10 [A] Tipografía de cifras tabulares en precios y notas. Comprobación: revisión. → cifras tabulares en tarjetas, tablas y precios (adelantado en T23)
 - [ ] T25.11 [A] Jerarquía clara: respuesta, comparación, detalles, preguntas. Comprobación: revisión.
 - [x] T25.12 [A] Modo oscuro de ciudad. Comprobación: captura. → (ya estaba) modo oscuro con prefers-color-scheme; captura t23-oscuro-rome.png (adelantado en T23)
-- [ ] T25.13 [A] Accesibilidad de tarjetas (un enlace principal, sin enlaces anidados). Comprobación: axe 0 errores.
-- [ ] T25.14 [A] LCP de ciudad <2,5 s móvil. Comprobación: Lighthouse.
-- [ ] T25.15 [A] CLS 0 en ciudad. Comprobación: Lighthouse.
+- [~] T25.13 [A] Accesibilidad de tarjetas (un enlace principal, sin enlaces anidados). Comprobación: axe 0 errores. → 0 enlaces anidados y un solo enlace principal por tarjeta en 5 ciudades; axe da 1 aviso por página en la tabla de clima del Worker (#best-time sin tabindex) (adelantado en T23)
+- [~] T25.14 [A] LCP de ciudad <2,5 s móvil. Comprobación: Lighthouse. → LCP 2,1 a 3,0 s en 5 ciudades con Playwright sin limitar red; lo que falta es TTFB del borde (Worker) (adelantado en T23)
+- [x] T25.15 [A] CLS 0 en ciudad. Comprobación: Lighthouse. → (ya estaba) CLS 0 a 0,001 en /prague, /es/dubai, /rome, /de/vienna, /lisbon (adelantado en T23)
 - [ ] T25.16 [M] Galería ligera de 3 fotos por pick (solo fotos del dato). Comprobación: captura.
 - [ ] T25.17 [M] Etiquetas "También en spa / piscina / gimnasio" en la pick. Comprobación: regla.
 - [ ] T25.18 [M] Botón "Comparar con otra ciudad". Comprobación: funciona.
 - [x] T25.19 [M] Botón "Compartir" con Web Share API y copia de enlace. Comprobación: prueba. → (ya estaba) Web Share en móvil y copia de enlace en escritorio (adelantado en T23)
 - [ ] T25.20 [M] Bloque de clima en tarjeta compacta. Comprobación: captura.
 - [ ] T25.21 [M] Bloque "Ciudades cercanas" en carrusel accesible. Comprobación: teclado.
-- [ ] T25.22 [M] Preguntas frecuentes en acordeón con anclas. Comprobación: teclado.
+- [~] T25.22 [M] Preguntas frecuentes en acordeón con anclas. Comprobación: teclado. → cada pregunta de la sección de preguntas frecuentes de ciudad tiene ancla (#faq-1, #faq-2...) y se resalta al abrirla por enlace; sin acordeón (las otras listas de preguntas, del Worker, siguen en <dl>) (adelantado en T23)
 - [ ] T25.23 [M] Indicador de lectura en páginas largas (opcional, ligero). Comprobación: revisión.
 - [x] T25.24 [M] Botón volver arriba. Comprobación: prueba. → enlace "Volver arriba" al final de la ciudad en 7 idiomas (adelantado en T23)
 - [ ] T25.25 [M] Estados vacíos bien diseñados (sin foto, sin precio). Comprobación: captura.
@@ -253,24 +253,24 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 - [ ] T25.30 [M] Animación de entrada sutil de tarjetas (reduced-motion). Comprobación: prueba.
 - [ ] T25.31 [M] Hover en tarjeta con elevación. Comprobación: captura.
 - [x] T25.32 [M] Foco visible de alto contraste. Comprobación: captura. → foco visible de 3 px azul en enlaces, botones y campos (adelantado en T23)
-- [ ] T25.33 [M] Etiquetas de tipo con color + texto (no solo color). Comprobación: revisión.
+- [x] T25.33 [M] Etiquetas de tipo con color + texto (no solo color). Comprobación: revisión. → (ya estaba) distintivos con icono y texto (€ Budget, ★ Best Value, ♛ Luxury) en 7 idiomas (adelantado en T23)
 - [x] T25.34 [M] Iconos de estrellas accesibles (texto "4 estrellas"). Comprobación: lector. → (ya estaba) estrellas con role="img" y aria-label "4 stars" (adelantado en T23)
 - [ ] T25.35 [M] Precio con moneda local opcional (conversión con tasa y fecha). Comprobación: regla.
 - [~] T25.36 [M] Imprimir ciudad en 2 páginas A4. Comprobación: captura. → CSS de impresión que oculta barras, formularios y bloques de compartir; Roma sigue en 14 páginas A4 (adelantado en T23)
 - [x] T25.37 [M] Comprobar textos largos en DE y FR. Comprobación: capturas. → capturas DE (/de/paris) y FR (/fr/lisbon) sin cortes (adelantado en T23)
 - [x] T25.38 [M] Diseño de la sección de fuentes. Comprobación: captura. → sección de fuentes con lista por origen de los datos (adelantado en T23)
 - [x] T25.39 [M] Pie de ciudad con enlaces útiles (país, método, contacto). Comprobación: revisión. → (ya estaba) "Siguiente paso" con país, guardar y compartir; método y contacto en el pie (adelantado en T23)
-- [ ] T25.40 [M] Test visual de 5 ciudades. Comprobación: test.
+- [x] T25.40 [M] Test visual de 5 ciudades. Comprobación: test. → tools/t24/visual.cjs --cities: 5 ciudades a 390 y 1280 px contra referencias en docs/tandas/t24-ref: 10/10, 0 scroll horizontal (adelantado en T23)
 - [ ] T25.41 [B] Microinteracción al guardar favorito. Comprobación: prueba.
-- [ ] T25.42 [B] Tooltip accesible en la nota (qué significa 8,9). Comprobación: teclado.
+- [~] T25.42 [B] Tooltip accesible en la nota (qué significa 8,9). Comprobación: teclado. → el anillo de nota tiene title y aria-label ("Booking.com: 8,1 de 10"); falta un tooltip que se abra con teclado y el Worker repite role y aria-label (adelantado en T23)
 - [~] T25.43 [B] Revisión de tamaños táctiles ≥44 px. Comprobación: script. → script: los enlaces nuevos son enlaces en línea (exentos de 2.5.8); botones sin revisar (adelantado en T23)
 - [x] T25.44 [B] Fuentes con font-display: swap. Comprobación: revisión. → (ya estaba) fuentes con font-display swap/optional (adelantado en T23)
 - [ ] T25.45 [B] Iconos SVG en línea solo los usados. Comprobación: peso.
-- [ ] T25.46 [B] Revisar orden de tabulación. Comprobación: prueba.
+- [x] T25.46 [B] Revisar orden de tabulación. Comprobación: prueba. → 60 pulsaciones de Tab en /rome y /es/dubai: empieza en "Ir al contenido", sin saltos hacia atrás ni elementos invisibles (adelantado en T23)
 - [ ] T25.47 [B] Bordes de imagen redondeados coherentes. Comprobación: revisión.
-- [ ] T25.48 [B] Comprobar contraste de etiquetas sobre fotos. Comprobación: AA.
-- [ ] T25.49 [B] Documentar plantilla de ciudad v2. Comprobación: docs.
-- [ ] T25.50 [B] Capturas antes/después. Comprobación: capturas.
+- [x] T25.48 [B] Comprobar contraste de etiquetas sobre fotos. Comprobación: AA. → axe color-contrast 0 en 5 ciudades (distintivos y anillo sobre las fotos tienen fondo propio) (adelantado en T23)
+- [x] T25.49 [B] Documentar plantilla de ciudad v2. Comprobación: docs. → docs/city-template.md: 19 bloques en orden, quién los pinta (origen o Worker), reglas y pendientes (adelantado en T23)
+- [~] T25.50 [B] Capturas antes/después. Comprobación: capturas. → capturas de "antes" en docs/tandas/t24-ref (5 ciudades); el "después" cuando haya rediseño (adelantado en T23)
 
 ## Tanda 26 · Fichas de hotel v2
 
@@ -1338,4 +1338,5 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 - (T22.13) Enlaces de la portada (Worker) a las ciudades héroe (src/generated/gsc-cities.json).
 - (T22.35/T23.6) Los resúmenes de huéspedes de Booking.com salen en inglés en las páginas de otros idiomas: decidir si se traducen (marcados como resumen) o se ocultan fuera de EN.
 - T23 (7-dic): el catálogo tiene un hotel llamado solo "Kaunas" (elección de Kaunas); revisar el nombre en Supabase. Tasa turística y ZTL (T23.9, T23.11): sin fuente oficial comprobada; si Carlos quiere, decidir fuentes por ciudad.
-- T23 (7-dic 13:55): el build de Pages "web-lovable" falla al publicar el worker de top3 con los bloques de T23 (+29 KB en _worker.js/top3; 2 de 2 fallos, sin él pasa). Hace falta ver el log del build en Cloudflare (la conexión de Cloudflare en Composio da "Authentication failed") para saber si es límite de tamaño o de arranque del worker conjunto (26 MB sin comprimir, 5,1 MB comprimido).
+- T23 (7-dic 21:35): resuelto el fallo del build de Pages (límite de 25 MiB del _worker.js conjunto; ver runbook). Queda poco margen para todas las webs (23,1 MiB): si otra web crece mucho, volverá a fallar.
+- (T24, 7-dic) Rediseño de portada: todo lo visual lo pinta el Worker top3-live; pendiente en docs/home-components.md (primera imagen eager, una sola Inter, form sin JS, /tools en el pie). Aviso de cookies (T24.32) y favicon en oscuro (T24.36): decisión suya.

@@ -414,30 +414,39 @@
   },
   {
    "n": 23,
-   "estado": "en_curso",
+   "estado": "hecha",
    "plan": "docs/MEJORAS-1000-RONDA2.md",
-   "nota": "20 puntos adelantados en T22 (7-dic 10:15): 2, 4, 7, 8, 10, 16, 21, 22, 23, 24, 28, 30, 31, 38, 39, 41, 46, 48 [x]; 1, 15 [~]. | 7-dic 13:55: puntos hechos en código y comprobados en local, pero sin publicar: el build de Pages falla con este worker. La próxima tanda debe primero intentar publicar (o reducir el bundle) antes de seguir.",
+   "nota": "20 puntos adelantados en T22 (7-dic 10:15): 2, 4, 7, 8, 10, 16, 21, 22, 23, 24, 28, 30, 31, 38, 39, 41, 46, 48 [x]; 1, 15 [~]. | 7-dic 13:55: puntos hechos en código y comprobados en local, pero sin publicar: el build de Pages falla con este worker. La próxima tanda debe primero intentar publicar (o reducir el bundle) antes de seguir. | Programada 7-dic 21:15 (retoma 2): causa del fallo de Pages = _worker.js conjunto por encima de 25 MiB sin comprimir (25.607 KiB); SSR de top3 sin espacios (tools/minify-worker.mjs, 23.700 KiB) y T23 publicada (86525173), IndexNow 1.100 URL. Adelantados T24: 14 [x], 4 [~], 32 [-] (portada = Worker); T25: 6 [x], 5 [~].",
    "inicio": "2026-12-07T21:20:00Z",
-   "fin": "2026-12-07T13:55:00Z",
-   "retomas": 1,
+   "fin": "2026-12-07T22:10:00Z",
+   "retomas": 2,
    "hechos": 44,
    "parciales": 3,
    "descartados": 3,
    "adelantados_T25": 15,
    "commits": {
-    "top-3-hotels": "192ede1",
+    "top-3-hotels": [
+     "192ede1",
+     "7d675f1",
+     "ae55629"
+    ],
     "pub_lovable": [
      "bb1412b (revertido 74f06c6f)",
-     "82437561 (revertido d9a7e97d)"
+     "82437561 (revertido d9a7e97d)",
+     "86525173 (T23 en vivo)",
+     "401844a7 (anclas FAQ)"
     ]
    },
-   "antes": "parcial",
-   "sesion": "programada 7-dic 21:15 (retoma 2)"
+   "sesion": "programada 7-dic 21:15 (retoma 2)",
+   "adelantados_T24": 50,
+   "adelantados_T25_r2": 11
   },
   {
    "n": 24,
-   "estado": "pendiente",
-   "plan": "docs/MEJORAS-1000-RONDA2.md"
+   "estado": "hecha",
+   "plan": "docs/MEJORAS-1000-RONDA2.md",
+   "nota": "Adelantada entera en T23 retoma 2 (7-dic 21:15): 14 [x], 4 [~], 32 [-]. Todo el rediseño de portada es del Worker top3-live (docs/home-components.md).",
+   "fin": "2026-12-07T22:10:00Z"
   },
   {
    "n": 25,
