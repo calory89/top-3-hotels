@@ -1103,7 +1103,7 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 - [ ] W.T2.43 [M] En la home, cada ciudad del carrusel principal con botón directo a la Best Value en Booking además del enlace a la ciudad.
 - [ ] W.T2.44 [M] Añadir un "Por qué no la más barata" en Best Value con la diferencia de nota y precio frente a Budget.
 - [ ] W.T3.2 [A] Añadir lastmod real por URL a los sitemaps estáticos de Pages (sitemap-en, es, etc.) desde el hash de datos de g/lmh en el Worker.
-- [ ] W.T3.5 [A] Revisar canonical de /<city>/spa-hotels en los idiomas en los que existe y añadir hreflang recíproco.
+- [x] W.T3.5 [A] Revisar canonical de /<city>/spa-hotels en los idiomas en los que existe y añadir hreflang recíproco. **(7-dic, sesión interactiva) ya estaba: spa con hreflang en 7 idiomas.**
 - [x] W.T3.7 [A] Añadir cabecera X-Robots-Tag noindex a /api/*, /facts/* y /_t3/* que falten. **(7-dic, sesión interactiva) X-Robots-Tag noindex en /api/* y /_t3/*, "noindex, follow" en /facts/*.**
 - [ ] W.T3.9 [A] Rastreo interno completo con un crawler propio (Python, 2 peticiones por segundo) desde la home para medir profundidad de clic de cada URL del sitemap; listar las que están a más de 3 clics.
 - [ ] W.T3.16 [A] Quitar del sitemap y marcar noindex las páginas de ciudad nueva con menos de 3 picks válidas tras el autochequeo de fotos y precios.
@@ -1133,8 +1133,8 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 - [x] W.T5.21 [A] Bloque "Ganador también en" (gym, pool, spa) cuando el hotel es pick de esas páginas. **(7-dic, sesión interactiva) ficha → página spa de su ciudad cuando es una de las 3 picks spa (7 idiomas).**
 - [ ] W.T5.32 [M] Enlazar la ficha a sus páginas /vs/* con texto "X frente a Y".
 - [x] W.T6.3 [A] En las páginas spa, gym y pool, mostrar arriba un recuadro "Nuestro top 3 de <ciudad>" con enlace a la ciudad para dejar claro cuál es la respuesta principal. **(7-dic, sesión interactiva) recuadro "Nuestro top 3 de <ciudad>" arriba en spa y en las nuevas páginas de gimnasio, piscina, familias, mascotas y accesibles.**
-- [ ] W.T6.4 [A] Generar /<city>/spa-hotels para todas las ciudades antiguas y nuevas donde al menos 2 hoteles de los datos guardados listan spa o wellness en facilities.
-- [ ] W.T6.5 [A] Criterio spa publicado: spa en facilities, nota mínima, distancia al centro y preferencia por picks existentes; sin inventar tratamientos.
+- [~] W.T6.4 [A] Generar /<city>/spa-hotels para todas las ciudades antiguas y nuevas donde al menos 2 hoteles de los datos guardados listan spa o wellness en facilities. **(7-dic, sesión interactiva) el constructor del cron crea /<ciudad>/spa-hotels en todas las ciudades donde 3 hoteles cumplen (antes 1.133).**
+- [x] W.T6.5 [A] Criterio spa publicado: spa en facilities, nota mínima, distancia al centro y preferencia por picks existentes; sin inventar tratamientos. **(7-dic, sesión interactiva) ya estaba: criterio en la FAQ de cada página spa y en /how-we-choose.**
 - [x] W.T6.10 [A] Marcar en las tarjetas de spa, gym y pool la categoría que tiene el hotel en el top 3 (Budget, Best Value, Luxury) cuando coincide. **(7-dic, sesión interactiva) "También en nuestro top 3 de <ciudad> · <categoría>" en las tarjetas.**
 - [~] W.T6.13 [A] Ampliar /gyms y /pools a las ciudades nuevas cuando sus datos de facilities lo permitan (mínimo 2 hoteles con el servicio). **(7-dic, sesión interactiva) páginas /gyms y /pools para ciudades nuevas en vivo (Worker v26w3); los datos se generan por lotes con jobs/t3w_fx_build.py.**
 - [x] W.T6.16 [A] Enlazar desde cada ficha de hotel al filtro donde gana. **(7-dic, sesión interactiva) igual que W.T5.21; gimnasio y piscina ya estaban en el origen.**
@@ -1162,7 +1162,7 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 - [x] W.T8.14 [A] Título "Where to stay in Rome (2026): best areas and 3 hotels" y meta con barrio más barato y mejor valorado. **(7-dic, sesión interactiva) "Where to Stay in Rome (2026): Best Areas and 3 Hotels".**
 - [x] W.T8.15 [A] FAQ de guía con 4 respuestas de datos (barrio más barato, mejor nota, más céntrico, dónde están las 3 picks). **(7-dic, sesión interactiva) FAQ con 4 respuestas de datos.**
 - [x] W.T8.16 [A] Texto por barrio de 60 a 120 palabras generado de plantillas con cifras, sin adjetivos no verificables ("seguro", "animado"). **(7-dic, sesión interactiva) texto por zona con cifras y sin adjetivos no verificables.**
-- [ ] W.T8.20 [A] Guías de barrio para las ciudades nuevas solo cuando la muestra guardada (nc/c/*) tiene al menos 15 hoteles.
+- [x] W.T8.20 [A] Guías de barrio para las ciudades nuevas solo cuando la muestra guardada (nc/c/*) tiene al menos 15 hoteles. **(7-dic, sesión interactiva) la misma regla (≥15 hoteles con nota y ≥3 zonas) se aplica a todas las ciudades.**
 - [ ] W.T8.22 [M] Añadir a cada barrio la distancia a la estación principal (OSM).
 - [ ] W.T8.23 [M] Añadir a cada barrio número de lugares turísticos de Wikidata dentro de 1 km.
 - [ ] W.T8.24 [M] Añadir "Si vas con coche" por barrio con hoteles de la muestra que listan parking.
@@ -1188,7 +1188,7 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 - [x] W.T9.8 [A] Título "Best airport hotels near <IATA> <ciudad> (2026)". **(7-dic, sesión interactiva) "Best Airport Hotels near <IATA> <city> (2026)".**
 - [x] W.T9.9 [A] Meta con el más cercano y su distancia. **(7-dic, sesión interactiva) meta con el hotel más cercano y su distancia.**
 - [x] W.T9.10 [A] JSON-LD Airport (con iataCode y geo) y ItemList de Hotel. **(7-dic, sesión interactiva) JSON-LD Airport con iataCode y geo + ItemList.**
-- [ ] W.T9.11 [A] Mapa SVG con aeropuerto, hoteles y centro.
+- [x] W.T9.11 [A] Mapa SVG con aeropuerto, hoteles y centro. **(7-dic, sesión interactiva) mapa SVG con aeropuerto, centro y las 3 picks (también en estaciones).**
 - [~] W.T9.13 [A] Hreflang EN/ES y después 5 idiomas. **(7-dic, sesión interactiva) EN y ES.**
 - [x] W.T9.14 [A] Sitemap de páginas de aeropuerto. **(7-dic, sesión interactiva) en sitemap-fx.xml.**
 - [x] W.T9.15 [A] FAQ de aeropuerto (más cercano, más barato, cuántos km al centro). **(7-dic, sesión interactiva) FAQ: más cercano, más barato, km al centro.**
@@ -1197,7 +1197,7 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 - [~] W.T9.20 [A] Crear /<city>/hotels-near-<station-slug> solo con 3 hoteles de la muestra a menos de 1 km. **(7-dic, sesión interactiva) /<ciudad>/station-hotels: estación de Wikidata y 3 hoteles a ≤1 km; datos por lotes (jobs/t3w_st_build.py).**
 - [x] W.T9.21 [A] Título "Hotels near Roma Termini (2026): 3 picks within 1 km". **(7-dic, sesión interactiva) "Hotels near Roma Termini (2026)".**
 - [x] W.T9.22 [A] JSON-LD TrainStation y ItemList. **(7-dic, sesión interactiva) JSON-LD TrainStation e ItemList.**
-- [ ] W.T9.23 [A] Índice /station-hotels por país.
+- [x] W.T9.23 [A] Índice /station-hotels por país. **(7-dic, sesión interactiva) /airport-hotels, /station-hotels, /family-hotels, /pet-friendly-hotels, /accessible-hotels y /where-to-stay como índices por país (EN/ES), en sitemap-fx.**
 - [x] W.T9.24 [A] FAQ de estación. **(7-dic, sesión interactiva) FAQ de estación.**
 - [ ] W.T9.25 [A] Enlaces desde guías de barrio a páginas de estación.
 - [ ] W.T9.26 [M] Página "Hoteles para una noche de escala en <IATA>" solo si la página aeropuerto tiene al menos 1 hotel con recepción 24 h en datos.
@@ -1218,9 +1218,9 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 - [~] W.T10.11 [A] FAQ de mascotas (más barato, más céntrico, con parking). **(7-dic, sesión interactiva) FAQ de datos (mejor, más barato, método).**
 - [~] W.T10.12 [A] FAQ de accesibilidad (con ascensor, con habitación adaptada). **(7-dic, sesión interactiva) FAQ de datos (mejor, más barato, método).**
 - [x] W.T10.13 [A] Enlaces desde la página de ciudad a estas páginas en el bloque "Afina la búsqueda". **(7-dic, sesión interactiva) bloque "Afina la búsqueda" en la ciudad con los filtros que existen (cerca de la estación, zonas, familias, mascotas, accesibles, aeropuerto).**
-- [ ] W.T10.14 [A] Hreflang EN/ES y 5 idiomas en la tanda siguiente.
+- [~] W.T10.14 [A] Hreflang EN/ES y 5 idiomas en la tanda siguiente. **(7-dic, sesión interactiva) EN y ES; guías en 7 idiomas.**
 - [x] W.T10.15 [A] Sitemaps de las 3 familias. **(7-dic, sesión interactiva) sitemap-fx.xml en el índice.**
-- [ ] W.T10.16 [A] Actualizar /lists/family y /lists/pets para que enlacen a las páginas de ciudad nuevas.
+- [~] W.T10.16 [A] Actualizar /lists/family y /lists/pets para que enlacen a las páginas de ciudad nuevas. **(7-dic, sesión interactiva) índices nuevos /family-hotels y /pet-friendly-hotels; /lists/family del origen sin tocar.**
 - [x] W.T10.18 [A] Noindex si una página tiene menos de 3 hoteles o 300 palabras. **(7-dic, sesión interactiva) sin página si no hay 3 hoteles que cumplan.**
 - [x] W.T10.19 [A] Regla Luxury 5 estrellas aplicada también en estos filtros. **(7-dic, sesión interactiva) Luxury 5 estrellas primero, como en spa.**
 - [ ] W.T10.21 [M] Página de país "Hoteles para familias en <país>".
@@ -1262,7 +1262,7 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 - [x] W.T14.2 [A] llms-full.txt con las 2.788 ciudades (no solo 2.387) y las 3 picks de cada una con precio y fecha. **(7-dic, sesión interactiva) ya estaba (2.788 ciudades); además se quitó la frase de fechas de estancia ya pasadas.**
 - [x] W.T14.4 [A] /facts/<slug>.txt para las ciudades nuevas (hoy solo 1.295). **(7-dic, sesión interactiva) ya estaba: /facts/<slug>.txt también en ciudades nuevas.**
 - [x] W.T14.5 [A] /api/city/<slug>.json con campos nuevos (barrio, aeropuerto, estación, filtros ganadores). **(7-dic, sesión interactiva) /api/city/<slug>.json con filtros, aeropuerto y estación.**
-- [ ] W.T14.6 [A] Dataset completo descargable /data/top3hotels.csv y .json con ciudades nuevas.
+- [x] W.T14.6 [A] Dataset completo descargable /data/top3hotels.csv y .json con ciudades nuevas. **(7-dic, sesión interactiva) /data/top3hotels.csv y .json con las ciudades nuevas: 8.364 filas.**
 - [ ] W.T14.11 [A] Revisar en bot-log qué páginas piden ChatGPT-User, Perplexity-User y Claude-User y reforzar las 20 más pedidas con párrafo citable.
 - [ ] W.T14.18 [A] Asegurar respuestas en menos de 500 ms a bots IA (edge cache).
 - [ ] W.T14.30 [M] llms.txt por idioma con 300 ciudades (hoy 100).
@@ -1299,7 +1299,7 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 - [ ] W.T17.42 [B] Revisar caché de fuentes 1 año inmutable.
 - [ ] W.T17.43 [B] Revisar caché de /_t3/css.
 - [ ] W.T18.2 [A] Trampa de foco del buscador de cabecera (seguimiento del ítem 240 parcial) implementada en el Worker con Tab y Shift+Tab dentro del diálogo.
-- [ ] W.T18.4 [A] Mapas SVG con title, desc y lista textual equivalente en ciudad, ficha, guías y aeropuertos.
+- [~] W.T18.4 [A] Mapas SVG con title, desc y lista textual equivalente en ciudad, ficha, guías y aeropuertos. **(7-dic, sesión interactiva) mapas nuevos con title y lista textual de lugares.**
 - [ ] W.T18.14 [A] Objetivos táctiles de 24 px mínimo en todas las plantillas nuevas (spa, aeropuerto, barrios, regiones).
 - [ ] W.T18.24 [M] Página /accessibility actualizada con los resultados de axe y fecha.
 - [ ] W.T19.9 [A] Mapa interactivo /map con filtros (precio, nota, 5 estrellas, piscina, spa).
@@ -1307,8 +1307,8 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 - [ ] W.T19.39 [B] Sugerencias de búsqueda populares desde el log de búsquedas real (/api/wanted).
 - [ ] W.T19.47 [B] Contador de uso de herramientas en el informe.
 - [x] W.T20.7 [A] Monitor de cambios de picks con diferencias diarias guardadas en KV y feed. **(7-dic, sesión interactiva) foto diaria de todas las picks en KV (pk/last) y diferencias en pk/changes.**
-- [ ] W.T20.13 [A] Registro de errores del Worker (excepciones en transformaciones) en KV con contador y muestra.
-- [ ] W.T20.15 [A] Tablero interno /_t3/status (protegido con la clave existente) con estado de jobs, precios, fotos y errores.
+- [x] W.T20.13 [A] Registro de errores del Worker (excepciones en transformaciones) en KV con contador y muestra. **(7-dic, sesión interactiva) excepciones del Worker en KV err/log y contador diario.**
+- [x] W.T20.15 [A] Tablero interno /_t3/status (protegido con la clave existente) con estado de jobs, precios, fotos y errores. **(7-dic, sesión interactiva) /_t3/nc?a=status (con clave): páginas por familia, constructor, cron, errores y cambios de picks.**
 - [ ] W.T20.32 [M] Informe de clics semanal (tanda 2).
 - [ ] W.T20.33 [M] Test de rendimiento: HTML de ciudad menos de 180 KB.
 - [ ] W.T20.43 [M] Changelog técnico del Worker en claude-ops.
