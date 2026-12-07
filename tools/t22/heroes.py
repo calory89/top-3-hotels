@@ -38,11 +38,11 @@ for f in sorted(glob.glob(str(R / "docs/gsc-weekly/2026-*.md"))):
         m = re.match(r"^\| ([^|/]+?) \| (\d+)/(\d+) \| (\d+)/(\d+) \| [^|]* \| ([0-9.–-]+) \|", line)  # 30-nov format
         q = None
         if m:
-            q, imp, pos = m.group(1), int(m.group(4)) + int(m.group(5)), m.group(6)
+            q, imp, pos, clk = m.group(1), int(m.group(4)) + int(m.group(5)), m.group(6), int(m.group(2)) + int(m.group(3))
         else:
-            m = re.match(r"^\| ([^|/]+?) \| (\d+) \| (\d+) \| [^|]* \| \d+ \| \d+ \| ([0-9.–-]+) \| ([0-9.–-]+) \|", line)  # 23-nov format
+            m = re.match(r"^\| ([^|/]+?) \| (\d+) \| (\d+) \| [^|]* \| (\d+) \| (\d+) \| ([0-9.–-]+) \| ([0-9.–-]+) \|", line)  # 23-nov format
             if m:
-                q, imp, pos = m.group(1), int(m.group(2)) + int(m.group(3)), m.group(4) if m.group(4) not in "–-" else m.group(5)
+                q, imp, pos, clk = m.group(1), int(m.group(2)) + int(m.group(3)), m.group(6) if m.group(6) not in "–-" else m.group(7), int(m.group(4)) + int(m.group(5))
         if not q or q.lower() in ("consulta", "query"):
             continue
         w = norm(q)
@@ -57,7 +57,7 @@ for f in sorted(glob.glob(str(R / "docs/gsc-weekly/2026-*.md"))):
         if hit:
             lang = "es" if {"hoteles", "hospedaje", "alojamiento", "mejores"} & set(w) else "fr" if "hôtels" in q.lower() or "à" in q else "da" if "ophold" in w else "de" if "günstig" in w else "ar" if re.search(r"[؀-ۿ]", q) else "en"
             for slug, country in names[hit]:
-                queries[slug].append({"q": q, "impr": imp, "pos": pos, "lang": lang, "week": wk})
+                queries[slug].append({"q": q, "impr": imp, "pos": pos, "lang": lang, "week": wk, "clicks": clk})
 heroes = sorted(set(pages) | set(queries), key=lambda s: -(pages[s] + sum(x["impr"] for x in queries[s])))
 slugset = {c[0] for c in cities}
 heroes = [s for s in heroes if s in slugset]
@@ -66,11 +66,29 @@ info = {c[0]: c for c in cities}
 L = [f"# Ciudades héroe (T22.1), generado por tools/t22/heroes.py", "",
      f"{len(heroes)} ciudades con impresiones en Search Console en los informes de docs/gsc-weekly ({', '.join(pathlib.Path(f).stem for f in sorted(glob.glob(str(R / 'docs/gsc-weekly/2026-*.md'))))}).",
      "Los informes solo traen las páginas que perdieron o ganaron impresiones y las 20+20 consultas que más se movieron, así que la lista no llega a 150: crece cada semana al volver a ejecutar el script.", "",
-     "| Ciudad | País | Impr. página | Consultas (idioma, posición) |", "|---|---|---:|---|"]
+     "| Ciudad | País | Impr. página | Impr. consultas | Clics | CTR | Consultas (idioma, posición) |", "|---|---|---:|---:|---:|---:|---|"]
 for s in heroes:
     qs = "; ".join(f"{x['q']} ({x['lang']}, {x['pos']})" for x in queries[s][:4])
-    L.append(f"| [{info[s][1]}](/{s}) | {info[s][2]} | {pages[s]} | {qs} |")
+    qi = sum(x["impr"] for x in queries[s]); qc = sum(x["clicks"] for x in queries[s])
+    L.append(f"| [{info[s][1]}](/{s}) | {info[s][2]} | {pages[s]} | {qi} | {qc} | {(f'{100*qc/qi:.1f} %' if qi else '–')} | {qs} |")
 out = "\n".join(L) + "\n"
+# T22.2/T22.3/T22.10/T22.14 (7-dic): real queries per hero for titles, first paragraph, meta and FAQ (src/seo/t22.ts).
+# One entry per (language, query), best (lowest) position first; queries without a hotel word or with digits other than "3 star" are left out.
+HW = re.compile(r"\b(hotels?|hoteles|hôtels?|hoteller|hospedaje|alojamiento|ophold|accommodation|unterkunft|wellnesshotel)\b", re.I)
+hq = {}
+for s in heroes:
+    best = {}
+    for x in queries[s]:
+        ql = x["q"].strip().lower()
+        if not HW.search(ql) or (re.search(r"\d", ql) and not re.search(r"\b[345] star", ql)):
+            continue
+        p = float(x["pos"]) if re.match(r"^[0-9.]+$", x["pos"]) else 999
+        k = (x["lang"], ql)
+        o = best.get(k, (999, 0))
+        best[k] = (min(o[0], p), o[1] + x["impr"])
+    if best:
+        hq[s] = [{"l": l, "q": q, "p": p, "i": i} for (l, q), (p, i) in sorted(best.items(), key=lambda kv: (kv[1][0], -kv[1][1]))]
+(R / "src/generated/gsc-hero-q.json").write_text(json.dumps(hq, ensure_ascii=False))
 if A.check:
     rows, bad = [], collections.Counter()
     for s in heroes:
