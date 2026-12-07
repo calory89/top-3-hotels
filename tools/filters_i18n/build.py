@@ -4,7 +4,7 @@ static files and writes src/generated/filters-i18n-index.json. Run from the repo
 import hashlib, json, pathlib
 R = pathlib.Path(__file__).resolve().parents[2]
 top = json.loads((R / "data/filters_i18n/top300.json").read_text())
-out = R / "public/assets/t3d"
+out = R / "public/data/t3d"
 for f in out.glob("filters-*.json"):
     f.unlink()
 files = {}
@@ -15,7 +15,7 @@ for L in ["de", "fr", "it", "pt", "da"]:
     b = json.dumps(d, ensure_ascii=False, separators=(",", ":")).encode()
     h = hashlib.sha1(b).hexdigest()[:10]
     (out / f"filters-{L}.{h}.json").write_bytes(b)
-    files[L] = f"/assets/t3d/filters-{L}.{h}.json"
+    files[L] = f"/data/t3d/filters-{L}.{h}.json"
 idx = {"files": files, "gyms": sorted(top["gyms"]), "pools": sorted(top["pools"])}
 (R / "src/generated/filters-i18n-index.json").write_text(json.dumps(idx, ensure_ascii=False))
 print(files, len(idx["gyms"]), len(idx["pools"]))

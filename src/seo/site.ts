@@ -2790,9 +2790,11 @@ async function sitemapFor(L: Lang) {
       .join("\n") + "\n";
   // gyms and pools exist in English and Spanish: list them with their hreflang pair
   // T7.17/T7.18: the 300 translated cities per filter (and both indexes) also exist in de, fr, it, pt and da
-  const trSet = new Set([...(await gymPathsTr()), ...(await poolPathsTr())]);
+  // T21.8: a data file that fails to load must never take the whole language sitemap down (7-dic: /sitemap-en.xml gave 500)
+  const safe = <T,>(f: () => Promise<T[]>): Promise<T[]> => f().catch(() => [] as T[]);
+  const trSet = new Set([...(await safe(gymPathsTr)), ...(await safe(poolPathsTr))]);
   const fAlts = (x: string): readonly Lang[] => (trSet.has(x) ? LANGS : ["en", "es"]);
-  const enes = (L === "en" || L === "es" ? [...(await gymPaths()), ...(await poolPaths()), ...(await filterExtraPaths())] : [...trSet])
+  const enes = (L === "en" || L === "es" ? [...(await safe(gymPaths)), ...(await safe(poolPaths)), ...(await safe(filterExtraPaths))] : [...trSet])
     .map((x) => `<url><loc>${SITE}${P(L, x)}</loc><lastmod>${CONTENT_DATE}</lastmod>${fAlts(x).map((l) => `<xhtml:link rel="alternate" hreflang="${l}" href="${SITE}${P(l, x)}"/>`).join("")}<xhtml:link rel="alternate" hreflang="x-default" href="${SITE}${x}"/></url>`)
     .join("\n") + "\n";
   const growth = GROWTH_LANGS.includes(L)

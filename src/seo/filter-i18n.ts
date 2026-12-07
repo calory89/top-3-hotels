@@ -2,7 +2,7 @@
  * T7.2-T7.5 (26-nov): gym and pool pages in de, fr, it, pt and da.
  * UI strings live here; the hotel texts (summaries, "why it wins", equipment and extras) are faithful
  * translations of the stored English texts, kept in one static file per language
- * (public/assets/t3d/filters-<lang>.<hash>.json, built by tools/filters_i18n/build.py) and only for the
+ * (public/data/t3d/filters-<lang>.<hash>.json, built by tools/filters_i18n/build.py) and only for the
  * 300 most visited cities of each filter. Other cities keep the 301 to English.
  */
 import IDX from "../generated/filters-i18n-index.json";
