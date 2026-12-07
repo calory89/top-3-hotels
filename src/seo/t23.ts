@@ -26,7 +26,7 @@ const TX: Record<Lang, {
 
 /** T23.23 / T23.24 / T23.10: "<city> in context" (price against the country, cheaper city nearby, official website). */
 export function context23(o: {
-  L: Lang; slug: string; city: string; cname: string; money: (n: number) => string;
+  meth?: string; L: Lang; slug: string; city: string; cname: string; money: (n: number) => string;
   avg?: number; countryAvgs: number[]; cheaper?: { name: string; href: string; km: number; price: number } | null;
 }) {
   const t = TX[o.L] ?? TX.en;
@@ -41,5 +41,5 @@ export function context23(o: {
   const off = OFFICIAL[o.slug];
   const offL = off ? `<p class="note"><a href="${esc(off)}" target="_blank" rel="noopener">${esc(t.off(o.city))}: ${esc(off.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, ""))}<span aria-hidden="true"> ↗</span></a> <small>(Wikidata)</small></p>` : "";
   if (!lines.length && !offL) return "";
-  return `<section aria-labelledby="c23"><h2 id="c23">${esc(t.h(o.city))}</h2>${lines.map((l) => `<p>${l}</p>`).join("")}${lines.length ? `<p class="note">${esc(t.note)}</p>` : ""}${offL}</section>`;
+  return `<section aria-labelledby="c23"><h2 id="c23">${esc(t.h(o.city))}</h2>${lines.map((l) => `<p>${l}</p>`).join("")}${lines.length ? `<p class="note">${esc(t.note)}${o.meth ?? ""}</p>` : ""}${offL}</section>`;
 }
