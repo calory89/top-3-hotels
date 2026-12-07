@@ -175,10 +175,10 @@ export function facilitiesBlock(L: Lang, list: string[], id: string) {
 }
 
 /** Own SVG map: hotel, city centre and the three closest sights, positions from coordinates (no tiles, no library). */
-export function mapBlock(L: Lang, id: string, hotel: { name: string; lat: number; lng: number }, centre: { lat: number; lng: number } | null, sights: { name: string; lat: number; lng: number }[]) {
+export function mapBlock(L: Lang, id: string, hotel: { name: string; lat: number; lng: number }, centre: { lat: number; lng: number } | null, sights: { name: string; lat: number; lng: number }[], others: { name: string; lat: number; lng: number }[] = []) {
   const t = tx5(L);
   const near = sights.filter((s) => typeof s.lat === "number").map((s) => ({ ...s, d: km2(hotel, s) })).filter((s) => s.d <= 6).sort((a, b) => a.d - b.d).slice(0, 3);
-  const pts = [{ k: "h", name: hotel.name, lat: hotel.lat, lng: hotel.lng }, ...(centre ? [{ k: "c", name: t.centre, lat: centre.lat, lng: centre.lng }] : []), ...near.map((s, i) => ({ k: String(i + 1), name: s.name, lat: s.lat, lng: s.lng }))];
+  const pts = [{ k: "h", name: hotel.name, lat: hotel.lat, lng: hotel.lng }, ...(centre ? [{ k: "c", name: t.centre, lat: centre.lat, lng: centre.lng }] : []), ...near.map((s, i) => ({ k: String(i + 1), name: s.name, lat: s.lat, lng: s.lng })), ...others.filter((o) => Number.isFinite(o.lat) && Number.isFinite(o.lng) && km2(hotel, o) <= 25).slice(0, 2).map((o, i) => ({ k: "ABC"[i]!, name: o.name, lat: o.lat, lng: o.lng }))];
   if (pts.length < 3) return "";
   const cos = Math.cos(R(hotel.lat));
   const xs = pts.map((p) => p.lng * cos), ys = pts.map((p) => -p.lat);
@@ -192,6 +192,8 @@ export function mapBlock(L: Lang, id: string, hotel: { name: string; lat: number
       ? `<g><circle cx="${p.x}" cy="${p.y}" r="10" fill="#0b3b8c" stroke="#fff" stroke-width="2"/><text x="${p.x}" y="${p.y + 4}" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">H</text></g>`
       : p.k === "c"
       ? `<g><rect x="${p.x - 8}" y="${p.y - 8}" width="16" height="16" rx="3" fill="#b5462a" stroke="#fff" stroke-width="2"/><text x="${p.x}" y="${p.y + 4}" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">C</text></g>`
+      : /^[A-C]$/.test(p.k)
+      ? `<g><circle cx="${p.x}" cy="${p.y}" r="9" fill="#7a3f9e" stroke="#fff" stroke-width="2"/><text x="${p.x}" y="${p.y + 4}" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">${p.k}</text></g>`
       : `<g><circle cx="${p.x}" cy="${p.y}" r="9" fill="#2f6f4f" stroke="#fff" stroke-width="2"/><text x="${p.x}" y="${p.y + 4}" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">${p.k}</text></g>`;
   const nl = NL[L] ?? "en-GB";
   const legend = P.map((p) => `<li><b>${p.k === "h" ? "H" : p.k === "c" ? "C" : p.k}</b> ${e(p.k === "h" ? `${t.you}: ${p.name}` : p.name)}${p.k !== "h" ? ` · ${km2(hotel, p).toLocaleString(nl, { maximumFractionDigits: 1, minimumFractionDigits: 1 })} km` : ""}</li>`).join("");

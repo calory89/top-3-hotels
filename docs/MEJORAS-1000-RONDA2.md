@@ -274,90 +274,90 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 
 ## Tanda 26 · Fichas de hotel v2
 
-- [ ] T26.1 [A] Cabecera de ficha con foto, nombre, estrellas, nota, barrio y botón a Booking. Comprobación: captura.
-- [ ] T26.2 [A] Resumen de 3 líneas: para quién, por qué está en el top 3, precio de referencia con fecha. Comprobación: 3.459 fichas.
+- [x] T26.1 [A] Cabecera de ficha con foto, nombre, estrellas, nota, barrio y botón a Booking. Comprobación: captura. → cabecera con etiqueta de tipo (color, icono y texto), nombre, estrellas, nota, barrio, botón a Booking y foto con srcset; capturas en docs/tandas/t26-capturas
+- [x] T26.2 [A] Resumen de 3 líneas: para quién, por qué está en el top 3, precio de referencia con fecha. Comprobación: 3.459 fichas. → bloque "En tres líneas" (para quién, por qué está en el top 3, precio de referencia con la fecha del dato) en todas las fichas con datos
 - [x] T26.3 [A] Tabla "Así se compara" con las otras 2 picks (ya) en diseño de tarjetas. Comprobación: captura. → (ya estaba) tabla "Cómo se compara con los otros elegidos" (adelantado en T25)
 - [x] T26.4 [A] Ventajas y puntos a tener en cuenta solo con etiquetas reales. Comprobación: revisión. → (ya estaba) "Para quién es y quién debería saltarla" con datos del hotel (adelantado en T25)
-- [ ] T26.5 [A] Mapa SVG con el hotel, el centro y las otras picks. Comprobación: captura.
+- [x] T26.5 [A] Mapa SVG con el hotel, el centro y las otras picks. Comprobación: captura. → mapa SVG con hotel, centro, 3 lugares y las otras 2 elegidas (A y B) si tienen coordenadas
 - [x] T26.6 [A] Distancias a 3 lugares conocidos de la ciudad (landmarks). Comprobación: dato real. → (ya estaba) "Barrio y distancias a pie" a lugares de la ciudad (adelantado en T25)
 - [x] T26.7 [A] Servicios en chips (solo dato). Comprobación: revisión. → (ya estaba) "Servicios confirmados" solo con datos (adelantado en T25)
 - [x] T26.8 [A] Preguntas frecuentes de la ficha con datos (check-in si existe, parking, mascotas). Comprobación: FAQPage. → (ya estaba) FAQPage en 20 de 20 fichas al azar (adelantado en T25)
-- [ ] T26.9 [A] Enlace a la ciudad y a los filtros donde aparece. Comprobación: enlaces.
-- [~] T26.10 [A] Título y meta sin palabras vacías, con ciudad y tipo. Comprobación: muestra. → 15 de 20 fichas al azar con ciudad y tipo en el título; 5 usan "opinión honesta" o "notas y precio" (adelantado en T25)
-- [ ] T26.11 [A] Ficha en ES para todos los hoteles que tienen texto ES. Comprobación: recuento.
-- [ ] T26.12 [A] Fichas indexables solo si tienen texto propio ≥300 palabras. Comprobación: regla.
+- [x] T26.9 [A] Enlace a la ciudad y a los filtros donde aparece. Comprobación: enlaces. → "Dónde aparece este hotel": top 3 de la ciudad, hoteles del país, ganador de gimnasio o piscina y guía si existe
+- [x] T26.10 [A] Título y meta sin palabras vacías, con ciudad y tipo. Comprobación: muestra. → títulos siempre de datos (nombre, ciudad, tipo y nota), sin "opinión sincera" ni "notas y precio"; 11.398 fichas revisadas
+- [x] T26.11 [A] Ficha en ES para todos los hoteles que tienen texto ES. Comprobación: recuento. → (ya estaba) 3.458 de 3.458 fichas con texto ES y versión /es/
+- [x] T26.12 [A] Fichas indexables solo si tienen texto propio ≥300 palabras. Comprobación: regla. → regla: noindex con menos de 300 palabras propias; muestra de 451 versiones: mínimo 528, ninguna por debajo
 - [x] T26.13 [A] Breadcrumb País › Ciudad › Hotel. Comprobación: visible y JSON-LD. → (ya estaba) migas visibles País › Región › Ciudad › Hotel y BreadcrumbList en 20 de 20 (adelantado en T25)
 - [x] T26.14 [A] Datos estructurados Hotel completos (address, geo, starRating, amenityFeature). Comprobación: validación. → (ya estaba) Hotel con address, geo, starRating y amenityFeature en 20 de 20 (adelantado en T25)
 - [ ] T26.15 [A] LCP de ficha <2,5 s. Comprobación: Lighthouse.
 - [x] T26.16 [M] Galería de fotos del dato. Comprobación: captura. → (ya estaba) "Fotos de" con las fotos del dato (adelantado en T25)
 - [x] T26.17 [M] Sección "Cómo llegar" con distancia a estación si hay coordenadas. Comprobación: regla. → (ya estaba) "Cómo llegar" con estación más cercana y aeropuertos si hay coordenadas (adelantado en T25)
-- [ ] T26.18 [M] Sección "Mejor época" con clima de la ciudad. Comprobación: regla.
-- [ ] T26.19 [M] Bloque "Otros hoteles parecidos en el país" (mismo tipo y precio). Comprobación: dato real.
+- [x] T26.18 [M] Sección "Mejor época" con clima de la ciudad. Comprobación: regla. → "Mejor época" con medias NASA POWER de la ciudad (meses de 18 a 28 °C y ≤90 mm resaltados) y enlace a la ciudad
+- [x] T26.19 [M] Bloque "Otros hoteles parecidos en el país" (mismo tipo y precio). Comprobación: dato real. → (ya estaba) "Hoteles parecidos en el país" en 49 de 50 fichas
 - [x] T26.20 [M] Botón compartir. Comprobación: prueba. → botón "Copiar enlace" en la cabecera de la ficha, 7 idiomas (adelantado en T25)
 - [x] T26.21 [M] Botón guardar. Comprobación: prueba. → botón "Guardar" con la misma lista de favoritos que las tarjetas de ciudad; probado en móvil y escritorio (adelantado en T25)
-- [ ] T26.22 [M] Enlace a la guía de barrio si existe. Comprobación: regla.
-- [ ] T26.23 [M] Pie de fuentes de la ficha. Comprobación: visible.
+- [x] T26.22 [M] Enlace a la guía de barrio si existe. Comprobación: regla. → (ya estaba) enlace a la guía si existe; ahora también en "Dónde aparece este hotel"
+- [x] T26.23 [M] Pie de fuentes de la ficha. Comprobación: visible. → "Fuentes de esta página" (Booking.com, coordenadas, Wikidata, OurAirports, Wikipedia, NASA POWER) con enlace a /sources
 - [x] T26.24 [M] Fecha de revisión. Comprobación: visible. → (ya estaba) "Actualizado" y "Last checked" en la cabecera (adelantado en T25)
 - [x] T26.25 [M] Modo oscuro. Comprobación: captura. → (ya estaba) modo oscuro con prefers-color-scheme (adelantado en T25)
-- [ ] T26.26 [M] Revisión de 50 fichas al azar (datos coherentes). Comprobación: informe.
-- [ ] T26.27 [M] Fichas sin foto: diseño alternativo digno. Comprobación: captura.
-- [ ] T26.28 [M] Precio actual del Worker visible también sin JS. Comprobación: prueba.
-- [ ] T26.29 [M] Nota con explicación (escala Booking). Comprobación: texto.
-- [ ] T26.30 [M] Etiqueta de tipo con color + texto. Comprobación: revisión.
-- [ ] T26.31 [M] Anclas internas en la ficha. Comprobación: anclas.
-- [ ] T26.32 [M] Texto de la ficha sin repeticiones con la ciudad (detector). Comprobación: <20%.
-- [ ] T26.33 [M] Enlace a la ficha desde las tarjetas de ciudad (ya) con ancla de texto variada. Comprobación: muestra.
-- [ ] T26.34 [M] Revisión de títulos duplicados entre fichas homónimas (cadenas). Comprobación: 0.
-- [ ] T26.35 [M] OG image de ficha con foto y nombre. Comprobación: 50 muestras.
-- [ ] T26.36 [M] Imprimir ficha en 2 páginas. Comprobación: captura.
-- [ ] T26.37 [M] Revisar alt de fotos de fichas. Comprobación: 0 vacíos.
-- [ ] T26.38 [M] Fichas en DE/FR/IT/PT/DA: decidir indexar solo con texto propio. Comprobación: decisión.
-- [ ] T26.39 [M] Comprobar que no aparece "honest review" en ningún idioma. Comprobación: 0.
-- [ ] T26.40 [M] Test visual de 5 fichas. Comprobación: test.
-- [ ] T26.41 [B] Microdatos de precio con fecha (priceValidUntil) solo si hay dato. Comprobación: regla.
-- [ ] T26.42 [B] Copiar dirección al portapapeles. Comprobación: prueba.
-- [ ] T26.43 [B] Enlace a Google Maps del hotel con coordenadas. Comprobación: prueba.
-- [ ] T26.44 [B] Revisar longitud de títulos. Comprobación: ≤60.
-- [ ] T26.45 [B] Revisar meta ≤160. Comprobación: script.
-- [ ] T26.46 [B] Tamaños táctiles. Comprobación: script.
-- [ ] T26.47 [B] Orden de tabulación. Comprobación: prueba.
-- [ ] T26.48 [B] Contraste. Comprobación: AA.
-- [ ] T26.49 [B] Documentar plantilla de ficha v2. Comprobación: docs.
-- [ ] T26.50 [B] Capturas antes/después. Comprobación: capturas.
+- [x] T26.26 [M] Revisión de 50 fichas al azar (datos coherentes). Comprobación: informe. → informe docs/tandas/t26-revision-50.md: 41 de 50 sin incidencias; 6 son reglas (lujo por estrellas, lugares a 10 km) y 2 precios de días distintos, pendientes del agente o del Worker
+- [x] T26.27 [M] Fichas sin foto: diseño alternativo digno. Comprobación: captura. → sin foto ni imagen de ciudad: recuadro con la inicial y "Sin foto por ahora"
+- [x] T26.28 [M] Precio actual del Worker visible también sin JS. Comprobación: prueba. → (ya estaba) el precio de referencia va en el HTML del servidor (.hp-px), visible sin JS
+- [x] T26.29 [M] Nota con explicación (escala Booking). Comprobación: texto. → línea bajo los datos: nota media de huéspedes en Booking.com, escala 0 a 10, con número de reseñas (7 idiomas)
+- [x] T26.30 [M] Etiqueta de tipo con color + texto. Comprobación: revisión. → etiqueta con color por tipo + icono (€ ★ ◆) + texto, también en modo oscuro
+- [x] T26.31 [M] Anclas internas en la ficha. Comprobación: anclas. → índice "En esta página" con Mejor época y Fuentes; anclas nuevas #hp-in3, #hp-verdict, #hp-best, #hp-src
+- [x] T26.32 [M] Texto de la ficha sin repeticiones con la ciudad (detector). Comprobación: <20%. → detector (tools/t26/repeat.py): repetición media 1,5 % y máxima 2,1 % con la página de ciudad en 20 fichas
+- [x] T26.33 [M] Enlace a la ficha desde las tarjetas de ciudad (ya) con ancla de texto variada. Comprobación: muestra. → texto de enlace distinto por tipo de elección en 7 idiomas; "(en inglés)" solo si la ficha no está en ese idioma
+- [x] T26.34 [M] Revisión de títulos duplicados entre fichas homónimas (cadenas). Comprobación: 0. → 4 duplicados encontrados (nombres largos recortados) y corregidos; 11.398 fichas: 0 títulos duplicados
+- [~] T26.35 [M] OG image de ficha con foto y nombre. Comprobación: 50 muestras. → og:image ya es la foto del hotel a 1280 px con el nombre en og:image:alt; una imagen compuesta con el nombre necesita un generador de imágenes (Worker)
+- [x] T26.36 [M] Imprimir ficha en 2 páginas. Comprobación: captura. → hoja de impresión: 2 páginas A4 en las 5 fichas de prueba (PDF de ejemplo en docs/tandas/t26-capturas)
+- [x] T26.37 [M] Revisar alt de fotos de fichas. Comprobación: 0 vacíos. → 0 fotos con significado sin alt; las miniaturas van dentro de botones con aria-label y su alt vacío es correcto
+- [x] T26.38 [M] Fichas en DE/FR/IT/PT/DA: decidir indexar solo con texto propio. Comprobación: decisión. → decisión: DE/FR/IT/PT/DA solo existen y se indexan cuando el agente escribió texto propio en ese idioma (1.108 fichas en 7 idiomas); nada de traducción automática
+- [x] T26.39 [M] Comprobar que no aparece "honest review" en ningún idioma. Comprobación: 0. → 0 "honest review" ni traducciones en 11.398 títulos; limpieza en 7 idiomas (noHonest26)
+- [x] T26.40 [M] Test visual de 5 fichas. Comprobación: test. → tools/t26/check.cjs: 5 fichas a 390 y 1280 px sin scroll horizontal ni errores de consola
+- [x] T26.41 [B] Microdatos de precio con fecha (priceValidUntil) solo si hay dato. Comprobación: regla. → regla: no se emite priceValidUntil porque el dato no trae validez (ref_dates son fechas de estancia)
+- [x] T26.42 [B] Copiar dirección al portapapeles. Comprobación: prueba. → (ya estaba) botón Copiar dirección
+- [x] T26.43 [B] Enlace a Google Maps del hotel con coordenadas. Comprobación: prueba. → (ya estaba) enlace a Google Maps con coordenadas
+- [x] T26.44 [B] Revisar longitud de títulos. Comprobación: ≤60. → títulos de 60 caracteres como máximo (58 en francés): 0 de 11.398 por encima
+- [x] T26.45 [B] Revisar meta ≤160. Comprobación: script. → meta de 160 como máximo, cortada en frase o palabra: 0 por encima en 110 muestras
+- [x] T26.46 [B] Tamaños táctiles. Comprobación: script. → 0 objetivos táctiles por debajo de 24 px (arreglados Copiar dirección y el enlace de alternativas)
+- [x] T26.47 [B] Orden de tabulación. Comprobación: prueba. → orden de tabulación lógico: saltar al contenido, cookies, cabecera, índice de la ficha
+- [x] T26.48 [B] Contraste. Comprobación: AA. → axe WCAG 2.2 AA (incluye contraste y target-size): 0 en 5 fichas
+- [x] T26.49 [B] Documentar plantilla de ficha v2. Comprobación: docs. → docs/hotel-page.md: "Plantilla de ficha v2"
+- [x] T26.50 [B] Capturas antes/después. Comprobación: capturas. → capturas a 390 y 1280 px de 5 fichas en docs/tandas/t26-capturas
 
 ## Tanda 27 · Funcionalidades interactivas
 
 - [ ] T27.1 [A] Comparador de hasta 3 ciudades (precio desde, nota media, clima del mes) en /compare. Comprobación: funciona con datos reales.
-- [ ] T27.2 [A] Favoritos en el navegador (localStorage con try/catch) y página /saved con lista y enlaces. Comprobación: prueba.
+- [x] T27.2 [A] Favoritos en el navegador (localStorage con try/catch) y página /saved con lista y enlaces. Comprobación: prueba. → (ya estaba) favoritos en el navegador y /saved; prueba: 2 guardados, contador 2, lista en /saved (adelantado en T26)
 - [ ] T27.3 [A] Filtros en la página de país: precio máximo, tipo, servicio, sin recargar. Comprobación: prueba.
 - [ ] T27.4 [A] Ordenar ciudades del país por precio, nota o nombre. Comprobación: prueba.
-- [ ] T27.5 [A] Buscador global con resultados instantáneos (índice JSON ligero). Comprobación: <100 ms.
-- [ ] T27.6 [A] "Cerca de mí": ciudades cubiertas más cercanas con geolocalización (opcional, con permiso). Comprobación: prueba.
-- [ ] T27.7 [A] Calculadora de presupuesto: noches × precio de las 3 picks con fecha del precio. Comprobación: funciona.
-- [ ] T27.8 [A] Selector de moneda con tasas fechadas (fuente BCE). Comprobación: fuente y fecha.
+- [x] T27.5 [A] Buscador global con resultados instantáneos (índice JSON ligero). Comprobación: <100 ms. → (ya estaba) "/" abre el buscador con resultados al teclear (ciudades y hoteles) (adelantado en T26)
+- [x] T27.6 [A] "Cerca de mí": ciudades cubiertas más cercanas con geolocalización (opcional, con permiso). Comprobación: prueba. → (ya estaba) /near-me ordena ciudades por distancia; la ubicación no sale del navegador (adelantado en T26)
+- [x] T27.7 [A] Calculadora de presupuesto: noches × precio de las 3 picks con fecha del precio. Comprobación: funciona. → (ya estaba) /trip-cost: noches por precio de referencia de las 3 elecciones (adelantado en T26)
+- [x] T27.8 [A] Selector de moneda con tasas fechadas (fuente BCE). Comprobación: fuente y fecha. → (ya estaba) /currency y selector de moneda con tasas del BCE vía Frankfurter (adelantado en T26)
 - [ ] T27.9 [A] Mapa interactivo ligero (SVG con zoom) en país con todas las ciudades. Comprobación: prueba.
-- [ ] T27.10 [A] Compartir lista de favoritos por enlace (parámetros en URL, sin servidor). Comprobación: prueba.
-- [ ] T27.11 [A] Exportar favoritos a texto/CSV. Comprobación: descarga.
-- [ ] T27.12 [A] Botón "Avísame si baja el precio": solo si hay sistema real; si no, no mostrar. Comprobación: decisión.
-- [ ] T27.13 [A] Página /random con una ciudad al azar filtrable por continente. Comprobación: funciona.
-- [ ] T27.14 [A] Herramienta "¿Dónde dormir según mi plan?" (centro, playa, aeropuerto) con datos. Comprobación: regla.
+- [x] T27.10 [A] Compartir lista de favoritos por enlace (parámetros en URL, sin servidor). Comprobación: prueba. → (ya estaba) "Copiar enlace para compartir" en /saved (#s=…) que importa la lista (adelantado en T26)
+- [x] T27.11 [A] Exportar favoritos a texto/CSV. Comprobación: descarga. → botón "Descargar CSV" en /saved (además de texto y .ics); prueba de descarga (adelantado en T26)
+- [x] T27.12 [A] Botón "Avísame si baja el precio": solo si hay sistema real; si no, no mostrar. Comprobación: decisión. → decisión: no hay sistema real de avisos de precio, así que no se muestra el botón (adelantado en T26)
+- [x] T27.13 [A] Página /random con una ciudad al azar filtrable por continente. Comprobación: funciona. → (ya estaba) /random y /random?continent=… redirigen a una ciudad al azar (adelantado en T26)
+- [x] T27.14 [A] Herramienta "¿Dónde dormir según mi plan?" (centro, playa, aeropuerto) con datos. Comprobación: regla. → (ya estaba) /which-hotel (adelantado en T26)
 - [ ] T27.15 [A] Teclado completo y lector de pantalla en todas las herramientas. Comprobación: axe 0.
-- [ ] T27.16 [M] Historial "Visto recientemente" local. Comprobación: prueba.
+- [x] T27.16 [M] Historial "Visto recientemente" local. Comprobación: prueba. → (ya estaba) "Visto recientemente" local en /saved y ciudades (adelantado en T26)
 - [ ] T27.17 [M] Modo comparar dentro de la ciudad (marcar 2 picks). Comprobación: prueba.
 - [ ] T27.18 [M] Filtros de servicios en ciudad con chips (ya) que filtran in situ cuando hay datos. Comprobación: prueba.
 - [ ] T27.19 [M] Copiar resumen de la ciudad para enviar por WhatsApp. Comprobación: prueba.
-- [ ] T27.20 [M] Enlace profundo a la pick (#value) que la resalta. Comprobación: prueba.
-- [ ] T27.21 [M] Atajos de teclado (/ para buscar). Comprobación: prueba.
-- [ ] T27.22 [M] Herramienta "Escapada barata desde <ciudad>" con distancias reales. Comprobación: regla.
+- [x] T27.20 [M] Enlace profundo a la pick (#value) que la resalta. Comprobación: prueba. → (ya estaba) /rome#value resalta la tarjeta (prueba con Playwright) (adelantado en T26)
+- [x] T27.21 [M] Atajos de teclado (/ para buscar). Comprobación: prueba. → (ya estaba) "/" y Ctrl/Cmd+K abren el buscador (adelantado en T26)
+- [x] T27.22 [M] Herramienta "Escapada barata desde <ciudad>" con distancias reales. Comprobación: regla. → (ya estaba) /getaway (adelantado en T26)
 - [ ] T27.23 [M] Lista "Mis viajes" con varias ciudades. Comprobación: prueba.
-- [ ] T27.24 [M] Imprimir lista de favoritos. Comprobación: captura.
+- [x] T27.24 [M] Imprimir lista de favoritos. Comprobación: captura. → (ya estaba) botón Imprimir en /saved (adelantado en T26)
 - [ ] T27.25 [M] Estado vacío útil en /saved. Comprobación: captura.
-- [ ] T27.26 [M] Contador de favoritos en cabecera. Comprobación: prueba.
+- [x] T27.26 [M] Contador de favoritos en cabecera. Comprobación: prueba. → (ya estaba) contador de favoritos en la cabecera (adelantado en T26)
 - [ ] T27.27 [M] Sincronizar idioma y moneda entre páginas. Comprobación: prueba.
 - [ ] T27.28 [M] Recordar el último país visto. Comprobación: prueba.
 - [ ] T27.29 [M] Herramienta "Mejor mes para ir" con clima KV de la ciudad. Comprobación: regla.
-- [ ] T27.30 [M] Página /tools con todas las herramientas. Comprobación: 200.
-- [ ] T27.31 [M] Datos estructurados WebApplication en herramientas. Comprobación: validación.
+- [x] T27.30 [M] Página /tools con todas las herramientas. Comprobación: 200. → (ya estaba) /tools con 19 herramientas, 200 (adelantado en T26)
+- [x] T27.31 [M] Datos estructurados WebApplication en herramientas. Comprobación: validación. → JSON-LD WebApplication en las herramientas de /tools (t19b) (adelantado en T26)
 - [ ] T27.32 [M] Pruebas automáticas de cada herramienta (Playwright). Comprobación: CI verde.
 - [ ] T27.33 [M] Herramientas en 7 idiomas. Comprobación: revisión.
 - [ ] T27.34 [M] Medir uso con eventos sin cookies (si ya hay analítica). Comprobación: regla.
@@ -371,7 +371,7 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 - [ ] T27.42 [B] Modo oscuro en herramientas. Comprobación: captura.
 - [ ] T27.43 [B] Tooltips accesibles. Comprobación: prueba.
 - [ ] T27.44 [B] Mensajes de error claros. Comprobación: revisión.
-- [ ] T27.45 [B] Botón deshacer al quitar favorito. Comprobación: prueba.
+- [x] T27.45 [B] Botón deshacer al quitar favorito. Comprobación: prueba. → "Eliminado: X · Deshacer" en /saved tras quitar un favorito; prueba quitar y deshacer (adelantado en T26)
 - [ ] T27.46 [B] Ordenación estable. Comprobación: prueba.
 - [ ] T27.47 [B] Formato de número local. Comprobación: revisión.
 - [ ] T27.48 [B] Probar en Safari iOS (WebKit Playwright). Comprobación: prueba.
