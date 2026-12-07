@@ -7,60 +7,60 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 
 ## Tanda 21 · Calidad del sitio e indexación (Google solo muestra ~123 páginas por semana)
 
-- [ ] T21.1 [A] Informe de las URL del sitemap frente a las que GSC muestra (docs/gsc-weekly): lista de familias con 0 impresiones en 4 semanas. Comprobación: informe en docs/tandas/t21-indexacion.md.
-- [ ] T21.2 [A] Quitar del sitemap (noindex,follow) las familias con 0 impresiones y poco texto propio, empezando por las que GSC marca "Discovered - currently not indexed" (/stats, /rankings, /day-trips). Comprobación: sitemap sin ellas.
-- [ ] T21.3 [A] Regla de calidad mínima por página indexable: ≥350 palabras propias, ≥3 datos reales, 0 bloques repetidos con otra URL; lo que no llega, noindex. Comprobación: script docs/tandas/t21-calidad.py.
-- [ ] T21.4 [A] Detector de casi duplicados entre ciudades del mismo país (similitud de texto >80%) y reescritura de los bloques comunes con datos de la ciudad. Comprobación: informe antes/después.
-- [ ] T21.5 [A] Canonical de las variantes ES/EN de ciudades con homónimos revisado tras la traducción de nombres. Comprobación: 0 canonicals cruzados.
-- [ ] T21.6 [A] Sitemap índice ordenado por prioridad real: primero las 300 ciudades con más demanda, luego el resto. Comprobación: orden en sitemap.xml.
-- [ ] T21.7 [A] lastmod por URL con la fecha real del último cambio de datos de esa ciudad, no una fecha global. Comprobación: 10 URL con fechas distintas.
-- [ ] T21.8 [A] Eliminar del sitemap las URL que redirigen o dan 404 (rastreo completo de los 40 sitemaps). Comprobación: 0 URL no 200.
-- [ ] T21.9 [A] Página /stats con contenido útil propio (tablas de precios por país con fecha) o noindex definitivo. Comprobación: decisión aplicada.
-- [ ] T21.10 [A] Página /rankings con método y datos o noindex definitivo. Comprobación: decisión aplicada.
-- [ ] T21.11 [A] /day-trips: unir con las guías de ciudad o noindex. Comprobación: decisión aplicada.
-- [ ] T21.12 [A] /glossary: enlazar desde el pie y el método para que Google la descubra, o quitarla. Comprobación: enlace o 410.
-- [ ] T21.13 [A] Reducir el número de URL "cerca de" indexables a las que tienen ≥2 hoteles a ≤1,5 km. Comprobación: recuento antes/después.
-- [ ] T21.14 [A] Thin pages de país con 1 ciudad: noindex hasta tener 3 ciudades. Comprobación: recuento.
-- [ ] T21.15 [A] Cabecera X-Robots-Tag coherente con la meta robots en todas las familias. Comprobación: script sobre 30 URL.
-- [ ] T21.16 [A] robots.txt: bloquear parámetros de seguimiento y ordenación (?sort=, ?ref=) para no gastar rastreo. Comprobación: regla en robots.txt.
-- [ ] T21.17 [A] Canonical sin parámetros en todas las páginas con ?cur=, ?lang= o ?ref=. Comprobación: 20 URL comprobadas.
-- [ ] T21.18 [A] 410 para las URL antiguas eliminadas a propósito (lista en docs). Comprobación: 410 en la muestra.
-- [ ] T21.19 [A] Revisar que ninguna página indexable tenga el H1 igual al de otra URL. Comprobación: 0 H1 duplicados.
-- [ ] T21.20 [A] Título único por URL en las 7 lenguas tras las familias nuevas de la ronda 1. Comprobación: 0 títulos duplicados.
-- [ ] T21.21 [M] Página /destinations paginada por continente con enlaces a todas las ciudades indexables. Comprobación: cada ciudad a ≤3 clics.
-- [ ] T21.22 [M] Lista de las 96 páginas que perdieron impresiones (informe GSC 30-nov) con su causa probable. Comprobación: tabla en docs.
-- [ ] T21.23 [M] Aumentar el texto útil de las 30 ciudades que perdieron impresiones con datos nuevos (barrio, precio por tipo, clima). Comprobación: 30 páginas.
-- [ ] T21.24 [M] Medir la profundidad de clic de todo el sitio con el rastreo local. Comprobación: informe.
-- [ ] T21.25 [M] Enlace desde la portada a las 50 ciudades con más impresiones en GSC. Comprobación: enlaces presentes.
-- [ ] T21.26 [M] Reducir los enlaces del pie a los 40 más útiles (menos dilución). Comprobación: recuento de enlaces.
-- [ ] T21.27 [M] Revisar que las páginas noindex no reciban enlaces desde la navegación principal. Comprobación: 0 enlaces.
-- [ ] T21.28 [M] Hreflang solo entre páginas indexables (sin parejas noindex). Comprobación: script.
-- [ ] T21.29 [M] Canonical de las páginas de filtro idénticas al top 3 apuntando a la ciudad. Comprobación: muestra.
-- [ ] T21.30 [M] Comprobar que el sitemap de imágenes solo lista fotos que responden 200. Comprobación: muestra de 200.
-- [ ] T21.31 [M] Sitemap de noticias no: documentar por qué (no es medio). Comprobación: nota en docs.
-- [ ] T21.32 [M] Revisión de las URL con mayúsculas o acentos en enlaces internos. Comprobación: 0 casos.
-- [ ] T21.33 [M] Unificar barra final en todos los enlaces internos. Comprobación: 0 enlaces con 301.
-- [ ] T21.34 [M] Etiqueta rel="nofollow sponsored" en todos los enlaces de afiliado (ya), y comprobar que ninguno es dofollow. Comprobación: script.
-- [ ] T21.35 [M] Página de "Cambios del sitio" (changelog público) con fechas reales para señal de frescura. Comprobación: página 200.
-- [ ] T21.36 [M] Fecha visible "Actualizado el" coherente con lastmod en ciudad, país y ficha. Comprobación: 20 páginas.
-- [ ] T21.37 [M] Quitar parámetros de caché (?cb=, ?v=) de enlaces internos. Comprobación: 0 casos.
-- [ ] T21.38 [M] Revisar paginación del índice de hoteles (sitemap-hotels) para que no supere 50.000 URL por archivo. Comprobación: tamaños.
-- [ ] T21.39 [M] Informe semanal automático de URL indexables nuevas y retiradas (en el reports-weekly existente). Comprobación: sección nueva.
-- [ ] T21.40 [M] Comprobar la respuesta HEAD en todas las familias (algunos bots usan HEAD). Comprobación: 200 en HEAD.
-- [ ] T21.41 [B] Documentar en docs/seo-reglas.md qué familia se indexa y por qué. Comprobación: documento.
-- [ ] T21.42 [B] Revisar códigos 304 con If-Modified-Since en páginas del origen. Comprobación: prueba curl.
-- [ ] T21.43 [B] Añadir ETag estable a páginas del origen. Comprobación: cabecera presente.
-- [ ] T21.44 [B] Quitar comentarios HTML largos del HTML servido. Comprobación: peso menor.
-- [ ] T21.45 [B] Página 404 con buscador de ciudades y enlaces a las 20 principales. Comprobación: 404 útil.
-- [ ] T21.46 [B] Comprobar que /search no se indexa (noindex) y no está en sitemap. Comprobación: regla.
-- [ ] T21.47 [B] Revisar que ninguna URL de sitemap supere 2.048 caracteres. Comprobación: script.
-- [ ] T21.48 [B] Cabecera Content-Language en todas las respuestas del origen. Comprobación: cabecera.
-- [ ] T21.49 [B] Revisar charset UTF-8 declarado antes de 1024 bytes. Comprobación: script.
-- [ ] T21.50 [B] Repetir este informe de indexación al final de la ronda 2 y comparar. Comprobación: tabla comparada.
+- [x] T21.1 [A] Informe de las URL del sitemap frente a las que GSC muestra (docs/gsc-weekly): lista de familias con 0 impresiones en 4 semanas. Comprobación: informe en docs/tandas/t21-indexacion.md. → informe en docs/tandas/t21-indexacion.md (solo 2 informes GSC, no 4).
+- [~] T21.2 [A] Quitar del sitemap (noindex,follow) las familias con 0 impresiones y poco texto propio, empezando por las que GSC marca "Discovered - currently not indexed" (/stats, /rankings, /day-trips). Comprobación: sitemap sin ellas. → origen: /near reducido (T21.13), resto documentado en docs/seo-reglas.md; /stats, /rankings y /day-trips son del Worker: Necesita a Carlos.
+- [x] T21.3 [A] Regla de calidad mínima por página indexable: ≥350 palabras propias, ≥3 datos reales, 0 bloques repetidos con otra URL; lo que no llega, noindex. Comprobación: script docs/tandas/t21-calidad.py. → docs/tandas/t21-calidad.py; regla aplicada a /near; índices con tablas siguen indexables (docs/seo-reglas.md).
+- [x] T21.4 [A] Detector de casi duplicados entre ciudades del mismo país (similitud de texto >80%) y reescritura de los bloques comunes con datos de la ciudad. Comprobación: informe antes/después. → docs/tandas/t21-duplicados.py: 42.592 pares, máximo 0,524, 0 por encima de 0,8; no hace falta reescribir.
+- [x] T21.5 [A] Canonical de las variantes ES/EN de ciudades con homónimos revisado tras la traducción de nombres. Comprobación: 0 canonicals cruzados. → (ya estaba) 0 canonicals cruzados en 30.003 URL.
+- [x] T21.6 [A] Sitemap índice ordenado por prioridad real: primero las 300 ciudades con más demanda, luego el resto. Comprobación: orden en sitemap.xml. → ciudades primero en cada sitemap de idioma, héroes de GSC arriba (src/generated/gsc-cities.json).
+- [x] T21.7 [A] lastmod por URL con la fecha real del último cambio de datos de esa ciudad, no una fecha global. Comprobación: 10 URL con fechas distintas. → lastmod de ciudad = fecha de comprobación de sus hoteles (2026-09-19, 2026-09-20, 2026-10-08…).
+- [~] T21.8 [A] Eliminar del sitemap las URL que redirigen o dan 404 (rastreo completo de los 40 sitemaps). Comprobación: 0 URL no 200. → sitemap-en y sitemap-es daban 500 en vivo (datos /assets/t3d en 404): arreglado y en vivo; 30.003 URL del origen en 200; los sitemaps del Worker no se rastrean enteros (60.000 URL a 1 petición cada 2 s).
+- [-] T21.9 [A] Página /stats con contenido útil propio (tablas de precios por país con fecha) o noindex definitivo. Comprobación: decisión aplicada. → /stats lo sirve el Worker: Necesita a Carlos.
+- [-] T21.10 [A] Página /rankings con método y datos o noindex definitivo. Comprobación: decisión aplicada. → /rankings lo sirve el Worker: Necesita a Carlos.
+- [-] T21.11 [A] /day-trips: unir con las guías de ciudad o noindex. Comprobación: decisión aplicada. → /day-trips lo sirve el Worker: Necesita a Carlos.
+- [x] T21.12 [A] /glossary: enlazar desde el pie y el método para que Google la descubra, o quitarla. Comprobación: enlace o 410. → /glossary (Worker, 200 indexable) enlazada desde el pie de todas las páginas del origen en 7 idiomas.
+- [x] T21.13 [A] Reducir el número de URL "cerca de" indexables a las que tienen ≥2 hoteles a ≤1,5 km. Comprobación: recuento antes/después. → 2.133 a 1.336 URL por idioma (14.931 a 9.352).
+- [-] T21.14 [A] Thin pages de país con 1 ciudad: noindex hasta tener 3 ciudades. Comprobación: recuento. → el Worker añade sus ciudades a las páginas de país en vivo (Malasia: 1 en el origen, 20+ en vivo); contar con datos del Worker: Necesita a Carlos.
+- [x] T21.15 [A] Cabecera X-Robots-Tag coherente con la meta robots en todas las familias. Comprobación: script sobre 30 URL. → src/server.ts: X-Robots-Tag igual a la meta robots en noindex y errores; 0 incoherencias en 30.003 URL.
+- [x] T21.16 [A] robots.txt: bloquear parámetros de seguimiento y ordenación (?sort=, ?ref=) para no gastar rastreo. Comprobación: regla en robots.txt. → Disallow /*?*sort=, /*?*ref=, /*?*utm_ en public/robots.txt.
+- [x] T21.17 [A] Canonical sin parámetros en todas las páginas con ?cur=, ?lang= o ?ref=. Comprobación: 20 URL comprobadas. → (ya estaba) canonical siempre sin parámetros (/rome?cur=USD&ref=x da /rome).
+- [-] T21.18 [A] 410 para las URL antiguas eliminadas a propósito (lista en docs). Comprobación: 410 en la muestra. → no hay lista de URL eliminadas a propósito; las retiradas de esta tanda siguen vivas con noindex.
+- [x] T21.19 [A] Revisar que ninguna página indexable tenga el H1 igual al de otra URL. Comprobación: 0 H1 duplicados. → 228 H1 duplicados (homónimas en 7 idiomas, gimnasios, piscinas, /near compartidos) a 0.
+- [x] T21.20 [A] Título único por URL en las 7 lenguas tras las familias nuevas de la ronda 1. Comprobación: 0 títulos duplicados. → (ya estaba) 0 títulos duplicados.
+- [x] T21.21 [M] Página /destinations paginada por continente con enlaces a todas las ciudades indexables. Comprobación: cada ciudad a ≤3 clics. → (ya estaba) /destinations enlaza todas: ciudades a 1-2 clics de su portada (7 a 3).
+- [~] T21.22 [M] Lista de las 96 páginas que perdieron impresiones (informe GSC 30-nov) con su causa probable. Comprobación: tabla en docs. → tabla de las 30 que da el informe (de 96) en t21-indexacion.md: todas 200 e indexables.
+- [-] T21.23 [M] Aumentar el texto útil de las 30 ciudades que perdieron impresiones con datos nuevos (barrio, precio por tipo, clima). Comprobación: 30 páginas. → las 30 ya tienen 2.900-3.500 palabras con barrio, precio y clima; añadir más sería relleno.
+- [x] T21.24 [M] Medir la profundidad de clic de todo el sitio con el rastreo local. Comprobación: informe. → informe de profundidad; 26 URL sin enlaces ahora enlazadas desde /lists.
+- [-] T21.25 [M] Enlace desde la portada a las 50 ciudades con más impresiones en GSC. Comprobación: enlaces presentes. → la portada la sirve el Worker: Necesita a Carlos.
+- [x] T21.26 [M] Reducir los enlaces del pie a los 40 más útiles (menos dilución). Comprobación: recuento de enlaces. → (ya estaba) 37-40 enlaces en el pie.
+- [x] T21.27 [M] Revisar que las páginas noindex no reciban enlaces desde la navegación principal. Comprobación: 0 enlaces. → /map fuera del menú principal, /saved con nofollow.
+- [x] T21.28 [M] Hreflang solo entre páginas indexables (sin parejas noindex). Comprobación: script. → (ya estaba) 0 hreflang hacia noindex.
+- [x] T21.29 [M] Canonical de las páginas de filtro idénticas al top 3 apuntando a la ciudad. Comprobación: muestra. → (ya estaba) 0 de 150 páginas de gimnasio o piscina iguales al top 3.
+- [~] T21.30 [M] Comprobar que el sitemap de imágenes solo lista fotos que responden 200. Comprobación: muestra de 200. → 201 de 203 fotos en 200; las 2 en 404 están en sitemap-images del Worker.
+- [x] T21.31 [M] Sitemap de noticias no: documentar por qué (no es medio). Comprobación: nota en docs. → nota en docs/seo-reglas.md.
+- [x] T21.32 [M] Revisión de las URL con mayúsculas o acentos en enlaces internos. Comprobación: 0 casos. → (ya estaba) 0 casos.
+- [x] T21.33 [M] Unificar barra final en todos los enlaces internos. Comprobación: 0 enlaces con 301. → (ya estaba) 0 enlaces con barra final.
+- [x] T21.34 [M] Etiqueta rel="nofollow sponsored" en todos los enlaces de afiliado (ya), y comprobar que ninguno es dofollow. Comprobación: script. → 13 enlaces de afiliado de la portada del origen sin sponsored arreglados; los otros 28 avisos son citas de fuentes con nofollow.
+- [x] T21.35 [M] Página de "Cambios del sitio" (changelog público) con fechas reales para señal de frescura. Comprobación: página 200. → (ya estaba) /changelog; añadidas las entradas del 27-nov y 7-dic.
+- [x] T21.36 [M] Fecha visible "Actualizado el" coherente con lastmod en ciudad, país y ficha. Comprobación: 20 páginas. → lastmod de ciudad = fecha "Actualizado" visible.
+- [x] T21.37 [M] Quitar parámetros de caché (?cb=, ?v=) de enlaces internos. Comprobación: 0 casos. → (ya estaba) 0 casos.
+- [x] T21.38 [M] Revisar paginación del índice de hoteles (sitemap-hotels) para que no supere 50.000 URL por archivo. Comprobación: tamaños. → (ya estaba) sitemap-hotels 11.398 URL.
+- [x] T21.39 [M] Informe semanal automático de URL indexables nuevas y retiradas (en el reports-weekly existente). Comprobación: sección nueva. → tools/t20/reports.py indexables en reports-weekly (instantánea en la caché de Actions).
+- [x] T21.40 [M] Comprobar la respuesta HEAD en todas las familias (algunos bots usan HEAD). Comprobación: 200 en HEAD. → (ya estaba) HEAD 200 en 13 familias en vivo.
+- [x] T21.41 [B] Documentar en docs/seo-reglas.md qué familia se indexa y por qué. Comprobación: documento. → docs/seo-reglas.md.
+- [-] T21.42 [B] Revisar códigos 304 con If-Modified-Since en páginas del origen. Comprobación: prueba curl. → el Worker reescribe el HTML: un 304 del origen podría romper sus páginas; necesita el Worker.
+- [-] T21.43 [B] Añadir ETag estable a páginas del origen. Comprobación: cabecera presente. → mismo motivo que T21.42.
+- [x] T21.44 [B] Quitar comentarios HTML largos del HTML servido. Comprobación: peso menor. → (ya estaba) 0 bytes de comentarios.
+- [~] T21.45 [B] Página 404 con buscador de ciudades y enlaces a las 20 principales. Comprobación: 404 útil. → el 404 lo pinta el Worker: tiene buscador pero 9 enlaces; los 20 principales necesitan el Worker.
+- [x] T21.46 [B] Comprobar que /search no se indexa (noindex) y no está en sitemap. Comprobación: regla. → (ya estaba) /search 404 noindex y fuera del sitemap.
+- [x] T21.47 [B] Revisar que ninguna URL de sitemap supere 2.048 caracteres. Comprobación: script. → (ya estaba) 0 URL largas.
+- [x] T21.48 [B] Cabecera Content-Language en todas las respuestas del origen. Comprobación: cabecera. → (ya estaba) Content-Language en todas.
+- [x] T21.49 [B] Revisar charset UTF-8 declarado antes de 1024 bytes. Comprobación: script. → (ya estaba) charset en los primeros 1.024 bytes en todas.
+- [-] T21.50 [B] Repetir este informe de indexación al final de la ronda 2 y comparar. Comprobación: tabla comparada. → se hace al final de la ronda (T40) con t21-calidad.py y docs/tandas/t21/antes-calidad.json.
 
 ## Tanda 22 · Las ciudades que ya tienen impresiones en Google (páginas héroe)
 
-- [ ] T22.1 [A] Lista de las 150 ciudades con impresiones en GSC (4 informes semanales) con consulta, idioma y posición. Comprobación: docs/tandas/t22-ciudades-heroe.md.
+- [~] T22.1 [A] Lista de las 150 ciudades con impresiones en GSC (4 informes semanales) con consulta, idioma y posición. Comprobación: docs/tandas/t22-ciudades-heroe.md. → tools/t22/heroes.py: 78 ciudades (los informes no traen 150); crece cada semana (adelantado en T21).
 - [ ] T22.2 [A] Título de cada ciudad héroe adaptado a la consulta real ("hotels in guildford", "hotel nuuk", "valletta hotels"). Comprobación: 150 títulos revisados.
 - [ ] T22.3 [A] H1 y primer párrafo con la consulta exacta y la respuesta en 2 frases (qué hotel y por qué). Comprobación: 150 páginas.
 - [ ] T22.4 [A] Bloque "Respuesta rápida" arriba con los 3 hoteles, precio y nota, en una línea cada uno. Comprobación: visible sin scroll en móvil.
@@ -86,30 +86,30 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 - [ ] T22.24 [M] Evitar canibalización entre /guildford y /near/guildford-station. Comprobación: canonical/decisión.
 - [ ] T22.25 [M] Revisar que los nombres de hotel coinciden con Booking. Comprobación: muestra 50.
 - [ ] T22.26 [M] Reseña breve del método en cada héroe con número de hoteles comparados. Comprobación: dato real.
-- [ ] T22.27 [M] Breadcrumb completo en cada héroe. Comprobación: visible y JSON-LD.
+- [x] T22.27 [M] Breadcrumb completo en cada héroe. Comprobación: visible y JSON-LD. → 0 fallos en 78 héroes EN y ES (adelantado en T21).
 - [ ] T22.28 [M] OG image de ciudad con las 3 fotos. Comprobación: 150.
-- [ ] T22.29 [M] Enlace a la página de país en el idioma correcto. Comprobación: 150.
+- [x] T22.29 [M] Enlace a la página de país en el idioma correcto. Comprobación: 150. → 0 fallos (adelantado en T21).
 - [ ] T22.30 [M] Medir CTR por héroe en el informe semanal. Comprobación: columna nueva.
-- [ ] T22.31 [M] Repetir lista de héroes cada semana (script) y añadir nuevas. Comprobación: script.
-- [ ] T22.32 [M] Señal de frescura: "Precios revisados el <fecha>". Comprobación: 150.
+- [x] T22.31 [M] Repetir lista de héroes cada semana (script) y añadir nuevas. Comprobación: script. → tools/t22/heroes.py regenera la lista y gsc-cities.json (adelantado en T21).
+- [x] T22.32 [M] Señal de frescura: "Precios revisados el <fecha>". Comprobación: 150. → (ya estaba) precio con fecha de comprobación en las 78 (adelantado en T21).
 - [ ] T22.33 [M] Sección "Alternativas si están llenos" con el 4.º y 5.º hotel solo si están en los datos. Comprobación: regla.
 - [ ] T22.34 [M] Revisión de ortografía de las 150 páginas EN. Comprobación: 0 errores.
 - [ ] T22.35 [M] Revisión de ortografía de las 50 ES. Comprobación: 0 errores.
-- [ ] T22.36 [M] Comprobar que la página no muestra precios caducados. Comprobación: 0.
-- [ ] T22.37 [M] Enlace a fichas de hotel de las 3 picks en cada héroe. Comprobación: 450 enlaces.
-- [ ] T22.38 [M] Anclas internas (#budget, #value, #luxury) para enlaces profundos. Comprobación: anclas.
-- [ ] T22.39 [M] Botón "Copiar enlace a esta sección". Comprobación: funciona.
-- [ ] T22.40 [M] Comprobar que las héroe están en el sitemap con prioridad alta. Comprobación: sitemap.
+- [~] T22.36 [M] Comprobar que la página no muestra precios caducados. Comprobación: 0. → precios de referencia fechados (19-sept a 14-oct); refrescarlos es del job de precios del Worker (adelantado en T21).
+- [~] T22.37 [M] Enlace a fichas de hotel de las 3 picks en cada héroe. Comprobación: 450 enlaces. → 21 de 78 héroes no tienen las 3 fichas de hotel (las escribe top3-seo-agent) (adelantado en T21).
+- [x] T22.38 [M] Anclas internas (#budget, #value, #luxury) para enlaces profundos. Comprobación: anclas. → #budget, #value, #lux y #luxury (adelantado en T21).
+- [x] T22.39 [M] Botón "Copiar enlace a esta sección". Comprobación: funciona. → botón # en cada tarjeta, probado en móvil (adelantado en T21).
+- [x] T22.40 [M] Comprobar que las héroe están en el sitemap con prioridad alta. Comprobación: sitemap. → héroes primero en los sitemaps de idioma (adelantado en T21).
 - [ ] T22.41 [B] Informe antes/después de posición media de las héroe a 4 semanas. Comprobación: tabla.
-- [ ] T22.42 [B] Captura móvil y escritorio de 10 héroe. Comprobación: capturas.
-- [ ] T22.43 [B] Revisar títulos de menos de 30 caracteres en héroes. Comprobación: 0.
-- [ ] T22.44 [B] Añadir "Actualizado" en la cabecera visible. Comprobación: 150.
+- [x] T22.42 [B] Captura móvil y escritorio de 10 héroe. Comprobación: capturas. → docs/tandas/t22-capturas (adelantado en T21).
+- [x] T22.43 [B] Revisar títulos de menos de 30 caracteres en héroes. Comprobación: 0. → (ya estaba) 0 títulos cortos (adelantado en T21).
+- [x] T22.44 [B] Añadir "Actualizado" en la cabecera visible. Comprobación: 150. → (ya estaba) línea "Actualizado" visible (adelantado en T21).
 - [ ] T22.45 [B] Prueba de lectura en voz alta (orden lógico). Comprobación: muestra.
-- [ ] T22.46 [B] Revisar que el idioma de la página coincide con el de la consulta principal. Comprobación: tabla.
+- [x] T22.46 [B] Revisar que el idioma de la página coincide con el de la consulta principal. Comprobación: tabla. → columna de idioma en t22-ciudades-heroe.md; la consulta árabe de Salalah no tiene página en árabe (adelantado en T21).
 - [ ] T22.47 [B] Ver si alguna héroe recibe tráfico de imágenes y reforzar alt. Comprobación: informe.
 - [ ] T22.48 [B] Comprobar enlaces rotos salientes en héroes. Comprobación: 0.
-- [ ] T22.49 [B] Documentar la plantilla héroe en docs. Comprobación: documento.
-- [ ] T22.50 [B] Revisar héroe en modo oscuro. Comprobación: capturas.
+- [x] T22.49 [B] Documentar la plantilla héroe en docs. Comprobación: documento. → docs/tandas/t22-plantilla-heroe.md (adelantado en T21).
+- [x] T22.50 [B] Revisar héroe en modo oscuro. Comprobación: capturas. → capturas en modo oscuro de 3 héroes, sin fallos (adelantado en T21).
 
 ## Tanda 23 · Contenido útil y propio en las 300 ciudades con más demanda
 
@@ -1323,4 +1323,10 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 - Enviar notas de prensa y contactos a medios (se preparan, no se envían).
 - Acceso a Search Console para los informes con datos de resultados enriquecidos (hoy hay informe semanal vía Composio).
 - Aprobar qué datos de empresa y equipo se muestran en /about.
-
+- (T21, 7-dic) Volver a enviar sitemap-en.xml y sitemap-es.xml en Search Console (dieron 500 hasta el 7-dic; GSC los leyó por última vez el 26-nov).
+- (T21.2, T21.9-11) Decidir /stats, /rankings y /day-trips del Worker: contenido propio con fecha o noindex (Google: "Discovered - currently not indexed").
+- (T21.14) Páginas de país con 1 ciudad: el recuento real lo tiene el Worker (añade destinos en vivo); hace falta acceso al Worker.
+- (T21.25, T21.45) Portada y página 404 las pinta el Worker: enlaces a las 50 ciudades con impresiones y a las 20 principales.
+- (T21.30) Quitar de sitemap-images (Worker) las 2 fotos de Booking que dan 404.
+- (T21.42/43) ETag y 304 solo tienen sentido en el Worker (reescribe el HTML del origen).
+- (T22.36) Refrescar los precios de referencia de las ciudades héroe (job de precios del Worker/LiteAPI).

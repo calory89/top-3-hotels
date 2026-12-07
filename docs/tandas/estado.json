@@ -366,11 +366,28 @@
   },
   {
    "n": 21,
-   "estado": "en_curso",
+   "estado": "hecha",
    "plan": "docs/MEJORAS-1000-RONDA2.md",
-   "antes": "pendiente",
    "inicio": "2026-12-07T09:18:00Z",
-   "sesion": "programada 7-dic 09:15"
+   "sesion": "programada 7-dic 09:15",
+   "fin": "2026-12-07T10:20:00Z",
+   "hechos": 35,
+   "parciales": 5,
+   "descartados": 10,
+   "retomas": 0,
+   "commits": {
+    "pub/_lovable": [
+     "e2c3397",
+     "e8454cc",
+     "afdebf2"
+    ],
+    "top-3-hotels": [
+     "5e3fe97",
+     "d8df746",
+     "bc3d3a0"
+    ]
+   },
+   "nota": "7-dic 09:15 (programada): arreglado el 500 de sitemap-en/es y /gyms (datos a /data/t3d). T21 entera: 35 [x], 5 [~], 10 [-] (Worker). Adelantados 16 de T22 (13 [x], 3 [~]). Sin Worker ni coord/c.sh (add_repo no disponible; W en curso en la sesión interactiva). IndexNow 29.203 URL."
   },
   {
    "n": 22,
