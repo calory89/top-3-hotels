@@ -17,6 +17,33 @@ def rows(j):
 out = []
 def say(s=""): out.append(s); print(s)
 what = sys.argv[1] if len(sys.argv) > 1 else "404s"
+if what == "indexables":
+    # T21.39 (ronda 2): indexable URLs (all sitemaps) added and removed since last week's snapshot (no key needed)
+    import re, time, gzip, pathlib
+    def txt(p):
+        time.sleep(2)  # the site answers 429 to fast clients
+        return urllib.request.urlopen(urllib.request.Request(BASE + p, headers=UA), timeout=120).read().decode("utf8", "replace")
+    def fam(u):
+        q = re.sub(r"^/(es|de|fr|it|pt|da)(?=/|$)", "", u) or "/"
+        parts = q.strip("/").split("/")
+        return "/{city}" if len(parts) == 1 and parts[0] else "/" + parts[0] + "/*" if parts[0] else "/"
+    maps = re.findall(r"<loc>https://www\.top3hotels\.com([^<]+)</loc>", txt("/sitemap.xml"))
+    cur = set()
+    for m in maps:
+        try: cur |= {u for u in re.findall(r"<loc>https://www\.top3hotels\.com([^<]*)</loc>", txt(m))}
+        except Exception as e: say(f"- {m}: {e}")
+    snap = pathlib.Path(os.environ.get("T3_SNAP", "indexables.txt.gz"))
+    prev = set(gzip.open(snap, "rt").read().split()) if snap.exists() else None
+    say(f"# Indexable URLs in the sitemaps (T21.39)\n\n{len(maps)} sitemaps, {len(cur)} URLs this week" + (f", {len(prev)} last week." if prev is not None else ". No snapshot from last week yet."))
+    if prev is not None:
+        new, gone = cur - prev, prev - cur
+        fc = collections.Counter(fam(u) for u in new); fg = collections.Counter(fam(u) for u in gone)
+        say("\n| family | new | removed |\n|---|---:|---:|")
+        for f in sorted(set(fc) | set(fg), key=lambda f: -(fc[f] + fg[f]))[:40]: say(f"| {f} | {fc[f]} | {fg[f]} |")
+        say("\nExamples new: " + ", ".join(sorted(new)[:10])); say("Examples removed: " + ", ".join(sorted(gone)[:10]))
+    gzip.open(snap, "wt").write("\n".join(sorted(cur)))
+    if os.environ.get("GITHUB_STEP_SUMMARY"): open(os.environ["GITHUB_STEP_SUMMARY"], "a").write("\n".join(out) + "\n")
+    sys.exit(0)
 if not KEY:
     say(f"T3_KEY secret not set: the {what} report needs the protected endpoint key (Necesita a Carlos)."); sys.exit(0)
 if what == "404s":

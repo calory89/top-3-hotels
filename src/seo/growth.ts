@@ -536,7 +536,9 @@ function nearRows(f: { hotels: Hotel[] }, s: { lat: number; lng: number }) {
   return f.hotels.filter((h) => h.coordinates).map((h) => ({ h, d: km(s, { lat: h.coordinates!.latitude, lng: h.coordinates!.longitude }) })).sort((a, b) => a.d - b.d);
 }
 /** A "hotels near X" page is only worth indexing when one of our picks is really near (walkable). */
-const nearOk = (rows: { d: number }[]) => rows.length > 0 && rows[0]!.d <= NEAR_MAX_KM;
+// T21.13 (ronda 2): indexable only when at least two of our picks are within 1.5 km (one hotel at 2.5 km made 2.133 thin pages per language)
+const NEAR_IDX_KM = 1.5;
+const nearOk = (rows: { d: number }[]) => rows.length > 1 && rows[0]!.d <= NEAR_MAX_KM && rows.filter((r) => r.d <= NEAR_IDX_KM).length >= 2;
 
 export async function nearPage(L: Lang, slug: string, sight: string) {
   const f = await cityFull(slug);
@@ -570,7 +572,7 @@ export async function nearPage(L: Lang, slug: string, sight: string) {
        ...(cheapest ? [[`¿Cuál es el hotel más barato cerca de ${s.name}?`, `${cheapest.h.name}, a ${dist(cheapest.d)}, con un precio de referencia de ${fmt(cheapest.h.offer!.nightly)} la noche.`] as [string, string]] : [])]
     : [[`Which hotel is closest to ${s.name}?`, `Of our three picks in ${c}, ${rows[0]!.h.name} is the closest, ${dist(rows[0]!.d)} in a straight line${walk(rows[0]!.d) <= 45 ? ` (about ${walk(rows[0]!.d)} minutes on foot)` : ""}.`],
        ...(cheapest ? [[`What is the cheapest hotel near ${s.name}?`, `${cheapest.h.name}, ${dist(cheapest.d)} away, with a reference price of ${fmt(cheapest.h.offer!.nightly)} a night.`] as [string, string]] : [])];
-  const body = `${CSS}<main class="gw"><p class="crumbs"><a href="${P(L, "/")}">Top3Hotels</a> › <a href="${P(L, "/" + slug)}">${esc(t.cmp_city(c))}</a> › ${esc(s.name)}</p><h1>${esc(t.near_h(s.name))}</h1><p class="lead">${esc(t.near_lead(s.name, c))}</p>
+  const body = `${CSS}<main class="gw"><p class="crumbs"><a href="${P(L, "/")}">Top3Hotels</a> › <a href="${P(L, "/" + slug)}">${esc(t.cmp_city(c))}</a> › ${esc(s.name)}</p><h1>${esc(t.near_h(s.name))}<span class="hp-h1c">, ${esc(c)}</span></h1><p class="lead">${esc(t.near_lead(s.name, c))}</p>
 <div style="overflow-x:auto"><table class="ix"><thead><tr><th>Hotel</th><th>${t.dist}</th><th>${t.walk}</th><th>${tx(L).score}</th><th>${tx(L).night}</th><th></th></tr></thead><tbody>${rows
     .map(({ h, d }) => `<tr><td><b>${esc(h.name)}</b> <small>${esc(CATL(L, h.category))}</small></td><td>${dist(d)}</td><td>${walk(d) > 45 ? `<small>${t.far}</small>` : `${walk(d)} ${t.min}`}</td><td>${h.booking?.score ? sc(h.booking.score) : ""}</td><td>${h.offer?.nightly ? `<b>${fmt(h.offer.nightly)}</b>` : ""}</td><td>${bkBtn(h.booking?.url, "t3near", L, h.name)}</td></tr>`)
     .join("")}</tbody></table></div>

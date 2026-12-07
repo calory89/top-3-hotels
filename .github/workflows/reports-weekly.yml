@@ -7,9 +7,16 @@ on:
 jobs:
   reports:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
     env: { T3_KEY: "${{ secrets.T3_KEY }}" }
     steps:
       - uses: actions/checkout@v4
       - run: python3 tools/t20/reports.py 404s
       - run: python3 tools/t20/reports.py bots
+      # T21.39 (ronda 2): indexable URLs added and removed since last week (snapshot kept in the Actions cache)
+      - uses: actions/cache/restore@v4
+        with: { path: indexables.txt.gz, key: "indexables-${{ github.run_id }}", restore-keys: "indexables-" }
+      - run: python3 tools/t20/reports.py indexables
+        timeout-minutes: 8
+      - uses: actions/cache/save@v4
+        with: { path: indexables.txt.gz, key: "indexables-${{ github.run_id }}" }

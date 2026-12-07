@@ -1,0 +1,749 @@
+{
+ "urls": 30003,
+ "status": {
+  "200": 30003
+ },
+ "indexables": 30003,
+ "noindex_en_sitemap": [],
+ "canonical_no_propio": [],
+ "canonical_con_parametros": [],
+ "xrobots_incoherente": [],
+ "titulos_dup": [],
+ "h1_dup": [],
+ "h1_vacio": [],
+ "calidad_por_familia": {
+  "/near/*": {
+   "indexables": 9352,
+   "menos_350_palabras": 9352,
+   "menos_3_cifras": 0,
+   "con_parrafo_repetido": 9352
+  },
+  "/{city}": {
+   "indexables": 9257,
+   "menos_350_palabras": 84,
+   "menos_3_cifras": 27,
+   "con_parrafo_repetido": 9118
+  },
+  "/pools/*": {
+   "indexables": 4016,
+   "menos_350_palabras": 86,
+   "menos_3_cifras": 0,
+   "con_parrafo_repetido": 3242
+  },
+  "/gyms/*": {
+   "indexables": 3586,
+   "menos_350_palabras": 98,
+   "menos_3_cifras": 0,
+   "con_parrafo_repetido": 2844
+  },
+  "/regions/*": {
+   "indexables": 847,
+   "menos_350_palabras": 818,
+   "menos_3_cifras": 0,
+   "con_parrafo_repetido": 726
+  },
+  "/country/*": {
+   "indexables": 847,
+   "menos_350_palabras": 532,
+   "menos_3_cifras": 0,
+   "con_parrafo_repetido": 0
+  },
+  "/hotel/*": {
+   "indexables": 800,
+   "menos_350_palabras": 0,
+   "menos_3_cifras": 0,
+   "con_parrafo_repetido": 723
+  },
+  "/best-value/*": {
+   "indexables": 399,
+   "menos_350_palabras": 250,
+   "menos_3_cifras": 0,
+   "con_parrafo_repetido": 399
+  },
+  "/routes/*": {
+   "indexables": 315,
+   "menos_350_palabras": 315,
+   "menos_3_cifras": 0,
+   "con_parrafo_repetido": 315
+  },
+  "/coastal-cities/*": {
+   "indexables": 217,
+   "menos_350_palabras": 190,
+   "menos_3_cifras": 0,
+   "con_parrafo_repetido": 155
+  },
+  "/lists/*": {
+   "indexables": 84,
+   "menos_350_palabras": 35,
+   "menos_3_cifras": 0,
+   "con_parrafo_repetido": 0
+  },
+  "/guides/*": {
+   "indexables": 70,
+   "menos_350_palabras": 0,
+   "menos_3_cifras": 0,
+   "con_parrafo_repetido": 70
+  },
+  "/islands/*": {
+   "indexables": 63,
+   "menos_350_palabras": 63,
+   "menos_3_cifras": 0,
+   "con_parrafo_repetido": 0
+  },
+  "/continent/*": {
+   "indexables": 42,
+   "menos_350_palabras": 42,
+   "menos_3_cifras": 0,
+   "con_parrafo_repetido": 36
+  },
+  "/hotels-by-price/*": {
+   "indexables": 28,
+   "menos_350_palabras": 14,
+   "menos_3_cifras": 0,
+   "con_parrafo_repetido": 0
+  },
+  "/from/*": {
+   "indexables": 21,
+   "menos_350_palabras": 0,
+   "menos_3_cifras": 0,
+   "con_parrafo_repetido": 0
+  },
+  "/": {
+   "indexables": 7,
+   "menos_350_palabras": 0,
+   "menos_3_cifras": 0,
+   "con_parrafo_repetido": 0
+  },
+  "/destinations": {
+   "indexables": 7,
+   "menos_350_palabras": 0,
+   "menos_3_cifras": 0,
+   "con_parrafo_repetido": 0
+  },
+  "/lists": {
+   "indexables": 7,
+   "menos_350_palabras": 5,
+   "menos_3_cifras": 0,
+   "con_parrafo_repetido": 0
+  },
+  "/cheap-cities": {
+   "indexables": 7,
+   "menos_350_palabras": 0,
+   "menos_3_cifras": 0,
+   "con_parrafo_repetido": 4
+  },
+  "/contact": {
+   "indexables": 7,
+   "menos_350_palabras": 7,
+   "menos_3_cifras": 0,
+   "con_parrafo_repetido": 0
+  },
+  "/press": {
+   "indexables": 7,
+   "menos_350_palabras": 7,
+   "menos_3_cifras": 0,
+   "con_parrafo_repetido": 0
+  },
+  "/guides": {
+   "indexables": 7,
+   "menos_350_palabras": 3,
+   "menos_3_cifras": 0,
+   "con_parrafo_repetido": 7
+  },
+  "/tools": {
+   "indexables": 7,
+   "menos_350_palabras": 1,
+   "menos_3_cifras": 0,
+   "con_parrafo_repetido": 0
+  },
+  "/reports/*": {
+   "indexables": 2,
+   "menos_350_palabras": 2,
+   "menos_3_cifras": 0,
+   "con_parrafo_repetido": 0
+  },
+  "/about": {
+   "indexables": 1,
+   "menos_350_palabras": 0,
+   "menos_3_cifras": 0,
+   "con_parrafo_repetido": 0
+  }
+ },
+ "bajo_minimo": 11910,
+ "bajo_minimo_muestra": [
+  [
+   "/lists",
+   297,
+   114,
+   0
+  ],
+  [
+   "/lists/oktoberfest",
+   219,
+   45,
+   0
+  ],
+  [
+   "/lists/rio-carnival",
+   222,
+   44,
+   0
+  ],
+  [
+   "/lists/venice-carnival",
+   189,
+   41,
+   0
+  ],
+  [
+   "/lists/christmas-markets-vienna",
+   223,
+   48,
+   0
+  ],
+  [
+   "/lists/christmas-markets-prague",
+   260,
+   47,
+   0
+  ],
+  [
+   "/lists/christmas-markets-strasbourg",
+   268,
+   45,
+   0
+  ],
+  [
+   "/lists/christkindlesmarkt-nuremberg",
+   229,
+   45,
+   0
+  ],
+  [
+   "/lists/cologne-carnival",
+   189,
+   44,
+   0
+  ],
+  [
+   "/lists/cadiz-carnival",
+   193,
+   42,
+   0
+  ],
+  [
+   "/lists/tenerife-carnival",
+   237,
+   46,
+   0
+  ],
+  [
+   "/lists/cherry-blossom-tokyo",
+   198,
+   26,
+   0
+  ],
+  [
+   "/lists/cherry-blossom-kyoto",
+   196,
+   26,
+   0
+  ],
+  [
+   "/lists/las-fallas",
+   194,
+   30,
+   0
+  ],
+  [
+   "/lists/semana-santa-seville",
+   196,
+   41,
+   0
+  ],
+  [
+   "/lists/semana-santa-malaga",
+   214,
+   32,
+   0
+  ],
+  [
+   "/lists/feria-de-abril",
+   199,
+   41,
+   0
+  ],
+  [
+   "/lists/mwc-barcelona",
+   235,
+   46,
+   0
+  ],
+  [
+   "/lists/itb-berlin",
+   232,
+   46,
+   0
+  ],
+  [
+   "/lists/salone-del-mobile",
+   205,
+   41,
+   0
+  ],
+  [
+   "/lists/london-marathon",
+   198,
+   44,
+   0
+  ],
+  [
+   "/lists/berlin-marathon",
+   174,
+   37,
+   0
+  ],
+  [
+   "/lists/valencia-marathon",
+   254,
+   32,
+   0
+  ],
+  [
+   "/lists/edinburgh-fringe",
+   181,
+   41,
+   0
+  ],
+  [
+   "/lists/new-years-eve-sydney",
+   194,
+   34,
+   0
+  ],
+  [
+   "/lists/new-years-eve-new-york",
+   208,
+   34,
+   0
+  ],
+  [
+   "/lists/san-fermin",
+   174,
+   32,
+   0
+  ],
+  [
+   "/lists/cannes-film-festival",
+   185,
+   43,
+   0
+  ],
+  [
+   "/lists/salzburg-festival",
+   176,
+   41,
+   0
+  ],
+  [
+   "/lists/legoland-billund",
+   178,
+   26,
+   0
+  ],
+  [
+   "/lists/tivoli-christmas",
+   175,
+   43,
+   0
+  ],
+  [
+   "/lists/aarhus-festuge",
+   177,
+   42,
+   0
+  ],
+  [
+   "/lists/aalborg-carnival",
+   180,
+   40,
+   0
+  ],
+  [
+   "/lists/northern-lights-tromso",
+   181,
+   33,
+   0
+  ],
+  [
+   "/lists/ski-salen",
+   184,
+   28,
+   0
+  ],
+  [
+   "/lists/winter-olympics-2030",
+   244,
+   51,
+   0
+  ],
+  [
+   "/northern-lights",
+   102,
+   24,
+   0
+  ],
+  [
+   "/regions",
+   260,
+   127,
+   1
+  ],
+  [
+   "/regions/lazio",
+   154,
+   17,
+   1
+  ],
+  [
+   "/regions/ontario",
+   210,
+   27,
+   1
+  ],
+  [
+   "/regions/catalonia",
+   240,
+   39,
+   1
+  ],
+  [
+   "/regions/queensland",
+   136,
+   16,
+   1
+  ],
+  [
+   "/regions/salzburg",
+   137,
+   16,
+   1
+  ],
+  [
+   "/regions/upper-austria",
+   133,
+   16,
+   1
+  ],
+  [
+   "/regions/tyrol",
+   142,
+   15,
+   1
+  ],
+  [
+   "/regions/flanders",
+   236,
+   32,
+   1
+  ],
+  [
+   "/regions/wallonia",
+   129,
+   14,
+   1
+  ],
+  [
+   "/regions/santa-catarina",
+   141,
+   14,
+   1
+  ],
+  [
+   "/regions/sao-paulo",
+   198,
+   25,
+   1
+  ],
+  [
+   "/regions/rio-grande-do-sul",
+   153,
+   14,
+   1
+  ],
+  [
+   "/regions/alberta",
+   134,
+   15,
+   1
+  ],
+  [
+   "/regions/quebec",
+   147,
+   18,
+   1
+  ],
+  [
+   "/regions/british-columbia",
+   201,
+   24,
+   1
+  ],
+  [
+   "/regions/split-dalmatia",
+   125,
+   15,
+   1
+  ],
+  [
+   "/regions/istria",
+   133,
+   14,
+   1
+  ],
+  [
+   "/regions/provence-alpes-cote-d-azur",
+   311,
+   42,
+   1
+  ],
+  [
+   "/regions/auvergne-rhone-alpes",
+   282,
+   28,
+   1
+  ],
+  [
+   "/regions/corsica",
+   150,
+   15,
+   1
+  ],
+  [
+   "/regions/centre-val-de-loire",
+   213,
+   25,
+   1
+  ],
+  [
+   "/regions/hauts-de-france",
+   213,
+   23,
+   1
+  ]
+ ],
+ "parrafos_repetidos_top": [
+  [
+   2065,
+   "es",
+   [
+    "/es/gyms/aachen",
+    "/es/gyms/aalborg",
+    "/es/gyms/aarhus"
+   ]
+  ],
+  [
+   2065,
+   "en",
+   [
+    "/gyms/aachen",
+    "/gyms/aalborg",
+    "/gyms/aarhus"
+   ]
+  ],
+  [
+   1397,
+   "pt",
+   [
+    "/pt/best-value-hotels-2026",
+    "/pt/best-value/argentina",
+    "/pt/best-value/australia"
+   ]
+  ],
+  [
+   1397,
+   "it",
+   [
+    "/it/best-value-hotels-2026",
+    "/it/best-value/argentina",
+    "/it/best-value/australia"
+   ]
+  ],
+  [
+   1397,
+   "fr",
+   [
+    "/fr/best-value-hotels-2026",
+    "/fr/best-value/argentina",
+    "/fr/best-value/australia"
+   ]
+  ],
+  [
+   1397,
+   "es",
+   [
+    "/es/best-value-hotels-2026",
+    "/es/best-value/argentina",
+    "/es/best-value/australia"
+   ]
+  ],
+  [
+   1397,
+   "en",
+   [
+    "/best-value-hotels-2026",
+    "/best-value/argentina",
+    "/best-value/australia"
+   ]
+  ],
+  [
+   1397,
+   "de",
+   [
+    "/de/best-value-hotels-2026",
+    "/de/best-value/argentina",
+    "/de/best-value/australia"
+   ]
+  ],
+  [
+   1397,
+   "da",
+   [
+    "/da/best-value-hotels-2026",
+    "/da/best-value/argentina",
+    "/da/best-value/australia"
+   ]
+  ],
+  [
+   1296,
+   "it",
+   [
+    "/it/a-coruna",
+    "/it/aachen",
+    "/it/aalborg"
+   ]
+  ],
+  [
+   1296,
+   "fr",
+   [
+    "/fr/a-coruna",
+    "/fr/aachen",
+    "/fr/aalborg"
+   ]
+  ],
+  [
+   1296,
+   "en",
+   [
+    "/a-coruna",
+    "/aachen",
+    "/aalborg"
+   ]
+  ],
+  [
+   1296,
+   "de",
+   [
+    "/de/a-coruna",
+    "/de/aachen",
+    "/de/aalborg"
+   ]
+  ],
+  [
+   1295,
+   "pt",
+   [
+    "/pt/a-coruna",
+    "/pt/aachen",
+    "/pt/aalborg"
+   ]
+  ],
+  [
+   1295,
+   "pt",
+   [
+    "/pt/a-coruna",
+    "/pt/aachen",
+    "/pt/aalborg"
+   ]
+  ],
+  [
+   1295,
+   "it",
+   [
+    "/it/a-coruna",
+    "/it/aachen",
+    "/it/aalborg"
+   ]
+  ],
+  [
+   1295,
+   "it",
+   [
+    "/it/a-coruna",
+    "/it/aachen",
+    "/it/aalborg"
+   ]
+  ],
+  [
+   1295,
+   "fr",
+   [
+    "/fr/a-coruna",
+    "/fr/aachen",
+    "/fr/aalborg"
+   ]
+  ],
+  [
+   1295,
+   "fr",
+   [
+    "/fr/a-coruna",
+    "/fr/aachen",
+    "/fr/aalborg"
+   ]
+  ],
+  [
+   1295,
+   "es",
+   [
+    "/es/a-coruna",
+    "/es/aachen",
+    "/es/aalborg"
+   ]
+  ]
+ ],
+ "hreflang_a_noindex": [],
+ "hreflang_a_noindex_total": 0,
+ "enlaces_internos_distintos": 145119,
+ "enlaces_mayusculas_o_acentos": [],
+ "enlaces_barra_final": [],
+ "enlaces_parametro_cache": [],
+ "enlaces_a_noindex": [],
+ "profundidad": {
+  "0": 1,
+  "1": 32,
+  "2": 1587,
+  "3": 4760,
+  "4": 15811,
+  "5": 7811
+ },
+ "profundidad_ciudades_desde_su_portada": {
+  "1": 417,
+  "2": 8883,
+  "3": 7
+ },
+ "no_alcanzables_desde_portada": 1,
+ "no_alcanzables_muestra": [
+  "/it/hotel/heritage-hotel-antique-split-split"
+ ],
+ "afiliado_enlaces": 334960,
+ "afiliado_sin_nofollow_sponsored": 28,
+ "url_mas_2048": [],
+ "charset_despues_1024": [],
+ "comentarios_html_bytes": 0,
+ "sin_content_language": 0,
+ "sin_etag": 30003,
+ "enlaces_por_pagina_mediana": 57
+}

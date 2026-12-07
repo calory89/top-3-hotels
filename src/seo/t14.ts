@@ -294,6 +294,8 @@ export const CHANGES14: [string, string][] = [
   ["2026-11-26", "Batch 13: structured data in one function, Wikidata links checked, no review stars or price ranges in markup."],
   ["2026-11-26", "Batch 14: quotable summaries, answers page, formulas page, hotel dataset and this changelog."],
   ["2026-11-26", "Batch 15: worked example on How we choose, photo policy, accessibility statement, site FAQ, data status, page for hotels, imprint in 7 languages, a report link and the site date on every page."],
+  ["2026-11-27", "Batches 16 to 20: lighter pages (shared scripts cached), accessibility checks (WCAG 2.2 AA) on every template, travel tools in 7 languages and weekly monitors."],
+  ["2026-12-07", "Batch 21: gym, pool and translated filter data moved so /gyms and the English and Spanish sitemaps load again; 'hotels near' pages indexed only when two picks are within 1.5 km; sitemaps list cities first with the date their prices were last checked; city headings name the country when two cities share a name."],
 ];
 export function changelog14() {
   const body = `<p class="crumbs"><a href="/">Top3Hotels</a> › Changelog</p><h1>Changelog<em>.</em></h1><p class="lead">Changes to the data and to the method, by date. Smaller fixes are in the <a href="https://github.com/calory89/top-3-hotels/commits/main" rel="nofollow noopener">public history of the code</a> when it is available.</p>

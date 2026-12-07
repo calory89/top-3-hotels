@@ -283,6 +283,8 @@ export async function gymCityPage(urlSlug: string, Lx: Lang) {
     return [{ tier: x.tier[t], hotel: p.hotel, stars: p.stars, nightly: pr?.nightly, checked: isoOf(pr?.checked) || undefined, top: (p as GymPick & { _top?: string })._top, detail: [p.gym?.sizeM2 ? `${p.gym.sizeM2.toLocaleString(LOC[L])} m²` : "", p.gym?.hours ? (/^24/.test(p.gym.hours) ? x.h24 : p.gym.hours) : "", p.gym?.equipment?.length ? `${p.gym.equipment.length} ${L === "es" ? "tipos de equipo" : isL5(L) ? SMALL5[L].equipN : "kinds of equipment"}` : ""].filter(Boolean).join(" · "), km: co?.latitude != null && co?.longitude != null && ic ? Math.round(kmBetween({ lat: co.latitude, lng: co.longitude }, { lat: ic.lat, lng: ic.lng }) * 10) / 10 : undefined }];
   });
   const cname = ic ? (L !== "en" && ic.cc ? new Intl.DisplayNames([L], { type: "region" }).of(ic.cc.toUpperCase()) ?? ic.country : ic.country) : undefined;
+  // T21.19 (ronda 2): homonyms (London UK/Canada, Córdoba…) get the country in the title and the H1
+  const cnU = (Object.values(I).filter((o) => o === city.city).length > 1 || Object.entries(I).some(([k, o]) => k !== id && byId.get(k) && cityName(byId.get(k)!, L) === cn)) ? `${cn}, ${L !== "en" && ic?.cc ? new Intl.DisplayNames([L], { type: "region" }).of(ic.cc.toUpperCase()) ?? city.country : city.country}` : cn;
   const cr = fxCrumbs({ L, country: ic && cname ? { name: cname, slug: ic.cslug } : undefined, city: { name: cn, slug, inCatalogue: Boolean(ic) }, filter: { name: x.crumbs, path: "/gyms" }, path });
   const fx = fxBlocks({ kind: "gym", L, city: cn, picks: fxp, best: city.best && city.tiers[city.best] ? { hotel: city.tiers[city.best]!.hotel, reason: L === "es" ? city.bestReason_es : city.bestReason_en } : null });
   const dup = fxIsDuplicate(fxp, cd?.hotels?.length ?? 0);
@@ -290,7 +292,7 @@ export async function gymCityPage(urlSlug: string, Lx: Lang) {
   const bestReason = L === "es" ? city.bestReason_es : city.bestReason_en;
   const bestPick = city.best ? city.tiers[city.best] : null;
   const body = `<style>${CSS_GYM}</style><div class="gym">${ICON_SPRITE}${cr.html}
-<h1>${esc(x.h1(cn))}<em>.</em></h1><p class="lead">${esc(x.lead)}</p>${city.checked ? `<p class="upd">${esc(x.checked)}: ${esc(((d) => (Number.isNaN(d.getTime()) ? city.checked! : new Intl.DateTimeFormat(LOC[L], { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }).format(d)))(new Date(`${city.checked}T12:00:00Z`)))}</p>` : ""}
+<h1>${esc(x.h1(cnU))}<em>.</em></h1><p class="lead">${esc(x.lead)}</p>${city.checked ? `<p class="upd">${esc(x.checked)}: ${esc(((d) => (Number.isNaN(d.getTime()) ? city.checked! : new Intl.DateTimeFormat(LOC[L], { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }).format(d)))(new Date(`${city.checked}T12:00:00Z`)))}</p>` : ""}
 ${top3Box}
 ${bestPick && bestReason ? `<p class="best"><b>${esc(x.best)}:</b> ${esc(bestPick.hotel)}. ${esc(bestReason)}</p>` : ""}
 <div class="gcards">${picks.map(([t, p]) => card(t, p, city, L, cityImg, slug, p ? priceFor(prices, p) : undefined)).join("")}</div>
@@ -316,7 +318,7 @@ ${ic ? `<p><a href="${P(L, `/${slug}`)}">${esc(x.hotels(cn))} →</a></p>` : ""}
   return page({
     L,
     // homonyms (London UK/Canada, Córdoba…) get the country so titles stay unique
-    title: x.title((Object.values(I).filter((o) => o === city.city).length > 1 || Object.entries(I).some(([k, o]) => k !== id && byId.get(k) && cityName(byId.get(k)!, L) === cn)) ? `${cn}, ${L !== "en" && ic?.cc ? new Intl.DisplayNames([L], { type: "region" }).of(ic.cc.toUpperCase()) ?? city.country : city.country}` : cn),
+    title: x.title(cnU),
     description: x.desc(cn, names),
     path,
     body,

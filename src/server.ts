@@ -72,13 +72,30 @@ function secure(res: Response, url: URL): Response {
   return new Response(res.body, { status: res.status, statusText: res.statusText, headers: h });
 }
 
+/** T21.15 (ronda 2): the X-Robots-Tag header says the same as the meta robots of the page (noindex pages and error pages). */
+async function robotsHeader(res: Response): Promise<Response> {
+  const ct = res.headers.get("content-type") ?? "";
+  if (!ct.includes("text/html") || res.headers.has("x-robots-tag") || !res.body) return res;
+  if (res.status >= 400) {
+    const h = new Headers(res.headers);
+    h.set("x-robots-tag", "noindex");
+    return new Response(res.body, { status: res.status, statusText: res.statusText, headers: h });
+  }
+  if (res.status !== 200) return res;
+  const html = await res.text();
+  const h = new Headers(res.headers);
+  const m = html.slice(0, 6000).match(/<meta name="robots" content="([^"]*)"/);
+  if (m && /noindex/.test(m[1]!)) h.set("x-robots-tag", m[1]!.replace(/,\s*/g, ", "));
+  return new Response(html, { status: res.status, statusText: res.statusText, headers: h });
+}
+
 export default {
   async fetch(request: Request, env: unknown, ctx: unknown) {
     const url = new URL(request.url);
     const res = await handle(request, env, ctx);
     // redirects keep their own (immutable) headers object
     if (res.status >= 300 && res.status < 400) return res;
-    return secure(res, url);
+    return secure(await robotsHeader(res), url);
   },
 };
 

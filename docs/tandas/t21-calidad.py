@@ -199,6 +199,23 @@ while q:
             dep[v] = dep[u] + 1
             q.append(v)
 S["profundidad"] = dict(sorted(collections.Counter(dep.values()).items()))
+# profundidad de las ciudades desde la portada de su propio idioma (T21.21: cada ciudad a <=3 clics)
+city_depth = collections.Counter()
+for Lx in ["en", "es", "de", "fr", "it", "pt", "da"]:
+    root = "/" if Lx == "en" else f"/{Lx}"
+    dl = {root: 0}
+    qq = collections.deque([root])
+    while qq:
+        u = qq.popleft()
+        for v in graph.get(u, []):
+            v = v.split("?")[0]
+            if v not in dl and v in graph:
+                dl[v] = dl[u] + 1
+                qq.append(v)
+    for pth in graph:
+        if lang_of(pth) == Lx and re.fullmatch(r"(/(es|de|fr|it|pt|da))?/[a-z0-9-]+", pth) and pth != root:
+            city_depth[dl.get(pth, -1)] += 1
+S["profundidad_ciudades_desde_su_portada"] = dict(sorted(city_depth.items()))
 S["no_alcanzables_desde_portada"] = len([p for p in graph if p not in dep])
 S["no_alcanzables_muestra"] = [p for p in graph if p not in dep][:30]
 # T21.34: afiliados
@@ -217,9 +234,9 @@ import os
 os.makedirs(A.out, exist_ok=True)
 json.dump(S, open(f"{A.out}/calidad.json", "w"), ensure_ascii=False, indent=1)
 with open(f"{A.out}/paginas.tsv", "w") as f:
-    f.write("url\testado\trobots\tpalabras\tcifras\tparrafos_repetidos\tprofundidad\n")
+    f.write("url\testado\trobots\tpalabras\tcifras\tparrafos_repetidos\tprofundidad\tafiliado_sin_rel\n")
     for r in rows.values():
-        f.write(f'{r["p"]}\t{r["st"]}\t{r.get("robots","")[:8]}\t{r.get("words","")}\t{r.get("nums","")}\t{rep.get(r["p"],"")}\t{dep.get(r["p"],"")}\n')
+        f.write(f'{r["p"]}\t{r["st"]}\t{r.get("robots","")[:8]}\t{r.get("words","")}\t{r.get("nums","")}\t{rep.get(r["p"],"")}\t{dep.get(r["p"],"")}\t{r.get("aff_bad","")}\n')
 for k, v in S.items():
     s = json.dumps(v, ensure_ascii=False)
     print(k, ":", s[:400])
