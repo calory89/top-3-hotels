@@ -187,3 +187,4 @@
 - En vivo: pub/_lovable 9ec343b y c3d361d (rollback: revert de ambos). Ejemplos: /rome, /es/dubai, /fr/lisbon, /it/rome, /da/copenhagen, /hotel/hotel-elide-rome; realhunt, jurimatch y kolaboro 200. La caché de borde del Worker (x-t3-h3c) sirve la versión anterior hasta que caduca. IndexNow 40.601 URL (200 en los 5 lotes).
 - Hallazgo: en /es/dubai y /de/vienna en vivo, el script de Cloudflare email-decode lanza "o.href.indexOf is not a function" (enlaces dentro de SVG del Worker con la ofuscación de correos de Cloudflare); no viene del origen. Pendiente del Worker.
 - Commits top-3-hotels de99f55, b98a121 y cierre. Sin Worker ni coord/c.sh (add_repo no disponible en esta tarea; W en curso). Partes del Worker de T25 apuntadas en "Necesita a Carlos (ronda 2)" como pendientes de una sesión con claude-ops.
+- Doc del proyecto claude/top3hotels-ronda2-1000.md no escrito: Projects lo rechaza por tamaño (proyecto lleno).
