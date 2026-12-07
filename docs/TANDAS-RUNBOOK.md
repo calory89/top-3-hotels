@@ -1,6 +1,6 @@
 # Top3Hotels: cómo ejecutar una tanda de 50 mejoras (desde el 26-nov-2026)
 
-Plan: tandas 1-20 en `docs/MEJORAS-1000-TANDAS.md` (ronda 1, cerrada) y tandas 21-40 en `docs/MEJORAS-1000-RONDA2.md` (ronda 2, desde el 7-dic); casillas `[ ]`/`[x]`/`[~]`/`[-]`. La sección "Pendiente de acceso al Worker" de la ronda 2 (puntos W.*) se trabaja en cada tanda que tenga claude-ops (prioridad [A] primero, unos 10 por tanda además de los 50);  si add_repo de claude-ops falla, no se intenta por otro camino.
+Plan: tandas 1-20 en `docs/MEJORAS-1000-TANDAS.md` (ronda 1, cerrada) y tandas 21-40 en `docs/MEJORAS-1000-RONDA2.md` (ronda 2, desde el 7-dic); casillas `[ ]`/`[x]`/`[~]`/`[-]`. La sección "Pendiente de acceso al Worker" de la ronda 2 (puntos W.*) se trabaja en cada tanda que tenga claude-ops, salvo si `estado.json` tiene `W.estado = "en_curso"` (una sesión interactiva los está haciendo: no toques el Worker ni los W.*) (prioridad [A] primero, unos 10 por tanda además de los 50);  si add_repo de claude-ops falla, no se intenta por otro camino.
 Estado: `docs/tandas/estado.json`. Bitácora: `docs/tandas/log.md`.
 Cada ejecución programada hace UNA tanda: la de número más bajo con `estado` "parcial" o "pendiente". En una tanda "parcial" se trabajan solo sus puntos `[ ]` y `[~]`. Una tanda se retoma como máximo 2 veces; a la tercera, lo que quede pasa a `[-]` con motivo (o a "Necesita a Carlos") y la tanda queda "hecha". Al cerrar: "hecha" si no queda ningún `[ ]`, si no "parcial" con `retomas` +1.
 
