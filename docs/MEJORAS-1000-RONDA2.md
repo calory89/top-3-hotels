@@ -221,84 +221,84 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 
 ## Tanda 25 · Diseño de la página de ciudad v2
 
-- [ ] T25.1 [A] Cabecera de ciudad con foto panorámica de la mejor pick, nombre local, país y precio desde. Comprobación: captura.
-- [ ] T25.2 [A] Las 3 tarjetas de picks rediseñadas: foto grande, etiqueta de tipo, nota, precio, 2 ventajas reales y botón claro. Comprobación: captura.
-- [ ] T25.3 [A] Toda la tarjeta clicable hacia Booking sin fechas (regla de Carlos) con guardar y compartir independientes. Comprobación: prueba de clic.
-- [ ] T25.4 [A] Comparador lado a lado de las 3 picks en escritorio y deslizable en móvil. Comprobación: captura.
-- [ ] T25.5 [A] Barra fija en móvil con "Ver precios" de la pick elegida. Comprobación: prueba.
-- [ ] T25.6 [A] Sección de servicios en chips con iconos propios. Comprobación: captura.
-- [ ] T25.7 [A] Mapa SVG con las 3 picks y el centro, con leyenda. Comprobación: captura.
-- [ ] T25.8 [A] Indicador de distancia a pie con icono. Comprobación: revisión.
+- [~] T25.1 [A] Cabecera de ciudad con foto panorámica de la mejor pick, nombre local, país y precio desde. Comprobación: captura. → cabecera con país, precio desde, nombre en el idioma local (enlace "Leggi in italiano") y foto de la ciudad (ya estaba); la foto de la mejor pick no sustituye a la héroe: es del Worker (/api/img2) y lleva atribución de Wikimedia
+- [~] T25.2 [A] Las 3 tarjetas de picks rediseñadas: foto grande, etiqueta de tipo, nota, precio, 2 ventajas reales y botón claro. Comprobación: captura. → foto grande, etiqueta de tipo, nota, precio, ventajas reales (nota, 🚶 a pie, muestra) y botón ya estaban; añadidos iconos SVG en servicios y a pie. El rediseño visual completo queda para cuando el Worker esté libre
+- [x] T25.3 [A] Toda la tarjeta clicable hacia Booking sin fechas (regla de Carlos) con guardar y compartir independientes. Comprobación: prueba de clic. → toda la tarjeta abre Booking.com sin fechas (clic fuera de enlaces y botones); guardar, compartir, nota y servicios aparte. Prueba de clic en /rome móvil y escritorio
+- [x] T25.4 [A] Comparador lado a lado de las 3 picks en escritorio y deslizable en móvil. Comprobación: captura. → (ya estaba) tabla #cmp de las 3 en escritorio y tarjetas deslizables con scroll-snap en móvil
+- [x] T25.5 [A] Barra fija en móvil con "Ver precios" de la pick elegida. Comprobación: prueba. → (ya estaba) barra fija con las 3 picks y precio; ahora marca con aria-current la pick que está en pantalla
+- [x] T25.6 [A] Sección de servicios en chips con iconos propios. Comprobación: captura. → servicios en chips con iconos SVG propios del sprite (piscina, playa, mascotas, familias, spa, desayuno, aire)
+- [~] T25.7 [A] Mapa SVG con las 3 picks y el centro, con leyenda. Comprobación: captura. → leyenda del mapa interactivo con las 3 picks y lugares (ya estaba); el mapa SVG lo pinta el Worker y no marca el centro
+- [x] T25.8 [A] Indicador de distancia a pie con icono. Comprobación: revisión. → icono de persona caminando en la línea "≈ N min a pie" de cada tarjeta
 - [x] T25.9 [A] Sello de "Revisado el <fecha>" en la cabecera. Comprobación: visible. → (ya estaba) "Revisado el <fecha>" en la línea de cabecera (adelantado en T23)
 - [x] T25.10 [A] Tipografía de cifras tabulares en precios y notas. Comprobación: revisión. → cifras tabulares en tarjetas, tablas y precios (adelantado en T23)
-- [ ] T25.11 [A] Jerarquía clara: respuesta, comparación, detalles, preguntas. Comprobación: revisión.
+- [~] T25.11 [A] Jerarquía clara: respuesta, comparación, detalles, preguntas. Comprobación: revisión. → orden: respuesta (cabecera, En resumen), tarjetas, comparación, detalles, preguntas; quedan dos "En resumen" (origen y t14qa) por unificar
 - [x] T25.12 [A] Modo oscuro de ciudad. Comprobación: captura. → (ya estaba) modo oscuro con prefers-color-scheme; captura t23-oscuro-rome.png (adelantado en T23)
-- [~] T25.13 [A] Accesibilidad de tarjetas (un enlace principal, sin enlaces anidados). Comprobación: axe 0 errores. → 0 enlaces anidados y un solo enlace principal por tarjeta en 5 ciudades; axe da 1 aviso por página en la tabla de clima del Worker (#best-time sin tabindex) (adelantado en T23)
+- [x] T25.13 [A] Accesibilidad de tarjetas (un enlace principal, sin enlaces anidados). Comprobación: axe 0 errores. → axe 0 en 5 ciudades: toda .tablewrap recibe tabindex=0, role=region y nombre por JS (también #best-time del Worker)
 - [~] T25.14 [A] LCP de ciudad <2,5 s móvil. Comprobación: Lighthouse. → LCP 2,1 a 3,0 s en 5 ciudades con Playwright sin limitar red; lo que falta es TTFB del borde (Worker) (adelantado en T23)
 - [x] T25.15 [A] CLS 0 en ciudad. Comprobación: Lighthouse. → (ya estaba) CLS 0 a 0,001 en /prague, /es/dubai, /rome, /de/vienna, /lisbon (adelantado en T23)
-- [ ] T25.16 [M] Galería ligera de 3 fotos por pick (solo fotos del dato). Comprobación: captura.
-- [ ] T25.17 [M] Etiquetas "También en spa / piscina / gimnasio" en la pick. Comprobación: regla.
-- [ ] T25.18 [M] Botón "Comparar con otra ciudad". Comprobación: funciona.
+- [x] T25.16 [M] Galería ligera de 3 fotos por pick (solo fotos del dato). Comprobación: captura. → (ya estaba) galería de hasta 10 fotos del dato por pick (botón "N fotos")
+- [~] T25.17 [M] Etiquetas "También en spa / piscina / gimnasio" en la pick. Comprobación: regla. → Piscina y Spa salen como etiquetas (ahora con icono); Gimnasio se filtra en la tarjeta y las etiquetas no enlazan a las páginas de piscina o gimnasio
+- [x] T25.18 [M] Botón "Comparar con otra ciudad". Comprobación: funciona. → (ya estaba) "Compara Roma con: Londres · París..." hacia /compare/a/b
 - [x] T25.19 [M] Botón "Compartir" con Web Share API y copia de enlace. Comprobación: prueba. → (ya estaba) Web Share en móvil y copia de enlace en escritorio (adelantado en T23)
-- [ ] T25.20 [M] Bloque de clima en tarjeta compacta. Comprobación: captura.
-- [ ] T25.21 [M] Bloque "Ciudades cercanas" en carrusel accesible. Comprobación: teclado.
-- [~] T25.22 [M] Preguntas frecuentes en acordeón con anclas. Comprobación: teclado. → cada pregunta de la sección de preguntas frecuentes de ciudad tiene ancla (#faq-1, #faq-2...) y se resalta al abrirla por enlace; sin acordeón (las otras listas de preguntas, del Worker, siguen en <dl>) (adelantado en T23)
-- [ ] T25.23 [M] Indicador de lectura en páginas largas (opcional, ligero). Comprobación: revisión.
+- [-] T25.20 [M] Bloque de clima en tarjeta compacta. Comprobación: captura. → el clima (#best-time) lo pinta el Worker; W en curso en la sesión interactiva
+- [x] T25.21 [M] Bloque "Ciudades cercanas" en carrusel accesible. Comprobación: teclado. → ciudades cercanas en carrusel deslizable en móvil: región con nombre, tabindex=0, scroll-snap; Tab recorre los enlaces
+- [x] T25.22 [M] Preguntas frecuentes en acordeón con anclas. Comprobación: teclado. → acordeón <details> con anclas #faq-N que se abren al llegar por enlace (prueba /rome#faq-2)
+- [x] T25.23 [M] Indicador de lectura en páginas largas (opcional, ligero). Comprobación: revisión. → barra de lectura de 3 px arriba (transform, aria-hidden, sin CLS)
 - [x] T25.24 [M] Botón volver arriba. Comprobación: prueba. → enlace "Volver arriba" al final de la ciudad en 7 idiomas (adelantado en T23)
-- [ ] T25.25 [M] Estados vacíos bien diseñados (sin foto, sin precio). Comprobación: captura.
+- [x] T25.25 [M] Estados vacíos bien diseñados (sin foto, sin precio). Comprobación: captura. → sin foto: inicial y "Sin foto por ahora" en 7 idiomas; sin precio el botón dice "Ver disponibilidad" (ya estaba)
 - [x] T25.26 [M] Mensaje claro cuando el precio es de referencia y no en vivo. Comprobación: texto. → (ya estaba) nota "precio de referencia" con fechas, adultos y fecha de comprobación (adelantado en T23)
 - [x] T25.27 [M] Revisión en 5 anchos de pantalla. Comprobación: capturas. → 5 anchos (320 a 1440) sin scroll horizontal (adelantado en T23)
-- [ ] T25.28 [M] Consistencia de iconos y colores con la portada. Comprobación: revisión.
-- [ ] T25.29 [M] Sombra y radio comunes (tokens). Comprobación: CSS.
-- [ ] T25.30 [M] Animación de entrada sutil de tarjetas (reduced-motion). Comprobación: prueba.
-- [ ] T25.31 [M] Hover en tarjeta con elevación. Comprobación: captura.
+- [~] T25.28 [M] Consistencia de iconos y colores con la portada. Comprobación: revisión. → budget/value/lux usan los mismos verdes, rojos y dorados en tarjetas, barra fija y leyenda; el mapa SVG del Worker usa otros tonos
+- [x] T25.29 [M] Sombra y radio comunes (tokens). Comprobación: CSS. → (ya estaba) tokens --r-1 a --r-11, --sh-1..., --shadow
+- [x] T25.30 [M] Animación de entrada sutil de tarjetas (reduced-motion). Comprobación: prueba. → entrada de tarjetas (opacidad y 10 px, escalonada) solo con prefers-reduced-motion: no-preference
+- [x] T25.31 [M] Hover en tarjeta con elevación. Comprobación: captura. → (ya estaba) elevación y sombra en hover
 - [x] T25.32 [M] Foco visible de alto contraste. Comprobación: captura. → foco visible de 3 px azul en enlaces, botones y campos (adelantado en T23)
 - [x] T25.33 [M] Etiquetas de tipo con color + texto (no solo color). Comprobación: revisión. → (ya estaba) distintivos con icono y texto (€ Budget, ★ Best Value, ♛ Luxury) en 7 idiomas (adelantado en T23)
 - [x] T25.34 [M] Iconos de estrellas accesibles (texto "4 estrellas"). Comprobación: lector. → (ya estaba) estrellas con role="img" y aria-label "4 stars" (adelantado en T23)
-- [ ] T25.35 [M] Precio con moneda local opcional (conversión con tasa y fecha). Comprobación: regla.
-- [~] T25.36 [M] Imprimir ciudad en 2 páginas A4. Comprobación: captura. → CSS de impresión que oculta barras, formularios y bloques de compartir; Roma sigue en 14 páginas A4 (adelantado en T23)
+- [~] T25.35 [M] Precio con moneda local opcional (conversión con tasa y fecha). Comprobación: regla. → (ya estaba) selector de moneda con tasas de /api/rates; no se muestra la fecha de la tasa
+- [~] T25.36 [M] Imprimir ciudad en 2 páginas A4. Comprobación: captura. → impresión de Roma de 14 a 4 páginas A4 (cabecera, En resumen, 3 tarjetas en fila, nota de precio); 2 páginas no
 - [x] T25.37 [M] Comprobar textos largos en DE y FR. Comprobación: capturas. → capturas DE (/de/paris) y FR (/fr/lisbon) sin cortes (adelantado en T23)
 - [x] T25.38 [M] Diseño de la sección de fuentes. Comprobación: captura. → sección de fuentes con lista por origen de los datos (adelantado en T23)
 - [x] T25.39 [M] Pie de ciudad con enlaces útiles (país, método, contacto). Comprobación: revisión. → (ya estaba) "Siguiente paso" con país, guardar y compartir; método y contacto en el pie (adelantado en T23)
 - [x] T25.40 [M] Test visual de 5 ciudades. Comprobación: test. → tools/t24/visual.cjs --cities: 5 ciudades a 390 y 1280 px contra referencias en docs/tandas/t24-ref: 10/10, 0 scroll horizontal (adelantado en T23)
-- [ ] T25.41 [B] Microinteracción al guardar favorito. Comprobación: prueba.
-- [~] T25.42 [B] Tooltip accesible en la nota (qué significa 8,9). Comprobación: teclado. → el anillo de nota tiene title y aria-label ("Booking.com: 8,1 de 10"); falta un tooltip que se abra con teclado y el Worker repite role y aria-label (adelantado en T23)
-- [~] T25.43 [B] Revisión de tamaños táctiles ≥44 px. Comprobación: script. → script: los enlaces nuevos son enlaces en línea (exentos de 2.5.8); botones sin revisar (adelantado en T23)
+- [x] T25.41 [B] Microinteracción al guardar favorito. Comprobación: prueba. → pulso al guardar (escala) y corazón en coral; respeta reduced-motion
+- [x] T25.42 [B] Tooltip accesible en la nota (qué significa 8,9). Comprobación: teclado. → la nota es enfocable y con ratón o Tab muestra "Nota media de los huéspedes en Booking.com, de 0 a 10" (7 idiomas)
+- [~] T25.43 [B] Revisión de tamaños táctiles ≥44 px. Comprobación: script. → botón de fotos, enviar error y preguntas a 44 px; ♡ y ↗ siguen a 40 px (a 44 tapan la etiqueta de tipo), por encima de 24 px (2.5.8)
 - [x] T25.44 [B] Fuentes con font-display: swap. Comprobación: revisión. → (ya estaba) fuentes con font-display swap/optional (adelantado en T23)
-- [ ] T25.45 [B] Iconos SVG en línea solo los usados. Comprobación: peso.
+- [x] T25.45 [B] Iconos SVG en línea solo los usados. Comprobación: peso. → (ya estaba) sprite SVG solo con los iconos usados (icons16); sobra un símbolo "calendar" del sprite de filtros
 - [x] T25.46 [B] Revisar orden de tabulación. Comprobación: prueba. → 60 pulsaciones de Tab en /rome y /es/dubai: empieza en "Ir al contenido", sin saltos hacia atrás ni elementos invisibles (adelantado en T23)
-- [ ] T25.47 [B] Bordes de imagen redondeados coherentes. Comprobación: revisión.
+- [x] T25.47 [B] Bordes de imagen redondeados coherentes. Comprobación: revisión. → radio común var(--r-6) en imágenes de figuras, mapa SVG y visor
 - [x] T25.48 [B] Comprobar contraste de etiquetas sobre fotos. Comprobación: AA. → axe color-contrast 0 en 5 ciudades (distintivos y anillo sobre las fotos tienen fondo propio) (adelantado en T23)
 - [x] T25.49 [B] Documentar plantilla de ciudad v2. Comprobación: docs. → docs/city-template.md: 19 bloques en orden, quién los pinta (origen o Worker), reglas y pendientes (adelantado en T23)
-- [~] T25.50 [B] Capturas antes/después. Comprobación: capturas. → capturas de "antes" en docs/tandas/t24-ref (5 ciudades); el "después" cuando haya rediseño (adelantado en T23)
+- [x] T25.50 [B] Capturas antes/después. Comprobación: capturas. → capturas después en docs/tandas/t25-capturas (antes en docs/tandas/t24-ref)
 
 ## Tanda 26 · Fichas de hotel v2
 
 - [ ] T26.1 [A] Cabecera de ficha con foto, nombre, estrellas, nota, barrio y botón a Booking. Comprobación: captura.
 - [ ] T26.2 [A] Resumen de 3 líneas: para quién, por qué está en el top 3, precio de referencia con fecha. Comprobación: 3.459 fichas.
-- [ ] T26.3 [A] Tabla "Así se compara" con las otras 2 picks (ya) en diseño de tarjetas. Comprobación: captura.
-- [ ] T26.4 [A] Ventajas y puntos a tener en cuenta solo con etiquetas reales. Comprobación: revisión.
+- [x] T26.3 [A] Tabla "Así se compara" con las otras 2 picks (ya) en diseño de tarjetas. Comprobación: captura. → (ya estaba) tabla "Cómo se compara con los otros elegidos" (adelantado en T25)
+- [x] T26.4 [A] Ventajas y puntos a tener en cuenta solo con etiquetas reales. Comprobación: revisión. → (ya estaba) "Para quién es y quién debería saltarla" con datos del hotel (adelantado en T25)
 - [ ] T26.5 [A] Mapa SVG con el hotel, el centro y las otras picks. Comprobación: captura.
-- [ ] T26.6 [A] Distancias a 3 lugares conocidos de la ciudad (landmarks). Comprobación: dato real.
-- [ ] T26.7 [A] Servicios en chips (solo dato). Comprobación: revisión.
-- [ ] T26.8 [A] Preguntas frecuentes de la ficha con datos (check-in si existe, parking, mascotas). Comprobación: FAQPage.
+- [x] T26.6 [A] Distancias a 3 lugares conocidos de la ciudad (landmarks). Comprobación: dato real. → (ya estaba) "Barrio y distancias a pie" a lugares de la ciudad (adelantado en T25)
+- [x] T26.7 [A] Servicios en chips (solo dato). Comprobación: revisión. → (ya estaba) "Servicios confirmados" solo con datos (adelantado en T25)
+- [x] T26.8 [A] Preguntas frecuentes de la ficha con datos (check-in si existe, parking, mascotas). Comprobación: FAQPage. → (ya estaba) FAQPage en 20 de 20 fichas al azar (adelantado en T25)
 - [ ] T26.9 [A] Enlace a la ciudad y a los filtros donde aparece. Comprobación: enlaces.
-- [ ] T26.10 [A] Título y meta sin palabras vacías, con ciudad y tipo. Comprobación: muestra.
+- [~] T26.10 [A] Título y meta sin palabras vacías, con ciudad y tipo. Comprobación: muestra. → 15 de 20 fichas al azar con ciudad y tipo en el título; 5 usan "opinión honesta" o "notas y precio" (adelantado en T25)
 - [ ] T26.11 [A] Ficha en ES para todos los hoteles que tienen texto ES. Comprobación: recuento.
 - [ ] T26.12 [A] Fichas indexables solo si tienen texto propio ≥300 palabras. Comprobación: regla.
-- [ ] T26.13 [A] Breadcrumb País › Ciudad › Hotel. Comprobación: visible y JSON-LD.
-- [ ] T26.14 [A] Datos estructurados Hotel completos (address, geo, starRating, amenityFeature). Comprobación: validación.
+- [x] T26.13 [A] Breadcrumb País › Ciudad › Hotel. Comprobación: visible y JSON-LD. → (ya estaba) migas visibles País › Región › Ciudad › Hotel y BreadcrumbList en 20 de 20 (adelantado en T25)
+- [x] T26.14 [A] Datos estructurados Hotel completos (address, geo, starRating, amenityFeature). Comprobación: validación. → (ya estaba) Hotel con address, geo, starRating y amenityFeature en 20 de 20 (adelantado en T25)
 - [ ] T26.15 [A] LCP de ficha <2,5 s. Comprobación: Lighthouse.
-- [ ] T26.16 [M] Galería de fotos del dato. Comprobación: captura.
-- [ ] T26.17 [M] Sección "Cómo llegar" con distancia a estación si hay coordenadas. Comprobación: regla.
+- [x] T26.16 [M] Galería de fotos del dato. Comprobación: captura. → (ya estaba) "Fotos de" con las fotos del dato (adelantado en T25)
+- [x] T26.17 [M] Sección "Cómo llegar" con distancia a estación si hay coordenadas. Comprobación: regla. → (ya estaba) "Cómo llegar" con estación más cercana y aeropuertos si hay coordenadas (adelantado en T25)
 - [ ] T26.18 [M] Sección "Mejor época" con clima de la ciudad. Comprobación: regla.
 - [ ] T26.19 [M] Bloque "Otros hoteles parecidos en el país" (mismo tipo y precio). Comprobación: dato real.
-- [ ] T26.20 [M] Botón compartir. Comprobación: prueba.
-- [ ] T26.21 [M] Botón guardar. Comprobación: prueba.
+- [x] T26.20 [M] Botón compartir. Comprobación: prueba. → botón "Copiar enlace" en la cabecera de la ficha, 7 idiomas (adelantado en T25)
+- [x] T26.21 [M] Botón guardar. Comprobación: prueba. → botón "Guardar" con la misma lista de favoritos que las tarjetas de ciudad; probado en móvil y escritorio (adelantado en T25)
 - [ ] T26.22 [M] Enlace a la guía de barrio si existe. Comprobación: regla.
 - [ ] T26.23 [M] Pie de fuentes de la ficha. Comprobación: visible.
-- [ ] T26.24 [M] Fecha de revisión. Comprobación: visible.
-- [ ] T26.25 [M] Modo oscuro. Comprobación: captura.
+- [x] T26.24 [M] Fecha de revisión. Comprobación: visible. → (ya estaba) "Actualizado" y "Last checked" en la cabecera (adelantado en T25)
+- [x] T26.25 [M] Modo oscuro. Comprobación: captura. → (ya estaba) modo oscuro con prefers-color-scheme (adelantado en T25)
 - [ ] T26.26 [M] Revisión de 50 fichas al azar (datos coherentes). Comprobación: informe.
 - [ ] T26.27 [M] Fichas sin foto: diseño alternativo digno. Comprobación: captura.
 - [ ] T26.28 [M] Precio actual del Worker visible también sin JS. Comprobación: prueba.
@@ -1340,3 +1340,4 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 - T23 (7-dic): el catálogo tiene un hotel llamado solo "Kaunas" (elección de Kaunas); revisar el nombre en Supabase. Tasa turística y ZTL (T23.9, T23.11): sin fuente oficial comprobada; si Carlos quiere, decidir fuentes por ciudad.
 - T23 (7-dic 21:35): resuelto el fallo del build de Pages (límite de 25 MiB del _worker.js conjunto; ver runbook). Queda poco margen para todas las webs (23,1 MiB): si otra web crece mucho, volverá a fallar.
 - (T24, 7-dic) Rediseño de portada: todo lo visual lo pinta el Worker top3-live; pendiente en docs/home-components.md (primera imagen eager, una sola Inter, form sin JS, /tools en el pie). Aviso de cookies (T24.32) y favicon en oscuro (T24.36): decisión suya.
+- (T25, 7-dic 22:15) Página de ciudad, partes del Worker top3-live: tabla de clima #best-time compacta (T25.20), mapa SVG con el centro y los mismos colores que tarjetas y barra (T25.7, T25.28), foto héroe de la mejor pick (T25.1), unificar los dos "En resumen" (T25.11) y LCP por TTFB del borde (T25.14). No hace falta Carlos, solo una sesión con claude-ops y el W libre.
