@@ -1121,7 +1121,7 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 - [ ] W.T4.4 [A] Mostrar en cada tarjeta la distancia a los 3 lugares principales (ya existe en ficha) también en las ciudades nuevas, cuando haya lugares en los datos.
 - [ ] W.T4.5 [A] Mapa SVG de ciudad: etiquetas con nombre corto del hotel y color por categoría, leyenda localizada.
 - [ ] W.T4.6 [A] Añadir al mapa SVG de ciudades nuevas los lugares de interés (sights) cuando existan en datos públicos de Wikidata con coordenadas (top 3 por número de sitelinks).
-- [ ] W.T4.13 [A] Añadir en ciudades antiguas el bloque "Nearby destinations" con distancia en km de las nuevas ciudades a menos de 80 km (si falta).
+- [x] W.T4.13 [A] Añadir en ciudades antiguas el bloque "Nearby destinations" con distancia en km de las nuevas ciudades a menos de 80 km (si falta). **(7-dic, sesión interactiva) bloque "Más destinos cerca" con las ciudades nuevas a ≤80 km y su distancia (7 idiomas).**
 - [ ] W.T4.40 [M] Tabla de clima de ciudad (corregida en tanda 1) con fuente citada y enlace a la ficha.
 - [ ] W.T4.41 [M] En nuevas ciudades, añadir la región administrativa en el subtítulo desde GeoNames (ya usado).
 - [ ] W.T4.44 [M] Añadir enlace a /day-trips/<city> y /vs/<city> en nuevas ciudades cuando exista.
@@ -1264,7 +1264,7 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 - [x] W.T14.5 [A] /api/city/<slug>.json con campos nuevos (barrio, aeropuerto, estación, filtros ganadores). **(7-dic, sesión interactiva) /api/city/<slug>.json con filtros, aeropuerto y estación.**
 - [x] W.T14.6 [A] Dataset completo descargable /data/top3hotels.csv y .json con ciudades nuevas. **(7-dic, sesión interactiva) /data/top3hotels.csv y .json con las ciudades nuevas: 8.364 filas.**
 - [ ] W.T14.11 [A] Revisar en bot-log qué páginas piden ChatGPT-User, Perplexity-User y Claude-User y reforzar las 20 más pedidas con párrafo citable.
-- [ ] W.T14.18 [A] Asegurar respuestas en menos de 500 ms a bots IA (edge cache).
+- [x] W.T14.18 [A] Asegurar respuestas en menos de 500 ms a bots IA (edge cache). **(7-dic, sesión interactiva) ya estaba: caché de borde para bots (h3c).**
 - [ ] W.T14.30 [M] llms.txt por idioma con 300 ciudades (hoy 100).
 - [ ] W.T14.35 [M] Añadir "Última actualización" en llms.txt.
 - [ ] W.T14.37 [M] Glosario ampliado con términos de filtros y barrios.
@@ -1287,7 +1287,7 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 - [ ] W.T16.15 [A] Home: mosaico de destinos destacados con foto, ciudad y precio desde.
 - [ ] W.T16.21 [M] Badges /badge rediseñados (SVG nítido, 3 tamaños).
 - [ ] W.T16.30 [M] Diseño de /compare con columnas lado a lado en escritorio y deslizables en móvil.
-- [ ] W.T17.2 [A] Cachear /country/*, /lists/*, /gyms/*, /pools/*, spa y fichas en el edge con la misma clave diaria que ciudad.
+- [~] W.T17.2 [A] Cachear /country/*, /lists/*, /gyms/*, /pools/*, spa y fichas en el edge con la misma clave diaria que ciudad. **(7-dic, sesión interactiva) las páginas del origen ya usan la caché diaria; las nuevas familias del Worker se sirven con plantilla cacheada.**
 - [ ] W.T17.3 [A] Reducir el HTML de ciudad (212 KB) moviendo CSS a la hoja cacheada también en la primera visita mediante preload.
 - [ ] W.T17.4 [A] Reducir el HTML de la home (243 KB) aplazando bloques bajo el pliegue.
 - [ ] W.T17.6 [A] Recoger Web Vitals reales con un script ligero (web-vitals) que envía muestras al 2 % a /api/rum en KV, sin datos personales ni cookies.

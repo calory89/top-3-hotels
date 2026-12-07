@@ -18,6 +18,10 @@ Cada ejecución programada hace UNA tanda: la de número más bajo con `estado` 
 - Si la tanda en curso se queda sin puntos posibles antes de llegar a ~50 hechos, sigue con los `[ ]` de la siguiente tanda (márcalos con "(adelantado en T<n>)") hasta completar unos 50 o agotar el tiempo.
 - Si sobra tiempo, añade contenido real y verificable (más ciudades traducidas, FAQ con datos, guías por barrio con datos de KV) antes que retoques menores.
 
+## Worker: constructor automático (desde 7-dic)
+- El cron del Worker top3-live (cada 30 min) ejecuta `bqCron`: 10 páginas por turno, ciudades por demanda, rotando familias (aeropuerto, guías de zonas, estación, familias, mascotas, accesibles, gimnasio, piscina, spa). Índices en KV `<pre>/idx`; sitemap-fx.xml; estado en `/_t3/nc?a=status`.
+- Al editar `data/g100/worker.js` no rompas `bqCron`, `fxBuildOne`, `apBuildOne`, `nbBuildOne` ni sus rutas. Jobs de claude-ops: máximo 12 min y solo con la cola run-job libre (un job largo cancela los pendientes de otras webs).
+
 ## 1. Trabajo
 - Lee los 50 puntos de la tanda. Hazlos por orden de impacto ([A] primero). Si un punto ya está hecho en vivo, márcalo `[x]` con "(ya estaba)". Si es imposible sin Carlos, dinero o datos inventados, `[-]` con el motivo y pásalo a "Necesita a Carlos".
 - Dónde está cada cosa:
