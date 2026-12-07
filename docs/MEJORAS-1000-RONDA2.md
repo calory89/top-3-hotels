@@ -1,0 +1,1326 @@
+# Top3Hotels: ronda 2, 1.000 mejoras en 20 tandas de 50 (desde el 7-dic-2026)
+
+Casillas: `[ ]` pendiente, `[x]` hecho, `[~]` parcial, `[-]` descartado con motivo. Prioridad: [A] alta, [M] media, [B] baja. Cada punto termina con "Comprobación:".
+Base: informe GSC del 30-nov (283 impresiones/semana, posición media 64, ~123 páginas con impresiones; /stats, /rankings y /day-trips "Discovered - currently not indexed") e informe ai-citations de dic (citados en 1 de 48 respuestas).
+Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ronda 1 que dependían del Worker top3-live o de KV (claude-ops) están al final, en "Pendiente de acceso al Worker", y no cuentan en estas 1.000.
+
+
+## Tanda 21 · Calidad del sitio e indexación (Google solo muestra ~123 páginas por semana)
+
+- [ ] T21.1 [A] Informe de las URL del sitemap frente a las que GSC muestra (docs/gsc-weekly): lista de familias con 0 impresiones en 4 semanas. Comprobación: informe en docs/tandas/t21-indexacion.md.
+- [ ] T21.2 [A] Quitar del sitemap (noindex,follow) las familias con 0 impresiones y poco texto propio, empezando por las que GSC marca "Discovered - currently not indexed" (/stats, /rankings, /day-trips). Comprobación: sitemap sin ellas.
+- [ ] T21.3 [A] Regla de calidad mínima por página indexable: ≥350 palabras propias, ≥3 datos reales, 0 bloques repetidos con otra URL; lo que no llega, noindex. Comprobación: script docs/tandas/t21-calidad.py.
+- [ ] T21.4 [A] Detector de casi duplicados entre ciudades del mismo país (similitud de texto >80%) y reescritura de los bloques comunes con datos de la ciudad. Comprobación: informe antes/después.
+- [ ] T21.5 [A] Canonical de las variantes ES/EN de ciudades con homónimos revisado tras la traducción de nombres. Comprobación: 0 canonicals cruzados.
+- [ ] T21.6 [A] Sitemap índice ordenado por prioridad real: primero las 300 ciudades con más demanda, luego el resto. Comprobación: orden en sitemap.xml.
+- [ ] T21.7 [A] lastmod por URL con la fecha real del último cambio de datos de esa ciudad, no una fecha global. Comprobación: 10 URL con fechas distintas.
+- [ ] T21.8 [A] Eliminar del sitemap las URL que redirigen o dan 404 (rastreo completo de los 40 sitemaps). Comprobación: 0 URL no 200.
+- [ ] T21.9 [A] Página /stats con contenido útil propio (tablas de precios por país con fecha) o noindex definitivo. Comprobación: decisión aplicada.
+- [ ] T21.10 [A] Página /rankings con método y datos o noindex definitivo. Comprobación: decisión aplicada.
+- [ ] T21.11 [A] /day-trips: unir con las guías de ciudad o noindex. Comprobación: decisión aplicada.
+- [ ] T21.12 [A] /glossary: enlazar desde el pie y el método para que Google la descubra, o quitarla. Comprobación: enlace o 410.
+- [ ] T21.13 [A] Reducir el número de URL "cerca de" indexables a las que tienen ≥2 hoteles a ≤1,5 km. Comprobación: recuento antes/después.
+- [ ] T21.14 [A] Thin pages de país con 1 ciudad: noindex hasta tener 3 ciudades. Comprobación: recuento.
+- [ ] T21.15 [A] Cabecera X-Robots-Tag coherente con la meta robots en todas las familias. Comprobación: script sobre 30 URL.
+- [ ] T21.16 [A] robots.txt: bloquear parámetros de seguimiento y ordenación (?sort=, ?ref=) para no gastar rastreo. Comprobación: regla en robots.txt.
+- [ ] T21.17 [A] Canonical sin parámetros en todas las páginas con ?cur=, ?lang= o ?ref=. Comprobación: 20 URL comprobadas.
+- [ ] T21.18 [A] 410 para las URL antiguas eliminadas a propósito (lista en docs). Comprobación: 410 en la muestra.
+- [ ] T21.19 [A] Revisar que ninguna página indexable tenga el H1 igual al de otra URL. Comprobación: 0 H1 duplicados.
+- [ ] T21.20 [A] Título único por URL en las 7 lenguas tras las familias nuevas de la ronda 1. Comprobación: 0 títulos duplicados.
+- [ ] T21.21 [M] Página /destinations paginada por continente con enlaces a todas las ciudades indexables. Comprobación: cada ciudad a ≤3 clics.
+- [ ] T21.22 [M] Lista de las 96 páginas que perdieron impresiones (informe GSC 30-nov) con su causa probable. Comprobación: tabla en docs.
+- [ ] T21.23 [M] Aumentar el texto útil de las 30 ciudades que perdieron impresiones con datos nuevos (barrio, precio por tipo, clima). Comprobación: 30 páginas.
+- [ ] T21.24 [M] Medir la profundidad de clic de todo el sitio con el rastreo local. Comprobación: informe.
+- [ ] T21.25 [M] Enlace desde la portada a las 50 ciudades con más impresiones en GSC. Comprobación: enlaces presentes.
+- [ ] T21.26 [M] Reducir los enlaces del pie a los 40 más útiles (menos dilución). Comprobación: recuento de enlaces.
+- [ ] T21.27 [M] Revisar que las páginas noindex no reciban enlaces desde la navegación principal. Comprobación: 0 enlaces.
+- [ ] T21.28 [M] Hreflang solo entre páginas indexables (sin parejas noindex). Comprobación: script.
+- [ ] T21.29 [M] Canonical de las páginas de filtro idénticas al top 3 apuntando a la ciudad. Comprobación: muestra.
+- [ ] T21.30 [M] Comprobar que el sitemap de imágenes solo lista fotos que responden 200. Comprobación: muestra de 200.
+- [ ] T21.31 [M] Sitemap de noticias no: documentar por qué (no es medio). Comprobación: nota en docs.
+- [ ] T21.32 [M] Revisión de las URL con mayúsculas o acentos en enlaces internos. Comprobación: 0 casos.
+- [ ] T21.33 [M] Unificar barra final en todos los enlaces internos. Comprobación: 0 enlaces con 301.
+- [ ] T21.34 [M] Etiqueta rel="nofollow sponsored" en todos los enlaces de afiliado (ya), y comprobar que ninguno es dofollow. Comprobación: script.
+- [ ] T21.35 [M] Página de "Cambios del sitio" (changelog público) con fechas reales para señal de frescura. Comprobación: página 200.
+- [ ] T21.36 [M] Fecha visible "Actualizado el" coherente con lastmod en ciudad, país y ficha. Comprobación: 20 páginas.
+- [ ] T21.37 [M] Quitar parámetros de caché (?cb=, ?v=) de enlaces internos. Comprobación: 0 casos.
+- [ ] T21.38 [M] Revisar paginación del índice de hoteles (sitemap-hotels) para que no supere 50.000 URL por archivo. Comprobación: tamaños.
+- [ ] T21.39 [M] Informe semanal automático de URL indexables nuevas y retiradas (en el reports-weekly existente). Comprobación: sección nueva.
+- [ ] T21.40 [M] Comprobar la respuesta HEAD en todas las familias (algunos bots usan HEAD). Comprobación: 200 en HEAD.
+- [ ] T21.41 [B] Documentar en docs/seo-reglas.md qué familia se indexa y por qué. Comprobación: documento.
+- [ ] T21.42 [B] Revisar códigos 304 con If-Modified-Since en páginas del origen. Comprobación: prueba curl.
+- [ ] T21.43 [B] Añadir ETag estable a páginas del origen. Comprobación: cabecera presente.
+- [ ] T21.44 [B] Quitar comentarios HTML largos del HTML servido. Comprobación: peso menor.
+- [ ] T21.45 [B] Página 404 con buscador de ciudades y enlaces a las 20 principales. Comprobación: 404 útil.
+- [ ] T21.46 [B] Comprobar que /search no se indexa (noindex) y no está en sitemap. Comprobación: regla.
+- [ ] T21.47 [B] Revisar que ninguna URL de sitemap supere 2.048 caracteres. Comprobación: script.
+- [ ] T21.48 [B] Cabecera Content-Language en todas las respuestas del origen. Comprobación: cabecera.
+- [ ] T21.49 [B] Revisar charset UTF-8 declarado antes de 1024 bytes. Comprobación: script.
+- [ ] T21.50 [B] Repetir este informe de indexación al final de la ronda 2 y comparar. Comprobación: tabla comparada.
+
+## Tanda 22 · Las ciudades que ya tienen impresiones en Google (páginas héroe)
+
+- [ ] T22.1 [A] Lista de las 150 ciudades con impresiones en GSC (4 informes semanales) con consulta, idioma y posición. Comprobación: docs/tandas/t22-ciudades-heroe.md.
+- [ ] T22.2 [A] Título de cada ciudad héroe adaptado a la consulta real ("hotels in guildford", "hotel nuuk", "valletta hotels"). Comprobación: 150 títulos revisados.
+- [ ] T22.3 [A] H1 y primer párrafo con la consulta exacta y la respuesta en 2 frases (qué hotel y por qué). Comprobación: 150 páginas.
+- [ ] T22.4 [A] Bloque "Respuesta rápida" arriba con los 3 hoteles, precio y nota, en una línea cada uno. Comprobación: visible sin scroll en móvil.
+- [ ] T22.5 [A] Guildford: página completa (cerca de la estación, universidad, Surrey) con datos reales; posición 19-27. Comprobación: página revisada.
+- [ ] T22.6 [A] Nuuk: texto en inglés y danés con contexto real (vuelos, temporada, pocos hoteles). Comprobación: EN y DA.
+- [ ] T22.7 [A] Valletta: barrios (Valletta, Sliema, St Julian's) solo con datos de los hoteles. Comprobación: página revisada.
+- [ ] T22.8 [A] Mostar, Budva, Opatija, Taranto, Setúbal, Salalah, Windhoek, Chiclayo: revisión una a una. Comprobación: 8 páginas.
+- [ ] T22.9 [A] Medellín, Kathmandu, Bratislava (cayeron): comprobar que siguen indexables y mejorar texto. Comprobación: 3 páginas.
+- [ ] T22.10 [A] FAQ por ciudad héroe con las preguntas que GSC muestra como consultas. Comprobación: FAQPage en 150.
+- [ ] T22.11 [A] Precio "desde" visible y fechado en cada ciudad héroe. Comprobación: 150 páginas.
+- [ ] T22.12 [A] Foto principal de calidad (la mejor de las 3 picks) con alt descriptivo. Comprobación: 150 páginas.
+- [ ] T22.13 [A] Enlaces internos hacia las ciudades héroe desde sus países, vecinas y portada. Comprobación: enlaces añadidos.
+- [ ] T22.14 [A] Meta descripción con la consulta y un dato diferencial (precio, nota, distancia). Comprobación: 150 metas.
+- [ ] T22.15 [A] Versiones ES/DE/FR/DA de las 50 héroe con consultas en esos idiomas ("los mejores hoteles de viena", "hôtels à casablanca", "ophold nuuk"). Comprobación: 50 × idioma.
+- [ ] T22.16 [A] Comprobar que cada héroe carga en <2,5 s LCP móvil. Comprobación: Lighthouse.
+- [ ] T22.17 [A] Sección "Cómo llegar desde el aeropuerto" solo si hay dato de aeropuerto. Comprobación: regla.
+- [ ] T22.18 [A] "Hoteles cerca de la estación" en héroes con estación conocida en los datos. Comprobación: regla.
+- [ ] T22.19 [A] Mini mapa SVG con las 3 picks (coordenadas existentes) en cada héroe. Comprobación: 150 mapas.
+- [ ] T22.20 [A] Tabla comparativa de las 3 picks arriba de la página. Comprobación: 150.
+- [ ] T22.21 [M] Párrafo de temporada con el clima real (KV de clima ya expuesto en ciudad) si existe. Comprobación: regla.
+- [ ] T22.22 [M] Bloque "Si buscas X" (barato, familia, negocios) con la pick que encaja. Comprobación: 150.
+- [ ] T22.23 [M] Enlace a la ciudad vecina más buscada. Comprobación: 150.
+- [ ] T22.24 [M] Evitar canibalización entre /guildford y /near/guildford-station. Comprobación: canonical/decisión.
+- [ ] T22.25 [M] Revisar que los nombres de hotel coinciden con Booking. Comprobación: muestra 50.
+- [ ] T22.26 [M] Reseña breve del método en cada héroe con número de hoteles comparados. Comprobación: dato real.
+- [ ] T22.27 [M] Breadcrumb completo en cada héroe. Comprobación: visible y JSON-LD.
+- [ ] T22.28 [M] OG image de ciudad con las 3 fotos. Comprobación: 150.
+- [ ] T22.29 [M] Enlace a la página de país en el idioma correcto. Comprobación: 150.
+- [ ] T22.30 [M] Medir CTR por héroe en el informe semanal. Comprobación: columna nueva.
+- [ ] T22.31 [M] Repetir lista de héroes cada semana (script) y añadir nuevas. Comprobación: script.
+- [ ] T22.32 [M] Señal de frescura: "Precios revisados el <fecha>". Comprobación: 150.
+- [ ] T22.33 [M] Sección "Alternativas si están llenos" con el 4.º y 5.º hotel solo si están en los datos. Comprobación: regla.
+- [ ] T22.34 [M] Revisión de ortografía de las 150 páginas EN. Comprobación: 0 errores.
+- [ ] T22.35 [M] Revisión de ortografía de las 50 ES. Comprobación: 0 errores.
+- [ ] T22.36 [M] Comprobar que la página no muestra precios caducados. Comprobación: 0.
+- [ ] T22.37 [M] Enlace a fichas de hotel de las 3 picks en cada héroe. Comprobación: 450 enlaces.
+- [ ] T22.38 [M] Anclas internas (#budget, #value, #luxury) para enlaces profundos. Comprobación: anclas.
+- [ ] T22.39 [M] Botón "Copiar enlace a esta sección". Comprobación: funciona.
+- [ ] T22.40 [M] Comprobar que las héroe están en el sitemap con prioridad alta. Comprobación: sitemap.
+- [ ] T22.41 [B] Informe antes/después de posición media de las héroe a 4 semanas. Comprobación: tabla.
+- [ ] T22.42 [B] Captura móvil y escritorio de 10 héroe. Comprobación: capturas.
+- [ ] T22.43 [B] Revisar títulos de menos de 30 caracteres en héroes. Comprobación: 0.
+- [ ] T22.44 [B] Añadir "Actualizado" en la cabecera visible. Comprobación: 150.
+- [ ] T22.45 [B] Prueba de lectura en voz alta (orden lógico). Comprobación: muestra.
+- [ ] T22.46 [B] Revisar que el idioma de la página coincide con el de la consulta principal. Comprobación: tabla.
+- [ ] T22.47 [B] Ver si alguna héroe recibe tráfico de imágenes y reforzar alt. Comprobación: informe.
+- [ ] T22.48 [B] Comprobar enlaces rotos salientes en héroes. Comprobación: 0.
+- [ ] T22.49 [B] Documentar la plantilla héroe en docs. Comprobación: documento.
+- [ ] T22.50 [B] Revisar héroe en modo oscuro. Comprobación: capturas.
+
+## Tanda 23 · Contenido útil y propio en las 300 ciudades con más demanda
+
+- [ ] T23.1 [A] Párrafo "Por qué estos 3" escrito con datos de cada ciudad (nota, precio, distancia al centro, tipo), sin frases genéricas. Comprobación: 300 ciudades.
+- [ ] T23.2 [A] Bloque "Precio típico por tipo de hotel" con los precios guardados y su fecha. Comprobación: 300.
+- [ ] T23.3 [A] "Mejor zona para dormir" según dónde están las picks (barrio del dato). Comprobación: 300.
+- [ ] T23.4 [A] Distancia de cada pick al centro y a la estación principal (si hay coordenadas). Comprobación: 300.
+- [ ] T23.5 [A] "Cuándo es más barato" con los precios de referencia guardados por mes si existen; si no, nada. Comprobación: regla.
+- [ ] T23.6 [A] Lista de "Lo que dicen los huéspedes" con las etiquetas reales de Booking (pros), traducidas, marcadas como resumen. Comprobación: 300.
+- [ ] T23.7 [A] Tabla de servicios por pick (wifi, parking, desayuno, piscina) solo con datos. Comprobación: 300.
+- [ ] T23.8 [A] "Para quién es cada pick" en una línea por pick. Comprobación: 300.
+- [ ] T23.9 [A] Sección "Errores comunes al reservar en <ciudad>" solo con hechos verificables (tasa turística oficial, zonas ZTL en Italia). Comprobación: fuentes oficiales.
+- [ ] T23.10 [A] Enlace oficial de turismo de la ciudad (sitio oficial) en cada página. Comprobación: 300 enlaces .gov/.org oficiales.
+- [ ] T23.11 [A] Tasa turística con enlace oficial en las ciudades que la tienen (Roma, París, Barcelona, Ámsterdam...). Comprobación: fuentes.
+- [ ] T23.12 [A] Transporte desde el aeropuerto con enlace oficial (solo dato oficial). Comprobación: fuentes.
+- [ ] T23.13 [A] Párrafo de seguridad general solo si hay fuente oficial (avisos de viaje de gobiernos). Comprobación: regla.
+- [ ] T23.14 [A] Revisar que ningún texto repite frases entre ciudades (detector). Comprobación: <10% repetición.
+- [ ] T23.15 [A] Recuento de palabras propias por ciudad ≥500 en las 300. Comprobación: script.
+- [ ] T23.16 [A] Fecha de última revisión por ciudad. Comprobación: visible.
+- [ ] T23.17 [A] Traducir los bloques nuevos a ES. Comprobación: 300.
+- [ ] T23.18 [A] Traducir los bloques nuevos a DE, FR, IT, PT, DA para las 100 primeras. Comprobación: 500 páginas.
+- [ ] T23.19 [A] Datos estructurados de los nuevos bloques (FAQ, ItemList). Comprobación: validación.
+- [ ] T23.20 [A] Lint editorial (sin rayas largas, sin superlativos vacíos, sin "honesto") sobre los textos nuevos. Comprobación: 0 avisos.
+- [ ] T23.21 [M] "Qué ver cerca de cada pick" con lugares de la tabla de landmarks ya existente. Comprobación: 300.
+- [ ] T23.22 [M] Enlace a la guía de barrios de la ciudad cuando exista. Comprobación: regla.
+- [ ] T23.23 [M] Precio medio de las 3 picks frente al país. Comprobación: dato real.
+- [ ] T23.24 [M] "Ciudad más barata cercana" con enlace (dato real). Comprobación: 300.
+- [ ] T23.25 [M] Icono de tipo de alojamiento (hotel, apartahotel, hostal) según el dato. Comprobación: 300.
+- [ ] T23.26 [M] Nota de accesibilidad si el dato existe. Comprobación: regla.
+- [ ] T23.27 [M] Nota de mascotas si el dato existe. Comprobación: regla.
+- [ ] T23.28 [M] Nota de familias si el dato existe. Comprobación: regla.
+- [ ] T23.29 [M] Bloque "Si vas por trabajo" con la pick más cercana al centro de negocios si hay coordenadas. Comprobación: regla.
+- [ ] T23.30 [M] Bloque "Si vas en coche" con parking del dato. Comprobación: regla.
+- [ ] T23.31 [M] Enlace a eventos de la ciudad (página de eventos existente). Comprobación: regla.
+- [ ] T23.32 [M] Mención del clima (KV) con enlace a la ficha. Comprobación: regla.
+- [ ] T23.33 [M] "Reserva con antelación" solo como consejo general, sin escasez falsa. Comprobación: revisión.
+- [ ] T23.34 [M] Revisar que ninguna cifra es inventada (script que cruza cada número con los datos). Comprobación: 0 cifras sin fuente.
+- [ ] T23.35 [M] Añadir fuente de cada dato en un pie "Fuentes de esta página". Comprobación: 300.
+- [ ] T23.36 [M] Separar claramente texto editorial y datos. Comprobación: diseño.
+- [ ] T23.37 [M] Resumen en 3 viñetas al principio. Comprobación: 300.
+- [ ] T23.38 [M] Índice de contenidos en páginas largas. Comprobación: 300.
+- [ ] T23.39 [M] Medir tiempo de lectura y mostrarlo. Comprobación: 300.
+- [ ] T23.40 [M] Revisión de 30 textos al azar por un segundo agente (sin ver la generación). Comprobación: informe.
+- [ ] T23.41 [B] Plantilla de contenido documentada en docs/editorial-rules.md. Comprobación: documento.
+- [ ] T23.42 [B] Glosario de términos de hotel enlazado. Comprobación: enlaces.
+- [ ] T23.43 [B] Enlace a la metodología desde cada bloque de datos. Comprobación: enlaces.
+- [ ] T23.44 [B] Comprobar contraste de los bloques nuevos. Comprobación: AA.
+- [ ] T23.45 [B] Capturas de 10 ciudades. Comprobación: capturas.
+- [ ] T23.46 [B] Revisar longitud de párrafos (<90 palabras). Comprobación: script.
+- [ ] T23.47 [B] Negritas solo en datos clave. Comprobación: revisión.
+- [ ] T23.48 [B] Comprobar que las listas usan <ul>. Comprobación: script.
+- [ ] T23.49 [B] Repetir detector de duplicados al final. Comprobación: informe.
+- [ ] T23.50 [B] Anotar en log las 300 ciudades tocadas. Comprobación: log.
+
+## Tanda 24 · Diseño "alucinante" de la portada
+
+- [ ] T24.1 [A] Nueva cabecera de portada con buscador grande, frase de valor y 3 ciudades destacadas con foto real. Comprobación: captura móvil y escritorio.
+- [ ] T24.2 [A] Buscador con autocompletado en el idioma (nombres traducidos), teclado y lector de pantalla. Comprobación: prueba con teclado.
+- [ ] T24.3 [A] Mosaico de "Ciudades más buscadas" con fotos de las picks, precio desde y nota. Comprobación: 12 tarjetas.
+- [ ] T24.4 [A] Sección "Cómo elegimos" en 3 pasos con iconos propios. Comprobación: visible.
+- [ ] T24.5 [A] Prueba social honesta: número real de ciudades, hoteles comparados y precios revisados (contadores del dato). Comprobación: cifras reales.
+- [ ] T24.6 [A] Mapa del mundo SVG con puntos de ciudades cubiertas, clicable por continente. Comprobación: funciona.
+- [ ] T24.7 [A] Selector de continente con pestañas accesibles. Comprobación: teclado.
+- [ ] T24.8 [A] Tarjetas con hover suave y foco visible. Comprobación: revisión.
+- [ ] T24.9 [A] Tipografía: escala modular y una sola familia variable autoalojada. Comprobación: peso <40 KB.
+- [ ] T24.10 [A] Paleta de color con tokens (claro y oscuro) en el sistema de diseño. Comprobación: docs/design-system.md.
+- [ ] T24.11 [A] Modo oscuro automático con prefers-color-scheme. Comprobación: captura.
+- [ ] T24.12 [A] Animaciones solo con prefers-reduced-motion respetado. Comprobación: prueba.
+- [ ] T24.13 [A] Imagen principal en AVIF/WebP con tamaños responsivos. Comprobación: Lighthouse.
+- [ ] T24.14 [A] LCP de portada <2 s en móvil. Comprobación: Lighthouse.
+- [ ] T24.15 [A] CLS 0 en portada. Comprobación: Lighthouse.
+- [ ] T24.16 [M] Bloque "Escapadas de fin de semana" desde las 10 ciudades con más demanda (datos de distancia). Comprobación: regla.
+- [ ] T24.17 [M] Bloque "Más baratas este mes" con precios guardados y fecha. Comprobación: dato real.
+- [ ] T24.18 [M] Bloque "Lujo asequible" (5 estrellas con menor precio guardado). Comprobación: dato real.
+- [ ] T24.19 [M] Bloque "Por servicio" (spa, piscina, gimnasio) con contadores. Comprobación: enlaces válidos.
+- [ ] T24.20 [M] Bloque "Por país" con banderas SVG propias (sin emojis). Comprobación: 24 países.
+- [ ] T24.21 [M] Pie rediseñado en 4 columnas con idioma y moneda. Comprobación: captura.
+- [ ] T24.22 [M] Selector de idioma con nombres nativos. Comprobación: revisión.
+- [ ] T24.23 [M] Selector de moneda accesible y recordado (localStorage con try/catch). Comprobación: prueba.
+- [ ] T24.24 [M] Microcopias revisadas en 7 idiomas. Comprobación: revisión.
+- [ ] T24.25 [M] Iconografía coherente (sprite único). Comprobación: sprite.
+- [ ] T24.26 [M] Espaciado con escala de 4/8 px. Comprobación: revisión.
+- [ ] T24.27 [M] Botones con estados (hover, activo, foco, deshabilitado). Comprobación: captura.
+- [ ] T24.28 [M] Esqueletos de carga en bloques diferidos. Comprobación: captura.
+- [ ] T24.29 [M] Imágenes con bordes y sombras suaves coherentes. Comprobación: revisión.
+- [ ] T24.30 [M] Sección de preguntas frecuentes con acordeón accesible. Comprobación: teclado.
+- [ ] T24.31 [M] Enlace "Sorpréndeme" a una ciudad al azar con buen precio. Comprobación: funciona.
+- [ ] T24.32 [M] Banner de cookies mínimo y no intrusivo (solo si hay cookies). Comprobación: revisión.
+- [ ] T24.33 [M] Fotos con lazy-loading salvo la primera. Comprobación: revisión.
+- [ ] T24.34 [M] Revisión en pantallas 320, 375, 768, 1024, 1440. Comprobación: capturas.
+- [ ] T24.35 [M] Prueba de usabilidad con 5 tareas en Playwright (buscar ciudad, cambiar idioma...). Comprobación: 5/5.
+- [ ] T24.36 [B] Favicon y apple-touch-icon revisados en modo oscuro. Comprobación: captura.
+- [ ] T24.37 [B] Página de portada en impresión limpia. Comprobación: captura.
+- [ ] T24.38 [B] Revisar alt de todas las imágenes de portada. Comprobación: 0 vacíos.
+- [ ] T24.39 [B] Comprobar textos cortados en DE (palabras largas) con hyphens:auto. Comprobación: captura.
+- [ ] T24.40 [B] Ajustar interlineado 1,5 en texto corrido. Comprobación: revisión.
+- [ ] T24.41 [B] Comprobar que el buscador funciona sin JavaScript (formulario a /search). Comprobación: prueba.
+- [ ] T24.42 [B] Documentar componentes de portada. Comprobación: docs.
+- [ ] T24.43 [B] Comparar antes/después con capturas. Comprobación: capturas.
+- [ ] T24.44 [B] Test visual automático de la portada (captura de referencia). Comprobación: test.
+- [ ] T24.45 [B] Anotar decisiones de diseño en log. Comprobación: log.
+- [ ] T24.46 [M] Bloque "Novedades" con las últimas ciudades añadidas y su fecha real. Comprobación: dato real.
+- [ ] T24.47 [M] Bloque "Así cambian los precios" con un gráfico SVG de precio medio por mes si hay histórico; si no, nada. Comprobación: regla.
+- [ ] T24.48 [M] Enlace destacado a /tools y /open-data en portada. Comprobación: enlaces 200.
+- [ ] T24.49 [B] Portada en 7 idiomas revisada tras el rediseño (sin restos en inglés). Comprobación: detector de idioma.
+- [ ] T24.50 [B] Comprobar que el rediseño no baja la puntuación de accesibilidad. Comprobación: axe 0.
+
+## Tanda 25 · Diseño de la página de ciudad v2
+
+- [ ] T25.1 [A] Cabecera de ciudad con foto panorámica de la mejor pick, nombre local, país y precio desde. Comprobación: captura.
+- [ ] T25.2 [A] Las 3 tarjetas de picks rediseñadas: foto grande, etiqueta de tipo, nota, precio, 2 ventajas reales y botón claro. Comprobación: captura.
+- [ ] T25.3 [A] Toda la tarjeta clicable hacia Booking sin fechas (regla de Carlos) con guardar y compartir independientes. Comprobación: prueba de clic.
+- [ ] T25.4 [A] Comparador lado a lado de las 3 picks en escritorio y deslizable en móvil. Comprobación: captura.
+- [ ] T25.5 [A] Barra fija en móvil con "Ver precios" de la pick elegida. Comprobación: prueba.
+- [ ] T25.6 [A] Sección de servicios en chips con iconos propios. Comprobación: captura.
+- [ ] T25.7 [A] Mapa SVG con las 3 picks y el centro, con leyenda. Comprobación: captura.
+- [ ] T25.8 [A] Indicador de distancia a pie con icono. Comprobación: revisión.
+- [ ] T25.9 [A] Sello de "Revisado el <fecha>" en la cabecera. Comprobación: visible.
+- [ ] T25.10 [A] Tipografía de cifras tabulares en precios y notas. Comprobación: revisión.
+- [ ] T25.11 [A] Jerarquía clara: respuesta, comparación, detalles, preguntas. Comprobación: revisión.
+- [ ] T25.12 [A] Modo oscuro de ciudad. Comprobación: captura.
+- [ ] T25.13 [A] Accesibilidad de tarjetas (un enlace principal, sin enlaces anidados). Comprobación: axe 0 errores.
+- [ ] T25.14 [A] LCP de ciudad <2,5 s móvil. Comprobación: Lighthouse.
+- [ ] T25.15 [A] CLS 0 en ciudad. Comprobación: Lighthouse.
+- [ ] T25.16 [M] Galería ligera de 3 fotos por pick (solo fotos del dato). Comprobación: captura.
+- [ ] T25.17 [M] Etiquetas "También en spa / piscina / gimnasio" en la pick. Comprobación: regla.
+- [ ] T25.18 [M] Botón "Comparar con otra ciudad". Comprobación: funciona.
+- [ ] T25.19 [M] Botón "Compartir" con Web Share API y copia de enlace. Comprobación: prueba.
+- [ ] T25.20 [M] Bloque de clima en tarjeta compacta. Comprobación: captura.
+- [ ] T25.21 [M] Bloque "Ciudades cercanas" en carrusel accesible. Comprobación: teclado.
+- [ ] T25.22 [M] Preguntas frecuentes en acordeón con anclas. Comprobación: teclado.
+- [ ] T25.23 [M] Indicador de lectura en páginas largas (opcional, ligero). Comprobación: revisión.
+- [ ] T25.24 [M] Botón volver arriba. Comprobación: prueba.
+- [ ] T25.25 [M] Estados vacíos bien diseñados (sin foto, sin precio). Comprobación: captura.
+- [ ] T25.26 [M] Mensaje claro cuando el precio es de referencia y no en vivo. Comprobación: texto.
+- [ ] T25.27 [M] Revisión en 5 anchos de pantalla. Comprobación: capturas.
+- [ ] T25.28 [M] Consistencia de iconos y colores con la portada. Comprobación: revisión.
+- [ ] T25.29 [M] Sombra y radio comunes (tokens). Comprobación: CSS.
+- [ ] T25.30 [M] Animación de entrada sutil de tarjetas (reduced-motion). Comprobación: prueba.
+- [ ] T25.31 [M] Hover en tarjeta con elevación. Comprobación: captura.
+- [ ] T25.32 [M] Foco visible de alto contraste. Comprobación: captura.
+- [ ] T25.33 [M] Etiquetas de tipo con color + texto (no solo color). Comprobación: revisión.
+- [ ] T25.34 [M] Iconos de estrellas accesibles (texto "4 estrellas"). Comprobación: lector.
+- [ ] T25.35 [M] Precio con moneda local opcional (conversión con tasa y fecha). Comprobación: regla.
+- [ ] T25.36 [M] Imprimir ciudad en 2 páginas A4. Comprobación: captura.
+- [ ] T25.37 [M] Comprobar textos largos en DE y FR. Comprobación: capturas.
+- [ ] T25.38 [M] Diseño de la sección de fuentes. Comprobación: captura.
+- [ ] T25.39 [M] Pie de ciudad con enlaces útiles (país, método, contacto). Comprobación: revisión.
+- [ ] T25.40 [M] Test visual de 5 ciudades. Comprobación: test.
+- [ ] T25.41 [B] Microinteracción al guardar favorito. Comprobación: prueba.
+- [ ] T25.42 [B] Tooltip accesible en la nota (qué significa 8,9). Comprobación: teclado.
+- [ ] T25.43 [B] Revisión de tamaños táctiles ≥44 px. Comprobación: script.
+- [ ] T25.44 [B] Fuentes con font-display: swap. Comprobación: revisión.
+- [ ] T25.45 [B] Iconos SVG en línea solo los usados. Comprobación: peso.
+- [ ] T25.46 [B] Revisar orden de tabulación. Comprobación: prueba.
+- [ ] T25.47 [B] Bordes de imagen redondeados coherentes. Comprobación: revisión.
+- [ ] T25.48 [B] Comprobar contraste de etiquetas sobre fotos. Comprobación: AA.
+- [ ] T25.49 [B] Documentar plantilla de ciudad v2. Comprobación: docs.
+- [ ] T25.50 [B] Capturas antes/después. Comprobación: capturas.
+
+## Tanda 26 · Fichas de hotel v2
+
+- [ ] T26.1 [A] Cabecera de ficha con foto, nombre, estrellas, nota, barrio y botón a Booking. Comprobación: captura.
+- [ ] T26.2 [A] Resumen de 3 líneas: para quién, por qué está en el top 3, precio de referencia con fecha. Comprobación: 3.459 fichas.
+- [ ] T26.3 [A] Tabla "Así se compara" con las otras 2 picks (ya) en diseño de tarjetas. Comprobación: captura.
+- [ ] T26.4 [A] Ventajas y puntos a tener en cuenta solo con etiquetas reales. Comprobación: revisión.
+- [ ] T26.5 [A] Mapa SVG con el hotel, el centro y las otras picks. Comprobación: captura.
+- [ ] T26.6 [A] Distancias a 3 lugares conocidos de la ciudad (landmarks). Comprobación: dato real.
+- [ ] T26.7 [A] Servicios en chips (solo dato). Comprobación: revisión.
+- [ ] T26.8 [A] Preguntas frecuentes de la ficha con datos (check-in si existe, parking, mascotas). Comprobación: FAQPage.
+- [ ] T26.9 [A] Enlace a la ciudad y a los filtros donde aparece. Comprobación: enlaces.
+- [ ] T26.10 [A] Título y meta sin palabras vacías, con ciudad y tipo. Comprobación: muestra.
+- [ ] T26.11 [A] Ficha en ES para todos los hoteles que tienen texto ES. Comprobación: recuento.
+- [ ] T26.12 [A] Fichas indexables solo si tienen texto propio ≥300 palabras. Comprobación: regla.
+- [ ] T26.13 [A] Breadcrumb País › Ciudad › Hotel. Comprobación: visible y JSON-LD.
+- [ ] T26.14 [A] Datos estructurados Hotel completos (address, geo, starRating, amenityFeature). Comprobación: validación.
+- [ ] T26.15 [A] LCP de ficha <2,5 s. Comprobación: Lighthouse.
+- [ ] T26.16 [M] Galería de fotos del dato. Comprobación: captura.
+- [ ] T26.17 [M] Sección "Cómo llegar" con distancia a estación si hay coordenadas. Comprobación: regla.
+- [ ] T26.18 [M] Sección "Mejor época" con clima de la ciudad. Comprobación: regla.
+- [ ] T26.19 [M] Bloque "Otros hoteles parecidos en el país" (mismo tipo y precio). Comprobación: dato real.
+- [ ] T26.20 [M] Botón compartir. Comprobación: prueba.
+- [ ] T26.21 [M] Botón guardar. Comprobación: prueba.
+- [ ] T26.22 [M] Enlace a la guía de barrio si existe. Comprobación: regla.
+- [ ] T26.23 [M] Pie de fuentes de la ficha. Comprobación: visible.
+- [ ] T26.24 [M] Fecha de revisión. Comprobación: visible.
+- [ ] T26.25 [M] Modo oscuro. Comprobación: captura.
+- [ ] T26.26 [M] Revisión de 50 fichas al azar (datos coherentes). Comprobación: informe.
+- [ ] T26.27 [M] Fichas sin foto: diseño alternativo digno. Comprobación: captura.
+- [ ] T26.28 [M] Precio actual del Worker visible también sin JS. Comprobación: prueba.
+- [ ] T26.29 [M] Nota con explicación (escala Booking). Comprobación: texto.
+- [ ] T26.30 [M] Etiqueta de tipo con color + texto. Comprobación: revisión.
+- [ ] T26.31 [M] Anclas internas en la ficha. Comprobación: anclas.
+- [ ] T26.32 [M] Texto de la ficha sin repeticiones con la ciudad (detector). Comprobación: <20%.
+- [ ] T26.33 [M] Enlace a la ficha desde las tarjetas de ciudad (ya) con ancla de texto variada. Comprobación: muestra.
+- [ ] T26.34 [M] Revisión de títulos duplicados entre fichas homónimas (cadenas). Comprobación: 0.
+- [ ] T26.35 [M] OG image de ficha con foto y nombre. Comprobación: 50 muestras.
+- [ ] T26.36 [M] Imprimir ficha en 2 páginas. Comprobación: captura.
+- [ ] T26.37 [M] Revisar alt de fotos de fichas. Comprobación: 0 vacíos.
+- [ ] T26.38 [M] Fichas en DE/FR/IT/PT/DA: decidir indexar solo con texto propio. Comprobación: decisión.
+- [ ] T26.39 [M] Comprobar que no aparece "honest review" en ningún idioma. Comprobación: 0.
+- [ ] T26.40 [M] Test visual de 5 fichas. Comprobación: test.
+- [ ] T26.41 [B] Microdatos de precio con fecha (priceValidUntil) solo si hay dato. Comprobación: regla.
+- [ ] T26.42 [B] Copiar dirección al portapapeles. Comprobación: prueba.
+- [ ] T26.43 [B] Enlace a Google Maps del hotel con coordenadas. Comprobación: prueba.
+- [ ] T26.44 [B] Revisar longitud de títulos. Comprobación: ≤60.
+- [ ] T26.45 [B] Revisar meta ≤160. Comprobación: script.
+- [ ] T26.46 [B] Tamaños táctiles. Comprobación: script.
+- [ ] T26.47 [B] Orden de tabulación. Comprobación: prueba.
+- [ ] T26.48 [B] Contraste. Comprobación: AA.
+- [ ] T26.49 [B] Documentar plantilla de ficha v2. Comprobación: docs.
+- [ ] T26.50 [B] Capturas antes/después. Comprobación: capturas.
+
+## Tanda 27 · Funcionalidades interactivas
+
+- [ ] T27.1 [A] Comparador de hasta 3 ciudades (precio desde, nota media, clima del mes) en /compare. Comprobación: funciona con datos reales.
+- [ ] T27.2 [A] Favoritos en el navegador (localStorage con try/catch) y página /saved con lista y enlaces. Comprobación: prueba.
+- [ ] T27.3 [A] Filtros en la página de país: precio máximo, tipo, servicio, sin recargar. Comprobación: prueba.
+- [ ] T27.4 [A] Ordenar ciudades del país por precio, nota o nombre. Comprobación: prueba.
+- [ ] T27.5 [A] Buscador global con resultados instantáneos (índice JSON ligero). Comprobación: <100 ms.
+- [ ] T27.6 [A] "Cerca de mí": ciudades cubiertas más cercanas con geolocalización (opcional, con permiso). Comprobación: prueba.
+- [ ] T27.7 [A] Calculadora de presupuesto: noches × precio de las 3 picks con fecha del precio. Comprobación: funciona.
+- [ ] T27.8 [A] Selector de moneda con tasas fechadas (fuente BCE). Comprobación: fuente y fecha.
+- [ ] T27.9 [A] Mapa interactivo ligero (SVG con zoom) en país con todas las ciudades. Comprobación: prueba.
+- [ ] T27.10 [A] Compartir lista de favoritos por enlace (parámetros en URL, sin servidor). Comprobación: prueba.
+- [ ] T27.11 [A] Exportar favoritos a texto/CSV. Comprobación: descarga.
+- [ ] T27.12 [A] Botón "Avísame si baja el precio": solo si hay sistema real; si no, no mostrar. Comprobación: decisión.
+- [ ] T27.13 [A] Página /random con una ciudad al azar filtrable por continente. Comprobación: funciona.
+- [ ] T27.14 [A] Herramienta "¿Dónde dormir según mi plan?" (centro, playa, aeropuerto) con datos. Comprobación: regla.
+- [ ] T27.15 [A] Teclado completo y lector de pantalla en todas las herramientas. Comprobación: axe 0.
+- [ ] T27.16 [M] Historial "Visto recientemente" local. Comprobación: prueba.
+- [ ] T27.17 [M] Modo comparar dentro de la ciudad (marcar 2 picks). Comprobación: prueba.
+- [ ] T27.18 [M] Filtros de servicios en ciudad con chips (ya) que filtran in situ cuando hay datos. Comprobación: prueba.
+- [ ] T27.19 [M] Copiar resumen de la ciudad para enviar por WhatsApp. Comprobación: prueba.
+- [ ] T27.20 [M] Enlace profundo a la pick (#value) que la resalta. Comprobación: prueba.
+- [ ] T27.21 [M] Atajos de teclado (/ para buscar). Comprobación: prueba.
+- [ ] T27.22 [M] Herramienta "Escapada barata desde <ciudad>" con distancias reales. Comprobación: regla.
+- [ ] T27.23 [M] Lista "Mis viajes" con varias ciudades. Comprobación: prueba.
+- [ ] T27.24 [M] Imprimir lista de favoritos. Comprobación: captura.
+- [ ] T27.25 [M] Estado vacío útil en /saved. Comprobación: captura.
+- [ ] T27.26 [M] Contador de favoritos en cabecera. Comprobación: prueba.
+- [ ] T27.27 [M] Sincronizar idioma y moneda entre páginas. Comprobación: prueba.
+- [ ] T27.28 [M] Recordar el último país visto. Comprobación: prueba.
+- [ ] T27.29 [M] Herramienta "Mejor mes para ir" con clima KV de la ciudad. Comprobación: regla.
+- [ ] T27.30 [M] Página /tools con todas las herramientas. Comprobación: 200.
+- [ ] T27.31 [M] Datos estructurados WebApplication en herramientas. Comprobación: validación.
+- [ ] T27.32 [M] Pruebas automáticas de cada herramienta (Playwright). Comprobación: CI verde.
+- [ ] T27.33 [M] Herramientas en 7 idiomas. Comprobación: revisión.
+- [ ] T27.34 [M] Medir uso con eventos sin cookies (si ya hay analítica). Comprobación: regla.
+- [ ] T27.35 [M] Sin JavaScript: mensaje y enlace alternativo. Comprobación: prueba.
+- [ ] T27.36 [M] Peso de cada herramienta <30 KB JS. Comprobación: medida.
+- [ ] T27.37 [M] Herramientas fuera del sitemap si no tienen texto (noindex). Comprobación: regla.
+- [ ] T27.38 [M] Revisión de privacidad: nada sale del navegador. Comprobación: revisión.
+- [ ] T27.39 [M] Accesibilidad de diálogos (focus trap, Esc). Comprobación: prueba.
+- [ ] T27.40 [M] Documentar herramientas en docs/tools.md. Comprobación: docs.
+- [ ] T27.41 [B] Animaciones con reduced-motion. Comprobación: prueba.
+- [ ] T27.42 [B] Modo oscuro en herramientas. Comprobación: captura.
+- [ ] T27.43 [B] Tooltips accesibles. Comprobación: prueba.
+- [ ] T27.44 [B] Mensajes de error claros. Comprobación: revisión.
+- [ ] T27.45 [B] Botón deshacer al quitar favorito. Comprobación: prueba.
+- [ ] T27.46 [B] Ordenación estable. Comprobación: prueba.
+- [ ] T27.47 [B] Formato de número local. Comprobación: revisión.
+- [ ] T27.48 [B] Probar en Safari iOS (WebKit Playwright). Comprobación: prueba.
+- [ ] T27.49 [B] Probar en Firefox. Comprobación: prueba.
+- [ ] T27.50 [B] Capturas de herramientas. Comprobación: capturas.
+
+## Tanda 28 · Móvil y app instalable
+
+- [ ] T28.1 [A] Revisión móvil completa de 10 plantillas en iPhone SE, 13 y Pixel 7 (Playwright). Comprobación: capturas sin scroll horizontal.
+- [ ] T28.2 [A] Menú móvil accesible con foco atrapado y cierre con Esc. Comprobación: prueba.
+- [ ] T28.3 [A] Barra inferior fija con Buscar, Guardados, Idioma. Comprobación: prueba.
+- [ ] T28.4 [A] Tamaños táctiles ≥44 px en todo el sitio. Comprobación: script 0 fallos.
+- [ ] T28.5 [A] Texto base 16 px mínimo en móvil. Comprobación: revisión.
+- [ ] T28.6 [A] Manifest web completo (nombre, iconos, colores) para instalar. Comprobación: Lighthouse PWA.
+- [ ] T28.7 [A] Service worker sencillo: caché de CSS, fuentes e iconos, y página sin conexión. Comprobación: prueba offline.
+- [ ] T28.8 [A] Página offline con favoritos guardados. Comprobación: prueba.
+- [ ] T28.9 [A] Imágenes responsivas con srcset en todas las plantillas. Comprobación: revisión.
+- [ ] T28.10 [A] INP <200 ms en móvil en ciudad y portada. Comprobación: medición.
+- [ ] T28.11 [M] Gestos: deslizar entre las 3 picks. Comprobación: prueba.
+- [ ] T28.12 [M] Teclado numérico en campos numéricos. Comprobación: revisión.
+- [ ] T28.13 [M] Evitar zoom involuntario en inputs (16 px). Comprobación: prueba.
+- [ ] T28.14 [M] Safe areas (notch) con env(). Comprobación: captura.
+- [ ] T28.15 [M] Orientación horizontal revisada. Comprobación: capturas.
+- [ ] T28.16 [M] Modo oscuro móvil. Comprobación: captura.
+- [ ] T28.17 [M] Iconos de app en tamaños 192/512 y maskable. Comprobación: manifest.
+- [ ] T28.18 [M] Splash de app con colores de marca. Comprobación: captura.
+- [ ] T28.19 [M] Atajos en el manifest (Buscar, Guardados). Comprobación: manifest.
+- [ ] T28.20 [M] Compartir con Web Share en móvil. Comprobación: prueba.
+- [ ] T28.21 [M] Abrir Booking en la misma pestaña en móvil (sin ventanas emergentes). Comprobación: prueba.
+- [ ] T28.22 [M] Reducir JS en móvil (diferir lo no esencial). Comprobación: medida.
+- [ ] T28.23 [M] Fuentes del sistema como respaldo. Comprobación: revisión.
+- [ ] T28.24 [M] Carga diferida de mapas. Comprobación: medida.
+- [ ] T28.25 [M] Revisión de formularios en móvil. Comprobación: capturas.
+- [ ] T28.26 [M] Botones de idioma y moneda accesibles en móvil. Comprobación: prueba.
+- [ ] T28.27 [M] Revisión de tablas en móvil (scroll accesible). Comprobación: captura.
+- [ ] T28.28 [M] Pruebas de 3G lento (throttling). Comprobación: Lighthouse.
+- [ ] T28.29 [M] Evitar banners que tapen contenido. Comprobación: captura.
+- [ ] T28.30 [M] Pruebas en WebKit (Safari). Comprobación: capturas.
+- [ ] T28.31 [M] Pruebas en Firefox Android (emulación). Comprobación: capturas.
+- [ ] T28.32 [M] Revisión de vibraciones/animaciones (ninguna molesta). Comprobación: revisión.
+- [ ] T28.33 [M] Datos estructurados sin errores en móvil (mismo HTML). Comprobación: revisión.
+- [ ] T28.34 [M] Accesibilidad móvil con lector (orden). Comprobación: revisión.
+- [ ] T28.35 [M] Medir peso total por página en móvil. Comprobación: tabla.
+- [ ] T28.36 [M] Precarga del recurso LCP. Comprobación: revisión.
+- [ ] T28.37 [M] Revisar viewport meta en todas las plantillas. Comprobación: script.
+- [ ] T28.38 [M] Revisar que no hay hover-only en móvil. Comprobación: revisión.
+- [ ] T28.39 [M] Botón de llamada a la acción visible sin scroll. Comprobación: capturas.
+- [ ] T28.40 [M] Documentar guía móvil. Comprobación: docs.
+- [ ] T28.41 [B] Apple-touch-icon correcto. Comprobación: captura.
+- [ ] T28.42 [B] theme-color claro/oscuro. Comprobación: meta.
+- [ ] T28.43 [B] Revisión de 404 en móvil. Comprobación: captura.
+- [ ] T28.44 [B] Revisión de print en móvil (no aplica). Comprobación: nota.
+- [ ] T28.45 [B] Prueba de instalación en Android (emulada). Comprobación: captura.
+- [ ] T28.46 [B] Prueba en tableta. Comprobación: captura.
+- [ ] T28.47 [B] Desplazamiento suave con reduced-motion. Comprobación: prueba.
+- [ ] T28.48 [B] Revisión de fuentes en móviles pequeños. Comprobación: captura.
+- [ ] T28.49 [B] Test visual móvil automático. Comprobación: test.
+- [ ] T28.50 [B] Capturas antes/después. Comprobación: capturas.
+
+## Tanda 29 · Velocidad v2
+
+- [ ] T29.1 [A] CSS común a un archivo cacheado en todo el sitio (fuera del HTML de cada página). Comprobación: HTML de ciudad <80 KB.
+- [ ] T29.2 [A] Presupuesto de rendimiento por plantilla en docs/performance-budget.md y comprobación en CI. Comprobación: CI falla si se supera.
+- [ ] T29.3 [A] Imágenes de Booking servidas por /api/img con tamaños exactos y AVIF. Comprobación: Lighthouse.
+- [ ] T29.4 [A] Eliminar JavaScript no usado (análisis de cobertura). Comprobación: -30% JS.
+- [ ] T29.5 [A] Diferir scripts no críticos (type=module defer). Comprobación: revisión.
+- [ ] T29.6 [A] Fuentes autoalojadas con subset latino y preload. Comprobación: peso.
+- [ ] T29.7 [A] Compresión Brotli comprobada en todas las respuestas del origen. Comprobación: cabecera.
+- [ ] T29.8 [A] Cache-Control largo con hash en assets. Comprobación: cabeceras.
+- [ ] T29.9 [A] TTFB de ciudad <400 ms (caché de render en el origen). Comprobación: medición.
+- [ ] T29.10 [A] Lighthouse móvil ≥90 en las 10 plantillas principales. Comprobación: informe.
+- [ ] T29.11 [M] Prefetch de la ciudad al pasar el ratón por un enlace (solo escritorio). Comprobación: prueba.
+- [ ] T29.12 [M] Reducir el DOM de ciudad (<1.500 nodos). Comprobación: medida.
+- [ ] T29.13 [M] Evitar layouts forzados en scripts. Comprobación: perfil.
+- [ ] T29.14 [M] Mapas SVG simplificados. Comprobación: peso.
+- [ ] T29.15 [M] JSON-LD minimizado. Comprobación: peso.
+- [ ] T29.16 [M] Quitar CSS duplicado entre plantillas. Comprobación: medida.
+- [ ] T29.17 [M] Sprites SVG cacheados como archivo. Comprobación: revisión.
+- [ ] T29.18 [M] Lazy-load de bloques bajo el pliegue con content-visibility. Comprobación: medida.
+- [ ] T29.19 [M] Preconnect solo a dominios necesarios. Comprobación: revisión.
+- [ ] T29.20 [M] Eliminar polyfills innecesarios. Comprobación: medida.
+- [ ] T29.21 [M] Revisión del bundle del origen (tamaño del worker). Comprobación: informe.
+- [ ] T29.22 [M] Medir CWV reales si hay datos de campo (CrUX). Comprobación: informe.
+- [ ] T29.23 [M] Optimizar la portada para el primer pintado. Comprobación: Lighthouse.
+- [ ] T29.24 [M] Evitar imágenes de más de 200 KB. Comprobación: script.
+- [ ] T29.25 [M] Reducir peticiones por página <25. Comprobación: medida.
+- [ ] T29.26 [M] HTTP early hints / preload LCP. Comprobación: cabecera.
+- [ ] T29.27 [M] Revisar tiempo de build y cachear dependencias. Comprobación: medida.
+- [ ] T29.28 [M] Caché en memoria de datos de ciudad en el origen. Comprobación: medida.
+- [ ] T29.29 [M] Reducir tamaño de catalogue-packed.json cargado. Comprobación: medida.
+- [ ] T29.30 [M] Compresión de JSON de búsqueda. Comprobación: peso.
+- [ ] T29.31 [M] Revisar fuentes de iconos (ninguna fuente de iconos). Comprobación: revisión.
+- [ ] T29.32 [M] Revisar que ningún recurso bloquea el render. Comprobación: Lighthouse.
+- [ ] T29.33 [M] Imagen OG ligera. Comprobación: peso.
+- [ ] T29.34 [M] Medir INP en herramientas. Comprobación: medición.
+- [ ] T29.35 [M] Revisar listeners pasivos en scroll. Comprobación: revisión.
+- [ ] T29.36 [M] Workers de JS fuera del hilo para búsqueda si hace falta. Comprobación: medida.
+- [ ] T29.37 [M] Comprobar rendimiento en dispositivo lento emulado. Comprobación: informe.
+- [ ] T29.38 [M] Prueba de carga ligera del origen (k6 local). Comprobación: informe.
+- [ ] T29.39 [M] Informe semanal de rendimiento (perf-weekly ya existe) con presupuesto. Comprobación: sección.
+- [ ] T29.40 [M] Documentar trucos de rendimiento en docs. Comprobación: docs.
+- [ ] T29.41 [B] Quitar console.log de producción. Comprobación: 0.
+- [ ] T29.42 [B] Minificar HTML. Comprobación: peso.
+- [ ] T29.43 [B] Revisar orden de CSS crítico. Comprobación: revisión.
+- [ ] T29.44 [B] Imágenes decorativas en CSS. Comprobación: revisión.
+- [ ] T29.45 [B] Evitar @import en CSS. Comprobación: revisión.
+- [ ] T29.46 [B] Revisar SVG con metadatos sobrantes. Comprobación: peso.
+- [ ] T29.47 [B] Comprobar 103 Early Hints en Cloudflare (solo informe). Comprobación: informe.
+- [ ] T29.48 [B] Revisar tamaño de favicon. Comprobación: peso.
+- [ ] T29.49 [B] Revisar caché del service worker. Comprobación: prueba.
+- [ ] T29.50 [B] Comparar Lighthouse antes/después. Comprobación: tabla.
+
+## Tanda 30 · Conversión y confianza en el clic
+
+- [ ] T30.1 [A] Botón principal único y claro en cada pick ("Ver precio en Booking.com") en 7 idiomas. Comprobación: revisión.
+- [ ] T30.2 [A] Texto de afiliación transparente junto al botón (sin coste extra para el usuario). Comprobación: visible.
+- [ ] T30.3 [A] sid por plantilla y posición revisado en todas las familias nuevas. Comprobación: script.
+- [ ] T30.4 [A] Enlaces a Booking con idioma y moneda del usuario. Comprobación: muestra.
+- [ ] T30.5 [A] Abrir Booking sin fechas (regla de Carlos) en todas las tarjetas. Comprobación: script.
+- [ ] T30.6 [A] Comprobar que ningún enlace de afiliado está roto (200 tras redirección). Comprobación: muestra 100.
+- [ ] T30.7 [A] Medir clics por plantilla con un contador propio sin cookies (endpoint del origen, solo agregados). Comprobación: informe.
+- [ ] T30.8 [A] Informe semanal de clics por ciudad y posición. Comprobación: sección en reports-weekly.
+- [ ] T30.9 [A] Tarjeta con "Por qué esta" en una línea encima del botón. Comprobación: revisión.
+- [ ] T30.10 [A] Evitar escasez falsa en todos los textos (lint). Comprobación: 0 avisos.
+- [ ] T30.11 [M] Prueba A/B sencilla de texto del botón (2 variantes, contador propio). Comprobación: resultados.
+- [ ] T30.12 [M] Botón secundario "Ver otras opciones en <ciudad>" a Booking con la ciudad. Comprobación: prueba.
+- [ ] T30.13 [M] Botón en la ficha también arriba y abajo. Comprobación: revisión.
+- [ ] T30.14 [M] Colores de botón con contraste AA. Comprobación: revisión.
+- [ ] T30.15 [M] Iconos de confianza honestos (fuente de datos, fecha). Comprobación: revisión.
+- [ ] T30.16 [M] Nota sobre impuestos y tasas en el precio de referencia. Comprobación: texto.
+- [ ] T30.17 [M] Mostrar "precio por noche para 2 adultos" en todas las tarjetas. Comprobación: revisión.
+- [ ] T30.18 [M] Comprobar que el precio de referencia no se presenta como oferta. Comprobación: revisión.
+- [ ] T30.19 [M] Revisar enlaces de afiliado en DE/FR/IT/PT/DA. Comprobación: muestra.
+- [ ] T30.20 [M] Página "Cómo ganamos dinero" clara y enlazada. Comprobación: 200.
+- [ ] T30.21 [M] Enlace a la política de corrección de datos. Comprobación: enlace.
+- [ ] T30.22 [M] Formulario de "Avisar de un error" sin datos personales obligatorios. Comprobación: prueba.
+- [ ] T30.23 [M] Respuesta tras enviar el aviso. Comprobación: prueba.
+- [ ] T30.24 [M] Página de contacto con tiempo de respuesta real. Comprobación: revisión.
+- [ ] T30.25 [M] Botón de Booking accesible (nombre con el hotel). Comprobación: lector.
+- [ ] T30.26 [M] Evitar ventanas emergentes al salir. Comprobación: revisión.
+- [ ] T30.27 [M] Revisión de microcopias de botones. Comprobación: revisión.
+- [ ] T30.28 [M] Quitar botones duplicados que distraen. Comprobación: revisión.
+- [ ] T30.29 [M] Prueba de clic en móvil de 3 tarjetas por plantilla. Comprobación: prueba.
+- [ ] T30.30 [M] Comprobar parámetros CJ en todos los enlaces. Comprobación: script.
+- [ ] T30.31 [M] Documentar reglas de enlaces en docs/booking-links.md. Comprobación: docs.
+- [ ] T30.32 [M] Revisar que el sitio no promete "mejor precio". Comprobación: 0.
+- [ ] T30.33 [M] Botón "Comparar fechas en Booking" solo en ficha. Comprobación: regla.
+- [ ] T30.34 [M] Tracking de errores de enlace (404 de afiliado) en monitor. Comprobación: monitor.
+- [ ] T30.35 [M] Revisar rel="sponsored" en todas las familias nuevas. Comprobación: script.
+- [ ] T30.36 [M] Revisar que los botones funcionan sin JS. Comprobación: prueba.
+- [ ] T30.37 [M] Etiqueta de tipo visible en botón (Budget, Best Value, Luxury). Comprobación: revisión.
+- [ ] T30.38 [M] Colocar la pick Best Value en el centro en escritorio. Comprobación: captura.
+- [ ] T30.39 [M] Resumen de ventajas en 2 iconos por pick. Comprobación: revisión.
+- [ ] T30.40 [M] Revisión de conversión de 10 páginas con heurística (LIFT). Comprobación: informe.
+- [ ] T30.41 [B] Microanimación de botón al pulsar. Comprobación: prueba.
+- [ ] T30.42 [B] Estados de carga del botón. Comprobación: prueba.
+- [ ] T30.43 [B] Revisar tamaño de botones en móvil. Comprobación: ≥44 px.
+- [ ] T30.44 [B] Revisión de textos de botones largos en DE. Comprobación: captura.
+- [ ] T30.45 [B] Revisar iconos de enlace externo. Comprobación: revisión.
+- [ ] T30.46 [B] Accesos directos a Booking desde el mapa. Comprobación: prueba.
+- [ ] T30.47 [B] Comprobar que no hay enlaces de afiliado en páginas legales. Comprobación: 0.
+- [ ] T30.48 [B] Contador de clics en el panel interno. Comprobación: informe.
+- [ ] T30.49 [B] Documentar resultados A/B. Comprobación: docs.
+- [ ] T30.50 [B] Capturas antes/después. Comprobación: capturas.
+
+## Tanda 31 · Idiomas v2
+
+- [ ] T31.1 [A] Inventario de textos en inglés dentro de páginas DE, FR, IT, PT, DA (rastreo y detector de idioma). Comprobación: informe con 0 restos.
+- [ ] T31.2 [A] Traducir los restos encontrados. Comprobación: 0 restos.
+- [ ] T31.3 [A] Plantillas del origen en 7 idiomas para las familias que aún solo están en EN/ES (las que no dependen del Worker). Comprobación: tabla.
+- [ ] T31.4 [A] Nombres de ciudad locales en las 1.000 ciudades restantes (Wikidata con caché, sin pago). Comprobación: recuento.
+- [ ] T31.5 [A] Revisión nativa automática (LanguageTool local si se instala; si no, reglas) de 50 páginas por idioma. Comprobación: informe.
+- [ ] T31.6 [A] Fechas, números y monedas con formato local en todas las plantillas. Comprobación: script.
+- [ ] T31.7 [A] Hreflang completo en las familias traducidas. Comprobación: script.
+- [ ] T31.8 [A] Selector de idioma solo con idiomas existentes por página. Comprobación: 0 enlaces a 301.
+- [ ] T31.9 [A] Títulos con palabras clave locales en las 300 ciudades de cada idioma. Comprobación: muestra.
+- [ ] T31.10 [A] Metas con palabras clave locales. Comprobación: muestra.
+- [ ] T31.11 [M] Glosario por idioma aplicado a las plantillas nuevas. Comprobación: grep.
+- [ ] T31.12 [M] Comillas tipográficas correctas por idioma («», „“, “”). Comprobación: script.
+- [ ] T31.13 [M] Mayúsculas de sustantivos DE. Comprobación: muestra.
+- [ ] T31.14 [M] Formas de cortesía coherentes (du/Sie, tu/vous) según glosario. Comprobación: revisión.
+- [ ] T31.15 [M] Plurales correctos en 7 idiomas. Comprobación: script.
+- [ ] T31.16 [M] Fechas relativas localizadas ("hace 3 días"). Comprobación: revisión.
+- [ ] T31.17 [M] Unidades (km, °C) por idioma. Comprobación: revisión.
+- [ ] T31.18 [M] Traducción de alt de imágenes. Comprobación: muestra.
+- [ ] T31.19 [M] Traducción de JSON-LD (name, description). Comprobación: validación.
+- [ ] T31.20 [M] Traducción de mensajes de error y estados vacíos. Comprobación: revisión.
+- [ ] T31.21 [M] Traducción de herramientas. Comprobación: revisión.
+- [ ] T31.22 [M] Traducción de la 404. Comprobación: revisión.
+- [ ] T31.23 [M] Traducción del pie y cabecera. Comprobación: revisión.
+- [ ] T31.24 [M] Traducción de llms.txt por idioma revisada. Comprobación: revisión.
+- [ ] T31.25 [M] Traducción de las FAQ de ciudad. Comprobación: muestra.
+- [ ] T31.26 [M] Comprobar longitud de títulos por idioma (≤60). Comprobación: script.
+- [ ] T31.27 [M] Revisar truncados de texto por idioma en móvil. Comprobación: capturas.
+- [ ] T31.28 [M] Detector de idioma en CI sobre una muestra fija. Comprobación: CI.
+- [ ] T31.29 [M] Nombres de países locales en todas las plantillas. Comprobación: script.
+- [ ] T31.30 [M] Nombres de barrios sin traducir (se mantienen) pero con descripción local. Comprobación: revisión.
+- [ ] T31.31 [M] Revisión de ES de América (palabras neutras). Comprobación: revisión.
+- [ ] T31.32 [M] PT de Portugal frente a Brasil: decidir y documentar. Comprobación: docs.
+- [ ] T31.33 [M] Danés: revisión de compuestos. Comprobación: muestra.
+- [ ] T31.34 [M] Italiano: apóstrofos y artículos con ciudades. Comprobación: script.
+- [ ] T31.35 [M] Francés: espacios finos antes de : ; ? !. Comprobación: script.
+- [ ] T31.36 [M] Alemán: comillas y números. Comprobación: script.
+- [ ] T31.37 [M] Revisar que la URL de cada idioma usa el slug inglés o local de forma coherente. Comprobación: decisión documentada.
+- [ ] T31.38 [M] Redirecciones de slugs locales a los oficiales. Comprobación: prueba.
+- [ ] T31.39 [M] Sitemaps por idioma actualizados. Comprobación: script.
+- [ ] T31.40 [M] Informe GSC por idioma en el semanal. Comprobación: sección.
+- [ ] T31.41 [B] Idioma por defecto según Accept-Language solo como sugerencia (sin redirección forzada). Comprobación: prueba.
+- [ ] T31.42 [B] Banner de sugerencia de idioma descartable. Comprobación: prueba.
+- [ ] T31.43 [B] Recordar idioma elegido. Comprobación: prueba.
+- [ ] T31.44 [B] Atributo lang en fragmentos en otro idioma. Comprobación: script.
+- [ ] T31.45 [B] Revisión de dirección de texto (todos LTR). Comprobación: nota.
+- [ ] T31.46 [B] Revisión de fuentes con caracteres especiales (å, ø, ß). Comprobación: captura.
+- [ ] T31.47 [B] Documentar flujo de traducción. Comprobación: docs.
+- [ ] T31.48 [B] Lista de términos que no se traducen. Comprobación: docs.
+- [ ] T31.49 [B] Test de idiomas en CI. Comprobación: CI.
+- [ ] T31.50 [B] Capturas por idioma. Comprobación: capturas.
+
+## Tanda 32 · Enlazado interno guiado por datos
+
+- [ ] T32.1 [A] Mapa de enlaces internos actual (rastreo) con enlaces entrantes por URL. Comprobación: informe.
+- [ ] T32.2 [A] Cada ciudad indexable con ≥5 enlaces internos entrantes. Comprobación: script.
+- [ ] T32.3 [A] Enlaces desde las páginas que ya tienen impresiones hacia ciudades del mismo país sin impresiones. Comprobación: enlaces añadidos.
+- [ ] T32.4 [A] Bloque "Ciudades parecidas" calculado (precio, tamaño, país) en cada ciudad. Comprobación: dato real.
+- [ ] T32.5 [A] Hubs de país con todas sus ciudades indexables enlazadas. Comprobación: script.
+- [ ] T32.6 [A] Hubs de continente enlazando países. Comprobación: script.
+- [ ] T32.7 [A] Anclas de texto variadas y descriptivas (no "click aquí"). Comprobación: revisión.
+- [ ] T32.8 [A] Enlaces de ficha a ciudad y viceversa en todos los idiomas. Comprobación: script.
+- [ ] T32.9 [A] Enlaces entre ciudades vecinas (≤100 km) con distancia. Comprobación: dato real.
+- [ ] T32.10 [A] Eliminar enlaces internos a páginas noindex. Comprobación: 0.
+- [ ] T32.11 [M] Breadcrumbs completos en todas las familias. Comprobación: script.
+- [ ] T32.12 [M] Enlaces del pie revisados por idioma. Comprobación: revisión.
+- [ ] T32.13 [M] Enlaces desde guías a ciudades y fichas. Comprobación: script.
+- [ ] T32.14 [M] Enlaces desde filtros a ciudades. Comprobación: script.
+- [ ] T32.15 [M] Enlaces desde eventos a ciudades. Comprobación: script.
+- [ ] T32.16 [M] Página "Todas las ciudades A-Z" por idioma. Comprobación: 200.
+- [ ] T32.17 [M] Página "Todas las fichas por país". Comprobación: 200.
+- [ ] T32.18 [M] Enlace "Anterior / siguiente ciudad del país" (ya) revisado. Comprobación: muestra.
+- [ ] T32.19 [M] Profundidad máxima 3 clics para indexables. Comprobación: rastreo.
+- [ ] T32.20 [M] Páginas huérfanas a 0. Comprobación: rastreo.
+- [ ] T32.21 [M] Enlaces desde la 404 a las principales. Comprobación: revisión.
+- [ ] T32.22 [M] Enlaces contextuales dentro de los textos nuevos (tanda 23). Comprobación: muestra.
+- [ ] T32.23 [M] Límite de enlaces por página (<150). Comprobación: script.
+- [ ] T32.24 [M] Revisar nofollow interno (ninguno). Comprobación: script.
+- [ ] T32.25 [M] Enlaces desde /methodology a ejemplos de ciudades. Comprobación: revisión.
+- [ ] T32.26 [M] Enlaces desde llms.txt a hubs. Comprobación: revisión.
+- [ ] T32.27 [M] Enlaces desde sitemap HTML. Comprobación: revisión.
+- [ ] T32.28 [M] Prioridad de enlazado a las 300 con más demanda. Comprobación: script.
+- [ ] T32.29 [M] Informe de enlaces entrantes en el semanal. Comprobación: sección.
+- [ ] T32.30 [M] Comprobar enlaces rotos internos a 0. Comprobación: rastreo.
+- [ ] T32.31 [M] Redirecciones internas a 0. Comprobación: rastreo.
+- [ ] T32.32 [M] Revisar enlaces con parámetros. Comprobación: 0.
+- [ ] T32.33 [M] Enlaces de idioma alterno visibles. Comprobación: revisión.
+- [ ] T32.34 [M] Enlace a la ciudad en el idioma correcto desde fichas. Comprobación: script.
+- [ ] T32.35 [M] Relación padre-hijo coherente en breadcrumbs y JSON-LD. Comprobación: script.
+- [ ] T32.36 [M] Revisar enlaces de imagen con alt. Comprobación: script.
+- [ ] T32.37 [M] Enlaces de "ver más" con texto descriptivo. Comprobación: revisión.
+- [ ] T32.38 [M] Enlaces de carrusel accesibles. Comprobación: teclado.
+- [ ] T32.39 [M] Agrupar enlaces largos en details. Comprobación: revisión.
+- [ ] T32.40 [M] Documentar reglas de enlazado. Comprobación: docs.
+- [ ] T32.41 [B] Visualización del grafo de enlaces (informe). Comprobación: imagen.
+- [ ] T32.42 [B] Revisión de enlaces externos (ninguno roto). Comprobación: rastreo.
+- [ ] T32.43 [B] Enlaces externos a fuentes oficiales con rel adecuado. Comprobación: revisión.
+- [ ] T32.44 [B] Revisar target=_blank con noopener. Comprobación: script.
+- [ ] T32.45 [B] Revisar anclas duplicadas por página. Comprobación: script.
+- [ ] T32.46 [B] Enlaces de salto en páginas largas. Comprobación: revisión.
+- [ ] T32.47 [B] Revisar enlaces en PDF/impresión. Comprobación: nota.
+- [ ] T32.48 [B] Revisar enlaces en JSON-LD (URL absolutas). Comprobación: script.
+- [ ] T32.49 [B] Repetir mapa de enlaces al final. Comprobación: informe.
+- [ ] T32.50 [B] Anotar cambios en log. Comprobación: log.
+
+## Tanda 33 · Datos estructurados y resultados enriquecidos v2
+
+- [ ] T33.1 [A] Validación con el validador de schema.org de 20 URL por familia y corrección de errores. Comprobación: 0 errores.
+- [ ] T33.2 [A] ItemList de las 3 picks con posición en todas las ciudades. Comprobación: validación.
+- [ ] T33.3 [A] Hotel con aggregateRating solo si es nuestro dato propio permitido; si no, sin rating (directrices de Google). Comprobación: revisión de directrices.
+- [ ] T33.4 [A] FAQPage solo donde la FAQ es visible. Comprobación: script.
+- [ ] T33.5 [A] BreadcrumbList en todas las familias. Comprobación: script.
+- [ ] T33.6 [A] Organization con logo, sameAs (solo perfiles reales). Comprobación: validación.
+- [ ] T33.7 [A] WebSite con SearchAction al buscador. Comprobación: validación.
+- [ ] T33.8 [A] Dataset en /open-data con licencia y distribución. Comprobación: validación.
+- [ ] T33.9 [A] Article/WebPage con datePublished y dateModified reales. Comprobación: script.
+- [ ] T33.10 [A] Speakable en respuestas rápidas (opcional). Comprobación: validación.
+- [ ] T33.11 [M] Place/TouristDestination en ciudad. Comprobación: validación.
+- [ ] T33.12 [M] GeoCoordinates en ciudad y ficha. Comprobación: validación.
+- [ ] T33.13 [M] PostalAddress en ficha si hay dato. Comprobación: regla.
+- [ ] T33.14 [M] amenityFeature solo con datos. Comprobación: revisión.
+- [ ] T33.15 [M] priceRange con fecha en ficha. Comprobación: regla.
+- [ ] T33.16 [M] ImageObject con licencia/crédito si aplica. Comprobación: revisión.
+- [ ] T33.17 [M] HowTo en la página de método (si encaja). Comprobación: validación.
+- [ ] T33.18 [M] Event en páginas de eventos con fechas oficiales. Comprobación: validación.
+- [ ] T33.19 [M] Review: no usar reseñas inventadas (documentado). Comprobación: docs.
+- [ ] T33.20 [M] SiteNavigationElement no (documentar). Comprobación: docs.
+- [ ] T33.21 [M] JSON-LD en un único bloque @graph por página. Comprobación: script.
+- [ ] T33.22 [M] @id estables por entidad. Comprobación: script.
+- [ ] T33.23 [M] Enlazar entidades con Wikidata (sameAs) en ciudades. Comprobación: muestra.
+- [ ] T33.24 [M] Comprobar que JSON-LD no contiene texto en otro idioma. Comprobación: script.
+- [ ] T33.25 [M] Test de JSON-LD en CI (schema13.py ya existe, ampliar). Comprobación: CI.
+- [ ] T33.26 [M] Informe de resultados enriquecidos en GSC (si hay acceso: Necesita a Carlos; si no, validación local). Comprobación: informe.
+- [ ] T33.27 [M] Revisar tamaño de JSON-LD (<15 KB). Comprobación: script.
+- [ ] T33.28 [M] Revisar caracteres escapados en JSON-LD. Comprobación: script.
+- [ ] T33.29 [M] Datos estructurados en herramientas (WebApplication). Comprobación: validación.
+- [ ] T33.30 [M] Datos estructurados en guías (Article). Comprobación: validación.
+- [ ] T33.31 [M] Datos estructurados en listas (ItemList). Comprobación: validación.
+- [ ] T33.32 [M] Datos estructurados en país (CollectionPage). Comprobación: validación.
+- [ ] T33.33 [M] Datos estructurados en filtros (ItemList). Comprobación: validación.
+- [ ] T33.34 [M] Datos estructurados en eventos (Event + ItemList). Comprobación: validación.
+- [ ] T33.35 [M] Datos estructurados en /about (AboutPage). Comprobación: validación.
+- [ ] T33.36 [M] Datos estructurados en /contact (ContactPage). Comprobación: validación.
+- [ ] T33.37 [M] Datos estructurados en autor (Person/Organization). Comprobación: validación.
+- [ ] T33.38 [M] mainEntityOfPage coherente. Comprobación: script.
+- [ ] T33.39 [M] inLanguage en cada entidad. Comprobación: script.
+- [ ] T33.40 [M] Documentar el modelo de entidades. Comprobación: docs.
+- [ ] T33.41 [B] Revisar orden de propiedades (legibilidad). Comprobación: revisión.
+- [ ] T33.42 [B] Comprobar duplicidad de entidades. Comprobación: script.
+- [ ] T33.43 [B] JSON-LD minificado. Comprobación: peso.
+- [ ] T33.44 [B] Revisar URLs relativas (0). Comprobación: script.
+- [ ] T33.45 [B] Revisar fechas ISO. Comprobación: script.
+- [ ] T33.46 [B] Revisar monedas ISO 4217. Comprobación: script.
+- [ ] T33.47 [B] Revisar países ISO 3166. Comprobación: script.
+- [ ] T33.48 [B] Revisar idiomas BCP 47. Comprobación: script.
+- [ ] T33.49 [B] Capturas del validador. Comprobación: capturas.
+- [ ] T33.50 [B] Anotar en log. Comprobación: log.
+
+## Tanda 34 · Que la IA nos cite (hoy 1 de 48 respuestas)
+
+- [ ] T34.1 [A] Analizar el informe ai-citations 2026-12: qué fuentes citan las IA para cada pregunta. Comprobación: informe.
+- [ ] T34.2 [A] Respuesta directa de 1 frase con la pick y la razón al principio de cada ciudad (formato que citan las IA). Comprobación: 300 ciudades.
+- [ ] T34.3 [A] Tabla HTML simple con las 3 picks (las IA leen tablas). Comprobación: 300.
+- [ ] T34.4 [A] llms.txt y llms-full.txt actualizados con las 300 ciudades, método y fecha. Comprobación: 200.
+- [ ] T34.5 [A] Página /answers con respuestas cortas por ciudad en 7 idiomas. Comprobación: 200.
+- [ ] T34.6 [A] Datos abiertos descargables (CSV/JSON) con licencia CC BY y fecha. Comprobación: 200.
+- [ ] T34.7 [A] Página de método citable con cifras (hoteles comparados, criterios). Comprobación: revisión.
+- [ ] T34.8 [A] Fecha visible y en JSON-LD en todas las respuestas. Comprobación: script.
+- [ ] T34.9 [A] Nombres de ciudad en inglés y local en las respuestas (las preguntas usan "Lisbon" en francés). Comprobación: revisión.
+- [ ] T34.10 [A] Robots y cabeceras permiten a los bots de IA (ya) y comprobar que no hay 403/429 para ellos. Comprobación: prueba con UA.
+- [ ] T34.11 [M] Frases citables con números y fuente. Comprobación: revisión.
+- [ ] T34.12 [M] Resúmenes de 50 palabras por ciudad en /answers. Comprobación: 300.
+- [ ] T34.13 [M] Preguntas tipo de los informes como FAQ visibles. Comprobación: 300.
+- [ ] T34.14 [M] Estructura H2 con preguntas reales. Comprobación: revisión.
+- [ ] T34.15 [M] Repetir el informe ai-citations tras cambios (workflow mensual existe). Comprobación: informe.
+- [ ] T34.16 [M] Enlaces desde llms.txt a datos abiertos. Comprobación: revisión.
+- [ ] T34.17 [M] Feed JSON con cambios de picks. Comprobación: 200.
+- [ ] T34.18 [M] Página "Últimos cambios de picks" con fecha. Comprobación: 200.
+- [ ] T34.19 [M] Página de "Datos del mes" con cifras reales. Comprobación: 200.
+- [ ] T34.20 [M] Identidad de marca clara (quién somos) en cada página. Comprobación: revisión.
+- [ ] T34.21 [M] Autor/organización en cada página. Comprobación: revisión.
+- [ ] T34.22 [M] Evitar contenido detrás de JS para bots. Comprobación: prueba sin JS.
+- [ ] T34.23 [M] HTML semántico (article, section, table). Comprobación: script.
+- [ ] T34.24 [M] Respuestas en DE/FR/IT/PT/DA para las preguntas de los informes. Comprobación: revisión.
+- [ ] T34.25 [M] Comparativas "X vs Y" de hoteles con datos (solo origen). Comprobación: muestra.
+- [ ] T34.26 [M] Página de "Preguntas frecuentes de viajeros" global. Comprobación: 200.
+- [ ] T34.27 [M] Wikidata: preparar borrador de entidad (docs/wikidata-draft.md existe) para que Carlos lo publique. Comprobación: borrador (Necesita a Carlos publicar).
+- [ ] T34.28 [M] Perfil en directorios abiertos: lista preparada (sin enviar). Comprobación: lista.
+- [ ] T34.29 [M] Página de prensa con datos y logos descargables. Comprobación: 200.
+- [ ] T34.30 [M] Estadísticas originales (precio medio por país) citables. Comprobación: 200.
+- [ ] T34.31 [M] Gráficos SVG con datos y fuente. Comprobación: revisión.
+- [ ] T34.32 [M] Texto alternativo de gráficos con la cifra clave. Comprobación: revisión.
+- [ ] T34.33 [M] Cabecera Last-Modified correcta. Comprobación: prueba.
+- [ ] T34.34 [M] Respuestas sin relleno (lint). Comprobación: revisión.
+- [ ] T34.35 [M] Revisar que las IA pueden leer la página (prueba con lector simple). Comprobación: prueba.
+- [ ] T34.36 [M] Medir respuestas que nos citan por idioma. Comprobación: informe.
+- [ ] T34.37 [M] Ajustar las ciudades del informe (Londres, Barcelona, Lisboa...) primero. Comprobación: 12 ciudades.
+- [ ] T34.38 [M] Añadir "Fuentes" con enlaces oficiales. Comprobación: revisión.
+- [ ] T34.39 [M] Documentar estrategia GEO en docs. Comprobación: docs.
+- [ ] T34.40 [M] Comparar resultados antes/después. Comprobación: tabla.
+- [ ] T34.41 [B] Página /about-data con licencia. Comprobación: 200.
+- [ ] T34.42 [B] Atribución requerida clara. Comprobación: texto.
+- [ ] T34.43 [B] Enlaces permanentes a datos por fecha. Comprobación: 200.
+- [ ] T34.44 [B] Cambios versionados de datos. Comprobación: docs.
+- [ ] T34.45 [B] Glosario citable. Comprobación: 200.
+- [ ] T34.46 [B] Revisar títulos en forma de pregunta. Comprobación: muestra.
+- [ ] T34.47 [B] Revisar snippets largos (max-snippet). Comprobación: meta.
+- [ ] T34.48 [B] Revisar que no hay paywalls ni bloqueos. Comprobación: revisión.
+- [ ] T34.49 [B] Capturas de respuestas de IA (si se pueden obtener). Comprobación: capturas.
+- [ ] T34.50 [B] Anotar en log. Comprobación: log.
+
+## Tanda 35 · Autoridad y confianza (E-E-A-T)
+
+- [ ] T35.1 [A] Página /about con quién está detrás (Equinox Investment Group), misión y método, sin datos personales privados. Comprobación: revisión.
+- [ ] T35.2 [A] Página de método detallada con criterios, fuentes y frecuencia de revisión. Comprobación: revisión.
+- [ ] T35.3 [A] Política editorial y de correcciones con historial real de correcciones. Comprobación: 200.
+- [ ] T35.4 [A] Registro público de correcciones (fecha, página, qué cambió). Comprobación: 200.
+- [ ] T35.5 [A] Transparencia de afiliación en cada página. Comprobación: script.
+- [ ] T35.6 [A] Fuentes de datos citadas (Booking, NASA POWER, OSM cuando aplique, Wikidata). Comprobación: revisión.
+- [ ] T35.7 [A] Fecha de última revisión en todas las páginas de contenido. Comprobación: script.
+- [ ] T35.8 [A] Contacto real (formulario o email público del proyecto, no personal). Comprobación: revisión.
+- [ ] T35.9 [A] Aviso legal y privacidad actualizados. Comprobación: revisión.
+- [ ] T35.10 [A] Página de "Cómo comprobamos los precios". Comprobación: 200.
+- [ ] T35.11 [M] Página de prensa con datos y kit de marca. Comprobación: 200.
+- [ ] T35.12 [M] Estudio original trimestral (precios por país) con datos propios. Comprobación: 200.
+- [ ] T35.13 [M] Notas de prensa preparadas (sin enviar) en docs para Carlos. Comprobación: docs (Necesita a Carlos enviar).
+- [ ] T35.14 [M] Lista de medios y blogs de viajes para contacto (sin enviar). Comprobación: lista.
+- [ ] T35.15 [M] Página de "Premios y menciones" solo con menciones reales. Comprobación: regla.
+- [ ] T35.16 [M] Testimonios: no inventar (documentar). Comprobación: docs.
+- [ ] T35.17 [M] Página de equipo solo con lo que Carlos apruebe (Necesita a Carlos). Comprobación: marcar.
+- [ ] T35.18 [M] Badge "Datos revisados" con explicación. Comprobación: revisión.
+- [ ] T35.19 [M] Señales de confianza en checkout de Booking (no aplica; documentar). Comprobación: docs.
+- [ ] T35.20 [M] HTTPS, HSTS y cabeceras de seguridad revisadas. Comprobación: securityheaders local.
+- [ ] T35.21 [M] Política de cookies honesta. Comprobación: revisión.
+- [ ] T35.22 [M] Accesibilidad declarada (declaración). Comprobación: 200.
+- [ ] T35.23 [M] Página de "Errores conocidos". Comprobación: 200.
+- [ ] T35.24 [M] Changelog público. Comprobación: 200.
+- [ ] T35.25 [M] Enlaces a perfiles sociales reales (si existen). Comprobación: revisión.
+- [ ] T35.26 [M] Información de empresa en el pie (nombre legal si Carlos aprueba). Comprobación: marcar.
+- [ ] T35.27 [M] Firma de autoría en guías (marca, no persona). Comprobación: revisión.
+- [ ] T35.28 [M] Revisión de afirmaciones absolutas ("el mejor") con base. Comprobación: lint.
+- [ ] T35.29 [M] Explicar por qué un hotel no está (FAQ). Comprobación: 200.
+- [ ] T35.30 [M] Explicar cómo se elige el Luxury (5 estrellas). Comprobación: revisión.
+- [ ] T35.31 [M] Explicar frecuencia de actualización por ciudad. Comprobación: revisión.
+- [ ] T35.32 [M] Página de datos abiertos con métricas de uso (si existen). Comprobación: regla.
+- [ ] T35.33 [M] Indicadores de calidad de datos por ciudad (cuántos hoteles comparados). Comprobación: dato real.
+- [ ] T35.34 [M] Avisos cuando un dato es antiguo (>60 días). Comprobación: regla.
+- [ ] T35.35 [M] Revisión de fotos (crédito/origen). Comprobación: revisión.
+- [ ] T35.36 [M] Revisión de marcas registradas (uso correcto de Booking.com). Comprobación: revisión.
+- [ ] T35.37 [M] Revisión de textos legales en 7 idiomas. Comprobación: revisión.
+- [ ] T35.38 [M] Página de "Para hoteles" (cómo pedir corrección). Comprobación: 200.
+- [ ] T35.39 [M] Formulario de corrección para hoteles. Comprobación: prueba.
+- [ ] T35.40 [M] Documentar E-E-A-T en docs. Comprobación: docs.
+- [ ] T35.41 [B] Logos de fuentes de datos con permiso (si no, solo texto). Comprobación: revisión.
+- [ ] T35.42 [B] Página de licencias de terceros. Comprobación: 200.
+- [ ] T35.43 [B] Revisar enlaces a fuentes oficiales. Comprobación: rastreo.
+- [ ] T35.44 [B] Revisar coherencia de nombre de marca (Top3Hotels). Comprobación: grep.
+- [ ] T35.45 [B] Revisar favicon y logo en todas las páginas. Comprobación: revisión.
+- [ ] T35.46 [B] Revisar datos de contacto en JSON-LD. Comprobación: validación.
+- [ ] T35.47 [B] Revisar fecha de copyright. Comprobación: revisión.
+- [ ] T35.48 [B] Página de accesibilidad enlazada desde el pie. Comprobación: enlace.
+- [ ] T35.49 [B] Capturas de páginas de confianza. Comprobación: capturas.
+- [ ] T35.50 [B] Anotar en log. Comprobación: log.
+
+## Tanda 36 · Guías editoriales con datos reales
+
+- [ ] T36.1 [A] Guía "Las ciudades más baratas de Europa para dormir bien" con precios guardados y fecha. Comprobación: 200, cifras con fuente.
+- [ ] T36.2 [A] Guía "Mejores ciudades para un fin de semana desde Londres, París, Berlín, Madrid" con distancias y precios. Comprobación: 4 guías.
+- [ ] T36.3 [A] Guía "Hoteles de lujo asequibles" (5 estrellas con menor precio guardado) por continente. Comprobación: 200.
+- [ ] T36.4 [A] Guía "Dónde dormir en Europa en invierno" con clima real (KV) y precios. Comprobación: 200.
+- [ ] T36.5 [A] Guía "Mercados de Navidad 2026: dónde dormir" con fechas oficiales. Comprobación: fuentes oficiales.
+- [ ] T36.6 [A] Guía "Nochevieja 2026" solo con eventos oficiales publicados. Comprobación: fuentes.
+- [ ] T36.7 [A] Guía "Primavera 2027" con clima y precios. Comprobación: 200.
+- [ ] T36.8 [A] Guías por país (Italia, España, Francia, Alemania, Reino Unido, EE. UU.) con todas las ciudades. Comprobación: 6 guías.
+- [ ] T36.9 [A] Guía "Ciudades con hoteles con spa a menos de X €". Comprobación: dato real.
+- [ ] T36.10 [A] Guía "Ciudades con mejor nota media de hoteles". Comprobación: dato real.
+- [ ] T36.11 [M] Guía "Hoteles cerca de estaciones principales de Europa". Comprobación: dato real.
+- [ ] T36.12 [M] Guía "Viajar con perro: ciudades con más hoteles que aceptan mascotas". Comprobación: dato real.
+- [ ] T36.13 [M] Guía "Viajar con niños". Comprobación: dato real.
+- [ ] T36.14 [M] Guía "Hoteles accesibles". Comprobación: dato real.
+- [ ] T36.15 [M] Guía "Ciudades para nómadas digitales: hoteles con wifi bien valorado". Comprobación: dato real.
+- [ ] T36.16 [M] Guía "Escapadas de playa en Europa". Comprobación: dato real.
+- [ ] T36.17 [M] Guía "Escapadas de montaña". Comprobación: dato real.
+- [ ] T36.18 [M] Guía "Ciudades universitarias". Comprobación: dato real.
+- [ ] T36.19 [M] Guía "Ciudades de festivales de verano". Comprobación: fuentes.
+- [ ] T36.20 [M] Guía "Ciudades para un viaje de negocios". Comprobación: dato real.
+- [ ] T36.21 [M] Traducción de las 10 guías [A] a ES. Comprobación: 10.
+- [ ] T36.22 [M] Traducción a DE y FR. Comprobación: 20.
+- [ ] T36.23 [M] Traducción a IT, PT, DA de las 5 principales. Comprobación: 15.
+- [ ] T36.24 [M] Índice de guías por tema. Comprobación: 200.
+- [ ] T36.25 [M] Enlaces desde ciudades a las guías donde aparecen. Comprobación: script.
+- [ ] T36.26 [M] Fecha de revisión y fuentes en cada guía. Comprobación: script.
+- [ ] T36.27 [M] Gráficos SVG con datos en guías. Comprobación: revisión.
+- [ ] T36.28 [M] Tablas ordenables en guías. Comprobación: prueba.
+- [ ] T36.29 [M] Datos estructurados Article/ItemList. Comprobación: validación.
+- [ ] T36.30 [M] OG image por guía. Comprobación: revisión.
+- [ ] T36.31 [M] Lint editorial de guías. Comprobación: 0 avisos.
+- [ ] T36.32 [M] Revisión de cifras por segundo agente. Comprobación: informe.
+- [ ] T36.33 [M] Guías en sitemap con lastmod. Comprobación: sitemap.
+- [ ] T36.34 [M] Guías en llms.txt. Comprobación: revisión.
+- [ ] T36.35 [M] Guías en el feed. Comprobación: revisión.
+- [ ] T36.36 [M] Plantilla de guía documentada. Comprobación: docs.
+- [ ] T36.37 [M] Calendario editorial basado en temporadas (docs). Comprobación: docs.
+- [ ] T36.38 [M] Revisión de guías caducadas cada mes (script). Comprobación: script.
+- [ ] T36.39 [M] Retirar o actualizar guías de eventos pasados. Comprobación: regla.
+- [ ] T36.40 [M] Medir impresiones de guías en el semanal. Comprobación: sección.
+- [ ] T36.41 [B] Índice de contenidos en guías. Comprobación: revisión.
+- [ ] T36.42 [B] Tiempo de lectura. Comprobación: revisión.
+- [ ] T36.43 [B] Botón compartir. Comprobación: prueba.
+- [ ] T36.44 [B] Imprimir guía. Comprobación: captura.
+- [ ] T36.45 [B] Imágenes con alt. Comprobación: script.
+- [ ] T36.46 [B] Enlaces a fuentes oficiales. Comprobación: rastreo.
+- [ ] T36.47 [B] Capturas de guías. Comprobación: capturas.
+- [ ] T36.48 [B] Revisión móvil. Comprobación: capturas.
+- [ ] T36.49 [B] Revisión de accesibilidad. Comprobación: axe.
+- [ ] T36.50 [B] Anotar en log. Comprobación: log.
+
+## Tanda 37 · Accesibilidad y calidad de texto v2
+
+- [ ] T37.1 [A] axe-core en 10 plantillas × 3 idiomas con 0 errores críticos. Comprobación: informe.
+- [ ] T37.2 [A] Contraste AA en todos los componentes nuevos de la ronda 2. Comprobación: script.
+- [ ] T37.3 [A] Navegación completa con teclado en portada, ciudad, ficha, herramientas. Comprobación: prueba.
+- [ ] T37.4 [A] Lectores de pantalla: nombres accesibles en botones e iconos. Comprobación: script.
+- [ ] T37.5 [A] Encabezados en orden lógico en todas las plantillas. Comprobación: script.
+- [ ] T37.6 [A] Textos alternativos útiles en todas las fotos de hotel. Comprobación: script.
+- [ ] T37.7 [A] Formularios con etiquetas y errores accesibles. Comprobación: prueba.
+- [ ] T37.8 [A] Saltar al contenido (uno solo) en todas las plantillas. Comprobación: script.
+- [ ] T37.9 [A] Idioma de la página y fragmentos correcto. Comprobación: script.
+- [ ] T37.10 [A] Zoom al 200% sin pérdida de contenido. Comprobación: capturas.
+- [ ] T37.11 [M] Movimiento reducido respetado en todo. Comprobación: prueba.
+- [ ] T37.12 [M] Modo de alto contraste de Windows (forced-colors). Comprobación: captura.
+- [ ] T37.13 [M] Foco visible en todos los elementos. Comprobación: captura.
+- [ ] T37.14 [M] Tablas con encabezados y caption. Comprobación: script.
+- [ ] T37.15 [M] Iconos decorativos aria-hidden. Comprobación: script.
+- [ ] T37.16 [M] Enlaces con texto único o aria-label. Comprobación: script.
+- [ ] T37.17 [M] Carruseles con controles accesibles. Comprobación: prueba.
+- [ ] T37.18 [M] Diálogos accesibles. Comprobación: prueba.
+- [ ] T37.19 [M] Mapas con alternativa en lista. Comprobación: revisión.
+- [ ] T37.20 [M] Gráficos con tabla alternativa. Comprobación: revisión.
+- [ ] T37.21 [M] Tiempo suficiente (sin cierres automáticos). Comprobación: revisión.
+- [ ] T37.22 [M] Mensajes de estado con aria-live. Comprobación: prueba.
+- [ ] T37.23 [M] Tamaños táctiles. Comprobación: script.
+- [ ] T37.24 [M] Lectura fácil: frases cortas en resúmenes. Comprobación: revisión.
+- [ ] T37.25 [M] Revisión ortográfica EN de 100 páginas (hunspell local). Comprobación: informe.
+- [ ] T37.26 [M] Revisión ortográfica ES de 100 páginas (hunspell es si se instala). Comprobación: informe.
+- [ ] T37.27 [M] Revisión DE/FR/IT/PT/DA con hunspell si hay diccionarios. Comprobación: informe.
+- [ ] T37.28 [M] Lint de rayas largas en todo el sitio. Comprobación: 0.
+- [ ] T37.29 [M] Lint de palabras prohibidas (honesto, garantizado, el mejor precio). Comprobación: 0.
+- [ ] T37.30 [M] Lint de dobles espacios y signos. Comprobación: 0.
+- [ ] T37.31 [M] Declaración de accesibilidad actualizada. Comprobación: 200.
+- [ ] T37.32 [M] a11y-weekly con presupuesto de errores. Comprobación: CI.
+- [ ] T37.33 [M] Pruebas con NVDA/VoiceOver simuladas (orden de lectura). Comprobación: informe.
+- [ ] T37.34 [M] Revisión de PDFs (si hay). Comprobación: nota.
+- [ ] T37.35 [M] Subtítulos en vídeos (si hay). Comprobación: nota.
+- [ ] T37.36 [M] Revisión de colores para daltonismo. Comprobación: simulación.
+- [ ] T37.37 [M] Etiquetas de formulario en 7 idiomas. Comprobación: revisión.
+- [ ] T37.38 [M] Mensajes de error en 7 idiomas. Comprobación: revisión.
+- [ ] T37.39 [M] Revisión de abreviaturas (abbr). Comprobación: revisión.
+- [ ] T37.40 [M] Documentar accesibilidad en docs. Comprobación: docs.
+- [ ] T37.41 [B] Revisión de títulos de página únicos. Comprobación: script.
+- [ ] T37.42 [B] Revisión de landmarks (header, main, footer, nav). Comprobación: script.
+- [ ] T37.43 [B] Revisión de listas semánticas. Comprobación: script.
+- [ ] T37.44 [B] Revisión de botones vs enlaces. Comprobación: script.
+- [ ] T37.45 [B] Revisión de tabindex positivo (0). Comprobación: script.
+- [ ] T37.46 [B] Revisión de autoplay (ninguno). Comprobación: revisión.
+- [ ] T37.47 [B] Revisión de parpadeos (ninguno). Comprobación: revisión.
+- [ ] T37.48 [B] Revisión de impresión accesible. Comprobación: captura.
+- [ ] T37.49 [B] Capturas de pruebas. Comprobación: capturas.
+- [ ] T37.50 [B] Anotar en log. Comprobación: log.
+
+## Tanda 38 · Herramientas para viajeros v2
+
+- [ ] T38.1 [A] "¿Cuánto cuesta dormir en...?" índice de precios por ciudad con fecha y filtro por país. Comprobación: 200 con datos.
+- [ ] T38.2 [A] Mapa de precios por país (SVG coloreado) con leyenda y tabla alternativa. Comprobación: 200.
+- [ ] T38.3 [A] Comparador de 2 hoteles (de nuestras picks) lado a lado. Comprobación: funciona.
+- [ ] T38.4 [A] Planificador de ruta de varias ciudades con hotel por parada (picks) y total estimado con fecha de precios. Comprobación: funciona.
+- [ ] T38.5 [A] Calculadora de distancia entre ciudades cubiertas. Comprobación: funciona.
+- [ ] T38.6 [A] Herramienta "Mejor ciudad para mi presupuesto" (precio máximo, mes, región). Comprobación: funciona.
+- [ ] T38.7 [A] Herramienta "Clima por mes" para ciudades con datos KV. Comprobación: funciona.
+- [ ] T38.8 [A] Exportar plan a calendario (.ics) sin datos personales. Comprobación: descarga.
+- [ ] T38.9 [A] Exportar plan a PDF (impresión). Comprobación: captura.
+- [ ] T38.10 [A] Compartir plan por enlace. Comprobación: prueba.
+- [ ] T38.11 [M] Widget embebible "Top 3 de <ciudad>" para blogs (iframe ligero) con enlace. Comprobación: prueba.
+- [ ] T38.12 [M] Página de documentación del widget. Comprobación: 200.
+- [ ] T38.13 [M] API pública de solo lectura de datos abiertos (JSON estático). Comprobación: 200.
+- [ ] T38.14 [M] Ejemplos de uso de la API. Comprobación: docs.
+- [ ] T38.15 [M] Herramienta "Conversor de moneda" con tasa BCE fechada. Comprobación: funciona.
+- [ ] T38.16 [M] Herramienta "¿Qué barrio?" con las zonas de las picks. Comprobación: regla.
+- [ ] T38.17 [M] Herramienta "Escapada desde aquí" (geolocalización opcional). Comprobación: funciona.
+- [ ] T38.18 [M] Herramienta "Hoteles con servicio X en el país". Comprobación: funciona.
+- [ ] T38.19 [M] Herramienta de búsqueda por nombre de hotel. Comprobación: funciona.
+- [ ] T38.20 [M] Herramienta "Ciudades sin cubrir" (pide sugerencias sin datos personales). Comprobación: funciona.
+- [ ] T38.21 [M] Herramientas en 7 idiomas. Comprobación: revisión.
+- [ ] T38.22 [M] Pruebas Playwright de cada herramienta. Comprobación: CI.
+- [ ] T38.23 [M] Accesibilidad de herramientas. Comprobación: axe 0.
+- [ ] T38.24 [M] Rendimiento de herramientas (<30 KB JS). Comprobación: medida.
+- [ ] T38.25 [M] Herramientas sin cookies. Comprobación: revisión.
+- [ ] T38.26 [M] Datos estructurados WebApplication. Comprobación: validación.
+- [ ] T38.27 [M] Enlaces desde ciudades a herramientas. Comprobación: script.
+- [ ] T38.28 [M] Página /tools actualizada. Comprobación: 200.
+- [ ] T38.29 [M] OG image por herramienta. Comprobación: revisión.
+- [ ] T38.30 [M] Documentar herramientas. Comprobación: docs.
+- [ ] T38.31 [M] Estados vacíos y errores. Comprobación: captura.
+- [ ] T38.32 [M] Modo oscuro. Comprobación: captura.
+- [ ] T38.33 [M] Móvil. Comprobación: capturas.
+- [ ] T38.34 [M] Teclado. Comprobación: prueba.
+- [ ] T38.35 [M] Formatos locales. Comprobación: revisión.
+- [ ] T38.36 [M] Guardado local con try/catch. Comprobación: prueba.
+- [ ] T38.37 [M] Compartir con Web Share. Comprobación: prueba.
+- [ ] T38.38 [M] Herramientas fuera del índice si no tienen texto. Comprobación: regla.
+- [ ] T38.39 [M] Medición de uso sin cookies. Comprobación: regla.
+- [ ] T38.40 [M] Revisión de privacidad. Comprobación: revisión.
+- [ ] T38.41 [B] Atajos de teclado. Comprobación: prueba.
+- [ ] T38.42 [B] Animaciones reducidas. Comprobación: prueba.
+- [ ] T38.43 [B] Tooltips accesibles. Comprobación: prueba.
+- [ ] T38.44 [B] Imprimir resultados. Comprobación: captura.
+- [ ] T38.45 [B] Botón restablecer. Comprobación: prueba.
+- [ ] T38.46 [B] Mensajes de ayuda. Comprobación: revisión.
+- [ ] T38.47 [B] Probar en Safari. Comprobación: prueba.
+- [ ] T38.48 [B] Probar en Firefox. Comprobación: prueba.
+- [ ] T38.49 [B] Capturas. Comprobación: capturas.
+- [ ] T38.50 [B] Anotar en log. Comprobación: log.
+
+## Tanda 39 · Automatización, tests y monitorización v2
+
+- [ ] T39.1 [A] Test de humo diario de 50 URL clave (200, título, canonical, sin NaN). Comprobación: workflow verde.
+- [ ] T39.2 [A] Test de enlaces de afiliado semanal. Comprobación: workflow.
+- [ ] T39.3 [A] Test de datos: ninguna ciudad indexable sin 3 picks. Comprobación: CI.
+- [ ] T39.4 [A] Test de precios caducados (>60 días) con aviso. Comprobación: CI.
+- [ ] T39.5 [A] Test de duplicados de título y H1 en CI. Comprobación: CI.
+- [ ] T39.6 [A] Test de hreflang recíproco en CI. Comprobación: CI.
+- [ ] T39.7 [A] Test de JSON-LD en CI ampliado a familias nuevas. Comprobación: CI.
+- [ ] T39.8 [A] Test visual de 10 plantillas (capturas de referencia) en CI. Comprobación: CI.
+- [ ] T39.9 [A] Monitor de tiempo de respuesta del origen con alerta en el informe semanal. Comprobación: informe.
+- [ ] T39.10 [A] Informe semanal único (GSC + clics + errores + rendimiento) en docs/gsc-weekly. Comprobación: informe.
+- [ ] T39.11 [M] Test de accesibilidad en CI (axe) en 10 URL. Comprobación: CI.
+- [ ] T39.12 [M] Test de Lighthouse en CI con presupuesto. Comprobación: CI.
+- [ ] T39.13 [M] Test de lint editorial en CI. Comprobación: CI.
+- [ ] T39.14 [M] Test de sitemaps (todas 200) semanal. Comprobación: workflow.
+- [ ] T39.15 [M] Test de robots.txt. Comprobación: CI.
+- [ ] T39.16 [M] Test de redirecciones de idioma. Comprobación: CI.
+- [ ] T39.17 [M] Test de 404 reales. Comprobación: CI.
+- [ ] T39.18 [M] Test de cabeceras de seguridad. Comprobación: CI.
+- [ ] T39.19 [M] Test de tamaño de página por plantilla. Comprobación: CI.
+- [ ] T39.20 [M] Test de herramientas (Playwright). Comprobación: CI.
+- [ ] T39.21 [M] Revisar minutos de Actions y agrupar workflows para no gastar (Carlos redujo el monitor). Comprobación: informe.
+- [ ] T39.22 [M] Unificar workflows semanales en uno. Comprobación: workflow.
+- [ ] T39.23 [M] Alertas solo en el informe (sin enviar a terceros). Comprobación: revisión.
+- [ ] T39.24 [M] Panel interno /internal/status con estado de tests (noindex, sin datos privados). Comprobación: 200.
+- [ ] T39.25 [M] Registro de despliegues en docs/worker-changelog y origin-changelog. Comprobación: docs.
+- [ ] T39.26 [M] Script de rollback del origen documentado y probado. Comprobación: prueba.
+- [ ] T39.27 [M] Copia de seguridad de datos generados en el repo. Comprobación: revisión.
+- [ ] T39.28 [M] Test de rendimiento del build. Comprobación: medida.
+- [ ] T39.29 [M] Test de dependencias (npm audit) mensual. Comprobación: informe.
+- [ ] T39.30 [M] Actualizar dependencias menores con pruebas. Comprobación: CI.
+- [ ] T39.31 [M] Test de formatos locales. Comprobación: CI.
+- [ ] T39.32 [M] Test de idioma (detector) en CI. Comprobación: CI.
+- [ ] T39.33 [M] Test de precios con formato correcto. Comprobación: CI.
+- [ ] T39.34 [M] Test de enlaces internos rotos en CI (muestra). Comprobación: CI.
+- [ ] T39.35 [M] Test de imágenes rotas (muestra). Comprobación: CI.
+- [ ] T39.36 [M] Test de datos abiertos (esquema). Comprobación: CI.
+- [ ] T39.37 [M] Test de llms.txt (enlaces 200). Comprobación: CI.
+- [ ] T39.38 [M] Test de feed. Comprobación: CI.
+- [ ] T39.39 [M] Test de manifest y service worker. Comprobación: CI.
+- [ ] T39.40 [M] Documentar todos los tests en docs/qa.md. Comprobación: docs.
+- [ ] T39.41 [B] Badges de estado en README. Comprobación: README.
+- [ ] T39.42 [B] Plantilla de issue para errores. Comprobación: archivo.
+- [ ] T39.43 [B] Script local "check-all" para sesiones. Comprobación: script.
+- [ ] T39.44 [B] Tiempo de CI <10 min. Comprobación: medida.
+- [ ] T39.45 [B] Cache de npm en CI. Comprobación: workflow.
+- [ ] T39.46 [B] Limpieza de artefactos viejos. Comprobación: workflow.
+- [ ] T39.47 [B] Revisión de logs de errores del origen (si hay). Comprobación: informe.
+- [ ] T39.48 [B] Revisión mensual de tests rotos. Comprobación: informe.
+- [ ] T39.49 [B] Capturas de CI. Comprobación: capturas.
+- [ ] T39.50 [B] Anotar en log. Comprobación: log.
+
+## Tanda 40 · Limpieza técnica y deuda
+
+- [ ] T40.1 [A] Inventario de archivos de src/seo (más de 20) y responsabilidades; unificar los que se solapan. Comprobación: docs/arquitectura.md.
+- [ ] T40.2 [A] Partir site.ts (archivo enorme) en módulos por familia sin cambiar el HTML. Comprobación: diff de HTML vacío en 200 URL.
+- [ ] T40.3 [A] Tipos TypeScript estrictos en datos de ciudad y ficha. Comprobación: tsc sin errores.
+- [ ] T40.4 [A] Eliminar código muerto (familias retiradas). Comprobación: informe.
+- [ ] T40.5 [A] Unificar helpers de formato (money, int, score) en un módulo con locales. Comprobación: grep.
+- [ ] T40.6 [A] Unificar textos i18n en archivos por idioma. Comprobación: estructura.
+- [ ] T40.7 [A] Quitar datos generados duplicados (catalogue, blog). Comprobación: peso del repo.
+- [ ] T40.8 [A] Reducir el tamaño del bundle del origen. Comprobación: medida.
+- [ ] T40.9 [A] Pruebas unitarias de helpers (formatos, slugs, limpieza de textos). Comprobación: CI.
+- [ ] T40.10 [A] Documentar cómo añadir una ciudad nueva al origen. Comprobación: docs.
+- [ ] T40.11 [M] Linter y formateador comunes (eslint/prettier) con reglas mínimas. Comprobación: CI.
+- [ ] T40.12 [M] Eliminar dependencias sin uso. Comprobación: package.json.
+- [ ] T40.13 [M] Actualizar Node/TanStack menores. Comprobación: build verde.
+- [ ] T40.14 [M] Revisar warnings del build. Comprobación: 0.
+- [ ] T40.15 [M] Nombrado coherente de archivos y funciones. Comprobación: revisión.
+- [ ] T40.16 [M] Quitar comentarios obsoletos. Comprobación: revisión.
+- [ ] T40.17 [M] Constantes centralizadas (fechas, umbrales). Comprobación: grep.
+- [ ] T40.18 [M] Separar datos de plantillas. Comprobación: revisión.
+- [ ] T40.19 [M] Revisar escapes HTML en todas las plantillas (XSS). Comprobación: script.
+- [ ] T40.20 [M] Revisar cabeceras CSP del origen. Comprobación: prueba.
+- [ ] T40.21 [M] Revisar secretos en el repo (0). Comprobación: escaneo.
+- [ ] T40.22 [M] Revisar historial de docs/tandas (archivar capturas viejas fuera del repo). Comprobación: peso.
+- [ ] T40.23 [M] Script único de build + test + crawl. Comprobación: script.
+- [ ] T40.24 [M] Documentar el runbook de publicación del origen actualizado. Comprobación: docs.
+- [ ] T40.25 [M] Revisar Lovable: commits compatibles con el editor. Comprobación: revisión.
+- [ ] T40.26 [M] Limpiar ramas antiguas (solo con permiso; si no, listar). Comprobación: lista.
+- [ ] T40.27 [M] Revisar tamaños de imágenes en public/. Comprobación: peso.
+- [ ] T40.28 [M] Revisar favicon y manifest duplicados. Comprobación: revisión.
+- [ ] T40.29 [M] Revisar rutas no usadas del router. Comprobación: informe.
+- [ ] T40.30 [M] Revisar manejo de errores del origen (páginas 500 amables). Comprobación: prueba.
+- [ ] T40.31 [M] Página 500 con enlaces útiles. Comprobación: prueba.
+- [ ] T40.32 [M] Logs estructurados en el origen. Comprobación: revisión.
+- [ ] T40.33 [M] Revisar timeouts de fetch a Supabase. Comprobación: revisión.
+- [ ] T40.34 [M] Caché de datos de Supabase con TTL documentado. Comprobación: docs.
+- [ ] T40.35 [M] Revisar zonas horarias en fechas. Comprobación: tests.
+- [ ] T40.36 [M] Revisar redondeos de precios. Comprobación: tests.
+- [ ] T40.37 [M] Revisar ordenaciones con locale. Comprobación: tests.
+- [ ] T40.38 [M] Revisar slugs con caracteres especiales. Comprobación: tests.
+- [ ] T40.39 [M] Revisar compatibilidad con navegadores antiguos (browserslist). Comprobación: revisión.
+- [ ] T40.40 [M] Documentar decisiones técnicas (ADR). Comprobación: docs.
+- [ ] T40.41 [B] README actualizado. Comprobación: README.
+- [ ] T40.42 [B] CONTRIBUTING para sesiones. Comprobación: docs.
+- [ ] T40.43 [B] Plantilla de PR. Comprobación: archivo.
+- [ ] T40.44 [B] Changelog técnico. Comprobación: docs.
+- [ ] T40.45 [B] Limpieza de scripts de tools/. Comprobación: revisión.
+- [ ] T40.46 [B] Revisión de licencias de dependencias. Comprobación: informe.
+- [ ] T40.47 [B] Revisión de .gitignore. Comprobación: revisión.
+- [ ] T40.48 [B] Revisión de tamaño del repo. Comprobación: medida.
+- [ ] T40.49 [B] Cierre de la ronda 2: informe final con cifras antes/después. Comprobación: docs.
+- [ ] T40.50 [B] Anotar en log. Comprobación: log.
+
+## Pendiente de acceso al Worker (ronda 1)
+
+246 puntos de la ronda 1 apartados solo porque las tareas programadas no pueden entrar en claude-ops (Worker top3-live y KV). Se hacen en una sesión con acceso a claude-ops o cuando Carlos dé ese acceso a las tareas programadas.
+
+- [ ] W.T1.8 [A] Cifras de cobertura coherentes: la home dice 2,788 ciudades y /destinations, /about, /partners, llms.txt y los homes de idioma dicen 2,387; crear una función única que cuente destinos desde KV (g/data más nc/idx) y usarla en todas.
+- [ ] W.T1.9 [A] Actualizar el total de hoteles (7,161 en varias páginas) con el mismo contador único de picks.
+- [ ] W.T1.14 [A] Revisar la frase "Photos supplied by the hotel through our data partner" de /hotel/*: decir exactamente la fuente ("Photos: Booking.com") según los datos.
+- [ ] W.T1.18 [A] Auditar las 2.788 ciudades y listar las que tienen Luxury de 4 estrellas; donde los datos guardados (g/data, nc/c/*) incluyan un 5 estrellas elegible, cambiar la pick a ese 5 estrellas.
+- [ ] W.T1.20 [A] Auditar que ninguna ciudad repite un hotel entre sus tres picks y que ningún hotel es pick en dos ciudades distintas; resolver duplicados según la regla de 2 km del centro.
+- [ ] W.T1.24 [A] Aplicar la regla de tarjetas: tocar cualquier tarjeta de hotel (lists, country, events, gyms, pools, near, best-value) abre Booking directamente y la tarjeta no muestra fechas.
+- [ ] W.T1.26 [A] Ejecutar comprobación de títulos y H1 duplicados en las 2.788 ciudades por 7 idiomas tras añadir las ciudades nuevas y desambiguar con país los homónimos que aparezcan.
+- [ ] W.T1.27 [A] Revisar que todas las URLs de los sitemaps (incluidos los 7 de ciudades nuevas) responden 200, indexables y con canonical propio, no solo una muestra.
+- [ ] W.T1.32 [A] Comprobar que el conmutador de moneda convierte todos los precios de una página (tarjeta, tabla, FAQ, meta visible) en las nuevas ciudades y en las antiguas.
+- [ ] W.T1.37 [M] Revisar que el selector de idioma de cada página lleva a la misma página en el otro idioma y no a la home, en las 14 plantillas que existen en 7 idiomas.
+- [ ] W.T1.38 [M] Quitar del selector de idioma los idiomas en los que la página no existe (hoy redirigen a EN) en /hotel/*, /gyms/*, /pools/*, /near/*.
+- [ ] W.T1.41 [M] Revisar que el bloque "Similar prices in {country}" no se muestra cuando hay menos de 2 ciudades en el país.
+- [ ] W.T1.42 [M] Revisar que la página de ciudad nunca muestra "NaN", "undefined", "null" ni "€0" con datos incompletos: añadir guardas.
+- [ ] W.T1.43 [M] Arreglar las estrellas "★★★" en ciudades nuevas sin categoría conocida: mostrar nada en vez de 0 estrellas.
+- [ ] W.T1.47 [M] Corregir las páginas de ciudad cuyo mapa SVG pone una pick fuera del marco (coordenadas lejanas): ajustar el encuadre.
+- [ ] W.T1.48 [B] Unificar "Hotel finder", "Best-of lists" y demás textos de la cabecera entre EN y la versión de la home.
+- [ ] W.T1.49 [B] Revisar los emojis de la cabecera ("🗺 Map", "🔍") que algunos lectores de pantalla leen dos veces: marcarlos aria-hidden.
+- [ ] W.T1.50 [B] Documentar en docs/MEJORAS-1000-TANDAS.md (estado) y en el log de claude-ops los errores corregidos en esta tanda con la versión del Worker.
+- [ ] W.T2.1 [A] Hacer toda la superficie de la tarjeta de hotel clicable hacia Booking (enlace extendido sobre foto, nombre y precio) en ciudad, nuevas ciudades, listas, país, eventos, gyms, pools y spa, manteniendo los botones de guardar y compartir independientes.
+- [ ] W.T2.3 [A] Botón principal de la tarjeta con texto localizado "Ver precio en Booking.com" en los 7 idiomas, mismo tamaño y contraste en todas las plantillas.
+- [ ] W.T2.6 [A] Barra fija en /vs/* y /es/vs/* con los dos hoteles y dos botones a Booking.
+- [ ] W.T2.12 [A] Añadir enlace de Booking a cada fila de /rankings/* y /best-value/*.
+- [ ] W.T2.20 [A] Mostrar en la tarjeta Budget la diferencia de precio con Best Value ("29 € menos por noche") calculada de los mismos datos.
+- [ ] W.T2.22 [A] Medición: endpoint /api/click existente (POST) registrando plantilla, idioma, posición y sid en un contador en KV muestreado, sin datos personales.
+- [ ] W.T2.23 [A] Informe semanal de clics por plantilla desde ese contador escrito en docs/clicks-weekly/ por un job de claude-ops.
+- [ ] W.T2.25 [A] Añadir "Desayuno incluido en la tarifa vista" solo cuando la tarifa guardada de LiteAPI lo indique.
+- [ ] W.T2.29 [M] Prueba A/B ligera en el Worker (50/50 por cookie) entre "Ver precio" y "Ver disponibilidad" en el botón de ciudad, midiendo con el contador de clics durante 14 días.
+- [ ] W.T2.31 [M] Mostrar el número de opiniones junto a la nota en todas las tarjetas (no solo en ciudad).
+- [ ] W.T2.37 [M] Medir el tiempo hasta el primer clic a Booking con el contador (marca de tiempo relativa, sin datos personales).
+- [ ] W.T2.38 [M] Añadir botón de Booking en las páginas /day-trips/* por cada ciudad destino.
+- [ ] W.T2.40 [M] Revisar que los enlaces de Booking abren en pestaña nueva con noopener en todas las plantillas.
+- [ ] W.T2.43 [M] En la home, cada ciudad del carrusel principal con botón directo a la Best Value en Booking además del enlace a la ciudad.
+- [ ] W.T2.44 [M] Añadir un "Por qué no la más barata" en Best Value con la diferencia de nota y precio frente a Budget.
+- [ ] W.T3.2 [A] Añadir lastmod real por URL a los sitemaps estáticos de Pages (sitemap-en, es, etc.) desde el hash de datos de g/lmh en el Worker.
+- [ ] W.T3.5 [A] Revisar canonical de /<city>/spa-hotels en los idiomas en los que existe y añadir hreflang recíproco.
+- [ ] W.T3.7 [A] Añadir cabecera X-Robots-Tag noindex a /api/*, /facts/* y /_t3/* que falten.
+- [ ] W.T3.9 [A] Rastreo interno completo con un crawler propio (Python, 2 peticiones por segundo) desde la home para medir profundidad de clic de cada URL del sitemap; listar las que están a más de 3 clics.
+- [ ] W.T3.16 [A] Quitar del sitemap y marcar noindex las páginas de ciudad nueva con menos de 3 picks válidas tras el autochequeo de fotos y precios.
+- [ ] W.T3.17 [A] Añadir sitemap de noticias o feed de cambios de picks (/feed-changes.xml) cuando una pick cambia en el refresco de precios.
+- [ ] W.T3.18 [A] Comprobar que Googlebot móvil recibe el mismo HTML que el usuario en las plantillas nuevas (spa, nuevas ciudades).
+- [ ] W.T3.28 [A] Comprobar que el sitemap de imágenes incluye las fotos de las ciudades nuevas con title y caption.
+- [ ] W.T3.30 [A] Revisar que la versión ES de /hotel/* tiene contenido traducido y no inglés (el 300-items lo dejó pendiente); si sigue en inglés, traducir el cuerpo en el Worker desde plantillas ES con los mismos datos.
+- [ ] W.T3.31 [M] Cambiar el código de respuesta de las páginas de ciudad que fallan por datos (503 con Retry-After) para que se registren en /api/404s y alerten.
+- [ ] W.T3.32 [M] Robots.txt: revisar reglas para nuevas rutas (spa, /_t3/nc bloqueado, /api/city permitido).
+- [ ] W.T3.37 [M] Revisar que las páginas /facts/*.txt y /api/city/*.json tienen Link canonical hacia la ciudad también para ciudades nuevas.
+- [ ] W.T3.39 [M] Revisar que /near/* indexables tienen al menos 1 pick a 1,5 km tras el cambio de picks por precio.
+- [ ] W.T3.40 [M] Crear un test automático en claude-ops que compare el número de URLs por sitemap con la semana anterior y avise si cae más de un 5 %.
+- [ ] W.T3.47 [B] Añadir a /sitemap (HTML A-Z) las ciudades nuevas agrupadas por país.
+- [ ] W.T3.48 [B] Revisar que la página /glossary tiene canonical y está en sitemap-grow.
+- [ ] W.T4.4 [A] Mostrar en cada tarjeta la distancia a los 3 lugares principales (ya existe en ficha) también en las ciudades nuevas, cuando haya lugares en los datos.
+- [ ] W.T4.5 [A] Mapa SVG de ciudad: etiquetas con nombre corto del hotel y color por categoría, leyenda localizada.
+- [ ] W.T4.6 [A] Añadir al mapa SVG de ciudades nuevas los lugares de interés (sights) cuando existan en datos públicos de Wikidata con coordenadas (top 3 por número de sitelinks).
+- [ ] W.T4.13 [A] Añadir en ciudades antiguas el bloque "Nearby destinations" con distancia en km de las nuevas ciudades a menos de 80 km (si falta).
+- [ ] W.T4.40 [M] Tabla de clima de ciudad (corregida en tanda 1) con fuente citada y enlace a la ficha.
+- [ ] W.T4.41 [M] En nuevas ciudades, añadir la región administrativa en el subtítulo desde GeoNames (ya usado).
+- [ ] W.T4.44 [M] Añadir enlace a /day-trips/<city> y /vs/<city> en nuevas ciudades cuando exista.
+- [ ] W.T5.5 [A] Bloque "Alternativas en la misma ciudad" con las otras 2 picks y, si existen, las ganadoras de gym, pool y spa de esa ciudad.
+- [ ] W.T5.13 [A] Fichas para hoteles de ciudades nuevas solo cuando pasen un umbral de contenido real (al menos 8 facilities, 3 fotos, check-in, dirección): generar en el Worker desde nc/c/*.
+- [ ] W.T5.14 [A] Marcar noindex las fichas nuevas que no alcancen 400 palabras útiles.
+- [ ] W.T5.15 [A] Añadir fichas nuevas al sitemap de hoteles con lastmod y hreflang EN/ES.
+- [ ] W.T5.19 [A] Sección "Historial en Top3Hotels" con la fecha desde la que es pick y cambios de precio de los chequeos guardados (px/*).
+- [ ] W.T5.21 [A] Bloque "Ganador también en" (gym, pool, spa) cuando el hotel es pick de esas páginas.
+- [ ] W.T5.32 [M] Enlazar la ficha a sus páginas /vs/* con texto "X frente a Y".
+- [ ] W.T6.3 [A] En las páginas spa, gym y pool, mostrar arriba un recuadro "Nuestro top 3 de <ciudad>" con enlace a la ciudad para dejar claro cuál es la respuesta principal.
+- [ ] W.T6.4 [A] Generar /<city>/spa-hotels para todas las ciudades antiguas y nuevas donde al menos 2 hoteles de los datos guardados listan spa o wellness en facilities.
+- [ ] W.T6.5 [A] Criterio spa publicado: spa en facilities, nota mínima, distancia al centro y preferencia por picks existentes; sin inventar tratamientos.
+- [ ] W.T6.10 [A] Marcar en las tarjetas de spa, gym y pool la categoría que tiene el hotel en el top 3 (Budget, Best Value, Luxury) cuando coincide.
+- [ ] W.T6.13 [A] Ampliar /gyms y /pools a las ciudades nuevas cuando sus datos de facilities lo permitan (mínimo 2 hoteles con el servicio).
+- [ ] W.T6.16 [A] Enlazar desde cada ficha de hotel al filtro donde gana.
+- [ ] W.T6.23 [M] Página de país "Hoteles con spa en <país>" agregando las páginas spa de sus ciudades.
+- [ ] W.T6.33 [M] Datos abiertos: /api/city/<slug>.json con los ganadores de filtros.
+- [ ] W.T6.34 [M] Distintivo "Ganador spa 2026" en /badge para hoteles ganadores del filtro.
+- [ ] W.T6.44 [M] Ocultar filtros en ciudades donde solo hay 1 hotel con el servicio (thin).
+- [ ] W.T6.48 [B] Pie de filtro con enlace a "Cómo elegimos los filtros".
+- [ ] W.T6.49 [B] Contador de clics de filtros en el informe semanal.
+- [ ] W.T7.14 [A] /de|fr|it|pt|da/stats/<country> (hoy EN y ES).
+- [ ] W.T7.15 [A] /de|fr|it|pt|da/glossary con DefinedTermSet.
+- [ ] W.T7.27 [M] Traducir /partners y /how-hotels-get-listed.
+- [ ] W.T7.28 [M] Traducir /accessibility.
+- [ ] W.T7.31 [M] Traducir /random y /near-me (textos de interfaz).
+- [ ] W.T7.43 [M] Traducir el feed Atom de nuevas ciudades por idioma (feed-new-de.xml...).
+- [ ] W.T7.44 [M] Traducir las páginas de clima y temporada (tanda 11).
+- [ ] W.T8.2 [A] Script tools/neighbourhoods.py que asigne cada hotel de la muestra guardada a su barrio OSM por coordenadas y guarde en KV nb/<city> (sin inventar barrios).
+- [ ] W.T8.3 [A] Regla de publicación: guía solo si hay al menos 3 barrios con hoteles de la muestra y al menos 1 pick; si no, no se crea.
+- [ ] W.T8.4 [A] /guides/where-to-stay-in-<city> en EN para las ciudades elegibles, con secciones por barrio: hoteles de la muestra en ese barrio, nota media, precio mediano y distancia al centro.
+- [ ] W.T8.5 [A] Ampliar las 50 guías ES existentes (/es/guias/donde-alojarse-en-*) con la sección por barrios del nuevo script.
+- [ ] W.T8.6 [A] En cada guía, "Qué barrio elegir" con reglas explícitas (más barato, mejor nota, más cerca de los 3 lugares).
+- [ ] W.T8.7 [A] Mapa SVG de barrios con los centroides OSM y las picks.
+- [ ] W.T8.8 [A] Tabla resumen por barrio (hoteles en la muestra, precio mediano, nota media, minutos al centro).
+- [ ] W.T8.10 [A] JSON-LD Article más ItemList de Place con geo para cada barrio.
+- [ ] W.T8.14 [A] Título "Where to stay in Rome (2026): best areas and 3 hotels" y meta con barrio más barato y mejor valorado.
+- [ ] W.T8.15 [A] FAQ de guía con 4 respuestas de datos (barrio más barato, mejor nota, más céntrico, dónde están las 3 picks).
+- [ ] W.T8.16 [A] Texto por barrio de 60 a 120 palabras generado de plantillas con cifras, sin adjetivos no verificables ("seguro", "animado").
+- [ ] W.T8.20 [A] Guías de barrio para las ciudades nuevas solo cuando la muestra guardada (nc/c/*) tiene al menos 15 hoteles.
+- [ ] W.T8.22 [M] Añadir a cada barrio la distancia a la estación principal (OSM).
+- [ ] W.T8.23 [M] Añadir a cada barrio número de lugares turísticos de Wikidata dentro de 1 km.
+- [ ] W.T8.24 [M] Añadir "Si vas con coche" por barrio con hoteles de la muestra que listan parking.
+- [ ] W.T8.25 [M] Añadir "Con niños" por barrio con hoteles de la muestra con family rooms.
+- [ ] W.T8.26 [M] Gráfico de barras SVG del precio mediano por barrio.
+- [ ] W.T8.27 [M] Gráfico de nota media por barrio.
+- [ ] W.T8.29 [M] Párrafo "Cómo hicimos esta guía" con número de hoteles y fuente OSM.
+- [ ] W.T8.31 [M] Páginas /guides/where-to-stay-in-<city>/<barrio> solo para barrios con 3 o más hoteles en la muestra y 1 pick, en las 50 ciudades principales.
+- [ ] W.T8.32 [M] Canonical de páginas de barrio y noindex si quedan por debajo de 300 palabras.
+- [ ] W.T8.33 [M] Datos abiertos /api/neighbourhoods/<city>.json con licencia CC BY y atribución OSM (ODbL).
+- [ ] W.T8.34 [M] Añadir barrios a llms-full.txt con 1 línea por barrio y cifra.
+- [ ] W.T8.35 [M] Revisar homónimos de barrios entre ciudades.
+- [ ] W.T8.36 [M] Texto alternativo del mapa de barrios con la lista textual.
+- [ ] W.T8.37 [M] Actualizar guías cuando cambian precios (job semanal).
+- [ ] W.T8.38 [M] Enlazar desde guías de barrios a /vs/* de las picks del mismo barrio.
+- [ ] W.T8.39 [M] Añadir "Barrios para una primera visita" con el criterio de distancia a los 3 lugares principales.
+- [ ] W.T8.41 [M] og:image de guía con imagen SVG renderizada a PNG por el Worker (mapa de barrios).
+- [ ] W.T8.47 [B] Contador de clics desde guías en el informe semanal.
+- [ ] W.T9.4 [A] Crear /<city>/airport-hotels solo cuando la muestra guardada tenga al menos 3 hoteles a menos de 5 km del aeropuerto que cumplan nota mínima (sin crear datos nuevos).
+- [ ] W.T9.5 [A] Si la muestra no tiene hoteles cerca del aeropuerto, usar el builder existente /_t3/nc (tarifas LiteAPI ya en uso, sin claves nuevas) centrado en el aeropuerto para las 100 ciudades con más demanda, dentro de su cupo actual.
+- [ ] W.T9.6 [A] Regla de aeropuerto: hoteles (no hostales ni apartamentos), nota mínima 3,8/5 con 15 opiniones, distancia menor de 5 km, y top 3 Budget, Best Value y Luxury con la regla del 5 estrellas.
+- [ ] W.T9.7 [A] La página aeropuerto enlaza arriba al top 3 de la ciudad como respuesta principal.
+- [ ] W.T9.8 [A] Título "Best airport hotels near <IATA> <ciudad> (2026)".
+- [ ] W.T9.9 [A] Meta con el más cercano y su distancia.
+- [ ] W.T9.10 [A] JSON-LD Airport (con iataCode y geo) y ItemList de Hotel.
+- [ ] W.T9.11 [A] Mapa SVG con aeropuerto, hoteles y centro.
+- [ ] W.T9.13 [A] Hreflang EN/ES y después 5 idiomas.
+- [ ] W.T9.14 [A] Sitemap de páginas de aeropuerto.
+- [ ] W.T9.15 [A] FAQ de aeropuerto (más cercano, más barato, cuántos km al centro).
+- [ ] W.T9.16 [A] Enlace desde la página de ciudad a la de aeropuerto.
+- [ ] W.T9.17 [A] Enlace desde /from/<airport> existentes (Billund, Aarhus, Aalborg) a la página de aeropuerto.
+- [ ] W.T9.20 [A] Crear /<city>/hotels-near-<station-slug> solo con 3 hoteles de la muestra a menos de 1 km.
+- [ ] W.T9.21 [A] Título "Hotels near Roma Termini (2026): 3 picks within 1 km".
+- [ ] W.T9.22 [A] JSON-LD TrainStation y ItemList.
+- [ ] W.T9.23 [A] Índice /station-hotels por país.
+- [ ] W.T9.24 [A] FAQ de estación.
+- [ ] W.T9.25 [A] Enlaces desde guías de barrio a páginas de estación.
+- [ ] W.T9.26 [M] Página "Hoteles para una noche de escala en <IATA>" solo si la página aeropuerto tiene al menos 1 hotel con recepción 24 h en datos.
+- [ ] W.T9.27 [M] Mostrar en página aeropuerto si el hotel lista airport shuttle en facilities.
+- [ ] W.T9.32 [M] Breadcrumb Inicio › País › Ciudad › Aeropuerto.
+- [ ] W.T9.33 [M] Gyms y pools cerca del aeropuerto solo si hay dato.
+- [ ] W.T9.37 [M] Noindex en páginas de aeropuerto con menos de 300 palabras útiles.
+- [ ] W.T9.39 [M] Puertos de crucero solo con datos OSM (ferry_terminal o cruise) en ciudades costeras, con la misma regla de 3 hoteles a 2 km.
+- [ ] W.T9.40 [M] og:image de aeropuerto con mapa PNG del Worker.
+- [ ] W.T9.47 [B] Informe de clics de páginas de aeropuerto.
+- [ ] W.T10.2 [A] Crear /<city>/family-hotels solo si al menos 2 hoteles de la muestra listan family rooms, con top 3 por la misma regla y enlace arriba al top 3 principal.
+- [ ] W.T10.3 [A] Marcar en familia las picks que también están en el top 3.
+- [ ] W.T10.4 [A] Crear /<city>/pet-friendly-hotels solo si 2 o más hoteles listan pets allowed.
+- [ ] W.T10.6 [A] Crear /<city>/accessible-hotels solo con facilities de accesibilidad declaradas (accessible rooms, lift, wheelchair).
+- [ ] W.T10.8 [A] Títulos "Best family hotels in Rome (2026): 3 picks with family rooms".
+- [ ] W.T10.9 [A] JSON-LD ItemList y BreadcrumbList en las 3 familias.
+- [ ] W.T10.10 [A] FAQ de familias (más barato con family rooms, más cerca del centro, con piscina).
+- [ ] W.T10.11 [A] FAQ de mascotas (más barato, más céntrico, con parking).
+- [ ] W.T10.12 [A] FAQ de accesibilidad (con ascensor, con habitación adaptada).
+- [ ] W.T10.13 [A] Enlaces desde la página de ciudad a estas páginas en el bloque "Afina la búsqueda".
+- [ ] W.T10.14 [A] Hreflang EN/ES y 5 idiomas en la tanda siguiente.
+- [ ] W.T10.15 [A] Sitemaps de las 3 familias.
+- [ ] W.T10.16 [A] Actualizar /lists/family y /lists/pets para que enlacen a las páginas de ciudad nuevas.
+- [ ] W.T10.18 [A] Noindex si una página tiene menos de 3 hoteles o 300 palabras.
+- [ ] W.T10.19 [A] Regla Luxury 5 estrellas aplicada también en estos filtros.
+- [ ] W.T10.21 [M] Página de país "Hoteles para familias en <país>".
+- [ ] W.T10.22 [M] Página de país "Hoteles que admiten mascotas en <país>".
+- [ ] W.T10.23 [M] Página de país "Hoteles accesibles en <país>".
+- [ ] W.T10.24 [M] Página "Hoteles con habitaciones familiares y piscina" por ciudad si 2 o más hoteles tienen ambos.
+- [ ] W.T10.25 [M] Página "Hoteles con mascotas y parking" por ciudad si 2 o más tienen ambos.
+- [ ] W.T10.26 [M] Datos abiertos con estos campos en /api/city/<slug>.json.
+- [ ] W.T10.28 [M] Mapa SVG de las páginas filtro.
+- [ ] W.T10.29 [M] Tabla comparativa con columnas de facilities relevantes.
+- [ ] W.T10.30 [M] Texto del método específico para cada filtro.
+- [ ] W.T10.31 [M] Enlace cruzado entre familia, mascotas y accesibilidad.
+- [ ] W.T10.32 [M] Breadcrumb y JSON-LD.
+- [ ] W.T10.33 [M] Lighthouse 90+ en las 3 plantillas.
+- [ ] W.T10.34 [M] og:image con foto del ganador.
+- [ ] W.T10.35 [M] Sid propio de cada filtro (t3fam, t3pet, t3acc).
+- [ ] W.T10.36 [M] Evitar que estas páginas dupliquen /lists: canonical propio y texto distinto.
+- [ ] W.T10.37 [M] Página "Hoteles para viajeros con movilidad reducida" con enlace a fuentes oficiales de accesibilidad del país, sin resumirlas.
+- [ ] W.T10.38 [M] Página "Hoteles adults only" solo si facilities o el nombre lo dice de forma explícita.
+- [ ] W.T10.42 [M] Enlazar desde las guías de barrio.
+- [ ] W.T10.45 [B] Contador de clics en informe.
+- [ ] W.T10.48 [B] Añadir los filtros al /glossary.
+- [ ] W.T11.1 [A] Tabla de clima por ciudad desde Open-Meteo Climate API (normales 1991-2020, gratis, sin clave), guardada en KV cl/<city> con fecha de descarga y fuente citada.
+- [ ] W.T11.2 [A] Bloque "Mejor época para ir" en ciudad con reglas explícitas (máxima entre 18 y 28 °C y lluvia menor de 60 mm) en 7 idiomas.
+- [ ] W.T11.3 [A] Páginas /<city>/in-<month> solo para meses con precio de referencia real guardado en px/* (no estimado); si no hay dato del mes, no se crea.
+- [ ] W.T11.23 [A] Página "Ciudades más baratas en diciembre" solo con precios de diciembre reales en px/*.
+- [ ] W.T11.25 [M] Gráfico SVG de temperatura y lluvia por mes en ciudad.
+- [ ] W.T11.26 [M] Gráfico SVG de precio de referencia por mes cuando haya 3 o más meses de datos.
+- [ ] W.T11.33 [M] Bloque en la home "Próximos eventos" con 4 eventos.
+- [ ] W.T12.6 [A] Enlace desde la home a los 5 continentes.
+- [ ] W.T12.33 [M] Página "Nuevas ciudades este mes" por mes de alta.
+- [ ] W.T12.34 [M] Revisar que /sitemap HTML no supera 1.000 enlaces por página; paginar por país.
+- [ ] W.T12.35 [M] Cluster de enlaces entre /vs del mismo hotel.
+- [ ] W.T12.44 [B] Enlaces desde 404 a regiones.
+- [ ] W.T12.47 [B] Enlaces desde /glossary a las páginas de método y filtros.
+- [ ] W.T13.8 [A] WebSite con SearchAction en EN apuntando a /find?q=.
+- [ ] W.T13.13 [A] Place y GeoCoordinates en guías de barrio.
+- [ ] W.T13.17 [A] DefinedTermSet en /glossary en 7 idiomas.
+- [ ] W.T14.2 [A] llms-full.txt con las 2.788 ciudades (no solo 2.387) y las 3 picks de cada una con precio y fecha.
+- [ ] W.T14.4 [A] /facts/<slug>.txt para las ciudades nuevas (hoy solo 1.295).
+- [ ] W.T14.5 [A] /api/city/<slug>.json con campos nuevos (barrio, aeropuerto, estación, filtros ganadores).
+- [ ] W.T14.6 [A] Dataset completo descargable /data/top3hotels.csv y .json con ciudades nuevas.
+- [ ] W.T14.11 [A] Revisar en bot-log qué páginas piden ChatGPT-User, Perplexity-User y Claude-User y reforzar las 20 más pedidas con párrafo citable.
+- [ ] W.T14.18 [A] Asegurar respuestas en menos de 500 ms a bots IA (edge cache).
+- [ ] W.T14.30 [M] llms.txt por idioma con 300 ciudades (hoy 100).
+- [ ] W.T14.35 [M] Añadir "Última actualización" en llms.txt.
+- [ ] W.T14.37 [M] Glosario ampliado con términos de filtros y barrios.
+- [ ] W.T14.41 [B] Sitemap de /facts.
+- [ ] W.T14.42 [B] Encabezado X-Robots-Tag correcto en /facts (noindex pero legible).
+- [ ] W.T14.44 [B] Comprimir CSV y JSON grandes con gzip y brotli en el edge.
+- [ ] W.T14.45 [B] Contador de descargas de datos abiertos.
+- [ ] W.T15.1 [A] Página /how-we-choose con ejemplo real paso a paso de una ciudad (Roma): hoteles comparados, descartados por nota, cálculo de Budget, Best Value y Luxury con cifras.
+- [ ] W.T15.2 [A] Añadir a /how-we-choose la regla Luxury 5 estrellas y la regla de filtros (top 3 principal y filtros que reutilizan).
+- [ ] W.T15.17 [M] Mostrar número de hoteles descartados por nota mínima en la ciudad.
+- [ ] W.T15.18 [M] Mostrar en ficha el puesto del hotel en la muestra por nota y por precio.
+- [ ] W.T15.28 [M] Estadísticas de calidad públicas: porcentaje de picks con precio actualizado esta semana, fotos verificadas.
+- [ ] W.T15.29 [M] Página /status con fecha del último refresco de precios y fotos.
+- [ ] W.T16.3 [A] Tarjeta de hotel rediseñada única para todas las plantillas (foto 4:3, etiqueta de categoría, nombre, barrio, nota, precio, botón).
+- [ ] W.T16.4 [A] Hero de ciudad con foto real de la Best Value a pantalla completa, degradado y H1 legible, con LCP optimizado.
+- [ ] W.T16.6 [A] Mapas SVG con estilo propio (agua, centro, marcadores con número) coherente en ciudad, ficha y guías.
+- [ ] W.T16.7 [A] Imágenes OG generadas por el Worker (PNG 1200x630) por ciudad con las 3 picks, precio y logo, sin fotos de terceros si no está permitido.
+- [ ] W.T16.12 [A] Esqueleto de carga para precios en vivo (/api/avail) sin saltos de diseño.
+- [ ] W.T16.14 [A] Home: sección hero más clara en 5 segundos (qué ofrece y buscador) con texto de 1 línea.
+- [ ] W.T16.15 [A] Home: mosaico de destinos destacados con foto, ciudad y precio desde.
+- [ ] W.T16.21 [M] Badges /badge rediseñados (SVG nítido, 3 tamaños).
+- [ ] W.T16.30 [M] Diseño de /compare con columnas lado a lado en escritorio y deslizables en móvil.
+- [ ] W.T17.2 [A] Cachear /country/*, /lists/*, /gyms/*, /pools/*, spa y fichas en el edge con la misma clave diaria que ciudad.
+- [ ] W.T17.3 [A] Reducir el HTML de ciudad (212 KB) moviendo CSS a la hoja cacheada también en la primera visita mediante preload.
+- [ ] W.T17.4 [A] Reducir el HTML de la home (243 KB) aplazando bloques bajo el pliegue.
+- [ ] W.T17.6 [A] Recoger Web Vitals reales con un script ligero (web-vitals) que envía muestras al 2 % a /api/rum en KV, sin datos personales ni cookies.
+- [ ] W.T17.13 [A] Tiempo de respuesta del Worker en frío menor de 300 ms en ciudad (perfilar lecturas de KV y unirlas).
+- [ ] W.T17.14 [A] Evitar lecturas KV repetidas por petición (caché en memoria del isolate).
+- [ ] W.T17.24 [M] Purgar CSS no usado por plantilla.
+- [ ] W.T17.25 [M] Inline crítico de 14 KB y resto diferido.
+- [ ] W.T17.35 [M] Revisar que el bundle de la home sigue en 98 KB tras cambios.
+- [ ] W.T17.42 [B] Revisar caché de fuentes 1 año inmutable.
+- [ ] W.T17.43 [B] Revisar caché de /_t3/css.
+- [ ] W.T18.2 [A] Trampa de foco del buscador de cabecera (seguimiento del ítem 240 parcial) implementada en el Worker con Tab y Shift+Tab dentro del diálogo.
+- [ ] W.T18.4 [A] Mapas SVG con title, desc y lista textual equivalente en ciudad, ficha, guías y aeropuertos.
+- [ ] W.T18.14 [A] Objetivos táctiles de 24 px mínimo en todas las plantillas nuevas (spa, aeropuerto, barrios, regiones).
+- [ ] W.T18.24 [M] Página /accessibility actualizada con los resultados de axe y fecha.
+- [ ] W.T19.9 [A] Mapa interactivo /map con filtros (precio, nota, 5 estrellas, piscina, spa).
+- [ ] W.T19.12 [A] Widget embebible /widget/<city> para ciudades nuevas (seguimiento del ítem 268 omitido) tras unificar formato de datos.
+- [ ] W.T19.39 [B] Sugerencias de búsqueda populares desde el log de búsquedas real (/api/wanted).
+- [ ] W.T19.47 [B] Contador de uso de herramientas en el informe.
+- [ ] W.T20.7 [A] Monitor de cambios de picks con diferencias diarias guardadas en KV y feed.
+- [ ] W.T20.13 [A] Registro de errores del Worker (excepciones en transformaciones) en KV con contador y muestra.
+- [ ] W.T20.15 [A] Tablero interno /_t3/status (protegido con la clave existente) con estado de jobs, precios, fotos y errores.
+- [ ] W.T20.32 [M] Informe de clics semanal (tanda 2).
+- [ ] W.T20.33 [M] Test de rendimiento: HTML de ciudad menos de 180 KB.
+- [ ] W.T20.43 [M] Changelog técnico del Worker en claude-ops.
+- [ ] W.T20.44 [B] Versión del Worker en cabecera x-t3 actualizada en cada release.
+- [ ] W.T20.45 [B] Test de tamaño del Worker (límite de Cloudflare).
+- [ ] W.T20.47 [B] Lint de JS del Worker con eslint.
+
+## Necesita a Carlos (ronda 2)
+
+- Dar acceso de escritura a calory89/claude-ops a las tareas programadas (o decidir que esos puntos se hagan en sesiones con él): desbloquea la sección anterior.
+- Publicar la entidad de Wikidata (borrador en docs/wikidata-draft.md).
+- Enviar notas de prensa y contactos a medios (se preparan, no se envían).
+- Acceso a Search Console para los informes con datos de resultados enriquecidos (hoy hay informe semanal vía Composio).
+- Aprobar qué datos de empresa y equipo se muestran en /about.
+
