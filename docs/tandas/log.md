@@ -150,3 +150,10 @@
 - T22 adelantado: tools/t22/heroes.py (78 ciudades héroe con consultas, idioma y posición, y comprobación de migas, país, fecha, fichas, anclas, título y "Actualizado"), ancla #luxury, botón para copiar el enlace a cada elección, capturas móvil, escritorio y oscuro, plantilla en t22-plantilla-heroe.md.
 - Comprobado: rastreo local 30.003 URL en 200, indexables, canonical propio, 0 títulos y 0 H1 duplicados; casi duplicados entre ciudades del mismo país máx. 0,524; 0 scroll horizontal y 0 errores en 16 páginas móvil y escritorio. Commits: top-3-hotels 5e3fe97, d8df746, bc3d3a0 y cierre; pub/_lovable e2c3397, e8454cc, afdebf2 (rollback: revert de los tres).
 - Doc del proyecto claude/top3hotels-ronda2-1000.md no escrito: el proyecto está lleno (Projects rechaza la escritura). Sin Worker ni coord/c.sh (add_repo no disponible; W.* en curso en la sesión interactiva): /stats, /rankings, /day-trips, portada, 404, país con 1 ciudad, sitemap-images, ETag/304 y reenvío de sitemaps en GSC a Necesita a Carlos.
+
+## W.* (sesión interactiva, 7-dic, Worker top3-live v26w1 → v26w14)
+- Spa con recuadro del top 3 y distintivos; ficha → spa; crédito de fotos (LiteAPI); cifras de cobertura desde los datos; X-Robots-Tag en /api, /_t3, /facts; llms-full sin fechas de estancia pasadas.
+- Familias nuevas de páginas (EN/ES, guías en 7 idiomas): /gyms y /pools para ciudades nuevas, /<ciudad>/family-hotels, /pet-friendly-hotels, /accessible-hotels, /airport-hotels (OurAirports), /station-hotels y /where-to-stay (Wikidata), con sitemap-fx.xml.
+- Constructor en el cron del Worker (cada 30 min, 10 páginas por turno, por demanda) que va llenando esas páginas solo; estado en /_t3/nc?a=bqst.
+- Ciudad: bloque "Afina la búsqueda", "Mejor época", diferencia Budget/Best Value; /api/city con filtros; feed de cambios de picks; imágenes de ciudades nuevas en el sitemap.
+- Fallo: un job largo (95 min) ocupó la cola run-job y canceló runs pendientes de otras webs; avisado por coord; desde entonces jobs de 12 min y solo con la cola libre.

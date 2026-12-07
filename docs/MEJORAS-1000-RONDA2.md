@@ -1072,8 +1072,8 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 - [x] W.T1.8 [A] Cifras de cobertura coherentes: la home dice 2,788 ciudades y /destinations, /about, /partners, llms.txt y los homes de idioma dicen 2,387; crear una función única que cuente destinos desde KV (g/data más nc/idx) y usarla en todas. **(7-dic, sesión interactiva) contador único desde g/data + nc/idx en el Worker (u3CountsDyn), sustituye las cifras fijas en todas las páginas.**
 - [x] W.T1.9 [A] Actualizar el total de hoteles (7,161 en varias páginas) con el mismo contador único de picks. **(7-dic, sesión interactiva) mismo contador para el total de picks (ciudades × 3).**
 - [x] W.T1.14 [A] Revisar la frase "Photos supplied by the hotel through our data partner" de /hotel/*: decir exactamente la fuente ("Photos: Booking.com") según los datos. **(7-dic, sesión interactiva) "Photos supplied by the hotel through LiteAPI, our hotel data provider" en 7 idiomas.**
-- [ ] W.T1.18 [A] Auditar las 2.788 ciudades y listar las que tienen Luxury de 4 estrellas; donde los datos guardados (g/data, nc/c/*) incluyan un 5 estrellas elegible, cambiar la pick a ese 5 estrellas.
-- [ ] W.T1.20 [A] Auditar que ninguna ciudad repite un hotel entre sus tres picks y que ningún hotel es pick en dos ciudades distintas; resolver duplicados según la regla de 2 km del centro.
+- [~] W.T1.18 [A] Auditar las 2.788 ciudades y listar las que tienen Luxury de 4 estrellas; donde los datos guardados (g/data, nc/c/*) incluyan un 5 estrellas elegible, cambiar la pick a ese 5 estrellas. **(7-dic, sesión interactiva) lista de 512 ciudades con Luxury sin 5 estrellas en docs/tandas/w-lujo-sin-5-estrellas.tsv; cambiarlas pide nueva búsqueda y reescribir g/data.**
+- [x] W.T1.20 [A] Auditar que ninguna ciudad repite un hotel entre sus tres picks y que ningún hotel es pick en dos ciudades distintas; resolver duplicados según la regla de 2 km del centro. **(7-dic, sesión interactiva) auditoría de las 2.429 ciudades de llms-full: 0 hoteles repetidos dentro de una ciudad; los 17 nombres repetidos entre ciudades son homónimos distintos (Hotel Europa, Hotel Continental...).**
 - [ ] W.T1.24 [A] Aplicar la regla de tarjetas: tocar cualquier tarjeta de hotel (lists, country, events, gyms, pools, near, best-value) abre Booking directamente y la tarjeta no muestra fechas.
 - [ ] W.T1.26 [A] Ejecutar comprobación de títulos y H1 duplicados en las 2.788 ciudades por 7 idiomas tras añadir las ciudades nuevas y desambiguar con país los homónimos que aparezcan.
 - [ ] W.T1.27 [A] Revisar que todas las URLs de los sitemaps (incluidos los 7 de ciudades nuevas) responden 200, indexables y con canonical propio, no solo una muestra.
@@ -1091,7 +1091,7 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 - [ ] W.T2.3 [A] Botón principal de la tarjeta con texto localizado "Ver precio en Booking.com" en los 7 idiomas, mismo tamaño y contraste en todas las plantillas.
 - [ ] W.T2.6 [A] Barra fija en /vs/* y /es/vs/* con los dos hoteles y dos botones a Booking.
 - [ ] W.T2.12 [A] Añadir enlace de Booking a cada fila de /rankings/* y /best-value/*.
-- [ ] W.T2.20 [A] Mostrar en la tarjeta Budget la diferencia de precio con Best Value ("29 € menos por noche") calculada de los mismos datos.
+- [x] W.T2.20 [A] Mostrar en la tarjeta Budget la diferencia de precio con Best Value ("29 € menos por noche") calculada de los mismos datos. **(7-dic, sesión interactiva) línea "€114 menos por noche que nuestra opción calidad-precio" en la tarjeta Budget (7 idiomas).**
 - [ ] W.T2.22 [A] Medición: endpoint /api/click existente (POST) registrando plantilla, idioma, posición y sid en un contador en KV muestreado, sin datos personales.
 - [ ] W.T2.23 [A] Informe semanal de clics por plantilla desde ese contador escrito en docs/clicks-weekly/ por un job de claude-ops.
 - [ ] W.T2.25 [A] Añadir "Desayuno incluido en la tarifa vista" solo cuando la tarifa guardada de LiteAPI lo indique.
@@ -1107,10 +1107,10 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 - [x] W.T3.7 [A] Añadir cabecera X-Robots-Tag noindex a /api/*, /facts/* y /_t3/* que falten. **(7-dic, sesión interactiva) X-Robots-Tag noindex en /api/* y /_t3/*, "noindex, follow" en /facts/*.**
 - [ ] W.T3.9 [A] Rastreo interno completo con un crawler propio (Python, 2 peticiones por segundo) desde la home para medir profundidad de clic de cada URL del sitemap; listar las que están a más de 3 clics.
 - [ ] W.T3.16 [A] Quitar del sitemap y marcar noindex las páginas de ciudad nueva con menos de 3 picks válidas tras el autochequeo de fotos y precios.
-- [ ] W.T3.17 [A] Añadir sitemap de noticias o feed de cambios de picks (/feed-changes.xml) cuando una pick cambia en el refresco de precios.
+- [x] W.T3.17 [A] Añadir sitemap de noticias o feed de cambios de picks (/feed-changes.xml) cuando una pick cambia en el refresco de precios. **(7-dic, sesión interactiva) /feed-changes.xml (Atom) con los cambios de picks y las ciudades nuevas.**
 - [ ] W.T3.18 [A] Comprobar que Googlebot móvil recibe el mismo HTML que el usuario en las plantillas nuevas (spa, nuevas ciudades).
-- [ ] W.T3.28 [A] Comprobar que el sitemap de imágenes incluye las fotos de las ciudades nuevas con title y caption.
-- [ ] W.T3.30 [A] Revisar que la versión ES de /hotel/* tiene contenido traducido y no inglés (el 300-items lo dejó pendiente); si sigue en inglés, traducir el cuerpo en el Worker desde plantillas ES con los mismos datos.
+- [x] W.T3.28 [A] Comprobar que el sitemap de imágenes incluye las fotos de las ciudades nuevas con title y caption. **(7-dic, sesión interactiva) sitemap de imágenes con la foto de las 1.493 ciudades nuevas (5.377 imágenes).**
+- [x] W.T3.30 [A] Revisar que la versión ES de /hotel/* tiene contenido traducido y no inglés (el 300-items lo dejó pendiente); si sigue en inglés, traducir el cuerpo en el Worker desde plantillas ES con los mismos datos. **(7-dic, sesión interactiva) ya estaba: fichas ES con cuerpo en español.**
 - [ ] W.T3.31 [M] Cambiar el código de respuesta de las páginas de ciudad que fallan por datos (503 con Retry-After) para que se registren en /api/404s y alerten.
 - [ ] W.T3.32 [M] Robots.txt: revisar reglas para nuevas rutas (spa, /_t3/nc bloqueado, /api/city permitido).
 - [ ] W.T3.37 [M] Revisar que las páginas /facts/*.txt y /api/city/*.json tienen Link canonical hacia la ciudad también para ciudades nuevas.
@@ -1138,10 +1138,10 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 - [x] W.T6.10 [A] Marcar en las tarjetas de spa, gym y pool la categoría que tiene el hotel en el top 3 (Budget, Best Value, Luxury) cuando coincide. **(7-dic, sesión interactiva) "También en nuestro top 3 de <ciudad> · <categoría>" en las tarjetas.**
 - [~] W.T6.13 [A] Ampliar /gyms y /pools a las ciudades nuevas cuando sus datos de facilities lo permitan (mínimo 2 hoteles con el servicio). **(7-dic, sesión interactiva) páginas /gyms y /pools para ciudades nuevas en vivo (Worker v26w3); los datos se generan por lotes con jobs/t3w_fx_build.py.**
 - [x] W.T6.16 [A] Enlazar desde cada ficha de hotel al filtro donde gana. **(7-dic, sesión interactiva) igual que W.T5.21; gimnasio y piscina ya estaban en el origen.**
-- [ ] W.T6.23 [M] Página de país "Hoteles con spa en <país>" agregando las páginas spa de sus ciudades.
-- [ ] W.T6.33 [M] Datos abiertos: /api/city/<slug>.json con los ganadores de filtros.
+- [x] W.T6.23 [M] Página de país "Hoteles con spa en <país>" agregando las páginas spa de sus ciudades. **(7-dic, sesión interactiva) ya estaba: /spa-hotels/<país>.**
+- [x] W.T6.33 [M] Datos abiertos: /api/city/<slug>.json con los ganadores de filtros. **(7-dic, sesión interactiva) /api/city/<slug>.json con ganadores de spa, gimnasio, piscina, familias, mascotas, accesibles, aeropuerto y estación.**
 - [ ] W.T6.34 [M] Distintivo "Ganador spa 2026" en /badge para hoteles ganadores del filtro.
-- [ ] W.T6.44 [M] Ocultar filtros en ciudades donde solo hay 1 hotel con el servicio (thin).
+- [x] W.T6.44 [M] Ocultar filtros en ciudades donde solo hay 1 hotel con el servicio (thin). **(7-dic, sesión interactiva) ya estaba: los filtros solo existen con 3 hoteles que cumplen.**
 - [ ] W.T6.48 [B] Pie de filtro con enlace a "Cómo elegimos los filtros".
 - [ ] W.T6.49 [B] Contador de clics de filtros en el informe semanal.
 - [ ] W.T7.14 [A] /de|fr|it|pt|da/stats/<country> (hoy EN y ES).
@@ -1228,7 +1228,7 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 - [ ] W.T10.23 [M] Página de país "Hoteles accesibles en <país>".
 - [ ] W.T10.24 [M] Página "Hoteles con habitaciones familiares y piscina" por ciudad si 2 o más hoteles tienen ambos.
 - [ ] W.T10.25 [M] Página "Hoteles con mascotas y parking" por ciudad si 2 o más tienen ambos.
-- [ ] W.T10.26 [M] Datos abiertos con estos campos en /api/city/<slug>.json.
+- [x] W.T10.26 [M] Datos abiertos con estos campos en /api/city/<slug>.json. **(7-dic, sesión interactiva) mismos campos en /api/city/<slug>.json.**
 - [ ] W.T10.28 [M] Mapa SVG de las páginas filtro.
 - [ ] W.T10.29 [M] Tabla comparativa con columnas de facilities relevantes.
 - [ ] W.T10.30 [M] Texto del método específico para cada filtro.
@@ -1261,7 +1261,7 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 - [ ] W.T13.17 [A] DefinedTermSet en /glossary en 7 idiomas.
 - [x] W.T14.2 [A] llms-full.txt con las 2.788 ciudades (no solo 2.387) y las 3 picks de cada una con precio y fecha. **(7-dic, sesión interactiva) ya estaba (2.788 ciudades); además se quitó la frase de fechas de estancia ya pasadas.**
 - [x] W.T14.4 [A] /facts/<slug>.txt para las ciudades nuevas (hoy solo 1.295). **(7-dic, sesión interactiva) ya estaba: /facts/<slug>.txt también en ciudades nuevas.**
-- [ ] W.T14.5 [A] /api/city/<slug>.json con campos nuevos (barrio, aeropuerto, estación, filtros ganadores).
+- [x] W.T14.5 [A] /api/city/<slug>.json con campos nuevos (barrio, aeropuerto, estación, filtros ganadores). **(7-dic, sesión interactiva) /api/city/<slug>.json con filtros, aeropuerto y estación.**
 - [ ] W.T14.6 [A] Dataset completo descargable /data/top3hotels.csv y .json con ciudades nuevas.
 - [ ] W.T14.11 [A] Revisar en bot-log qué páginas piden ChatGPT-User, Perplexity-User y Claude-User y reforzar las 20 más pedidas con párrafo citable.
 - [ ] W.T14.18 [A] Asegurar respuestas en menos de 500 ms a bots IA (edge cache).
@@ -1306,7 +1306,7 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 - [ ] W.T19.12 [A] Widget embebible /widget/<city> para ciudades nuevas (seguimiento del ítem 268 omitido) tras unificar formato de datos.
 - [ ] W.T19.39 [B] Sugerencias de búsqueda populares desde el log de búsquedas real (/api/wanted).
 - [ ] W.T19.47 [B] Contador de uso de herramientas en el informe.
-- [ ] W.T20.7 [A] Monitor de cambios de picks con diferencias diarias guardadas en KV y feed.
+- [x] W.T20.7 [A] Monitor de cambios de picks con diferencias diarias guardadas en KV y feed. **(7-dic, sesión interactiva) foto diaria de todas las picks en KV (pk/last) y diferencias en pk/changes.**
 - [ ] W.T20.13 [A] Registro de errores del Worker (excepciones en transformaciones) en KV con contador y muestra.
 - [ ] W.T20.15 [A] Tablero interno /_t3/status (protegido con la clave existente) con estado de jobs, precios, fotos y errores.
 - [ ] W.T20.32 [M] Informe de clics semanal (tanda 2).
