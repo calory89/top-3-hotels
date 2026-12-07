@@ -1,527 +1,528 @@
 {
-  "plan": "docs/MEJORAS-1000-TANDAS.md",
-  "tandas": [
-    {
-      "n": 1,
-      "estado": "hecha",
-      "inicio": "2026-11-26T10:16:00Z",
-      "sesion": "programada 26-nov 10:15 (retoma 2)",
-      "fin": "2026-11-26T11:20:00Z",
-      "hechos": 32,
-      "parciales": 0,
-      "descartados": 18,
-      "commits": {
-        "pub/_lovable": "6ab079df",
-        "top-3-hotels": "7e95339",
-        "claude-ops": [
-          "83aafc7d",
-          "0969bf40",
-          "8789d7ff"
-        ],
-        "retoma1": {
-          "pub/_lovable": "758fe34",
-          "top-3-hotels": "0733778"
-        },
-        "retoma2": {
-          "pub/_lovable": "c5b640118",
-          "top-3-hotels": "2c1b9cc"
-        }
-      },
-      "nota": "retoma 2 (programada 26-nov 10:15): T1.39 cerrado; 18 puntos del Worker pasan a [-] y a Necesita a Carlos (claude-ops fuera del alcance de la tarea). Adelantados 41 puntos de T2: 26 [x], 7 [~], 8 [-]. Sin Worker ni coord.",
-      "retomas": 2
+ "plan": "docs/MEJORAS-1000-TANDAS.md",
+ "tandas": [
+  {
+   "n": 1,
+   "estado": "hecha",
+   "inicio": "2026-11-26T10:16:00Z",
+   "sesion": "programada 26-nov 10:15 (retoma 2)",
+   "fin": "2026-11-26T11:20:00Z",
+   "hechos": 32,
+   "parciales": 0,
+   "descartados": 18,
+   "commits": {
+    "pub/_lovable": "6ab079df",
+    "top-3-hotels": "7e95339",
+    "claude-ops": [
+     "83aafc7d",
+     "0969bf40",
+     "8789d7ff"
+    ],
+    "retoma1": {
+     "pub/_lovable": "758fe34",
+     "top-3-hotels": "0733778"
     },
-    {
-      "n": 2,
-      "estado": "hecha",
-      "nota": "26-nov 11:15 (programada): los 16 puntos que quedaban de T2: 8 [x], 8 [-] (partes del Worker y datos de tarifa que no existen). Adelantada la T3 entera: 30 [x] (9 comprobados ya estaban), 20 [-] (Worker, claude-ops o decisión). Sin Worker ni coord/c.sh: claude-ops sigue fuera del alcance (add_repo no disponible).",
-      "inicio": "2026-11-26T11:16:00Z",
-      "sesion": "programada 26-nov 11:15",
-      "fin": "2026-11-26T12:40:00Z",
-      "hechos": 34,
-      "parciales": 0,
-      "descartados": 16,
-      "commits": {
-        "pub/_lovable": [
-          "9c0ce08",
-          "3698e89"
-        ],
-        "top-3-hotels": [
-          "ca5300d",
-          "44ef7d8"
-        ]
-      },
-      "retomas": 0
-    },
-    {
-      "n": 3,
-      "estado": "hecha",
-      "fin": "2026-11-26T12:40:00Z",
-      "hechos": 30,
-      "parciales": 0,
-      "descartados": 20,
-      "nota": "Adelantada entera en la ejecución de T2 (26-nov 11:15). Resultados en docs/tandas/t3-seo-resultados.md.",
-      "retomas": 0
-    },
-    {
-      "n": 4,
-      "estado": "hecha",
-      "inicio": "2026-11-26T13:15:00Z",
-      "sesion": "programada 26-nov 13:15 (retoma 2)",
-      "fin": "2026-11-26T13:58:00Z",
-      "hechos": 39,
-      "parciales": 0,
-      "descartados": 11,
-      "retomas": 2,
-      "commits": {
-        "pub/_lovable": [
-          "51f70e4",
-          "f9ce87f"
-        ],
-        "retoma2": {
-          "pub/_lovable": "3333450",
-          "top-3-hotels": "bdc1bfa"
-        }
-      },
-      "nota": "Programada 26-nov 12:15: 38 [x] (4 ya estaban), 1 [~] (T4.35), 10 [-] (Worker sin claude-ops o datos inexistentes), 1 [ ] (T4.36 estaciones: Overpass no responde). Adelantados 14 puntos de T5 (13 [x], 1 [~]). Sin Worker ni coord/c.sh. | Retoma 2 (programada 26-nov 13:15): T4.36 hecho con Wikidata (Overpass bloqueado), T4.35 a [-]. Adelantada la T5 entera (21 [x], 5 [~], 10 [-] contando lo de esta retoma) y 16 puntos de T6 (8 [x], 8 [~]). Sin Worker ni coord/c.sh (claude-ops no clonable)."
-    },
-    {
-      "n": 5,
-      "estado": "hecha",
-      "fin": "2026-11-26T13:58:00Z",
-      "hechos": 33,
-      "parciales": 5,
-      "descartados": 12,
-      "retomas": 0,
-      "nota": "Adelantada entera en T4 (14 puntos en la ejecución de 12:15, 36 en la retoma 2 de 13:15). Commits pub/_lovable 3333450, top-3-hotels bdc1bfa."
-    },
-    {
-      "n": 6,
-      "estado": "hecha",
-      "nota": "Programada 26-nov 14:15: los 34 [ ] y 8 [~] que quedaban: 23 [x] nuevos (+8 que ya estaban), 6 [~] (parte spa en el Worker, distancia solo con coordenadas), 13 [-] (Worker sin claude-ops o datos que no existen). Adelantados 7 puntos de T7 (7.1, 7.21, 7.41, 7.47-7.50). Sin Worker ni coord/c.sh.",
-      "inicio": "2026-11-26T14:16:00Z",
-      "sesion": "programada 26-nov 14:15",
-      "fin": "2026-11-26T14:42:00Z",
-      "hechos": 31,
-      "parciales": 6,
-      "descartados": 13,
-      "retomas": 0,
-      "commits": {
-        "pub/_lovable": [
-          "06b9cd2",
-          "8c48e49",
-          "a624267"
-        ]
-      }
-    },
-    {
-      "n": 7,
-      "estado": "hecha",
-      "nota": "Programada 26-nov 15:15: 26 [x] nuevos (6 ya estaban) + 7 adelantados en T6 = 33 [x]; 1 [~] (T7.31, /random en el Worker); 9 [-] (7 del Worker sin claude-ops, fichas en Supabase, aeropuertos FRA/MUC inexistentes); quedan 5 [ ] (T7.6 near con nombres locales, T7.9 guías, T7.26 press, T7.29 contact/affiliate, T7.42 llms por idioma). Sin Worker ni coord/c.sh: claude-ops no clonable (add_repo no disponible). | Retoma 2 (programada 26-nov 16:15): T7.6, T7.9, T7.26, T7.29 y T7.42 hechos; T7.31 a [-] (Worker). Adelantados 15 puntos de T8 y 10 de T9 (25 [x]). Arreglo: /da/gyms y /da/pools fallaban en local por un 404 cacheado del JSON danés (?b=2). Sin Worker ni coord/c.sh.",
-      "inicio": "2026-11-26T16:15:00Z",
-      "sesion": "programada 26-nov 16:15 (retoma 2)",
-      "fin": "2026-11-26T17:20:00Z",
-      "hechos": 41,
-      "parciales": 0,
-      "descartados": 9,
-      "retomas": 2,
-      "commits": {
-        "pub/_lovable": [
-          "e1df6ab",
-          "7a880e9"
-        ],
-        "top-3-hotels": [
-          "0003e47",
-          "077acdd"
-        ],
-        "retoma2": {
-          "pub/_lovable": "d8bcb15",
-          "top-3-hotels": "137a27c"
-        }
-      }
-    },
-    {
-      "n": 8,
-      "estado": "hecha",
-      "nota": "Programada 26-nov 17:15: 1 [x] nuevo (8.19 ya estaba) + 15 adelantados en T7 r2, 2 [~] (8.21, 8.50), 32 [-]: casi todo depende de la muestra guardada (KV nc/c/*), que no está en el repo. Para llegar a ~50 se resolvieron T9 y T10 enteras y 6 puntos de T11. Sin Worker ni coord/c.sh (claude-ops no clonable, add_repo no disponible).",
-      "inicio": "2026-11-26T17:16:00Z",
-      "sesion": "programada 26-nov 17:15",
-      "fin": "2026-11-26T17:40:00Z",
-      "hechos": 16,
-      "parciales": 2,
-      "descartados": 32,
-      "retomas": 0,
-      "commits": {
-        "pub/_lovable": [
-          "da41405",
-          "b1bd190"
-        ],
-        "top-3-hotels": [
-          "d84992d"
-        ]
-      }
-    },
-    {
-      "n": 9,
-      "estado": "hecha",
-      "nota": "10 puntos adelantados en T7 retoma 2 (26-nov 16:15). | Resuelta entera en T8 (programada 26-nov 17:15): lo posible hecho, el resto [-] por la muestra guardada o el Worker.",
-      "fin": "2026-11-26T17:40:00Z",
-      "hechos": 18,
-      "parciales": 1,
-      "descartados": 31,
-      "retomas": 0
-    },
-    {
-      "n": 10,
-      "estado": "hecha",
-      "fin": "2026-11-26T17:40:00Z",
-      "hechos": 13,
-      "parciales": 1,
-      "descartados": 36,
-      "retomas": 0,
-      "nota": "Resuelta entera en T8 (programada 26-nov 17:15): lo posible hecho, el resto [-] por la muestra guardada o el Worker."
-    },
-    {
-      "n": 11,
-      "estado": "hecha",
-      "nota": "6 puntos adelantados en T8 (26-nov 17:15): 11.14, 11.19, 11.44 [x]; 11.6, 11.15, 11.39 [~]. | Programada 26-nov 18:15: 26 [x] nuevos (+3 adelantados en T8), 8 [~], 13 [-] (Worker sin claude-ops, px/* y KV, Overpass caído, FIFA sin sedes, analítica). Adelantados 12 de T12 (10 [x], 2 [~]): regiones GeoNames y continentes.",
-      "inicio": "2026-11-26T18:17:00Z",
-      "sesion": "programada 26-nov 18:15",
-      "fin": "2026-11-26T18:55:00Z",
-      "hechos": 29,
-      "parciales": 8,
-      "descartados": 13,
-      "retomas": 0,
-      "commits": {
-        "pub/_lovable": "477e533",
-        "top-3-hotels": [
-          "32e99e2"
-        ]
-      }
-    },
-    {
-      "n": 12,
-      "estado": "hecha",
-      "nota": "12 puntos adelantados en T11 (26-nov 18:15): 12.1, 12.2, 12.5, 12.7, 12.13, 12.17, 12.27, 12.37, 12.38, 12.50 [x]; 12.3, 12.21 [~]. | Programada 26-nov 19:15: los 38 [ ] y 2 [~] que quedaban: 30 [x] (4 ya estaban), 3 [~] (T12.12 anclas, T12.22 costa con Natural Earth, T12.28 nombres de región en inglés), 7 [-] (Worker sin claude-ops; sin fecha de alta; GSC sin datos por página). Adelantados 10 de T13 (8 [x], 2 [~]). Sin Worker ni coord/c.sh (claude-ops no clonable, add_repo no disponible).",
-      "inicio": "2026-11-26T19:15:00Z",
-      "sesion": "programada 26-nov 19:15",
-      "fin": "2026-11-26T20:30:00Z",
-      "hechos": 50,
-      "parciales": 5,
-      "descartados": 7,
-      "retomas": 0,
-      "commits": {
-        "pub/_lovable": "a9683ba",
-        "top-3-hotels": [
-          "91c4c83"
-        ]
-      }
-    },
-    {
-      "n": 13,
-      "estado": "hecha",
-      "nota": "10 puntos adelantados en T12 (26-nov 19:15): 13.21, 13.27, 13.34, 13.36, 13.39, 13.42, 13.43, 13.49 [x]; 13.12, 13.48 [~]. | Programada 26-nov 20:15: JSON-LD en una función (ld13) con @id estables, Wikidata verificado (1.010 ciudades, 120 países, 1.976 lugares), Hotel con amenities/petsAllowed/HH:MM/fotos acreditadas, FAQ solo visible, sin AggregateRating ni priceRange, TouristTrip, Dataset del índice, Airport/TrainStation, schema13.py (2.034 páginas, 0 errores), 13 pruebas, workflow semanal. Adelantados 13 de T14 (10 [x], 3 [~]). Sin Worker ni coord/c.sh (claude-ops no clonable, add_repo no disponible).",
-      "inicio": "2026-11-26T20:15:00Z",
-      "sesion": "programada 26-nov 20:15",
-      "fin": "2026-11-26T21:05:00Z",
-      "hechos": 43,
-      "parciales": 3,
-      "descartados": 4,
-      "retomas": 0,
-      "commits": {
-        "pub/_lovable": "ed5a249",
-        "top-3-hotels": [
-          "a5aed0b",
-          "57ef0ec"
-        ]
-      }
-    },
-    {
-      "n": 14,
-      "estado": "hecha",
-      "nota": "13 puntos adelantados en T13 (26-nov 20:15): 14.3, 14.14, 14.15, 14.26, 14.27, 14.34, 14.43, 14.46, 14.48, 14.49 [x]; 14.17, 14.18, 14.35 [~]. | Programada 26-nov 21:15: 24 [x] nuevos (+10 adelantados en T13), 5 [~] nuevos (citas IA sin ejecutar, bot-log sin URL, variación mensual sin historial, Bing desde servidor, CSV sin compresión) y 9 [-] (Worker/KV: ciudades nuevas, /facts, /api/city, llms por idioma, glossary, contador). Adelantados 23 de T15 (22 [x], 1 [~]): /sources, /corrections, /editorial-policy en 7 idiomas, línea de no alojados, método. Sin Worker ni coord/c.sh (claude-ops no clonable, add_repo no disponible).",
-      "inicio": "2026-11-26T21:17:00Z",
-      "sesion": "programada 26-nov 21:15",
-      "fin": "2026-11-26T21:55:00Z",
-      "hechos": 34,
-      "parciales": 7,
-      "descartados": 9,
-      "retomas": 0,
-      "commits": {
-        "pub/_lovable": "3e17e64",
-        "top-3-hotels": [
-          "7ce6167"
-        ]
-      }
-    },
-    {
-      "n": 15,
-      "estado": "hecha",
-      "nota": "23 puntos adelantados en T14 (26-nov 21:15): 15.3, 15.5, 15.6, 15.8, 15.11, 15.12, 15.13, 15.19, 15.21, 15.22, 15.24, 15.30, 15.35, 15.38, 15.41, 15.43, 15.44, 15.46, 15.47, 15.49, 15.50 [x] (algunos ya estaban), 15.2 [~]. | Programada 26-nov 22:15: los 28 [ ] y 1 [~] que quedaban: 22 [x] (2 ya estaban), 4 [~] (ejemplo de Roma sin descartados, regla de filtros en el Worker, /status sin px/*), 3 [-] (fecha de fundación, descartados y puesto en la muestra: KV nc/c/*). Adelantados 17 de T16 (14 [x], 3 [~]). Sin Worker ni coord/c.sh (claude-ops no clonable, add_repo no disponible).",
-      "inicio": "2026-11-26T22:15:00Z",
-      "sesion": "programada 26-nov 22:15",
-      "fin": "2026-11-26T23:05:00Z",
-      "hechos": 43,
-      "parciales": 4,
-      "descartados": 3,
-      "retomas": 0,
-      "commits": {
-        "pub/_lovable": [
-          "8eb5c65",
-          "d173d9b"
-        ],
-        "top-3-hotels": [
-          "dd2777c",
-          "1954cda"
-        ]
-      }
-    },
-    {
-      "n": 16,
-      "estado": "hecha",
-      "nota": "programada 26-nov 23:15: T16 19 [x], 3 [~], 10 [-]; quedan 4 [ ] (T16.17, T16.28, T16.39, T16.40) para la retoma. T17 adelantados: 12 [x], 1 [~], 2 [-]. Sin Worker ni coord/c.sh (add_repo no disponible, claude-ops no clonable). | retoma 2 (programada 27-nov 00:15): T16 cerrada (5 [x], 2 [-]); adelantados T17 (21 [x], 6 [~], 9 [-]) y T18 (16 [x]). Sin Worker ni coord/c.sh (add_repo no disponible, claude-ops no clonable).",
-      "inicio": "2026-11-27T00:15:00Z",
-      "sesion": "programada 27-nov 00:15 (retoma 2)",
-      "fin": "2026-11-27T01:00:00Z",
-      "hechos": 73,
-      "parciales": 6,
-      "descartados": 23,
-      "retomas": 2,
-      "commits": {
-        "top-3-hotels": "480b764",
-        "pub/_lovable": "1127bc2",
-        "retoma2": {
-          "top-3-hotels": "aa5ee26",
-          "pub/_lovable": "667b760"
-        }
-      }
-    },
-    {
-      "n": 17,
-      "estado": "hecha",
-      "inicio": "2026-11-27T01:15:00Z",
-      "sesion": "programada 27-nov 01:15",
-      "fin": "2026-11-27T02:20:00Z",
-      "hechos": 33,
-      "parciales": 6,
-      "descartados": 11,
-      "retomas": 0,
-      "commits": {
-        "pub/_lovable": [
-          "41e4703",
-          "006801f"
-        ],
-        "top-3-hotels": [
-          "6e98994",
-          "281aa80"
-        ]
-      },
-      "nota": "Programada 27-nov 01:15: T17 no tenía [ ]; sus 6 [~] siguen parciales sin cambios (país, ciudad, Lighthouse, SVG de España y EE. UU., /destinations, TBT). Esta ejecución: 50 puntos tocados, 35 [x] nuevos (28 de T18 y 7 de T19 adelantados), 14 [~] (6 de T17, 5 de T18, 3 de T19), 1 [-] (T18.8). Sin Worker ni coord/c.sh (claude-ops no clonable)."
-    },
-    {
-      "n": 18,
-      "estado": "hecha",
-      "fin": "2026-11-27T02:20:00Z",
-      "hechos": 44,
-      "parciales": 5,
-      "descartados": 1,
-      "retomas": 0,
-      "nota": "16 puntos adelantados en T16 retoma 2; los 34 restantes adelantados en T17 (programada 27-nov 01:15): 28 [x], 5 [~] (T18.2, T18.4, T18.14, T18.24 por el Worker; T18.48 PDF sin etiquetar), 1 [-] (T18.8). Informe docs/tandas/t18-accesibilidad.md."
-    },
-    {
-      "n": 19,
-      "estado": "hecha",
-      "nota": "10 puntos adelantados en T17 (27-nov 01:15): 19.1, 19.18, 19.20, 19.30, 19.40, 19.44, 19.46 [x]; 19.38, 19.45, 19.49 [~]. | Programada 27-nov 02:15: los 40 [ ] y 3 [~] que quedaban: 37 [x] (8 ya estaban), 2 [~] (T19.9 filtros del mapa sin columnas en las ciudades del Worker, T19.11 pares sin GSC por consulta), 4 [-] (widget, Web Push, /api/wanted y contador: Worker o Carlos). Adelantados 10 de T20 (9 [x], 1 [~]): tools/t20/qa_live.py y qa-weekly.yml, docs/qa.md. Arreglo: /near-me nunca encontraba ciudad (leía lat/lng que /api/cities.json no trae). Sin Worker ni coord/c.sh (claude-ops no clonable).",
-      "inicio": "2026-11-27T02:15:00Z",
-      "sesion": "programada 27-nov 02:15",
-      "fin": "2026-11-27T03:00:00Z",
-      "hechos": 44,
-      "parciales": 2,
-      "descartados": 4,
-      "retomas": 0,
-      "commits": {
-        "top-3-hotels": [
-          "cbcb07e"
-        ],
-        "pub/_lovable": "417f10f"
-      }
-    },
-    {
-      "n": 20,
-      "estado": "hecha",
-      "nota": "10 puntos adelantados en T19 (27-nov 02:15): 20.2, 20.26, 20.27, 20.34, 20.35, 20.40, 20.41, 20.49, 20.50 [x]; 20.33 [~]. | Programada 27-nov 03:15: los 40 que quedaban: 28 [x], 6 [~] (picks en KV, informes 404/bots sin T3_KEY, changelog, lint y tamaño sobre la copia v17 del Worker), 6 [-] (Worker y GSC). Extras: 404 motivos propios traducidos a 6 idiomas, líneas cortas de motivo traducidas, sitemaps en caché (CPU 575 a 11 ms). Sin Worker ni coord/c.sh (claude-ops no clonable, add_repo no disponible). Era la última tanda: plan de 1.000 terminado.",
-      "inicio": "2026-11-27T03:15:00Z",
-      "sesion": "programada 27-nov 03:15",
-      "fin": "2026-11-27T04:35:00Z",
-      "hechos": 37,
-      "parciales": 7,
-      "descartados": 6,
-      "retomas": 0,
-      "commits": {
-        "pub/_lovable": "df6291c",
-        "top-3-hotels": [
-          "195fe89"
-        ],
-        "monitor-data": "e7fedbe"
-      }
-    },
-    {
-      "n": 21,
-      "estado": "hecha",
-      "plan": "docs/MEJORAS-1000-RONDA2.md",
-      "inicio": "2026-12-07T09:18:00Z",
-      "sesion": "programada 7-dic 09:15",
-      "fin": "2026-12-07T10:20:00Z",
-      "hechos": 35,
-      "parciales": 5,
-      "descartados": 10,
-      "retomas": 0,
-      "commits": {
-        "pub/_lovable": [
-          "e2c3397",
-          "e8454cc",
-          "afdebf2"
-        ],
-        "top-3-hotels": [
-          "5e3fe97",
-          "d8df746",
-          "bc3d3a0"
-        ]
-      },
-      "nota": "7-dic 09:15 (programada): arreglado el 500 de sitemap-en/es y /gyms (datos a /data/t3d). T21 entera: 35 [x], 5 [~], 10 [-] (Worker). Adelantados 16 de T22 (13 [x], 3 [~]). Sin Worker ni coord/c.sh (add_repo no disponible; W en curso en la sesión interactiva). IndexNow 29.203 URL."
-    },
-    {
-      "n": 22,
-      "estado": "hecha",
-      "plan": "docs/MEJORAS-1000-RONDA2.md",
-      "inicio": "2026-12-07T10:16:00Z",
-      "sesion": "programada 7-dic 10:15",
-      "fin": "2026-12-07T11:30:00Z",
-      "hechos": 34,
-      "parciales": 14,
-      "descartados": 2,
-      "retomas": 0,
-      "commits": {
-        "top-3-hotels": [
-          "3b59890",
-          "5daf4b6"
-        ],
-        "pub/_lovable": [
-          "ea6b8b8",
-          "e98a24b"
-        ]
-      },
-      "nota": "16 puntos adelantados en T21. | Programada 7-dic 10:15: los 34 [ ] que quedaban: 21 [x] (6 ya estaban), 11 [~], 2 [-] (4.º y 5.º hotel en KV del Worker; GSC de Imágenes). Consulta real de GSC en título, respuesta, meta y FAQ de 38 páginas; respuesta rápida, mapa SVG y OG con las 3 fotos en las héroes; 7 webs de aeropuerto rotas arregladas. Adelantados 20 de T23 (18 [x], 2 [~]): tiempo de lectura, '<ciudad> en contexto' (mediana del país, más barata cerca, web oficial Wikidata en 819 ciudades). Sin Worker ni coord/c.sh (add_repo no disponible; W en curso en la sesión interactiva). IndexNow 10.154 URL."
-    },
-    {
-      "n": 23,
-      "estado": "parcial",
-      "plan": "docs/MEJORAS-1000-RONDA2.md",
-      "nota": "20 puntos adelantados en T22 (7-dic 10:15): 2, 4, 7, 8, 10, 16, 21, 22, 23, 24, 28, 30, 31, 38, 39, 41, 46, 48 [x]; 1, 15 [~]. | 7-dic 13:55: puntos hechos en código y comprobados en local, pero sin publicar: el build de Pages falla con este worker. La próxima tanda debe primero intentar publicar (o reducir el bundle) antes de seguir.",
-      "inicio": "2026-12-07T12:15:00Z",
-      "fin": "2026-12-07T13:55:00Z",
-      "retomas": 1,
-      "hechos": 44,
-      "parciales": 3,
-      "descartados": 3,
-      "adelantados_T25": 15,
-      "commits": {
-        "top-3-hotels": "192ede1",
-        "pub_lovable": [
-          "bb1412b (revertido 74f06c6f)",
-          "82437561 (revertido d9a7e97d)"
-        ]
-      }
-    },
-    {
-      "n": 24,
-      "estado": "pendiente",
-      "plan": "docs/MEJORAS-1000-RONDA2.md"
-    },
-    {
-      "n": 25,
-      "estado": "pendiente",
-      "plan": "docs/MEJORAS-1000-RONDA2.md"
-    },
-    {
-      "n": 26,
-      "estado": "pendiente",
-      "plan": "docs/MEJORAS-1000-RONDA2.md"
-    },
-    {
-      "n": 27,
-      "estado": "pendiente",
-      "plan": "docs/MEJORAS-1000-RONDA2.md"
-    },
-    {
-      "n": 28,
-      "estado": "pendiente",
-      "plan": "docs/MEJORAS-1000-RONDA2.md"
-    },
-    {
-      "n": 29,
-      "estado": "pendiente",
-      "plan": "docs/MEJORAS-1000-RONDA2.md"
-    },
-    {
-      "n": 30,
-      "estado": "pendiente",
-      "plan": "docs/MEJORAS-1000-RONDA2.md"
-    },
-    {
-      "n": 31,
-      "estado": "pendiente",
-      "plan": "docs/MEJORAS-1000-RONDA2.md"
-    },
-    {
-      "n": 32,
-      "estado": "pendiente",
-      "plan": "docs/MEJORAS-1000-RONDA2.md"
-    },
-    {
-      "n": 33,
-      "estado": "pendiente",
-      "plan": "docs/MEJORAS-1000-RONDA2.md"
-    },
-    {
-      "n": 34,
-      "estado": "pendiente",
-      "plan": "docs/MEJORAS-1000-RONDA2.md"
-    },
-    {
-      "n": 35,
-      "estado": "pendiente",
-      "plan": "docs/MEJORAS-1000-RONDA2.md"
-    },
-    {
-      "n": 36,
-      "estado": "pendiente",
-      "plan": "docs/MEJORAS-1000-RONDA2.md"
-    },
-    {
-      "n": 37,
-      "estado": "pendiente",
-      "plan": "docs/MEJORAS-1000-RONDA2.md"
-    },
-    {
-      "n": 38,
-      "estado": "pendiente",
-      "plan": "docs/MEJORAS-1000-RONDA2.md"
-    },
-    {
-      "n": 39,
-      "estado": "pendiente",
-      "plan": "docs/MEJORAS-1000-RONDA2.md"
-    },
-    {
-      "n": 40,
-      "estado": "pendiente",
-      "plan": "docs/MEJORAS-1000-RONDA2.md"
+    "retoma2": {
+     "pub/_lovable": "c5b640118",
+     "top-3-hotels": "2c1b9cc"
     }
-  ],
-  "W": {
-    "estado": "en_curso",
-    "inicio": "2026-12-07T11:54:51Z",
-    "sesion": "interactiva 7-dic tarde (rendimiento Lighthouse en el Worker)",
-    "nota": "esta sesión está editando data/g100/worker.js (pasada de rendimiento: caché de borde, scripts diferidos, LCP). Las programadas no tocan el Worker mientras W esté en_curso. Constructor bqCron activo: no quitarlo."
+   },
+   "nota": "retoma 2 (programada 26-nov 10:15): T1.39 cerrado; 18 puntos del Worker pasan a [-] y a Necesita a Carlos (claude-ops fuera del alcance de la tarea). Adelantados 41 puntos de T2: 26 [x], 7 [~], 8 [-]. Sin Worker ni coord.",
+   "retomas": 2
+  },
+  {
+   "n": 2,
+   "estado": "hecha",
+   "nota": "26-nov 11:15 (programada): los 16 puntos que quedaban de T2: 8 [x], 8 [-] (partes del Worker y datos de tarifa que no existen). Adelantada la T3 entera: 30 [x] (9 comprobados ya estaban), 20 [-] (Worker, claude-ops o decisión). Sin Worker ni coord/c.sh: claude-ops sigue fuera del alcance (add_repo no disponible).",
+   "inicio": "2026-11-26T11:16:00Z",
+   "sesion": "programada 26-nov 11:15",
+   "fin": "2026-11-26T12:40:00Z",
+   "hechos": 34,
+   "parciales": 0,
+   "descartados": 16,
+   "commits": {
+    "pub/_lovable": [
+     "9c0ce08",
+     "3698e89"
+    ],
+    "top-3-hotels": [
+     "ca5300d",
+     "44ef7d8"
+    ]
+   },
+   "retomas": 0
+  },
+  {
+   "n": 3,
+   "estado": "hecha",
+   "fin": "2026-11-26T12:40:00Z",
+   "hechos": 30,
+   "parciales": 0,
+   "descartados": 20,
+   "nota": "Adelantada entera en la ejecución de T2 (26-nov 11:15). Resultados en docs/tandas/t3-seo-resultados.md.",
+   "retomas": 0
+  },
+  {
+   "n": 4,
+   "estado": "hecha",
+   "inicio": "2026-11-26T13:15:00Z",
+   "sesion": "programada 26-nov 13:15 (retoma 2)",
+   "fin": "2026-11-26T13:58:00Z",
+   "hechos": 39,
+   "parciales": 0,
+   "descartados": 11,
+   "retomas": 2,
+   "commits": {
+    "pub/_lovable": [
+     "51f70e4",
+     "f9ce87f"
+    ],
+    "retoma2": {
+     "pub/_lovable": "3333450",
+     "top-3-hotels": "bdc1bfa"
+    }
+   },
+   "nota": "Programada 26-nov 12:15: 38 [x] (4 ya estaban), 1 [~] (T4.35), 10 [-] (Worker sin claude-ops o datos inexistentes), 1 [ ] (T4.36 estaciones: Overpass no responde). Adelantados 14 puntos de T5 (13 [x], 1 [~]). Sin Worker ni coord/c.sh. | Retoma 2 (programada 26-nov 13:15): T4.36 hecho con Wikidata (Overpass bloqueado), T4.35 a [-]. Adelantada la T5 entera (21 [x], 5 [~], 10 [-] contando lo de esta retoma) y 16 puntos de T6 (8 [x], 8 [~]). Sin Worker ni coord/c.sh (claude-ops no clonable)."
+  },
+  {
+   "n": 5,
+   "estado": "hecha",
+   "fin": "2026-11-26T13:58:00Z",
+   "hechos": 33,
+   "parciales": 5,
+   "descartados": 12,
+   "retomas": 0,
+   "nota": "Adelantada entera en T4 (14 puntos en la ejecución de 12:15, 36 en la retoma 2 de 13:15). Commits pub/_lovable 3333450, top-3-hotels bdc1bfa."
+  },
+  {
+   "n": 6,
+   "estado": "hecha",
+   "nota": "Programada 26-nov 14:15: los 34 [ ] y 8 [~] que quedaban: 23 [x] nuevos (+8 que ya estaban), 6 [~] (parte spa en el Worker, distancia solo con coordenadas), 13 [-] (Worker sin claude-ops o datos que no existen). Adelantados 7 puntos de T7 (7.1, 7.21, 7.41, 7.47-7.50). Sin Worker ni coord/c.sh.",
+   "inicio": "2026-11-26T14:16:00Z",
+   "sesion": "programada 26-nov 14:15",
+   "fin": "2026-11-26T14:42:00Z",
+   "hechos": 31,
+   "parciales": 6,
+   "descartados": 13,
+   "retomas": 0,
+   "commits": {
+    "pub/_lovable": [
+     "06b9cd2",
+     "8c48e49",
+     "a624267"
+    ]
+   }
+  },
+  {
+   "n": 7,
+   "estado": "hecha",
+   "nota": "Programada 26-nov 15:15: 26 [x] nuevos (6 ya estaban) + 7 adelantados en T6 = 33 [x]; 1 [~] (T7.31, /random en el Worker); 9 [-] (7 del Worker sin claude-ops, fichas en Supabase, aeropuertos FRA/MUC inexistentes); quedan 5 [ ] (T7.6 near con nombres locales, T7.9 guías, T7.26 press, T7.29 contact/affiliate, T7.42 llms por idioma). Sin Worker ni coord/c.sh: claude-ops no clonable (add_repo no disponible). | Retoma 2 (programada 26-nov 16:15): T7.6, T7.9, T7.26, T7.29 y T7.42 hechos; T7.31 a [-] (Worker). Adelantados 15 puntos de T8 y 10 de T9 (25 [x]). Arreglo: /da/gyms y /da/pools fallaban en local por un 404 cacheado del JSON danés (?b=2). Sin Worker ni coord/c.sh.",
+   "inicio": "2026-11-26T16:15:00Z",
+   "sesion": "programada 26-nov 16:15 (retoma 2)",
+   "fin": "2026-11-26T17:20:00Z",
+   "hechos": 41,
+   "parciales": 0,
+   "descartados": 9,
+   "retomas": 2,
+   "commits": {
+    "pub/_lovable": [
+     "e1df6ab",
+     "7a880e9"
+    ],
+    "top-3-hotels": [
+     "0003e47",
+     "077acdd"
+    ],
+    "retoma2": {
+     "pub/_lovable": "d8bcb15",
+     "top-3-hotels": "137a27c"
+    }
+   }
+  },
+  {
+   "n": 8,
+   "estado": "hecha",
+   "nota": "Programada 26-nov 17:15: 1 [x] nuevo (8.19 ya estaba) + 15 adelantados en T7 r2, 2 [~] (8.21, 8.50), 32 [-]: casi todo depende de la muestra guardada (KV nc/c/*), que no está en el repo. Para llegar a ~50 se resolvieron T9 y T10 enteras y 6 puntos de T11. Sin Worker ni coord/c.sh (claude-ops no clonable, add_repo no disponible).",
+   "inicio": "2026-11-26T17:16:00Z",
+   "sesion": "programada 26-nov 17:15",
+   "fin": "2026-11-26T17:40:00Z",
+   "hechos": 16,
+   "parciales": 2,
+   "descartados": 32,
+   "retomas": 0,
+   "commits": {
+    "pub/_lovable": [
+     "da41405",
+     "b1bd190"
+    ],
+    "top-3-hotels": [
+     "d84992d"
+    ]
+   }
+  },
+  {
+   "n": 9,
+   "estado": "hecha",
+   "nota": "10 puntos adelantados en T7 retoma 2 (26-nov 16:15). | Resuelta entera en T8 (programada 26-nov 17:15): lo posible hecho, el resto [-] por la muestra guardada o el Worker.",
+   "fin": "2026-11-26T17:40:00Z",
+   "hechos": 18,
+   "parciales": 1,
+   "descartados": 31,
+   "retomas": 0
+  },
+  {
+   "n": 10,
+   "estado": "hecha",
+   "fin": "2026-11-26T17:40:00Z",
+   "hechos": 13,
+   "parciales": 1,
+   "descartados": 36,
+   "retomas": 0,
+   "nota": "Resuelta entera en T8 (programada 26-nov 17:15): lo posible hecho, el resto [-] por la muestra guardada o el Worker."
+  },
+  {
+   "n": 11,
+   "estado": "hecha",
+   "nota": "6 puntos adelantados en T8 (26-nov 17:15): 11.14, 11.19, 11.44 [x]; 11.6, 11.15, 11.39 [~]. | Programada 26-nov 18:15: 26 [x] nuevos (+3 adelantados en T8), 8 [~], 13 [-] (Worker sin claude-ops, px/* y KV, Overpass caído, FIFA sin sedes, analítica). Adelantados 12 de T12 (10 [x], 2 [~]): regiones GeoNames y continentes.",
+   "inicio": "2026-11-26T18:17:00Z",
+   "sesion": "programada 26-nov 18:15",
+   "fin": "2026-11-26T18:55:00Z",
+   "hechos": 29,
+   "parciales": 8,
+   "descartados": 13,
+   "retomas": 0,
+   "commits": {
+    "pub/_lovable": "477e533",
+    "top-3-hotels": [
+     "32e99e2"
+    ]
+   }
+  },
+  {
+   "n": 12,
+   "estado": "hecha",
+   "nota": "12 puntos adelantados en T11 (26-nov 18:15): 12.1, 12.2, 12.5, 12.7, 12.13, 12.17, 12.27, 12.37, 12.38, 12.50 [x]; 12.3, 12.21 [~]. | Programada 26-nov 19:15: los 38 [ ] y 2 [~] que quedaban: 30 [x] (4 ya estaban), 3 [~] (T12.12 anclas, T12.22 costa con Natural Earth, T12.28 nombres de región en inglés), 7 [-] (Worker sin claude-ops; sin fecha de alta; GSC sin datos por página). Adelantados 10 de T13 (8 [x], 2 [~]). Sin Worker ni coord/c.sh (claude-ops no clonable, add_repo no disponible).",
+   "inicio": "2026-11-26T19:15:00Z",
+   "sesion": "programada 26-nov 19:15",
+   "fin": "2026-11-26T20:30:00Z",
+   "hechos": 50,
+   "parciales": 5,
+   "descartados": 7,
+   "retomas": 0,
+   "commits": {
+    "pub/_lovable": "a9683ba",
+    "top-3-hotels": [
+     "91c4c83"
+    ]
+   }
+  },
+  {
+   "n": 13,
+   "estado": "hecha",
+   "nota": "10 puntos adelantados en T12 (26-nov 19:15): 13.21, 13.27, 13.34, 13.36, 13.39, 13.42, 13.43, 13.49 [x]; 13.12, 13.48 [~]. | Programada 26-nov 20:15: JSON-LD en una función (ld13) con @id estables, Wikidata verificado (1.010 ciudades, 120 países, 1.976 lugares), Hotel con amenities/petsAllowed/HH:MM/fotos acreditadas, FAQ solo visible, sin AggregateRating ni priceRange, TouristTrip, Dataset del índice, Airport/TrainStation, schema13.py (2.034 páginas, 0 errores), 13 pruebas, workflow semanal. Adelantados 13 de T14 (10 [x], 3 [~]). Sin Worker ni coord/c.sh (claude-ops no clonable, add_repo no disponible).",
+   "inicio": "2026-11-26T20:15:00Z",
+   "sesion": "programada 26-nov 20:15",
+   "fin": "2026-11-26T21:05:00Z",
+   "hechos": 43,
+   "parciales": 3,
+   "descartados": 4,
+   "retomas": 0,
+   "commits": {
+    "pub/_lovable": "ed5a249",
+    "top-3-hotels": [
+     "a5aed0b",
+     "57ef0ec"
+    ]
+   }
+  },
+  {
+   "n": 14,
+   "estado": "hecha",
+   "nota": "13 puntos adelantados en T13 (26-nov 20:15): 14.3, 14.14, 14.15, 14.26, 14.27, 14.34, 14.43, 14.46, 14.48, 14.49 [x]; 14.17, 14.18, 14.35 [~]. | Programada 26-nov 21:15: 24 [x] nuevos (+10 adelantados en T13), 5 [~] nuevos (citas IA sin ejecutar, bot-log sin URL, variación mensual sin historial, Bing desde servidor, CSV sin compresión) y 9 [-] (Worker/KV: ciudades nuevas, /facts, /api/city, llms por idioma, glossary, contador). Adelantados 23 de T15 (22 [x], 1 [~]): /sources, /corrections, /editorial-policy en 7 idiomas, línea de no alojados, método. Sin Worker ni coord/c.sh (claude-ops no clonable, add_repo no disponible).",
+   "inicio": "2026-11-26T21:17:00Z",
+   "sesion": "programada 26-nov 21:15",
+   "fin": "2026-11-26T21:55:00Z",
+   "hechos": 34,
+   "parciales": 7,
+   "descartados": 9,
+   "retomas": 0,
+   "commits": {
+    "pub/_lovable": "3e17e64",
+    "top-3-hotels": [
+     "7ce6167"
+    ]
+   }
+  },
+  {
+   "n": 15,
+   "estado": "hecha",
+   "nota": "23 puntos adelantados en T14 (26-nov 21:15): 15.3, 15.5, 15.6, 15.8, 15.11, 15.12, 15.13, 15.19, 15.21, 15.22, 15.24, 15.30, 15.35, 15.38, 15.41, 15.43, 15.44, 15.46, 15.47, 15.49, 15.50 [x] (algunos ya estaban), 15.2 [~]. | Programada 26-nov 22:15: los 28 [ ] y 1 [~] que quedaban: 22 [x] (2 ya estaban), 4 [~] (ejemplo de Roma sin descartados, regla de filtros en el Worker, /status sin px/*), 3 [-] (fecha de fundación, descartados y puesto en la muestra: KV nc/c/*). Adelantados 17 de T16 (14 [x], 3 [~]). Sin Worker ni coord/c.sh (claude-ops no clonable, add_repo no disponible).",
+   "inicio": "2026-11-26T22:15:00Z",
+   "sesion": "programada 26-nov 22:15",
+   "fin": "2026-11-26T23:05:00Z",
+   "hechos": 43,
+   "parciales": 4,
+   "descartados": 3,
+   "retomas": 0,
+   "commits": {
+    "pub/_lovable": [
+     "8eb5c65",
+     "d173d9b"
+    ],
+    "top-3-hotels": [
+     "dd2777c",
+     "1954cda"
+    ]
+   }
+  },
+  {
+   "n": 16,
+   "estado": "hecha",
+   "nota": "programada 26-nov 23:15: T16 19 [x], 3 [~], 10 [-]; quedan 4 [ ] (T16.17, T16.28, T16.39, T16.40) para la retoma. T17 adelantados: 12 [x], 1 [~], 2 [-]. Sin Worker ni coord/c.sh (add_repo no disponible, claude-ops no clonable). | retoma 2 (programada 27-nov 00:15): T16 cerrada (5 [x], 2 [-]); adelantados T17 (21 [x], 6 [~], 9 [-]) y T18 (16 [x]). Sin Worker ni coord/c.sh (add_repo no disponible, claude-ops no clonable).",
+   "inicio": "2026-11-27T00:15:00Z",
+   "sesion": "programada 27-nov 00:15 (retoma 2)",
+   "fin": "2026-11-27T01:00:00Z",
+   "hechos": 73,
+   "parciales": 6,
+   "descartados": 23,
+   "retomas": 2,
+   "commits": {
+    "top-3-hotels": "480b764",
+    "pub/_lovable": "1127bc2",
+    "retoma2": {
+     "top-3-hotels": "aa5ee26",
+     "pub/_lovable": "667b760"
+    }
+   }
+  },
+  {
+   "n": 17,
+   "estado": "hecha",
+   "inicio": "2026-11-27T01:15:00Z",
+   "sesion": "programada 27-nov 01:15",
+   "fin": "2026-11-27T02:20:00Z",
+   "hechos": 33,
+   "parciales": 6,
+   "descartados": 11,
+   "retomas": 0,
+   "commits": {
+    "pub/_lovable": [
+     "41e4703",
+     "006801f"
+    ],
+    "top-3-hotels": [
+     "6e98994",
+     "281aa80"
+    ]
+   },
+   "nota": "Programada 27-nov 01:15: T17 no tenía [ ]; sus 6 [~] siguen parciales sin cambios (país, ciudad, Lighthouse, SVG de España y EE. UU., /destinations, TBT). Esta ejecución: 50 puntos tocados, 35 [x] nuevos (28 de T18 y 7 de T19 adelantados), 14 [~] (6 de T17, 5 de T18, 3 de T19), 1 [-] (T18.8). Sin Worker ni coord/c.sh (claude-ops no clonable)."
+  },
+  {
+   "n": 18,
+   "estado": "hecha",
+   "fin": "2026-11-27T02:20:00Z",
+   "hechos": 44,
+   "parciales": 5,
+   "descartados": 1,
+   "retomas": 0,
+   "nota": "16 puntos adelantados en T16 retoma 2; los 34 restantes adelantados en T17 (programada 27-nov 01:15): 28 [x], 5 [~] (T18.2, T18.4, T18.14, T18.24 por el Worker; T18.48 PDF sin etiquetar), 1 [-] (T18.8). Informe docs/tandas/t18-accesibilidad.md."
+  },
+  {
+   "n": 19,
+   "estado": "hecha",
+   "nota": "10 puntos adelantados en T17 (27-nov 01:15): 19.1, 19.18, 19.20, 19.30, 19.40, 19.44, 19.46 [x]; 19.38, 19.45, 19.49 [~]. | Programada 27-nov 02:15: los 40 [ ] y 3 [~] que quedaban: 37 [x] (8 ya estaban), 2 [~] (T19.9 filtros del mapa sin columnas en las ciudades del Worker, T19.11 pares sin GSC por consulta), 4 [-] (widget, Web Push, /api/wanted y contador: Worker o Carlos). Adelantados 10 de T20 (9 [x], 1 [~]): tools/t20/qa_live.py y qa-weekly.yml, docs/qa.md. Arreglo: /near-me nunca encontraba ciudad (leía lat/lng que /api/cities.json no trae). Sin Worker ni coord/c.sh (claude-ops no clonable).",
+   "inicio": "2026-11-27T02:15:00Z",
+   "sesion": "programada 27-nov 02:15",
+   "fin": "2026-11-27T03:00:00Z",
+   "hechos": 44,
+   "parciales": 2,
+   "descartados": 4,
+   "retomas": 0,
+   "commits": {
+    "top-3-hotels": [
+     "cbcb07e"
+    ],
+    "pub/_lovable": "417f10f"
+   }
+  },
+  {
+   "n": 20,
+   "estado": "hecha",
+   "nota": "10 puntos adelantados en T19 (27-nov 02:15): 20.2, 20.26, 20.27, 20.34, 20.35, 20.40, 20.41, 20.49, 20.50 [x]; 20.33 [~]. | Programada 27-nov 03:15: los 40 que quedaban: 28 [x], 6 [~] (picks en KV, informes 404/bots sin T3_KEY, changelog, lint y tamaño sobre la copia v17 del Worker), 6 [-] (Worker y GSC). Extras: 404 motivos propios traducidos a 6 idiomas, líneas cortas de motivo traducidas, sitemaps en caché (CPU 575 a 11 ms). Sin Worker ni coord/c.sh (claude-ops no clonable, add_repo no disponible). Era la última tanda: plan de 1.000 terminado.",
+   "inicio": "2026-11-27T03:15:00Z",
+   "sesion": "programada 27-nov 03:15",
+   "fin": "2026-11-27T04:35:00Z",
+   "hechos": 37,
+   "parciales": 7,
+   "descartados": 6,
+   "retomas": 0,
+   "commits": {
+    "pub/_lovable": "df6291c",
+    "top-3-hotels": [
+     "195fe89"
+    ],
+    "monitor-data": "e7fedbe"
+   }
+  },
+  {
+   "n": 21,
+   "estado": "hecha",
+   "plan": "docs/MEJORAS-1000-RONDA2.md",
+   "inicio": "2026-12-07T09:18:00Z",
+   "sesion": "programada 7-dic 09:15",
+   "fin": "2026-12-07T10:20:00Z",
+   "hechos": 35,
+   "parciales": 5,
+   "descartados": 10,
+   "retomas": 0,
+   "commits": {
+    "pub/_lovable": [
+     "e2c3397",
+     "e8454cc",
+     "afdebf2"
+    ],
+    "top-3-hotels": [
+     "5e3fe97",
+     "d8df746",
+     "bc3d3a0"
+    ]
+   },
+   "nota": "7-dic 09:15 (programada): arreglado el 500 de sitemap-en/es y /gyms (datos a /data/t3d). T21 entera: 35 [x], 5 [~], 10 [-] (Worker). Adelantados 16 de T22 (13 [x], 3 [~]). Sin Worker ni coord/c.sh (add_repo no disponible; W en curso en la sesión interactiva). IndexNow 29.203 URL."
+  },
+  {
+   "n": 22,
+   "estado": "hecha",
+   "plan": "docs/MEJORAS-1000-RONDA2.md",
+   "inicio": "2026-12-07T10:16:00Z",
+   "sesion": "programada 7-dic 10:15",
+   "fin": "2026-12-07T11:30:00Z",
+   "hechos": 34,
+   "parciales": 14,
+   "descartados": 2,
+   "retomas": 0,
+   "commits": {
+    "top-3-hotels": [
+     "3b59890",
+     "5daf4b6"
+    ],
+    "pub/_lovable": [
+     "ea6b8b8",
+     "e98a24b"
+    ]
+   },
+   "nota": "16 puntos adelantados en T21. | Programada 7-dic 10:15: los 34 [ ] que quedaban: 21 [x] (6 ya estaban), 11 [~], 2 [-] (4.º y 5.º hotel en KV del Worker; GSC de Imágenes). Consulta real de GSC en título, respuesta, meta y FAQ de 38 páginas; respuesta rápida, mapa SVG y OG con las 3 fotos en las héroes; 7 webs de aeropuerto rotas arregladas. Adelantados 20 de T23 (18 [x], 2 [~]): tiempo de lectura, '<ciudad> en contexto' (mediana del país, más barata cerca, web oficial Wikidata en 819 ciudades). Sin Worker ni coord/c.sh (add_repo no disponible; W en curso en la sesión interactiva). IndexNow 10.154 URL."
+  },
+  {
+   "n": 23,
+   "estado": "en_curso",
+   "plan": "docs/MEJORAS-1000-RONDA2.md",
+   "nota": "20 puntos adelantados en T22 (7-dic 10:15): 2, 4, 7, 8, 10, 16, 21, 22, 23, 24, 28, 30, 31, 38, 39, 41, 46, 48 [x]; 1, 15 [~]. | 7-dic 13:55: puntos hechos en código y comprobados en local, pero sin publicar: el build de Pages falla con este worker. La próxima tanda debe primero intentar publicar (o reducir el bundle) antes de seguir.",
+   "inicio": "2026-12-07T14:15:00Z",
+   "fin": "2026-12-07T13:55:00Z",
+   "retomas": 1,
+   "hechos": 44,
+   "parciales": 3,
+   "descartados": 3,
+   "adelantados_T25": 15,
+   "commits": {
+    "top-3-hotels": "192ede1",
+    "pub_lovable": [
+     "bb1412b (revertido 74f06c6f)",
+     "82437561 (revertido d9a7e97d)"
+    ]
+   },
+   "antes": "parcial"
+  },
+  {
+   "n": 24,
+   "estado": "pendiente",
+   "plan": "docs/MEJORAS-1000-RONDA2.md"
+  },
+  {
+   "n": 25,
+   "estado": "pendiente",
+   "plan": "docs/MEJORAS-1000-RONDA2.md"
+  },
+  {
+   "n": 26,
+   "estado": "pendiente",
+   "plan": "docs/MEJORAS-1000-RONDA2.md"
+  },
+  {
+   "n": 27,
+   "estado": "pendiente",
+   "plan": "docs/MEJORAS-1000-RONDA2.md"
+  },
+  {
+   "n": 28,
+   "estado": "pendiente",
+   "plan": "docs/MEJORAS-1000-RONDA2.md"
+  },
+  {
+   "n": 29,
+   "estado": "pendiente",
+   "plan": "docs/MEJORAS-1000-RONDA2.md"
+  },
+  {
+   "n": 30,
+   "estado": "pendiente",
+   "plan": "docs/MEJORAS-1000-RONDA2.md"
+  },
+  {
+   "n": 31,
+   "estado": "pendiente",
+   "plan": "docs/MEJORAS-1000-RONDA2.md"
+  },
+  {
+   "n": 32,
+   "estado": "pendiente",
+   "plan": "docs/MEJORAS-1000-RONDA2.md"
+  },
+  {
+   "n": 33,
+   "estado": "pendiente",
+   "plan": "docs/MEJORAS-1000-RONDA2.md"
+  },
+  {
+   "n": 34,
+   "estado": "pendiente",
+   "plan": "docs/MEJORAS-1000-RONDA2.md"
+  },
+  {
+   "n": 35,
+   "estado": "pendiente",
+   "plan": "docs/MEJORAS-1000-RONDA2.md"
+  },
+  {
+   "n": 36,
+   "estado": "pendiente",
+   "plan": "docs/MEJORAS-1000-RONDA2.md"
+  },
+  {
+   "n": 37,
+   "estado": "pendiente",
+   "plan": "docs/MEJORAS-1000-RONDA2.md"
+  },
+  {
+   "n": 38,
+   "estado": "pendiente",
+   "plan": "docs/MEJORAS-1000-RONDA2.md"
+  },
+  {
+   "n": 39,
+   "estado": "pendiente",
+   "plan": "docs/MEJORAS-1000-RONDA2.md"
+  },
+  {
+   "n": 40,
+   "estado": "pendiente",
+   "plan": "docs/MEJORAS-1000-RONDA2.md"
   }
+ ],
+ "W": {
+  "estado": "en_curso",
+  "inicio": "2026-12-07T11:54:51Z",
+  "sesion": "interactiva 7-dic tarde (rendimiento Lighthouse en el Worker)",
+  "nota": "esta sesión está editando data/g100/worker.js (pasada de rendimiento: caché de borde, scripts diferidos, LCP). Las programadas no tocan el Worker mientras W esté en_curso. Constructor bqCron activo: no quitarlo."
+ }
 }
