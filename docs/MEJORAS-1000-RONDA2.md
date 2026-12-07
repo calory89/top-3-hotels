@@ -1069,9 +1069,9 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 
 246 puntos de la ronda 1 apartados solo porque las tareas programadas no pueden entrar en claude-ops (Worker top3-live y KV). Se hacen en una sesión con acceso a claude-ops o cuando Carlos dé ese acceso a las tareas programadas.
 
-- [ ] W.T1.8 [A] Cifras de cobertura coherentes: la home dice 2,788 ciudades y /destinations, /about, /partners, llms.txt y los homes de idioma dicen 2,387; crear una función única que cuente destinos desde KV (g/data más nc/idx) y usarla en todas.
-- [ ] W.T1.9 [A] Actualizar el total de hoteles (7,161 en varias páginas) con el mismo contador único de picks.
-- [ ] W.T1.14 [A] Revisar la frase "Photos supplied by the hotel through our data partner" de /hotel/*: decir exactamente la fuente ("Photos: Booking.com") según los datos.
+- [x] W.T1.8 [A] Cifras de cobertura coherentes: la home dice 2,788 ciudades y /destinations, /about, /partners, llms.txt y los homes de idioma dicen 2,387; crear una función única que cuente destinos desde KV (g/data más nc/idx) y usarla en todas. **(7-dic, sesión interactiva) contador único desde g/data + nc/idx en el Worker (u3CountsDyn), sustituye las cifras fijas en todas las páginas.**
+- [x] W.T1.9 [A] Actualizar el total de hoteles (7,161 en varias páginas) con el mismo contador único de picks. **(7-dic, sesión interactiva) mismo contador para el total de picks (ciudades × 3).**
+- [x] W.T1.14 [A] Revisar la frase "Photos supplied by the hotel through our data partner" de /hotel/*: decir exactamente la fuente ("Photos: Booking.com") según los datos. **(7-dic, sesión interactiva) "Photos supplied by the hotel through LiteAPI, our hotel data provider" en 7 idiomas.**
 - [ ] W.T1.18 [A] Auditar las 2.788 ciudades y listar las que tienen Luxury de 4 estrellas; donde los datos guardados (g/data, nc/c/*) incluyan un 5 estrellas elegible, cambiar la pick a ese 5 estrellas.
 - [ ] W.T1.20 [A] Auditar que ninguna ciudad repite un hotel entre sus tres picks y que ningún hotel es pick en dos ciudades distintas; resolver duplicados según la regla de 2 km del centro.
 - [ ] W.T1.24 [A] Aplicar la regla de tarjetas: tocar cualquier tarjeta de hotel (lists, country, events, gyms, pools, near, best-value) abre Booking directamente y la tarjeta no muestra fechas.
@@ -1104,7 +1104,7 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 - [ ] W.T2.44 [M] Añadir un "Por qué no la más barata" en Best Value con la diferencia de nota y precio frente a Budget.
 - [ ] W.T3.2 [A] Añadir lastmod real por URL a los sitemaps estáticos de Pages (sitemap-en, es, etc.) desde el hash de datos de g/lmh en el Worker.
 - [ ] W.T3.5 [A] Revisar canonical de /<city>/spa-hotels en los idiomas en los que existe y añadir hreflang recíproco.
-- [ ] W.T3.7 [A] Añadir cabecera X-Robots-Tag noindex a /api/*, /facts/* y /_t3/* que falten.
+- [x] W.T3.7 [A] Añadir cabecera X-Robots-Tag noindex a /api/*, /facts/* y /_t3/* que falten. **(7-dic, sesión interactiva) X-Robots-Tag noindex en /api/* y /_t3/*, "noindex, follow" en /facts/*.**
 - [ ] W.T3.9 [A] Rastreo interno completo con un crawler propio (Python, 2 peticiones por segundo) desde la home para medir profundidad de clic de cada URL del sitemap; listar las que están a más de 3 clics.
 - [ ] W.T3.16 [A] Quitar del sitemap y marcar noindex las páginas de ciudad nueva con menos de 3 picks válidas tras el autochequeo de fotos y precios.
 - [ ] W.T3.17 [A] Añadir sitemap de noticias o feed de cambios de picks (/feed-changes.xml) cuando una pick cambia en el refresco de precios.
@@ -1130,14 +1130,14 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 - [ ] W.T5.14 [A] Marcar noindex las fichas nuevas que no alcancen 400 palabras útiles.
 - [ ] W.T5.15 [A] Añadir fichas nuevas al sitemap de hoteles con lastmod y hreflang EN/ES.
 - [ ] W.T5.19 [A] Sección "Historial en Top3Hotels" con la fecha desde la que es pick y cambios de precio de los chequeos guardados (px/*).
-- [ ] W.T5.21 [A] Bloque "Ganador también en" (gym, pool, spa) cuando el hotel es pick de esas páginas.
+- [x] W.T5.21 [A] Bloque "Ganador también en" (gym, pool, spa) cuando el hotel es pick de esas páginas. **(7-dic, sesión interactiva) ficha → página spa de su ciudad cuando es una de las 3 picks spa (7 idiomas).**
 - [ ] W.T5.32 [M] Enlazar la ficha a sus páginas /vs/* con texto "X frente a Y".
-- [ ] W.T6.3 [A] En las páginas spa, gym y pool, mostrar arriba un recuadro "Nuestro top 3 de <ciudad>" con enlace a la ciudad para dejar claro cuál es la respuesta principal.
+- [x] W.T6.3 [A] En las páginas spa, gym y pool, mostrar arriba un recuadro "Nuestro top 3 de <ciudad>" con enlace a la ciudad para dejar claro cuál es la respuesta principal. **(7-dic, sesión interactiva) recuadro "Nuestro top 3 de <ciudad>" arriba en spa y en las nuevas páginas de gimnasio, piscina, familias, mascotas y accesibles.**
 - [ ] W.T6.4 [A] Generar /<city>/spa-hotels para todas las ciudades antiguas y nuevas donde al menos 2 hoteles de los datos guardados listan spa o wellness en facilities.
 - [ ] W.T6.5 [A] Criterio spa publicado: spa en facilities, nota mínima, distancia al centro y preferencia por picks existentes; sin inventar tratamientos.
-- [ ] W.T6.10 [A] Marcar en las tarjetas de spa, gym y pool la categoría que tiene el hotel en el top 3 (Budget, Best Value, Luxury) cuando coincide.
-- [ ] W.T6.13 [A] Ampliar /gyms y /pools a las ciudades nuevas cuando sus datos de facilities lo permitan (mínimo 2 hoteles con el servicio).
-- [ ] W.T6.16 [A] Enlazar desde cada ficha de hotel al filtro donde gana.
+- [x] W.T6.10 [A] Marcar en las tarjetas de spa, gym y pool la categoría que tiene el hotel en el top 3 (Budget, Best Value, Luxury) cuando coincide. **(7-dic, sesión interactiva) "También en nuestro top 3 de <ciudad> · <categoría>" en las tarjetas.**
+- [~] W.T6.13 [A] Ampliar /gyms y /pools a las ciudades nuevas cuando sus datos de facilities lo permitan (mínimo 2 hoteles con el servicio). **(7-dic, sesión interactiva) páginas /gyms y /pools para ciudades nuevas en vivo (Worker v26w3); los datos se generan por lotes con jobs/t3w_fx_build.py.**
+- [x] W.T6.16 [A] Enlazar desde cada ficha de hotel al filtro donde gana. **(7-dic, sesión interactiva) igual que W.T5.21; gimnasio y piscina ya estaban en el origen.**
 - [ ] W.T6.23 [M] Página de país "Hoteles con spa en <país>" agregando las páginas spa de sus ciudades.
 - [ ] W.T6.33 [M] Datos abiertos: /api/city/<slug>.json con los ganadores de filtros.
 - [ ] W.T6.34 [M] Distintivo "Ganador spa 2026" en /badge para hoteles ganadores del filtro.
@@ -1151,17 +1151,17 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 - [ ] W.T7.31 [M] Traducir /random y /near-me (textos de interfaz).
 - [ ] W.T7.43 [M] Traducir el feed Atom de nuevas ciudades por idioma (feed-new-de.xml...).
 - [ ] W.T7.44 [M] Traducir las páginas de clima y temporada (tanda 11).
-- [ ] W.T8.2 [A] Script tools/neighbourhoods.py que asigne cada hotel de la muestra guardada a su barrio OSM por coordenadas y guarde en KV nb/<city> (sin inventar barrios).
-- [ ] W.T8.3 [A] Regla de publicación: guía solo si hay al menos 3 barrios con hoteles de la muestra y al menos 1 pick; si no, no se crea.
-- [ ] W.T8.4 [A] /guides/where-to-stay-in-<city> en EN para las ciudades elegibles, con secciones por barrio: hoteles de la muestra en ese barrio, nota media, precio mediano y distancia al centro.
+- [~] W.T8.2 [A] Script tools/neighbourhoods.py que asigne cada hotel de la muestra guardada a su barrio OSM por coordenadas y guarde en KV nb/<city> (sin inventar barrios). **(7-dic, sesión interactiva) barrios de Wikidata (CC0) en vez de OSM (Overpass no responde); cada hotel al barrio más cercano a ≤1,2 km; jobs/t3w_nb_build.py.**
+- [x] W.T8.3 [A] Regla de publicación: guía solo si hay al menos 3 barrios con hoteles de la muestra y al menos 1 pick; si no, no se crea. **(7-dic, sesión interactiva) guía solo con ≥3 zonas de ≥3 hoteles y ≥15 hoteles en la muestra.**
+- [~] W.T8.4 [A] /guides/where-to-stay-in-<city> en EN para las ciudades elegibles, con secciones por barrio: hoteles de la muestra en ese barrio, nota media, precio mediano y distancia al centro. **(7-dic, sesión interactiva) /<ciudad>/where-to-stay en 7 idiomas; datos por lotes (600 ciudades con más demanda).**
 - [ ] W.T8.5 [A] Ampliar las 50 guías ES existentes (/es/guias/donde-alojarse-en-*) con la sección por barrios del nuevo script.
-- [ ] W.T8.6 [A] En cada guía, "Qué barrio elegir" con reglas explícitas (más barato, mejor nota, más cerca de los 3 lugares).
-- [ ] W.T8.7 [A] Mapa SVG de barrios con los centroides OSM y las picks.
-- [ ] W.T8.8 [A] Tabla resumen por barrio (hoteles en la muestra, precio mediano, nota media, minutos al centro).
-- [ ] W.T8.10 [A] JSON-LD Article más ItemList de Place con geo para cada barrio.
-- [ ] W.T8.14 [A] Título "Where to stay in Rome (2026): best areas and 3 hotels" y meta con barrio más barato y mejor valorado.
-- [ ] W.T8.15 [A] FAQ de guía con 4 respuestas de datos (barrio más barato, mejor nota, más céntrico, dónde están las 3 picks).
-- [ ] W.T8.16 [A] Texto por barrio de 60 a 120 palabras generado de plantillas con cifras, sin adjetivos no verificables ("seguro", "animado").
+- [x] W.T8.6 [A] En cada guía, "Qué barrio elegir" con reglas explícitas (más barato, mejor nota, más cerca de los 3 lugares). **(7-dic, sesión interactiva) más barata, mejor nota y más céntrica, con cifras.**
+- [x] W.T8.7 [A] Mapa SVG de barrios con los centroides OSM y las picks. **(7-dic, sesión interactiva) mapa SVG con zonas y las 3 picks.**
+- [x] W.T8.8 [A] Tabla resumen por barrio (hoteles en la muestra, precio mediano, nota media, minutos al centro). **(7-dic, sesión interactiva) tabla por zona: hoteles, precio mediano, nota media, km al centro.**
+- [x] W.T8.10 [A] JSON-LD Article más ItemList de Place con geo para cada barrio. **(7-dic, sesión interactiva) Article + ItemList de Place con geo y sameAs de Wikidata.**
+- [x] W.T8.14 [A] Título "Where to stay in Rome (2026): best areas and 3 hotels" y meta con barrio más barato y mejor valorado. **(7-dic, sesión interactiva) "Where to Stay in Rome (2026): Best Areas and 3 Hotels".**
+- [x] W.T8.15 [A] FAQ de guía con 4 respuestas de datos (barrio más barato, mejor nota, más céntrico, dónde están las 3 picks). **(7-dic, sesión interactiva) FAQ con 4 respuestas de datos.**
+- [x] W.T8.16 [A] Texto por barrio de 60 a 120 palabras generado de plantillas con cifras, sin adjetivos no verificables ("seguro", "animado"). **(7-dic, sesión interactiva) texto por zona con cifras y sin adjetivos no verificables.**
 - [ ] W.T8.20 [A] Guías de barrio para las ciudades nuevas solo cuando la muestra guardada (nc/c/*) tiene al menos 15 hoteles.
 - [ ] W.T8.22 [M] Añadir a cada barrio la distancia a la estación principal (OSM).
 - [ ] W.T8.23 [M] Añadir a cada barrio número de lugares turísticos de Wikidata dentro de 1 km.
@@ -1169,7 +1169,7 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 - [ ] W.T8.25 [M] Añadir "Con niños" por barrio con hoteles de la muestra con family rooms.
 - [ ] W.T8.26 [M] Gráfico de barras SVG del precio mediano por barrio.
 - [ ] W.T8.27 [M] Gráfico de nota media por barrio.
-- [ ] W.T8.29 [M] Párrafo "Cómo hicimos esta guía" con número de hoteles y fuente OSM.
+- [x] W.T8.29 [M] Párrafo "Cómo hicimos esta guía" con número de hoteles y fuente OSM. **(7-dic, sesión interactiva) "Cómo hicimos esta guía" con fuente y regla.**
 - [ ] W.T8.31 [M] Páginas /guides/where-to-stay-in-<city>/<barrio> solo para barrios con 3 o más hoteles en la muestra y 1 pick, en las 50 ciudades principales.
 - [ ] W.T8.32 [M] Canonical de páginas de barrio y noindex si quedan por debajo de 300 palabras.
 - [ ] W.T8.33 [M] Datos abiertos /api/neighbourhoods/<city>.json con licencia CC BY y atribución OSM (ODbL).
@@ -1181,24 +1181,24 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 - [ ] W.T8.39 [M] Añadir "Barrios para una primera visita" con el criterio de distancia a los 3 lugares principales.
 - [ ] W.T8.41 [M] og:image de guía con imagen SVG renderizada a PNG por el Worker (mapa de barrios).
 - [ ] W.T8.47 [B] Contador de clics desde guías en el informe semanal.
-- [ ] W.T9.4 [A] Crear /<city>/airport-hotels solo cuando la muestra guardada tenga al menos 3 hoteles a menos de 5 km del aeropuerto que cumplan nota mínima (sin crear datos nuevos).
-- [ ] W.T9.5 [A] Si la muestra no tiene hoteles cerca del aeropuerto, usar el builder existente /_t3/nc (tarifas LiteAPI ya en uso, sin claves nuevas) centrado en el aeropuerto para las 100 ciudades con más demanda, dentro de su cupo actual.
-- [ ] W.T9.6 [A] Regla de aeropuerto: hoteles (no hostales ni apartamentos), nota mínima 3,8/5 con 15 opiniones, distancia menor de 5 km, y top 3 Budget, Best Value y Luxury con la regla del 5 estrellas.
-- [ ] W.T9.7 [A] La página aeropuerto enlaza arriba al top 3 de la ciudad como respuesta principal.
-- [ ] W.T9.8 [A] Título "Best airport hotels near <IATA> <ciudad> (2026)".
-- [ ] W.T9.9 [A] Meta con el más cercano y su distancia.
-- [ ] W.T9.10 [A] JSON-LD Airport (con iataCode y geo) y ItemList de Hotel.
+- [~] W.T9.4 [A] Crear /<city>/airport-hotels solo cuando la muestra guardada tenga al menos 3 hoteles a menos de 5 km del aeropuerto que cumplan nota mínima (sin crear datos nuevos). **(7-dic, sesión interactiva) /<ciudad>/airport-hotels: aeropuerto con vuelos regulares a ≤35 km (OurAirports) y 3 hoteles a ≤5 km; datos por lotes (jobs/t3w_ap_build.py).**
+- [x] W.T9.5 [A] Si la muestra no tiene hoteles cerca del aeropuerto, usar el builder existente /_t3/nc (tarifas LiteAPI ya en uso, sin claves nuevas) centrado en el aeropuerto para las 100 ciudades con más demanda, dentro de su cupo actual. **(7-dic, sesión interactiva) builder propio en el Worker centrado en el aeropuerto (LiteAPI, sin claves nuevas).**
+- [x] W.T9.6 [A] Regla de aeropuerto: hoteles (no hostales ni apartamentos), nota mínima 3,8/5 con 15 opiniones, distancia menor de 5 km, y top 3 Budget, Best Value y Luxury con la regla del 5 estrellas. **(7-dic, sesión interactiva) misma regla de nota y 5 estrellas.**
+- [x] W.T9.7 [A] La página aeropuerto enlaza arriba al top 3 de la ciudad como respuesta principal. **(7-dic, sesión interactiva) enlace arriba al top 3 de la ciudad.**
+- [x] W.T9.8 [A] Título "Best airport hotels near <IATA> <ciudad> (2026)". **(7-dic, sesión interactiva) "Best Airport Hotels near <IATA> <city> (2026)".**
+- [x] W.T9.9 [A] Meta con el más cercano y su distancia. **(7-dic, sesión interactiva) meta con el hotel más cercano y su distancia.**
+- [x] W.T9.10 [A] JSON-LD Airport (con iataCode y geo) y ItemList de Hotel. **(7-dic, sesión interactiva) JSON-LD Airport con iataCode y geo + ItemList.**
 - [ ] W.T9.11 [A] Mapa SVG con aeropuerto, hoteles y centro.
-- [ ] W.T9.13 [A] Hreflang EN/ES y después 5 idiomas.
-- [ ] W.T9.14 [A] Sitemap de páginas de aeropuerto.
-- [ ] W.T9.15 [A] FAQ de aeropuerto (más cercano, más barato, cuántos km al centro).
-- [ ] W.T9.16 [A] Enlace desde la página de ciudad a la de aeropuerto.
+- [~] W.T9.13 [A] Hreflang EN/ES y después 5 idiomas. **(7-dic, sesión interactiva) EN y ES.**
+- [x] W.T9.14 [A] Sitemap de páginas de aeropuerto. **(7-dic, sesión interactiva) en sitemap-fx.xml.**
+- [x] W.T9.15 [A] FAQ de aeropuerto (más cercano, más barato, cuántos km al centro). **(7-dic, sesión interactiva) FAQ: más cercano, más barato, km al centro.**
+- [x] W.T9.16 [A] Enlace desde la página de ciudad a la de aeropuerto. **(7-dic, sesión interactiva) enlace desde la ciudad en "Afina la búsqueda".**
 - [ ] W.T9.17 [A] Enlace desde /from/<airport> existentes (Billund, Aarhus, Aalborg) a la página de aeropuerto.
-- [ ] W.T9.20 [A] Crear /<city>/hotels-near-<station-slug> solo con 3 hoteles de la muestra a menos de 1 km.
-- [ ] W.T9.21 [A] Título "Hotels near Roma Termini (2026): 3 picks within 1 km".
-- [ ] W.T9.22 [A] JSON-LD TrainStation y ItemList.
+- [~] W.T9.20 [A] Crear /<city>/hotels-near-<station-slug> solo con 3 hoteles de la muestra a menos de 1 km. **(7-dic, sesión interactiva) /<ciudad>/station-hotels: estación de Wikidata y 3 hoteles a ≤1 km; datos por lotes (jobs/t3w_st_build.py).**
+- [x] W.T9.21 [A] Título "Hotels near Roma Termini (2026): 3 picks within 1 km". **(7-dic, sesión interactiva) "Hotels near Roma Termini (2026)".**
+- [x] W.T9.22 [A] JSON-LD TrainStation y ItemList. **(7-dic, sesión interactiva) JSON-LD TrainStation e ItemList.**
 - [ ] W.T9.23 [A] Índice /station-hotels por país.
-- [ ] W.T9.24 [A] FAQ de estación.
+- [x] W.T9.24 [A] FAQ de estación. **(7-dic, sesión interactiva) FAQ de estación.**
 - [ ] W.T9.25 [A] Enlaces desde guías de barrio a páginas de estación.
 - [ ] W.T9.26 [M] Página "Hoteles para una noche de escala en <IATA>" solo si la página aeropuerto tiene al menos 1 hotel con recepción 24 h en datos.
 - [ ] W.T9.27 [M] Mostrar en página aeropuerto si el hotel lista airport shuttle en facilities.
@@ -1208,21 +1208,21 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 - [ ] W.T9.39 [M] Puertos de crucero solo con datos OSM (ferry_terminal o cruise) en ciudades costeras, con la misma regla de 3 hoteles a 2 km.
 - [ ] W.T9.40 [M] og:image de aeropuerto con mapa PNG del Worker.
 - [ ] W.T9.47 [B] Informe de clics de páginas de aeropuerto.
-- [ ] W.T10.2 [A] Crear /<city>/family-hotels solo si al menos 2 hoteles de la muestra listan family rooms, con top 3 por la misma regla y enlace arriba al top 3 principal.
-- [ ] W.T10.3 [A] Marcar en familia las picks que también están en el top 3.
-- [ ] W.T10.4 [A] Crear /<city>/pet-friendly-hotels solo si 2 o más hoteles listan pets allowed.
-- [ ] W.T10.6 [A] Crear /<city>/accessible-hotels solo con facilities de accesibilidad declaradas (accessible rooms, lift, wheelchair).
-- [ ] W.T10.8 [A] Títulos "Best family hotels in Rome (2026): 3 picks with family rooms".
-- [ ] W.T10.9 [A] JSON-LD ItemList y BreadcrumbList en las 3 familias.
-- [ ] W.T10.10 [A] FAQ de familias (más barato con family rooms, más cerca del centro, con piscina).
-- [ ] W.T10.11 [A] FAQ de mascotas (más barato, más céntrico, con parking).
-- [ ] W.T10.12 [A] FAQ de accesibilidad (con ascensor, con habitación adaptada).
-- [ ] W.T10.13 [A] Enlaces desde la página de ciudad a estas páginas en el bloque "Afina la búsqueda".
+- [~] W.T10.2 [A] Crear /<city>/family-hotels solo si al menos 2 hoteles de la muestra listan family rooms, con top 3 por la misma regla y enlace arriba al top 3 principal. **(7-dic, sesión interactiva) /<ciudad>/family-hotels (EN/ES) con la regla de 3 hoteles; datos en construcción por lotes.**
+- [x] W.T10.3 [A] Marcar en familia las picks que también están en el top 3. **(7-dic, sesión interactiva) distintivo "También en nuestro top 3" en las tarjetas.**
+- [~] W.T10.4 [A] Crear /<city>/pet-friendly-hotels solo si 2 o más hoteles listan pets allowed. **(7-dic, sesión interactiva) /<ciudad>/pet-friendly-hotels (EN/ES); datos en construcción.**
+- [~] W.T10.6 [A] Crear /<city>/accessible-hotels solo con facilities de accesibilidad declaradas (accessible rooms, lift, wheelchair). **(7-dic, sesión interactiva) /<ciudad>/accessible-hotels (EN/ES) solo con facilities declaradas; datos en construcción.**
+- [x] W.T10.8 [A] Títulos "Best family hotels in Rome (2026): 3 picks with family rooms". **(7-dic, sesión interactiva) títulos "Best family hotels in <city> (2026): 3 picks with family rooms" y equivalentes.**
+- [x] W.T10.9 [A] JSON-LD ItemList y BreadcrumbList en las 3 familias. **(7-dic, sesión interactiva) ItemList y BreadcrumbList.**
+- [~] W.T10.10 [A] FAQ de familias (más barato con family rooms, más cerca del centro, con piscina). **(7-dic, sesión interactiva) FAQ de datos (mejor, más barato, método).**
+- [~] W.T10.11 [A] FAQ de mascotas (más barato, más céntrico, con parking). **(7-dic, sesión interactiva) FAQ de datos (mejor, más barato, método).**
+- [~] W.T10.12 [A] FAQ de accesibilidad (con ascensor, con habitación adaptada). **(7-dic, sesión interactiva) FAQ de datos (mejor, más barato, método).**
+- [x] W.T10.13 [A] Enlaces desde la página de ciudad a estas páginas en el bloque "Afina la búsqueda". **(7-dic, sesión interactiva) bloque "Afina la búsqueda" en la ciudad con los filtros que existen (cerca de la estación, zonas, familias, mascotas, accesibles, aeropuerto).**
 - [ ] W.T10.14 [A] Hreflang EN/ES y 5 idiomas en la tanda siguiente.
-- [ ] W.T10.15 [A] Sitemaps de las 3 familias.
+- [x] W.T10.15 [A] Sitemaps de las 3 familias. **(7-dic, sesión interactiva) sitemap-fx.xml en el índice.**
 - [ ] W.T10.16 [A] Actualizar /lists/family y /lists/pets para que enlacen a las páginas de ciudad nuevas.
-- [ ] W.T10.18 [A] Noindex si una página tiene menos de 3 hoteles o 300 palabras.
-- [ ] W.T10.19 [A] Regla Luxury 5 estrellas aplicada también en estos filtros.
+- [x] W.T10.18 [A] Noindex si una página tiene menos de 3 hoteles o 300 palabras. **(7-dic, sesión interactiva) sin página si no hay 3 hoteles que cumplan.**
+- [x] W.T10.19 [A] Regla Luxury 5 estrellas aplicada también en estos filtros. **(7-dic, sesión interactiva) Luxury 5 estrellas primero, como en spa.**
 - [ ] W.T10.21 [M] Página de país "Hoteles para familias en <país>".
 - [ ] W.T10.22 [M] Página de país "Hoteles que admiten mascotas en <país>".
 - [ ] W.T10.23 [M] Página de país "Hoteles accesibles en <país>".
@@ -1233,10 +1233,10 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 - [ ] W.T10.29 [M] Tabla comparativa con columnas de facilities relevantes.
 - [ ] W.T10.30 [M] Texto del método específico para cada filtro.
 - [ ] W.T10.31 [M] Enlace cruzado entre familia, mascotas y accesibilidad.
-- [ ] W.T10.32 [M] Breadcrumb y JSON-LD.
+- [x] W.T10.32 [M] Breadcrumb y JSON-LD. **(7-dic, sesión interactiva) migas y JSON-LD.**
 - [ ] W.T10.33 [M] Lighthouse 90+ en las 3 plantillas.
 - [ ] W.T10.34 [M] og:image con foto del ganador.
-- [ ] W.T10.35 [M] Sid propio de cada filtro (t3fam, t3pet, t3acc).
+- [x] W.T10.35 [M] Sid propio de cada filtro (t3fam, t3pet, t3acc). **(7-dic, sesión interactiva) sid t3fam, t3pet, t3acc, t3gym, t3pool, t3air, t3stn.**
 - [ ] W.T10.36 [M] Evitar que estas páginas dupliquen /lists: canonical propio y texto distinto.
 - [ ] W.T10.37 [M] Página "Hoteles para viajeros con movilidad reducida" con enlace a fuentes oficiales de accesibilidad del país, sin resumirlas.
 - [ ] W.T10.38 [M] Página "Hoteles adults only" solo si facilities o el nombre lo dice de forma explícita.
@@ -1244,23 +1244,23 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 - [ ] W.T10.45 [B] Contador de clics en informe.
 - [ ] W.T10.48 [B] Añadir los filtros al /glossary.
 - [ ] W.T11.1 [A] Tabla de clima por ciudad desde Open-Meteo Climate API (normales 1991-2020, gratis, sin clave), guardada en KV cl/<city> con fecha de descarga y fuente citada.
-- [ ] W.T11.2 [A] Bloque "Mejor época para ir" en ciudad con reglas explícitas (máxima entre 18 y 28 °C y lluvia menor de 60 mm) en 7 idiomas.
+- [~] W.T11.2 [A] Bloque "Mejor época para ir" en ciudad con reglas explícitas (máxima entre 18 y 28 °C y lluvia menor de 60 mm) en 7 idiomas. **(7-dic, sesión interactiva) bloque "Mejor época" en las ciudades con clima v2 (Worker).**
 - [ ] W.T11.3 [A] Páginas /<city>/in-<month> solo para meses con precio de referencia real guardado en px/* (no estimado); si no hay dato del mes, no se crea.
 - [ ] W.T11.23 [A] Página "Ciudades más baratas en diciembre" solo con precios de diciembre reales en px/*.
 - [ ] W.T11.25 [M] Gráfico SVG de temperatura y lluvia por mes en ciudad.
 - [ ] W.T11.26 [M] Gráfico SVG de precio de referencia por mes cuando haya 3 o más meses de datos.
 - [ ] W.T11.33 [M] Bloque en la home "Próximos eventos" con 4 eventos.
-- [ ] W.T12.6 [A] Enlace desde la home a los 5 continentes.
+- [x] W.T12.6 [A] Enlace desde la home a los 5 continentes. **(7-dic, sesión interactiva) ya estaba: menú Continentes en la cabecera.**
 - [ ] W.T12.33 [M] Página "Nuevas ciudades este mes" por mes de alta.
 - [ ] W.T12.34 [M] Revisar que /sitemap HTML no supera 1.000 enlaces por página; paginar por país.
 - [ ] W.T12.35 [M] Cluster de enlaces entre /vs del mismo hotel.
 - [ ] W.T12.44 [B] Enlaces desde 404 a regiones.
 - [ ] W.T12.47 [B] Enlaces desde /glossary a las páginas de método y filtros.
-- [ ] W.T13.8 [A] WebSite con SearchAction en EN apuntando a /find?q=.
-- [ ] W.T13.13 [A] Place y GeoCoordinates en guías de barrio.
+- [x] W.T13.8 [A] WebSite con SearchAction en EN apuntando a /find?q=. **(7-dic, sesión interactiva) ya estaba: WebSite con SearchAction a /find?q=.**
+- [x] W.T13.13 [A] Place y GeoCoordinates en guías de barrio. **(7-dic, sesión interactiva) Place y GeoCoordinates en las guías.**
 - [ ] W.T13.17 [A] DefinedTermSet en /glossary en 7 idiomas.
-- [ ] W.T14.2 [A] llms-full.txt con las 2.788 ciudades (no solo 2.387) y las 3 picks de cada una con precio y fecha.
-- [ ] W.T14.4 [A] /facts/<slug>.txt para las ciudades nuevas (hoy solo 1.295).
+- [x] W.T14.2 [A] llms-full.txt con las 2.788 ciudades (no solo 2.387) y las 3 picks de cada una con precio y fecha. **(7-dic, sesión interactiva) ya estaba (2.788 ciudades); además se quitó la frase de fechas de estancia ya pasadas.**
+- [x] W.T14.4 [A] /facts/<slug>.txt para las ciudades nuevas (hoy solo 1.295). **(7-dic, sesión interactiva) ya estaba: /facts/<slug>.txt también en ciudades nuevas.**
 - [ ] W.T14.5 [A] /api/city/<slug>.json con campos nuevos (barrio, aeropuerto, estación, filtros ganadores).
 - [ ] W.T14.6 [A] Dataset completo descargable /data/top3hotels.csv y .json con ciudades nuevas.
 - [ ] W.T14.11 [A] Revisar en bot-log qué páginas piden ChatGPT-User, Perplexity-User y Claude-User y reforzar las 20 más pedidas con párrafo citable.
@@ -1269,11 +1269,11 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 - [ ] W.T14.35 [M] Añadir "Última actualización" en llms.txt.
 - [ ] W.T14.37 [M] Glosario ampliado con términos de filtros y barrios.
 - [ ] W.T14.41 [B] Sitemap de /facts.
-- [ ] W.T14.42 [B] Encabezado X-Robots-Tag correcto en /facts (noindex pero legible).
+- [x] W.T14.42 [B] Encabezado X-Robots-Tag correcto en /facts (noindex pero legible). **(7-dic, sesión interactiva) X-Robots-Tag "noindex, follow" en /facts.**
 - [ ] W.T14.44 [B] Comprimir CSV y JSON grandes con gzip y brotli en el edge.
 - [ ] W.T14.45 [B] Contador de descargas de datos abiertos.
-- [ ] W.T15.1 [A] Página /how-we-choose con ejemplo real paso a paso de una ciudad (Roma): hoteles comparados, descartados por nota, cálculo de Budget, Best Value y Luxury con cifras.
-- [ ] W.T15.2 [A] Añadir a /how-we-choose la regla Luxury 5 estrellas y la regla de filtros (top 3 principal y filtros que reutilizan).
+- [x] W.T15.1 [A] Página /how-we-choose con ejemplo real paso a paso de una ciudad (Roma): hoteles comparados, descartados por nota, cálculo de Budget, Best Value y Luxury con cifras. **(7-dic, sesión interactiva) ya estaba: /how-we-choose con el ejemplo de Roma.**
+- [x] W.T15.2 [A] Añadir a /how-we-choose la regla Luxury 5 estrellas y la regla de filtros (top 3 principal y filtros que reutilizan). **(7-dic, sesión interactiva) ya estaba: regla del 5 estrellas y filtros.**
 - [ ] W.T15.17 [M] Mostrar número de hoteles descartados por nota mínima en la ciudad.
 - [ ] W.T15.18 [M] Mostrar en ficha el puesto del hotel en la muestra por nota y por precio.
 - [ ] W.T15.28 [M] Estadísticas de calidad públicas: porcentaje de picks con precio actualizado esta semana, fotos verificadas.
@@ -1292,7 +1292,7 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 - [ ] W.T17.4 [A] Reducir el HTML de la home (243 KB) aplazando bloques bajo el pliegue.
 - [ ] W.T17.6 [A] Recoger Web Vitals reales con un script ligero (web-vitals) que envía muestras al 2 % a /api/rum en KV, sin datos personales ni cookies.
 - [ ] W.T17.13 [A] Tiempo de respuesta del Worker en frío menor de 300 ms en ciudad (perfilar lecturas de KV y unirlas).
-- [ ] W.T17.14 [A] Evitar lecturas KV repetidas por petición (caché en memoria del isolate).
+- [x] W.T17.14 [A] Evitar lecturas KV repetidas por petición (caché en memoria del isolate). **(7-dic, sesión interactiva) ya estaba: g/data, nc/idx y sp/idx en memoria del isolate; los índices nuevos también.**
 - [ ] W.T17.24 [M] Purgar CSS no usado por plantilla.
 - [ ] W.T17.25 [M] Inline crítico de 14 KB y resto diferido.
 - [ ] W.T17.35 [M] Revisar que el bundle de la home sigue en 98 KB tras cambios.
@@ -1312,7 +1312,7 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 - [ ] W.T20.32 [M] Informe de clics semanal (tanda 2).
 - [ ] W.T20.33 [M] Test de rendimiento: HTML de ciudad menos de 180 KB.
 - [ ] W.T20.43 [M] Changelog técnico del Worker en claude-ops.
-- [ ] W.T20.44 [B] Versión del Worker en cabecera x-t3 actualizada en cada release.
+- [x] W.T20.44 [B] Versión del Worker en cabecera x-t3 actualizada en cada release. **(7-dic, sesión interactiva) x-t3-live con la versión en cada despliegue (v26w*).**
 - [ ] W.T20.45 [B] Test de tamaño del Worker (límite de Cloudflare).
 - [ ] W.T20.47 [B] Lint de JS del Worker con eslint.
 
