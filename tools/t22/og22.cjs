@@ -16,7 +16,7 @@ const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&l
     await pg.setContent(html, { waitUntil: 'networkidle' });
     const broken = await pg.evaluate(() => [...document.images].some((i) => !i.naturalWidth));
     if (broken) { miss.push(s + '(foto)'); continue; }
-    await pg.screenshot({ path: `/home/claude/we-pub/og/h22/${s}.jpg`, type: 'jpeg', quality: 80 });
+    await pg.screenshot({ path: `/home/claude/top-3-hotels/public/og/h22/${s}.jpg`, type: 'jpeg', quality: 80 });
     ok++;
   }
   console.log(JSON.stringify({ ok, miss }));
