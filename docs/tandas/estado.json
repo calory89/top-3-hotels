@@ -505,8 +505,9 @@
   }
  ],
  "W": {
-  "estado": "libre",
-  "fin": "2026-12-07T11:41:49Z",
-  "nota": "sesión interactiva 7-dic: Worker v26w21. Constructor automático en el cron del Worker (bqCron) llena spa, gimnasios, piscinas, familias, mascotas, accesibles, aeropuerto, estación y guías; no lo quites. Estado: /_t3/nc?a=status (clave WANTED_KEY)."
+  "estado": "en_curso",
+  "inicio": "2026-12-07T11:54:51Z",
+  "sesion": "interactiva 7-dic tarde (rendimiento Lighthouse en el Worker)",
+  "nota": "esta sesión está editando data/g100/worker.js (pasada de rendimiento: caché de borde, scripts diferidos, LCP). Las programadas no tocan el Worker mientras W esté en_curso. Constructor bqCron activo: no quitarlo."
  }
 }
