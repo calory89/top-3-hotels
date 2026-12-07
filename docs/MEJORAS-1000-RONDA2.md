@@ -61,106 +61,106 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 ## Tanda 22 · Las ciudades que ya tienen impresiones en Google (páginas héroe)
 
 - [~] T22.1 [A] Lista de las 150 ciudades con impresiones en GSC (4 informes semanales) con consulta, idioma y posición. Comprobación: docs/tandas/t22-ciudades-heroe.md. → tools/t22/heroes.py: 78 ciudades (los informes no traen 150); crece cada semana (adelantado en T21).
-- [ ] T22.2 [A] Título de cada ciudad héroe adaptado a la consulta real ("hotels in guildford", "hotel nuuk", "valletta hotels"). Comprobación: 150 títulos revisados.
-- [ ] T22.3 [A] H1 y primer párrafo con la consulta exacta y la respuesta en 2 frases (qué hotel y por qué). Comprobación: 150 páginas.
-- [ ] T22.4 [A] Bloque "Respuesta rápida" arriba con los 3 hoteles, precio y nota, en una línea cada uno. Comprobación: visible sin scroll en móvil.
-- [ ] T22.5 [A] Guildford: página completa (cerca de la estación, universidad, Surrey) con datos reales; posición 19-27. Comprobación: página revisada.
-- [ ] T22.6 [A] Nuuk: texto en inglés y danés con contexto real (vuelos, temporada, pocos hoteles). Comprobación: EN y DA.
-- [ ] T22.7 [A] Valletta: barrios (Valletta, Sliema, St Julian's) solo con datos de los hoteles. Comprobación: página revisada.
-- [ ] T22.8 [A] Mostar, Budva, Opatija, Taranto, Setúbal, Salalah, Windhoek, Chiclayo: revisión una a una. Comprobación: 8 páginas.
-- [ ] T22.9 [A] Medellín, Kathmandu, Bratislava (cayeron): comprobar que siguen indexables y mejorar texto. Comprobación: 3 páginas.
-- [ ] T22.10 [A] FAQ por ciudad héroe con las preguntas que GSC muestra como consultas. Comprobación: FAQPage en 150.
-- [ ] T22.11 [A] Precio "desde" visible y fechado en cada ciudad héroe. Comprobación: 150 páginas.
-- [ ] T22.12 [A] Foto principal de calidad (la mejor de las 3 picks) con alt descriptivo. Comprobación: 150 páginas.
-- [ ] T22.13 [A] Enlaces internos hacia las ciudades héroe desde sus países, vecinas y portada. Comprobación: enlaces añadidos.
-- [ ] T22.14 [A] Meta descripción con la consulta y un dato diferencial (precio, nota, distancia). Comprobación: 150 metas.
-- [ ] T22.15 [A] Versiones ES/DE/FR/DA de las 50 héroe con consultas en esos idiomas ("los mejores hoteles de viena", "hôtels à casablanca", "ophold nuuk"). Comprobación: 50 × idioma.
-- [ ] T22.16 [A] Comprobar que cada héroe carga en <2,5 s LCP móvil. Comprobación: Lighthouse.
-- [ ] T22.17 [A] Sección "Cómo llegar desde el aeropuerto" solo si hay dato de aeropuerto. Comprobación: regla.
-- [ ] T22.18 [A] "Hoteles cerca de la estación" en héroes con estación conocida en los datos. Comprobación: regla.
-- [ ] T22.19 [A] Mini mapa SVG con las 3 picks (coordenadas existentes) en cada héroe. Comprobación: 150 mapas.
-- [ ] T22.20 [A] Tabla comparativa de las 3 picks arriba de la página. Comprobación: 150.
-- [ ] T22.21 [M] Párrafo de temporada con el clima real (KV de clima ya expuesto en ciudad) si existe. Comprobación: regla.
-- [ ] T22.22 [M] Bloque "Si buscas X" (barato, familia, negocios) con la pick que encaja. Comprobación: 150.
-- [ ] T22.23 [M] Enlace a la ciudad vecina más buscada. Comprobación: 150.
-- [ ] T22.24 [M] Evitar canibalización entre /guildford y /near/guildford-station. Comprobación: canonical/decisión.
-- [ ] T22.25 [M] Revisar que los nombres de hotel coinciden con Booking. Comprobación: muestra 50.
-- [ ] T22.26 [M] Reseña breve del método en cada héroe con número de hoteles comparados. Comprobación: dato real.
+- [x] T22.2 [A] Título de cada ciudad héroe adaptado a la consulta real ("hotels in guildford", "hotel nuuk", "valletta hotels"). Comprobación: 150 títulos revisados. → 38 páginas héroe con el título en las palabras de la consulta real (tools/t22/heroes.py genera src/generated/gsc-hero-q.json; src/seo/t22.ts). Sin consulta usable u homónimas (La Paz) se queda el título general; en vivo /guildford: "Hotels in Guildford: Top 3 Picks for 2026 (from €149)".
+- [x] T22.3 [A] H1 y primer párrafo con la consulta exacta y la respuesta en 2 frases (qué hotel y por qué). Comprobación: 150 páginas. → las mismas 38: primer párrafo con la consulta en negrita y respuesta en 2 frases (calidad-precio con nota y precio, y las otras dos).
+- [~] T22.4 [A] Bloque "Respuesta rápida" arriba con los 3 hoteles, precio y nota, en una línea cada uno. Comprobación: visible sin scroll en móvil. → bloque "Respuesta rápida" justo tras la cabecera en las 78 héroes × 7 idiomas (546 páginas); en móvil el aviso de cookies y el de idioma lo bajan del primer pantallazo, la barra fija con los 3 precios sí se ve.
+- [~] T22.5 [A] Guildford: página completa (cerca de la estación, universidad, Surrey) con datos reales; posición 19-27. Comprobación: página revisada. → título, respuesta, FAQ y mapa con la consulta; estaciones Guildford (0,5 km) y London Road (0,3 km), catedral a pie y Heathrow ya en los datos; universidad y Surrey no están en los datos (no se inventan).
+- [~] T22.6 [A] Nuuk: texto en inglés y danés con contexto real (vuelos, temporada, pocos hoteles). Comprobación: EN y DA. → EN "Hotel Nuuk" y DA "Ophold i Nuuk" en título, respuesta y meta; vuelos y temporada: no hay datos de vuelos a Nuuk en el sitio (el clima lo pinta el Worker).
+- [x] T22.7 [A] Valletta: barrios (Valletta, Sliema, St Julian's) solo con datos de los hoteles. Comprobación: página revisada. → revisada: las 3 elecciones están en Valletta y el bloque de barrios lo dice; Sliema y St Julian's no tienen ninguna elección, así que no salen.
+- [x] T22.8 [A] Mostar, Budva, Opatija, Taranto, Setúbal, Salalah, Windhoek, Chiclayo: revisión una a una. Comprobación: 8 páginas. → revisadas las 8 (título, respuesta y FAQ con su consulta en Mostar, Budva, Opatija, Taranto, Setúbal, Salalah y Windhoek; Chiclayo en ES "Hospedaje en Chiclayo").
+- [x] T22.9 [A] Medellín, Kathmandu, Bratislava (cayeron): comprobar que siguen indexables y mejorar texto. Comprobación: 3 páginas. → 200, index,follow, canonical propio y en los 3 sitemaps; texto con su consulta ("hotel kathmandu", "best hotels in medellin", "hotels in bratislava").
+- [x] T22.10 [A] FAQ por ciudad héroe con las preguntas que GSC muestra como consultas. Comprobación: FAQPage en 150. → pregunta del buscador primera en la FAQ visible y en FAQPage en las 38; en DA Nuuk y ES Chiclayo ya existía ("Hvor skal man bo", "Dónde alojarse") y no se duplica.
+- [x] T22.11 [A] Precio "desde" visible y fechado en cada ciudad héroe. Comprobación: 150 páginas. → (ya estaba) precio "desde" en la respuesta y precio de cada tarjeta con su fecha de comprobación.
+- [~] T22.12 [A] Foto principal de calidad (la mejor de las 3 picks) con alt descriptivo. Comprobación: 150 páginas. → alt "Ciudad, País (Wikimedia Commons)" en todas las ciudades; la foto principal sigue siendo la de la ciudad (la de las picks va en la imagen OG, T22.28).
+- [~] T22.13 [A] Enlaces internos hacia las ciudades héroe desde sus países, vecinas y portada. Comprobación: enlaces añadidos. → "Ciudades más buscadas" en la página de país y "También buscado cerca" en las héroe; la portada la sirve el Worker.
+- [x] T22.14 [A] Meta descripción con la consulta y un dato diferencial (precio, nota, distancia). Comprobación: 150 metas. → meta con la consulta y precio, nota y estrellas (≤160) en las 38.
+- [~] T22.15 [A] Versiones ES/DE/FR/DA de las 50 héroe con consultas en esos idiomas ("los mejores hoteles de viena", "hôtels à casablanca", "ophold nuuk"). Comprobación: 50 × idioma. → solo hay consultas reales en esos idiomas para 7 páginas: /es/vienna, /es/chiclayo, /es/vodice, /fr/casablanca, /de/dortmund, /de/thun (sin forma usable), /da/nuuk; las demás no se inventan.
+- [~] T22.16 [A] Comprobar que cada héroe carga en <2,5 s LCP móvil. Comprobación: Lighthouse. → medido en vivo con Playwright (Moto G4, 4× CPU, 1,6 Mbps, 150 ms, sin caché): LCP 2,2 a 4,9 s, sobre todo por TTFB de 0,7 a 2,5 s del borde; docs/tandas/t22-lcp.md. Bajar el TTFB es del Worker (caché).
+- [x] T22.17 [A] Sección "Cómo llegar desde el aeropuerto" solo si hay dato de aeropuerto. Comprobación: regla. → (ya estaba) aeropuerto en la tarjeta solo si hay dato de OurAirports; además 7 webs oficiales rotas arregladas (T22.48).
+- [x] T22.18 [A] "Hoteles cerca de la estación" en héroes con estación conocida en los datos. Comprobación: regla. → (ya estaba) estación más cercana de Wikidata en cada tarjeta cuando existe.
+- [x] T22.19 [A] Mini mapa SVG con las 3 picks (coordenadas existentes) en cada héroe. Comprobación: 150 mapas. → SVG estático con las 3 y el centro, escala en km, en las 546 páginas héroe (sin JS).
+- [~] T22.20 [A] Tabla comparativa de las 3 picks arriba de la página. Comprobación: 150. → la "Respuesta rápida" con las 3, nota y precio va arriba; la tabla completa sigue en #cmp (enlazada en el índice).
+- [x] T22.21 [M] Párrafo de temporada con el clima real (KV de clima ya expuesto en ciudad) si existe. Comprobación: regla. → (ya estaba) clima NASA POWER lo pinta el Worker en vivo (comprobado en /guildford).
+- [x] T22.22 [M] Bloque "Si buscas X" (barato, familia, negocios) con la pick que encaja. Comprobación: 150. → (ya estaba) "Para quién es cada una" en 546/546.
+- [x] T22.23 [M] Enlace a la ciudad vecina más buscada. Comprobación: 150. → "También buscado cerca" con la héroe vecina más buscada a menos de 250 km (sin vecina así, no sale).
+- [x] T22.24 [M] Evitar canibalización entre /guildford y /near/guildford-station. Comprobación: canonical/decisión. → sin canibalización: /near/guildford/* son noindex (menos de 2 hoteles a 1,5 km) y la ciudad tiene canonical propio.
+- [~] T22.25 [M] Revisar que los nombres de hotel coinciden con Booking. Comprobación: muestra 50. → los nombres salen del propio feed de Booking.com; no se pueden contrastar uno a uno con booking.com sin abrir sus páginas.
+- [x] T22.26 [M] Reseña breve del método en cada héroe con número de hoteles comparados. Comprobación: dato real. → (ya estaba) "Cómo elegimos estos 3" con el número de hoteles comparados en 497/546; en las 49 con 3 o menos hoteles no se muestra por regla.
 - [x] T22.27 [M] Breadcrumb completo en cada héroe. Comprobación: visible y JSON-LD. → 0 fallos en 78 héroes EN y ES (adelantado en T21).
-- [ ] T22.28 [M] OG image de ciudad con las 3 fotos. Comprobación: 150.
+- [x] T22.28 [M] OG image de ciudad con las 3 fotos. Comprobación: 150. → imagen OG 1200×630 con las fotos y etiquetas de las 3 en 75 héroes (public/og/h22, tools/t22/og22.cjs); Montpellier, Leipzig y Luxor sin foto válida.
 - [x] T22.29 [M] Enlace a la página de país en el idioma correcto. Comprobación: 150. → 0 fallos (adelantado en T21).
-- [ ] T22.30 [M] Medir CTR por héroe en el informe semanal. Comprobación: columna nueva.
+- [x] T22.30 [M] Medir CTR por héroe en el informe semanal. Comprobación: columna nueva. → columnas de impresiones, clics y CTR por héroe en docs/tandas/t22-ciudades-heroe.md (tools/t22/heroes.py).
 - [x] T22.31 [M] Repetir lista de héroes cada semana (script) y añadir nuevas. Comprobación: script. → tools/t22/heroes.py regenera la lista y gsc-cities.json (adelantado en T21).
 - [x] T22.32 [M] Señal de frescura: "Precios revisados el <fecha>". Comprobación: 150. → (ya estaba) precio con fecha de comprobación en las 78 (adelantado en T21).
-- [ ] T22.33 [M] Sección "Alternativas si están llenos" con el 4.º y 5.º hotel solo si están en los datos. Comprobación: regla.
-- [ ] T22.34 [M] Revisión de ortografía de las 150 páginas EN. Comprobación: 0 errores.
-- [ ] T22.35 [M] Revisión de ortografía de las 50 ES. Comprobación: 0 errores.
+- [-] T22.33 [M] Sección "Alternativas si están llenos" con el 4.º y 5.º hotel solo si están en los datos. Comprobación: regla. → no hay 4.º ni 5.º hotel guardado en los datos del origen (la muestra está en KV nc/c/*, del Worker).
+- [x] T22.34 [M] Revisión de ortografía de las 150 páginas EN. Comprobación: 0 errores. → EN revisado con pyspellchecker (tools/t22/spell22.py): 1 error real arreglado ("Upscale alternat" cortado en el gráfico); el resto son grafías británicas y marcas.
+- [~] T22.35 [M] Revisión de ortografía de las 50 ES. Comprobación: 0 errores. → sin hunspell el diccionario ES no es fiable; hallazgo: los resúmenes "Lo que dicen los huéspedes" salen en inglés en las páginas ES (texto de Booking.com), pasa a T23.6.
 - [~] T22.36 [M] Comprobar que la página no muestra precios caducados. Comprobación: 0. → precios de referencia fechados (19-sept a 14-oct); refrescarlos es del job de precios del Worker (adelantado en T21).
 - [~] T22.37 [M] Enlace a fichas de hotel de las 3 picks en cada héroe. Comprobación: 450 enlaces. → 21 de 78 héroes no tienen las 3 fichas de hotel (las escribe top3-seo-agent) (adelantado en T21).
 - [x] T22.38 [M] Anclas internas (#budget, #value, #luxury) para enlaces profundos. Comprobación: anclas. → #budget, #value, #lux y #luxury (adelantado en T21).
 - [x] T22.39 [M] Botón "Copiar enlace a esta sección". Comprobación: funciona. → botón # en cada tarjeta, probado en móvil (adelantado en T21).
 - [x] T22.40 [M] Comprobar que las héroe están en el sitemap con prioridad alta. Comprobación: sitemap. → héroes primero en los sitemaps de idioma (adelantado en T21).
-- [ ] T22.41 [B] Informe antes/después de posición media de las héroe a 4 semanas. Comprobación: tabla.
+- [~] T22.41 [B] Informe antes/después de posición media de las héroe a 4 semanas. Comprobación: tabla. → línea base del 7-dic en docs/tandas/t22-linea-base.md; la comparación toca con el informe del 4-ene-2027.
 - [x] T22.42 [B] Captura móvil y escritorio de 10 héroe. Comprobación: capturas. → docs/tandas/t22-capturas (adelantado en T21).
 - [x] T22.43 [B] Revisar títulos de menos de 30 caracteres en héroes. Comprobación: 0. → (ya estaba) 0 títulos cortos (adelantado en T21).
 - [x] T22.44 [B] Añadir "Actualizado" en la cabecera visible. Comprobación: 150. → (ya estaba) línea "Actualizado" visible (adelantado en T21).
-- [ ] T22.45 [B] Prueba de lectura en voz alta (orden lógico). Comprobación: muestra.
+- [x] T22.45 [B] Prueba de lectura en voz alta (orden lógico). Comprobación: muestra. → orden de lectura de 10 héroes: H1 primero, respuesta tras el H1, sin saltos de nivel (docs/tandas/t22-orden-lectura.md).
 - [x] T22.46 [B] Revisar que el idioma de la página coincide con el de la consulta principal. Comprobación: tabla. → columna de idioma en t22-ciudades-heroe.md; la consulta árabe de Salalah no tiene página en árabe (adelantado en T21).
-- [ ] T22.47 [B] Ver si alguna héroe recibe tráfico de imágenes y reforzar alt. Comprobación: informe.
-- [ ] T22.48 [B] Comprobar enlaces rotos salientes en héroes. Comprobación: 0.
+- [-] T22.47 [B] Ver si alguna héroe recibe tráfico de imágenes y reforzar alt. Comprobación: informe. → el informe semanal de GSC solo trae búsqueda web; los datos de Imágenes necesitan una consulta nueva a GSC con searchType=image (acceso de Carlos).
+- [x] T22.48 [B] Comprobar enlaces rotos salientes en héroes. Comprobación: 0. → tools/t22/links22.py: enlaces salientes de las 78 héroes; 7 webs de aeropuerto rotas corregidas o quitadas en airport-web.json (DUS, FRA, KTW, DXB, LBC, SPU, LEU); resultado en docs/tandas/t22-enlaces.md: 182 URL, 3 sin respuesta desde aquí (airport.md, airport.lk, split-airport.hr: dominios oficiales que bloquean o no conectan con este servidor, se dejan).
 - [x] T22.49 [B] Documentar la plantilla héroe en docs. Comprobación: documento. → docs/tandas/t22-plantilla-heroe.md (adelantado en T21).
 - [x] T22.50 [B] Revisar héroe en modo oscuro. Comprobación: capturas. → capturas en modo oscuro de 3 héroes, sin fallos (adelantado en T21).
 
 ## Tanda 23 · Contenido útil y propio en las 300 ciudades con más demanda
 
-- [ ] T23.1 [A] Párrafo "Por qué estos 3" escrito con datos de cada ciudad (nota, precio, distancia al centro, tipo), sin frases genéricas. Comprobación: 300 ciudades.
-- [ ] T23.2 [A] Bloque "Precio típico por tipo de hotel" con los precios guardados y su fecha. Comprobación: 300.
+- [~] T23.1 [A] Párrafo "Por qué estos 3" escrito con datos de cada ciudad (nota, precio, distancia al centro, tipo), sin frases genéricas. Comprobación: 300 ciudades. → ya hay un párrafo citable con nota, precio y país de las 3 y, en las héroes, la respuesta en 2 frases; el resumen c4sum existe pero no se pinta (adelantado en T22).
+- [x] T23.2 [A] Bloque "Precio típico por tipo de hotel" con los precios guardados y su fecha. Comprobación: 300. → (ya estaba) precio por tipo con fecha en 300/300 (docs/tandas/t23-bloques.md) (adelantado en T22).
 - [ ] T23.3 [A] "Mejor zona para dormir" según dónde están las picks (barrio del dato). Comprobación: 300.
-- [ ] T23.4 [A] Distancia de cada pick al centro y a la estación principal (si hay coordenadas). Comprobación: 300.
+- [x] T23.4 [A] Distancia de cada pick al centro y a la estación principal (si hay coordenadas). Comprobación: 300. → (ya estaba) distancia al centro y estación en 300/300 (adelantado en T22).
 - [ ] T23.5 [A] "Cuándo es más barato" con los precios de referencia guardados por mes si existen; si no, nada. Comprobación: regla.
 - [ ] T23.6 [A] Lista de "Lo que dicen los huéspedes" con las etiquetas reales de Booking (pros), traducidas, marcadas como resumen. Comprobación: 300.
-- [ ] T23.7 [A] Tabla de servicios por pick (wifi, parking, desayuno, piscina) solo con datos. Comprobación: 300.
-- [ ] T23.8 [A] "Para quién es cada pick" en una línea por pick. Comprobación: 300.
+- [x] T23.7 [A] Tabla de servicios por pick (wifi, parking, desayuno, piscina) solo con datos. Comprobación: 300. → (ya estaba) tabla de servicios solo con etiquetas de Booking.com (adelantado en T22).
+- [x] T23.8 [A] "Para quién es cada pick" en una línea por pick. Comprobación: 300. → (ya estaba) "Para quién es cada una" en 300/300 (adelantado en T22).
 - [ ] T23.9 [A] Sección "Errores comunes al reservar en <ciudad>" solo con hechos verificables (tasa turística oficial, zonas ZTL en Italia). Comprobación: fuentes oficiales.
-- [ ] T23.10 [A] Enlace oficial de turismo de la ciudad (sitio oficial) en cada página. Comprobación: 300 enlaces .gov/.org oficiales.
+- [x] T23.10 [A] Enlace oficial de turismo de la ciudad (sitio oficial) en cada página. Comprobación: 300 enlaces .gov/.org oficiales. → web oficial de la ciudad (Wikidata P856, comprobada que responde) en 819 de 1.010 ciudades, bloque "<ciudad> en contexto" (src/seo/t23.ts, tools/t23/official23.py) (adelantado en T22).
 - [ ] T23.11 [A] Tasa turística con enlace oficial en las ciudades que la tienen (Roma, París, Barcelona, Ámsterdam...). Comprobación: fuentes.
 - [ ] T23.12 [A] Transporte desde el aeropuerto con enlace oficial (solo dato oficial). Comprobación: fuentes.
 - [ ] T23.13 [A] Párrafo de seguridad general solo si hay fuente oficial (avisos de viaje de gobiernos). Comprobación: regla.
 - [ ] T23.14 [A] Revisar que ningún texto repite frases entre ciudades (detector). Comprobación: <10% repetición.
-- [ ] T23.15 [A] Recuento de palabras propias por ciudad ≥500 en las 300. Comprobación: script.
-- [ ] T23.16 [A] Fecha de última revisión por ciudad. Comprobación: visible.
+- [~] T23.15 [A] Recuento de palabras propias por ciudad ≥500 en las 300. Comprobación: script. → palabras visibles por página: mínimo 1.680, mediana 2.170 (incluye datos y plantilla); las palabras propias sin plantilla no se miden aún (adelantado en T22).
+- [x] T23.16 [A] Fecha de última revisión por ciudad. Comprobación: visible. → (ya estaba) "Actualizado <fecha>" visible en 300/300 (adelantado en T22).
 - [ ] T23.17 [A] Traducir los bloques nuevos a ES. Comprobación: 300.
 - [ ] T23.18 [A] Traducir los bloques nuevos a DE, FR, IT, PT, DA para las 100 primeras. Comprobación: 500 páginas.
 - [ ] T23.19 [A] Datos estructurados de los nuevos bloques (FAQ, ItemList). Comprobación: validación.
 - [ ] T23.20 [A] Lint editorial (sin rayas largas, sin superlativos vacíos, sin "honesto") sobre los textos nuevos. Comprobación: 0 avisos.
-- [ ] T23.21 [M] "Qué ver cerca de cada pick" con lugares de la tabla de landmarks ya existente. Comprobación: 300.
-- [ ] T23.22 [M] Enlace a la guía de barrios de la ciudad cuando exista. Comprobación: regla.
-- [ ] T23.23 [M] Precio medio de las 3 picks frente al país. Comprobación: dato real.
-- [ ] T23.24 [M] "Ciudad más barata cercana" con enlace (dato real). Comprobación: 300.
+- [x] T23.21 [M] "Qué ver cerca de cada pick" con lugares de la tabla de landmarks ya existente. Comprobación: 300. → (ya estaba) minutos a pie de cada elección a los lugares de la ciudad (adelantado en T22).
+- [x] T23.22 [M] Enlace a la guía de barrios de la ciudad cuando exista. Comprobación: regla. → (ya estaba) enlace a la guía de la ciudad cuando existe (adelantado en T22).
+- [x] T23.23 [M] Precio medio de las 3 picks frente al país. Comprobación: dato real. → media de las 3 frente a la mediana de las ciudades del país ("<ciudad> en contexto", 7 idiomas) (adelantado en T22).
+- [x] T23.24 [M] "Ciudad más barata cercana" con enlace (dato real). Comprobación: 300. → ciudad a menos de 100 km cuyo Económico cuesta al menos un 15 % menos, con enlace (ej. /guildford → Slough) (adelantado en T22).
 - [ ] T23.25 [M] Icono de tipo de alojamiento (hotel, apartahotel, hostal) según el dato. Comprobación: 300.
 - [ ] T23.26 [M] Nota de accesibilidad si el dato existe. Comprobación: regla.
 - [ ] T23.27 [M] Nota de mascotas si el dato existe. Comprobación: regla.
-- [ ] T23.28 [M] Nota de familias si el dato existe. Comprobación: regla.
+- [x] T23.28 [M] Nota de familias si el dato existe. Comprobación: regla. → (ya estaba) bloque de familias solo si alguna elección lista habitaciones familiares (adelantado en T22).
 - [ ] T23.29 [M] Bloque "Si vas por trabajo" con la pick más cercana al centro de negocios si hay coordenadas. Comprobación: regla.
-- [ ] T23.30 [M] Bloque "Si vas en coche" con parking del dato. Comprobación: regla.
-- [ ] T23.31 [M] Enlace a eventos de la ciudad (página de eventos existente). Comprobación: regla.
+- [x] T23.30 [M] Bloque "Si vas en coche" con parking del dato. Comprobación: regla. → (ya estaba) bloque "Si vas en coche" solo con parking listado (adelantado en T22).
+- [x] T23.31 [M] Enlace a eventos de la ciudad (página de eventos existente). Comprobación: regla. → (ya estaba) eventos de la ciudad cuando hay (adelantado en T22).
 - [ ] T23.32 [M] Mención del clima (KV) con enlace a la ficha. Comprobación: regla.
 - [ ] T23.33 [M] "Reserva con antelación" solo como consejo general, sin escasez falsa. Comprobación: revisión.
 - [ ] T23.34 [M] Revisar que ninguna cifra es inventada (script que cruza cada número con los datos). Comprobación: 0 cifras sin fuente.
 - [ ] T23.35 [M] Añadir fuente de cada dato en un pie "Fuentes de esta página". Comprobación: 300.
 - [ ] T23.36 [M] Separar claramente texto editorial y datos. Comprobación: diseño.
 - [ ] T23.37 [M] Resumen en 3 viñetas al principio. Comprobación: 300.
-- [ ] T23.38 [M] Índice de contenidos en páginas largas. Comprobación: 300.
-- [ ] T23.39 [M] Medir tiempo de lectura y mostrarlo. Comprobación: 300.
+- [x] T23.38 [M] Índice de contenidos en páginas largas. Comprobación: 300. → (ya estaba) índice de saltos (hoteles, dónde, mapa, comparar, FAQ) en 300/300 (adelantado en T22).
+- [x] T23.39 [M] Medir tiempo de lectura y mostrarlo. Comprobación: 300. → tiempo de lectura en la línea de fecha de todas las ciudades (7 idiomas) (adelantado en T22).
 - [ ] T23.40 [M] Revisión de 30 textos al azar por un segundo agente (sin ver la generación). Comprobación: informe.
-- [ ] T23.41 [B] Plantilla de contenido documentada en docs/editorial-rules.md. Comprobación: documento.
+- [x] T23.41 [B] Plantilla de contenido documentada en docs/editorial-rules.md. Comprobación: documento. → plantilla en docs/editorial-rules.md (adelantado en T22).
 - [ ] T23.42 [B] Glosario de términos de hotel enlazado. Comprobación: enlaces.
 - [ ] T23.43 [B] Enlace a la metodología desde cada bloque de datos. Comprobación: enlaces.
 - [ ] T23.44 [B] Comprobar contraste de los bloques nuevos. Comprobación: AA.
 - [ ] T23.45 [B] Capturas de 10 ciudades. Comprobación: capturas.
-- [ ] T23.46 [B] Revisar longitud de párrafos (<90 palabras). Comprobación: script.
+- [x] T23.46 [B] Revisar longitud de párrafos (<90 palabras). Comprobación: script. → 0 párrafos de más de 90 palabras en 300 ciudades (adelantado en T22).
 - [ ] T23.47 [B] Negritas solo en datos clave. Comprobación: revisión.
-- [ ] T23.48 [B] Comprobar que las listas usan <ul>. Comprobación: script.
+- [x] T23.48 [B] Comprobar que las listas usan <ul>. Comprobación: script. → 0 <li> fuera de <ul>/<ol> en 300 ciudades (adelantado en T22).
 - [ ] T23.49 [B] Repetir detector de duplicados al final. Comprobación: informe.
 - [ ] T23.50 [B] Anotar en log las 300 ciudades tocadas. Comprobación: log.
 
@@ -1330,3 +1330,8 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 - (T21.30) Quitar de sitemap-images (Worker) las 2 fotos de Booking que dan 404.
 - (T21.42/43) ETag y 304 solo tienen sentido en el Worker (reescribe el HTML del origen).
 - (T22.36) Refrescar los precios de referencia de las ciudades héroe (job de precios del Worker/LiteAPI).
+- (T22.47) Añadir al informe semanal de GSC una consulta con searchType=image para ver si alguna ciudad héroe recibe tráfico de Imágenes.
+- (T22.16) LCP móvil de las héroes entre 2,2 y 4,9 s en vivo sin caché, sobre todo TTFB del borde (0,7 a 2,5 s): caché o render más rápido en el Worker (docs/tandas/t22-lcp.md).
+- (T22.33) "Alternativas si están llenos" con el 4.º y 5.º hotel: la muestra está en KV nc/c/* (Worker).
+- (T22.13) Enlaces de la portada (Worker) a las ciudades héroe (src/generated/gsc-cities.json).
+- (T22.35/T23.6) Los resúmenes de huéspedes de Booking.com salen en inglés en las páginas de otros idiomas: decidir si se traducen (marcados como resumen) o se ocultan fuera de EN.

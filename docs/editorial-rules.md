@@ -12,3 +12,13 @@ Valen para todo el sitio, en los 7 idiomas, y para cualquier sesión que toque t
 8. **Formato.** Sin rayas largas; números y fechas en el formato del idioma; ciudad siempre con país en las respuestas citables.
 9. **Errores.** Se corrigen y se anotan en /corrections (fecha, página, qué cambió) y, si afectan al método o a los datos, en /changelog.
 10. **Privacidad y contacto.** Nunca el teléfono de Carlos ni credenciales en textos o commits.
+
+## Plantilla de contenido de una ciudad (T23.41, 7-dic-2026)
+Orden de los bloques de la página de ciudad (función cityPage del origen) y de dónde sale cada dato. Ningún bloque se pinta si falta su dato.
+1. Migas, homónimas, cabecera con foto de Wikimedia Commons (alt "Ciudad, País (Wikimedia Commons)"), H1 y respuesta. En las ciudades héroe con una consulta de GSC usable, la respuesta empieza con las palabras del buscador y nombra la elección calidad-precio y las otras dos en 2 frases (src/seo/t22.ts).
+2. Línea de fecha ("Actualizado <fecha>", igual al lastmod del sitemap) y tiempo de lectura (220 palabras por minuto).
+3. Párrafo citable "En pocas palabras", "De un vistazo" (en héroes "Respuesta rápida", justo tras la cabecera) y cómo elegimos (cuántos hoteles devolvió Booking.com).
+4. Tarjetas: nota y reseñas de Booking.com, precio de referencia con su fecha, distancia al centro en línea recta, aeropuerto (OurAirports), estación (Wikidata), minutos a pie a lugares de la ciudad.
+5. Dónde alojarse (barrio de cada hotel según Booking.com), para quién es cada una, precio por tipo con fecha, "<ciudad> en contexto" (src/seo/t23.ts: media de las 3 frente a la mediana de las ciudades del país, ciudad a menos de 100 km cuyo Económico cuesta al menos un 15 % menos, web oficial de Wikidata P856 comprobada), servicios solo con etiquetas de Booking.com, coche y familias solo si alguna elección lo lista.
+6. Mapa (en héroes también un SVG estático con las 3 y el centro), tabla comparativa con gráfico, FAQ con datos (en héroes, la pregunta del buscador primero), eventos, ciudades parecidas, siguiente paso, método y fuentes.
+Comprobación: tools/t23/check23.py (300 ciudades) y tools/t22/check22.py (héroes, 7 idiomas). Párrafos de menos de 90 palabras y listas con ul.

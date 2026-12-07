@@ -1,34 +1,45 @@
 # Enlaces salientes de las ciudades héroe (T22.48)
 
-131 URL únicas en 78 páginas EN; rotos: 10.
+182 URL únicas en 78 páginas EN; rotos: 3.
 
 | URL | HTTP | Estado | Páginas |
 |---|---|---|---|
 | http://airports.com.na/ | 200 | ok | windhoek |
-| http://katowice.airport.com | 000 | ROTO | bytom |
+| http://dubai.ae | 403 | ok | dubai |
 | http://www.admtl.com/passager/Home.aspx | 403 | ok | boucherville |
 | http://www.aeroportodigenova.com/en/home/index.php | 307 | ok | rapallo |
 | http://www.aeroportoditorino.it/ | 200 | ok | asti |
 | http://www.airport.md/ | 404 | ROTO | chisinau |
+| http://www.bratislava.sk/ | 200 | ok | bratislava |
 | http://www.bristolairport.co.uk/ | 403 | ok | bath, bristol |
+| http://www.bytom.pl | 403 | ok | bytom |
+| http://www.carcassonne.org | 200 | ok | carcassonne |
+| http://www.cmc.lk/ | 200 | ok | colombo |
+| http://www.comune.rapallo.ge.it | 200 | ok | rapallo |
+| http://www.comune.taranto.it/ | 200 | ok | taranto |
 | http://www.corkairport.com/ | 200 | ok | cork |
 | http://www.cyprusairports.com.cy/showpage.php?PageID=2 | 403 | ok | larnaca |
-| http://www.dus.com/dus_en/ | 404 | ROTO | duisburg, dusseldorf |
 | http://www.finavia.fi/en/rovaniemi/ | 200 | ok | rovaniemi |
 | http://www.flugplatz-mannheim.de/ | 200 | ok | heidelberg |
+| http://www.grad-vodice.hr | 200 | ok | vodice |
 | http://www.heathrow.com/ | 200 | ok | guildford |
+| http://www.luxor.gov.eg/ | 200 | ok | luxor |
 | http://www.massport.com/logan/ | 200 | ok | boston |
+| http://www.mbjb.gov.my/ | 200 | ok | johor-bahru |
 | http://www.mostar-airport.ba/ | 200 | ok | mostar |
 | http://www.ost.aero/ | 200 | ok | knokke-heist |
 | http://www.salzburg-airport.com/ | 200 | ok | salzburg |
 | http://www.seap-puglia.it/default.asp?idlingua=2&idcontenuto=29 | 200 | ok | taranto |
+| http://www.thun.ch | 200 | ok | thun |
+| http://www.travemuende.de/ | 200 | ok | travemunde |
 | http://www.viennaairport.com/en/ | 200 | ok | vienna |
-| http://www10.gencat.net/ptop/AppJava/cat/aerotrans/aerodroms/aerodroms/pirineus.jsp | 000 | ROTO | andorra-la-vella |
 | https://airport.ee/ | 200 | ok | tallinn |
 | https://avinor.no/en/airport/oslo-airport | 200 | ok | oslo |
 | https://beziers.aeroport.fr/en/ | 200 | ok | beziers |
+| https://boucherville.ca/ | 403 | ok | boucherville |
+| https://budva.me/ | 200 | ok | budva |
 | https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.css | 200 | ok | ahmedabad, alcala-de-henares, andorra-la-vella |
-| https://cf.bstatic.com | 404 | ROTO | ahmedabad, alcala-de-henares, andorra-la-vella |
+| https://duisburg.de | 200 | ok | duisburg |
 | https://en.wikipedia.org/wiki/Ahmedabad | 200 | ok | ahmedabad |
 | https://en.wikipedia.org/wiki/Alcal%C3%A1_de_Henares | 200 | ok | alcala-de-henares |
 | https://en.wikipedia.org/wiki/Andorra_la_Vella | 200 | ok | andorra-la-vella |
@@ -101,12 +112,19 @@
 | https://en.wikipedia.org/wiki/Wismar | 200 | ok | wismar |
 | https://en.wikipedia.org/wiki/Yangshuo_County | 200 | ok | yangshuo |
 | https://hobartairport.com.au | 200 | ok | hobart |
+| https://kathmandu.gov.np/ | 200 | ok | kathmandu |
 | https://lisbonairport.pt | 200 | ok | setubal |
 | https://montenegroairports.com/en/podgorica-airport/ | 200 | ok | budva |
+| https://montpellier.fr | 200 | ok | montpellier |
 | https://naabol.gob.bo/aeropuerto-internacional-el-alto/ | 200 | ok | la-paz-bolivia |
+| https://opatija.hr/ | 200 | ok | opatija |
+| https://reykjavik.is/ | 200 | ok | reykjavik |
 | https://salalahairport.co.om/ | 200 | ok | salalah |
+| https://santafeciudad.gov.ar/ | 403 | ok | santa-fe-argentina |
 | https://senaiairport.com | 403 | ok | johor-bahru |
-| https://split-airport.hr | 000 | ROTO | vodice |
+| https://sermersooq.gl/ | 200 | ok | nuuk |
+| https://tallinn.ee | 200 | ok | tallinn |
+| https://visitaqaba.com/Default/En | 200 | ok | aqaba |
 | https://www.adani.com/svpia-ahmedabad-airport | 200 | ok | ahmedabad |
 | https://www.aena.es/en/adolfo-suarez-madrid-barajas.html | 200 | ok | alcala-de-henares |
 | https://www.aeroport-carcassonne.com/ | 200 | ok | carcassonne |
@@ -115,23 +133,56 @@
 | https://www.aeropuertosgap.com.mx/en/la-paz-3.html | 200 | ok | la-paz-mexico |
 | https://www.airport.lk/rma/index | 000 | ROTO | colombo |
 | https://www.airports.gl/en/airport/nuuk/ | 200 | ok | nuuk |
+| https://www.andorralavella.ad | 200 | ok | andorra-la-vella |
 | https://www.bahrainairport.bh/ | 200 | ok | manama |
 | https://www.bernairport.ch/de/ | 200 | ok | thun |
+| https://www.boston.gov/ | 200 | ok | boston |
+| https://www.bremerhaven.de/ | 200 | ok | bremerhaven |
+| https://www.casablancacity.ma/fr | 200 | ok | casablanca |
+| https://www.chisinau.md/ | 200 | ok | chisinau |
+| https://www.corkcity.ie/ | 200 | ok | cork |
+| https://www.darmstadt.de/ | 200 | ok | darmstadt |
 | https://www.dortmund-airport.com/ | 200 | ok | dortmund |
-| https://www.dubaiairport.com/ | 000 | ROTO | dubai |
-| https://www.flughafen-luebeck.de/en/home | 404 | ROTO | lubeck, travemunde, wismar |
+| https://www.dortmund.de/ | 200 | ok | dortmund |
+| https://www.dubaiairports.ae/ | 200 | ok | dubai |
+| https://www.duesseldorf.de/ | 200 | ok | dusseldorf |
+| https://www.dus.com/en | 200 | ok | duisburg, dusseldorf |
+| https://www.flughafen-luebeck.de/ | 200 | ok | lubeck, travemunde, wismar |
 | https://www.fmo.de/ | 200 | ok | osnabruck |
-| https://www.frankfurt-airport.de/ | 000 | ROTO | darmstadt, offenbach |
+| https://www.frankfurt-airport.com/ | 200 | ok | darmstadt, offenbach |
+| https://www.geneve.ch/ | 200 | ok | geneva |
 | https://www.gva.ch/ | 200 | ok | geneva |
+| https://www.heidelberg.de/ | 200 | ok | heidelberg |
 | https://www.hzairport.com/ | 200 | ok | hangzhou |
 | https://www.isavia.is/en/keflavik-airport | 200 | ok | reykjavik |
+| https://www.katowice-airport.com/ | 200 | ok | bytom |
 | https://www.kkia.sa/en/Pages/default.aspx | 403 | ok | riyadh |
+| https://www.knokke-heist.be | 200 | ok | knokke-heist |
+| https://www.larnaka.org.cy/ | 200 | ok | larnaca |
+| https://www.leeuwarden.nl/ | 200 | ok | leeuwarden |
+| https://www.leipzig.de/ | 200 | ok | leipzig |
+| https://www.lourdes.fr/ | 200 | ok | lourdes |
+| https://www.luebeck.de/ | 200 | ok | lubeck |
 | https://www.maltairport.com/ | 200 | ok | valletta |
 | https://www.mdf-ag.com/ | 200 | ok | leipzig |
+| https://www.medellin.gov.co/ | 200 | ok | medellin |
 | https://www.montpellier.aeroport.fr/ | 200 | ok | montpellier |
+| https://www.mostar.ba/ | 200 | ok | mostar |
+| https://www.mun-setubal.pt/ | 200 | ok | setubal |
 | https://www.muscatairport.co.om/ | 200 | ok | muscat |
 | https://www.nice.aeroport.fr/en | 200 | ok | saint-raphael |
+| https://www.offenbach.de/ | 200 | ok | offenbach |
+| https://www.oslo.kommune.no/ | 200 | ok | oslo |
+| https://www.osnabrueck.de/ | 200 | ok | osnabruck |
+| https://www.paris.fr/ | 200 | ok | paris |
 | https://www.parisaeroport.fr/orly | 200 | ok | paris |
+| https://www.primaria-iasi.ro/ | 200 | ok | iasi |
 | https://www.rijeka-airport.hr/ | 200 | ok | opatija |
+| https://www.split-airport.hr/ | 000 | ROTO | vodice |
+| https://www.stadt-salzburg.at/ | 200 | ok | salzburg |
 | https://www.tiairport.com.np/ | 403 | ok | kathmandu |
 | https://www.tlp.aeroport.fr/ | 200 | ok | jaca, lourdes |
+| https://www.ville-beziers.fr/ | 200 | ok | beziers |
+| https://www.wien.gv.at/ | 200 | ok | vienna |
+| https://www.windhoekcc.org.na/ | 200 | ok | windhoek |
+| https://www.wismar.de/ | 200 | ok | wismar |
