@@ -450,16 +450,32 @@
   },
   {
    "n": 25,
-   "estado": "en_curso",
+   "estado": "hecha",
    "plan": "docs/MEJORAS-1000-RONDA2.md",
-   "antes": "pendiente",
    "inicio": "2026-12-07T22:19:00Z",
-   "sesion": "programada 7-dic 22:15"
+   "sesion": "programada 7-dic 22:15",
+   "fin": "2026-12-07T22:50:00Z",
+   "hechos": 39,
+   "parciales": 10,
+   "descartados": 1,
+   "retomas": 0,
+   "commits": {
+    "pub/_lovable": [
+     "9ec343b",
+     "c3d361d"
+    ],
+    "top-3-hotels": [
+     "de99f55",
+     "b98a121"
+    ]
+   },
+   "nota": "11 puntos adelantados en T23 retoma 2. | Programada 7-dic 22:15: los 28 [ ] y 4 [~] que quedaban: 20 [x] (8 ya estaban), 9 [~], 1 [-] (clima del Worker). Ciudad v2 en el origen (src/seo/t25.ts). Adelantados 14 de T26 (13 [x], 1 [~]). Sin Worker ni coord/c.sh (add_repo no disponible; W en curso). IndexNow 40.601 URL."
   },
   {
    "n": 26,
    "estado": "pendiente",
-   "plan": "docs/MEJORAS-1000-RONDA2.md"
+   "plan": "docs/MEJORAS-1000-RONDA2.md",
+   "nota": "14 puntos adelantados en T25 (7-dic 22:15): 3, 4, 6, 7, 8, 13, 14, 16, 17, 20, 21, 24, 25 [x]; 10 [~]."
   },
   {
    "n": 27,
