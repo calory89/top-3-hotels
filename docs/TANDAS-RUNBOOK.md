@@ -1,6 +1,6 @@
 # Top3Hotels: cómo ejecutar una tanda de 50 mejoras (desde el 26-nov-2026)
 
-Plan: tandas 1-20 en `docs/MEJORAS-1000-TANDAS.md` (ronda 1, cerrada) y tandas 21-40 en `docs/MEJORAS-1000-RONDA2.md` (ronda 2, desde el 7-dic); casillas `[ ]`/`[x]`/`[~]`/`[-]`. La sección "Pendiente de acceso al Worker" de la ronda 2 solo se trabaja si la sesión tiene claude-ops; si add_repo de claude-ops falla, no se intenta por otro camino.
+Plan: tandas 1-20 en `docs/MEJORAS-1000-TANDAS.md` (ronda 1, cerrada) y tandas 21-40 en `docs/MEJORAS-1000-RONDA2.md` (ronda 2, desde el 7-dic); casillas `[ ]`/`[x]`/`[~]`/`[-]`. La sección "Pendiente de acceso al Worker" de la ronda 2 (puntos W.*) se trabaja en cada tanda que tenga claude-ops (prioridad [A] primero, unos 10 por tanda además de los 50);  si add_repo de claude-ops falla, no se intenta por otro camino.
 Estado: `docs/tandas/estado.json`. Bitácora: `docs/tandas/log.md`.
 Cada ejecución programada hace UNA tanda: la de número más bajo con `estado` "parcial" o "pendiente". En una tanda "parcial" se trabajan solo sus puntos `[ ]` y `[~]`. Una tanda se retoma como máximo 2 veces; a la tercera, lo que quede pasa a `[-]` con motivo (o a "Necesita a Carlos") y la tanda queda "hecha". Al cerrar: "hecha" si no queda ningún `[ ]`, si no "parcial" con `retomas` +1.
 
@@ -46,6 +46,6 @@ Cada ejecución programada hace UNA tanda: la de número más bajo con `estado` 
 ## 4. Cerrar la tanda
 - Marca cada punto en `docs/MEJORAS-1000-TANDAS.md`; `estado.json`: tanda `hecha` con `fin`, `hechos`, `parciales`, `descartados`, commits.
 - Añade 5 líneas a `docs/tandas/log.md` (qué cambió, URLs de ejemplo, commits, fallos).
-- Actualiza el doc del proyecto `claude/top3hotels-1000-tandas.md` (ronda 1) o `claude/top3hotels-ronda2-1000.md` (ronda 2) con el plan de esa ronda (project_write con local_path) si la herramienta Projects está disponible.
+- Actualiza el doc del proyecto `claude/top3hotels-1000-tandas.md` (ronda 1) o `claude/top3hotels-ronda2-1000.md` (ronda 2) con el plan de esa ronda; si Projects responde que el proyecto está lleno, sáltalo y anótalo en log.md (no borres docs para hacer sitio) (project_write con local_path) si la herramienta Projects está disponible.
 - `bash coord/c.sh hecho B top3hotels.com "tanda <n>: <resumen>"`.
 - Resumen final en castellano, 4 líneas: tanda, cuántos hechos/parciales/descartados, ejemplos en vivo, qué necesita a Carlos.
