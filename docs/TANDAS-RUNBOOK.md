@@ -36,6 +36,7 @@ Cada ejecución programada hace UNA tanda: la de número más bajo con `estado` 
 - Reglas de Carlos: nada de datos inventados, estancias ni reseñas falsas; sin escasez falsa; sin rayas largas (—) en textos; tocar una tarjeta de hotel lleva directo a Booking sin fechas; el Lujo es 5 estrellas si la ciudad lo tiene; no gastar dinero; no enviar nada a terceros; nunca su teléfono.
 
 ## 2. Comprobar antes de publicar
+- LÍMITE DE PAGES (7-dic): el deploy de web-lovable falla ("Build failed", sin más detalle) si el `_worker.js` de todas las webs pasa de 25 MiB sin comprimir. Mídelo antes de publicar: copia `_worker.js` de la rama ya preparada a una carpeta con un wrangler.toml (`main="_worker.js/index.js"`, `no_bundle=true`, regla ESModule para js/mjs) y `npx wrangler@4 deploy --dry-run --outdir x`: la línea `Total Upload` debe quedar por debajo de 25.600 KiB. `npm run build` ya quita espacios del SSR (tools/minify-worker.mjs, unos 1,9 MiB menos).
 - Servidor local: `node` con `dist/_worker.js/index.js` + ASSETS desde `dist` (receta en memoria: puerto 8787; script ejemplo en docs/tandas/serve.mjs).
 - Rastreo de los sitemaps locales (7 idiomas + muestra de 800 fichas): todas 200, indexables, canonical propio, 0 títulos duplicados (script docs/tandas/crawl.py).
 - Capturas móvil (iPhone 13) y escritorio de las páginas tocadas con Playwright (`NODE_PATH=$(npm root -g)`), sin scroll horizontal ni errores de consola.
