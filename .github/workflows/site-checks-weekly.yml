@@ -1,0 +1,21 @@
+name: site-checks-weekly
+# T39.1, T39.3, T39.4, T39.5, T39.19, T39.33-T39.39 (adelantados en T38, 8-dic-2026): one weekly job, Python only (no npm, no browser)
+# to keep Actions minutes low. tools/t39/site39.py checks 50 key URLs, duplicate titles/h1, price formats, page size per template,
+# a sample of internal links and images, the open-data schema, the age of the reference prices (WARN after 60 days), llms.txt links,
+# feeds, manifest and service worker. Alerts live only in the job summary and the red run (nothing is sent to third parties).
+on:
+  schedule: [{ cron: "41 6 * * 1" }]
+  workflow_dispatch: {}
+jobs:
+  checks:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: DELAY=1.5 python3 tools/t39/site39.py https://www.top3hotels.com site39.json | tee out.txt; s=${PIPESTATUS[0]}; { echo '```'; grep -E "^(FAIL|WARN)|PASS," out.txt; echo '```'; } >> $GITHUB_STEP_SUMMARY; exit $s
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: site39
+          path: site39.json
+          retention-days: 30
