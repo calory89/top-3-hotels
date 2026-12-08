@@ -1,7 +1,7 @@
-# Informe de JSON-LD (2026-11-26 21:39 UTC)
+# Informe de JSON-LD (2026-12-08 08:01 UTC)
 
-Base: http://localhost:8788. Páginas: 598 (121 plantillas por idioma + muestra aleatoria de sitemaps y fichas).
-Tamaño: mediana 4.0 KB, máximo 14.6 KB (/de/best-value/italy).
+Base: http://localhost:8787. Páginas: 366 (126 plantillas por idioma + muestra aleatoria de sitemaps y fichas).
+Tamaño: mediana 5.2 KB, máximo 14.6 KB (/da/best-value/italy).
 
 | Comprobación | Fallos |
 |---|---|

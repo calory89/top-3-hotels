@@ -46,7 +46,13 @@ import { example15, methodPageL15, METHOD_ALTS15, PRINT15, photoPolicy15, access
 import { ld13, idCity, idCountry, idHotel, wdCity, wdCountry, TAG_AMENITY } from "./t13";
 import { reasonL, GENERIC_AREA31 } from "./reasons-i18n";
 import { BADGE31, home31, nav31, share31, localAlias31, stickyLabel31 } from "./t31";
-import { nfDym32, nfLinks32, RANK32, priceRange32, amenTag32 } from "./t32";
+import { wpType33 } from "./t33";
+import { nfDym32, nfLinks32, RANK32, priceRange32, amenTag32, TOP300_32, TOP_RANK32, popLine32, siteMap32, methodEx32, METHOD_CITIES32, unlinkDead32 } from "./t32";
+/** T32.25: example cities on the method page (local names, same language). */
+export async function mex32(L: Lang) {
+  const { bySlug } = await data();
+  return methodEx32(L, METHOD_CITIES32.map((s) => bySlug.get(s)).filter((c): c is IndexCity => !!c).map((c) => ({ href: P(L, "/" + c.slug), name: esc(cityName(c, L)) })));
+}
 import { filterCountryPage, poolKindPage, filterExtraPaths, countryFilterBlock, filterCounts } from "./filterpages";
 import { bkx, bkBtn, BK_LANG, BK_CSS, bkCityUrl } from "./bk";
 import { C4, C4_CSS, C4_JS, C4DATA, H4, localCurrency, flag } from "./city4";
@@ -527,7 +533,10 @@ async function guidePage(slug: string, L: Lang = "en") {
   const city = p.city ? (await data()).bySlug.get(p.city) : undefined;
   const cName = city ? cityName(city, L) : "";
   const nl = city ? (await nearLinks(city.slug, L)).slice(0, 8) : [];
-  const moreCity = city ? `<section class="gmore"><h2 style="margin-top:0">${esc(gx.more(cName))}</h2><ul><li><a href="${P(L, "/" + city.slug)}">${esc(gx.city(cName))}</a></li><li><a href="${P(L, "/country/" + city.cslug)}">${esc(gx.country(regionName(city.cc, L, city.country)))}</a></li>${nl.map((n) => `<li><a href="${P(L, `/near/${city.slug}/${n.slug}`)}">${esc(gx.near)} ${esc(n.name)}</a></li>`).join("")}</ul></section>` : "";
+  // T32.13: city guides also link the hotel pages of the city's three current picks (when the page exists)
+  const gcd = city ? await cityData(city.id).catch(() => null) : null;
+  const gHp = gcd?.hotels?.length === 3 ? (await Promise.all((gcd.hotels as Hotel[]).map(async (h) => [h.name, await hotelHref(h.name, city!.slug, L)] as const))).filter((x): x is readonly [string, string] => !!x[1]) : [];
+  const moreCity = city ? `<section class="gmore"><h2 style="margin-top:0">${esc(gx.more(cName))}</h2><ul><li><a href="${P(L, "/" + city.slug)}">${esc(gx.city(cName))}</a></li>${gHp.map(([n, h]) => `<li><a href="${h}">${esc(n)}</a></li>`).join("")}<li><a href="${P(L, "/country/" + city.cslug)}">${esc(gx.country(regionName(city.cc, L, city.country)))}</a></li>${nl.map((n) => `<li><a href="${P(L, `/near/${city.slug}/${n.slug}`)}">${esc(gx.near)} ${esc(n.name)}</a></li>`).join("")}</ul></section>` : "";
   const gjs = `<script>document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.gcopy');if(!b)return;var u=location.href.split('#')[0]+'#'+b.dataset.h;try{navigator.clipboard.writeText(u);b.textContent='✓';b.setAttribute('aria-label',${json(gx.copied)});setTimeout(function(){b.textContent='#'},1500)}catch(_){location.hash=b.dataset.h}})</script>`;
   const others = list.filter((x) => x.slug !== slug).slice(0, 4);
   const path = `/guides/${p.slug}`;
@@ -908,10 +917,12 @@ export function page(o: {
   scripts?: string;
 }) {
   o = { ...o, ...seoNorm(o) };
+  // T32.42: external links found dead (404 or no DNS) in tools/t32b/extlinks.py are shown as plain text
+  o = { ...o, body: unlinkDead32(o.body) + (["/regions", "/tools", "/lists", "/guides"].includes(o.path) ? siteMap32(o.L) : "") };
   // T12.32: every page with visible crumbs gets a BreadcrumbList if it has none
   if (!(o.ld ?? []).some((x) => (x as { "@type"?: string })?.["@type"] === "BreadcrumbList")) { const b = crumbsLd(o.body, o.L, o.path); if (b) o = { ...o, ld: [...(o.ld ?? []), b] }; }
   // T13.42/T13.43 (adelantados en T12): WebPage with language, free access and publisher on every indexable page that has none
-  if (!o.noindex && !(o.ld ?? []).some((x) => ["WebPage", "CollectionPage", "AboutPage", "ContactPage", "Article", "BlogPosting"].includes(String((x as { "@type"?: string })?.["@type"])))) o = { ...o, ld: [...(o.ld ?? []), { "@context": "https://schema.org", "@type": "WebPage", "@id": SITE + P(o.L, o.path) + "#webpage", url: SITE + P(o.L, o.path), name: o.title, inLanguage: o.L, isAccessibleForFree: true, publisher: { "@type": "Organization", "@id": SITE + "/#organization", name: "Top3Hotels", url: SITE } }] };
+  if (!o.noindex && !(o.ld ?? []).some((x) => ["WebPage", "CollectionPage", "AboutPage", "ContactPage", "Article", "BlogPosting"].includes(String((x as { "@type"?: string })?.["@type"])))) o = { ...o, ld: [...(o.ld ?? []), { "@context": "https://schema.org", "@type": wpType33(o.path), "@id": SITE + P(o.L, o.path) + "#webpage", url: SITE + P(o.L, o.path), name: o.title, inLanguage: o.L, isAccessibleForFree: true, publisher: { "@type": "Organization", "@id": SITE + "/#organization", name: "Top3Hotels", url: SITE } }] };
   // T13.45: one shared last step for the JSON-LD of every template (src/seo/t13.ts)
   o = { ...o, ld: ld13(o.ld ?? [], { L: o.L, path: o.path, body: o.body, ...(o.noindex ? { noindex: true } : {}) }) };
   const t = T[o.L];
@@ -1353,7 +1364,7 @@ async function cityPage(city0: IndexCity, L: Lang) {
         .filter((x) => x.p && x.d <= 100 && x.p <= bp23 * 0.85)
         .sort((a, b) => a.p! - b.p!)[0]
     : undefined;
-  const ctx23 = context23({ meth: meth23, L: L as never, slug: city.slug, city: city.city, cname, money: (n) => moneyL(n, L), avg: avg3(hs), countryAvgs: cAvgs, cheaper: cheaper23 ? { name: cityName(cheaper23.c, L), href: P(L, "/" + cheaper23.c.slug), km: cheaper23.d, price: cheaper23.p! } : null });
+  const ctx23 = context23({ meth: meth23, L: L as never, slug: city.slug, city: city.city, cname, chref: P(L, "/country/" + city.cslug), money: (n) => moneyL(n, L), avg: avg3(hs), countryAvgs: cAvgs, cheaper: cheaper23 ? { name: cityName(cheaper23.c, L), href: P(L, "/" + cheaper23.c.slug), km: cheaper23.d, price: cheaper23.p! } : null });
   // T4.38: route between the three hotels
   const co = hs.filter((h) => h.coordinates).map((h) => `${h.coordinates!.latitude},${h.coordinates!.longitude}`);
   const route4 = co.length === 3 ? `<p class="note"><a href="https://www.google.com/maps/dir/?api=1&amp;origin=${co[0]}&amp;destination=${co[2]}&amp;waypoints=${co[1]}" target="_blank" rel="noopener nofollow">🗺 ${esc(c4.route)}<span aria-hidden="true"> ↗</span></a></p>` : "";
@@ -1507,7 +1518,7 @@ async function cityPage(city0: IndexCity, L: Lang) {
             ? { starRating: { "@type": "Rating", ratingValue: h.booking.stars } }
             : {}),
           ...(h.offer?.nightly
-            ? { priceRange: priceRange32(L, moneyL(h.offer.nightly, L)) }
+            ? { priceRange: priceRange32(L, moneyL(h.offer.nightly, L), typeof h.booking?.checked === "string" ? h.booking.checked : undefined) }
             : {}),
           ...(h.gallery?.[0]?.src ? { image: h.gallery[0].src } : {}),
         },
@@ -1739,7 +1750,7 @@ ${hubLinks(L)}${hubBlock(L)}
       ([cs, list]) =>
         `<h2 id="${esc(cs)}"${first.get(cs) ? ` data-az="${first.get(cs)}"` : ""}>${first.get(cs) ? `<span id="az-${first.get(cs)!.toLowerCase()}"></span>` : ""}<a href="${P(L, `/country/${cs}`)}">${esc(countryName(list[0]!, L))}</a> <small>${list.length}</small></h2><ul class="grid">${list.map((c) => `<li><a href="${P(L, "/" + c.slug)}">${esc(cityName(c, L))}</a></li>`).join("")}</ul>`,
     )
-    .join("")}</section>${rankLinks21(L)}`;
+    .join("")}</section>${rankLinks21(L)}${siteMap32(L)}`;
   return page({
     L,
     title: t.destTitle(index.length),
@@ -1944,7 +1955,7 @@ async function methodPage() {
 <h2 id="sample">1. The sample</h2><p>For each destination we take the hotels Booking.com returns for the same reference stay: two adults, one room, two mid-week nights in November 2026. For major destinations we use up to 40 hotels closest to the centre, so every pick is well located.</p>
 <h2>2. Eligibility</h2><p>A hotel needs a real track record: at least 15 guest reviews and a guest score of 7.0 or more (8.0 for large samples). When a city has enough proper hotels, private apartments are left out.</p>
 <h2>3. The three picks</h2><ul><li><b>Budget</b>: the lowest eligible reference price.</li><li><b>Best Value</b>: the strongest review-confidence score at or near the sample's median price. Review confidence weighs the score by the number of reviews, so a 9.4 from 4,000 guests beats a 9.8 from 12.</li><li><b>Luxury</b>: the best-reviewed five-star hotel. If no five-star qualifies, a four-star rated 8.5+ is shown and clearly labelled as an upscale alternative.</li></ul>
-${await example15("en")}
+${await example15("en")}${await mex32("en")}
 <h2>4. What we show for each hotel</h2><p>Guest score and review count, reference price, star classification, location score, what guests praise and criticise, facilities, walking time to the best-known sights (straight-line estimate) and who the hotel suits best.</p>
 <h2 id="scales">Two different scales: guest score and stars</h2><p>The guest score (0 to 10) is the average that Booking.com guests gave after their stay. Stars (1 to 5) are the hotel's classification: official, declared by the property or estimated by the booking site. They measure different things: a three-star hotel can have a 9.2 guest score and a five-star hotel an 8.1. We never turn one into the other.</p>
 <h2 id="reference-price">What the reference price is</h2><p>The price on a card is the price Booking.com returned for one fixed stay (2 adults, 1 room, 2 nights), divided by two to give a price per night, on the date shown next to it. It is a reference to compare the three picks and the cities, not a quote: the price for your own dates can be higher or lower because of the season, events, the room type, availability and taxes paid at the hotel. The booking link always shows the current price for the dates you choose. The exact formulas are on <a href="/methodology-data">Formulas behind the picks</a>.</p>
@@ -2764,6 +2775,11 @@ async function hotelPage(slug: string, L: Lang) {
     const me = Number(hh?.offer?.nightly ?? f.nightly_eur);
     const top = found.sort((a, b) => Math.abs(a.px - me) - Math.abs(b.px - me)).slice(0, 4);
     if (top.length) simB = `<h2 id="hp-sim">${esc(x5.simH(countryName(city, L)))}</h2><ul class="hp-others">${top.map((x) => `<li><a href="${esc(x.href)}"><b>${esc(x.name)}</b> · ${esc(x.city)}${x.sc ? ` · ${sc1(x.sc)}` : ""} · ${moneyL(x.px, L)}</a></li>`).join("")}</ul>`;
+  }
+  // T32.28: hotel pages link up to 6 top-demand cities of the same country (internal links weighted to the 300 with most demand)
+  if (city) {
+    const pop = ((await data()).byCountry.get(city.cslug) ?? []).filter((c) => c.slug !== city.slug && TOP300_32.has(c.slug)).sort((a, b) => TOP_RANK32(a.slug) - TOP_RANK32(b.slug)).slice(0, 6);
+    simB += popLine32(L, esc(countryName(city, L)), pop.map((c) => ({ href: P(L, "/" + c.slug), name: esc(cityName(c, L)) })));
   }
   // a hotel page whose hotel is no longer among the city's current picks says so (T5.43)
   const orphan = !!(hcd?.hotels?.length && !hh);

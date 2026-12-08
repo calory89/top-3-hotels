@@ -1,6 +1,7 @@
 /* Tanda 14 (26-nov-2026, programada 21:15): search with AI (GEO), answers and open data.
    Everything is computed from the catalogue the city pages use (Booking.com reference prices for 2 adults,
    1 room, 10 to 12 Nov 2026; guest scores and review counts from Booking.com). Nothing is invented. */
+import { arrow32 } from "./t32";
 import RG from "../generated/regions.json";
 import type { Lang } from "./i18n";
 import { SITE, P, esc, page, data, money, hotelPagesList } from "./site";
@@ -235,7 +236,7 @@ export async function answersPage14(L: Lang) {
     if (!p) continue;
     const k = await countryLocal(cs, LL, p.country);
     const a = esc(t.ac(p.name, cityL(p), t.cats[p.cat] ?? p.cat, sL(p.score, LL), mL(p.nightly, LL), nCities(cs)));
-    cq.push({ k, q: t.qc(k), a, html: a.replace(esc(p.name), link(p, p.name)) + ` <a href="${P(LL, `/country/${cs}`)}">→</a>` });
+    cq.push({ k, q: t.qc(k), a, html: a.replace(esc(p.name), link(p, p.name)) + ` <a href="${P(LL, `/country/${cs}`)}"${arrow32("country", LL, k)}>→</a>` });
   }
   cq.sort((a, b) => a.k.localeCompare(b.k, LL));
   const checked = picks.map((p) => p.checked).filter(Boolean).sort().pop();

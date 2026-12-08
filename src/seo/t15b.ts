@@ -3,8 +3,9 @@
    site FAQ, status, for-hotels, translated imprint, "what you give up" on the Budget pick and
    "why it is not the pick of another category" on hotel pages.
    Only facts that are in the code or the data: no invented figures, stays or reviews. */
+import { arrow32 } from "./t32";
 import type { Lang } from "./i18n";
-import { SITE, P, esc, page, data, cityData, BRAND, hotelPagesList } from "./site";
+import { SITE, P, esc, page, data, cityData, BRAND, hotelPagesList, mex32 } from "./site";
 import { a11yTests18 } from "./t19";
 
 type H = { name: string; category?: string; area?: string; candidateCount?: number; booking?: { score?: number; count?: number; stars?: number; checked?: string }; offer?: { nightly?: number } };
@@ -110,7 +111,7 @@ export const METHOD_ALTS15 = (): [Lang, string][] => LANGS15.map((l) => [l, P(l,
 export const PRINT15 = `<style>@media print{.wrap>header,.wrap>footer,.skip,.social,.sticky,.sticky3,[data-pal]{display:none!important}body{background:#fff!important;color:#000!important}.prose a[href^="http"]::after{content:" (" attr(href) ")";font-size:11px}h2{break-after:avoid}table{break-inside:avoid}}</style><p class="note t15print"><button type="button" class="btn ghost" onclick="window.print()">🖨 Print</button></p>`;
 export async function methodPageL15(L: Exclude<Lang, "en">) {
   const m = M[L];
-  const body = `${crumbs(L, m.h)}<h1>${esc(m.h)}<em>.</em></h1><p class="lead">${esc(m.lead)}</p><div class="prose">${m.s.map(([id, x]) => { const [h, p] = x.split("|"); return `<h2 id="${id}">${esc(h!)}</h2><p>${esc(p!)}</p>`; }).join("")}${await example15(L)}<p class="note">${esc(m.ex)}: <a href="/how-we-choose" hreflang="en">How we choose</a> · <a href="/methodology-data" hreflang="en">Formulas</a> · <a href="${P(L, "/editorial-policy")}">${esc(({ es: "Política editorial", de: "Redaktionelle Richtlinien", fr: "Politique éditoriale", it: "Politica editoriale", pt: "Política editorial", da: "Redaktionel politik" } as Record<string, string>)[L]!)}</a></p></div>${PRINT15}`;
+  const body = `${crumbs(L, m.h)}<h1>${esc(m.h)}<em>.</em></h1><p class="lead">${esc(m.lead)}</p><div class="prose">${m.s.map(([id, x]) => { const [h, p] = x.split("|"); return `<h2 id="${id}">${esc(h!)}</h2><p>${esc(p!)}</p>`; }).join("")}${await example15(L)}${await mex32(L)}<p class="note">${esc(m.ex)}: <a href="/how-we-choose" hreflang="en">How we choose</a> · <a href="/methodology-data" hreflang="en">Formulas</a> · <a href="${P(L, "/editorial-policy")}">${esc(({ es: "Política editorial", de: "Redaktionelle Richtlinien", fr: "Politique éditoriale", it: "Politica editoriale", pt: "Política editorial", da: "Redaktionel politik" } as Record<string, string>)[L]!)}</a></p></div>${PRINT15}`;
   return page({ L, title: m.t, description: m.d, path: "/how-we-choose", body, altLinks: METHOD_ALTS15() });
 }
 
@@ -171,7 +172,7 @@ const IM: Record<Exclude<Lang, "en">, [string, string, string, string, string, s
 const FOUNDERW: Record<Exclude<Lang, "en">, string> = { es: "fundador", de: "Gründer", fr: "fondateur", it: "fondatore", pt: "fundador", da: "stifter" };
 export function imprintL15(L: Exclude<Lang, "en">) {
   const t = IM[L];
-  const body = `${crumbs(L, t[0])}<h1>${esc(t[0])}<em>.</em></h1><div class="prose"><h2>${esc(t[1])}</h2><p>${esc(BRAND.entity)}<br>${esc(BRAND.place)}</p><h2>${esc(t[2])}</h2><p>${esc(BRAND.founder)}, ${esc(FOUNDERW[L])}</p><h2>${esc(t[3])}</h2><p><a href="${P(L, "/contact")}">${esc(t[3])}</a><br>www.top3hotels.com</p><h2>${esc(t[4])}</h2><p>${esc(t[5])} <a href="${P(L, "/how-we-choose")}">→</a></p><p class="note"><a href="/imprint" hreflang="en">Imprint (English)</a></p></div>`;
+  const body = `${crumbs(L, t[0])}<h1>${esc(t[0])}<em>.</em></h1><div class="prose"><h2>${esc(t[1])}</h2><p>${esc(BRAND.entity)}<br>${esc(BRAND.place)}</p><h2>${esc(t[2])}</h2><p>${esc(BRAND.founder)}, ${esc(FOUNDERW[L])}</p><h2>${esc(t[3])}</h2><p><a href="${P(L, "/contact")}">${esc(t[3])}</a><br>www.top3hotels.com</p><h2>${esc(t[4])}</h2><p>${esc(t[5])} <a href="${P(L, "/how-we-choose")}"${arrow32("how", L)}>→</a></p><p class="note"><a href="/imprint" hreflang="en">Imprint (English)</a></p></div>`;
   return page({ L, title: `${t[0]} | Top3Hotels`, description: `${t[0]}: ${BRAND.entity}.`, path: "/imprint", body, langs: true, ld: [{ "@context": "https://schema.org", "@type": "WebPage", "@id": SITE + P(L, "/imprint") + "#webpage", url: SITE + P(L, "/imprint"), name: t[0], inLanguage: L, dateModified: "2026-11-26", isAccessibleForFree: true }] });
 }
 
@@ -322,7 +323,7 @@ export function whyNot15(L: Lang, me: H | undefined, all: H[]) {
     else if (ls && ms && ls > ms) out.push(w.luxS(l.name, ls));
     else if (l.booking?.score) out.push(w.luxSc(l.name, sc(l.booking.score, L)));
   }
-  return out.length ? `<h2 id="hp-whynot">${esc(w.h)}</h2><ul>${out.map((x) => `<li>${esc(x)}</li>`).join("")}</ul><p class="hp-small" style="text-align:left"><a href="${P(L, "/how-we-choose")}">→</a></p>` : "";
+  return out.length ? `<h2 id="hp-whynot">${esc(w.h)}</h2><ul>${out.map((x) => `<li>${esc(x)}</li>`).join("")}</ul><p class="hp-small" style="text-align:left"><a href="${P(L, "/how-we-choose")}"${arrow32("how", L)}>→</a></p>` : "";
 }
 
 /* ── T15.4/T15.9: footer line on every page: report an error (with the page address) and last update ── */

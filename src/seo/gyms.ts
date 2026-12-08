@@ -308,11 +308,11 @@ ${ic ? `<p><a href="${P(L, `/${slug}`)}">${esc(x.hotels(cn))} →</a></p>` : ""}
       "@type": "Hotel",
       name: p!.hotel,
       ...(p!.stars ? { starRating: { "@type": "Rating", ratingValue: p!.stars } } : {}),
-      address: { "@type": "PostalAddress", addressLocality: city.city, addressCountry: city.country },
+      address: { "@type": "PostalAddress", addressLocality: city.city, addressCountry: ic?.cc || (city as { cc?: string }).cc || city.country },
       amenityFeature: [{ "@type": "LocationFeatureSpecification", name: amen32("gym", L), value: true }],
       description: L === "es" ? p!.summary_es : p!.summary_en,
       ...(p!.photo?.url ? { image: p!.photo.url } : {}),
-      ...((n) => (n ? { priceRange: priceRange32(L, moneyL(n, L)) } : {}))(priceFor(prices, p!)?.nightly),
+      ...((q) => (q?.nightly ? { priceRange: priceRange32(L, moneyL(q.nightly, L), isoOf(q.checked) || undefined) } : {}))(priceFor(prices, p!)),
       additionalProperty: { "@type": "PropertyValue", name: "category", value: x.tier[t] },
     },
   }));

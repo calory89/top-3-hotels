@@ -36,3 +36,13 @@ Todo el JSON-LD del servidor de origen pasa al final por una sola función, `ld1
 
 ## Fuera del origen (Worker top3-live)
 Portada (WebSite con SearchAction a `/?city=`), /glossary, /facts, robots.txt y los destinos que sirve el Worker no pasan por `ld13()`.
+
+## Ronda 2, T33 (8-dic-2026, adelantada en T32)
+- Tipo del WebPage genérico por familia (`wpType33()` en `src/seo/t33.ts`): CollectionPage en países, continentes, regiones, listas, rangos de precio, best-value, costas, islas, rutas, piscinas, gimnasios, /destinations, /guides, /events, /tools y rankings; AboutPage en /about; ContactPage en /contact; WebPage en el resto. Fichas (WebPage con mainEntity Hotel), guías (Article) y herramientas (WebApplication) tienen su propio nodo.
+- /events: el ItemList lleva cada evento como Event (nombre con el año, fechas oficiales, EventScheduled, OfflineEventAttendanceMode, Place con la ciudad y el país ISO). Sin precio, sin organizador inventado.
+- PostalAddress de gimnasios y piscinas con `addressCountry` en ISO 3166-1 alfa-2 (antes el nombre en inglés: "United Kingdom").
+- Un solo bloque `@graph` por página: no se hace. Google y schema.org aceptan varios bloques; las entidades ya se unen por `@id` estables, y reescribir las 48 familias no mejora ningún resultado enriquecido.
+- SiteNavigationElement: no se usa (no da ningún resultado enriquecido y duplica la navegación visible).
+- HowTo: sigue sin usarse (ver arriba). priceRange: sigue sin publicarse en JSON-LD (ver "Precio"); `priceRange32()` admite fecha por si un día se publica.
+- Comprobaciones nuevas: `tools/t33/ld33.py` (inLanguage BCP 47, fechas ISO 8601 incluidos intervalos, monedas ISO 4217, países ISO 3166, mainEntityOfPage = canonical, @id repetido con otro contenido, texto inglés en JSON-LD de páginas no inglesas, escapes HTML, ciudades con GeoCoordinates, Wikidata e ItemList de 3). Informe en `docs/tandas/t33-ld.json`; corre cada martes en `schema-weekly`. `schema13.py` normaliza ahora los espacios que dejan etiquetas en línea (`<abbr>`) antes de comparar la FAQ visible.
+- Resultado local 8-dic (406 páginas de 25 familias y 7 idiomas): 0 errores salvo la descripción inglesa del WebSite en las portadas no inglesas del origen (en vivo la portada la pinta el Worker top3-live). schema13.py en 1.205 páginas: 0 en todo salvo `org` 1 (la portada de la app).

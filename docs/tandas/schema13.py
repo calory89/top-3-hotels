@@ -46,7 +46,8 @@ def ancestors(t, seen=None):
 
 
 def norm(s):
-    return re.sub(r"\s*([;:!?])", r"\1", re.sub(r"\s+", " ", html.unescape(s).replace(" ", " ").replace("\xa0", " "))).strip().lower()
+    # T33 (8-dic): no space before , . ) or after ( either (inline tags such as <abbr> leave one in the visible text)
+    return re.sub(r"([(¿¡])\s+", r"\1", re.sub(r"\s+([,.)])", r"\1", re.sub(r"\s*([;:!?])", r"\1", re.sub(r"\s+", " ", html.unescape(s).replace(" ", " ").replace("\xa0", " "))).strip().lower()))
 
 
 def visible(b):

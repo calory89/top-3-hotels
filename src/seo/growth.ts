@@ -1,6 +1,7 @@
 /* Growth pages: open data, llms.txt, price index and press-ready data pages.
    Everything here is computed from the same catalogue the city pages use. Nothing is invented:
    prices are the stored reference rates (2 nights, 2 adults, 10 to 12 Nov 2026), scores and review counts come from Booking.com snapshots. */
+import { arrow32 } from "./t32";
 import { data, cityData, esc, money, moneyL, scoreL, P, page, SITE, type Hotel } from "./site";
 import { fit31 } from "./t31";
 import { CONTENT_DATE, NEAR_MAX_KM, countryLocal, plural, cityName } from "./organic";
@@ -633,7 +634,7 @@ const tf = (L: Lang): TFL => (TF as Record<string, TFL>)[L] ?? TF.en;
 
 export function nearMePage(L: Lang) {
   const t = tf(L);
-  const body = `${CSS}<main class="gw" style="text-align:center"><h1>${t.nm_h}</h1><p class="lead" style="margin:0 auto 18px">${esc(t.nm_lead)}</p><button class="dl" id="nmb" type="button">${t.nm_btn}</button><div data-nearip19></div><p id="nme" class="note" hidden>${esc(t.nm_err)} <a href="${P(L, "/destinations")}">→</a></p>
+  const body = `${CSS}<main class="gw" style="text-align:center"><h1>${t.nm_h}</h1><p class="lead" style="margin:0 auto 18px">${esc(t.nm_lead)}</p><button class="dl" id="nmb" type="button">${t.nm_btn}</button><div data-nearip19></div><p id="nme" class="note" hidden>${esc(t.nm_err)} <a href="${P(L, "/destinations")}"${arrow32("dest", L)}>→</a></p>
 <script>(function(){var b=document.getElementById('nmb');b.onclick=function(){if(!navigator.geolocation){document.getElementById('nme').hidden=false;return}b.disabled=true;navigator.geolocation.getCurrentPosition(function(pos){fetch('/api/map.json').then(function(r){return r.json()}).then(function(cs){var la=pos.coords.latitude,lo=pos.coords.longitude,best=null,bd=1e9;cs.forEach(function(r){var c={slug:r[0]},x=r[3],y=r[4];if(x==null)return;var d=(x-la)*(x-la)+((y-lo)*Math.cos(la*Math.PI/180))*((y-lo)*Math.cos(la*Math.PI/180));if(d<bd){bd=d;best=c}});if(best){try{t3track('near_me',{city:best.slug})}catch(_){}location.href=${JSON.stringify(L === "en" ? "" : "/" + L)}+'/'+best.slug}else{document.getElementById('nme').hidden=false;b.disabled=false}})},function(){document.getElementById('nme').hidden=false;b.disabled=false},{maximumAge:600000,timeout:10000})}})();</script></main>`;
   return page({ L, title: `${t.nm_t} | Top3Hotels`, description: t.nm_d, path: "/near-me", body, alts: GROWTH_LANGS });
 }

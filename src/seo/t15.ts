@@ -13,7 +13,9 @@ const NOSTAY: Record<Lang, string> = {
   pt: "Não ficámos nestes hotéis: a escolha baseia-se nas notas, avaliações e preços de referência do Booking.com.",
   da: "Vi har ikke boet på disse hoteller: valget bygger på gæstekarakterer, anmeldelser og referencepriser fra Booking.com.",
 };
-export const noStay15 = (L: Lang, slug: string) => (slug === "odense" ? "" : `<p class="note t15nostay" style="margin:6px 0 0">${esc(NOSTAY[L])} <a href="${P(L, "/editorial-policy")}">→</a></p>`);
+export const noStay15 = (L: Lang, slug: string) => (slug === "odense" ? "" : `<p class="note t15nostay" style="margin:6px 0 0">${esc(NOSTAY[L])} <a href="${P(L, "/editorial-policy")}">${esc(EDPOL32[L] ?? EDPOL32.en!)} →</a></p>`);
+/** T32.37: the arrow link says where it goes (was a bare "→"). */
+const EDPOL32: Partial<Record<Lang, string>> = { en: "Editorial policy", es: "Política editorial", de: "Redaktionelle Richtlinien", fr: "Politique éditoriale", it: "Politica editoriale", pt: "Política editorial", da: "Redaktionel politik" };
 
 /* T15.6: every data source with its licence */
 const SOURCES: [string, string, string, string][] = [

@@ -22,3 +22,8 @@ jobs:
         with:
           name: schema13-informe
           path: docs/tandas/schema13-informe.md
+      # T33.25 (ronda 2): T33 checks (inLanguage, ISO dates/currencies/countries, mainEntityOfPage, English text, city geo/Wikidata/ItemList)
+      - run: python3 tools/t33/ld33.py https://www.top3hotels.com 120
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: t33-ld, path: docs/tandas/t33-ld.json }

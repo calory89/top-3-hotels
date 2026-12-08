@@ -26,7 +26,7 @@ const TX: Record<Lang, {
 
 /** T23.23 / T23.24 / T23.10: "<city> in context" (price against the country, cheaper city nearby, official website). */
 export function context23(o: {
-  meth?: string; L: Lang; slug: string; city: string; cname: string; money: (n: number) => string;
+  meth?: string; chref?: string; L: Lang; slug: string; city: string; cname: string; money: (n: number) => string;
   avg?: number; countryAvgs: number[]; cheaper?: { name: string; href: string; km: number; price: number } | null;
 }) {
   const t = TX[o.L] ?? TX.en;
@@ -35,7 +35,10 @@ export function context23(o: {
   if (o.avg && xs.length >= 5) {
     const med = xs.length % 2 ? xs[(xs.length - 1) / 2]! : (xs[xs.length / 2 - 1]! + xs[xs.length / 2]!) / 2;
     const diff = (o.avg - med) / med;
-    lines.push(esc(Math.abs(diff) < 0.1 ? t.same(o.money(o.avg), o.money(med), xs.length, o.cname) : t.vs(o.money(o.avg), o.money(med), xs.length, o.cname, diff > 0)));
+    const l0 = esc(Math.abs(diff) < 0.1 ? t.same(o.money(o.avg), o.money(med), xs.length, o.cname) : t.vs(o.money(o.avg), o.money(med), xs.length, o.cname, diff > 0));
+    // T32.22: contextual link to the country page inside the text (last mention of the country)
+    const ce = esc(o.cname), ci = l0.lastIndexOf(ce);
+    lines.push(o.chref && ci >= 0 ? l0.slice(0, ci) + `<a href="${o.chref}">${ce}</a>` + l0.slice(ci + ce.length) : l0);
   }
   if (o.cheaper) lines.push(esc(t.cheap("§", String(Math.round(o.cheaper.km)), o.money(o.cheaper.price))).replace("§", `<a href="${o.cheaper.href}">${esc(o.cheaper.name)}</a>`));
   const off = OFFICIAL[o.slug];

@@ -20,3 +20,6 @@ jobs:
         timeout-minutes: 8
       - uses: actions/cache/save@v4
         with: { path: indexables.txt.gz, key: "indexables-${{ github.run_id }}" }
+      # T32.29 (ronda 2): inbound links from the hubs to the 300 cities with most demand (job summary)
+      - run: python3 tools/t32b/inbound_weekly.py https://www.top3hotels.com
+        timeout-minutes: 12

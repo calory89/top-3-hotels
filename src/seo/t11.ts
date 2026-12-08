@@ -35,20 +35,23 @@ async function eventsIndex(L: Lang) {
   const { bySlug } = await data();
   const up = upcoming(d);
   const cn = (e: Ev) => { const c = bySlug.get(e.city); return c ? cityName(c, L) : e.city; };
+  // T32.15: the city of each event links to its city page (same language) when we cover it
+  const cl = (e: Ev) => (bySlug.get(e.city) ? `<a href="${P(L, "/" + e.city)}">${esc(cn(e))}</a>` : esc(cn(e)));
   const tag = (ed: Ed) => { const st = evState(ed, d); return st ? ` <b class="evtag">${esc(st === "on" ? s.on : s.soon)}</b>` : ""; };
   // group by month of the start date (ongoing events sit in the current month)
   const groups = new Map<string, { e: Ev; ed: Ed }[]>();
   for (const x of up) { const k = (x.ed.start < d ? d : x.ed.start).slice(0, 7); groups.set(k, [...(groups.get(k) ?? []), x]); }
-  const months = [...groups.entries()].map(([k, xs]) => `<section><h2>${esc(dt(k + "-01", L, { month: "long", year: "numeric" }).replace(/^./, (c) => c.toUpperCase()))}</h2><ul class="evl">${xs.map(({ e, ed }) => `<li><a href="/lists/${e.slug}">${esc(e.name)}</a>${tag(ed)}<br><span>${esc(evRange(ed, L))} · ${esc(cn(e))}</span> · <a href="${esc(ed.src)}" target="_blank" rel="nofollow noopener">${esc(s.src)}<span aria-hidden="true"> ↗</span></a></li>`).join("")}</ul></section>`).join("");
+  const months = [...groups.entries()].map(([k, xs]) => `<section><h2>${esc(dt(k + "-01", L, { month: "long", year: "numeric" }).replace(/^./, (c) => c.toUpperCase()))}</h2><ul class="evl">${xs.map(({ e, ed }) => `<li><a href="/lists/${e.slug}">${esc(e.name)}</a>${tag(ed)}<br><span>${esc(evRange(ed, L))} · ${cl(e)}</span> · <a href="${esc(ed.src)}" target="_blank" rel="nofollow noopener">${esc(s.src)}<span aria-hidden="true"> ↗</span></a></li>`).join("")}</ul></section>`).join("");
   const rest = EVENTS.filter((e) => !up.some((x) => x.e.slug === e.slug));
   const body = `<p class="crumbs"><a href="${P(L, "/")}">${esc(s.home)}</a> › ${esc(s.events)}</p><h1>${esc(s.h1)}<em>.</em></h1><p class="lead">${esc(s.lead)}</p>
 <p class="note">${esc(s.how)}</p>${months}
-<section><h2>${esc(s.noDate)}</h2><ul class="evl">${rest.map((e) => `<li><a href="/lists/${e.slug}">${esc(e.name)}</a><br><span>${esc(s.usual)}: ${esc(e.when)} · ${esc(cn(e))}</span></li>`).join("")}</ul></section>
+<section><h2>${esc(s.noDate)}</h2><ul class="evl">${rest.map((e) => `<li><a href="/lists/${e.slug}">${esc(e.name)}</a><br><span>${esc(s.usual)}: ${esc(e.when)} · ${cl(e)}</span></li>`).join("")}</ul></section>
 <section><h2>${esc(s.feeds)}</h2><p><a class="btn" href="/events.ics" download>${esc(s.ics)}</a></p><p class="note"><a href="/events.atom">Atom</a> · <a href="/api/events.json">JSON</a></p></section>
 <style>.evl{list-style:none;padding:0;display:grid;gap:12px}.evl li{padding:12px 14px;border:1px solid var(--line,#e3e8ef);border-radius:12px}.evl span{color:var(--muted,#5b6b7f);font-size:14px}.evtag{display:inline-block;margin-left:6px;padding:1px 8px;border-radius:999px;background:#ffe3e7;color:#8a1730;font-size:12px}</style>`;
   const ld = [
     { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Top3Hotels", item: SITE + P(L, "/") }, { "@type": "ListItem", position: 2, name: s.events, item: SITE + P(L, "/events") }] },
-    { "@context": "https://schema.org", "@type": "ItemList", name: s.h1, itemListElement: up.map(({ e }, i) => ({ "@type": "ListItem", position: i + 1, name: e.name, url: `${SITE}/lists/${e.slug}` })) },
+    // T33.34: each event of the list is an Event with the official dates and the city (no invented venue or offers)
+    { "@context": "https://schema.org", "@type": "ItemList", name: s.h1, itemListElement: up.map(({ e, ed }, i) => ({ "@type": "ListItem", position: i + 1, item: { "@type": "Event", name: `${e.name} ${ed.start.slice(0, 4)}`, url: `${SITE}/lists/${e.slug}`, startDate: ed.start, endDate: ed.end, eventStatus: "https://schema.org/EventScheduled", eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode", location: { "@type": "Place", name: e.venue?.name ?? cn(e), address: { "@type": "PostalAddress", addressLocality: cn(e), ...(bySlug.get(e.city)?.cc ? { addressCountry: bySlug.get(e.city)!.cc } : {}) } } } })) },
   ];
   return page({ L, title: `${s.title} | Top3Hotels`, description: `${s.lead} ${up.slice(0, 4).map(({ e, ed }) => `${e.name} (${dt(ed.start, L, { day: "numeric", month: "short" })})`).join(", ")}.`, path: "/events", body, ld, langs: true });
 }

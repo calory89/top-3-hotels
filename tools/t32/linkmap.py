@@ -181,6 +181,18 @@ rep = {
     "inbound_top": inb.most_common(30),
     "inbound_cities_hist": dict(collections.Counter(min(inb[p], 50) // 5 * 5 for p in cities)),
 }
+# T32.41: links between page families (language prefix removed), for the graph in tools/t32b/graph.py
+def famof(u):
+    q = re.sub(r"^/(es|de|fr|it|pt|da)(?=/|$)", "", u) or "/"
+    if q == "/": return "home"
+    if city_re.match(q) and u in SM and q.count("/") == 1 and q[1:] not in ("destinations", "regions", "guides", "tools", "events", "lists", "about", "contact", "privacy", "terms", "cookies", "faq", "glossary", "status", "partners", "press", "map", "saved", "random"): return "city"
+    return q.strip("/").split("/")[0]
+fe = collections.Counter()
+for p0, r in pages.items():
+    for u in set(r["out"]):
+        if u in pages: fe[(famof(p0), famof(u))] += 1
+rep["family_edges"] = [[a, b, n] for (a, b), n in fe.most_common(400)]
+rep["family_pages"] = dict(collections.Counter(famof(p0) for p0 in pages))
 for k in ["orphans_n", "cities_under5_n", "deeper_than3_n", "over150_n", "nofollow_internal_n", "to_noindex_n", "to_redirect_n", "broken_n", "params_n", "blank_no_noopener_n", "img_link_no_alt_n", "dup_ids_pages", "ld_relative_n"]:
     print(k, rep[k])
 print("depth", rep["depth_hist"])

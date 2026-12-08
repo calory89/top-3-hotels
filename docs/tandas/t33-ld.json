@@ -1,0 +1,628 @@
+{
+ "base": "http://localhost:8787",
+ "pages": 406,
+ "errors": {
+  "english": 6
+ },
+ "no_inLanguage": 1,
+ "examples": {
+  "english": [
+   "/da/ english:description:Independent hotel guide: three hotels per city (budget, best value, lu",
+   "/de/ english:description:Independent hotel guide: three hotels per city (budget, best value, lu",
+   "/es/ english:description:Independent hotel guide: three hotels per city (budget, best value, lu",
+   "/fr/ english:description:Independent hotel guide: three hotels per city (budget, best value, lu",
+   "/it/ english:description:Independent hotel guide: three hotels per city (budget, best value, lu",
+   "/pt/ english:description:Independent hotel guide: three hotels per city (budget, best value, lu"
+  ]
+ },
+ "types_by_family": {
+  "about": {
+   "AboutPage": 1,
+   "BreadcrumbList": 1,
+   "ImageObject": 1,
+   "ListItem": 1,
+   "Organization": 1,
+   "Person": 1,
+   "WebSite": 1
+  },
+  "accessibility": {
+   "BreadcrumbList": 7,
+   "ImageObject": 7,
+   "ListItem": 7,
+   "Organization": 7,
+   "WebPage": 7,
+   "WebSite": 7
+  },
+  "affiliate-disclosure": {
+   "BreadcrumbList": 7,
+   "ImageObject": 7,
+   "ListItem": 7,
+   "Organization": 7,
+   "WebPage": 7,
+   "WebSite": 7
+  },
+  "answers": {
+   "Answer": 2,
+   "BreadcrumbList": 2,
+   "FAQPage": 2,
+   "ImageObject": 2,
+   "ListItem": 2,
+   "Organization": 2,
+   "Question": 2,
+   "WebPage": 2,
+   "WebSite": 2
+  },
+  "awards": {
+   "BreadcrumbList": 7,
+   "CollectionPage": 7,
+   "ImageObject": 7,
+   "ListItem": 7,
+   "Organization": 7,
+   "WebSite": 7
+  },
+  "best-value": {
+   "BreadcrumbList": 8,
+   "CollectionPage": 8,
+   "ImageObject": 8,
+   "ItemList": 8,
+   "ListItem": 8,
+   "Organization": 8,
+   "WebSite": 8
+  },
+  "best-value-hotels-2026": {
+   "BreadcrumbList": 7,
+   "ImageObject": 7,
+   "ItemList": 7,
+   "ListItem": 7,
+   "Organization": 7,
+   "WebPage": 7,
+   "WebSite": 7
+  },
+  "budget": {
+   "BreadcrumbList": 7,
+   "CollectionPage": 7,
+   "ImageObject": 7,
+   "ListItem": 7,
+   "Organization": 7,
+   "WebSite": 7
+  },
+  "changelog": {
+   "BreadcrumbList": 1,
+   "ImageObject": 1,
+   "ListItem": 1,
+   "Organization": 1,
+   "WebPage": 1,
+   "WebSite": 1
+  },
+  "cheap-cities": {
+   "BreadcrumbList": 7,
+   "CollectionPage": 7,
+   "ImageObject": 7,
+   "ItemList": 7,
+   "ListItem": 7,
+   "Organization": 7,
+   "WebSite": 7
+  },
+  "city": {
+   "AdministrativeArea": 6,
+   "Answer": 8,
+   "BreadcrumbList": 8,
+   "City": 8,
+   "Country": 8,
+   "FAQPage": 8,
+   "GeoCoordinates": 8,
+   "Hotel": 8,
+   "ImageObject": 8,
+   "ItemList": 8,
+   "ListItem": 8,
+   "LocationFeatureSpecification": 8,
+   "Organization": 8,
+   "PostalAddress": 8,
+   "Question": 8,
+   "Rating": 8,
+   "SpeakableSpecification": 8,
+   "WebPage": 8,
+   "WebSite": 8
+  },
+  "coastal-cities": {
+   "BreadcrumbList": 8,
+   "CollectionPage": 8,
+   "ImageObject": 8,
+   "ItemList": 8,
+   "ListItem": 8,
+   "Organization": 8,
+   "WebSite": 8
+  },
+  "contact": {
+   "BreadcrumbList": 7,
+   "ContactPage": 7,
+   "ImageObject": 7,
+   "ListItem": 7,
+   "Organization": 7,
+   "WebSite": 7
+  },
+  "continent": {
+   "BreadcrumbList": 8,
+   "CollectionPage": 8,
+   "ImageObject": 8,
+   "ListItem": 8,
+   "Organization": 8,
+   "WebSite": 8
+  },
+  "cool-summer": {
+   "BreadcrumbList": 2,
+   "ImageObject": 2,
+   "ItemList": 2,
+   "ListItem": 2,
+   "Organization": 2,
+   "WebPage": 2,
+   "WebSite": 2
+  },
+  "corrections": {
+   "BreadcrumbList": 1,
+   "ImageObject": 1,
+   "ListItem": 1,
+   "Organization": 1,
+   "WebPage": 1,
+   "WebSite": 1
+  },
+  "country": {
+   "Answer": 15,
+   "BreadcrumbList": 15,
+   "CollectionPage": 15,
+   "FAQPage": 15,
+   "ImageObject": 15,
+   "ItemList": 15,
+   "ListItem": 15,
+   "Organization": 15,
+   "Question": 15,
+   "WebSite": 15
+  },
+  "destinations": {
+   "BreadcrumbList": 7,
+   "CollectionPage": 7,
+   "ImageObject": 7,
+   "ListItem": 7,
+   "Organization": 7,
+   "WebSite": 7
+  },
+  "editorial-policy": {
+   "BreadcrumbList": 7,
+   "ImageObject": 7,
+   "ListItem": 7,
+   "Organization": 7,
+   "WebPage": 7,
+   "WebSite": 7
+  },
+  "events": {
+   "BreadcrumbList": 7,
+   "CollectionPage": 7,
+   "Event": 7,
+   "ImageObject": 7,
+   "ItemList": 7,
+   "ListItem": 7,
+   "Organization": 7,
+   "Place": 7,
+   "PostalAddress": 7,
+   "WebSite": 7
+  },
+  "faq": {
+   "Answer": 2,
+   "BreadcrumbList": 2,
+   "FAQPage": 2,
+   "ImageObject": 2,
+   "ListItem": 2,
+   "Organization": 2,
+   "Question": 2,
+   "WebPage": 2,
+   "WebSite": 2
+  },
+  "five-star-under-150": {
+   "BreadcrumbList": 7,
+   "CollectionPage": 7,
+   "ImageObject": 7,
+   "ItemList": 7,
+   "ListItem": 7,
+   "Organization": 7,
+   "WebSite": 7
+  },
+  "five-star-under-200": {
+   "BreadcrumbList": 7,
+   "CollectionPage": 7,
+   "ImageObject": 7,
+   "ItemList": 7,
+   "ListItem": 7,
+   "Organization": 7,
+   "WebSite": 7
+  },
+  "five-star-under-300": {
+   "BreadcrumbList": 7,
+   "CollectionPage": 7,
+   "ImageObject": 7,
+   "ItemList": 7,
+   "ListItem": 7,
+   "Organization": 7,
+   "WebSite": 7
+  },
+  "for-hotels": {
+   "BreadcrumbList": 1,
+   "ImageObject": 1,
+   "ListItem": 1,
+   "Organization": 1,
+   "WebPage": 1,
+   "WebSite": 1
+  },
+  "from": {
+   "BreadcrumbList": 8,
+   "CollectionPage": 8,
+   "ImageObject": 8,
+   "ItemList": 8,
+   "ListItem": 8,
+   "Organization": 8,
+   "WebSite": 8
+  },
+  "guides": {
+   "Article": 15,
+   "BreadcrumbList": 15,
+   "CollectionPage": 7,
+   "ImageObject": 15,
+   "ListItem": 15,
+   "Organization": 15,
+   "WebSite": 15,
+   "Person": 8,
+   "City": 2,
+   "GeoCoordinates": 2
+  },
+  "gyms": {
+   "Answer": 8,
+   "BreadcrumbList": 8,
+   "CollectionPage": 8,
+   "FAQPage": 8,
+   "Hotel": 8,
+   "ImageObject": 8,
+   "ItemList": 8,
+   "ListItem": 8,
+   "LocationFeatureSpecification": 8,
+   "Organization": 8,
+   "PostalAddress": 8,
+   "PropertyValue": 8,
+   "Question": 8,
+   "Rating": 8,
+   "WebSite": 8
+  },
+  "hidden-gems": {
+   "BreadcrumbList": 7,
+   "ImageObject": 7,
+   "ItemList": 7,
+   "ListItem": 7,
+   "Organization": 7,
+   "WebPage": 7,
+   "WebSite": 7
+  },
+  "home": {
+   "EntryPoint": 13,
+   "Organization": 13,
+   "Person": 7,
+   "SearchAction": 13,
+   "WebSite": 13,
+   "Answer": 12,
+   "FAQPage": 12,
+   "ImageObject": 6,
+   "Question": 12,
+   "WebPage": 12
+  },
+  "hotel": {
+   "Answer": 60,
+   "BreadcrumbList": 60,
+   "City": 60,
+   "Country": 60,
+   "FAQPage": 60,
+   "GeoCoordinates": 60,
+   "Hotel": 60,
+   "ImageObject": 60,
+   "ListItem": 60,
+   "LocationFeatureSpecification": 60,
+   "Organization": 60,
+   "PostalAddress": 60,
+   "Question": 60,
+   "Rating": 60,
+   "SpeakableSpecification": 60,
+   "WebPage": 60,
+   "WebSite": 60,
+   "Airport": 1,
+   "TrainStation": 1
+  },
+  "hotel-price-index": {
+   "BreadcrumbList": 7,
+   "DataDownload": 7,
+   "Dataset": 7,
+   "ImageObject": 7,
+   "ListItem": 7,
+   "Organization": 7,
+   "WebPage": 7,
+   "WebSite": 7
+  },
+  "hotels-by-price": {
+   "BreadcrumbList": 8,
+   "CollectionPage": 8,
+   "ImageObject": 8,
+   "ItemList": 5,
+   "ListItem": 8,
+   "Organization": 8,
+   "WebSite": 8
+  },
+  "how-we-choose": {
+   "BreadcrumbList": 7,
+   "ImageObject": 7,
+   "ListItem": 7,
+   "Organization": 7,
+   "WebPage": 7,
+   "WebSite": 7
+  },
+  "imprint": {
+   "BreadcrumbList": 6,
+   "ImageObject": 6,
+   "ListItem": 6,
+   "Organization": 6,
+   "WebPage": 6,
+   "WebSite": 6
+  },
+  "islands": {
+   "BreadcrumbList": 8,
+   "CollectionPage": 8,
+   "ImageObject": 8,
+   "ItemList": 7,
+   "ListItem": 8,
+   "Organization": 8,
+   "WebSite": 8
+  },
+  "lists": {
+   "BreadcrumbList": 15,
+   "CollectionPage": 15,
+   "ImageObject": 15,
+   "ListItem": 15,
+   "Organization": 15,
+   "WebSite": 15,
+   "ItemList": 14,
+   "Event": 3,
+   "Place": 3,
+   "PostalAddress": 3,
+   "GeoCoordinates": 1
+  },
+  "methodology-data": {
+   "BreadcrumbList": 1,
+   "ImageObject": 1,
+   "ListItem": 1,
+   "Organization": 1,
+   "TechArticle": 1,
+   "WebPage": 1,
+   "WebSite": 1
+  },
+  "mountain-cities": {
+   "BreadcrumbList": 7,
+   "ImageObject": 7,
+   "ItemList": 7,
+   "ListItem": 7,
+   "Organization": 7,
+   "WebPage": 7,
+   "WebSite": 7
+  },
+  "near": {
+   "Answer": 8,
+   "BreadcrumbList": 8,
+   "FAQPage": 8,
+   "GeoCoordinates": 8,
+   "ImageObject": 8,
+   "ItemList": 8,
+   "ListItem": 8,
+   "Organization": 8,
+   "Question": 8,
+   "TouristAttraction": 8,
+   "WebPage": 8,
+   "WebSite": 8
+  },
+  "near-me": {
+   "BreadcrumbList": 7,
+   "ImageObject": 7,
+   "ListItem": 7,
+   "Organization": 7,
+   "WebPage": 7,
+   "WebSite": 7
+  },
+  "northern-lights": {
+   "BreadcrumbList": 2,
+   "ImageObject": 2,
+   "ItemList": 2,
+   "ListItem": 2,
+   "Organization": 2,
+   "WebPage": 2,
+   "WebSite": 2
+  },
+  "open-data": {
+   "BreadcrumbList": 7,
+   "DataDownload": 7,
+   "Dataset": 7,
+   "ImageObject": 7,
+   "ListItem": 7,
+   "Organization": 7,
+   "WebPage": 7,
+   "WebSite": 7
+  },
+  "partners": {
+   "BreadcrumbList": 1,
+   "ImageObject": 1,
+   "ListItem": 1,
+   "Organization": 1,
+   "Person": 1,
+   "WebPage": 1,
+   "WebSite": 1
+  },
+  "photo-policy": {
+   "BreadcrumbList": 7,
+   "ImageObject": 7,
+   "ListItem": 7,
+   "Organization": 7,
+   "WebPage": 7,
+   "WebSite": 7
+  },
+  "pools": {
+   "Answer": 8,
+   "BreadcrumbList": 8,
+   "CollectionPage": 8,
+   "FAQPage": 8,
+   "Hotel": 8,
+   "ImageObject": 8,
+   "ItemList": 8,
+   "ListItem": 8,
+   "LocationFeatureSpecification": 8,
+   "Organization": 8,
+   "PostalAddress": 8,
+   "PropertyValue": 8,
+   "Question": 8,
+   "Rating": 8,
+   "WebSite": 8
+  },
+  "press": {
+   "BreadcrumbList": 7,
+   "ImageObject": 7,
+   "ListItem": 7,
+   "Organization": 7,
+   "WebPage": 7,
+   "WebSite": 7
+  },
+  "rated-9-under-60": {
+   "BreadcrumbList": 7,
+   "CollectionPage": 7,
+   "ImageObject": 7,
+   "ListItem": 7,
+   "Organization": 7,
+   "WebSite": 7
+  },
+  "regions": {
+   "AdministrativeArea": 8,
+   "BreadcrumbList": 8,
+   "City": 8,
+   "CollectionPage": 8,
+   "Country": 8,
+   "GeoCoordinates": 8,
+   "ImageObject": 8,
+   "ItemList": 8,
+   "ListItem": 8,
+   "Organization": 8,
+   "WebSite": 8
+  },
+  "reports": {
+   "Article": 7,
+   "BreadcrumbList": 7,
+   "ImageObject": 7,
+   "ListItem": 7,
+   "Organization": 7,
+   "WebSite": 7
+  },
+  "routes": {
+   "BreadcrumbList": 8,
+   "City": 8,
+   "CollectionPage": 8,
+   "ImageObject": 8,
+   "ItemList": 8,
+   "ListItem": 8,
+   "Organization": 8,
+   "TouristTrip": 8,
+   "WebSite": 8
+  },
+  "sources": {
+   "BreadcrumbList": 1,
+   "ImageObject": 1,
+   "ListItem": 1,
+   "Organization": 1,
+   "WebPage": 1,
+   "WebSite": 1
+  },
+  "status": {
+   "BreadcrumbList": 1,
+   "ImageObject": 1,
+   "ListItem": 1,
+   "Organization": 1,
+   "WebPage": 1,
+   "WebSite": 1
+  },
+  "tools": {
+   "BreadcrumbList": 7,
+   "CollectionPage": 7,
+   "ImageObject": 7,
+   "ItemList": 7,
+   "ListItem": 7,
+   "Organization": 7,
+   "WebSite": 7
+  },
+  "winter-sun": {
+   "BreadcrumbList": 2,
+   "ImageObject": 2,
+   "ItemList": 2,
+   "ListItem": 2,
+   "Organization": 2,
+   "WebPage": 2,
+   "WebSite": 2
+  }
+ },
+ "fam_counts": {
+  "home": 13,
+  "about": 1,
+  "accessibility": 7,
+  "affiliate-disclosure": 7,
+  "answers": 2,
+  "awards": 7,
+  "best-value-hotels-2026": 7,
+  "budget": 7,
+  "changelog": 1,
+  "cheap-cities": 7,
+  "contact": 7,
+  "continent": 8,
+  "cool-summer": 2,
+  "corrections": 1,
+  "country": 15,
+  "best-value": 8,
+  "coastal-cities": 8,
+  "destinations": 7,
+  "editorial-policy": 7,
+  "city": 8,
+  "events": 7,
+  "five-star-under-150": 7,
+  "five-star-under-200": 7,
+  "five-star-under-300": 7,
+  "from": 8,
+  "guides": 15,
+  "gyms": 8,
+  "hidden-gems": 7,
+  "hotel-price-index": 7,
+  "hotel": 60,
+  "hotels-by-price": 8,
+  "how-we-choose": 7,
+  "imprint": 6,
+  "islands": 8,
+  "lists": 15,
+  "mountain-cities": 7,
+  "near-me": 7,
+  "near": 8,
+  "open-data": 7,
+  "photo-policy": 7,
+  "press": 7,
+  "rated-9-under-60": 7,
+  "reports": 7,
+  "routes": 8,
+  "tools": 7,
+  "regions": 8,
+  "faq": 2,
+  "northern-lights": 2,
+  "pools": 8,
+  "winter-sun": 2,
+  "for-hotels": 1,
+  "methodology-data": 1,
+  "partners": 1,
+  "sources": 1,
+  "status": 1
+ },
+ "no_inLanguage_examples": [
+  "/"
+ ]
+}

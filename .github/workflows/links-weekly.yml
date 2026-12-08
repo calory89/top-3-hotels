@@ -14,3 +14,9 @@ jobs:
       - if: always()
         uses: actions/upload-artifact@v4
         with: { name: links-audit, path: links-audit.json }
+      # T32.42 (ronda 2): broken external links (official event sources, data sources, city websites)
+      - run: python3 tools/t32b/extlinks.py https://www.top3hotels.com 40 || true
+        timeout-minutes: 25
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: extlinks, path: docs/tandas/t32/extlinks.json }
