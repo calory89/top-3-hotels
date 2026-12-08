@@ -203,7 +203,7 @@ const srcLink = (s: string) => {
   } catch {
     return "";
   }
-  if (/(^|\.)booking\.com$/.test(h)) return `<a href="${esc(CJ_BOOKING(s, "t3gymsrc"))}" rel="sponsored nofollow noopener" target="_blank">${esc(host(s))}</a>`;
+  if (/(^|\.)booking\.com$/.test(h)) return `<a href="${esc(CJ_BOOKING(s, "t3gymsrc"))}" rel="sponsored nofollow noopener" target="_blank">Booking.com</a>`;
   if (OTA_NOAFF.test(h)) return `<span class="nolink">${esc(host(s))}</span>`;
   return `<a href="${esc(s)}" rel="nofollow noopener" target="_blank">${esc(host(s))}</a>`;
 };
@@ -234,7 +234,7 @@ function card(t: Tier, p: GymPick | null, city: GymCity, L: Lang, cityImg: strin
   return `<article class="gcard ${t}" id="${t}"><div class="ph">${chips}${tag}${img ? `<img src="${ESC_URL(img)}"${bsSet(img)} alt="${esc(`${p.hotel}, ${(city as GymCity & { _cn?: string })._cn ?? city.city}`)}" width="640" height="480" loading="lazy" referrerpolicy="no-referrer"${fbAttr([...phs.slice(1), cityImg])}><small>${esc(credit)}</small>` : ""}</div>
 <div class="bd"><h2>${esc(p.hotel)}</h2><div class="meta">${stars}${esc(p.area ?? city.city)}</div>${((q) => `${q._also ? `<p class="also"><a href="${esc(q._alsoHref ?? "")}">${esc(q._also)}</a></p>` : ""}${q._spaToo ? `<p class="also">${esc(SPATOO[L])}</p>` : ""}`)(p as GymPick & { _also?: string; _alsoHref?: string; _spaToo?: boolean })}${price ? `<div class="meta pdate">${esc(Y[L].priceRef(isoOf(price.checked) || "2026"))}</div>` : ""}<p>${esc(L === "es" ? p.summary_es : p.summary_en)}</p>${rows.length ? `<dl>${rows.join("")}</dl>` : ""}${p.confidence === "low" ? `<p class="warn">${esc(x.low)}</p>` : ""}
 ${ctasFor(p, x, slug, t)}
-<div class="src">${esc(x.sources)}: ${p.sources.map((s) => srcLink(s)).join("")}</div></div></article>`;
+<div class="src">${esc(x.sources)}: ${[...new Map(p.sources.map((s) => [host(s), s] as [string, string])).values()].map((s) => srcLink(s)).join("")}</div></div></article>`;
 }
 
 /** Whole hotel card opens Booking (city cards and gym cards); buttons, links and toggles keep their own action. */

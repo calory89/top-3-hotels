@@ -692,7 +692,7 @@ export type Trust = {
 export const Z: Record<Lang, Trust> = {
   en: {
     disc: "We may earn a commission if you book. It never changes our picks.",
-    consent: "We use cookies for booking-partner tracking and basic statistics. Essential cookies are always on.",
+    consent: "If you accept, we load our booking partner Travelpayouts, which may set cookies to credit bookings to us. If you reject, nothing is loaded. We set no tracking cookies of our own.",
     accept: "Accept",
     reject: "Reject",
     more: "Cookie policy",
@@ -704,7 +704,7 @@ export const Z: Record<Lang, Trust> = {
   },
   es: {
     disc: "Podemos ganar una comisión si reservas. Nunca cambia nuestra elección.",
-    consent: "Usamos cookies para el seguimiento de los socios de reserva y estadísticas básicas. Las esenciales están siempre activas.",
+    consent: "Si aceptas, cargamos a nuestro socio de reservas Travelpayouts, que puede usar cookies para atribuirnos las reservas. Si rechazas, no se carga nada. No usamos cookies de seguimiento propias.",
     accept: "Aceptar",
     reject: "Rechazar",
     more: "Política de cookies",
@@ -716,7 +716,7 @@ export const Z: Record<Lang, Trust> = {
   },
   de: {
     disc: "Wir erhalten ggf. eine Provision, wenn Sie buchen. Unsere Auswahl ändert das nie.",
-    consent: "Wir nutzen Cookies für das Tracking unserer Buchungspartner und einfache Statistiken. Notwendige Cookies sind immer aktiv.",
+    consent: "Wenn Sie zustimmen, laden wir unseren Buchungspartner Travelpayouts, der Cookies setzen kann, um uns Buchungen zuzuordnen. Wenn Sie ablehnen, wird nichts geladen. Eigene Tracking-Cookies setzen wir nicht.",
     accept: "Akzeptieren",
     reject: "Ablehnen",
     more: "Cookie-Richtlinie",
@@ -728,7 +728,7 @@ export const Z: Record<Lang, Trust> = {
   },
   fr: {
     disc: "Nous pouvons toucher une commission si vous réservez. Cela ne change jamais nos choix.",
-    consent: "Nous utilisons des cookies pour le suivi de nos partenaires de réservation et des statistiques simples. Les cookies essentiels sont toujours actifs.",
+    consent: "Si vous acceptez, nous chargeons notre partenaire de réservation Travelpayouts, qui peut déposer des cookies pour nous attribuer les réservations. Si vous refusez, rien n'est chargé. Nous ne déposons aucun cookie de suivi propre.",
     accept: "Accepter",
     reject: "Refuser",
     more: "Politique cookies",
@@ -740,7 +740,7 @@ export const Z: Record<Lang, Trust> = {
   },
   it: {
     disc: "Potremmo ricevere una commissione se prenoti. Non cambia mai le nostre scelte.",
-    consent: "Usiamo cookie per il tracciamento dei partner di prenotazione e statistiche di base. I cookie essenziali sono sempre attivi.",
+    consent: "Se accetti, carichiamo il nostro partner di prenotazione Travelpayouts, che può usare cookie per attribuirci le prenotazioni. Se rifiuti, non viene caricato nulla. Non usiamo cookie di tracciamento nostri.",
     accept: "Accetta",
     reject: "Rifiuta",
     more: "Cookie policy",
@@ -752,7 +752,7 @@ export const Z: Record<Lang, Trust> = {
   },
   pt: {
     disc: "Podemos receber uma comissão se reservar. Isso nunca muda as nossas escolhas.",
-    consent: "Usamos cookies para o acompanhamento dos parceiros de reserva e estatísticas básicas. Os essenciais estão sempre ativos.",
+    consent: "Se aceitar, carregamos o nosso parceiro de reservas Travelpayouts, que pode usar cookies para nos atribuir as reservas. Se recusar, nada é carregado. Não usamos cookies de rastreio próprios.",
     accept: "Aceitar",
     reject: "Rejeitar",
     more: "Política de cookies",
@@ -764,7 +764,7 @@ export const Z: Record<Lang, Trust> = {
   },
   da: {
     disc: "Vi kan få provision, hvis du booker. Det ændrer aldrig vores valg.",
-    consent: "Vi bruger cookies til sporing for vores bookingpartnere og enkel statistik. Nødvendige cookies er altid slået til.",
+    consent: "Hvis du accepterer, indlæser vi vores bookingpartner Travelpayouts, som kan sætte cookies for at tilskrive os bookinger. Hvis du afviser, indlæses intet. Vi sætter ingen egne sporingscookies.",
     accept: "Accepter",
     reject: "Afvis",
     more: "Cookiepolitik",

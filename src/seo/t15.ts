@@ -34,7 +34,7 @@ const SOURCES: [string, string, string, string][] = [
 export function sourcesPage15() {
   const body = `<p class="crumbs"><a href="/">Top3Hotels</a> › Sources</p><h1>Our data sources<em>.</em></h1><p class="lead">Where each piece of data on Top3Hotels comes from, and its licence. Our own picks and summaries are open data under CC BY 4.0 (<a href="/open-data">open data</a>).</p>
 <div class="tablewrap" style="overflow-x:auto"><table class="ix"><thead><tr><th>Source</th><th>What we use it for</th><th>Licence</th></tr></thead><tbody>${SOURCES.map(([n, u, w, l]) => `<tr><td><a href="${esc(u)}" rel="${/booking\.com|liteapi/.test(u) ? "nofollow noopener" : "noopener"}" target="_blank">${esc(n)}</a></td><td>${esc(w)}</td><td>${esc(l)}</td></tr>`).join("")}</tbody></table></div>
-<p class="note">Method: <a href="/how-we-choose">How we choose</a> · <a href="/methodology-data">Formulas</a> · <a href="/editorial-policy">Editorial policy</a> · <a href="/corrections">Corrections</a></p>`;
+<p class="note">Method: <a href="/how-we-choose">How we choose</a> · <a href="/methodology-data">Formulas</a> · <a href="/editorial-policy">Editorial policy</a> · <a href="/corrections">Corrections</a> · <a href="/data-quality">Data quality by city</a> · <a href="/licenses">Third-party licences</a></p>`;
   return page({ L: "en", title: "Data sources and licences | Top3Hotels", description: "Every data source behind Top3Hotels (Booking.com, OpenStreetMap, OurAirports, Wikidata, Wikipedia, GeoNames, NASA POWER, Natural Earth, ECB) and its licence.", path: "/sources", body });
 }
 
@@ -49,11 +49,15 @@ const CORR: [string, string, string][] = [
   ["2026-11-26", "City pages", "Meta descriptions no longer cut a hotel name in half."],
   ["2026-11-26", "Cards and hotel pages", "\"Chosen from 1 hotels\" and other wrong plurals fixed; a distance of \"0 m\" now reads \"< 50 m\"."],
   ["2026-11-26", "Pages in all languages", "Dates in English format on non-English pages changed to the local format."],
+  ["2026-12-08", "City and guide pages", "\"The Top-rated Area in ...\" was shown as if it were a neighbourhood name in 786 cities. It is no longer shown as an area."],
+  ["2026-12-08", "Country, price and best-value pages in German, French, Italian, Portuguese and Danish", "Prices and scores in English format (€54, 8.5/10) changed to the local format (54 €, 8,5/10); country names translated."],
+  ["2026-12-08", "Pages in German", "Mixed informal (du) and formal (Sie) address made consistently formal."],
+  ["2026-12-08", "Guides and source lists", "12 links to outside pages that no longer exist (404 or no longer online) now show as plain text instead of broken links."],
 ];
 export function correctionsPage15() {
   const body = `<p class="crumbs"><a href="/">Top3Hotels</a> › Corrections</p><h1>Corrections<em>.</em></h1><p class="lead">Errors we found or were told about, what we changed and when. To report one, use the report link on any page or the <a href="/contact">contact page</a>.</p>
 <div class="tablewrap" style="overflow-x:auto"><table class="ix"><thead><tr><th>Date</th><th>Page</th><th>What changed</th></tr></thead><tbody>${CORR.map(([d, p, x]) => `<tr><td><time datetime="${d}">${d}</time></td><td>${esc(p)}</td><td>${esc(x)}</td></tr>`).join("")}</tbody></table></div>
-<p class="note">See also the <a href="/changelog">changelog</a> of data and method.</p>`;
+<p class="note">See also the <a href="/changelog">changelog</a> of data and method, <a href="/known-issues">known issues</a> not fixed yet and <a href="/trust">Trust and transparency</a>.</p>`;
   return page({ L: "en", title: "Corrections log | Top3Hotels", description: "Public log of corrections on Top3Hotels: date, page and what changed.", path: "/corrections", body });
 }
 
@@ -73,4 +77,4 @@ export function editorialPage15(L: Lang) {
   const body = `<p class="crumbs"><a href="${P(L, "/")}">Top3Hotels</a> › ${esc(t.h)}</p><h1>${esc(t.h)}<em>.</em></h1><div class="prose">${t.p.map((x) => `<p>${esc(x)}</p>`).join("")}<p><a href="/how-we-choose">How we choose</a> · <a href="/methodology-data">Formulas</a> · <a href="/sources">Sources</a> · <a href="/corrections">Corrections</a> · <a href="${P(L, "/affiliate-disclosure")}">Affiliate disclosure</a></p></div>`;
   return page({ L, title: `${t.t} | Top3Hotels`, description: t.d, path: "/editorial-policy", body, langs: true });
 }
-export const LLMS15 = `- [Data sources and licences](https://www.top3hotels.com/sources)\n- [Editorial policy](https://www.top3hotels.com/editorial-policy)\n- [Corrections log](https://www.top3hotels.com/corrections)\n- [Site FAQ](https://www.top3hotels.com/faq)\n- [Photo policy](https://www.top3hotels.com/photo-policy)\n- [Accessibility statement](https://www.top3hotels.com/accessibility)\n- [Data status](https://www.top3hotels.com/status)\n- [For hotels: corrections and badge](https://www.top3hotels.com/for-hotels)\n`;
+export const LLMS15 = `- [Data sources and licences](https://www.top3hotels.com/sources)\n- [Editorial policy](https://www.top3hotels.com/editorial-policy)\n- [Corrections log](https://www.top3hotels.com/corrections)\n- [Site FAQ](https://www.top3hotels.com/faq)\n- [Photo policy](https://www.top3hotels.com/photo-policy)\n- [Accessibility statement](https://www.top3hotels.com/accessibility)\n- [Data status](https://www.top3hotels.com/status)\n- [For hotels: corrections and badge](https://www.top3hotels.com/for-hotels)\n- [Trust and transparency](https://www.top3hotels.com/trust)\n- [How we check prices](https://www.top3hotels.com/how-we-check-prices)\n- [Why a hotel is not listed](https://www.top3hotels.com/why-not-listed)\n- [Data quality by city](https://www.top3hotels.com/data-quality)\n- [Hotel prices by country, Q4 2026](https://www.top3hotels.com/reports/hotel-prices-by-country)\n- [Known issues](https://www.top3hotels.com/known-issues)\n- [Third-party licences](https://www.top3hotels.com/licenses)\n`;
