@@ -23,3 +23,8 @@ jobs:
       # T32.29 (ronda 2): inbound links from the hubs to the 300 cities with most demand (job summary)
       - run: python3 tools/t32b/inbound_weekly.py https://www.top3hotels.com
         timeout-minutes: 12
+      # T36.40 (ronda 2): impressions of the data guides from the weekly GSC reports, in the job summary
+      - run: python3 tools/t36/guides_gsc.py >> "$GITHUB_STEP_SUMMARY"
+      # T36.38: monthly-style review of the data guides (old review dates, ended event editions); warnings only
+      - run: python3 tools/t36/lint36.py https://www.top3hotels.com --expired >> "$GITHUB_STEP_SUMMARY" || true
+        timeout-minutes: 10

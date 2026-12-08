@@ -49,6 +49,7 @@ import { BADGE31, home31, nav31, share31, localAlias31, stickyLabel31 } from "./
 import { wpType33 } from "./t33";
 import { aboutData34, picksChanges34, PICKS_CHANGES34 } from "./t34p";
 import { handleT35, T35_PATHS } from "./t35";
+import { handleT36, sitemap36, FEED36, guides36City } from "./t36";
 import { nfDym32, nfLinks32, RANK32, priceRange32, amenTag32, TOP300_32, TOP_RANK32, popLine32, siteMap32, methodEx32, METHOD_CITIES32, unlinkDead32 } from "./t32";
 /** T32.25: example cities on the method page (local names, same language). */
 export async function mex32(L: Lang) {
@@ -1558,7 +1559,7 @@ ${hs.map((h, i) => `<tr><td>${esc(label(h, L))}</td><td>${bks(h, "t3city-t") ? `
 </tbody></table></div>${chart16(hs.map((h) => [/* T22.34: cut on a word, never "Upscale alternat" */ label(h, L).length > 16 ? label(h, L).slice(0, 16).replace(/\s+\S*$/, "") + "…" : label(h, L), catKey(h), h.booking?.score] as [string, string, number | undefined]), allD ? dC.map((d) => Math.round(d * 10) / 10) : null, L)}<p class="note">${esc(c4.scale)}${ap ? ` ${esc(c4.srcAir)}` : ""}${ap && (AIRWEB as Record<string, string>)[ap.i] ? ` <a href="${esc((AIRWEB as Record<string, string>)[ap.i])}" target="_blank" rel="nofollow noopener">${esc(({ en: "Official website", es: "Web oficial", de: "Offizielle Website", fr: "Site officiel", it: "Sito ufficiale", pt: "Site oficial", da: "Officiel hjemmeside" } as Record<string, string>)[L] ?? "Official website")}: ${esc(ap.n)}<span aria-hidden="true"> ↗</span></a>` : ""}${x4.some((x) => x.dist.includes("🚆")) ? ` ${esc(tx5(L).stNote)}` : ""}</p></section>
 ${qa14(L, faq.slice(0, 3))}
 <section aria-labelledby="faq"><h2 id="faq">${esc(t.faqTitle(city.city))}</h2>${faq25(faq.slice(3) as [string, string][], esc)}</section>
-${events4}${sim4}${next4}${await regionLine(city.slug, L).catch(() => "")}${await acrossBorder(city.slug, L).catch(() => "")}
+${events4}${guides36City(city.slug, L)}${sim4}${next4}${await regionLine(city.slug, L).catch(() => "")}${await acrossBorder(city.slug, L).catch(() => "")}
 <section aria-labelledby="how"><h2 id="how">${esc(t.howTitle)}</h2><p class="lead">${esc(t.howText)} <a href="/how-we-choose">${esc(t.how)} →</a></p></section>
 <section aria-labelledby="src"><h2 id="src">${esc(xt.sources)}</h2><p class="sources">${esc(xt.sourcesText)} ${esc(checkedText)}.</p>${sources23(L, city0.country, { wd: ctx23.includes("(Wikidata)"), photo: Boolean(hero?.page), map: true })}
 <div class="forhotels"><h3 class="serif" style="font-size:22px;margin:0 0 6px">${esc(xt.badgeQ)}</h3><p style="margin:0;font-size:14px;color:var(--muted)">${esc(xt.badgeHow)}</p>${hs.map((h) => `<p style="margin:12px 0 0;font-weight:600">${esc(h.name)}</p><code>${esc(`<a href="${SITE}${P(L, "/" + city.slug)}" target="_blank" rel="noopener" title="${BADGE31[L](label(h, L), city.city)}"><img src="${SITE}/badge/${city.slug}/${catKey(h)}.svg" width="180" height="60" alt="${BADGE31[L](label(h, L), city.city)} 2026"></a>`)}</code>`).join("")}<p style="margin:0;font-size:13px"><a href="/partners">${esc(xt.forHotels)} →</a></p><h3 class="serif" style="font-size:22px;margin:22px 0 6px">${esc(y.embedTitle)}</h3><p style="margin:0;font-size:14px;color:var(--muted)">${esc(y.embedHow)} <a href="/embed/${esc(city.slug)}" target="_blank" rel="noopener">Preview ↗</a></p><code>${esc(embed)}</code></div></section>
@@ -2506,7 +2507,7 @@ async function feedJson() {
   }));
   const log = CHANGES14.map(([day, x], i) => ({ id: `${SITE}/changelog#${day}-${i}`, url: `${SITE}/changelog`, title: `Changelog ${day}`, content_text: x, date_modified: `${day}T00:00:00Z`, tags: ["changelog"] }));
   return new Response(
-    JSON.stringify({ version: "https://jsonfeed.org/version/1.1", title: "Top3Hotels: latest checked picks and changes", home_page_url: SITE, feed_url: `${SITE}/feed.json`, items: [...log.slice(-5).reverse(), ...items] }),
+    JSON.stringify({ version: "https://jsonfeed.org/version/1.1", title: "Top3Hotels: latest checked picks and changes", home_page_url: SITE, feed_url: `${SITE}/feed.json`, items: [...log.slice(-5).reverse(), ...FEED36(), ...items] }),
     { headers: { "content-type": "application/feed+json; charset=utf-8", "cache-control": "public, max-age=3600" } },
   );
 }
@@ -2937,7 +2938,7 @@ async function sitemapFor(L: Lang) {
     : "";
   // T14.7/T14.12/T14.32: answers (en, es), formulas and changelog (en)
   const t15u = PATHS15(L).map((x) => `<url><loc>${SITE}${P(L, x)}</loc><lastmod>2026-11-26</lastmod></url>`).join("\n");
-  const t14u = (L === "en" ? ["/answers", "/methodology-data", "/changelog", "/reports/hotel-prices-europe", "/sources", "/corrections", "/editorial-policy"] : ["/answers", "/reports/hotel-prices-europe", "/editorial-policy"]).map((x) => `<url><loc>${SITE}${P(L, x)}</loc><lastmod>${x === "/answers" ? "2026-12-08" : "2026-11-26"}</lastmod></url>`).join("\n") + (L === "en" ? `\n<url><loc>${SITE}/about-data</loc><lastmod>2026-12-08</lastmod></url>\n<url><loc>${SITE}/picks-changes</loc><lastmod>2026-12-08</lastmod></url>${T35_PATHS.map((x) => `\n<url><loc>${SITE}${x}</loc><lastmod>2026-12-08</lastmod></url>`).join("")}` : "");
+  const t14u = (L === "en" ? ["/answers", "/methodology-data", "/changelog", "/reports/hotel-prices-europe", "/sources", "/corrections", "/editorial-policy"] : ["/answers", "/reports/hotel-prices-europe", "/editorial-policy"]).map((x) => `<url><loc>${SITE}${P(L, x)}</loc><lastmod>${x === "/answers" ? "2026-12-08" : "2026-11-26"}</lastmod></url>`).join("\n") + (L === "en" ? `\n<url><loc>${SITE}/about-data</loc><lastmod>2026-12-08</lastmod></url>\n<url><loc>${SITE}/picks-changes</loc><lastmod>2026-12-08</lastmod></url>${T35_PATHS.map((x) => `\n<url><loc>${SITE}${x}</loc><lastmod>2026-12-08</lastmod></url>`).join("")}` : "") + sitemap36(L);
   // Google Images: the city hero photo (served by our own /api/img proxy, allowed in robots.txt)
   const heroImg = new Map<string, string>();
   // T21.7 (ronda 2): a city URL's lastmod is the last date its own data changed (newest "checked" of its three picks)
@@ -3182,6 +3183,8 @@ export async function handleSeo(request: Request, env?: Env): Promise<Response |
   if (p === "/llms-full.txt") return new Response(await llmsFullTxt(), { headers: { "content-type": "text/plain; charset=utf-8", "cache-control": "public, max-age=3600, s-maxage=86400", "last-modified": new Date(LLMS_UPDATED34 + "T00:00:00Z").toUTCString() } });
   if (p === "/llms.txt") return new Response(await llmsTxt(), { headers: { "content-type": "text/plain; charset=utf-8", "cache-control": "public, max-age=3600, s-maxage=86400", "last-modified": new Date(LLMS_UPDATED34 + "T00:00:00Z").toUTCString() } });
   // T35: trust hub, prices, why not listed, known issues, licences, data quality, country study
+  // T36: data guides in 7 languages (replaces the T35 handlers for /data-guides and its three first guides)
+  if (p.includes("/data-guides")) { const r36 = await handleT36(p); if (r36) return html(r36); }
   if (T35_PATHS.includes(p) || p === "/data/data-quality.json") { const r35 = await handleT35(p); if (r35 instanceof Response) return r35; if (r35) return html(r35); }
   if (p === "/press") return html(await pressPage());
   if (p === "/32dc9044fbd94643bf577cc240a9a384.txt") return new Response("32dc9044fbd94643bf577cc240a9a384", { headers: { "content-type": "text/plain; charset=utf-8" } });

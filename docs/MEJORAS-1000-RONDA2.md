@@ -805,55 +805,55 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 ## Tanda 36 · Guías editoriales con datos reales
 
 - [x] T36.1 [A] Guía "Las ciudades más baratas de Europa para dormir bien" con precios guardados y fecha. Comprobación: 200, cifras con fuente. → (adelantado en T35) /data-guides/cheapest-european-cities-to-sleep-well
-- [ ] T36.2 [A] Guía "Mejores ciudades para un fin de semana desde Londres, París, Berlín, Madrid" con distancias y precios. Comprobación: 4 guías.
+- [x] T36.2 [A] Guía "Mejores ciudades para un fin de semana desde Londres, París, Berlín, Madrid" con distancias y precios. Comprobación: 4 guías. → /data-guides/weekend-from-london, -paris, -berlin, -madrid (150 a 800 km, nota 8+, 25 más baratas)
 - [x] T36.3 [A] Guía "Hoteles de lujo asequibles" (5 estrellas con menor precio guardado) por continente. Comprobación: 200. → (adelantado en T35) /data-guides/affordable-five-star-hotels
-- [ ] T36.4 [A] Guía "Dónde dormir en Europa en invierno" con clima real (KV) y precios. Comprobación: 200.
-- [ ] T36.5 [A] Guía "Mercados de Navidad 2026: dónde dormir" con fechas oficiales. Comprobación: fuentes oficiales.
-- [ ] T36.6 [A] Guía "Nochevieja 2026" solo con eventos oficiales publicados. Comprobación: fuentes.
-- [ ] T36.7 [A] Guía "Primavera 2027" con clima y precios. Comprobación: 200.
-- [ ] T36.8 [A] Guías por país (Italia, España, Francia, Alemania, Reino Unido, EE. UU.) con todas las ciudades. Comprobación: 6 guías.
-- [ ] T36.9 [A] Guía "Ciudades con hoteles con spa a menos de X €". Comprobación: dato real.
+- [x] T36.4 [A] Guía "Dónde dormir en Europa en invierno" con clima real (KV) y precios. Comprobación: 200. → /data-guides/winter-in-europe (máx. media dic-feb ≥14 °C, NASA POWER)
+- [x] T36.5 [A] Guía "Mercados de Navidad 2026: dónde dormir" con fechas oficiales. Comprobación: fuentes oficiales. → /data-guides/christmas-markets-2026 (5 mercados con fechas oficiales de events.ts)
+- [x] T36.6 [A] Guía "Nochevieja 2026" solo con eventos oficiales publicados. Comprobación: fuentes. → /data-guides/new-years-eve-2026 (8 ciudades con página oficial leída el 8-dic; Reikiavik y Copenhague fuera por no tener programa oficial 2026)
+- [x] T36.7 [A] Guía "Primavera 2027" con clima y precios. Comprobación: 200. → /data-guides/spring-2027 (17-24 °C y ≤110 mm en abr-may)
+- [x] T36.8 [A] Guías por país (Italia, España, Francia, Alemania, Reino Unido, EE. UU.) con todas las ciudades. Comprobación: 6 guías. → /data-guides/hotels-in-italy, -spain, -france, -germany, -united-kingdom, -united-states
+- [x] T36.9 [A] Guía "Ciudades con hoteles con spa a menos de X €". Comprobación: dato real. → /data-guides/spa-hotels-under-120-euros (servicio spa de Booking.com)
 - [x] T36.10 [A] Guía "Ciudades con mejor nota media de hoteles". Comprobación: dato real. → (adelantado en T35) /data-guides/cities-with-the-best-rated-hotels
-- [ ] T36.11 [M] Guía "Hoteles cerca de estaciones principales de Europa". Comprobación: dato real.
-- [ ] T36.12 [M] Guía "Viajar con perro: ciudades con más hoteles que aceptan mascotas". Comprobación: dato real.
-- [ ] T36.13 [M] Guía "Viajar con niños". Comprobación: dato real.
-- [ ] T36.14 [M] Guía "Hoteles accesibles". Comprobación: dato real.
-- [ ] T36.15 [M] Guía "Ciudades para nómadas digitales: hoteles con wifi bien valorado". Comprobación: dato real.
-- [ ] T36.16 [M] Guía "Escapadas de playa en Europa". Comprobación: dato real.
-- [ ] T36.17 [M] Guía "Escapadas de montaña". Comprobación: dato real.
-- [ ] T36.18 [M] Guía "Ciudades universitarias". Comprobación: dato real.
-- [ ] T36.19 [M] Guía "Ciudades de festivales de verano". Comprobación: fuentes.
-- [ ] T36.20 [M] Guía "Ciudades para un viaje de negocios". Comprobación: dato real.
-- [ ] T36.21 [M] Traducción de las 10 guías [A] a ES. Comprobación: 10.
-- [ ] T36.22 [M] Traducción a DE y FR. Comprobación: 20.
-- [ ] T36.23 [M] Traducción a IT, PT, DA de las 5 principales. Comprobación: 15.
+- [x] T36.11 [M] Guía "Hoteles cerca de estaciones principales de Europa". Comprobación: dato real. → /data-guides/hotels-next-to-a-railway-station (≤400 m, Wikidata; 256 ciudades)
+- [x] T36.12 [M] Guía "Viajar con perro: ciudades con más hoteles que aceptan mascotas". Comprobación: dato real. → /data-guides/pet-friendly-cities (las 3 aceptan mascotas)
+- [x] T36.13 [M] Guía "Viajar con niños". Comprobación: dato real. → /data-guides/family-friendly-cities
+- [-] T36.14 [M] Guía "Hoteles accesibles". Comprobación: dato real. → sin dato de accesibilidad en el catálogo del origen (solo en KV del Worker, W)
+- [-] T36.15 [M] Guía "Ciudades para nómadas digitales: hoteles con wifi bien valorado". Comprobación: dato real. → no hay dato de wifi ni de su nota en el catálogo
+- [x] T36.16 [M] Guía "Escapadas de playa en Europa". Comprobación: dato real. → /data-guides/beach-escapes-europe (≤2 km de costa y servicio playa)
+- [x] T36.17 [M] Guía "Escapadas de montaña". Comprobación: dato real. → /data-guides/mountain-escapes (≥1.000 m, GeoNames)
+- [-] T36.18 [M] Guía "Ciudades universitarias". Comprobación: dato real. → no hay dato propio de ciudades universitarias; haría falta una fuente externa que decidiría Carlos
+- [x] T36.19 [M] Guía "Ciudades de festivales de verano". Comprobación: fuentes. → /data-guides/summer-festivals-2027 (fechas oficiales solo si publicadas)
+- [x] T36.20 [M] Guía "Ciudades para un viaje de negocios". Comprobación: dato real. → /data-guides/business-trips (gimnasio, nota 8,5+, aeropuerto ≤20 km)
+- [x] T36.21 [M] Traducción de las 10 guías [A] a ES. Comprobación: 10. → las 18 páginas [A] en ES
+- [x] T36.22 [M] Traducción a DE y FR. Comprobación: 20. → las 18 [A] en DE y FR
+- [x] T36.23 [M] Traducción a IT, PT, DA de las 5 principales. Comprobación: 15. → las 18 [A] en IT, PT y DA
 - [x] T36.24 [M] Índice de guías por tema. Comprobación: 200. → (adelantado en T35) /data-guides (índice por tema)
-- [ ] T36.25 [M] Enlaces desde ciudades a las guías donde aparecen. Comprobación: script.
+- [x] T36.25 [M] Enlaces desde ciudades a las guías donde aparecen. Comprobación: script. → bloque 'Esta ciudad aparece en nuestras guías' en 932 ciudades (tools/t36/members.mjs -> src/generated/guides36.json)
 - [x] T36.26 [M] Fecha de revisión y fuentes en cada guía. Comprobación: script. → (adelantado en T35) fecha "Last reviewed" y sección de fuentes con rango de fechas en las 3
-- [ ] T36.27 [M] Gráficos SVG con datos en guías. Comprobación: revisión.
-- [ ] T36.28 [M] Tablas ordenables en guías. Comprobación: prueba.
+- [x] T36.27 [M] Gráficos SVG con datos en guías. Comprobación: revisión. → barras SVG con texto alternativo en 13 guías
+- [x] T36.28 [M] Tablas ordenables en guías. Comprobación: prueba. → todas las tablas ordenables (clic o teclado, aria-sort)
 - [x] T36.29 [M] Datos estructurados Article/ItemList. Comprobación: validación. → (adelantado en T35) Article + ItemList en las 3
-- [ ] T36.30 [M] OG image por guía. Comprobación: revisión.
-- [ ] T36.31 [M] Lint editorial de guías. Comprobación: 0 avisos.
-- [ ] T36.32 [M] Revisión de cifras por segundo agente. Comprobación: informe.
+- [x] T36.30 [M] OG image por guía. Comprobación: revisión. → /og/g36/<slug>.jpg (25, tools/t36/og36.cjs)
+- [x] T36.31 [M] Lint editorial de guías. Comprobación: 0 avisos. → tools/t36/lint36.py: 140 páginas, 0 avisos
+- [x] T36.32 [M] Revisión de cifras por segundo agente. Comprobación: informe. → docs/tandas/t36-revision-cifras.md: 6 guías, 0 discrepancias
 - [x] T36.33 [M] Guías en sitemap con lastmod. Comprobación: sitemap. → (adelantado en T35) en sitemap-en con lastmod
 - [x] T36.34 [M] Guías en llms.txt. Comprobación: revisión. → (adelantado en T35) en llms.txt
-- [ ] T36.35 [M] Guías en el feed. Comprobación: revisión.
-- [ ] T36.36 [M] Plantilla de guía documentada. Comprobación: docs.
-- [ ] T36.37 [M] Calendario editorial basado en temporadas (docs). Comprobación: docs.
-- [ ] T36.38 [M] Revisión de guías caducadas cada mes (script). Comprobación: script.
-- [ ] T36.39 [M] Retirar o actualizar guías de eventos pasados. Comprobación: regla.
-- [ ] T36.40 [M] Medir impresiones de guías en el semanal. Comprobación: sección.
+- [x] T36.35 [M] Guías en el feed. Comprobación: revisión. → 25 guías en /feed.json
+- [x] T36.36 [M] Plantilla de guía documentada. Comprobación: docs. → docs/guias-plantilla.md
+- [x] T36.37 [M] Calendario editorial basado en temporadas (docs). Comprobación: docs. → docs/guias-calendario.md
+- [x] T36.38 [M] Revisión de guías caducadas cada mes (script). Comprobación: script. → lint36.py --expired en el workflow reports-weekly
+- [x] T36.39 [M] Retirar o actualizar guías de eventos pasados. Comprobación: regla. → regla en guías de eventos: al pasar la fecha dice 'edición terminada' y lint36 --expired avisa; calendario 2-ene
+- [x] T36.40 [M] Medir impresiones de guías en el semanal. Comprobación: sección. → tools/t36/guides_gsc.py en reports-weekly
 - [x] T36.41 [B] Índice de contenidos en guías. Comprobación: revisión. → (adelantado en T35) índice de contenidos en las 3
-- [ ] T36.42 [B] Tiempo de lectura. Comprobación: revisión.
-- [ ] T36.43 [B] Botón compartir. Comprobación: prueba.
-- [ ] T36.44 [B] Imprimir guía. Comprobación: captura.
-- [ ] T36.45 [B] Imágenes con alt. Comprobación: script.
-- [ ] T36.46 [B] Enlaces a fuentes oficiales. Comprobación: rastreo.
+- [x] T36.42 [B] Tiempo de lectura. Comprobación: revisión. → tiempo de lectura en cada guía
+- [x] T36.43 [B] Botón compartir. Comprobación: prueba. → botón Compartir (navigator.share o copiar enlace)
+- [x] T36.44 [B] Imprimir guía. Comprobación: captura. → botón Imprimir y estilos de impresión
+- [x] T36.45 [B] Imágenes con alt. Comprobación: script. → lint36: svg con role=img y aria-label, img con alt
+- [x] T36.46 [B] Enlaces a fuentes oficiales. Comprobación: rastreo. → enlace oficial en cada fila de eventos (lint36)
 - [x] T36.47 [B] Capturas de guías. Comprobación: capturas. → (adelantado en T35) capturas en docs/tandas/t35-capturas
 - [x] T36.48 [B] Revisión móvil. Comprobación: capturas. → (adelantado en T35) capturas iPhone 13 sin scroll horizontal
-- [ ] T36.49 [B] Revisión de accesibilidad. Comprobación: axe.
-- [ ] T36.50 [B] Anotar en log. Comprobación: log.
+- [x] T36.49 [B] Revisión de accesibilidad. Comprobación: axe. → axe (wcag2a/aa) en 6 guías: 0 fallos
+- [x] T36.50 [B] Anotar en log. Comprobación: log. → log.md
 
 ## Tanda 37 · Accesibilidad y calidad de texto v2
 
@@ -861,16 +861,16 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 - [ ] T37.2 [A] Contraste AA en todos los componentes nuevos de la ronda 2. Comprobación: script.
 - [ ] T37.3 [A] Navegación completa con teclado en portada, ciudad, ficha, herramientas. Comprobación: prueba.
 - [ ] T37.4 [A] Lectores de pantalla: nombres accesibles en botones e iconos. Comprobación: script.
-- [ ] T37.5 [A] Encabezados en orden lógico en todas las plantillas. Comprobación: script.
+- [x] T37.5 [A] Encabezados en orden lógico en todas las plantillas. Comprobación: script. → (adelantado en T36) tools/t37/a11y_lint.py en 106 páginas (16 plantillas × 7 idiomas): un h1 y sin saltos de nivel
 - [ ] T37.6 [A] Textos alternativos útiles en todas las fotos de hotel. Comprobación: script.
 - [ ] T37.7 [A] Formularios con etiquetas y errores accesibles. Comprobación: prueba.
-- [ ] T37.8 [A] Saltar al contenido (uno solo) en todas las plantillas. Comprobación: script.
-- [ ] T37.9 [A] Idioma de la página y fragmentos correcto. Comprobación: script.
+- [x] T37.8 [A] Saltar al contenido (uno solo) en todas las plantillas. Comprobación: script. → (adelantado en T36) tools/t37/a11y_lint.py en 106 páginas (16 plantillas × 7 idiomas): un solo enlace 'saltar al contenido'
+- [x] T37.9 [A] Idioma de la página y fragmentos correcto. Comprobación: script. → (adelantado en T36) tools/t37/a11y_lint.py en 106 páginas (16 plantillas × 7 idiomas): lang del html = idioma de la URL
 - [ ] T37.10 [A] Zoom al 200% sin pérdida de contenido. Comprobación: capturas.
 - [ ] T37.11 [M] Movimiento reducido respetado en todo. Comprobación: prueba.
 - [ ] T37.12 [M] Modo de alto contraste de Windows (forced-colors). Comprobación: captura.
 - [ ] T37.13 [M] Foco visible en todos los elementos. Comprobación: captura.
-- [ ] T37.14 [M] Tablas con encabezados y caption. Comprobación: script.
+- [x] T37.14 [M] Tablas con encabezados y caption. Comprobación: script. → (adelantado en T36) tools/t37/a11y_lint.py en 106 páginas (16 plantillas × 7 idiomas): todas las tablas con th
 - [ ] T37.15 [M] Iconos decorativos aria-hidden. Comprobación: script.
 - [ ] T37.16 [M] Enlaces con texto único o aria-label. Comprobación: script.
 - [ ] T37.17 [M] Carruseles con controles accesibles. Comprobación: prueba.
@@ -884,9 +884,9 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 - [ ] T37.25 [M] Revisión ortográfica EN de 100 páginas (hunspell local). Comprobación: informe.
 - [ ] T37.26 [M] Revisión ortográfica ES de 100 páginas (hunspell es si se instala). Comprobación: informe.
 - [ ] T37.27 [M] Revisión DE/FR/IT/PT/DA con hunspell si hay diccionarios. Comprobación: informe.
-- [ ] T37.28 [M] Lint de rayas largas en todo el sitio. Comprobación: 0.
-- [ ] T37.29 [M] Lint de palabras prohibidas (honesto, garantizado, el mejor precio). Comprobación: 0.
-- [ ] T37.30 [M] Lint de dobles espacios y signos. Comprobación: 0.
+- [x] T37.28 [M] Lint de rayas largas en todo el sitio. Comprobación: 0. → (adelantado en T36) tools/t37/a11y_lint.py en 106 páginas (16 plantillas × 7 idiomas): 0 rayas largas
+- [~] T37.29 [M] Lint de palabras prohibidas (honesto, garantizado, el mejor precio). Comprobación: 0. → (adelantado en T36) a11y_lint.py: el origen está limpio; quedan el nombre de un hotel en Booking.com ('Torland Hotel - seafront location, guaranteed', nombre real, no lo cambiamos) y 'Honest about stays' en la portada del Worker (W)
+- [x] T37.30 [M] Lint de dobles espacios y signos. Comprobación: 0. → (adelantado en T36) tools/t37/a11y_lint.py en 106 páginas (16 plantillas × 7 idiomas): 0 dobles espacios
 - [ ] T37.31 [M] Declaración de accesibilidad actualizada. Comprobación: 200.
 - [ ] T37.32 [M] a11y-weekly con presupuesto de errores. Comprobación: CI.
 - [ ] T37.33 [M] Pruebas con NVDA/VoiceOver simuladas (orden de lectura). Comprobación: informe.
@@ -897,12 +897,12 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 - [ ] T37.38 [M] Mensajes de error en 7 idiomas. Comprobación: revisión.
 - [ ] T37.39 [M] Revisión de abreviaturas (abbr). Comprobación: revisión.
 - [ ] T37.40 [M] Documentar accesibilidad en docs. Comprobación: docs.
-- [ ] T37.41 [B] Revisión de títulos de página únicos. Comprobación: script.
-- [ ] T37.42 [B] Revisión de landmarks (header, main, footer, nav). Comprobación: script.
+- [x] T37.41 [B] Revisión de títulos de página únicos. Comprobación: script. → (adelantado en T36) tools/t37/a11y_lint.py en 106 páginas (16 plantillas × 7 idiomas): 0 títulos duplicados (también rastreo local de 30.169 URL)
+- [x] T37.42 [B] Revisión de landmarks (header, main, footer, nav). Comprobación: script. → (adelantado en T36) tools/t37/a11y_lint.py en 106 páginas (16 plantillas × 7 idiomas): header, main, footer y nav en todas
 - [ ] T37.43 [B] Revisión de listas semánticas. Comprobación: script.
 - [ ] T37.44 [B] Revisión de botones vs enlaces. Comprobación: script.
-- [ ] T37.45 [B] Revisión de tabindex positivo (0). Comprobación: script.
-- [ ] T37.46 [B] Revisión de autoplay (ninguno). Comprobación: revisión.
+- [x] T37.45 [B] Revisión de tabindex positivo (0). Comprobación: script. → (adelantado en T36) tools/t37/a11y_lint.py en 106 páginas (16 plantillas × 7 idiomas): 0 tabindex positivos
+- [x] T37.46 [B] Revisión de autoplay (ninguno). Comprobación: revisión. → (adelantado en T36) tools/t37/a11y_lint.py en 106 páginas (16 plantillas × 7 idiomas): 0 autoplay
 - [ ] T37.47 [B] Revisión de parpadeos (ninguno). Comprobación: revisión.
 - [ ] T37.48 [B] Revisión de impresión accesible. Comprobación: captura.
 - [ ] T37.49 [B] Capturas de pruebas. Comprobación: capturas.
