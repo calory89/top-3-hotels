@@ -1,0 +1,78 @@
+name: weekly
+# T39.22 / T39.21 / T39.23 (8-dic-2026): one weekly calendar instead of 11 crons. The checks run one after another
+# (needs + !cancelled()) so the live site never gets two crawlers at once (it answers 429 to fast clients), and a red
+# check does not stop the next one. The last job writes the single weekly report (tools/t39/weekly39.py) to the summary.
+# Every check can still be run alone from its own workflow (workflow_dispatch). Alerts live only in the run summary:
+# no mail, chat or third-party service is used.
+on:
+  schedule: [{ cron: "37 4 * * 1" }]
+  workflow_dispatch: {}
+permissions:
+  contents: read
+  actions: read
+jobs:
+  site_checks:
+    uses: ./.github/workflows/site-checks-weekly.yml
+  qa:
+    uses: ./.github/workflows/qa-weekly.yml
+    needs: site_checks
+    if: ${{ !cancelled() }}
+  events_check:
+    uses: ./.github/workflows/events-check.yml
+    needs: qa
+    if: ${{ !cancelled() }}
+  reports:
+    uses: ./.github/workflows/reports-weekly.yml
+    secrets: inherit
+    needs: events_check
+    if: ${{ !cancelled() }}
+  links:
+    uses: ./.github/workflows/links-weekly.yml
+    needs: reports
+    if: ${{ !cancelled() }}
+  schema:
+    uses: ./.github/workflows/schema-weekly.yml
+    needs: links
+    if: ${{ !cancelled() }}
+  i18n:
+    uses: ./.github/workflows/i18n-weekly.yml
+    needs: schema
+    if: ${{ !cancelled() }}
+  monitors:
+    uses: ./.github/workflows/monitors-weekly.yml
+    needs: i18n
+    if: ${{ !cancelled() }}
+  tools_browsers:
+    uses: ./.github/workflows/tools-browsers.yml
+    needs: monitors
+    if: ${{ !cancelled() }}
+  perf:
+    uses: ./.github/workflows/perf-weekly.yml
+    needs: tools_browsers
+    if: ${{ !cancelled() }}
+  a11y:
+    uses: ./.github/workflows/a11y-weekly.yml
+    needs: perf
+    if: ${{ !cancelled() }}
+  report:
+    needs: a11y
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/t39/weekly39.py weekly-report.md --days 7
+        env: { GITHUB_TOKEN: "${{ github.token }}" }
+      - uses: actions/upload-artifact@v4
+        with: { name: weekly-report, path: weekly-report.md, retention-days: 30 }
+  # T39.46: delete workflow artifacts older than 14 days (the uploads already set retention-days; this catches older ones)
+  artifacts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions: { actions: write }
+    steps:
+      - run: |
+          cut=$(date -u -d '14 days ago' +%FT%TZ)
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts?per_page=100" --jq ".artifacts[] | select(.expired == false and .created_at < \"$cut\") | .id" |
+            while read -r id; do gh api -X DELETE "repos/$GITHUB_REPOSITORY/actions/artifacts/$id" && echo "deleted $id"; done
+        env: { GH_TOKEN: "${{ github.token }}" }

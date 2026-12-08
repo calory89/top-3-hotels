@@ -4,7 +4,8 @@
 # format, titles <= 60, typographic quotes, French spaces before : ; ? ! and Italian apostrophes. Fails on blocking issues.
 name: i18n-weekly
 on:
-  schedule: [{ cron: "20 7 * * 3" }]
+  # T39.22 (8-dic): sin cron propio; lo lanza weekly.yml (un solo calendario semanal, en serie)
+  workflow_call: {}
   workflow_dispatch: {}
 jobs:
   check:
@@ -15,4 +16,4 @@ jobs:
       - run: WORKERS=1 DELAY=2 python3 tools/t31/i18n_check.py https://www.top3hotels.com i18n-check.json 1
       - if: always()
         uses: actions/upload-artifact@v4
-        with: { name: i18n-weekly, path: "*.json" }
+        with: { name: i18n-weekly, path: "*.json", retention-days: 14 }

@@ -3,7 +3,8 @@
 # language, Booking buttons name the hotel, no "best price" promises, no false scarcity, no affiliate links on legal pages.
 name: links-weekly
 on:
-  schedule: [{ cron: "40 6 * * 2" }]
+  # T39.22 (8-dic): sin cron propio; lo lanza weekly.yml (un solo calendario semanal, en serie)
+  workflow_call: {}
   workflow_dispatch: {}
 jobs:
   audit:
@@ -13,10 +14,10 @@ jobs:
       - run: DELAY=2 python3 tools/t30/links_audit.py https://www.top3hotels.com 12 > links-audit.json
       - if: always()
         uses: actions/upload-artifact@v4
-        with: { name: links-audit, path: links-audit.json }
+        with: { name: links-audit, path: links-audit.json, retention-days: 14 }
       # T32.42 (ronda 2): broken external links (official event sources, data sources, city websites)
       - run: python3 tools/t32b/extlinks.py https://www.top3hotels.com 40 || true
         timeout-minutes: 25
       - if: always()
         uses: actions/upload-artifact@v4
-        with: { name: extlinks, path: docs/tandas/t32/extlinks.json }
+        with: { name: extlinks, path: docs/tandas/t32/extlinks.json, retention-days: 14 }

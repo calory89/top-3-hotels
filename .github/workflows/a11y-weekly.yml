@@ -2,8 +2,8 @@ name: a11y-weekly
 # T18.40 (adelantado en T16 retoma 2): axe-core with Playwright on the origin build (24 pages, 3+ languages).
 # Fails on serious or critical violations; the JSON report is kept as an artifact.
 on:
-  schedule:
-    - cron: "43 6 * * 4"
+  # T39.22 (8-dic): sin cron propio; lo lanza weekly.yml (un solo calendario semanal, en serie)
+  workflow_call: {}
   workflow_dispatch:
 permissions:
   contents: read
@@ -16,7 +16,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
-          cache: npm # T29.27: npm download cache between runs
+          cache: npm # T29.27
+          cache-dependency-path: package.json # T39 (8-dic): sin package-lock, setup-node fallaba
       - run: npm install --no-audit --no-fund
       - run: NITRO_PRESET=cloudflare-pages npm run build
       - run: npm install --no-save playwright@1 axe-core@4.10.2 && npx playwright install --with-deps chromium
@@ -38,3 +39,4 @@ jobs:
           path: |
             a11y-informe.json
             a11y37-informe.json
+          retention-days: 14

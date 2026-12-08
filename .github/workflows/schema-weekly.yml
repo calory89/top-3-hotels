@@ -2,8 +2,8 @@ name: schema-weekly
 # T13.47: weekly JSON-LD check of the live site (types, properties, FAQ visible, breadcrumbs, sizes).
 # The report is kept as a workflow artifact (docs/tandas/schema13-informe.md); the job fails on parse, type, rating, duplicate or FAQ errors.
 on:
-  schedule:
-    - cron: "41 5 * * 2"
+  # T39.22 (8-dic): sin cron propio; lo lanza weekly.yml (un solo calendario semanal, en serie)
+  workflow_call: {}
   workflow_dispatch:
 permissions:
   contents: read
@@ -22,8 +22,9 @@ jobs:
         with:
           name: schema13-informe
           path: docs/tandas/schema13-informe.md
+          retention-days: 14
       # T33.25 (ronda 2): T33 checks (inLanguage, ISO dates/currencies/countries, mainEntityOfPage, English text, city geo/Wikidata/ItemList)
       - run: python3 tools/t33/ld33.py https://www.top3hotels.com 120
       - if: always()
         uses: actions/upload-artifact@v4
-        with: { name: t33-ld, path: docs/tandas/t33-ld.json }
+        with: { name: t33-ld, path: docs/tandas/t33-ld.json, retention-days: 14 }

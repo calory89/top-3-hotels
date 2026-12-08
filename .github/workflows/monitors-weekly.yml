@@ -2,7 +2,8 @@ name: monitors-weekly
 # T20.3, T20.5, T20.6, T20.8, T20.9, T20.11, T20.16-T20.25, T20.36-T20.39 (27-nov-2026): weekly live reports in the job summary.
 # Checks run one after another (max-parallel 1) because the site answers 429 to fast clients.
 on:
-  schedule: [{ cron: "41 4 * * 2" }]
+  # T39.22 (8-dic): sin cron propio; lo lanza weekly.yml (un solo calendario semanal, en serie)
+  workflow_call: {}
   workflow_dispatch: {}
 jobs:
   live:

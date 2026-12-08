@@ -1,7 +1,8 @@
 name: qa-weekly
 # T20.2, T20.26, T20.27, T20.33-T20.35, T20.40, T20.41 (adelantados en T19, 27-nov-2026): live QA of owner rules, sizes, headers, redirects and 404s
 on:
-  schedule: [{ cron: "17 6 * * 1" }]
+  # T39.22 (8-dic): sin cron propio; lo lanza weekly.yml (un solo calendario semanal, en serie)
+  workflow_call: {}
   workflow_dispatch: {}
 jobs:
   qa:

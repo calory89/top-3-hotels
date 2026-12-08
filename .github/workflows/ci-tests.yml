@@ -10,7 +10,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
-        with: { node-version: 22, cache: npm } # T29.27: npm download cache between runs
+        with: { node-version: 22, cache: npm, cache-dependency-path: package.json } # T29.27; T39 (8-dic): sin package-lock (Lovable usa bun.lock), el hash sale de package.json
       - run: npm install --no-audit --no-fund
       - run: npm run test:format
       - run: npm run test:ld13

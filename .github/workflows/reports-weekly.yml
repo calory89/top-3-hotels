@@ -2,7 +2,8 @@ name: reports-weekly
 # T20.29 and T20.30 (27-nov-2026): 404s with 301 proposals and bot visits, in the job summary.
 # Needs the repository secret T3_KEY (key of the protected Worker endpoints); without it the job says so and passes.
 on:
-  schedule: [{ cron: "53 5 * * 1" }]
+  # T39.22 (8-dic): sin cron propio; lo lanza weekly.yml (un solo calendario semanal, en serie)
+  workflow_call: {}
   workflow_dispatch: {}
 jobs:
   reports:

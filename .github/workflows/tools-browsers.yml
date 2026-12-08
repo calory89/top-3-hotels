@@ -2,7 +2,8 @@ name: tools-browsers
 # T27.32, T27.48, T27.49 (8-dic-2026): tests of the travel tools in Chromium, WebKit (Safari) and Firefox against the live site.
 # T28 (8-dic): fixed the YAML (the flow mapping in `with:` broke the file, every run failed with no jobs) and added the mobile checks.
 on:
-  schedule: [{ cron: "23 5 * * 1" }]
+  # T39.22 (8-dic): sin cron propio; lo lanza weekly.yml (un solo calendario semanal, en serie)
+  workflow_call: {}
   workflow_dispatch: {}
 jobs:
   tools:
@@ -28,3 +29,4 @@ jobs:
             result.json
             result28.json
           if-no-files-found: ignore
+          retention-days: 14

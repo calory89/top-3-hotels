@@ -1,8 +1,8 @@
 name: events-check
 # T11.38/T11.49: weekly reminder 30 days before an event edition ends, and a check that the official links still work.
 on:
-  schedule:
-    - cron: "17 6 * * 1"
+  # T39.22 (8-dic): sin cron propio; lo lanza weekly.yml (un solo calendario semanal, en serie)
+  workflow_call: {}
   workflow_dispatch:
 permissions:
   contents: read

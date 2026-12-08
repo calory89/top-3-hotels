@@ -2,8 +2,8 @@ name: perf-weekly
 # T17.39/T17.40 (adelantados en T16 retoma 2): weekly performance budget of the origin build (fails over budget)
 # and Lighthouse mobile report of 10 live URLs kept as an artifact.
 on:
-  schedule:
-    - cron: "17 6 * * 3"
+  # T39.22 (8-dic): sin cron propio; lo lanza weekly.yml (un solo calendario semanal, en serie)
+  workflow_call: {}
   workflow_dispatch:
 permissions:
   contents: read
@@ -16,7 +16,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
-          cache: npm # T29.27: npm download cache between runs
+          cache: npm # T29.27
+          cache-dependency-path: package.json # T39 (8-dic): sin package-lock, setup-node fallaba
       - run: npm install --no-audit --no-fund
       - run: NITRO_PRESET=cloudflare-pages npm run build
       - run: |
@@ -44,3 +45,4 @@ jobs:
         with:
           name: lighthouse-informe
           path: lighthouse-informe.md
+          retention-days: 14
