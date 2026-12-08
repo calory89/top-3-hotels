@@ -513,7 +513,7 @@ async function guidesIndex(L: Lang = "en") {
   const groups = new Map<string, Post[]>();
   for (const p of list) { const c = p.city ? bySlug.get(p.city) : undefined; const k = c ? regionName(c.cc, L, c.country) : ""; if (!groups.has(k)) groups.set(k, []); groups.get(k)!.push(p); }
   const keys = [...groups.keys()].filter((k) => k).sort((a, b) => a.localeCompare(b, L));
-  const body = `<style>${CSS_BLOG}</style><div class="post" style="max-width:1000px"><h1>${esc(g.h1)}<em>.</em></h1><p class="dek">${esc(g.dek)}</p>
+  const body = `<style>${CSS_BLOG}</style><div class="post" style="max-width:1000px"><h1>${esc(g.h1)}<em>.</em></h1><p class="dek">${esc(g.dek)}</p>${L === "en" ? `<p class="note">Lists built only from our data (cheapest cities, best-rated cities, affordable five-star hotels): <a href="/data-guides">Data guides</a>.</p>` : ""}
 ${keys.map((k) => `<h2 style="margin-bottom:0">${esc(k)}</h2><div class="glist">${groups.get(k)!.map(card).join("")}</div>`).join("")}${groups.get("")?.length ? `<h2 style="margin-bottom:0">${esc(gx.general)}</h2><div class="glist">${groups.get("")!.map(card).join("")}</div>` : ""}</div>`;
   return page({ L, title: `${g.title} | Top3Hotels`, description: g.dek, path: "/guides", body, alts: GUIDE_LANGS,
     ld: [{ "@context": "https://schema.org", "@type": "CollectionPage", name: g.h1, url: `${SITE}${P(L, "/guides")}`, hasPart: list.map((p) => ({ "@type": "Article", headline: p.title, url: `${SITE}${P(L, `/guides/${p.slug}`)}` })) }] });

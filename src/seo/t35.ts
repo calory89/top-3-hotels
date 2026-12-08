@@ -6,6 +6,7 @@
  */
 import LIC from "../generated/licenses35.json";
 import { SITE, P, esc, page, data, cityData, type Hotel } from "./site";
+import REG from "../generated/regions.json";
 
 export const T35_UPDATED = "2026-12-08";
 const DAY = 86400000;
@@ -19,7 +20,8 @@ const iso = (v?: string) => { if (!v) return ""; if (/^\d{4}-\d{2}-\d{2}/.test(v
 const n0 = (x: number) => Math.round(x).toLocaleString("en-US");
 
 /* ── one pass over the stored catalogue: candidates, check dates, prices ── */
-type Row35 = { id: string; slug: string; city: string; country: string; cslug: string; pop: number; cand?: number; checked: string[]; prices: Partial<Record<Hotel["category"], number>>; stars: Partial<Record<Hotel["category"], number>> };
+type Pk35 = { name: string; score?: number; reviews?: number; stars?: number; price?: number; checked: string };
+type Row35 = { id: string; slug: string; city: string; country: string; cslug: string; cc?: string; pop: number; cand?: number; picks: Partial<Record<Hotel["category"], Pk35>>; checked: string[]; prices: Partial<Record<Hotel["category"], number>>; stars: Partial<Record<Hotel["category"], number>> };
 let ROWS: Promise<Row35[]> | undefined;
 export function rows35(): Promise<Row35[]> {
   if (!ROWS)
@@ -31,9 +33,9 @@ export function rows35(): Promise<Row35[]> {
         if (!cd) continue;
         const hs = (cd.hotels as Hotel[]).filter((h) => h.name);
         const cands = hs.map((h) => h.candidateCount ?? 0).filter((x) => x > 0);
-        const r: Row35 = { id: c.id, slug: c.slug, city: c.city, country: c.country, cslug: c.cslug, pop: c.pop ?? 0, checked: hs.map((h) => iso(h.booking?.checked)).filter(Boolean), prices: {}, stars: {} };
+        const r: Row35 = { id: c.id, slug: c.slug, city: c.city, country: c.country, cslug: c.cslug, cc: (c as { cc?: string }).cc, picks: {}, pop: c.pop ?? 0, checked: hs.map((h) => iso(h.booking?.checked)).filter(Boolean), prices: {}, stars: {} };
         if (cands.length) r.cand = Math.max(...cands);
-        for (const h of hs) { if (h.offer?.nightly) r.prices[h.category] = h.offer.nightly; if (h.booking?.stars) r.stars[h.category] = h.booking.stars; }
+        for (const h of hs) { r.picks[h.category] = { name: h.name, score: h.booking?.score, reviews: h.booking?.count, stars: h.booking?.stars, price: h.offer?.nightly, checked: iso(h.booking?.checked) }; if (h.offer?.nightly) r.prices[h.category] = h.offer.nightly; if (h.booking?.stars) r.stars[h.category] = h.booking.stars; }
         out.push(r);
       }
       return out;
@@ -210,7 +212,7 @@ ${upd()}
 <div class="prose">
 ${g("Who we are", [["/about", "About Top3Hotels", "a project of Equinox Investment Group LLC (Wyoming, United States), founded by Carlos de Ory"], ["/contact", "Contact", "the project's contact page"], ["/imprint", "Imprint", "legal details"]])}
 ${g("How the picks are made", [["/how-we-choose", "How we choose", "the public rules, with a worked example"], ["/methodology-data", "Formulas", "the exact formulas"], ["/why-not-listed", "Why a hotel is not listed", "eligibility, the five-star Luxury rule and how often picks change"], ["/how-we-check-prices", "How we check prices", "dated reference prices, not live quotes"]])}
-${g("Data", [["/sources", "Sources", "Booking.com, NASA POWER, OpenStreetMap, Wikidata and more, with licences"], ["/data-quality", "Data quality by city", "hotels compared and how old the checks are"], ["/status", "Data status", "counts of the stored catalogue"], ["/about-data", "About the data", "licence and dated versions"], ["/reports/hotel-prices-by-country", "Hotel prices by country", "our quarterly study"]])}
+${g("Data", [["/sources", "Sources", "Booking.com, NASA POWER, OpenStreetMap, Wikidata and more, with licences"], ["/data-quality", "Data quality by city", "hotels compared and how old the checks are"], ["/status", "Data status", "counts of the stored catalogue"], ["/about-data", "About the data", "licence and dated versions"], ["/reports/hotel-prices-by-country", "Hotel prices by country", "our quarterly study"], ["/data-guides", "Data guides", "hotel lists built only from our data"]])}
 ${g("Money and independence", [["/affiliate-disclosure", "Affiliate disclosure", "how booking links earn a commission"], ["/editorial-policy", "Editorial policy", "commissions never change the picks; no paid placements"]])}
 ${g("Mistakes", [["/corrections", "Corrections", "what we fixed and when"], ["/known-issues", "Known issues", "what we have not fixed yet"], ["/picks-changes", "Changes of picks", "every replaced hotel with its date"], ["/changelog", "Changelog", "changes of data and method"], ["/for-hotels", "For hotels", "how a hotel asks for a correction"]])}
 ${g("Your rights and access", [["/privacy", "Privacy", "no account, no tracking cookies of our own"], ["/cookies", "Cookies", "what third parties may set"], ["/terms", "Terms", "terms of use"], ["/accessibility", "Accessibility", "what we do and known limits"], ["/licenses", "Third-party licences", "open-source software and fonts"]])}
@@ -220,8 +222,87 @@ ${g("Your rights and access", [["/privacy", "Privacy", "no account, no tracking 
   return page({ L: "en", title: "Trust and transparency: who we are, method, money, corrections | Top3Hotels", description: "Who runs Top3Hotels, how the three hotels per city are chosen, data sources, how prices are checked, how we earn money, corrections and known issues.", path: "/trust", body, ld: [wp("/trust", "Trust and transparency", "AboutPage")] });
 }
 
-export const T35_PATHS = ["/trust", "/how-we-check-prices", "/why-not-listed", "/known-issues", "/licenses", "/data-quality", "/reports/hotel-prices-by-country"];
+/* ── T36 (adelantados en T35): guides built only from the stored picks, with date range and sources ── */
+const CONT36: Record<string, string> = { EU: "Europe", AS: "Asia", AF: "Africa", NA: "North and Central America", SA: "South America", OC: "Oceania" };
+const contOf = (r: Row35) => (r.cc ? (REG as unknown as { k: Record<string, string> }).k[r.cc] : undefined);
+const range36 = (rows: Row35[]) => { const all = rows.flatMap((r) => r.checked).sort(); return [all[0] ?? "", all[all.length - 1] ?? ""] as const; };
+const src36 = (f: string, l: string) => `<h2 id="sources">Sources and method</h2><p>Our stored picks: Booking.com guest scores, review counts, star ratings and reference prices per night (2 adults, 1 room, 2 nights), checked between <time datetime="${f}">${f}</time> and <time datetime="${l}">${l}</time>. Picks follow <a href="/how-we-choose">How we choose</a>; prices are references, not quotes (<a href="/how-we-check-prices">How we check prices</a>). Open data: <a href="/about-data">CC BY 4.0</a>.</p>`;
+const toc36 = (xs: [string, string][]) => `<nav aria-label="Contents" class="note"><b>Contents:</b> ${xs.map(([id, t]) => `<a href="#${id}">${esc(t)}</a>`).join(" · ")}</nav>`;
+const itemList36 = (path: string, name: string, xs: Row35[]) => ({ "@context": "https://schema.org", "@type": "ItemList", name, url: SITE + path, numberOfItems: xs.length, itemListElement: xs.map((r, i) => ({ "@type": "ListItem", position: i + 1, name: r.city, url: `${SITE}/${r.slug}` })) });
+const art36 = (path: string, h: string, d: string) => ({ "@context": "https://schema.org", "@type": "Article", headline: h, description: d, url: SITE + path, inLanguage: "en", dateModified: T35_UPDATED, datePublished: T35_UPDATED, author: ORG, publisher: ORG });
+const sc = (x?: number) => (x ? x.toFixed(1) : "n/a");
+const eu36 = (x?: number) => (x ? `€${n0(x)}` : "n/a");
+const cityA = (r: Row35) => `<a href="/${r.slug}">${esc(r.city)}</a>`;
+
+export async function cheapEurope36() {
+  const rows = await rows35();
+  const eu = rows.filter((r) => contOf(r) === "EU" && r.picks.Budget?.price && (r.picks.Budget.score ?? 0) >= 8);
+  const top = eu.slice().sort((a, b) => a.picks.Budget!.price! - b.picks.Budget!.price!).slice(0, 30);
+  const [f, l] = range36(top);
+  const path = "/data-guides/cheapest-european-cities-to-sleep-well";
+  const h = "The cheapest European cities to sleep well";
+  const d = `The 30 European cities where our Budget pick, rated 8 or more by guests, has the lowest reference price per night. From our own stored Booking.com checks.`;
+  const body = `${crumbs(h, ["/data-guides", "Data guides"])}<h1>${h}<em>.</em></h1><p class="lead">${esc(d)}</p>${upd()}
+${toc36([["list", "The 30 cities"], ["sources", "Sources and method"]])}
+<div class="prose"><h2 id="list">The 30 cities</h2><p>Out of ${n0(eu.length)} European cities whose Budget pick has a guest score of 8.0 or more.</p>
+${tbl(["#", "City", "Country", "Budget pick", "Guest score", "Price per night", "Checked"], top.map((r, i) => { const b = r.picks.Budget!; return [String(i + 1), cityA(r), esc(r.country), esc(b.name), sc(b.score), eu36(b.price), b.checked ? `<time datetime="${b.checked}">${b.checked}</time>` : ""]; }))}
+${src36(f, l)}</div>`;
+  return page({ L: "en", title: `${h}: 30 cities, rated 8+ | Top3Hotels`, description: d, path, body, ld: [art36(path, h, d), itemList36(path, h, top)] });
+}
+export async function bestRated36() {
+  const rows = await rows35();
+  const ok = rows.filter((r) => ["Budget", "Best Value", "Luxury"].every((k) => r.picks[k as Hotel["category"]]?.score)).map((r) => ({ r, m: (r.picks.Budget!.score! + r.picks["Best Value"]!.score! + r.picks.Luxury!.score!) / 3 }));
+  const top = ok.slice().sort((a, b) => b.m - a.m || b.r.pop - a.r.pop).slice(0, 50);
+  const [f, l] = range36(top.map((x) => x.r));
+  const path = "/data-guides/cities-with-the-best-rated-hotels";
+  const h = "Cities with the best-rated hotels";
+  const d = `The 50 cities where our three picks (Budget, Best Value, Luxury) have the highest average Booking.com guest score, out of ${n0(ok.length)} cities with three scored picks.`;
+  const byC = Object.entries(CONT36).map(([k, name]) => [name, ok.filter((x) => contOf(x.r) === k).sort((a, b) => b.m - a.m).slice(0, 5)] as const).filter(([, xs]) => xs.length);
+  const body = `${crumbs(h, ["/data-guides", "Data guides"])}<h1>${h}<em>.</em></h1><p class="lead">${esc(d)}</p>${upd()}
+${toc36([["top", "Top 50"], ["continent", "Best five per continent"], ["sources", "Sources and method"]])}
+<div class="prose"><h2 id="top">Top 50</h2>
+${tbl(["#", "City", "Country", "Average of the 3 picks", "Budget", "Best Value", "Luxury"], top.map((x, i) => [String(i + 1), cityA(x.r), esc(x.r.country), x.m.toFixed(2), sc(x.r.picks.Budget!.score), sc(x.r.picks["Best Value"]!.score), sc(x.r.picks.Luxury!.score)]))}
+<h2 id="continent">Best five per continent</h2>
+${byC.map(([name, xs]) => `<h3>${esc(name)}</h3><ol>${xs.map((x) => `<li>${cityA(x.r)}, ${esc(x.r.country)}: ${x.m.toFixed(2)}</li>`).join("")}</ol>`).join("")}
+<p class="note">A high average says the three hotels we picked are well rated, not that every hotel in the city is. Guest scores are out of 10.</p>
+${src36(f, l)}</div>`;
+  return page({ L: "en", title: `${h}: top 50 by average guest score | Top3Hotels`, description: d, path, body, ld: [art36(path, h, d), itemList36(path, h, top.map((x) => x.r))] });
+}
+export async function affordableFive36() {
+  const rows = await rows35();
+  const five = rows.filter((r) => r.picks.Luxury?.stars === 5 && r.picks.Luxury.price);
+  const byC = Object.entries(CONT36).map(([k, name]) => [k, name, five.filter((r) => contOf(r) === k).sort((a, b) => a.picks.Luxury!.price! - b.picks.Luxury!.price!).slice(0, 10)] as const).filter(([, , xs]) => xs.length);
+  const all = byC.flatMap(([, , xs]) => xs);
+  const [f, l] = range36(all);
+  const path = "/data-guides/affordable-five-star-hotels";
+  const h = "Affordable five-star hotels by continent";
+  const d = `The ten five-star Luxury picks with the lowest reference price per night on each continent, out of ${n0(five.length)} cities whose Luxury pick is a five-star hotel.`;
+  const body = `${crumbs(h, ["/data-guides", "Data guides"])}<h1>${h}<em>.</em></h1><p class="lead">${esc(d)}</p>${upd()}
+${toc36([...byC.map(([k, name]) => [k.toLowerCase(), name] as [string, string]), ["sources", "Sources and method"]])}
+<div class="prose">${byC.map(([k, name, xs]) => `<h2 id="${k.toLowerCase()}">${esc(name)}</h2>${tbl(["City", "Country", "Five-star pick", "Guest score", "Price per night", "Checked"], xs.map((r) => { const x = r.picks.Luxury!; return [cityA(r), esc(r.country), esc(x.name), sc(x.score), eu36(x.price), x.checked ? `<time datetime="${x.checked}">${x.checked}</time>` : ""]; }))}`).join("\n")}
+<p class="note">Only Luxury picks that are five-star hotels are listed; four-star upscale alternatives are left out. Every pick has at least 7.6 out of 10 on 15 or more reviews.</p>
+${src36(f, l)}</div>`;
+  return page({ L: "en", title: `${h}: lowest price per night | Top3Hotels`, description: d, path, body, ld: [art36(path, h, d), itemList36(path, h, all)] });
+}
+const G36: [string, string, string][] = [
+  ["/data-guides/cheapest-european-cities-to-sleep-well", "The cheapest European cities to sleep well", "Budget picks rated 8+ with the lowest price per night."],
+  ["/data-guides/cities-with-the-best-rated-hotels", "Cities with the best-rated hotels", "Highest average guest score of the three picks, with the best five per continent."],
+  ["/data-guides/affordable-five-star-hotels", "Affordable five-star hotels by continent", "The cheapest five-star Luxury picks on each continent."],
+  ["/reports/hotel-prices-by-country", "Hotel prices by country, Q4 2026", "Median price per night of the three picks in 40 countries."],
+];
+export function dataGuidesIndex36() {
+  const body = `${crumbs("Data guides")}<h1>Data guides<em>.</em></h1><p class="lead">Guides built only from our stored picks, each with its date range and sources. For travel guides by city see <a href="/guides">Guides</a>.</p>${upd()}
+<div class="prose"><h2 id="price">Price and value</h2><ul>${G36.filter((g) => !g[0].includes("best-rated")).map(([u, t, x]) => `<li><a href="${u}">${esc(t)}</a>: ${esc(x)}</li>`).join("")}</ul>
+<h2 id="quality">Guest scores</h2><ul>${G36.filter((g) => g[0].includes("best-rated")).map(([u, t, x]) => `<li><a href="${u}">${esc(t)}</a>: ${esc(x)}</li>`).join("")}</ul></div>`;
+  return page({ L: "en", title: "Data guides: hotel lists from our own data | Top3Hotels", description: "Hotel guides built only from the Top3Hotels picks: cheapest European cities to sleep well, best-rated cities, affordable five-star hotels and prices by country.", path: "/data-guides", body, ld: [wp("/data-guides", "Data guides", "CollectionPage")] });
+}
+
+export const T35_PATHS = ["/data-guides", "/data-guides/cheapest-european-cities-to-sleep-well", "/data-guides/cities-with-the-best-rated-hotels", "/data-guides/affordable-five-star-hotels", "/trust", "/how-we-check-prices", "/why-not-listed", "/known-issues", "/licenses", "/data-quality", "/reports/hotel-prices-by-country"];
 export async function handleT35(p: string): Promise<string | Response | null> {
+  if (p === "/data-guides") return dataGuidesIndex36();
+  if (p === "/data-guides/cheapest-european-cities-to-sleep-well") return cheapEurope36();
+  if (p === "/data-guides/cities-with-the-best-rated-hotels") return bestRated36();
+  if (p === "/data-guides/affordable-five-star-hotels") return affordableFive36();
   if (p === "/trust") return trustPage35();
   if (p === "/how-we-check-prices") return pricesPage35();
   if (p === "/why-not-listed") return whyPage35();
@@ -232,5 +313,4 @@ export async function handleT35(p: string): Promise<string | Response | null> {
   if (p === "/data/data-quality.json") return new Response(await dataQualityJson35(), { headers: { "content-type": "application/json; charset=utf-8", "cache-control": "public, max-age=3600, s-maxage=86400", "access-control-allow-origin": "*", link: `<${SITE}/data-quality>; rel="describedby", <https://creativecommons.org/licenses/by/4.0/>; rel="license"` } });
   return null;
 }
-export const LLMS35 = `\n## Trust and transparency\n- [Trust and transparency](${SITE}/trust)\n- [How we check prices](${SITE}/how-we-check-prices)\n- [Why a hotel is not listed](${SITE}/why-not-listed)\n- [Data quality by city](${SITE}/data-quality) ([JSON](${SITE}/data/data-quality.json))\n- [Hotel prices by country, Q4 2026](${SITE}/reports/hotel-prices-by-country)\n- [Known issues](${SITE}/known-issues)\n`;
 void P;
