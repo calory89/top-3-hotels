@@ -11,7 +11,7 @@ import { cityName, countryLocal } from "./organic";
 import { LLMS15 } from "./t15";
 
 const CONT = (RG as unknown as { k: Record<string, string> }).k;
-const NLOC: Record<string, string> = { en: "en-GB", es: "es-ES", de: "de-DE", fr: "fr-FR", it: "it-IT", pt: "pt-PT", da: "da-DK" };
+import { NLOC } from "./fmt"; // T40.5
 const mL = (n: number | undefined, L: Lang) => (n == null ? "" : L === "en" ? money(n) : new Intl.NumberFormat(NLOC[L], { style: "currency", currency: "EUR", maximumFractionDigits: 0 }).format(n));
 const sL = (n: number | undefined, L: Lang) => (n == null ? "" : n.toLocaleString(NLOC[L], { minimumFractionDigits: 1, maximumFractionDigits: 1 }));
 const iL = (n: number | undefined, L: Lang) => (n == null ? "" : n.toLocaleString(L === "en" ? "en-US" : NLOC[L]));

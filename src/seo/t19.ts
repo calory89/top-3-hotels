@@ -79,7 +79,6 @@ const extras19 = (L: Lang) => {
   const code = `<iframe src="${SITE}/embed/rome" width="100%" height="360" style="border:0" loading="lazy" title="Top3Hotels: Rome"></iframe>`;
   return `<section id="random"><h2>${esc(r[0])}</h2><form class="t19f" method="get" action="/random" style="display:flex;gap:12px;flex-wrap:wrap;align-items:end"><input type="hidden" name="lang" value="${L}"><label>${esc(r[1])}<br><select name="continent"><option value="">${esc(r[3])}</option>${CONT19.map(([k, n]) => `<option value="${k}">${esc(n[L])}</option>`).join("")}</select></label><label>${esc(r[2])}<br><input name="max" type="number" min="0" step="5" value="100" style="width:110px;min-height:44px"></label><button class="btn" type="submit">🎲 ${esc(r[0])}</button></form></section><section id="embed"><h2>${esc(r[4])}</h2><p>${esc(r[5])}</p><pre style="white-space:pre-wrap;background:rgba(127,127,127,.12);padding:12px;border-radius:10px;font-size:13px">${esc(code)}</pre></section>`;
 };
-export const TOOLS_LANGS19: Lang[] = ["en", "es", "de", "fr", "it", "pt", "da"];
 
 export function toolsPage19(L: Lang) {
   const t = TT[L] ?? TT.en;

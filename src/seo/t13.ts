@@ -42,7 +42,6 @@ const CC_OF = new Map(CITIES.map((c) => [c.cslug, c.cc ?? ""] as [string, string
 export const cityOfUrl = (u: string) => { const p = u.replace(SITE, "").replace(/^\/(es|de|fr|it|pt|da)(?=\/|$)/, "").replace(/[#?].*$/, ""); const m = p.match(/^\/([a-z0-9-]+)$/); return m && CITY_SET.has(m[1]!) ? m[1] : undefined; };
 const countryOfUrl = (u: string) => { const m = u.replace(SITE, "").replace(/^\/(es|de|fr|it|pt|da)(?=\/|$)/, "").match(/^\/country\/([a-z0-9-]+)$/); return m && CC_OF.has(m[1]!) ? m[1] : undefined; };
 const CS_OF = new Map(CITIES.filter((c) => c.cc).map((c) => [c.cc!.toUpperCase(), c.cslug] as [string, string]));
-export const ccOfCountry = (cslug: string) => CC_OF.get(cslug) || undefined;
 const LANG_PREFIX = /^\/(es|de|fr|it|pt|da)(?=\/|$)/;
 
 /** Booking.com amenity tags (declared by the property) as schema.org amenity names. "beach" is left out: the tag does not say beachfront. */
@@ -76,7 +75,7 @@ const typeOf = (x: N) => (Array.isArray(x["@type"]) ? x["@type"] : [x["@type"]])
 
 /** T13.29: a first-hand review by the founder (real stay, real date) is the only Review that survives ld13(). */
 export const FOUNDER_ID = `${SITE}/about#founder`;
-const isOwnReview = (r: N) => !!r && r["@type"] === "Review" && r.author?.["@id"] === FOUNDER_ID && /^\d{4}-\d{2}-\d{2}$/.test(String(r.datePublished ?? "")) && String(r.reviewBody ?? "").length > 40;
+const isOwnReview = (r: N) => !!r && r["@type"] === "Review" && r["author"]?.["@id"] === FOUNDER_ID && /^\d{4}-\d{2}-\d{2}$/.test(String(r["datePublished"] ?? "")) && String(r["reviewBody"] ?? "").length > 40;
 /** Template for a first-hand review. Returns undefined unless every field is real and present: no invented stays, dates or ratings. */
 export function ownReviewLd(o: { stayed?: string; published?: string; body?: string; rating?: number }) {
   if (!o.stayed || !o.published || !o.body || !/^\d{4}-\d{2}(-\d{2})?$/.test(o.stayed) || !/^\d{4}-\d{2}-\d{2}$/.test(o.published)) return undefined;
@@ -109,36 +108,36 @@ function fix(n: any, ctx: { cityByUrl: (u: string) => string | undefined }): any
   for (const k of Object.keys(o)) if (k !== "@context") o[k] = fix(o[k], ctx);
   const ty = typeOf(o);
   if (ty.includes("Hotel") || ty.includes("LodgingBusiness")) {
-    if (o.image) o.image = (Array.isArray(o.image) ? o.image : [o.image]).map((u: unknown) => (isBk(u) ? bkImage(u as string) : u));
-    if (Array.isArray(o.image) && o.image.length === 1) o.image = o.image[0];
+    if (o["image"]) o["image"] = (Array.isArray(o["image"]) ? o["image"] : [o["image"]]).map((u: unknown) => (isBk(u) ? bkImage(u as string) : u));
+    if (Array.isArray(o["image"]) && o["image"].length === 1) o["image"] = o["image"][0];
     for (const k of ["checkinTime", "checkoutTime"]) if (k in o) { const h = hhmm(o[k]); if (h) o[k] = h; else delete o[k]; }
-    const am = (Array.isArray(o.amenityFeature) ? o.amenityFeature : []) as N[];
-    if (!("petsAllowed" in o) && am.some((a) => /pets? (are )?allowed|pet friendly/i.test(String(a?.name ?? "")) && a?.value !== false)) o.petsAllowed = true;
-    if (o.petsAllowed !== true) delete o.petsAllowed;
-    delete o.priceRange; // T13.22/T13.41: the visible price is refreshed at the edge, so a frozen price in JSON-LD could disagree with it // only a listed "yes"; absence is not a "no"
-    if (typeof o.url === "string" && !o["@id"]) { const m = o.url.replace(SITE, "").replace(LANG_PREFIX, "").match(/^\/hotel\/([a-z0-9-]+)$/); if (m) o["@id"] = idHotel(m[1]!); }
+    const am = (Array.isArray(o["amenityFeature"]) ? o["amenityFeature"] : []) as N[];
+    if (!("petsAllowed" in o) && am.some((a) => /pets? (are )?allowed|pet friendly/i.test(String(a?.["name"] ?? "")) && a?.["value"] !== false)) o["petsAllowed"] = true;
+    if (o["petsAllowed"] !== true) delete o["petsAllowed"];
+    delete o["priceRange"]; // T13.22/T13.41: the visible price is refreshed at the edge, so a frozen price in JSON-LD could disagree with it // only a listed "yes"; absence is not a "no"
+    if (typeof o["url"] === "string" && !o["@id"]) { const m = o["url"].replace(SITE, "").replace(LANG_PREFIX, "").match(/^\/hotel\/([a-z0-9-]+)$/); if (m) o["@id"] = idHotel(m[1]!); }
   }
-  if (ty.includes("City") && !o["@id"] && typeof o.url === "string") {
-    const slug = ctx.cityByUrl(o.url);
-    if (slug) { o["@id"] = idCity(slug); if (!o.sameAs && wdCity(slug)) o.sameAs = wdCity(slug); }
+  if (ty.includes("City") && !o["@id"] && typeof o["url"] === "string") {
+    const slug = ctx.cityByUrl(o["url"]);
+    if (slug) { o["@id"] = idCity(slug); if (!o["sameAs"] && wdCity(slug)) o["sameAs"] = wdCity(slug); }
   }
-  if (ty.includes("Country") && !o["@id"] && typeof o.identifier === "string" && CS_OF.has(o.identifier.toUpperCase())) {
-    const cs = CS_OF.get(o.identifier.toUpperCase())!;
-    o["@id"] = idCountry(cs); if (!o.sameAs && wdCountry(o.identifier)) o.sameAs = wdCountry(o.identifier);
+  if (ty.includes("Country") && !o["@id"] && typeof o["identifier"] === "string" && CS_OF.has(o["identifier"].toUpperCase())) {
+    const cs = CS_OF.get(o["identifier"].toUpperCase())!;
+    o["@id"] = idCountry(cs); if (!o["sameAs"] && wdCountry(o["identifier"])) o["sameAs"] = wdCountry(o["identifier"]);
   }
-  if (ty.includes("Country") && !o["@id"] && typeof o.url === "string") {
-    const cs = countryOfUrl(o.url);
-    if (cs) { o["@id"] = idCountry(cs); if (!o.sameAs && wdCountry(CC_OF.get(cs))) o.sameAs = wdCountry(CC_OF.get(cs)); }
+  if (ty.includes("Country") && !o["@id"] && typeof o["url"] === "string") {
+    const cs = countryOfUrl(o["url"]);
+    if (cs) { o["@id"] = idCountry(cs); if (!o["sameAs"] && wdCountry(CC_OF.get(cs))) o["sameAs"] = wdCountry(CC_OF.get(cs)); }
   }
-  if (ty.includes("Event") && o.startDate) {
-    o.eventStatus ??= "https://schema.org/EventScheduled";
-    o.eventAttendanceMode ??= "https://schema.org/OfflineEventAttendanceMode";
+  if (ty.includes("Event") && o["startDate"]) {
+    o["eventStatus"] ??= "https://schema.org/EventScheduled";
+    o["eventAttendanceMode"] ??= "https://schema.org/OfflineEventAttendanceMode";
   }
   // T13.44: properties that schema.org does not define for ItemList (the WebPage of the page carries date, author and topic)
   if (ty.includes("ItemList") && !ty.some((t) => ["HowTo", "CreativeWork", "WebPage", "CollectionPage"].includes(t))) for (const k of ["inLanguage", "author", "dateModified", "datePublished", "about", "publisher"]) delete o[k];
-  if (ty.includes("ItemList") && Array.isArray(o.itemListElement)) {
-    o.itemListElement = o.itemListElement.map((x: N, i: number) => (x && typeof x === "object" && (x["@type"] === "ListItem" || !x["@type"]) ? { ...x, "@type": "ListItem", position: i + 1 } : x));
-    if (typeof o.numberOfItems === "number" && o.numberOfItems < o.itemListElement.length) o.numberOfItems = o.itemListElement.length;
+  if (ty.includes("ItemList") && Array.isArray(o["itemListElement"])) {
+    o["itemListElement"] = o["itemListElement"].map((x: N, i: number) => (x && typeof x === "object" && (x["@type"] === "ListItem" || !x["@type"]) ? { ...x, "@type": "ListItem", position: i + 1 } : x));
+    if (typeof o["numberOfItems"] === "number" && o["numberOfItems"] < o["itemListElement"].length) o["numberOfItems"] = o["itemListElement"].length;
   }
   return o;
 }
@@ -148,23 +147,23 @@ export function ld13(ld: unknown[], o: { L: string; path: string; body: string; 
   const ctx = { cityByUrl: o.cityByUrl ?? cityOfUrl };
   const vis = visibleText(o.body);
   // a topic set on an ItemList (not valid there) moves to the page's WebPage
-  const listAbout = (ld as N[]).find((x) => x && typeOf(x).includes("ItemList") && x.about)?.about;
+  const listAbout = (ld as N[]).find((x) => x && typeOf(x).includes("ItemList") && x["about"])?.["about"];
   let out = (ld.map((x) => clean(fix(x, ctx))).filter(Boolean) as N[]).flatMap((x) => {
     if (!typeOf(x).includes("FAQPage")) return [x];
     // T13.11: FAQ in JSON-LD only with the questions visible on the page (question and the start of the answer)
-    const qs = ((Array.isArray(x.mainEntity) ? x.mainEntity : [x.mainEntity]) as N[]).filter((q) => {
-      const name = norm(String(q?.name ?? ""));
-      const ans = norm(String(q?.acceptedAnswer?.text ?? "")).slice(0, 60);
+    const qs = ((Array.isArray(x["mainEntity"]) ? x["mainEntity"] : [x["mainEntity"]]) as N[]).filter((q) => {
+      const name = norm(String(q?.["name"] ?? ""));
+      const ans = norm(String(q?.["acceptedAnswer"]?.text ?? "")).slice(0, 60);
       return name && vis.includes(name) && (!ans || vis.includes(ans));
     });
     return qs.length ? [{ ...x, mainEntity: qs }] : [];
   });
   if (o.noindex) return out;
-  if (listAbout) out = out.map((x) => (typeOf(x).includes("WebPage") && !x.about ? { ...x, about: clean(fix(listAbout, ctx)) } : x));
+  if (listAbout) out = out.map((x) => (typeOf(x).includes("WebPage") && !x["about"] ? { ...x, about: clean(fix(listAbout, ctx)) } : x));
   // T13.28: a city WebPage lists the filter pages linked from its "Filter by facility" chips
   const chips = [...o.body.matchAll(/<a href="([^"]+)" data-t="filter_chip" data-p="([a-z]+)"[^>]*>[\s\S]*?<\/a>/g)].map((m) => ({ "@type": "WebPage", url: (m[1]!.startsWith("http") ? "" : SITE) + m[1], name: decode(m[0].replace(/<[^>]+>/g, " ")).replace(/\s+/g, " ").trim() }));
   // T13.14: the airport and railway stations named on a city or hotel page, as Airport / TrainStation mentions (OurAirports, Wikidata)
-  const cityNode = out.find((x) => typeOf(x).includes("WebPage") && x.about?.["@id"]?.endsWith("#city"))?.about?.["@id"] ?? out.find((x) => typeOf(x).includes("Hotel"))?.containedInPlace?.["@id"];
+  const cityNode = out.find((x) => typeOf(x).includes("WebPage") && x["about"]?.["@id"]?.endsWith("#city"))?.["about"]?.["@id"] ?? out.find((x) => typeOf(x).includes("Hotel"))?.["containedInPlace"]?.["@id"];
   const cslug = typeof cityNode === "string" ? cityNode.replace(SITE + "/", "").replace(/#city$/, "") : "";
   if (cslug) {
     const raw = o.body;
@@ -175,11 +174,11 @@ export function ld13(ld: unknown[], o: { L: string; path: string; body: string; 
       ...(ap && shown(ap.n) ? [{ "@type": "Airport", name: ap.n, iataCode: ap.i, geo: { "@type": "GeoCoordinates", latitude: ap.la, longitude: ap.lo } }] : []),
       ...st.slice(0, 5).map(([n, la, lo]) => ({ "@type": "TrainStation", name: n.replace(/ (railway|train) station$/i, ""), geo: { "@type": "GeoCoordinates", latitude: la, longitude: lo } })),
     ];
-    if (men.length) out = out.map((x) => (typeOf(x).includes("WebPage") && (x.about || x.mainEntity) && !x.mentions ? { ...x, mentions: men } : x));
+    if (men.length) out = out.map((x) => (typeOf(x).includes("WebPage") && (x["about"] || x["mainEntity"]) && !x["mentions"] ? { ...x, mentions: men } : x));
   }
-  if (chips.length) out = out.map((x) => (typeOf(x).includes("WebPage") && x.about && typeOf(x.about).includes("City") && !x.hasPart ? { ...x, hasPart: chips } : x));
+  if (chips.length) out = out.map((x) => (typeOf(x).includes("WebPage") && x["about"] && typeOf(x["about"]).includes("City") && !x["hasPart"] ? { ...x, hasPart: chips } : x));
   // T13.7: one Organization per page with a stable @id; an existing top-level Organization becomes that node
-  const orgI = out.findIndex((x) => typeOf(x).includes("Organization") && (x.name === "Top3Hotels" || x["@id"] === ORG_ID));
+  const orgI = out.findIndex((x) => typeOf(x).includes("Organization") && (x["name"] === "Top3Hotels" || x["@id"] === ORG_ID));
   if (orgI >= 0) out[orgI] = { ...ORG, ...out[orgI], "@id": ORG_ID, logo: ORG.logo, "@context": "https://schema.org" };
   else out.push({ "@context": "https://schema.org", ...ORG });
   // T13.8: one WebSite per page; the search box only on the home pages
@@ -191,19 +190,19 @@ export function ld13(ld: unknown[], o: { L: string; path: string; body: string; 
   // T13.26: a country page is about the Country (stable @id, Wikidata when verified)
   const cm = o.path.match(/^\/country\/([a-z0-9-]+)$/);
   if (cm && CC_OF.has(cm[1]!)) {
-    const bc = out.find((x) => typeOf(x).includes("BreadcrumbList"))?.itemListElement as N[] | undefined;
-    const nm = bc?.length ? String(bc[bc.length - 1]!.name ?? "") : "";
+    const bc = out.find((x) => typeOf(x).includes("BreadcrumbList"))?.["itemListElement"] as N[] | undefined;
+    const nm = bc?.length ? String(bc[bc.length - 1]!["name"] ?? "") : "";
     const cc = CC_OF.get(cm[1]!)!;
     const country = { "@type": "Country", "@id": idCountry(cm[1]!), ...(nm ? { name: nm } : {}), url: SITE + (o.L === "en" ? "" : "/" + o.L) + o.path, ...(cc ? { identifier: cc } : {}), ...(wdCountry(cc) ? { sameAs: wdCountry(cc) } : {}) };
-    out = out.map((x) => (typeOf(x).includes("WebPage") && !x.about ? { ...x, about: country } : x));
+    out = out.map((x) => (typeOf(x).includes("WebPage") && !x["about"] ? { ...x, about: country } : x));
   }
   // T13.18: articles name their publisher by @id
   out = out.map((x) => (typeOf(x).some((t) => ["Article", "BlogPosting", "NewsArticle"].includes(t)) ? { ...x, publisher: { "@id": ORG_ID } } : x));
   // WebPage nodes point to the WebSite and the publisher by @id
-  out = out.map((x) => (typeOf(x).some((t) => ["WebPage", "CollectionPage", "AboutPage", "ContactPage"].includes(t)) ? { ...x, isPartOf: x.isPartOf ?? { "@id": SITE_ID }, publisher: { "@id": ORG_ID } } : x));
+  out = out.map((x) => (typeOf(x).some((t) => ["WebPage", "CollectionPage", "AboutPage", "ContactPage"].includes(t)) ? { ...x, isPartOf: x["isPartOf"] ?? { "@id": SITE_ID }, publisher: { "@id": ORG_ID } } : x));
   // T13.48: under 15 KB per page; long ItemLists keep position and url (enough for Google) and drop the repeated names
   const size = () => JSON.stringify(out).length;
-  if (size() > 15000) out = out.map((x) => (typeOf(x).includes("ItemList") && Array.isArray(x.itemListElement) && x.itemListElement.length > 60 && x.itemListElement.every((i: N) => i?.url) ? { ...x, numberOfItems: x.itemListElement.length, itemListElement: x.itemListElement.map((i: N) => ({ "@type": "ListItem", position: i.position, url: i.url })) } : x));
-  if (size() > 15000) out = out.map((x) => (typeOf(x).includes("ItemList") && Array.isArray(x.itemListElement) && x.itemListElement.length > 100 ? { ...x, numberOfItems: x.numberOfItems ?? x.itemListElement.length, itemListElement: x.itemListElement.slice(0, 100) } : x));
+  if (size() > 15000) out = out.map((x) => (typeOf(x).includes("ItemList") && Array.isArray(x["itemListElement"]) && x["itemListElement"].length > 60 && x["itemListElement"].every((i: N) => i?.["url"]) ? { ...x, numberOfItems: x["itemListElement"].length, itemListElement: x["itemListElement"].map((i: N) => ({ "@type": "ListItem", position: i["position"], url: i["url"] })) } : x));
+  if (size() > 15000) out = out.map((x) => (typeOf(x).includes("ItemList") && Array.isArray(x["itemListElement"]) && x["itemListElement"].length > 100 ? { ...x, numberOfItems: x["numberOfItems"] ?? x["itemListElement"].length, itemListElement: x["itemListElement"].slice(0, 100) } : x));
   return out;
 }

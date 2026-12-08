@@ -151,7 +151,7 @@ const COL16: Record<string, string> = { budget: "var(--budget)", value: "var(--v
 
 /** T16.13: two small SVG bar charts (guest score and distance) under the comparison table. Drawn from the same numbers. */
 export function chart16(rows: [string, string, number | undefined][], dist: number[] | null, L: string): string {
-  const t = CH16[L] ?? CH16.en!;
+  const t = CH16[L] ?? CH16["en"]!;
   const f1 = (n: number) => n.toLocaleString(LOC16[L] ?? "en-GB", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
   const one = (title: string, vals: (number | undefined)[], max: number) => {
     if (vals.filter((v) => v != null && isFinite(v)).length < 2) return "";
@@ -208,7 +208,7 @@ export function countryMap16(cities: { slug: string; name: string; lat: number; 
   const dots = pts
     .map((c, i) => `<a href="${ex16(c.href)}"><title>${ex16(c.name)}</title><circle cx="${cx(i)}" cy="${cy(i)}" r="${lab.has(c.slug) ? 5 : 3.5}"/>${lab.has(c.slug) ? `<text x="${cx(i) + 8}" y="${cy(i) + 4}">${ex16(c.name)}</text>` : ""}</a>`)
     .join("");
-  const t = (MP16[L] ?? MP16.en!)(cname, pts.length);
+  const t = (MP16[L] ?? MP16["en"]!)(cname, pts.length);
   return `<figure class="t16map"><svg viewBox="0 0 ${W} ${h}" width="${W}" height="${h}" role="group" aria-label="${ex16(t)}">${dots}</svg><figcaption>${ex16(t)}</figcaption></figure>`;
 }
 

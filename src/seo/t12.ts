@@ -104,7 +104,7 @@ async function regionPage(slug: string, L: Lang) {
 <h1>${esc(x.title(reg.n, cn, cs.length))}<em>.</em></h1><p class="lead">${esc(x.lead(reg.n, cs.length))}</p>
 ${svgMap(cs.map((c) => ({ n: cityName(c, L), lat: c.lat, lng: c.lng, href: P(L, "/" + c.slug) })), x.map)}
 ${table}<p class="note">${esc(x.src)}</p>
-${((dt) => (dt.length ? `<section><h2>${esc(DTH[L] ?? DTH.en!)}</h2><ul class="grid">${dt.map((c) => `<li><a href="/day-trips/${c.slug}">${esc(cityName(c, L))}</a></li>`).join("")}</ul></section>` : ""))(cs.filter((c) => DAYTRIPS.has(c.slug)))}
+${((dt) => (dt.length ? `<section><h2>${esc(DTH[L] ?? DTH["en"]!)}</h2><ul class="grid">${dt.map((c) => `<li><a href="/day-trips/${c.slug}">${esc(cityName(c, L))}</a></li>`).join("")}</ul></section>` : ""))(cs.filter((c) => DAYTRIPS.has(c.slug)))}
 ${others.length ? `<section><h2>${esc(x.byRegion)}: ${esc(cn)}</h2><ul class="grid">${others.map(([s, k]) => `<li><a href="${PL(L, "/regions/" + s)}">${esc(R.r[k]!.n)}</a></li>`).join("")}</ul></section>` : ""}`;
   const ld = [
     { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Top3Hotels", item: SITE + PL(L, "/") }, { "@type": "ListItem", position: 2, name: cn, item: SITE + P(L, "/country/" + cs[0]!.cslug) }, { "@type": "ListItem", position: 3, name: reg.n, item: SITE + PL(L, "/regions/" + slug) }] },

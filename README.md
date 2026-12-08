@@ -1,88 +1,43 @@
-# Top 3 Hotels
+# Top3Hotels
 
-Build a production-quality MVP called Top3Hotels.
+**www.top3hotels.com**: 1 city. 3 hotels. Done. For each destination the site shows three picks (Budget, Best Value, Luxury) chosen from guest scores, price against the city's market, location and review volume, in 7 languages (en, es, de, fr, it, pt, da). Every card links straight to the hotel on Booking.com.
 
-PRODUCT PROMISE
-Top3Hotels should make hotel choice radically simple: "1 city. 3 hotels. Done."
-The user searches a destination and immediately gets exactly 3 hotel recommendations:
-1) Budget — best affordable hotel for the money
-2) Best Value — best overall quality/price balance
-3) Luxury — best premium experience with strong value
+The original Lovable prompt that started the project is kept in [`docs/lovable-prompt-original.md`](docs/lovable-prompt-original.md).
 
-CORE UX
-- Light, premium, minimalist design. Think Apple / Linear / Airbnb quality, not a cluttered OTA.
-- Mobile-first, extremely fast, accessible, SEO-friendly.
-- Homepage hero with brand TOP3HOTELS, headline "Find your hotel in 10 seconds.", subhead "1 city. 3 hotels. Done."
-- Main search control should have Destination + Dates. No giant search form.
-- Destination input must support instant predictive autocomplete UI. Seed a useful list of major global cities locally so interactions feel instant.
-- As soon as a destination suggestion is selected, navigate/show that destination's 3 preloaded hotels immediately without requiring a Search button. Dates are optional at first and refine price/availability.
-- Destination result page should show exactly 3 hero cards, never a long hotel list.
-- Categories: Budget, Best Value, Luxury.
-- Each card: large high-quality photo, category label, hotel name, city/neighborhood, review score /10, review count, stars when available, indicative nightly price, concise "Why we picked it", 2-3 useful trust/value attributes, CTA "Check availability".
-- Make Best Value visually slightly emphasized but not gaudy.
-- Add a compact "See all 3 on map" section below. The map can be a polished placeholder/component for now with only 3 pins; architect for MapLibre later.
-- Include "How we choose": review quality, price relative to market, central location, review volume, hotel quality.
-- Avoid filters, carousels of dozens of hotels, sidebar complexity, or account/login in this MVP.
-- Footer copy: "We search. You choose from 3."
+## How the site is served
+1. **Edge Worker `top3-live`** (Cloudflare) answers every request to www.top3hotels.com. It renders the home page, many city and hotel pages, current prices and the "grow" sitemaps itself, and asks the origin for everything else. Source of truth: `data/g100/worker.js` in the private ops repo; copy in [`edge/top3-live.worker.js`](edge/top3-live.worker.js).
+2. **Origin** (this repo): a TanStack Start app built for Cloudflare Pages. [`src/server.ts`](src/server.ts) adds security headers and hands almost every path to `handleSeo` in [`src/seo/`](src/seo/), which renders plain server-side HTML (no React on those pages). Published as `_worker.js/top3/` on the `pub/_lovable` branch of the static-sites repo.
+3. **Data**: packed catalogue and enrichment JSON in `src/generated/`, long hotel texts from a Supabase function, prices and climate in the Worker's KV.
 
-DESIGN
-- Warm off-white background around #FAFAF8, white cards, near-black typography, restrained accent color.
-- Use generous whitespace, crisp typography, subtle borders/shadows, rounded corners.
-- Strong visual hierarchy. No generic SaaS gradient blobs.
-- Make it look credible enough to become a consumer travel brand.
-- Add tasteful microinteractions and hover states.
-- Performance-oriented; avoid unnecessary dependencies.
+Full map of modules and caches: [`docs/arquitectura.md`](docs/arquitectura.md). Technical decisions: [`docs/adr.md`](docs/adr.md).
 
-DATA / ARCHITECTURE
-Create clean reusable TypeScript data models so this can later plug into Supabase and Booking data without redesigning the frontend.
-Use entities along these lines:
-City: id, name, slug, country, countryCode, latitude, longitude, heroImage, active.
-Hotel: id, bookingId, cityId, name, slug, category ('budget'|'best_value'|'luxury'), affiliateUrl, imageUrl, latitude, longitude, priceFrom, currency, rating, reviewCount, stars, neighborhood, shortReason, attributes, lastChecked, active.
-Each destination should have exactly one active hotel per category.
-Seed at least 8 recognizable global destinations and 3 realistic demo hotels for Rome so the product can be fully experienced without a backend. Clearly treat pricing as demo/indicative in code/data, not as live Booking data.
-
-SELECTION LOGIC PLACEHOLDER
-Create a separate scoring utility/service interface for future Booking-backed ranking:
-- target rating >= 9.0 when possible
-- fallback gradually if a destination has insufficient supply, but prefer a hard quality floor around 8.5
-- account for review score, relative price, centrality/location, review volume, star quality/facilities
-- Budget should optimize best quality among affordable options, not simply cheapest
-- Best Value should optimize total quality/price/location balance
-- Luxury should optimize premium quality while avoiding obviously poor value
-Keep ranking logic modular and documented for future server-side use.
-
-ROUTES
-- /
-- /:citySlug destination page
-Use clean slugs and metadata/SEO structure suitable for scaling to 500+ cities.
-
-COPY
-Use English throughout. Keep copy direct, premium, helpful, never hypey.
-Primary CTA language should be "Check availability", not "Book now" until real booking integration exists.
-
-TECH
-Use Lovable's standard full-stack TypeScript/Tailwind/shadcn stack. Keep code clean and production-oriented.
-Do not set up auth yet.
-Do not add Supabase yet unless necessary; structure types/services for easy migration later.
-Do not publish automatically.
-
-This project was built with [Lovable](https://lovable.dev).
-
-## Build with Lovable
-
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/ece649d2-7da9-4a19-a0ec-bab2ce29ad8f).
-
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
-
-## Development
-
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
-
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
-npm run dev
+## Working on it
+```bash
+npm install
+NITRO_PRESET=cloudflare-pages npm run build   # build the origin (dist/)
+node docs/tandas/serve.mjs                    # serve dist/ on http://localhost:8787
+bash tools/check-all.sh                       # build + crawl of the 7 sitemaps + tool and site checks
 ```
+
+Tests that CI runs on every push to `main` ([`.github/workflows/ci-tests.yml`](.github/workflows/ci-tests.yml)):
+
+| Command | What it checks |
+|---|---|
+| `npm run test:format` | money, score and date formats in 7 languages |
+| `npm run test:helpers` | slugs, dates across time zones, rounding, locale sort, 500 page |
+| `npm run test:ld13` | structured data (JSON-LD) builders |
+| `bash tools/t40/tsc_budget.sh` | TypeScript errors only go down |
+| `python3 tools/t20/worker_size.py` | Worker size budget |
+
+Refactor safety net: `python3 tools/t40/html_snapshot.py snap|diff` saves 204 local pages before and after a change and compares them byte for byte.
+
+## Guides for sessions
+- [`CONTRIBUTING.md`](CONTRIBUTING.md): rules for commits (this repo syncs with Lovable: never rewrite pushed history).
+- [`docs/publicar-origen.md`](docs/publicar-origen.md): how to publish the origin.
+- [`docs/anadir-ciudad.md`](docs/anadir-ciudad.md): how to add a city.
+- [`docs/TANDAS-RUNBOOK.md`](docs/TANDAS-RUNBOOK.md): how the scheduled improvement batches run; log in [`docs/tandas/log.md`](docs/tandas/log.md).
+- [`tools/README.md`](tools/README.md): index of every script in `tools/` and whether CI runs it.
+- [`docs/tools.md`](docs/tools.md): the travel tools on the site (/tools).
+
+## Editorial rules
+No invented data, stays or reviews; no fake scarcity; prices are indicative and dated; affiliate links are disclosed on every page ([`docs/editorial-rules.md`](docs/editorial-rules.md)).

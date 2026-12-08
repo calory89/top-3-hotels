@@ -8,7 +8,7 @@ import type { Lang } from "./i18n";
 import { crumb31 } from "./t31";
 import { FX5, LOC } from "./filter-i18n";
 
-const esc = (s: unknown) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]!);
+import { esc } from "./fmt"; // T40.5
 const P = (L: Lang, p: string) => (L === "en" ? p : `/${L}${p === "/" ? "" : p}`);
 const SITE = "https://www.top3hotels.com";
 

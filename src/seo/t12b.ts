@@ -143,7 +143,6 @@ const TX: Record<Lang, S> = {
     across: "På den anden side af grænsen", acrossNote: "Byer i nabolande mindre end 100 km væk (i lige linje).", more: "Mere", srcGeo: "Kilder: GeoNames (CC BY 4.0), Natural Earth (offentligt domæne).", srcPrice: "Priser: referencepris pr. nat for 2 voksne på de datoer, vi tjekkede; de ændrer sig hver dag.", menu: "Udforsk", filters: "Filtre", regions: "Regioner", continents: "Kontinenter", countries: "Lande",
   },
 };
-export const t12bTx = (L: Lang) => TX[L];
 
 /* ───────── islands (T12.4) ───────── */
 // [slug, name per language (en, es, de, fr, it, pt, da), cc, [lat1, lat2, lng1, lng2], GeoNames region that must match (when the island is the region)]

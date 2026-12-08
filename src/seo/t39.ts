@@ -6,7 +6,7 @@ import ESTADO from "../../docs/tandas/estado.json";
 import { SITE_UPDATED15 } from "./t15b";
 
 type T = { n: number; estado: string; inicio?: string; fin?: string; hechos?: number; parciales?: number; descartados?: number; retomas?: number };
-const esc = (s: unknown) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]!);
+import { esc } from "./fmt"; // T40.5
 const REPO = "https://github.com/calory89/top-3-hotels/actions/workflows/";
 export const CHECKS39: [string, string, string][] = [
   ["ci-tests.yml", "every push", "format tests, JSON-LD unit tests, Worker lint and size, monitor self-tests"],

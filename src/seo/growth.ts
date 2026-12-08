@@ -29,7 +29,7 @@ const G5: Record<string, { cities: string; median: string; dlAll: string; allIn:
   pt: { cities: "cidades", median: "mediana do hotel económico", dlAll: "Descarregar todos os dados", allIn: (c) => `Todas as nossas cidades: ${c}`, cheapest: "O mais barato", hotels: "hotéis", esc: (c, n, s, p) => `Vou fugir para ${c}: ${n}, nota ${s}, ${p} por noite` },
   da: { cities: "byer", median: "median for budgethotellet", dlAll: "Download alle data", allIn: (c) => `Alle vores byer i ${c}`, cheapest: "Billigst", hotels: "hoteller", esc: (c, n, s, p) => `Jeg tager til ${c}: ${n}, karakter ${s}, ${p} pr. nat` },
 };
-const g5 = (L: Lang) => G5[L] ?? G5.en!;
+const g5 = (L: Lang) => G5[L] ?? G5["en"]!;
 
 export type Pick = {
   city: string; country: string; slug: string; cslug: string; cat: "Budget" | "Best Value" | "Luxury";
@@ -702,7 +702,7 @@ function statCards16(L: Lang, st: CityStat[], med: number | undefined, fmt: (n: 
   const v = m(st.map((s) => s.value?.nightly ?? 0));
   const lx = m(st.filter((s) => s.lux?.stars === 5).map((s) => s.lux?.nightly ?? 0));
   const ch = [...st].sort((a, b) => a.budget!.nightly! - b.budget!.nightly!)[0];
-  const l = SC16[L] ?? SC16.en!;
+  const l = SC16[L] ?? SC16["en"]!;
   const card = (k: string, n: string, sub = "") => `<div class="sc16"><span>${esc(k)}</span><b>${n}</b>${sub ? `<small>${sub}</small>` : ""}</div>`;
   return `<style>.sc16w{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:14px 0 22px}.sc16{border:1px solid var(--line,#e3e7ee);border-radius:14px;padding:14px 16px;background:var(--card,#fff)}.sc16 span{display:block;font-size:13px;color:var(--muted,#525d6b)}.sc16 b{display:block;font-size:clamp(22px,3vw,30px);font-variant-numeric:tabular-nums;margin-top:4px}.sc16 small{color:var(--muted,#525d6b)}</style><div class="sc16w" role="list">${[
     card(l[0], st.length.toLocaleString(LOC[L])),

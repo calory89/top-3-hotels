@@ -2,6 +2,7 @@ import "./lib/error-capture";
 
 import { consumeLastCapturedError } from "./lib/error-capture";
 import { renderErrorPage } from "./lib/error-page";
+import { logEvent, logPath, errFields } from "./lib/log";
 import { handleSeo } from "./seo/site";
 
 type ServerEntry = {
@@ -29,7 +30,8 @@ async function normalizeCatastrophicSsrResponse(response: Response, href?: strin
   const body = await response.clone().text();
   if (!isH3SwallowedErrorBody(body)) return response;
 
-  console.error(consumeLastCapturedError() ?? new Error(`h3 swallowed SSR error: ${body}`));
+  // T40.32: one JSON line per failure (event, path, error) instead of a bare error object
+  logEvent("error", "ssr_swallowed", { path: logPath(href), ...errFields(consumeLastCapturedError() ?? new Error(`h3 swallowed SSR error: ${body}`)) });
   return new Response(renderErrorPage(href), {
     status: 500,
     headers: { "content-type": "text/html; charset=utf-8", "cache-control": "no-store", "retry-after": "30" },
@@ -125,7 +127,7 @@ async function handle(request: Request, env: unknown, ctx: unknown): Promise<Res
       const response = await handler.fetch(request, env, ctx);
       return await normalizeCatastrophicSsrResponse(response, request.url);
     } catch (error) {
-      console.error(error);
+      logEvent("error", "origin_unhandled", { path: logPath(request.url), method: request.method, ...errFields(error) }); // T40.32
       // T40.30/T40.31: friendly 500 in the page's language; never cached, so the next visit retries the real page
       return new Response(renderErrorPage(request.url), {
         status: 500,

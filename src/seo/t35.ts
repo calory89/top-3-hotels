@@ -20,8 +20,8 @@ const iso = (v?: string) => { if (!v) return ""; if (/^\d{4}-\d{2}-\d{2}/.test(v
 const n0 = (x: number) => Math.round(x).toLocaleString("en-US");
 
 /* ── one pass over the stored catalogue: candidates, check dates, prices ── */
-type Pk35 = { name: string; score?: number; reviews?: number; stars?: number; price?: number; checked: string };
-type Row35 = { id: string; slug: string; city: string; country: string; cslug: string; cc?: string; pop: number; cand?: number; picks: Partial<Record<Hotel["category"], Pk35>>; checked: string[]; prices: Partial<Record<Hotel["category"], number>>; stars: Partial<Record<Hotel["category"], number>> };
+type Pk35 = { name: string; score?: number | undefined; reviews?: number | undefined; stars?: number | undefined; price?: number | undefined; checked: string };
+type Row35 = { id: string; slug: string; city: string; country: string; cslug: string; cc?: string | undefined; pop: number; cand?: number | undefined; picks: Partial<Record<Hotel["category"], Pk35>>; checked: string[]; prices: Partial<Record<Hotel["category"], number>>; stars: Partial<Record<Hotel["category"], number>> };
 let ROWS: Promise<Row35[]> | undefined;
 export function rows35(): Promise<Row35[]> {
   if (!ROWS)

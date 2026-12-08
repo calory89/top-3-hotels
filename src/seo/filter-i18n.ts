@@ -32,7 +32,7 @@ export const trLoad = (L: L5, site: string) =>
     }));
 
 /** Returns a copy of a gym/pool city with the English fields replaced by the translation (English kept where a text is missing). */
-export function trCity<C extends { bestReason_en?: string | null; luxuryNote?: string | null; tiers: Record<string, unknown> }>(c: C, id: string, kind: "gym" | "pool", tr: TrFile, cityLocal?: string): C {
+export function trCity<C extends { bestReason_en?: string | null | undefined; luxuryNote?: string | null | undefined; tiers: Record<string, unknown> }>(c: C, id: string, kind: "gym" | "pool", tr: TrFile, cityLocal?: string): C {
   const k = kind === "gym" ? "g" : "p";
   const out = JSON.parse(JSON.stringify(c)) as C;
   const T = (key: string, en?: string | null) => (en ? tr.t[key] ?? en : en);

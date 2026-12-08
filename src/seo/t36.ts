@@ -22,7 +22,7 @@ import MEMB from "../generated/guides36.json";
 export const T36_UPDATED = "2026-12-08";
 const ALL: Lang[] = ["en", "es", "de", "fr", "it", "pt", "da"];
 const ENES: Lang[] = ["en", "es"];
-const NLOC: Record<Lang, string> = { en: "en-GB", es: "es-ES", de: "de-DE", fr: "fr-FR", it: "it-IT", pt: "pt-PT", da: "da-DK" };
+import { NLOC } from "./fmt"; // T40.5
 const CLIM = CLIMJ as unknown as Record<string, { hi: number[]; lo: number[]; mm: number[] }>;
 const GEO = (G12J as unknown as { c: Record<string, [number | null, number | null, number | null]> }).c;
 const STA = STJ as unknown as Record<string, [string, number, number][]>;
@@ -31,7 +31,7 @@ const CONT = (REG as unknown as { k: Record<string, string> }).k;
 const DAY = 86400000;
 
 /* ── one pass over the catalogue ── */
-type Pk = { name: string; score?: number; reviews?: number; stars?: number; price?: number; checked: string; tags: string[]; lat?: number; lng?: number };
+type Pk = { name: string; score?: number | undefined; reviews?: number | undefined; stars?: number | undefined; price?: number | undefined; checked: string; tags: string[]; lat?: number | undefined; lng?: number | undefined };
 export type R36 = { id: string; slug: string; city: string; country: string; cslug: string; cc?: string; lat: number; lng: number; pop: number; picks: Partial<Record<Hotel["category"], Pk>> };
 const iso = (v?: string) => { if (!v) return ""; if (/^\d{4}-\d{2}-\d{2}/.test(v)) return v.slice(0, 10); const t = Date.parse(v + " 12:00 UTC"); return Number.isNaN(t) ? "" : new Date(t).toISOString().slice(0, 10); };
 let ROWS: Promise<R36[]> | undefined;
@@ -357,7 +357,7 @@ function indexPage(L: Lang) {
 <nav aria-label="${esc(u.contents)}" class="note"><b>${esc(u.contents)}:</b> ${topics.filter((t) => GUIDES36.some((g) => g.topic === t && g.langs.includes(L))).map((t) => `<a href="#${t}">${esc(u.topics[t]!)}</a>`).join(" · ")}</nav>
 <div class="prose">${topics.map((t) => { const gs = GUIDES36.filter((g) => g.topic === t && g.langs.includes(L)); return gs.length ? `<h2 id="${t}">${esc(u.topics[t]!)}</h2><ul>${gs.map((g) => `<li><a href="${P(L, gPath(g))}">${esc(g.t[L]!)}</a>: ${esc(g.d[L]!)}</li>`).join("")}${t === "price" ? extra : ""}</ul>` : ""; }).join("")}
 ${L === "en" ? `<p class="note">Travel guides by city: <a href="/guides">Guides</a>.</p>` : ""}</div>`;
-  return page({ L, title: `${u.guides}: ${L === "en" ? "hotel lists from our own data" : [u.topics.price, u.topics.season, u.topics.events].join(", ").toLowerCase()} | Top3Hotels`, description: u.idxLead, path: "/data-guides", body, langs: true, ld: [{ "@context": "https://schema.org", "@type": "CollectionPage", "@id": SITE + P(L, "/data-guides") + "#webpage", url: SITE + P(L, "/data-guides"), name: u.guides, inLanguage: L, isAccessibleForFree: true, dateModified: T36_UPDATED }] });
+  return page({ L, title: `${u.guides}: ${L === "en" ? "hotel lists from our own data" : [u.topics["price"], u.topics["season"], u.topics["events"]].join(", ").toLowerCase()} | Top3Hotels`, description: u.idxLead, path: "/data-guides", body, langs: true, ld: [{ "@context": "https://schema.org", "@type": "CollectionPage", "@id": SITE + P(L, "/data-guides") + "#webpage", url: SITE + P(L, "/data-guides"), name: u.guides, inLanguage: L, isAccessibleForFree: true, dateModified: T36_UPDATED }] });
 }
 const RX = /^(?:\/(es|de|fr|it|pt|da))?\/data-guides(?:\/([a-z0-9-]+))?$/;
 export async function handleT36(p: string): Promise<string | null> {
@@ -386,4 +386,3 @@ export function guides36City(slug: string, L: Lang) {
   const u = U36[L];
   return `<section aria-labelledby="g36"><h2 id="g36">${esc(u.appears)}</h2><ul class="grid">${gs.map(([g, l]) => `<li><a href="${P(l, gPath(g))}"${l !== L ? ` hreflang="${l}" lang="${l}"` : ""}>${esc(g.t[l]!)}</a></li>`).join("")}</ul></section>`;
 }
-export const T36_DAY = DAY;

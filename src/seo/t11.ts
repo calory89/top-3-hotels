@@ -8,7 +8,7 @@ import type { Lang } from "./i18n";
 import CLIM from "../generated/climate.json";
 
 const CL = CLIM as unknown as Record<string, { hi: number[]; lo: number[]; mm: number[] }> & { _src: string; _fetched: string };
-const NLOC: Record<string, string> = { en: "en-GB", es: "es-ES", de: "de-DE", fr: "fr-FR", it: "it-IT", pt: "pt-PT", da: "da-DK" };
+import { NLOC } from "./fmt"; // T40.5
 const dt = (s: string, L: string, o: Intl.DateTimeFormatOptions = { day: "numeric", month: "long", year: "numeric" }) => new Date(s + "T12:00:00Z").toLocaleDateString(NLOC[L] ?? "en-GB", { ...o, timeZone: "UTC" });
 export const evRange = (ed: Ed, L: string) => (ed.start === ed.end ? dt(ed.start, L) : `${dt(ed.start, L)} – ${dt(ed.end, L)}`);
 

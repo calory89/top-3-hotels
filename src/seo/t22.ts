@@ -139,7 +139,7 @@ export function heroDesc22(ph: string, L: Lang, hs: P22[], n: number, date: stri
 export function heroFaq22(intent: Intent, L: Lang, city: string, answer: string): [string, string] | null {
   const q = WW[L]?.q;
   if (!q) return null;
-  const f = q[intent] ?? q.plain;
+  const f = q[intent] ?? q["plain"];
   return f ? [f(city), answer.charAt(0).toUpperCase() + answer.slice(1)] : null;
 }
 
@@ -155,7 +155,7 @@ export function heroMap22(hs: P22[], c: { lat?: number; lng?: number }, L: Lang,
   const W = 320, H = 200, s = Math.min(W, H) / 2 / ext;
   const X = (x: number) => (W / 2 + x * s).toFixed(1), Y = (y: number) => (H / 2 - y * s).toFixed(1);
   const bar = [0.5, 1, 2, 5, 10, 20].find((b) => b * s >= 50) ?? 20;
-  const [cen, cap] = KMT[L] ?? KMT.en!;
+  const [cen, cap] = KMT[L] ?? KMT["en"]!;
   const lab = `${cap}: ${city}`;
   return `<figure class="m22"><svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="${esc22(lab)}"><title>${esc22(lab)}</title><rect width="${W}" height="${H}" rx="12" fill="var(--soft,#f4f1ea)"/><circle cx="${W / 2}" cy="${H / 2}" r="${(Math.min(W, H) / 2) * 0.8}" fill="none" stroke="#c9c2b4" stroke-dasharray="3 4"/><path d="M${W / 2 - 6} ${H / 2}h12M${W / 2} ${H / 2 - 6}v12" stroke="#46566a" stroke-width="2"/><text x="${W / 2 - 8}" y="${H / 2 + 18}" font-size="11" text-anchor="end" fill="#46566a">${esc22(cen)}</text>${pts.map((p, i) => `<a href="#${p.h.k}"><circle cx="${X(p.x)}" cy="${Y(p.y)}" r="9" fill="${COL[p.h.k] ?? "#333"}" stroke="#fff" stroke-width="2"><title>${esc22(`${p.h.lab}: ${p.h.name}`)}</title></circle><text x="${X(p.x)}" y="${(+Y(p.y) + 4).toFixed(1)}" font-size="11" font-weight="700" text-anchor="middle" fill="#fff">${i + 1}</text></a>`).join("")}<path d="M12 ${H - 14}h${(bar * s).toFixed(1)}" stroke="#46566a" stroke-width="3"/><text x="12" y="${H - 20}" font-size="11" fill="#46566a">${bar} km</text></svg><figcaption>${hs.map((h, i) => `<span><i style="background:${COL[h.k] ?? "#333"}">${i + 1}</i>${esc22(h.name)}</span>`).join("")}</figcaption></figure>`;
 }
@@ -166,16 +166,16 @@ const NB: Record<string, string> = { en: "Also searched nearby", es: "También b
 export function heroNeighbour22(near: { slug: string; name: string; href: string; km?: number }[], L: Lang) {
   // only real neighbours (within 250 km): "nearby" lists of remote cities can point to another continent
   const n = near.filter((c) => HSET.has(c.slug) && c.km != null && c.km <= 250).sort((a, b) => heroRank22(a.slug) - heroRank22(b.slug))[0];
-  return n ? `<p class="nb22">${esc22(NB[L] ?? NB.en!)}: <a href="${n.href}">${esc22(n.name)}</a></p>` : "";
+  return n ? `<p class="nb22">${esc22(NB[L] ?? NB["en"]!)}: <a href="${n.href}">${esc22(n.name)}</a></p>` : "";
 }
 /* T22.13: links from the country page to its cities that already have impressions. */
 const MS: Record<string, (c: string) => string> = { en: (c) => `Most searched cities in ${c}`, es: (c) => `Ciudades más buscadas de ${c}`, de: (c) => `Meistgesuchte Städte in ${c}`, fr: (c) => `Villes les plus recherchées : ${c}`, it: (c) => `Città più cercate: ${c}`, pt: (c) => `Cidades mais procuradas: ${c}`, da: (c) => `Mest søgte byer i ${c}` };
 export function countryHeroes22(cities: { slug: string; name: string; href: string }[], cname: string, L: Lang) {
   const xs = cities.filter((c) => HSET.has(c.slug)).sort((a, b) => heroRank22(a.slug) - heroRank22(b.slug)).slice(0, 8);
-  return xs.length ? `<section class="ms22"><h2>${esc22((MS[L] ?? MS.en!)(cname))}</h2><ul class="grid">${xs.map((c) => `<li><a href="${c.href}">${esc22(c.name)}</a></li>`).join("")}</ul></section>` : "";
+  return xs.length ? `<section class="ms22"><h2>${esc22((MS[L] ?? MS["en"]!)(cname))}</h2><ul class="grid">${xs.map((c) => `<li><a href="${c.href}">${esc22(c.name)}</a></li>`).join("")}</ul></section>` : "";
 }
 const QA: Record<string, string> = { en: "Quick answer", es: "Respuesta rápida", de: "Kurze Antwort", fr: "Réponse rapide", it: "Risposta rapida", pt: "Resposta rápida", da: "Kort svar" };
-export const quickH22 = (L: Lang) => QA[L] ?? QA.en!;
+export const quickH22 = (L: Lang) => QA[L] ?? QA["en"]!;
 function esc22(s: string) {
   return s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 }
