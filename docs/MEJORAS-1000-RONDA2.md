@@ -751,69 +751,69 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 
 ## Tanda 35 · Autoridad y confianza (E-E-A-T)
 
-- [ ] T35.1 [A] Página /about con quién está detrás (Equinox Investment Group), misión y método, sin datos personales privados. Comprobación: revisión.
-- [ ] T35.2 [A] Página de método detallada con criterios, fuentes y frecuencia de revisión. Comprobación: revisión.
-- [ ] T35.3 [A] Política editorial y de correcciones con historial real de correcciones. Comprobación: 200.
-- [ ] T35.4 [A] Registro público de correcciones (fecha, página, qué cambió). Comprobación: 200.
-- [ ] T35.5 [A] Transparencia de afiliación en cada página. Comprobación: script.
-- [ ] T35.6 [A] Fuentes de datos citadas (Booking, NASA POWER, OSM cuando aplique, Wikidata). Comprobación: revisión.
-- [ ] T35.7 [A] Fecha de última revisión en todas las páginas de contenido. Comprobación: script.
-- [ ] T35.8 [A] Contacto real (formulario o email público del proyecto, no personal). Comprobación: revisión.
-- [ ] T35.9 [A] Aviso legal y privacidad actualizados. Comprobación: revisión.
-- [ ] T35.10 [A] Página de "Cómo comprobamos los precios". Comprobación: 200.
-- [ ] T35.11 [M] Página de prensa con datos y kit de marca. Comprobación: 200.
-- [ ] T35.12 [M] Estudio original trimestral (precios por país) con datos propios. Comprobación: 200.
-- [ ] T35.13 [M] Notas de prensa preparadas (sin enviar) en docs para Carlos. Comprobación: docs (Necesita a Carlos enviar).
-- [ ] T35.14 [M] Lista de medios y blogs de viajes para contacto (sin enviar). Comprobación: lista.
-- [ ] T35.15 [M] Página de "Premios y menciones" solo con menciones reales. Comprobación: regla.
-- [ ] T35.16 [M] Testimonios: no inventar (documentar). Comprobación: docs.
-- [ ] T35.17 [M] Página de equipo solo con lo que Carlos apruebe (Necesita a Carlos). Comprobación: marcar.
-- [ ] T35.18 [M] Badge "Datos revisados" con explicación. Comprobación: revisión.
-- [ ] T35.19 [M] Señales de confianza en checkout de Booking (no aplica; documentar). Comprobación: docs.
-- [ ] T35.20 [M] HTTPS, HSTS y cabeceras de seguridad revisadas. Comprobación: securityheaders local.
-- [ ] T35.21 [M] Política de cookies honesta. Comprobación: revisión.
-- [ ] T35.22 [M] Accesibilidad declarada (declaración). Comprobación: 200.
-- [ ] T35.23 [M] Página de "Errores conocidos". Comprobación: 200.
-- [ ] T35.24 [M] Changelog público. Comprobación: 200.
-- [ ] T35.25 [M] Enlaces a perfiles sociales reales (si existen). Comprobación: revisión.
-- [ ] T35.26 [M] Información de empresa en el pie (nombre legal si Carlos aprueba). Comprobación: marcar.
-- [ ] T35.27 [M] Firma de autoría en guías (marca, no persona). Comprobación: revisión.
-- [ ] T35.28 [M] Revisión de afirmaciones absolutas ("el mejor") con base. Comprobación: lint.
-- [ ] T35.29 [M] Explicar por qué un hotel no está (FAQ). Comprobación: 200.
-- [ ] T35.30 [M] Explicar cómo se elige el Luxury (5 estrellas). Comprobación: revisión.
-- [ ] T35.31 [M] Explicar frecuencia de actualización por ciudad. Comprobación: revisión.
-- [ ] T35.32 [M] Página de datos abiertos con métricas de uso (si existen). Comprobación: regla.
-- [ ] T35.33 [M] Indicadores de calidad de datos por ciudad (cuántos hoteles comparados). Comprobación: dato real.
-- [ ] T35.34 [M] Avisos cuando un dato es antiguo (>60 días). Comprobación: regla.
-- [ ] T35.35 [M] Revisión de fotos (crédito/origen). Comprobación: revisión.
-- [ ] T35.36 [M] Revisión de marcas registradas (uso correcto de Booking.com). Comprobación: revisión.
-- [ ] T35.37 [M] Revisión de textos legales en 7 idiomas. Comprobación: revisión.
-- [ ] T35.38 [M] Página de "Para hoteles" (cómo pedir corrección). Comprobación: 200.
-- [ ] T35.39 [M] Formulario de corrección para hoteles. Comprobación: prueba.
-- [ ] T35.40 [M] Documentar E-E-A-T en docs. Comprobación: docs.
-- [ ] T35.41 [B] Logos de fuentes de datos con permiso (si no, solo texto). Comprobación: revisión.
-- [ ] T35.42 [B] Página de licencias de terceros. Comprobación: 200.
-- [ ] T35.43 [B] Revisar enlaces a fuentes oficiales. Comprobación: rastreo.
-- [ ] T35.44 [B] Revisar coherencia de nombre de marca (Top3Hotels). Comprobación: grep.
-- [ ] T35.45 [B] Revisar favicon y logo en todas las páginas. Comprobación: revisión.
-- [ ] T35.46 [B] Revisar datos de contacto en JSON-LD. Comprobación: validación.
-- [ ] T35.47 [B] Revisar fecha de copyright. Comprobación: revisión.
-- [ ] T35.48 [B] Página de accesibilidad enlazada desde el pie. Comprobación: enlace.
-- [ ] T35.49 [B] Capturas de páginas de confianza. Comprobación: capturas.
-- [ ] T35.50 [B] Anotar en log. Comprobación: log.
+- [x] T35.1 [A] Página /about con quién está detrás (Equinox Investment Group), misión y método, sin datos personales privados. Comprobación: revisión. → ya estaba: /about con Equinox Investment Group LLC y fundador; enlazado desde /trust
+- [x] T35.2 [A] Página de método detallada con criterios, fuentes y frecuencia de revisión. Comprobación: revisión. → ya estaba (/how-we-choose, /methodology-data); ampliado con /why-not-listed y /how-we-check-prices
+- [x] T35.3 [A] Política editorial y de correcciones con historial real de correcciones. Comprobación: 200. → ya estaba /editorial-policy en 7 idiomas; 4 correcciones reales nuevas en /corrections
+- [x] T35.4 [A] Registro público de correcciones (fecha, página, qué cambió). Comprobación: 200. → /corrections con 13 entradas fechadas (4 nuevas del 8-dic)
+- [x] T35.5 [A] Transparencia de afiliación en cada página. Comprobación: script. → tools/t35/trust_check.py: 191 de 192 páginas con enlace de afiliación; la que falta es la portada del Worker
+- [x] T35.6 [A] Fuentes de datos citadas (Booking, NASA POWER, OSM cuando aplique, Wikidata). Comprobación: revisión. → ya estaba /sources; + /licenses y enlaces desde /trust
+- [x] T35.7 [A] Fecha de última revisión en todas las páginas de contenido. Comprobación: script. → pie "Sitio actualizado" en todas las páginas del origen (script); falta la portada del Worker
+- [~] T35.8 [A] Contacto real (formulario o email público del proyecto, no personal). Comprobación: revisión. → /contact existe; un email del proyecto no personal lo tiene que crear Carlos (Necesita a Carlos)
+- [x] T35.9 [A] Aviso legal y privacidad actualizados. Comprobación: revisión. → privacidad 26-nov; cookies actualizada 8-dic (Travelpayouts solo tras aceptar)
+- [x] T35.10 [A] Página de "Cómo comprobamos los precios". Comprobación: 200. → /how-we-check-prices
+- [x] T35.11 [M] Página de prensa con datos y kit de marca. Comprobación: 200. → ya estaba: /press, /press-kit y /partners/media-kit
+- [x] T35.12 [M] Estudio original trimestral (precios por país) con datos propios. Comprobación: 200. → /reports/hotel-prices-by-country (Q4 2026, 40 países, medianas de las 3 elecciones)
+- [x] T35.13 [M] Notas de prensa preparadas (sin enviar) en docs para Carlos. Comprobación: docs (Necesita a Carlos enviar). → docs/prensa/nota-precios-por-pais-q4-2026.md (enviar: Necesita a Carlos)
+- [x] T35.14 [M] Lista de medios y blogs de viajes para contacto (sin enviar). Comprobación: lista. → docs/prensa/medios.md (20 medios, solo webs públicas; sin enviar)
+- [x] T35.15 [M] Página de "Premios y menciones" solo con menciones reales. Comprobación: regla. → regla en docs/eeat.md: no hay menciones reales verificadas, así que no hay página
+- [x] T35.16 [M] Testimonios: no inventar (documentar). Comprobación: docs. → docs/eeat.md: no se publican testimonios
+- [-] T35.17 [M] Página de equipo solo con lo que Carlos apruebe (Necesita a Carlos). Comprobación: marcar. → página de equipo: decisión de Carlos (Necesita a Carlos)
+- [~] T35.18 [M] Badge "Datos revisados" con explicación. Comprobación: revisión. → explicación de "checked" en /trust#checked; el sello visual en las tarjetas lo pinta el Worker (W)
+- [x] T35.19 [M] Señales de confianza en checkout de Booking (no aplica; documentar). Comprobación: docs. → docs/eeat.md: no aplica, la reserva es en Booking.com
+- [x] T35.20 [M] HTTPS, HSTS y cabeceras de seguridad revisadas. Comprobación: securityheaders local. → revisadas en vivo: HSTS, CSP, nosniff, X-Frame-Options, Referrer y Permissions-Policy presentes; HSTS sin includeSubDomains (decisión de Carlos)
+- [x] T35.21 [M] Política de cookies honesta. Comprobación: revisión. → banner de cookies en 7 idiomas dice la verdad (solo Travelpayouts y solo tras aceptar; antes decía "estadísticas") y /cookies explica cómo cambiar la respuesta; la copia del banner en la portada del Worker queda para W
+- [x] T35.22 [M] Accesibilidad declarada (declaración). Comprobación: 200. → ya estaba /accessibility
+- [x] T35.23 [M] Página de "Errores conocidos". Comprobación: 200. → /known-issues (5 problemas reales fechados)
+- [x] T35.24 [M] Changelog público. Comprobación: 200. → ya estaba /changelog; entrada Batch 35
+- [-] T35.25 [M] Enlaces a perfiles sociales reales (si existen). Comprobación: revisión. → perfiles sociales del proyecto: solo Carlos sabe si existen (los del fundador ya están en sameAs)
+- [x] T35.26 [M] Información de empresa en el pie (nombre legal si Carlos aprueba). Comprobación: marcar. → ya estaba: "© 2026 Top3Hotels · Equinox Investment Group LLC" en el pie
+- [-] T35.27 [M] Firma de autoría en guías (marca, no persona). Comprobación: revisión. → las guías van firmadas por Carlos de Ory (Person); pasar a marca es decisión suya
+- [x] T35.28 [M] Revisión de afirmaciones absolutas ("el mejor") con base. Comprobación: lint. → trust_check.py: 0 afirmaciones absolutas en 192 páginas
+- [x] T35.29 [M] Explicar por qué un hotel no está (FAQ). Comprobación: 200. → /why-not-listed (FAQPage, 8 preguntas)
+- [x] T35.30 [M] Explicar cómo se elige el Luxury (5 estrellas). Comprobación: revisión. → /why-not-listed#q4
+- [x] T35.31 [M] Explicar frecuencia de actualización por ciudad. Comprobación: revisión. → /why-not-listed#q6 y /data-quality
+- [-] T35.32 [M] Página de datos abiertos con métricas de uso (si existen). Comprobación: regla. → no hay métricas de uso que publicar sin analítica (Necesita a Carlos si quiere activarla)
+- [x] T35.33 [M] Indicadores de calidad de datos por ciudad (cuántos hoteles comparados). Comprobación: dato real. → /data-quality y /data/data-quality.json: hoteles comparados por ciudad (mediana 8) y fecha
+- [~] T35.34 [M] Avisos cuando un dato es antiguo (>60 días). Comprobación: regla. → /data-quality marca las comprobaciones de más de 60 días (95 % de las 1.295 ciudades del catálogo); el aviso en las tarjetas de ciudad es del Worker (W)
+- [x] T35.35 [M] Revisión de fotos (crédito/origen). Comprobación: revisión. → ya estaba /photo-policy (Booking.com y Wikimedia Commons con crédito)
+- [x] T35.36 [M] Revisión de marcas registradas (uso correcto de Booking.com). Comprobación: revisión. → fuentes de gimnasios y piscinas: "Booking.com" con mayúscula y sin dominios duplicados
+- [~] T35.37 [M] Revisión de textos legales en 7 idiomas. Comprobación: revisión. → privacidad, cookies y términos solo en inglés; aviso legal y política editorial ya en 7 idiomas
+- [x] T35.38 [M] Página de "Para hoteles" (cómo pedir corrección). Comprobación: 200. → ya estaba /for-hotels
+- [~] T35.39 [M] Formulario de corrección para hoteles. Comprobación: prueba. → "Avisar de un error" con ?page= ya estaba en todas las páginas; no se ha enviado una prueba para no mandar nada
+- [x] T35.40 [M] Documentar E-E-A-T en docs. Comprobación: docs. → docs/eeat.md
+- [x] T35.41 [B] Logos de fuentes de datos con permiso (si no, solo texto). Comprobación: revisión. → sin logos, solo texto (docs/eeat.md)
+- [x] T35.42 [B] Página de licencias de terceros. Comprobación: 200. → /licenses (55 componentes y fuentes)
+- [x] T35.43 [B] Revisar enlaces a fuentes oficiales. Comprobación: rastreo. → ya estaba: enlaces externos muertos revisados en T32 (links-weekly)
+- [x] T35.44 [B] Revisar coherencia de nombre de marca (Top3Hotels). Comprobación: grep. → trust_check.py: 0 variantes de marca salvo el título de la portada ("Top 3 Hotels in Every City", frase descriptiva)
+- [x] T35.45 [B] Revisar favicon y logo en todas las páginas. Comprobación: revisión. → trust_check.py: favicon en 192 de 192
+- [-] T35.46 [B] Revisar datos de contacto en JSON-LD. Comprobación: validación. → el Organization del Worker no tiene contactPoint (W; añadirlo con url de /contact, sin email)
+- [x] T35.47 [B] Revisar fecha de copyright. Comprobación: revisión. → © 2026
+- [x] T35.48 [B] Página de accesibilidad enlazada desde el pie. Comprobación: enlace. → pie con /accessibility y ahora también /trust
+- [x] T35.49 [B] Capturas de páginas de confianza. Comprobación: capturas. → docs/tandas/t35-capturas (24 capturas, sin scroll horizontal ni errores)
+- [x] T35.50 [B] Anotar en log. Comprobación: log. → log
 
 ## Tanda 36 · Guías editoriales con datos reales
 
-- [ ] T36.1 [A] Guía "Las ciudades más baratas de Europa para dormir bien" con precios guardados y fecha. Comprobación: 200, cifras con fuente.
+- [x] T36.1 [A] Guía "Las ciudades más baratas de Europa para dormir bien" con precios guardados y fecha. Comprobación: 200, cifras con fuente. → (adelantado en T35) /data-guides/cheapest-european-cities-to-sleep-well
 - [ ] T36.2 [A] Guía "Mejores ciudades para un fin de semana desde Londres, París, Berlín, Madrid" con distancias y precios. Comprobación: 4 guías.
-- [ ] T36.3 [A] Guía "Hoteles de lujo asequibles" (5 estrellas con menor precio guardado) por continente. Comprobación: 200.
+- [x] T36.3 [A] Guía "Hoteles de lujo asequibles" (5 estrellas con menor precio guardado) por continente. Comprobación: 200. → (adelantado en T35) /data-guides/affordable-five-star-hotels
 - [ ] T36.4 [A] Guía "Dónde dormir en Europa en invierno" con clima real (KV) y precios. Comprobación: 200.
 - [ ] T36.5 [A] Guía "Mercados de Navidad 2026: dónde dormir" con fechas oficiales. Comprobación: fuentes oficiales.
 - [ ] T36.6 [A] Guía "Nochevieja 2026" solo con eventos oficiales publicados. Comprobación: fuentes.
 - [ ] T36.7 [A] Guía "Primavera 2027" con clima y precios. Comprobación: 200.
 - [ ] T36.8 [A] Guías por país (Italia, España, Francia, Alemania, Reino Unido, EE. UU.) con todas las ciudades. Comprobación: 6 guías.
 - [ ] T36.9 [A] Guía "Ciudades con hoteles con spa a menos de X €". Comprobación: dato real.
-- [ ] T36.10 [A] Guía "Ciudades con mejor nota media de hoteles". Comprobación: dato real.
+- [x] T36.10 [A] Guía "Ciudades con mejor nota media de hoteles". Comprobación: dato real. → (adelantado en T35) /data-guides/cities-with-the-best-rated-hotels
 - [ ] T36.11 [M] Guía "Hoteles cerca de estaciones principales de Europa". Comprobación: dato real.
 - [ ] T36.12 [M] Guía "Viajar con perro: ciudades con más hoteles que aceptan mascotas". Comprobación: dato real.
 - [ ] T36.13 [M] Guía "Viajar con niños". Comprobación: dato real.
@@ -827,31 +827,31 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 - [ ] T36.21 [M] Traducción de las 10 guías [A] a ES. Comprobación: 10.
 - [ ] T36.22 [M] Traducción a DE y FR. Comprobación: 20.
 - [ ] T36.23 [M] Traducción a IT, PT, DA de las 5 principales. Comprobación: 15.
-- [ ] T36.24 [M] Índice de guías por tema. Comprobación: 200.
+- [x] T36.24 [M] Índice de guías por tema. Comprobación: 200. → (adelantado en T35) /data-guides (índice por tema)
 - [ ] T36.25 [M] Enlaces desde ciudades a las guías donde aparecen. Comprobación: script.
-- [ ] T36.26 [M] Fecha de revisión y fuentes en cada guía. Comprobación: script.
+- [x] T36.26 [M] Fecha de revisión y fuentes en cada guía. Comprobación: script. → (adelantado en T35) fecha "Last reviewed" y sección de fuentes con rango de fechas en las 3
 - [ ] T36.27 [M] Gráficos SVG con datos en guías. Comprobación: revisión.
 - [ ] T36.28 [M] Tablas ordenables en guías. Comprobación: prueba.
-- [ ] T36.29 [M] Datos estructurados Article/ItemList. Comprobación: validación.
+- [x] T36.29 [M] Datos estructurados Article/ItemList. Comprobación: validación. → (adelantado en T35) Article + ItemList en las 3
 - [ ] T36.30 [M] OG image por guía. Comprobación: revisión.
 - [ ] T36.31 [M] Lint editorial de guías. Comprobación: 0 avisos.
 - [ ] T36.32 [M] Revisión de cifras por segundo agente. Comprobación: informe.
-- [ ] T36.33 [M] Guías en sitemap con lastmod. Comprobación: sitemap.
-- [ ] T36.34 [M] Guías en llms.txt. Comprobación: revisión.
+- [x] T36.33 [M] Guías en sitemap con lastmod. Comprobación: sitemap. → (adelantado en T35) en sitemap-en con lastmod
+- [x] T36.34 [M] Guías en llms.txt. Comprobación: revisión. → (adelantado en T35) en llms.txt
 - [ ] T36.35 [M] Guías en el feed. Comprobación: revisión.
 - [ ] T36.36 [M] Plantilla de guía documentada. Comprobación: docs.
 - [ ] T36.37 [M] Calendario editorial basado en temporadas (docs). Comprobación: docs.
 - [ ] T36.38 [M] Revisión de guías caducadas cada mes (script). Comprobación: script.
 - [ ] T36.39 [M] Retirar o actualizar guías de eventos pasados. Comprobación: regla.
 - [ ] T36.40 [M] Medir impresiones de guías en el semanal. Comprobación: sección.
-- [ ] T36.41 [B] Índice de contenidos en guías. Comprobación: revisión.
+- [x] T36.41 [B] Índice de contenidos en guías. Comprobación: revisión. → (adelantado en T35) índice de contenidos en las 3
 - [ ] T36.42 [B] Tiempo de lectura. Comprobación: revisión.
 - [ ] T36.43 [B] Botón compartir. Comprobación: prueba.
 - [ ] T36.44 [B] Imprimir guía. Comprobación: captura.
 - [ ] T36.45 [B] Imágenes con alt. Comprobación: script.
 - [ ] T36.46 [B] Enlaces a fuentes oficiales. Comprobación: rastreo.
-- [ ] T36.47 [B] Capturas de guías. Comprobación: capturas.
-- [ ] T36.48 [B] Revisión móvil. Comprobación: capturas.
+- [x] T36.47 [B] Capturas de guías. Comprobación: capturas. → (adelantado en T35) capturas en docs/tandas/t35-capturas
+- [x] T36.48 [B] Revisión móvil. Comprobación: capturas. → (adelantado en T35) capturas iPhone 13 sin scroll horizontal
 - [ ] T36.49 [B] Revisión de accesibilidad. Comprobación: axe.
 - [ ] T36.50 [B] Anotar en log. Comprobación: log.
 
@@ -1319,6 +1319,8 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 - [ ] W.T20.47 [B] Lint de JS del Worker con eslint.
 
 ## Necesita a Carlos (ronda 2)
+- T35 (8-dic): email de contacto del proyecto que no sea personal (T35.8); página de equipo (T35.17); perfiles sociales del proyecto si existen (T35.25); firmar guías como marca o como Carlos (T35.27); activar analítica si quiere publicar métricas de uso (T35.32); enviar la nota de prensa docs/prensa/nota-precios-por-pais-q4-2026.md a los medios de docs/prensa/medios.md (T35.13/14); HSTS con includeSubDomains (T35.20).
+- T35 para el Worker (W): contactPoint en Organization (T35.46), /faq en vivo con "1,000 destinations in 147 countries", resumen de /how-we-choose con "LiteAPI live rates", banner de cookies de la portada con el texto viejo, pie de la portada sin /trust ni /accessibility, aviso de datos de más de 60 días en tarjetas (T35.34), sello "datos comprobados" (T35.18).
 
 - Dar acceso de escritura a calory89/claude-ops a las tareas programadas (o decidir que esos puntos se hagan en sesiones con él): desbloquea la sección anterior.
 - Publicar la entidad de Wikidata (borrador en docs/wikidata-draft.md).

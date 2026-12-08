@@ -643,11 +643,26 @@
     },
     {
       "n": 35,
-      "estado": "en_curso",
+      "estado": "hecha",
       "plan": "docs/MEJORAS-1000-RONDA2.md",
-      "antes": "pendiente",
       "inicio": "2026-12-08T09:18:00Z",
-      "sesion": "programada 8-dic 09:15"
+      "sesion": "programada 8-dic 09:15",
+      "fin": "2026-12-08T10:05:00Z",
+      "hechos": 40,
+      "parciales": 5,
+      "descartados": 5,
+      "retomas": 0,
+      "commits": {
+        "pub/_lovable": [
+          "2aa3ae962",
+          "335034b5b"
+        ],
+        "top-3-hotels": [
+          "fdb203a",
+          "f1672fe"
+        ]
+      },
+      "nota": "programada 8-dic 09:15: T35 entera (40 [x], 16 ya estaban; 5 [~]; 5 [-] a Necesita a Carlos) y 11 puntos de T36 adelantados ([x]: 3 guías de datos, índice /data-guides, fechas y fuentes, Article+ItemList, sitemap, llms, TOC, capturas). Sin Worker ni coord/c.sh (add_repo no disponible; W en curso)."
     },
     {
       "n": 36,
