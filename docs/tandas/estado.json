@@ -620,11 +620,26 @@
     },
     {
       "n": 34,
-      "estado": "en_curso",
+      "estado": "hecha",
       "plan": "docs/MEJORAS-1000-RONDA2.md",
-      "antes": "pendiente",
       "inicio": "2026-12-08T08:15:00Z",
-      "sesion": "programada 8-dic 08:15"
+      "sesion": "programada 8-dic 08:15",
+      "fin": "2026-12-08T09:10:00Z",
+      "hechos": 47,
+      "parciales": 2,
+      "descartados": 1,
+      "retomas": 0,
+      "commits": {
+        "pub/_lovable": [
+          "62eeffd03",
+          "a997067bb"
+        ],
+        "top-3-hotels": [
+          "600ed1d8",
+          "b34ab217"
+        ]
+      },
+      "nota": "8-dic 08:15 (programada): 47 [x] (22 ya estaban), 2 [~] (T34.15 informe de IA después: llega el 3-ene; T34.33 el Worker quita Last-Modified de los .txt), 1 [-] (T34.49 capturas de IA). Sin Worker ni coord/c.sh (add_repo no disponible en esta tarea; W en curso)."
     },
     {
       "n": 35,
