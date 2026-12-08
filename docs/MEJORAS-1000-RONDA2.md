@@ -604,23 +604,23 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 - [x] T32.10 [A] Eliminar enlaces internos a páginas noindex. Comprobación: 0. → 0 enlaces internos a páginas noindex del sitemap en el rastreo (adelantado en T31, 8-dic 06:15)
 - [x] T32.11 [M] Breadcrumbs completos en todas las familias. Comprobación: script. → migas visibles y BreadcrumbList en las 48 familias de la muestra (EN, DE, FR) (adelantado en T31, 8-dic 06:15)
 - [x] T32.12 [M] Enlaces del pie revisados por idioma. Comprobación: revisión. → pie revisado por idioma: los enlaces a páginas solo en inglés (glosario, fórmulas) llevan hreflang="en"; glosario y estado responden 200 en vivo (adelantado en T31, 8-dic 06:15)
-- [ ] T32.13 [M] Enlaces desde guías a ciudades y fichas. Comprobación: script.
-- [ ] T32.14 [M] Enlaces desde filtros a ciudades. Comprobación: script.
-- [ ] T32.15 [M] Enlaces desde eventos a ciudades. Comprobación: script.
+- [x] T32.13 [M] Enlaces desde guías a ciudades y fichas. Comprobación: script. → guías de ciudad enlazan, además de la ciudad, el país y los /near/*, las fichas de las 3 picks actuales cuando existen (Hamburgo: 3 fichas en 7 idiomas)
+- [x] T32.14 [M] Enlaces desde filtros a ciudades. Comprobación: script. → medido con tools/t32b/lk.py: los filtros enlazan ciudades (/hotels-by-price/50-100: 691, /five-star-under-150: 222, /coastal-cities: 472, /budget: 86); /pools y /gyms enlazan sus páginas por ciudad, que enlazan la ciudad
+- [x] T32.15 [M] Enlaces desde eventos a ciudades. Comprobación: script. → cada evento de /events enlaza su ciudad en el mismo idioma (32 ciudades en /events y /de/events)
 - [x] T32.16 [M] Página "Todas las ciudades A-Z" por idioma. Comprobación: 200. → (ya estaba) /destinations por idioma: las 1.295 ciudades agrupadas por país de la A a la Z con anclas por letra (adelantado en T31, 8-dic 06:15)
 - [x] T32.17 [M] Página "Todas las fichas por país". Comprobación: 200. → (ya estaba) la página de país enlaza todas sus fichas (Italia: 372 en EN) (adelantado en T31, 8-dic 06:15)
 - [x] T32.18 [M] Enlace "Anterior / siguiente ciudad del país" (ya) revisado. Comprobación: muestra. → (ya estaba) "← Lourdes · Marseille →" en cada ciudad, revisado en la muestra (adelantado en T31, 8-dic 06:15)
 - [x] T32.19 [M] Profundidad máxima 3 clics para indexables. Comprobación: rastreo. → profundidad desde la portada de cada idioma: 667 a 1 clic, 17.767 a 2, 11.564 a 3 y 3 fichas de Split a más de 3 (adelantado en T31, 8-dic 06:15)
-- [~] T32.20 [M] Páginas huérfanas a 0. Comprobación: rastreo. → 1 huérfana en la muestra (/de/hotel/heritage-hotel-antique-split-split, enlazada solo desde otra ficha fuera de la muestra) (adelantado en T31, 8-dic 06:15)
-- [~] T32.21 [M] Enlaces desde la 404 a las principales. Comprobación: revisión. → la 404 del origen enlaza destinos, regiones, guías, herramientas, método e índice de precios en 7 idiomas; en vivo la 404 la pinta el Worker (adelantado en T31, 8-dic 06:15)
-- [ ] T32.22 [M] Enlaces contextuales dentro de los textos nuevos (tanda 23). Comprobación: muestra.
-- [~] T32.23 [M] Límite de enlaces por página (<150). Comprobación: script. → medido: 7.048 páginas con 150 enlaces o más (ciudades ~230, /destinations ~1.500 por su A-Z). Decisión en docs/linking.md: el límite de 150 ya no es regla de Google y no se recortan enlaces útiles (adelantado en T31, 8-dic 06:15)
+- [~] T32.20 [M] Páginas huérfanas a 0. Comprobación: rastreo. → sigue 1 huérfana en el rastreo después (la ficha DE de Split, ya no es pick: solo la enlaza otra ficha fuera de la muestra de 800)
+- [-] T32.21 [M] Enlaces desde la 404 a las principales. Comprobación: revisión. → la 404 en vivo la pinta el Worker top3-live (claude-ops fuera del alcance de esta tarea); el origen ya enlaza las principales. Pasado a "Necesita a Carlos"
+- [x] T32.22 [M] Enlaces contextuales dentro de los textos nuevos (tanda 23). Comprobación: muestra. → el texto "X en contexto" (T23) enlaza el país dentro de la frase (/es/rome → Italia); ya enlazaba la ciudad cercana más barata y las picks
+- [x] T32.23 [M] Límite de enlaces por página (<150). Comprobación: script. → decisión anotada en docs/linking.md (regla 9): no se recortan enlaces útiles; las listas nuevas van en details
 - [x] T32.24 [M] Revisar nofollow interno (ninguno). Comprobación: script. → 60.014 nofollow internos (botón Guardados de la cabecera y "Avisar de un error") quitados: 0 (adelantado en T31, 8-dic 06:15)
-- [ ] T32.25 [M] Enlaces desde /methodology a ejemplos de ciudades. Comprobación: revisión.
-- [~] T32.26 [M] Enlaces desde llms.txt a hubs. Comprobación: revisión. → llms.txt por idioma enlaza regiones y herramientas además de destinos, método, datos y ciudades. En vivo los llms.txt por idioma los sirve el Worker: pendiente del Worker (adelantado en T31, 8-dic 06:15)
-- [ ] T32.27 [M] Enlaces desde sitemap HTML. Comprobación: revisión.
-- [ ] T32.28 [M] Prioridad de enlazado a las 300 con más demanda. Comprobación: script.
-- [ ] T32.29 [M] Informe de enlaces entrantes en el semanal. Comprobación: sección.
+- [x] T32.25 [M] Enlaces desde /methodology a ejemplos de ciudades. Comprobación: revisión. → "Cómo elegimos" en 7 idiomas enlaza 8 ciudades de ejemplo además de Roma (París, Londres, Barcelona, Lisboa, Berlín, Nueva York, Tokio, Praga, con nombre local)
+- [-] T32.26 [M] Enlaces desde llms.txt a hubs. Comprobación: revisión. → los llms.txt por idioma en vivo los sirve el Worker top3-live; el origen ya enlaza los hubs. Pasado a "Necesita a Carlos"
+- [x] T32.27 [M] Enlaces desde sitemap HTML. Comprobación: revisión. → mapa del sitio en HTML (details "Mapa del sitio: todas las secciones", 4 grupos, solo secciones que existen en los 7 idiomas) en /destinations, /regions, /guides, /tools y /lists
+- [x] T32.28 [M] Prioridad de enlazado a las 300 con más demanda. Comprobación: script. → fichas con "Destinos más buscados en <país>" (hasta 6 ciudades de las 300 con más demanda, por orden de demanda); mediana de entrantes de las 300: 29,5 → 33 (EN) y 31 → 35 (ES)
+- [x] T32.29 [M] Informe de enlaces entrantes en el semanal. Comprobación: sección. → reports-weekly: paso "Enlaces entrantes desde hubs" (tools/t32b/inbound_weekly.py, en vivo) con las ciudades del top 300 que menos enlaces reciben
 - [x] T32.30 [M] Comprobar enlaces rotos internos a 0. Comprobación: rastreo. → 0 enlaces internos rotos reales; /glossary y /day-trips/* dan 404 solo en local (los sirve el Worker, 200 en vivo) (adelantado en T31, 8-dic 06:15)
 - [x] T32.31 [M] Redirecciones internas a 0. Comprobación: rastreo. → la única redirección interna enlazada es /random (a propósito, documentado); fichas L5 que redirigen solo en local (adelantado en T31, 8-dic 06:15)
 - [x] T32.32 [M] Revisar enlaces con parámetros. Comprobación: 0. → parámetros solo en /contact?hotel= y /contact?page= (formulario con contexto, canonical sin parámetros); documentado (adelantado en T31, 8-dic 06:15)
@@ -628,73 +628,73 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 - [x] T32.34 [M] Enlace a la ciudad en el idioma correcto desde fichas. Comprobación: script. → enlace a la ciudad en el idioma de la ficha (ver T32.8) (adelantado en T31, 8-dic 06:15)
 - [x] T32.35 [M] Relación padre-hijo coherente en breadcrumbs y JSON-LD. Comprobación: script. → BreadcrumbList presente en las 48 familias con migas, misma jerarquía portada › sección › página (adelantado en T31, 8-dic 06:15)
 - [x] T32.36 [M] Revisar enlaces de imagen con alt. Comprobación: script. → 0 imágenes enlazadas sin texto alternativo en 30.008 páginas (adelantado en T31, 8-dic 06:15)
-- [ ] T32.37 [M] Enlaces de "ver más" con texto descriptivo. Comprobación: revisión.
+- [x] T32.37 [M] Enlaces de "ver más" con texto descriptivo. Comprobación: revisión. → tools/t32b/vermas.py: 161 flechas "→" sueltas (política editorial en cada ciudad) ahora con texto; las de /answers, pie de Cómo elegimos y destinos con aria-label. Después: 0 en 500 páginas
 - [x] T32.38 [M] Enlaces de carrusel accesibles. Comprobación: teclado. → (ya estaba) el carrusel de ciudades cercanas es una región con tabindex=0 y aria-label traducido: se recorre con teclado (adelantado en T31, 8-dic 06:15)
-- [ ] T32.39 [M] Agrupar enlaces largos en details. Comprobación: revisión.
+- [x] T32.39 [M] Agrupar enlaces largos en details. Comprobación: revisión. → las listas largas nuevas (mapa del sitio) van en details; el A-Z de /destinations y las tablas de país se quedan abiertas (docs/linking.md, regla 18)
 - [x] T32.40 [M] Documentar reglas de enlazado. Comprobación: docs. → docs/linking.md (adelantado en T31, 8-dic 06:15)
-- [ ] T32.41 [B] Visualización del grafo de enlaces (informe). Comprobación: imagen.
-- [ ] T32.42 [B] Revisión de enlaces externos (ninguno roto). Comprobación: rastreo.
+- [x] T32.41 [B] Visualización del grafo de enlaces (informe). Comprobación: imagen. → docs/tandas/t32/grafo-enlaces.png: grafo de 18 familias con grosor por enlaces (tools/t32b/graph.py, family_edges en linkmap.py)
+- [x] T32.42 [B] Revisión de enlaces externos (ninguno roto). Comprobación: rastreo. → tools/t32b/extlinks.py: 948 URL externas en 418 páginas; 12 muertas (404 o sin DNS, comprobadas dos veces) se muestran como texto; 5xx y tiempos agotados no se tocan; semanal en links-weekly
 - [x] T32.43 [B] Enlaces externos a fuentes oficiales con rel adecuado. Comprobación: revisión. → fuentes de datos y oficiales de /sources sin nofollow (Wikidata, NASA POWER, OSM, GeoNames...); Booking.com y LiteAPI con nofollow; afiliados sponsored nofollow noopener (adelantado en T31, 8-dic 06:15)
 - [x] T32.44 [B] Revisar target=_blank con noopener. Comprobación: script. → 1.435 enlaces target=_blank sin noopener (botones de Booking en las guías) corregidos (adelantado en T31, 8-dic 06:15)
 - [x] T32.45 [B] Revisar anclas duplicadas por página. Comprobación: script. → id duplicado t3i-plane (dos sprites de iconos) en 10.364 páginas: ahora cada id una vez (adelantado en T31, 8-dic 06:15)
 - [x] T32.46 [B] Enlaces de salto en páginas largas. Comprobación: revisión. → (ya estaba) "Saltar al contenido" en todas las páginas y saltos a #budget, #value, #lux en las ciudades (adelantado en T31, 8-dic 06:15)
-- [ ] T32.47 [B] Revisar enlaces en PDF/impresión. Comprobación: nota.
+- [x] T32.47 [B] Revisar enlaces en PDF/impresión. Comprobación: nota. → nota en docs/linking.md (regla 21): al imprimir no se añaden URL tras los enlaces; el PDF del kit de prensa solo enlaza el contacto
 - [x] T32.48 [B] Revisar enlaces en JSON-LD (URL absolutas). Comprobación: script. → 0 URL relativas en JSON-LD (url, @id, item, logo, image, sameAs) en 30.008 páginas (adelantado en T31, 8-dic 06:15)
-- [ ] T32.49 [B] Repetir mapa de enlaces al final. Comprobación: informe.
+- [x] T32.49 [B] Repetir mapa de enlaces al final. Comprobación: informe. → docs/tandas/t32/linkmap-despues.json (30.008 URL): 0 nofollow interno, 0 sin noopener, 0 ids duplicados, menos de 5 entrantes de 76 a 7, profundidad igual (3 fichas a más de 3)
 - [x] T32.50 [B] Anotar cambios en log. Comprobación: log. → docs/tandas/log.md (adelantado en T31, 8-dic 06:15)
 
 ## Tanda 33 · Datos estructurados y resultados enriquecidos v2
 
-- [ ] T33.1 [A] Validación con el validador de schema.org de 20 URL por familia y corrección de errores. Comprobación: 0 errores.
-- [ ] T33.2 [A] ItemList de las 3 picks con posición en todas las ciudades. Comprobación: validación.
-- [ ] T33.3 [A] Hotel con aggregateRating solo si es nuestro dato propio permitido; si no, sin rating (directrices de Google). Comprobación: revisión de directrices.
-- [ ] T33.4 [A] FAQPage solo donde la FAQ es visible. Comprobación: script.
-- [ ] T33.5 [A] BreadcrumbList en todas las familias. Comprobación: script.
-- [ ] T33.6 [A] Organization con logo, sameAs (solo perfiles reales). Comprobación: validación.
-- [ ] T33.7 [A] WebSite con SearchAction al buscador. Comprobación: validación.
-- [ ] T33.8 [A] Dataset en /open-data con licencia y distribución. Comprobación: validación.
-- [ ] T33.9 [A] Article/WebPage con datePublished y dateModified reales. Comprobación: script.
-- [ ] T33.10 [A] Speakable en respuestas rápidas (opcional). Comprobación: validación.
-- [ ] T33.11 [M] Place/TouristDestination en ciudad. Comprobación: validación.
-- [ ] T33.12 [M] GeoCoordinates en ciudad y ficha. Comprobación: validación.
-- [ ] T33.13 [M] PostalAddress en ficha si hay dato. Comprobación: regla.
-- [ ] T33.14 [M] amenityFeature solo con datos. Comprobación: revisión.
-- [ ] T33.15 [M] priceRange con fecha en ficha. Comprobación: regla.
-- [ ] T33.16 [M] ImageObject con licencia/crédito si aplica. Comprobación: revisión.
-- [ ] T33.17 [M] HowTo en la página de método (si encaja). Comprobación: validación.
-- [ ] T33.18 [M] Event en páginas de eventos con fechas oficiales. Comprobación: validación.
-- [ ] T33.19 [M] Review: no usar reseñas inventadas (documentado). Comprobación: docs.
-- [ ] T33.20 [M] SiteNavigationElement no (documentar). Comprobación: docs.
-- [ ] T33.21 [M] JSON-LD en un único bloque @graph por página. Comprobación: script.
-- [ ] T33.22 [M] @id estables por entidad. Comprobación: script.
-- [ ] T33.23 [M] Enlazar entidades con Wikidata (sameAs) en ciudades. Comprobación: muestra.
-- [ ] T33.24 [M] Comprobar que JSON-LD no contiene texto en otro idioma. Comprobación: script.
-- [ ] T33.25 [M] Test de JSON-LD en CI (schema13.py ya existe, ampliar). Comprobación: CI.
-- [ ] T33.26 [M] Informe de resultados enriquecidos en GSC (si hay acceso: Necesita a Carlos; si no, validación local). Comprobación: informe.
-- [ ] T33.27 [M] Revisar tamaño de JSON-LD (<15 KB). Comprobación: script.
-- [ ] T33.28 [M] Revisar caracteres escapados en JSON-LD. Comprobación: script.
-- [ ] T33.29 [M] Datos estructurados en herramientas (WebApplication). Comprobación: validación.
-- [ ] T33.30 [M] Datos estructurados en guías (Article). Comprobación: validación.
-- [ ] T33.31 [M] Datos estructurados en listas (ItemList). Comprobación: validación.
-- [ ] T33.32 [M] Datos estructurados en país (CollectionPage). Comprobación: validación.
-- [ ] T33.33 [M] Datos estructurados en filtros (ItemList). Comprobación: validación.
-- [ ] T33.34 [M] Datos estructurados en eventos (Event + ItemList). Comprobación: validación.
-- [ ] T33.35 [M] Datos estructurados en /about (AboutPage). Comprobación: validación.
-- [ ] T33.36 [M] Datos estructurados en /contact (ContactPage). Comprobación: validación.
-- [ ] T33.37 [M] Datos estructurados en autor (Person/Organization). Comprobación: validación.
-- [ ] T33.38 [M] mainEntityOfPage coherente. Comprobación: script.
-- [ ] T33.39 [M] inLanguage en cada entidad. Comprobación: script.
-- [ ] T33.40 [M] Documentar el modelo de entidades. Comprobación: docs.
-- [ ] T33.41 [B] Revisar orden de propiedades (legibilidad). Comprobación: revisión.
-- [ ] T33.42 [B] Comprobar duplicidad de entidades. Comprobación: script.
-- [ ] T33.43 [B] JSON-LD minificado. Comprobación: peso.
-- [ ] T33.44 [B] Revisar URLs relativas (0). Comprobación: script.
-- [ ] T33.45 [B] Revisar fechas ISO. Comprobación: script.
-- [ ] T33.46 [B] Revisar monedas ISO 4217. Comprobación: script.
-- [ ] T33.47 [B] Revisar países ISO 3166. Comprobación: script.
-- [ ] T33.48 [B] Revisar idiomas BCP 47. Comprobación: script.
-- [ ] T33.49 [B] Capturas del validador. Comprobación: capturas.
-- [ ] T33.50 [B] Anotar en log. Comprobación: log.
+- [x] T33.1 [A] Validación con el validador de schema.org de 20 URL por familia y corrección de errores. Comprobación: 0 errores. → schema13.py en 1.205 páginas (126 plantillas por idioma + muestra de sitemaps y fichas): 0 errores de tipo, propiedad, FAQ, migas, ItemList, ids, tamaño; los 279 "FAQ no visible" eran espacios que deja <abbr> (normalizado). org 1 = portada de la app (adelantado en T32, 8-dic 07:15)
+- [x] T33.2 [A] ItemList de las 3 picks con posición en todas las ciudades. Comprobación: validación. → (ya estaba) ItemList #picks con posiciones 1-3 en todas las ciudades de la muestra (tools/t33/ld33.py) (adelantado en T32, 8-dic 07:15)
+- [x] T33.3 [A] Hotel con aggregateRating solo si es nuestro dato propio permitido; si no, sin rating (directrices de Google). Comprobación: revisión de directrices. → (ya estaba) ningún AggregateRating ni Review (rating 0); decisión en docs/tandas/t13-entidades.md (adelantado en T32, 8-dic 07:15)
+- [x] T33.4 [A] FAQPage solo donde la FAQ es visible. Comprobación: script. → (ya estaba) FAQPage solo con preguntas visibles: 0 fallos en 1.205 páginas (adelantado en T32, 8-dic 07:15)
+- [x] T33.5 [A] BreadcrumbList en todas las familias. Comprobación: script. → (ya estaba) BreadcrumbList en todas las familias: 0 fallos (adelantado en T32, 8-dic 07:15)
+- [x] T33.6 [A] Organization con logo, sameAs (solo perfiles reales). Comprobación: validación. → (ya estaba) Organization con @id y logo; sin sameAs de marca porque no consta ningún perfil social propio (los del fundador van en Person) (adelantado en T32, 8-dic 07:15)
+- [x] T33.7 [A] WebSite con SearchAction al buscador. Comprobación: validación. → (ya estaba) WebSite con SearchAction a /find (portada; en vivo la portada la pinta el Worker) (adelantado en T32, 8-dic 07:15)
+- [x] T33.8 [A] Dataset en /open-data con licencia y distribución. Comprobación: validación. → (ya estaba) Dataset en /open-data con CC BY 4.0 y DataDownload en 7 idiomas (adelantado en T32, 8-dic 07:15)
+- [x] T33.9 [A] Article/WebPage con datePublished y dateModified reales. Comprobación: script. → (ya estaba) Article de guías e informes y WebPage de fichas con datePublished/dateModified de los datos; el WebPage genérico no lleva fecha antes que una inventada (adelantado en T32, 8-dic 07:15)
+- [x] T33.10 [A] Speakable en respuestas rápidas (opcional). Comprobación: validación. → (ya estaba) SpeakableSpecification en ciudades y fichas (adelantado en T32, 8-dic 07:15)
+- [x] T33.11 [M] Place/TouristDestination en ciudad. Comprobación: validación. → (ya estaba) City (Place) como about de la ciudad, con Country y AdministrativeArea (adelantado en T32, 8-dic 07:15)
+- [x] T33.12 [M] GeoCoordinates en ciudad y ficha. Comprobación: validación. → (ya estaba) GeoCoordinates en ciudad y ficha (ld33: 0 ciudades sin geo) (adelantado en T32, 8-dic 07:15)
+- [x] T33.13 [M] PostalAddress en ficha si hay dato. Comprobación: regla. → (ya estaba) PostalAddress con streetAddress solo si hay dato, país ISO (adelantado en T32, 8-dic 07:15)
+- [x] T33.14 [M] amenityFeature solo con datos. Comprobación: revisión. → (ya estaba) amenityFeature solo con datos, traducido en T31 (adelantado en T32, 8-dic 07:15)
+- [-] T33.15 [M] priceRange con fecha en ficha. Comprobación: regla. → decisión T13.22: sin priceRange en JSON-LD porque el precio visible lo renueva el Worker y uno fijo podría no coincidir; priceRange32() admite ya la fecha si un día se publica (adelantado en T32, 8-dic 07:15)
+- [x] T33.16 [M] ImageObject con licencia/crédito si aplica. Comprobación: revisión. → (ya estaba) fotos de Booking.com con creditText y copyrightNotice; logo propio con caption (adelantado en T32, 8-dic 07:15)
+- [-] T33.17 [M] HowTo en la página de método (si encaja). Comprobación: validación. → decisión: HowTo no (Google dejó de mostrarlo en 2023 y el método es explicación, no pasos); anotado en t13-entidades.md (adelantado en T32, 8-dic 07:15)
+- [x] T33.18 [M] Event en páginas de eventos con fechas oficiales. Comprobación: validación. → (ya estaba) Event en /lists/<evento> con fechas oficiales; ahora también en /events (adelantado en T32, 8-dic 07:15)
+- [x] T33.19 [M] Review: no usar reseñas inventadas (documentado). Comprobación: docs. → documentado en docs/tandas/t13-entidades.md: ningún Review inventado; uno propio solo con estancia real de Carlos (adelantado en T32, 8-dic 07:15)
+- [x] T33.20 [M] SiteNavigationElement no (documentar). Comprobación: docs. → documentado: sin SiteNavigationElement (adelantado en T32, 8-dic 07:15)
+- [-] T33.21 [M] JSON-LD en un único bloque @graph por página. Comprobación: script. → decisión documentada: varios bloques unidos por @id estables (válido para Google); reescribir 48 familias a @graph no mejora ningún resultado (adelantado en T32, 8-dic 07:15)
+- [x] T33.22 [M] @id estables por entidad. Comprobación: script. → @id estables: 0 ids con dos nombres (schema13) y 0 @id repetidos con otro contenido (ld33) (adelantado en T32, 8-dic 07:15)
+- [x] T33.23 [M] Enlazar entidades con Wikidata (sameAs) en ciudades. Comprobación: muestra. → (ya estaba) sameAs Wikidata en las ciudades (1.010 de 1.295); 0 ciudades de la muestra sin él (adelantado en T32, 8-dic 07:15)
+- [~] T33.24 [M] Comprobar que JSON-LD no contiene texto en otro idioma. Comprobación: script. → ld33: 0 textos en inglés en JSON-LD de páginas no inglesas del origen, salvo la descripción del WebSite de las portadas, que en vivo pinta el Worker top3-live (Necesita a Carlos) (adelantado en T32, 8-dic 07:15)
+- [x] T33.25 [M] Test de JSON-LD en CI (schema13.py ya existe, ampliar). Comprobación: CI. → tools/t33/ld33.py en schema-weekly (martes, en vivo) con artefacto t33-ld (adelantado en T32, 8-dic 07:15)
+- [x] T33.26 [M] Informe de resultados enriquecidos en GSC (si hay acceso: Necesita a Carlos; si no, validación local). Comprobación: informe. → sin acceso a GSC (Necesita a Carlos): validación local con schema13.py y ld33.py, informes en docs/tandas/schema13-informe.md y t33-ld.json (adelantado en T32, 8-dic 07:15)
+- [x] T33.27 [M] Revisar tamaño de JSON-LD (<15 KB). Comprobación: script. → JSON-LD máximo 14,6 KB (/da/best-value/italy), mediana 4,6 KB (adelantado en T32, 8-dic 07:15)
+- [x] T33.28 [M] Revisar caracteres escapados en JSON-LD. Comprobación: script. → 0 textos con &amp;, entidades o etiquetas HTML en name/description/headline/text (ld33) (adelantado en T32, 8-dic 07:15)
+- [x] T33.29 [M] Datos estructurados en herramientas (WebApplication). Comprobación: validación. → (ya estaba) WebApplication en las 11 herramientas en 7 idiomas (adelantado en T32, 8-dic 07:15)
+- [x] T33.30 [M] Datos estructurados en guías (Article). Comprobación: validación. → (ya estaba) Article en guías con autor, fechas y about City (adelantado en T32, 8-dic 07:15)
+- [x] T33.31 [M] Datos estructurados en listas (ItemList). Comprobación: validación. → listas con ItemList y ahora CollectionPage (adelantado en T32, 8-dic 07:15)
+- [x] T33.32 [M] Datos estructurados en país (CollectionPage). Comprobación: validación. → país como CollectionPage (wpType33 en src/seo/t33.ts) con ItemList de ciudades (adelantado en T32, 8-dic 07:15)
+- [x] T33.33 [M] Datos estructurados en filtros (ItemList). Comprobación: validación. → filtros (piscinas, gimnasios, precios, best-value) con ItemList y CollectionPage (adelantado en T32, 8-dic 07:15)
+- [x] T33.34 [M] Datos estructurados en eventos (Event + ItemList). Comprobación: validación. → /events: CollectionPage e ItemList de Event (fechas oficiales, Place con ciudad y país ISO) (adelantado en T32, 8-dic 07:15)
+- [x] T33.35 [M] Datos estructurados en /about (AboutPage). Comprobación: validación. → /about como AboutPage (adelantado en T32, 8-dic 07:15)
+- [x] T33.36 [M] Datos estructurados en /contact (ContactPage). Comprobación: validación. → /contact como ContactPage en 7 idiomas (adelantado en T32, 8-dic 07:15)
+- [x] T33.37 [M] Datos estructurados en autor (Person/Organization). Comprobación: validación. → (ya estaba) Person /about#founder con perfiles reales; autor Person en guías (adelantado en T32, 8-dic 07:15)
+- [x] T33.38 [M] mainEntityOfPage coherente. Comprobación: script. → mainEntityOfPage = canonical en todas (ld33: 0) (adelantado en T32, 8-dic 07:15)
+- [x] T33.39 [M] inLanguage en cada entidad. Comprobación: script. → inLanguage en todas las páginas de la muestra salvo la portada inglesa de la app (406 páginas) (adelantado en T32, 8-dic 07:15)
+- [x] T33.40 [M] Documentar el modelo de entidades. Comprobación: docs. → modelo de entidades ampliado en docs/tandas/t13-entidades.md (sección T33) (adelantado en T32, 8-dic 07:15)
+- [x] T33.41 [B] Revisar orden de propiedades (legibilidad). Comprobación: revisión. → @type entre las 3 primeras propiedades en 484 de 484 nodos revisados (adelantado en T32, 8-dic 07:15)
+- [x] T33.42 [B] Comprobar duplicidad de entidades. Comprobación: script. → 0 entidades duplicadas (dup y dupid) (adelantado en T32, 8-dic 07:15)
+- [x] T33.43 [B] JSON-LD minificado. Comprobación: peso. → (ya estaba) JSON-LD minificado: 0 saltos de línea (adelantado en T32, 8-dic 07:15)
+- [x] T33.44 [B] Revisar URLs relativas (0). Comprobación: script. → (ya estaba) 0 URL relativas (T32.48) (adelantado en T32, 8-dic 07:15)
+- [x] T33.45 [B] Revisar fechas ISO. Comprobación: script. → fechas ISO 8601 (incluidos intervalos de temporalCoverage): 0 fallos (adelantado en T32, 8-dic 07:15)
+- [x] T33.46 [B] Revisar monedas ISO 4217. Comprobación: script. → monedas ISO 4217: 0 fallos (adelantado en T32, 8-dic 07:15)
+- [x] T33.47 [B] Revisar países ISO 3166. Comprobación: script. → addressCountry de gimnasios y piscinas pasa de "United Kingdom" a "GB" (104 fallos → 0) (adelantado en T32, 8-dic 07:15)
+- [x] T33.48 [B] Revisar idiomas BCP 47. Comprobación: script. → inLanguage BCP 47: 0 fallos (adelantado en T32, 8-dic 07:15)
+- [x] T33.49 [B] Capturas del validador. Comprobación: capturas. → docs/tandas/t32b-capturas/validador-spain.png: validator.schema.org en vivo con /country/spain, 0 errores y 0 avisos (CollectionPage, BreadcrumbList, ItemList, FAQPage); el validador pide captcha a partir de la segunda petición automática (adelantado en T32, 8-dic 07:15)
+- [x] T33.50 [B] Anotar en log. Comprobación: log. → docs/tandas/log.md (adelantado en T32, 8-dic 07:15)
 
 ## Tanda 34 · Que la IA nos cite (hoy 1 de 48 respuestas)
 
@@ -1348,3 +1348,4 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 - (T30, 8-dic 03:15) Conversión: contador propio de clics sin cookies (T30.7, T30.8, T30.48) y A/B del texto del botón (T30.11, T30.49) necesitan almacenamiento en el borde (KV/D1 del Worker) y que Carlos elija variantes; tiempo real de respuesta en /contact (T30.24); comprobar 404 de Booking desde el monitor choca con su bloqueo de bots (T30.34). En vivo el Worker pinta su propia barra inferior de reserva, así que el arreglo de etiquetas largas de la barra del origen (T30.44) no se ve hasta que el Worker la use.
 - (T31, 8-dic 04:15) Idiomas: informe de Search Console por idioma en el semanal necesita acceso a GSC (T31.40). Partes del Worker top3-live: la barra inferior y la portada del Worker pintan sus propios precios y etiquetas, así que el formato local y la etiqueta corta "Preis-Leistung" de la barra del origen (T31.6, T31.27) no se ven donde el Worker la sustituye; aplicar `moneyL` y etiquetas por idioma en el Worker. No hace falta Carlos para esto, solo una sesión con claude-ops y el W libre. Quedan para una retoma (sin Carlos): páginas de eventos en 7 idiomas (T31.3), mayúsculas DE, plurales, fechas relativas, alt, JSON-LD, estados vacíos, 404, llms.txt, FAQ, barrios, compuestos DA (T31.13-T31.33).
 - (T31 retoma 2, 8-dic 06:15) Worker top3-live: la página 404 en vivo es la del Worker ("Probiere eine davon", ciudades en inglés, "Search a city" sin traducir); el origen ya tiene la 404 en 7 idiomas con "Sie", nombres locales y enlaces a las principales (T31.22, T32.21): el Worker debería dejar pasar la 404 del origen o copiar sus textos. Enlaces desde las ciudades con impresiones hacia ciudades del mismo país sin impresiones (T32.3): las ciudades en vivo las pinta el Worker. Wikidata responde 429 desde el entorno de las tareas: 13 ciudades sin nombre local (T31.4). Los llms.txt por idioma en vivo los sirve el Worker (en inglés, con facts/*.txt); el origen ya los tiene traducidos con hubs (T31.24, T32.26).
+- (T32/T33, 8-dic 07:15) Worker top3-live: la 404 en vivo (T32.21) y los llms.txt por idioma (T32.26) los sirve el Worker; el origen ya enlaza las principales y los hubs. La descripción del WebSite en las portadas no inglesas sale en inglés (T33.24): la portada en vivo es del Worker. Resultados enriquecidos en Search Console (T33.26) necesitan acceso a GSC; hecha la validación local. Ulán Bator (único destino de Mongolia) recibe 4 enlaces internos en 5 idiomas: si Carlos quiere, añadir más ciudades de Mongolia al catálogo.

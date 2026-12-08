@@ -592,17 +592,31 @@
   },
   {
    "n": 32,
-   "estado": "en_curso",
+   "estado": "hecha",
    "plan": "docs/MEJORAS-1000-RONDA2.md",
-   "nota": "37 puntos adelantados en la retoma 2 de T31 (8-dic 06:15): 31 [x], 5 [~], 1 [-]. Quedan 14 [ ] y 5 [~].",
-   "antes": "pendiente",
+   "nota": "8-dic 07:15 (programada): los 19 puntos abiertos de T32: 15 [x], 1 [~] (T32.20, huérfana de muestra), 2 [-] (404 y llms.txt del Worker) + T32.23 decidido. Adelantada la T33 entera: 46 [x] (24 ya estaban), 1 [~] (T33.24, portadas del Worker), 3 [-] por decisión (priceRange, HowTo, @graph). Sin Worker ni coord/c.sh (add_repo no disponible en esta tarea; W en curso).",
    "inicio": "2026-12-08T07:15:00Z",
-   "sesion": "programada 8-dic 07:15"
+   "sesion": "programada 8-dic 07:15",
+   "fin": "2026-12-08T08:20:00Z",
+   "hechos": 46,
+   "parciales": 1,
+   "descartados": 3,
+   "retomas": 0,
+   "commits": {
+    "pub/_lovable": "c6c91a8",
+    "top-3-hotels": "00a5792"
+   }
   },
   {
    "n": 33,
-   "estado": "pendiente",
-   "plan": "docs/MEJORAS-1000-RONDA2.md"
+   "estado": "hecha",
+   "plan": "docs/MEJORAS-1000-RONDA2.md",
+   "fin": "2026-12-08T08:20:00Z",
+   "hechos": 46,
+   "parciales": 1,
+   "descartados": 3,
+   "retomas": 0,
+   "nota": "Adelantada entera en T32 (8-dic 07:15). Comprobadores: docs/tandas/schema13.py y tools/t33/ld33.py; modelo en docs/tandas/t13-entidades.md."
   },
   {
    "n": 34,
