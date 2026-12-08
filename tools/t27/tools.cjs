@@ -78,7 +78,7 @@ const TOOLS = ['/tools', '/compare-cities?c=rome,lisbon,prague&m=4', '/best-mont
   const still = await p.evaluate(() => { const a = document.activeElement; return !!(a && a.closest('dialog,[role=dialog]')); });
   ok('T27.39 foco atrapado', still);
   await p.keyboard.press('Escape'); await p.waitForTimeout(300);
-  const closed = await p.evaluate(() => { const d = document.querySelector('dialog[open],[role=dialog]:not([hidden])'); return !d || d.getBoundingClientRect().height === 0; });
+  const closed = await p.evaluate(() => ![...document.querySelectorAll('dialog[open],[role=dialog]:not([hidden])')].some((d) => !d.matches('.cbar') && d.getBoundingClientRect().height > 0)); // .cbar: aviso de consentimiento, no es el buscador
   ok('T27.39 Esc cierra', closed);
   // T27.18 chips filter the cards in place
   await go('/rome');

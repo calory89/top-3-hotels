@@ -1,0 +1,285 @@
+{
+ "base": "https://www.top3hotels.com",
+ "browser": "chromium",
+ "date": "2026-12-08T00:52:42.596Z",
+ "pass": 54,
+ "fail": 0,
+ "res": [
+  {
+   "name": "200 /tools",
+   "ok": true,
+   "info": 200
+  },
+  {
+   "name": "sin errores /tools",
+   "ok": true,
+   "info": []
+  },
+  {
+   "name": "sin scroll horizontal /tools",
+   "ok": true,
+   "info": 0
+  },
+  {
+   "name": "200 /compare-cities?c=rome,lisbon,prague&m=4",
+   "ok": true,
+   "info": 200
+  },
+  {
+   "name": "sin errores /compare-cities?c=rome,lisbon,prague&m=4",
+   "ok": true,
+   "info": []
+  },
+  {
+   "name": "sin scroll horizontal /compare-cities?c=rome,lisbon,prague&m=4",
+   "ok": true,
+   "info": 0
+  },
+  {
+   "name": "200 /best-month?city=lisbon",
+   "ok": true,
+   "info": 200
+  },
+  {
+   "name": "sin errores /best-month?city=lisbon",
+   "ok": true,
+   "info": []
+  },
+  {
+   "name": "sin scroll horizontal /best-month?city=lisbon",
+   "ok": true,
+   "info": 0
+  },
+  {
+   "name": "200 /compare-hotels?h=rome.v,paris.v",
+   "ok": true,
+   "info": 200
+  },
+  {
+   "name": "sin errores /compare-hotels?h=rome.v,paris.v",
+   "ok": true,
+   "info": []
+  },
+  {
+   "name": "sin scroll horizontal /compare-hotels?h=rome.v,paris.v",
+   "ok": true,
+   "info": 0
+  },
+  {
+   "name": "200 /trip-cost?city=rome",
+   "ok": true,
+   "info": 200
+  },
+  {
+   "name": "sin errores /trip-cost?city=rome",
+   "ok": true,
+   "info": []
+  },
+  {
+   "name": "sin scroll horizontal /trip-cost?city=rome",
+   "ok": true,
+   "info": 0
+  },
+  {
+   "name": "200 /cities-by-budget?max=80",
+   "ok": true,
+   "info": 200
+  },
+  {
+   "name": "sin errores /cities-by-budget?max=80",
+   "ok": true,
+   "info": []
+  },
+  {
+   "name": "sin scroll horizontal /cities-by-budget?max=80",
+   "ok": true,
+   "info": 0
+  },
+  {
+   "name": "200 /getaway?from=rome&km=300",
+   "ok": true,
+   "info": 200
+  },
+  {
+   "name": "sin errores /getaway?from=rome&km=300",
+   "ok": true,
+   "info": []
+  },
+  {
+   "name": "sin scroll horizontal /getaway?from=rome&km=300",
+   "ok": true,
+   "info": 0
+  },
+  {
+   "name": "200 /which-hotel?city=rome",
+   "ok": true,
+   "info": 200
+  },
+  {
+   "name": "sin errores /which-hotel?city=rome",
+   "ok": true,
+   "info": []
+  },
+  {
+   "name": "sin scroll horizontal /which-hotel?city=rome",
+   "ok": true,
+   "info": 0
+  },
+  {
+   "name": "200 /currency",
+   "ok": true,
+   "info": 200
+  },
+  {
+   "name": "sin errores /currency",
+   "ok": true,
+   "info": []
+  },
+  {
+   "name": "sin scroll horizontal /currency",
+   "ok": true,
+   "info": 0
+  },
+  {
+   "name": "200 /saved",
+   "ok": true,
+   "info": 200
+  },
+  {
+   "name": "sin errores /saved",
+   "ok": true,
+   "info": []
+  },
+  {
+   "name": "sin scroll horizontal /saved",
+   "ok": true,
+   "info": 0
+  },
+  {
+   "name": "200 /es/compare-cities?c=roma,paris",
+   "ok": true,
+   "info": 200
+  },
+  {
+   "name": "sin errores /es/compare-cities?c=roma,paris",
+   "ok": true,
+   "info": []
+  },
+  {
+   "name": "sin scroll horizontal /es/compare-cities?c=roma,paris",
+   "ok": true,
+   "info": 0
+  },
+  {
+   "name": "200 /da/best-month?city=copenhagen",
+   "ok": true,
+   "info": 200
+  },
+  {
+   "name": "sin errores /da/best-month?city=copenhagen",
+   "ok": true,
+   "info": []
+  },
+  {
+   "name": "sin scroll horizontal /da/best-month?city=copenhagen",
+   "ok": true,
+   "info": 0
+  },
+  {
+   "name": "T27.1 tres ciudades",
+   "ok": true,
+   "info": null
+  },
+  {
+   "name": "T27.29 meses templados marcados",
+   "ok": true,
+   "info": null
+  },
+  {
+   "name": "T27.3 filtro precio",
+   "ok": true,
+   "info": {
+    "all": 110,
+    "vis": 20
+   }
+  },
+  {
+   "name": "T27.4 orden por precio",
+   "ok": true,
+   "info": null
+  },
+  {
+   "name": "T27.46 orden estable",
+   "ok": true,
+   "info": null
+  },
+  {
+   "name": "T27.3 ver todas",
+   "ok": true,
+   "info": null
+  },
+  {
+   "name": "T27.9 zoom del mapa",
+   "ok": true,
+   "info": {
+    "vb0": "0 0 640 640",
+    "vb1": "128 128 384 384"
+   }
+  },
+  {
+   "name": "T27.28 último país",
+   "ok": true,
+   "info": null
+  },
+  {
+   "name": "T27.19 resumen por WhatsApp",
+   "ok": true,
+   "info": "https://wa.me/?text=Our 3 picks in The 3 best hotels in Rome:\n• €Budget: Hotel Elide (£33 per night, reference price)\n• ★Best Value★ Our pick: Hotel Emona Aquae"
+  },
+  {
+   "name": "T27.39 foco en el buscador",
+   "ok": true,
+   "info": null
+  },
+  {
+   "name": "T27.39 foco atrapado",
+   "ok": true,
+   "info": null
+  },
+  {
+   "name": "T27.39 Esc cierra",
+   "ok": true,
+   "info": null
+  },
+  {
+   "name": "T27.18 chips filtran tarjetas",
+   "ok": true,
+   "info": null
+  },
+  {
+   "name": "T27.18 chips se quitan",
+   "ok": true,
+   "info": null
+  },
+  {
+   "name": "T27.41 sin animaciones con reduced-motion",
+   "ok": true,
+   "info": 0
+  },
+  {
+   "name": "T27.43 tooltips con nombre accesible",
+   "ok": true,
+   "info": []
+  },
+  {
+   "name": "T27.25 estado vacío",
+   "ok": true,
+   "info": null
+  },
+  {
+   "name": "T27.23 mis viajes",
+   "ok": true,
+   "info": null
+  }
+ ]
+}

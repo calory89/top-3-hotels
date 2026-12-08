@@ -492,17 +492,28 @@
   },
   {
    "n": 27,
-   "estado": "en_curso",
+   "estado": "hecha",
    "plan": "docs/MEJORAS-1000-RONDA2.md",
-   "nota": "19 puntos adelantados en T26 (7-dic 23:15): 2, 5, 6, 7, 8, 10, 11, 12, 13, 14, 16, 20, 21, 22, 24, 26, 30, 31, 45 [x].",
-   "antes": "pendiente",
+   "nota": "19 puntos adelantados en T26 (7-dic 23:15): 2, 5, 6, 7, 8, 10, 11, 12, 13, 14, 16, 20, 21, 22, 24, 26, 30, 31, 45 [x]. | Programada 8-dic 00:15: los 31 [ ] que quedaban: 29 [x], 2 [~] (WebKit y Firefox: solo en el workflow tools-browsers.yml). Nuevo src/seo/t27.ts y t27-client.js: /compare-cities, /best-month, filtros, orden y zoom del mapa en país, resumen por WhatsApp, chips in situ, Mis viajes, estado vacío, último país, moneda entre pestañas. Pruebas tools/t27/tools.cjs 69/0 en local y 54/0 en vivo. Adelantados 22 de T28 (19 [x], 3 [~]): revisión móvil tools/t28/mobile.cjs, campos a 16 px, objetivos de 24 px, Booking en la misma pestaña. Sin Worker ni coord/c.sh (add_repo no disponible; W en curso). IndexNow 854 URL.",
    "inicio": "2026-12-08T00:15:00Z",
-   "sesion": "programada 8-dic"
+   "sesion": "programada 8-dic 00:15",
+   "fin": "2026-12-08T01:05:00Z",
+   "hechos": 48,
+   "parciales": 2,
+   "descartados": 0,
+   "retomas": 0,
+   "commits": {
+    "pub/_lovable": "1dd3f27b4",
+    "top-3-hotels": [
+     "e12680b"
+    ]
+   }
   },
   {
    "n": 28,
    "estado": "pendiente",
-   "plan": "docs/MEJORAS-1000-RONDA2.md"
+   "plan": "docs/MEJORAS-1000-RONDA2.md",
+   "nota": "22 puntos adelantados en T27 (8-dic 00:15): 1, 6, 7, 8, 13, 14, 15, 17, 18, 19, 20, 21, 37, 40, 41, 42, 43, 44, 46 [x]; 4, 5, 35 [~]."
   },
   {
    "n": 29,
