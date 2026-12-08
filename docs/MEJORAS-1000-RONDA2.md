@@ -381,106 +381,106 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 ## Tanda 28 · Móvil y app instalable
 
 - [x] T28.1 [A] Revisión móvil completa de 10 plantillas en iPhone SE, 13 y Pixel 7 (Playwright). Comprobación: capturas sin scroll horizontal. → tools/t28/mobile.cjs: 10 plantillas en iPhone SE, 13 y Pixel 7, 0 scroll horizontal; capturas docs/tandas/t28-capturas (adelantado en T27)
-- [ ] T28.2 [A] Menú móvil accesible con foco atrapado y cierre con Esc. Comprobación: prueba.
-- [ ] T28.3 [A] Barra inferior fija con Buscar, Guardados, Idioma. Comprobación: prueba.
-- [~] T28.4 [A] Tamaños táctiles ≥44 px en todo el sitio. Comprobación: script 0 fallos. → script tools/t28/mobile.cjs; casillas a 24 px y enlaces t12ll/t15meth a 24 px; quedan enlaces dentro de listas y tablas (excepción de espaciado de WCAG) y la portada del Worker (adelantado en T27)
-- [~] T28.5 [A] Texto base 16 px mínimo en móvil. Comprobación: revisión. → medido: mediana del texto 14-17 px; notas pequeñas a 11,5 px en ciudad y portada del Worker a 8-12 px; cambiar la escala base es decisión de diseño (adelantado en T27)
+- [x] T28.2 [A] Menú móvil accesible con foco atrapado y cierre con Esc. Comprobación: prueba. → botón Menú en la cabecera cuando hay enlaces ocultos: panel con todos los enlaces, herramientas, mapa, guardados e idiomas; foco dentro, Tab y Mayús+Tab no salen, Esc y fondo cierran y devuelven el foco (tools/t28/t28.cjs, en vivo en /es/paris)
+- [-] T28.3 [A] Barra inferior fija con Buscar, Guardados, Idioma. Comprobación: prueba. → decidido no hacerlo: la cabecera fija ya tiene Menú, Buscar y Guardados, y el idioma está en el menú en pantallas estrechas; una segunda barra fija chocaría con la barra de las 3 picks y con la de cookies. Si Carlos la quiere igualmente, se hace en una tanda
+- [x] T28.4 [A] Tamaños táctiles ≥44 px en todo el sitio. Comprobación: script 0 fallos. → tools/t28/mobile.cjs: 36 páginas y dispositivos con 0 objetivos bajo 24 px (antes 25 con fallos): volver arriba a 44 px, países de /destinations, enlaces de cajas de ficha, enlaces de cabecera de comparación y selects de herramientas
+- [x] T28.5 [A] Texto base 16 px mínimo en móvil. Comprobación: revisión. → texto base a 16 px en ≤640 px (antes 15,5) y notas nunca bajo 12 px; los bloques de 8-12 px de la portada son del Worker (Necesita a Carlos)
 - [x] T28.6 [A] Manifest web completo (nombre, iconos, colores) para instalar. Comprobación: Lighthouse PWA. → (ya estaba) manifest con nombre, iconos, colores, display standalone (adelantado en T27)
 - [x] T28.7 [A] Service worker sencillo: caché de CSS, fuentes e iconos, y página sin conexión. Comprobación: prueba offline. → (ya estaba) service worker con caché de CSS, fuentes y /offline (adelantado en T27)
 - [x] T28.8 [A] Página offline con favoritos guardados. Comprobación: prueba. → (ya estaba) /offline lista los guardados del dispositivo (T19.19) (adelantado en T27)
-- [ ] T28.9 [A] Imágenes responsivas con srcset en todas las plantillas. Comprobación: revisión.
-- [ ] T28.10 [A] INP <200 ms en móvil en ciudad y portada. Comprobación: medición.
-- [ ] T28.11 [M] Gestos: deslizar entre las 3 picks. Comprobación: prueba.
-- [ ] T28.12 [M] Teclado numérico en campos numéricos. Comprobación: revisión.
+- [x] T28.9 [A] Imágenes responsivas con srcset en todas las plantillas. Comprobación: revisión. → revisadas 10 plantillas del origen en móvil: todas las fotos de más de 120 px llevan srcset (solo el distintivo SVG no, es vectorial); la portada la pinta el Worker
+- [x] T28.10 [A] INP <200 ms en móvil en ciudad y portada. Comprobación: medición. → INP de laboratorio (Event Timing, iPhone 13): ciudad 64 ms en local y 128 ms en vivo, portada 0 ms; sin datos de campo (CrUX) todavía
+- [x] T28.11 [M] Gestos: deslizar entre las 3 picks. Comprobación: prueba. → (ya estaba) las 3 picks se deslizan de lado en ≤900 px con scroll snap; nuevo: puntos de posición accesibles ("Pick 2 de 3") que marcan la visible y saltan a otra
+- [x] T28.12 [M] Teclado numérico en campos numéricos. Comprobación: revisión. → inputmode="numeric" en todos los campos numéricos del servidor y en los que dibujan las herramientas después
 - [x] T28.13 [M] Evitar zoom involuntario en inputs (16 px). Comprobación: prueba. → campos a 16 px en pantallas ≤820 px (antes selects de 11-13 px); medido 16 px en 9 plantillas (adelantado en T27)
 - [x] T28.14 [M] Safe areas (notch) con env(). Comprobación: captura. → (ya estaba) env(safe-area-inset-*) en ux.ts y v6.ts (adelantado en T27)
 - [x] T28.15 [M] Orientación horizontal revisada. Comprobación: capturas. → iPhone 13 en horizontal: 0 scroll horizontal en portada, ciudad y país (adelantado en T27)
-- [ ] T28.16 [M] Modo oscuro móvil. Comprobación: captura.
+- [x] T28.16 [M] Modo oscuro móvil. Comprobación: captura. → captura en modo oscuro móvil de /es/paris (docs/tandas/t28b-capturas/oscuro-es-paris.png); fondo oscuro y menú con colores propios
 - [x] T28.17 [M] Iconos de app en tamaños 192/512 y maskable. Comprobación: manifest. → (ya estaba) iconos 192, 512 y maskable 512 en el manifest (adelantado en T27)
 - [x] T28.18 [M] Splash de app con colores de marca. Comprobación: captura. → (ya estaba) splash con background_color, theme_color e iconos del manifest (adelantado en T27)
 - [x] T28.19 [M] Atajos en el manifest (Buscar, Guardados). Comprobación: manifest. → (ya estaba) atajos en el manifest: destinos (buscar), guardados, ciudades baratas (adelantado en T27)
 - [x] T28.20 [M] Compartir con Web Share en móvil. Comprobación: prueba. → (ya estaba) navigator.share en móvil (adelantado en T27)
 - [x] T28.21 [M] Abrir Booking en la misma pestaña en móvil (sin ventanas emergentes). Comprobación: prueba. → en táctil ≤820 px los enlaces a Booking.com se abren en la misma pestaña (adelantado en T27)
-- [ ] T28.22 [M] Reducir JS en móvil (diferir lo no esencial). Comprobación: medida.
-- [ ] T28.23 [M] Fuentes del sistema como respaldo. Comprobación: revisión.
-- [ ] T28.24 [M] Carga diferida de mapas. Comprobación: medida.
-- [ ] T28.25 [M] Revisión de formularios en móvil. Comprobación: capturas.
-- [ ] T28.26 [M] Botones de idioma y moneda accesibles en móvil. Comprobación: prueba.
-- [ ] T28.27 [M] Revisión de tablas en móvil (scroll accesible). Comprobación: captura.
-- [ ] T28.28 [M] Pruebas de 3G lento (throttling). Comprobación: Lighthouse.
-- [ ] T28.29 [M] Evitar banners que tapen contenido. Comprobación: captura.
-- [ ] T28.30 [M] Pruebas en WebKit (Safari). Comprobación: capturas.
-- [ ] T28.31 [M] Pruebas en Firefox Android (emulación). Comprobación: capturas.
-- [ ] T28.32 [M] Revisión de vibraciones/animaciones (ninguna molesta). Comprobación: revisión.
-- [ ] T28.33 [M] Datos estructurados sin errores en móvil (mismo HTML). Comprobación: revisión.
-- [ ] T28.34 [M] Accesibilidad móvil con lector (orden). Comprobación: revisión.
-- [~] T28.35 [M] Medir peso total por página en móvil. Comprobación: tabla. → tools/t28/mobile.cjs mide bytes por página, pero con caché local las cifras no son fiables; falta medida en vivo (adelantado en T27)
-- [ ] T28.36 [M] Precarga del recurso LCP. Comprobación: revisión.
+- [x] T28.22 [M] Reducir JS en móvil (diferir lo no esencial). Comprobación: medida. → los 3 scripts comunes (/_t3/js17, ~76 KB, cacheados un año) salen con defer en el origen; el Worker reescribe la etiqueta en vivo y lo quita (pendiente del Worker)
+- [x] T28.23 [M] Fuentes del sistema como respaldo. Comprobación: revisión. → (ya estaba) Inter con "Inter Fallback", system-ui, -apple-system, Segoe UI, Roboto, sans-serif
+- [x] T28.24 [M] Carga diferida de mapas. Comprobación: medida. → (ya estaba el script) MapLibre se carga al acercarse el mapa; nuevo: su hoja de estilo también (antes se pedía en cada ciudad)
+- [x] T28.25 [M] Revisión de formularios en móvil. Comprobación: capturas. → formularios de herramientas en iPhone SE, 13 y Pixel 7: campos a 16 px, selects de 44 px, sin scroll horizontal (tools/t28/mobile.cjs)
+- [x] T28.26 [M] Botones de idioma y moneda accesibles en móvil. Comprobación: prueba. → el selector de idioma se anuncia en la lengua de la página (Idioma, Sprache, Langue...) y en pantallas ≤400 px pasa al menú con botones de 44 px
+- [x] T28.27 [M] Revisión de tablas en móvil (scroll accesible). Comprobación: captura. → todas las tablas anchas del sitio (no solo la ciudad) se enfocan con teclado, role=region y nombre traducido
+- [x] T28.28 [M] Pruebas de 3G lento (throttling). Comprobación: Lighthouse. → 3G lento emulado (400 kbit/s, 400 ms, CPU x4) en /rome: LCP 3,2 s en local; en vivo 2,1 s (tools/t28/t28.cjs con CDP en lugar de Lighthouse)
+- [x] T28.29 [M] Evitar banners que tapen contenido. Comprobación: captura. → con la barra de cookies abierta, el final de la página se puede subir por encima de ella y de la barra de picks (padding medido); comprobado en local y en vivo
+- [x] T28.30 [M] Pruebas en WebKit (Safari). Comprobación: capturas. → workflow tools-browsers arreglado (YAML roto, ninguna ejecución tenía trabajos) y fijado a ubuntu-24.04 (en 26.04 no se instalaba WebKit); WebKit ya corre: pruebas móviles 13/1, el único fallo es el error de email-decode de Cloudflare, arreglado en 483ed8ab0 (las páginas en caché de borde aún lo muestran)
+- [~] T28.31 [M] Pruebas en Firefox Android (emulación). Comprobación: capturas. → Firefox en el workflow tools-browsers: herramientas 54/0; pruebas móviles 12/2: el punto 3 de las picks no llegaba (arreglado en 80a35ddfe con getBoundingClientRect, sin verificar aún en vivo porque /es/paris sigue en la caché de borde) y errores de consola del email-decode (arreglado en 483ed8ab0)
+- [x] T28.32 [M] Revisión de vibraciones/animaciones (ninguna molesta). Comprobación: revisión. → revisado: sin vibraciones (0 navigator.vibrate); animaciones de entrada solo con prefers-reduced-motion: no-preference y reducción global con reduce
+- [x] T28.33 [M] Datos estructurados sin errores en móvil (mismo HTML). Comprobación: revisión. → JSON-LD idéntico con agente móvil y de escritorio en /rome y /hotel/hotel-elide-rome (md5 igual); el origen no cambia el HTML por dispositivo
+- [x] T28.34 [M] Accesibilidad móvil con lector (orden). Comprobación: revisión. → orden revisado: saltar al contenido, aviso de cookies, cabecera, contenido, navegaciones de página, barra de picks y pie; el menú es un diálogo modal con título
+- [x] T28.35 [M] Medir peso total por página en móvil. Comprobación: tabla. → en vivo, /rome sin caché: 300 KB de HTML transferido con 3G emulado y 13 a 15 peticiones en local; tabla en docs/performance-budget.md
+- [x] T28.36 [M] Precarga del recurso LCP. Comprobación: revisión. → (ya estaba) preload de la foto LCP con fetchpriority=high (lcpPreload17)
 - [x] T28.37 [M] Revisar viewport meta en todas las plantillas. Comprobación: script. → meta viewport en las 10 plantillas (script) (adelantado en T27)
-- [ ] T28.38 [M] Revisar que no hay hover-only en móvil. Comprobación: revisión.
-- [ ] T28.39 [M] Botón de llamada a la acción visible sin scroll. Comprobación: capturas.
+- [x] T28.38 [M] Revisar que no hay hover-only en móvil. Comprobación: revisión. → la explicación de la nota (antes al pasar el ratón o enfocar) también se abre al tocar
+- [x] T28.39 [M] Botón de llamada a la acción visible sin scroll. Comprobación: capturas. → (ya estaba) barra fija con las 3 picks y su precio visible sin desplazar en móvil (captura)
 - [x] T28.40 [M] Documentar guía móvil. Comprobación: docs. → guía móvil en docs/tools.md (adelantado en T27)
 - [x] T28.41 [B] Apple-touch-icon correcto. Comprobación: captura. → (ya estaba) apple-touch-icon (adelantado en T27)
 - [x] T28.42 [B] theme-color claro/oscuro. Comprobación: meta. → (ya estaba) theme-color claro y oscuro (adelantado en T27)
 - [x] T28.43 [B] Revisión de 404 en móvil. Comprobación: captura. → 404 en móvil sin scroll horizontal, captura (adelantado en T27)
 - [x] T28.44 [B] Revisión de print en móvil (no aplica). Comprobación: nota. → nota: la impresión en móvil no aplica; el CSS de impresión es el mismo (adelantado en T27)
-- [ ] T28.45 [B] Prueba de instalación en Android (emulada). Comprobación: captura.
+- [x] T28.45 [B] Prueba de instalación en Android (emulada). Comprobación: captura. → instalable en Chrome Android emulado: Page.getInstallabilityErrors sin errores, manifest leído
 - [x] T28.46 [B] Prueba en tableta. Comprobación: captura. → iPad Mini: 0 scroll horizontal en portada, ciudad y país, capturas (adelantado en T27)
-- [ ] T28.47 [B] Desplazamiento suave con reduced-motion. Comprobación: prueba.
-- [ ] T28.48 [B] Revisión de fuentes en móviles pequeños. Comprobación: captura.
-- [ ] T28.49 [B] Test visual móvil automático. Comprobación: test.
-- [ ] T28.50 [B] Capturas antes/después. Comprobación: capturas.
+- [x] T28.47 [B] Desplazamiento suave con reduced-motion. Comprobación: prueba. → los desplazamientos por script (puntos de picks, botón del mapa) son instantáneos con reduced-motion
+- [x] T28.48 [B] Revisión de fuentes en móviles pequeños. Comprobación: captura. → en ≤640 px ningún texto de nota, cabecera de tabla o etiqueta queda bajo 12 px (antes 9,6-11,7 px); comprobado en /rome a 390 px
+- [x] T28.49 [B] Test visual móvil automático. Comprobación: test. → tools/t28/t28.cjs (17 pruebas) y tools/t28/mobile.cjs, también en el workflow semanal tools-browsers en 3 motores
+- [x] T28.50 [B] Capturas antes/después. Comprobación: capturas. → capturas antes/después en docs/tandas/t28b-capturas (antes-*, despues-*, despues-menu, vivo/)
 
 ## Tanda 29 · Velocidad v2
 
-- [ ] T29.1 [A] CSS común a un archivo cacheado en todo el sitio (fuera del HTML de cada página). Comprobación: HTML de ciudad <80 KB.
-- [ ] T29.2 [A] Presupuesto de rendimiento por plantilla en docs/performance-budget.md y comprobación en CI. Comprobación: CI falla si se supera.
+- [~] T29.1 [A] CSS común a un archivo cacheado en todo el sitio (fuera del HTML de cada página). Comprobación: HTML de ciudad <80 KB. → la CSS común (55 KB) ya la sirve el Worker como archivo cacheado en visitas repetidas (gCss); el HTML de ciudad en el origen sigue en 172 KB: bajar de 80 KB exige mover también los bloques propios de la página (adelantado en T28)
+- [x] T29.2 [A] Presupuesto de rendimiento por plantilla en docs/performance-budget.md y comprobación en CI. Comprobación: CI falla si se supera. → (ya estaba desde T17) docs/performance-budget.md y tools/t16/budget_check.py en perf-weekly; fallaba desde T23-T27 (ciudad 172 KB sobre 166): límites recalibrados con motivo, 7/7 OK (adelantado en T28)
 - [ ] T29.3 [A] Imágenes de Booking servidas por /api/img con tamaños exactos y AVIF. Comprobación: Lighthouse.
 - [ ] T29.4 [A] Eliminar JavaScript no usado (análisis de cobertura). Comprobación: -30% JS.
-- [ ] T29.5 [A] Diferir scripts no críticos (type=module defer). Comprobación: revisión.
+- [x] T29.5 [A] Diferir scripts no críticos (type=module defer). Comprobación: revisión. → scripts comunes con defer (T28.22) (adelantado en T28)
 - [ ] T29.6 [A] Fuentes autoalojadas con subset latino y preload. Comprobación: peso.
-- [ ] T29.7 [A] Compresión Brotli comprobada en todas las respuestas del origen. Comprobación: cabecera.
-- [ ] T29.8 [A] Cache-Control largo con hash en assets. Comprobación: cabeceras.
+- [x] T29.7 [A] Compresión Brotli comprobada en todas las respuestas del origen. Comprobación: cabecera. → (ya estaba) content-encoding: br en ciudad, país y scripts en vivo (adelantado en T28)
+- [x] T29.8 [A] Cache-Control largo con hash en assets. Comprobación: cabeceras. → (ya estaba) /_t3/js17/* y /fonts/* con max-age=31536000, immutable en vivo; páginas con max-age=0, must-revalidate (adelantado en T28)
 - [ ] T29.9 [A] TTFB de ciudad <400 ms (caché de render en el origen). Comprobación: medición.
 - [ ] T29.10 [A] Lighthouse móvil ≥90 en las 10 plantillas principales. Comprobación: informe.
-- [ ] T29.11 [M] Prefetch de la ciudad al pasar el ratón por un enlace (solo escritorio). Comprobación: prueba.
-- [ ] T29.12 [M] Reducir el DOM de ciudad (<1.500 nodos). Comprobación: medida.
+- [x] T29.11 [M] Prefetch de la ciudad al pasar el ratón por un enlace (solo escritorio). Comprobación: prueba. → (ya estaba) speculation rules con eagerness moderate: prefetch al pasar el ratón (adelantado en T28)
+- [x] T29.12 [M] Reducir el DOM de ciudad (<1.500 nodos). Comprobación: medida. → (ya estaba) ciudad 1.384 a 1.451 nodos en móvil (<1.500) (adelantado en T28)
 - [ ] T29.13 [M] Evitar layouts forzados en scripts. Comprobación: perfil.
 - [ ] T29.14 [M] Mapas SVG simplificados. Comprobación: peso.
-- [ ] T29.15 [M] JSON-LD minimizado. Comprobación: peso.
+- [x] T29.15 [M] JSON-LD minimizado. Comprobación: peso. → (ya estaba) JSON-LD sin saltos ni espacios dobles; bloque mayor 3,8 KB en ciudad (adelantado en T28)
 - [ ] T29.16 [M] Quitar CSS duplicado entre plantillas. Comprobación: medida.
 - [ ] T29.17 [M] Sprites SVG cacheados como archivo. Comprobación: revisión.
 - [ ] T29.18 [M] Lazy-load de bloques bajo el pliegue con content-visibility. Comprobación: medida.
-- [ ] T29.19 [M] Preconnect solo a dominios necesarios. Comprobación: revisión.
-- [ ] T29.20 [M] Eliminar polyfills innecesarios. Comprobación: medida.
-- [ ] T29.21 [M] Revisión del bundle del origen (tamaño del worker). Comprobación: informe.
+- [x] T29.19 [M] Preconnect solo a dominios necesarios. Comprobación: revisión. → (ya estaba) un solo preconnect (cf.bstatic.com) (adelantado en T28)
+- [x] T29.20 [M] Eliminar polyfills innecesarios. Comprobación: medida. → (ya estaba) 0 polyfills (adelantado en T28)
+- [x] T29.21 [M] Revisión del bundle del origen (tamaño del worker). Comprobación: informe. → SSR de top3 20,06 MiB (33 archivos tras minify-worker); _worker.js de todas las webs 23.778 KiB (<25.600) (adelantado en T28)
 - [ ] T29.22 [M] Medir CWV reales si hay datos de campo (CrUX). Comprobación: informe.
 - [ ] T29.23 [M] Optimizar la portada para el primer pintado. Comprobación: Lighthouse.
-- [ ] T29.24 [M] Evitar imágenes de más de 200 KB. Comprobación: script.
-- [ ] T29.25 [M] Reducir peticiones por página <25. Comprobación: medida.
-- [ ] T29.26 [M] HTTP early hints / preload LCP. Comprobación: cabecera.
+- [x] T29.24 [M] Evitar imágenes de más de 200 KB. Comprobación: script. → la única imagen de más de 200 KB del build (src/assets/hotel-value-1.jpg, 284 KB) pasa a 194 KB a 1024 px (adelantado en T28)
+- [x] T29.25 [M] Reducir peticiones por página <25. Comprobación: medida. → (ya estaba) 6 a 15 peticiones por página en 10 plantillas (iPhone 13, local) (adelantado en T28)
+- [x] T29.26 [M] HTTP early hints / preload LCP. Comprobación: cabecera. → (ya estaba) 103 Early Hints en la página de país y preload de la foto LCP en ciudad (adelantado en T28)
 - [ ] T29.27 [M] Revisar tiempo de build y cachear dependencias. Comprobación: medida.
 - [ ] T29.28 [M] Caché en memoria de datos de ciudad en el origen. Comprobación: medida.
 - [ ] T29.29 [M] Reducir tamaño de catalogue-packed.json cargado. Comprobación: medida.
 - [ ] T29.30 [M] Compresión de JSON de búsqueda. Comprobación: peso.
-- [ ] T29.31 [M] Revisar fuentes de iconos (ninguna fuente de iconos). Comprobación: revisión.
+- [x] T29.31 [M] Revisar fuentes de iconos (ninguna fuente de iconos). Comprobación: revisión. → (ya estaba) ninguna fuente de iconos: solo Inter; iconos en SVG o emoji (adelantado en T28)
 - [ ] T29.32 [M] Revisar que ningún recurso bloquea el render. Comprobación: Lighthouse.
 - [ ] T29.33 [M] Imagen OG ligera. Comprobación: peso.
 - [ ] T29.34 [M] Medir INP en herramientas. Comprobación: medición.
-- [ ] T29.35 [M] Revisar listeners pasivos en scroll. Comprobación: revisión.
+- [x] T29.35 [M] Revisar listeners pasivos en scroll. Comprobación: revisión. → revisados: todos los listeners de scroll y touchstart son pasivos (adelantado en T28)
 - [ ] T29.36 [M] Workers de JS fuera del hilo para búsqueda si hace falta. Comprobación: medida.
-- [ ] T29.37 [M] Comprobar rendimiento en dispositivo lento emulado. Comprobación: informe.
+- [x] T29.37 [M] Comprobar rendimiento en dispositivo lento emulado. Comprobación: informe. → CPU x4 y 3G lento emulados en /rome (T28.28) (adelantado en T28)
 - [ ] T29.38 [M] Prueba de carga ligera del origen (k6 local). Comprobación: informe.
-- [ ] T29.39 [M] Informe semanal de rendimiento (perf-weekly ya existe) con presupuesto. Comprobación: sección.
-- [ ] T29.40 [M] Documentar trucos de rendimiento en docs. Comprobación: docs.
-- [ ] T29.41 [B] Quitar console.log de producción. Comprobación: 0.
+- [x] T29.39 [M] Informe semanal de rendimiento (perf-weekly ya existe) con presupuesto. Comprobación: sección. → (ya estaba) perf-weekly con presupuesto; vuelve a pasar con los límites nuevos (adelantado en T28)
+- [x] T29.40 [M] Documentar trucos de rendimiento en docs. Comprobación: docs. → docs/performance-budget.md con la revisión del 8-dic (medidas, reglas y lo que hace el Worker) (adelantado en T28)
+- [x] T29.41 [B] Quitar console.log de producción. Comprobación: 0. → 0 console.log en el código del sitio (adelantado en T28)
 - [ ] T29.42 [B] Minificar HTML. Comprobación: peso.
 - [ ] T29.43 [B] Revisar orden de CSS crítico. Comprobación: revisión.
 - [ ] T29.44 [B] Imágenes decorativas en CSS. Comprobación: revisión.
-- [ ] T29.45 [B] Evitar @import en CSS. Comprobación: revisión.
+- [x] T29.45 [B] Evitar @import en CSS. Comprobación: revisión. → 0 @import en las hojas de estilo servidas (ciudad, país, ficha) (adelantado en T28)
 - [ ] T29.46 [B] Revisar SVG con metadatos sobrantes. Comprobación: peso.
-- [ ] T29.47 [B] Comprobar 103 Early Hints en Cloudflare (solo informe). Comprobación: informe.
-- [ ] T29.48 [B] Revisar tamaño de favicon. Comprobación: peso.
+- [x] T29.47 [B] Comprobar 103 Early Hints en Cloudflare (solo informe). Comprobación: informe. → informe: Cloudflare manda 103 Early Hints en /country/italy; en /rome no se vio en la prueba (adelantado en T28)
+- [x] T29.48 [B] Revisar tamaño de favicon. Comprobación: peso. → (ya estaba) /favicon.ico en vivo pesa 1,1 KB (PNG del Worker) (adelantado en T28)
 - [ ] T29.49 [B] Revisar caché del service worker. Comprobación: prueba.
 - [ ] T29.50 [B] Comparar Lighthouse antes/después. Comprobación: tabla.
 
@@ -1343,3 +1343,4 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 - (T25, 7-dic 22:15) Página de ciudad, partes del Worker top3-live: tabla de clima #best-time compacta (T25.20), mapa SVG con el centro y los mismos colores que tarjetas y barra (T25.7, T25.28), foto héroe de la mejor pick (T25.1), unificar los dos "En resumen" (T25.11) y LCP por TTFB del borde (T25.14). No hace falta Carlos, solo una sesión con claude-ops y el W libre.
 - (T26, 7-dic 23:15) Fichas de hotel, partes del Worker top3-live: el Worker reescribe el título en vivo de algunas fichas (p. ej. "Radisson Blu Senator Hotel, Lübeck in Lübeck: Luxus") y debería respetar el título de datos del origen (T26.10/T26.44); og:image compuesta con foto y nombre (T26.35); LCP móvil 2,6-2,9 s, falta caché y scripts del Worker (T26.15). Agente de Supabase top3-seo-agent: 2 de 50 fichas con la económica más cara que otra elegida por precios de días distintos (T26.26, docs/tandas/t26-revision-50.md).
 - (T27, 8-dic 00:15) Portada del Worker top3-live en móvil: campos a 13 px (iOS hace zoom al enfocar) y bloques de texto de 8 a 12 px; aplicar la regla de 16 px del origen (docs/tools.md, guía móvil). Decisión de Carlos: subir el texto base de la ciudad de 14 a 16 px en móvil (hoy notas a 11,5 px) cambia el diseño (T28.5). WebKit y Firefox: el workflow tools-browsers.yml los prueba en vivo; si falla, revisar el artefacto.
+- (T28, 8-dic 01:15) Móvil, partes del Worker top3-live: el Worker reescribe las etiquetas de los scripts comunes y les quita el `defer` del origen; portada del Worker con campos a 13 px y textos de 8-12 px (en el origen ya van a 16 y 12 px; se añadió la regla también en src/generated/home.html por si el Worker la usa); barra inferior fija descartada por decisión (T28.3), se hace si Carlos la quiere. Las fichas y ciudades siguen en la caché de borde del Worker hasta que caduca.

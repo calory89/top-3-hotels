@@ -511,17 +511,34 @@
   },
   {
    "n": 28,
-   "estado": "en_curso",
+   "estado": "hecha",
    "plan": "docs/MEJORAS-1000-RONDA2.md",
-   "nota": "22 puntos adelantados en T27 (8-dic 00:15): 1, 6, 7, 8, 13, 14, 15, 17, 18, 19, 20, 21, 37, 40, 41, 42, 43, 44, 46 [x]; 4, 5, 35 [~].",
-   "antes": "pendiente",
+   "nota": "programada 8-dic 01:15: los 31 puntos abiertos de T28: 28 [x] (8 ya estaban), 1 [~] (T28.31 Firefox: arreglo sin verificar en vivo) y 1 [-] (barra inferior descartada por decisión, T28.3). Adelantados 24 de T29: 23 [x] (14 ya estaban), 1 [~]. Sin Worker ni coord/c.sh (add_repo no disponible; W en curso).",
    "inicio": "2026-12-08T01:16:00Z",
-   "sesion": "programada 8-dic 01:15"
+   "sesion": "programada 8-dic 01:15",
+   "fin": "2026-12-08T02:40:00Z",
+   "hechos": 28,
+   "parciales": 1,
+   "descartados": 1,
+   "commits": {
+    "pub/_lovable": [
+     "07bbee4a2",
+     "483ed8ab0",
+     "80a35ddfe"
+    ],
+    "top-3-hotels": [
+     "a71edbb",
+     "eb3d23b",
+     "958be9d"
+    ]
+   },
+   "retomas": 0
   },
   {
    "n": 29,
    "estado": "pendiente",
-   "plan": "docs/MEJORAS-1000-RONDA2.md"
+   "plan": "docs/MEJORAS-1000-RONDA2.md",
+   "nota": "24 puntos adelantados en T28 (23 [x], 1 [~])"
   },
   {
    "n": 30,
