@@ -83,6 +83,20 @@ El enrutador principal (el archivo más grande de la carpeta, no listado abajo) 
 - **Confianza (E-E-A-T)**: t15.ts, t15b.ts y t35.ts.
 - Unificarlos de verdad (T40.2, T40.5, T40.6) exige comprobar que el HTML de 200 URL no cambia; queda para una sesión con tiempo para ese diff completo.
 
+## Cachés y tiempos de espera de datos externos (T40.33, T40.34)
+| Llamada | Caché | Límite de espera | Si falla |
+|---|---|---|---|
+| Supabase `top3-seo-agent?action=list` (lista de fichas) | borde 30 min (`cacheTtl: 1800`) + memoria del isolate 30 min, se sirve la lista vieja mientras se refresca | 3 s | se queda la última lista |
+| Supabase `top3-seo-agent?action=get` (texto de una ficha) | borde 1 h (`cacheTtl: 3600`) | 5 s (desde T39) | la ficha sale sin el texto largo |
+| Frankfurter (tipos de cambio del BCE) | borde 12 h (`cacheTtl: 43200`) | 4 s (desde T39) | tipos de respaldo sin fecha |
+| Fotos de hoteles (proxy de imágenes) | borde 30 días | sin límite propio | la imagen siguiente de `data-fb` |
+
+## Rutas de la app React (T40.29)
+`src/routes/index.tsx` (`/`) y `src/routes/$citySlug.tsx` (`/<ciudad>`) existen para el editor de Lovable, pero en producción no se llegan a usar: `/` lo sirve `src/server.ts` desde `src/generated/home.html` y las ciudades las responde `handleSeo` antes que TanStack Start. No se borran porque el editor de Lovable las necesita para su vista previa.
+
+## Navegadores (T40.39)
+No hay `browserslist`: el objetivo de compilación lo pone `@lovable.dev/vite-tanstack-config` (Vite 8). El HTML del origen funciona sin JavaScript y los scripts de las herramientas se prueban cada semana en Chromium, WebKit (Safari) y Firefox (`tools-browsers.yml`).
+
 ## Dónde mirar primero
 - ¿Una página rara en vivo lleva `x-t3-vid`? Entonces la pinta el Worker y no se arregla aquí.
 - Estado de los tests: `/internal/status` y `docs/qa.md`. Informe semanal: `docs/gsc-weekly/informe-*.md`.

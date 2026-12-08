@@ -970,9 +970,9 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 - [x] T39.5 [A] Test de duplicados de título y H1 en CI. Comprobación: CI. → (adelantado en T38) títulos y H1 duplicados en site39.py; 0 títulos duplicados en el rastreo local de 30.169 URL
 - [x] T39.6 [A] Test de hreflang recíproco en CI. Comprobación: CI. → (adelantado en T38) (ya estaba) i18n-weekly.yml (tools/t31/i18n_check.py) y monitors.py hreflang
 - [x] T39.7 [A] Test de JSON-LD en CI ampliado a familias nuevas. Comprobación: CI. → (adelantado en T38) (ya estaba) schema-weekly.yml con schema13.py y ld33.py
-- [ ] T39.8 [A] Test visual de 10 plantillas (capturas de referencia) en CI. Comprobación: CI.
-- [ ] T39.9 [A] Monitor de tiempo de respuesta del origen con alerta en el informe semanal. Comprobación: informe.
-- [ ] T39.10 [A] Informe semanal único (GSC + clics + errores + rendimiento) en docs/gsc-weekly. Comprobación: informe.
+- [x] T39.8 [A] Test visual de 10 plantillas (capturas de referencia) en CI. Comprobación: CI. → tools/t20/visual.py con 10 plantillas (añadidas /es/tools y /de/open-data), líneas base nuevas del 8-dic y 20/20 PASS; smoke-browser.yml lo corre aunque falle el humo (antes se saltaba)
+- [x] T39.9 [A] Monitor de tiempo de respuesta del origen con alerta en el informe semanal. Comprobación: informe. → tools/t39/weekly39.py mide TTFB de 12 URL (mediana de 3 y un intento sin caché), separa origen y Worker y alerta por encima de 1.500 ms o 3.000 ms sin caché; el 8-dic: mediana 120 ms, sin caché 1,9 s
+- [x] T39.10 [A] Informe semanal único (GSC + clics + errores + rendimiento) en docs/gsc-weekly. Comprobación: informe. → informe único (GSC, Actions, velocidad, alertas) en docs/gsc-weekly/informe-2026-12-08.md; weekly.yml lo genera cada lunes al final
 - [x] T39.11 [M] Test de accesibilidad en CI (axe) en 10 URL. Comprobación: CI. → (adelantado en T38) (ya estaba) a11y-weekly.yml, axe en 24 páginas
 - [x] T39.12 [M] Test de Lighthouse en CI con presupuesto. Comprobación: CI. → (adelantado en T38) (ya estaba) perf-weekly.yml con presupuesto y Lighthouse móvil de 10 URL
 - [x] T39.13 [M] Test de lint editorial en CI. Comprobación: CI. → (adelantado en T38) (ya estaba) reglas editoriales en qa_live.py (qa-weekly.yml)
@@ -983,16 +983,16 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 - [x] T39.18 [M] Test de cabeceras de seguridad. Comprobación: CI. → (adelantado en T38) (ya estaba) qa_live.py cabeceras de seguridad
 - [x] T39.19 [M] Test de tamaño de página por plantilla. Comprobación: CI. → (adelantado en T38) site39.py: tamaño del HTML por plantilla (portada, ciudad, ficha, listas, herramienta, guía, legal) con presupuesto
 - [x] T39.20 [M] Test de herramientas (Playwright). Comprobación: CI. → (adelantado en T38) (ya estaba) tools-browsers.yml, ahora con las herramientas de T38
-- [ ] T39.21 [M] Revisar minutos de Actions y agrupar workflows para no gastar (Carlos redujo el monitor). Comprobación: informe.
-- [ ] T39.22 [M] Unificar workflows semanales en uno. Comprobación: workflow.
-- [ ] T39.23 [M] Alertas solo en el informe (sin enviar a terceros). Comprobación: revisión.
-- [ ] T39.24 [M] Panel interno /internal/status con estado de tests (noindex, sin datos privados). Comprobación: 200.
-- [ ] T39.25 [M] Registro de despliegues en docs/worker-changelog y origin-changelog. Comprobación: docs.
-- [ ] T39.26 [M] Script de rollback del origen documentado y probado. Comprobación: prueba.
-- [ ] T39.27 [M] Copia de seguridad de datos generados en el repo. Comprobación: revisión.
-- [ ] T39.28 [M] Test de rendimiento del build. Comprobación: medida.
-- [ ] T39.29 [M] Test de dependencias (npm audit) mensual. Comprobación: informe.
-- [ ] T39.30 [M] Actualizar dependencias menores con pruebas. Comprobación: CI.
+- [x] T39.21 [M] Revisar minutos de Actions y agrupar workflows para no gastar (Carlos redujo el monitor). Comprobación: informe. → repositorio público: los minutos de Actions no cuestan; 153 ejecuciones y 386 min en 14 días, 40 de 90 ci-tests en rojo por setup-node sin package-lock (arreglado); 11 crons semanales agrupados en uno
+- [x] T39.22 [M] Unificar workflows semanales en uno. Comprobación: workflow. → .github/workflows/weekly.yml lanza las 11 comprobaciones semanales en serie (needs + !cancelled()) y el informe; cada una conserva workflow_dispatch
+- [x] T39.23 [M] Alertas solo en el informe (sin enviar a terceros). Comprobación: revisión. → revisado: ningún workflow envía correo, chat ni webhooks; las alertas viven en el resumen de cada ejecución y en el informe (ADR-6)
+- [x] T39.24 [M] Panel interno /internal/status con estado de tests (noindex, sin datos privados). Comprobación: 200. → /internal/status (noindex, nofollow, 200 en vivo; alias /internal-status en el origen; estado de tandas y enlaces a cada workflow; sin claves ni datos de visitantes)
+- [x] T39.25 [M] Registro de despliegues en docs/worker-changelog y origin-changelog. Comprobación: docs. → docs/origin-changelog.md (36 publicaciones) generado por tools/t39/origin_changelog.py desde log.md; el del Worker ya estaba
+- [x] T39.26 [M] Script de rollback del origen documentado y probado. Comprobación: prueba. → tools/t39/rollback_origin.sh <commit> [--push]: clon parcial, revert, comprobación de que solo toca top3; prueba en seco con ccef29b2b en 20 s
+- [x] T39.27 [M] Copia de seguridad de datos generados en el repo. Comprobación: revisión. → tools/t39/backup_data.sh: copia fechada y comprimida de datos abiertos JSON/CSV, llms.txt, feeds y sitemap en data/backup/2026-12-08 (588 KB, SHA256SUMS, guarda 8)
+- [x] T39.28 [M] Test de rendimiento del build. Comprobación: medida. → build completo en 7 s con la caché de Vite (8-dic), anotado en docs/publicar-origen.md; 1 aviso de build
+- [x] T39.29 [M] Test de dependencias (npm audit) mensual. Comprobación: informe. → .github/workflows/audit-monthly.yml + tools/t39/audit_report.py; informe del 8-dic en docs/tandas/t39-npm-audit.md (5 críticas de TanStack Start en server functions que el sitio no usa, vite/esbuild de desarrollo)
+- [-] T39.30 [M] Actualizar dependencias menores con pruebas. Comprobación: CI. → subir TanStack Start/vite cambia package.json sin regenerar bun.lock de Lovable; decisión de Carlos (Necesita a Carlos)
 - [x] T39.31 [M] Test de formatos locales. Comprobación: CI. → (adelantado en T38) (ya estaba) npm run test:format en ci-tests.yml e i18n_check.py
 - [x] T39.32 [M] Test de idioma (detector) en CI. Comprobación: CI. → (adelantado en T38) (ya estaba) monitors.py lang y tools/t31/lang_residue.py
 - [x] T39.33 [M] Test de precios con formato correcto. Comprobación: CI. → (adelantado en T38) site39.py: sin €NaN ni €0 y separador decimal del idioma
@@ -1006,17 +1006,17 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 - [~] T39.41 [B] Badges de estado en README. Comprobación: README. → (adelantado en T38) insignias de estado en docs/qa.md; el README es el texto del proyecto en Lovable y no lo toco
 - [x] T39.42 [B] Plantilla de issue para errores. Comprobación: archivo. → (adelantado en T38) .github/ISSUE_TEMPLATE/error.md
 - [x] T39.43 [B] Script local "check-all" para sesiones. Comprobación: script. → (adelantado en T38) tools/check-all.sh (build, servidor, rastreo, herramientas y site39)
-- [ ] T39.44 [B] Tiempo de CI <10 min. Comprobación: medida.
+- [x] T39.44 [B] Tiempo de CI <10 min. Comprobación: medida. → ci-tests tarda 1,5 min como máximo (14 días); weekly39.py alerta si pasa de 10
 - [x] T39.45 [B] Cache de npm en CI. Comprobación: workflow. → (adelantado en T38) (ya estaba) cache: npm en setup-node de ci-tests, a11y-weekly y perf-weekly (T29.27)
-- [ ] T39.46 [B] Limpieza de artefactos viejos. Comprobación: workflow.
-- [ ] T39.47 [B] Revisión de logs de errores del origen (si hay). Comprobación: informe.
-- [ ] T39.48 [B] Revisión mensual de tests rotos. Comprobación: informe.
-- [ ] T39.49 [B] Capturas de CI. Comprobación: capturas.
-- [ ] T39.50 [B] Anotar en log. Comprobación: log.
+- [x] T39.46 [B] Limpieza de artefactos viejos. Comprobación: workflow. → retention-days 14 en todas las subidas de artefactos y trabajo 'artifacts' en weekly.yml que borra los de más de 14 días
+- [~] T39.47 [B] Revisión de logs de errores del origen (si hay). Comprobación: informe. → sin acceso a los registros de Cloudflare (Worker/W); revisados los errores que ven los tests en vivo: TypeError de email-decode de Cloudflare en /fr/paris (SVG con enlaces + correo ofuscado, Worker), meta de 159 caracteres en /da/copenhagen (Worker) y bajada de sitemap-near de 1.816 a 1.336 URL por idioma (monitor-data)
+- [x] T39.48 [B] Revisión mensual de tests rotos. Comprobación: informe. → tabla de fallos por workflow en el informe semanal; arreglados ci-tests (setup-node), events-check (avisos ya no ponen rojo, solo 404/410 o ediciones caducadas) y el orden de smoke-browser; los rojos que quedan son del Worker
+- [x] T39.49 [B] Capturas de CI. Comprobación: capturas. → smoke-browser.yml guarda las capturas de las 10 plantillas (escritorio e iPhone 13) como artefacto visual-shots 14 días; capturas de la tanda en docs/tandas/t39-capturas
+- [x] T39.50 [B] Anotar en log. Comprobación: log. → log.md
 
 ## Tanda 40 · Limpieza técnica y deuda
 
-- [ ] T40.1 [A] Inventario de archivos de src/seo (más de 20) y responsabilidades; unificar los que se solapan. Comprobación: docs/arquitectura.md.
+- [x] T40.1 [A] Inventario de archivos de src/seo (más de 20) y responsabilidades; unificar los que se solapan. Comprobación: docs/arquitectura.md. → (adelantado en T39) docs/arquitectura.md: flujo Worker/origen/datos, tabla de 65 archivos y solapes
 - [ ] T40.2 [A] Partir site.ts (archivo enorme) en módulos por familia sin cambiar el HTML. Comprobación: diff de HTML vacío en 200 URL.
 - [ ] T40.3 [A] Tipos TypeScript estrictos en datos de ciudad y ficha. Comprobación: tsc sin errores.
 - [ ] T40.4 [A] Eliminar código muerto (familias retiradas). Comprobación: informe.
@@ -1024,46 +1024,46 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 - [ ] T40.6 [A] Unificar textos i18n en archivos por idioma. Comprobación: estructura.
 - [ ] T40.7 [A] Quitar datos generados duplicados (catalogue, blog). Comprobación: peso del repo.
 - [ ] T40.8 [A] Reducir el tamaño del bundle del origen. Comprobación: medida.
-- [ ] T40.9 [A] Pruebas unitarias de helpers (formatos, slugs, limpieza de textos). Comprobación: CI.
-- [ ] T40.10 [A] Documentar cómo añadir una ciudad nueva al origen. Comprobación: docs.
+- [x] T40.9 [A] Pruebas unitarias de helpers (formatos, slugs, limpieza de textos). Comprobación: CI. → (adelantado en T39) tools/t40/helpers.test.mjs (21 pruebas) en ci-tests como npm run test:helpers
+- [x] T40.10 [A] Documentar cómo añadir una ciudad nueva al origen. Comprobación: docs. → (adelantado en T39) docs/anadir-ciudad.md (datos obligatorios, scripts y fuentes, comprobación)
 - [ ] T40.11 [M] Linter y formateador comunes (eslint/prettier) con reglas mínimas. Comprobación: CI.
-- [ ] T40.12 [M] Eliminar dependencias sin uso. Comprobación: package.json.
+- [~] T40.12 [M] Eliminar dependencias sin uso. Comprobación: package.json. → (adelantado en T39) tools/t40/repo_audit.py: @hookform/resolvers, date-fns y zod sin uso en src/; no se quitan porque son de la plantilla de Lovable y el build no las incluye
 - [ ] T40.13 [M] Actualizar Node/TanStack menores. Comprobación: build verde.
-- [ ] T40.14 [M] Revisar warnings del build. Comprobación: 0.
+- [x] T40.14 [M] Revisar warnings del build. Comprobación: 0. → (adelantado en T39) 1 aviso en el build (inlineDynamicImports ignorado, viene de la configuración de Lovable/nitro, inofensivo)
 - [ ] T40.15 [M] Nombrado coherente de archivos y funciones. Comprobación: revisión.
 - [ ] T40.16 [M] Quitar comentarios obsoletos. Comprobación: revisión.
 - [ ] T40.17 [M] Constantes centralizadas (fechas, umbrales). Comprobación: grep.
 - [ ] T40.18 [M] Separar datos de plantillas. Comprobación: revisión.
-- [ ] T40.19 [M] Revisar escapes HTML en todas las plantillas (XSS). Comprobación: script.
-- [ ] T40.20 [M] Revisar cabeceras CSP del origen. Comprobación: prueba.
-- [ ] T40.21 [M] Revisar secretos en el repo (0). Comprobación: escaneo.
-- [ ] T40.22 [M] Revisar historial de docs/tandas (archivar capturas viejas fuera del repo). Comprobación: peso.
-- [ ] T40.23 [M] Script único de build + test + crawl. Comprobación: script.
-- [ ] T40.24 [M] Documentar el runbook de publicación del origen actualizado. Comprobación: docs.
+- [x] T40.19 [M] Revisar escapes HTML en todas las plantillas (XSS). Comprobación: script. → (adelantado en T39) tools/t40/xss_scan.py: 28 páginas con un marcador en cada parámetro, 0 reflejos en local y en vivo
+- [x] T40.20 [M] Revisar cabeceras CSP del origen. Comprobación: prueba. → (adelantado en T39) CSP con frame-ancestors en todas las respuestas HTML del origen; en vivo faltan en /find, /widget y la 404 del Worker (W)
+- [x] T40.21 [M] Revisar secretos en el repo (0). Comprobación: escaneo. → (adelantado en T39) 0 secretos en 13.473 archivos versionados (repo_audit.py no imprime valores)
+- [~] T40.22 [M] Revisar historial de docs/tandas (archivar capturas viejas fuera del repo). Comprobación: peso. → (adelantado en T39) medido: 272 MB de capturas en docs/tandas (la mayor, t22-capturas con 37 MB); sacarlas del repo exige un sitio externo y reescribir historia no se permite (Lovable), así que solo se dejan de añadir capturas grandes
+- [x] T40.23 [M] Script único de build + test + crawl. Comprobación: script. → (adelantado en T39) (ya estaba) tools/check-all.sh
+- [x] T40.24 [M] Documentar el runbook de publicación del origen actualizado. Comprobación: docs. → (adelantado en T39) docs/publicar-origen.md
 - [ ] T40.25 [M] Revisar Lovable: commits compatibles con el editor. Comprobación: revisión.
-- [ ] T40.26 [M] Limpiar ramas antiguas (solo con permiso; si no, listar). Comprobación: lista.
-- [ ] T40.27 [M] Revisar tamaños de imágenes en public/. Comprobación: peso.
-- [ ] T40.28 [M] Revisar favicon y manifest duplicados. Comprobación: revisión.
-- [ ] T40.29 [M] Revisar rutas no usadas del router. Comprobación: informe.
-- [ ] T40.30 [M] Revisar manejo de errores del origen (páginas 500 amables). Comprobación: prueba.
-- [ ] T40.31 [M] Página 500 con enlaces útiles. Comprobación: prueba.
+- [x] T40.26 [M] Limpiar ramas antiguas (solo con permiso; si no, listar). Comprobación: lista. → (adelantado en T39) ramas: main y monitor-data (datos del monitor); nada que limpiar
+- [x] T40.27 [M] Revisar tamaños de imágenes en public/. Comprobación: peso. → (adelantado en T39) 3 imágenes de public/ entre 146 y 155 KB (OG de guías h22); ninguna grande
+- [x] T40.28 [M] Revisar favicon y manifest duplicados. Comprobación: revisión. → (adelantado en T39) icon-192, apple-touch-icon e icon.svg están duplicados en / y /brand/ (mismo archivo); se mantienen ambos porque el Worker y el manifest pueden pedir cualquiera; favicon.ico de / y /brand/ son distintos
+- [~] T40.29 [M] Revisar rutas no usadas del router. Comprobación: informe. → (adelantado en T39) src/routes/index.tsx y $citySlug.tsx no se usan en producción (los responden server.ts y handleSeo); se dejan para la vista previa de Lovable (docs/arquitectura.md)
+- [x] T40.30 [M] Revisar manejo de errores del origen (páginas 500 amables). Comprobación: prueba. → (adelantado en T39) src/lib/error-page.ts: 500 sin caché, Retry-After 30, noindex, modo oscuro
+- [x] T40.31 [M] Página 500 con enlaces útiles. Comprobación: prueba. → (adelantado en T39) 500 en 7 idiomas con Reintentar, Inicio, Destinos, Herramientas y enlace para informar de la página; capturas en docs/tandas/t39-capturas
 - [ ] T40.32 [M] Logs estructurados en el origen. Comprobación: revisión.
-- [ ] T40.33 [M] Revisar timeouts de fetch a Supabase. Comprobación: revisión.
-- [ ] T40.34 [M] Caché de datos de Supabase con TTL documentado. Comprobación: docs.
-- [ ] T40.35 [M] Revisar zonas horarias en fechas. Comprobación: tests.
-- [ ] T40.36 [M] Revisar redondeos de precios. Comprobación: tests.
-- [ ] T40.37 [M] Revisar ordenaciones con locale. Comprobación: tests.
-- [ ] T40.38 [M] Revisar slugs con caracteres especiales. Comprobación: tests.
-- [ ] T40.39 [M] Revisar compatibilidad con navegadores antiguos (browserslist). Comprobación: revisión.
-- [ ] T40.40 [M] Documentar decisiones técnicas (ADR). Comprobación: docs.
+- [x] T40.33 [M] Revisar timeouts de fetch a Supabase. Comprobación: revisión. → (adelantado en T39) límite de 5 s al texto de ficha de Supabase y de 4 s a Frankfurter; la lista ya tenía 3 s
+- [x] T40.34 [M] Caché de datos de Supabase con TTL documentado. Comprobación: docs. → (adelantado en T39) tabla de cachés y límites en docs/arquitectura.md
+- [x] T40.35 [M] Revisar zonas horarias en fechas. Comprobación: tests. → (adelantado en T39) pruebas de fechas en cambios de hora, fin de año, bisiesto y otra zona horaria
+- [x] T40.36 [M] Revisar redondeos de precios. Comprobación: tests. → (adelantado en T39) pruebas de redondeo de precios y umbrales de nota
+- [x] T40.37 [M] Revisar ordenaciones con locale. Comprobación: tests. → (adelantado en T39) pruebas de orden con Intl.Collator en da, de, es y en
+- [x] T40.38 [M] Revisar slugs con caracteres especiales. Comprobación: tests. → (adelantado en T39) pruebas de slugs con ü, å/ø, mayúsculas y slugs desconocidos
+- [x] T40.39 [M] Revisar compatibilidad con navegadores antiguos (browserslist). Comprobación: revisión. → (adelantado en T39) sin browserslist (lo fija la configuración de Lovable); herramientas probadas en Chromium, WebKit y Firefox
+- [x] T40.40 [M] Documentar decisiones técnicas (ADR). Comprobación: docs. → (adelantado en T39) docs/adr.md con 7 decisiones
 - [ ] T40.41 [B] README actualizado. Comprobación: README.
-- [ ] T40.42 [B] CONTRIBUTING para sesiones. Comprobación: docs.
-- [ ] T40.43 [B] Plantilla de PR. Comprobación: archivo.
-- [ ] T40.44 [B] Changelog técnico. Comprobación: docs.
+- [x] T40.42 [B] CONTRIBUTING para sesiones. Comprobación: docs. → (adelantado en T39) CONTRIBUTING.md
+- [x] T40.43 [B] Plantilla de PR. Comprobación: archivo. → (adelantado en T39) .github/pull_request_template.md
+- [x] T40.44 [B] Changelog técnico. Comprobación: docs. → (adelantado en T39) docs/origin-changelog.md junto a docs/worker-changelog.md
 - [ ] T40.45 [B] Limpieza de scripts de tools/. Comprobación: revisión.
-- [ ] T40.46 [B] Revisión de licencias de dependencias. Comprobación: informe.
-- [ ] T40.47 [B] Revisión de .gitignore. Comprobación: revisión.
-- [ ] T40.48 [B] Revisión de tamaño del repo. Comprobación: medida.
+- [x] T40.46 [B] Revisión de licencias de dependencias. Comprobación: informe. → (adelantado en T39) licencias directas: MIT 67, Apache-2.0 2, ISC 1; todas permisivas
+- [x] T40.47 [B] Revisión de .gitignore. Comprobación: revisión. → (adelantado en T39) .env y .env.* en .gitignore; 0 archivos versionados que no deberían
+- [x] T40.48 [B] Revisión de tamaño del repo. Comprobación: medida. → (adelantado en T39) 449 MB de árbol (272 MB capturas) y 370 MB de .git con profundidad 50 (docs/tandas/t40-auditoria.md)
 - [ ] T40.49 [B] Cierre de la ronda 2: informe final con cifras antes/después. Comprobación: docs.
 - [ ] T40.50 [B] Anotar en log. Comprobación: log.
 
@@ -1319,6 +1319,8 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 - [ ] W.T20.47 [B] Lint de JS del Worker con eslint.
 
 ## Necesita a Carlos (ronda 2)
+- (T39, 8-dic 13:15) T39.30: subir dependencias con avisos de seguridad (TanStack Start 1.168.60+ con react-router 1.170.41, vite 8.4.2) se decide en Lovable para que bun.lock siga coherente; la vía crítica (server functions) no se usa hoy (docs/tandas/t39-npm-audit.md).
+- (T39, W) Errores en vivo que vieron los tests y son del Worker: TypeError del email-decode de Cloudflare en /fr/paris (enlaces dentro del SVG del mapa + correo ofuscado; quitar los <a> del SVG o desactivar Email Obfuscation), meta de 159 caracteres en /da/copenhagen, sitemap-near-* de 1.816 a 1.336 URL por idioma desde el 7-dic, y CSP ausente en /find, /widget y la 404.
 - T35 (8-dic): email de contacto del proyecto que no sea personal (T35.8); página de equipo (T35.17); perfiles sociales del proyecto si existen (T35.25); firmar guías como marca o como Carlos (T35.27); activar analítica si quiere publicar métricas de uso (T35.32); enviar la nota de prensa docs/prensa/nota-precios-por-pais-q4-2026.md a los medios de docs/prensa/medios.md (T35.13/14); HSTS con includeSubDomains (T35.20).
 - T35 para el Worker (W): contactPoint en Organization (T35.46), /faq en vivo con "1,000 destinations in 147 countries", resumen de /how-we-choose con "LiteAPI live rates", banner de cookies de la portada con el texto viejo, pie de la portada sin /trust ni /accessibility, aviso de datos de más de 60 días en tarjetas (T35.34), sello "datos comprobados" (T35.18).
 

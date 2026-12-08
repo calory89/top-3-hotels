@@ -415,7 +415,7 @@ export async function handleT19(p: string, L: Lang, url: URL, request: Request):
     if (p === "/api/map.json") return mapJson19();
     if (p === "/api/near-ip") return nearIp(request);
     if (p === "/random" && (q.has("continent") || q.has("max"))) return random19(q);
-    if (p === "/internal/status") return status39(); // T39.24 (8-dic): internal panel, noindex
+    if (p === "/internal/status" || p === "/internal-status") return status39(); // T39.24 (8-dic): internal panel, noindex; /internal-status is an alias
   }
   { const r27 = await handleT27(p, L, q); if (r27) return out(r27); }
   { const r38 = await handleT38(p, L, q); if (r38) return r38; } // T38 (8-dic 12:15): src/seo/t38.ts
