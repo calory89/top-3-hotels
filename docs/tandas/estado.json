@@ -536,17 +536,36 @@
   },
   {
    "n": 29,
-   "estado": "en_curso",
+   "estado": "hecha",
    "plan": "docs/MEJORAS-1000-RONDA2.md",
-   "nota": "24 puntos adelantados en T28 (23 [x], 1 [~])",
-   "antes": "pendiente",
+   "nota": "programada 8-dic 03:15: los 27 puntos abiertos de T29: 20 [x] (7 ya estaban), 4 [~] (AVIF, cobertura de JS, Lighthouse por debajo de 90 en 3 páginas, catálogo de 12,5 MB), 3 [-] (sprite como archivo por decisión, CrUX sin clave, portada del Worker); T29.1 sigue [~]. Adelantada la T30 entera: 42 [x] (16 ya estaban), 1 [~] (barra inferior: el Worker pinta la suya), 7 [-] (contador propio, A/B, tiempo de respuesta, monitor de Booking). Sin Worker ni coord/c.sh (add_repo no disponible; W en curso).",
    "inicio": "2026-12-08T03:15:00Z",
-   "sesion": "programada 8-dic 03:15"
+   "sesion": "programada 8-dic 03:15",
+   "fin": "2026-12-08T04:45:00Z",
+   "hechos": 20,
+   "parciales": 4,
+   "descartados": 3,
+   "retomas": 0,
+   "commits": {
+    "pub/_lovable": [
+     "524b84c1",
+     "8d066cb2"
+    ],
+    "top-3-hotels": [
+     "e94bed2"
+    ]
+   }
   },
   {
    "n": 30,
-   "estado": "pendiente",
-   "plan": "docs/MEJORAS-1000-RONDA2.md"
+   "estado": "hecha",
+   "plan": "docs/MEJORAS-1000-RONDA2.md",
+   "fin": "2026-12-08T04:45:00Z",
+   "hechos": 42,
+   "parciales": 1,
+   "descartados": 7,
+   "retomas": 0,
+   "nota": "Adelantada entera en T29 (8-dic 03:15). Reglas en docs/booking-links.md, revisión en docs/tandas/t30-conversion.md."
   },
   {
    "n": 31,

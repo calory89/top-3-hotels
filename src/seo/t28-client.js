@@ -34,7 +34,7 @@ if(nav){
  var hidden=function(){return [].slice.call(nav.querySelectorAll('a:not(.tbtn)')).some(function(a){return getComputedStyle(a).display==='none'})};
  var items=[];[].slice.call(nav.children).filter(function(a){return a.tagName==='A'&&!a.classList.contains('tbtn')}).forEach(function(a){var t=(a.textContent||'').replace(/\s+/g,' ').trim();if(t&&!items.some(function(i){return i[0]===a.getAttribute('href')}))items.push([a.getAttribute('href'),t])});
  [[pre+'/regions',X.reg],[pre+'/tools',X.tools],[pre+'/map',X.map],[pre+'/saved',X.saved]].forEach(function(i){if(!items.some(function(j){return j[0]===i[0]}))items.push(i)});
- var b=document.createElement('button');b.type='button';b.className='tbtn t28mb';b.setAttribute('aria-haspopup','dialog');b.setAttribute('aria-expanded','false');b.setAttribute('aria-controls','t28m');
+ var b=document.createElement('button');b.type='button';b.className='tbtn t28mb';b.setAttribute('aria-label',X.menu);/* T30 (axe): on phones the text label is hidden, so the button had no name */b.setAttribute('aria-haspopup','dialog');b.setAttribute('aria-expanded','false');b.setAttribute('aria-controls','t28m');
  b.innerHTML='<span aria-hidden="true">☰</span><span class="lbl">'+X.menu+'</span>';
  nav.insertBefore(b,nav.querySelector('.tbtn')||null);
  var m=document.createElement('div');m.className='t28m';m.id='t28m';m.hidden=true;

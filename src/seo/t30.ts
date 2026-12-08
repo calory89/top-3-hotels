@@ -33,7 +33,12 @@ const CSS30 =
   ".t30tx{display:block;margin-top:2px}.t30c{margin:6px 0 0;font-size:13px}" +
   // T30.44: long labels in the bottom bar ("Mejor calidad-precio", "Preis-Leistungs-Sieger") stayed on one line wider than
   // the button and spilled out of its left edge on phones; now they wrap inside the button, centred.
-  ".sticky3 a{min-width:0;padding:0 4px}.sticky3 a>span{max-width:100%;text-align:center;overflow-wrap:anywhere}";
+  ".sticky3 a{min-width:0;padding:0 4px}.sticky3 a>span{max-width:100%;text-align:center;overflow-wrap:anywhere}" +
+  // T30.14 (axe, dark mode): white on the light gold Luxury button 1.9:1, "Add date" 2.3:1, "Price checked" 3.2:1 and the
+  // "Our top 3" box of pools/gyms kept a light background under light text (1.04:1). All now pass AA.
+  "@media (prefers-color-scheme:dark){.bkb.lux{color:#1a1405!important}.t3dp-btn.empty{color:#a3afbf}.trust .live{color:#5fd394}" +
+  "aside.t3box{background:#1b2533!important;color:#ecf1f7}aside.t3box a{color:#8db8ff}" +
+  ".hp5-chips>li{background:#243041!important;color:#ecf1f7}.hp-cmp [style*=fff6e5]{background:#3a2f12!important}.t3-social .fb{color:#8db8ff}}";
 
 export function conv30(html: string): string {
   const L = ((html.match(/<html lang="([a-z]{2})/) || [])[1] || "en") as Lang;

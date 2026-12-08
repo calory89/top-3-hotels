@@ -435,107 +435,107 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 
 - [~] T29.1 [A] CSS común a un archivo cacheado en todo el sitio (fuera del HTML de cada página). Comprobación: HTML de ciudad <80 KB. → la CSS común (55 KB) ya la sirve el Worker como archivo cacheado en visitas repetidas (gCss); el HTML de ciudad en el origen sigue en 172 KB: bajar de 80 KB exige mover también los bloques propios de la página (adelantado en T28)
 - [x] T29.2 [A] Presupuesto de rendimiento por plantilla en docs/performance-budget.md y comprobación en CI. Comprobación: CI falla si se supera. → (ya estaba desde T17) docs/performance-budget.md y tools/t16/budget_check.py en perf-weekly; fallaba desde T23-T27 (ciudad 172 KB sobre 166): límites recalibrados con motivo, 7/7 OK (adelantado en T28)
-- [ ] T29.3 [A] Imágenes de Booking servidas por /api/img con tamaños exactos y AVIF. Comprobación: Lighthouse.
-- [ ] T29.4 [A] Eliminar JavaScript no usado (análisis de cobertura). Comprobación: -30% JS.
+- [~] T29.3 [A] Imágenes de Booking servidas por /api/img con tamaños exactos y AVIF. Comprobación: Lighthouse. → fotos de Booking ya con srcset 500/750/1024/1280 de bstatic y foto de ciudad por /api/img2 en webp 480/800/1200 (Worker); AVIF exige transformar imágenes (Cloudflare Images, de pago) o servir las fotos de Booking desde nuestro dominio: no se hace
+- [~] T29.4 [A] Eliminar JavaScript no usado (análisis de cobertura). Comprobación: -30% JS. → cobertura medida (iPhone 13, local): /rome usa el 45 % de 112 KB de JS (a.js 91 KB al 47 %); lo no usado son herramientas de otras plantillas; partir a.js por plantilla queda pendiente (docs/tandas/t29-cobertura-js.json)
 - [x] T29.5 [A] Diferir scripts no críticos (type=module defer). Comprobación: revisión. → scripts comunes con defer (T28.22) (adelantado en T28)
-- [ ] T29.6 [A] Fuentes autoalojadas con subset latino y preload. Comprobación: peso.
+- [x] T29.6 [A] Fuentes autoalojadas con subset latino y preload. Comprobación: peso. → (ya estaba) Inter y Fraunces en /fonts/ con subconjuntos latin y latin-ext (unicode-range), preload de inter-latin.woff2, font-display swap/optional
 - [x] T29.7 [A] Compresión Brotli comprobada en todas las respuestas del origen. Comprobación: cabecera. → (ya estaba) content-encoding: br en ciudad, país y scripts en vivo (adelantado en T28)
 - [x] T29.8 [A] Cache-Control largo con hash en assets. Comprobación: cabeceras. → (ya estaba) /_t3/js17/* y /fonts/* con max-age=31536000, immutable en vivo; páginas con max-age=0, must-revalidate (adelantado en T28)
-- [ ] T29.9 [A] TTFB de ciudad <400 ms (caché de render en el origen). Comprobación: medición.
-- [ ] T29.10 [A] Lighthouse móvil ≥90 en las 10 plantillas principales. Comprobación: informe.
+- [x] T29.9 [A] TTFB de ciudad <400 ms (caché de render en el origen). Comprobación: medición. → la página de país pedía la lista de fichas a Supabase una vez por ciudad a la vez (25+ peticiones de ~4,3 s en cola): /country/spain tardaba 10 s en frío; ahora una sola petición por isolate, lista vieja mientras se renueva y límite de 3 s (2,0 s en frío en local; ciudad en caché 150-500 ms en vivo)
+- [~] T29.10 [A] Lighthouse móvil ≥90 en las 10 plantillas principales. Comprobación: informe. → Lighthouse móvil en vivo de 10 plantillas antes y después (docs/tandas/t29-lighthouse.md): varias quedan por debajo de 90 por el TBT de los scripts comunes y del Worker
 - [x] T29.11 [M] Prefetch de la ciudad al pasar el ratón por un enlace (solo escritorio). Comprobación: prueba. → (ya estaba) speculation rules con eagerness moderate: prefetch al pasar el ratón (adelantado en T28)
 - [x] T29.12 [M] Reducir el DOM de ciudad (<1.500 nodos). Comprobación: medida. → (ya estaba) ciudad 1.384 a 1.451 nodos en móvil (<1.500) (adelantado en T28)
-- [ ] T29.13 [M] Evitar layouts forzados en scripts. Comprobación: perfil.
-- [ ] T29.14 [M] Mapas SVG simplificados. Comprobación: peso.
+- [x] T29.13 [M] Evitar layouts forzados en scripts. Comprobación: perfil. → la corrección de 12 px de T28 leía y escribía estilos alternando (un recálculo por elemento): ahora lee todo y después escribe; el resto de lecturas de tamaño van en requestAnimationFrame o en clics
+- [x] T29.14 [M] Mapas SVG simplificados. Comprobación: peso. → (ya estaba) el mapa del país es un SVG de puntos sin contornos: 10 KB para 113 ciudades en /country/spain
 - [x] T29.15 [M] JSON-LD minimizado. Comprobación: peso. → (ya estaba) JSON-LD sin saltos ni espacios dobles; bloque mayor 3,8 KB en ciudad (adelantado en T28)
-- [ ] T29.16 [M] Quitar CSS duplicado entre plantillas. Comprobación: medida.
-- [ ] T29.17 [M] Sprites SVG cacheados como archivo. Comprobación: revisión.
-- [ ] T29.18 [M] Lazy-load de bloques bajo el pliegue con content-visibility. Comprobación: medida.
+- [x] T29.16 [M] Quitar CSS duplicado entre plantillas. Comprobación: medida. → medido: CSS repetido dentro de una página 74 a 148 bytes (reglas en media queries distintas); la CSS común ya va en una hoja cacheada del Worker; nada que quitar
+- [-] T29.17 [M] Sprites SVG cacheados como archivo. Comprobación: revisión. → decisión: los iconos ya son un sprite de <symbol> en línea (t3i-*, unos 9 KB sin comprimir, ~2 KB con brotli); pasarlo a archivo añade una petición sin ahorro real
+- [x] T29.18 [M] Lazy-load de bloques bajo el pliegue con content-visibility. Comprobación: medida. → content-visibility:auto en 8 bloques lejanos de la ciudad (parecidas, siguientes, cómo elegimos, fuentes, cerca, noticias, más, reserva rápida); no en #cmp ni #faq por los enlaces internos
 - [x] T29.19 [M] Preconnect solo a dominios necesarios. Comprobación: revisión. → (ya estaba) un solo preconnect (cf.bstatic.com) (adelantado en T28)
 - [x] T29.20 [M] Eliminar polyfills innecesarios. Comprobación: medida. → (ya estaba) 0 polyfills (adelantado en T28)
 - [x] T29.21 [M] Revisión del bundle del origen (tamaño del worker). Comprobación: informe. → SSR de top3 20,06 MiB (33 archivos tras minify-worker); _worker.js de todas las webs 23.778 KiB (<25.600) (adelantado en T28)
-- [ ] T29.22 [M] Medir CWV reales si hay datos de campo (CrUX). Comprobación: informe.
-- [ ] T29.23 [M] Optimizar la portada para el primer pintado. Comprobación: Lighthouse.
+- [-] T29.22 [M] Medir CWV reales si hay datos de campo (CrUX). Comprobación: informe. → CrUX necesita una clave de la API de Google (cuenta de Carlos) y la red de esta sesión no llega a la API
+- [-] T29.23 [M] Optimizar la portada para el primer pintado. Comprobación: Lighthouse. → la portada la pinta el Worker top3-live (sin claude-ops y con W en curso)
 - [x] T29.24 [M] Evitar imágenes de más de 200 KB. Comprobación: script. → la única imagen de más de 200 KB del build (src/assets/hotel-value-1.jpg, 284 KB) pasa a 194 KB a 1024 px (adelantado en T28)
 - [x] T29.25 [M] Reducir peticiones por página <25. Comprobación: medida. → (ya estaba) 6 a 15 peticiones por página en 10 plantillas (iPhone 13, local) (adelantado en T28)
 - [x] T29.26 [M] HTTP early hints / preload LCP. Comprobación: cabecera. → (ya estaba) 103 Early Hints en la página de país y preload de la foto LCP en ciudad (adelantado en T28)
-- [ ] T29.27 [M] Revisar tiempo de build y cachear dependencias. Comprobación: medida.
-- [ ] T29.28 [M] Caché en memoria de datos de ciudad en el origen. Comprobación: medida.
-- [ ] T29.29 [M] Reducir tamaño de catalogue-packed.json cargado. Comprobación: medida.
-- [ ] T29.30 [M] Compresión de JSON de búsqueda. Comprobación: peso.
+- [x] T29.27 [M] Revisar tiempo de build y cachear dependencias. Comprobación: medida. → build completo ~10 s más la minificación (medido); npm con caché en a11y-weekly, perf-weekly y ci-tests
+- [x] T29.28 [M] Caché en memoria de datos de ciudad en el origen. Comprobación: medida. → los datos de ciudad ya estaban en memoria por isolate (load()); la lista de fichas de hotel ahora también, con una sola petición en vuelo y servida vieja mientras se renueva
+- [~] T29.29 [M] Reducir tamaño de catalogue-packed.json cargado. Comprobación: medida. → medido: importar el catálogo (12,5 MB como literal JS) cuesta ~310 ms en frío; como cadena JSON ahorraría ~90 ms pero suma ~2 MB al _worker.js (límite de 25 MiB): la mejora real es partirlo por país, pendiente
+- [x] T29.30 [M] Compresión de JSON de búsqueda. Comprobación: peso. → (ya estaba) /api/tools19.json y /api/map.json salen con content-encoding: br en vivo
 - [x] T29.31 [M] Revisar fuentes de iconos (ninguna fuente de iconos). Comprobación: revisión. → (ya estaba) ninguna fuente de iconos: solo Inter; iconos en SVG o emoji (adelantado en T28)
-- [ ] T29.32 [M] Revisar que ningún recurso bloquea el render. Comprobación: Lighthouse.
-- [ ] T29.33 [M] Imagen OG ligera. Comprobación: peso.
-- [ ] T29.34 [M] Medir INP en herramientas. Comprobación: medición.
+- [x] T29.32 [M] Revisar que ningún recurso bloquea el render. Comprobación: Lighthouse. → (ya estaba) Lighthouse: 0 recursos que bloquean el render en las 10 plantillas medidas
+- [x] T29.33 [M] Imagen OG ligera. Comprobación: peso. → og.png y las 7 OG por idioma de 137-149 KB a 61-64 KB (PNG de 256 colores, misma imagen)
+- [x] T29.34 [M] Medir INP en herramientas. Comprobación: medición. → (ya estaba) INP medido en tools/t28/t28.cjs (64 ms en /rome)
 - [x] T29.35 [M] Revisar listeners pasivos en scroll. Comprobación: revisión. → revisados: todos los listeners de scroll y touchstart son pasivos (adelantado en T28)
-- [ ] T29.36 [M] Workers de JS fuera del hilo para búsqueda si hace falta. Comprobación: medida.
+- [x] T29.36 [M] Workers de JS fuera del hilo para búsqueda si hace falta. Comprobación: medida. → no hace falta: la búsqueda y los filtros del origen no bloquean (TBT de /compare-cities 176 ms, INP 64 ms)
 - [x] T29.37 [M] Comprobar rendimiento en dispositivo lento emulado. Comprobación: informe. → CPU x4 y 3G lento emulados en /rome (T28.28) (adelantado en T28)
-- [ ] T29.38 [M] Prueba de carga ligera del origen (k6 local). Comprobación: informe.
+- [x] T29.38 [M] Prueba de carga ligera del origen (k6 local). Comprobación: informe. → prueba de carga ligera con Node (no hay k6): 400 peticiones, 20 a la vez, 0 errores, 36 por segundo en un solo proceso, p50 345 ms, p95 1,7 s (tools/t30/load.mjs, docs/tandas/t29-carga.json)
 - [x] T29.39 [M] Informe semanal de rendimiento (perf-weekly ya existe) con presupuesto. Comprobación: sección. → (ya estaba) perf-weekly con presupuesto; vuelve a pasar con los límites nuevos (adelantado en T28)
 - [x] T29.40 [M] Documentar trucos de rendimiento en docs. Comprobación: docs. → docs/performance-budget.md con la revisión del 8-dic (medidas, reglas y lo que hace el Worker) (adelantado en T28)
 - [x] T29.41 [B] Quitar console.log de producción. Comprobación: 0. → 0 console.log en el código del sitio (adelantado en T28)
-- [ ] T29.42 [B] Minificar HTML. Comprobación: peso.
-- [ ] T29.43 [B] Revisar orden de CSS crítico. Comprobación: revisión.
-- [ ] T29.44 [B] Imágenes decorativas en CSS. Comprobación: revisión.
+- [x] T29.42 [B] Minificar HTML. Comprobación: peso. → (ya estaba) /rome tiene solo 309 bytes de espacios entre etiquetas (0,2 %); el origen ya compacta el HTML
+- [x] T29.43 [B] Revisar orden de CSS crítico. Comprobación: revisión. → revisado: la CSS crítica va en línea en el head antes de cualquier script; las fuentes con preload; los scripts comunes al final con defer
+- [x] T29.44 [B] Imágenes decorativas en CSS. Comprobación: revisión. → revisado: no hay imágenes decorativas en <img>; las únicas con alt vacío son miniaturas de vídeo dentro de un enlace con texto
 - [x] T29.45 [B] Evitar @import en CSS. Comprobación: revisión. → 0 @import en las hojas de estilo servidas (ciudad, país, ficha) (adelantado en T28)
-- [ ] T29.46 [B] Revisar SVG con metadatos sobrantes. Comprobación: peso.
+- [x] T29.46 [B] Revisar SVG con metadatos sobrantes. Comprobación: peso. → (ya estaba) icon.svg de 668 bytes sin metadatos ni comentarios
 - [x] T29.47 [B] Comprobar 103 Early Hints en Cloudflare (solo informe). Comprobación: informe. → informe: Cloudflare manda 103 Early Hints en /country/italy; en /rome no se vio en la prueba (adelantado en T28)
 - [x] T29.48 [B] Revisar tamaño de favicon. Comprobación: peso. → (ya estaba) /favicon.ico en vivo pesa 1,1 KB (PNG del Worker) (adelantado en T28)
-- [ ] T29.49 [B] Revisar caché del service worker. Comprobación: prueba.
-- [ ] T29.50 [B] Comparar Lighthouse antes/después. Comprobación: tabla.
+- [x] T29.49 [B] Revisar caché del service worker. Comprobación: prueba. → el service worker guardaba sin límite: ahora la caché estática se queda en los 24 archivos más nuevos y la de páginas en 40 (probado: 45 páginas visitadas, 41 guardadas con /offline)
+- [x] T29.50 [B] Comparar Lighthouse antes/después. Comprobación: tabla. → tabla de Lighthouse antes y después en docs/tandas/t29-lighthouse.md
 
 ## Tanda 30 · Conversión y confianza en el clic
 
-- [ ] T30.1 [A] Botón principal único y claro en cada pick ("Ver precio en Booking.com") en 7 idiomas. Comprobación: revisión.
-- [ ] T30.2 [A] Texto de afiliación transparente junto al botón (sin coste extra para el usuario). Comprobación: visible.
-- [ ] T30.3 [A] sid por plantilla y posición revisado en todas las familias nuevas. Comprobación: script.
-- [ ] T30.4 [A] Enlaces a Booking con idioma y moneda del usuario. Comprobación: muestra.
-- [ ] T30.5 [A] Abrir Booking sin fechas (regla de Carlos) en todas las tarjetas. Comprobación: script.
-- [ ] T30.6 [A] Comprobar que ningún enlace de afiliado está roto (200 tras redirección). Comprobación: muestra 100.
-- [ ] T30.7 [A] Medir clics por plantilla con un contador propio sin cookies (endpoint del origen, solo agregados). Comprobación: informe.
-- [ ] T30.8 [A] Informe semanal de clics por ciudad y posición. Comprobación: sección en reports-weekly.
-- [ ] T30.9 [A] Tarjeta con "Por qué esta" en una línea encima del botón. Comprobación: revisión.
-- [ ] T30.10 [A] Evitar escasez falsa en todos los textos (lint). Comprobación: 0 avisos.
-- [ ] T30.11 [M] Prueba A/B sencilla de texto del botón (2 variantes, contador propio). Comprobación: resultados.
-- [ ] T30.12 [M] Botón secundario "Ver otras opciones en <ciudad>" a Booking con la ciudad. Comprobación: prueba.
-- [ ] T30.13 [M] Botón en la ficha también arriba y abajo. Comprobación: revisión.
-- [ ] T30.14 [M] Colores de botón con contraste AA. Comprobación: revisión.
-- [ ] T30.15 [M] Iconos de confianza honestos (fuente de datos, fecha). Comprobación: revisión.
-- [ ] T30.16 [M] Nota sobre impuestos y tasas en el precio de referencia. Comprobación: texto.
-- [ ] T30.17 [M] Mostrar "precio por noche para 2 adultos" en todas las tarjetas. Comprobación: revisión.
-- [ ] T30.18 [M] Comprobar que el precio de referencia no se presenta como oferta. Comprobación: revisión.
-- [ ] T30.19 [M] Revisar enlaces de afiliado en DE/FR/IT/PT/DA. Comprobación: muestra.
-- [ ] T30.20 [M] Página "Cómo ganamos dinero" clara y enlazada. Comprobación: 200.
-- [ ] T30.21 [M] Enlace a la política de corrección de datos. Comprobación: enlace.
-- [ ] T30.22 [M] Formulario de "Avisar de un error" sin datos personales obligatorios. Comprobación: prueba.
-- [ ] T30.23 [M] Respuesta tras enviar el aviso. Comprobación: prueba.
-- [ ] T30.24 [M] Página de contacto con tiempo de respuesta real. Comprobación: revisión.
-- [ ] T30.25 [M] Botón de Booking accesible (nombre con el hotel). Comprobación: lector.
-- [ ] T30.26 [M] Evitar ventanas emergentes al salir. Comprobación: revisión.
-- [ ] T30.27 [M] Revisión de microcopias de botones. Comprobación: revisión.
-- [ ] T30.28 [M] Quitar botones duplicados que distraen. Comprobación: revisión.
-- [ ] T30.29 [M] Prueba de clic en móvil de 3 tarjetas por plantilla. Comprobación: prueba.
-- [ ] T30.30 [M] Comprobar parámetros CJ en todos los enlaces. Comprobación: script.
-- [ ] T30.31 [M] Documentar reglas de enlaces en docs/booking-links.md. Comprobación: docs.
-- [ ] T30.32 [M] Revisar que el sitio no promete "mejor precio". Comprobación: 0.
-- [ ] T30.33 [M] Botón "Comparar fechas en Booking" solo en ficha. Comprobación: regla.
-- [ ] T30.34 [M] Tracking de errores de enlace (404 de afiliado) en monitor. Comprobación: monitor.
-- [ ] T30.35 [M] Revisar rel="sponsored" en todas las familias nuevas. Comprobación: script.
-- [ ] T30.36 [M] Revisar que los botones funcionan sin JS. Comprobación: prueba.
-- [ ] T30.37 [M] Etiqueta de tipo visible en botón (Budget, Best Value, Luxury). Comprobación: revisión.
-- [ ] T30.38 [M] Colocar la pick Best Value en el centro en escritorio. Comprobación: captura.
-- [ ] T30.39 [M] Resumen de ventajas en 2 iconos por pick. Comprobación: revisión.
-- [ ] T30.40 [M] Revisión de conversión de 10 páginas con heurística (LIFT). Comprobación: informe.
-- [ ] T30.41 [B] Microanimación de botón al pulsar. Comprobación: prueba.
-- [ ] T30.42 [B] Estados de carga del botón. Comprobación: prueba.
-- [ ] T30.43 [B] Revisar tamaño de botones en móvil. Comprobación: ≥44 px.
-- [ ] T30.44 [B] Revisión de textos de botones largos en DE. Comprobación: captura.
-- [ ] T30.45 [B] Revisar iconos de enlace externo. Comprobación: revisión.
-- [ ] T30.46 [B] Accesos directos a Booking desde el mapa. Comprobación: prueba.
-- [ ] T30.47 [B] Comprobar que no hay enlaces de afiliado en páginas legales. Comprobación: 0.
-- [ ] T30.48 [B] Contador de clics en el panel interno. Comprobación: informe.
-- [ ] T30.49 [B] Documentar resultados A/B. Comprobación: docs.
-- [ ] T30.50 [B] Capturas antes/después. Comprobación: capturas.
+- [x] T30.1 [A] Botón principal único y claro en cada pick ("Ver precio en Booking.com") en 7 idiomas. Comprobación: revisión. → (ya estaba) "Ver precio en Booking.com" en 7 idiomas en cada pick; gimnasios y piscinas pasan de "Ver precios en Booking" al mismo texto (adelantado en T29)
+- [x] T30.2 [A] Texto de afiliación transparente junto al botón (sin coste extra para el usuario). Comprobación: visible. → (ya estaba) "Podemos ganar una comisión si reservas. Nunca cambia nuestra elección." bajo cada botón, con enlace a /affiliate-disclosure (adelantado en T29)
+- [x] T30.3 [A] sid por plantilla y posición revisado en todas las familias nuevas. Comprobación: script. → tools/t30/links_audit.py: 19 sid distintos por plantilla y posición, 0 enlaces CJ sin sid en 327 páginas (adelantado en T29)
+- [x] T30.4 [A] Enlaces a Booking con idioma y moneda del usuario. Comprobación: muestra. → idioma ya coincidía (0 diferencias); ahora el cliente pone en Booking la moneda que el visitante eligió (o la deducida del navegador) al pulsar (adelantado en T29)
+- [x] T30.5 [A] Abrir Booking sin fechas (regla de Carlos) en todas las tarjetas. Comprobación: script. → 0 enlaces con fechas en 3.470 enlaces de 327 páginas (script) (adelantado en T29)
+- [x] T30.6 [A] Comprobar que ningún enlace de afiliado está roto (200 tras redirección). Comprobación: muestra 100. → muestra: los enlaces de CJ responden 302 hacia Booking (la red de esta sesión no sigue hasta booking.com) (adelantado en T29)
+- [-] T30.7 [A] Medir clics por plantilla con un contador propio sin cookies (endpoint del origen, solo agregados). Comprobación: informe. → un contador propio necesita almacenamiento en el borde (KV/D1 en el Worker): claude-ops fuera del alcance y W en curso (adelantado en T29)
+- [-] T30.8 [A] Informe semanal de clics por ciudad y posición. Comprobación: sección en reports-weekly. → depende del contador propio (T30.7) (adelantado en T29)
+- [x] T30.9 [A] Tarjeta con "Por qué esta" en una línea encima del botón. Comprobación: revisión. → (ya estaba) etiqueta de una línea ("La más céntrica"…) y lista "por qué" encima del botón (adelantado en T29)
+- [x] T30.10 [A] Evitar escasez falsa en todos los textos (lint). Comprobación: 0 avisos. → lint en tools/t30/links_audit.py (7 idiomas): 0 avisos de escasez; workflow semanal links-weekly.yml (adelantado en T29)
+- [-] T30.11 [M] Prueba A/B sencilla de texto del botón (2 variantes, contador propio). Comprobación: resultados. → sin contador propio no hay A/B (T30.7); además Carlos debería decidir las variantes (adelantado en T29)
+- [x] T30.12 [M] Botón secundario "Ver otras opciones en <ciudad>" a Booking con la ciudad. Comprobación: prueba. → (ya estaba) "Todos los hoteles de <ciudad> en Booking.com" bajo las picks (sid t3city-all) (adelantado en T29)
+- [x] T30.13 [M] Botón en la ficha también arriba y abajo. Comprobación: revisión. → (ya estaba) la ficha tiene el botón tras "¿Merece la pena?" y otra vez al final (adelantado en T29)
+- [x] T30.14 [M] Colores de botón con contraste AA. Comprobación: revisión. → axe (contraste, nombres, tamaño) en ciudad, piscinas, gimnasios y ficha, claro y oscuro: en oscuro fallaban el botón Lujo (1,9:1), "Añadir fecha", "Precio visto", el cuadro "Top 3" y las fichas; arreglados, 0 fallos (docs/tandas/t30-axe.json). También el botón Menú de T28 no tenía nombre en móvil (adelantado en T29)
+- [x] T30.15 [M] Iconos de confianza honestos (fuente de datos, fecha). Comprobación: revisión. → (ya estaba) "Precio visto en Booking.com · fecha" y número de reseñas en cada tarjeta, sin sellos inventados (adelantado en T29)
+- [x] T30.16 [M] Nota sobre impuestos y tasas en el precio de referencia. Comprobación: texto. → nota bajo el precio en 7 idiomas: los impuestos y tasas pueden variar según la fecha; Booking.com muestra el total final antes de pagar (adelantado en T29)
+- [x] T30.17 [M] Mostrar "precio por noche para 2 adultos" en todas las tarjetas. Comprobación: revisión. → "Precio de referencia · por noche, 2 adultos" en cada tarjeta (7 idiomas) (adelantado en T29)
+- [x] T30.18 [M] Comprobar que el precio de referencia no se presenta como oferta. Comprobación: revisión. → revisado: "precio de referencia" con fecha, sin "oferta", "descuento" ni "% menos" en las tarjetas (adelantado en T29)
+- [x] T30.19 [M] Revisar enlaces de afiliado en DE/FR/IT/PT/DA. Comprobación: muestra. → script: idioma de Booking igual al de la página en DE/FR/IT/PT/DA (0 diferencias) (adelantado en T29)
+- [x] T30.20 [M] Página "Cómo ganamos dinero" clara y enlazada. Comprobación: 200. → (ya estaba) /affiliate-disclosure en el pie y en el ⓘ de cada botón (adelantado en T29)
+- [x] T30.21 [M] Enlace a la política de corrección de datos. Comprobación: enlace. → el formulario "Avisar de un error" enlaza a /corrections en 7 idiomas (adelantado en T29)
+- [x] T30.22 [M] Formulario de "Avisar de un error" sin datos personales obligatorios. Comprobación: prueba. → (ya estaba) solo el mensaje es obligatorio; el email es opcional (adelantado en T29)
+- [x] T30.23 [M] Respuesta tras enviar el aviso. Comprobación: prueba. → (ya estaba) mensaje de gracias o de error tras enviar (role=status) (adelantado en T29)
+- [-] T30.24 [M] Página de contacto con tiempo de respuesta real. Comprobación: revisión. → el tiempo real de respuesta lo sabe Carlos (adelantado en T29)
+- [x] T30.25 [M] Botón de Booking accesible (nombre con el hotel). Comprobación: lector. → 195 botones de gimnasios, piscinas y la barra fija sin el hotel en el nombre accesible; ahora todos lo dicen (adelantado en T29)
+- [x] T30.26 [M] Evitar ventanas emergentes al salir. Comprobación: revisión. → (ya estaba) ninguna ventana al salir (adelantado en T29)
+- [x] T30.27 [M] Revisión de microcopias de botones. Comprobación: revisión. → revisadas: gimnasios y piscinas unificados con el botón principal en 7 idiomas (adelantado en T29)
+- [x] T30.28 [M] Quitar botones duplicados que distraen. Comprobación: revisión. → (ya estaba) foto y nombre que repiten el enlace están fuera del orden de tabulación (tabindex=-1) (adelantado en T29)
+- [x] T30.29 [M] Prueba de clic en móvil de 3 tarjetas por plantilla. Comprobación: prueba. → tools/t30/t30.cjs: tocar el botón abre Booking en ciudad, piscinas y gimnasios en iPhone 13 y escritorio (adelantado en T29)
+- [x] T30.30 [M] Comprobar parámetros CJ en todos los enlaces. Comprobación: script. → script: todos los enlaces de afiliado con click-101900239-17293132 y sid (adelantado en T29)
+- [x] T30.31 [M] Documentar reglas de enlaces en docs/booking-links.md. Comprobación: docs. → docs/booking-links.md ampliado con las reglas y la revisión de la T30 (adelantado en T29)
+- [x] T30.32 [M] Revisar que el sitio no promete "mejor precio". Comprobación: 0. → 0 promesas de "mejor precio" en 7 idiomas (script) (adelantado en T29)
+- [x] T30.33 [M] Botón "Comparar fechas en Booking" solo en ficha. Comprobación: regla. → revisado: ninguna tarjeta tiene botón de fechas; las fechas solo en el formulario de la ciudad y en la ficha (adelantado en T29)
+- [-] T30.34 [M] Tracking de errores de enlace (404 de afiliado) en monitor. Comprobación: monitor. → comprobar 404 en Booking desde el monitor choca con su bloqueo de bots; necesita una decisión de Carlos o una API de afiliado (adelantado en T29)
+- [x] T30.35 [M] Revisar rel="sponsored" en todas las familias nuevas. Comprobación: script. → script: rel="sponsored" en todos los enlaces de todas las familias (adelantado en T29)
+- [x] T30.36 [M] Revisar que los botones funcionan sin JS. Comprobación: prueba. → (ya estaba) los botones son enlaces normales: funcionan sin JS (adelantado en T29)
+- [x] T30.37 [M] Etiqueta de tipo visible en botón (Budget, Best Value, Luxury). Comprobación: revisión. → (ya estaba) tipo visible en los botones de resumen (Económico, Calidad-precio, Lujo) (adelantado en T29)
+- [x] T30.38 [M] Colocar la pick Best Value en el centro en escritorio. Comprobación: captura. → (ya estaba) orden Económico, Calidad-precio, Lujo: la Best Value queda en el centro en escritorio (adelantado en T29)
+- [x] T30.39 [M] Resumen de ventajas en 2 iconos por pick. Comprobación: revisión. → (ya estaba) cada pick lleva iconos de distancia al aeropuerto y a la estación (adelantado en T29)
+- [x] T30.40 [M] Revisión de conversión de 10 páginas con heurística (LIFT). Comprobación: informe. → revisión de 10 páginas en docs/tandas/t30-conversion.md (adelantado en T29)
+- [x] T30.41 [B] Microanimación de botón al pulsar. Comprobación: prueba. → botón que se encoge un poco al pulsar (sin efecto con movimiento reducido) (adelantado en T29)
+- [x] T30.42 [B] Estados de carga del botón. Comprobación: prueba. → al pulsar, aria-busy y un indicador de carga hasta que se abre Booking (adelantado en T29)
+- [x] T30.43 [B] Revisar tamaño de botones en móvil. Comprobación: ≥44 px. → botones de Booking de 44 px o más en iPhone 13 (script) (adelantado en T29)
+- [~] T30.44 [B] Revisión de textos de botones largos en DE. Comprobación: captura. → las etiquetas largas de la barra fija ("Mejor calidad-precio") salían por la izquierda del botón; ahora se parten dentro, centradas. En vivo el Worker pinta su propia barra, así que se ve en el origen (adelantado en T29)
+- [x] T30.45 [B] Revisar iconos de enlace externo. Comprobación: revisión. → (ya estaba) ↗ y "se abre en una pestaña nueva" para lectores de pantalla (adelantado en T29)
+- [x] T30.46 [B] Accesos directos a Booking desde el mapa. Comprobación: prueba. → el globo de cada pick en el mapa de la ciudad lleva su enlace a Booking.com (adelantado en T29)
+- [x] T30.47 [B] Comprobar que no hay enlaces de afiliado en páginas legales. Comprobación: 0. → 0 enlaces de afiliado en páginas legales (script) (adelantado en T29)
+- [-] T30.48 [B] Contador de clics en el panel interno. Comprobación: informe. → depende del contador propio (T30.7) (adelantado en T29)
+- [-] T30.49 [B] Documentar resultados A/B. Comprobación: docs. → depende del A/B (T30.11) (adelantado en T29)
+- [x] T30.50 [B] Capturas antes/después. Comprobación: capturas. → capturas antes (en vivo) y después (local) en docs/tandas/t30-capturas (adelantado en T29)
 
 ## Tanda 31 · Idiomas v2
 
@@ -1344,3 +1344,5 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 - (T26, 7-dic 23:15) Fichas de hotel, partes del Worker top3-live: el Worker reescribe el título en vivo de algunas fichas (p. ej. "Radisson Blu Senator Hotel, Lübeck in Lübeck: Luxus") y debería respetar el título de datos del origen (T26.10/T26.44); og:image compuesta con foto y nombre (T26.35); LCP móvil 2,6-2,9 s, falta caché y scripts del Worker (T26.15). Agente de Supabase top3-seo-agent: 2 de 50 fichas con la económica más cara que otra elegida por precios de días distintos (T26.26, docs/tandas/t26-revision-50.md).
 - (T27, 8-dic 00:15) Portada del Worker top3-live en móvil: campos a 13 px (iOS hace zoom al enfocar) y bloques de texto de 8 a 12 px; aplicar la regla de 16 px del origen (docs/tools.md, guía móvil). Decisión de Carlos: subir el texto base de la ciudad de 14 a 16 px en móvil (hoy notas a 11,5 px) cambia el diseño (T28.5). WebKit y Firefox: el workflow tools-browsers.yml los prueba en vivo; si falla, revisar el artefacto.
 - (T28, 8-dic 01:15) Móvil, partes del Worker top3-live: el Worker reescribe las etiquetas de los scripts comunes y les quita el `defer` del origen; portada del Worker con campos a 13 px y textos de 8-12 px (en el origen ya van a 16 y 12 px; se añadió la regla también en src/generated/home.html por si el Worker la usa); barra inferior fija descartada por decisión (T28.3), se hace si Carlos la quiere. Las fichas y ciudades siguen en la caché de borde del Worker hasta que caduca.
+- (T29, 8-dic 03:15) Velocidad: CrUX necesita una clave de la API de Google (T29.22); portada del Worker (T29.23); AVIF para fotos de Booking exige Cloudflare Images (de pago) o servirlas desde nuestro dominio (T29.3); el arranque en frío del país sigue en 2-5 s por cargar el catálogo de 12,5 MB: partirlo por país es un cambio grande que conviene decidir (T29.29).
+- (T30, 8-dic 03:15) Conversión: contador propio de clics sin cookies (T30.7, T30.8, T30.48) y A/B del texto del botón (T30.11, T30.49) necesitan almacenamiento en el borde (KV/D1 del Worker) y que Carlos elija variantes; tiempo real de respuesta en /contact (T30.24); comprobar 404 de Booking desde el monitor choca con su bloqueo de bots (T30.34). En vivo el Worker pinta su propia barra inferior de reserva, así que el arreglo de etiquetas largas de la barra del origen (T30.44) no se ve hasta que el Worker la use.
