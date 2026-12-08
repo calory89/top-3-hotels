@@ -1,0 +1,21 @@
+name: audit-monthly
+# T39.29 (8-dic-2026): npm audit and npm outdated once a month, in the run summary (nothing is sent anywhere).
+# The project has no package-lock.json (Lovable keeps bun.lock), so a lock is resolved first from package.json, without scripts.
+# The run stays green: the table is read in the monthly review (docs/qa.md) and an upgrade is decided there.
+on:
+  schedule: [{ cron: "29 5 5 * *" }]
+  workflow_dispatch: {}
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm install --package-lock-only --ignore-scripts --no-fund --no-audit
+      - run: npm audit --json > audit.json || true
+      - run: python3 tools/t39/audit_report.py audit.json >> "$GITHUB_STEP_SUMMARY"
+      - run: npm outdated || true

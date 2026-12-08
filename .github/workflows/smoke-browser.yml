@@ -14,8 +14,14 @@ jobs:
       - uses: actions/checkout@v4
       - run: npm install --no-save --no-audit --no-fund playwright@1.49.1 && npx playwright install --with-deps chromium
       - run: node tools/t20/smoke30.cjs
-      - run: pip install playwright==1.49.1 pillow && python3 tools/t20/visual.py
+      # T39.8 (8-dic): the visual test of 10 templates runs even when the smoke step is red (before, a smoke failure skipped it)
+      - run: pip install playwright==1.49.1 pillow && python3 tools/t20/visual.py | tee -a "$GITHUB_STEP_SUMMARY"
+        if: ${{ !cancelled() }}
         continue-on-error: true
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: visual-diff, path: docs/tandas/t20/visual/diff, if-no-files-found: ignore, retention-days: 14 }
+      # T39.49: the screenshots of every run (desktop and iPhone 13, 10 templates) are kept for 14 days
+      - uses: actions/upload-artifact@v4
+        if: ${{ !cancelled() }}
+        with: { name: visual-shots, path: docs/tandas/t20/visual/new, if-no-files-found: ignore, retention-days: 14 }

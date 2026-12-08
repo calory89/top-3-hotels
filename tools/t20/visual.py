@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""T20.12 (27-nov-2026): visual regression of 8 templates (desktop 1280x900 and iPhone 13, first screen).
+"""T20.12 (27-nov-2026), T39.8 (8-dic-2026, 10 templates): visual regression of 10 templates (desktop 1280x900 and iPhone 13, first screen).
 Takes screenshots with Playwright (Python), compares them with the baselines in docs/tandas/t20/visual/base/ and writes
 a diff image with the changed pixels in red to docs/tandas/t20/visual/diff/. A template fails when more than 8 % of
 its pixels changed (prices and photos move every day, so small changes are expected).
@@ -13,7 +13,8 @@ DIR = os.path.join(ROOT, "docs", "tandas", "t20", "visual")
 BASE = next((a for a in sys.argv[1:] if not a.startswith("--")), "https://www.top3hotels.com").rstrip("/")
 UPDATE = "--update" in sys.argv
 PAGES = {"home": "/", "city": "/rome", "city-es": "/es/rome", "hotel": "/hotel/hotel-elide-rome", "country": "/country/italy",
-         "destinations": "/destinations", "about": "/about", "404": "/this-page-does-not-exist-t20"}
+         "destinations": "/destinations", "about": "/about", "404": "/this-page-does-not-exist-t20",
+         "tools": "/es/tools", "open-data": "/de/open-data"}
 LIMIT = 0.08
 CSS = "*,*::before,*::after{animation:none!important;transition:none!important;caret-color:transparent!important}"
 
