@@ -57,7 +57,7 @@ export function icons16(doc: string): string {
   const used = new Set<string>();
   let skip = 0;
   let skipTag = "";
-  const body = doc.slice(b).replace(/(<[^>]*>)|([^<]+)/g, (m, tag: string | undefined, text: string | undefined) => {
+  let body = doc.slice(b).replace(/(<[^>]*>)|([^<]+)/g, (m, tag: string | undefined, text: string | undefined) => {
     if (tag) {
       const t = /^<(\/?)([a-zA-Z0-9]+)/.exec(tag);
       if (t) {
@@ -89,6 +89,9 @@ export function icons16(doc: string): string {
   });
   if (!used.size) return doc.slice(0, b) + body;
   const sprite = `<svg class="t16sp" width="0" height="0" aria-hidden="true" focusable="false"><defs>${[...used].map((k) => `<symbol id="t3i-${k}" viewBox="0 0 24 24">${I16[k]}</symbol>`).join("")}</defs></svg>`;
+  // T32.45: the filter sprite (filters.ts) also defines some of these ids (t3i-plane): the first one in the page already won,
+  // so the later duplicate is dropped and every id appears once.
+  for (const k of used) body = body.replace(new RegExp(`<symbol id="t3i-${k}" [^>]*>(?:(?!</symbol>).)*</symbol>`, "s"), "");
   return doc.slice(0, b) + body.replace(/(<body[^>]*>)/, `$1${sprite}`);
 }
 

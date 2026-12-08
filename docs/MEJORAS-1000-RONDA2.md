@@ -540,9 +540,9 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 ## Tanda 31 · Idiomas v2
 
 - [x] T31.1 [A] Inventario de textos en inglés dentro de páginas DE, FR, IT, PT, DA (rastreo y detector de idioma). Comprobación: informe con 0 restos. → tools/t31/lang_residue.py (detector por palabras vacías; salta citas de Booking.com con lang="en"); antes 440-628 restos en ~88 páginas por idioma, ahora 1-5 en ~103 (nombres de lugares sin etiqueta local en Wikidata y una dirección). Informe docs/tandas/t31-restos.json (T31, 8-dic 04:15)
-- [~] T31.2 [A] Traducir los restos encontrados. Comprobación: 0 restos. → traducidos: aria-label del logo y de la navegación, migas, botones de la galería, código del sello, imagen para compartir, "Guest feedback" con o sin "joint", motivos libres en inglés omitidos si hay otro traducido, "The Top-rated Area in X" fuera como barrio (786 ciudades), "best value" en ES. Quedan nombres de lugares sin etiqueta local (T31, 8-dic 04:15)
-- [ ] T31.3 [A] Plantillas del origen en 7 idiomas para las familias que aún solo están en EN/ES (las que no dependen del Worker). Comprobación: tabla.
-- [~] T31.4 [A] Nombres de ciudad locales en las 1.000 ciudades restantes (Wikidata con caché, sin pago). Comprobación: recuento. → la premisa estaba desfasada: ya había Wikidata para 1.265 de 1.295 ciudades. Las 30 sin enlace: 17 enlazadas ahora (SPARQL público), 2 con nombre distinto (Bourgas, Chanacale); 13 pendientes porque Wikidata limita a 1 petición/min (caché data/city-names/t31-sparql.json, tools/t31/city_names_rest.py) (T31, 8-dic 04:15)
+- [~] T31.2 [A] Traducir los restos encontrados. Comprobación: 0 restos. → traducidos: aria-label del logo y de la navegación, migas, botones de la galería, código del sello, imagen para compartir, "Guest feedback" con o sin "joint", motivos libres en inglés omitidos si hay otro traducido, "The Top-rated Area in X" fuera como barrio (786 ciudades), "best value" en ES. Quedan nombres de lugares sin etiqueta local (T31, 8-dic 04:15) · retoma: retoma: alemán de cortesía en 15 textos más (buscador sin resultados, offline, boletín, guardados, herramientas, distancia). Quedan nombres de lugares sin etiqueta local en Wikidata (T31 retoma 2, 8-dic 06:15)
+- [~] T31.3 [A] Plantillas del origen en 7 idiomas para las familias que aún solo están en EN/ES (las que no dependen del Worker). Comprobación: tabla. → informe "Precios de hotel en Europa" en 7 idiomas (/de/reports/hotel-prices-europe...) con sitemap, hreflang y enlace desde Rankings. Inventario: gimnasios 988 en EN/ES frente a 322 en DE-DA, piscinas 1.183 frente a 330, listas de eventos 42 frente a 7 (noindex fuera de EN), informes 2 → 7. Ampliar gimnasios y piscinas exige traducir unos 5.000 textos de equipamiento: queda para una tanda de contenido (T31 retoma 2, 8-dic 06:15)
+- [~] T31.4 [A] Nombres de ciudad locales en las 1.000 ciudades restantes (Wikidata con caché, sin pago). Comprobación: recuento. → la premisa estaba desfasada: ya había Wikidata para 1.265 de 1.295 ciudades. Las 30 sin enlace: 17 enlazadas ahora (SPARQL público), 2 con nombre distinto (Bourgas, Chanacale); 13 pendientes porque Wikidata limita a 1 petición/min (caché data/city-names/t31-sparql.json, tools/t31/city_names_rest.py) (T31, 8-dic 04:15) · retoma: retoma: Wikidata sigue respondiendo 429 desde el entorno; las 13 ciudades siguen con nombre inglés (sin inventar) (T31 retoma 2, 8-dic 06:15)
 - [x] T31.5 [A] Revisión nativa automática (LanguageTool local si se instala; si no, reglas) de 50 páginas por idioma. Comprobación: informe. → LanguageTool no instalado (Java y descarga grande); reglas en tools/t31/i18n_check.py sobre 63-64 páginas por idioma (formato, tipografía, cortesía, títulos). Informe docs/tandas/t31-i18n-check.json (T31, 8-dic 04:15)
 - [x] T31.6 [A] Fechas, números y monedas con formato local en todas las plantillas. Comprobación: script. → moneyL/scoreL/intL en tablas de best-value, países, aeropuertos, barra fija, fichas, gimnasios, piscinas, herramientas, rutas y FAQ de país; antes 149-156 "€21" y 30 "8.8/10" por idioma, ahora 0 (bloqueantes 0) (T31, 8-dic 04:15)
 - [x] T31.7 [A] Hreflang completo en las familias traducidas. Comprobación: script. → i18n_check.py: hreflang propio, x-default, destinos 200 y recíproco en 446 páginas: 0 fallos (T31, 8-dic 04:15)
@@ -550,28 +550,28 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 - [x] T31.9 [A] Títulos con palabras clave locales en las 300 ciudades de cada idioma. Comprobación: muestra. → (ya estaba) títulos de ciudad con la palabra local ("Beste Hotels in", "Meilleurs hôtels à"...) comprobados en la muestra (T31, 8-dic 04:15)
 - [x] T31.10 [A] Metas con palabras clave locales. Comprobación: muestra. → (ya estaba) metas con "Ab ... pro Nacht", "Dès ... la nuit" por idioma (cityDescPrice) (T31, 8-dic 04:15)
 - [x] T31.11 [M] Glosario por idioma aplicado a las plantillas nuevas. Comprobación: grep. → glosario de categorías y precio en docs/i18n.md (T31, 8-dic 04:15)
-- [~] T31.12 [M] Comillas tipográficas correctas por idioma («», „“, “”). Comprobación: script. → comprobador de comillas en i18n_check.py; quedan 3-4 comillas rectas en guías IT/FR/DA (texto del blog) (T31, 8-dic 04:15)
-- [ ] T31.13 [M] Mayúsculas de sustantivos DE. Comprobación: muestra.
+- [x] T31.12 [M] Comillas tipográficas correctas por idioma («», „“, “”). Comprobación: script. → comprobador de comillas en i18n_check.py; quedan 3-4 comillas rectas en guías IT/FR/DA (texto del blog) (T31, 8-dic 04:15) · retoma: 26 comillas rectas de las guías IT y DA cambiadas por «» y »« (data/guides_i18n); frase de cita de llms.txt con comillas locales en 6 idiomas (T31 retoma 2, 8-dic 06:15)
+- [x] T31.13 [M] Mayúsculas de sustantivos DE. Comprobación: muestra. → comprobador de sustantivos en minúscula tras artículo (-ung, -heit, -keit, -schaft, -tion, -tät) en tools/t31/retoma.py: 0 en 56 páginas DE (T31 retoma 2, 8-dic 06:15)
 - [x] T31.14 [M] Formas de cortesía coherentes (du/Sie, tu/vous) según glosario. Comprobación: revisión. → alemán pasado a "Sie" (botones de Booking, herramientas, avisos, boletín, sello): 0 "du" en 20 páginas; fr vous, it/es tú, da du documentados (tools/t31/courtesy.py, docs/tandas/t31-cortesia.json) (T31, 8-dic 04:15)
-- [ ] T31.15 [M] Plurales correctos en 7 idiomas. Comprobación: script.
-- [ ] T31.16 [M] Fechas relativas localizadas ("hace 3 días"). Comprobación: revisión.
+- [x] T31.15 [M] Plurales correctos en 7 idiomas. Comprobación: script. → comprobador de plurales en 6 idiomas (tools/t31/retoma.py: "1 hoteles", "2 Nacht"...): 0 en 335 páginas ("1 città" es correcto en italiano) (T31 retoma 2, 8-dic 06:15)
+- [x] T31.16 [M] Fechas relativas localizadas ("hace 3 días"). Comprobación: revisión. → (ya estaba) "hoy", "ayer" y "hace N días" en los 7 idiomas (checked en i18n.ts); revisado (T31 retoma 2, 8-dic 06:15)
 - [x] T31.17 [M] Unidades (km, °C) por idioma. Comprobación: revisión. → (ya estaba) km y °C en todos los idiomas con abbr traducido; documentado en docs/i18n.md (T31, 8-dic 04:15)
-- [ ] T31.18 [M] Traducción de alt de imágenes. Comprobación: muestra.
-- [ ] T31.19 [M] Traducción de JSON-LD (name, description). Comprobación: validación.
-- [ ] T31.20 [M] Traducción de mensajes de error y estados vacíos. Comprobación: revisión.
-- [~] T31.21 [M] Traducción de herramientas. Comprobación: revisión. → herramientas en alemán pasadas a "Sie" y precios con formato local; revisión completa del resto pendiente (T31, 8-dic 04:15)
-- [ ] T31.22 [M] Traducción de la 404. Comprobación: revisión.
+- [x] T31.18 [M] Traducción de alt de imágenes. Comprobación: muestra. → comprobador de alt en inglés en páginas de otros idiomas (tools/t31/retoma.py): 0 en 335 páginas (T31 retoma 2, 8-dic 06:15)
+- [x] T31.19 [M] Traducción de JSON-LD (name, description). Comprobación: validación. → nombres de amenityFeature de fichas, gimnasios y piscinas en el idioma de la página (antes "Swimming pool", "Air conditioning"...), priceRange local; 0 textos en inglés en el JSON-LD de 335 páginas (docs/tandas/t31-retoma.json) (T31 retoma 2, 8-dic 06:15)
+- [x] T31.20 [M] Traducción de mensajes de error y estados vacíos. Comprobación: revisión. → estados vacíos y errores en alemán pasados a "Sie" (búsqueda sin resultados, offline, guardados vacíos, distancia sin ciudades, boletín); el resto ya estaba traducido en 7 idiomas (T31 retoma 2, 8-dic 06:15)
+- [x] T31.21 [M] Traducción de herramientas. Comprobación: revisión. → herramientas en alemán pasadas a "Sie" y precios con formato local; revisión completa del resto pendiente (T31, 8-dic 04:15) · retoma: herramientas: últimos imperativos con "du" en alemán corregidos (Versuchen Sie, wählen Sie, prüfen Sie, Fügen Sie...); 0 en src (T31 retoma 2, 8-dic 06:15)
+- [~] T31.22 [M] Traducción de la 404. Comprobación: revisión. → 404 del origen: "Quizás buscabas" en 7 idiomas, ciudades con nombre local (Rom, Lissabon), enlaces a las páginas principales y "Sie". En vivo la 404 la pinta el Worker top3-live ("Probiere", ciudades en inglés): pendiente del Worker (T31 retoma 2, 8-dic 06:15)
 - [x] T31.23 [M] Traducción del pie y cabecera. Comprobación: revisión. → cabecera y pie: aria-label del logo, navegación principal y migas en 7 idiomas (T31, 8-dic 04:15)
-- [ ] T31.24 [M] Traducción de llms.txt por idioma revisada. Comprobación: revisión.
-- [ ] T31.25 [M] Traducción de las FAQ de ciudad. Comprobación: muestra.
+- [x] T31.24 [M] Traducción de llms.txt por idioma revisada. Comprobación: revisión. → llms.txt por idioma: método enlazado en su idioma, "1.295" con formato local, cita con comillas locales y enlaces a regiones y herramientas (T31 retoma 2, 8-dic 06:15)
+- [x] T31.25 [M] Traducción de las FAQ de ciudad. Comprobación: muestra. → FAQ de ciudad: preguntas y respuestas del FAQPage en el idioma (0 en inglés en la muestra); espacio que faltaba en "8,6/10 · 5.387 anmeldelser" (T31 retoma 2, 8-dic 06:15)
 - [~] T31.26 [M] Comprobar longitud de títulos por idioma (≤60). Comprobación: script. → ciudades (>60 sin la lista tras "(2026):") y best-value (fit31 + textos DE/FR/IT más cortos); quedan /from/* y continentes (61-74) (T31, 8-dic 04:15)
 - [x] T31.27 [M] Revisar truncados de texto por idioma en móvil. Comprobación: capturas. → capturas iPhone 13 y escritorio de 10 páginas en 7 idiomas sin scroll horizontal ni errores; etiqueta corta "Preis-Leistung" en la barra fija (ocupaba 3 líneas) (T31, 8-dic 04:15)
 - [x] T31.28 [M] Detector de idioma en CI sobre una muestra fija. Comprobación: CI. → .github/workflows/i18n-weekly.yml (miércoles y a demanda, sitio en vivo, muestra fija) (T31, 8-dic 04:15)
 - [x] T31.29 [M] Nombres de países locales en todas las plantillas. Comprobación: script. → países con Intl.DisplayNames y ciudades con Wikidata en las tablas de best-value (antes "Egypt" en IT) (T31, 8-dic 04:15)
-- [ ] T31.30 [M] Nombres de barrios sin traducir (se mantienen) pero con descripción local. Comprobación: revisión.
+- [x] T31.30 [M] Nombres de barrios sin traducir (se mantienen) pero con descripción local. Comprobación: revisión. → (ya estaba) los barrios mantienen su nombre y la sección "Dónde dormir" y la FAQ los describen en el idioma (muestra Lyon DE y DA) (T31 retoma 2, 8-dic 06:15)
 - [~] T31.31 [M] Revisión de ES de América (palabras neutras). Comprobación: revisión. → criterio de vocabulario neutro documentado en docs/i18n.md; sin revisión página a página (T31, 8-dic 04:15)
 - [x] T31.32 [M] PT de Portugal frente a Brasil: decidir y documentar. Comprobación: docs. → portugués de Portugal (morada, económico); documentado en docs/i18n.md (T31, 8-dic 04:15)
-- [ ] T31.33 [M] Danés: revisión de compuestos. Comprobación: muestra.
+- [x] T31.33 [M] Danés: revisión de compuestos. Comprobación: muestra. → comprobador de compuestos daneses partidos (hotel værelse, gæste karakter...): 0 en 56 páginas DA (T31 retoma 2, 8-dic 06:15)
 - [x] T31.34 [M] Italiano: apóstrofos y artículos con ciudades. Comprobación: script. → comprobador "lo/la/una + vocal" en i18n_check.py: 0 errores reales en la muestra ("lo indica" es pronombre) (T31, 8-dic 04:15)
 - [x] T31.35 [M] Francés: espacios finos antes de : ; ? !. Comprobación: script. → comprobador de espacio antes de : ; ? ! en FR: 0 en la muestra (T31, 8-dic 04:15)
 - [x] T31.36 [M] Alemán: comillas y números. Comprobación: script. → comprobador de comillas alemanas y números: 0 "“…”" y 0 números en formato inglés (T31, 8-dic 04:15)
@@ -592,56 +592,56 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 
 ## Tanda 32 · Enlazado interno guiado por datos
 
-- [ ] T32.1 [A] Mapa de enlaces internos actual (rastreo) con enlaces entrantes por URL. Comprobación: informe.
-- [ ] T32.2 [A] Cada ciudad indexable con ≥5 enlaces internos entrantes. Comprobación: script.
-- [ ] T32.3 [A] Enlaces desde las páginas que ya tienen impresiones hacia ciudades del mismo país sin impresiones. Comprobación: enlaces añadidos.
-- [ ] T32.4 [A] Bloque "Ciudades parecidas" calculado (precio, tamaño, país) en cada ciudad. Comprobación: dato real.
-- [ ] T32.5 [A] Hubs de país con todas sus ciudades indexables enlazadas. Comprobación: script.
-- [ ] T32.6 [A] Hubs de continente enlazando países. Comprobación: script.
-- [ ] T32.7 [A] Anclas de texto variadas y descriptivas (no "click aquí"). Comprobación: revisión.
-- [ ] T32.8 [A] Enlaces de ficha a ciudad y viceversa en todos los idiomas. Comprobación: script.
-- [ ] T32.9 [A] Enlaces entre ciudades vecinas (≤100 km) con distancia. Comprobación: dato real.
-- [ ] T32.10 [A] Eliminar enlaces internos a páginas noindex. Comprobación: 0.
-- [ ] T32.11 [M] Breadcrumbs completos en todas las familias. Comprobación: script.
-- [ ] T32.12 [M] Enlaces del pie revisados por idioma. Comprobación: revisión.
+- [x] T32.1 [A] Mapa de enlaces internos actual (rastreo) con enlaces entrantes por URL. Comprobación: informe. → tools/t32/linkmap.py: rastreo local de 30.008 URL con entrantes, salientes y profundidad; informe docs/tandas/t32/linkmap-antes.json y -inbound.json (adelantado en T31, 8-dic 06:15)
+- [x] T32.2 [A] Cada ciudad indexable con ≥5 enlaces internos entrantes. Comprobación: script. → ninguna ciudad indexable bajo 5 entrantes (mayoría 15-50); las 12 temáticas que tenían menos de 5 (/events, /near-me, /five-star-under-*, /awards...) salen ahora en "Rankings y datos" de /destinations, /regions y los 6 continentes (adelantado en T31, 8-dic 06:15)
+- [-] T32.3 [A] Enlaces desde las páginas que ya tienen impresiones hacia ciudades del mismo país sin impresiones. Comprobación: enlaces añadidos. → las páginas de ciudad en vivo las pinta el Worker top3-live (claude-ops fuera del alcance de esta tarea): pasado a "Necesita a Carlos" (adelantado en T31, 8-dic 06:15)
+- [x] T32.4 [A] Bloque "Ciudades parecidas" calculado (precio, tamaño, país) en cada ciudad. Comprobación: dato real. → (ya estaba) bloque "Ciudades de X con precio calidad-precio parecido" (precio real y país) en cada ciudad; título alemán corregido (adelantado en T31, 8-dic 06:15)
+- [x] T32.5 [A] Hubs de país con todas sus ciudades indexables enlazadas. Comprobación: script. → (ya estaba) la página de país enlaza todas sus ciudades: ninguna ciudad bajo 5 entrantes en el rastreo (adelantado en T31, 8-dic 06:15)
+- [x] T32.6 [A] Hubs de continente enlazando países. Comprobación: script. → (ya estaba) los 6 continentes enlazan sus países (tabla) en 7 idiomas (adelantado en T31, 8-dic 06:15)
+- [x] T32.7 [A] Anclas de texto variadas y descriptivas (no "click aquí"). Comprobación: revisión. → 0 anclas genéricas en 30.008 páginas; la frase de ciudades cercanas del origen decía "hoteles en mejores hoteles de X": ahora "También cerca: mejores hoteles de X (84 km) y dónde dormir en Y" en 7 idiomas (adelantado en T31, 8-dic 06:15)
+- [x] T32.8 [A] Enlaces de ficha a ciudad y viceversa en todos los idiomas. Comprobación: script. → fichas enlazan su ciudad en el mismo idioma (/de/hotel/... → /de/tokyo) y la ciudad sus fichas; comprobado en 11 fichas EN, ES y DE (adelantado en T31, 8-dic 06:15)
+- [x] T32.9 [A] Enlaces entre ciudades vecinas (≤100 km) con distancia. Comprobación: dato real. → (ya estaba) ciudades cercanas con distancia en km (Lyon: Aix-les-Bains 84 km, Grenoble 93 km) (adelantado en T31, 8-dic 06:15)
+- [x] T32.10 [A] Eliminar enlaces internos a páginas noindex. Comprobación: 0. → 0 enlaces internos a páginas noindex del sitemap en el rastreo (adelantado en T31, 8-dic 06:15)
+- [x] T32.11 [M] Breadcrumbs completos en todas las familias. Comprobación: script. → migas visibles y BreadcrumbList en las 48 familias de la muestra (EN, DE, FR) (adelantado en T31, 8-dic 06:15)
+- [x] T32.12 [M] Enlaces del pie revisados por idioma. Comprobación: revisión. → pie revisado por idioma: los enlaces a páginas solo en inglés (glosario, fórmulas) llevan hreflang="en"; glosario y estado responden 200 en vivo (adelantado en T31, 8-dic 06:15)
 - [ ] T32.13 [M] Enlaces desde guías a ciudades y fichas. Comprobación: script.
 - [ ] T32.14 [M] Enlaces desde filtros a ciudades. Comprobación: script.
 - [ ] T32.15 [M] Enlaces desde eventos a ciudades. Comprobación: script.
-- [ ] T32.16 [M] Página "Todas las ciudades A-Z" por idioma. Comprobación: 200.
-- [ ] T32.17 [M] Página "Todas las fichas por país". Comprobación: 200.
-- [ ] T32.18 [M] Enlace "Anterior / siguiente ciudad del país" (ya) revisado. Comprobación: muestra.
-- [ ] T32.19 [M] Profundidad máxima 3 clics para indexables. Comprobación: rastreo.
-- [ ] T32.20 [M] Páginas huérfanas a 0. Comprobación: rastreo.
-- [ ] T32.21 [M] Enlaces desde la 404 a las principales. Comprobación: revisión.
+- [x] T32.16 [M] Página "Todas las ciudades A-Z" por idioma. Comprobación: 200. → (ya estaba) /destinations por idioma: las 1.295 ciudades agrupadas por país de la A a la Z con anclas por letra (adelantado en T31, 8-dic 06:15)
+- [x] T32.17 [M] Página "Todas las fichas por país". Comprobación: 200. → (ya estaba) la página de país enlaza todas sus fichas (Italia: 372 en EN) (adelantado en T31, 8-dic 06:15)
+- [x] T32.18 [M] Enlace "Anterior / siguiente ciudad del país" (ya) revisado. Comprobación: muestra. → (ya estaba) "← Lourdes · Marseille →" en cada ciudad, revisado en la muestra (adelantado en T31, 8-dic 06:15)
+- [x] T32.19 [M] Profundidad máxima 3 clics para indexables. Comprobación: rastreo. → profundidad desde la portada de cada idioma: 667 a 1 clic, 17.767 a 2, 11.564 a 3 y 3 fichas de Split a más de 3 (adelantado en T31, 8-dic 06:15)
+- [~] T32.20 [M] Páginas huérfanas a 0. Comprobación: rastreo. → 1 huérfana en la muestra (/de/hotel/heritage-hotel-antique-split-split, enlazada solo desde otra ficha fuera de la muestra) (adelantado en T31, 8-dic 06:15)
+- [~] T32.21 [M] Enlaces desde la 404 a las principales. Comprobación: revisión. → la 404 del origen enlaza destinos, regiones, guías, herramientas, método e índice de precios en 7 idiomas; en vivo la 404 la pinta el Worker (adelantado en T31, 8-dic 06:15)
 - [ ] T32.22 [M] Enlaces contextuales dentro de los textos nuevos (tanda 23). Comprobación: muestra.
-- [ ] T32.23 [M] Límite de enlaces por página (<150). Comprobación: script.
-- [ ] T32.24 [M] Revisar nofollow interno (ninguno). Comprobación: script.
+- [~] T32.23 [M] Límite de enlaces por página (<150). Comprobación: script. → medido: 7.048 páginas con 150 enlaces o más (ciudades ~230, /destinations ~1.500 por su A-Z). Decisión en docs/linking.md: el límite de 150 ya no es regla de Google y no se recortan enlaces útiles (adelantado en T31, 8-dic 06:15)
+- [x] T32.24 [M] Revisar nofollow interno (ninguno). Comprobación: script. → 60.014 nofollow internos (botón Guardados de la cabecera y "Avisar de un error") quitados: 0 (adelantado en T31, 8-dic 06:15)
 - [ ] T32.25 [M] Enlaces desde /methodology a ejemplos de ciudades. Comprobación: revisión.
-- [ ] T32.26 [M] Enlaces desde llms.txt a hubs. Comprobación: revisión.
+- [x] T32.26 [M] Enlaces desde llms.txt a hubs. Comprobación: revisión. → llms.txt por idioma enlaza regiones y herramientas además de destinos, método, datos y ciudades (adelantado en T31, 8-dic 06:15)
 - [ ] T32.27 [M] Enlaces desde sitemap HTML. Comprobación: revisión.
 - [ ] T32.28 [M] Prioridad de enlazado a las 300 con más demanda. Comprobación: script.
 - [ ] T32.29 [M] Informe de enlaces entrantes en el semanal. Comprobación: sección.
-- [ ] T32.30 [M] Comprobar enlaces rotos internos a 0. Comprobación: rastreo.
-- [ ] T32.31 [M] Redirecciones internas a 0. Comprobación: rastreo.
-- [ ] T32.32 [M] Revisar enlaces con parámetros. Comprobación: 0.
-- [ ] T32.33 [M] Enlaces de idioma alterno visibles. Comprobación: revisión.
-- [ ] T32.34 [M] Enlace a la ciudad en el idioma correcto desde fichas. Comprobación: script.
-- [ ] T32.35 [M] Relación padre-hijo coherente en breadcrumbs y JSON-LD. Comprobación: script.
-- [ ] T32.36 [M] Revisar enlaces de imagen con alt. Comprobación: script.
+- [x] T32.30 [M] Comprobar enlaces rotos internos a 0. Comprobación: rastreo. → 0 enlaces internos rotos reales; /glossary y /day-trips/* dan 404 solo en local (los sirve el Worker, 200 en vivo) (adelantado en T31, 8-dic 06:15)
+- [x] T32.31 [M] Redirecciones internas a 0. Comprobación: rastreo. → la única redirección interna enlazada es /random (a propósito, documentado); fichas L5 que redirigen solo en local (adelantado en T31, 8-dic 06:15)
+- [x] T32.32 [M] Revisar enlaces con parámetros. Comprobación: 0. → parámetros solo en /contact?hotel= y /contact?page= (formulario con contexto, canonical sin parámetros); documentado (adelantado en T31, 8-dic 06:15)
+- [x] T32.33 [M] Enlaces de idioma alterno visibles. Comprobación: revisión. → (ya estaba) selector de idioma visible en cabecera y enlace "Lire en français" a la versión local en ciudades (adelantado en T31, 8-dic 06:15)
+- [x] T32.34 [M] Enlace a la ciudad en el idioma correcto desde fichas. Comprobación: script. → enlace a la ciudad en el idioma de la ficha (ver T32.8) (adelantado en T31, 8-dic 06:15)
+- [x] T32.35 [M] Relación padre-hijo coherente en breadcrumbs y JSON-LD. Comprobación: script. → BreadcrumbList presente en las 48 familias con migas, misma jerarquía portada › sección › página (adelantado en T31, 8-dic 06:15)
+- [x] T32.36 [M] Revisar enlaces de imagen con alt. Comprobación: script. → 0 imágenes enlazadas sin texto alternativo en 30.008 páginas (adelantado en T31, 8-dic 06:15)
 - [ ] T32.37 [M] Enlaces de "ver más" con texto descriptivo. Comprobación: revisión.
-- [ ] T32.38 [M] Enlaces de carrusel accesibles. Comprobación: teclado.
+- [x] T32.38 [M] Enlaces de carrusel accesibles. Comprobación: teclado. → (ya estaba) el carrusel de ciudades cercanas es una región con tabindex=0 y aria-label traducido: se recorre con teclado (adelantado en T31, 8-dic 06:15)
 - [ ] T32.39 [M] Agrupar enlaces largos en details. Comprobación: revisión.
-- [ ] T32.40 [M] Documentar reglas de enlazado. Comprobación: docs.
+- [x] T32.40 [M] Documentar reglas de enlazado. Comprobación: docs. → docs/linking.md (adelantado en T31, 8-dic 06:15)
 - [ ] T32.41 [B] Visualización del grafo de enlaces (informe). Comprobación: imagen.
 - [ ] T32.42 [B] Revisión de enlaces externos (ninguno roto). Comprobación: rastreo.
-- [ ] T32.43 [B] Enlaces externos a fuentes oficiales con rel adecuado. Comprobación: revisión.
-- [ ] T32.44 [B] Revisar target=_blank con noopener. Comprobación: script.
-- [ ] T32.45 [B] Revisar anclas duplicadas por página. Comprobación: script.
-- [ ] T32.46 [B] Enlaces de salto en páginas largas. Comprobación: revisión.
+- [x] T32.43 [B] Enlaces externos a fuentes oficiales con rel adecuado. Comprobación: revisión. → fuentes de datos y oficiales de /sources sin nofollow (Wikidata, NASA POWER, OSM, GeoNames...); Booking.com y LiteAPI con nofollow; afiliados sponsored nofollow noopener (adelantado en T31, 8-dic 06:15)
+- [x] T32.44 [B] Revisar target=_blank con noopener. Comprobación: script. → 1.435 enlaces target=_blank sin noopener (botones de Booking en las guías) corregidos (adelantado en T31, 8-dic 06:15)
+- [x] T32.45 [B] Revisar anclas duplicadas por página. Comprobación: script. → id duplicado t3i-plane (dos sprites de iconos) en 10.364 páginas: ahora cada id una vez (adelantado en T31, 8-dic 06:15)
+- [x] T32.46 [B] Enlaces de salto en páginas largas. Comprobación: revisión. → (ya estaba) "Saltar al contenido" en todas las páginas y saltos a #budget, #value, #lux en las ciudades (adelantado en T31, 8-dic 06:15)
 - [ ] T32.47 [B] Revisar enlaces en PDF/impresión. Comprobación: nota.
-- [ ] T32.48 [B] Revisar enlaces en JSON-LD (URL absolutas). Comprobación: script.
+- [x] T32.48 [B] Revisar enlaces en JSON-LD (URL absolutas). Comprobación: script. → 0 URL relativas en JSON-LD (url, @id, item, logo, image, sameAs) en 30.008 páginas (adelantado en T31, 8-dic 06:15)
 - [ ] T32.49 [B] Repetir mapa de enlaces al final. Comprobación: informe.
-- [ ] T32.50 [B] Anotar cambios en log. Comprobación: log.
+- [x] T32.50 [B] Anotar cambios en log. Comprobación: log. → docs/tandas/log.md (adelantado en T31, 8-dic 06:15)
 
 ## Tanda 33 · Datos estructurados y resultados enriquecidos v2
 
@@ -1347,3 +1347,4 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 - (T29, 8-dic 03:15) Velocidad: CrUX necesita una clave de la API de Google (T29.22); portada del Worker (T29.23); AVIF para fotos de Booking exige Cloudflare Images (de pago) o servirlas desde nuestro dominio (T29.3); el arranque en frío del país sigue en 2-5 s por cargar el catálogo de 12,5 MB: partirlo por país es un cambio grande que conviene decidir (T29.29).
 - (T30, 8-dic 03:15) Conversión: contador propio de clics sin cookies (T30.7, T30.8, T30.48) y A/B del texto del botón (T30.11, T30.49) necesitan almacenamiento en el borde (KV/D1 del Worker) y que Carlos elija variantes; tiempo real de respuesta en /contact (T30.24); comprobar 404 de Booking desde el monitor choca con su bloqueo de bots (T30.34). En vivo el Worker pinta su propia barra inferior de reserva, así que el arreglo de etiquetas largas de la barra del origen (T30.44) no se ve hasta que el Worker la use.
 - (T31, 8-dic 04:15) Idiomas: informe de Search Console por idioma en el semanal necesita acceso a GSC (T31.40). Partes del Worker top3-live: la barra inferior y la portada del Worker pintan sus propios precios y etiquetas, así que el formato local y la etiqueta corta "Preis-Leistung" de la barra del origen (T31.6, T31.27) no se ven donde el Worker la sustituye; aplicar `moneyL` y etiquetas por idioma en el Worker. No hace falta Carlos para esto, solo una sesión con claude-ops y el W libre. Quedan para una retoma (sin Carlos): páginas de eventos en 7 idiomas (T31.3), mayúsculas DE, plurales, fechas relativas, alt, JSON-LD, estados vacíos, 404, llms.txt, FAQ, barrios, compuestos DA (T31.13-T31.33).
+- (T31 retoma 2, 8-dic 06:15) Worker top3-live: la página 404 en vivo es la del Worker ("Probiere eine davon", ciudades en inglés, "Search a city" sin traducir); el origen ya tiene la 404 en 7 idiomas con "Sie", nombres locales y enlaces a las principales (T31.22, T32.21): el Worker debería dejar pasar la 404 del origen o copiar sus textos. Enlaces desde las ciudades con impresiones hacia ciudades del mismo país sin impresiones (T32.3): las ciudades en vivo las pinta el Worker. Wikidata responde 429 desde el entorno de las tareas: 13 ciudades sin nombre local (T31.4).

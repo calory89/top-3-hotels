@@ -15,6 +15,7 @@ import { Y } from "./plus";
 import { bkx } from "./bk";
 import { CARD_CLICK } from "./gyms";
 import type { Lang } from "./i18n";
+import { priceRange32, amen32 } from "./t32";
 import { cityName } from "./organic";
 import { gymLink, gymWinners } from "./gyms";
 import { fxBlocks, fxCrumbs, fxIsDuplicate, kmBetween, type FxPick } from "./filterx";
@@ -312,10 +313,10 @@ ${ic ? `<p><a href="${P(L, `/${slug}`)}">${esc(x.hotels(cn))} →</a></p>` : ""}
       name: p!.hotel,
       ...(p!.stars ? { starRating: { "@type": "Rating", ratingValue: p!.stars } } : {}),
       address: { "@type": "PostalAddress", addressLocality: city.city, addressCountry: city.country },
-      amenityFeature: [{ "@type": "LocationFeatureSpecification", name: "Swimming pool", value: true }],
+      amenityFeature: [{ "@type": "LocationFeatureSpecification", name: amen32("pool", L), value: true }],
       description: L === "es" ? p!.summary_es : p!.summary_en,
       ...(p!.photo?.url ? { image: p!.photo.url } : {}),
-      ...((n) => (n ? { priceRange: `from ${money(n)} per night (reference)` } : {}))(priceFor(prices, p!)?.nightly),
+      ...((n) => (n ? { priceRange: priceRange32(L, moneyL(n, L)) } : {}))(priceFor(prices, p!)?.nightly),
       additionalProperty: { "@type": "PropertyValue", name: "category", value: x.tier[t] },
     },
   }));

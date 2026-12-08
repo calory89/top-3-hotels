@@ -84,7 +84,7 @@ export const BKX: Record<BL, BX> = {
     quick: "Schnell buchen", quickLead: "Die drei Hotels auf einen Blick. Jeder Button öffnet das Hotel auf Booking.com; dort wählen Sie die Daten.",
     map: "Auf der Karte zeigen", glance: "Auf Booking.com öffnen", none: (c) => `Keines der drei passt? Weitere Hotellisten für ${c}:`,
     shortcut: "Tastenkürzel: B", short: "Booking.com",
-    all: (c) => `Alle Hotels in ${c} auf Booking.com`, datesOn: "Deine Daten und Gäste gelten für jeden Booking.com-Button unten: Booking.com zeigt den Preis für Ihren Aufenthalt. Die Preise auf den Karten sind Referenzpreise.", more: "Warum mehr zahlen", vs: "gegenüber",
+    all: (c) => `Alle Hotels in ${c} auf Booking.com`, datesOn: "Ihre Daten und Gäste gelten für jeden Booking.com-Button unten: Booking.com zeigt den Preis für Ihren Aufenthalt. Die Preise auf den Karten sind Referenzpreise.", more: "Warum mehr zahlen", vs: "gegenüber",
     has: (x) => `Angegebene Ausstattung, die die anderen beiden nicht nennen: ${x}.`, stars2: (a, b) => `${a} Sterne gegenüber ${b} bei den anderen beiden.`, score2: (a, b) => `Gästebewertung ${a} gegenüber ${b}.`, alsoTop: (c) => `Auch in den Top 3 für ${c}`,
   },
   fr: {

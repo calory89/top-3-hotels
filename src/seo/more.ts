@@ -61,7 +61,7 @@ export const M: Record<Lang, More> = {
     shareImg: "Als Bild teilen",
     voice: "Per Sprache suchen",
     mapTitle: "Alle Städte auf einer Karte",
-    mapLead: "Tippe auf einen Punkt für den Startpreis und die drei Hotels.",
+    mapLead: "Tippen Sie auf einen Punkt für den Startpreis und die drei Hotels.",
     from: "ab",
     open: "Die 3 Hotels ansehen",
     how: "So wählen wir",

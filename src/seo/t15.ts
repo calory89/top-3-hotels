@@ -31,7 +31,7 @@ const SOURCES: [string, string, string, string][] = [
 ];
 export function sourcesPage15() {
   const body = `<p class="crumbs"><a href="/">Top3Hotels</a> › Sources</p><h1>Our data sources<em>.</em></h1><p class="lead">Where each piece of data on Top3Hotels comes from, and its licence. Our own picks and summaries are open data under CC BY 4.0 (<a href="/open-data">open data</a>).</p>
-<div class="tablewrap" style="overflow-x:auto"><table class="ix"><thead><tr><th>Source</th><th>What we use it for</th><th>Licence</th></tr></thead><tbody>${SOURCES.map(([n, u, w, l]) => `<tr><td><a href="${esc(u)}" rel="nofollow noopener" target="_blank">${esc(n)}</a></td><td>${esc(w)}</td><td>${esc(l)}</td></tr>`).join("")}</tbody></table></div>
+<div class="tablewrap" style="overflow-x:auto"><table class="ix"><thead><tr><th>Source</th><th>What we use it for</th><th>Licence</th></tr></thead><tbody>${SOURCES.map(([n, u, w, l]) => `<tr><td><a href="${esc(u)}" rel="${/booking\.com|liteapi/.test(u) ? "nofollow noopener" : "noopener"}" target="_blank">${esc(n)}</a></td><td>${esc(w)}</td><td>${esc(l)}</td></tr>`).join("")}</tbody></table></div>
 <p class="note">Method: <a href="/how-we-choose">How we choose</a> · <a href="/methodology-data">Formulas</a> · <a href="/editorial-policy">Editorial policy</a> · <a href="/corrections">Corrections</a></p>`;
   return page({ L: "en", title: "Data sources and licences | Top3Hotels", description: "Every data source behind Top3Hotels (Booking.com, OpenStreetMap, OurAirports, Wikidata, Wikipedia, GeoNames, NASA POWER, Natural Earth, ECB) and its licence.", path: "/sources", body });
 }

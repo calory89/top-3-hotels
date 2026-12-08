@@ -61,7 +61,7 @@ const TX: Record<Lang, S> = {
     gems: "Lesser-known towns with great hotels", gemsLead: (n) => `${n} towns under 50,000 inhabitants (GeoNames) where our Best Value pick has a guest score of 8.5 or more.`,
     routes: "One-week routes", routesLead: "Three to five cities we cover in each country, in geographic order, with straight-line distances.", routeT: (c) => `7 days in ${c}: a route through cities with great hotels`, routeL: (c, n) => `A one-week route through ${n} cities in ${c}, in geographic order, with our three hotel picks in each stop.`, leg: "From the previous stop", total: "Total in a straight line", noTimes: "Distances are in a straight line between city centres; we do not show travel times.",
     cheapest: (c) => `Cheapest cities in ${c}`, topScore: (c) => `Best guest scores in ${c}`, seeRoute: (c) => `7 days in ${c}: a route`, seeCoast: (c) => `Coastal cities in ${c}`,
-    nearIntro: (a, b) => `Nearby, we also picked hotels in ${a} and ${b}.`, anchors: [(c) => `best hotels in ${c}`, (c) => `where to stay in ${c}`],
+    nearIntro: (a, b) => `Also nearby: ${a} and ${b}.`, anchors: [(c) => `best hotels in ${c}`, (c) => `where to stay in ${c}`],
     across: "Across the border", acrossNote: "Cities in neighbouring countries less than 100 km away (straight line).", more: "More", srcGeo: "Sources: GeoNames (CC BY 4.0), Natural Earth (public domain).", srcPrice: "Prices: reference price per night for 2 adults on the dates we checked; they change every day.", menu: "Explore", filters: "Filters", regions: "Regions", continents: "Continents", countries: "Countries",
   },
   es: {
@@ -74,7 +74,7 @@ const TX: Record<Lang, S> = {
     gems: "Ciudades poco conocidas con buenos hoteles", gemsLead: (n) => `${n} localidades de menos de 50.000 habitantes (GeoNames) donde nuestra elección calidad-precio tiene una nota de 8,5 o más.`,
     routes: "Rutas de una semana", routesLead: "De tres a cinco ciudades que cubrimos en cada país, en orden geográfico, con distancias en línea recta.", routeT: (c) => `7 días por ${c}: una ruta por ciudades con buenos hoteles`, routeL: (c, n) => `Una ruta de una semana por ${n} ciudades de ${c}, en orden geográfico, con nuestras tres elecciones de hotel en cada parada.`, leg: "Desde la parada anterior", total: "Total en línea recta", noTimes: "Distancias en línea recta entre los centros; no mostramos tiempos de viaje.",
     cheapest: (c) => `Ciudades más baratas de ${c}`, topScore: (c) => `Mejores notas en ${c}`, seeRoute: (c) => `7 días por ${c}: una ruta`, seeCoast: (c) => `Ciudades costeras de ${c}`,
-    nearIntro: (a, b) => `Cerca, también elegimos hoteles en ${a} y ${b}.`, anchors: [(c) => `mejores hoteles de ${c}`, (c) => `dónde dormir en ${c}`],
+    nearIntro: (a, b) => `También cerca: ${a} y ${b}.`, anchors: [(c) => `mejores hoteles de ${c}`, (c) => `dónde dormir en ${c}`],
     across: "Al otro lado de la frontera", acrossNote: "Ciudades de países vecinos a menos de 100 km (en línea recta).", more: "Más", srcGeo: "Fuentes: GeoNames (CC BY 4.0), Natural Earth (dominio público).", srcPrice: "Precios: precio de referencia por noche para 2 adultos en las fechas que comprobamos; cambian cada día.", menu: "Explorar", filters: "Filtros", regions: "Regiones", continents: "Continentes", countries: "Países",
   },
   de: {
@@ -87,7 +87,7 @@ const TX: Record<Lang, S> = {
     gems: "Weniger bekannte Orte mit sehr guten Hotels", gemsLead: (n) => `${n} Orte unter 50.000 Einwohnern (GeoNames), in denen unser Preis-Leistungs-Tipp eine Bewertung von 8,5 oder mehr hat.`,
     routes: "Routen für eine Woche", routesLead: "Drei bis fünf Städte pro Land in geografischer Reihenfolge, mit Entfernungen in Luftlinie.", routeT: (c) => `7 Tage in ${c}: eine Route durch Städte mit guten Hotels`, routeL: (c, n) => `Eine Wochenroute durch ${n} Städte in ${c}, in geografischer Reihenfolge, mit unseren drei Hotels an jedem Halt.`, leg: "Vom vorigen Halt", total: "Gesamt in Luftlinie", noTimes: "Entfernungen in Luftlinie zwischen den Zentren; Reisezeiten zeigen wir nicht.",
     cheapest: (c) => `Die günstigsten Städte in ${c}`, topScore: (c) => `Die besten Bewertungen in ${c}`, seeRoute: (c) => `7 Tage in ${c}: eine Route`, seeCoast: (c) => `Küstenstädte in ${c}`,
-    nearIntro: (a, b) => `In der Nähe haben wir auch Hotels in ${a} und ${b} ausgewählt.`, anchors: [(c) => `beste Hotels in ${c}`, (c) => `Übernachten in ${c}`],
+    nearIntro: (a, b) => `Ebenfalls in der Nähe: ${a} und ${b}.`, anchors: [(c) => `beste Hotels in ${c}`, (c) => `Übernachten in ${c}`],
     across: "Jenseits der Grenze", acrossNote: "Städte in Nachbarländern in weniger als 100 km (Luftlinie).", more: "Mehr", srcGeo: "Quellen: GeoNames (CC BY 4.0), Natural Earth (gemeinfrei).", srcPrice: "Preise: Referenzpreis pro Nacht für 2 Erwachsene an den geprüften Daten; sie ändern sich täglich.", menu: "Entdecken", filters: "Filter", regions: "Regionen", continents: "Kontinente", countries: "Länder",
   },
   fr: {
@@ -100,7 +100,7 @@ const TX: Record<Lang, S> = {
     gems: "Villes peu connues avec de bons hôtels", gemsLead: (n) => `${n} localités de moins de 50 000 habitants (GeoNames) où notre choix qualité-prix a une note de 8,5 ou plus.`,
     routes: "Itinéraires d'une semaine", routesLead: "Trois à cinq villes couvertes par pays, dans l'ordre géographique, avec les distances à vol d'oiseau.", routeT: (c) => `7 jours : ${c}, un itinéraire par des villes aux bons hôtels`, routeL: (c, n) => `Un itinéraire d'une semaine par ${n} villes (${c}), dans l'ordre géographique, avec nos trois hôtels à chaque étape.`, leg: "Depuis l'étape précédente", total: "Total à vol d'oiseau", noTimes: "Distances à vol d'oiseau entre les centres ; nous n'indiquons pas de temps de trajet.",
     cheapest: (c) => `Villes les moins chères : ${c}`, topScore: (c) => `Meilleures notes : ${c}`, seeRoute: (c) => `7 jours : ${c}, un itinéraire`, seeCoast: (c) => `Villes côtières : ${c}`,
-    nearIntro: (a, b) => `À proximité, nous avons aussi choisi des hôtels à ${a} et ${b}.`, anchors: [(c) => `meilleurs hôtels à ${c}`, (c) => `où dormir à ${c}`],
+    nearIntro: (a, b) => `À proximité aussi : ${a} et ${b}.`, anchors: [(c) => `meilleurs hôtels à ${c}`, (c) => `où dormir à ${c}`],
     across: "De l'autre côté de la frontière", acrossNote: "Villes de pays voisins à moins de 100 km (à vol d'oiseau).", more: "Plus", srcGeo: "Sources : GeoNames (CC BY 4.0), Natural Earth (domaine public).", srcPrice: "Prix : prix de référence par nuit pour 2 adultes aux dates vérifiées ; ils changent chaque jour.", menu: "Explorer", filters: "Filtres", regions: "Régions", continents: "Continents", countries: "Pays",
   },
   it: {
@@ -113,7 +113,7 @@ const TX: Record<Lang, S> = {
     gems: "Località poco conosciute con ottimi hotel", gemsLead: (n) => `${n} località sotto i 50.000 abitanti (GeoNames) dove la nostra scelta qualità-prezzo ha un voto di 8,5 o più.`,
     routes: "Itinerari di una settimana", routesLead: "Da tre a cinque città coperte per paese, in ordine geografico, con distanze in linea d'aria.", routeT: (c) => `7 giorni: ${c}, un itinerario tra città con ottimi hotel`, routeL: (c, n) => `Un itinerario di una settimana tra ${n} città (${c}), in ordine geografico, con i nostri tre hotel a ogni tappa.`, leg: "Dalla tappa precedente", total: "Totale in linea d'aria", noTimes: "Distanze in linea d'aria tra i centri; non indichiamo tempi di viaggio.",
     cheapest: (c) => `Le città più economiche: ${c}`, topScore: (c) => `I voti migliori: ${c}`, seeRoute: (c) => `7 giorni: ${c}, un itinerario`, seeCoast: (c) => `Città costiere: ${c}`,
-    nearIntro: (a, b) => `Nei dintorni abbiamo scelto hotel anche a ${a} e ${b}.`, anchors: [(c) => `migliori hotel a ${c}`, (c) => `dove dormire a ${c}`],
+    nearIntro: (a, b) => `Anche nei dintorni: ${a} e ${b}.`, anchors: [(c) => `migliori hotel a ${c}`, (c) => `dove dormire a ${c}`],
     across: "Oltre il confine", acrossNote: "Città di paesi vicini a meno di 100 km (in linea d'aria).", more: "Altro", srcGeo: "Fonti: GeoNames (CC BY 4.0), Natural Earth (pubblico dominio).", srcPrice: "Prezzi: prezzo di riferimento a notte per 2 adulti nelle date verificate; cambiano ogni giorno.", menu: "Esplora", filters: "Filtri", regions: "Regioni", continents: "Continenti", countries: "Paesi",
   },
   pt: {
@@ -126,7 +126,7 @@ const TX: Record<Lang, S> = {
     gems: "Cidades pouco conhecidas com bons hotéis", gemsLead: (n) => `${n} localidades com menos de 50 000 habitantes (GeoNames) onde a nossa escolha qualidade-preço tem nota de 8,5 ou mais.`,
     routes: "Roteiros de uma semana", routesLead: "Três a cinco cidades cobertas por país, em ordem geográfica, com distâncias em linha reta.", routeT: (c) => `7 dias: ${c}, um roteiro por cidades com bons hotéis`, routeL: (c, n) => `Um roteiro de uma semana por ${n} cidades (${c}), em ordem geográfica, com os nossos três hotéis em cada paragem.`, leg: "Desde a paragem anterior", total: "Total em linha reta", noTimes: "Distâncias em linha reta entre os centros; não mostramos tempos de viagem.",
     cheapest: (c) => `Cidades mais baratas: ${c}`, topScore: (c) => `Melhores notas: ${c}`, seeRoute: (c) => `7 dias: ${c}, um roteiro`, seeCoast: (c) => `Cidades costeiras: ${c}`,
-    nearIntro: (a, b) => `Perto, também escolhemos hotéis em ${a} e ${b}.`, anchors: [(c) => `melhores hotéis em ${c}`, (c) => `onde ficar em ${c}`],
+    nearIntro: (a, b) => `Também perto: ${a} e ${b}.`, anchors: [(c) => `melhores hotéis em ${c}`, (c) => `onde ficar em ${c}`],
     across: "Do outro lado da fronteira", acrossNote: "Cidades de países vizinhos a menos de 100 km (em linha reta).", more: "Mais", srcGeo: "Fontes: GeoNames (CC BY 4.0), Natural Earth (domínio público).", srcPrice: "Preços: preço de referência por noite para 2 adultos nas datas verificadas; mudam todos os dias.", menu: "Explorar", filters: "Filtros", regions: "Regiões", continents: "Continentes", countries: "Países",
   },
   da: {
@@ -139,7 +139,7 @@ const TX: Record<Lang, S> = {
     gems: "Mindre kendte byer med gode hoteller", gemsLead: (n) => `${n} byer under 50.000 indbyggere (GeoNames), hvor vores værdivalg har en karakter på 8,5 eller mere.`,
     routes: "Ruter på en uge", routesLead: "Tre til fem byer pr. land i geografisk rækkefølge, med afstande i lige linje.", routeT: (c) => `7 dage i ${c}: en rute gennem byer med gode hoteller`, routeL: (c, n) => `En uges rute gennem ${n} byer i ${c}, i geografisk rækkefølge, med vores tre hoteller ved hvert stop.`, leg: "Fra forrige stop", total: "I alt i lige linje", noTimes: "Afstande i lige linje mellem centrene; vi viser ikke rejsetider.",
     cheapest: (c) => `De billigste byer i ${c}`, topScore: (c) => `De bedste karakterer i ${c}`, seeRoute: (c) => `7 dage i ${c}: en rute`, seeCoast: (c) => `Kystbyer i ${c}`,
-    nearIntro: (a, b) => `I nærheden har vi også valgt hoteller i ${a} og ${b}.`, anchors: [(c) => `bedste hoteller i ${c}`, (c) => `hvor du kan bo i ${c}`],
+    nearIntro: (a, b) => `Også i nærheden: ${a} og ${b}.`, anchors: [(c) => `bedste hoteller i ${c}`, (c) => `hvor du kan bo i ${c}`],
     across: "På den anden side af grænsen", acrossNote: "Byer i nabolande mindre end 100 km væk (i lige linje).", more: "Mere", srcGeo: "Kilder: GeoNames (CC BY 4.0), Natural Earth (offentligt domæne).", srcPrice: "Priser: referencepris pr. nat for 2 voksne på de datoer, vi tjekkede; de ændrer sig hver dag.", menu: "Udforsk", filters: "Filtre", regions: "Regioner", continents: "Kontinenter", countries: "Lande",
   },
 };

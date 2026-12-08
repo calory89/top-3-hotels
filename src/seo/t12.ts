@@ -5,7 +5,7 @@
 import RG from "../generated/regions.json";
 import DT from "../generated/daytrips.json";
 const DAYTRIPS = new Set((DT as { s: string[] }).s);
-import { SITE, P, esc, page, data, html, cityData, money, moneyL, hotelHref } from "./site";
+import { SITE, P, esc, page, data, html, cityData, money, moneyL, hotelHref, rankLinks21 } from "./site";
 import { cityName } from "./organic";
 import type { Lang } from "./i18n";
 
@@ -122,7 +122,7 @@ async function regionsIndex(L: Lang) {
   const blocks = [...byCC.entries()].map(([cc, rs]) => ({ cc, n: ctryName(cc, L, cc), rs })).sort((a, b) => a.n.localeCompare(b.n, L));
   const body = `<p class="crumbs"><a href="${PL(L, "/")}">${esc(x.home)}</a> › ${esc(x.regions)}</p><h1>${esc(x.regions)}<em>.</em></h1><p class="lead">${esc(x.regionsLead)}</p>
 ${blocks.map((b) => `<section><h2>${esc(b.n)}</h2><ul class="grid">${b.rs.map(([s, k]) => `<li><a href="${PL(L, "/regions/" + s)}">${esc(R.r[k]!.n)} <span>(${members.get(k)!.length})</span></a></li>`).join("")}</ul></section>`).join("")}
-${hubLinks(L)}<p class="note">${esc(x.src)}</p>`;
+${hubLinks(L)}${rankLinks21(L)}<p class="note">${esc(x.src)}</p>`;
   return page({ L, title: `${x.regions}: ${REG.size} | Top3Hotels`, description: x.regionsLead, path: "/regions", body, langs: true });
 }
 
@@ -138,7 +138,7 @@ async function continentPage(cs: string, L: Lang) {
   const cname = CONT[ck]![tl(L)];
   const body = `<p class="crumbs"><a href="${PL(L, "/")}">${esc(x.home)}</a> › <a href="${PL(L, "/regions")}">${esc(x.regions)}</a> › ${esc(cname)}</p><h1>${esc(x.ctitle(cname))}<em>.</em></h1><p class="lead">${esc(x.clead(rows.length, list.length))}</p>
 <div class="tablewrap" style="overflow-x:auto"><table><thead><tr><th scope="col">${esc(x.country)}</th><th scope="col">${esc(x.cities)}</th><th scope="col">${esc(x.median)}</th><th scope="col">${esc(x.regions)}</th></tr></thead><tbody>${rows.map((r) => { const rg = [...REG.entries()].filter(([, k]) => R.r[k]!.cc === r.cc); return `<tr><th scope="row"><a href="${P(L, "/country/" + r.cs[0]!.cslug)}">${esc(r.n)}</a></th><td>${r.cs.length}</td><td>${r.med != null ? moneyL(r.med, L) : "–"}</td><td>${rg.slice(0, 4).map(([s, k]) => `<a href="${PL(L, "/regions/" + s)}">${esc(R.r[k]!.n)}</a>`).join(", ")}${rg.length > 4 ? "…" : ""}</td></tr>`; }).join("")}</tbody></table></div>
-${hubLinks(L)}<p class="note">${esc(x.src)}</p>`;
+${hubLinks(L)}${rankLinks21(L)}<p class="note">${esc(x.src)}</p>`;
   const ld = [{ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Top3Hotels", item: SITE + PL(L, "/") }, { "@type": "ListItem", position: 2, name: x.regions, item: SITE + PL(L, "/regions") }, { "@type": "ListItem", position: 3, name: cname, item: SITE + PL(L, "/continent/" + cs) }] }];
   return page({ L, title: `${x.ctitle(cname)} | Top3Hotels`, description: `${x.clead(rows.length, list.length)} ${rows.slice(0, 6).map((r) => r.n).join(", ")}.`, path: "/continent/" + cs, body, ld, langs: true });
 }

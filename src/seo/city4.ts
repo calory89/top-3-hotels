@@ -244,7 +244,7 @@ export const C4: Record<Lang, S> = {
     photos: (n) => `${n} Fotos`,
     photosAria: (n, h) => `${n} Fotos von ${h} ansehen`,
     homonym: (c, co) => `Suchen Sie ${c} in ${co}?`,
-    similarH: (co) => `Städte in ${co} mit ähnlichem Preis-Leistungs-Preis`,
+    similarH: (co) => `Städte in ${co} mit ähnlichem Preis beim Preis-Leistungs-Hotel`,
     scale: "Die Noten sind Gästebewertungen von Booking.com, von 10.",
     copy: "Übersicht kopieren",
     copied: "Kopiert",
