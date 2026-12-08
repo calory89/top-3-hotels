@@ -706,11 +706,23 @@
     },
     {
       "n": 38,
-      "estado": "en_curso",
+      "estado": "hecha",
       "plan": "docs/MEJORAS-1000-RONDA2.md",
-      "antes": "pendiente",
       "inicio": "2026-12-08T12:15:00Z",
-      "sesion": "programada 8-dic 12:15"
+      "sesion": "programada 8-dic 12:15",
+      "fin": "2026-12-08T13:00:00Z",
+      "hechos": 46,
+      "parciales": 4,
+      "descartados": 0,
+      "retomas": 0,
+      "commits": {
+        "pub/_lovable": "ccef29b2b",
+        "top-3-hotels": [
+          "ee7bd6b",
+          "4ae4174"
+        ]
+      },
+      "nota": "programada 8-dic 12:15: 30 [x] nuevos (16 ya adelantados en T37) y 4 [~] (sugerencias de ciudad sin almacén propio, enlaces desde la ciudad solo en el origen porque en vivo la pinta el Worker, WebKit y Firefox quedan para tools-browsers.yml). Adelantados de T39: 30 [x] y 1 [~]. Sin Worker ni coord/c.sh (claude-ops no se pudo añadir; W en curso)."
     },
     {
       "n": 39,

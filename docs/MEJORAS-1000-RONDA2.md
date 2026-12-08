@@ -910,79 +910,79 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 
 ## Tanda 38 · Herramientas para viajeros v2
 
-- [ ] T38.1 [A] "¿Cuánto cuesta dormir en...?" índice de precios por ciudad con fecha y filtro por país. Comprobación: 200 con datos.
-- [ ] T38.2 [A] Mapa de precios por país (SVG coloreado) con leyenda y tabla alternativa. Comprobación: 200.
-- [ ] T38.3 [A] Comparador de 2 hoteles (de nuestras picks) lado a lado. Comprobación: funciona.
-- [ ] T38.4 [A] Planificador de ruta de varias ciudades con hotel por parada (picks) y total estimado con fecha de precios. Comprobación: funciona.
-- [ ] T38.5 [A] Calculadora de distancia entre ciudades cubiertas. Comprobación: funciona.
-- [ ] T38.6 [A] Herramienta "Mejor ciudad para mi presupuesto" (precio máximo, mes, región). Comprobación: funciona.
-- [ ] T38.7 [A] Herramienta "Clima por mes" para ciudades con datos KV. Comprobación: funciona.
-- [ ] T38.8 [A] Exportar plan a calendario (.ics) sin datos personales. Comprobación: descarga.
-- [ ] T38.9 [A] Exportar plan a PDF (impresión). Comprobación: captura.
-- [ ] T38.10 [A] Compartir plan por enlace. Comprobación: prueba.
-- [ ] T38.11 [M] Widget embebible "Top 3 de <ciudad>" para blogs (iframe ligero) con enlace. Comprobación: prueba.
-- [ ] T38.12 [M] Página de documentación del widget. Comprobación: 200.
+- [x] T38.1 [A] "¿Cuánto cuesta dormir en...?" índice de precios por ciudad con fecha y filtro por país. Comprobación: 200 con datos. → /city-prices en 7 idiomas: precio de referencia de las 3 picks en cada ciudad, filtro por país, orden por precio o nombre, 200 por página, fecha de precios en la nota
+- [x] T38.2 [A] Mapa de precios por país (SVG coloreado) con leyenda y tabla alternativa. Comprobación: 200. → /price-map: un punto por país coloreado por el precio mediano calidad-precio (quintiles), leyenda, silueta de ciudades y tabla con las mismas cifras
+- [x] T38.3 [A] Comparador de 2 hoteles (de nuestras picks) lado a lado. Comprobación: funciona. → (ya estaba) /compare-hotels compara 2 o 3 picks lado a lado con enlace compartible
+- [x] T38.4 [A] Planificador de ruta de varias ciudades con hotel por parada (picks) y total estimado con fecha de precios. Comprobación: funciona. → /route-planner: hasta 6 paradas con noches, una pick por parada, subtotales, total, km desde la parada anterior y fecha de los precios
+- [x] T38.5 [A] Calculadora de distancia entre ciudades cubiertas. Comprobación: funciona. → /city-distance: km y millas en línea recta entre dos ciudades cubiertas y las 8 más cercanas
+- [x] T38.6 [A] Herramienta "Mejor ciudad para mi presupuesto" (precio máximo, mes, región). Comprobación: funciona. → /budget-finder: precio máximo, mes y región, con máxima media y lluvia del mes (NASA POWER) y filtro de meses templados
+- [x] T38.7 [A] Herramienta "Clima por mes" para ciudades con datos KV. Comprobación: funciona. → (ya estaba) /best-month con máximas, mínimas y lluvia mes a mes de climate.json
+- [x] T38.8 [A] Exportar plan a calendario (.ics) sin datos personales. Comprobación: descarga. → /route-planner.ics: un evento de día completo por parada, sin datos personales (prueba en tools.cjs)
+- [x] T38.9 [A] Exportar plan a PDF (impresión). Comprobación: captura. → botón Imprimir o guardar en PDF y hoja de impresión sin formulario ni botones (docs/tandas/t38-capturas/route-planner.pdf)
+- [x] T38.10 [A] Compartir plan por enlace. Comprobación: prueba. → la dirección ?s=rome:3,florence:2&cat=v&d= guarda la ruta; enlace visible y botón Compartir
+- [x] T38.11 [M] Widget embebible "Top 3 de <ciudad>" para blogs (iframe ligero) con enlace. Comprobación: prueba. → (ya estaba) iframe /embed/<ciudad> en 200 en vivo
+- [x] T38.12 [M] Página de documentación del widget. Comprobación: 200. → /widget en 7 idiomas: código, qué muestra, tamaño, condiciones y vista previa
 - [x] T38.13 [M] API pública de solo lectura de datos abiertos (JSON estático). Comprobación: 200. → (adelantado en T37) (ya estaba) /data/top3hotels.json, /data/cities.ndjson y CSV estáticos con CORS abierto (access-control-allow-origin: * en vivo)
 - [x] T38.14 [M] Ejemplos de uso de la API. Comprobación: docs. → (adelantado en T37) sección 'Úsalo como API' en /open-data (7 idiomas) con ejemplos curl+jq, Python y JavaScript
 - [x] T38.15 [M] Herramienta "Conversor de moneda" con tasa BCE fechada. Comprobación: funciona. → (adelantado en T37) (ya estaba) /currency con tipos de referencia del BCE fechados (7-dic-2026) y fuente
-- [ ] T38.16 [M] Herramienta "¿Qué barrio?" con las zonas de las picks. Comprobación: regla.
-- [ ] T38.17 [M] Herramienta "Escapada desde aquí" (geolocalización opcional). Comprobación: funciona.
-- [ ] T38.18 [M] Herramienta "Hoteles con servicio X en el país". Comprobación: funciona.
-- [ ] T38.19 [M] Herramienta de búsqueda por nombre de hotel. Comprobación: funciona.
-- [ ] T38.20 [M] Herramienta "Ciudades sin cubrir" (pide sugerencias sin datos personales). Comprobación: funciona.
+- [x] T38.16 [M] Herramienta "¿Qué barrio?" con las zonas de las picks. Comprobación: regla. → /which-area: zona de cada pick y distancia al centro con regla escrita (<1,5 km, 1,5 a 4 km, >4 km)
+- [x] T38.17 [M] Herramienta "Escapada desde aquí" (geolocalización opcional). Comprobación: funciona. → botón "Usar mi ubicación" en /city-distance y /getaway: solo al pulsar, se resuelve en el navegador con /api/map.json, nada se envía
+- [x] T38.18 [M] Herramienta "Hoteles con servicio X en el país". Comprobación: funciona. → /hotels-with: 9 servicios de Booking.com (piscina, spa, gimnasio, aparcamiento, mascotas, familias, playa, desayuno, aire) por país
+- [x] T38.19 [M] Herramienta de búsqueda por nombre de hotel. Comprobación: funciona. → /hotel-search: búsqueda por nombre en todas las picks (el buscador / ya mostraba hoteles)
+- [~] T38.20 [M] Herramienta "Ciudades sin cubrir" (pide sugerencias sin datos personales). Comprobación: funciona. → /missing-cities dice si una ciudad está cubierta y lista los países con menos ciudades; la sugerencia va por el formulario de contacto (guardar sugerencias en una lista propia necesita el Worker/KV)
 - [x] T38.21 [M] Herramientas en 7 idiomas. Comprobación: revisión. → (adelantado en T37) (ya estaba) las 10 herramientas con título y textos en 7 idiomas
-- [ ] T38.22 [M] Pruebas Playwright de cada herramienta. Comprobación: CI.
+- [x] T38.22 [M] Pruebas Playwright de cada herramienta. Comprobación: CI. → 11 herramientas nuevas y 17 pruebas funcionales en tools/t27/tools.cjs (124 comprobaciones en local, axe 0), que corre en tools-browsers.yml
 - [x] T38.23 [M] Accesibilidad de herramientas. Comprobación: axe 0. → (adelantado en T37) axe 0 en las 14 herramientas (tools/t38/tools_check.cjs, docs/tandas/t38-herramientas.json)
 - [x] T38.24 [M] Rendimiento de herramientas (<30 KB JS). Comprobación: medida. → (adelantado en T37) JS propio de cada herramienta 3,6 a 4,8 KB (1,7 a 2,2 KB gzip); el paquete común del sitio, 35 KB gzip, se mide aparte
 - [x] T38.25 [M] Herramientas sin cookies. Comprobación: revisión. → (adelantado en T37) 0 cookies y ningún Set-Cookie al usar las 14 herramientas
 - [x] T38.26 [M] Datos estructurados WebApplication. Comprobación: validación. → (adelantado en T37) (ya estaba) WebApplication en cada herramienta; browserRequirements corregido: funcionan sin JavaScript
-- [ ] T38.27 [M] Enlaces desde ciudades a herramientas. Comprobación: script.
-- [ ] T38.28 [M] Página /tools actualizada. Comprobación: 200.
+- [~] T38.27 [M] Enlaces desde ciudades a herramientas. Comprobación: script. → bloque "Herramientas para esta ciudad" en la página de ciudad del origen; en vivo las ciudades las pinta el Worker (W)
+- [x] T38.28 [M] Página /tools actualizada. Comprobación: 200. → /tools en 7 idiomas con las 10 herramientas nuevas
 - [x] T38.29 [M] OG image por herramienta. Comprobación: revisión. → (adelantado en T37) imagen OG por herramienta y por idioma (70 jpg en /og/t38/<idioma>/<herramienta>.jpg, tools/t38/og38.cjs)
-- [ ] T38.30 [M] Documentar herramientas. Comprobación: docs.
+- [x] T38.30 [M] Documentar herramientas. Comprobación: docs. → docs/tools.md, sección Tanda 38
 - [x] T38.31 [M] Estados vacíos y errores. Comprobación: captura. → (adelantado en T37) (ya estaba) estados vacíos y errores: 'Ninguna ciudad encaja, sube el presupuesto' y 'No cubrimos X' comprobados
 - [x] T38.32 [M] Modo oscuro. Comprobación: captura. → (adelantado en T37) capturas iPhone 13 en modo oscuro de 4 herramientas sin scroll horizontal
 - [x] T38.33 [M] Móvil. Comprobación: capturas. → (adelantado en T37) móvil: 0 px de scroll horizontal en 4 herramientas (capturas tools-mobile-dark-*)
 - [x] T38.34 [M] Teclado. Comprobación: prueba. → (adelantado en T37) teclado: en 10 herramientas el primer campo está a 15 Tab y Enter envía el formulario con resultado en la URL
 - [x] T38.35 [M] Formatos locales. Comprobación: revisión. → (adelantado en T37) formatos locales comprobados (1234,50 €; 1.955 €); corregido '3 nächte' a '3 Nächte' en alemán
 - [x] T38.36 [M] Guardado local con try/catch. Comprobación: prueba. → (adelantado en T37) con localStorage bloqueado las 14 herramientas cargan sin errores
-- [ ] T38.37 [M] Compartir con Web Share. Comprobación: prueba.
-- [ ] T38.38 [M] Herramientas fuera del índice si no tienen texto. Comprobación: regla.
-- [ ] T38.39 [M] Medición de uso sin cookies. Comprobación: regla.
-- [ ] T38.40 [M] Revisión de privacidad. Comprobación: revisión.
-- [ ] T38.41 [B] Atajos de teclado. Comprobación: prueba.
+- [x] T38.37 [M] Compartir con Web Share. Comprobación: prueba. → botón Compartir con navigator.share y copia del enlace como respaldo
+- [x] T38.38 [M] Herramientas fuera del índice si no tienen texto. Comprobación: regla. → regla escrita en src/seo/t38.ts y docs/tools.md: indexables solo /city-prices, /price-map y /widget sin parámetros; el resto noindex,follow
+- [x] T38.39 [M] Medición de uso sin cookies. Comprobación: regla. → evento tool_use por formulario enviado vía t3track (con consentimiento); 0 cookies en 24 herramientas
+- [x] T38.40 [M] Revisión de privacidad. Comprobación: revisión. → revisión de privacidad en docs/tools.md: sin datos personales, ubicación solo en el navegador, .ics sin datos de la persona
+- [x] T38.41 [B] Atajos de teclado. Comprobación: prueba. → Alt+Mayús+F lleva al primer campo (con modificador; / sigue siendo el buscador), probado en tools.cjs
 - [x] T38.42 [B] Animaciones reducidas. Comprobación: prueba. → (adelantado en T37) con movimiento reducido, 0 animaciones largas en las 14 herramientas
-- [ ] T38.43 [B] Tooltips accesibles. Comprobación: prueba.
-- [ ] T38.44 [B] Imprimir resultados. Comprobación: captura.
-- [ ] T38.45 [B] Botón restablecer. Comprobación: prueba.
-- [ ] T38.46 [B] Mensajes de ayuda. Comprobación: revisión.
-- [ ] T38.47 [B] Probar en Safari. Comprobación: prueba.
-- [ ] T38.48 [B] Probar en Firefox. Comprobación: prueba.
-- [ ] T38.49 [B] Capturas. Comprobación: capturas.
-- [ ] T38.50 [B] Anotar en log. Comprobación: log.
+- [x] T38.43 [B] Tooltips accesibles. Comprobación: prueba. → tooltips "?" con aria-describedby: foco, puntero o clic; Escape cierra (probado)
+- [x] T38.44 [B] Imprimir resultados. Comprobación: captura. → captura de impresión y PDF de la ruta (form y botones ocultos, 3 filas)
+- [x] T38.45 [B] Botón restablecer. Comprobación: prueba. → enlace "Empezar de nuevo" en la ruta y en el índice de precios filtrado
+- [x] T38.46 [B] Mensajes de ayuda. Comprobación: revisión. → textos de ayuda bajo los formularios y en los tooltips (noches, fecha, regla de templado, regla de zonas, fuente de servicios)
+- [~] T38.47 [B] Probar en Safari. Comprobación: prueba. → las pruebas nuevas entran en el job WebKit de tools-browsers.yml (lunes); aquí no hay WebKit para probar en local
+- [~] T38.48 [B] Probar en Firefox. Comprobación: prueba. → las pruebas nuevas entran en el job Firefox de tools-browsers.yml (último job Firefox en verde); aquí no hay Firefox
+- [x] T38.49 [B] Capturas. Comprobación: capturas. → 24 capturas iPhone 13 y escritorio en docs/tandas/t38-capturas, 0 scroll horizontal y 0 errores (tools/t38/shots38.cjs)
+- [x] T38.50 [B] Anotar en log. Comprobación: log. → docs/tandas/log.md
 
 ## Tanda 39 · Automatización, tests y monitorización v2
 
-- [ ] T39.1 [A] Test de humo diario de 50 URL clave (200, título, canonical, sin NaN). Comprobación: workflow verde.
-- [ ] T39.2 [A] Test de enlaces de afiliado semanal. Comprobación: workflow.
-- [ ] T39.3 [A] Test de datos: ninguna ciudad indexable sin 3 picks. Comprobación: CI.
-- [ ] T39.4 [A] Test de precios caducados (>60 días) con aviso. Comprobación: CI.
-- [ ] T39.5 [A] Test de duplicados de título y H1 en CI. Comprobación: CI.
-- [ ] T39.6 [A] Test de hreflang recíproco en CI. Comprobación: CI.
-- [ ] T39.7 [A] Test de JSON-LD en CI ampliado a familias nuevas. Comprobación: CI.
+- [x] T39.1 [A] Test de humo diario de 50 URL clave (200, título, canonical, sin NaN). Comprobación: workflow verde. → (adelantado en T38) tools/t39/site39.py: 50 URL clave con 200, título, canonical y sin NaN/undefined; site-checks-weekly.yml
+- [x] T39.2 [A] Test de enlaces de afiliado semanal. Comprobación: workflow. → (adelantado en T38) (ya estaba) links-weekly.yml (tools/t30/links_audit.py) y monitors.py cj
+- [x] T39.3 [A] Test de datos: ninguna ciudad indexable sin 3 picks. Comprobación: CI. → (adelantado en T38) site39.py avisa de ciudades sin 3 picks en los datos abiertos y comprueba su noindex
+- [x] T39.4 [A] Test de precios caducados (>60 días) con aviso. Comprobación: CI. → (adelantado en T38) site39.py: aviso si los precios de referencia pasan de 60 días o las comprobaciones de Booking de 90
+- [x] T39.5 [A] Test de duplicados de título y H1 en CI. Comprobación: CI. → (adelantado en T38) títulos y H1 duplicados en site39.py; 0 títulos duplicados en el rastreo local de 30.169 URL
+- [x] T39.6 [A] Test de hreflang recíproco en CI. Comprobación: CI. → (adelantado en T38) (ya estaba) i18n-weekly.yml (tools/t31/i18n_check.py) y monitors.py hreflang
+- [x] T39.7 [A] Test de JSON-LD en CI ampliado a familias nuevas. Comprobación: CI. → (adelantado en T38) (ya estaba) schema-weekly.yml con schema13.py y ld33.py
 - [ ] T39.8 [A] Test visual de 10 plantillas (capturas de referencia) en CI. Comprobación: CI.
 - [ ] T39.9 [A] Monitor de tiempo de respuesta del origen con alerta en el informe semanal. Comprobación: informe.
 - [ ] T39.10 [A] Informe semanal único (GSC + clics + errores + rendimiento) en docs/gsc-weekly. Comprobación: informe.
-- [ ] T39.11 [M] Test de accesibilidad en CI (axe) en 10 URL. Comprobación: CI.
-- [ ] T39.12 [M] Test de Lighthouse en CI con presupuesto. Comprobación: CI.
-- [ ] T39.13 [M] Test de lint editorial en CI. Comprobación: CI.
-- [ ] T39.14 [M] Test de sitemaps (todas 200) semanal. Comprobación: workflow.
-- [ ] T39.15 [M] Test de robots.txt. Comprobación: CI.
-- [ ] T39.16 [M] Test de redirecciones de idioma. Comprobación: CI.
-- [ ] T39.17 [M] Test de 404 reales. Comprobación: CI.
-- [ ] T39.18 [M] Test de cabeceras de seguridad. Comprobación: CI.
-- [ ] T39.19 [M] Test de tamaño de página por plantilla. Comprobación: CI.
-- [ ] T39.20 [M] Test de herramientas (Playwright). Comprobación: CI.
+- [x] T39.11 [M] Test de accesibilidad en CI (axe) en 10 URL. Comprobación: CI. → (adelantado en T38) (ya estaba) a11y-weekly.yml, axe en 24 páginas
+- [x] T39.12 [M] Test de Lighthouse en CI con presupuesto. Comprobación: CI. → (adelantado en T38) (ya estaba) perf-weekly.yml con presupuesto y Lighthouse móvil de 10 URL
+- [x] T39.13 [M] Test de lint editorial en CI. Comprobación: CI. → (adelantado en T38) (ya estaba) reglas editoriales en qa_live.py (qa-weekly.yml)
+- [x] T39.14 [M] Test de sitemaps (todas 200) semanal. Comprobación: workflow. → (adelantado en T38) (ya estaba) monitors.py sitemaps en monitors-weekly.yml
+- [x] T39.15 [M] Test de robots.txt. Comprobación: CI. → (adelantado en T38) (ya estaba) qa_live.py: robots.txt, sitemap y llms.txt
+- [x] T39.16 [M] Test de redirecciones de idioma. Comprobación: CI. → (adelantado en T38) (ya estaba) qa_live.py redirecciones (/en/rome, barra final, mayúsculas) e i18n_check.py selector sin 301/404
+- [x] T39.17 [M] Test de 404 reales. Comprobación: CI. → (adelantado en T38) (ya estaba) qa_live.py 404 reales
+- [x] T39.18 [M] Test de cabeceras de seguridad. Comprobación: CI. → (adelantado en T38) (ya estaba) qa_live.py cabeceras de seguridad
+- [x] T39.19 [M] Test de tamaño de página por plantilla. Comprobación: CI. → (adelantado en T38) site39.py: tamaño del HTML por plantilla (portada, ciudad, ficha, listas, herramienta, guía, legal) con presupuesto
+- [x] T39.20 [M] Test de herramientas (Playwright). Comprobación: CI. → (adelantado en T38) (ya estaba) tools-browsers.yml, ahora con las herramientas de T38
 - [ ] T39.21 [M] Revisar minutos de Actions y agrupar workflows para no gastar (Carlos redujo el monitor). Comprobación: informe.
 - [ ] T39.22 [M] Unificar workflows semanales en uno. Comprobación: workflow.
 - [ ] T39.23 [M] Alertas solo en el informe (sin enviar a terceros). Comprobación: revisión.
@@ -993,21 +993,21 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 - [ ] T39.28 [M] Test de rendimiento del build. Comprobación: medida.
 - [ ] T39.29 [M] Test de dependencias (npm audit) mensual. Comprobación: informe.
 - [ ] T39.30 [M] Actualizar dependencias menores con pruebas. Comprobación: CI.
-- [ ] T39.31 [M] Test de formatos locales. Comprobación: CI.
-- [ ] T39.32 [M] Test de idioma (detector) en CI. Comprobación: CI.
-- [ ] T39.33 [M] Test de precios con formato correcto. Comprobación: CI.
-- [ ] T39.34 [M] Test de enlaces internos rotos en CI (muestra). Comprobación: CI.
-- [ ] T39.35 [M] Test de imágenes rotas (muestra). Comprobación: CI.
-- [ ] T39.36 [M] Test de datos abiertos (esquema). Comprobación: CI.
-- [ ] T39.37 [M] Test de llms.txt (enlaces 200). Comprobación: CI.
-- [ ] T39.38 [M] Test de feed. Comprobación: CI.
-- [ ] T39.39 [M] Test de manifest y service worker. Comprobación: CI.
-- [ ] T39.40 [M] Documentar todos los tests en docs/qa.md. Comprobación: docs.
-- [ ] T39.41 [B] Badges de estado en README. Comprobación: README.
-- [ ] T39.42 [B] Plantilla de issue para errores. Comprobación: archivo.
-- [ ] T39.43 [B] Script local "check-all" para sesiones. Comprobación: script.
+- [x] T39.31 [M] Test de formatos locales. Comprobación: CI. → (adelantado en T38) (ya estaba) npm run test:format en ci-tests.yml e i18n_check.py
+- [x] T39.32 [M] Test de idioma (detector) en CI. Comprobación: CI. → (adelantado en T38) (ya estaba) monitors.py lang y tools/t31/lang_residue.py
+- [x] T39.33 [M] Test de precios con formato correcto. Comprobación: CI. → (adelantado en T38) site39.py: sin €NaN ni €0 y separador decimal del idioma
+- [x] T39.34 [M] Test de enlaces internos rotos en CI (muestra). Comprobación: CI. → (adelantado en T38) site39.py: muestra de 120 enlaces internos
+- [x] T39.35 [M] Test de imágenes rotas (muestra). Comprobación: CI. → (adelantado en T38) site39.py: muestra de 60 imágenes
+- [x] T39.36 [M] Test de datos abiertos (esquema). Comprobación: CI. → (adelantado en T38) site39.py: esquema de /data/top3hotels.json (campos y tipos) y cabecera del CSV
+- [x] T39.37 [M] Test de llms.txt (enlaces 200). Comprobación: CI. → (adelantado en T38) site39.py: muestra de 40 enlaces de llms.txt
+- [x] T39.38 [M] Test de feed. Comprobación: CI. → (adelantado en T38) site39.py: events.atom y feed.json
+- [x] T39.39 [M] Test de manifest y service worker. Comprobación: CI. → (adelantado en T38) site39.py: manifest con iconos que cargan y sw.js
+- [x] T39.40 [M] Documentar todos los tests en docs/qa.md. Comprobación: docs. → (adelantado en T38) docs/qa.md, tabla "Todas las pruebas"
+- [~] T39.41 [B] Badges de estado en README. Comprobación: README. → (adelantado en T38) insignias de estado en docs/qa.md; el README es el texto del proyecto en Lovable y no lo toco
+- [x] T39.42 [B] Plantilla de issue para errores. Comprobación: archivo. → (adelantado en T38) .github/ISSUE_TEMPLATE/error.md
+- [x] T39.43 [B] Script local "check-all" para sesiones. Comprobación: script. → (adelantado en T38) tools/check-all.sh (build, servidor, rastreo, herramientas y site39)
 - [ ] T39.44 [B] Tiempo de CI <10 min. Comprobación: medida.
-- [ ] T39.45 [B] Cache de npm en CI. Comprobación: workflow.
+- [x] T39.45 [B] Cache de npm en CI. Comprobación: workflow. → (adelantado en T38) (ya estaba) cache: npm en setup-node de ci-tests, a11y-weekly y perf-weekly (T29.27)
 - [ ] T39.46 [B] Limpieza de artefactos viejos. Comprobación: workflow.
 - [ ] T39.47 [B] Revisión de logs de errores del origen (si hay). Comprobación: informe.
 - [ ] T39.48 [B] Revisión mensual de tests rotos. Comprobación: informe.
