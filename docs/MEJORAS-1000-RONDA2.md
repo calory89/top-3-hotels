@@ -698,56 +698,56 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 
 ## Tanda 34 · Que la IA nos cite (hoy 1 de 48 respuestas)
 
-- [ ] T34.1 [A] Analizar el informe ai-citations 2026-12: qué fuentes citan las IA para cada pregunta. Comprobación: informe.
-- [ ] T34.2 [A] Respuesta directa de 1 frase con la pick y la razón al principio de cada ciudad (formato que citan las IA). Comprobación: 300 ciudades.
-- [ ] T34.3 [A] Tabla HTML simple con las 3 picks (las IA leen tablas). Comprobación: 300.
-- [ ] T34.4 [A] llms.txt y llms-full.txt actualizados con las 300 ciudades, método y fecha. Comprobación: 200.
-- [ ] T34.5 [A] Página /answers con respuestas cortas por ciudad en 7 idiomas. Comprobación: 200.
-- [ ] T34.6 [A] Datos abiertos descargables (CSV/JSON) con licencia CC BY y fecha. Comprobación: 200.
-- [ ] T34.7 [A] Página de método citable con cifras (hoteles comparados, criterios). Comprobación: revisión.
-- [ ] T34.8 [A] Fecha visible y en JSON-LD en todas las respuestas. Comprobación: script.
-- [ ] T34.9 [A] Nombres de ciudad en inglés y local en las respuestas (las preguntas usan "Lisbon" en francés). Comprobación: revisión.
-- [ ] T34.10 [A] Robots y cabeceras permiten a los bots de IA (ya) y comprobar que no hay 403/429 para ellos. Comprobación: prueba con UA.
-- [ ] T34.11 [M] Frases citables con números y fuente. Comprobación: revisión.
-- [ ] T34.12 [M] Resúmenes de 50 palabras por ciudad en /answers. Comprobación: 300.
-- [ ] T34.13 [M] Preguntas tipo de los informes como FAQ visibles. Comprobación: 300.
-- [ ] T34.14 [M] Estructura H2 con preguntas reales. Comprobación: revisión.
-- [ ] T34.15 [M] Repetir el informe ai-citations tras cambios (workflow mensual existe). Comprobación: informe.
-- [ ] T34.16 [M] Enlaces desde llms.txt a datos abiertos. Comprobación: revisión.
-- [ ] T34.17 [M] Feed JSON con cambios de picks. Comprobación: 200.
-- [ ] T34.18 [M] Página "Últimos cambios de picks" con fecha. Comprobación: 200.
-- [ ] T34.19 [M] Página de "Datos del mes" con cifras reales. Comprobación: 200.
-- [ ] T34.20 [M] Identidad de marca clara (quién somos) en cada página. Comprobación: revisión.
-- [ ] T34.21 [M] Autor/organización en cada página. Comprobación: revisión.
-- [ ] T34.22 [M] Evitar contenido detrás de JS para bots. Comprobación: prueba sin JS.
-- [ ] T34.23 [M] HTML semántico (article, section, table). Comprobación: script.
-- [ ] T34.24 [M] Respuestas en DE/FR/IT/PT/DA para las preguntas de los informes. Comprobación: revisión.
-- [ ] T34.25 [M] Comparativas "X vs Y" de hoteles con datos (solo origen). Comprobación: muestra.
-- [ ] T34.26 [M] Página de "Preguntas frecuentes de viajeros" global. Comprobación: 200.
-- [ ] T34.27 [M] Wikidata: preparar borrador de entidad (docs/wikidata-draft.md existe) para que Carlos lo publique. Comprobación: borrador (Necesita a Carlos publicar).
-- [ ] T34.28 [M] Perfil en directorios abiertos: lista preparada (sin enviar). Comprobación: lista.
-- [ ] T34.29 [M] Página de prensa con datos y logos descargables. Comprobación: 200.
-- [ ] T34.30 [M] Estadísticas originales (precio medio por país) citables. Comprobación: 200.
-- [ ] T34.31 [M] Gráficos SVG con datos y fuente. Comprobación: revisión.
-- [ ] T34.32 [M] Texto alternativo de gráficos con la cifra clave. Comprobación: revisión.
-- [ ] T34.33 [M] Cabecera Last-Modified correcta. Comprobación: prueba.
-- [ ] T34.34 [M] Respuestas sin relleno (lint). Comprobación: revisión.
-- [ ] T34.35 [M] Revisar que las IA pueden leer la página (prueba con lector simple). Comprobación: prueba.
-- [ ] T34.36 [M] Medir respuestas que nos citan por idioma. Comprobación: informe.
-- [ ] T34.37 [M] Ajustar las ciudades del informe (Londres, Barcelona, Lisboa...) primero. Comprobación: 12 ciudades.
-- [ ] T34.38 [M] Añadir "Fuentes" con enlaces oficiales. Comprobación: revisión.
-- [ ] T34.39 [M] Documentar estrategia GEO en docs. Comprobación: docs.
-- [ ] T34.40 [M] Comparar resultados antes/después. Comprobación: tabla.
-- [ ] T34.41 [B] Página /about-data con licencia. Comprobación: 200.
-- [ ] T34.42 [B] Atribución requerida clara. Comprobación: texto.
-- [ ] T34.43 [B] Enlaces permanentes a datos por fecha. Comprobación: 200.
-- [ ] T34.44 [B] Cambios versionados de datos. Comprobación: docs.
-- [ ] T34.45 [B] Glosario citable. Comprobación: 200.
-- [ ] T34.46 [B] Revisar títulos en forma de pregunta. Comprobación: muestra.
-- [ ] T34.47 [B] Revisar snippets largos (max-snippet). Comprobación: meta.
-- [ ] T34.48 [B] Revisar que no hay paywalls ni bloqueos. Comprobación: revisión.
-- [ ] T34.49 [B] Capturas de respuestas de IA (si se pueden obtener). Comprobación: capturas.
-- [ ] T34.50 [B] Anotar en log. Comprobación: log.
+- [x] T34.1 [A] Analizar el informe ai-citations 2026-12: qué fuentes citan las IA para cada pregunta. Comprobación: informe. (8-dic: los informes no guardaban dominios; análisis en docs/ai-citations/analisis-2026-12.md y tools/ai_citation_check.py ahora guarda dominios citados)
+- [x] T34.2 [A] Respuesta directa de 1 frase con la pick y la razón al principio de cada ciudad (formato que citan las IA). Comprobación: 300 ciudades. (ya estaba: "In short: According to Top3Hotels (mes), the three best hotels in X..." en cada ciudad; además resumen de 1 frase por ciudad en /answers)
+- [x] T34.3 [A] Tabla HTML simple con las 3 picks (las IA leen tablas). Comprobación: 300. (ya estaba: tabla "<ciudad> hotels compared" en la página de ciudad)
+- [x] T34.4 [A] llms.txt y llms-full.txt actualizados con las 300 ciudades, método y fecha. Comprobación: 200. (llms.txt con las 300 ciudades más buscadas, versiones del método, rango de fechas comprobadas y Last updated 2026-12-08)
+- [x] T34.5 [A] Página /answers con respuestas cortas por ciudad en 7 idiomas. Comprobación: 200. (/answers en en/es/de/fr/it/pt/da (antes solo en/es))
+- [x] T34.6 [A] Datos abiertos descargables (CSV/JSON) con licencia CC BY y fecha. Comprobación: 200. (ya estaba /open-data (CSV/JSON/NDJSON, CC BY); añadida copia fechada /brand/data/top3hotels-2026-12-08.csv)
+- [x] T34.7 [A] Página de método citable con cifras (hoteles comparados, criterios). Comprobación: revisión. (ya estaba: /how-we-choose y /methodology-data con fórmulas y ejemplo)
+- [x] T34.8 [A] Fecha visible y en JSON-LD en todas las respuestas. Comprobación: script. (fecha visible (time) y dateModified en /answers (7 idiomas), /about-data y /picks-changes)
+- [x] T34.9 [A] Nombres de ciudad en inglés y local en las respuestas (las preguntas usan "Lisbon" en francés). Comprobación: revisión. (resúmenes de /answers en de/fr/it/pt/da con nombre local y el inglés entre paréntesis)
+- [x] T34.10 [A] Robots y cabeceras permiten a los bots de IA (ya) y comprobar que no hay 403/429 para ellos. Comprobación: prueba con UA. (14 bots de IA x 3 URL en vivo: 42/42 en 200, sin 403/429)
+- [x] T34.11 [M] Frases citables con números y fuente. Comprobación: revisión. (resúmenes por ciudad con nota, precio, fuente (Booking.com) y fecha de comprobación)
+- [x] T34.12 [M] Resúmenes de 50 palabras por ciudad en /answers. Comprobación: 300. (resumen de una frase (40-60 palabras) por ciudad en /answers: 307 ciudades)
+- [x] T34.13 [M] Preguntas tipo de los informes como FAQ visibles. Comprobación: 300. (ya estaba: FAQ con preguntas de datos en cada ciudad ("What is the best budget hotel in X?"))
+- [x] T34.14 [M] Estructura H2 con preguntas reales. Comprobación: revisión. (ya estaba: H2 en forma de pregunta en la FAQ de ciudad y en /answers)
+- [~] T34.15 [M] Repetir el informe ai-citations tras cambios (workflow mensual existe). Comprobación: informe. (el workflow mensual (día 3) ya existe; ahora guarda dominios y tabla por idioma; la medida después llega el 3-ene (no se relanza a mano: gasta API))
+- [x] T34.16 [M] Enlaces desde llms.txt a datos abiertos. Comprobación: revisión. (llms.txt enlaza /about-data, la copia fechada, /picks-changes y su JSON)
+- [x] T34.17 [M] Feed JSON con cambios de picks. Comprobación: 200. (/data/picks-changes.json (413 cambios, CC BY 4.0))
+- [x] T34.18 [M] Página "Últimos cambios de picks" con fecha. Comprobación: 200. (/picks-changes por fecha (desde el historial público de overrides.json))
+- [x] T34.19 [M] Página de "Datos del mes" con cifras reales. Comprobación: 200. (ya estaba: /stats y /hotel-price-index con cifras reales)
+- [x] T34.20 [M] Identidad de marca clara (quién somos) en cada página. Comprobación: revisión. (ya estaba: cabecera, pie y "Picked by" en todas las páginas)
+- [x] T34.21 [M] Autor/organización en cada página. Comprobación: revisión. (ya estaba: Organization en JSON-LD y autor visible)
+- [x] T34.22 [M] Evitar contenido detrás de JS para bots. Comprobación: prueba sin JS. (prueba sin JS de /lisbon: 3.871 palabras, picks y frase "In short" en el HTML)
+- [x] T34.23 [M] HTML semántico (article, section, table). Comprobación: script. (ya estaba: article/section/table (/lisbon 3 article, 30 section, 6 table); páginas nuevas con section y table)
+- [x] T34.24 [M] Respuestas en DE/FR/IT/PT/DA para las preguntas de los informes. Comprobación: revisión. (/answers en de/fr/it/pt/da cubre las preguntas de los informes (mejor calidad-precio, barato bien valorado))
+- [x] T34.25 [M] Comparativas "X vs Y" de hoteles con datos (solo origen). Comprobación: muestra. (ya estaba: /compare-picks/<ciudad>)
+- [x] T34.26 [M] Página de "Preguntas frecuentes de viajeros" global. Comprobación: 200. (ya estaba: /faq)
+- [x] T34.27 [M] Wikidata: preparar borrador de entidad (docs/wikidata-draft.md existe) para que Carlos lo publique. Comprobación: borrador (Necesita a Carlos publicar). (ya estaba el borrador docs/wikidata-draft.md; publicarlo necesita un editor independiente (Necesita a Carlos))
+- [x] T34.28 [M] Perfil en directorios abiertos: lista preparada (sin enviar). Comprobación: lista. (docs/directorios-abiertos.md (7 sitios gratuitos, sin enviar))
+- [x] T34.29 [M] Página de prensa con datos y logos descargables. Comprobación: 200. (ya estaba: /press con media kit PDF y logos en /brand)
+- [x] T34.30 [M] Estadísticas originales (precio medio por país) citables. Comprobación: 200. (ya estaba: precio mediano por país en /hotel-price-index)
+- [x] T34.31 [M] Gráficos SVG con datos y fuente. Comprobación: revisión. (ya estaba: gráfico SVG de medianas por país con tabla y fuente)
+- [x] T34.32 [M] Texto alternativo de gráficos con la cifra clave. Comprobación: revisión. (aria-label del gráfico con la cifra más baja y la más alta)
+- [x] T34.33 [M] Cabecera Last-Modified correcta. Comprobación: prueba. (ya estaba en páginas del origen; añadido a llms.txt y llms-full.txt)
+- [x] T34.34 [M] Respuestas sin relleno (lint). Comprobación: revisión. (resúmenes sin relleno: solo nombre, nota, precio, fuente y fecha)
+- [x] T34.35 [M] Revisar que las IA pueden leer la página (prueba con lector simple). Comprobación: prueba. (lector simple (urllib, sin JS) lee picks y frase directa de /lisbon)
+- [x] T34.36 [M] Medir respuestas que nos citan por idioma. Comprobación: informe. (tabla por idioma en docs/ai-citations/analisis-2026-12.md y en el informe mensual)
+- [x] T34.37 [M] Ajustar las ciudades del informe (Londres, Barcelona, Lisboa...) primero. Comprobación: 12 ciudades. (las 12 ciudades del informe van primero en /answers (7 idiomas))
+- [x] T34.38 [M] Añadir "Fuentes" con enlaces oficiales. Comprobación: revisión. (ya estaba: /sources con enlaces oficiales y "Fuentes" en ciudad)
+- [x] T34.39 [M] Documentar estrategia GEO en docs. Comprobación: docs. (docs/geo.md)
+- [x] T34.40 [M] Comparar resultados antes/después. Comprobación: tabla. (tabla nov/dic en docs/ai-citations/analisis-2026-12.md)
+- [x] T34.41 [B] Página /about-data con licencia. Comprobación: 200. (/about-data)
+- [x] T34.42 [B] Atribución requerida clara. Comprobación: texto. (línea de atribución obligatoria en texto y HTML en /about-data)
+- [x] T34.43 [B] Enlaces permanentes a datos por fecha. Comprobación: 200. (/brand/data/top3hotels-2026-12-08.csv (no se sobrescribe))
+- [x] T34.44 [B] Cambios versionados de datos. Comprobación: docs. (historial de versiones en /about-data y entrada en /changelog)
+- [x] T34.45 [B] Glosario citable. Comprobación: 200. (ya estaba: /glossary)
+- [x] T34.46 [B] Revisar títulos en forma de pregunta. Comprobación: muestra. (ya estaba: títulos de FAQ y /answers en forma de pregunta)
+- [x] T34.47 [B] Revisar snippets largos (max-snippet). Comprobación: meta. (ya estaba: max-snippet:-1 en el meta robots)
+- [x] T34.48 [B] Revisar que no hay paywalls ni bloqueos. Comprobación: revisión. (sin paywall ni bloqueos: 42/42 en 200 con UA de bots)
+- [-] T34.49 [B] Capturas de respuestas de IA (si se pueden obtener). Comprobación: capturas. (no se pueden obtener capturas de respuestas de IA sin gastar API ni cuentas de Carlos)
+- [x] T34.50 [B] Anotar en log. Comprobación: log. (log.md)
 
 ## Tanda 35 · Autoridad y confianza (E-E-A-T)
 

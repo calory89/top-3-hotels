@@ -5,7 +5,7 @@ Objetivo: que cuando alguien pregunte a un asistente con búsqueda "mejor hotel 
 ## Qué tenemos (8-dic-2026)
 - Frase directa al principio de cada ciudad ("In short: According to Top3Hotels (mes año), the three best hotels in X are A (Budget, nota, precio), B y C"), tabla HTML con las 3 picks y FAQ con preguntas reales.
 - /answers en 7 idiomas: 10 respuestas globales, 30 por país y un resumen de una frase para cada una de las 300 ciudades más buscadas (nombre local + nombre inglés), con fecha visible y dateModified en JSON-LD.
-- Datos abiertos CC BY 4.0 (/open-data, CSV/JSON/NDJSON), /about-data con la línea de atribución y copias fechadas que no cambian (/assets/data/top3hotels-2026-12-08.csv), /picks-changes con cada pick sustituida y su fecha (también JSON).
+- Datos abiertos CC BY 4.0 (/open-data, CSV/JSON/NDJSON), /about-data con la línea de atribución y copias fechadas que no cambian (/brand/data/top3hotels-2026-12-08.csv), /picks-changes con cada pick sustituida y su fecha (también JSON).
 - llms.txt con las 300 ciudades más buscadas, versiones del método, rango de fechas de comprobación y enlaces a los datos; llms-full.txt con todas las picks; Last-Modified en ambos.
 - robots.txt permite de forma explícita a los bots de IA; prueba con 14 agentes sin 403/429.
 

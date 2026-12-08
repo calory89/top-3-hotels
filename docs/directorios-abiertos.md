@@ -5,7 +5,7 @@ Lista preparada, sin enviar nada (enviar es cosa de Carlos: requiere sus cuentas
 | Sitio | Qué se publicaría | Requisito | Estado |
 |---|---|---|---|
 | data.europa.eu (portal europeo de datos) | Ficha del dataset CC BY 4.0 (/open-data, /about-data) | Se publica a través de un portal nacional o de un editor registrado | Sin enviar |
-| Zenodo | Copia fechada del CSV (/assets/data/top3hotels-2026-12-08.csv) con DOI | Cuenta (GitHub u ORCID) | Sin enviar |
+| Zenodo | Copia fechada del CSV (/brand/data/top3hotels-2026-12-08.csv) con DOI | Cuenta (GitHub u ORCID) | Sin enviar |
 | Kaggle Datasets | El CSV con la descripción de /about-data | Cuenta de Kaggle | Sin enviar |
 | GitHub (repo público de datos) | CSV + README con licencia y atribución | Decisión de Carlos sobre hacer público un repo | Sin enviar |
 | Wikidata | Elemento de la web | Notabilidad con referencia independiente; no desde la cuenta de Carlos (borrador en docs/wikidata-draft.md) | Borrador |

@@ -12,7 +12,7 @@ export const PICKS_CHANGES34 = {
   changes: CHGS.map((c) => ({ date: c.date, city: c.city, city_id: c.city_id, category: c.category, previous: c.from, current: c.to })),
 };
 /** T34.43: dated snapshots of the full dataset (static files, never overwritten). */
-export const SNAPSHOTS34: { date: string; path: string; rows: number }[] = [{ date: "2026-12-08", path: "/assets/data/top3hotels-2026-12-08.csv", rows: 8364 }];
+export const SNAPSHOTS34: { date: string; path: string; rows: number }[] = [{ date: "2026-12-08", path: "/brand/data/top3hotels-2026-12-08.csv", rows: 8364 }];
 
 export async function picksChanges34() {
   const { byId } = await data();

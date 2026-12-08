@@ -318,7 +318,7 @@ export async function llmsTxt() {
 
 ## Data you can cite
 - [Open data, CC BY 4.0](${SITE}/open-data): every pick as [CSV](${SITE}/data/top3hotels.csv), [JSON](${SITE}/data/top3hotels.json) or [NDJSON](${SITE}/data/cities.ndjson).
-- [About the data](${SITE}/about-data): licence (CC BY 4.0), the attribution line to use and dated copies ([2026-12-08 CSV](${SITE}/assets/data/top3hotels-2026-12-08.csv)).
+- [About the data](${SITE}/about-data): licence (CC BY 4.0), the attribution line to use and dated copies ([2026-12-08 CSV](${SITE}/brand/data/top3hotels-2026-12-08.csv)).
 - [Changes of picks](${SITE}/picks-changes): every hotel replaced and when ([JSON](${SITE}/data/picks-changes.json)).
 - [Hotel Price Index](${SITE}/hotel-price-index): cheapest and most expensive cities for a good hotel.
 - [Rated 9+ under 60 euros](${SITE}/rated-9-under-60)
