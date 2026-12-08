@@ -384,6 +384,6 @@ export function guides36City(slug: string, L: Lang) {
   const gs = (MB[slug] ?? []).map((s) => GBY.get(s)).filter((g): g is G => !!g).map((g) => (g.langs.includes(L) ? [g, L] : [g, "en"]) as [G, Lang]);
   if (!gs.length) return "";
   const u = U36[L];
-  return `<section aria-labelledby="g36"><h2 id="g36">${esc(u.appears)}</h2><ul class="grid">${gs.map(([g, l]) => `<li><a href="${P(l, gPath(g))}"${l !== L ? ` hreflang="${l}"` : ""}>${esc(g.t[l]!)}</a></li>`).join("")}</ul></section>`;
+  return `<section aria-labelledby="g36"><h2 id="g36">${esc(u.appears)}</h2><ul class="grid">${gs.map(([g, l]) => `<li><a href="${P(l, gPath(g))}"${l !== L ? ` hreflang="${l}" lang="${l}"` : ""}>${esc(g.t[l]!)}</a></li>`).join("")}</ul></section>`;
 }
 export const T36_DAY = DAY;

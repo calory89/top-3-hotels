@@ -1,0 +1,2470 @@
+{
+ "when": "2026-12-08T11:38:07.930Z",
+ "base": "http://localhost:8787",
+ "pages": [
+  {
+   "p": "/",
+   "status": 200,
+   "axe": [],
+   "dom": {
+    "noName": [],
+    "imgs": 14,
+    "badAlt": [],
+    "svgLoose": [],
+    "ambiguous": [
+     "check the location and routes ↗ (3)"
+    ],
+    "small": [],
+    "badLists": 0,
+    "fakeLinks": [],
+    "inputs": 2,
+    "dialogs": [
+     {
+      "modal": true,
+      "named": true
+     }
+    ],
+    "carousels": [
+     {
+      "named": true,
+      "btns": 0
+     },
+     {
+      "named": true,
+      "btns": 0
+     },
+     {
+      "named": true,
+      "btns": 0
+     }
+    ],
+    "maps": 0,
+    "charts": 0,
+    "chartTables": 1,
+    "live": 10,
+    "metaRefresh": false,
+    "abbr": 0,
+    "flash": []
+   },
+   "kb": {
+    "stops": 40,
+    "hidden": [],
+    "noRing": [],
+    "trap": false
+   },
+   "zoom200": {
+    "sw": 640,
+    "cw": 640
+   },
+   "errs": []
+  },
+  {
+   "p": "/rome",
+   "status": 200,
+   "axe": [],
+   "dom": {
+    "noName": [],
+    "imgs": 4,
+    "badAlt": [],
+    "svgLoose": [],
+    "ambiguous": [
+     "hotel elide (2)",
+     "harry's bar trevi hotel & restaurant (2)",
+     "map (2)",
+     "faq (2)",
+     "hotel emona aquaeductus (2)",
+     "hotel pools (2)",
+     "hotel gyms (2)"
+    ],
+    "small": [],
+    "badLists": 0,
+    "fakeLinks": [],
+    "inputs": 14,
+    "dialogs": [
+     {
+      "modal": true,
+      "named": true
+     }
+    ],
+    "carousels": [],
+    "maps": 0,
+    "charts": 0,
+    "chartTables": 4,
+    "live": 9,
+    "metaRefresh": false,
+    "abbr": 27,
+    "flash": []
+   },
+   "kb": {
+    "stops": 40,
+    "hidden": [],
+    "noRing": [],
+    "trap": false
+   },
+   "zoom200": {
+    "sw": 640,
+    "cw": 640
+   },
+   "errs": []
+  },
+  {
+   "p": "/hotel/hotel-elide-rome",
+   "status": 200,
+   "axe": [],
+   "dom": {
+    "noName": [],
+    "imgs": 5,
+    "badAlt": [],
+    "svgLoose": [],
+    "ambiguous": [
+     "report an error on this page (2)"
+    ],
+    "small": [
+     "A. Top 3 hotels in Rome 139x17",
+     "A. Hotels in Italy 90x17",
+     "A. Top 3 Budget pick · Rome  180x19"
+    ],
+    "badLists": 0,
+    "fakeLinks": [],
+    "inputs": 1,
+    "dialogs": [
+     {
+      "modal": true,
+      "named": true
+     }
+    ],
+    "carousels": [],
+    "maps": 0,
+    "charts": 1,
+    "chartTables": 3,
+    "live": 1,
+    "metaRefresh": false,
+    "abbr": 26,
+    "flash": []
+   },
+   "kb": {
+    "stops": 40,
+    "hidden": [],
+    "noRing": [],
+    "trap": false
+   },
+   "zoom200": {
+    "sw": 640,
+    "cw": 640
+   },
+   "errs": []
+  },
+  {
+   "p": "/country/italy",
+   "status": 200,
+   "axe": [],
+   "dom": {
+    "noName": [],
+    "imgs": 110,
+    "badAlt": [],
+    "svgLoose": [],
+    "ambiguous": [
+     "abano terme (2)",
+     "amalfi (2)",
+     "assisi (2)",
+     "bari (2)",
+     "bergamo (2)",
+     "bologna (2)",
+     "brescia (2)",
+     "catania (2)",
+     "cattolica (2)",
+     "cesenatico (2)",
+     "gallipoli (2)",
+     "lecce (2)",
+     "lucca (2)",
+     "matera (2)",
+     "merano (2)",
+     "milan (2)",
+     "montecatini terme (2)",
+     "ostuni (2)",
+     "palermo (2)",
+     "riccione (2)",
+     "rimini (2)",
+     "riva del garda (2)",
+     "sanremo (2)",
+     "santa margherita ligure (2)",
+     "sestri levante (2)",
+     "siena (2)",
+     "sirmione (2)",
+     "syracuse (2)",
+     "trieste (2)",
+     "varese (2)",
+     "venice (2)",
+     "viareggio (2)",
+     "viterbo (2)",
+     "hotel europa (3)",
+     "grand hotel palace (2)",
+     "bolzano (2)",
+     "hotel continental (3)",
+     "hotel carlton (2)",
+     "florence (2)",
+     "genoa (2)",
+     "naples (2)",
+     "hotel vittoria (2)",
+     "hotel astoria (2)",
+     "rome (2)",
+     "taormina (2)",
+     "turin (2)",
+     "verona (2)"
+    ],
+    "small": [
+     "a. Abano Terme 5x5",
+     "a. Agrigento 5x5",
+     "a. Alba 5x5",
+     "a. Alessandria 5x5",
+     "a. Alghero 5x5",
+     "a. Amalfi 5x5",
+     "a. AnconaAncona 38x10",
+     "a. Arezzo 5x5",
+     "a. Assisi 5x5",
+     "a. Asti 5x5",
+     "a. Bari 5x5",
+     "a. Benevento 5x5",
+     "a. Bergamo 5x5",
+     "a. Bologna 5x5",
+     "a. BolzanoBolzano 39x10",
+     "a. Brescia 5x5",
+     "a. Brindisi 5x5",
+     "a. Carpi 5x5",
+     "a. Caserta 5x5",
+     "a. Catania 5x5",
+     "a. Cattolica 5x5",
+     "a. Cefalù 5x5",
+     "a. Cesena 5x5",
+     "a. Cesenatico 5x5",
+     "a. Chianciano Terme 5x5",
+     "a. ComoComo 31x10",
+     "a. Cosenza 5x5",
+     "a. Cremona 5x5",
+     "a. Cuneo 5x5",
+     "a. Desenzano del Garda 5x5",
+     "a. Fano 5x5",
+     "a. Ferrara 5x5",
+     "a. FlorenceFlorence 42x10",
+     "a. Foggia 5x5",
+     "a. Foligno 5x5",
+     "a. Forlì 5x5",
+     "a. Forte dei Marmi 5x5",
+     "a. Gaeta 5x5",
+     "a. Gallipoli 5x5",
+     "a. GenoaGenoa 33x10",
+     "a. Grosseto 5x5",
+     "a. Gubbio 5x5",
+     "a. Imola 5x5",
+     "a. Imperia 5x5",
+     "a. La Spezia 5x5",
+     "a. Lamezia Terme 5x5",
+     "a. Latina 5x5",
+     "a. Lecce 5x5",
+     "a. Livorno 5x5",
+     "a. Lucca 5x5",
+     "a. Marsala 5x5",
+     "a. Matera 5x5",
+     "a. Merano 5x5",
+     "a. Messina 5x5",
+     "a. Milan 5x5",
+     "a. Modena 5x5",
+     "a. Modica 5x5",
+     "a. Monopoli 5x5",
+     "a. Montecatini Terme 5x5",
+     "a. NaplesNaples 35x10",
+     "a. Olbia 5x5",
+     "a. Oristano 5x5",
+     "a. Orvieto 5x5",
+     "a. Ostuni 5x5",
+     "a. Palermo 5x5",
+     "a. Parma 5x5",
+     "a. Perugia 5x5",
+     "a. Pesaro 5x5",
+     "a. Pescara 5x5",
+     "a. Piacenza 5x5",
+     "a. Pisa 5x5",
+     "a. Polignano a Mare 5x5",
+     "a. Pompei 5x5",
+     "a. Pordenone 5x5",
+     "a. Potenza 5x5",
+     "a. Ragusa 5x5",
+     "a. Rapallo 5x5",
+     "a. Ravenna 5x5",
+     "a. Reggio Emilia 5x5",
+     "a. Riccione 5x5",
+     "a. Rimini 5x5",
+     "a. Riva del Garda 5x5",
+     "a. RomeRome 30x10",
+     "a. Salerno 5x5",
+     "a. San Benedetto del Tronto 5x5",
+     "a. Sanremo 5x5",
+     "a. Santa Margherita Ligure 5x5",
+     "a. Senigallia 5x5",
+     "a. Sestri Levante 5x5",
+     "a. Siena 5x5",
+     "a. Sirmione 5x5",
+     "a. Sorrento 5x5",
+     "a. Spoleto 5x5",
+     "a. Stresa 5x5",
+     "a. Syracuse 5x5",
+     "a. TaorminaTaormina 44x10",
+     "a. Taranto 5x5",
+     "a. Trani 5x5",
+     "a. Trapani 5x5",
+     "a. Trento 5x5",
+     "a. Treviso 5x5",
+     "a. Trieste 5x5",
+     "a. TurinTurin 28x10",
+     "a. Udine 5x5",
+     "a. Varese 5x5",
+     "a. Venice 5x5",
+     "a. VeronaVerona 36x10",
+     "a. Viareggio 5x5",
+     "a. Vicenza 5x5",
+     "a. Viterbo 5x5"
+    ],
+    "badLists": 0,
+    "fakeLinks": [],
+    "inputs": 6,
+    "dialogs": [
+     {
+      "modal": true,
+      "named": true
+     }
+    ],
+    "carousels": [],
+    "maps": 0,
+    "charts": 0,
+    "chartTables": 1,
+    "live": 2,
+    "metaRefresh": false,
+    "abbr": 40,
+    "flash": []
+   },
+   "kb": {
+    "stops": 40,
+    "hidden": [],
+    "noRing": [],
+    "trap": false
+   },
+   "zoom200": {
+    "sw": 640,
+    "cw": 640
+   },
+   "errs": []
+  },
+  {
+   "p": "/destinations",
+   "status": 200,
+   "axe": [],
+   "dom": {
+    "noName": [],
+    "imgs": 0,
+    "badAlt": [],
+    "svgLoose": [],
+    "ambiguous": [
+     "for hotels (2)",
+     "córdoba (2)",
+     "santa fe (2)",
+     "melbourne (2)",
+     "newcastle (2)",
+     "la paz (2)",
+     "kingston (2)",
+     "london (2)",
+     "vancouver (2)",
+     "windsor (2)",
+     "cuenca (2)",
+     "hong kong (2)",
+     "dublin (2)",
+     "macao (2)",
+     "guadalajara (2)",
+     "mérida (2)",
+     "granada (2)",
+     "lagos (2)",
+     "singapore (2)",
+     "valencia (3)",
+     "durham (2)",
+     "plymouth (2)",
+     "portsmouth (2)",
+     "worcester (2)"
+    ],
+    "small": [
+     "A. Albania 55x19",
+     "A. Andorra 59x19",
+     "A. Argentina 71x19",
+     "A. Armenia 61x19",
+     "A. Australia 65x19",
+     "A. Austria 52x19",
+     "A. Azerbaijan 78x19",
+     "A. Bahrain 55x19",
+     "A. Barbados 70x19",
+     "A. Belgium 59x19",
+     "A. Benin 41x19",
+     "A. Bolivia 48x19",
+     "A. Bosnia and Herzegovina 176x19",
+     "A. Botswana 71x19",
+     "A. Brazil 41x19",
+     "A. Brunei 47x19",
+     "A. Bulgaria 60x19",
+     "A. Cambodia 74x19",
+     "A. Cameroon 75x19",
+     "A. Canada 55x19",
+     "A. Chile 37x19",
+     "A. China 42x19",
+     "A. Colombia 69x19",
+     "A. Costa Rica 77x19",
+     "A. Croatia 52x19",
+     "A. Cyprus 53x19",
+     "A. Czechia 59x19",
+     "A. Denmark 66x19",
+     "A. Dominican Republic 144x19",
+     "A. Ecuador 60x19",
+     "A. Egypt 42x19",
+     "A. Estonia 53x19",
+     "A. Ethiopia 59x19",
+     "A. Faroe Islands 96x19",
+     "A. Fiji 21x19",
+     "A. Finland 53x19",
+     "A. France 50x19",
+     "A. French Guiana 105x19",
+     "A. Georgia 57x19",
+     "A. Germany 66x19",
+     "A. Ghana 47x19",
+     "A. Greece 52x19",
+     "A. Greenland 75x19",
+     "A. Guatemala 78x19",
+     "A. Guyana 56x19",
+     "A. Honduras 71x19",
+     "A. Hong Kong 80x19",
+     "A. Hungary 63x19",
+     "A. Iceland 53x19",
+     "A. India 35x19",
+     "A. Indonesia 71x19",
+     "A. Iraq 28x19",
+     "A. Ireland 50x19",
+     "A. Israel 40x19",
+     "A. Italy 31x19",
+     "A. Ivory Coast 83x19",
+     "A. Jamaica 61x19",
+     "A. Japan 45x19",
+     "A. Jordan 51x19",
+     "A. Kazakhstan 85x19",
+     "A. Kenya 45x19",
+     "A. Laos 34x19",
+     "A. Latvia 44x19",
+     "A. Lebanon 63x19",
+     "A. Lithuania 66x19",
+     "A. Luxembourg 91x19",
+     "A. Macao 49x19",
+     "A. Malaysia 64x19",
+     "A. Maldives 65x19",
+     "A. Malta 41x19",
+     "A. Mexico 53x19",
+     "A. Moldova 62x19",
+     "A. Mongolia 67x19",
+     "A. Montenegro 88x19",
+     "A. Morocco 64x19",
+     "A. Myanmar 69x19",
+     "A. Namibia 59x19",
+     "A. Nepal 42x19",
+     "A. Netherlands 89x19",
+     "A. New Zealand 95x19",
+     "A. Nicaragua 74x19",
+     "A. Nigeria 52x19",
+     "A. North Macedonia 125x19",
+     "A. Norway 56x19",
+     "A. Oman 43x19",
+     "A. Pakistan 62x19",
+     "A. Panama 58x19",
+     "A. Paraguay 68x19",
+     "A. Peru 34x19",
+     "A. Philippines 80x19",
+     "A. Poland 50x19",
+     "A. Portugal 61x19",
+     "A. Qatar 40x19",
+     "A. Romania 63x19",
+     "A. Rwanda 58x19",
+     "A. Samoa 50x19",
+     "A. Saudi Arabia 92x19",
+     "A. Senegal 59x19",
+     "A. Serbia 47x19",
+     "A. Sierra Leone 91x19",
+     "A. Singapore 74x19",
+     "A. Slovakia 61x19",
+     "A. Slovenia 62x19",
+     "A. South Africa 91x19",
+     "A. South Korea 89x19",
+     "A. Spain 41x19",
+     "A. Sri Lanka 67x19",
+     "A. Sweden 58x19",
+     "A. Switzerland 86x19",
+     "A. Taiwan 52x19",
+     "A. Tanzania 65x19",
+     "A. Thailand 63x19",
+     "A. Tunisia 52x19",
+     "A. Türkiye 54x19",
+     "A. Ukraine 56x19",
+     "A. United Arab Emirates 153x19",
+     "A. United Kingdom 116x19",
+     "A. United States 97x19",
+     "A. Uruguay 62x19",
+     "A. Venezuela 76x19",
+     "A. Vietnam 60x19"
+    ],
+    "badLists": 0,
+    "fakeLinks": [],
+    "inputs": 3,
+    "dialogs": [
+     {
+      "modal": true,
+      "named": true
+     }
+    ],
+    "carousels": [],
+    "maps": 0,
+    "charts": 0,
+    "chartTables": 0,
+    "live": 1,
+    "metaRefresh": false,
+    "abbr": 0,
+    "flash": []
+   },
+   "kb": {
+    "stops": 40,
+    "hidden": [],
+    "noRing": [],
+    "trap": false
+   },
+   "zoom200": {
+    "sw": 640,
+    "cw": 640
+   },
+   "errs": []
+  },
+  {
+   "p": "/data-guides/winter-in-europe",
+   "status": 200,
+   "axe": [],
+   "dom": {
+    "noName": [],
+    "imgs": 0,
+    "badAlt": [],
+    "svgLoose": [],
+    "ambiguous": [],
+    "small": [
+     "A. Top 40 47x17",
+     "A. Sources and method 137x17"
+    ],
+    "badLists": 0,
+    "fakeLinks": [],
+    "inputs": 0,
+    "dialogs": [
+     {
+      "modal": true,
+      "named": true
+     }
+    ],
+    "carousels": [],
+    "maps": 0,
+    "charts": 1,
+    "chartTables": 1,
+    "live": 1,
+    "metaRefresh": false,
+    "abbr": 2,
+    "flash": []
+   },
+   "kb": {
+    "stops": 40,
+    "hidden": [],
+    "noRing": [],
+    "trap": false
+   },
+   "zoom200": {
+    "sw": 640,
+    "cw": 640
+   },
+   "errs": []
+  },
+  {
+   "p": "/tools",
+   "status": 200,
+   "axe": [],
+   "dom": {
+    "noName": [],
+    "imgs": 0,
+    "badAlt": [],
+    "svgLoose": [],
+    "ambiguous": [
+     "for hotels (2)"
+    ],
+    "small": [],
+    "badLists": 0,
+    "fakeLinks": [],
+    "inputs": 3,
+    "dialogs": [
+     {
+      "modal": true,
+      "named": true
+     }
+    ],
+    "carousels": [],
+    "maps": 0,
+    "charts": 0,
+    "chartTables": 0,
+    "live": 1,
+    "metaRefresh": false,
+    "abbr": 0,
+    "flash": []
+   },
+   "kb": {
+    "stops": 40,
+    "hidden": [],
+    "noRing": [],
+    "trap": false
+   },
+   "zoom200": {
+    "sw": 640,
+    "cw": 640
+   },
+   "errs": []
+  },
+  {
+   "p": "/contact",
+   "status": 200,
+   "axe": [],
+   "dom": {
+    "noName": [],
+    "imgs": 0,
+    "badAlt": [],
+    "svgLoose": [],
+    "ambiguous": [],
+    "small": [],
+    "badLists": 0,
+    "fakeLinks": [],
+    "inputs": 5,
+    "dialogs": [
+     {
+      "modal": true,
+      "named": true
+     }
+    ],
+    "carousels": [],
+    "maps": 0,
+    "charts": 0,
+    "chartTables": 0,
+    "live": 1,
+    "metaRefresh": false,
+    "abbr": 0,
+    "flash": []
+   },
+   "kb": {
+    "stops": 40,
+    "hidden": [],
+    "noRing": [],
+    "trap": false
+   },
+   "zoom200": {
+    "sw": 640,
+    "cw": 640
+   },
+   "errs": []
+  },
+  {
+   "p": "/faq",
+   "status": 200,
+   "axe": [],
+   "dom": {
+    "noName": [],
+    "imgs": 0,
+    "badAlt": [],
+    "svgLoose": [],
+    "ambiguous": [],
+    "small": [],
+    "badLists": 0,
+    "fakeLinks": [],
+    "inputs": 1,
+    "dialogs": [
+     {
+      "modal": true,
+      "named": true
+     }
+    ],
+    "carousels": [],
+    "maps": 0,
+    "charts": 0,
+    "chartTables": 0,
+    "live": 1,
+    "metaRefresh": false,
+    "abbr": 0,
+    "flash": []
+   },
+   "kb": {
+    "stops": 40,
+    "hidden": [],
+    "noRing": [],
+    "trap": false
+   },
+   "zoom200": {
+    "sw": 640,
+    "cw": 640
+   },
+   "errs": []
+  },
+  {
+   "p": "/lists/spa",
+   "status": 200,
+   "axe": [],
+   "dom": {
+    "noName": [],
+    "imgs": 60,
+    "badAlt": [],
+    "svgLoose": [],
+    "ambiguous": [],
+    "small": [],
+    "badLists": 0,
+    "fakeLinks": [],
+    "inputs": 1,
+    "dialogs": [
+     {
+      "modal": true,
+      "named": true
+     }
+    ],
+    "carousels": [],
+    "maps": 0,
+    "charts": 0,
+    "chartTables": 0,
+    "live": 1,
+    "metaRefresh": false,
+    "abbr": 0,
+    "flash": []
+   },
+   "kb": {
+    "stops": 40,
+    "hidden": [],
+    "noRing": [],
+    "trap": false
+   },
+   "zoom200": {
+    "sw": 640,
+    "cw": 640
+   },
+   "errs": []
+  },
+  {
+   "p": "/es",
+   "status": 200,
+   "axe": [],
+   "dom": {
+    "noName": [],
+    "imgs": 12,
+    "badAlt": [],
+    "svgLoose": [],
+    "ambiguous": [],
+    "small": [],
+    "badLists": 0,
+    "fakeLinks": [],
+    "inputs": 2,
+    "dialogs": [
+     {
+      "modal": true,
+      "named": true
+     }
+    ],
+    "carousels": [],
+    "maps": 0,
+    "charts": 0,
+    "chartTables": 0,
+    "live": 1,
+    "metaRefresh": false,
+    "abbr": 0,
+    "flash": []
+   },
+   "kb": {
+    "stops": 40,
+    "hidden": [],
+    "noRing": [],
+    "trap": false
+   },
+   "zoom200": {
+    "sw": 640,
+    "cw": 640
+   },
+   "errs": []
+  },
+  {
+   "p": "/es/rome",
+   "status": 200,
+   "axe": [],
+   "dom": {
+    "noName": [],
+    "imgs": 4,
+    "badAlt": [],
+    "svgLoose": [],
+    "ambiguous": [
+     "hotel elide (2)",
+     "harry's bar trevi hotel & restaurant (2)",
+     "mapa (2)",
+     "hotel emona aquaeductus (2)"
+    ],
+    "small": [],
+    "badLists": 0,
+    "fakeLinks": [],
+    "inputs": 14,
+    "dialogs": [
+     {
+      "modal": true,
+      "named": true
+     }
+    ],
+    "carousels": [],
+    "maps": 0,
+    "charts": 0,
+    "chartTables": 4,
+    "live": 9,
+    "metaRefresh": false,
+    "abbr": 27,
+    "flash": []
+   },
+   "kb": {
+    "stops": 40,
+    "hidden": [],
+    "noRing": [],
+    "trap": false
+   },
+   "zoom200": {
+    "sw": 640,
+    "cw": 640
+   },
+   "errs": []
+  },
+  {
+   "p": "/es/hotel/hotel-elide-rome",
+   "status": 200,
+   "axe": [],
+   "dom": {
+    "noName": [],
+    "imgs": 5,
+    "badAlt": [],
+    "svgLoose": [],
+    "ambiguous": [
+     "preguntas frecuentes (2)",
+     "informar de un error en esta página (2)"
+    ],
+    "small": [
+     "A. Los 3 mejores hoteles de  207x17",
+     "A. Hoteles en Italia 106x17",
+     "A. Top 3 Elección económica  180x19"
+    ],
+    "badLists": 0,
+    "fakeLinks": [],
+    "inputs": 1,
+    "dialogs": [
+     {
+      "modal": true,
+      "named": true
+     }
+    ],
+    "carousels": [],
+    "maps": 0,
+    "charts": 1,
+    "chartTables": 3,
+    "live": 1,
+    "metaRefresh": false,
+    "abbr": 26,
+    "flash": []
+   },
+   "kb": {
+    "stops": 40,
+    "hidden": [],
+    "noRing": [],
+    "trap": false
+   },
+   "zoom200": {
+    "sw": 640,
+    "cw": 640
+   },
+   "errs": []
+  },
+  {
+   "p": "/es/country/italy",
+   "status": 200,
+   "axe": [],
+   "dom": {
+    "noName": [],
+    "imgs": 110,
+    "badAlt": [],
+    "svgLoose": [],
+    "ambiguous": [
+     "abano terme (2)",
+     "amalfi (2)",
+     "asís (2)",
+     "bari (2)",
+     "bérgamo (2)",
+     "bolonia (2)",
+     "brescia (2)",
+     "catania (2)",
+     "cattolica (2)",
+     "cesenatico (2)",
+     "gallipoli (2)",
+     "lecce (2)",
+     "lucca (2)",
+     "matera (2)",
+     "merano (2)",
+     "milán (2)",
+     "montecatini terme (2)",
+     "ostuni (2)",
+     "palermo (2)",
+     "riccione (2)",
+     "rímini (2)",
+     "riva del garda (2)",
+     "san remo (2)",
+     "santa margherita ligure (2)",
+     "sestri levante (2)",
+     "siena (2)",
+     "sirmione (2)",
+     "siracusa (2)",
+     "trieste (2)",
+     "varese (2)",
+     "venecia (2)",
+     "viareggio (2)",
+     "viterbo (2)",
+     "hotel europa (3)",
+     "grand hotel palace (2)",
+     "bolzano (2)",
+     "hotel continental (3)",
+     "hotel carlton (2)",
+     "florencia (2)",
+     "génova (2)",
+     "nápoles (2)",
+     "hotel vittoria (2)",
+     "hotel astoria (2)",
+     "roma (2)",
+     "taormina (2)",
+     "turín (2)",
+     "verona (2)"
+    ],
+    "small": [
+     "a. Abano Terme 5x5",
+     "a. Agrigento 5x5",
+     "a. Alba 5x5",
+     "a. Alessandria 5x5",
+     "a. Alguer 5x5",
+     "a. Amalfi 5x5",
+     "a. AnconaAncona 38x10",
+     "a. Arezzo 5x5",
+     "a. Asís 5x5",
+     "a. Asti 5x5",
+     "a. Bari 5x5",
+     "a. Benevento 5x5",
+     "a. Bérgamo 5x5",
+     "a. Bolonia 5x5",
+     "a. BolzanoBolzano 39x10",
+     "a. Brescia 5x5",
+     "a. Bríndisi 5x5",
+     "a. Carpi 5x5",
+     "a. Caserta 5x5",
+     "a. Catania 5x5",
+     "a. Cattolica 5x5",
+     "a. Cefalú 5x5",
+     "a. Cesena 5x5",
+     "a. Cesenatico 5x5",
+     "a. Chianciano Terme 5x5",
+     "a. ComoComo 31x10",
+     "a. Cosenza 5x5",
+     "a. Cremona 5x5",
+     "a. Cuneo 5x5",
+     "a. Desenzano del Garda 5x5",
+     "a. Fano 5x5",
+     "a. Ferrara 5x5",
+     "a. FlorenciaFlorencia 44x10",
+     "a. Foggia 5x5",
+     "a. Foligno 5x5",
+     "a. Forlì 5x5",
+     "a. Forte dei Marmi 5x5",
+     "a. Gaeta 5x5",
+     "a. Gallipoli 5x5",
+     "a. GénovaGénova 38x10",
+     "a. Grosseto 5x5",
+     "a. Gubbio 5x5",
+     "a. Imola 5x5",
+     "a. Imperia 5x5",
+     "a. La Spezia 5x5",
+     "a. Lamezia Terme 5x5",
+     "a. Latina 5x5",
+     "a. Lecce 5x5",
+     "a. Livorno 5x5",
+     "a. Lucca 5x5",
+     "a. Marsala 5x5",
+     "a. Matera 5x5",
+     "a. Merano 5x5",
+     "a. Mesina 5x5",
+     "a. Milán 5x5",
+     "a. Módena 5x5",
+     "a. Modica 5x5",
+     "a. Monopoli 5x5",
+     "a. Montecatini Terme 5x5",
+     "a. NápolesNápoles 40x10",
+     "a. Olbia 5x5",
+     "a. Oristán 5x5",
+     "a. Orvieto 5x5",
+     "a. Ostuni 5x5",
+     "a. Palermo 5x5",
+     "a. Parma 5x5",
+     "a. Perugia 5x5",
+     "a. Pésaro 5x5",
+     "a. Pescara 5x5",
+     "a. Piacenza 5x5",
+     "a. Pisa 5x5",
+     "a. Polignano a Mare 5x5",
+     "a. Pompeya 5x5",
+     "a. Pordenone 5x5",
+     "a. Potenza 5x5",
+     "a. Ragusa 5x5",
+     "a. Rapallo 5x5",
+     "a. Ravena 5x5",
+     "a. Reggio Emilia 5x5",
+     "a. Riccione 5x5",
+     "a. Rímini 5x5",
+     "a. Riva del Garda 5x5",
+     "a. RomaRoma 30x10",
+     "a. Salerno 5x5",
+     "a. San Benedetto del Tronto 5x5",
+     "a. San Remo 5x5",
+     "a. Santa Margherita Ligure 5x5",
+     "a. Senigallia 5x5",
+     "a. Sestri Levante 5x5",
+     "a. Siena 5x5",
+     "a. Sirmione 5x5",
+     "a. Sorrento 5x5",
+     "a. Spoleto 5x5",
+     "a. Stresa 5x5",
+     "a. Siracusa 5x5",
+     "a. TaorminaTaormina 44x10",
+     "a. Tarento 5x5",
+     "a. Trani 5x5",
+     "a. Trapani 5x5",
+     "a. Trento 5x5",
+     "a. Treviso 5x5",
+     "a. Trieste 5x5",
+     "a. TurínTurín 28x10",
+     "a. Údine 5x5",
+     "a. Varese 5x5",
+     "a. Venecia 5x5",
+     "a. VeronaVerona 36x10",
+     "a. Viareggio 5x5",
+     "a. Vicenza 5x5",
+     "a. Viterbo 5x5"
+    ],
+    "badLists": 0,
+    "fakeLinks": [],
+    "inputs": 6,
+    "dialogs": [
+     {
+      "modal": true,
+      "named": true
+     }
+    ],
+    "carousels": [],
+    "maps": 0,
+    "charts": 0,
+    "chartTables": 1,
+    "live": 2,
+    "metaRefresh": false,
+    "abbr": 40,
+    "flash": []
+   },
+   "kb": {
+    "stops": 40,
+    "hidden": [],
+    "noRing": [],
+    "trap": false
+   },
+   "zoom200": {
+    "sw": 640,
+    "cw": 640
+   },
+   "errs": []
+  },
+  {
+   "p": "/es/destinations",
+   "status": 200,
+   "axe": [],
+   "dom": {
+    "noName": [],
+    "imgs": 0,
+    "badAlt": [],
+    "svgLoose": [],
+    "ambiguous": [
+     "córdoba (3)",
+     "santa fe (2)",
+     "melbourne (2)",
+     "newcastle (2)",
+     "la paz (2)",
+     "kingston (2)",
+     "vancouver (2)",
+     "windsor (2)",
+     "san josé (2)",
+     "cuenca (2)",
+     "granada (2)",
+     "guadalajara (2)",
+     "mérida (2)",
+     "valencia (3)",
+     "birmingham (2)",
+     "cambridge (2)",
+     "durham (2)",
+     "monterrey (2)",
+     "plymouth (2)",
+     "portsmouth (2)",
+     "worcester (2)",
+     "luxemburgo (2)",
+     "lagos (2)",
+     "singapur (2)",
+     "túnez (2)"
+    ],
+    "small": [
+     "A. Albania 55x19",
+     "A. Alemania 68x19",
+     "A. Andorra 59x19",
+     "A. Arabia Saudí 92x19",
+     "A. Argentina 71x19",
+     "A. Armenia 61x19",
+     "A. Australia 65x19",
+     "A. Austria 52x19",
+     "A. Azerbaiyán 83x19",
+     "A. Barbados 70x19",
+     "A. Baréin 46x19",
+     "A. Bélgica 54x19",
+     "A. Benín 41x19",
+     "A. Bolivia 48x19",
+     "A. Bosnia y Herzegovina 157x19",
+     "A. Botsuana 68x19",
+     "A. Brasil 40x19",
+     "A. Brunéi 47x19",
+     "A. Bulgaria 60x19",
+     "A. Camboya 69x19",
+     "A. Camerún 66x19",
+     "A. Canadá 55x19",
+     "A. Catar 40x19",
+     "A. Chequia 60x19",
+     "A. Chile 37x19",
+     "A. China 42x19",
+     "A. Chipre 48x19",
+     "A. Colombia 69x19",
+     "A. Corea del Sur 98x19",
+     "A. Costa Rica 77x19",
+     "A. Côte d’Ivoire 92x19",
+     "A. Croacia 56x19",
+     "A. Dinamarca 78x19",
+     "A. Ecuador 60x19",
+     "A. Egipto 46x19",
+     "A. Emiratos Árabes Unidos 174x19",
+     "A. Eslovaquia 78x19",
+     "A. Eslovenia 69x19",
+     "A. España 53x19",
+     "A. Estados Unidos 113x19",
+     "A. Estonia 53x19",
+     "A. Etiopía 49x19",
+     "A. Filipinas 60x19",
+     "A. Finlandia 66x19",
+     "A. Fiyi 26x19",
+     "A. Francia 53x19",
+     "A. Georgia 57x19",
+     "A. Ghana 47x19",
+     "A. Grecia 47x19",
+     "A. Groenlandia 88x19",
+     "A. Guatemala 78x19",
+     "A. Guayana Francesa 134x19",
+     "A. Guyana 56x19",
+     "A. Honduras 71x19",
+     "A. Hungría 58x19",
+     "A. India 35x19",
+     "A. Indonesia 71x19",
+     "A. Irak 27x19",
+     "A. Irlanda 50x19",
+     "A. Islandia 56x19",
+     "A. Islas Feroe 78x19",
+     "A. Israel 40x19",
+     "A. Italia 35x19",
+     "A. Jamaica 61x19",
+     "A. Japón 45x19",
+     "A. Jordania 63x19",
+     "A. Kazajistán 76x19",
+     "A. Kenia 41x19",
+     "A. Laos 34x19",
+     "A. Letonia 53x19",
+     "A. Líbano 49x19",
+     "A. Lituania 57x19",
+     "A. Luxemburgo 91x19",
+     "A. Macedonia del Norte 151x19",
+     "A. Malasia 56x19",
+     "A. Maldivas 65x19",
+     "A. Malta 41x19",
+     "A. Marruecos 79x19",
+     "A. México 53x19",
+     "A. Moldavia 66x19",
+     "A. Mongolia 67x19",
+     "A. Montenegro 88x19",
+     "A. Myanmar (Birmania) 147x19",
+     "A. Namibia 59x19",
+     "A. Nepal 42x19",
+     "A. Nicaragua 74x19",
+     "A. Nigeria 52x19",
+     "A. Noruega 63x19",
+     "A. Nueva Zelanda 109x19",
+     "A. Omán 43x19",
+     "A. Países Bajos 91x19",
+     "A. Pakistán 62x19",
+     "A. Panamá 58x19",
+     "A. Paraguay 68x19",
+     "A. Perú 34x19",
+     "A. Polonia 53x19",
+     "A. Portugal 61x19",
+     "A. RAE de Hong Kong (China) 193x19",
+     "A. RAE de Macao (China) 162x19",
+     "A. Reino Unido 87x19",
+     "A. República Dominicana 161x19",
+     "A. Ruanda 55x19",
+     "A. Rumanía 63x19",
+     "A. Samoa 50x19",
+     "A. Senegal 59x19",
+     "A. Serbia 47x19",
+     "A. Sierra Leona 91x19",
+     "A. Singapur 65x19",
+     "A. Sri Lanka 67x19",
+     "A. Sudáfrica 70x19",
+     "A. Suecia 49x19",
+     "A. Suiza 40x19",
+     "A. Tailandia 65x19",
+     "A. Taiwán 52x19",
+     "A. Tanzania 65x19",
+     "A. Túnez 44x19",
+     "A. Turquía 55x19",
+     "A. Ucrania 56x19",
+     "A. Uruguay 62x19",
+     "A. Venezuela 76x19",
+     "A. Vietnam 60x19"
+    ],
+    "badLists": 0,
+    "fakeLinks": [],
+    "inputs": 3,
+    "dialogs": [
+     {
+      "modal": true,
+      "named": true
+     }
+    ],
+    "carousels": [],
+    "maps": 0,
+    "charts": 0,
+    "chartTables": 0,
+    "live": 1,
+    "metaRefresh": false,
+    "abbr": 0,
+    "flash": []
+   },
+   "kb": {
+    "stops": 40,
+    "hidden": [],
+    "noRing": [],
+    "trap": false
+   },
+   "zoom200": {
+    "sw": 640,
+    "cw": 640
+   },
+   "errs": []
+  },
+  {
+   "p": "/es/data-guides/winter-in-europe",
+   "status": 200,
+   "axe": [],
+   "dom": {
+    "noName": [],
+    "imgs": 0,
+    "badAlt": [],
+    "svgLoose": [],
+    "ambiguous": [
+     "cómo elegimos (2)"
+    ],
+    "small": [
+     "A. Top 40 47x17",
+     "A. Fuentes y método 118x17"
+    ],
+    "badLists": 0,
+    "fakeLinks": [],
+    "inputs": 0,
+    "dialogs": [
+     {
+      "modal": true,
+      "named": true
+     }
+    ],
+    "carousels": [],
+    "maps": 0,
+    "charts": 1,
+    "chartTables": 1,
+    "live": 1,
+    "metaRefresh": false,
+    "abbr": 2,
+    "flash": []
+   },
+   "kb": {
+    "stops": 40,
+    "hidden": [],
+    "noRing": [],
+    "trap": false
+   },
+   "zoom200": {
+    "sw": 640,
+    "cw": 640
+   },
+   "errs": []
+  },
+  {
+   "p": "/es/tools",
+   "status": 200,
+   "axe": [],
+   "dom": {
+    "noName": [],
+    "imgs": 0,
+    "badAlt": [],
+    "svgLoose": [],
+    "ambiguous": [],
+    "small": [],
+    "badLists": 0,
+    "fakeLinks": [],
+    "inputs": 3,
+    "dialogs": [
+     {
+      "modal": true,
+      "named": true
+     }
+    ],
+    "carousels": [],
+    "maps": 0,
+    "charts": 0,
+    "chartTables": 0,
+    "live": 1,
+    "metaRefresh": false,
+    "abbr": 0,
+    "flash": []
+   },
+   "kb": {
+    "stops": 40,
+    "hidden": [],
+    "noRing": [],
+    "trap": false
+   },
+   "zoom200": {
+    "sw": 640,
+    "cw": 640
+   },
+   "errs": []
+  },
+  {
+   "p": "/es/contact",
+   "status": 200,
+   "axe": [],
+   "dom": {
+    "noName": [],
+    "imgs": 0,
+    "badAlt": [],
+    "svgLoose": [],
+    "ambiguous": [],
+    "small": [],
+    "badLists": 0,
+    "fakeLinks": [],
+    "inputs": 5,
+    "dialogs": [
+     {
+      "modal": true,
+      "named": true
+     }
+    ],
+    "carousels": [],
+    "maps": 0,
+    "charts": 0,
+    "chartTables": 0,
+    "live": 1,
+    "metaRefresh": false,
+    "abbr": 0,
+    "flash": []
+   },
+   "kb": {
+    "stops": 40,
+    "hidden": [],
+    "noRing": [],
+    "trap": false
+   },
+   "zoom200": {
+    "sw": 640,
+    "cw": 640
+   },
+   "errs": []
+  },
+  {
+   "p": "/es/faq",
+   "status": 200,
+   "axe": [],
+   "dom": {
+    "noName": [],
+    "imgs": 0,
+    "badAlt": [],
+    "svgLoose": [],
+    "ambiguous": [],
+    "small": [],
+    "badLists": 0,
+    "fakeLinks": [],
+    "inputs": 1,
+    "dialogs": [
+     {
+      "modal": true,
+      "named": true
+     }
+    ],
+    "carousels": [],
+    "maps": 0,
+    "charts": 0,
+    "chartTables": 0,
+    "live": 1,
+    "metaRefresh": false,
+    "abbr": 0,
+    "flash": []
+   },
+   "kb": {
+    "stops": 40,
+    "hidden": [],
+    "noRing": [],
+    "trap": false
+   },
+   "zoom200": {
+    "sw": 640,
+    "cw": 640
+   },
+   "errs": []
+  },
+  {
+   "p": "/es/lists/spa",
+   "status": 200,
+   "axe": [],
+   "dom": {
+    "noName": [],
+    "imgs": 60,
+    "badAlt": [],
+    "svgLoose": [],
+    "ambiguous": [],
+    "small": [],
+    "badLists": 0,
+    "fakeLinks": [],
+    "inputs": 1,
+    "dialogs": [
+     {
+      "modal": true,
+      "named": true
+     }
+    ],
+    "carousels": [],
+    "maps": 0,
+    "charts": 0,
+    "chartTables": 0,
+    "live": 1,
+    "metaRefresh": false,
+    "abbr": 0,
+    "flash": []
+   },
+   "kb": {
+    "stops": 40,
+    "hidden": [],
+    "noRing": [],
+    "trap": false
+   },
+   "zoom200": {
+    "sw": 640,
+    "cw": 640
+   },
+   "errs": []
+  },
+  {
+   "p": "/de",
+   "status": 200,
+   "axe": [],
+   "dom": {
+    "noName": [],
+    "imgs": 12,
+    "badAlt": [],
+    "svgLoose": [],
+    "ambiguous": [],
+    "small": [],
+    "badLists": 0,
+    "fakeLinks": [],
+    "inputs": 2,
+    "dialogs": [
+     {
+      "modal": true,
+      "named": true
+     }
+    ],
+    "carousels": [],
+    "maps": 0,
+    "charts": 0,
+    "chartTables": 0,
+    "live": 1,
+    "metaRefresh": false,
+    "abbr": 0,
+    "flash": []
+   },
+   "kb": {
+    "stops": 40,
+    "hidden": [],
+    "noRing": [],
+    "trap": false
+   },
+   "zoom200": {
+    "sw": 640,
+    "cw": 640
+   },
+   "errs": []
+  },
+  {
+   "p": "/de/rome",
+   "status": 200,
+   "axe": [],
+   "dom": {
+    "noName": [],
+    "imgs": 4,
+    "badAlt": [],
+    "svgLoose": [],
+    "ambiguous": [
+     "hotel elide (2)",
+     "harry's bar trevi hotel & restaurant (2)",
+     "karte (2)",
+     "faq (2)",
+     "hotel emona aquaeductus (2)",
+     "hotelpools (2)",
+     "hotel-fitnessräume (2)"
+    ],
+    "small": [],
+    "badLists": 0,
+    "fakeLinks": [],
+    "inputs": 14,
+    "dialogs": [
+     {
+      "modal": true,
+      "named": true
+     }
+    ],
+    "carousels": [],
+    "maps": 0,
+    "charts": 0,
+    "chartTables": 4,
+    "live": 9,
+    "metaRefresh": false,
+    "abbr": 17,
+    "flash": []
+   },
+   "kb": {
+    "stops": 40,
+    "hidden": [],
+    "noRing": [],
+    "trap": false
+   },
+   "zoom200": {
+    "sw": 640,
+    "cw": 640
+   },
+   "errs": []
+  },
+  {
+   "p": "/de/hotel/hotel-elide-rome",
+   "status": "redirect:https://www.top3hotels.com/hotel/hotel-elide-rome"
+  },
+  {
+   "p": "/de/country/italy",
+   "status": 200,
+   "axe": [],
+   "dom": {
+    "noName": [],
+    "imgs": 110,
+    "badAlt": [],
+    "svgLoose": [],
+    "ambiguous": [
+     "abano terme (2)",
+     "amalfi (2)",
+     "assisi (2)",
+     "bari (2)",
+     "bergamo (2)",
+     "bologna (2)",
+     "brescia (2)",
+     "catania (2)",
+     "cattolica (2)",
+     "cesenatico (2)",
+     "gallipoli (2)",
+     "lecce (2)",
+     "lucca (2)",
+     "matera (2)",
+     "meran (2)",
+     "mailand (2)",
+     "montecatini terme (2)",
+     "ostuni (2)",
+     "palermo (2)",
+     "riccione (2)",
+     "rimini (2)",
+     "riva del garda (2)",
+     "sanremo (2)",
+     "santa margherita ligure (2)",
+     "sestri levante (2)",
+     "siena (2)",
+     "sirmione (2)",
+     "syrakus (2)",
+     "triest (2)",
+     "varese (2)",
+     "venedig (2)",
+     "viareggio (2)",
+     "viterbo (2)",
+     "hotel europa (3)",
+     "grand hotel palace (2)",
+     "bozen (2)",
+     "hotel continental (3)",
+     "hotel carlton (2)",
+     "florenz (2)",
+     "genua (2)",
+     "neapel (2)",
+     "hotel vittoria (2)",
+     "hotel astoria (2)",
+     "rom (2)",
+     "taormina (2)",
+     "turin (2)",
+     "verona (2)"
+    ],
+    "small": [
+     "a. Abano Terme 5x5",
+     "a. Agrigent 5x5",
+     "a. Alba 5x5",
+     "a. Alessandria 5x5",
+     "a. Alghero 5x5",
+     "a. Amalfi 5x5",
+     "a. AnconaAncona 38x10",
+     "a. Arezzo 5x5",
+     "a. Assisi 5x5",
+     "a. Asti 5x5",
+     "a. Bari 5x5",
+     "a. Benevent 5x5",
+     "a. Bergamo 5x5",
+     "a. Bologna 5x5",
+     "a. BozenBozen 32x10",
+     "a. Brescia 5x5",
+     "a. Brindisi 5x5",
+     "a. Carpi 5x5",
+     "a. Caserta 5x5",
+     "a. Catania 5x5",
+     "a. Cattolica 5x5",
+     "a. Cefalù 5x5",
+     "a. Cesena 5x5",
+     "a. Cesenatico 5x5",
+     "a. Chianciano Terme 5x5",
+     "a. ComoComo 31x10",
+     "a. Cosenza 5x5",
+     "a. Cremona 5x5",
+     "a. Cuneo 5x5",
+     "a. Desenzano del Garda 5x5",
+     "a. Fano 5x5",
+     "a. Ferrara 5x5",
+     "a. FlorenzFlorenz 37x10",
+     "a. Foggia 5x5",
+     "a. Foligno 5x5",
+     "a. Forlì 5x5",
+     "a. Forte dei Marmi 5x5",
+     "a. Gaeta 5x5",
+     "a. Gallipoli 5x5",
+     "a. GenuaGenua 33x10",
+     "a. Grosseto 5x5",
+     "a. Gubbio 5x5",
+     "a. Imola 5x5",
+     "a. Imperia 5x5",
+     "a. La Spezia 5x5",
+     "a. Lamezia Terme 5x5",
+     "a. Latina 5x5",
+     "a. Lecce 5x5",
+     "a. Livorno 5x5",
+     "a. Lucca 5x5",
+     "a. Marsala 5x5",
+     "a. Matera 5x5",
+     "a. Meran 5x5",
+     "a. Messina 5x5",
+     "a. Mailand 5x5",
+     "a. Modena 5x5",
+     "a. Modica 5x5",
+     "a. Monopoli 5x5",
+     "a. Montecatini Terme 5x5",
+     "a. NeapelNeapel 35x10",
+     "a. Olbia 5x5",
+     "a. Oristano 5x5",
+     "a. Orvieto 5x5",
+     "a. Ostuni 5x5",
+     "a. Palermo 5x5",
+     "a. Parma 5x5",
+     "a. Perugia 5x5",
+     "a. Pesaro 5x5",
+     "a. Pescara 5x5",
+     "a. Piacenza 5x5",
+     "a. Pisa 5x5",
+     "a. Polignano a Mare 5x5",
+     "a. Pompei 5x5",
+     "a. Pordenone 5x5",
+     "a. Potenza 5x5",
+     "a. Ragusa 5x5",
+     "a. Rapallo 5x5",
+     "a. Ravenna 5x5",
+     "a. Reggio nell'Emilia 5x5",
+     "a. Riccione 5x5",
+     "a. Rimini 5x5",
+     "a. Riva del Garda 5x5",
+     "a. RomRom 25x10",
+     "a. Salerno 5x5",
+     "a. San Benedetto del Tronto 5x5",
+     "a. Sanremo 5x5",
+     "a. Santa Margherita Ligure 5x5",
+     "a. Senigallia 5x5",
+     "a. Sestri Levante 5x5",
+     "a. Siena 5x5",
+     "a. Sirmione 5x5",
+     "a. Sorrent 5x5",
+     "a. Spoleto 5x5",
+     "a. Stresa 5x5",
+     "a. Syrakus 5x5",
+     "a. TaorminaTaormina 44x10",
+     "a. Tarent 5x5",
+     "a. Trani 5x5",
+     "a. Trapani 5x5",
+     "a. Trient 5x5",
+     "a. Treviso 5x5",
+     "a. Triest 5x5",
+     "a. TurinTurin 28x10",
+     "a. Udine 5x5",
+     "a. Varese 5x5",
+     "a. Venedig 5x5",
+     "a. VeronaVerona 36x10",
+     "a. Viareggio 5x5",
+     "a. Vicenza 5x5",
+     "a. Viterbo 5x5"
+    ],
+    "badLists": 0,
+    "fakeLinks": [],
+    "inputs": 6,
+    "dialogs": [
+     {
+      "modal": true,
+      "named": true
+     }
+    ],
+    "carousels": [],
+    "maps": 0,
+    "charts": 0,
+    "chartTables": 1,
+    "live": 2,
+    "metaRefresh": false,
+    "abbr": 40,
+    "flash": []
+   },
+   "kb": {
+    "stops": 40,
+    "hidden": [],
+    "noRing": [],
+    "trap": false
+   },
+   "zoom200": {
+    "sw": 640,
+    "cw": 640
+   },
+   "errs": []
+  },
+  {
+   "p": "/de/destinations",
+   "status": 200,
+   "axe": [],
+   "dom": {
+    "noName": [],
+    "imgs": 0,
+    "badAlt": [],
+    "svgLoose": [],
+    "ambiguous": [
+     "córdoba (3)",
+     "santa fe (2)",
+     "melbourne (2)",
+     "newcastle (2)",
+     "la paz (2)",
+     "san josé (2)",
+     "cuenca (2)",
+     "dublin (2)",
+     "kingston (2)",
+     "london (2)",
+     "vancouver (2)",
+     "windsor (2)",
+     "luxemburg (2)",
+     "guadalajara (2)",
+     "mérida (2)",
+     "granada (2)",
+     "lagos (2)",
+     "singapur (2)",
+     "valencia (3)",
+     "birmingham (2)",
+     "cambridge (2)",
+     "durham (2)",
+     "plymouth (2)",
+     "portsmouth (2)",
+     "worcester (2)"
+    ],
+    "small": [
+     "A. Ägypten 61x19",
+     "A. Albanien 64x19",
+     "A. Andorra 59x19",
+     "A. Argentinien 84x19",
+     "A. Armenien 71x19",
+     "A. Aserbaidschan 109x19",
+     "A. Äthiopien 69x19",
+     "A. Australien 74x19",
+     "A. Bahrain 55x19",
+     "A. Barbados 70x19",
+     "A. Belgien 54x19",
+     "A. Benin 41x19",
+     "A. Bolivien 58x19",
+     "A. Bosnien und Herzegowina 189x19",
+     "A. Botsuana 68x19",
+     "A. Brasilien 62x19",
+     "A. Brunei Darussalam 137x19",
+     "A. Bulgarien 69x19",
+     "A. Chile 37x19",
+     "A. China 42x19",
+     "A. Costa Rica 77x19",
+     "A. Côte d’Ivoire 92x19",
+     "A. Dänemark 74x19",
+     "A. Deutschland 91x19",
+     "A. Dominikanische Republik 182x19",
+     "A. Ecuador 60x19",
+     "A. Estland 54x19",
+     "A. Färöer 47x19",
+     "A. Fidschi 52x19",
+     "A. Finnland 62x19",
+     "A. Frankreich 77x19",
+     "A. Französisch-Guayana 159x19",
+     "A. Georgien 66x19",
+     "A. Ghana 47x19",
+     "A. Griechenland 97x19",
+     "A. Grönland 66x19",
+     "A. Guatemala 78x19",
+     "A. Guyana 56x19",
+     "A. Honduras 71x19",
+     "A. Indien 45x19",
+     "A. Indonesien 80x19",
+     "A. Irak 27x19",
+     "A. Irland 41x19",
+     "A. Island 43x19",
+     "A. Israel 40x19",
+     "A. Italien 44x19",
+     "A. Jamaika 61x19",
+     "A. Japan 45x19",
+     "A. Jordanien 73x19",
+     "A. Kambodscha 95x19",
+     "A. Kamerun 66x19",
+     "A. Kanada 55x19",
+     "A. Kasachstan 85x19",
+     "A. Katar 39x19",
+     "A. Kenia 41x19",
+     "A. Kolumbien 77x19",
+     "A. Kroatien 61x19",
+     "A. Laos 34x19",
+     "A. Lettland 59x19",
+     "A. Libanon 58x19",
+     "A. Litauen 54x19",
+     "A. Luxemburg 82x19",
+     "A. Malaysia 64x19",
+     "A. Malediven 75x19",
+     "A. Malta 41x19",
+     "A. Marokko 63x19",
+     "A. Mexiko 52x19",
+     "A. Mongolei 67x19",
+     "A. Montenegro 88x19",
+     "A. Myanmar 69x19",
+     "A. Namibia 59x19",
+     "A. Nepal 42x19",
+     "A. Neuseeland 87x19",
+     "A. Nicaragua 74x19",
+     "A. Niederlande 89x19",
+     "A. Nigeria 52x19",
+     "A. Nordmazedonien 124x19",
+     "A. Norwegen 75x19",
+     "A. Oman 43x19",
+     "A. Österreich 76x19",
+     "A. Pakistan 62x19",
+     "A. Panama 58x19",
+     "A. Paraguay 68x19",
+     "A. Peru 34x19",
+     "A. Philippinen 81x19",
+     "A. Polen 41x19",
+     "A. Portugal 61x19",
+     "A. Republik Moldau 121x19",
+     "A. Ruanda 55x19",
+     "A. Rumänien 72x19",
+     "A. Samoa 50x19",
+     "A. Saudi-Arabien 104x19",
+     "A. Schweden 76x19",
+     "A. Schweiz 61x19",
+     "A. Senegal 59x19",
+     "A. Serbien 56x19",
+     "A. Sierra Leone 91x19",
+     "A. Singapur 65x19",
+     "A. Slowakei 65x19",
+     "A. Slowenien 75x19",
+     "A. Sonderverwaltungsregion H 267x19",
+     "A. Sonderverwaltungsregion M 242x19",
+     "A. Spanien 59x19",
+     "A. Sri Lanka 67x19",
+     "A. Südafrika 70x19",
+     "A. Südkorea 69x19",
+     "A. Taiwan 52x19",
+     "A. Tansania 65x19",
+     "A. Thailand 63x19",
+     "A. Tschechien 84x19",
+     "A. Tunesien 66x19",
+     "A. Türkei 46x19",
+     "A. Ukraine 56x19",
+     "A. Ungarn 54x19",
+     "A. Uruguay 62x19",
+     "A. Venezuela 76x19",
+     "A. Vereinigte Arabische Emir 210x19",
+     "A. Vereinigte Staaten 133x19",
+     "A. Vereinigtes Königreich 164x19",
+     "A. Vietnam 60x19",
+     "A. Zypern 52x19"
+    ],
+    "badLists": 0,
+    "fakeLinks": [],
+    "inputs": 3,
+    "dialogs": [
+     {
+      "modal": true,
+      "named": true
+     }
+    ],
+    "carousels": [],
+    "maps": 0,
+    "charts": 0,
+    "chartTables": 0,
+    "live": 1,
+    "metaRefresh": false,
+    "abbr": 0,
+    "flash": []
+   },
+   "kb": {
+    "stops": 40,
+    "hidden": [],
+    "noRing": [],
+    "trap": false
+   },
+   "zoom200": {
+    "sw": 640,
+    "cw": 640
+   },
+   "errs": []
+  },
+  {
+   "p": "/de/data-guides/winter-in-europe",
+   "status": 200,
+   "axe": [],
+   "dom": {
+    "noName": [],
+    "imgs": 0,
+    "badAlt": [],
+    "svgLoose": [],
+    "ambiguous": [],
+    "small": [
+     "A. Top 40 47x17",
+     "A. Quellen und Methode 142x17"
+    ],
+    "badLists": 0,
+    "fakeLinks": [],
+    "inputs": 0,
+    "dialogs": [
+     {
+      "modal": true,
+      "named": true
+     }
+    ],
+    "carousels": [],
+    "maps": 0,
+    "charts": 1,
+    "chartTables": 1,
+    "live": 1,
+    "metaRefresh": false,
+    "abbr": 1,
+    "flash": []
+   },
+   "kb": {
+    "stops": 40,
+    "hidden": [],
+    "noRing": [],
+    "trap": false
+   },
+   "zoom200": {
+    "sw": 640,
+    "cw": 640
+   },
+   "errs": []
+  },
+  {
+   "p": "/de/tools",
+   "status": 200,
+   "axe": [],
+   "dom": {
+    "noName": [],
+    "imgs": 0,
+    "badAlt": [],
+    "svgLoose": [],
+    "ambiguous": [],
+    "small": [],
+    "badLists": 0,
+    "fakeLinks": [],
+    "inputs": 3,
+    "dialogs": [
+     {
+      "modal": true,
+      "named": true
+     }
+    ],
+    "carousels": [],
+    "maps": 0,
+    "charts": 0,
+    "chartTables": 0,
+    "live": 1,
+    "metaRefresh": false,
+    "abbr": 0,
+    "flash": []
+   },
+   "kb": {
+    "stops": 40,
+    "hidden": [],
+    "noRing": [],
+    "trap": false
+   },
+   "zoom200": {
+    "sw": 640,
+    "cw": 640
+   },
+   "errs": []
+  },
+  {
+   "p": "/de/contact",
+   "status": 200,
+   "axe": [],
+   "dom": {
+    "noName": [],
+    "imgs": 0,
+    "badAlt": [],
+    "svgLoose": [],
+    "ambiguous": [],
+    "small": [],
+    "badLists": 0,
+    "fakeLinks": [],
+    "inputs": 5,
+    "dialogs": [
+     {
+      "modal": true,
+      "named": true
+     }
+    ],
+    "carousels": [],
+    "maps": 0,
+    "charts": 0,
+    "chartTables": 0,
+    "live": 1,
+    "metaRefresh": false,
+    "abbr": 0,
+    "flash": []
+   },
+   "kb": {
+    "stops": 40,
+    "hidden": [],
+    "noRing": [],
+    "trap": false
+   },
+   "zoom200": {
+    "sw": 640,
+    "cw": 640
+   },
+   "errs": []
+  },
+  {
+   "p": "/de/faq",
+   "status": "redirect:https://www.top3hotels.com/faq"
+  },
+  {
+   "p": "/de/lists/spa",
+   "status": 200,
+   "axe": [],
+   "dom": {
+    "noName": [],
+    "imgs": 60,
+    "badAlt": [],
+    "svgLoose": [],
+    "ambiguous": [],
+    "small": [],
+    "badLists": 0,
+    "fakeLinks": [],
+    "inputs": 1,
+    "dialogs": [
+     {
+      "modal": true,
+      "named": true
+     }
+    ],
+    "carousels": [],
+    "maps": 0,
+    "charts": 0,
+    "chartTables": 0,
+    "live": 1,
+    "metaRefresh": false,
+    "abbr": 0,
+    "flash": []
+   },
+   "kb": {
+    "stops": 40,
+    "hidden": [],
+    "noRing": [],
+    "trap": false
+   },
+   "zoom200": {
+    "sw": 640,
+    "cw": 640
+   },
+   "errs": []
+  }
+ ],
+ "dark": [
+  {
+   "p": "/",
+   "contrast": []
+  },
+  {
+   "p": "/rome",
+   "contrast": []
+  },
+  {
+   "p": "/hotel/hotel-elide-rome",
+   "contrast": []
+  },
+  {
+   "p": "/country/italy",
+   "contrast": []
+  },
+  {
+   "p": "/destinations",
+   "contrast": []
+  },
+  {
+   "p": "/data-guides/winter-in-europe",
+   "contrast": []
+  },
+  {
+   "p": "/tools",
+   "contrast": []
+  },
+  {
+   "p": "/contact",
+   "contrast": []
+  },
+  {
+   "p": "/faq",
+   "contrast": []
+  },
+  {
+   "p": "/lists/spa",
+   "contrast": []
+  },
+  {
+   "p": "/es/rome",
+   "contrast": []
+  },
+  {
+   "p": "/de/hotel/hotel-elide-rome",
+   "contrast": []
+  }
+ ],
+ "forms": [
+  {
+   "p": "/contact",
+   "form": true,
+   "fields": [
+    {
+     "name": "name",
+     "label": "Your name",
+     "req": true
+    },
+    {
+     "name": "email",
+     "label": "Your email",
+     "req": true
+    },
+    {
+     "name": "topic",
+     "label": "TopicHotel partnershipCorrectionPressOther",
+     "req": false
+    },
+    {
+     "name": "msg",
+     "label": "Message",
+     "req": true
+    }
+   ],
+   "after": {
+    "el": "name",
+    "ariaInvalid": "true",
+    "msg": "Please fill in this field.",
+    "focused": true
+   }
+  },
+  {
+   "p": "/es/contact",
+   "form": true,
+   "fields": [
+    {
+     "name": "name",
+     "label": "Tu nombre",
+     "req": true
+    },
+    {
+     "name": "email",
+     "label": "Tu email",
+     "req": true
+    },
+    {
+     "name": "topic",
+     "label": "TemaColaboración de hotelCorrecciónPrensaOtro",
+     "req": false
+    },
+    {
+     "name": "msg",
+     "label": "Mensaje",
+     "req": true
+    }
+   ],
+   "after": {
+    "el": "name",
+    "ariaInvalid": "true",
+    "msg": "Rellena este campo.",
+    "focused": true
+   }
+  },
+  {
+   "p": "/de/contact",
+   "form": true,
+   "fields": [
+    {
+     "name": "name",
+     "label": "Ihr Name",
+     "req": true
+    },
+    {
+     "name": "email",
+     "label": "Ihre E-Mail",
+     "req": true
+    },
+    {
+     "name": "topic",
+     "label": "ThemaHotelpartnerschaftKorrekturPresseSonstiges",
+     "req": false
+    },
+    {
+     "name": "msg",
+     "label": "Nachricht",
+     "req": true
+    }
+   ],
+   "after": {
+    "el": "name",
+    "ariaInvalid": "true",
+    "msg": "Bitte füllen Sie dieses Feld aus.",
+    "focused": true
+   }
+  },
+  {
+   "p": "/fr/contact",
+   "form": true,
+   "fields": [
+    {
+     "name": "name",
+     "label": "Votre nom",
+     "req": true
+    },
+    {
+     "name": "email",
+     "label": "Votre e-mail",
+     "req": true
+    },
+    {
+     "name": "topic",
+     "label": "SujetPartenariat hôtelierCorrectionPresseAutre",
+     "req": false
+    },
+    {
+     "name": "msg",
+     "label": "Message",
+     "req": true
+    }
+   ],
+   "after": {
+    "el": "name",
+    "ariaInvalid": "true",
+    "msg": "Veuillez remplir ce champ.",
+    "focused": true
+   }
+  },
+  {
+   "p": "/it/contact",
+   "form": true,
+   "fields": [
+    {
+     "name": "name",
+     "label": "Il tuo nome",
+     "req": true
+    },
+    {
+     "name": "email",
+     "label": "La tua email",
+     "req": true
+    },
+    {
+     "name": "topic",
+     "label": "ArgomentoCollaborazione con un hotelCorrezioneStampaAltro",
+     "req": false
+    },
+    {
+     "name": "msg",
+     "label": "Messaggio",
+     "req": true
+    }
+   ],
+   "after": {
+    "el": "name",
+    "ariaInvalid": "true",
+    "msg": "Compila questo campo.",
+    "focused": true
+   }
+  },
+  {
+   "p": "/pt/contact",
+   "form": true,
+   "fields": [
+    {
+     "name": "name",
+     "label": "O seu nome",
+     "req": true
+    },
+    {
+     "name": "email",
+     "label": "O seu email",
+     "req": true
+    },
+    {
+     "name": "topic",
+     "label": "AssuntoParceria de hotelCorreçãoImprensaOutro",
+     "req": false
+    },
+    {
+     "name": "msg",
+     "label": "Mensagem",
+     "req": true
+    }
+   ],
+   "after": {
+    "el": "name",
+    "ariaInvalid": "true",
+    "msg": "Preencha este campo.",
+    "focused": true
+   }
+  },
+  {
+   "p": "/da/contact",
+   "form": true,
+   "fields": [
+    {
+     "name": "name",
+     "label": "Dit navn",
+     "req": true
+    },
+    {
+     "name": "email",
+     "label": "Din e-mail",
+     "req": true
+    },
+    {
+     "name": "topic",
+     "label": "EmneHotelsamarbejdeRettelsePresseAndet",
+     "req": false
+    },
+    {
+     "name": "msg",
+     "label": "Besked",
+     "req": true
+    }
+   ],
+   "after": {
+    "el": "name",
+    "ariaInvalid": "true",
+    "msg": "Udfyld dette felt.",
+    "focused": true
+   }
+  }
+ ],
+ "reducedMotion": [
+  {
+   "p": "/",
+   "long": [],
+   "smooth": "auto"
+  },
+  {
+   "p": "/rome",
+   "long": [],
+   "smooth": "auto"
+  },
+  {
+   "p": "/hotel/hotel-elide-rome",
+   "long": [],
+   "smooth": "auto"
+  },
+  {
+   "p": "/data-guides/winter-in-europe",
+   "long": [],
+   "smooth": "auto"
+  },
+  {
+   "p": "/tools",
+   "long": [],
+   "smooth": "auto"
+  }
+ ],
+ "forcedColors": [
+  {
+   "p": "/rome",
+   "focus": {
+    "el": "BUTTON",
+    "outline": "solid 3px"
+   }
+  },
+  {
+   "p": "/hotel/hotel-elide-rome",
+   "focus": {
+    "el": "BUTTON",
+    "outline": "solid 3px"
+   }
+  },
+  {
+   "p": "/tools",
+   "focus": {
+    "el": "BUTTON",
+    "outline": "solid 3px"
+   }
+  }
+ ]
+}

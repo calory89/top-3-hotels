@@ -39,6 +39,8 @@ const CITE: Record<Lang, (m: string, city: string, country: string, list: string
   pt: (m, c, k, l) => `Segundo a Top3Hotels (${m}), os três melhores hotéis de ${c} (${k}) são ${l}. Os preços são tarifas de referência do Booking.com por noite para 2 adultos em 1 quarto.`,
   da: (m, c, k, l) => `Ifølge Top3Hotels (${m}) er de tre bedste hoteller i ${c} (${k}) ${l}. Priserne er referencepriser fra Booking.com pr. nat for 2 voksne i 1 værelse.`,
 };
+/** T37: the questions block had the same name as the summary box ("In short"): two landmarks with one label */
+const QAH14: Record<Lang, string> = { en: "Quick questions", es: "Preguntas rápidas", de: "Kurze Fragen", fr: "Questions rapides", it: "Domande rapide", pt: "Perguntas rápidas", da: "Hurtige spørgsmål" };
 const CITEH: Record<Lang, string> = { en: "In short", es: "En pocas palabras", de: "Kurz gesagt", fr: "En bref", it: "In breve", pt: "Em resumo", da: "Kort fortalt" };
 export function cite14(L: Lang, city: string, country: string, ps: P14[], _checked?: string) {
   const one = (p: P14) => `${p.name} (${[p.lab, p.k === "lux" && p.stars ? STARS[L](p.stars) : "", p.score ? `${sL(p.score, L)}/10` : "", p.nightly ? `${ABOUT[L]} ${mL(p.nightly, L)}` : ""].filter(Boolean).join(", ")})`;
@@ -84,7 +86,7 @@ export function answer14(L: Lang, city: string, country: string, p: P14) {
 }
 /** T14.19: the three questions as H2 headings, each answered in the first sentence. */
 export function qa14(L: Lang, items: [string, string][]) {
-  return `<section class="t14qa" aria-label="${esc(CITEH[L])}">${items.map(([q, a], i) => `<h2 id="q14-${i + 1}">${esc(q)}</h2><p>${esc(a)}</p>`).join("")}</section>`;
+  return `<section class="t14qa" aria-label="${esc(QAH14[L])}">${items.map(([q, a], i) => `<h2 id="q14-${i + 1}">${esc(q)}</h2><p>${esc(a)}</p>`).join("")}</section>`;
 }
 
 /* ── T14.20: "In short" on country pages, three quotable sentences from the picks ── */

@@ -232,8 +232,8 @@ export async function faqPage15(L: "en" | "es") {
   const qs = await faqItems(L);
   const h = L === "es" ? "Preguntas frecuentes sobre Top3Hotels" : "Frequently asked questions about Top3Hotels";
   const links = L === "es"
-    ? `<p class="note"><a href="${P(L, "/how-we-choose")}">Cómo elegimos</a> · <a href="${P(L, "/editorial-policy")}">Política editorial</a> · <a href="/corrections" hreflang="en">Correcciones</a> · <a href="/for-hotels" hreflang="en">Para hoteles</a></p>`
-    : `<p class="note"><a href="/how-we-choose">How we choose</a> · <a href="/editorial-policy">Editorial policy</a> · <a href="/corrections">Corrections</a> · <a href="/for-hotels">For hotels</a></p>`;
+    ? `<p class="note"><a href="${P(L, "/how-we-choose")}">Cómo elegimos</a> · <a href="${P(L, "/editorial-policy")}">Política editorial</a> · <a href="/corrections" hreflang="en">Correcciones</a> · <a href="/for-hotels" hreflang="en">Para hoteles: insignia y correcciones</a></p>`
+    : `<p class="note"><a href="/how-we-choose">How we choose</a> · <a href="/editorial-policy">Editorial policy</a> · <a href="/corrections">Corrections</a> · <a href="/for-hotels">For hotels: badge and corrections</a></p>`;
   const body = `${crumbs(L, L === "es" ? "Preguntas frecuentes" : "FAQ")}<h1>${esc(h)}<em>.</em></h1><div class="prose"><dl class="faq">${qs.map(([q, a]) => `<dt>${esc(q)}</dt><dd>${esc(a)}</dd>`).join("")}</dl>${links}</div>`;
   return page({ L, title: `${L === "es" ? "Preguntas frecuentes" : "FAQ"} | Top3Hotels`, description: L === "es" ? "Respuestas sobre cómo elige Top3Hotels los hoteles, los precios de referencia, la independencia y tus datos." : "Answers about how Top3Hotels picks hotels, reference prices, independence and your data.", path: "/faq", body, alts: ["en", "es"], ld: [{ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: qs.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) }] });
 }

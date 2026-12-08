@@ -1,3 +1,4 @@
+import { a37 } from "./t37"; // T37 (8-dic): a11y v2
 // Tanda 28 (ronda 2, 8-dic-2026, programada 01:15): mobile, origin side only (the Worker is out of scope while W is en_curso).
 // Client part in src/seo/t28-client.js (menu, picks dots, tables, cookie bar padding, 12 px notes, tap tooltips).
 // Server part here, applied by page() in site.ts to every page:
@@ -18,7 +19,7 @@ const CSS28 =
 const SVGFIX28 = "if(window.SVGAnimatedString&&!SVGAnimatedString.prototype.indexOf)SVGAnimatedString.prototype.indexOf=function(s){return String(this.baseVal).indexOf(s)};";
 
 export function mob28(html: string): string {
-  return html
+  return a37(html)
     .replace("</head>", `<style>${CSS28}</style><script>${SVGFIX28}</script></head>`)
     .replace(/<input\b(?=[^>]*\btype="number")(?![^>]*\binputmode=)/g, (m) => `${m} inputmode="numeric"`)
     .replace(/<script src="(\/_t3\/js17\/[abc]\.[0-9a-f]{8}\.js)"><\/script>/g, '<script src="$1" defer></script>');

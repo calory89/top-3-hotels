@@ -25,8 +25,16 @@ jobs:
           sleep 5
           node tools/t17/a11y_audit.cjs http://localhost:8787 > a11y-informe.json
           python3 -c "import json,sys;d=json.load(open('a11y-informe.json'));bad=[(x['p'],v['id'],v['n']) for x in d for v in x.get('axe',[]) if v['impact'] in ('serious','critical')];print(bad);sys.exit(1 if bad else 0)"
+      # T37.32 (8-dic): second pass with an error budget (axe incl. dark mode, keyboard, zoom 200 %, names, form errors in 7 languages)
+      - run: |
+          T3_DIST=$PWD/dist PORT=8790 node docs/tandas/serve.mjs &
+          sleep 5
+          node tools/t37/a11y37.cjs http://localhost:8790 > a11y37-informe.json
+          python3 tools/t37/budget37.py a11y37-informe.json
       - if: always()
         uses: actions/upload-artifact@v4
         with:
           name: a11y-informe
-          path: a11y-informe.json
+          path: |
+            a11y-informe.json
+            a11y37-informe.json

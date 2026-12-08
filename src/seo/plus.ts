@@ -298,7 +298,7 @@ export const Y: Record<Lang, Plus> = {
     embedHow: "Copia questo codice. Mostra i tre hotel con foto e link, sempre aggiornati.",
     newsTitle: "Iscriviti alla lista di Top3Hotels",
     newsLead:
-      "Non inviamo ancora email. Lascia il tuo indirizzo e ti scriveremo quando partirà la newsletter con nuove scelte; ogni email avrà la disiscrizione con un clic.",
+      "Non inviamo ancora email. Lascia il tuo indirizzo e ti scriveremo quando partirà la newsletter con nuove scelte; ogni email avrà un link per cancellarsi con un clic.",
     newsBtn: "Iscriviti",
     emailPh: "La tua email",
     nfTitle: "Questa pagina si è persa",

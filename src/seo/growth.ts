@@ -164,6 +164,26 @@ function table(L: Lang, rows: CityStat[], cols: ("budget" | "value" | "lux")[]) 
 }
 const CSS = `<style>.ix{width:100%;border-collapse:collapse;font-size:15px;margin:10px 0 26px}.ix th,.ix td{padding:9px 8px;border-bottom:1px solid rgba(127,127,127,.22);text-align:left;vertical-align:top}.ix th{font-size:12px;text-transform:uppercase;letter-spacing:.05em;opacity:.7}.ix small{opacity:.7}.ix b{white-space:nowrap}.gw{max-width:980px;margin:0 auto;padding:28px 16px 40px}.gw h1{font-size:clamp(28px,5vw,44px);line-height:1.1;margin:0 0 12px}.gw .lead{font-size:19px;color:var(--muted);max-width:720px}.gw h2{margin:34px 0 8px}.dl{display:inline-block;margin:6px 10px 6px 0;padding:12px 18px;border-radius:12px;background:#0b3b8c;color:#fff!important;text-decoration:none;font-weight:700}.note{font-size:14px;color:var(--muted)}</style>`;
 
+/** T38.13/T38.14 (adelantados en T37, 8-dic): the files are a read-only static API; three copy-paste examples on /open-data. */
+const APIH38: Record<string, [string, string]> = {
+  en: ["Use it as an API", "The files are static JSON and NDJSON with open CORS: no key, no sign-up. Three examples that list the picks of one city:"],
+  es: ["Úsalo como API", "Los archivos son JSON y NDJSON estáticos con CORS abierto: sin clave ni registro. Tres ejemplos que listan las picks de una ciudad:"],
+  de: ["Als API nutzen", "Die Dateien sind statisches JSON und NDJSON mit offenem CORS: ohne Schlüssel, ohne Anmeldung. Drei Beispiele, die die Auswahl einer Stadt auflisten:"],
+  fr: ["L'utiliser comme API", "Les fichiers sont du JSON et du NDJSON statiques avec CORS ouvert : sans clé ni inscription. Trois exemples qui listent les choix d'une ville :"],
+  it: ["Usarlo come API", "I file sono JSON e NDJSON statici con CORS aperto: senza chiave né registrazione. Tre esempi che elencano le scelte di una città:"],
+  pt: ["Usar como API", "Os ficheiros são JSON e NDJSON estáticos com CORS aberto: sem chave nem registo. Três exemplos que listam as escolhas de uma cidade:"],
+  da: ["Brug det som API", "Filerne er statisk JSON og NDJSON med åben CORS: ingen nøgle, ingen tilmelding. Tre eksempler, der viser valgene i én by:"],
+};
+function apiEx38(L: string) {
+  const [h, p] = APIH38[L] ?? APIH38["en"]!;
+  const ex = [
+    ["curl + jq", `curl -s https://www.top3hotels.com/data/top3hotels.json | jq '.rows[] | select(.slug=="rome") | {cat, name, score, nightly}'`],
+    ["Python", `import json, urllib.request\nrows = json.load(urllib.request.urlopen("https://www.top3hotels.com/data/top3hotels.json"))["rows"]\nfor r in rows:\n    if r["slug"] == "rome":\n        print(r["cat"], r["name"], r["score"], r["nightly"])`],
+    ["JavaScript", `const { rows } = await (await fetch("https://www.top3hotels.com/data/top3hotels.json")).json();\nconsole.table(rows.filter((r) => r.slug === "rome").map(({ cat, name, score, nightly }) => ({ cat, name, score, nightly })));`],
+  ];
+  return `<h2 id="api">${esc(h)}</h2><p>${esc(p)}</p>${ex.map(([k, c]) => `<p class="note"><b>${esc(k!)}</b></p><pre style="overflow-x:auto;padding:10px 12px;border-radius:10px;background:rgba(127,127,127,.1);font-size:13px" tabindex="0"><code translate="no">${esc(c!)}</code></pre>`).join("")}`;
+}
+
 export async function openDataPage(L: Lang) {
   const t = tx(L);
   const n = (await allPicks()).length;
@@ -172,7 +192,7 @@ export async function openDataPage(L: Lang) {
 <p class="note" data-t34="od"><a href="/about-data"${L === "en" ? "" : ' hreflang="en"'}>${({ en: "Licence, attribution and dated versions", es: "Licencia, atribución y versiones fechadas", de: "Lizenz, Namensnennung und datierte Versionen", fr: "Licence, attribution et versions datées", it: "Licenza, attribuzione e versioni datate", pt: "Licença, atribuição e versões datadas", da: "Licens, kreditering og daterede versioner" } as Record<string, string>)[L] ?? "Licence"}</a> · <a href="/picks-changes"${L === "en" ? "" : ' hreflang="en"'}>${({ en: "Changes of picks", es: "Cambios de hoteles elegidos", de: "Geänderte Hotelauswahl", fr: "Changements de sélection", it: "Cambi di selezione", pt: "Alterações de seleção", da: "Ændrede hotelvalg" } as Record<string, string>)[L] ?? "Changes of picks"}</a></p>
 <p>${esc(t.od_p2)}</p><p class="note">${esc(t.od_p3)}</p>
 <h2>${t.fields}</h2><p class="note">city, country, category (Budget, Best Value, Luxury), hotel, stars, guest_score, reviews, reference_eur_per_night, checked, top3hotels_url, booking_url</p>
-${citeBlock(L, { title: "Top3Hotels city picks", path: "/open-data", date: CONTENT_DATE })}
+${apiEx38(L)}${citeBlock(L, { title: "Top3Hotels city picks", path: "/open-data", date: CONTENT_DATE })}
 <h2>${t.press_more}</h2><ul><li><a href="${P(L, "/hotel-price-index")}">${t.idx_h}</a></li><li><a href="${P(L, "/rated-9-under-60")}">${t.nine_h}</a></li><li><a href="${P(L, "/how-we-choose")}">How we choose</a></li></ul></main>`;
   const ld = [{ "@context": "https://schema.org", "@type": "Dataset", name: "Top3Hotels city picks", description: t.od_d, url: SITE + P(L, "/open-data"), license: "https://creativecommons.org/licenses/by/4.0/", isAccessibleForFree: true, creator: { "@type": "Organization", "@id": SITE + "/#organization", name: "Top3Hotels", url: SITE }, variableMeasured: ["city", "country", "category", "hotel", "stars", "guest_score", "reviews", "reference_eur_per_night", "checked"], temporalCoverage: "2026-09/2026-11", distribution: [{ "@type": "DataDownload", encodingFormat: "text/csv", contentUrl: `${SITE}/data/top3hotels.csv` }, { "@type": "DataDownload", encodingFormat: "application/json", contentUrl: `${SITE}/data/top3hotels.json` }, { "@type": "DataDownload", encodingFormat: "application/x-ndjson", contentUrl: `${SITE}/data/cities.ndjson` }] }];
   return page({ L, title: `${t.od_t} | Top3Hotels`, description: t.od_d, path: "/open-data", body, ld, alts: GROWTH_LANGS });

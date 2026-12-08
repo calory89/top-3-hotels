@@ -224,15 +224,15 @@ function card(t: Tier, p: GymPick | null, city: GymCity, L: Lang, cityImg: strin
   const img = phs[0] ?? cityImg;
   const src0 = gx.find(([u]) => u === phs[0]);
   const credit = !phs[0] ? x.photoCity : phs[0] === own ? (p.photo?.gym ? x.photoGym : x.photoHotel) : src0 ? (src0[1] === "hotelgyms.com" ? x.photoGym : x.photoHotel).replace("Booking.com", src0[1]) : x.photoHotel;
-  const rows: string[] = [];
+  const rows: string[] = []; // T37.9: values that come in English from the source data (hours, extras, access) carry lang="en" on translated pages
   const kinds = (g.kind ?? []).map((k) => x.kinds[k] ?? k);
   if (kinds.length) rows.push(`<dt>${esc(x.type)}</dt><dd>${esc(kinds.join(" · "))}</dd>`);
   if (g.lengthM) rows.push(`<dt>${esc(x.length)}</dt><dd>${g.lengthM} m</dd>`);
   if (g.heated) rows.push(`<dt>${esc(x.heatedT)}</dt><dd>${esc(x.yes)}</dd>`);
-  if (g.hours) rows.push(`<dt>${esc(x.hours)}</dt><dd>${esc(/^24/.test(g.hours) ? x.h24 : g.hours)}</dd>`);
-  if (g.seasonal) rows.push(`<dt>${esc(x.season)}</dt><dd>${esc(g.seasonal)}</dd>`);
-  if (g.extras?.length) rows.push(`<dt>${esc(x.extras)}</dt><dd>${esc(g.extras.join(" · "))}</dd>`);
-  if (g.access) rows.push(`<dt>${esc(x.access)}</dt><dd>${esc(g.access)}</dd>`);
+  if (g.hours) rows.push(`<dt>${esc(x.hours)}</dt><dd${/^24/.test(g.hours) || L === "en" ? "" : ' lang="en"'}>${esc(/^24/.test(g.hours) ? x.h24 : g.hours)}</dd>`);
+  if (g.seasonal) rows.push(`<dt>${esc(x.season)}</dt><dd${L === "en" ? "" : ' lang="en"'}>${esc(g.seasonal)}</dd>`);
+  if (g.extras?.length) rows.push(`<dt>${esc(x.extras)}</dt><dd${L === "en" ? "" : ' lang="en"'}>${esc(g.extras.join(" · "))}</dd>`);
+  if (g.access) rows.push(`<dt>${esc(x.access)}</dt><dd${L === "en" ? "" : ' lang="en"'}>${esc(g.access)}</dd>`);
   const stars = p.stars ? `${"★".repeat(p.stars)} · ` : "";
   const tag = price
     ? `<span class="pricetag gprice" data-eur="${price.nightly}" title="${esc(Y[L].priceRef(isoOf(price.checked) || "2026"))}"><span class="v">${moneyL(price.nightly, L)}</span><small> ${esc(x.perNight)}</small></span>`

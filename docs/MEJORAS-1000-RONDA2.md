@@ -857,56 +857,56 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 
 ## Tanda 37 · Accesibilidad y calidad de texto v2
 
-- [ ] T37.1 [A] axe-core en 10 plantillas × 3 idiomas con 0 errores críticos. Comprobación: informe.
-- [ ] T37.2 [A] Contraste AA en todos los componentes nuevos de la ronda 2. Comprobación: script.
-- [ ] T37.3 [A] Navegación completa con teclado en portada, ciudad, ficha, herramientas. Comprobación: prueba.
-- [ ] T37.4 [A] Lectores de pantalla: nombres accesibles en botones e iconos. Comprobación: script.
+- [x] T37.1 [A] axe-core en 10 plantillas × 3 idiomas con 0 errores críticos. Comprobación: informe. → tools/t37/a11y37.cjs: 10 plantillas × en/es/de, 0 incumplimientos axe 4.10 (A/AA/2.2 + best practice + target-size) en las 28 páginas del origen (/de/hotel y /de/faq redirigen al Worker); antes 6 landmark-unique y 3 target-size en /rome (docs/tandas/t37-a11y.json)
+- [x] T37.2 [A] Contraste AA en todos los componentes nuevos de la ronda 2. Comprobación: script. → contraste claro 0 y modo oscuro 0 (nuevo pase dark en a11y37.cjs); la copia de la portada del origen tenía 54 nodos en oscuro: corregido con #t37dark
+- [x] T37.3 [A] Navegación completa con teclado en portada, ciudad, ficha, herramientas. Comprobación: prueba. → 40 paradas de Tab por página en 30 páginas, visibles y sin trampas; tools/t37/kbflow37.cjs: '/' abre el buscador, Esc lo cierra, 'paris'+Enter va a /paris, Booking a 28-31 Tab, guardar con Enter (aria-pressed), ficha a Booking a 27-30 Tab (en/es/de)
+- [x] T37.4 [A] Lectores de pantalla: nombres accesibles en botones e iconos. Comprobación: script. → 0 controles sin nombre; 'Mapa' y 'Copiar enlace de Booking.com' de cada tarjeta llevan el nombre del hotel; el script dentro de la etiqueta 'Mensaje' del contacto sale del label
 - [x] T37.5 [A] Encabezados en orden lógico en todas las plantillas. Comprobación: script. → (adelantado en T36) tools/t37/a11y_lint.py en 106 páginas (16 plantillas × 7 idiomas): un h1 y sin saltos de nivel
-- [ ] T37.6 [A] Textos alternativos útiles en todas las fotos de hotel. Comprobación: script.
-- [ ] T37.7 [A] Formularios con etiquetas y errores accesibles. Comprobación: prueba.
+- [x] T37.6 [A] Textos alternativos útiles en todas las fotos de hotel. Comprobación: script. → 0 fotos sin alt o con alt de archivo/genérico en 30 páginas (hasta 110 fotos por página)
+- [x] T37.7 [A] Formularios con etiquetas y errores accesibles. Comprobación: prueba. → contacto en 7 idiomas: etiquetas en el idioma; al enviar vacío, aria-invalid, foco en el campo y mensaje en el idioma de la página bajo el campo (JS37 en src/seo/t37.ts, antes salía el del navegador)
 - [x] T37.8 [A] Saltar al contenido (uno solo) en todas las plantillas. Comprobación: script. → (adelantado en T36) tools/t37/a11y_lint.py en 106 páginas (16 plantillas × 7 idiomas): un solo enlace 'saltar al contenido'
 - [x] T37.9 [A] Idioma de la página y fragmentos correcto. Comprobación: script. → (adelantado en T36) tools/t37/a11y_lint.py en 106 páginas (16 plantillas × 7 idiomas): lang del html = idioma de la URL
-- [ ] T37.10 [A] Zoom al 200% sin pérdida de contenido. Comprobación: capturas.
-- [ ] T37.11 [M] Movimiento reducido respetado en todo. Comprobación: prueba.
-- [ ] T37.12 [M] Modo de alto contraste de Windows (forced-colors). Comprobación: captura.
-- [ ] T37.13 [M] Foco visible en todos los elementos. Comprobación: captura.
+- [x] T37.10 [A] Zoom al 200% sin pérdida de contenido. Comprobación: capturas. → 640 px CSS (200 % a 1.280): 0 páginas con scroll horizontal (la portada del origen tenía 2 px de más por el carrusel de tarjetas); capturas zoom200-*
+- [x] T37.11 [M] Movimiento reducido respetado en todo. Comprobación: prueba. → con prefers-reduced-motion: 0 animaciones de más de 100 ms en 5 plantillas; desplazamiento suave solo sin esa preferencia
+- [x] T37.12 [M] Modo de alto contraste de Windows (forced-colors). Comprobación: captura. → forced-colors: foco de 3 px con el color Highlight del sistema, bordes en etiquetas y anillos; capturas forced-colors-*
+- [x] T37.13 [M] Foco visible en todos los elementos. Comprobación: captura. → anillo de foco visible en las 40 primeras paradas de Tab de las 30 páginas
 - [x] T37.14 [M] Tablas con encabezados y caption. Comprobación: script. → (adelantado en T36) tools/t37/a11y_lint.py en 106 páginas (16 plantillas × 7 idiomas): todas las tablas con th
-- [ ] T37.15 [M] Iconos decorativos aria-hidden. Comprobación: script.
-- [ ] T37.16 [M] Enlaces con texto único o aria-label. Comprobación: script.
-- [ ] T37.17 [M] Carruseles con controles accesibles. Comprobación: prueba.
-- [ ] T37.18 [M] Diálogos accesibles. Comprobación: prueba.
-- [ ] T37.19 [M] Mapas con alternativa en lista. Comprobación: revisión.
-- [ ] T37.20 [M] Gráficos con tabla alternativa. Comprobación: revisión.
-- [ ] T37.21 [M] Tiempo suficiente (sin cierres automáticos). Comprobación: revisión.
-- [ ] T37.22 [M] Mensajes de estado con aria-live. Comprobación: prueba.
-- [ ] T37.23 [M] Tamaños táctiles. Comprobación: script.
-- [ ] T37.24 [M] Lectura fácil: frases cortas en resúmenes. Comprobación: revisión.
-- [ ] T37.25 [M] Revisión ortográfica EN de 100 páginas (hunspell local). Comprobación: informe.
-- [ ] T37.26 [M] Revisión ortográfica ES de 100 páginas (hunspell es si se instala). Comprobación: informe.
-- [ ] T37.27 [M] Revisión DE/FR/IT/PT/DA con hunspell si hay diccionarios. Comprobación: informe.
+- [x] T37.15 [M] Iconos decorativos aria-hidden. Comprobación: script. → 0 svg visibles sin aria-hidden, role o título en 30 páginas
+- [x] T37.16 [M] Enlaces con texto único o aria-label. Comprobación: script. → enlaces 'Mapa' de cada hotel con nombre propio; 'For hotels' de /for-hotels ahora 'For hotels: badge and corrections'; quedan nombres de ciudad repetidos de países distintos (Córdoba, Melbourne) que se entienden por su encabezado de país (WCAG 2.4.4 en contexto)
+- [x] T37.17 [M] Carruseles con controles accesibles. Comprobación: prueba. → galería de la portada del origen con nombre y botones con nombre; las páginas de ciudad no tienen carrusel
+- [x] T37.18 [M] Diálogos accesibles. Comprobación: prueba. → el buscador es el único diálogo: modal y con nombre en las 30 páginas; foco atrapado y devuelto (T18)
+- [x] T37.19 [M] Mapas con alternativa en lista. Comprobación: revisión. → mapa de país (puntos SVG) con la lista de ciudades en la misma página (los puntos de 5 px cumplen por la excepción de enlace equivalente); mapa de ciudad con la lista de hoteles
+- [x] T37.20 [M] Gráficos con tabla alternativa. Comprobación: revisión. → (ya estaba) tabla alternativa en cada gráfico (a11y18) y en las barras de las guías; comprobado en a11y37
+- [x] T37.21 [M] Tiempo suficiente (sin cierres automáticos). Comprobación: revisión. → 0 meta refresh; ningún aviso ni diálogo se cierra solo
+- [x] T37.22 [M] Mensajes de estado con aria-live. Comprobación: prueba. → role=status en todas las páginas (1 a 10 por página); los nuevos errores de formulario se anuncian por aria-describedby
+- [x] T37.23 [M] Tamaños táctiles. Comprobación: script. → objetivos de 24 px en escritorio: volver arriba (23 px), 'Informar de un error' (21 px), migas, 'En esta página' y 'For hotels' del bloque de insignia; axe target-size 0
+- [~] T37.24 [M] Lectura fácil: frases cortas en resúmenes. Comprobación: revisión. → las viñetas de 'En resumen' tienen 6 a 12 palabras; la frase de cita (t14cite, 38 a 46 palabras) se deja larga a propósito porque es la frase que citan las IA (T34)
+- [x] T37.25 [M] Revisión ortográfica EN de 100 páginas (hunspell local). Comprobación: informe. → tools/t37/spell37.py con hunspell en_US+en_GB, 100 páginas: lo que queda son nombres de hoteles y marcas (docs/tandas/t37-ortografia.md)
+- [x] T37.26 [M] Revisión ortográfica ES de 100 páginas (hunspell es si se instala). Comprobación: informe. → hunspell es_ES en 100 páginas: los valores en inglés de piscinas y gimnasios (horario, extras, acceso) ahora llevan lang=en; lo que queda son nombres de hoteles
+- [x] T37.27 [M] Revisión DE/FR/IT/PT/DA con hunspell si hay diccionarios. Comprobación: informe. → hunspell de/fr/it/pt/da en 500 páginas: corregidos 'disiscrizione' (it) y '3 nächte' (de, calculadora de viaje); guías solo en inglés enlazadas con lang=en
 - [x] T37.28 [M] Lint de rayas largas en todo el sitio. Comprobación: 0. → (adelantado en T36) tools/t37/a11y_lint.py en 106 páginas (16 plantillas × 7 idiomas): 0 rayas largas
-- [~] T37.29 [M] Lint de palabras prohibidas (honesto, garantizado, el mejor precio). Comprobación: 0. → (adelantado en T36) a11y_lint.py: el origen está limpio; quedan el nombre de un hotel en Booking.com ('Torland Hotel - seafront location, guaranteed', nombre real, no lo cambiamos) y 'Honest about stays' en la portada del Worker (W)
+- [~] T37.29 [M] Lint de palabras prohibidas (honesto, garantizado, el mejor precio). Comprobación: 0. → (adelantado en T36) a11y_lint.py: el origen está limpio; quedan el nombre de un hotel en Booking.com ('Torland Hotel - seafront location, guaranteed', nombre real, no lo cambiamos) y 'Honest about stays' en la portada del Worker (W); 8-dic: la copia de la portada del origen ya dice 'Clear about stays' (la portada en vivo es del Worker, W)
 - [x] T37.30 [M] Lint de dobles espacios y signos. Comprobación: 0. → (adelantado en T36) tools/t37/a11y_lint.py en 106 páginas (16 plantillas × 7 idiomas): 0 dobles espacios
-- [ ] T37.31 [M] Declaración de accesibilidad actualizada. Comprobación: 200.
-- [ ] T37.32 [M] a11y-weekly con presupuesto de errores. Comprobación: CI.
-- [ ] T37.33 [M] Pruebas con NVDA/VoiceOver simuladas (orden de lectura). Comprobación: informe.
-- [ ] T37.34 [M] Revisión de PDFs (si hay). Comprobación: nota.
-- [ ] T37.35 [M] Subtítulos en vídeos (si hay). Comprobación: nota.
-- [ ] T37.36 [M] Revisión de colores para daltonismo. Comprobación: simulación.
-- [ ] T37.37 [M] Etiquetas de formulario en 7 idiomas. Comprobación: revisión.
-- [ ] T37.38 [M] Mensajes de error en 7 idiomas. Comprobación: revisión.
-- [ ] T37.39 [M] Revisión de abreviaturas (abbr). Comprobación: revisión.
-- [ ] T37.40 [M] Documentar accesibilidad en docs. Comprobación: docs.
+- [x] T37.31 [M] Declaración de accesibilidad actualizada. Comprobación: 200. → /accessibility en 7 idiomas con las pruebas del 8-dic (axe, oscuro, teclado, zoom 200 %, movimiento, alto contraste, errores, 24 px, ortografía)
+- [x] T37.32 [M] a11y-weekly con presupuesto de errores. Comprobación: CI. → a11y-weekly con segundo paso: a11y37.cjs + tools/t37/budget37.py (0 serios, ≤5 moderados, zoom, trampas, foco, oscuro, errores de formulario); local: budget OK
+- [x] T37.33 [M] Pruebas con NVDA/VoiceOver simuladas (orden de lectura). Comprobación: informe. → tools/t37/order37.cjs con el árbol de accesibilidad (ariaSnapshot): h1 primero, picks Económico, Mejor calidad-precio, Lujo en orden, 12/12 enlaces a Booking con nombre del hotel, 0 encabezados vacíos (docs/tandas/t37-orden-lectura.md)
+- [x] T37.34 [M] Revisión de PDFs (si hay). Comprobación: nota. → el media kit estaba sin etiquetar y con un texto viejo con raya larga: rehecho desde /partners/media-kit como PDF etiquetado (StructTreeRoot, Lang en, esquema) con tools/t37/mediakit_pdf.cjs
+- [x] T37.35 [M] Subtítulos en vídeos (si hay). Comprobación: nota. → nota: el sitio del origen no tiene vídeos (0 <video>)
+- [x] T37.36 [M] Revisión de colores para daltonismo. Comprobación: simulación. → simulación de protanopía, deuteranopía y tritanopía en /rome (capturas cvd-*): las categorías llevan texto además del color
+- [x] T37.37 [M] Etiquetas de formulario en 7 idiomas. Comprobación: revisión. → formulario de contacto en 7 idiomas: Nombre, Email, Tema y Mensaje en el idioma de la página
+- [x] T37.38 [M] Mensajes de error en 7 idiomas. Comprobación: revisión. → mensajes de error en 7 idiomas (vacío y email no válido) bajo el campo
+- [x] T37.39 [M] Revisión de abreviaturas (abbr). Comprobación: revisión. → 'km' y 'min' sin abbr en 'En resumen' ahora con abbr y título en el idioma; 17 a 40 abbr por página de ciudad o ficha
+- [x] T37.40 [M] Documentar accesibilidad en docs. Comprobación: docs. → docs/accesibilidad.md (qué se comprueba, cómo repetirlo, reglas para código nuevo, pendiente del Worker)
 - [x] T37.41 [B] Revisión de títulos de página únicos. Comprobación: script. → (adelantado en T36) tools/t37/a11y_lint.py en 106 páginas (16 plantillas × 7 idiomas): 0 títulos duplicados (también rastreo local de 30.169 URL)
 - [x] T37.42 [B] Revisión de landmarks (header, main, footer, nav). Comprobación: script. → (adelantado en T36) tools/t37/a11y_lint.py en 106 páginas (16 plantillas × 7 idiomas): header, main, footer y nav en todas
-- [ ] T37.43 [B] Revisión de listas semánticas. Comprobación: script.
-- [ ] T37.44 [B] Revisión de botones vs enlaces. Comprobación: script.
+- [x] T37.43 [B] Revisión de listas semánticas. Comprobación: script. → 0 listas con hijos que no son li en 30 páginas
+- [x] T37.44 [B] Revisión de botones vs enlaces. Comprobación: script. → 'Volver arriba' era <a href="#">: ahora va a #main; 0 enlaces falsos (sin href, '#', javascript: o div con onclick)
 - [x] T37.45 [B] Revisión de tabindex positivo (0). Comprobación: script. → (adelantado en T36) tools/t37/a11y_lint.py en 106 páginas (16 plantillas × 7 idiomas): 0 tabindex positivos
 - [x] T37.46 [B] Revisión de autoplay (ninguno). Comprobación: revisión. → (adelantado en T36) tools/t37/a11y_lint.py en 106 páginas (16 plantillas × 7 idiomas): 0 autoplay
-- [ ] T37.47 [B] Revisión de parpadeos (ninguno). Comprobación: revisión.
-- [ ] T37.48 [B] Revisión de impresión accesible. Comprobación: captura.
-- [ ] T37.49 [B] Capturas de pruebas. Comprobación: capturas.
-- [ ] T37.50 [B] Anotar en log. Comprobación: log.
+- [x] T37.47 [B] Revisión de parpadeos (ninguno). Comprobación: revisión. → 0 animaciones infinitas de menos de 0,34 s (nada parpadea más de 3 veces por segundo)
+- [x] T37.48 [B] Revisión de impresión accesible. Comprobación: captura. → captura de impresión de /rome (print-rome.jpg); tablas sin cortar y encabezados sin quedar huérfanos al imprimir
+- [x] T37.49 [B] Capturas de pruebas. Comprobación: capturas. → 36 capturas en docs/tandas/t37-capturas (iPhone 13 y escritorio de 7 páginas tocadas sin scroll horizontal ni errores, zoom 200 %, alto contraste, daltonismo, impresión, herramientas en oscuro)
+- [x] T37.50 [B] Anotar en log. Comprobación: log. → log.md
 
 ## Tanda 38 · Herramientas para viajeros v2
 
@@ -922,36 +922,36 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 - [ ] T38.10 [A] Compartir plan por enlace. Comprobación: prueba.
 - [ ] T38.11 [M] Widget embebible "Top 3 de <ciudad>" para blogs (iframe ligero) con enlace. Comprobación: prueba.
 - [ ] T38.12 [M] Página de documentación del widget. Comprobación: 200.
-- [ ] T38.13 [M] API pública de solo lectura de datos abiertos (JSON estático). Comprobación: 200.
-- [ ] T38.14 [M] Ejemplos de uso de la API. Comprobación: docs.
-- [ ] T38.15 [M] Herramienta "Conversor de moneda" con tasa BCE fechada. Comprobación: funciona.
+- [x] T38.13 [M] API pública de solo lectura de datos abiertos (JSON estático). Comprobación: 200. → (adelantado en T37) (ya estaba) /data/top3hotels.json, /data/cities.ndjson y CSV estáticos con CORS abierto (access-control-allow-origin: * en vivo)
+- [x] T38.14 [M] Ejemplos de uso de la API. Comprobación: docs. → (adelantado en T37) sección 'Úsalo como API' en /open-data (7 idiomas) con ejemplos curl+jq, Python y JavaScript
+- [x] T38.15 [M] Herramienta "Conversor de moneda" con tasa BCE fechada. Comprobación: funciona. → (adelantado en T37) (ya estaba) /currency con tipos de referencia del BCE fechados (7-dic-2026) y fuente
 - [ ] T38.16 [M] Herramienta "¿Qué barrio?" con las zonas de las picks. Comprobación: regla.
 - [ ] T38.17 [M] Herramienta "Escapada desde aquí" (geolocalización opcional). Comprobación: funciona.
 - [ ] T38.18 [M] Herramienta "Hoteles con servicio X en el país". Comprobación: funciona.
 - [ ] T38.19 [M] Herramienta de búsqueda por nombre de hotel. Comprobación: funciona.
 - [ ] T38.20 [M] Herramienta "Ciudades sin cubrir" (pide sugerencias sin datos personales). Comprobación: funciona.
-- [ ] T38.21 [M] Herramientas en 7 idiomas. Comprobación: revisión.
+- [x] T38.21 [M] Herramientas en 7 idiomas. Comprobación: revisión. → (adelantado en T37) (ya estaba) las 10 herramientas con título y textos en 7 idiomas
 - [ ] T38.22 [M] Pruebas Playwright de cada herramienta. Comprobación: CI.
-- [ ] T38.23 [M] Accesibilidad de herramientas. Comprobación: axe 0.
-- [ ] T38.24 [M] Rendimiento de herramientas (<30 KB JS). Comprobación: medida.
-- [ ] T38.25 [M] Herramientas sin cookies. Comprobación: revisión.
-- [ ] T38.26 [M] Datos estructurados WebApplication. Comprobación: validación.
+- [x] T38.23 [M] Accesibilidad de herramientas. Comprobación: axe 0. → (adelantado en T37) axe 0 en las 14 herramientas (tools/t38/tools_check.cjs, docs/tandas/t38-herramientas.json)
+- [x] T38.24 [M] Rendimiento de herramientas (<30 KB JS). Comprobación: medida. → (adelantado en T37) JS propio de cada herramienta 3,6 a 4,8 KB (1,7 a 2,2 KB gzip); el paquete común del sitio, 35 KB gzip, se mide aparte
+- [x] T38.25 [M] Herramientas sin cookies. Comprobación: revisión. → (adelantado en T37) 0 cookies y ningún Set-Cookie al usar las 14 herramientas
+- [x] T38.26 [M] Datos estructurados WebApplication. Comprobación: validación. → (adelantado en T37) (ya estaba) WebApplication en cada herramienta; browserRequirements corregido: funcionan sin JavaScript
 - [ ] T38.27 [M] Enlaces desde ciudades a herramientas. Comprobación: script.
 - [ ] T38.28 [M] Página /tools actualizada. Comprobación: 200.
-- [ ] T38.29 [M] OG image por herramienta. Comprobación: revisión.
+- [x] T38.29 [M] OG image por herramienta. Comprobación: revisión. → (adelantado en T37) imagen OG por herramienta y por idioma (70 jpg en /og/t38/<idioma>/<herramienta>.jpg, tools/t38/og38.cjs)
 - [ ] T38.30 [M] Documentar herramientas. Comprobación: docs.
-- [ ] T38.31 [M] Estados vacíos y errores. Comprobación: captura.
-- [ ] T38.32 [M] Modo oscuro. Comprobación: captura.
-- [ ] T38.33 [M] Móvil. Comprobación: capturas.
-- [ ] T38.34 [M] Teclado. Comprobación: prueba.
-- [ ] T38.35 [M] Formatos locales. Comprobación: revisión.
-- [ ] T38.36 [M] Guardado local con try/catch. Comprobación: prueba.
+- [x] T38.31 [M] Estados vacíos y errores. Comprobación: captura. → (adelantado en T37) (ya estaba) estados vacíos y errores: 'Ninguna ciudad encaja, sube el presupuesto' y 'No cubrimos X' comprobados
+- [x] T38.32 [M] Modo oscuro. Comprobación: captura. → (adelantado en T37) capturas iPhone 13 en modo oscuro de 4 herramientas sin scroll horizontal
+- [x] T38.33 [M] Móvil. Comprobación: capturas. → (adelantado en T37) móvil: 0 px de scroll horizontal en 4 herramientas (capturas tools-mobile-dark-*)
+- [x] T38.34 [M] Teclado. Comprobación: prueba. → (adelantado en T37) teclado: en 10 herramientas el primer campo está a 15 Tab y Enter envía el formulario con resultado en la URL
+- [x] T38.35 [M] Formatos locales. Comprobación: revisión. → (adelantado en T37) formatos locales comprobados (1234,50 €; 1.955 €); corregido '3 nächte' a '3 Nächte' en alemán
+- [x] T38.36 [M] Guardado local con try/catch. Comprobación: prueba. → (adelantado en T37) con localStorage bloqueado las 14 herramientas cargan sin errores
 - [ ] T38.37 [M] Compartir con Web Share. Comprobación: prueba.
 - [ ] T38.38 [M] Herramientas fuera del índice si no tienen texto. Comprobación: regla.
 - [ ] T38.39 [M] Medición de uso sin cookies. Comprobación: regla.
 - [ ] T38.40 [M] Revisión de privacidad. Comprobación: revisión.
 - [ ] T38.41 [B] Atajos de teclado. Comprobación: prueba.
-- [ ] T38.42 [B] Animaciones reducidas. Comprobación: prueba.
+- [x] T38.42 [B] Animaciones reducidas. Comprobación: prueba. → (adelantado en T37) con movimiento reducido, 0 animaciones largas en las 14 herramientas
 - [ ] T38.43 [B] Tooltips accesibles. Comprobación: prueba.
 - [ ] T38.44 [B] Imprimir resultados. Comprobación: captura.
 - [ ] T38.45 [B] Botón restablecer. Comprobación: prueba.
@@ -1353,3 +1353,4 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 - (T32/T33, 8-dic 07:15) Worker top3-live: la 404 en vivo (T32.21) y los llms.txt por idioma (T32.26) los sirve el Worker; el origen ya enlaza las principales y los hubs. La descripción del WebSite en las portadas no inglesas sale en inglés (T33.24): la portada en vivo es del Worker. Resultados enriquecidos en Search Console (T33.26) necesitan acceso a GSC; hecha la validación local. Ulán Bator (único destino de Mongolia) recibe 4 enlaces internos en 5 idiomas: si Carlos quiere, añadir más ciudades de Mongolia al catálogo.
 - (T34, 8-dic 08:15) IA: publicar el borrador de Wikidata (docs/wikidata-draft.md) por un editor independiente y dar de alta el dataset en los directorios de docs/directorios-abiertos.md (cuentas de Carlos, sin enviar nada); capturas de respuestas de IA (T34.49) solo con cuenta o gasto de API. Worker top3-live: quita Last-Modified de /llms.txt y /llms-full.txt (T34.33).
 - (T36, 8-dic 10:15) Guías: hoteles accesibles (T36.14) y nómadas con wifi (T36.15) necesitan un dato que el catálogo del origen no tiene (accesibilidad solo en KV del Worker; wifi en ningún sitio); ciudades universitarias (T36.18) necesitan una fuente externa que elija Carlos. Worker (W): "Honest about stays" en la portada del Worker (T37.29). Nochevieja: Reikiavik y Copenhague sin programa oficial 2026; la página oficial de Sídney (sydneynewyearseve.com) y la de Hogmanay no se pudieron leer desde aquí y se usaron Transport for NSW y edwinterfest.com/hogmanay/access-information.
+- (T37, 8-dic 11:15) Accesibilidad, partes del Worker top3-live (W): la portada en vivo es la del Worker y conserva 'Honest about stays' (T37.29) y textos grises con contraste bajo en modo oscuro (54 nodos en la copia del origen, ya corregida con #t37dark); las fichas en otros idiomas (/de/hotel/*) y /de/faq redirigen a páginas del Worker, donde la 'En esta página' repite nombre de landmark. Mismas comprobaciones con tools/t37/a11y37.cjs cuando claude-ops esté al alcance.
