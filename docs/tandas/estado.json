@@ -689,11 +689,20 @@
     },
     {
       "n": 37,
-      "estado": "en_curso",
+      "estado": "hecha",
       "plan": "docs/MEJORAS-1000-RONDA2.md",
-      "antes": "pendiente",
       "inicio": "2026-12-08T11:14:38Z",
-      "sesion": "programada 8-dic 11:15"
+      "sesion": "programada 8-dic 11:15",
+      "fin": "2026-12-08T11:54:57Z",
+      "hechos": 48,
+      "parciales": 2,
+      "descartados": 0,
+      "retomas": 0,
+      "commits": {
+        "pub/_lovable": "603d0ec22",
+        "top-3-hotels": "dba8788"
+      },
+      "nota": "programada 8-dic 11:15: T37 entera (48 [x], 10 adelantados en T36; 2 [~]: T37.24 frase de cita larga a propósito, T37.29 portada del Worker). T38 adelantada: 16 [x] (herramientas: axe, teclado, cookies, JS, OG por herramienta e idioma, API de ejemplo, Nächte). Sin Worker ni coord/c.sh (add_repo no disponible; W en curso)."
     },
     {
       "n": 38,
