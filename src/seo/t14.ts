@@ -1,7 +1,8 @@
 /* Tanda 14 (26-nov-2026, programada 21:15): search with AI (GEO), answers and open data.
    Everything is computed from the catalogue the city pages use (Booking.com reference prices for 2 adults,
    1 room, 10 to 12 Nov 2026; guest scores and review counts from Booking.com). Nothing is invented. */
-import { arrow32 } from "./t32";
+import { arrow32, TOP300_32 } from "./t32";
+import { citySection34, updLine34, iso34, type CityRow34 } from "./t34";
 import RG from "../generated/regions.json";
 import type { Lang } from "./i18n";
 import { SITE, P, esc, page, data, money, hotelPagesList } from "./site";
@@ -188,11 +189,101 @@ const AQ = {
     cats: { Budget: "económico", "Best Value": "calidad-precio", Luxury: "lujo" } as Record<string, string>,
     src: "Fuente: datos abiertos de Top3Hotels (CC BY 4.0). Cítalo con un enlace a esta página.",
   },
+  de: {
+    t: "Hotel-Antworten: Fakten in einem Satz aus unserer Auswahl", d: "Kurze Antworten mit Quelle zu Hotelpreisen und Bewertungen weltweit und in 30 Ländern, aus der Auswahl von Top3Hotels (Referenzpreise von Booking.com für 2 Erwachsene).",
+    h: "Hotel-Antworten", lead: (n: number, m: string) => `Antworten in einem Satz, berechnet aus unseren drei Hotels in ${n} Städten (${m}). Die Preise sind Referenzpreise von Booking.com pro Nacht für 2 Erwachsene in 1 Zimmer, keine Live-Angebote.`,
+    g: "Weltweit", c: "Nach Land",
+    q1: "Welches ist das günstigste Hotel mit 9 oder mehr in unserer Auswahl?", a1: (h: string, c: string, s: string, p: string) => `${h} in ${c}: Gästebewertung ${s}/10 für etwa ${p} pro Nacht.`,
+    q2: "Welches ist das günstigste Fünf-Sterne-Hotel in unserer Auswahl?", a2: (h: string, c: string, p: string) => `${h} in ${c}, etwa ${p} pro Nacht.`,
+    q3: "Welches ist das günstigste gut bewertete Budget-Hotel in Europa?", a3: (h: string, c: string, s: string, p: string) => `${h} in ${c}: ${s}/10 für etwa ${p} pro Nacht.`,
+    q4: "Welches ist das günstigste Fünf-Sterne-Hotel in Europa?", a4: (h: string, c: string, p: string) => `${h} in ${c}, etwa ${p} pro Nacht.`,
+    q5: "Welche Stadt hat das günstigste Preis-Leistungs-Hotel?", a5: (c: string, h: string, p: string) => `${c}: ${h} kostet etwa ${p} pro Nacht.`,
+    q6: "Was kostet eine gute Hotelnacht der Mittelklasse?", a6: (m: string, n: number) => `Das mittlere Preis-Leistungs-Hotel (Median) kostet etwa ${m} pro Nacht in ${n} Städten.`,
+    q7: "Wie viele Städte haben ein Fünf-Sterne-Hotel als Luxus-Wahl?", a7: (f: number, n: number) => `${f} von ${n} Städten; die übrigen zeigen eine Vier-Sterne-Alternative, die als solche gekennzeichnet ist.`,
+    q8: "Welches ausgewählte Hotel hat die meisten Gästebewertungen?", a8: (h: string, c: string, r: string) => `${h} in ${c}, mit ${r} Bewertungen auf Booking.com.`,
+    q9: "Welches ausgewählte Hotel hat die höchste Gästebewertung?", a9: (h: string, c: string, s: string, r: string) => `${h} in ${c}: ${s}/10 aus ${r} Bewertungen.`,
+    q10: "Welches ist das teuerste Luxus-Hotel der Auswahl?", a10: (h: string, c: string, p: string) => `${h} in ${c}, etwa ${p} pro Nacht.`,
+    qc: (k: string) => `Welches ist das günstigste gute Hotel in ${k}?`, ac: (h: string, c: string, cat: string, s: string, p: string, n: number) => `${h} in ${c} (${cat}, ${s}/10), etwa ${p} pro Nacht, unter unseren Hotels in ${n} Städten.`,
+    cats: { Budget: "Budget", "Best Value": "Preis-Leistung", Luxury: "Luxus" } as Record<string, string>,
+    src: "Quelle: offene Daten von Top3Hotels (CC BY 4.0). Bitte mit einem Link auf diese Seite zitieren.",
+  },
+  fr: {
+    t: "Réponses sur les hôtels : des faits en une phrase", d: "Réponses courtes et sourcées sur les prix et les notes des hôtels dans le monde et dans 30 pays, à partir des hôtels choisis par Top3Hotels (prix de référence Booking.com pour 2 adultes).",
+    h: "Réponses sur les hôtels", lead: (n: number, m: string) => `Réponses en une phrase calculées à partir de nos trois hôtels dans ${n} villes (${m}). Les prix sont des tarifs de référence Booking.com par nuit pour 2 adultes dans 1 chambre, pas des prix en direct.`,
+    g: "Dans le monde", c: "Par pays",
+    q1: "Quel est l'hôtel le moins cher noté 9 ou plus dans notre sélection ?", a1: (h: string, c: string, s: string, p: string) => `${h}, à ${c} : note ${s}/10 pour environ ${p} la nuit.`,
+    q2: "Quel est l'hôtel cinq étoiles le moins cher de notre sélection ?", a2: (h: string, c: string, p: string) => `${h}, à ${c}, environ ${p} la nuit.`,
+    q3: "Quel est l'hôtel économique bien noté le moins cher d'Europe ?", a3: (h: string, c: string, s: string, p: string) => `${h}, à ${c} : ${s}/10 pour environ ${p} la nuit.`,
+    q4: "Quel est l'hôtel cinq étoiles le moins cher d'Europe ?", a4: (h: string, c: string, p: string) => `${h}, à ${c}, environ ${p} la nuit.`,
+    q5: "Quelle ville a l'hôtel au meilleur rapport qualité-prix le moins cher ?", a5: (c: string, h: string, p: string) => `${c} : ${h} coûte environ ${p} la nuit.`,
+    q6: "Combien coûte une bonne nuit d'hôtel de milieu de gamme ?", a6: (m: string, n: number) => `L'hôtel au meilleur rapport qualité-prix médian coûte environ ${m} la nuit dans ${n} villes.`,
+    q7: "Combien de villes ont un cinq étoiles comme choix luxe ?", a7: (f: number, n: number) => `${f} villes sur ${n} ; les autres affichent une alternative quatre étoiles, signalée comme telle.`,
+    q8: "Quel hôtel choisi a le plus d'avis ?", a8: (h: string, c: string, r: string) => `${h}, à ${c}, avec ${r} avis sur Booking.com.`,
+    q9: "Quel hôtel choisi a la meilleure note ?", a9: (h: string, c: string, s: string, r: string) => `${h}, à ${c} : ${s}/10 sur ${r} avis.`,
+    q10: "Quel est l'hôtel de luxe le plus cher de la sélection ?", a10: (h: string, c: string, p: string) => `${h}, à ${c}, environ ${p} la nuit.`,
+    qc: (k: string) => `Quel est le bon hôtel le moins cher (${k}) ?`, ac: (h: string, c: string, cat: string, s: string, p: string, n: number) => `${h}, à ${c} (${cat}, ${s}/10), environ ${p} la nuit, parmi nos hôtels de ${n} villes.`,
+    cats: { Budget: "économique", "Best Value": "meilleur rapport qualité-prix", Luxury: "luxe" } as Record<string, string>,
+    src: "Source : données ouvertes de Top3Hotels (CC BY 4.0). Citez-les avec un lien vers cette page.",
+  },
+  it: {
+    t: "Risposte sugli hotel: dati in una frase", d: "Risposte brevi e con fonte su prezzi e voti degli hotel nel mondo e in 30 paesi, dagli hotel scelti da Top3Hotels (prezzi di riferimento Booking.com per 2 adulti).",
+    h: "Risposte sugli hotel", lead: (n: number, m: string) => `Risposte in una frase calcolate dai nostri tre hotel in ${n} città (${m}). I prezzi sono tariffe di riferimento Booking.com a notte per 2 adulti in 1 camera, non prezzi in tempo reale.`,
+    g: "Nel mondo", c: "Per paese",
+    q1: "Qual è l'hotel più economico con voto 9 o più nella nostra selezione?", a1: (h: string, c: string, s: string, p: string) => `${h}, a ${c}: voto ${s}/10 per circa ${p} a notte.`,
+    q2: "Qual è il cinque stelle più economico della nostra selezione?", a2: (h: string, c: string, p: string) => `${h}, a ${c}, circa ${p} a notte.`,
+    q3: "Qual è l'hotel economico ben recensito più conveniente d'Europa?", a3: (h: string, c: string, s: string, p: string) => `${h}, a ${c}: ${s}/10 per circa ${p} a notte.`,
+    q4: "Qual è il cinque stelle più economico d'Europa?", a4: (h: string, c: string, p: string) => `${h}, a ${c}, circa ${p} a notte.`,
+    q5: "Quale città ha l'hotel qualità-prezzo più economico?", a5: (c: string, h: string, p: string) => `${c}: ${h} costa circa ${p} a notte.`,
+    q6: "Quanto costa una buona notte in un hotel di fascia media?", a6: (m: string, n: number) => `L'hotel qualità-prezzo mediano costa circa ${m} a notte in ${n} città.`,
+    q7: "Quante città hanno un cinque stelle come scelta di lusso?", a7: (f: number, n: number) => `${f} città su ${n}; le altre mostrano un'alternativa a quattro stelle, indicata come tale.`,
+    q8: "Quale hotel scelto ha più recensioni?", a8: (h: string, c: string, r: string) => `${h}, a ${c}, con ${r} recensioni su Booking.com.`,
+    q9: "Quale hotel scelto ha il voto più alto?", a9: (h: string, c: string, s: string, r: string) => `${h}, a ${c}: ${s}/10 da ${r} recensioni.`,
+    q10: "Qual è l'hotel di lusso più caro della selezione?", a10: (h: string, c: string, p: string) => `${h}, a ${c}, circa ${p} a notte.`,
+    qc: (k: string) => `Qual è il buon hotel più economico (${k})?`, ac: (h: string, c: string, cat: string, s: string, p: string, n: number) => `${h}, a ${c} (${cat}, ${s}/10), circa ${p} a notte, tra i nostri hotel di ${n} città.`,
+    cats: { Budget: "economico", "Best Value": "qualità-prezzo", Luxury: "lusso" } as Record<string, string>,
+    src: "Fonte: dati aperti di Top3Hotels (CC BY 4.0). Citali con un link a questa pagina.",
+  },
+  pt: {
+    t: "Respostas sobre hotéis: factos numa frase", d: "Respostas curtas e com fonte sobre preços e notas de hotéis no mundo e em 30 países, a partir dos hotéis escolhidos pela Top3Hotels (preços de referência da Booking.com para 2 adultos).",
+    h: "Respostas sobre hotéis", lead: (n: number, m: string) => `Respostas numa frase calculadas a partir dos nossos três hotéis em ${n} cidades (${m}). Os preços são tarifas de referência da Booking.com por noite para 2 adultos em 1 quarto, não preços em tempo real.`,
+    g: "No mundo", c: "Por país",
+    q1: "Qual é o hotel mais barato com nota 9 ou mais na nossa seleção?", a1: (h: string, c: string, s: string, p: string) => `${h}, em ${c}: nota ${s}/10 por cerca de ${p} por noite.`,
+    q2: "Qual é o cinco estrelas mais barato da nossa seleção?", a2: (h: string, c: string, p: string) => `${h}, em ${c}, cerca de ${p} por noite.`,
+    q3: "Qual é o hotel económico bem avaliado mais barato da Europa?", a3: (h: string, c: string, s: string, p: string) => `${h}, em ${c}: ${s}/10 por cerca de ${p} por noite.`,
+    q4: "Qual é o cinco estrelas mais barato da Europa?", a4: (h: string, c: string, p: string) => `${h}, em ${c}, cerca de ${p} por noite.`,
+    q5: "Que cidade tem o hotel com melhor relação qualidade-preço mais barato?", a5: (c: string, h: string, p: string) => `${c}: ${h} custa cerca de ${p} por noite.`,
+    q6: "Quanto custa uma boa noite de hotel de gama média?", a6: (m: string, n: number) => `O hotel qualidade-preço mediano custa cerca de ${m} por noite em ${n} cidades.`,
+    q7: "Quantas cidades têm um cinco estrelas como escolha de luxo?", a7: (f: number, n: number) => `${f} de ${n} cidades; as restantes mostram uma alternativa de quatro estrelas, assinalada como tal.`,
+    q8: "Que hotel escolhido tem mais avaliações?", a8: (h: string, c: string, r: string) => `${h}, em ${c}, com ${r} avaliações na Booking.com.`,
+    q9: "Que hotel escolhido tem a nota mais alta?", a9: (h: string, c: string, s: string, r: string) => `${h}, em ${c}: ${s}/10 em ${r} avaliações.`,
+    q10: "Qual é o hotel de luxo mais caro da seleção?", a10: (h: string, c: string, p: string) => `${h}, em ${c}, cerca de ${p} por noite.`,
+    qc: (k: string) => `Qual é o bom hotel mais barato (${k})?`, ac: (h: string, c: string, cat: string, s: string, p: string, n: number) => `${h}, em ${c} (${cat}, ${s}/10), cerca de ${p} por noite, entre os nossos hotéis de ${n} cidades.`,
+    cats: { Budget: "económico", "Best Value": "qualidade-preço", Luxury: "luxo" } as Record<string, string>,
+    src: "Fonte: dados abertos da Top3Hotels (CC BY 4.0). Cite com uma ligação para esta página.",
+  },
+  da: {
+    t: "Hotelsvar: fakta i én sætning fra vores udvalg", d: "Korte svar med kilde om hotelpriser og bedømmelser i hele verden og i 30 lande, fra de hoteller Top3Hotels har valgt (referencepriser fra Booking.com for 2 voksne).",
+    h: "Hotelsvar", lead: (n: number, m: string) => `Svar i én sætning beregnet ud fra vores tre hoteller i ${n} byer (${m}). Priserne er referencepriser fra Booking.com pr. nat for 2 voksne i 1 værelse, ikke aktuelle tilbud.`,
+    g: "I hele verden", c: "Efter land",
+    q1: "Hvilket er det billigste hotel med 9 eller mere i vores udvalg?", a1: (h: string, c: string, s: string, p: string) => `${h} i ${c}: gæstebedømmelse ${s}/10 for ca. ${p} pr. nat.`,
+    q2: "Hvilket er det billigste femstjernede hotel i vores udvalg?", a2: (h: string, c: string, p: string) => `${h} i ${c}, ca. ${p} pr. nat.`,
+    q3: "Hvilket er det billigste godt bedømte budgethotel i Europa?", a3: (h: string, c: string, s: string, p: string) => `${h} i ${c}: ${s}/10 for ca. ${p} pr. nat.`,
+    q4: "Hvilket er det billigste femstjernede hotel i Europa?", a4: (h: string, c: string, p: string) => `${h} i ${c}, ca. ${p} pr. nat.`,
+    q5: "Hvilken by har det billigste hotel med mest for pengene?", a5: (c: string, h: string, p: string) => `${c}: ${h} koster ca. ${p} pr. nat.`,
+    q6: "Hvad koster en god hotelnat i mellemklassen?", a6: (m: string, n: number) => `Medianprisen for hotellet med mest for pengene er ca. ${m} pr. nat i ${n} byer.`,
+    q7: "Hvor mange byer har et femstjernet hotel som luksusvalg?", a7: (f: number, n: number) => `${f} af ${n} byer; de øvrige viser et firestjernet alternativ, mærket som sådan.`,
+    q8: "Hvilket valgt hotel har flest gæsteanmeldelser?", a8: (h: string, c: string, r: string) => `${h} i ${c}, med ${r} anmeldelser på Booking.com.`,
+    q9: "Hvilket valgt hotel har den højeste bedømmelse?", a9: (h: string, c: string, s: string, r: string) => `${h} i ${c}: ${s}/10 fra ${r} anmeldelser.`,
+    q10: "Hvilket er det dyreste luksushotel i udvalget?", a10: (h: string, c: string, p: string) => `${h} i ${c}, ca. ${p} pr. nat.`,
+    qc: (k: string) => `Hvilket er det billigste gode hotel i ${k}?`, ac: (h: string, c: string, cat: string, s: string, p: string, n: number) => `${h} i ${c} (${cat}, ${s}/10), ca. ${p} pr. nat, blandt vores hoteller i ${n} byer.`,
+    cats: { Budget: "budget", "Best Value": "mest for pengene", Luxury: "luksus" } as Record<string, string>,
+    src: "Kilde: åbne data fra Top3Hotels (CC BY 4.0). Citér med et link til denne side.",
+  },
 };
-export const ANSWERS_LANGS: Lang[] = ["en", "es"];
+export const ANSWERS_LANGS: Lang[] = ["en", "es", "de", "fr", "it", "pt", "da"];
 export async function answersPage14(L: Lang) {
-  const t = AQ[L === "es" ? "es" : "en"];
-  const LL: Lang = L === "es" ? "es" : "en";
+  const LL: Lang = ANSWERS_LANGS.includes(L) ? L : "en";
+  const t = AQ[LL as keyof typeof AQ];
   const { bySlug } = await data();
   const picks = (await allPicks()).filter((r) => r.name);
   const st = await cityStats();
@@ -239,13 +330,29 @@ export async function answersPage14(L: Lang) {
     cq.push({ k, q: t.qc(k), a, html: a.replace(esc(p.name), link(p, p.name)) + ` <a href="${P(LL, `/country/${cs}`)}"${arrow32("country", LL, k)}>→</a>` });
   }
   cq.sort((a, b) => a.k.localeCompare(b.k, LL));
-  const checked = picks.map((p) => p.checked).filter(Boolean).sort().pop();
-  const body = `<p class="crumbs"><a href="${P(LL, "/")}">Top3Hotels</a> › ${esc(t.h)}</p><h1>${esc(t.h)}<em>.</em></h1><p class="lead">${esc(t.lead(st.length, monthYear(undefined, LL)))}</p>
+  const checked = picks.map((p) => iso34(p.checked)).filter(Boolean).sort().pop();
+  // T34.12/T34.9: one summary per city for the 300 most searched destinations (same order as T23/T32)
+  const bySl = new Map<string, Pick[]>();
+  for (const p of picks) bySl.set(p.slug, [...(bySl.get(p.slug) ?? []), p]);
+  const ORD = ["Budget", "Best Value", "Luxury"];
+  const rows34: CityRow34[] = [];
+  // T34.37: the 12 cities of the monthly AI-citation report first
+  for (const slug of new Set(["rome", "paris", "london", "barcelona", "lisbon", "prague", "amsterdam", "copenhagen", "berlin", "madrid", "vienna", "budapest", ...TOP300_32])) {
+    const ps = (bySl.get(slug) ?? []).sort((a, b) => ORD.indexOf(a.cat) - ORD.indexOf(b.cat));
+    const c = bySlug.get(slug);
+    if (!c || ps.length < 3) continue;
+    rows34.push({ slug, href: P(LL, "/" + slug), name: cityName(c, LL), en: LL === "en" ? "" : c.city, country: new Intl.DisplayNames([LL], { type: "region" }).of(c.cc) ?? ps[0]!.country,
+      picks: ps.map((p) => ({ cat: p.cat, name: p.name, score: p.score ? sL(p.score, LL) : undefined, price: p.nightly ? mL(p.nightly, LL) : undefined, stars: p.stars })),
+      checked: ps.map((p) => iso34(p.checked)).filter(Boolean).sort().pop() });
+  }
+  const today = new Date().toISOString().slice(0, 10);
+  const body = `<p class="crumbs"><a href="${P(LL, "/")}">Top3Hotels</a> › ${esc(t.h)}</p><h1>${esc(t.h)}<em>.</em></h1><p class="lead">${esc(t.lead(st.length, monthYear(undefined, LL)))}</p>${updLine34(LL, checked ?? today, dayL(checked ?? today, LL))}
 <section aria-labelledby="ag"><h2 id="ag">${esc(t.g)}</h2><dl class="faq">${qa.map((x) => `<dt>${esc(x.q)}</dt><dd>${x.html}</dd>`).join("")}</dl></section>
 <section aria-labelledby="ac"><h2 id="ac">${esc(t.c)}</h2><dl class="faq">${cq.map((x) => `<dt>${esc(x.q)}</dt><dd>${x.html}</dd>`).join("")}</dl></section>
-<p class="note">${esc(t.src)} <a href="${P(LL, "/open-data")}">Open data</a> · <a href="/how-we-choose">How we choose</a>${checked ? "" : ""}</p>`;
+${citySection34(LL, rows34, (iso) => dayL(iso, LL))}
+<p class="note">${esc(t.src)} <a href="${P(LL, "/open-data")}">${({ en: "Open data", es: "Datos abiertos", de: "Offene Daten", fr: "Données ouvertes", it: "Dati aperti", pt: "Dados abertos", da: "Åbne data" } as Record<string, string>)[LL]}</a> · <a href="/about-data"${LL === "en" ? "" : ' hreflang="en"'}>${({ en: "Licence and attribution", es: "Licencia y atribución", de: "Lizenz und Namensnennung", fr: "Licence et attribution", it: "Licenza e attribuzione", pt: "Licença e atribuição", da: "Licens og kreditering" } as Record<string, string>)[LL]}</a> · <a href="${P(LL, "/how-we-choose")}">${({ en: "How we choose", es: "Cómo elegimos", de: "So wählen wir", fr: "Comment nous choisissons", it: "Come scegliamo", pt: "Como escolhemos", da: "Sådan vælger vi" } as Record<string, string>)[LL]}</a></p>`;
   const strip = (s: string) => s.replace(/<[^>]+>/g, "").replace(/&amp;/g, "&").replace(/&#39;/g, "'").replace(/&quot;/g, '"');
-  const ld = [{ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: [...qa, ...cq].map((x) => ({ "@type": "Question", name: x.q, acceptedAnswer: { "@type": "Answer", text: strip(x.a) } })) }];
+  const ld = [{ "@context": "https://schema.org", "@type": "FAQPage", inLanguage: LL, dateModified: (checked ?? today).slice(0, 10), mainEntity: [...qa, ...cq].map((x) => ({ "@type": "Question", name: x.q, acceptedAnswer: { "@type": "Answer", text: strip(x.a) } })) }];
   return page({ L: LL, title: `${t.t} | Top3Hotels`, description: t.d, path: "/answers", body, ld, alts: ANSWERS_LANGS });
 }
 
@@ -297,6 +404,7 @@ export const CHANGES14: [string, string][] = [
   ["2026-11-26", "Batch 15: worked example on How we choose, photo policy, accessibility statement, site FAQ, data status, page for hotels, imprint in 7 languages, a report link and the site date on every page."],
   ["2026-11-27", "Batches 16 to 20: lighter pages (shared scripts cached), accessibility checks (WCAG 2.2 AA) on every template, travel tools in 7 languages and weekly monitors."],
   ["2026-12-07", "Batch 21: gym, pool and translated filter data moved so /gyms and the English and Spanish sitemaps load again; 'hotels near' pages indexed only when two picks are within 1.5 km; sitemaps list cities first with the date their prices were last checked; city headings name the country when two cities share a name."],
+  ["2026-12-08", "Batch 34: one-sentence summary for each of the 300 most searched cities on /answers, now in 7 languages; About the data (licence, attribution line, dated copy of the dataset); dated list of every pick that was replaced (also as JSON)."],
 ];
 export function changelog14() {
   const body = `<p class="crumbs"><a href="/">Top3Hotels</a> › Changelog</p><h1>Changelog<em>.</em></h1><p class="lead">Changes to the data and to the method, by date. Smaller fixes are in the <a href="https://github.com/calory89/top-3-hotels/commits/main" rel="nofollow noopener">public history of the code</a> when it is available.</p>
@@ -322,7 +430,7 @@ export async function hotelsCsv14() {
 export const AI_ABOUT = `<h2 id="ai">How we use AI</h2><p>The three picks of each city are chosen by the fixed rules on <a href="/how-we-choose">How we choose</a> and the <a href="/methodology-data">formulas</a>, not by an AI model. Guest scores, review counts and prices come from Booking.com and are never generated.</p><p>Some texts are drafted with AI language models from those data: the longer descriptions on hotel pages and parts of the translations. Before they are shown, an automatic filter removes sentences that state prices, past stays or sample figures, and the live figures on the page come from the data, not from the text. We did not stay in the hotels, and no text says otherwise. If you spot a mistake, use the report link on the page.</p>`;
 
 /* ── llms.txt additions ── */
-export const LLMS14 = `\n## Answers and method\n- [Hotel answers in one sentence](${SITE}/answers) (also [in Spanish](${SITE}/es/answers))\n- [The formulas behind the picks](${SITE}/methodology-data)\n- [Changelog of data and method](${SITE}/changelog)\n- [Hotel pages dataset (CSV)](${SITE}/data/hotels.csv)\n- [Monthly report: hotel prices in Europe](${SITE}/reports/hotel-prices-europe)\n${LLMS15}`;
+export const LLMS14 = `\n## Answers and method\n- [Hotel answers in one sentence, with a summary for each of the 300 most searched cities](https://www.top3hotels.com/answers) (also in [es](https://www.top3hotels.com/es/answers), [de](https://www.top3hotels.com/de/answers), [fr](https://www.top3hotels.com/fr/answers), [it](https://www.top3hotels.com/it/answers), [pt](https://www.top3hotels.com/pt/answers), [da](https://www.top3hotels.com/da/answers))\n- [The formulas behind the picks](https://www.top3hotels.com/methodology-data)\n- [Changelog of data and method](https://www.top3hotels.com/changelog)\n- [Hotel pages dataset (CSV)](https://www.top3hotels.com/data/hotels.csv)\n- [Monthly report: hotel prices in Europe](https://www.top3hotels.com/reports/hotel-prices-europe)\n${LLMS15}`;
 
 /* ── T14.22 / T14.24: median price by country (SVG bars with the same numbers in a table) ── */
 const MC: Record<Lang, { h: string; lead: (n: number) => string; c: string; n: string; b: string; v: string; svg: string }> = {
@@ -352,7 +460,7 @@ export async function countryMedians14(L: Lang, only?: (cc: string) => boolean, 
   const t = MC[L];
   const max = Math.max(...rows.map((r) => r.mv));
   const W = 640, bh = 18, gap = 6, lw = 170, H = rows.length * (bh + gap) + 10;
-  const svg = `<svg class="t14bars" viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="${esc(t.svg)}" style="max-width:${W}px;height:auto;font:12px Inter,system-ui,sans-serif">${rows.map((r, i) => { const y = 5 + i * (bh + gap); const w = Math.max(2, Math.round(((W - lw - 70) * r.mv) / max)); return `<text x="${lw - 8}" y="${y + 13}" text-anchor="end" fill="currentColor">${esc(r.k)}</text><rect x="${lw}" y="${y}" width="${w}" height="${bh}" rx="4" fill="#d83b51"></rect><text x="${lw + w + 6}" y="${y + 13}" fill="currentColor">${esc(mL(r.mv, L))}</text>`; }).join("")}</svg>`;
+  const svg = `<svg class="t14bars" viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="${esc(`${t.svg} ${rows[0]!.k}: ${mL(rows[0]!.mv, L)}; ${rows[rows.length - 1]!.k}: ${mL(rows[rows.length - 1]!.mv, L)}.`)}" style="max-width:${W}px;height:auto;font:12px Inter,system-ui,sans-serif">${rows.map((r, i) => { const y = 5 + i * (bh + gap); const w = Math.max(2, Math.round(((W - lw - 70) * r.mv) / max)); return `<text x="${lw - 8}" y="${y + 13}" text-anchor="end" fill="currentColor">${esc(r.k)}</text><rect x="${lw}" y="${y}" width="${w}" height="${bh}" rx="4" fill="#d83b51"></rect><text x="${lw + w + 6}" y="${y + 13}" fill="currentColor">${esc(mL(r.mv, L))}</text>`; }).join("")}</svg>`;
   const table = `<div class="tablewrap" style="overflow-x:auto"><table class="ix"><thead><tr><th>${esc(t.c)}</th><th>${esc(t.n)}</th><th>${esc(t.b)}</th><th>${esc(t.v)}</th></tr></thead><tbody>${rows.map((r) => `<tr><td><a href="${P(L, `/country/${r.cs}`)}">${esc(r.k)}</a></td><td>${r.v.length}</td><td>${esc(mL(r.mb, L))}</td><td><b>${esc(mL(r.mv, L))}</b></td></tr>`).join("")}</tbody></table></div>`;
   return { html: `<h2 id="by-country">${esc(t.h)}</h2><p class="note">${esc(t.lead(rows.length))}</p><div class="t14chart" style="display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));align-items:start">${svg}${table}</div>`, rows };
 }

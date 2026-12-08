@@ -22,7 +22,7 @@ import BKD from "../generated/booking-dest.json";
 import HOTEL_PHOTOS from "../generated/hotel-photos.json";
 import PHOTO_BROKEN from "../generated/photo-broken.json";
 const BROKEN_PH = new Set<string>((PHOTO_BROKEN as { urls: string[] }).urls);
-import { datasetCsv, datasetJson, openDataPage, priceIndexPage, ninePage, countryValuePage, countryValueSlugs, llmsTxt, llmsTxtL, llmsFullTxt, GROWTH_LANGS, NEAR_LANGS, CMP_LANGS, budgetPage, escapePage, splitPage, awardsPage, comparePicksPage, nearPage, nearLinks, seoPaths, nearMePage, best100Page, voteWidget } from "./growth";
+import { datasetCsv, datasetJson, openDataPage, priceIndexPage, ninePage, countryValuePage, countryValueSlugs, llmsTxt, llmsTxtL, llmsFullTxt, LLMS_UPDATED34, GROWTH_LANGS, NEAR_LANGS, CMP_LANGS, budgetPage, escapePage, splitPage, awardsPage, comparePicksPage, nearPage, nearLinks, seoPaths, nearMePage, best100Page, voteWidget } from "./growth";
 import BLOG from "../generated/blog.json";
 import BLOG_I18N from "../generated/guides-i18n.json";
 import { INFO, INFO_LANGS } from "./info-i18n";
@@ -47,6 +47,7 @@ import { ld13, idCity, idCountry, idHotel, wdCity, wdCountry, TAG_AMENITY } from
 import { reasonL, GENERIC_AREA31 } from "./reasons-i18n";
 import { BADGE31, home31, nav31, share31, localAlias31, stickyLabel31 } from "./t31";
 import { wpType33 } from "./t33";
+import { aboutData34, picksChanges34, PICKS_CHANGES34 } from "./t34p";
 import { nfDym32, nfLinks32, RANK32, priceRange32, amenTag32, TOP300_32, TOP_RANK32, popLine32, siteMap32, methodEx32, METHOD_CITIES32, unlinkDead32 } from "./t32";
 /** T32.25: example cities on the method page (local names, same language). */
 export async function mex32(L: Lang) {
@@ -892,7 +893,7 @@ const RANK21: Record<string, Record<string, string>> = {
   "/rated-9-under-60": { en: "Rated 9+ for under €60", es: "Nota 9+ por menos de 60 €", de: "Bewertung 9+ unter 60 €", fr: "Notés 9+ pour moins de 60 €", it: "Voto 9+ sotto i 60 €", pt: "Nota 9+ por menos de 60 €", da: "Vurderet 9+ under 60 €" },
   "/budget": { en: "Hotels by budget", es: "Hoteles por presupuesto", de: "Hotels nach Budget", fr: "Hôtels par budget", it: "Hotel per budget", pt: "Hotéis por orçamento", da: "Hoteller efter budget" },
   "/awards": { en: "Top3Hotels awards", es: "Premios Top3Hotels", de: "Top3Hotels-Auszeichnungen", fr: "Prix Top3Hotels", it: "Premi Top3Hotels", pt: "Prémios Top3Hotels", da: "Top3Hotels-priser" },
-  "/answers": { en: "Quick answers", es: "Respuestas rápidas" },
+  "/answers": { en: "Quick answers", es: "Respuestas rápidas", de: "Kurze Antworten", fr: "Réponses rapides", it: "Risposte rapide", pt: "Respostas rápidas", da: "Hurtige svar" },
   "/reports/hotel-prices-europe": { en: "Hotel prices in Europe: report", es: "Precios de hotel en Europa: informe", de: "Hotelpreise in Europa: Bericht", fr: "Prix des hôtels en Europe : rapport", it: "Prezzi degli hotel in Europa: rapporto", pt: "Preços dos hotéis na Europa: relatório", da: "Hotelpriser i Europa: rapport" },
 };
 const RANK21H: Record<string, string> = { en: "Rankings and data", es: "Rankings y datos", de: "Rankings und Daten", fr: "Classements et données", it: "Classifiche e dati", pt: "Rankings e dados", da: "Ranglister og data" };
@@ -2935,7 +2936,7 @@ async function sitemapFor(L: Lang) {
     : "";
   // T14.7/T14.12/T14.32: answers (en, es), formulas and changelog (en)
   const t15u = PATHS15(L).map((x) => `<url><loc>${SITE}${P(L, x)}</loc><lastmod>2026-11-26</lastmod></url>`).join("\n");
-  const t14u = (L === "en" ? ["/answers", "/methodology-data", "/changelog", "/reports/hotel-prices-europe", "/sources", "/corrections", "/editorial-policy"] : L === "es" ? ["/answers", "/reports/hotel-prices-europe", "/editorial-policy"] : ["/reports/hotel-prices-europe", "/editorial-policy"]).map((x) => `<url><loc>${SITE}${P(L, x)}</loc><lastmod>2026-11-26</lastmod></url>`).join("\n");
+  const t14u = (L === "en" ? ["/answers", "/methodology-data", "/changelog", "/reports/hotel-prices-europe", "/sources", "/corrections", "/editorial-policy"] : ["/answers", "/reports/hotel-prices-europe", "/editorial-policy"]).map((x) => `<url><loc>${SITE}${P(L, x)}</loc><lastmod>${x === "/answers" ? "2026-12-08" : "2026-11-26"}</lastmod></url>`).join("\n") + (L === "en" ? `\n<url><loc>${SITE}/about-data</loc><lastmod>2026-12-08</lastmod></url>\n<url><loc>${SITE}/picks-changes</loc><lastmod>2026-12-08</lastmod></url>` : "");
   // Google Images: the city hero photo (served by our own /api/img proxy, allowed in robots.txt)
   const heroImg = new Map<string, string>();
   // T21.7 (ronda 2): a city URL's lastmod is the last date its own data changed (newest "checked" of its three picks)
@@ -3170,10 +3171,15 @@ export async function handleSeo(request: Request, env?: Env): Promise<Response |
   if (p === "/_t3/styleguide") return html(styleguide15(), 200, "public, max-age=3600");
   if (p.startsWith("/_t3/js17/")) return js17File(p);
   if (p === "/corrections") return html(correctionsPage15());
-  if (p === "/answers" || p === "/es/answers") return html(await answersPage14(p === "/es/answers" ? "es" : "en"));
+  { const am = /^(?:\/(es|de|fr|it|pt|da))?\/answers$/.exec(p); if (am) return html(await answersPage14((am[1] ?? "en") as Lang)); }
+  // T34.41-44: licence, attribution and dated versions of the open data
+  if (p === "/about-data") return html(await aboutData34());
+  if (p === "/picks-changes") return html(await picksChanges34());
+  if (p === "/data/picks-changes.json") return new Response(JSON.stringify(PICKS_CHANGES34, null, 1), { headers: { "content-type": "application/json; charset=utf-8", "cache-control": "public, max-age=3600, s-maxage=86400", "access-control-allow-origin": "*", link: `<${SITE}/about-data>; rel="describedby", <https://creativecommons.org/licenses/by/4.0/>; rel="license"` } });
   { const rm = /^(?:\/(es|de|fr|it|pt|da))?\/reports\/hotel-prices-europe$/.exec(p); if (rm) return html(await europeReport14((rm[1] ?? "en") as Lang)); }
-  if (p === "/llms-full.txt") return new Response(await llmsFullTxt(), { headers: { "content-type": "text/plain; charset=utf-8", "cache-control": "public, max-age=3600, s-maxage=86400" } });
-  if (p === "/llms.txt") return new Response(await llmsTxt(), { headers: { "content-type": "text/plain; charset=utf-8", "cache-control": "public, max-age=3600, s-maxage=86400" } });
+  // T34.33: Last-Modified on the plain-text files for AI assistants
+  if (p === "/llms-full.txt") return new Response(await llmsFullTxt(), { headers: { "content-type": "text/plain; charset=utf-8", "cache-control": "public, max-age=3600, s-maxage=86400", "last-modified": new Date(LLMS_UPDATED34 + "T00:00:00Z").toUTCString() } });
+  if (p === "/llms.txt") return new Response(await llmsTxt(), { headers: { "content-type": "text/plain; charset=utf-8", "cache-control": "public, max-age=3600, s-maxage=86400", "last-modified": new Date(LLMS_UPDATED34 + "T00:00:00Z").toUTCString() } });
   if (p === "/press") return html(await pressPage());
   if (p === "/32dc9044fbd94643bf577cc240a9a384.txt") return new Response("32dc9044fbd94643bf577cc240a9a384", { headers: { "content-type": "text/plain; charset=utf-8" } });
   if (p === "/guides") return html(await guidesIndex());

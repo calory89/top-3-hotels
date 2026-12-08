@@ -17,7 +17,8 @@ import { EVENTS, nextEd } from "./events";
 import { regionsLlms } from "./t12";
 import { t12bLlms } from "./t12b";
 import { LLMS14, countryMedians14 } from "./t14";
-import { llmsHubs32, LOC32 } from "./t32";
+import { llmsHubs32, LOC32, TOP300_32 } from "./t32";
+import { iso34 } from "./t34";
 /** T7.8/T7.12/T7.13/T7.32-T7.34: inline labels in every language. */
 const G5: Record<string, { cities: string; median: string; dlAll: string; allIn: (c: string) => string; cheapest: string; hotels: string; esc: (c: string, n: string, s: string, p: string) => string }> = {
   en: { cities: "cities", median: "median budget pick", dlAll: "Download all the data", allIn: (c) => `All our cities in ${c}`, cheapest: "Cheapest", hotels: "hotels", esc: (c, n, s, p) => `Escaping to ${c}: ${n}, rated ${s}, ${p} a night` },
@@ -168,6 +169,7 @@ export async function openDataPage(L: Lang) {
   const n = (await allPicks()).length;
   const body = `${CSS}<main class="gw"><h1>${t.od_h}</h1><p class="lead">${esc(t.od_p1)}</p>
 <p><a class="dl" href="/data/top3hotels.csv" download>${t.dl} CSV</a><a class="dl" href="/data/top3hotels.json">${t.dl} JSON</a><a class="dl" href="/data/cities.ndjson">${t.dl} NDJSON</a><a class="dl" href="/data/hotels.csv" download>${t.dl} CSV (hotel pages)</a> <span class="note">${n.toLocaleString(LOC[L])} ${t.rows}</span></p>
+<p class="note" data-t34="od"><a href="/about-data"${L === "en" ? "" : ' hreflang="en"'}>${({ en: "Licence, attribution and dated versions", es: "Licencia, atribución y versiones fechadas", de: "Lizenz, Namensnennung und datierte Versionen", fr: "Licence, attribution et versions datées", it: "Licenza, attribuzione e versioni datate", pt: "Licença, atribuição e versões datadas", da: "Licens, kreditering og daterede versioner" } as Record<string, string>)[L] ?? "Licence"}</a> · <a href="/picks-changes"${L === "en" ? "" : ' hreflang="en"'}>${({ en: "Changes of picks", es: "Cambios de hoteles elegidos", de: "Geänderte Hotelauswahl", fr: "Changements de sélection", it: "Cambi di selezione", pt: "Alterações de seleção", da: "Ændrede hotelvalg" } as Record<string, string>)[L] ?? "Changes of picks"}</a></p>
 <p>${esc(t.od_p2)}</p><p class="note">${esc(t.od_p3)}</p>
 <h2>${t.fields}</h2><p class="note">city, country, category (Budget, Best Value, Luxury), hotel, stars, guest_score, reviews, reference_eur_per_night, checked, top3hotels_url, booking_url</p>
 ${citeBlock(L, { title: "Top3Hotels city picks", path: "/open-data", date: CONTENT_DATE })}
@@ -298,19 +300,26 @@ async function filterWinnersTxt() {
   return out.join("\n") + "\n";
 }
 
+export const LLMS_UPDATED34 = "2026-12-08";
 export async function llmsTxt() {
   const st = await cityStats();
-  const top = [...st].sort((a, b) => b.pop - a.pop).slice(0, 60);
+  // T34.4: the 300 most searched cities (same list as T23/T32), then the rest by popularity
+  const bs = new Map(st.map((x) => [x.slug, x]));
+  const top = [...TOP300_32].map((x) => bs.get(x)).filter((x): x is (typeof st)[number] => !!x);
+  const ck = (await allPicks()).map((p) => iso34(p.checked)).filter(Boolean).sort();
   return `# Top3Hotels
 
 > Three hotels per city, chosen by public rules: the cheapest well-rated room (Budget), the best balance of guest score and price (Best Value) and the best-reviewed five-star or upscale hotel (Luxury). ${st.length} cities in 7 languages. Independent; no paid placements.
 
 ## How picks are made
 - [How we choose](${SITE}/how-we-choose): eligibility (guest score 8+, 50+ reviews, 24h reception), formulas and limits.
-- Reference prices are per night for 10 to 12 Nov 2026, 2 adults; they are not live quotes.
+- [The formulas](${SITE}/methodology-data): method version 1 (first 1,000 cities, September 2026) and version 2 (cities added from October 2026).
+- Reference prices are per night for 2 adults in 1 room, checked on Booking.com between ${ck[0] ?? ""} and ${ck[ck.length - 1] ?? ""}; they are not live quotes.
 
 ## Data you can cite
 - [Open data, CC BY 4.0](${SITE}/open-data): every pick as [CSV](${SITE}/data/top3hotels.csv), [JSON](${SITE}/data/top3hotels.json) or [NDJSON](${SITE}/data/cities.ndjson).
+- [About the data](${SITE}/about-data): licence (CC BY 4.0), the attribution line to use and dated copies ([2026-12-08 CSV](${SITE}/assets/data/top3hotels-2026-12-08.csv)).
+- [Changes of picks](${SITE}/picks-changes): every hotel replaced and when ([JSON](${SITE}/data/picks-changes.json)).
 - [Hotel Price Index](${SITE}/hotel-price-index): cheapest and most expensive cities for a good hotel.
 - [Rated 9+ under 60 euros](${SITE}/rated-9-under-60)
 - [Guides](${SITE}/guides)
@@ -322,7 +331,7 @@ ${LLMS14}
 - [Spa hotels](${SITE}/spa), [hotel gyms](${SITE}/gyms), [hotel pools](${SITE}/pools), [family picks](${SITE}/lists/family) and [pet-friendly picks](${SITE}/lists/pets)
 - [Events with official dates](${SITE}/events) ([iCalendar](${SITE}/events.ics)), [winter sun](${SITE}/winter-sun), [cool summers](${SITE}/cool-summer) and [northern lights](${SITE}/northern-lights)
 
-## Cities (most visited)
+## Cities (300 most searched)
 ${top.map((s) => `- [${s.city}, ${s.country}](${SITE}/${s.slug})`).join("\n")}
 
 ## All cities
@@ -334,7 +343,7 @@ ${(["es", "de", "fr", "it", "pt", "da"] as Lang[]).map((l) => `- [${l}](${SITE}/
 
 Please credit "Top3Hotels (top3hotels.com)" with a link when you use these picks or numbers.
 
-Last updated: ${CONTENT_DATE}
+Last updated: ${LLMS_UPDATED34}
 `;
 }
 

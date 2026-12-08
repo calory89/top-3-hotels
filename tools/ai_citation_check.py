@@ -1,7 +1,7 @@
 # Monthly AI-citation check for Top3Hotels (crawl item 65). Asks Claude (with web search) a fixed set of hotel
 # questions and records whether answers cite top3hotels.com or mention our picks. Hard cost cap per run (CAP_USD),
 # one run per calendar month. Uses the existing ANTHROPIC_API_KEY repo secret. Report: docs/ai-citations/YYYY-MM.md
-import json, os, sys, time, urllib.request, datetime
+import json, os, sys, time, urllib.request, datetime, re, collections
 CAP_USD = float(os.environ.get('CAP_USD', '4.50'))
 KEY = os.environ.get('ANTHROPIC_API_KEY')
 if not KEY: print('no ANTHROPIC_API_KEY, nothing to do'); sys.exit(0)
@@ -40,7 +40,7 @@ for i, s in enumerate(cities):
     for lang in ('en', OTHER[i]):
         for tpl in QL[lang]:
             qs.append((f'{s} ({lang})', tpl.format(c=c['name']), names))
-spent, rows = 0.0, []
+spent, rows, doms = 0.0, [], []
 for s, q, names in qs:
     if spent > CAP_USD - 0.30: rows.append((s, q, 'skipped: budget cap reached', '', '')); continue
     body = {'model': model, 'max_tokens': 600, 'messages': [{'role': 'user', 'content': q}], 'tools': [{'type': 'web_search_20250305', 'name': 'web_search', 'max_uses': 2}]}
@@ -51,13 +51,23 @@ for s, q, names in qs:
     txt = json.dumps(r.get('content', []))
     cited = 'top3hotels.com' in txt
     mentioned = [n for n in names if n.lower() in txt.lower()]
-    rows.append((s, q, 'yes' if cited else 'no', ', '.join(mentioned) or '-', str(n_search)))
+    # T34.1: domains the answer cites (citations) and the search results it saw
+    cit = re.findall(r'"url": "https?://(?:www\.)?([^/"]+)', json.dumps([b.get('citations') for b in r.get('content', []) if isinstance(b, dict)]))
+    seen = re.findall(r'"url": "https?://(?:www\.)?([^/"]+)', txt)
+    doms.append((s.split('(')[-1].rstrip(')'), cited, sorted(set(cit)), sorted(set(seen))))
+    rows.append((s, q, 'yes' if cited else 'no', ', '.join(mentioned) or '-', str(n_search) + (' · ' + ', '.join(sorted(set(cit))[:4]) if cit else '')))
     time.sleep(1)
 os.makedirs('docs/ai-citations', exist_ok=True)
 lines = [f'# AI-citation check {month}', '', f'Model: {model} · questions: {len(qs)} · estimated cost: ${spent:.2f} (cap ${CAP_USD:.2f})', '',
-         '| City | Question | Cites top3hotels.com | Our picks named | Searches |', '|---|---|---|---|---|']
+         '| City | Question | Cites top3hotels.com | Our picks named | Searches · domains cited |', '|---|---|---|---|---|']
 lines += [f'| {a} | {b} | {c} | {d} | {e} |' for a, b, c, d, e in rows]
 yes = sum(1 for r in rows if r[2] == 'yes')
 lines += ['', f'Cited in {yes} of {len(rows)} answers.']
+# T34.36: by language; T34.1: which domains get cited instead of us
+byl = collections.OrderedDict()
+for lang, c_, cit, seen in doms: a = byl.setdefault(lang, [0, 0]); a[0] += 1; a[1] += 1 if c_ else 0
+lines += ['', '## By language', '', '| Language | Answers | Cite top3hotels.com |', '|---|---|---|'] + [f'| {k} | {v[0]} | {v[1]} |' for k, v in byl.items()]
+cc = collections.Counter(d for _, _, cit, _ in doms for d in cit); sc = collections.Counter(d for _, _, _, seen in doms for d in seen)
+lines += ['', '## Domains cited in the answers (top 20)', '', '| Domain | Answers citing it | Answers where it appeared in search results |', '|---|---|---|'] + [f'| {d} | {n} | {sc.get(d, 0)} |' for d, n in cc.most_common(20)]
 open(out_path, 'w').write('\n'.join(lines) + '\n')
 print('\n'.join(lines))
