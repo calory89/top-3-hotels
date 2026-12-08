@@ -36,3 +36,8 @@ data/t20/
 docs/tandas/t20/visual/new/
 docs/tandas/t20/visual/diff/
 package-lock.json
+
+# T40.47 (adelantado en T39, 8-dic-2026): local secrets and tool output never go to git
+.env
+.env.*
+!.env.example

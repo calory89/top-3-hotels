@@ -13,6 +13,7 @@ jobs:
         with: { node-version: 22, cache: npm, cache-dependency-path: package.json } # T29.27; T39 (8-dic): sin package-lock (Lovable usa bun.lock), el hash sale de package.json
       - run: npm install --no-audit --no-fund
       - run: npm run test:format
+      - run: npm run test:helpers # T40.9 (adelantado en T39): slugs, dates, rounding, locale sort, 500 page
       - run: npm run test:ld13
       - run: npx --yes eslint@9 --no-config-lookup -c tools/t20/eslint.worker.config.mjs edge/top3-live.worker.js
       - run: python3 tools/t20/worker_size.py

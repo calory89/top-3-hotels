@@ -16,6 +16,7 @@ import JS28_SRC from "./t28-client.js?raw";
 import JS30_SRC from "./t30-client.js?raw";
 import { handleT27 } from "./t27";
 import { handleT38 } from "./t38";
+import { status39 } from "./t39";
 import { JS38 } from "./t38-client";
 
 export const JS19: string = (JS19_SRC as unknown as string) + "\n" + (JS27_SRC as unknown as string) + "\n" + (JS28_SRC as unknown as string) + "\n" + (JS30_SRC as unknown as string) + "\n" + JS38;
@@ -413,6 +414,7 @@ export async function handleT19(p: string, L: Lang, url: URL, request: Request):
     if (p === "/api/map.json") return mapJson19();
     if (p === "/api/near-ip") return nearIp(request);
     if (p === "/random" && (q.has("continent") || q.has("max"))) return random19(q);
+    if (p === "/internal/status") return status39(); // T39.24 (8-dic): internal panel, noindex
   }
   { const r27 = await handleT27(p, L, q); if (r27) return out(r27); }
   { const r38 = await handleT38(p, L, q); if (r38) return r38; } // T38 (8-dic 12:15): src/seo/t38.ts
