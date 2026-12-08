@@ -15,6 +15,7 @@ jobs:
       - run: npm run test:format
       - run: npm run test:helpers # T40.9 (adelantado en T39): slugs, dates, rounding, locale sort, 500 page
       - run: npm run test:ld13
+      - run: npx eslint $(grep -v '^#' tools/t40/lint-clean.txt) # T40.11: lint + prettier on the clean modules
       - run: bash tools/t40/tsc_budget.sh # T40.3: TypeScript errors only go down (150 -> 44)
       - run: npx --yes eslint@9 --no-config-lookup -c tools/t20/eslint.worker.config.mjs edge/top3-live.worker.js
       - run: python3 tools/t20/worker_size.py

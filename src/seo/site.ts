@@ -4,8 +4,10 @@
  * Real catalogue (src/generated/catalogue-packed.json) + enrichment:
  *  - hotel-extras.json: guest pros/cons, facility tags, location score (Booking.com, keyed by hotel path)
  *  - city-extras.json:  city hero photo (Wikimedia Commons) and best-known sights (Wikipedia)
- * Six languages with hreflang, themed lists, event lists, real map (MapLibre + OpenFreeMap), dark mode.
+ * Seven languages (en, es, de, fr, it, pt, da) with hreflang, themed lists, event lists, real map (MapLibre + OpenFreeMap), dark mode.
  * No framework: plain HTML + inline CSS, a few lines of JS for the map.
+ * T40.2/T40.5 (8-dic-2026): long-form guides live in ./guides and the formatting helpers in ./fmt; this file
+ * re-exports esc, money, moneyL, scoreL, GUIDE_LANGS and guideFor so older modules keep their imports.
  */
 import { LANGS, T, isLang, type Lang } from "./i18n";
 import { X } from "./i18n-extra";

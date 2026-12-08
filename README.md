@@ -29,7 +29,7 @@ Tests that CI runs on every push to `main` ([`.github/workflows/ci-tests.yml`](.
 | `bash tools/t40/tsc_budget.sh` | TypeScript errors only go down |
 | `python3 tools/t20/worker_size.py` | Worker size budget |
 
-Refactor safety net: `python3 tools/t40/html_snapshot.py snap|diff` saves 204 local pages before and after a change and compares them byte for byte.
+Refactor safety net: `python3 tools/t40/html_snapshot.py snap|diff` saves 281 local pages before and after a change and compares them byte for byte.
 
 ## Guides for sessions
 - [`CONTRIBUTING.md`](CONTRIBUTING.md): rules for commits (this repo syncs with Lovable: never rewrite pushed history).

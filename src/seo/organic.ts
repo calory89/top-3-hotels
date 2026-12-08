@@ -5,10 +5,12 @@ import type { Lang } from "./i18n";
 
 /** Date of the last real content change (picks, templates, texts). Used as <lastmod> in the sitemaps
  *  instead of the old data-snapshot date, so search engines re-crawl after real changes only. */
-export const CONTENT_DATE = "2026-11-14";
+import { CONTENT_DATE } from "./constants";
+export { CONTENT_DATE }; // T40.17
 
 /** A "hotels near <sight>" page is indexed only when one of the three picks is within this distance. */
-export const NEAR_MAX_KM = 2.5;
+import { NEAR_MAX_KM } from "./constants";
+export { NEAR_MAX_KM }; // T40.17
 
 /** Singular/plural for "N cities" in every language. */
 export const plural = (L: Lang, n: number) =>

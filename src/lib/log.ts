@@ -5,7 +5,11 @@
  */
 export type LogLevel = "info" | "warn" | "error";
 
-export function logEvent(level: LogLevel, event: string, fields: Record<string, unknown> = {}): void {
+export function logEvent(
+  level: LogLevel,
+  event: string,
+  fields: Record<string, unknown> = {},
+): void {
   const line = JSON.stringify({ t: new Date().toISOString(), level, event, ...fields });
   if (level === "error") console.error(line);
   else if (level === "warn") console.warn(line);
@@ -24,5 +28,9 @@ export const logPath = (href?: string): string => {
 /** Error as plain fields (name, message, first stack lines). */
 export const errFields = (e: unknown): Record<string, unknown> =>
   e instanceof Error
-    ? { err: e.name, msg: e.message.slice(0, 300), stack: (e.stack ?? "").split("\n").slice(0, 4).join(" | ") }
+    ? {
+        err: e.name,
+        msg: e.message.slice(0, 300),
+        stack: (e.stack ?? "").split("\n").slice(0, 4).join(" | "),
+      }
     : { err: "non-error", msg: String(e).slice(0, 300) };

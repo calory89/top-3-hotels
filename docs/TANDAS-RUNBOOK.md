@@ -31,7 +31,8 @@ Cada ejecución programada hace UNA tanda: la de número más bajo con `estado` 
 - Fichas /hotel/*: el texto largo lo escribe la función de Supabase top3-seo-agent (tabla en Supabase, solo en/es casi siempre); el origen lo limpia al pintar (`hpCleanContent` en site.ts: quita frases con precios, estancias pasadas y medianas) y el Worker (`g5HpPx`) pone el precio actual en la tarjeta, la tabla y la lista de otras picks.
 - Clima: KV `cl/<ciudad>` con `v:2` (media de máximas = T2M + T2M_RANGE/2 de NASA POWER). El Worker no pinta tablas sin `v:2`. Rehacer: jobs/t3_climate_fix.py en claude-ops.
 - TRAMPA claude-ops: nunca `git stash && git pull && git stash pop` encadenado; si el pull falla, los cambios se quedan en el stash y el deploy sale sin ellos. Usa `git fetch --depth=50 origin main && git rebase origin/main` con el árbol limpio (commit antes) y comprueba con `git show --stat HEAD` que el commit lleva `data/g100/worker.js`.
-- Al publicar el origen, actualiza `SITE_UPDATED15` en `src/seo/t15b.ts` (fecha "Sitio actualizado" del pie de todas las páginas).
+- Al publicar el origen, actualiza `SITE_UPDATED` en `src/seo/constants.ts` (fecha "Sitio actualizado" del pie de todas las páginas; desde T40 `SITE_UPDATED15` de t15b.ts la reexporta). Ahí están también las demás fechas y umbrales.
+- Antes de mover código entre módulos: `python3 tools/t40/html_snapshot.py snap` con el build anterior y con el nuevo, y `diff` (0 diferencias). `bash tools/t40/tsc_budget.sh`: los errores de TypeScript solo bajan.
 - Commits con `git -c user.name=Claude -c user.email=noreply@anthropic.com`. Nunca push --force.
 - Reglas de Carlos: nada de datos inventados, estancias ni reseñas falsas; sin escasez falsa; sin rayas largas (—) en textos; tocar una tarjeta de hotel lleva directo a Booking sin fechas; el Lujo es 5 estrellas si la ciudad lo tiene; no gastar dinero; no enviar nada a terceros; nunca su teléfono.
 

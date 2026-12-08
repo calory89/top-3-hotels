@@ -1,0 +1,7 @@
+# T40.11 (8-dic-2026): files that must pass `eslint` (typescript-eslint + prettier, config in eslint.config.js).
+# CI lints only these so the old modules (formatted by hand over 40 batches) do not block pushes.
+# Add a file here when you create it or when you reformat it on purpose.
+src/seo/fmt.ts
+src/seo/guides.ts
+src/lib/log.ts
+src/lib/error-page.ts

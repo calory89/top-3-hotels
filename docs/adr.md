@@ -36,3 +36,8 @@ Formato corto: contexto, decisión, consecuencias. Solo decisiones que ya están
 - Contexto: Lovable gestiona dependencias con `bun.lock`.
 - Decisión: `package-lock.json` está en `.gitignore`; los workflows usan `cache-dependency-path: package.json` (T39) y `audit-monthly.yml` resuelve un lock temporal para `npm audit`.
 - Consecuencias: subir versiones se decide en Lovable para que `bun.lock` siga coherente.
+
+## ADR-8. Módulos nuevos por familia y refactor sin cambiar el HTML (T40, 8-dic-2026)
+- Contexto: el enrutador principal pasaba de 3.400 líneas y cada tanda añadía un `tNN.ts`.
+- Decisión: el código nuevo o movido va a módulos con nombre de familia (`guides.ts`, `fmt.ts`, `constants.ts`, `lib/log.ts`), pasa `eslint` limpio (`tools/t40/lint-clean.txt`) y se mueve solo si `tools/t40/html_snapshot.py` da 0 diferencias en 281 URL. Los nombres antiguos se reexportan.
+- Consecuencias: el enrutador se va vaciando por partes sin riesgo para el SEO; los módulos `tNN.ts` antiguos no se renombran.

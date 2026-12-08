@@ -36,7 +36,7 @@ El enrutador principal (el archivo más grande de la carpeta, no listado abajo) 
 | `src/seo/t13b.ts` | 32 | Extras de datos abiertos |
 | `src/seo/t14.ts` | 500 | Búsqueda con IA (GEO), respuestas y datos abiertos |
 | `src/seo/t15.ts` | 81 | Páginas de confianza (fuentes, correcciones, política editorial) |
-| `src/seo/t15b.ts` | 365 | Confianza y E-E-A-T; `SITE_UPDATED15` (fecha del pie) |
+| `src/seo/t15b.ts` | 365 | Confianza y E-E-A-T; reexporta `SITE_UPDATED15` (fecha del pie, en constants.ts) |
 | `src/seo/t16.ts` | 216 | Sistema de diseño |
 | `src/seo/t18.ts` | 82 | Accesibilidad WCAG 2.2 AA común a todo el origen |
 | `src/seo/t19.ts` | 106 | Hub /tools y resultados de pruebas en /accessibility |
@@ -63,6 +63,10 @@ El enrutador principal (el archivo más grande de la carpeta, no listado abajo) 
 | `src/seo/t39.ts` | 59 | /internal/status (panel interno, noindex) |
 | `src/seo/ux.ts` | 3 | Generado por work/build-ux.py |
 | `src/seo/v6.ts` | 105 | Marca, cabecera común, pulido móvil |
+| `src/seo/guides.ts` | 380 | (T40.2) Guías largas `/guides` y `/guides/<slug>` en 7 idiomas, sacadas del enrutador |
+| `src/seo/fmt.ts` | 80 | (T40.5) Formatos comunes: esc, money, moneyL, intL, scoreL, range, json, locales |
+| `src/seo/constants.ts` | 30 | (T40.17) Fechas y umbrales: CONTENT_DATE, SITE_UPDATED, LLMS_UPDATED, NEAR_MAX_KM... |
+| `src/lib/log.ts` | 35 | (T40.32) Logs en JSON de una línea (`event`, `path`, error), sin datos personales |
 | `src/seo/t19-client.js` | 94 | Navegador: herramientas (todo en localStorage) |
 | `src/seo/t27-client.js` | 85 | Navegador: filtros de país, mapa, viajes |
 | `src/seo/t28-client.js` | 85 | Navegador: menú móvil, puntos de deslizamiento |

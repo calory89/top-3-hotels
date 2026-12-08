@@ -8,7 +8,8 @@ import LIC from "../generated/licenses35.json";
 import { SITE, P, esc, page, data, cityData, type Hotel } from "./site";
 import REG from "../generated/regions.json";
 
-export const T35_UPDATED = "2026-12-08";
+import { T35_UPDATED } from "./constants";
+export { T35_UPDATED }; // T40.17
 const DAY = 86400000;
 const ORG = { "@type": "Organization", "@id": SITE + "/#organization", name: "Top3Hotels", url: SITE };
 const crumbs = (x: string, mid?: [string, string]) => `<p class="crumbs"><a href="/">Top3Hotels</a> › ${mid ? `<a href="${mid[0]}">${esc(mid[1])}</a> › ` : ""}${esc(x)}</p>`;

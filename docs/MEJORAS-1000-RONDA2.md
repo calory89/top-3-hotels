@@ -1017,37 +1017,37 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 ## Tanda 40 · Limpieza técnica y deuda
 
 - [x] T40.1 [A] Inventario de archivos de src/seo (más de 20) y responsabilidades; unificar los que se solapan. Comprobación: docs/arquitectura.md. → (adelantado en T39) docs/arquitectura.md: flujo Worker/origen/datos, tabla de 65 archivos y solapes
-- [ ] T40.2 [A] Partir site.ts (archivo enorme) en módulos por familia sin cambiar el HTML. Comprobación: diff de HTML vacío en 200 URL.
-- [ ] T40.3 [A] Tipos TypeScript estrictos en datos de ciudad y ficha. Comprobación: tsc sin errores.
-- [ ] T40.4 [A] Eliminar código muerto (familias retiradas). Comprobación: informe.
-- [ ] T40.5 [A] Unificar helpers de formato (money, int, score) en un módulo con locales. Comprobación: grep.
-- [ ] T40.6 [A] Unificar textos i18n en archivos por idioma. Comprobación: estructura.
-- [ ] T40.7 [A] Quitar datos generados duplicados (catalogue, blog). Comprobación: peso del repo.
-- [ ] T40.8 [A] Reducir el tamaño del bundle del origen. Comprobación: medida.
+- [~] T40.2 [A] Partir site.ts (archivo enorme) en módulos por familia sin cambiar el HTML. Comprobación: diff de HTML vacío en 200 URL. → solo guías (src/seo/guides.ts, unas 100 líneas) y formatos (src/seo/fmt.ts) fuera del enrutador; diff de HTML vacío en 281 URL (tools/t40/html_snapshot.py); siguientes familias en docs/tandas/t40-deuda.md
+- [~] T40.3 [A] Tipos TypeScript estrictos en datos de ciudad y ficha. Comprobación: tsc sin errores. → tsc de 150 a 44 errores con cambios solo de tipos; tools/t40/tsc_budget.sh en CI impide que suban; los 44 restantes en docs/tandas/t40-deuda.md
+- [x] T40.4 [A] Eliminar código muerto (familias retiradas). Comprobación: informe. → informe docs/tandas/t40-codigo-muerto.md (tools/t40/dead_code.py); fuera 5 exportaciones y 1 función sin uso; los componentes de la plantilla de Lovable se quedan
+- [x] T40.5 [A] Unificar helpers de formato (money, int, score) en un módulo con locales. Comprobación: grep. → src/seo/fmt.ts (esc, money, moneyL, intL, scoreL, range, json, NLOC) usado por el enrutador, t11, t14, t36, filterx y t39; 4 esc que no escapan la comilla simple se dejan para no cambiar el HTML
+- [-] T40.6 [A] Unificar textos i18n en archivos por idioma. Comprobación: estructura. → descartado: unas 2.370 entradas en 30 módulos; moverlas a archivos por idioma toca casi todo a la vez; regla: los módulos nuevos llevan sus textos dentro (docs/tandas/t40-deuda.md)
+- [x] T40.7 [A] Quitar datos generados duplicados (catalogue, blog). Comprobación: peso del repo. → medido con md5: solo 2 pares idénticos (og.png y _cities.json de gyms/pools), ambos usados; ni catálogo ni blog duplicados
+- [~] T40.8 [A] Reducir el tamaño del bundle del origen. Comprobación: medida. → medido: 20,46 MiB; el catálogo empaquetado es el 61 %; bajarlo pide servirlo desde KV o /data (Worker, W)
 - [x] T40.9 [A] Pruebas unitarias de helpers (formatos, slugs, limpieza de textos). Comprobación: CI. → (adelantado en T39) tools/t40/helpers.test.mjs (21 pruebas) en ci-tests como npm run test:helpers
 - [x] T40.10 [A] Documentar cómo añadir una ciudad nueva al origen. Comprobación: docs. → (adelantado en T39) docs/anadir-ciudad.md (datos obligatorios, scripts y fuentes, comprobación)
-- [ ] T40.11 [M] Linter y formateador comunes (eslint/prettier) con reglas mínimas. Comprobación: CI.
-- [~] T40.12 [M] Eliminar dependencias sin uso. Comprobación: package.json. → (adelantado en T39) tools/t40/repo_audit.py: @hookform/resolvers, date-fns y zod sin uso en src/; no se quitan porque son de la plantilla de Lovable y el build no las incluye
-- [ ] T40.13 [M] Actualizar Node/TanStack menores. Comprobación: build verde.
+- [x] T40.11 [M] Linter y formateador comunes (eslint/prettier) con reglas mínimas. Comprobación: CI. → tools/t40/lint-clean.txt + paso de eslint (typescript-eslint + prettier) en ci-tests para los módulos limpios
+- [~] T40.12 [M] Eliminar dependencias sin uso. Comprobación: package.json. → (adelantado en T39) tools/t40/repo_audit.py: @hookform/resolvers, date-fns y zod sin uso en src/; no se quitan porque son de la plantilla de Lovable y el build no las incluye; (T40) .nvmrc con Node 22, la versión de CI
+- [-] T40.13 [M] Actualizar Node/TanStack menores. Comprobación: build verde. → Necesita a Carlos: versiones fijadas por Lovable en bun.lock (TanStack Router 1.170.18 a 1.171.0, Start 1.168.32 a 1.170.1, Vite 8.1.5 a 8.4.2); subirlas aquí desincroniza el editor
 - [x] T40.14 [M] Revisar warnings del build. Comprobación: 0. → (adelantado en T39) 1 aviso en el build (inlineDynamicImports ignorado, viene de la configuración de Lovable/nitro, inofensivo)
-- [ ] T40.15 [M] Nombrado coherente de archivos y funciones. Comprobación: revisión.
-- [ ] T40.16 [M] Quitar comentarios obsoletos. Comprobación: revisión.
-- [ ] T40.17 [M] Constantes centralizadas (fechas, umbrales). Comprobación: grep.
-- [ ] T40.18 [M] Separar datos de plantillas. Comprobación: revisión.
+- [x] T40.15 [M] Nombrado coherente de archivos y funciones. Comprobación: revisión. → revisión en docs/tandas/t40-deuda.md; regla: módulos nuevos por familia (guides.ts, fmt.ts, constants.ts, lib/log.ts), los tNN.ts no se renombran (ADR-8)
+- [x] T40.16 [M] Quitar comentarios obsoletos. Comprobación: revisión. → 0 TODO/FIXME/HACK en src/; cabecera del enrutador corregida ("Six languages")
+- [x] T40.17 [M] Constantes centralizadas (fechas, umbrales). Comprobación: grep. → src/seo/constants.ts con CONTENT_DATE, SITE_UPDATED, LLMS_UPDATED, T35/T36_UPDATED, NEAR_MAX_KM y FILTER_MIN_CITIES; los nombres antiguos se reexportan
+- [~] T40.18 [M] Separar datos de plantillas. Comprobación: revisión. → fechas y umbrales separados (T40.17), guías en su módulo; los textos en 7 idiomas siguen junto a las plantillas (T40.6)
 - [x] T40.19 [M] Revisar escapes HTML en todas las plantillas (XSS). Comprobación: script. → (adelantado en T39) tools/t40/xss_scan.py: 28 páginas con un marcador en cada parámetro, 0 reflejos en local y en vivo
 - [x] T40.20 [M] Revisar cabeceras CSP del origen. Comprobación: prueba. → (adelantado en T39) CSP con frame-ancestors en todas las respuestas HTML del origen; en vivo faltan en /find, /widget y la 404 del Worker (W)
 - [x] T40.21 [M] Revisar secretos en el repo (0). Comprobación: escaneo. → (adelantado en T39) 0 secretos en 13.473 archivos versionados (repo_audit.py no imprime valores)
 - [~] T40.22 [M] Revisar historial de docs/tandas (archivar capturas viejas fuera del repo). Comprobación: peso. → (adelantado en T39) medido: 272 MB de capturas en docs/tandas (la mayor, t22-capturas con 37 MB); sacarlas del repo exige un sitio externo y reescribir historia no se permite (Lovable), así que solo se dejan de añadir capturas grandes
 - [x] T40.23 [M] Script único de build + test + crawl. Comprobación: script. → (adelantado en T39) (ya estaba) tools/check-all.sh
 - [x] T40.24 [M] Documentar el runbook de publicación del origen actualizado. Comprobación: docs. → (adelantado en T39) docs/publicar-origen.md
-- [ ] T40.25 [M] Revisar Lovable: commits compatibles con el editor. Comprobación: revisión.
+- [x] T40.25 [M] Revisar Lovable: commits compatibles con el editor. Comprobación: revisión. → sin reescribir historia, package.json y bun.lock sin tocar, build de Vite verde, rutas de src/routes iguales
 - [x] T40.26 [M] Limpiar ramas antiguas (solo con permiso; si no, listar). Comprobación: lista. → (adelantado en T39) ramas: main y monitor-data (datos del monitor); nada que limpiar
 - [x] T40.27 [M] Revisar tamaños de imágenes en public/. Comprobación: peso. → (adelantado en T39) 3 imágenes de public/ entre 146 y 155 KB (OG de guías h22); ninguna grande
 - [x] T40.28 [M] Revisar favicon y manifest duplicados. Comprobación: revisión. → (adelantado en T39) icon-192, apple-touch-icon e icon.svg están duplicados en / y /brand/ (mismo archivo); se mantienen ambos porque el Worker y el manifest pueden pedir cualquiera; favicon.ico de / y /brand/ son distintos
 - [~] T40.29 [M] Revisar rutas no usadas del router. Comprobación: informe. → (adelantado en T39) src/routes/index.tsx y $citySlug.tsx no se usan en producción (los responden server.ts y handleSeo); se dejan para la vista previa de Lovable (docs/arquitectura.md)
 - [x] T40.30 [M] Revisar manejo de errores del origen (páginas 500 amables). Comprobación: prueba. → (adelantado en T39) src/lib/error-page.ts: 500 sin caché, Retry-After 30, noindex, modo oscuro
 - [x] T40.31 [M] Página 500 con enlaces útiles. Comprobación: prueba. → (adelantado en T39) 500 en 7 idiomas con Reintentar, Inicio, Destinos, Herramientas y enlace para informar de la página; capturas en docs/tandas/t39-capturas
-- [ ] T40.32 [M] Logs estructurados en el origen. Comprobación: revisión.
+- [x] T40.32 [M] Logs estructurados en el origen. Comprobación: revisión. → src/lib/log.ts: una línea JSON por error (event, path, method, error) en server.ts; sin query, cookies ni IP
 - [x] T40.33 [M] Revisar timeouts de fetch a Supabase. Comprobación: revisión. → (adelantado en T39) límite de 5 s al texto de ficha de Supabase y de 4 s a Frankfurter; la lista ya tenía 3 s
 - [x] T40.34 [M] Caché de datos de Supabase con TTL documentado. Comprobación: docs. → (adelantado en T39) tabla de cachés y límites en docs/arquitectura.md
 - [x] T40.35 [M] Revisar zonas horarias en fechas. Comprobación: tests. → (adelantado en T39) pruebas de fechas en cambios de hora, fin de año, bisiesto y otra zona horaria
@@ -1056,16 +1056,16 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 - [x] T40.38 [M] Revisar slugs con caracteres especiales. Comprobación: tests. → (adelantado en T39) pruebas de slugs con ü, å/ø, mayúsculas y slugs desconocidos
 - [x] T40.39 [M] Revisar compatibilidad con navegadores antiguos (browserslist). Comprobación: revisión. → (adelantado en T39) sin browserslist (lo fija la configuración de Lovable); herramientas probadas en Chromium, WebKit y Firefox
 - [x] T40.40 [M] Documentar decisiones técnicas (ADR). Comprobación: docs. → (adelantado en T39) docs/adr.md con 7 decisiones
-- [ ] T40.41 [B] README actualizado. Comprobación: README.
+- [x] T40.41 [B] README actualizado. Comprobación: README. → README nuevo (qué es, cómo se sirve, comandos, pruebas de CI, guías); el prompt original de Lovable pasa a docs/lovable-prompt-original.md
 - [x] T40.42 [B] CONTRIBUTING para sesiones. Comprobación: docs. → (adelantado en T39) CONTRIBUTING.md
 - [x] T40.43 [B] Plantilla de PR. Comprobación: archivo. → (adelantado en T39) .github/pull_request_template.md
 - [x] T40.44 [B] Changelog técnico. Comprobación: docs. → (adelantado en T39) docs/origin-changelog.md junto a docs/worker-changelog.md
-- [ ] T40.45 [B] Limpieza de scripts de tools/. Comprobación: revisión.
+- [x] T40.45 [B] Limpieza de scripts de tools/. Comprobación: revisión. → tools/README.md generado por tools/t40/tools_index.py: 136 scripts, 29 en CI, 18 sin referencias (de un solo uso, se conservan por trazabilidad)
 - [x] T40.46 [B] Revisión de licencias de dependencias. Comprobación: informe. → (adelantado en T39) licencias directas: MIT 67, Apache-2.0 2, ISC 1; todas permisivas
 - [x] T40.47 [B] Revisión de .gitignore. Comprobación: revisión. → (adelantado en T39) .env y .env.* en .gitignore; 0 archivos versionados que no deberían
 - [x] T40.48 [B] Revisión de tamaño del repo. Comprobación: medida. → (adelantado en T39) 449 MB de árbol (272 MB capturas) y 370 MB de .git con profundidad 50 (docs/tandas/t40-auditoria.md)
-- [ ] T40.49 [B] Cierre de la ronda 2: informe final con cifras antes/después. Comprobación: docs.
-- [ ] T40.50 [B] Anotar en log. Comprobación: log.
+- [x] T40.49 [B] Cierre de la ronda 2: informe final con cifras antes/después. Comprobación: docs. → docs/ronda2-informe-final.md
+- [x] T40.50 [B] Anotar en log. Comprobación: log. → docs/tandas/log.md
 
 ## Pendiente de acceso al Worker (ronda 1)
 
@@ -1356,3 +1356,4 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 - (T34, 8-dic 08:15) IA: publicar el borrador de Wikidata (docs/wikidata-draft.md) por un editor independiente y dar de alta el dataset en los directorios de docs/directorios-abiertos.md (cuentas de Carlos, sin enviar nada); capturas de respuestas de IA (T34.49) solo con cuenta o gasto de API. Worker top3-live: quita Last-Modified de /llms.txt y /llms-full.txt (T34.33).
 - (T36, 8-dic 10:15) Guías: hoteles accesibles (T36.14) y nómadas con wifi (T36.15) necesitan un dato que el catálogo del origen no tiene (accesibilidad solo en KV del Worker; wifi en ningún sitio); ciudades universitarias (T36.18) necesitan una fuente externa que elija Carlos. Worker (W): "Honest about stays" en la portada del Worker (T37.29). Nochevieja: Reikiavik y Copenhague sin programa oficial 2026; la página oficial de Sídney (sydneynewyearseve.com) y la de Hogmanay no se pudieron leer desde aquí y se usaron Transport for NSW y edwinterfest.com/hogmanay/access-information.
 - (T37, 8-dic 11:15) Accesibilidad, partes del Worker top3-live (W): la portada en vivo es la del Worker y conserva 'Honest about stays' (T37.29) y textos grises con contraste bajo en modo oscuro (54 nodos en la copia del origen, ya corregida con #t37dark); las fichas en otros idiomas (/de/hotel/*) y /de/faq redirigen a páginas del Worker, donde la 'En esta página' repite nombre de landmark. En inglés, /accessibility y /open-data los sirve el Worker (cabecera x-t3-grow): las pruebas del 8-dic y los ejemplos de API solo se ven en vivo en los otros 6 idiomas. Mismas comprobaciones con tools/t37/a11y37.cjs cuando claude-ops esté al alcance.
+- (T40, 8-dic 14:15) Deuda técnica: subir TanStack (Router 1.170.18 a 1.171.0, Start 1.168.32 a 1.170.1) y Vite (8.1.5 a 8.4.2) desde Lovable para que bun.lock siga coherente (T40.13). Bajar el tamaño del Worker del origen (20,5 MiB, el catálogo es el 61 %) pide servir el catálogo desde KV o /data, cambio del Worker (T40.8, W). Para las cifras "después" del informe final de la ronda 2 hace falta el informe GSC de diciembre (el último es del 30-nov) (T40.49).

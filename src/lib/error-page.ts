@@ -2,19 +2,83 @@
    with useful links (home, destinations, tools, the same page again), dark mode, noindex and no external requests. */
 type L = "en" | "es" | "de" | "fr" | "it" | "pt" | "da";
 const T: Record<L, [string, string, string, string, string, string, string]> = {
-  en: ["This page didn't load", "Something went wrong on our side. Please try again in a moment, or go somewhere useful:", "Try again", "Home", "All destinations", "Travel tools", "If it keeps failing, tell us which page it was:"],
-  es: ["Esta página no ha cargado", "Algo ha fallado por nuestra parte. Vuelve a intentarlo en un momento o ve a un sitio útil:", "Reintentar", "Inicio", "Todos los destinos", "Herramientas de viaje", "Si sigue fallando, dinos qué página era:"],
-  de: ["Diese Seite wurde nicht geladen", "Bei uns ist etwas schiefgelaufen. Versuche es gleich noch einmal oder geh zu einer dieser Seiten:", "Erneut versuchen", "Startseite", "Alle Reiseziele", "Reise-Tools", "Wenn es weiter nicht klappt, sag uns, welche Seite es war:"],
-  fr: ["Cette page ne s'est pas chargée", "Un problème est survenu de notre côté. Réessayez dans un instant ou allez vers une page utile :", "Réessayer", "Accueil", "Toutes les destinations", "Outils de voyage", "Si le problème continue, dites-nous de quelle page il s'agit :"],
-  it: ["Questa pagina non si è caricata", "Qualcosa non ha funzionato da parte nostra. Riprova tra un momento o vai a una pagina utile:", "Riprova", "Home", "Tutte le destinazioni", "Strumenti di viaggio", "Se continua a non funzionare, dicci quale pagina era:"],
-  pt: ["Esta página não carregou", "Algo correu mal do nosso lado. Tente de novo dentro de momentos ou vá para uma página útil:", "Tentar de novo", "Início", "Todos os destinos", "Ferramentas de viagem", "Se continuar a falhar, diga-nos qual era a página:"],
-  da: ["Siden blev ikke indlæst", "Noget gik galt hos os. Prøv igen om et øjeblik, eller gå til en nyttig side:", "Prøv igen", "Forside", "Alle destinationer", "Rejseværktøjer", "Hvis det bliver ved med at fejle, så fortæl os hvilken side det var:"],
+  en: [
+    "This page didn't load",
+    "Something went wrong on our side. Please try again in a moment, or go somewhere useful:",
+    "Try again",
+    "Home",
+    "All destinations",
+    "Travel tools",
+    "If it keeps failing, tell us which page it was:",
+  ],
+  es: [
+    "Esta página no ha cargado",
+    "Algo ha fallado por nuestra parte. Vuelve a intentarlo en un momento o ve a un sitio útil:",
+    "Reintentar",
+    "Inicio",
+    "Todos los destinos",
+    "Herramientas de viaje",
+    "Si sigue fallando, dinos qué página era:",
+  ],
+  de: [
+    "Diese Seite wurde nicht geladen",
+    "Bei uns ist etwas schiefgelaufen. Versuche es gleich noch einmal oder geh zu einer dieser Seiten:",
+    "Erneut versuchen",
+    "Startseite",
+    "Alle Reiseziele",
+    "Reise-Tools",
+    "Wenn es weiter nicht klappt, sag uns, welche Seite es war:",
+  ],
+  fr: [
+    "Cette page ne s'est pas chargée",
+    "Un problème est survenu de notre côté. Réessayez dans un instant ou allez vers une page utile :",
+    "Réessayer",
+    "Accueil",
+    "Toutes les destinations",
+    "Outils de voyage",
+    "Si le problème continue, dites-nous de quelle page il s'agit :",
+  ],
+  it: [
+    "Questa pagina non si è caricata",
+    "Qualcosa non ha funzionato da parte nostra. Riprova tra un momento o vai a una pagina utile:",
+    "Riprova",
+    "Home",
+    "Tutte le destinazioni",
+    "Strumenti di viaggio",
+    "Se continua a non funzionare, dicci quale pagina era:",
+  ],
+  pt: [
+    "Esta página não carregou",
+    "Algo correu mal do nosso lado. Tente de novo dentro de momentos ou vá para uma página útil:",
+    "Tentar de novo",
+    "Início",
+    "Todos os destinos",
+    "Ferramentas de viagem",
+    "Se continuar a falhar, diga-nos qual era a página:",
+  ],
+  da: [
+    "Siden blev ikke indlæst",
+    "Noget gik galt hos os. Prøv igen om et øjeblik, eller gå til en nyttig side:",
+    "Prøv igen",
+    "Forside",
+    "Alle destinationer",
+    "Rejseværktøjer",
+    "Hvis det bliver ved med at fejle, så fortæl os hvilken side det var:",
+  ],
 };
-const esc = (s: string) => s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]!);
+const esc = (s: string) =>
+  s.replace(
+    /[&<>"']/g,
+    (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]!,
+  );
 
 export function renderErrorPage(href?: string): string {
   let path = "/";
-  try { if (href) path = new URL(href).pathname; } catch { path = "/"; }
+  try {
+    if (href) path = new URL(href).pathname;
+  } catch {
+    path = "/";
+  }
   const m = path.match(/^\/(es|de|fr|it|pt|da)(\/|$)/);
   const lang = (m ? m[1] : "en") as L;
   const t = T[lang];

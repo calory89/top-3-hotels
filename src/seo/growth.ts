@@ -320,7 +320,8 @@ async function filterWinnersTxt() {
   return out.join("\n") + "\n";
 }
 
-export const LLMS_UPDATED34 = "2026-12-08";
+import { LLMS_UPDATED as LLMS_UPDATED34 } from "./constants";
+export { LLMS_UPDATED34 }; // T40.17
 export async function llmsTxt() {
   const st = await cityStats();
   // T34.4: the 300 most searched cities (same list as T23/T32), then the rest by popularity

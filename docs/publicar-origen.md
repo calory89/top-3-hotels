@@ -9,7 +9,7 @@ bash tools/check-all.sh                     # build, servidor :8787, rastreo, he
 node tools/t40/helpers.test.mjs             # pruebas unitarias (también en ci-tests)
 python3 tools/t40/xss_scan.py               # 0 reflejos y cabeceras de seguridad en 28 páginas
 ```
-El build tarda unos 7 s con la caché de Vite caliente (8-dic-2026). Antes de publicar, actualiza `SITE_UPDATED15` en `src/seo/t15b.ts`.
+El build tarda unos 7 s con la caché de Vite caliente (8-dic-2026). Antes de publicar, actualiza `SITE_UPDATED` en `src/seo/constants.ts` (T40.17; `SITE_UPDATED15` la reexporta).
 
 ## 2. Medir el límite de Pages
 El `_worker.js` de todas las webs de webs-estaticas no puede pasar de 25 MiB sin comprimir: copia la rama preparada a una carpeta con `wrangler.toml` (`main="_worker.js/index.js"`, `no_bundle=true`, regla ESModule) y `npx wrangler@4 deploy --dry-run --outdir x`; la línea `Total Upload` debe quedar por debajo de 25.600 KiB.

@@ -336,7 +336,8 @@ const MORE: Record<Lang, [string, string, string]> = {
 export const footMore15 = (L: Lang) => `<li><a href="${P(L === "es" ? "es" : "en", "/faq")}">${esc(MORE[L][0])}</a></li><li><a href="${P(L, "/photo-policy")}">${esc(MORE[L][1])}</a></li><li><a href="${P(L, "/accessibility")}">${esc(MORE[L][2])}</a></li><li><a href="/trust"${L === "en" ? "" : ' hreflang="en"'}>${esc(TRUST35[L] ?? "Trust and transparency")}</a></li>`;
 const TRUST35: Record<string, string> = { en: "Trust and transparency", es: "Confianza y transparencia", de: "Vertrauen und Transparenz", fr: "Confiance et transparence", it: "Fiducia e trasparenza", pt: "Confiança e transparência", da: "Tillid og åbenhed" };
 /* bump on every publish of the origin (docs/TANDAS-RUNBOOK.md) */
-export const SITE_UPDATED15 = "2026-12-08";
+import { SITE_UPDATED as SITE_UPDATED15 } from "./constants";
+export { SITE_UPDATED15 }; // T40.17: change the date in constants.ts
 export function footLine15(L: Lang, path: string, date = SITE_UPDATED15) {
   const pg = P(L, path);
   // the Worker reuses this footer on its own pages: the address is taken from the browser at click time

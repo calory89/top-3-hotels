@@ -16,7 +16,7 @@ import { FL, hasSpaPage, icon, ICON_SPRITE, CHIP_CSS, SPA_SET, spaHref } from ".
 type K = "gym" | "pool";
 type AnyPick = { hotel: string; stars?: number | null; pool?: { kind?: string[]; heated?: boolean | null; lengthM?: number | null }; gym?: { sizeM2?: number | null } } | null;
 type AnyCity = { city: string; country: string; best?: string | null; tiers: Record<string, AnyPick> };
-const MIN_CITIES = 3;
+import { FILTER_MIN_CITIES as MIN_CITIES } from "./constants"; // T40.17
 
 const TX = {
   en: {

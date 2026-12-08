@@ -19,7 +19,8 @@ import STJ from "../generated/stations.json";
 import C4J from "../generated/city4.json";
 import MEMB from "../generated/guides36.json";
 
-export const T36_UPDATED = "2026-12-08";
+import { T36_UPDATED } from "./constants";
+export { T36_UPDATED }; // T40.17
 const ALL: Lang[] = ["en", "es", "de", "fr", "it", "pt", "da"];
 const ENES: Lang[] = ["en", "es"];
 import { NLOC } from "./fmt"; // T40.5
