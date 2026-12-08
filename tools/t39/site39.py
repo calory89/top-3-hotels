@@ -137,7 +137,9 @@ def main():
     if st == 200:
         d = json.loads(b)
         for k in ["name", "license", "attribution", "notes", "rows"]: check("T39.36", f"open data key {k}", k in d)
-        F = {"city": str, "country": str, "slug": str, "cat": str, "name": str, "cc": str, "stars": (int, float, type(None)), "score": (int, float, type(None)), "reviews": (int, type(None)), "nightly": (int, float), "booking": (str, type(None))}
+        F = {"city": str, "country": str, "slug": str, "cat": str, "name": str, "stars": (int, float, type(None)), "score": (int, float, type(None)), "reviews": (int, type(None)), "nightly": (int, float)}
+        nocc = sum(1 for r in d.get("rows", []) if not isinstance(r.get("cc"), str))  # cities added by the Worker come without cc/id/booking (8-dic)
+        check("T39.36", f"rows without country code: {nocc}", nocc == 0, f"{nocc} rows (cities added by the Worker)", warn=True)
         bad = [r.get("slug") for r in d.get("rows", []) if any(not isinstance(r.get(k), t) for k, t in F.items())]
         check("T39.36", f"rows with the documented fields ({len(d.get('rows', []))})", not bad, bad[:5])
         cats = {}
@@ -155,7 +157,9 @@ def main():
         old = 0
         for r in d.get("rows", []):
             try:
-                if (TODAY - datetime.datetime.strptime(r.get("checked", ""), "%d %b %Y").date()).days > 90: old += 1
+                c = r.get("checked", "")
+                dc = datetime.date.fromisoformat(c) if re.match(r"\d{4}-\d{2}-\d{2}$", c) else datetime.datetime.strptime(c, "%d %b %Y").date()
+                if (TODAY - dc).days > 90: old += 1
             except Exception: pass
         check("T39.4", f"Booking.com checks older than 90 days: {old}", old == 0, f"{old} rows", warn=True)
     st, h, b = get("/data/top3hotels.csv")
