@@ -751,10 +751,21 @@
     },
     {
       "n": 40,
-      "estado": "en_curso",
+      "estado": "hecha",
       "plan": "docs/MEJORAS-1000-RONDA2.md",
-      "antes": "pendiente",
-      "inicio": "2026-12-08T14:15:00Z"
+      "inicio": "2026-12-08T14:15:00Z",
+      "sesion": "programada 8-dic 14:15",
+      "fin": "2026-12-08T15:40:00Z",
+      "hechos": 41,
+      "parciales": 7,
+      "descartados": 2,
+      "retomas": 0,
+      "commits": [
+        "top-3-hotels 3a5d56b",
+        "top-3-hotels e3f83a9",
+        "webs-estaticas pub/_lovable da17bcb"
+      ],
+      "nota": "28 ya adelantados en T39; en esta ejecución 13 hechos, 4 parciales nuevos y 2 descartados. HTML idéntico en 281 URL. Sin Worker ni coord (add_repo no disponible; W en_curso). Ronda 2 cerrada: 843/79/78."
     }
   ],
   "W": {
