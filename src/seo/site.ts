@@ -36,6 +36,7 @@ import { cite14, answer14, qa14, countryShort14, hotelShort14, answersPage14, me
 import { noStay15, sourcesPage15, correctionsPage15, editorialPage15 } from "./t15";
 import { a11y18, JS18, CSS18 } from "./t18";
 import { handleT19, JS19, rates10 } from "./t19b";
+import { rowAttrs27, labels27, empty27 } from "./t27"; // T27 (8-dic)
 import { toolsPage19, toolsName19 } from "./t19";
 import { hash17, dedupeCss17, minCss17, minHtml17, lcpPreload17, SPEC17, CSS17, CSS16B, JS16B, comp16, heroTint16, oneMain17, tables18 } from "./t17";
 import { example15, methodPageL15, METHOD_ALTS15, PRINT15, photoPolicy15, accessibility15, imprintL15, faqPage15, statusPage15, forHotels15, budgetLose15, whyNot15, footLine15, footMore15, CSS15, PATHS15, NF_SVG15, styleguide15 } from "./t15b";
@@ -1679,12 +1680,12 @@ async function countryPage(cslug: string, L: Lang) {
 <h1>${esc(t.countryH1(cname))}<em>.</em></h1><p class="lead">${esc(t.countryLead(list.length))}</p>${countryShort14(L, cname, rows.filter((r) => r.d).map(({ c, d }) => { const v = (d!.hotels as Hotel[]).find((h) => h.category === "Best Value"); const lx = (d!.hotels as Hotel[]).find((h) => h.category === "Luxury"); return { city: c.city, ...(v ? { value: { name: v.name, ...(v.offer?.nightly ? { nightly: v.offer.nightly } : {}) } } : {}), ...(lx?.booking?.stars ? { luxStars: lx.booking.stars } : {}) }; }))}${countryIntro(rows, cname, L)}
 ${countryMap16(rows.filter((r) => r.d).map(({ c, d }) => ({ slug: c.slug, name: c.city, lat: c.lat, lng: c.lng, href: P(L, "/" + c.slug), w: Math.max(0, ...(d!.hotels as Hotel[]).map((h) => h.candidateCount ?? 0)) })), cname, L)}
 <div class="tiles">${tiles.join("")}</div>${countryHeroes22(list.map((c) => ({ slug: c.slug, name: cityName(c, L), href: P(L, "/" + c.slug) })), cname, L as never)}
-<section><div class="tablewrap"><table><thead><tr><th>${esc(t.allDest)}</th><th>${esc(t.cat.Budget)}</th><th>${esc(t.cat["Best Value"])}</th><th>${esc(t.cat.Luxury)}</th></tr></thead><tbody>
+<section><div class="tablewrap"><table data-t27c="${labels27(L)}"><thead><tr><th>${esc(t.allDest)}</th><th>${esc(t.cat.Budget)}</th><th>${esc(t.cat["Best Value"])}</th><th>${esc(t.cat.Luxury)}</th></tr></thead><tbody>
 ${rows
   .filter((r) => r.d)
   .map(
     ({ c, d }) =>
-      `<tr><td><a href="${P(L, "/" + c.slug)}"><strong>${esc(c.city)}</strong></a></td>${d!.hotels.map((h) => `<td>${hh.get(c.slug + "|" + h.name) ? `<a href="${hh.get(c.slug + "|" + h.name)}">${esc(h.name)}</a>` : esc(h.name)}<br><small>${h.booking?.score?.toFixed(1) ?? "–"}/10 · ${money(h.offer?.nightly)}</small></td>`).join("")}</tr>`,
+      `<tr data-n="${esc(c.city)}"${rowAttrs27(c, d!.hotels as Hotel[])}><td><a href="${P(L, "/" + c.slug)}"><strong>${esc(c.city)}</strong></a></td>${d!.hotels.map((h) => `<td>${hh.get(c.slug + "|" + h.name) ? `<a href="${hh.get(c.slug + "|" + h.name)}">${esc(h.name)}</a>` : esc(h.name)}<br><small>${h.booking?.score?.toFixed(1) ?? "–"}/10 · ${money(h.offer?.nightly)}</small></td>`).join("")}</tr>`,
   )
   .join("")}
 </tbody></table></div></section>${countryRegions(list[0]!.cc, L)}${await countryBlocks(cslug, L).catch(() => "")}${countryAirports(list, L)}${await countryFilterBlock(cslug, list.map((c) => ({ slug: c.slug, name: cityName(c, L) })), L).catch(() => "")}${GROWTH_LANGS.includes(L) && (await countryValueSlugs()).includes(cslug) ? `<p class="note"><a href="${P(L, `/best-value/${cslug}`)}">${esc(((W: Record<string, (c: string) => string>) => (W[L] ?? W.en!)(cname))({ en: (c) => `Where a good hotel costs least in ${c} →`, es: (c) => `Dónde cuesta menos un buen hotel en ${c} →`, de: (c) => `Wo ein gutes Hotel in ${c} am wenigsten kostet →`, fr: (c) => `Où un bon hôtel coûte le moins cher : ${c} →`, it: (c) => `Dove un buon hotel costa meno: ${c} →`, pt: (c) => `Onde um bom hotel custa menos: ${c} →`, da: (c) => `Hvor et godt hotel koster mindst i ${c} →` }))}</a></p>` : ""}`;
@@ -2350,7 +2351,7 @@ function newsBlock(L: Lang) {
   return `<section aria-labelledby="newsh"><div class="news"><div><h2 id="newsh">${esc(y.newsTitle)}</h2><p>${esc(y.newsLead)}</p></div><form data-news><input type="email" required autocomplete="email" placeholder="${esc(y.emailPh)}" aria-label="${esc(y.emailPh)}"><button class="btn" type="submit">${esc(y.newsBtn)}</button><p class="msg" role="status" style="width:100%;margin:4px 0 0;font-size:13px"></p></form></div></section>`;
 }
 
-function savedPage(L: Lang) {
+async function savedPage(L: Lang) {
   const y = Y[L];
   return page({
     L,
@@ -2359,7 +2360,7 @@ function savedPage(L: Lang) {
     path: "/saved",
     noindex: true,
     langs: true,
-    body: `<p class="crumbs"><a href="${P(L, "/")}">${esc(T[L].home)}</a> › ${esc(y.js["saved"]!)}</p><h1>${esc(y.savedTitle)}<em>.</em></h1><p class="lead">${esc(y.savedLead)}</p><section style="margin-top:26px"><div class="saved" data-savedpage data-bk="${esc(bkx(L).btn)}" data-clear="${esc(CLR16[L] ?? CLR16.en!)}"></div></section>${JS27S(L)}<section hidden data-recent><h2>${esc(y.js["recent"]!)}</h2><div class="chipsrow"></div></section>`,
+    body: `<p class="crumbs"><a href="${P(L, "/")}">${esc(T[L].home)}</a> › ${esc(y.js["saved"]!)}</p><h1>${esc(y.savedTitle)}<em>.</em></h1><p class="lead">${esc(y.savedLead)}</p><section style="margin-top:26px"><div class="saved" data-savedpage data-bk="${esc(bkx(L).btn)}" data-clear="${esc(CLR16[L] ?? CLR16.en!)}"></div></section>${await empty27(L)}${JS27S(L)}<section hidden data-recent><h2>${esc(y.js["recent"]!)}</h2><div class="chipsrow"></div></section>`,
   });
 }
 
@@ -3279,7 +3280,7 @@ export async function handleSeo(request: Request, env?: Env): Promise<Response |
     return html(await destinationsPage(L));
   }
   if (p === "/lists" || p === "/lists/") return html(await listsIndex(L));
-  if (p === "/saved") return html(savedPage(L), 200, "public, max-age=3600");
+  if (p === "/saved") return html(await savedPage(L), 200, "public, max-age=3600");
   if (p === "/map") return html(mapPage(L));
   if (p === "/cheap-cities") return html(await cheapPage(L));
   const vs = p.match(/^\/compare\/([a-z0-9-]+)\/([a-z0-9-]+)\/?$/);

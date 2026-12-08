@@ -327,80 +327,80 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 
 ## Tanda 27 · Funcionalidades interactivas
 
-- [ ] T27.1 [A] Comparador de hasta 3 ciudades (precio desde, nota media, clima del mes) en /compare. Comprobación: funciona con datos reales.
+- [x] T27.1 [A] Comparador de hasta 3 ciudades (precio desde, nota media, clima del mes) en /compare. Comprobación: funciona con datos reales. → /compare-cities (3 ciudades: precio más bajo, nota media de las 3 picks, máx./mín./lluvia del mes de NASA POWER), 7 idiomas, prueba Playwright
 - [x] T27.2 [A] Favoritos en el navegador (localStorage con try/catch) y página /saved con lista y enlaces. Comprobación: prueba. → (ya estaba) favoritos en el navegador y /saved; prueba: 2 guardados, contador 2, lista en /saved (adelantado en T26)
-- [ ] T27.3 [A] Filtros en la página de país: precio máximo, tipo, servicio, sin recargar. Comprobación: prueba.
-- [ ] T27.4 [A] Ordenar ciudades del país por precio, nota o nombre. Comprobación: prueba.
+- [x] T27.3 [A] Filtros en la página de país: precio máximo, tipo, servicio, sin recargar. Comprobación: prueba. → filtros en /country/*: pick, precio máximo, piscina y spa sin recargar; prueba: Italia ≤100 € solo filas ≤100
+- [x] T27.4 [A] Ordenar ciudades del país por precio, nota o nombre. Comprobación: prueba. → orden por nombre, precio (de la pick elegida) o nota; prueba de orden ascendente
 - [x] T27.5 [A] Buscador global con resultados instantáneos (índice JSON ligero). Comprobación: <100 ms. → (ya estaba) "/" abre el buscador con resultados al teclear (ciudades y hoteles) (adelantado en T26)
 - [x] T27.6 [A] "Cerca de mí": ciudades cubiertas más cercanas con geolocalización (opcional, con permiso). Comprobación: prueba. → (ya estaba) /near-me ordena ciudades por distancia; la ubicación no sale del navegador (adelantado en T26)
 - [x] T27.7 [A] Calculadora de presupuesto: noches × precio de las 3 picks con fecha del precio. Comprobación: funciona. → (ya estaba) /trip-cost: noches por precio de referencia de las 3 elecciones (adelantado en T26)
 - [x] T27.8 [A] Selector de moneda con tasas fechadas (fuente BCE). Comprobación: fuente y fecha. → (ya estaba) /currency y selector de moneda con tasas del BCE vía Frankfurter (adelantado en T26)
-- [ ] T27.9 [A] Mapa interactivo ligero (SVG con zoom) en país con todas las ciudades. Comprobación: prueba.
+- [x] T27.9 [A] Mapa interactivo ligero (SVG con zoom) en país con todas las ciudades. Comprobación: prueba. → zoom del mapa del país (+, −, ⟲, Ctrl+rueda, arrastre); prueba viewBox
 - [x] T27.10 [A] Compartir lista de favoritos por enlace (parámetros en URL, sin servidor). Comprobación: prueba. → (ya estaba) "Copiar enlace para compartir" en /saved (#s=…) que importa la lista (adelantado en T26)
 - [x] T27.11 [A] Exportar favoritos a texto/CSV. Comprobación: descarga. → botón "Descargar CSV" en /saved (además de texto y .ics); prueba de descarga (adelantado en T26)
 - [x] T27.12 [A] Botón "Avísame si baja el precio": solo si hay sistema real; si no, no mostrar. Comprobación: decisión. → decisión: no hay sistema real de avisos de precio, así que no se muestra el botón (adelantado en T26)
 - [x] T27.13 [A] Página /random con una ciudad al azar filtrable por continente. Comprobación: funciona. → (ya estaba) /random y /random?continent=… redirigen a una ciudad al azar (adelantado en T26)
 - [x] T27.14 [A] Herramienta "¿Dónde dormir según mi plan?" (centro, playa, aeropuerto) con datos. Comprobación: regla. → (ya estaba) /which-hotel (adelantado en T26)
-- [ ] T27.15 [A] Teclado completo y lector de pantalla en todas las herramientas. Comprobación: axe 0.
+- [x] T27.15 [A] Teclado completo y lector de pantalla en todas las herramientas. Comprobación: axe 0. → axe WCAG 2.2 AA 0 en 12 páginas de herramientas (tools/t27/tools.cjs); arreglado target-size del enlace Quitar en /compare-hotels; teclado probado en el buscador
 - [x] T27.16 [M] Historial "Visto recientemente" local. Comprobación: prueba. → (ya estaba) "Visto recientemente" local en /saved y ciudades (adelantado en T26)
-- [ ] T27.17 [M] Modo comparar dentro de la ciudad (marcar 2 picks). Comprobación: prueba.
-- [ ] T27.18 [M] Filtros de servicios en ciudad con chips (ya) que filtran in situ cuando hay datos. Comprobación: prueba.
-- [ ] T27.19 [M] Copiar resumen de la ciudad para enviar por WhatsApp. Comprobación: prueba.
+- [x] T27.17 [M] Modo comparar dentro de la ciudad (marcar 2 picks). Comprobación: prueba. → (ya estaba) casillas Comparar en dos tarjetas de la ciudad (T19.31)
+- [x] T27.18 [M] Filtros de servicios en ciudad con chips (ya) que filtran in situ cuando hay datos. Comprobación: prueba. → chips de servicios de las tarjetas filtran in situ (atenúan las que no lo tienen); solo servicios que unas tarjetas tienen y otras no; prueba en /rome
+- [x] T27.19 [M] Copiar resumen de la ciudad para enviar por WhatsApp. Comprobación: prueba. → "Copiar resumen" y "Enviar por WhatsApp" (wa.me, lo envía el lector) en la ciudad; prueba
 - [x] T27.20 [M] Enlace profundo a la pick (#value) que la resalta. Comprobación: prueba. → (ya estaba) /rome#value resalta la tarjeta (prueba con Playwright) (adelantado en T26)
 - [x] T27.21 [M] Atajos de teclado (/ para buscar). Comprobación: prueba. → (ya estaba) "/" y Ctrl/Cmd+K abren el buscador (adelantado en T26)
 - [x] T27.22 [M] Herramienta "Escapada barata desde <ciudad>" con distancias reales. Comprobación: regla. → (ya estaba) /getaway (adelantado en T26)
-- [ ] T27.23 [M] Lista "Mis viajes" con varias ciudades. Comprobación: prueba.
+- [x] T27.23 [M] Lista "Mis viajes" con varias ciudades. Comprobación: prueba. → "Mis viajes" en /saved: guardados agrupados por ciudad con coste del viaje y mejor mes; prueba con 2 ciudades
 - [x] T27.24 [M] Imprimir lista de favoritos. Comprobación: captura. → (ya estaba) botón Imprimir en /saved (adelantado en T26)
-- [ ] T27.25 [M] Estado vacío útil en /saved. Comprobación: captura.
+- [x] T27.25 [M] Estado vacío útil en /saved. Comprobación: captura. → estado vacío en /saved con 6 ciudades populares, Sorpréndeme y /tools; captura docs/tandas/t27-capturas
 - [x] T27.26 [M] Contador de favoritos en cabecera. Comprobación: prueba. → (ya estaba) contador de favoritos en la cabecera (adelantado en T26)
-- [ ] T27.27 [M] Sincronizar idioma y moneda entre páginas. Comprobación: prueba.
-- [ ] T27.28 [M] Recordar el último país visto. Comprobación: prueba.
-- [ ] T27.29 [M] Herramienta "Mejor mes para ir" con clima KV de la ciudad. Comprobación: regla.
+- [x] T27.27 [M] Sincronizar idioma y moneda entre páginas. Comprobación: prueba. → moneda guardada (t3-cur) también se aplica en otras pestañas (evento storage); idioma en la URL, los enlaces internos lo conservan, sin redirecciones
+- [x] T27.28 [M] Recordar el último país visto. Comprobación: prueba. → último país visto (t3-lastc) ofrecido en /destinations; prueba
+- [x] T27.29 [M] Herramienta "Mejor mes para ir" con clima KV de la ciudad. Comprobación: regla. → /best-month con NASA POWER y regla escrita (18-28 °C y ≤90 mm), 7 idiomas
 - [x] T27.30 [M] Página /tools con todas las herramientas. Comprobación: 200. → (ya estaba) /tools con 19 herramientas, 200 (adelantado en T26)
 - [x] T27.31 [M] Datos estructurados WebApplication en herramientas. Comprobación: validación. → JSON-LD WebApplication en las herramientas de /tools (t19b) (adelantado en T26)
-- [ ] T27.32 [M] Pruebas automáticas de cada herramienta (Playwright). Comprobación: CI verde.
-- [ ] T27.33 [M] Herramientas en 7 idiomas. Comprobación: revisión.
-- [ ] T27.34 [M] Medir uso con eventos sin cookies (si ya hay analítica). Comprobación: regla.
-- [ ] T27.35 [M] Sin JavaScript: mensaje y enlace alternativo. Comprobación: prueba.
-- [ ] T27.36 [M] Peso de cada herramienta <30 KB JS. Comprobación: medida.
-- [ ] T27.37 [M] Herramientas fuera del sitemap si no tienen texto (noindex). Comprobación: regla.
-- [ ] T27.38 [M] Revisión de privacidad: nada sale del navegador. Comprobación: revisión.
-- [ ] T27.39 [M] Accesibilidad de diálogos (focus trap, Esc). Comprobación: prueba.
-- [ ] T27.40 [M] Documentar herramientas en docs/tools.md. Comprobación: docs.
-- [ ] T27.41 [B] Animaciones con reduced-motion. Comprobación: prueba.
-- [ ] T27.42 [B] Modo oscuro en herramientas. Comprobación: captura.
-- [ ] T27.43 [B] Tooltips accesibles. Comprobación: prueba.
-- [ ] T27.44 [B] Mensajes de error claros. Comprobación: revisión.
+- [x] T27.32 [M] Pruebas automáticas de cada herramienta (Playwright). Comprobación: CI verde. → tools/t27/tools.cjs (69 comprobaciones, 69/0 en local) y workflow tools-browsers.yml (Chromium, WebKit, Firefox en vivo)
+- [x] T27.33 [M] Herramientas en 7 idiomas. Comprobación: revisión. → 56 combinaciones herramienta × idioma en 200 con lang correcto (7 idiomas)
+- [x] T27.34 [M] Medir uso con eventos sin cookies (si ya hay analítica). Comprobación: regla. → decisión: no hay analítica cargada; los botones nuevos llevan data-t y t3track solo los pasa a dataLayer, sin cookies ni red
+- [x] T27.35 [M] Sin JavaScript: mensaje y enlace alternativo. Comprobación: prueba. → todas las herramientas de formulario funcionan sin JS (aviso noscript); /saved con aviso noscript nuevo; la tabla del país se ve completa sin JS
+- [x] T27.36 [M] Peso de cada herramienta <30 KB JS. Comprobación: medida. → t19-client 27,0 KB min (10,1 gzip), t27-client 13,0 KB (5,1 gzip): <30 KB
+- [x] T27.37 [M] Herramientas fuera del sitemap si no tienen texto (noindex). Comprobación: regla. → herramientas noindex y fuera de los sitemaps (comprobado en 40.601 URL); /tools sí indexable
+- [x] T27.38 [M] Revisión de privacidad: nada sale del navegador. Comprobación: revisión. → revisión en docs/tools.md: solo /api públicas y near-ip al pulsar; nada del usuario sale del navegador
+- [x] T27.39 [M] Accesibilidad de diálogos (focus trap, Esc). Comprobación: prueba. → buscador: "/" abre, foco dentro, Tab no sale, Esc cierra (prueba Playwright)
+- [x] T27.40 [M] Documentar herramientas en docs/tools.md. Comprobación: docs. → docs/tools.md ampliado (T27, privacidad, pesos, pruebas)
+- [x] T27.41 [B] Animaciones con reduced-motion. Comprobación: prueba. → 0 animaciones en marcha con reduced-motion en la ciudad (document.getAnimations)
+- [x] T27.42 [B] Modo oscuro en herramientas. Comprobación: captura. → contraste en oscuro: arreglado el color de las migas (c16-crumbs) en modo oscuro; axe color-contrast 0 en compare-cities, best-month y país
+- [x] T27.43 [B] Tooltips accesibles. Comprobación: prueba. → todos los botones y enlaces con title tienen nombre accesible (prueba)
+- [x] T27.44 [B] Mensajes de error claros. Comprobación: revisión. → revisión: ciudad no encontrada con role=alert y el texto buscado, "Sin datos de clima" explícito, nada de errores silenciosos
 - [x] T27.45 [B] Botón deshacer al quitar favorito. Comprobación: prueba. → "Eliminado: X · Deshacer" en /saved tras quitar un favorito; prueba quitar y deshacer (adelantado en T26)
-- [ ] T27.46 [B] Ordenación estable. Comprobación: prueba.
-- [ ] T27.47 [B] Formato de número local. Comprobación: revisión.
-- [ ] T27.48 [B] Probar en Safari iOS (WebKit Playwright). Comprobación: prueba.
-- [ ] T27.49 [B] Probar en Firefox. Comprobación: prueba.
-- [ ] T27.50 [B] Capturas de herramientas. Comprobación: capturas.
+- [x] T27.46 [B] Ordenación estable. Comprobación: prueba. → orden con desempate por la posición original; prueba de estabilidad
+- [x] T27.47 [B] Formato de número local. Comprobación: revisión. → números con el idioma de la página (antes toLocaleString() sin idioma en t19-client)
+- [~] T27.48 [B] Probar en Safari iOS (WebKit Playwright). Comprobación: prueba. → workflow tools-browsers.yml con WebKit; aquí solo hay Chromium instalado
+- [~] T27.49 [B] Probar en Firefox. Comprobación: prueba. → workflow tools-browsers.yml con Firefox; aquí solo hay Chromium instalado
+- [x] T27.50 [B] Capturas de herramientas. Comprobación: capturas. → capturas en docs/tandas/t27-capturas (8, incluidas las de modo oscuro)
 
 ## Tanda 28 · Móvil y app instalable
 
-- [ ] T28.1 [A] Revisión móvil completa de 10 plantillas en iPhone SE, 13 y Pixel 7 (Playwright). Comprobación: capturas sin scroll horizontal.
+- [x] T28.1 [A] Revisión móvil completa de 10 plantillas en iPhone SE, 13 y Pixel 7 (Playwright). Comprobación: capturas sin scroll horizontal. → tools/t28/mobile.cjs: 10 plantillas en iPhone SE, 13 y Pixel 7, 0 scroll horizontal; capturas docs/tandas/t28-capturas (adelantado en T27)
 - [ ] T28.2 [A] Menú móvil accesible con foco atrapado y cierre con Esc. Comprobación: prueba.
 - [ ] T28.3 [A] Barra inferior fija con Buscar, Guardados, Idioma. Comprobación: prueba.
-- [ ] T28.4 [A] Tamaños táctiles ≥44 px en todo el sitio. Comprobación: script 0 fallos.
-- [ ] T28.5 [A] Texto base 16 px mínimo en móvil. Comprobación: revisión.
-- [ ] T28.6 [A] Manifest web completo (nombre, iconos, colores) para instalar. Comprobación: Lighthouse PWA.
-- [ ] T28.7 [A] Service worker sencillo: caché de CSS, fuentes e iconos, y página sin conexión. Comprobación: prueba offline.
-- [ ] T28.8 [A] Página offline con favoritos guardados. Comprobación: prueba.
+- [~] T28.4 [A] Tamaños táctiles ≥44 px en todo el sitio. Comprobación: script 0 fallos. → script tools/t28/mobile.cjs; casillas a 24 px y enlaces t12ll/t15meth a 24 px; quedan enlaces dentro de listas y tablas (excepción de espaciado de WCAG) y la portada del Worker (adelantado en T27)
+- [~] T28.5 [A] Texto base 16 px mínimo en móvil. Comprobación: revisión. → medido: mediana del texto 14-17 px; notas pequeñas a 11,5 px en ciudad y portada del Worker a 8-12 px; cambiar la escala base es decisión de diseño (adelantado en T27)
+- [x] T28.6 [A] Manifest web completo (nombre, iconos, colores) para instalar. Comprobación: Lighthouse PWA. → (ya estaba) manifest con nombre, iconos, colores, display standalone (adelantado en T27)
+- [x] T28.7 [A] Service worker sencillo: caché de CSS, fuentes e iconos, y página sin conexión. Comprobación: prueba offline. → (ya estaba) service worker con caché de CSS, fuentes y /offline (adelantado en T27)
+- [x] T28.8 [A] Página offline con favoritos guardados. Comprobación: prueba. → (ya estaba) /offline lista los guardados del dispositivo (T19.19) (adelantado en T27)
 - [ ] T28.9 [A] Imágenes responsivas con srcset en todas las plantillas. Comprobación: revisión.
 - [ ] T28.10 [A] INP <200 ms en móvil en ciudad y portada. Comprobación: medición.
 - [ ] T28.11 [M] Gestos: deslizar entre las 3 picks. Comprobación: prueba.
 - [ ] T28.12 [M] Teclado numérico en campos numéricos. Comprobación: revisión.
-- [ ] T28.13 [M] Evitar zoom involuntario en inputs (16 px). Comprobación: prueba.
-- [ ] T28.14 [M] Safe areas (notch) con env(). Comprobación: captura.
-- [ ] T28.15 [M] Orientación horizontal revisada. Comprobación: capturas.
+- [x] T28.13 [M] Evitar zoom involuntario en inputs (16 px). Comprobación: prueba. → campos a 16 px en pantallas ≤820 px (antes selects de 11-13 px); medido 16 px en 9 plantillas (adelantado en T27)
+- [x] T28.14 [M] Safe areas (notch) con env(). Comprobación: captura. → (ya estaba) env(safe-area-inset-*) en ux.ts y v6.ts (adelantado en T27)
+- [x] T28.15 [M] Orientación horizontal revisada. Comprobación: capturas. → iPhone 13 en horizontal: 0 scroll horizontal en portada, ciudad y país (adelantado en T27)
 - [ ] T28.16 [M] Modo oscuro móvil. Comprobación: captura.
-- [ ] T28.17 [M] Iconos de app en tamaños 192/512 y maskable. Comprobación: manifest.
-- [ ] T28.18 [M] Splash de app con colores de marca. Comprobación: captura.
-- [ ] T28.19 [M] Atajos en el manifest (Buscar, Guardados). Comprobación: manifest.
-- [ ] T28.20 [M] Compartir con Web Share en móvil. Comprobación: prueba.
-- [ ] T28.21 [M] Abrir Booking en la misma pestaña en móvil (sin ventanas emergentes). Comprobación: prueba.
+- [x] T28.17 [M] Iconos de app en tamaños 192/512 y maskable. Comprobación: manifest. → (ya estaba) iconos 192, 512 y maskable 512 en el manifest (adelantado en T27)
+- [x] T28.18 [M] Splash de app con colores de marca. Comprobación: captura. → (ya estaba) splash con background_color, theme_color e iconos del manifest (adelantado en T27)
+- [x] T28.19 [M] Atajos en el manifest (Buscar, Guardados). Comprobación: manifest. → (ya estaba) atajos en el manifest: destinos (buscar), guardados, ciudades baratas (adelantado en T27)
+- [x] T28.20 [M] Compartir con Web Share en móvil. Comprobación: prueba. → (ya estaba) navigator.share en móvil (adelantado en T27)
+- [x] T28.21 [M] Abrir Booking en la misma pestaña en móvil (sin ventanas emergentes). Comprobación: prueba. → en táctil ≤820 px los enlaces a Booking.com se abren en la misma pestaña (adelantado en T27)
 - [ ] T28.22 [M] Reducir JS en móvil (diferir lo no esencial). Comprobación: medida.
 - [ ] T28.23 [M] Fuentes del sistema como respaldo. Comprobación: revisión.
 - [ ] T28.24 [M] Carga diferida de mapas. Comprobación: medida.
@@ -414,18 +414,18 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 - [ ] T28.32 [M] Revisión de vibraciones/animaciones (ninguna molesta). Comprobación: revisión.
 - [ ] T28.33 [M] Datos estructurados sin errores en móvil (mismo HTML). Comprobación: revisión.
 - [ ] T28.34 [M] Accesibilidad móvil con lector (orden). Comprobación: revisión.
-- [ ] T28.35 [M] Medir peso total por página en móvil. Comprobación: tabla.
+- [~] T28.35 [M] Medir peso total por página en móvil. Comprobación: tabla. → tools/t28/mobile.cjs mide bytes por página, pero con caché local las cifras no son fiables; falta medida en vivo (adelantado en T27)
 - [ ] T28.36 [M] Precarga del recurso LCP. Comprobación: revisión.
-- [ ] T28.37 [M] Revisar viewport meta en todas las plantillas. Comprobación: script.
+- [x] T28.37 [M] Revisar viewport meta en todas las plantillas. Comprobación: script. → meta viewport en las 10 plantillas (script) (adelantado en T27)
 - [ ] T28.38 [M] Revisar que no hay hover-only en móvil. Comprobación: revisión.
 - [ ] T28.39 [M] Botón de llamada a la acción visible sin scroll. Comprobación: capturas.
-- [ ] T28.40 [M] Documentar guía móvil. Comprobación: docs.
-- [ ] T28.41 [B] Apple-touch-icon correcto. Comprobación: captura.
-- [ ] T28.42 [B] theme-color claro/oscuro. Comprobación: meta.
-- [ ] T28.43 [B] Revisión de 404 en móvil. Comprobación: captura.
-- [ ] T28.44 [B] Revisión de print en móvil (no aplica). Comprobación: nota.
+- [x] T28.40 [M] Documentar guía móvil. Comprobación: docs. → guía móvil en docs/tools.md (adelantado en T27)
+- [x] T28.41 [B] Apple-touch-icon correcto. Comprobación: captura. → (ya estaba) apple-touch-icon (adelantado en T27)
+- [x] T28.42 [B] theme-color claro/oscuro. Comprobación: meta. → (ya estaba) theme-color claro y oscuro (adelantado en T27)
+- [x] T28.43 [B] Revisión de 404 en móvil. Comprobación: captura. → 404 en móvil sin scroll horizontal, captura (adelantado en T27)
+- [x] T28.44 [B] Revisión de print en móvil (no aplica). Comprobación: nota. → nota: la impresión en móvil no aplica; el CSS de impresión es el mismo (adelantado en T27)
 - [ ] T28.45 [B] Prueba de instalación en Android (emulada). Comprobación: captura.
-- [ ] T28.46 [B] Prueba en tableta. Comprobación: captura.
+- [x] T28.46 [B] Prueba en tableta. Comprobación: captura. → iPad Mini: 0 scroll horizontal en portada, ciudad y país, capturas (adelantado en T27)
 - [ ] T28.47 [B] Desplazamiento suave con reduced-motion. Comprobación: prueba.
 - [ ] T28.48 [B] Revisión de fuentes en móviles pequeños. Comprobación: captura.
 - [ ] T28.49 [B] Test visual móvil automático. Comprobación: test.

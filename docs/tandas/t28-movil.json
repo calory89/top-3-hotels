@@ -1,0 +1,538 @@
+{
+ "base": "http://localhost:8787",
+ "date": "2026-12-08T00:29:54.450Z",
+ "n": 36,
+ "bad": 25,
+ "rows": [
+  {
+   "dev": "iPhone SE",
+   "u": "/",
+   "st": 200,
+   "kb": 1323,
+   "vp": "width=device-width, initial-scale=1",
+   "hs": 0,
+   "pMin": 8,
+   "pMed": 12,
+   "inMin": 13,
+   "small44": 14,
+   "small24": []
+  },
+  {
+   "dev": "iPhone SE",
+   "u": "/rome",
+   "st": 200,
+   "kb": 171,
+   "vp": "width=device-width,initial-scale=1",
+   "hs": 0,
+   "pMin": 11.5,
+   "pMed": 14,
+   "inMin": 16,
+   "small44": 59,
+   "small24": [
+    "top23:↑ Back to top"
+   ]
+  },
+  {
+   "dev": "iPhone SE",
+   "u": "/es/paris",
+   "st": 200,
+   "kb": 49,
+   "vp": "width=device-width,initial-scale=1",
+   "hs": 0,
+   "pMin": 11.5,
+   "pMed": 14,
+   "inMin": 16,
+   "small44": 56,
+   "small24": [
+    "top23:↑ Volver arriba"
+   ]
+  },
+  {
+   "dev": "iPhone SE",
+   "u": "/country/italy",
+   "st": 200,
+   "kb": 76,
+   "vp": "width=device-width,initial-scale=1",
+   "hs": 0,
+   "pMin": 14,
+   "pMed": 16.04,
+   "inMin": 16,
+   "small44": 8,
+   "small24": []
+  },
+  {
+   "dev": "iPhone SE",
+   "u": "/destinations",
+   "st": 200,
+   "kb": 219,
+   "vp": "width=device-width,initial-scale=1",
+   "hs": 0,
+   "pMin": 17,
+   "pMed": 17,
+   "inMin": 16,
+   "small44": 124,
+   "small24": [
+    "A:Albania",
+    "A:Andorra",
+    "A:Argentina",
+    "A:Armenia",
+    "A:Australia"
+   ]
+  },
+  {
+   "dev": "iPhone SE",
+   "u": "/hotel/hotel-elide-rome",
+   "st": 200,
+   "kb": 269,
+   "vp": "width=device-width,initial-scale=1",
+   "hs": 0,
+   "pMin": 14,
+   "pMed": 17,
+   "inMin": 16,
+   "small44": 10,
+   "small24": [
+    "A:Top 3 hotels in Rome",
+    "A:Hotels in Italy",
+    "A:"
+   ]
+  },
+  {
+   "dev": "iPhone SE",
+   "u": "/saved",
+   "st": 200,
+   "kb": 76,
+   "vp": "width=device-width,initial-scale=1",
+   "hs": 0,
+   "pMin": 17,
+   "pMed": 17,
+   "inMin": 16,
+   "small44": 3,
+   "small24": []
+  },
+  {
+   "dev": "iPhone SE",
+   "u": "/tools",
+   "st": 200,
+   "kb": 142,
+   "vp": "width=device-width,initial-scale=1",
+   "hs": 0,
+   "pMin": 16.04,
+   "pMed": 16.04,
+   "inMin": 16,
+   "small44": 4,
+   "small24": [
+    "SELECT:AnyEuropeAsiaNorth and C"
+   ]
+  },
+  {
+   "dev": "iPhone SE",
+   "u": "/compare-cities?c=rome,lisbon,prague",
+   "st": 200,
+   "kb": 149,
+   "vp": "width=device-width,initial-scale=1",
+   "hs": 0,
+   "pMin": 14,
+   "pMed": 16.04,
+   "inMin": 16,
+   "small44": 7,
+   "small24": [
+    "A:Rome",
+    "A:Lisbon",
+    "A:Prague"
+   ]
+  },
+  {
+   "dev": "iPhone SE",
+   "u": "/this-page-does-not-exist",
+   "st": 404,
+   "kb": 66,
+   "vp": "width=device-width,initial-scale=1",
+   "hs": 0,
+   "pMin": 17,
+   "pMed": 17,
+   "inMin": null,
+   "small44": 14,
+   "small24": []
+  },
+  {
+   "dev": "iPhone 13",
+   "u": "/",
+   "st": 200,
+   "kb": 1361,
+   "vp": "width=device-width, initial-scale=1",
+   "hs": 0,
+   "pMin": 8,
+   "pMed": 12,
+   "inMin": 13,
+   "small44": 17,
+   "small24": []
+  },
+  {
+   "dev": "iPhone 13",
+   "u": "/rome",
+   "st": 200,
+   "kb": 695,
+   "vp": "width=device-width,initial-scale=1",
+   "hs": 0,
+   "pMin": 11.5,
+   "pMed": 14,
+   "inMin": 16,
+   "small44": 60,
+   "small24": [
+    "top23:↑ Back to top"
+   ]
+  },
+  {
+   "dev": "iPhone 13",
+   "u": "/es/paris",
+   "st": 200,
+   "kb": 77,
+   "vp": "width=device-width,initial-scale=1",
+   "hs": 0,
+   "pMin": 11.5,
+   "pMed": 14,
+   "inMin": 16,
+   "small44": 62,
+   "small24": [
+    "top23:↑ Volver arriba"
+   ]
+  },
+  {
+   "dev": "iPhone 13",
+   "u": "/country/italy",
+   "st": 200,
+   "kb": 173,
+   "vp": "width=device-width,initial-scale=1",
+   "hs": 0,
+   "pMin": 14,
+   "pMed": 16.18,
+   "inMin": 16,
+   "small44": 9,
+   "small24": []
+  },
+  {
+   "dev": "iPhone 13",
+   "u": "/destinations",
+   "st": 200,
+   "kb": 83,
+   "vp": "width=device-width,initial-scale=1",
+   "hs": 0,
+   "pMin": 17,
+   "pMed": 17,
+   "inMin": 16,
+   "small44": 125,
+   "small24": [
+    "A:Albania",
+    "A:Andorra",
+    "A:Argentina",
+    "A:Armenia",
+    "A:Australia"
+   ]
+  },
+  {
+   "dev": "iPhone 13",
+   "u": "/hotel/hotel-elide-rome",
+   "st": 200,
+   "kb": 212,
+   "vp": "width=device-width,initial-scale=1",
+   "hs": 0,
+   "pMin": 14,
+   "pMed": 17,
+   "inMin": 16,
+   "small44": 11,
+   "small24": [
+    "A:Hotels in Italy",
+    "A:"
+   ]
+  },
+  {
+   "dev": "iPhone 13",
+   "u": "/saved",
+   "st": 200,
+   "kb": 11,
+   "vp": "width=device-width,initial-scale=1",
+   "hs": 0,
+   "pMin": 17,
+   "pMed": 17,
+   "inMin": 16,
+   "small44": 4,
+   "small24": []
+  },
+  {
+   "dev": "iPhone 13",
+   "u": "/tools",
+   "st": 200,
+   "kb": 76,
+   "vp": "width=device-width,initial-scale=1",
+   "hs": 0,
+   "pMin": 16.18,
+   "pMed": 16.18,
+   "inMin": 16,
+   "small44": 5,
+   "small24": [
+    "SELECT:AnyEuropeAsiaNorth and C"
+   ]
+  },
+  {
+   "dev": "iPhone 13",
+   "u": "/compare-cities?c=rome,lisbon,prague",
+   "st": 200,
+   "kb": 49,
+   "vp": "width=device-width,initial-scale=1",
+   "hs": 0,
+   "pMin": 14,
+   "pMed": 16.18,
+   "inMin": 16,
+   "small44": 8,
+   "small24": [
+    "A:Rome",
+    "A:Lisbon",
+    "A:Prague"
+   ]
+  },
+  {
+   "dev": "iPhone 13",
+   "u": "/this-page-does-not-exist",
+   "st": 404,
+   "kb": 141,
+   "vp": "width=device-width,initial-scale=1",
+   "hs": 0,
+   "pMin": 17,
+   "pMed": 17,
+   "inMin": null,
+   "small44": 15,
+   "small24": []
+  },
+  {
+   "dev": "Pixel 7",
+   "u": "/",
+   "st": 200,
+   "kb": 1339,
+   "vp": "width=device-width, initial-scale=1",
+   "hs": 0,
+   "pMin": 8,
+   "pMed": 12,
+   "inMin": 13,
+   "small44": 17,
+   "small24": []
+  },
+  {
+   "dev": "Pixel 7",
+   "u": "/rome",
+   "st": 200,
+   "kb": 286,
+   "vp": "width=device-width,initial-scale=1",
+   "hs": 0,
+   "pMin": 11.5,
+   "pMed": 14,
+   "inMin": 16,
+   "small44": 60,
+   "small24": [
+    "top23:↑ Back to top"
+   ]
+  },
+  {
+   "dev": "Pixel 7",
+   "u": "/es/paris",
+   "st": 200,
+   "kb": 1,
+   "vp": "width=device-width,initial-scale=1",
+   "hs": 0,
+   "pMin": 11.5,
+   "pMed": 14,
+   "inMin": 16,
+   "small44": 63,
+   "small24": [
+    "top23:↑ Volver arriba"
+   ]
+  },
+  {
+   "dev": "Pixel 7",
+   "u": "/country/italy",
+   "st": 200,
+   "kb": 159,
+   "vp": "width=device-width,initial-scale=1",
+   "hs": 0,
+   "pMin": 14,
+   "pMed": 16.224,
+   "inMin": 16,
+   "small44": 9,
+   "small24": []
+  },
+  {
+   "dev": "Pixel 7",
+   "u": "/destinations",
+   "st": 200,
+   "kb": 219,
+   "vp": "width=device-width,initial-scale=1",
+   "hs": 0,
+   "pMin": 17,
+   "pMed": 17,
+   "inMin": 16,
+   "small44": 125,
+   "small24": [
+    "A:Albania",
+    "A:Andorra",
+    "A:Argentina",
+    "A:Armenia",
+    "A:Australia"
+   ]
+  },
+  {
+   "dev": "Pixel 7",
+   "u": "/hotel/hotel-elide-rome",
+   "st": 200,
+   "kb": 160,
+   "vp": "width=device-width,initial-scale=1",
+   "hs": 0,
+   "pMin": 14,
+   "pMed": 17,
+   "inMin": 16,
+   "small44": 11,
+   "small24": [
+    "A:Hotels in Italy",
+    "A:"
+   ]
+  },
+  {
+   "dev": "Pixel 7",
+   "u": "/saved",
+   "st": 200,
+   "kb": 125,
+   "vp": "width=device-width,initial-scale=1",
+   "hs": 0,
+   "pMin": 17,
+   "pMed": 17,
+   "inMin": 16,
+   "small44": 4,
+   "small24": []
+  },
+  {
+   "dev": "Pixel 7",
+   "u": "/tools",
+   "st": 200,
+   "kb": 142,
+   "vp": "width=device-width,initial-scale=1",
+   "hs": 0,
+   "pMin": 16.224,
+   "pMed": 16.224,
+   "inMin": 16,
+   "small44": 5,
+   "small24": [
+    "SELECT:AnyEuropeAsiaNorth and C"
+   ]
+  },
+  {
+   "dev": "Pixel 7",
+   "u": "/compare-cities?c=rome,lisbon,prague",
+   "st": 200,
+   "kb": 76,
+   "vp": "width=device-width,initial-scale=1",
+   "hs": 0,
+   "pMin": 14,
+   "pMed": 16.224,
+   "inMin": 16,
+   "small44": 8,
+   "small24": [
+    "A:Rome",
+    "A:Lisbon",
+    "A:Prague"
+   ]
+  },
+  {
+   "dev": "Pixel 7",
+   "u": "/this-page-does-not-exist",
+   "st": 404,
+   "kb": 76,
+   "vp": "width=device-width,initial-scale=1",
+   "hs": 0,
+   "pMin": 17,
+   "pMed": 17,
+   "inMin": null,
+   "small44": 15,
+   "small24": []
+  },
+  {
+   "dev": "iPad Mini",
+   "u": "/",
+   "st": 200,
+   "kb": 984,
+   "vp": "width=device-width, initial-scale=1",
+   "hs": 0,
+   "pMin": 9,
+   "pMed": 13,
+   "inMin": 13,
+   "small44": 47,
+   "small24": []
+  },
+  {
+   "dev": "iPad Mini",
+   "u": "/rome",
+   "st": 200,
+   "kb": 123,
+   "vp": "width=device-width,initial-scale=1",
+   "hs": 0,
+   "pMin": 11.5,
+   "pMed": 14,
+   "inMin": 16,
+   "small44": 57,
+   "small24": [
+    "top23:↑ Back to top"
+   ]
+  },
+  {
+   "dev": "iPad Mini",
+   "u": "/country/italy",
+   "st": 200,
+   "kb": 542,
+   "vp": "width=device-width,initial-scale=1",
+   "hs": 0,
+   "pMin": 14,
+   "pMed": 16.936,
+   "inMin": 16,
+   "small44": 6,
+   "small24": []
+  },
+  {
+   "dev": "iPhone 13 landscape",
+   "u": "/",
+   "st": 200,
+   "kb": 776,
+   "vp": "width=device-width, initial-scale=1",
+   "hs": 0,
+   "pMin": 9,
+   "pMed": 13,
+   "inMin": 13,
+   "small44": 44,
+   "small24": []
+  },
+  {
+   "dev": "iPhone 13 landscape",
+   "u": "/rome",
+   "st": 200,
+   "kb": 788,
+   "vp": "width=device-width,initial-scale=1",
+   "hs": 0,
+   "pMin": 11.5,
+   "pMed": 14,
+   "inMin": 16,
+   "small44": 56,
+   "small24": [
+    "top23:↑ Back to top"
+   ]
+  },
+  {
+   "dev": "iPhone 13 landscape",
+   "u": "/country/italy",
+   "st": 200,
+   "kb": 1126,
+   "vp": "width=device-width,initial-scale=1",
+   "hs": 0,
+   "pMin": 14,
+   "pMed": 16.9,
+   "inMin": 16,
+   "small44": 5,
+   "small24": []
+  }
+ ]
+}

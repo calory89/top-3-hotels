@@ -1,0 +1,19 @@
+name: tools-browsers
+# T27.32, T27.48, T27.49 (8-dic-2026): tests of the travel tools in Chromium, WebKit (Safari) and Firefox against the live site.
+on:
+  schedule: [{ cron: "23 5 * * 1" }]
+  workflow_dispatch: {}
+jobs:
+  tools:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix: { browser: [chromium, webkit, firefox] }
+    steps:
+      - uses: actions/checkout@v4
+      - run: npm install --no-save --no-audit --no-fund playwright@1.49.1 axe-core@4.10.2 && npx playwright install --with-deps ${{ matrix.browser }}
+      - run: node tools/t27/tools.cjs https://www.top3hotels.com --browser=${{ matrix.browser }} ${{ matrix.browser == 'chromium' && '--axe' || '' }} --shots=$PWD/shots > result.json; s=$?; cat result.json; exit $s
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: tools-${{ matrix.browser }}, path: "shots\nresult.json", if-no-files-found: ignore }

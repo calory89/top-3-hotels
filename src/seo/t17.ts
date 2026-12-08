@@ -88,7 +88,7 @@ export function heroTint16(slug: string): { bg: string; ratio: number } {
 }
 
 /** T16.17: one look for breadcrumbs, chips, tables and FAQ in every template (the shell adds the c16-* classes). */
-export const CSS16B = `.c16-crumbs{font-size:13px;line-height:1.5;color:var(--c-slate)}.c16-crumbs a{color:inherit;text-underline-offset:3px}
+export const CSS16B = `.c16-crumbs{font-size:13px;line-height:1.5;color:var(--c-slate)}@media (prefers-color-scheme:dark){.c16-crumbs{color:var(--muted)}}@media (max-width:820px){input:not([type=checkbox]):not([type=radio]):not([type=range]),select,textarea{font-size:16px!important}}.t12ll,.t15meth{display:inline-block;min-height:24px;line-height:24px}.t19ck input{width:24px;height:24px;vertical-align:middle}.c16-crumbs a{color:inherit;text-underline-offset:3px}
 .c16-chips{display:flex;flex-wrap:wrap;gap:8px}.c16-chips>a,.c16-chips>span,.c16-chips>button{border-radius:999px;min-height:32px;display:inline-flex;align-items:center}
 .c16-table{border-collapse:collapse;font-variant-numeric:tabular-nums}.c16-table th{text-align:start}
 .c16-faq>summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}

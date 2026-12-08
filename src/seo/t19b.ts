@@ -10,18 +10,20 @@ import { T12 } from "./t12";
 import SPA from "../generated/spa-cities.json";
 import POOLS from "../generated/pools-index.json";
 import JS19_SRC from "./t19-client.js?raw";
+import JS27_SRC from "./t27-client.js?raw";
+import { handleT27 } from "./t27";
 
-export const JS19: string = JS19_SRC as unknown as string;
-const L7: Lang[] = ["en", "es", "de", "fr", "it", "pt", "da"];
-const LOC: Record<Lang, string> = { en: "en-GB", es: "es-ES", de: "de-DE", fr: "fr-FR", it: "it-IT", pt: "pt-PT", da: "da-DK" };
-const CK = { b: "Budget", v: "Best Value", l: "Luxury" } as const;
-type CatK = keyof typeof CK;
+export const JS19: string = (JS19_SRC as unknown as string) + "\n" + (JS27_SRC as unknown as string);
+export const L7: Lang[] = ["en", "es", "de", "fr", "it", "pt", "da"];
+export const LOC: Record<Lang, string> = { en: "en-GB", es: "es-ES", de: "de-DE", fr: "fr-FR", it: "it-IT", pt: "pt-PT", da: "da-DK" };
+export const CK = { b: "Budget", v: "Best Value", l: "Luxury" } as const;
+export type CatK = keyof typeof CK;
 const CATK: Record<string, CatK> = { Budget: "b", "Best Value": "v", Luxury: "l" };
 const ANCH: Record<CatK, string> = { b: "budget", v: "value", l: "lux" };
 
 /* ---------- data ---------- */
-type H19 = { k: CatK; n: string; st: number; sc: number; rv: number; p: number; bk: string; hp: string; la: number | null; lo: number | null; park: boolean; loc: number | null };
-type C19 = { id: string; s: string; c: string; k: string; cc: string; la: number; lo: number; ct: string; spa: boolean; pool: boolean; pop: number; h: H19[] };
+export type H19 = { k: CatK; n: string; st: number; sc: number; rv: number; p: number; bk: string; hp: string; la: number | null; lo: number | null; park: boolean; loc: number | null };
+export type C19 = { id: string; s: string; c: string; k: string; cc: string; la: number; lo: number; ct: string; spa: boolean; pool: boolean; pop: number; h: H19[] };
 let ROWS: Promise<C19[]> | null = null;
 let ROWS_AT = 0;
 const SPA_SET = new Set(SPA as unknown as string[]);
@@ -178,11 +180,11 @@ const WD: Record<Lang, W> = {
     offT: "Du er offline", offD: "Denne side kræver forbindelse. Dine gemte hoteller er stadig på denne enhed:", offEmpty: "Du har ikke gemt nogen hoteller endnu.",
   },
 };
-const w = (L: Lang) => WD[L] ?? WD.en;
+export const w = (L: Lang) => WD[L] ?? WD.en;
 
 /* ---------- helpers ---------- */
 const norm = (s: string) => s.toLowerCase().replace(/ø/g, "o").replace(/æ/g, "ae").replace(/ß/g, "ss").replace(/ł/g, "l").normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, " ").trim();
-async function findCity(q: string | null): Promise<C19 | null | undefined> {
+export async function findCity(q: string | null): Promise<C19 | null | undefined> {
   if (!q || !q.trim()) return undefined;
   const rs = await rows19();
   const s = q.trim().toLowerCase();
@@ -193,22 +195,22 @@ async function findCity(q: string | null): Promise<C19 | null | undefined> {
   const loc = (c: C19) => L7.map((l) => norm(cityName({ id: c.id, city: c.c }, l)));
   return top(rs.filter((c) => loc(c).includes(n))) ?? top(rs.filter((c) => loc(c).some((x) => x.startsWith(n)))) ?? null;
 }
-const cname = (c: C19, L: Lang) => cityName({ id: c.id, city: c.c }, L);
-const ctry = (c: C19, L: Lang) => { try { return (c.cc && new Intl.DisplayNames([L], { type: "region" }).of(c.cc)) || c.k; } catch { return c.k; } };
-const catL = (L: Lang, h: H19) => (h.k === "l" && h.st && h.st < 5 ? T[L].cat.Upscale : T[L].cat[CK[h.k]]);
-const eur = (n: number) => `<span data-eur="${n}"><span class="v">${money(n)}</span></span>`;
-const num = (n: number, L: Lang, d = 1) => n.toLocaleString(LOC[L], { minimumFractionDigits: d, maximumFractionDigits: d });
+export const cname = (c: C19, L: Lang) => cityName({ id: c.id, city: c.c }, L);
+export const ctry = (c: C19, L: Lang) => { try { return (c.cc && new Intl.DisplayNames([L], { type: "region" }).of(c.cc)) || c.k; } catch { return c.k; } };
+export const catL = (L: Lang, h: H19) => (h.k === "l" && h.st && h.st < 5 ? T[L].cat.Upscale : T[L].cat[CK[h.k]]);
+export const eur = (n: number) => `<span data-eur="${n}"><span class="v">${money(n)}</span></span>`;
+export const num = (n: number, L: Lang, d = 1) => n.toLocaleString(LOC[L], { minimumFractionDigits: d, maximumFractionDigits: d });
 const bkUrl = (h: H19, sid: string) => (h.bk ? CJ_BOOKING(`https://www.booking.com/hotel/${h.bk}.html`, sid) : "");
 const bkA = (h: H19, sid: string) => (h.bk ? `<a class="btn ghost" href="${esc(bkUrl(h, sid))}" rel="sponsored nofollow noopener" target="_blank" data-t="check_availability" data-p="booking-${sid}">Booking.com ↗</a>` : "");
 const hotelLink = (L: Lang, c: C19, h: H19) => (h.hp ? P(L, `/hotel/${h.hp}`) : P(L, `/${c.s}#${ANCH[h.k]}`));
 const crumbs = (L: Lang, t: string) => `<nav class="crumbs" aria-label="Breadcrumb"><a href="${P(L, "/")}">Top3Hotels</a> › <a href="${P(L, "/tools")}">${esc(w(L).tools)}</a> › <span aria-current="page">${esc(t)}</span></nav>`;
 const popular = async (n = 120) => (await rows19()).slice().sort((a, b) => b.pop - a.pop).slice(0, n);
 const datalist = async (L: Lang) => `<datalist id="c19">${(await popular()).map((c) => `<option value="${esc(cname(c, L))}">`).join("")}</datalist>`;
-const cityInput = (L: Lang, name: string, label: string, val: string) => `<label>${esc(label)}<br><input name="${name}" list="c19" value="${esc(val)}" placeholder="${esc(w(L).cityPh)}" autocomplete="off" required></label>`;
+export const cityInput = (L: Lang, name: string, label: string, val: string) => `<label>${esc(label)}<br><input name="${name}" list="c19" value="${esc(val)}" placeholder="${esc(w(L).cityPh)}" autocomplete="off" required></label>`;
 const CSS19 = `<style>.t19f{display:flex;gap:12px;flex-wrap:wrap;align-items:end;margin:16px 0 8px}.t19f input,.t19f select{min-height:44px;padding:8px 10px;border:1px solid var(--line);border-radius:10px;font:inherit;background:var(--card,transparent);color:inherit;max-width:100%}.t19f button{min-height:44px}.t19 .tablewrap{overflow-x:auto}.t19 table{width:100%;border-collapse:collapse}.t19 th,.t19 td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}.t19 .ans{border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin:16px 0}.t19 .help{color:var(--muted);margin:4px 0 0}.t19 .num{font-variant-numeric:tabular-nums;white-space:nowrap}.t19 svg text{fill:currentColor}</style>`;
-const shell = async (L: Lang, path: string, title: string, desc: string, body: string, noindex = true) =>
+export const shell = async (L: Lang, path: string, title: string, desc: string, body: string, noindex = true) =>
   page({ L, title: `${title} | Top3Hotels`, description: desc, path, body: `${CSS19}<div class="t19">${crumbs(L, title)}<h1>${esc(title)}<em>.</em></h1><p class="lead">${esc(desc)}</p>${body}<p class="note">${esc(w(L).ref)}</p><noscript><p class="note">${esc(w(L).noJs)}</p></noscript>${await datalist(L)}</div>`, langs: true, noindex, ld: [{ "@context": "https://schema.org", "@type": "WebApplication", "@id": SITE + P(L, path) + "#app", name: title, description: desc, url: SITE + P(L, path), applicationCategory: "TravelApplication", operatingSystem: "Any (web browser)", browserRequirements: "Requires JavaScript", isAccessibleForFree: true, inLanguage: L, offers: { "@type": "Offer", price: 0, priceCurrency: "EUR" }, publisher: { "@id": SITE + "/#organization" } }] }); // T27.31 (adelantado en T26)
-const notFound = (L: Lang, q: string) => `<p class="ans" role="alert">${esc(w(L).notFound(q))}</p>`;
+export const notFound = (L: Lang, q: string) => `<p class="ans" role="alert">${esc(w(L).notFound(q))}</p>`;
 
 /* ---------- T19.3 compare any hotels ---------- */
 async function comparePage19(L: Lang, q: URLSearchParams) {
@@ -238,7 +240,7 @@ async function comparePage19(L: Lang, q: URLSearchParams) {
       [t.score, (x) => (x.h.sc ? `<span class="num">${num(x.h.sc, L)}/10</span>` : "–")],
       [t.reviews, (x) => (x.h.rv ? `<span class="num">${x.h.rv.toLocaleString(LOC[L])}</span>` : "–")],
       [t.stars, (x) => (x.h.st ? `<span role="img" aria-label="${x.h.st}">${"★".repeat(x.h.st)}</span>` : "–")],
-      ["", (x) => `${bkA(x.h, "t3cmp19")}<br><a href="${url(sel.filter((y) => y !== x).map((y) => y.tok).join(","))}" rel="nofollow">${esc(t.cmpRm)}</a>`],
+      ["", (x) => `${bkA(x.h, "t3cmp19")}<br><a class="t19rm" style="display:inline-block;min-height:24px;min-width:24px;padding:4px 0" href="${url(sel.filter((y) => y !== x).map((y) => y.tok).join(","))}" rel="nofollow">${esc(t.cmpRm)}</a>`],
     ];
     table = `<div class="tablewrap"><table><caption class="vh16">${esc(t.cmpT)}</caption><thead><tr><th scope="col"></th>${sel.map((x) => `<th scope="col"><a href="${hotelLink(L, x.c, x.h)}">${esc(x.h.n)}</a></th>`).join("")}</tr></thead><tbody>${rows.map(([k, f]) => `<tr><th scope="row">${esc(k)}</th>${sel.map((x) => `<td>${f(x)}</td>`).join("")}</tr>`).join("")}</tbody></table></div><p>${esc(t.cmpShare)}: <a href="${url(hval)}">${esc(SITE + url(hval))}</a></p>`;
   }
@@ -404,6 +406,7 @@ export async function handleT19(p: string, L: Lang, url: URL, request: Request):
     if (p === "/api/near-ip") return nearIp(request);
     if (p === "/random" && (q.has("continent") || q.has("max"))) return random19(q);
   }
+  { const r27 = await handleT27(p, L, q); if (r27) return out(r27); }
   if (p === "/compare-hotels") return out(await comparePage19(L, q));
   if (p === "/trip-cost") return out(await tripCostPage(L, q));
   if (p === "/cities-by-budget") return out(await budgetCities(L, q));
