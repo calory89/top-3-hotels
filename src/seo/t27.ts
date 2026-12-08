@@ -44,7 +44,7 @@ const S: Record<Lang, S27> = {
     emptyH: "Por dónde empezar", emptyP: "Ciudades populares con nuestras tres picks:", emptyTools: "Todas las herramientas de viaje", emptyRandom: "Sorpréndeme",
   },
   de: {
-    nojs: "Gespeicherte Hotels hält dein Browser mit JavaScript fest. Ohne JavaScript öffne eine Stadtseite: die drei Hotels und ihre Booking.com-Links funktionieren auch so.", see: "Monate zeigen", cmpT: "Bis zu 3 Städte vergleichen", cmpD: "Niedrigster gespeicherter Preis pro Nacht, mittlere Gästenote unserer drei Hotels und das Klima des gewählten Monats, nebeneinander. Die Seitenadresse speichert deine Wahl zum Teilen.", c: (n) => `Stadt ${n}`, month: "Monat", go: "Vergleichen", from: "Niedrigster Preis pro Nacht", avg: "Mittlere Note der 3 Hotels", hi: "Mittl. Höchstwert", lo: "Mittl. Tiefstwert", rain: "Regen", city: "Stadt", country: "Land", pair: "Seite für zwei Städte", ex: "Beispiel:", none: "Keine Klimadaten", picks: "Unsere Auswahl",
+    nojs: "Gespeicherte Hotels hält Ihr Browser mit JavaScript fest. Ohne JavaScript öffnen Sie eine Stadtseite: die drei Hotels und ihre Booking.com-Links funktionieren auch so.", see: "Monate zeigen", cmpT: "Bis zu 3 Städte vergleichen", cmpD: "Niedrigster gespeicherter Preis pro Nacht, mittlere Gästenote unserer drei Hotels und das Klima des gewählten Monats, nebeneinander. Die Seitenadresse speichert Ihre Wahl zum Teilen.", c: (n) => `Stadt ${n}`, month: "Monat", go: "Vergleichen", from: "Niedrigster Preis pro Nacht", avg: "Mittlere Note der 3 Hotels", hi: "Mittl. Höchstwert", lo: "Mittl. Tiefstwert", rain: "Regen", city: "Stadt", country: "Land", pair: "Seite für zwei Städte", ex: "Beispiel:", none: "Keine Klimadaten", picks: "Unsere Auswahl",
     bmT: "Beste Reisezeit", bmD: "Das Monatsklima einer abgedeckten Stadt von NASA POWER und die Monate, die unsere Regel für mildes Wetter erfüllen.", rule: "Regel: Ein Monat ist mild, wenn der mittlere Höchstwert zwischen 18 und 28 °C liegt und höchstens 90 mm Regen fallen.", best: (m) => `Milde Monate: ${m}.`, bestNone: "Kein Monat erfüllt die Regel; die Tabelle zeigt das ganze Jahr.", src: (d) => `Quelle: Monatsmittel von NASA POWER für die Stadt, abgerufen am ${d}.`, open: "Stadtseite öffnen", mild: "mild",
     fSort: "Sortieren nach", sName: "Name", sPrice: "Preis", sScore: "Gästenote", fMax: "Höchstens pro Nacht", any: "Alle", fType: "Auswahl", fSvc: "Mit", pool: "Pool", spa: "Spa", shown: (n, m) => `${n} von ${m} Städten`, reset: "Alle zeigen",
     zIn: "Vergrößern", zOut: "Verkleinern", zReset: "Karte zurücksetzen",
@@ -107,7 +107,7 @@ async function compareCities(L: Lang, q: URLSearchParams) {
     const mi = m - 1;
     const rows: [string, (c: C19) => string][] = [
       [t.country, (c) => esc(ctry(c, L))],
-      [t.from, (c) => `<b class="num">${eur(Math.min(...c.h.map((h) => h.p)))}</b>`],
+      [t.from, (c) => `<b class="num">${eur(Math.min(...c.h.map((h) => h.p)), L)}</b>`],
       [t.avg, (c) => { const a = avgSc(c); return a ? `<span class="num">${num(a, L)}/10</span>` : "–"; }],
       [`${t.hi} (${monL(L, mi)})`, (c) => { const v = clim(c); return v ? `<span class="num">${n0(v.hi[mi]!, L)} °C</span>` : `<small>${esc(t.none)}</small>`; }],
       [`${t.lo} (${monL(L, mi)})`, (c) => { const v = clim(c); return v ? `<span class="num">${n0(v.lo[mi]!, L)} °C</span>` : "–"; }],

@@ -1,0 +1,18 @@
+# T31.28 / T31.49 (ronda 2): language checks on the live site every week, on a fixed sample (seed 31).
+# tools/t31/lang_residue.py: English left inside DE, FR, IT, PT, DA and ES pages (Booking.com quotes marked lang="en" are skipped).
+# tools/t31/i18n_check.py: hreflang complete and reciprocal, language selector without 301/404, local number/price/date
+# format, titles <= 60, typographic quotes, French spaces before : ; ? ! and Italian apostrophes. Fails on blocking issues.
+name: i18n-weekly
+on:
+  schedule: [{ cron: "20 7 * * 3" }]
+  workflow_dispatch: {}
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: WORKERS=1 DELAY=2 python3 tools/t31/lang_residue.py https://www.top3hotels.com lang-residue.json 1
+      - run: WORKERS=1 DELAY=2 python3 tools/t31/i18n_check.py https://www.top3hotels.com i18n-check.json 1
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: i18n-weekly, path: "*.json" }

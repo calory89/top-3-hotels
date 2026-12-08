@@ -9,7 +9,7 @@
    Blocks: country "cheapest" and "best score", city intro links to 2 nearby cities, "Across the border", mega menu, BreadcrumbList from visible crumbs.
    Data: src/generated/geo12.json (tools/t12/geo_extra.py), src/generated/regions.json, the picks of each city. */
 import G12 from "../generated/geo12.json";
-import { SITE, P, esc, page, data, html, cityData, money } from "./site";
+import { SITE, P, esc, page, data, html, cityData, money, moneyL } from "./site";
 import { cityName } from "./organic";
 import { LANGS, type Lang } from "./i18n";
 import { T12 } from "./t12";
@@ -188,7 +188,7 @@ const islands = () => (ISLC ??= islandCities());
 
 function cityTable(L: Lang, rs: Row[], extra?: { h: string; v: (r: Row) => string }) {
   const x = TX[L];
-  return `<div class="tablewrap" style="overflow-x:auto"><table><thead><tr><th scope="col">${esc(x.city)}</th>${extra ? `<th scope="col">${esc(extra.h)}</th>` : ""}<th scope="col">${esc(x.from)}</th><th scope="col">${esc(x.bvPick)}</th><th scope="col">${esc(x.score)}</th></tr></thead><tbody>${rs.map((r) => `<tr><th scope="row"><a href="${P(L, "/" + r.c.slug)}">${esc(cityName(r.c, L))}</a> <small>${esc(ctry(r.c, L))}</small></th>${extra ? `<td>${extra.v(r)}</td>` : ""}<td>${r.from != null ? money(r.from) : "–"}</td><td>${esc(r.bv?.name ?? "–")}</td><td>${r.best ? sc(L, r.best) : "–"}</td></tr>`).join("")}</tbody></table></div>`;
+  return `<div class="tablewrap" style="overflow-x:auto"><table><thead><tr><th scope="col">${esc(x.city)}</th>${extra ? `<th scope="col">${esc(extra.h)}</th>` : ""}<th scope="col">${esc(x.from)}</th><th scope="col">${esc(x.bvPick)}</th><th scope="col">${esc(x.score)}</th></tr></thead><tbody>${rs.map((r) => `<tr><th scope="row"><a href="${P(L, "/" + r.c.slug)}">${esc(cityName(r.c, L))}</a> <small>${esc(ctry(r.c, L))}</small></th>${extra ? `<td>${extra.v(r)}</td>` : ""}<td>${r.from != null ? moneyL(r.from, L) : "–"}</td><td>${esc(r.bv?.name ?? "–")}</td><td>${r.best ? sc(L, r.best) : "–"}</td></tr>`).join("")}</tbody></table></div>`;
 }
 const crumbs = (L: Lang, items: [string, string?][]) => `<p class="crumbs"><a href="${P(L, "/")}">${esc(TX[L].home)}</a>${items.map(([n, h]) => ` › ${h ? `<a href="${P(L, h)}">${esc(n)}</a>` : esc(n)}`).join("")}</p>`;
 const crumbLd = (L: Lang, items: [string, string][]) => ({ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [["Top3Hotels", "/"], ...items].map(([n, h], i) => ({ "@type": "ListItem", position: i + 1, name: n, item: SITE + P(L, h!) })) });
@@ -238,7 +238,7 @@ async function bandPage(s: string, L: Lang) {
   const rs = (await rows()).filter((r) => r.from != null && r.from >= bd[1] && r.from < bd[2]).sort((a, b) => a.from! - b.from!);
   const b = x.band[s]!;
   const groups = Object.keys(T12.CONT).map((k) => ({ k, rs: rs.filter((r) => contOf(r.c) === k) })).filter((g) => g.rs.length);
-  const body = `${crumbs(L, [[x.byPrice, "/hotels-by-price"], [b]])}<h1>${esc(x.bandT(b))}<em>.</em></h1><p class="lead">${esc(x.bandL(b, rs.length))}</p>${groups.map((g) => `<section><h2>${esc(T12.CONT[g.k]![L])} <small>(${g.rs.length})</small></h2><ul class="grid">${g.rs.map((r) => `<li><a href="${P(L, "/" + r.c.slug)}">${esc(cityName(r.c, L))} <span>${money(r.from!)}</span></a></li>`).join("")}</ul></section>`).join("")}<p class="note">${esc(x.srcPrice)}</p><p class="note">${BANDS.filter((o) => o[0] !== s).map((o) => `<a href="${P(L, "/hotels-by-price/" + o[0])}">${esc(x.band[o[0]]!)}</a>`).join(" · ")}</p>`;
+  const body = `${crumbs(L, [[x.byPrice, "/hotels-by-price"], [b]])}<h1>${esc(x.bandT(b))}<em>.</em></h1><p class="lead">${esc(x.bandL(b, rs.length))}</p>${groups.map((g) => `<section><h2>${esc(T12.CONT[g.k]![L])} <small>(${g.rs.length})</small></h2><ul class="grid">${g.rs.map((r) => `<li><a href="${P(L, "/" + r.c.slug)}">${esc(cityName(r.c, L))} <span>${moneyL(r.from!, L)}</span></a></li>`).join("")}</ul></section>`).join("")}<p class="note">${esc(x.srcPrice)}</p><p class="note">${BANDS.filter((o) => o[0] !== s).map((o) => `<a href="${P(L, "/hotels-by-price/" + o[0])}">${esc(x.band[o[0]]!)}</a>`).join(" · ")}</p>`;
   return page({ L, title: `${x.bandT(b)} | Top3Hotels`, description: x.bandL(b, rs.length), path: "/hotels-by-price/" + s, body, ld: [crumbLd(L, [[x.byPrice, "/hotels-by-price"], [b, "/hotels-by-price/" + s]]), listLd(x.bandT(b), L, rs.slice(0, 100).map((r) => r.c))], langs: true });
 }
 const FIVE = [150, 200, 300];
@@ -249,7 +249,7 @@ async function fivePage(p: number, L: Lang) {
   const byC = new Map<string, Row[]>();
   for (const r of rs) byC.set(r.c.cslug, [...(byC.get(r.c.cslug) ?? []), r]);
   const groups = [...byC.entries()].sort((a, b) => b[1].length - a[1].length || ctry(a[1][0]!.c, L).localeCompare(ctry(b[1][0]!.c, L), L));
-  const body = `${crumbs(L, [[x.byPrice, "/hotels-by-price"], [x.five(p)]])}<h1>${esc(x.five(p))}<em>.</em></h1><p class="lead">${esc(x.fiveL(p, rs.length))}</p>${groups.map(([cs, g]) => `<section><h2><a href="${P(L, "/country/" + cs)}">${esc(ctry(g[0]!.c, L))}</a> <small>(${g.length})</small></h2><div class="tablewrap" style="overflow-x:auto"><table><thead><tr><th scope="col">${esc(x.city)}</th><th scope="col">${esc(x.luxPick)}</th><th scope="col">${esc(x.from)}</th><th scope="col">${esc(x.score)}</th></tr></thead><tbody>${g.map((r) => `<tr><th scope="row"><a href="${P(L, "/" + r.c.slug)}#lux">${esc(cityName(r.c, L))}</a></th><td>${esc(r.lux!.name)} ★★★★★</td><td>${money(r.lux!.nightly!)}</td><td>${r.lux!.score ? sc(L, r.lux!.score) : "–"}</td></tr>`).join("")}</tbody></table></div></section>`).join("")}<p class="note">${esc(x.srcPrice)}</p><p class="note">${FIVE.filter((q) => q !== p).map((q) => `<a href="${P(L, `/five-star-under-${q}`)}">${esc(x.five(q))}</a>`).join(" · ")}</p>`;
+  const body = `${crumbs(L, [[x.byPrice, "/hotels-by-price"], [x.five(p)]])}<h1>${esc(x.five(p))}<em>.</em></h1><p class="lead">${esc(x.fiveL(p, rs.length))}</p>${groups.map(([cs, g]) => `<section><h2><a href="${P(L, "/country/" + cs)}">${esc(ctry(g[0]!.c, L))}</a> <small>(${g.length})</small></h2><div class="tablewrap" style="overflow-x:auto"><table><thead><tr><th scope="col">${esc(x.city)}</th><th scope="col">${esc(x.luxPick)}</th><th scope="col">${esc(x.from)}</th><th scope="col">${esc(x.score)}</th></tr></thead><tbody>${g.map((r) => `<tr><th scope="row"><a href="${P(L, "/" + r.c.slug)}#lux">${esc(cityName(r.c, L))}</a></th><td>${esc(r.lux!.name)} ★★★★★</td><td>${moneyL(r.lux!.nightly!, L)}</td><td>${r.lux!.score ? sc(L, r.lux!.score) : "–"}</td></tr>`).join("")}</tbody></table></div></section>`).join("")}<p class="note">${esc(x.srcPrice)}</p><p class="note">${FIVE.filter((q) => q !== p).map((q) => `<a href="${P(L, `/five-star-under-${q}`)}">${esc(x.five(q))}</a>`).join(" · ")}</p>`;
   return page({ L, title: `${x.five(p)} | Top3Hotels`, description: x.fiveL(p, rs.length), path: `/five-star-under-${p}`, body, ld: [crumbLd(L, [[x.byPrice, "/hotels-by-price"], [x.five(p), `/five-star-under-${p}`]]), listLd(x.five(p), L, rs.slice(0, 100).map((r) => r.c))], langs: true });
 }
 
@@ -289,7 +289,7 @@ const popOf = (c: City) => GEO.c[c.slug]?.[1] ?? null;
 async function gemsPage(L: Lang) {
   const x = TX[L];
   const rs = (await rows()).filter((r) => { const p = popOf(r.c); return p != null && p > 0 && p < 50000 && (r.bv?.score ?? 0) >= 8.5; }).sort((a, b) => (b.bv!.score ?? 0) - (a.bv!.score ?? 0));
-  const tb = `<div class="tablewrap" style="overflow-x:auto"><table><thead><tr><th scope="col">${esc(x.city)}</th><th scope="col">${esc(x.pop)}</th><th scope="col">${esc(x.bvPick)}</th><th scope="col">${esc(x.score)}</th><th scope="col">${esc(x.from)}</th></tr></thead><tbody>${rs.map((r) => `<tr><th scope="row"><a href="${P(L, "/" + r.c.slug)}#value">${esc(cityName(r.c, L))}</a> <small>${esc(ctry(r.c, L))}</small></th><td>${nf(L, popOf(r.c)!)}</td><td>${esc(r.bv!.name)}</td><td>${sc(L, r.bv!.score!)}</td><td>${r.bv!.nightly ? money(r.bv!.nightly) : "–"}</td></tr>`).join("")}</tbody></table></div>`;
+  const tb = `<div class="tablewrap" style="overflow-x:auto"><table><thead><tr><th scope="col">${esc(x.city)}</th><th scope="col">${esc(x.pop)}</th><th scope="col">${esc(x.bvPick)}</th><th scope="col">${esc(x.score)}</th><th scope="col">${esc(x.from)}</th></tr></thead><tbody>${rs.map((r) => `<tr><th scope="row"><a href="${P(L, "/" + r.c.slug)}#value">${esc(cityName(r.c, L))}</a> <small>${esc(ctry(r.c, L))}</small></th><td>${nf(L, popOf(r.c)!)}</td><td>${esc(r.bv!.name)}</td><td>${sc(L, r.bv!.score!)}</td><td>${r.bv!.nightly ? moneyL(r.bv!.nightly, L) : "–"}</td></tr>`).join("")}</tbody></table></div>`;
   const body = `${crumbs(L, [[x.gems]])}<h1>${esc(x.gems)}<em>.</em></h1><p class="lead">${esc(x.gemsLead(rs.length))}</p>${tb}<p class="note">${esc(x.srcGeo)} ${esc(x.srcPrice)}</p>${hubBlock(L)}`;
   return page({ L, title: `${x.gems}: ${rs.length} | Top3Hotels`, description: x.gemsLead(rs.length), path: "/hidden-gems", body, ld: [crumbLd(L, [[x.gems, "/hidden-gems"]]), listLd(x.gems, L, rs.map((r) => r.c))], langs: true });
 }
@@ -318,7 +318,7 @@ async function routePage(cs: string, L: Lang) {
   const rs = await rowOf(r);
   const legs = r.map((c, i) => (i ? kmD(r[i - 1]!, c) : 0));
   const title = x.routeT(cn);
-  const steps = `<ol class="t12route">${rs.map((o, i) => `<li><h3><a href="${P(L, "/" + o.c.slug)}">${esc(cityName(o.c, L))}</a></h3><p>${i ? `${esc(x.leg)}: ${nf(L, legs[i]!)} km · ` : ""}${esc(x.from)} ${o.from != null ? money(o.from) : "–"} · ${esc(x.bvPick)}: ${esc(o.bv?.name ?? "–")}${o.bv?.score ? ` (${sc(L, o.bv.score)})` : ""}</p></li>`).join("")}</ol><p><b>${esc(x.total)}:</b> ${nf(L, legs.reduce((a, b) => a + b, 0))} km</p>`;
+  const steps = `<ol class="t12route">${rs.map((o, i) => `<li><h3><a href="${P(L, "/" + o.c.slug)}">${esc(cityName(o.c, L))}</a></h3><p>${i ? `${esc(x.leg)}: ${nf(L, legs[i]!)} km · ` : ""}${esc(x.from)} ${o.from != null ? moneyL(o.from, L) : "–"} · ${esc(x.bvPick)}: ${esc(o.bv?.name ?? "–")}${o.bv?.score ? ` (${sc(L, o.bv.score)})` : ""}</p></li>`).join("")}</ol><p><b>${esc(x.total)}:</b> ${nf(L, legs.reduce((a, b) => a + b, 0))} km</p>`;
   const body = `<style>.t12route{padding-left:22px}.t12route li{margin:0 0 14px}.t12route h3{margin:0 0 4px;font-size:19px}.t12route p{margin:0;color:var(--muted)}</style>${crumbs(L, [[x.routes, "/routes"], [cn]])}<h1>${esc(title)}<em>.</em></h1><p class="lead">${esc(x.routeL(cn, r.length))}</p>${T12.svgMap(r.map((c, i) => ({ n: `${i + 1}. ${cityName(c, L)}`, lat: c.lat, lng: c.lng, href: P(L, "/" + c.slug) })), T12.tx(L).map)}${steps}<p class="note">${esc(x.noTimes)} ${esc(x.srcPrice)}</p><p class="note"><a href="${P(L, "/country/" + cs)}">${esc(cn)} →</a> · <a href="${P(L, "/routes")}">${esc(x.routes)} →</a></p>`;
   const ld = [crumbLd(L, [[x.routes, "/routes"], [cn, "/routes/" + cs]]), { "@context": "https://schema.org", "@type": "ItemList", name: title, itemListOrder: "https://schema.org/ItemListOrderAscending", numberOfItems: r.length, itemListElement: r.map((c, i) => ({ "@type": "ListItem", position: i + 1, name: cityName(c, L), url: SITE + P(L, "/" + c.slug) })) },
     // T13.23: the route as a TouristTrip whose itinerary is the ordered list of cities (no times or prices: none are shown)
@@ -351,7 +351,7 @@ export async function countryBlocks(cslug: string, L: Lang) {
   if (rs.length >= 6) {
     const cheap = rs.filter((r) => r.from != null).sort((a, b) => a.from! - b.from!).slice(0, 5);
     const top = rs.filter((r) => r.best > 0).sort((a, b) => b.best - a.best || (a.from ?? 1e9) - (b.from ?? 1e9)).slice(0, 5);
-    out += `<section><h2>${esc(x.cheapest(cn))}</h2><ol>${cheap.map((r) => `<li><a href="${P(L, "/" + r.c.slug)}">${esc(cityName(r.c, L))}</a>: ${esc(x.from.toLowerCase())} ${money(r.from!)}</li>`).join("")}</ol></section><section><h2>${esc(x.topScore(cn))}</h2><ol>${top.map((r) => `<li><a href="${P(L, "/" + r.c.slug)}">${esc(cityName(r.c, L))}</a>: ${sc(L, r.best)}/10</li>`).join("")}</ol></section>`;
+    out += `<section><h2>${esc(x.cheapest(cn))}</h2><ol>${cheap.map((r) => `<li><a href="${P(L, "/" + r.c.slug)}">${esc(cityName(r.c, L))}</a>: ${esc(x.from.toLowerCase())} ${moneyL(r.from!, L)}</li>`).join("")}</ol></section><section><h2>${esc(x.topScore(cn))}</h2><ol>${top.map((r) => `<li><a href="${P(L, "/" + r.c.slug)}">${esc(cityName(r.c, L))}</a>: ${sc(L, r.best)}/10</li>`).join("")}</ol></section>`;
   }
   const links: string[] = [];
   if ((await routeCountries()).includes(cslug)) links.push(`<a href="${P(L, "/routes/" + cslug)}">${esc(x.seeRoute(cn))}</a>`);

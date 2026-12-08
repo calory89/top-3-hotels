@@ -186,11 +186,11 @@ export const Y: Record<Lang, Plus> = {
       `${n} Reiseziele, sortiert nach dem Referenzpreis unseres Budget-Tipps (Bewertung ab 7,5/10). Zwei Erwachsene, ein Zimmer.`,
     under: "Unter",
     all: "Alle",
-    embedTitle: "Diese Top 3 in deinen Blog oder deine Website einbauen",
+    embedTitle: "Diese Top 3 in Ihren Blog oder Ihre Website einbauen",
     embedHow: "Code kopieren. Zeigt die drei Hotels mit Fotos und Links und bleibt aktuell.",
-    newsTitle: "Trag dich in die Top3Hotels-Liste ein",
+    newsTitle: "Tragen Sie sich in die Top3Hotels-Liste ein",
     newsLead:
-      "Wir verschicken noch keine E-Mails. Hinterlass deine Adresse, und wir schreiben dir, sobald der Newsletter mit neuen Tipps startet; jede E-Mail hat eine Abmeldung mit einem Klick.",
+      "Wir verschicken noch keine E-Mails. Hinterlassen Sie Ihre Adresse, und wir schreiben Ihnen, sobald der Newsletter mit neuen Tipps startet; jede E-Mail hat eine Abmeldung mit einem Klick.",
     newsBtn: "Abonnieren",
     emailPh: "Deine E-Mail",
     nfTitle: "Diese Seite hat sich verlaufen",
@@ -663,7 +663,8 @@ function t3cj(e){var a=e.target&&e.target.closest?e.target.closest('a[href]'):nu
 document.addEventListener('input',function(e){if(e.target.closest('form.plan'))relink()});document.addEventListener('change',function(e){if(e.target.closest('form.plan'))relink()});document.addEventListener('click',function(e){if(e.target.closest('[data-quick]'))setTimeout(relink,0)});
 paint();
 /* gallery lightbox with swipe, arrows and counter */
-document.addEventListener('click',function(e){var im=e.target.closest('.media img');if(!im||e.target.closest('.acts')||e.target.closest('a[href]')||im.closest('.media').querySelector('a.mlink'))return;e.preventDefault();var m=im.closest('.media'),g=[];try{g=JSON.parse(m.getAttribute('data-gallery')||'[]')}catch(_){}if(!g.length)g=[im.currentSrc||im.src];var i=Math.max(0,g.indexOf(im.getAttribute('src'))),d=document.createElement('div');d.className='lb';d.setAttribute('role','dialog');d.setAttribute('aria-label',im.alt||'Photo');d.innerHTML='<img alt="'+esc(im.alt||'')+'" referrerpolicy="no-referrer"><span class="cnt"></span><button class="x" aria-label="Close">✕</button>'+(g.length>1?'<button class="nav prev" aria-label="Previous">‹</button><button class="nav next" aria-label="Next">›</button>':'');var big=d.querySelector('img'),cnt=d.querySelector('.cnt');function show(k){i=(k+g.length)%g.length;big.src=g[i];cnt.textContent=(i+1)+' / '+g.length}show(i);function close(){d.remove();document.removeEventListener('keydown',key)}function key(ev){if(ev.key==='Escape')close();if(ev.key==='ArrowRight')show(i+1);if(ev.key==='ArrowLeft')show(i-1)}document.addEventListener('keydown',key);d.addEventListener('click',function(ev){if(ev.target.closest('.next'))show(i+1);else if(ev.target.closest('.prev'))show(i-1);else if(ev.target===d||ev.target.closest('.x'))close()});var x0=null;d.addEventListener('touchstart',function(ev){x0=ev.touches[0].clientX},{passive:true});d.addEventListener('touchend',function(ev){if(x0===null)return;var dx=ev.changedTouches[0].clientX-x0;if(Math.abs(dx)>40)show(i+(dx<0?1:-1));x0=null});document.body.appendChild(d);d.querySelector('.x').focus()},true);
+var GL31={es:['Cerrar','Anterior','Siguiente'],de:['Schließen','Zurück','Weiter'],fr:['Fermer','Précédent','Suivant'],it:['Chiudi','Precedente','Successivo'],pt:['Fechar','Anterior','Seguinte'],da:['Luk','Forrige','Næste']}[(document.documentElement.lang||'en').slice(0,2)]||['Close','Previous','Next'];
+document.addEventListener('click',function(e){var im=e.target.closest('.media img');if(!im||e.target.closest('.acts')||e.target.closest('a[href]')||im.closest('.media').querySelector('a.mlink'))return;e.preventDefault();var m=im.closest('.media'),g=[];try{g=JSON.parse(m.getAttribute('data-gallery')||'[]')}catch(_){}if(!g.length)g=[im.currentSrc||im.src];var i=Math.max(0,g.indexOf(im.getAttribute('src'))),d=document.createElement('div');d.className='lb';d.setAttribute('role','dialog');d.setAttribute('aria-label',im.alt||'Photo');d.innerHTML='<img alt="'+esc(im.alt||'')+'" referrerpolicy="no-referrer"><span class="cnt"></span><button class="x" aria-label="'+GL31[0]+'">✕</button>'+(g.length>1?'<button class="nav prev" aria-label="'+GL31[1]+'">‹</button><button class="nav next" aria-label="'+GL31[2]+'">›</button>':'');var big=d.querySelector('img'),cnt=d.querySelector('.cnt');function show(k){i=(k+g.length)%g.length;big.src=g[i];cnt.textContent=(i+1)+' / '+g.length}show(i);function close(){d.remove();document.removeEventListener('keydown',key)}function key(ev){if(ev.key==='Escape')close();if(ev.key==='ArrowRight')show(i+1);if(ev.key==='ArrowLeft')show(i-1)}document.addEventListener('keydown',key);d.addEventListener('click',function(ev){if(ev.target.closest('.next'))show(i+1);else if(ev.target.closest('.prev'))show(i-1);else if(ev.target===d||ev.target.closest('.x'))close()});var x0=null;d.addEventListener('touchstart',function(ev){x0=ev.touches[0].clientX},{passive:true});d.addEventListener('touchend',function(ev){if(x0===null)return;var dx=ev.changedTouches[0].clientX-x0;if(Math.abs(dx)>40)show(i+(dx<0?1:-1));x0=null});document.body.appendChild(d);d.querySelector('.x').focus()},true);
 /* desktop hover: reveal the second photo */
 if(matchMedia('(hover:hover)').matches)document.querySelectorAll('.media[data-gallery]').forEach(function(m){var g=[];try{g=JSON.parse(m.getAttribute('data-gallery'))}catch(_){}if(g.length<2)return;m.addEventListener('mouseenter',function(){if(m.querySelector('.alt'))return;var a=new Image();a.className='alt';a.alt='';a.referrerPolicy='no-referrer';a.onload=function(){a.classList.add('ready')};a.onerror=function(){a.remove()};a.src=g[1];m.insertBefore(a,m.querySelector('.badge'))},{once:true})});
 /* sticky jump-nav highlight */
@@ -714,15 +715,15 @@ export const Z: Record<Lang, Trust> = {
     hotelsCta: "Colabora con nosotros",
   },
   de: {
-    disc: "Wir erhalten ggf. eine Provision, wenn du buchst. Unsere Auswahl ändert das nie.",
+    disc: "Wir erhalten ggf. eine Provision, wenn Sie buchen. Unsere Auswahl ändert das nie.",
     consent: "Wir nutzen Cookies für das Tracking unserer Buchungspartner und einfache Statistiken. Notwendige Cookies sind immer aktiv.",
     accept: "Akzeptieren",
     reject: "Ablehnen",
     more: "Cookie-Richtlinie",
     filming: (c) => `Hotels in ${c}: Seien Sie in unseren Videos aus ${c} dabei`,
-    filmingLead: "Möchtest du dein Hotel in unseren Videos und als gekennzeichneten Partner auf dieser Seite? Melde dich jetzt, wir bestätigen ein Hotel pro Kategorie.",
+    filmingLead: "Möchten Sie Ihr Hotel in unseren Videos und als gekennzeichneten Partner auf dieser Seite? Melden Sie sich jetzt, wir bestätigen ein Hotel pro Kategorie.",
     hotelsTitle: (c) => `Du führst ein Hotel in ${c}?`,
-    hotelsLead: "Hol dir ein kostenloses Siegel für deine Website oder bewirb dich als gekennzeichneter Partner mit Fotos und Video.",
+    hotelsLead: "Holen Sie sich ein kostenloses Siegel für Ihre Website oder bewerben Sie sich als gekennzeichneter Partner mit Fotos und Video.",
     hotelsCta: "Mit uns arbeiten",
   },
   fr: {

@@ -6,6 +6,7 @@
  * Data only: a hotel appears here because the stored pick says it has that pool or gym.
  */
 import { data, esc, P, page, SITE } from "./site";
+import { crumb31 } from "./t31";
 import type { Lang } from "./i18n";
 import { gymAll } from "./gyms";
 import { poolAll } from "./pools";
@@ -91,7 +92,7 @@ export async function filterCountryPage(k: K, cslug: string, Lang0: Lang) {
     .map((r) => ({ ...r, name: cityName(byId.get(r.id)!, L) }))
     .sort((a, b) => a.name.localeCompare(b.name, L));
   const bestOf = (c: AnyCity) => (c.best && c.tiers[c.best] ? c.tiers[c.best]! : null);
-  const body = `${CSS}${ICON_SPRITE}<div class="fp"><nav class="crumbs" aria-label="Breadcrumb"><a href="${P(L, "/")}">Top3Hotels</a> › <a href="${P(L, `/country/${cslug}`)}">${esc(cn)}</a> › <a href="${P(L, `/${k}s`)}">${esc(ft.crumbs)}</a> › <span aria-current="page">${esc(cn)}</span></nav>
+  const body = `${CSS}${ICON_SPRITE}<div class="fp"><nav class="crumbs" aria-label="${crumb31(L)}"><a href="${P(L, "/")}">Top3Hotels</a> › <a href="${P(L, `/country/${cslug}`)}">${esc(cn)}</a> › <a href="${P(L, `/${k}s`)}">${esc(ft.crumbs)}</a> › <span aria-current="page">${esc(cn)}</span></nav>
 <h1>${icon(k)} ${esc(x.ctry(k, cn))}<em>.</em></h1><p class="lead">${esc(x.ctryLead(k, rows.length))}</p>
 <div class="tw"><table><thead><tr><th scope="col">${esc(x.city)}</th><th scope="col">${esc(x.best(k))}</th>${(TIERS as string[]).map((t) => `<th scope="col">${esc(ft.tier[t] ?? t)}</th>`).join("")}</tr></thead><tbody>
 ${rows.map((r) => `<tr><td><a href="${P(L, `/${k}s/${r.slug}`)}"><b>${esc(r.name)}</b></a></td><td>${esc(bestOf(r.c)?.hotel ?? "–")}</td>${(TIERS as string[]).map((t) => `<td>${esc(r.c.tiers[t]?.hotel ?? "–")}${r.c.tiers[t]?.stars ? ` <small>${r.c.tiers[t]!.stars} ★</small>` : ""}</td>`).join("")}</tr>`).join("")}
@@ -138,7 +139,7 @@ export async function poolKindPage(kind: PK, Lang0: Lang) {
   const gs = [...groups.entries()].map(([s, l]) => ({ s, name: countryLabel(l[0]!, L), l: l.map((r) => ({ ...r, name: cityName(r.ic, L) })).sort((a, b) => a.name.localeCompare(b.name, L)) })).sort((a, b) => a.name.localeCompare(b.name, L));
   const h1 = kind === "rooftop" ? x.roof : x.indoor;
   const path = `/pools/${kind}`;
-  const body = `${CSS}${ICON_SPRITE}<div class="fp"><nav class="crumbs" aria-label="Breadcrumb"><a href="${P(L, "/")}">Top3Hotels</a> › <a href="${P(L, "/pools")}">${esc(ft.crumbs)}</a> › <span aria-current="page">${esc(h1)}</span></nav>
+  const body = `${CSS}${ICON_SPRITE}<div class="fp"><nav class="crumbs" aria-label="${crumb31(L)}"><a href="${P(L, "/")}">Top3Hotels</a> › <a href="${P(L, "/pools")}">${esc(ft.crumbs)}</a> › <span aria-current="page">${esc(h1)}</span></nav>
 <h1>${icon("pool")} ${esc(h1)}<em>.</em></h1><p class="lead">${esc((kind === "rooftop" ? x.roofD : x.indoorD)(n, rows.length))} ${esc(x.kindLead)}</p>
 ${gs.map((g) => `<h2 id="${esc(g.s)}">${esc(g.name)} <small>${g.l.length}</small></h2><ul class="kl">${g.l.map((r) => `<li><a href="${P(L, `/pools/${r.slug}`)}"><b>${esc(r.name)}</b></a>: ${r.picks.map(({ t, p }) => `${esc(p.hotel)} <small>(${esc(ft.tier[t] ?? t)}${p.stars ? `, ${p.stars} ★` : ""}${p.pool?.heated ? `, ${esc(x.heated)}` : ""}${p.pool?.lengthM ? `, ${p.pool.lengthM} m` : ""})</small>`).join(" · ")}</li>`).join("")}</ul>`).join("")}
 <div class="method">${esc(x.decided)} <a href="/how-we-choose#filters">${esc(L === "es" ? "Cómo elegimos las páginas de filtro" : "How we choose filter pages")} →</a></div>

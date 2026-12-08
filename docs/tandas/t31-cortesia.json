@@ -1,0 +1,94 @@
+{
+ "de": {
+  "pages": 20,
+  "A": 0,
+  "B": 316,
+  "A_pattern": "\\b(du|dich|dir|dein|deine|deinen|deinem)\\b",
+  "B_pattern": "\\b(Sie|Ihnen|Ihr|Ihre|Ihren|Ihrem)\\b",
+  "A_examples": []
+ },
+ "fr": {
+  "pages": 20,
+  "A": 0,
+  "B": 231,
+  "A_pattern": "\\b(tu|toi|ton|ta|tes)\\b",
+  "B_pattern": "\\b(vous|votre|vos)\\b",
+  "A_examples": []
+ },
+ "pt": {
+  "pages": 20,
+  "A": 0,
+  "B": 80,
+  "A_pattern": "\\b(tu|teu|tua|teus|tuas)\\b",
+  "B_pattern": "\\b(você|seu|sua)\\b",
+  "A_examples": []
+ },
+ "es": {
+  "pages": 20,
+  "A": 0,
+  "B": 62,
+  "A_pattern": "\\b(usted|ustedes)\\b",
+  "B_pattern": "\\b(tu|tus|eliges|reserva tu)\\b",
+  "A_examples": []
+ },
+ "it": {
+  "pages": 20,
+  "A": 0,
+  "B": 102,
+  "A_pattern": "\\b(Lei|Suo|Sua)\\b",
+  "B_pattern": "\\b(tu|tuo|tua|tuoi|scegli)\\b",
+  "A_examples": []
+ },
+ "da": {
+  "pages": 20,
+  "A": 72,
+  "B": 228,
+  "A_pattern": "\\b(De|Dem|Deres)\\b",
+  "B_pattern": "\\b(du|dig|din|dit|dine)\\b",
+  "A_examples": [
+   [
+    "/da/plovdiv",
+    [
+     "De",
+     "De",
+     "De",
+     "De"
+    ]
+   ],
+   [
+    "/da/pools/miami",
+    [
+     "De",
+     "De",
+     "De",
+     "De"
+    ]
+   ],
+   [
+    "/da/country/guyana",
+    [
+     "De",
+     "De"
+    ]
+   ],
+   [
+    "/da/gyms/murcia",
+    [
+     "De",
+     "De",
+     "De",
+     "De"
+    ]
+   ],
+   [
+    "/da/bridgetown",
+    [
+     "De",
+     "De",
+     "De",
+     "De"
+    ]
+   ]
+  ]
+ }
+}

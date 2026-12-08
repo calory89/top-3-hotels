@@ -5,6 +5,7 @@
  * is left out when the data is missing.
  */
 import type { Lang } from "./i18n";
+import { crumb31 } from "./t31";
 import { FX5, LOC } from "./filter-i18n";
 
 const esc = (s: unknown) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]!);
@@ -89,7 +90,7 @@ export function fxCrumbs(o: { L: Lang; country?: { name: string; slug: string };
   parts.push(`<span aria-current="page">${esc(o.city.name)}</span>`);
   ld.push({ name: o.city.name, item: SITE + P(L, o.path) });
   return {
-    html: `<nav class="crumbs" aria-label="Breadcrumb">${parts.join(" › ")}</nav>`,
+    html: `<nav class="crumbs" aria-label="${crumb31(L)}">${parts.join(" › ")}</nav>`,
     ld: { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: ld.map((x, i) => ({ "@type": "ListItem", position: i + 1, ...x })) },
   };
 }

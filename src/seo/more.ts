@@ -49,7 +49,7 @@ export const M: Record<Lang, More> = {
     from: "desde",
     open: "Ver los 3 hoteles",
     how: "Cómo elegimos",
-    deal: "Lujo por menos: ahora más barato que el best value",
+    deal: "Lujo por menos: ahora más barato que nuestra opción calidad-precio",
   },
   de: {
     live: (d) => `Preis auf Booking.com geprüft · ${d}`,

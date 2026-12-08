@@ -148,7 +148,11 @@ const SFAC: Record<string, Record<string, string>> = {
   garden: { es: "jardín", de: "Garten", fr: "jardin", it: "giardino", pt: "jardim", da: "have" },
 };
 
+/** T31.2: Booking.com district label that is not a real neighbourhood ("The Top-rated Area in Foggia"). */
+export const GENERIC_AREA31 = /^The Top-rated Area in /i;
+
 export function reasonL(r: string, L: Lang): string {
+  r = r.replace(/^Location: The Top-rated Area in [^,.]+, /, "Location: ");
   if (L !== "en" && OV[r]?.[L]) return OV[r]![L]!;
   const sm = L !== "en" ? r.match(/^(Lowest eligible reference rate|Highest-rated upscale option)(?: · (.+?))?\.?$/) : null;
   if (sm && SHORT[sm[1]!]?.[L]) {
@@ -158,8 +162,8 @@ export function reasonL(r: string, L: Lang): string {
   const t = T[L];
   if (!t) return r;
   let m: RegExpMatchArray | null;
-  if ((m = r.match(/^Guest feedback: ([\d.]+)\/10 from ([\d,]+) guest reviews; joint review-score position (\d+) of (\d+) hotels in the sample\.$/))) return t.feedback(dec(m[1]!, L), num(m[2]!, L), m[3]!, m[4]!);
-  if ((m = r.match(/^Guest feedback: ([\d.]+)\/10 from ([\d,]+) guest reviews; joint review-score position (\d+) of (\d+) eligible hotels \(out of (\d+) in the sample\)\.$/))) return t.feedbackOf(dec(m[1]!, L), num(m[2]!, L), m[3]!, m[4]!, m[5]!);
+  if ((m = r.match(/^Guest feedback: ([\d.]+)\/10 from ([\d,]+) guest reviews; (?:joint )?review-score position (\d+) of (\d+) hotels in the sample\.$/))) return t.feedback(dec(m[1]!, L), num(m[2]!, L), m[3]!, m[4]!);
+  if ((m = r.match(/^Guest feedback: ([\d.]+)\/10 from ([\d,]+) guest reviews; (?:joint )?review-score position (\d+) of (\d+) eligible hotels \(out of (\d+) in the sample\)\.$/))) return t.feedbackOf(dec(m[1]!, L), num(m[2]!, L), m[3]!, m[4]!, m[5]!);
   if ((m = r.match(/^Guest score ([\d.]+)\/10 from ([\d,]+) Booking\.com reviews\.$/))) return t.score(dec(m[1]!, L), num(m[2]!, L));
   if ((m = r.match(/^Location: (.+?)\. Address: (.+)\. Walking times are estimates from map distance\.$/))) return t.loc(m[1]!, m[2]!);
   if ((m = r.match(/^Useful facilities listed by the property: (.+?)\. Availability, opening times and any fees must be checked for your dates\.$/))) {

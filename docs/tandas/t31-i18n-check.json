@@ -1,0 +1,610 @@
+{
+ "base": "http://localhost:8787",
+ "langs": {
+  "en": {
+   "pages": 64,
+   "counts": {
+    "title_long": 10
+   },
+   "examples": {
+    "title_long": [
+     [
+      "/from/aalborg",
+      "67:Direct flights from Aalborg: the 3 best hotels in every destination"
+     ],
+     [
+      "/from/aarhus",
+      "66:Direct flights from Aarhus: the 3 best hotels in every destination"
+     ],
+     [
+      "/from/billund",
+      "67:Direct flights from Billund: the 3 best hotels in every destination"
+     ],
+     [
+      "/guides/cheapest-5-star-hotels-in-europe",
+      "69:The 20 cheapest 5-star hotels in Europe (prices checked October 2026)"
+     ],
+     [
+      "/gyms/geneva",
+      "62:Best hotel gyms in Geneva (2026): luxury, mid-range and budget"
+     ],
+     [
+      "/gyms/norwich",
+      "63:Best hotel gyms in Norwich (2026): luxury, mid-range and budget"
+     ],
+     [
+      "/lists/christmas-markets-prague",
+      "62:Best hotels for Prague Christmas markets (2026): the 3 to book"
+     ],
+     [
+      "/pools/appleton",
+      "65:Best hotel pools in Appleton (2026): luxury, mid-range and budget"
+     ]
+    ]
+   }
+  },
+  "es": {
+   "pages": 64,
+   "counts": {
+    "country_en": 22,
+    "title_long": 14,
+    "fmt_thousands": 1
+   },
+   "examples": {
+    "country_en": [
+     [
+      "/es/imprint",
+      "Wyoming, United States"
+     ],
+     [
+      "/es/regensburg",
+      "Austria"
+     ],
+     [
+      "/es/continent/europe",
+      "Northern Ireland"
+     ],
+     [
+      "/es/continent/europe",
+      "Austria"
+     ],
+     [
+      "/es/continent/europe",
+      "Upper Austria"
+     ],
+     [
+      "/es/continent/north-america",
+      "New Mexico"
+     ],
+     [
+      "/es/country/austria",
+      "› Austria"
+     ],
+     [
+      "/es/country/austria",
+      "Los mejores hoteles de Austria"
+     ]
+    ],
+    "title_long": [
+     [
+      "/es/continent/north-america",
+      "66:Mejores hoteles en Norteamérica y Centroamérica: países y ciudades"
+     ],
+     [
+      "/es/country/austria",
+      "61:Mejores hoteles en Austria (2026): 14 ciudades, 3 en cada una"
+     ],
+     [
+      "/es/from/aalborg",
+      "68:Vuelos directos desde Aalborg: los 3 mejores hoteles de cada destino"
+     ],
+     [
+      "/es/from/aarhus",
+      "67:Vuelos directos desde Aarhus: los 3 mejores hoteles de cada destino"
+     ],
+     [
+      "/es/from/billund",
+      "68:Vuelos directos desde Billund: los 3 mejores hoteles de cada destino"
+     ],
+     [
+      "/es/gyms/catania",
+      "72:Mejores gimnasios de hotel en Catania (2026): lujo, estándar y económico"
+     ],
+     [
+      "/es/gyms/tangier",
+      "71:Mejores gimnasios de hotel en Tánger (2026): lujo, estándar y económico"
+     ],
+     [
+      "/es/gyms/evora",
+      "70:Mejores gimnasios de hotel en Évora (2026): lujo, estándar y económico"
+     ]
+    ],
+    "fmt_thousands": [
+     [
+      "/es/guides/hoteles-5-estrellas-mas-baratos-de-europa",
+      "(10,072)"
+     ]
+    ]
+   }
+  },
+  "de": {
+   "pages": 63,
+   "counts": {
+    "title_long": 16,
+    "country_en": 10,
+    "fmt_thousands": 3
+   },
+   "examples": {
+    "title_long": [
+     [
+      "/de/best-value/taiwan",
+      "61:Bestes Preis-Leistungs-Verhältnis bei Hotels in Taiwan (2026)"
+     ],
+     [
+      "/de/best-value/south-africa",
+      "64:Bestes Preis-Leistungs-Verhältnis bei Hotels in Südafrika (2026)"
+     ],
+     [
+      "/de/best-value/north-macedonia",
+      "69:Bestes Preis-Leistungs-Verhältnis bei Hotels in Nordmazedonien (2026)"
+     ],
+     [
+      "/de/gyms/gdansk",
+      "75:Beste Hotels mit Fitnessraum in Danzig (2026): Luxus, Mittelklasse, günstig"
+     ],
+     [
+      "/de/gyms/stuttgart",
+      "78:Beste Hotels mit Fitnessraum in Stuttgart (2026): Luxus, Mittelklasse, günstig"
+     ],
+     [
+      "/de/gyms/edinburgh",
+      "78:Beste Hotels mit Fitnessraum in Edinburgh (2026): Luxus, Mittelklasse, günstig"
+     ],
+     [
+      "/de/near/heidelberg/church-of-the-holy-spirit-heidelberg",
+      "73:Hotels in der Nähe von Heiliggeistkirche, Heidelberg: Entfernungen zu Fuß"
+     ],
+     [
+      "/de/near/pompei/amphitheatre-of-pompeii",
+      "76:Hotels in der Nähe von Amphitheater von Pompeji, Pompei: Entfernungen zu Fuß"
+     ]
+    ],
+    "country_en": [
+     [
+      "/de/palma",
+      "Lage: Palma. Adresse: Carrer de Can Brondo 1, 07001 Palma de Mallorca, Spain. Gehzeiten sind Schätzungen nach Kartenentf"
+     ],
+     [
+      "/de/palma",
+      "Lage: Palma. Adresse: Carrer de les Tereses 6, 07003 Palma de Mallorca, Spain. Gehzeiten sind Schätzungen nach Kartenent"
+     ],
+     [
+      "/de/palma",
+      "Lage: Palma. Adresse: Calle Sant Feliu, 1, 07012 Palma de Mallorca, Spain. Gehzeiten sind Schätzungen nach Kartenentfern"
+     ],
+     [
+      "/de/continent/europe",
+      "Northern Ireland"
+     ],
+     [
+      "/de/continent/europe",
+      "Upper Austria"
+     ],
+     [
+      "/de/regions/colorado",
+      "New Mexico"
+     ],
+     [
+      "/de/hotel/hotel-schweizerhof-bern-and-spa-bern",
+      "Federal Palace of Switzerland · 0,3"
+     ],
+     [
+      "/de/hotel/hotel-schweizerhof-bern-and-spa-bern",
+      "Hotels in der Nähe von Federal Palace of Switzerland"
+     ]
+    ],
+    "fmt_thousands": [
+     [
+      "/de/foggia",
+      "Via Cerignola, KM 3,000"
+     ],
+     [
+      "/de/foggia",
+      "Lage: Foggia, Foggia. Adresse: Via Cerignola, KM 3,000. Gehzeiten sind Schätzungen nach Kartenentfernung."
+     ],
+     [
+      "/de/foggia",
+      "Via Cerignola, KM 3,000"
+     ]
+    ]
+   }
+  },
+  "fr": {
+   "pages": 63,
+   "counts": {
+    "month_en": 1,
+    "title_long": 18,
+    "country_en": 6,
+    "quotes_straight": 3
+   },
+   "examples": {
+    "month_en": [
+     [
+      "/fr/tokyo",
+      "late March – early April"
+     ]
+    ],
+    "title_long": [
+     [
+      "/fr/continent/north-america",
+      "63:Meilleurs hôtels : Amérique du Nord et centrale, pays et villes"
+     ],
+     [
+      "/fr/from/aalborg",
+      "74:Vols directs depuis Aalborg : les 3 meilleurs hôtels de chaque destination"
+     ],
+     [
+      "/fr/from/billund",
+      "74:Vols directs depuis Billund : les 3 meilleurs hôtels de chaque destination"
+     ],
+     [
+      "/fr/from/aarhus",
+      "73:Vols directs depuis Aarhus : les 3 meilleurs hôtels de chaque destination"
+     ],
+     [
+      "/fr/guides/hotels-5-etoiles-les-moins-chers-europe",
+      "63:Les 20 hôtels 5 étoiles les moins chers d'Europe (octobre 2026)"
+     ],
+     [
+      "/fr/guides/villes-les-moins-cheres-et-les-plus-cheres-hotel-petit-budget",
+      "63:Hôtel petit budget : villes les moins et les plus chères (2026)"
+     ],
+     [
+      "/fr/gyms/sapporo",
+      "87:Meilleurs hôtels avec salle de sport à Sapporo (2026) : luxe, milieu de gamme, pas cher"
+     ],
+     [
+      "/fr/gyms/potsdam",
+      "87:Meilleurs hôtels avec salle de sport à Potsdam (2026) : luxe, milieu de gamme, pas cher"
+     ]
+    ],
+    "country_en": [
+     [
+      "/fr/continent/north-america",
+      "New Mexico"
+     ],
+     [
+      "/fr/hotels-by-price/50-100",
+      "Mexico"
+     ],
+     [
+      "/fr/regions/new-york",
+      "New Mexico"
+     ],
+     [
+      "/fr/regions/tennessee",
+      "New Mexico"
+     ],
+     [
+      "/fr/hotel/trans-world-hotel-donauwelle-linz",
+      "Upper Austria"
+     ],
+     [
+      "/fr/hotel/trans-world-hotel-donauwelle-linz",
+      "Austria Trend Hotel Congress Innsbruck"
+     ]
+    ],
+    "quotes_straight": [
+     [
+      "/fr/near/messina/orto-botanico-pietro-castelli-dell-universita-di-messina",
+      "› Orto Botanico \"Pietro Castelli\" dell'Università di Messina"
+     ],
+     [
+      "/fr/near/messina/orto-botanico-pietro-castelli-dell-universita-di-messina",
+      "Hôtels près de Orto Botanico \"Pietro Castelli\" dell'Università di Messina"
+     ],
+     [
+      "/fr/near/messina/orto-botanico-pietro-castelli-dell-universita-di-messina",
+      "Nos trois sélections à Messine, classées par distance de Orto Botanico \"Pietro Castelli\" dell'Università di Messina. Les"
+     ]
+    ]
+   }
+  },
+  "it": {
+   "pages": 63,
+   "counts": {
+    "title_long": 21,
+    "it_apostrophe": 28,
+    "country_en": 11,
+    "quotes_straight": 3
+   },
+   "examples": {
+    "title_long": [
+     [
+      "/it/best-value/france",
+      "62:Hotel con il miglior rapporto qualità-prezzo in Francia (2026)"
+     ],
+     [
+      "/it/best-value/egypt",
+      "61:Hotel con il miglior rapporto qualità-prezzo in Egitto (2026)"
+     ],
+     [
+      "/it/best-value/morocco",
+      "62:Hotel con il miglior rapporto qualità-prezzo in Marocco (2026)"
+     ],
+     [
+      "/it/continent/north-america",
+      "66:I migliori hotel: America settentrionale e centrale, paesi e città"
+     ],
+     [
+      "/it/country/dominican-republic",
+      "66:Migliori hotel in Repubblica Dominicana (2026): le nostre 3 scelte"
+     ],
+     [
+      "/it/from/aarhus",
+      "63:Voli diretti da Aarhus: i 3 migliori hotel di ogni destinazione"
+     ],
+     [
+      "/it/from/billund",
+      "64:Voli diretti da Billund: i 3 migliori hotel di ogni destinazione"
+     ],
+     [
+      "/it/from/aalborg",
+      "64:Voli diretti da Aalborg: i 3 migliori hotel di ogni destinazione"
+     ]
+    ],
+    "it_apostrophe": [
+     [
+      "/it/portree",
+      "Nessuno dei tre lo indica su Booking.com."
+     ],
+     [
+      "/it/okayama",
+      "Nessuno dei tre lo indica su Booking.com."
+     ],
+     [
+      "/it/okayama",
+      "Nessuno dei tre lo indica su Booking.com."
+     ],
+     [
+      "/it/ushuaia",
+      "Nessuno dei tre lo indica su Booking.com."
+     ],
+     [
+      "/it/savannah",
+      "Nessuno dei tre lo indica su Booking.com."
+     ],
+     [
+      "/it/savannah",
+      "Nessuno dei tre lo indica su Booking.com."
+     ],
+     [
+      "/it/sopron",
+      "Nessuno dei tre lo indica su Booking.com."
+     ],
+     [
+      "/it/bethesda",
+      "Nessuno dei tre lo indica su Booking.com."
+     ]
+    ],
+    "country_en": [
+     [
+      "/it/sopron",
+      "Austria · 62"
+     ],
+     [
+      "/it/sopron",
+      "Austria"
+     ],
+     [
+      "/it/sopron",
+      "Austria"
+     ],
+     [
+      "/it/continent/europe",
+      "Northern Ireland"
+     ],
+     [
+      "/it/continent/europe",
+      "Austria"
+     ],
+     [
+      "/it/continent/europe",
+      "Upper Austria"
+     ],
+     [
+      "/it/continent/north-america",
+      "New Mexico"
+     ],
+     [
+      "/it/guides/citta-piu-economiche-e-piu-care-hotel-economico",
+      "Seefeld in Tirol, Austria"
+     ]
+    ],
+    "quotes_straight": [
+     [
+      "/it/guides/hotel-5-stelle-piu-economici-europa",
+      "Molti hotel \"a cinque stelle\" hanno un punteggio di 7,5. La nostra regola: cinque stelle ufficiali"
+     ],
+     [
+      "/it/guides/hotel-voto-9-sotto-100-euro-a-notte",
+      "Diversi hotel indicano \"The Top-rated Area\" invece di un distretto. Apri la mappa prima di prenotare, soprattutto in luo"
+     ],
+     [
+      "/it/guides/hotel-voto-9-sotto-100-euro-a-notte",
+      "mette \"walking distance to Taj Mahal\" (a pochi passi dal Taj Mahal) nel nome dell'annuncio. Non abbiamo verificato quest"
+     ]
+    ]
+   }
+  },
+  "pt": {
+   "pages": 63,
+   "counts": {
+    "title_long": 15,
+    "country_en": 5
+   },
+   "examples": {
+    "title_long": [
+     [
+      "/pt/continent/north-america",
+      "61:Melhores hotéis: América do Norte e Central, países e cidades"
+     ],
+     [
+      "/pt/from/aalborg",
+      "61:Voos diretos de Aalborg: os 3 melhores hotéis de cada destino"
+     ],
+     [
+      "/pt/from/billund",
+      "61:Voos diretos de Billund: os 3 melhores hotéis de cada destino"
+     ],
+     [
+      "/pt/guides/onde-ficar-em-copenhaga",
+      "62:Onde ficar em Copenhaga (2026): 3 hotéis e os melhores bairros"
+     ],
+     [
+      "/pt/guides/cidades-mais-baratas-e-mais-caras-hotel-economico",
+      "64:Cidades mais baratas e mais caras para um hotel económico (2026)"
+     ],
+     [
+      "/pt/gyms/geelong",
+      "71:Melhores hotéis com ginásio em Geelong (2026): luxo, gama média, barato"
+     ],
+     [
+      "/pt/gyms/kaohsiung",
+      "73:Melhores hotéis com ginásio em Kaohsiung (2026): luxo, gama média, barato"
+     ],
+     [
+      "/pt/gyms/maidstone",
+      "73:Melhores hotéis com ginásio em Maidstone (2026): luxo, gama média, barato"
+     ]
+    ],
+    "country_en": [
+     [
+      "/pt/continent/north-america",
+      "New Mexico"
+     ],
+     [
+      "/pt/continent/europe",
+      "Northern Ireland"
+     ],
+     [
+      "/pt/continent/europe",
+      "Upper Austria"
+     ],
+     [
+      "/pt/regions/ohio",
+      "New Mexico"
+     ],
+     [
+      "/pt/regions/alabama",
+      "New Mexico"
+     ]
+    ]
+   }
+  },
+  "da": {
+   "pages": 63,
+   "counts": {
+    "country_en": 14,
+    "title_long": 13,
+    "quotes_straight": 4,
+    "month_en": 1
+   },
+   "examples": {
+    "country_en": [
+     [
+      "/da/barcelona",
+      "Beliggenhed: Barcelona. Adresse: Santa Ana, 20, Ciutat Vella, 08002 Barcelona, Spain. Gåtider er skøn ud fra afstanden p"
+     ],
+     [
+      "/da/barcelona",
+      "Beliggenhed: Barcelona. Adresse: Plaza de Catalunya, 19, Ciutat Vella, 08002 Barcelona, Spain. Gåtider er skøn ud fra af"
+     ],
+     [
+      "/da/barcelona",
+      "Beliggenhed: Barcelona. Adresse: Carrer de Casp 1-13, Eixample, 08010 Barcelona, Spain. Gåtider er skøn ud fra afstanden"
+     ],
+     [
+      "/da/coastal-cities/finland",
+      "› Finland"
+     ],
+     [
+      "/da/coastal-cities/finland",
+      "Kystbyer i Finland: 4 med vores hoteller"
+     ],
+     [
+      "/da/coastal-cities/finland",
+      "Kystbyer i Finland: 4 med vores hoteller."
+     ],
+     [
+      "/da/from/billund",
+      "Finland ·"
+     ],
+     [
+      "/da/hotels-by-price/50-100",
+      "Mexico City"
+     ]
+    ],
+    "title_long": [
+     [
+      "/da/from/aarhus",
+      "64:Direkte fly fra Aarhus: de 3 bedste hoteller på hver destination"
+     ],
+     [
+      "/da/from/billund",
+      "65:Direkte fly fra Billund: de 3 bedste hoteller på hver destination"
+     ],
+     [
+      "/da/from/aalborg",
+      "65:Direkte fly fra Aalborg: de 3 bedste hoteller på hver destination"
+     ],
+     [
+      "/da/guides/hvor-skal-man-bo-i-koebenhavn",
+      "70:Hvor skal man bo i København (2026): 3 hoteller og de bedste kvarterer"
+     ],
+     [
+      "/da/guides/saadan-vaelger-du-hotel",
+      "61:Sådan vælger du hotel på 5 minutter (uden at læse 500 opslag)"
+     ],
+     [
+      "/da/gyms/naples",
+      "73:Bedste hoteller med fitness i Napoli (2026): luksus, mellemklasse, billig"
+     ],
+     [
+      "/da/gyms/vienna",
+      "71:Bedste hoteller med fitness i Wien (2026): luksus, mellemklasse, billig"
+     ],
+     [
+      "/da/gyms/playa-blanca",
+      "79:Bedste hoteller med fitness i Playa Blanca (2026): luksus, mellemklasse, billig"
+     ]
+    ],
+    "quotes_straight": [
+     [
+      "/da/guides/hvor-skal-man-bo-i-koebenhavn",
+      "små værelser og ingen dikkedarer. Et gennemsnit på 8,0 er \"meget godt\", ikke \"wow\". Det er kompromiset ved den pris i de"
+     ],
+     [
+      "/da/guides/billigste-femstjernede-hoteller-i-verden",
+      ": 8,8 fra 494 anmeldelser. Flere anmeldelser, men navnet siger \"Inn\", hvilket er usædvanligt for et femstjernet hotel. T"
+     ],
+     [
+      "/da/guides/billigste-femstjernede-hoteller-i-verden",
+      "har 1.169 anmeldelser, men en lavere 8,7, til 63 €. Adressen er i Sansai, Mueang Chiang Rai, og navnet indeholder \"Conve"
+     ],
+     [
+      "/da/guides/saadan-vaelger-du-hotel",
+      "hotellet er en del af rejsen. En bryllupsdag, en forkælelse, en tur \"én gang om året\"."
+     ]
+    ],
+    "month_en": [
+     [
+      "/da/guides/hvor-skal-man-bo-i-koebenhavn",
+      "Sommeren og ugerne op til jul (Tivolis julesæson) er de dyreste perioder. November og januar-marts er de billigste."
+     ]
+    ]
+   }
+  }
+ },
+ "blocking_fails": 0
+}
