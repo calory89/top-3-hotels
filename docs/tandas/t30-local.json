@@ -1,0 +1,280 @@
+{
+ "base": "http://localhost:8788",
+ "pass": 55,
+ "fail": 0,
+ "res": [
+  {
+   "n": "iphone /rome no console errors",
+   "ok": true,
+   "d": ""
+  },
+  {
+   "n": "iphone /rome Booking buttons name the hotel",
+   "ok": true,
+   "d": "4 buttons, 0 without hotel"
+  },
+  {
+   "n": "iphone /rome Booking buttons ≥44 px high",
+   "ok": true,
+   "d": ""
+  },
+  {
+   "n": "iphone /es/rome no console errors",
+   "ok": true,
+   "d": ""
+  },
+  {
+   "n": "iphone /es/rome Booking buttons name the hotel",
+   "ok": true,
+   "d": "4 buttons, 0 without hotel"
+  },
+  {
+   "n": "iphone /es/rome Booking buttons ≥44 px high",
+   "ok": true,
+   "d": ""
+  },
+  {
+   "n": "iphone /de/vienna no console errors",
+   "ok": true,
+   "d": ""
+  },
+  {
+   "n": "iphone /de/vienna Booking buttons name the hotel",
+   "ok": true,
+   "d": "4 buttons, 0 without hotel"
+  },
+  {
+   "n": "iphone /de/vienna Booking buttons ≥44 px high",
+   "ok": true,
+   "d": ""
+  },
+  {
+   "n": "iphone /pools/bordeaux no console errors",
+   "ok": true,
+   "d": ""
+  },
+  {
+   "n": "iphone /pools/bordeaux Booking buttons name the hotel",
+   "ok": true,
+   "d": "1 buttons, 0 without hotel"
+  },
+  {
+   "n": "iphone /pools/bordeaux Booking buttons ≥44 px high",
+   "ok": true,
+   "d": ""
+  },
+  {
+   "n": "iphone /gyms/pau no console errors",
+   "ok": true,
+   "d": ""
+  },
+  {
+   "n": "iphone /gyms/pau Booking buttons name the hotel",
+   "ok": true,
+   "d": "2 buttons, 0 without hotel"
+  },
+  {
+   "n": "iphone /gyms/pau Booking buttons ≥44 px high",
+   "ok": true,
+   "d": ""
+  },
+  {
+   "n": "iphone /hotel/hotel-elide-rome no console errors",
+   "ok": true,
+   "d": ""
+  },
+  {
+   "n": "iphone /hotel/hotel-elide-rome Booking buttons name the hotel",
+   "ok": true,
+   "d": "0 buttons, 0 without hotel"
+  },
+  {
+   "n": "iphone /hotel/hotel-elide-rome Booking buttons ≥44 px high",
+   "ok": true,
+   "d": ""
+  },
+  {
+   "n": "iphone /country/italy no console errors",
+   "ok": true,
+   "d": ""
+  },
+  {
+   "n": "iphone /country/italy Booking buttons name the hotel",
+   "ok": true,
+   "d": "0 buttons, 0 without hotel"
+  },
+  {
+   "n": "iphone /country/italy Booking buttons ≥44 px high",
+   "ok": true,
+   "d": ""
+  },
+  {
+   "n": "iphone currency follows the visitor (GBP)",
+   "ok": true,
+   "d": "https://www.booking.com/hotel/it/eliderome.html?no_rooms=1&group_adults=2&selected_currency=GBP&lang=en-gb"
+  },
+  {
+   "n": "iphone no dates added to Booking",
+   "ok": true
+  },
+  {
+   "n": "iphone /rome Booking buttons (up to 3) with an affiliate link",
+   "ok": true,
+   "d": "3"
+  },
+  {
+   "n": "iphone /rome tap opens Booking",
+   "ok": true,
+   "d": "https://www.anrdoezrs.net/click-101900239-17293132?sid=t3cit"
+  },
+  {
+   "n": "iphone /pools/bordeaux Booking buttons (up to 3) with an affiliate link",
+   "ok": true,
+   "d": "1"
+  },
+  {
+   "n": "iphone /pools/bordeaux tap opens Booking",
+   "ok": true,
+   "d": "https://www.anrdoezrs.net/click-101900239-17293132?sid=t3poo"
+  },
+  {
+   "n": "iphone /gyms/pau Booking buttons (up to 3) with an affiliate link",
+   "ok": true,
+   "d": "2"
+  },
+  {
+   "n": "iphone /gyms/pau tap opens Booking",
+   "ok": true,
+   "d": "https://www.anrdoezrs.net/click-101900239-17293132?sid=t3gym"
+  },
+  {
+   "n": "iphone far sections with content-visibility:auto",
+   "ok": true,
+   "d": "8 sections"
+  },
+  {
+   "n": "iphone #cmp stays visible (in-page link target)",
+   "ok": true,
+   "d": "visible"
+  },
+  {
+   "n": "desktop /rome no console errors",
+   "ok": true,
+   "d": ""
+  },
+  {
+   "n": "desktop /rome Booking buttons name the hotel",
+   "ok": true,
+   "d": "4 buttons, 0 without hotel"
+  },
+  {
+   "n": "desktop /es/rome no console errors",
+   "ok": true,
+   "d": ""
+  },
+  {
+   "n": "desktop /es/rome Booking buttons name the hotel",
+   "ok": true,
+   "d": "4 buttons, 0 without hotel"
+  },
+  {
+   "n": "desktop /de/vienna no console errors",
+   "ok": true,
+   "d": ""
+  },
+  {
+   "n": "desktop /de/vienna Booking buttons name the hotel",
+   "ok": true,
+   "d": "4 buttons, 0 without hotel"
+  },
+  {
+   "n": "desktop /pools/bordeaux no console errors",
+   "ok": true,
+   "d": ""
+  },
+  {
+   "n": "desktop /pools/bordeaux Booking buttons name the hotel",
+   "ok": true,
+   "d": "1 buttons, 0 without hotel"
+  },
+  {
+   "n": "desktop /gyms/pau no console errors",
+   "ok": true,
+   "d": ""
+  },
+  {
+   "n": "desktop /gyms/pau Booking buttons name the hotel",
+   "ok": true,
+   "d": "2 buttons, 0 without hotel"
+  },
+  {
+   "n": "desktop /hotel/hotel-elide-rome no console errors",
+   "ok": true,
+   "d": ""
+  },
+  {
+   "n": "desktop /hotel/hotel-elide-rome Booking buttons name the hotel",
+   "ok": true,
+   "d": "0 buttons, 0 without hotel"
+  },
+  {
+   "n": "desktop /country/italy no console errors",
+   "ok": true,
+   "d": ""
+  },
+  {
+   "n": "desktop /country/italy Booking buttons name the hotel",
+   "ok": true,
+   "d": "0 buttons, 0 without hotel"
+  },
+  {
+   "n": "desktop currency follows the visitor (GBP)",
+   "ok": true,
+   "d": "https://www.booking.com/hotel/it/eliderome.html?no_rooms=1&group_adults=2&selected_currency=GBP&lang=en-gb"
+  },
+  {
+   "n": "desktop no dates added to Booking",
+   "ok": true
+  },
+  {
+   "n": "desktop /rome Booking buttons (up to 3) with an affiliate link",
+   "ok": true,
+   "d": "3"
+  },
+  {
+   "n": "desktop /rome tap opens Booking",
+   "ok": true,
+   "d": "https://www.anrdoezrs.net/click-101900239-17293132?sid=t3cit"
+  },
+  {
+   "n": "desktop /pools/bordeaux Booking buttons (up to 3) with an affiliate link",
+   "ok": true,
+   "d": "1"
+  },
+  {
+   "n": "desktop /pools/bordeaux tap opens Booking",
+   "ok": true,
+   "d": "https://www.anrdoezrs.net/click-101900239-17293132?sid=t3poo"
+  },
+  {
+   "n": "desktop /gyms/pau Booking buttons (up to 3) with an affiliate link",
+   "ok": true,
+   "d": "2"
+  },
+  {
+   "n": "desktop /gyms/pau tap opens Booking",
+   "ok": true,
+   "d": "https://www.anrdoezrs.net/click-101900239-17293132?sid=t3gym"
+  },
+  {
+   "n": "desktop far sections with content-visibility:auto",
+   "ok": true,
+   "d": "8 sections"
+  },
+  {
+   "n": "desktop #cmp stays visible (in-page link target)",
+   "ok": true,
+   "d": "visible"
+  }
+ ]
+}

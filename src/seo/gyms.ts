@@ -84,7 +84,7 @@ const TX = {
     best: "Best gym in the city",
     size: "Size", hours: "Hours", h24: "Open 24 hours", equip: "Equipment", extras: "Extras", access: "Access",
     perNight: "/ night",
-    book: "See prices on Booking", site: "Hotel website", sources: "Sources",
+    book: "See price on Booking.com", site: "Hotel website", sources: "Sources",
     low: "Limited information: confirm the gym with the hotel before booking.",
     none: "We could not confirm a hotel gym in this category.",
     photoGym: "Gym photo: Booking.com", photoHotel: "Hotel photo: Booking.com", photoCity: "City photo",
@@ -108,7 +108,7 @@ const TX = {
     best: "El mejor gimnasio de la ciudad",
     size: "Tamaño", hours: "Horario", h24: "Abierto 24 horas", equip: "Equipamiento", extras: "Extras", access: "Acceso",
     perNight: "/ noche",
-    book: "Ver precios en Booking", site: "Web del hotel", sources: "Fuentes",
+    book: "Ver precio en Booking.com", site: "Web del hotel", sources: "Fuentes",
     low: "Información limitada: confirma el gimnasio con el hotel antes de reservar.",
     none: "No hemos podido confirmar un gimnasio de hotel en esta categoría.",
     photoGym: "Foto del gimnasio: Booking.com", photoHotel: "Foto del hotel: Booking.com", photoCity: "Foto de la ciudad",
@@ -163,9 +163,9 @@ const bookingFor = (p: GymPick) => (p.bookingUrl && BK_HOTEL.test(p.bookingUrl) 
 function ctasFor(p: GymPick, x: (typeof TX)["en"], slug: string, t: Tier) {
   const bk = bookingFor(p);
   if (bk)
-    return `<div class="ctas"><a class="btn" href="${esc(bk)}" rel="sponsored nofollow noopener" target="_blank" data-t="gym_booking" data-city="${esc(slug)}" data-cat="${t}" data-p="booking">${esc(x.book)}</a>${p.website ? `<a class="lnk" href="${esc(p.website)}" rel="nofollow noopener" target="_blank">${esc(x.site)} →</a>` : ""}</div>`;
+    return `<div class="ctas"><a class="btn" href="${esc(bk)}" rel="sponsored nofollow noopener" target="_blank" data-t="gym_booking" data-city="${esc(slug)}" data-cat="${t}" data-p="booking" aria-label="${esc(`${x.book}: ${p.hotel}`)}">${esc(x.book)}</a>${p.website ? `<a class="lnk" href="${esc(p.website)}" rel="nofollow noopener" target="_blank">${esc(x.site)} →</a>` : ""}</div>`;
   if (p.website)
-    return `<div class="ctas"><a class="btn" href="${esc(p.website)}" rel="nofollow noopener" target="_blank" data-t="gym_site" data-city="${esc(slug)}" data-cat="${t}" data-p="website">${esc(x.site)} →</a></div>`;
+    return `<div class="ctas"><a class="btn" href="${esc(p.website)}" rel="nofollow noopener" target="_blank" data-t="gym_site" data-city="${esc(slug)}" data-cat="${t}" data-p="website" aria-label="${esc(`${x.site}: ${p.hotel}`)}">${esc(x.site)} →</a></div>`;
   return "";
 }
 

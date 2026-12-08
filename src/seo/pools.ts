@@ -86,7 +86,7 @@ const TX = {
     type: "Pool", length: "Length", heatedT: "Heated", yes: "Yes", season: "Season", hours: "Hours", h24: "Open 24 hours", extras: "Extras", access: "Access",
     kinds: { outdoor: "Outdoor", indoor: "Indoor", rooftop: "Rooftop", infinity: "Infinity", lap: "Lap pool", beach: "By the beach", plunge: "Plunge pool" } as Record<string, string>,
     perNight: "/ night",
-    book: "See prices on Booking", site: "Hotel website", sources: "Sources",
+    book: "See price on Booking.com", site: "Hotel website", sources: "Sources",
     low: "Limited information: confirm the pool with the hotel before booking.",
     none: "We could not confirm a hotel pool in this category.",
     photoGym: "Pool photo: Booking.com", photoHotel: "Hotel photo: Booking.com", photoCity: "City photo",
@@ -111,7 +111,7 @@ const TX = {
     type: "Piscina", length: "Largo", heatedT: "Climatizada", yes: "Sí", season: "Temporada", hours: "Horario", h24: "Abierta 24 horas", extras: "Extras", access: "Acceso",
     kinds: { outdoor: "Exterior", indoor: "Cubierta", rooftop: "En la azotea", infinity: "Infinita", lap: "De nado", beach: "Junto a la playa", plunge: "Pequeña" } as Record<string, string>,
     perNight: "/ noche",
-    book: "Ver precios en Booking", site: "Web del hotel", sources: "Fuentes",
+    book: "Ver precio en Booking.com", site: "Web del hotel", sources: "Fuentes",
     low: "Información limitada: confirma la piscina con el hotel antes de reservar.",
     none: "No hemos podido confirmar una piscina de hotel en esta categoría.",
     photoGym: "Foto de la piscina: Booking.com", photoHotel: "Foto del hotel: Booking.com", photoCity: "Foto de la ciudad",
@@ -166,9 +166,9 @@ const bookingFor = (p: GymPick) => (p.bookingUrl && BK_HOTEL.test(p.bookingUrl) 
 function ctasFor(p: GymPick, x: (typeof TX)["en"], slug: string, t: Tier) {
   const bk = bookingFor(p);
   if (bk)
-    return `<div class="ctas"><a class="btn" href="${esc(bk)}" rel="sponsored nofollow noopener" target="_blank" data-t="pool_booking" data-city="${esc(slug)}" data-cat="${t}" data-p="booking">${esc(x.book)}</a>${p.website ? `<a class="lnk" href="${esc(p.website)}" rel="nofollow noopener" target="_blank">${esc(x.site)} →</a>` : ""}</div>`;
+    return `<div class="ctas"><a class="btn" href="${esc(bk)}" rel="sponsored nofollow noopener" target="_blank" data-t="pool_booking" data-city="${esc(slug)}" data-cat="${t}" data-p="booking" aria-label="${esc(`${x.book}: ${p.hotel}`)}">${esc(x.book)}</a>${p.website ? `<a class="lnk" href="${esc(p.website)}" rel="nofollow noopener" target="_blank">${esc(x.site)} →</a>` : ""}</div>`;
   if (p.website)
-    return `<div class="ctas"><a class="btn" href="${esc(p.website)}" rel="nofollow noopener" target="_blank" data-t="pool_site" data-city="${esc(slug)}" data-cat="${t}" data-p="website">${esc(x.site)} →</a></div>`;
+    return `<div class="ctas"><a class="btn" href="${esc(p.website)}" rel="nofollow noopener" target="_blank" data-t="pool_site" data-city="${esc(slug)}" data-cat="${t}" data-p="website" aria-label="${esc(`${x.site}: ${p.hotel}`)}">${esc(x.site)} →</a></div>`;
   return "";
 }
 

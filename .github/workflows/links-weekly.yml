@@ -1,0 +1,16 @@
+# T30.10 / T30.30 / T30.35 (ronda 2): affiliate-link rules checked on the live site every week.
+# tools/t30/links_audit.py: rel="sponsored", sid on every CJ link, no dates in Booking URLs, Booking language = page
+# language, Booking buttons name the hotel, no "best price" promises, no false scarcity, no affiliate links on legal pages.
+name: links-weekly
+on:
+  schedule: [{ cron: "40 6 * * 2" }]
+  workflow_dispatch: {}
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: DELAY=2 python3 tools/t30/links_audit.py https://www.top3hotels.com 12 > links-audit.json
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: links-audit, path: links-audit.json }

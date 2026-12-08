@@ -1,0 +1,35 @@
+{
+ "base": "http://localhost:8788",
+ "counts": {
+  "pages": 207,
+  "links": 2028
+ },
+ "problems": {
+  "fetch": 1
+ },
+ "examples": {
+  "fetch": [
+   "/how-we-earn-money HTTP Error 404: Not Found"
+  ]
+ },
+ "sid_patterns": {
+  "tNalt": 255,
+  "tNnear": 192,
+  "tNcity-g": 180,
+  "tNcity-b": 180,
+  "tNcity-v": 180,
+  "tNcity-l": 180,
+  "tNcity-t": 180,
+  "tNcity-q": 180,
+  "tNcity-sN": 180,
+  "tNcity-all": 60,
+  "tNcity-s": 60,
+  "tNhotel": 50,
+  "tNgym": 44,
+  "tNpoolsrc": 30,
+  "tNgymsrc": 30,
+  "tNpool": 21,
+  "tNguide": 19,
+  "tNlist": 7
+ }
+}

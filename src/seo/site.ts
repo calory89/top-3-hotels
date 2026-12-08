@@ -38,6 +38,8 @@ import { a11y18, JS18, CSS18 } from "./t18";
 import { handleT19, JS19, rates10 } from "./t19b";
 import { rowAttrs27, labels27, empty27 } from "./t27"; // T27 (8-dic)
 import { mob28, LANGL28 } from "./t28"; // T28 (8-dic)
+import { perf29 } from "./t29"; // T29 (8-dic)
+import { conv30 } from "./t30"; // T30 (8-dic)
 import { toolsPage19, toolsName19 } from "./t19";
 import { hash17, dedupeCss17, minCss17, minHtml17, lcpPreload17, SPEC17, CSS17, CSS16B, JS16B, comp16, heroTint16, oneMain17, tables18 } from "./t17";
 import { example15, methodPageL15, METHOD_ALTS15, PRINT15, photoPolicy15, accessibility15, imprintL15, faqPage15, statusPage15, forHotels15, budgetLose15, whyNot15, footLine15, footMore15, CSS15, PATHS15, NF_SVG15, styleguide15 } from "./t15b";
@@ -929,7 +931,7 @@ export function page(o: {
           `<option value="${P(l, o.path)}"${l === o.L ? " selected" : ""}>${T[l].name}</option>`,
       ).join("")}</select></label>`
     : "";
-  return mob28(icons16(`<!doctype html><html lang="${t.htmlLang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  return conv30(perf29(mob28(icons16(`<!doctype html><html lang="${t.htmlLang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(o.title)}</title><meta name="description" content="${esc(o.description)}">
 ${o.noindex ? '<meta name="robots" content="noindex,follow">' : `<link rel="canonical" href="${esc(url)}"><meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">`}<link rel="alternate" type="application/feed+json" title="Top3Hotels" href="/feed.json">${alt}
 <meta property="og:site_name" content="Top3Hotels"><meta property="og:type" content="website"><meta property="og:url" content="${esc(url)}"><meta property="og:title" content="${esc(o.title)}"><meta property="og:description" content="${esc(o.description)}"><meta property="og:image" content="${esc(image)}">${image.includes("/og/") || image.endsWith("/og.png") ? '<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:type" content="image/png">' : ""}<meta property="og:image:alt" content="${esc(o.title)}"><meta property="og:locale" content="${({ en: "en_GB", es: "es_ES", de: "de_DE", fr: "fr_FR", it: "it_IT", pt: "pt_PT", da: "da_DK" } as Record<string, string>)[o.L] ?? "en_GB"}">
@@ -948,7 +950,7 @@ ${socialPill(o.L)}<main id="main" tabindex="-1">${a11y18(body17(o.body, o.path),
 <div><h2 class="fh">${X[o.L].company}</h2><ul><li><a href="/about">${X[o.L].about}</a></li><li><a href="${P(o.L, "/how-we-choose")}">${t.how}</a></li><li><a href="/partners">${X[o.L].forHotels}</a></li><li><a href="${P(o.L, "/contact")}">${X[o.L].contact}</a></li>${footMore15(o.L)}</ul></div>
 <div><h2 class="fh">${X[o.L].legal}</h2><ul><li><a href="/privacy">${X[o.L].privacy}</a></li><li><a href="/cookies">${X[o.L].cookies}</a></li><li><a href="/terms">${X[o.L].terms}</a></li><li><a href="${P(o.L, "/imprint")}">${X[o.L].imprint}</a></li><li><a href="${P(o.L, "/affiliate-disclosure")}">${({ en: "Affiliate disclosure", es: "Aviso de afiliados", de: "Hinweis zu Partnerlinks", fr: "Liens d'affiliation", it: "Link di affiliazione", pt: "Aviso de afiliados", da: "Om affiliate-links" } as Record<string, string>)[o.L]}</a></li><li><a href="/sitemap.xml">Sitemap</a></li></ul></div></div>
 <div class="fine"><span>© 2026 Top3Hotels · ${BRAND.entity} (${BRAND.place})</span><span>${t.disclaimer}</span></div>${footLine15(o.L, o.path)}</footer>
-</div>${o.scripts ?? ""}<script>window.T3L=${json(o.L)};window.T3S=${json(Y[o.L].js)};window.T3V=${json(M[o.L].voice)}</script>${JS17().map((x, i) => `<script src="/_t3/js17/${"abc"[i]}.${x.h}.js"></script>`).join("")}${o.noindex ? "" : SPEC17}</body></html>`));
+</div>${o.scripts ?? ""}<script>window.T3L=${json(o.L)};window.T3S=${json(Y[o.L].js)};window.T3V=${json(M[o.L].voice)}</script>${JS17().map((x, i) => `<script src="/_t3/js17/${"abc"[i]}.${x.h}.js"></script>`).join("")}${o.noindex ? "" : SPEC17}</body></html>`))));
 }
 
 // T17.3/T17.4: the shared scripts (about 40 KB, the same on every page) go to three cached files instead of every HTML
@@ -1163,7 +1165,8 @@ function mapScript(hs: Hotel[], sights: Sight[] | undefined) {
     }));
   const ss = (sights ?? []).map((s) => ({ name: s.name, lat: s.lat, lng: s.lng }));
   // T28.24: the map stylesheet now loads with the map script, when the map comes near the screen (not on every city page load)
-  return `<script>(function(){var P=${json(pts)},S=${json(ss)},el=document.getElementById('map');if(!el)return;var go=function(){var l=document.createElement('link');l.rel='stylesheet';l.href='https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.css';document.head.appendChild(l);var s=document.createElement('script');s.src='https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.js';s.onload=function(){var dark=matchMedia('(prefers-color-scheme: dark)').matches;var m=new maplibregl.Map({container:el,style:'https://tiles.openfreemap.org/styles/'+(dark?'dark':'positron'),center:[P[0].lng,P[0].lat],zoom:12,attributionControl:{compact:true},cooperativeGestures:true});m.addControl(new maplibregl.NavigationControl({showCompass:false}));var K={};window.__t3mk=K;window.__t3map=m;var b=new maplibregl.LngLatBounds();P.forEach(function(p){var d=document.createElement('div');d.style.cssText='width:30px;height:30px;border-radius:50%;background:'+p.c+';color:#fff;font:700 14px system-ui;display:flex;align-items:center;justify-content:center;border:3px solid #fff;box-shadow:0 3px 10px #0005';d.textContent=p.n;var mk=new maplibregl.Marker({element:d}).setLngLat([p.lng,p.lat]).setPopup(new maplibregl.Popup({offset:18}).setText(p.name)).addTo(m);K[p.name]={m:mk,d:d};b.extend([p.lng,p.lat])});var cx=P.reduce(function(t,p){return t+p.lng},0)/P.length,cy=P.reduce(function(t,p){return t+p.lat},0)/P.length;S.forEach(function(p){var d=document.createElement('div');d.style.cssText='width:12px;height:12px;border-radius:50%;background:#46566a;border:2px solid #fff';new maplibregl.Marker({element:d}).setLngLat([p.lng,p.lat]).setPopup(new maplibregl.Popup({offset:10}).setText(p.name)).addTo(m);var dk=Math.hypot((p.lng-cx)*Math.cos(cy*Math.PI/180),p.lat-cy)*111;if(dk<=3)b.extend([p.lng,p.lat])});m.fitBounds(b,{padding:50,maxZoom:15,duration:0});if(window.__t3want)window.__t3go(window.__t3want)};document.head.appendChild(s)};window.__t3go=function(n){var K=window.__t3mk,k=K&&K[n];if(!k){window.__t3want=n;go();return}window.__t3want=null;for(var x in K)K[x].d.style.boxShadow='0 3px 10px #0005';k.d.style.boxShadow='0 0 0 5px #ff6b7f,0 3px 10px #0005';try{window.__t3map.flyTo({center:k.m.getLngLat(),zoom:15,duration:600})}catch(_){}var pp=k.m.getPopup();if(pp&&!pp.isOpen())k.m.togglePopup()};var started=false,go0=go;go=function(){if(started)return;started=true;go0()};document.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest('[data-mapgo]');if(!t)return;e.preventDefault();var h=document.getElementById('maph');if(h)h.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});window.__t3go(t.getAttribute('data-mapgo'))});if('IntersectionObserver' in window){var io=new IntersectionObserver(function(e){if(e[0].isIntersecting){io.disconnect();go()}},{rootMargin:'300px'});io.observe(el)}else go()})();</script>`;
+  // T30.46: the popup of each pick on the map also opens Booking.com (same link and label as the pick's card button)
+  return `<script>(function(){var P=${json(pts)},S=${json(ss)},el=document.getElementById('map');if(!el)return;var pop30=function(n){var w=document.createElement('div'),b=document.createElement('b');b.textContent=n;w.appendChild(b);var cs=document.querySelectorAll('main .card');for(var i=0;i<cs.length;i++){var h=cs[i].querySelector('.hname'),bt=cs[i].querySelector('a.btn[rel~=sponsored]');if(h&&bt&&h.textContent.trim()===n){var a=document.createElement('a');a.href=bt.href;a.rel='sponsored nofollow noopener';a.target='_blank';a.textContent=bt.textContent.replace(/\\s*↗\\s*$/,'')+' ↗';a.setAttribute('data-t','check_availability');a.setAttribute('data-city',bt.getAttribute('data-city')||'');a.setAttribute('data-cat',bt.getAttribute('data-cat')||'');a.setAttribute('data-p','booking-map');if(bt.getAttribute('aria-label'))a.setAttribute('aria-label',bt.getAttribute('aria-label'));a.style.cssText='display:block;margin-top:6px;font-weight:700';w.appendChild(a);break}}return w};var go=function(){var l=document.createElement('link');l.rel='stylesheet';l.href='https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.css';document.head.appendChild(l);var s=document.createElement('script');s.src='https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.js';s.onload=function(){var dark=matchMedia('(prefers-color-scheme: dark)').matches;var m=new maplibregl.Map({container:el,style:'https://tiles.openfreemap.org/styles/'+(dark?'dark':'positron'),center:[P[0].lng,P[0].lat],zoom:12,attributionControl:{compact:true},cooperativeGestures:true});m.addControl(new maplibregl.NavigationControl({showCompass:false}));var K={};window.__t3mk=K;window.__t3map=m;var b=new maplibregl.LngLatBounds();P.forEach(function(p){var d=document.createElement('div');d.style.cssText='width:30px;height:30px;border-radius:50%;background:'+p.c+';color:#fff;font:700 14px system-ui;display:flex;align-items:center;justify-content:center;border:3px solid #fff;box-shadow:0 3px 10px #0005';d.textContent=p.n;var mk=new maplibregl.Marker({element:d}).setLngLat([p.lng,p.lat]).setPopup(new maplibregl.Popup({offset:18}).setDOMContent(pop30(p.name))).addTo(m);K[p.name]={m:mk,d:d};b.extend([p.lng,p.lat])});var cx=P.reduce(function(t,p){return t+p.lng},0)/P.length,cy=P.reduce(function(t,p){return t+p.lat},0)/P.length;S.forEach(function(p){var d=document.createElement('div');d.style.cssText='width:12px;height:12px;border-radius:50%;background:#46566a;border:2px solid #fff';new maplibregl.Marker({element:d}).setLngLat([p.lng,p.lat]).setPopup(new maplibregl.Popup({offset:10}).setText(p.name)).addTo(m);var dk=Math.hypot((p.lng-cx)*Math.cos(cy*Math.PI/180),p.lat-cy)*111;if(dk<=3)b.extend([p.lng,p.lat])});m.fitBounds(b,{padding:50,maxZoom:15,duration:0});if(window.__t3want)window.__t3go(window.__t3want)};document.head.appendChild(s)};window.__t3go=function(n){var K=window.__t3mk,k=K&&K[n];if(!k){window.__t3want=n;go();return}window.__t3want=null;for(var x in K)K[x].d.style.boxShadow='0 3px 10px #0005';k.d.style.boxShadow='0 0 0 5px #ff6b7f,0 3px 10px #0005';try{window.__t3map.flyTo({center:k.m.getLngLat(),zoom:15,duration:600})}catch(_){}var pp=k.m.getPopup();if(pp&&!pp.isOpen())k.m.togglePopup()};var started=false,go0=go;go=function(){if(started)return;started=true;go0()};document.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest('[data-mapgo]');if(!t)return;e.preventDefault();var h=document.getElementById('maph');if(h)h.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});window.__t3go(t.getAttribute('data-mapgo'))});if('IntersectionObserver' in window){var io=new IntersectionObserver(function(e){if(e[0].isIntersecting){io.disconnect();go()}},{rootMargin:'300px'});io.observe(el)}else go()})();</script>`;
 }
 
 async function cityPage(city0: IndexCity, L: Lang) {
@@ -1544,7 +1547,7 @@ ${hotelsBlock(city, L)}
 ${newsBlock(L)}
 ${same.length ? `<section aria-labelledby="more"><h2 id="more">${esc(t.moreIn(cname))}</h2><ul class="grid">${same.map((c) => `<li><a href="${P(L, "/" + c.slug)}">${esc(cityName(c, L))}</a></li>`).join("")}</ul><p class="note"><a href="${P(L, `/country/${city.cslug}`)}">${esc(t.allIn(cname))}</a></p></section>` : ""}
 ${cprev}${quickBk}<a class="top23" href="#">↑ ${esc(({ en: "Back to top", es: "Volver arriba", de: "Nach oben", fr: "Haut de page", it: "Torna su", pt: "Voltar ao topo", da: "Til toppen" } as Record<string, string>)[L] ?? "Back to top")}</a>${((g, pl) => (g || pl ? `<div class="notfit"><p>${esc(bx.none(city.city))}</p>${g}${pl}</div>` : ""))(gymLink(city.id, city.slug, L, city.city), poolLink(city.id, city.slug, L, city.city))}
-<div class="sticky">${bks(value, "t3city-s") ? `<a class="btn coral" href="${esc(bks(value, "t3city-s")!)}" rel="sponsored nofollow noopener" target="_blank" data-t="check_availability" data-city="${esc(city.slug)}" data-cat="value" data-p="booking-sticky">★ ${esc(t.checkPrice)}</a>` : ""}</div>
+<div class="sticky">${bks(value, "t3city-s") ? `<a class="btn coral" href="${esc(bks(value, "t3city-s")!)}" rel="sponsored nofollow noopener" target="_blank" data-t="check_availability" data-city="${esc(city.slug)}" data-cat="value" data-p="booking-sticky" aria-label="${esc(bx.aria(value.name, label(value, L)))}">★ ${esc(t.checkPrice)}</a>` : ""}</div>
 <nav class="sticky3" aria-label="${esc(bx.quick)}">${hs.map((h) => (bks(h, "t3city-s3") ? `<a class="${catKey(h)}" href="${esc(bks(h, "t3city-s3")!)}" rel="sponsored nofollow noopener" target="_blank" data-t="check_availability" data-city="${esc(city.slug)}" data-cat="${catKey(h)}" data-p="booking-sticky3"><span>${esc(label(h, L))}</span><b data-eur="${h.offer?.nightly ?? ""}"><span class="v">${money(h.offer?.nightly)}</span></b></a>` : "")).join("")}</nav>${JS25}`;
   // T23.39 (adelantado en T22): reading time of the visible text (220 words a minute), shown in the byline
   const words23 = body.replace(/<(script|style|svg|code|form|nav)[^>]*>[\s\S]*?<\/\1>/g, " ").replace(/<[^>]+>/g, " ").split(/\s+/).filter((w) => /\p{L}{2,}/u.test(w)).length;
@@ -2501,17 +2504,37 @@ let hpCache: { at: number; rows: HPItem[] } | undefined;
 /** T12.20: link to a pick's hotel page when it exists (its language if published, else English) */
 let HPMAP: Promise<Map<string, Lang[]>> | null = null;
 export async function hotelHref(name: string, citySlug: string, L: Lang) {
-  const m = await (HPMAP ??= hotelPagesList().then((r) => new Map(r.map((x) => [x.slug, hpLangs(x) as Lang[]]))));
+  const m = await (HPMAP ??= hotelPagesList().then((r) => {
+    if (!r.length) setTimeout(() => { HPMAP = null; }, 0); // empty after a failed request: ask again on a later page
+    return new Map(r.map((x) => [x.slug, hpLangs(x) as Lang[]]));
+  }));
   const s = hotelSlug(name, citySlug);
   const ls = m.get(s);
   return ls ? P(ls.includes(L) ? L : "en", `/hotel/${s}`) : null;
 }
+// T29.9/T29.28 (8-dic): a country page asked for this list once per city at the same time (25+ identical requests of
+// ~4.3 s each, queued 6 at a time by the runtime: /country/spain took 10 s on a cold start). Now one request in flight
+// per isolate, a stale list is served while it refreshes, and a slow answer stops waiting after 3 s.
+let hpInflight: Promise<void> | null = null;
+function hpRefresh(): Promise<void> {
+  return (hpInflight ??= (async () => {
+    try {
+      const ctl = typeof AbortController !== "undefined" ? new AbortController() : null;
+      const tm = ctl ? setTimeout(() => ctl.abort(), 3000) : null;
+      try {
+        const r = await fetch(`${HP_API}?action=list`, { cf: { cacheTtl: 1800, cacheEverything: true }, signal: ctl?.signal } as RequestInit);
+        if (r.ok) {
+          const rows = (await r.json()) as HPItem[];
+          if (Array.isArray(rows) && rows.length) { hpCache = { at: Date.now(), rows }; HPMAP = null; }
+        }
+      } finally { if (tm) clearTimeout(tm); }
+    } catch { /* keep last list */ }
+  })().finally(() => { hpInflight = null; }));
+}
 export async function hotelPagesList(): Promise<HPItem[]> {
   if (hpCache && Date.now() - hpCache.at < 30 * 60e3) return hpCache.rows;
-  try {
-    const r = await fetch(`${HP_API}?action=list`, { cf: { cacheTtl: 1800, cacheEverything: true } } as RequestInit);
-    if (r.ok) hpCache = { at: Date.now(), rows: (await r.json()) as HPItem[] };
-  } catch { /* keep last list */ }
+  if (hpCache) { void hpRefresh(); return hpCache.rows; }
+  await hpRefresh();
   return hpCache?.rows ?? [];
 }
 async function hotelPageData(slug: string): Promise<HPRow | null> {

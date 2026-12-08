@@ -77,7 +77,8 @@ cbPad();addEventListener('load',cbPad);addEventListener('resize',cbPad,{passive:
 if('MutationObserver' in window)new MutationObserver(function(){cbPad()}).observe(document.body,{childList:true});
 
 /* T28.48 / T28.5: on phones, notes and table headers never go under 12 px */
-if(innerWidth<=640){var mn=document.querySelector('main');if(mn)[].slice.call(mn.querySelectorAll('small,th,code,label,span,b,p,a,li')).forEach(function(e){var f=parseFloat(getComputedStyle(e).fontSize);if(f&&f<12&&!e.closest('svg'))e.style.fontSize='12px'})}
+/* T29.13: all reads first, then all writes (a write between reads forced a style recalculation per element) */
+if(innerWidth<=640){var mn=document.querySelector('main');if(mn){var sm=[].slice.call(mn.querySelectorAll('small,th,code,label,span,b,p,a,li')).filter(function(e){var f=parseFloat(getComputedStyle(e).fontSize);return f&&f<12&&!e.closest('svg')});sm.forEach(function(e){e.style.fontSize='12px'})}}
 
 /* T28.38: tooltips that open on hover also open on tap (the score ring is focusable) */
 document.addEventListener('touchstart',function(e){var r=e.target.closest&&e.target.closest('.ring[data-tip]');if(r&&document.activeElement!==r){if(!r.hasAttribute('tabindex'))r.tabIndex=0;r.focus()}},{passive:true});

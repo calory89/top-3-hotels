@@ -10,7 +10,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
-        with: { node-version: 22 }
+        with: { node-version: 22, cache: npm } # T29.27: npm download cache between runs
       - run: npm install --no-audit --no-fund
       - run: npm run test:format
       - run: npm run test:ld13

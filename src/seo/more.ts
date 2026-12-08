@@ -185,12 +185,15 @@ if('serviceWorker' in navigator&&location.protocol==='https:')addEventListener('
 })();`;
 
 // T17.26: versioned scripts, the shared stylesheet and the fonts are served from the cache on repeat visits (cache first, no network)
+// T29.49 (8-dic): both caches grew for ever (every deploy adds new hashed scripts, every visited page was kept); now the
+// static cache keeps its newest 24 files and the page cache its newest 40 pages (the offline page always stays).
 export const SW_JS = `const C='t3-v3',S='t3-static-v1';
+const trim=(n,max)=>caches.open(n).then(c=>c.keys().then(ks=>{ks=ks.filter(k=>new URL(k.url).pathname!=='/offline');return ks.length>max?Promise.all(ks.slice(0,ks.length-max).map(k=>c.delete(k))):0})).catch(()=>{});
 self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.add('/offline')).catch(()=>{}).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==C&&k!==S).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
-self.addEventListener('fetch',e=>{const r=e.request;if(r.method!=='GET')return;const u=new URL(r.url);if(u.origin===location.origin&&/^\\/(_t3\\/(js17|css)\\/|fonts\\/)/.test(u.pathname)){e.respondWith(caches.open(S).then(c=>c.match(r).then(m=>m||fetch(r).then(res=>{if(res.ok)c.put(r,res.clone());return res}))));return}});
+self.addEventListener('fetch',e=>{const r=e.request;if(r.method!=='GET')return;const u=new URL(r.url);if(u.origin===location.origin&&/^\\/(_t3\\/(js17|css)\\/|fonts\\/)/.test(u.pathname)){e.respondWith(caches.open(S).then(c=>c.match(r).then(m=>m||fetch(r).then(res=>{if(res.ok)c.put(r,res.clone()).then(()=>trim(S,24));return res}))));return}});
 self.addEventListener('fetch',e=>{const r=e.request;if(r.method!=='GET'||r.mode!=='navigate'||new URL(r.url).origin!==location.origin)return;
-e.respondWith(fetch(r).then(res=>{if(res.ok){const cp=res.clone();caches.open(C).then(c=>c.put(r,cp))}return res}).catch(()=>caches.match(r).then(m=>m||caches.match('/offline').then(o=>o||caches.match('/')))))});`;
+e.respondWith(fetch(r).then(res=>{if(res.ok){const cp=res.clone();caches.open(C).then(c=>c.put(r,cp)).then(()=>trim(C,40))}return res}).catch(()=>caches.match(r).then(m=>m||caches.match('/offline').then(o=>o||caches.match('/')))))});`;
 
 export const MANIFEST = JSON.stringify({
   id: "/",
