@@ -11,7 +11,7 @@ const SHOTS = arg('shots', '');
 const AXE = process.argv.includes('--axe');
 const res = []; let fail = 0;
 const ok = (name, cond, info) => { res.push({ name, ok: !!cond, info: info ?? null }); if (!cond) fail++; };
-const TOOLS = ['/tools', '/compare-cities?c=rome,lisbon,prague&m=4', '/best-month?city=lisbon', '/compare-hotels?h=rome.v,paris.v', '/trip-cost?city=rome', '/cities-by-budget?max=80', '/getaway?from=rome&km=300', '/which-hotel?city=rome', '/currency', '/saved', '/es/compare-cities?c=roma,paris', '/da/best-month?city=copenhagen'];
+const TOOLS = ['/tools', '/city-prices', '/price-map', '/route-planner?s=rome:3,florence:2&d=2027-04-01', '/city-distance?a=paris&b=lyon', '/budget-finder?max=90&m=5', '/which-area?city=lisbon', '/hotels-with?tag=spa', '/hotel-search?q=ibis', '/missing-cities?q=lisbon', '/widget', '/compare-cities?c=rome,lisbon,prague&m=4', '/best-month?city=lisbon', '/compare-hotels?h=rome.v,paris.v', '/trip-cost?city=rome', '/cities-by-budget?max=80', '/getaway?from=rome&km=300', '/which-hotel?city=rome', '/currency', '/saved', '/es/compare-cities?c=roma,paris', '/da/best-month?city=copenhagen'];
 (async () => {
   const b = await pw[BR].launch();
   const ctx = await b.newContext({ viewport: { width: 1280, height: 900 }, reducedMotion: 'reduce', locale: 'en-GB' });
@@ -33,6 +33,26 @@ const TOOLS = ['/tools', '/compare-cities?c=rome,lisbon,prague&m=4', '/best-mont
       ok(`axe 0 ${u}`, v.length === 0, v);
     }
   }
+  // T38.22 (8-dic): functional checks of the T38 tools
+  await go('/route-planner');
+  await p.fill('input[name=c1]', 'Rome'); await p.fill('input[name=n1]', '3'); await p.fill('input[name=c2]', 'Florence'); await p.fill('input[name=d]', '2027-04-01');
+  await Promise.all([p.waitForNavigation({ timeout: 60000 }), p.click('form.t38rp button[type=submit]')]);
+  ok('T38.4 ruta con 2 paradas', (await p.locator('.t19 table tbody tr').count()) === 2);
+  ok('T38.10 enlace para compartir', /s=rome:3,florence:2/.test(await p.locator('a[href*="s=rome:3"]').first().getAttribute('href') || ''));
+  const ics = await p.locator('a[href*="route-planner.ics"]').getAttribute('href');
+  const icsR = await p.request.get(BASE + ics); ok('T38.8 .ics', icsR.status() === 200 && /BEGIN:VEVENT[\s\S]*BEGIN:VEVENT/.test(await icsR.text()), icsR.status());
+  ok('T38.9 botón imprimir', (await p.locator('[data-print38]').count()) === 1);
+  await p.locator('.t38tip > button').first().click(); ok('T38.43 tooltip abre', await p.locator('.t38tip.on [role=tooltip]').first().isVisible());
+  await p.keyboard.press('Escape'); ok('T38.43 Escape cierra', (await p.locator('.t38tip.on').count()) === 0);
+  await p.locator('h1').click(); await p.keyboard.press('Alt+Shift+KeyF'); ok('T38.41 atajo Alt+Mayús+F', await p.evaluate(() => !!document.activeElement && document.activeElement.closest('.t19 form') !== null));
+  await go('/city-distance?a=paris&b=lyon'); ok('T38.5 distancia', /\d+ km/.test(await p.locator('.t19 .ans').first().innerText()));
+  await go('/hotel-search?q=ibis'); ok('T38.19 búsqueda', (await p.locator('.t19 table tbody tr').count()) > 3);
+  await go('/budget-finder?max=90&m=5&r=EU&mild=1'); ok('T38.6 presupuesto y mes', (await p.locator('.t19 table tbody tr').count()) > 3);
+  await go('/which-area?city=lisbon'); ok('T38.16 zonas', (await p.locator('.t19 table tbody tr').count()) === 3);
+  await go('/hotels-with?tag=pool&cc=ES'); ok('T38.18 servicio', (await p.locator('.t19 table tbody tr').count()) > 0);
+  await go('/missing-cities?q=lisbon'); ok('T38.20 ciudad cubierta', (await p.locator('.t19 .ans').count()) === 1);
+  await go('/price-map'); ok('T38.2 mapa con tabla', (await p.locator('.t38map circle').count()) > 20 && (await p.locator('.t19 table tbody tr').count()) > 20);
+  await go('/city-prices?cc=PT'); ok('T38.1 índice por país', (await p.locator('.t19 table tbody tr').count()) > 5);
   // T27.1 compare 3 cities from the form
   await go('/compare-cities');
   await p.fill('input[name=a]', 'Rome'); await p.fill('input[name=b]', 'Lisbon'); await p.fill('input[name=x]', 'Prague');

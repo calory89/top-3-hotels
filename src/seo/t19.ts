@@ -2,6 +2,7 @@
 import type { Lang } from "./i18n";
 import { crumb31 } from "./t31";
 import { SITE, P, esc, page } from "./site";
+import { w38 } from "./t38";
 
 type Tool = { path: string; langs?: Lang[]; n: Record<Lang, string>; h: Record<Lang, string> };
 const TOOLS: Tool[] = [
@@ -48,6 +49,10 @@ const TOOLS: Tool[] = [
   { path: "/random", langs: ["en"], n: { en: "Surprise me", es: "Sorpréndeme", de: "Überraschen Sie mich", fr: "Surprenez-moi", it: "Sorprendimi", pt: "Surpreenda-me", da: "Overrask mig" },
     h: { en: "Opens a random covered city.", es: "Abre una ciudad cubierta al azar.", de: "Öffnet eine zufällige abgedeckte Stadt.", fr: "Ouvre une ville couverte au hasard.", it: "Apre una città coperta a caso.", pt: "Abre uma cidade coberta ao acaso.", da: "Åbner en tilfældig dækket by." } },
 ];
+/* T38.28 (8-dic 12:15): the ten tools of src/seo/t38.ts join the hub, before "Surprise me" */
+const LL38: Lang[] = ["en", "es", "de", "fr", "it", "pt", "da"];
+const by38 = (f: (w: ReturnType<typeof w38>) => string) => Object.fromEntries(LL38.map((l) => [l, f(w38(l))])) as Record<Lang, string>;
+TOOLS.splice(TOOLS.length - 1, 0, ...([["/city-prices", "cpT", "cpD"], ["/price-map", "pmT", "pmD"], ["/route-planner", "rpT", "rpD"], ["/city-distance", "cdT", "cdD"], ["/budget-finder", "bfT", "bfD"], ["/which-area", "waT", "waD"], ["/hotels-with", "hwT", "hwD"], ["/hotel-search", "hsT", "hsD"], ["/missing-cities", "mcT", "mcD"], ["/widget", "wgT", "wgD"]] as const).map(([path, n, h]) => ({ path, n: by38((w) => w[n]), h: by38((w) => w[h]) })));
 const TT: Record<Lang, { t: string; d: string; lead: string; nojs: string }> = {
   en: { t: "Travel tools", d: "Free Top3Hotels tools: city search in any language, saved hotels, map, cities near you, cheapest cities and the hotel price index.", lead: "Every tool works without an account and keeps your choices on your own device.", nojs: "Search, saved hotels, the map and cities near me need JavaScript. The lists and the price index work without it." },
   es: { t: "Herramientas de viaje", d: "Herramientas gratis de Top3Hotels: buscador de ciudades en cualquier idioma, hoteles guardados, mapa, ciudades cerca de ti, ciudades más baratas e índice de precios.", lead: "Todas funcionan sin cuenta y guardan tus elecciones en tu propio dispositivo.", nojs: "El buscador, los guardados, el mapa y cerca de mí necesitan JavaScript. Las listas y el índice de precios funcionan sin él." },

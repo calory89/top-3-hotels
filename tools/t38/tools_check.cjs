@@ -7,7 +7,7 @@ const { chromium, devices } = require('playwright');
 const fs = require('fs'); const zlib = require('zlib');
 const AXE = fs.readFileSync(require.resolve('axe-core/axe.min.js'), 'utf8');
 const base = process.argv[2] || 'http://localhost:8787'; const SHOTS = process.argv[3] || '';
-const TOOLS = ['/compare-cities', '/best-month', '/compare-hotels', '/trip-cost', '/cities-by-budget', '/getaway', '/which-hotel', '/distance', '/itinerary', '/currency', '/near-me', '/hotel-price-index', '/cheap-cities', '/hotels-by-price'];
+const TOOLS = ['/compare-cities', '/best-month', '/compare-hotels', '/trip-cost', '/cities-by-budget', '/getaway', '/which-hotel', '/distance', '/itinerary', '/currency', '/near-me', '/hotel-price-index', '/cheap-cities', '/hotels-by-price', '/city-prices', '/price-map', '/route-planner', '/city-distance', '/budget-finder', '/which-area', '/hotels-with', '/hotel-search', '/missing-cities', '/widget'];
 (async () => {
   const b = await chromium.launch(); const out = [];
   const ctx = await b.newContext({ viewport: { width: 1280, height: 900 }, reducedMotion: 'reduce' });

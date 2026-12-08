@@ -36,6 +36,7 @@ import { cite14, answer14, qa14, countryShort14, hotelShort14, answersPage14, me
 import { noStay15, sourcesPage15, correctionsPage15, editorialPage15 } from "./t15";
 import { a11y18, JS18, CSS18 } from "./t18";
 import { handleT19, JS19, rates10 } from "./t19b";
+import { cityTools38 } from "./t38";
 import { rowAttrs27, labels27, empty27 } from "./t27"; // T27 (8-dic)
 import { mob28, LANGL28 } from "./t28"; // T28 (8-dic)
 import { perf29 } from "./t29"; // T29 (8-dic)
@@ -1414,7 +1415,7 @@ async function cityPage(city0: IndexCity, L: Lang) {
   const xt = X[L];
   const updated = fmtDate(pageDate, L);
   const sameArea = new Set(hs.map((h) => h.area)).size === 1 && Boolean(hs[0]!.area);
-  const areaBlock = sameArea
+  const areaBlock = (sameArea
     ? `<section aria-labelledby="where"><h2 id="where">${esc(xt.whereStay(city.city))}</h2><p class="lead" style="margin-bottom:18px">${esc(xt.whereSame(hs[0]!.area!))}</p><div class="areas"><div class="area"><h3>${esc(hs[0]!.area!)}</h3>${hs.map((h, i) => `<p><b>${esc(label(h, L))}</b>: <a href="#${catKey(h)}">${esc(h.name)}</a>${walkText(h, sights, L) ? ` · ${esc(walkText(h, sights, L))}` : ""} · ${esc(bestFor(h, i, L, sights).join(", "))}</p>`).join("")}</div></div></section>`
     : `<section aria-labelledby="where"><h2 id="where">${esc(xt.whereStay(city.city))}</h2><p class="lead" style="margin-bottom:18px">${esc(xt.whereLead)}</p><div class="areas">${hs
     .map((h, i) => {
@@ -1422,7 +1423,7 @@ async function cityPage(city0: IndexCity, L: Lang) {
       const wt = walkText(h, sights, L);
       return `<div class="area ${catKey(h)}"><p class="eyebrow">${esc(label(h, L))}</p><h3>${esc(h.area || city.city)}</h3><p><a href="#${catKey(h)}">${esc(h.name)}</a>${wt ? ` · ${esc(wt)}` : ""}</p><p style="margin-top:6px">${esc(xt.bestFor)}: ${esc(bestFor(h, i, L, sights).join(", "))}${w ? "" : ""}</p></div>`;
     })
-    .join("")}</div></section>`;
+    .join("")}</div></section>`) + cityTools38(L, city.slug, cityName(city, L)); // T38.27: links from the city to the tools
   const near = city.near.map((s) => bySlug.get(s)).filter(Boolean) as IndexCity[];
   const y = Y[L];
   const aps = Object.entries(await airports()).filter(([, a]) => a.dest.some(([id]) => id === city.id));

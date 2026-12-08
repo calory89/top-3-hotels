@@ -60,3 +60,32 @@ Eventos: no hay analítica cargada. Los botones nuevos llevan `data-t` (`tool_co
 - Revisión: `node tools/t28/mobile.cjs [base] --shots=/dir` en iPhone SE, iPhone 13, Pixel 7 (10 plantillas) más iPad Mini y iPhone 13 en horizontal. Resultado en `docs/tandas/t28-movil.json`, capturas en `docs/tandas/t28-capturas`.
 - Reglas: sin scroll horizontal; `meta viewport` en todas; campos de formulario a 16 px en pantallas de hasta 820 px (evita el zoom de iOS); objetivos táctiles de al menos 24 px (44 px en botones nuevos); casillas de 24 px; Booking.com en la misma pestaña en móvil; safe areas con `env()`; manifest con iconos 192/512 y maskable, atajos, colores; service worker con caché de CSS, fuentes y /offline con los guardados.
 - Pendiente del Worker: la portada (campos a 13 px, texto de 8 a 12 px en algunos bloques).
+
+## Tanda 38 (8-dic-2026, programada 12:15): herramientas v2 (src/seo/t38.ts, 7 idiomas)
+
+| Ruta | Qué hace | Índice | Sin JS |
+|---|---|---|---|
+| `/city-prices?cc=&sort=price\|name&page=` | precio de referencia de las 3 picks en cada ciudad cubierta, de la más barata, filtro por país, 200 por página (T38.1) | sí, sin parámetros | sí |
+| `/price-map` | un punto por país (posición media de sus ciudades) coloreado por el precio mediano calidad-precio en 5 tramos (quintiles), leyenda y tabla con las mismas cifras; las ciudades cubiertas en gris como silueta (T38.2) | sí | sí |
+| `/route-planner?s=rome:3,florence:2&cat=b\|v\|l&d=AAAA-MM-DD` | hasta 6 paradas con noches, una pick por parada, subtotal, total y km en línea recta desde la parada anterior; enlace compartible, imprimir/PDF, Web Share con copia de respaldo y "Empezar de nuevo" (T38.4, T38.9, T38.10, T38.37, T38.44, T38.45) | no | sí |
+| `/route-planner.ics?s=...&d=...&lang=` | archivo de calendario con un evento de día completo por parada (hotel, ciudad, enlace y precio de referencia); sin datos personales (T38.8) | no (x-robots-tag) | sí |
+| `/city-distance?a=&b=` | km y millas en línea recta entre dos ciudades cubiertas y las 8 más cercanas a la primera; botón "Usar mi ubicación" (T38.5, T38.17) | no | sí |
+| `/budget-finder?max=&m=1-12&r=EU\|AS\|NA\|SA\|AF\|OC&mild=1` | ciudades cuya pick calidad-precio entra en el presupuesto, con máxima media y lluvia del mes (NASA POWER) y la regla de mes templado (18 a 28 °C, 90 mm o menos) (T38.6) | no | sí |
+| `/which-area?city=` | zona de cada pick (dato de Booking.com) y distancia al punto central de la ciudad con la regla escrita: <1,5 km céntrico, 1,5 a 4 km cerca del centro, >4 km lejos (T38.16) | no | sí |
+| `/hotels-with?tag=pool\|spa\|gym\|parking\|pets\|family\|beach\|breakfast\|ac&cc=` | picks cuyo listado de Booking.com incluye el servicio, por país (T38.18) | no | sí |
+| `/hotel-search?q=` | búsqueda por nombre en todas las picks (además del buscador `/` que ya mostraba hoteles) (T38.19) | no | sí |
+| `/missing-cities?q=` | dice si una ciudad está cubierta; si no, remite al formulario de contacto (basta el nombre) y lista los países con menos ciudades (T38.20) | no | sí |
+| `/widget` | documentación del iframe `/embed/<ciudad>` (código, qué muestra, tamaño, condiciones) con vista previa (T38.12) | sí | sí |
+| Ciudad (origen) | bloque "Herramientas para esta ciudad" con enlaces a coste, zona, mejor mes, ruta y distancia (T38.27) | | sí |
+
+Ayudas del cliente (src/seo/t38-client.ts, dentro del paquete común JS17):
+- Atajo Alt+Mayús+F: foco al primer campo de la herramienta (con modificador para no saltar al escribir; `/` sigue siendo el buscador de ciudades) (T38.41).
+- Tooltips "?" accesibles: botón con `aria-describedby`, se abren con foco, puntero o clic y se cierran con Escape (T38.43).
+- Ubicación (T38.17): solo al pulsar el botón; se usa en el navegador para elegir la ciudad cubierta más cercana con `/api/map.json`; no se envía ni se guarda.
+- Medición sin cookies (T38.39): un evento `tool_use` con la ruta de la herramienta al enviar un formulario, por `t3track` (el mismo que respeta el consentimiento). Las herramientas no ponen cookies (tools/t38/tools_check.cjs: 0 Set-Cookie en 24 herramientas).
+
+Regla de indexación (T38.38): una herramienta solo es indexable si sin parámetros tiene texto propio con datos (/city-prices, /price-map, /widget); el resto de herramientas y cualquier URL con parámetros llevan noindex,follow.
+
+Revisión de privacidad (T38.40, 8-dic): ninguna herramienta pide nombre, correo ni teléfono; los parámetros de la URL solo llevan ciudades, noches, fecha opcional y filtros; el .ics no lleva datos de la persona; la ubicación nunca sale del navegador; `/api/near-ip` usa la ubicación aproximada de Cloudflare sin guardarla; el localStorage está envuelto en try/catch; no hay cookies propias ni de terceros en las herramientas.
+
+Pruebas: `tools/t27/tools.cjs` (124 comprobaciones con las nuevas, axe 0; corre en Chromium, WebKit y Firefox en el workflow tools-browsers), `tools/t38/tools_check.cjs` (peso JS, cookies, teclado, almacenamiento bloqueado, axe) y `tools/t38/shots38.cjs` (capturas iPhone 13 y escritorio, impresión a PDF).

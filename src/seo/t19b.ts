@@ -15,8 +15,10 @@ import JS27_SRC from "./t27-client.js?raw";
 import JS28_SRC from "./t28-client.js?raw";
 import JS30_SRC from "./t30-client.js?raw";
 import { handleT27 } from "./t27";
+import { handleT38 } from "./t38";
+import { JS38 } from "./t38-client";
 
-export const JS19: string = (JS19_SRC as unknown as string) + "\n" + (JS27_SRC as unknown as string) + "\n" + (JS28_SRC as unknown as string) + "\n" + (JS30_SRC as unknown as string);
+export const JS19: string = (JS19_SRC as unknown as string) + "\n" + (JS27_SRC as unknown as string) + "\n" + (JS28_SRC as unknown as string) + "\n" + (JS30_SRC as unknown as string) + "\n" + JS38;
 export const L7: Lang[] = ["en", "es", "de", "fr", "it", "pt", "da"];
 export const LOC: Record<Lang, string> = { en: "en-GB", es: "es-ES", de: "de-DE", fr: "fr-FR", it: "it-IT", pt: "pt-PT", da: "da-DK" };
 export const CK = { b: "Budget", v: "Best Value", l: "Luxury" } as const;
@@ -25,7 +27,7 @@ const CATK: Record<string, CatK> = { Budget: "b", "Best Value": "v", Luxury: "l"
 const ANCH: Record<CatK, string> = { b: "budget", v: "value", l: "lux" };
 
 /* ---------- data ---------- */
-export type H19 = { k: CatK; n: string; st: number; sc: number; rv: number; p: number; bk: string; hp: string; la: number | null; lo: number | null; park: boolean; loc: number | null };
+export type H19 = { k: CatK; n: string; st: number; sc: number; rv: number; p: number; bk: string; hp: string; la: number | null; lo: number | null; park: boolean; loc: number | null; tg?: string[]; ar?: string };
 export type C19 = { id: string; s: string; c: string; k: string; cc: string; la: number; lo: number; ct: string; spa: boolean; pool: boolean; pop: number; h: H19[] };
 let ROWS: Promise<C19[]> | null = null;
 let ROWS_AT = 0;
@@ -50,7 +52,7 @@ export function rows19(): Promise<C19[]> {
         const ex = (h as unknown as { extras?: { tags?: string[]; loc?: number } }).extras;
         const attrs = ((h as unknown as { attributes?: string[] }).attributes ?? []).join(" ") + " " + (ex?.tags ?? []).join(" ");
         const s = hotelSlug(h.name, c.slug);
-        hs.push({ k, n: h.name, st: h.booking?.stars ?? 0, sc: h.booking?.score ?? 0, rv: h.booking?.count ?? 0, p: Math.round(h.offer.nightly * 100) / 100, bk: bkPath19(h.booking?.url), hp: hp.has(s) ? s : "", la: h.coordinates?.latitude ?? null, lo: h.coordinates?.longitude ?? null, park: /parking/i.test(attrs), loc: typeof ex?.loc === "number" ? ex.loc : null });
+        hs.push({ k, n: h.name, st: h.booking?.stars ?? 0, sc: h.booking?.score ?? 0, rv: h.booking?.count ?? 0, p: Math.round(h.offer.nightly * 100) / 100, bk: bkPath19(h.booking?.url), hp: hp.has(s) ? s : "", la: h.coordinates?.latitude ?? null, lo: h.coordinates?.longitude ?? null, park: /parking/i.test(attrs), loc: typeof ex?.loc === "number" ? ex.loc : null, tg: ex?.tags ?? [], ar: h.area ?? "" }); // T38: tags and area for /hotels-with and /which-area
       }
       if (!hs.length) continue;
       out.push({ id: c.id, s: c.slug, c: c.city, k: c.country, cc: c.cc ?? "", la: c.lat, lo: c.lng, ct: (T12.R.k as Record<string, string>)[c.cc ?? ""] ?? "", spa: SPA_SET.has(c.slug), pool: POOL_SET.has(c.id), pop: c.pop ?? 0, h: hs });
@@ -69,7 +71,7 @@ async function mapJson19() {
   const rs = await rows19();
   return jsonRes(rs.map((c) => [c.s, c.c, c.k, c.la, c.lo, Math.min(...c.h.map((h) => h.p)), 1, Math.max(...c.h.map((h) => h.sc)), c.h.some((h) => h.st === 5) ? 1 : 0, c.pool ? 1 : 0, c.spa ? 1 : 0, c.h.find((h) => h.k === "v")?.p ?? null]), "public, max-age=86400");
 }
-const km = (a: { la: number; lo: number }, b: { la: number; lo: number }) => {
+export const km = (a: { la: number; lo: number }, b: { la: number; lo: number }) => {
   const R = 6371, dLa = ((b.la - a.la) * Math.PI) / 180, dLo = ((b.lo - a.lo) * Math.PI) / 180;
   const x = Math.sin(dLa / 2) ** 2 + Math.cos((a.la * Math.PI) / 180) * Math.cos((b.la * Math.PI) / 180) * Math.sin(dLo / 2) ** 2;
   return 2 * R * Math.asin(Math.sqrt(x));
@@ -187,6 +189,7 @@ export const w = (L: Lang) => WD[L] ?? WD.en;
 
 /* ---------- helpers ---------- */
 const norm = (s: string) => s.toLowerCase().replace(/ø/g, "o").replace(/æ/g, "ae").replace(/ß/g, "ss").replace(/ł/g, "l").normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, " ").trim();
+export const norm19 = (s: string) => norm(s);
 export async function findCity(q: string | null): Promise<C19 | null | undefined> {
   if (!q || !q.trim()) return undefined;
   const rs = await rows19();
@@ -412,6 +415,7 @@ export async function handleT19(p: string, L: Lang, url: URL, request: Request):
     if (p === "/random" && (q.has("continent") || q.has("max"))) return random19(q);
   }
   { const r27 = await handleT27(p, L, q); if (r27) return out(r27); }
+  { const r38 = await handleT38(p, L, q); if (r38) return r38; } // T38 (8-dic 12:15): src/seo/t38.ts
   if (p === "/compare-hotels") return out(await comparePage19(L, q));
   if (p === "/trip-cost") return out(await tripCostPage(L, q));
   if (p === "/cities-by-budget") return out(await budgetCities(L, q));
