@@ -569,11 +569,22 @@
   },
   {
    "n": 31,
-   "estado": "en_curso",
+   "estado": "parcial",
    "plan": "docs/MEJORAS-1000-RONDA2.md",
-   "antes": "pendiente",
    "inicio": "2026-12-08T04:15:00Z",
-   "sesion": "programada 8-dic 04:15"
+   "sesion": "programada 8-dic 04:15",
+   "fin": "2026-12-08T05:40:00Z",
+   "hechos": 31,
+   "parciales": 6,
+   "descartados": 1,
+   "retomas": 1,
+   "commits": {
+    "pub/_lovable": "301180399",
+    "top-3-hotels": [
+     "1cdf6eb"
+    ]
+   },
+   "nota": "8-dic 04:15 (programada): 31 [x], 6 [~], 1 [-] (GSC), 12 [ ] para la retoma (eventos en 7 idiomas T31.3, mayúsculas DE, plurales, fechas relativas, alt, JSON-LD, estados vacíos, 404, llms.txt, FAQ, barrios, compuestos DA). Sin Worker ni coord/c.sh (claude-ops no añadido a esta tarea; W en curso). Wikidata SPARQL limitado a 1 petición/min."
   },
   {
    "n": 32,

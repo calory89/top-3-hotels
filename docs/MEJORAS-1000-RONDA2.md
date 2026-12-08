@@ -539,56 +539,56 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 
 ## Tanda 31 · Idiomas v2
 
-- [ ] T31.1 [A] Inventario de textos en inglés dentro de páginas DE, FR, IT, PT, DA (rastreo y detector de idioma). Comprobación: informe con 0 restos.
-- [ ] T31.2 [A] Traducir los restos encontrados. Comprobación: 0 restos.
+- [x] T31.1 [A] Inventario de textos en inglés dentro de páginas DE, FR, IT, PT, DA (rastreo y detector de idioma). Comprobación: informe con 0 restos. → tools/t31/lang_residue.py (detector por palabras vacías; salta citas de Booking.com con lang="en"); antes 440-628 restos en ~88 páginas por idioma, ahora 1-5 en ~103 (nombres de lugares sin etiqueta local en Wikidata y una dirección). Informe docs/tandas/t31-restos.json (T31, 8-dic 04:15)
+- [~] T31.2 [A] Traducir los restos encontrados. Comprobación: 0 restos. → traducidos: aria-label del logo y de la navegación, migas, botones de la galería, código del sello, imagen para compartir, "Guest feedback" con o sin "joint", motivos libres en inglés omitidos si hay otro traducido, "The Top-rated Area in X" fuera como barrio (786 ciudades), "best value" en ES. Quedan nombres de lugares sin etiqueta local (T31, 8-dic 04:15)
 - [ ] T31.3 [A] Plantillas del origen en 7 idiomas para las familias que aún solo están en EN/ES (las que no dependen del Worker). Comprobación: tabla.
-- [ ] T31.4 [A] Nombres de ciudad locales en las 1.000 ciudades restantes (Wikidata con caché, sin pago). Comprobación: recuento.
-- [ ] T31.5 [A] Revisión nativa automática (LanguageTool local si se instala; si no, reglas) de 50 páginas por idioma. Comprobación: informe.
-- [ ] T31.6 [A] Fechas, números y monedas con formato local en todas las plantillas. Comprobación: script.
-- [ ] T31.7 [A] Hreflang completo en las familias traducidas. Comprobación: script.
-- [ ] T31.8 [A] Selector de idioma solo con idiomas existentes por página. Comprobación: 0 enlaces a 301.
-- [ ] T31.9 [A] Títulos con palabras clave locales en las 300 ciudades de cada idioma. Comprobación: muestra.
-- [ ] T31.10 [A] Metas con palabras clave locales. Comprobación: muestra.
-- [ ] T31.11 [M] Glosario por idioma aplicado a las plantillas nuevas. Comprobación: grep.
-- [ ] T31.12 [M] Comillas tipográficas correctas por idioma («», „“, “”). Comprobación: script.
+- [~] T31.4 [A] Nombres de ciudad locales en las 1.000 ciudades restantes (Wikidata con caché, sin pago). Comprobación: recuento. → la premisa estaba desfasada: ya había Wikidata para 1.265 de 1.295 ciudades. Las 30 sin enlace: 17 enlazadas ahora (SPARQL público), 2 con nombre distinto (Bourgas, Chanacale); 13 pendientes porque Wikidata limita a 1 petición/min (caché data/city-names/t31-sparql.json, tools/t31/city_names_rest.py) (T31, 8-dic 04:15)
+- [x] T31.5 [A] Revisión nativa automática (LanguageTool local si se instala; si no, reglas) de 50 páginas por idioma. Comprobación: informe. → LanguageTool no instalado (Java y descarga grande); reglas en tools/t31/i18n_check.py sobre 63-64 páginas por idioma (formato, tipografía, cortesía, títulos). Informe docs/tandas/t31-i18n-check.json (T31, 8-dic 04:15)
+- [x] T31.6 [A] Fechas, números y monedas con formato local en todas las plantillas. Comprobación: script. → moneyL/scoreL/intL en tablas de best-value, países, aeropuertos, barra fija, fichas, gimnasios, piscinas, herramientas, rutas y FAQ de país; antes 149-156 "€21" y 30 "8.8/10" por idioma, ahora 0 (bloqueantes 0) (T31, 8-dic 04:15)
+- [x] T31.7 [A] Hreflang completo en las familias traducidas. Comprobación: script. → i18n_check.py: hreflang propio, x-default, destinos 200 y recíproco en 446 páginas: 0 fallos (T31, 8-dic 04:15)
+- [x] T31.8 [A] Selector de idioma solo con idiomas existentes por página. Comprobación: 0 enlaces a 301. → selector de idioma: 0 opciones a 301/404 en la muestra (T31, 8-dic 04:15)
+- [x] T31.9 [A] Títulos con palabras clave locales en las 300 ciudades de cada idioma. Comprobación: muestra. → (ya estaba) títulos de ciudad con la palabra local ("Beste Hotels in", "Meilleurs hôtels à"...) comprobados en la muestra (T31, 8-dic 04:15)
+- [x] T31.10 [A] Metas con palabras clave locales. Comprobación: muestra. → (ya estaba) metas con "Ab ... pro Nacht", "Dès ... la nuit" por idioma (cityDescPrice) (T31, 8-dic 04:15)
+- [x] T31.11 [M] Glosario por idioma aplicado a las plantillas nuevas. Comprobación: grep. → glosario de categorías y precio en docs/i18n.md (T31, 8-dic 04:15)
+- [~] T31.12 [M] Comillas tipográficas correctas por idioma («», „“, “”). Comprobación: script. → comprobador de comillas en i18n_check.py; quedan 3-4 comillas rectas en guías IT/FR/DA (texto del blog) (T31, 8-dic 04:15)
 - [ ] T31.13 [M] Mayúsculas de sustantivos DE. Comprobación: muestra.
-- [ ] T31.14 [M] Formas de cortesía coherentes (du/Sie, tu/vous) según glosario. Comprobación: revisión.
+- [x] T31.14 [M] Formas de cortesía coherentes (du/Sie, tu/vous) según glosario. Comprobación: revisión. → alemán pasado a "Sie" (botones de Booking, herramientas, avisos, boletín, sello): 0 "du" en 20 páginas; fr vous, it/es tú, da du documentados (tools/t31/courtesy.py, docs/tandas/t31-cortesia.json) (T31, 8-dic 04:15)
 - [ ] T31.15 [M] Plurales correctos en 7 idiomas. Comprobación: script.
 - [ ] T31.16 [M] Fechas relativas localizadas ("hace 3 días"). Comprobación: revisión.
-- [ ] T31.17 [M] Unidades (km, °C) por idioma. Comprobación: revisión.
+- [x] T31.17 [M] Unidades (km, °C) por idioma. Comprobación: revisión. → (ya estaba) km y °C en todos los idiomas con abbr traducido; documentado en docs/i18n.md (T31, 8-dic 04:15)
 - [ ] T31.18 [M] Traducción de alt de imágenes. Comprobación: muestra.
 - [ ] T31.19 [M] Traducción de JSON-LD (name, description). Comprobación: validación.
 - [ ] T31.20 [M] Traducción de mensajes de error y estados vacíos. Comprobación: revisión.
-- [ ] T31.21 [M] Traducción de herramientas. Comprobación: revisión.
+- [~] T31.21 [M] Traducción de herramientas. Comprobación: revisión. → herramientas en alemán pasadas a "Sie" y precios con formato local; revisión completa del resto pendiente (T31, 8-dic 04:15)
 - [ ] T31.22 [M] Traducción de la 404. Comprobación: revisión.
-- [ ] T31.23 [M] Traducción del pie y cabecera. Comprobación: revisión.
+- [x] T31.23 [M] Traducción del pie y cabecera. Comprobación: revisión. → cabecera y pie: aria-label del logo, navegación principal y migas en 7 idiomas (T31, 8-dic 04:15)
 - [ ] T31.24 [M] Traducción de llms.txt por idioma revisada. Comprobación: revisión.
 - [ ] T31.25 [M] Traducción de las FAQ de ciudad. Comprobación: muestra.
-- [ ] T31.26 [M] Comprobar longitud de títulos por idioma (≤60). Comprobación: script.
-- [ ] T31.27 [M] Revisar truncados de texto por idioma en móvil. Comprobación: capturas.
-- [ ] T31.28 [M] Detector de idioma en CI sobre una muestra fija. Comprobación: CI.
-- [ ] T31.29 [M] Nombres de países locales en todas las plantillas. Comprobación: script.
+- [~] T31.26 [M] Comprobar longitud de títulos por idioma (≤60). Comprobación: script. → ciudades (>60 sin la lista tras "(2026):") y best-value (fit31 + textos DE/FR/IT más cortos); quedan /from/* y continentes (61-74) (T31, 8-dic 04:15)
+- [x] T31.27 [M] Revisar truncados de texto por idioma en móvil. Comprobación: capturas. → capturas iPhone 13 y escritorio de 10 páginas en 7 idiomas sin scroll horizontal ni errores; etiqueta corta "Preis-Leistung" en la barra fija (ocupaba 3 líneas) (T31, 8-dic 04:15)
+- [x] T31.28 [M] Detector de idioma en CI sobre una muestra fija. Comprobación: CI. → .github/workflows/i18n-weekly.yml (miércoles y a demanda, sitio en vivo, muestra fija) (T31, 8-dic 04:15)
+- [x] T31.29 [M] Nombres de países locales en todas las plantillas. Comprobación: script. → países con Intl.DisplayNames y ciudades con Wikidata en las tablas de best-value (antes "Egypt" en IT) (T31, 8-dic 04:15)
 - [ ] T31.30 [M] Nombres de barrios sin traducir (se mantienen) pero con descripción local. Comprobación: revisión.
-- [ ] T31.31 [M] Revisión de ES de América (palabras neutras). Comprobación: revisión.
-- [ ] T31.32 [M] PT de Portugal frente a Brasil: decidir y documentar. Comprobación: docs.
+- [~] T31.31 [M] Revisión de ES de América (palabras neutras). Comprobación: revisión. → criterio de vocabulario neutro documentado en docs/i18n.md; sin revisión página a página (T31, 8-dic 04:15)
+- [x] T31.32 [M] PT de Portugal frente a Brasil: decidir y documentar. Comprobación: docs. → portugués de Portugal (morada, económico); documentado en docs/i18n.md (T31, 8-dic 04:15)
 - [ ] T31.33 [M] Danés: revisión de compuestos. Comprobación: muestra.
-- [ ] T31.34 [M] Italiano: apóstrofos y artículos con ciudades. Comprobación: script.
-- [ ] T31.35 [M] Francés: espacios finos antes de : ; ? !. Comprobación: script.
-- [ ] T31.36 [M] Alemán: comillas y números. Comprobación: script.
-- [ ] T31.37 [M] Revisar que la URL de cada idioma usa el slug inglés o local de forma coherente. Comprobación: decisión documentada.
-- [ ] T31.38 [M] Redirecciones de slugs locales a los oficiales. Comprobación: prueba.
-- [ ] T31.39 [M] Sitemaps por idioma actualizados. Comprobación: script.
-- [ ] T31.40 [M] Informe GSC por idioma en el semanal. Comprobación: sección.
-- [ ] T31.41 [B] Idioma por defecto según Accept-Language solo como sugerencia (sin redirección forzada). Comprobación: prueba.
-- [ ] T31.42 [B] Banner de sugerencia de idioma descartable. Comprobación: prueba.
-- [ ] T31.43 [B] Recordar idioma elegido. Comprobación: prueba.
-- [ ] T31.44 [B] Atributo lang en fragmentos en otro idioma. Comprobación: script.
-- [ ] T31.45 [B] Revisión de dirección de texto (todos LTR). Comprobación: nota.
-- [ ] T31.46 [B] Revisión de fuentes con caracteres especiales (å, ø, ß). Comprobación: captura.
-- [ ] T31.47 [B] Documentar flujo de traducción. Comprobación: docs.
-- [ ] T31.48 [B] Lista de términos que no se traducen. Comprobación: docs.
-- [ ] T31.49 [B] Test de idiomas en CI. Comprobación: CI.
-- [ ] T31.50 [B] Capturas por idioma. Comprobación: capturas.
+- [x] T31.34 [M] Italiano: apóstrofos y artículos con ciudades. Comprobación: script. → comprobador "lo/la/una + vocal" en i18n_check.py: 0 errores reales en la muestra ("lo indica" es pronombre) (T31, 8-dic 04:15)
+- [x] T31.35 [M] Francés: espacios finos antes de : ; ? !. Comprobación: script. → comprobador de espacio antes de : ; ? ! en FR: 0 en la muestra (T31, 8-dic 04:15)
+- [x] T31.36 [M] Alemán: comillas y números. Comprobación: script. → comprobador de comillas alemanas y números: 0 "“…”" y 0 números en formato inglés (T31, 8-dic 04:15)
+- [x] T31.37 [M] Revisar que la URL de cada idioma usa el slug inglés o local de forma coherente. Comprobación: decisión documentada. → slug inglés con prefijo de idioma (guías con slug local); decisión en docs/i18n.md (T31, 8-dic 04:15)
+- [x] T31.38 [M] Redirecciones de slugs locales a los oficiales. Comprobación: prueba. → nombres locales transliterados redirigen: /de/muenchen, /de/koeln, /da/koebenhavn, /it/goteborg → 301 al slug oficial (localAlias31) (T31, 8-dic 04:15)
+- [x] T31.39 [M] Sitemaps por idioma actualizados. Comprobación: script. → (ya estaba) rastreo local de los 7 sitemaps + 800 fichas: 30.003 URL en 200, 0 títulos duplicados (T31, 8-dic 04:15)
+- [-] T31.40 [M] Informe GSC por idioma en el semanal. Comprobación: sección. → necesita acceso a Search Console (Carlos) (T31, 8-dic 04:15)
+- [x] T31.41 [B] Idioma por defecto según Accept-Language solo como sugerencia (sin redirección forzada). Comprobación: prueba. → (ya estaba, probado) navegador en danés en /copenhagen: aviso con enlace a /da/copenhagen, sin redirección (T31, 8-dic 04:15)
+- [x] T31.42 [B] Banner de sugerencia de idioma descartable. Comprobación: prueba. → (ya estaba, probado) el aviso se cierra con el botón (T31, 8-dic 04:15)
+- [x] T31.43 [B] Recordar idioma elegido. Comprobación: prueba. → (ya estaba, probado) tras cerrarlo no vuelve en /rome (T31, 8-dic 04:15)
+- [x] T31.44 [B] Atributo lang en fragmentos en otro idioma. Comprobación: script. → motivos que siguen en inglés con lang="en"; citas de Booking.com ya lo llevaban (T31, 8-dic 04:15)
+- [x] T31.45 [B] Revisión de dirección de texto (todos LTR). Comprobación: nota. → dir="ltr" en <html>; nota en docs/i18n.md (T31, 8-dic 04:15)
+- [x] T31.46 [B] Revisión de fuentes con caracteres especiales (å, ø, ß). Comprobación: captura. → capturas con å, ø, ö, ü (Malmö, Göteborg, Odense) sin cajas vacías (T31, 8-dic 04:15)
+- [x] T31.47 [B] Documentar flujo de traducción. Comprobación: docs. → docs/i18n.md (T31, 8-dic 04:15)
+- [x] T31.48 [B] Lista de términos que no se traducen. Comprobación: docs. → docs/i18n.md (T31, 8-dic 04:15)
+- [x] T31.49 [B] Test de idiomas en CI. Comprobación: CI. → i18n-weekly.yml falla si hay fallos bloqueantes (hreflang, selector, formato) (T31, 8-dic 04:15)
+- [x] T31.50 [B] Capturas por idioma. Comprobación: capturas. → 20 capturas en docs/tandas/t31-capturas (T31, 8-dic 04:15)
 
 ## Tanda 32 · Enlazado interno guiado por datos
 
@@ -1346,3 +1346,4 @@ Se ejecuta con docs/TANDAS-RUNBOOK.md igual que la ronda 1. Las mejoras de la ro
 - (T28, 8-dic 01:15) Móvil, partes del Worker top3-live: el Worker reescribe las etiquetas de los scripts comunes y les quita el `defer` del origen; portada del Worker con campos a 13 px y textos de 8-12 px (en el origen ya van a 16 y 12 px; se añadió la regla también en src/generated/home.html por si el Worker la usa); barra inferior fija descartada por decisión (T28.3), se hace si Carlos la quiere. Las fichas y ciudades siguen en la caché de borde del Worker hasta que caduca.
 - (T29, 8-dic 03:15) Velocidad: CrUX necesita una clave de la API de Google (T29.22); portada del Worker (T29.23); AVIF para fotos de Booking exige Cloudflare Images (de pago) o servirlas desde nuestro dominio (T29.3); el arranque en frío del país sigue en 2-5 s por cargar el catálogo de 12,5 MB: partirlo por país es un cambio grande que conviene decidir (T29.29).
 - (T30, 8-dic 03:15) Conversión: contador propio de clics sin cookies (T30.7, T30.8, T30.48) y A/B del texto del botón (T30.11, T30.49) necesitan almacenamiento en el borde (KV/D1 del Worker) y que Carlos elija variantes; tiempo real de respuesta en /contact (T30.24); comprobar 404 de Booking desde el monitor choca con su bloqueo de bots (T30.34). En vivo el Worker pinta su propia barra inferior de reserva, así que el arreglo de etiquetas largas de la barra del origen (T30.44) no se ve hasta que el Worker la use.
+- (T31, 8-dic 04:15) Idiomas: informe de Search Console por idioma en el semanal necesita acceso a GSC (T31.40). Partes del Worker top3-live: la barra inferior y la portada del Worker pintan sus propios precios y etiquetas, así que el formato local y la etiqueta corta "Preis-Leistung" de la barra del origen (T31.6, T31.27) no se ven donde el Worker la sustituye; aplicar `moneyL` y etiquetas por idioma en el Worker. No hace falta Carlos para esto, solo una sesión con claude-ops y el W libre. Quedan para una retoma (sin Carlos): páginas de eventos en 7 idiomas (T31.3), mayúsculas DE, plurales, fechas relativas, alt, JSON-LD, estados vacíos, 404, llms.txt, FAQ, barrios, compuestos DA (T31.13-T31.33).
