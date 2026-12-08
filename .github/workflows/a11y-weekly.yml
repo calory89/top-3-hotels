@@ -9,7 +9,7 @@ permissions:
   contents: read
 jobs:
   axe:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04 # T28 (8-dic): ubuntu-latest pasó a 26.04 y playwright 1.49 no instala ahí sus dependencias de WebKit (libicu74, libx264-164)
     timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4

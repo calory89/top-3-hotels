@@ -13,9 +13,13 @@ const CSS28 =
   "@media (max-width:640px){body{font-size:16px}}" +
   "@media (max-width:900px){.top23{display:inline-flex;align-items:center;min-height:44px}.countries h2 a,nav.hp26-in a,.hp-badgebox a,main th a{display:inline-block;min-height:24px;min-width:24px;line-height:24px}.t19f select{min-height:44px}}";
 
+// Cloudflare's email-decode script calls a.href.indexOf on every link; links inside SVG (the Worker's maps) have an
+// SVGAnimatedString there and the script stopped with "o.href.indexOf is not a function" (smoke-browser failed on it).
+const SVGFIX28 = "if(window.SVGAnimatedString&&!SVGAnimatedString.prototype.indexOf)SVGAnimatedString.prototype.indexOf=function(s){return String(this.baseVal).indexOf(s)};";
+
 export function mob28(html: string): string {
   return html
-    .replace("</head>", `<style>${CSS28}</style></head>`)
+    .replace("</head>", `<style>${CSS28}</style><script>${SVGFIX28}</script></head>`)
     .replace(/<input\b(?=[^>]*\btype="number")(?![^>]*\binputmode=)/g, (m) => `${m} inputmode="numeric"`)
     .replace(/<script src="(\/_t3\/js17\/[abc]\.[0-9a-f]{8}\.js)"><\/script>/g, '<script src="$1" defer></script>');
 }
