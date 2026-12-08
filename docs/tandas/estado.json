@@ -666,11 +666,26 @@
     },
     {
       "n": 36,
-      "estado": "en_curso",
+      "estado": "hecha",
       "plan": "docs/MEJORAS-1000-RONDA2.md",
-      "antes": "pendiente",
       "inicio": "2026-12-08T10:15:00Z",
-      "sesion": "programada 8-dic 10:14"
+      "sesion": "programada 8-dic 10:14",
+      "fin": "2026-12-08T11:20:00Z",
+      "hechos": 46,
+      "parciales": 1,
+      "descartados": 3,
+      "retomas": 0,
+      "commits": {
+        "pub/_lovable": [
+          "c81df3b",
+          "b925175"
+        ],
+        "top-3-hotels": [
+          "8944c61",
+          "cierre"
+        ]
+      },
+      "nota": "35 [x] nuevos + 11 adelantados en T35; T36.25 [~] (Worker pinta las ciudades); 14, 15, 18 [-] sin dato. T37 adelantada: 10 [x] y 1 [~] (a11y_lint). Sin Worker ni coord/c.sh (add_repo no disponible)."
     },
     {
       "n": 37,
