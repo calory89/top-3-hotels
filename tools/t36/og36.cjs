@@ -1,5 +1,5 @@
 // T36.30: OG image per data guide (1200x630, text only: title, lead and the date). Reads the local /data-guides index (server on :8787).
-// Output: /home/claude/webs-estaticas/og/g36/<slug>.jpg (published on pub/_lovable as /og/g36/<slug>.jpg)
+// Output: public/og/g36/<slug>.jpg of this repo (so the build lists them in its asset manifest) and the same files in og/g36 of pub/_lovable
 const { chromium } = require('playwright'); const fs = require('fs');
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const OUT = process.argv[2] || '/home/claude/webs-estaticas/og/g36';
