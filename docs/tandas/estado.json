@@ -473,17 +473,28 @@
   },
   {
    "n": 26,
-   "estado": "en_curso",
+   "estado": "hecha",
    "plan": "docs/MEJORAS-1000-RONDA2.md",
-   "nota": "14 puntos adelantados en T25 (7-dic 22:15): 3, 4, 6, 7, 8, 13, 14, 16, 17, 20, 21, 24, 25 [x]; 10 [~].",
-   "antes": "pendiente",
+   "nota": "14 puntos adelantados en T25 (7-dic 22:15): 3, 4, 6, 7, 8, 13, 14, 16, 17, 20, 21, 24, 25 [x]; 10 [~]. | Programada 7-dic 23:15: los 36 [ ] y 1 [~] que quedaban: 35 [x] (9 ya estaban), 2 [~] (LCP 2,6-2,9 s y og:image compuesta: Worker). Ficha v2 en el origen (src/seo/t26.ts). Adelantados 19 de T27 (16 ya estaban comprobados en navegador; nuevos: CSV y deshacer en /saved, WebApplication). Sin Worker ni coord/c.sh (add_repo no disponible; W en curso).",
    "inicio": "2026-12-07T23:15:00Z",
-   "sesion": "programada 7-dic 23:15"
+   "sesion": "programada 7-dic 23:15",
+   "fin": "2026-12-08T00:15:00Z",
+   "hechos": 48,
+   "parciales": 2,
+   "descartados": 0,
+   "retomas": 0,
+   "commits": {
+    "pub/_lovable": "01f10651",
+    "top-3-hotels": [
+     "8a5e541"
+    ]
+   }
   },
   {
    "n": 27,
    "estado": "pendiente",
-   "plan": "docs/MEJORAS-1000-RONDA2.md"
+   "plan": "docs/MEJORAS-1000-RONDA2.md",
+   "nota": "19 puntos adelantados en T26 (7-dic 23:15): 2, 5, 6, 7, 8, 10, 11, 12, 13, 14, 16, 20, 21, 22, 24, 26, 30, 31, 45 [x]."
   },
   {
    "n": 28,
