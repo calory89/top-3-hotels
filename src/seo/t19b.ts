@@ -371,7 +371,8 @@ export const CUR10 = ["GBP", "USD", "DKK", "SEK", "NOK", "CHF", "PLN", "CZK", "J
 const FB10: Record<string, number> = { GBP: 0.86, USD: 1.08, DKK: 7.46, SEK: 11.4, NOK: 11.6, CHF: 0.94, PLN: 4.3, CZK: 25.2, JPY: 165 };
 export async function rates10(): Promise<{ rates: Record<string, number>; date: string | null }> {
   try {
-    const r = await fetch(`https://api.frankfurter.dev/v1/latest?base=EUR&symbols=${CUR10.join(",")}`, { cf: { cacheEverything: true, cacheTtl: 43200 } } as RequestInit);
+    // T40.33 (adelantado en T39): stop waiting after 4 s; the dated fallback rates are used instead
+    const r = await fetch(`https://api.frankfurter.dev/v1/latest?base=EUR&symbols=${CUR10.join(",")}`, { cf: { cacheEverything: true, cacheTtl: 43200 }, signal: typeof AbortSignal !== "undefined" && "timeout" in AbortSignal ? AbortSignal.timeout(4000) : undefined } as RequestInit);
     if (r.ok) { const j = (await r.json()) as { rates?: Record<string, number>; date?: string }; if (j.rates) return { rates: { ...FB10, ...j.rates }, date: j.date ?? null }; }
   } catch { /* fallback */ }
   return { rates: FB10, date: null };

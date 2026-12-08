@@ -2,7 +2,7 @@
    What it shows comes from the repository at build time: the state of the improvement batches (docs/tandas/estado.json,
    only number, state, counts and dates) and the list of automated checks with a link to each workflow's runs on GitHub
    (the repository is public). No keys, no emails, no visitor data. */
-import ESTADO_SRC from "../../docs/tandas/estado.json?raw";
+import ESTADO from "../../docs/tandas/estado.json";
 import { SITE_UPDATED15 } from "./t15b";
 
 type T = { n: number; estado: string; inicio?: string; fin?: string; hechos?: number; parciales?: number; descartados?: number; retomas?: number };
@@ -30,7 +30,7 @@ export const CHECKS39: [string, string, string][] = [
 
 export function status39(): Response {
   let tandas: T[] = [];
-  try { tandas = (JSON.parse(ESTADO_SRC) as { tandas: T[] }).tandas; } catch { tandas = []; }
+  try { tandas = (ESTADO as unknown as { tandas: T[] }).tandas ?? []; } catch { tandas = []; }
   const count = (e: string) => tandas.filter((t) => t.estado === e).length;
   const rows = tandas.slice().reverse().map((t) =>
     `<tr><td>T${t.n}</td><td><span class="s s-${esc(t.estado)}">${esc(t.estado)}</span></td><td>${t.hechos ?? ""}</td><td>${t.parciales ?? ""}</td><td>${t.descartados ?? ""}</td><td>${esc((t.fin ?? t.inicio ?? "").slice(0, 16).replace("T", " "))}</td></tr>`).join("");

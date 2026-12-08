@@ -2561,12 +2561,18 @@ export async function hotelPagesList(): Promise<HPItem[]> {
   await hpRefresh();
   return hpCache?.rows ?? [];
 }
+// T40.33 (adelantado en T39, 8-dic-2026): the hotel text from Supabase stops waiting after 5 s (before: no limit, a slow
+// answer held the page until the runtime gave up). On timeout the page renders without the long text, as on any error.
 async function hotelPageData(slug: string): Promise<HPRow | null> {
+  const ctl = typeof AbortController !== "undefined" ? new AbortController() : null;
+  const tm = ctl ? setTimeout(() => ctl.abort(), 5000) : null;
   try {
-    const r = await fetch(`${HP_API}?action=get&slug=${encodeURIComponent(slug)}`, { cf: { cacheTtl: 3600, cacheEverything: true } } as RequestInit);
+    const r = await fetch(`${HP_API}?action=get&slug=${encodeURIComponent(slug)}`, { cf: { cacheTtl: 3600, cacheEverything: true }, signal: ctl?.signal } as RequestInit);
     return r.ok ? ((await r.json()) as HPRow) : null;
   } catch {
     return null;
+  } finally {
+    if (tm) clearTimeout(tm);
   }
 }
 const HPT: Record<string, Record<string, string>> = {
