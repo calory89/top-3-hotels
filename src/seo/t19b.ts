@@ -11,9 +11,10 @@ import SPA from "../generated/spa-cities.json";
 import POOLS from "../generated/pools-index.json";
 import JS19_SRC from "./t19-client.js?raw";
 import JS27_SRC from "./t27-client.js?raw";
+import JS28_SRC from "./t28-client.js?raw";
 import { handleT27 } from "./t27";
 
-export const JS19: string = (JS19_SRC as unknown as string) + "\n" + (JS27_SRC as unknown as string);
+export const JS19: string = (JS19_SRC as unknown as string) + "\n" + (JS27_SRC as unknown as string) + "\n" + (JS28_SRC as unknown as string);
 export const L7: Lang[] = ["en", "es", "de", "fr", "it", "pt", "da"];
 export const LOC: Record<Lang, string> = { en: "en-GB", es: "es-ES", de: "de-DE", fr: "fr-FR", it: "it-IT", pt: "pt-PT", da: "da-DK" };
 export const CK = { b: "Budget", v: "Best Value", l: "Luxury" } as const;

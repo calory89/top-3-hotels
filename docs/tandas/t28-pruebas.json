@@ -1,0 +1,99 @@
+{
+ "base": "http://localhost:8788",
+ "date": "2026-12-08T01:34:23.992Z",
+ "browser": "chromium",
+ "checks": [
+  {
+   "name": "menú visible en móvil",
+   "pass": true
+  },
+  {
+   "name": "menú abre con el foco dentro",
+   "pass": true
+  },
+  {
+   "name": "Tab y Mayús+Tab no salen del menú",
+   "pass": true
+  },
+  {
+   "name": "menú con los enlaces de la cabecera, herramientas, mapa y guardados",
+   "pass": true,
+   "info": 10
+  },
+  {
+   "name": "Esc cierra y devuelve el foco al botón",
+   "pass": true
+  },
+  {
+   "name": "idioma anunciado en español",
+   "pass": true
+  },
+  {
+   "name": "3 puntos bajo las picks",
+   "pass": true,
+   "info": 3
+  },
+  {
+   "name": "el punto 3 lleva a la tercera pick",
+   "pass": true
+  },
+  {
+   "name": "sin scroll horizontal en /es/paris",
+   "pass": true
+  },
+  {
+   "name": "tablas anchas enfocables con nombre",
+   "pass": true,
+   "info": 2
+  },
+  {
+   "name": "el final de la página no queda bajo la barra de cookies",
+   "pass": true,
+   "info": "libre"
+  },
+  {
+   "name": "teclado numérico en /es/trip-cost",
+   "pass": true,
+   "info": [
+    "numeric"
+   ]
+  },
+  {
+   "name": "ningún texto de nota bajo 12 px en /rome (390 px)",
+   "pass": true,
+   "info": 0
+  },
+  {
+   "name": "INP de laboratorio < 200 ms (ciudad y portada)",
+   "pass": true,
+   "info": {
+    "/rome": 88,
+    "/": 0
+   }
+  },
+  {
+   "name": "3G lento (400 kbit/s, 400 ms, CPU x4): /rome se pinta",
+   "pass": true,
+   "info": {
+    "lcp": 3224,
+    "load": 6394,
+    "html": 174396
+   }
+  },
+  {
+   "name": "instalable (Android emulado): sin errores de instalabilidad",
+   "pass": true,
+   "info": {
+    "errors": [],
+    "manifest": "http://localhost:8788/manifest.webmanifest"
+   }
+  },
+  {
+   "name": "sin errores de consola",
+   "pass": true,
+   "info": []
+  }
+ ],
+ "pass": 17,
+ "fail": 0
+}

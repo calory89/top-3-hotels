@@ -13,4 +13,4 @@ http.createServer(async(req,res)=>{try{
  else { const body=['GET','HEAD'].includes(req.method)?undefined:await new Promise(ok=>{let b='';req.on('data',c=>b+=c);req.on('end',()=>ok(b))});
    r=await w.fetch(new Request(u,{method:req.method,headers:req.headers,body,redirect:'manual'}),{ASSETS},{waitUntil(){},passThroughOnException(){}}); }
  const h={};r.headers.forEach((v,k)=>h[k]=v);res.writeHead(r.status,h);res.end(Buffer.from(await r.arrayBuffer()));
-}catch(e){res.writeHead(500);res.end(String(e.stack))}}).listen(8787,()=>console.log('up'));
+}catch(e){res.writeHead(500);res.end(String(e.stack))}}).listen(Number(process.env.PORT||8787),()=>console.log('up'));

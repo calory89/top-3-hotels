@@ -21,3 +21,12 @@ Otras reglas que ya se cumplen (comprobadas en vivo el 26-nov):
 - favicon.ico de /brand: 3,5 KB (antes 15 KB).
 
 Pendiente: las fuentes (/fonts/*) salen con `max-age=0, must-revalidate`; las sirve el Worker top3-live o Pages delante del origen, así que el cambio va con el Worker (Necesita a Carlos). La subida de la ciudad de 181 a 191 KB en T16 viene de los nombres de token en el CSS en línea (comprimido son unos cientos de bytes); el plan para bajarla es T17.3 (CSS a hoja cacheada).
+
+## Revisión del 8-dic-2026 (T28 y T29 adelantados, programada)
+- Límites nuevos en `tools/t16/budget_check.py`: ciudad 182 KB y país 345 KB (la ciudad pasó de 166 a 172 KB con los bloques de T23 a T27: "En resumen", fuentes, acordeón de preguntas y filtros). El CI semanal fallaba desde entonces.
+- CSS común: el Worker ya la sirve como archivo cacheado en visitas repetidas (`gCss`, primera visita en línea); en el origen son 55 KB de los 172 KB de la ciudad.
+- Medido en local (iPhone 13): ciudad 13 a 15 peticiones, 1.384 a 1.451 nodos DOM, ~76 KB de JS compartido en 3 archivos con `defer` (cacheados un año); país 3.544 nodos.
+- En vivo: HTML con brotli; `/_t3/js17/*` y `/fonts/*` con `max-age=31536000, immutable` (las fuentes ya no salen con `max-age=0`); 103 Early Hints en la página de país; un solo `preconnect`; speculation rules con `eagerness: moderate` (prefetch al pasar el ratón); 0 polyfills.
+- Mapas: la hoja de estilo de MapLibre se carga con el script, cuando el mapa se acerca a la pantalla (antes se pedía en cada ciudad).
+- Imagen más pesada del build: src/assets/hotel-value-1.jpg de 284 a 194 KB (1024 px); ninguna pasa de 200 KB.
+- 3G lento (400 kbit/s, 400 ms, CPU x4) en /rome local: LCP 3,2 s, load 6,4 s (tools/t28/t28.cjs).
