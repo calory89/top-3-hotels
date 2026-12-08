@@ -569,28 +569,32 @@
   },
   {
    "n": 31,
-   "estado": "en_curso",
+   "estado": "hecha",
    "plan": "docs/MEJORAS-1000-RONDA2.md",
    "inicio": "2026-12-08T06:15:00Z",
    "sesion": "programada 8-dic 06:15 (retoma 2)",
-   "fin": "2026-12-08T05:40:00Z",
-   "hechos": 31,
-   "parciales": 6,
+   "fin": "2026-12-08T07:40:00Z",
+   "hechos": 42,
+   "parciales": 7,
    "descartados": 1,
-   "retomas": 1,
+   "retomas": 2,
    "commits": {
-    "pub/_lovable": "301180399",
+    "pub/_lovable": [
+     "301180399",
+     "31720a1"
+    ],
     "top-3-hotels": [
-     "1cdf6eb"
+     "1cdf6eb",
+     "81bebb9"
     ]
    },
-   "nota": "8-dic 04:15 (programada): 31 [x], 6 [~], 1 [-] (GSC), 12 [ ] para la retoma (eventos en 7 idiomas T31.3, mayúsculas DE, plurales, fechas relativas, alt, JSON-LD, estados vacíos, 404, llms.txt, FAQ, barrios, compuestos DA). Sin Worker ni coord/c.sh (claude-ops no añadido a esta tarea; W en curso). Wikidata SPARQL limitado a 1 petición/min.",
-   "antes": "parcial"
+   "nota": "8-dic 04:15 (programada): 31 [x], 6 [~], 1 [-] (GSC), 12 [ ] para la retoma (eventos en 7 idiomas T31.3, mayúsculas DE, plurales, fechas relativas, alt, JSON-LD, estados vacíos, 404, llms.txt, FAQ, barrios, compuestos DA). Sin Worker ni coord/c.sh (claude-ops no añadido a esta tarea; W en curso). Wikidata SPARQL limitado a 1 petición/min. | Retoma 2 (programada 8-dic 06:15): los 12 [ ] cerrados (11 [x], 1 [~] la 404 que en vivo pinta el Worker), 6 [~] repasados (T31.12 y T31.21 a [x]; T31.24 a [~] porque el llms.txt en vivo es del Worker). Adelantados 37 puntos de T32 (31 [x], 5 [~], 1 [-]). Sin Worker ni coord/c.sh (add_repo no disponible; W en curso)."
   },
   {
    "n": 32,
    "estado": "pendiente",
-   "plan": "docs/MEJORAS-1000-RONDA2.md"
+   "plan": "docs/MEJORAS-1000-RONDA2.md",
+   "nota": "37 puntos adelantados en la retoma 2 de T31 (8-dic 06:15): 31 [x], 5 [~], 1 [-]. Quedan 14 [ ] y 5 [~]."
   },
   {
    "n": 33,
