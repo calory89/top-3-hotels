@@ -11,7 +11,12 @@ jobs:
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
-      - run: DELAY=2 python3 tools/t30/links_audit.py https://www.top3hotels.com 12 > links-audit.json
+      # 18-dic-2026: el informe iba solo al archivo y el log del paso quedaba vacio cuando fallaba; ahora se ve el recuento y 3 ejemplos
+      - run: |
+          s=0
+          DELAY=2 python3 tools/t30/links_audit.py https://www.top3hotels.com 12 > links-audit.json || s=$?
+          python3 -c "import json; d = json.load(open('links-audit.json')); print('pages and links:', d.get('counts')); print('problems:', d.get('problems')); [print(' ', k, '|', x[:200]) for k, v in (d.get('examples') or {}).items() for x in v[:3]]" | tee -a "$GITHUB_STEP_SUMMARY" || true
+          exit $s
       - if: always()
         uses: actions/upload-artifact@v4
         with: { name: links-audit, path: links-audit.json, retention-days: 14 }

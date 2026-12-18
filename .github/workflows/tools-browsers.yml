@@ -15,9 +15,19 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: npm install --no-save --no-audit --no-fund playwright@1.49.1 axe-core@4.10.2 && npx playwright install --with-deps ${{ matrix.browser }}
-      - run: node tools/t27/tools.cjs https://www.top3hotels.com --browser=${{ matrix.browser }} ${{ matrix.browser == 'chromium' && '--axe' || '' }} --shots=$PWD/shots > result.json; s=$?; cat result.json; exit $s
+      # 18-dic-2026: el paso corre con "bash -e", asi que "node ... > result.json; s=$?; cat ..." cortaba en cuanto node devolvia 1
+      # y el log quedaba vacio (el 14-dic WebKit fallo 21 de 99 pruebas y no se veia cual). Ahora "|| s=$?" y se listan los fallos.
+      - run: |
+          s=0
+          node tools/t27/tools.cjs https://www.top3hotels.com --browser=${{ matrix.browser }} ${{ matrix.browser == 'chromium' && '--axe' || '' }} --shots=$PWD/shots > result.json || s=$?
+          node tools/ci/failed.cjs result.json
+          exit $s
       # T28.30, T28.31: mobile checks of tools/t28/t28.cjs in the same browser (iPhone 13 viewport)
-      - run: node tools/t28/t28.cjs https://www.top3hotels.com --browser=${{ matrix.browser }} --shots=$PWD/shots28 > result28.json; s=$?; cat result28.json; exit $s
+      - run: |
+          s=0
+          node tools/t28/t28.cjs https://www.top3hotels.com --browser=${{ matrix.browser }} --shots=$PWD/shots28 > result28.json || s=$?
+          node tools/ci/failed.cjs result28.json
+          exit $s
         if: always()
       - uses: actions/upload-artifact@v4
         if: always()
