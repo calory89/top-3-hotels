@@ -46,7 +46,9 @@ Documento de la T30.31 (ronda 2, 8-dic-2026). Comprobación automática: `python
 - `sid` dice plantilla y posición: `t3city-g` (resumen de las 3 picks), `t3city-b`/`-v`/`-l` (tarjetas), `t3city-t` (tabla), `t3city-q` (respuestas rápidas), `t3city-s` y `t3city-s3` (barras fijas), `t3city-all` (todos los hoteles de la ciudad), `t3alt` (alternativas si no hay disponibilidad), `t3near`, `t3list`, `t3hotel`, `t3gym`, `t3gymsrc`, `t3pool`, `t3poolsrc`, `t3guide`, `t3bv`, `t3web` (enlaces de Booking que el cliente envuelve al pulsar).
 - URL de Booking: página del hotel (`/hotel/<pais>/<slug>.html`) con `no_rooms=1&group_adults=2`, `lang` del idioma de la página (en-gb, es, de, fr, it, pt-pt, da) y `selected_currency`.
 - Moneda: el origen pone EUR; desde la T30 el cliente cambia `selected_currency` a la moneda que el visitante eligió en la página (o la que la página dedujo del idioma del navegador, la misma en que pinta los precios) justo al pulsar.
-- Sin fechas: ninguna tarjeta manda `checkin`/`checkout` (regla de Carlos). Solo el formulario "Planifica" de la ciudad añade fechas cuando el visitante las escribe.
+- Fechas: las tarjetas no enseñan fechas (regla de Carlos, 2-nov). El origen no manda `checkin`/`checkout`; el formulario "Planifica" de la ciudad los añade cuando el visitante los escribe.
+- Fechas en vivo (revisado el 19-dic-2026): el Worker `top3-live` sí pone fechas dentro del enlace, que no se ven en la tarjeta. `gFixCJ` (desde el 21-nov) pone el primer fin de semana a partir de dos semanas vista (salta Navidad y Año Nuevo) en los enlaces de ciudad, portada y ficha que no llevan fecha o la llevan pasada, para que Booking abra con precio. Desde la v26w25 (19-dic) `ncLink` hace lo mismo en gimnasios, piscinas, familia, mascotas, accesibles, spa, aeropuerto y estación, que mandaban las fechas del precio de referencia aunque ya hubieran pasado (el 19-dic salían con entrada el 15-dic).
+- Qué comprueba la auditoría (`tools/t30/links_audit.py`): falla con fechas mal (entrada anterior a hoy, formato roto o salida que no es posterior a la entrada) y cuenta los enlaces con fecha en `counts.links_with_dates`. Si Carlos prefiere enlaces sin ninguna fecha, hay que quitarlas en el Worker (`gFixCJ`, `gcjL`, `ncLink`), no en el origen.
 - Gimnasios y piscinas: solo hay botón de Booking si el hotel tiene página real en Booking; si no, enlace a la web del hotel o nada (Booking ya no resuelve búsquedas de texto libre).
 
 ### Atributos
@@ -64,3 +66,10 @@ Documento de la T30.31 (ronda 2, 8-dic-2026). Comprobación automática: `python
 ### Resultado del 8-dic-2026 (local, 327 páginas, 3.470 enlaces)
 - 0 sin `sponsored`, 0 sin `sid`, 0 con fechas, 0 con idioma distinto de la página, 0 promesas de precio, 0 textos de escasez, 0 enlaces de afiliado en páginas legales.
 - Antes de la T30, en la misma muestra: 195 botones de gimnasios, piscinas y barra fija sin el nombre del hotel en su nombre accesible; ahora 0.
+
+### Resultado del 19-dic-2026 (en vivo, con el Worker delante)
+- El semanal del 14-dic dio en vivo 2.274 de 3.434 enlaces con fecha (los pone el Worker, ver "Fechas en vivo"), 526 botones sin el nombre del hotel y 1 enlace sin `sponsored`.
+- Fechas pasadas: los enlaces de spa, gimnasios, piscinas, aeropuerto y estación llevaban la fecha del precio de referencia ya pasada. Arreglado en el Worker v26w25.
+- Botones sin nombre: eran de plantillas del Worker (barra fija, vs, guías, gimnasios, piscinas, familia, mascotas, accesibles, spa, aeropuerto, estación, ficha y tarjetas de ciudades nuevas). El nombre solo se ponía con JavaScript al cargar, o no se ponía. Ahora va en el HTML (v26w25 y v26w26).
+- El enlace "sin `sponsored`" era de otra web (`ebooking.com`, fuente de una piscina): la auditoría confundía ese dominio con Booking. Corregido en la auditoría.
+- `/how-we-earn-money` no existe (404): la auditoría mira ahora `/affiliate-disclosure`.
