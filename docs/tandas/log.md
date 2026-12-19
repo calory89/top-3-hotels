@@ -310,7 +310,7 @@ Publicado por `claude-ops` (`data/g100/worker.js` + `jobs/t3g_deploy.py`, commit
 
 - Fechas pasadas en enlaces de Booking: las páginas de spa, gimnasios, piscinas, familia, mascotas, accesibles, aeropuerto y estación mandaban la fecha del precio de referencia aunque ya hubiera pasado (el 19-dic, entrada el 15-dic en `/de/poiana-brasov/spa-hotels`). `ncLink` pone ahora el fin de semana por defecto cuando la entrada es anterior a hoy.
 - Fechas dentro del enlace: se quedan (el Worker las pone desde el 21-nov y la regla de Carlos es que la tarjeta no las enseñe). La auditoría `tools/t30/links_audit.py` falla solo con fechas mal y cuenta las demás en `links_with_dates`; `docs/booking-links.md` lo explica.
-- Botones sin el nombre del hotel: 13 plantillas del Worker llevan ahora `aria-label` con el hotel en el HTML (barra fija traducida, vs, guías, gimnasios, piscinas, familia, mascotas, accesibles, spa, aeropuerto, estación, ficha, tarjetas de ciudades nuevas).
+- Botones sin el nombre del hotel: 11 plantillas del Worker llevan ahora `aria-label` con el hotel en el HTML (barra fija traducida, vs, guías, gimnasios, piscinas, familia, mascotas, accesibles, spa, aeropuerto, estación, ficha, tarjetas de ciudades nuevas).
 - Fuera la cabecera `content-security-policy-report-only` (21 de 99 pruebas de WebKit fallaban por su aviso de consola; sus tres reglas siguen en la política que sí se aplica).
 - La frase de vídeos solo se añade a la descripción si cabe en 158 caracteres (`/da/copenhagen` tenía 159, ahora 141).
 - Auditoría: `ebooking.com` ya no cuenta como Booking (era el único «sin `sponsored`») y la página de divulgación que se mira es `/affiliate-disclosure` (`/how-we-earn-money` no existe).
