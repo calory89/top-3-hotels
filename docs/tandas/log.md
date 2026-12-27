@@ -315,3 +315,10 @@ Publicado por `claude-ops` (`data/g100/worker.js` + `jobs/t3g_deploy.py`, commit
 - La frase de vídeos solo se añade a la descripción si cabe en 158 caracteres (`/da/copenhagen` tenía 159, ahora 141).
 - Auditoría: `ebooking.com` ya no cuenta como Booking (era el único «sin `sponsored`») y la página de divulgación que se mira es `/affiliate-disclosure` (`/how-we-earn-money` no existe).
 - Sigue pendiente (necesita tanda): precios de /hobart y /rio-de-janeiro, 12 `includesAttraction` vacíos, 52 avisos de i18n, presupuesto de peso de /es/rome y /country/italy, secreto `T3_KEY`.
+
+## 27-dic-2026: Worker top3-live v27w1, página de ciudad «3 hoteles primero» (capa u50)
+- Orden nuevo en las ~2.789 ciudades x 7 idiomas: portada, los 3 hoteles, fechas, herramientas y explicaciones. En móvil la primera tarjeta pasa de ~2.560 px a ~710 px (ciudades nuevas: de ~1.270 a ~740); en escritorio, de ~1.700 a ~460. No se pierde texto: lo largo de cada tarjeta va en «Más sobre este hotel».
+- Tarjeta: nombre, zona, precio, última comprobación semanal de ese hotel y botón de reserva arriba.
+- Error corregido (u7Cards): todos los hoteles de Lujo del catálogo principal decían «ningún 5 estrellas cumple nuestras reglas», aunque el elegido tuviera 5 estrellas.
+- Menú de escritorio sin etiquetas pisadas, una sola fila de puntos, 404 sin desbordar en móvil, /xx/null -> 301 a la página padre.
+- Código: claude-ops data/g100/worker.js (+ entry.js); se publica con jobs/t3g_deploy.py. Deshacer: hacer que u50() devuelva t.
