@@ -356,3 +356,4 @@ Publicado por `claude-ops` (`data/g100/worker.js` + `jobs/t3g_deploy.py`, commit
 - pub/_lovable b66e84fb (vuelta atrás: 24db5eff). Worker v27w10: el índice de las guías ya no incluye los títulos del pie.
 - OJO TAMAÑO: el bundle queda en 25.249 KiB de 25.600. El siguiente lote debe cargar sus datos como archivo estático (como `public/data/t3d/*`), no dentro del bundle.
 - Medir por SID y Search Console hacia el 29-ene.
+- 23:35: hoteles de nichos 2 fuera del bundle (`public/data/t3d/niche2.<hash>.json`, índice `niche2-index.json`); bundle 24.782 KiB. Guías relacionadas por tema (6). Botón "Todos los hoteles": regiones y países con código o página exacta de Booking (`BK_PLACE`); "Mallorca" abría solo Palma. Nota: `ss=` vuelve a resolver bien en Booking (comprobado con Tenerife, Okinawa, Fujikawaguchiko).

@@ -23,6 +23,15 @@ type Th = "tattoo" | "onsen" | "swimup" | "privpool" | "slides" | "heated" | "la
 const D = (N2 as unknown as { d: Record<Th, Record<string, Pg>> }).d;
 const NM = (N2 as unknown as { n: Record<string, [string, string, string, string]> }).n;
 const CHECKED = "2027-01-01";
+/** What Booking.com needs for the "all hotels" button when our page name is not one of its destinations: a region id ("#..."), a country page ("/..."), or a cleaner search text.
+ *  Without it "Mallorca" opened Palma only, and double names ("Atami and Izu") matched nothing useful (1 Jan 2027). */
+const BK_PLACE: Record<string, string> = {
+  mallorca: "#767", santorini: "#1513", crete: "#811", mykonos: "#2813",
+  spain: "/country/es", greece: "/country/gr", turkey: "/country/tr", egypt: "/country/eg", cyprus: "/country/cy", mexico: "/country/mx", thailand: "/country/th", malta: "/country/mt",
+  "canary-islands": "Canary Islands", arima: "Kobe, Japan", atami: "Atami, Japan", fethiye: "Fethiye, Turkey", kinosaki: "Toyooka, Japan", kusatsu: "Kusatsu, Gunma, Japan",
+  "mount-fuji": "Fujikawaguchiko, Japan", takayama: "Takayama, Japan", zante: "Zakynthos, Greece", kos: "Kos, Greece", okinawa: "Okinawa, Japan",
+};
+
 /** The index above is in the bundle; the hotels of every page are one static file, fetched on first use (tools/niche2/split.py). */
 let loaded: Promise<void> | null = null;
 const load = () =>
@@ -144,7 +153,14 @@ export async function niche2Page(t: Th, key: string, L: LL) {
   const { bySlug } = await data();
   const h1 = X.h.replace("{p}", where);
   const B = BKD as unknown as Record<string, number>;
-  const base = (c && bkCityUrl(B[c.id] ?? B[c.slug], L)) || `https://www.booking.com/searchresults.html?ss=${encodeURIComponent(t === "view" ? NM[pg.city!]?.[0] ?? c?.city ?? nm : NM[key]?.[0] ?? nm)}&group_adults=${t === "fam5" ? 5 : 2}&no_rooms=1&group_children=0&lang=${en ? "en-gb" : "es"}`;
+  const tail = `group_adults=${t === "fam5" ? 5 : 2}&no_rooms=1&group_children=0&lang=${en ? "en-gb" : "es"}`, bp = BK_PLACE[key];
+  const base =
+    (c && bkCityUrl(B[c.id] ?? B[c.slug], L)) ||
+    (bp?.startsWith("/")
+      ? `https://www.booking.com${bp}${en ? ".en-gb" : ".es"}.html`
+      : bp?.startsWith("#")
+        ? `https://www.booking.com/searchresults.html?dest_id=${bp.slice(1)}&dest_type=region&${tail}`
+      : `https://www.booking.com/searchresults.html?ss=${encodeURIComponent(bp ?? (t === "view" ? NM[pg.city!]?.[0] ?? c?.city ?? nm : NM[key]?.[0] ?? nm))}&${tail}`);
   const u = new URL(base);
   if (t === "fam5") u.searchParams.set("group_adults", "5");
   const all = CJ_BOOKING(u.toString(), `t3n2-${t}-all`);
