@@ -348,3 +348,11 @@ Publicado por `claude-ops` (`data/g100/worker.js` + `jobs/t3g_deploy.py`, commit
 - El índice /adults-only-hotels (7 idiomas) lo sirve el Worker (gdPage), no el origen: desde v27w7 enlaza las 7 ciudades.
 - Nota = media de las últimas reseñas (`av`), no la nota de hotel de LiteAPI, que viene redondeada.
 - Publicado: pub/_lovable 78868096 (rollback 8d0956f9); Worker claude-ops 58731b1b. SID de CJ: `t3ni-<tema>-<s|l|b|all>`. Medir hacia el 29-ene.
+
+## 1-ene-2027 (noche) · Nichos 2 y guías
+- 11 temas nuevos EN/ES, 323 destinos + 11 portadas = 668 páginas (`src/seo/niche2.ts`, `src/generated/niche2.json`): tatuajes en onsen, onsen privado, swim-up, piscina privada, toboganes, climatizada exterior, río lento, balcón, cocina, familias de 5, vistas. SID CJ `t3n2-<tema>-<s|l|b|all>`.
+- 12 guías EN/ES (24 URL) con cifras calculadas de 18.855 hoteles (`tools/niche2/`): también pádel, gatos y jacuzzi en la habitación. Enlaces de guías: SID `t3guide`.
+- Comprobado: 668 páginas sin fallos, 1.242 enlaces internos en 200, site39 477 PASS / 1 WARN / 0 FAIL, sin desbordes en móvil. En vivo revisadas a mano: 2 de Phuket (EN/ES), portada swim-up, guías de pádel y tatuajes. En Booking, el enlace por ubicación devuelve el hotel el primero (Yoshimatsu, Hakone).
+- pub/_lovable b66e84fb (vuelta atrás: 24db5eff). Worker v27w10: el índice de las guías ya no incluye los títulos del pie.
+- OJO TAMAÑO: el bundle queda en 25.249 KiB de 25.600. El siguiente lote debe cargar sus datos como archivo estático (como `public/data/t3d/*`), no dentro del bundle.
+- Medir por SID y Search Console hacia el 29-ene.
