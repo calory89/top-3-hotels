@@ -6,7 +6,7 @@
  */
 import NI from "../generated/niche.json";
 import BKD from "../generated/booking-dest.json";
-import { BK_NEAR_TX, CJ_BOOKING, bkNear, data, esc, fbAttr, noPhotoBox, P, page, SITE } from "./site";
+import { BK_NEAR_TX, CJ_BOOKING, data, esc, fbAttr, noPhotoBox, P, page, SITE } from "./site";
 import { bkCityUrl } from "./bk";
 import { cityName } from "./organic";
 import { CSS_GYM } from "./pools";
@@ -60,9 +60,11 @@ const tagText = (k: string, th: Theme, L: LL): string => {
 };
 const okTag = (k: string, th: Theme) => (k === "room" || k === "priv" ? th === "sauna" || th === "tub" : th === "adults" ? false : th === "yoga" ? k === "free" : k === "warm" || k === "cold" ? th !== "sauna" : true);
 
-const num = (n: number, L: LL) => n.toLocaleString(L === "es" ? "es-ES" : "en-US");
-const dec = (n: number, L: LL) => (L === "es" ? n.toFixed(1).replace(".", ",") : n.toFixed(1));
-const stars = (n: number) => (n ? "★".repeat(Math.round(n)) : "");
+/** Booking search at the exact location, any property type (bkNear only returns type "hotel": ryokans, resorts and aparthotels were missing). */
+export const bkAt = (g: [number, number], sid: string) => CJ_BOOKING(`https://www.booking.com/searchresults.html?dest_type=latlong&latitude=${g[0]}&longitude=${g[1]}&radius=1&order=distance_from_search&group_adults=2&no_rooms=1&group_children=0&selected_currency=EUR`, sid);
+export const num = (n: number, L: LL) => n.toLocaleString(L === "es" ? "es-ES" : "en-US");
+export const dec = (n: number, L: LL) => (L === "es" ? n.toFixed(1).replace(".", ",") : n.toFixed(1));
+export const stars = (n: number) => (n ? "★".repeat(Math.round(n)) : "");
 const de = (c: string) => `de ${c}`;
 
 /** What guests say, only from counts: how many of the latest reviews mention it, and how many of the newest mentions are not in the complaints part. */
@@ -87,13 +89,13 @@ function cta(x: Pick, th: Theme, t: Tier, slug: string, all: string | null, L: L
   const at = `rel="sponsored nofollow noopener" target="_blank" data-city="${esc(slug)}" data-cat="${t}" data-p="booking"`;
   const sid = `t3ni-${th}-${t[0]}`;
   if (x.b) { const l = L === "en" ? "Check price & availability" : "Ver precio y disponibilidad"; return `<div class="ctas"><a class="btn" href="${esc(CJ_BOOKING(x.b, sid))}" ${at} data-t="check_availability" aria-label="${esc(`${l}: ${x.n}`)}">${esc(l)} ↗</a></div>`; }
-  if (x.g) { const [l, nt] = BK_NEAR_TX[L]!; return `<div class="ctas"><a class="btn" href="${esc(bkNear(x.g, sid))}" ${at} data-t="check_availability" aria-label="${esc(`${l}: ${x.n}`)}">${esc(l)} ↗</a></div><p class="note" style="margin:0;font-size:12.5px">${esc(nt)}</p>`; }
+  if (x.g) { const [l, nt] = BK_NEAR_TX[L]!; return `<div class="ctas"><a class="btn" href="${esc(bkAt(x.g, sid))}" ${at} data-t="check_availability" aria-label="${esc(`${l}: ${x.n}`)}">${esc(l)} ↗</a></div><p class="note" style="margin:0;font-size:12.5px">${esc(nt)}</p>`; }
   return all ? `<div class="ctas"><a class="btn" href="${esc(all)}" ${at} data-t="check_availability">${L === "en" ? "See it on Booking.com" : "Verlo en Booking.com"} ↗</a></div>` : "";
 }
 
-const CSS = `.ni .ans{border-left:3px solid #d83b51;background:rgba(127,127,127,.07);padding:13px 16px;border-radius:8px;margin:12px 0 16px;font-size:16.5px;line-height:1.55}.ni .say{font-size:14.5px;background:rgba(31,122,90,.09);border-radius:10px;padding:9px 11px}.ni .tg{list-style:none;margin:0;padding:0;display:grid;gap:5px;font-size:14px}.ni .tg li{padding-left:18px;position:relative}.ni .tg li:before{content:"•";position:absolute;left:4px}.ni .tg li.key{font-weight:700}.ni .tw{overflow-x:auto;margin:6px 0 24px}.ni table{border-collapse:collapse;width:100%;min-width:560px;font-size:14.5px}.ni th,.ni td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line)}.ni h2.s{font-size:24px;margin:28px 0 8px}.ni .pill{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:8px 0 20px}.ni .pill a{display:inline-flex;align-items:center;min-height:40px;padding:6px 14px;border:1px solid var(--line);border-radius:99px;text-decoration:none;color:inherit;font-size:14.5px}.ni details{border-bottom:1px solid var(--line);padding:10px 0}.ni summary{cursor:pointer;font-weight:650;min-height:28px}.ni .allb{margin:4px 0 22px}`;
+export const CSS = `.ni .ans{border-left:3px solid #d83b51;background:rgba(127,127,127,.07);padding:13px 16px;border-radius:8px;margin:12px 0 16px;font-size:16.5px;line-height:1.55}.ni .say{font-size:14.5px;background:rgba(31,122,90,.09);border-radius:10px;padding:9px 11px}.ni .tg{list-style:none;margin:0;padding:0;display:grid;gap:5px;font-size:14px}.ni .tg li{padding-left:18px;position:relative}.ni .tg li:before{content:"•";position:absolute;left:4px}.ni .tg li.key{font-weight:700}.ni .tw{overflow-x:auto;margin:6px 0 24px}.ni table{border-collapse:collapse;width:100%;min-width:560px;font-size:14.5px}.ni th,.ni td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line)}.ni h2.s{font-size:24px;margin:28px 0 8px}.ni .pill{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:8px 0 20px}.ni .pill a{display:inline-flex;align-items:center;min-height:40px;padding:6px 14px;border:1px solid var(--line);border-radius:99px;text-decoration:none;color:inherit;font-size:14.5px}.ni details{border-bottom:1px solid var(--line);padding:10px 0}.ni summary{cursor:pointer;font-weight:650;min-height:28px}.ni .allb{margin:4px 0 22px}`;
 
-async function names() {
+export async function names() {
   const { byId, bySlug } = await data();
   return { byId, bySlug };
 }

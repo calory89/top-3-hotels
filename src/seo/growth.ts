@@ -1,4 +1,5 @@
 import { nicheLlms } from "./niche";
+import { niche2Llms } from "./niche2";
 /* Growth pages: open data, llms.txt, price index and press-ready data pages.
    Everything here is computed from the same catalogue the city pages use. Nothing is invented:
    prices are the stored reference rates (2 nights, 2 adults, 10 to 12 Nov 2026), scores and review counts come from Booking.com snapshots. */
@@ -311,7 +312,7 @@ async function filterWinnersTxt() {
     out.push(`\n# Picks that list family rooms (${fam.length} cities)\n\n> ${note}\n\n${fam.join("\n")}`);
     out.push(`\n# Picks that allow pets (${pet.length} cities)\n\n> ${note}\n\n${pet.join("\n")}`);
   }
-  out.push(`\n# Hotels with a sauna, hot tub, rooftop or indoor pool, yoga, hot springs or adults only\n\n> Three hotels per city, checked against recent guest reviews.\n\n${nicheLlms(SITE).join("\n")}`);
+  out.push(`\n# Hotels with a sauna, hot tub, rooftop or indoor pool, yoga, hot springs or adults only\n\n> Three hotels per city, checked against recent guest reviews.\n\n${[...nicheLlms(SITE), ...niche2Llms(SITE)].join("\n")}`);
   // T11.37: events with the next official dates (or the usual season when none are published)
   {
     const ev = EVENTS.map((e) => { const x = nextEd(e); return `- ${e.name} (${SITE}/lists/${e.slug}): ${x ? `${x.start} to ${x.end}, ${x.place}. Official source: ${x.src}` : `usually ${e.when}; official dates not published yet`}`; });
