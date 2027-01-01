@@ -336,7 +336,7 @@ Publicado por `claude-ops` (`data/g100/worker.js` + `jobs/t3g_deploy.py`, commit
 
 ## 1-ene-2027 · todos los hoteles con foto y botón de Booking en piscinas y gimnasios
 
-- Los 130 hoteles sin foto: 40 con la suya (Booking.com y LiteAPI), 43 picks cambiadas por un hotel real de la misma ciudad y categoría (piscina o gimnasio comprobado en la ficha de LiteAPI, nota y opiniones), 47 retiradas porque no había ninguno comprobable (eran residencias de mayores, apartamentos sueltos, campings u hoteles de otro pueblo). /gyms/san-jose-united-states tenía 3 hoteles de Costa Rica.
+- Los 130 hoteles sin foto: 39 con la suya (Booking.com y LiteAPI), 43 picks cambiadas por un hotel real de la misma ciudad y categoría (piscina o gimnasio comprobado en la ficha de LiteAPI, nota y opiniones), 48 retiradas porque no había ninguno comprobable (eran residencias de mayores, apartamentos sueltos, campings u hoteles de otro pueblo). /gyms/san-jose-united-states tenía 3 hoteles de Costa Rica.
 - /varanasi: el hotel económico ya no está en Booking.com; ahora Hotel Ananya Inn (`overrides.json`, con sus fechas de referencia `ci`/`co`).
 - 1.300 picks sin botón de Booking ahora lo tienen, por coordenadas (`bkNear`, ver docs/booking-links.md).
 - /pools/cremona y /pools/liepaja se quedan sin picks: 301 a la ciudad. `q-xx.bstatic.com/...&a=` son fotos del conector de Booking: no tocar la URL.
