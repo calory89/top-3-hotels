@@ -13,7 +13,7 @@
       "hotel": "The Grand, York",
       "stars": 5,
       "area": "City Centre",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/cedar-court-grand.html",
       "website": null,
       "pool": {
         "kind": [
@@ -38,7 +38,12 @@
         "https://carsandstays.delta.com/hotels/5489-york"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/5368655.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/6658166.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Delta Hotels by Marriott York",
@@ -72,7 +77,12 @@
         "https://www.marriott.com/en-us/hotels/lbayd-delta-hotels-york/overview/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/469612152.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/469612196.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Best Western Kilima Hotel",
@@ -104,7 +114,12 @@
         "https://www.york-hotels.org/best-western-kilima.en.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/290028422.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/61142205.jpg",
+        "th": 1
+      }
     }
   }
 }

@@ -13,7 +13,7 @@
       "hotel": "Wyndham Costa del Sol Arequipa",
       "stars": 5,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/pe/wyndham-costa-del-sol-arequipa.html",
       "website": null,
       "pool": {
         "kind": [
@@ -36,13 +36,18 @@
         "https://www.travelmyth.co.uk/Arequipa/Hotels/pool-five_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/423194081.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/247732127.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Casa Andina Select Arequipa Plaza",
       "stars": 4,
       "area": "Plaza de Armas",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/pe/casa-andina-select-arequipa-plaza.html",
       "website": null,
       "pool": {
         "kind": [
@@ -65,7 +70,12 @@
         "https://www.travelmyth.co.uk/Arequipa/Hotels/pool-four_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/390534972.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/390534753.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hotel Boutique Villa Elisa",
@@ -93,7 +103,12 @@
         "https://www.travelmyth.co.uk/Arequipa/Hotels/pool-three_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/179928357.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/39917721.jpg",
+        "th": 1
+      }
     }
   }
 }

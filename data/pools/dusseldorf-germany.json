@@ -13,7 +13,7 @@
       "hotel": "Hotel Kö59 Düsseldorf - Member of Hommage Luxury Hotels Collection",
       "stars": 5,
       "area": "Stadtmitte",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/dorint-duesseldorf.html",
       "website": null,
       "pool": {
         "kind": [
@@ -39,7 +39,12 @@
         "https://us.trip.com/hotels/star5/city/de/dusseldorf.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/579102012.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/263449978.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Maritim Hotel Düsseldorf",
@@ -69,7 +74,11 @@
         "https://us.trip.com/hotels/dusseldorf-hotel-detail-2562144/maritim-hotel-dsseldorf/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/34020468.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/34018563.jpg"
+      }
     },
     "budget": null
   }

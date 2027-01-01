@@ -13,7 +13,7 @@
       "hotel": "AX The Palace",
       "stars": 5,
       "area": "Sliema",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/mt/the-palace.html",
       "website": null,
       "pool": {
         "kind": [
@@ -37,13 +37,18 @@
         "https://www.travelmyth.co.uk/Sliema/Hotels/pool-five_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/154807777.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/376060367.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Waterfront",
       "stars": 4,
       "area": "Sliema",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/mt/the-waterfront.html",
       "website": null,
       "pool": {
         "kind": [
@@ -71,7 +76,11 @@
         "https://uk.hotels.com/ho324120/waterfront-sliema-malta/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/302233805.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/243377342.jpg"
+      }
     },
     "budget": {
       "hotel": "Plaza Regency Hotels",
@@ -106,7 +115,12 @@
         "https://plazaregencyhotels.com-malta.com/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_f2613c99_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_e8ff197d_z.jpg",
+        "th": 1
+      }
     }
   }
 }

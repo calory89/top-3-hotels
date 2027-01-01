@@ -43,13 +43,18 @@
         "https://www.super.com/travel/hotels/kongresshotel-potsdam-am-templiner-see-potsdam/1G4NJLlq"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/597191221.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/499919453.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Dorint Hotel Potsdam",
       "stars": 4,
       "area": "Nördliche Vorstadt (Jägerallee 20)",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/berlin-potsdam.html",
       "website": null,
       "pool": {
         "kind": [
@@ -76,7 +81,11 @@
         "https://in.trip.com/hotels/swimming-pool/city/de/potsdam.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/355756280.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/463979362.jpg"
+      }
     },
     "budget": null
   }

@@ -13,7 +13,7 @@
       "hotel": "City Park Hotel & Residence",
       "stars": 5,
       "area": "Grunwald",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/pl/hotelnotuscityparkresidencepoznan.html",
       "website": null,
       "pool": {
         "kind": [
@@ -42,13 +42,18 @@
         "https://poznanmagazine.com/poznans-top-hotel-with-swimming-pools"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/211137064.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/210961594.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Grand Royal Hotel",
       "stars": 4,
       "area": "City Centre",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/pl/twardowski-poznan.html",
       "website": null,
       "pool": {
         "kind": [
@@ -71,7 +76,12 @@
         "https://www.trip.com/hotels/swimming-pool/city/pl/poznan.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/202169101.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/423656022.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

@@ -39,7 +39,12 @@
         "https://www.booking.com/fivestars/city/at/vienna.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/15684009.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/597785367.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Imperial Riding School, Autograph Collection",
@@ -74,7 +79,11 @@
         "https://www.wien.info/en/imperial-riding-school-autograph-collection-161578"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/573421892.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/573421894.jpg"
+      }
     },
     "budget": {
       "hotel": "Premium Suites Vienna - Schönbrunn",

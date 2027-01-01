@@ -13,7 +13,7 @@
       "hotel": "DoubleTree by Hilton Hotel Cedar Rapids Convention Complex",
       "stars": 4,
       "area": "Downtown",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/crowne-plaza-cedar-rapids.html",
       "website": null,
       "pool": {
         "kind": [
@@ -36,7 +36,12 @@
         "https://www.priceline.com/hotel-deals/en-us/P3000004219/hotels-in-cedar-rapids.ssp"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/473633094.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/581547823.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Staybridge Suites Cedar Rapids North by IHG",
@@ -59,13 +64,18 @@
         "https://www.booking.com/pool/city/us/cedar-rapids.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/292211464.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/292211456.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hampton Inn & Suites Cedar Rapids",
       "stars": 3,
       "area": "North",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/hampton-inn-suites-cedar-rapids.html",
       "website": null,
       "pool": {
         "kind": [
@@ -86,7 +96,12 @@
         "https://www.booking.com/placestostay/city/us/cedar-rapids.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/473518568.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/473518566.jpg",
+        "th": 1
+      }
     }
   }
 }

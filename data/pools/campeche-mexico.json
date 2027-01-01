@@ -13,7 +13,7 @@
       "hotel": "Holiday Inn Campeche by IHG",
       "stars": 5,
       "area": "Del Prado",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/mx/holiday-inn-campeche.html",
       "website": null,
       "pool": {
         "kind": [
@@ -39,7 +39,12 @@
         "https://www.campechecom.com/en/5-stars/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/244463457.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/244463816.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Hacienda Campeche",
@@ -73,7 +78,12 @@
         "https://haciendacampeche.com-hotel.com/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/109113350.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/109113203.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hotel CEO Group",
@@ -102,7 +112,12 @@
         "https://www.travelmyth.co.uk/Campeche/Hotels/pool-three_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/514856989.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/73367631.jpg",
+        "th": 1
+      }
     }
   }
 }

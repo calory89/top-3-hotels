@@ -45,13 +45,18 @@
         "https://www.tfehotels.com/en/hotels/collection/calile-hotel-brisbane/"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/506520627.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/472097145.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "voco Brisbane City Centre by IHG",
       "stars": 4,
       "area": "Brisbane City",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/au/voco-brisbane.html",
       "website": null,
       "pool": {
         "kind": [
@@ -72,7 +77,12 @@
         "https://www.travelmyth.co.uk/Brisbane/Hotels/pool-four_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/537914182.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/356188090.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "FV By Serain Residences",
@@ -97,7 +107,12 @@
         "https://www.travelmyth.co.uk/Brisbane/Hotels/pool-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/274647015.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/274647515.jpg",
+        "th": 1
+      }
     }
   }
 }

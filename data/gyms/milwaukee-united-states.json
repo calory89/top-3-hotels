@@ -14,7 +14,7 @@
       "hotel": "The Pfister Hotel",
       "stars": 4,
       "area": "Downtown",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/the-pfister.html",
       "website": "https://www.thepfisterhotel.com/",
       "gym": {
         "sizeM2": null,
@@ -42,13 +42,18 @@
         "https://www.pelobuddy.com/directories/the-pfister-hotel-milwaukee-wisconsin/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/513029620.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/513107586.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hilton Garden Inn Milwaukee Airport",
       "stars": 3,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/hilton-garden-inn-milwaukee-airport.html",
       "website": null,
       "gym": {
         "sizeM2": null,
@@ -66,7 +71,12 @@
         "https://www.travelmyth.co.uk/Milwaukee/Hotels/gym-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/484872404.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/484872451.jpg",
+        "th": 1
+      }
     }
   }
 }

@@ -45,7 +45,11 @@
         "https://mapstr.com/place/HTjSzxwRcC/fleur-de-loire--hotel-blois-hotel-restaurant-gastronomique-spa-resto"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://q-xx.bstatic.com/xdata/images/hotel/max500/899444464.jpg?k=c810949599304f209e242bce2805076c47ffb4a66c9dd49453a607ce381f1336&o=&a=2002366",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_d8dc2990_z.jpg"
+      }
     },
     "standard": {
       "hotel": "Hotel Mercure Blois Centre",
@@ -80,7 +84,12 @@
         "https://www.za.kayak.com/Blois-Hotels-Hotel-Mercure-Blois-Centre.22242.ksp"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/403937451.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/207495114.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Quiniere - 25 m2 indépendant avec piscine - Wifi",
@@ -112,7 +121,12 @@
         "https://bnbquiniereentreforet.hotelblois.net/fr/"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/761112939.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/584963360.jpg",
+        "th": 1
+      }
     }
   }
 }

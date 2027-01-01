@@ -39,13 +39,18 @@
         "https://www.booking.com/hotel/us/ghmg-hotel-livermore.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/502042069.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/540507941.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Hawthorn Suites by Wyndham Livermore",
       "stars": 4,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/hawthorn-suites-by-wyndham-livermore.html",
       "website": null,
       "gym": {
         "sizeM2": null,
@@ -60,7 +65,12 @@
         "https://www.travelmyth.co.uk/Livermore/Hotels/gym-four_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/280909714.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/280909716.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Courtyard by Marriott Livermore",
@@ -95,7 +105,12 @@
         "https://www.booking.com/hotel/us/courtyard-livermore.html"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/439542952.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/484146829.jpg",
+        "th": 1
+      }
     }
   }
 }

@@ -41,7 +41,11 @@
         "https://www.oneandonlyresorts.com/the-palm/accommodation"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://dam.kerzner.com/i/kerzner/2602223_One&Only_ThePalm_Pool_Wide_Exterior_1834_Opt1_MASTER_Medium?fmt=auto&w=2880",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/549415122.jpg"
+      }
     },
     "standard": {
       "hotel": "Canopy by Hilton Dubai Al Seef",
@@ -77,7 +81,12 @@
         "https://www.hilton.com/en/hotels/dxbsepy-canopy-dubai-al-seef/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/483736186.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/491883195.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "J5 Hotels - Port Saeed",
@@ -112,7 +121,12 @@
         "https://jacobshotels.ae/our-hotels/j5-portsaeed/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_fafc2181_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_6446322e_z.jpg",
+        "th": 1
+      }
     }
   }
 }

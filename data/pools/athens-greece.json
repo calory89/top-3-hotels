@@ -40,7 +40,12 @@
         "https://electrahotels.gr/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/613882065.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/613881972.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "The Stanley",
@@ -75,7 +80,12 @@
         "https://www.top-hotels-gr.com/en/h/thestanley.html"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/414314231.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/155468302.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Dorian Inn - Sure Hotel Collection By Best Western",
@@ -108,7 +118,11 @@
         "https://traveltriangle.com/hotel/dorian-inn-hotel-athens-gr"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/66260721.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/463055084.jpg"
+      }
     }
   }
 }

@@ -43,7 +43,11 @@
         "https://www.kayak.com/Reno-Hotels-Peppermill-Resort-Spa-Casino.32333.ksp"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://www.peppermillreno.com/library/images/backgrounds/02-Exterior-Southwest-6.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/571026895.jpg"
+      }
     },
     "standard": {
       "hotel": "Atlantis Casino Resort Spa",
@@ -75,7 +79,11 @@
         "https://en.wikipedia.org/wiki/Atlantis_Casino_Resort_Spa"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_a0209785_z.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/ex_002ca85a_z.jpg"
+      }
     },
     "budget": null
   }

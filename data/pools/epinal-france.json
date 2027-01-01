@@ -41,13 +41,18 @@
         "https://gh.wego.com/hotels/france/epinal"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/611885840.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/149833048.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Mercure Épinal Centre Hotel",
       "stars": 4,
       "area": "Centre",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/fr/epinal-centre.html",
       "website": "https://all.accor.com/hotel/0831/index.en.shtml",
       "pool": {
         "kind": [
@@ -74,7 +79,11 @@
         "https://www.booking.com/fourstars/city/fr/epinal.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://www.ahstatic.com/photos/0831_ho_00_p_1024x768.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/135599296.jpg"
+      }
     },
     "budget": null
   }

@@ -13,7 +13,7 @@
       "hotel": "Andorra Park Hotel",
       "stars": 5,
       "area": "City centre",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/ad/andorraparkhotel.html",
       "website": "https://andorraparkhotel.com/",
       "pool": {
         "kind": [
@@ -40,13 +40,18 @@
         "https://en.planetofhotels.com/andorra/andorra-la-vella/andorra-park-hotel"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/496306796.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/468298035.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Mercure Andorra",
       "stars": 4,
       "area": "Andorra Shopping Area",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/ad/mercure-andorra.html",
       "website": null,
       "pool": {
         "kind": [
@@ -73,7 +78,11 @@
         "https://mercureandorra.hotelandorre.net/en/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://www.ahstatic.com/photos/0371_ho_00_p_1024x768.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/100020857.jpg"
+      }
     },
     "budget": {
       "hotel": "Hotel Pyrénées",
@@ -108,7 +117,12 @@
         "https://www.trip.com/hotels/andorra-la-vella-hotel-detail-3106182/hotel-pyrnes/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/13253590.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/72665894.jpg",
+        "th": 1
+      }
     }
   }
 }

@@ -13,7 +13,7 @@
       "hotel": "Excelsior Palace Portofino Coast",
       "stars": 5,
       "area": "Pagana (Via San Michele di Pagana 8)",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/excelsior-palace.html",
       "website": "https://excelsiorpalace.it/en/hotel-excelsior-palace/",
       "pool": {
         "kind": [
@@ -44,7 +44,12 @@
         "https://excelsior-palace.hotel-rez.com/"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/315176563.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/213322819.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Re dream suite a tema - Rapallo",
@@ -73,7 +78,12 @@
         "https://www.travelmyth.co.uk/Rapallo/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/507801744.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/586909601.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

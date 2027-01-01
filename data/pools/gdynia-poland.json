@@ -13,7 +13,7 @@
       "hotel": "Relais & Châteaux Hotel Quadrille - Adults Only",
       "stars": 5,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/pl/quadrille-conference-amp-spa.html",
       "website": null,
       "pool": {
         "kind": [
@@ -36,7 +36,12 @@
         "https://www.travelmyth.co.uk/Gdynia/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/113757482.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/99730750.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Hotel Różany Gaj - Destigo Hotels",
@@ -69,7 +74,12 @@
         "https://hotel-rozany-gaj-gdynia.booked.com.pl/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/253189276.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/470769892.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hotel Antares Gdynia",
@@ -101,7 +111,12 @@
         "https://www.youtube.com/watch?v=cW0R7-0sn0o"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/311097571.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/605081534.jpg",
+        "th": 1
+      }
     }
   }
 }

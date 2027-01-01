@@ -45,13 +45,18 @@
         "https://excelsior-hotels.com/hotel/elmontesagradoresortspa"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/290936509.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/290945060.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Hilton Tapestry Collection, Hotel Don Fernando De Taos",
       "stars": 4,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/don-fernando.html",
       "website": null,
       "gym": {
         "sizeM2": null,
@@ -73,7 +78,12 @@
         "https://www.travelmyth.co.uk/Taos/Hotels/gym-four_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/557347226.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/557347543.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "WorldMark Taos",
@@ -104,7 +114,12 @@
         "https://www.travelmyth.co.uk/Taos/Hotels/gym-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/298212372.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/298212418.jpg",
+        "th": 1
+      }
     }
   }
 }

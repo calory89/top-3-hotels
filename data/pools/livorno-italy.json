@@ -13,7 +13,7 @@
       "hotel": "GH Palazzo Suite & SPA",
       "stars": 5,
       "area": "Terrazza Mascagni",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/nh-livorno-grand-hotel-palazzo.html",
       "website": null,
       "pool": {
         "kind": [
@@ -38,7 +38,12 @@
         "https://www.booking.com/fivestars/region/it/livorno.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_6a13e7ff_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_w4096h2723x0y4-e4ff6e3b_z.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Villa Liburnia",
@@ -63,13 +68,18 @@
         "https://www.travelmyth.co.uk/Livorno/Hotels/pool-four_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/210699161.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/143605810.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Agave in Città",
       "stars": 3,
       "area": "Venezia Nuova",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/agaveincitta-livorno.html",
       "website": "https://www.agaveflowers.it/location/agave-in-citta/",
       "pool": {
         "kind": [
@@ -95,7 +105,12 @@
         "https://www.trivago.com/en-US/oar/hotel-agave-in-citt%C3%A0-livorno?search=100-10586334"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/244016021.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/243998408.jpg",
+        "th": 1
+      }
     }
   }
 }

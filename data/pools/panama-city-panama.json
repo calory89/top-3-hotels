@@ -39,7 +39,12 @@
         "https://www.booking.com/hotel/pa/jw-marriott-panama-city.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/430876949.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/430877074.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Hilton Panama",
@@ -70,7 +75,12 @@
         "https://www.hilton.com/en/locations/panama/panama-city/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/484123168.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/484123343.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Best Western El Dorado Panama Hotel",
@@ -101,7 +111,12 @@
         "https://www.guestreservations.com/best-western-el-dorado-panama-hotel/booking"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/200723205.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/154099184.jpg",
+        "th": 1
+      }
     }
   }
 }

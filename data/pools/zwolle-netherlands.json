@@ -42,13 +42,18 @@
         "https://www.guestreservations.com/van-der-valk-hotel-zwolle/booking"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/45015283.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/45015182.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Hotel Lumen Zwolle",
       "stars": 4,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/nl/lumen.html",
       "website": null,
       "pool": {
         "kind": [
@@ -71,7 +76,12 @@
         "https://www.expedia.com/cn/Zwolle-Hotels-Hotel-With-Pool.0-0-d5367-tHotelwithPool.Travel-Guide-Filter-Hotels"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/21153681.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/526586768.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

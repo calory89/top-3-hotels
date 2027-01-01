@@ -13,7 +13,7 @@
       "hotel": "Hilton Gdansk",
       "stars": 5,
       "area": "Old Town (Stare Miasto)",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/pl/hilton-gdansk.html",
       "website": "https://www.hilton.com/en/hotels/gdnhghi-hilton-gdansk/",
       "pool": {
         "kind": [
@@ -40,7 +40,11 @@
         "https://www.booking.com/district/pl/gdansk/centrum2.pl.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://www.hilton.com/im/en/GDNHXHX/6339376/-dsc4242.jpg?impolicy=crop&cw=4528&ch=3019&gravity=NorthWest&xposition=8&yposition=0",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/588953760.jpg"
+      }
     },
     "standard": {
       "hotel": "Radisson Hotel & Apartments Gdansk",
@@ -73,7 +77,12 @@
         "https://www.expedia.com.my/ms/Gdansk-Hotels-Hotel-Dengan-Kolam-Renang.0-0-d1296-tHoteldenganKolamRenang.Travel-Guide-Filter-Hotels"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_adcdc8ec_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_94610c30_z.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Waterlane Island Hostel&Apartments Gdansk",
@@ -98,7 +107,12 @@
         "https://www.gdanskhotel.net/en/theme/pool-hotels-34/"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_a5b56bd3_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_3df76ded_z.jpg",
+        "th": 1
+      }
     }
   }
 }

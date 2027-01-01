@@ -35,7 +35,12 @@
         "https://www.booking.com/parking/city/us/tucson.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_89828407_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_22eebde4_z.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Omni Tucson National Resort & Spa",
@@ -70,7 +75,11 @@
         "https://www.booking.com/accessible-traveling/city/us/tucson.en-gb.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://www.omnihotels.com/-/media/images/hotels/tusntl/hotel/lobby/tusntl-omni_tucson_national_resort-2022-lobby_seating_web.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/374728949.jpg"
+      }
     },
     "budget": {
       "hotel": "Best Western InnSuites Tucson Foothills Hotel & Suites",
@@ -95,7 +104,12 @@
         "https://www.booking.com/parking/city/us/tucson.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/115870709.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/403665791.jpg",
+        "th": 1
+      }
     }
   }
 }

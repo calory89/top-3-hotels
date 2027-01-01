@@ -13,7 +13,7 @@
       "hotel": "Montebelo Viseu Congress Hotel & Spa",
       "stars": 5,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/pt/montebelo-e-spa.html",
       "website": null,
       "pool": {
         "kind": [
@@ -38,13 +38,18 @@
         "https://www.booking.com/city/pt/viseu.html"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/20235440.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/538026845.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Pousada De Viseu",
       "stars": 4,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/pt/pousada-de-viseu.html",
       "website": null,
       "pool": {
         "kind": [
@@ -70,7 +75,12 @@
         "https://www.hotels.com/de1059501-am2048/breakfast-included-hotels-viseu-portugal/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/441422420.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/203357802.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hotel Onix",
@@ -102,7 +112,12 @@
         "https://www.hotelscombined.com/Hotel/Hotel_Onix_Viseu.htm"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/293927979.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/507140140.jpg",
+        "th": 1
+      }
     }
   }
 }

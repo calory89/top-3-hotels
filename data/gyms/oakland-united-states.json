@@ -34,7 +34,11 @@
         "https://www.thecaliforniahotels.com/en/oakland-hotels-1950/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cache.marriott.com/is/image/marriotts7prod/mc-oakdt-shuttle-in-porte-cochere-33229:Wide-Hor?wid=375&fit=constrain",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/459602065.jpg"
+      }
     },
     "standard": {
       "hotel": "Waterfront Hotel, part of JdV by Hyatt",
@@ -58,7 +62,12 @@
         "https://www.booking.com/fourstars/city/us/west-oakland.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/198254373.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/353681580.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "SpringHill Suites by Marriott Oakland Airport",
@@ -79,7 +88,12 @@
         "https://www.booking.com/city/us/oakland.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/433352916.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/515669778.jpg",
+        "th": 1
+      }
     }
   }
 }

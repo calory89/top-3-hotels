@@ -40,7 +40,11 @@
         "https://www.hotels.com/ho664555/the-one-barcelona-gl-barcelona-spain/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/485670737.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/236582110.jpg"
+      }
     },
     "standard": {
       "hotel": "H10 Marina Barcelona",
@@ -76,7 +80,12 @@
         "https://h10-marina-barcelona.hotelbcn-barcelona.com/en/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/120101773.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/120101740.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Andante Drassanes",
@@ -106,7 +115,11 @@
         "https://andante-hotel-barcelona.h-rez.com/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/181205862.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/287347564.jpg"
+      }
     }
   }
 }

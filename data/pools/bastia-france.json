@@ -13,7 +13,7 @@
       "hotel": "ROSEMARY hôtel",
       "stars": 5,
       "area": "Centre",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/fr/rosemary.html",
       "website": "https://www.rosemary-hotel.com/en",
       "pool": {
         "kind": [
@@ -73,7 +73,12 @@
         "https://www.booking.com/hotel/fr/ostella.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/182953656.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/462110278.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hotel Port Toga",
@@ -102,7 +107,12 @@
         "https://www.travelmyth.co.uk/Bastia/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_d018e9ec_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_fae6c0ae_z.jpg",
+        "th": 1
+      }
     }
   }
 }

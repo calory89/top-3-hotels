@@ -41,7 +41,11 @@
         "https://www.florenceaccommodation.com/four-seasons-firenze.html"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/108139374.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/586846960.jpg"
+      }
     },
     "standard": {
       "hotel": "Hotel Glance In Florence",
@@ -75,7 +79,11 @@
         "https://www.florencehotelsit.com/en/property/glance-in.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/318708825.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/82658947.jpg"
+      }
     },
     "budget": {
       "hotel": "Forte16 View & SPA",
@@ -105,7 +113,12 @@
         "https://www.travelmyth.co.uk/Florence/Hotels/pool-four_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/53289587.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/134123215.jpg",
+        "th": 1
+      }
     }
   }
 }

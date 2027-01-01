@@ -37,7 +37,11 @@
         "https://www.travelmyth.co.uk/Estoril/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/382763565.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/265597384.jpg"
+      }
     },
     "standard": {
       "hotel": "Vila Galé Estoril",
@@ -69,7 +73,12 @@
         "https://www.hotels.com/ho186468/hotel-vila-gale-estoril-cascais-portugal/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/257766398.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/73893470.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hotel Londres Estoril / Cascais",
@@ -99,7 +108,12 @@
         "https://www.hotellondresestorilcascais.com/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/403369848.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/45993102.jpg",
+        "th": 1
+      }
     }
   }
 }

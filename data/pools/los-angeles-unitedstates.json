@@ -40,7 +40,11 @@
         "https://www.booking.com/hotel/us/sofitel-los-angeles.html"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://q-xx.bstatic.com/xdata/images/hotel/max500/876051511.jpg?k=6535dbf97dfe70b0acca41781975f50e98cf62eed0d285292a77bd25a7936a69&o=&a=2002366",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/529144827.jpg"
+      }
     },
     "standard": {
       "hotel": "Los Angeles Athletic Club",
@@ -65,7 +69,12 @@
         "https://www.travelmyth.co.uk/Los-Angeles/Hotels/pool-four_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/592654873.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/386363807.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Residence Inn by Marriott Los Angeles L.A. LIVE",
@@ -90,7 +99,12 @@
         "https://www.travelmyth.co.uk/Los-Angeles/Hotels/pool-three_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/447155326.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/567567149.jpg",
+        "th": 1
+      }
     }
   }
 }

@@ -13,7 +13,7 @@
       "hotel": "Leonardo Hotel Weimar",
       "stars": 4,
       "area": "Park an der Ilm",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/hotelweimar.html",
       "website": "https://www.leonardo-hotels.com/weimar/leonardo-hotel-weimar",
       "pool": {
         "kind": [
@@ -42,7 +42,12 @@
         "https://www.tripadvisor.com/Hotel_Feature-g187426-d199160-zft6217-Leonardo_Hotel_Weimar.html"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/521200828.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/521200832.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Congress Hotel Weimar by Mercure",
@@ -75,7 +80,12 @@
         "https://www.booking.com/hotel/de/weimarlegefeld.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/175347723.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/46310378.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

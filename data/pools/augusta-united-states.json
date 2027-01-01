@@ -13,7 +13,7 @@
       "hotel": "The Partridge Inn Augusta, Curio Collection by Hilton",
       "stars": 4,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/waltonway-augusta.html",
       "website": null,
       "pool": {
         "kind": [
@@ -37,7 +37,12 @@
         "https://www.fivestaralliance.com/4star-hotels/savannah-ga/the-partridge-inn"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/474380377.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/474380398.jpg",
+        "th": 1
+      }
     },
     "standard": null,
     "budget": null

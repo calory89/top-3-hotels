@@ -13,7 +13,7 @@
       "hotel": "Hotel Noreg",
       "stars": 4,
       "area": "Kongensgate 27, Ålesund",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/no/hotel-noreg.html",
       "website": null,
       "pool": {
         "kind": [
@@ -37,7 +37,12 @@
         "https://www.cozycozy.com/us/alesund-hotels"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/528094263.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/346685040.jpg",
+        "th": 1
+      }
     },
     "standard": null,
     "budget": {
@@ -67,7 +72,12 @@
         "https://www.hotels.com/de941455-ty2/family-friendly-hotels-alesund-norway/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_d37a51a2_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_e7299066_z.jpg",
+        "th": 1
+      }
     }
   }
 }

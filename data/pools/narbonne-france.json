@@ -13,7 +13,7 @@
       "hotel": "Château L'Hospitalet Wine Resort Beach & Spa",
       "stars": 5,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/fr/le-chateau-lhospitalet.html",
       "website": null,
       "pool": {
         "kind": [
@@ -38,7 +38,12 @@
         "https://www.travelmyth.co.uk/Narbonne/Hotels/Chateau-L-Hospitalet-Wine-Resort-Beach-Spa_tmid235700"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_b5a910b5_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_f332043c_z.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Château Capitoul",
@@ -70,7 +75,12 @@
         "https://www.travelmyth.co.uk/Narbonne/Hotels/Chateau-Capitoul_tmid4802349"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_6a247d24_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_c9c081dc_z.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Château Catherine de Montgolfier",

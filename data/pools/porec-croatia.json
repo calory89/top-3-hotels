@@ -13,7 +13,7 @@
       "hotel": "Pical Resort, Valamar Collection",
       "stars": 5,
       "area": "Pical 2, beachfront near the old town",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/hr/pical-resort-valamar-collection.html",
       "website": "https://www.valamar.com/en/hotels-porec/pical-resort/suites",
       "pool": {
         "kind": [
@@ -43,7 +43,11 @@
         "https://www.tripadvisor.com/Hotel_Review-g303829-d33367954-Reviews-Pical_Resort_Valamar_Collection-Porec_Istria.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_f5025c76_z.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/ex_c48dd30d_z.jpg"
+      }
     },
     "standard": {
       "hotel": "Valamar Tamaris Resort",
@@ -76,7 +80,11 @@
         "https://www.jet2holidays.com/croatia/pula-and-istrian-coast/lanterna/valamar-tamaris-resort"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/120194557.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/120194601.jpg"
+      }
     },
     "budget": null
   }

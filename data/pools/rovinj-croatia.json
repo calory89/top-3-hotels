@@ -41,7 +41,11 @@
         "https://hrvatskahoteli.com/budzet/hotel-grand-park-rovinj-cijene/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/192869312.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/265742707.jpg"
+      }
     },
     "standard": {
       "hotel": "Maistra Select Family Hotel Amarin",
@@ -72,7 +76,12 @@
         "https://www.booking.com/hotel/hr/family-amarin.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/77363703.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/77363668.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Maistra Select Island Hotel Katarina",
@@ -103,7 +112,12 @@
         "https://www.maistra.com/properties/island-hotel-katarina/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/38395873.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/73900104.jpg",
+        "th": 1
+      }
     }
   }
 }

@@ -13,7 +13,7 @@
       "hotel": "Rambagh Palace",
       "stars": 5,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/in/rambagh-palace.html",
       "website": null,
       "pool": {
         "kind": [
@@ -35,7 +35,12 @@
         "https://www.booking.com/fivestars/region/in/jaipur.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/170218684.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/239614223.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "The Fern, Jaipur, Series by Marriott",
@@ -64,7 +69,12 @@
         "https://www.hotels-jaipur.com/en/4-stars/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_4d774c7d_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_fc554ef5_z.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Ikaki Niwas - A Heritage Boutique Hotel",

@@ -40,13 +40,18 @@
         "https://www.centraldereservas.com/hoteles/mexico/guanajuato/guanajuato/casa-del-rector-hotel-boutique"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_22f85b3b_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_2985d216_z.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Holiday Inn Express Guanajuato by IHG",
       "stars": 4,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/mx/holiday-inn-express-guanajuato.html",
       "website": null,
       "pool": {
         "kind": [
@@ -69,7 +74,12 @@
         "https://www.travelmyth.co.uk/Guanajuato/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/223547474.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/223451860.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hotel Quinta Las Alondras",
@@ -100,7 +110,12 @@
         "https://www.booking.com/hotel/mx/quinta-lasalondras.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/363237590.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/337529720.jpg",
+        "th": 1
+      }
     }
   }
 }

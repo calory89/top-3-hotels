@@ -15,7 +15,7 @@
       "hotel": "Ibis Styles Boa Vista",
       "stars": 3,
       "area": "Av. João Alencar",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/br/zii-boa-vista.html",
       "website": "https://all.accor.com/hotel/B306/index.en.shtml",
       "gym": {
         "sizeM2": null,
@@ -33,7 +33,11 @@
         "https://ph.trip.com/hotels/gym/city/br/boa-vista.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://www.ahstatic.com/photos/b306_ho_01_p_2048x1536.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/189220486.jpg"
+      }
     }
   }
 }

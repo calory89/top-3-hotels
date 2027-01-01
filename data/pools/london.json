@@ -39,7 +39,11 @@
         "https://www.booking.com/hotel/gb/shangri-la-at-the-shard-london.html"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/295688311.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/474237611.jpg"
+      }
     },
     "standard": {
       "hotel": "Leonardo Royal London Tower Bridge",
@@ -73,7 +77,11 @@
         "https://www.booking.com/hotel/gb/leonardo-royal-london-tower-bridge-uk.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/207178104.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/42135538.jpg"
+      }
     },
     "budget": null
   }

@@ -13,7 +13,7 @@
       "hotel": "Hotel Marina Club",
       "stars": 5,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/pl/marina-golf-club.html",
       "website": null,
       "pool": {
         "kind": [
@@ -41,13 +41,18 @@
         "https://www.travelmyth.co.uk/Olsztyn/Hotels/pool-five_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/89891738.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/146303850.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Przystań Hotel&Restaurants",
       "stars": 4,
       "area": "Lake Ukiel",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/pl/przystan-amp-spa.html",
       "website": null,
       "pool": {
         "kind": [
@@ -75,7 +80,12 @@
         "https://ca.trip.com/hotels/star4/city/pl/olsztyn.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/71177481.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/242852800.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

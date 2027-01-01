@@ -36,7 +36,12 @@
         "https://www.booking.com/pool/city/gb/glasgow.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/271177015.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/220816922.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Hilton Glasgow",
@@ -70,7 +75,11 @@
         "https://hilton.glasgowshotel.com/en/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/483768543.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/483768548.jpg"
+      }
     },
     "budget": null
   }

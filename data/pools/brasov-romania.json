@@ -13,7 +13,7 @@
       "hotel": "Radisson Blu Aurum Hotel, Brasov",
       "stars": 5,
       "area": "City Centre",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/ro/radisson-blu-aurum-brasov.html",
       "website": null,
       "pool": {
         "kind": [
@@ -41,13 +41,18 @@
         "https://www.allbrasovhotels.com/en/5-stars/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/478726860.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/592504173.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Kronwell Brasov Hotel",
       "stars": 4,
       "area": "Garii Boulevard",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/ro/kronwell-brasov.html",
       "website": null,
       "pool": {
         "kind": [
@@ -74,7 +79,12 @@
         "https://www.travelmyth.co.uk/Brasov-Romania/Hotels/five_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/568810421.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/32497271.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hotel Esprit Brasov",
@@ -103,7 +113,12 @@
         "https://brasov.hotelswithindoorpool.com/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/21169956.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/21169960.jpg",
+        "th": 1
+      }
     }
   }
 }

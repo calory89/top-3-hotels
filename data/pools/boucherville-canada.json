@@ -13,7 +13,7 @@
       "hotel": "Hôtel Mortagne",
       "stars": 4,
       "area": "Boucherville business district",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/ca/mortagne.html",
       "website": null,
       "pool": {
         "kind": [
@@ -41,7 +41,12 @@
         "https://www.trivago.ca/en-CA/odr/hotels-boucherville-canada?search=200-52660"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/197094443.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/348485293.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Imperia Hôtel et Suites Boucherville",
@@ -74,7 +79,12 @@
         "https://www.trivago.ca/en-CA/odr/hotels-boucherville-canada?search=200-52660"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/216967753.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/176894551.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hôtel WelcomInns",
@@ -105,7 +115,12 @@
         "https://www.trivago.ca/en-CA/odr/hotels-boucherville-canada?search=200-52660"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/432144860.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/432145390.jpg",
+        "th": 1
+      }
     }
   }
 }

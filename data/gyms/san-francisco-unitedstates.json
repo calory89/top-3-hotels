@@ -35,7 +35,12 @@
         "https://www.booking.com/hotel/us/nikko-san-francisco.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/47249789.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/605813298.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "InterContinental San Francisco by IHG",
@@ -60,7 +65,11 @@
         "https://www.booking.com/reviews/us/hotel/inter-continental-san-francisco.en-gb.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://digital.ihg.com/is/image/ihg/intercontinental-san-francisco-4332314464-2x1?wid=1100",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/271167730.jpg"
+      }
     },
     "budget": {
       "hotel": "Holiday Inn San Francisco - Golden Gateway newly renovated with No Resort Fee",
@@ -86,7 +95,11 @@
         "https://www.booking.com/parking/city/us/san-francisco.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://digital.ihg.com/is/image/ihg/holiday-inn-san-francisco-9407301234-4x3?wid=733",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/234632942.jpg"
+      }
     }
   }
 }

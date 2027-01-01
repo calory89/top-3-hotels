@@ -39,7 +39,11 @@
         "https://www.google.fr/travel/hotels/entity/ChkIhqfC69rTpsItGg0vZy8xMWg1NXo4dDd6EAE"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_02230dd7_z.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/ex_7aac5c64_z.jpg"
+      }
     },
     "standard": {
       "hotel": "Chez Victoria Nantes Erdre",
@@ -66,7 +70,12 @@
         "https://www.travelmyth.co.uk/Nantes/Hotels/pool-four_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/344018074.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/301370812.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Comfort Aparthotel Nantes La Beaujoire",
@@ -94,7 +103,12 @@
         "https://www.booking.com/hotel/fr/univea-suites-confort-nantes-la-beaujoire.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_e50cb26d_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_4ab4c4ec_z.jpg",
+        "th": 1
+      }
     }
   }
 }

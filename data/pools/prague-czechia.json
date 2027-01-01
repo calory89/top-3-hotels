@@ -36,7 +36,11 @@
         "https://www.travelmyth.co.uk/Prague/Hotels/pool-five_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/599459271.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/554781835.jpg"
+      }
     },
     "standard": {
       "hotel": "Wellness Hotel Step - CZECH LEADING HOTELS - operated by Czech Inn",
@@ -69,7 +73,12 @@
         "https://www.youtube.com/watch?v=rvrSUxTQRDg&vl=de"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/558176446.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/258700369.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hotel CHODOV ASC",
@@ -104,7 +113,12 @@
         "https://prague-cz.com/en/p/hotelchodovasc.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/441444996.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/317445587.jpg",
+        "th": 1
+      }
     }
   }
 }

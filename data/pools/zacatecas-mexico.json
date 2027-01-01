@@ -42,14 +42,19 @@
         "https://www.booking.com/hotel/mx/hacienda-del-bosque.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/34401702.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/492343833.jpg",
+        "th": 1
+      }
     },
     "standard": null,
     "budget": {
       "hotel": "Don Miguel",
       "stars": 3,
       "area": "Centro",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/mx/don-miguel.html",
       "website": "https://hotel-don-miguel-zacatecas.vivehotels.com/en/",
       "pool": {
         "kind": [
@@ -77,7 +82,12 @@
         "https://hotel-don-miguel-zacatecas.vivehotels.com/en/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_07ab13b2_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_129abf23_z.jpg",
+        "th": 1
+      }
     }
   }
 }

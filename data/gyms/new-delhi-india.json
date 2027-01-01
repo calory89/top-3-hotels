@@ -34,8 +34,10 @@
       ],
       "confidence": "medium",
       "photo": {
-        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/883297063.jpg?k=fcca41501c64cedf1e2ac613592d9a7ce464fc28b79d201cdd209b965668d285&o=",
-        "gym": true
+        "url": "https://static.cupid.travel/hotels/545170671.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/152030340.jpg",
+        "th": 1
       }
     },
     "standard": {
@@ -87,10 +89,7 @@
         "https://www.booking.com/threestars/city/in/new-delhi.html"
       ],
       "confidence": "low",
-      "photo": {
-        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/921071220.jpg?k=4ccb31d52bb2abca80d1c7c114800fce9bdf18e7f77f6d72e0c0b38168d97817&o=",
-        "gym": true
-      }
+      "photo": null
     }
   }
 }

@@ -13,7 +13,7 @@
       "hotel": "Hôtel Royal",
       "stars": 5,
       "area": "Hills above Évian",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/fr/evian-royal-palace.html",
       "website": null,
       "pool": {
         "kind": [],
@@ -38,7 +38,12 @@
         "https://www.thehotelguru.com/best-hotels-in/france/evian-les-bains"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/469380410.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/34892303.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Hotel Évian-les-Bains by Leonardo Hotels",
@@ -71,7 +76,12 @@
         "https://www.hilton.com/en/hotels/xebhihi-hilton-evian-les-bains/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/484074386.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/490833362.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Zenitude Évian Les Terrasses du Lac, an Ascend Collection Hotel",
@@ -103,7 +113,12 @@
         "https://www.hotel.info/en/hotel/400749"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/614880603.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/598112905.jpg",
+        "th": 1
+      }
     }
   }
 }

@@ -13,7 +13,7 @@
       "hotel": "Ayres Hotel Costa Mesa Newport Beach",
       "stars": 4,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/ayres-amp-suites-costa-mesa-47-newport-beach.html",
       "website": null,
       "pool": {
         "kind": [
@@ -37,7 +37,11 @@
         "https://www.hotels.com/de1468084-am128/pool-hotels-costa-mesa-california/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/35252020.jpg",
+        "gym": true,
+        "alt": "https://d2mtcik3uxkx71.cloudfront.net/ayreshotels.com-1077274721/cms/cache/v2/5bea96ecc0f1a.jpg/1920x1080/fit/80/c5f67b6295448e99b5eae35c8e80a290.jpg"
+      }
     },
     "standard": {
       "hotel": "Crowne Plaza Costa Mesa Orange County by IHG",
@@ -66,7 +70,12 @@
         "https://www.booking.com/pool/city/us/costa-mesa.en-gb.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/266924390.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/243090875.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Residence Inn by Marriott Costa Mesa Newport Beach",
@@ -92,7 +101,12 @@
         "https://www.booking.com/threestars/city/us/costa-mesa.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/453311162.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/453311211.jpg",
+        "th": 1
+      }
     }
   }
 }

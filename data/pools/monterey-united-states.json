@@ -43,7 +43,11 @@
         "https://www.hyatt.com/en-US/hotel/california/hyatt-regency-monterey-hotel-and-spa-on-del-monte-golf-course/mrydm"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/362416009.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/131385679.jpg"
+      }
     },
     "standard": {
       "hotel": "Monterey Beach Hotel, a Tribute Portfolio Hotel",
@@ -75,7 +79,11 @@
         "https://www.montereycaliforniahotels.com/en/4-stars/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cache.marriott.com/is/image/marriotts7prod/tx-mrymb-exterior-23191:Wide-Hor?wid=1336&fit=constrain",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/598038371.jpg"
+      }
     },
     "budget": {
       "hotel": "Casa Munras Garden Hotel & Spa",
@@ -107,7 +115,12 @@
         "https://www.kayak.com/Monterey-Hotels.1909.hotel.ksp"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/444997852.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/68631109.jpg",
+        "th": 1
+      }
     }
   }
 }

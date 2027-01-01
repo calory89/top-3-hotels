@@ -45,7 +45,11 @@
         "https://www.ihg.com/holidayinnresorts/hotels/us/en/hua-hin/hhqhi/hoteldetail"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://digital.ihg.com/is/image/ihg/holiday-inn-resort-hua-hin-11468715987-2x1?wid=1100",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/266063520.jpg"
+      }
     },
     "standard": {
       "hotel": "iSanook Resort & Suites Hua Hin",
@@ -76,7 +80,12 @@
         "https://www.booking.com/hotel/th/isanook-hua-hin-resort-amp-suites.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/227869043.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/315850442.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Chom View Hotel, Hua Hin",
@@ -104,7 +113,12 @@
         "https://www.travelmyth.co.uk/Hua-Hin/Hotels/pool-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_89b1204a_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_fd5715ed_z.jpg",
+        "th": 1
+      }
     }
   }
 }

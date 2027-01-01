@@ -42,7 +42,12 @@
         "https://www.trivago.com/en-US/odr/hotels-appleton-wisconsin?search=200-15040"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/498280416.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/498280446.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "DoubleTree by Hilton Appleton",
@@ -72,7 +77,11 @@
         "https://www.expedia.com/Appleton-Hotels-Luxury-Hotel.0-0-d6059808-tLuxuryHotel.Travel-Guide-Filter-Hotels"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://www.hilton.com/im/en/GRBAPDT/11204772/c52a2581.jpg?impolicy=crop&cw=5000&ch=3333&gravity=NorthWest&xposition=0&yposition=0",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/485497390.jpg"
+      }
     },
     "budget": {
       "hotel": "Fairfield Inn & Suites by Marriott Appleton",
@@ -99,7 +108,12 @@
         "https://www.booking.com/threestars/city/us/appleton.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/463614329.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/463614320.jpg",
+        "th": 1
+      }
     }
   }
 }

@@ -13,7 +13,7 @@
       "hotel": "Kameha Grand Bonn",
       "stars": 5,
       "area": "Beuel",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/kameha-grand-bonn.html",
       "website": null,
       "pool": {
         "kind": [
@@ -43,7 +43,12 @@
         "https://www.secretescapes.com/5-star-ultra-modern-bonn-hotel-with-rooftop-pool-and-michelin-star-dining-refundable-hotel-kameha-grand-bonn-germany/sale-hotel"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/583324461.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/384016036.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Collegium Leoninum",
@@ -74,7 +79,12 @@
         "https://www.booking.com/hotel/de/collegium-leoninum.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/71842614.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/75769775.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

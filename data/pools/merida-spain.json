@@ -13,7 +13,7 @@
       "hotel": "Hotel Ilunion Mérida Palace",
       "stars": 5,
       "area": "Plaza de España",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/meliameridaboutiquehotel.html",
       "website": null,
       "pool": {
         "kind": [
@@ -38,7 +38,12 @@
         "https://www.kayak.com/Merida-Hotels.45994.hotel.ksp"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/532034121.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/532035189.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Parador de Mérida",
@@ -67,7 +72,12 @@
         "https://us.trip.com/hotels/merida-1-hotels-list-41438/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_0e8c77c2_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_9c18e429_z.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

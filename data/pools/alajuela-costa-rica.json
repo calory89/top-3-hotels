@@ -13,7 +13,7 @@
       "hotel": "Xandari Resort & Spa",
       "stars": 4,
       "area": "Tacacorí (Alajuela)",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/cr/xandari-resort-amp-spa.html",
       "website": null,
       "pool": {
         "kind": [
@@ -43,7 +43,12 @@
         "https://www.booking.com/fourstars/city/cr/alajuela.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/519019076.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/311636969.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Hilton Garden Inn San Jose Airport City Mall",
@@ -74,7 +79,11 @@
         "https://www.booking.com/city/cr/alajuela.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://www.hilton.com/im/en/SJOACGI/22558748/facade-day.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/579010262.jpg"
+      }
     },
     "budget": {
       "hotel": "Hotel Robledal",
@@ -104,7 +113,12 @@
         "https://www.reservations.com/hotels/alajuela-costa-rica/star/3"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/234047854.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/9223003.jpg",
+        "th": 1
+      }
     }
   }
 }

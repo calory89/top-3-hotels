@@ -13,7 +13,7 @@
       "hotel": "Iberostar Heritage Grand Mencey",
       "stars": 5,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/mencey.html",
       "website": "https://www.iberostar.com/en/hotels/tenerife/iberostar-grand-mencey/",
       "pool": {
         "kind": [
@@ -40,7 +40,12 @@
         "https://www.trip.com/hotels/santa-cruz-de-tenerife-hotel-detail-1509179/iberostar-grand-mencey/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/28063463.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/463358805.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Hotel Taburiente S.C.Tenerife",
@@ -72,7 +77,12 @@
         "https://taburientestenerife.santacruzdetenerifehotel.com/en/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/464801148.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/464801144.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Home2Book Rural Escape in Anaga & Pool",

@@ -13,7 +13,7 @@
       "hotel": "Fonab Castle Hotel",
       "stars": 5,
       "area": "Loch Faskally",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/fonab-castle.html",
       "website": null,
       "pool": {
         "kind": [
@@ -43,7 +43,12 @@
         "https://fonab-castle.highlandshotelspage.com/en/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/19764117.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/19764045.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Atholl Palace Hotel",
@@ -79,13 +84,18 @@
         "https://www.booking.com/hotel/gb/athollpalace.en-gb.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_1b3fb31f_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_e7001120_z.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "The Pitlochry Hydro Hotel",
       "stars": 3,
       "area": "Knockard Road",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/the-pitlochry-hydro.html",
       "website": null,
       "pool": {
         "kind": [
@@ -114,7 +124,12 @@
         "https://uk.trip.com/hotels/pitlochry-hotel-detail-8990187/the-pitlochry-hydro-hotel/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_5ced8620_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_7dbe8a1b_z.jpg",
+        "th": 1
+      }
     }
   }
 }

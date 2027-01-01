@@ -41,13 +41,17 @@
         "https://grauerbaer.hotelinnsbruck.net/en/"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/234702368.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/234702403.jpg"
+      }
     },
     "standard": {
       "hotel": "Hotel Das Innsbruck",
       "stars": 4,
       "area": "Altstadt",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/at/hotelinnsbruck.html",
       "website": "https://www.hotelinnsbruck.com/en/",
       "pool": {
         "kind": [
@@ -102,7 +106,12 @@
         "https://www.travelmyth.co.uk/Innsbruck/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/10068105.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/15827520.jpg",
+        "th": 1
+      }
     }
   }
 }

@@ -37,13 +37,18 @@
         "https://www.getaroom.co.uk/bielefeld/bielefeld-hotels-with-a-swimming-pool.htm"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/239506115.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/442154748.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Steigenberger Hotel Bielefelder Hof",
       "stars": 4,
       "area": "Opposite Bielefeld train station",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/bielefelder-hof.html",
       "website": null,
       "pool": {
         "kind": null,
@@ -61,7 +66,12 @@
         "https://www.booking.com/fourstars/city/de/bielefeld.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/590918699.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/590918740.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

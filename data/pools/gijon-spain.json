@@ -13,7 +13,7 @@
       "hotel": "Silken Ciudad Gijón",
       "stars": 4,
       "area": "Poniente",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/silken-ciudad-de-gijon.html",
       "website": "https://www.hoteles-silken.com/en/hotel-ciudad-gijon/",
       "pool": {
         "kind": [
@@ -38,7 +38,12 @@
         "https://www.trivago.com/en-US/odr/hotels-gijon-spain?search=200-53965"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_a571db4e_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_b6bf415c_z.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "NH Gijón",
@@ -69,7 +74,12 @@
         "https://theluxuryeditor.com/location/europe/spain/asturias/gijon/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/350426504.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/350426540.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

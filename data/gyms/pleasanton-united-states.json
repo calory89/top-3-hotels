@@ -13,7 +13,7 @@
       "hotel": "Pleasanton Marriott",
       "stars": 4,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/pleasanton-marriott.html",
       "website": null,
       "gym": {
         "sizeM2": null,
@@ -37,7 +37,12 @@
         "https://us.trip.com/hotels/star4/city/us/pleasanton.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/499718442.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/620351813.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "The Rose Hotel",
@@ -60,7 +65,12 @@
         "https://www.kayak.com/Pleasanton-Hotels.1540.hotel.ksp"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/7525708.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/7525599.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Residence Inn Pleasanton",
@@ -86,7 +96,12 @@
         "https://www.kayak.com/Pleasanton-Hotels.1540.hotel.ksp"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/618439685.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/433333558.jpg",
+        "th": 1
+      }
     }
   }
 }

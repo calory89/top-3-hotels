@@ -40,13 +40,18 @@
         "https://www.trivago.com/en-US/odr/hotels-ciudad-victoria-mexico?search=200-32243"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/124533584.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/145762337.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "iStay Hotel Ciudad Victoria",
       "stars": 4,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/mx/holiday-inn-express-cuidad-victoria.html",
       "website": null,
       "pool": {
         "kind": [
@@ -70,7 +75,12 @@
         "https://www.trivago.com/en-US/odr/hotels-ciudad-victoria-mexico?search=200-32243"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/40670038.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/154674050.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hampton Inn by Hilton Ciudad Victoria",
@@ -103,7 +113,12 @@
         "https://www.travelmyth.co.uk/Ciudad-Victoria/Hotels/pool-three_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/473517034.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/473517039.jpg",
+        "th": 1
+      }
     }
   }
 }

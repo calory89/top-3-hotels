@@ -13,7 +13,7 @@
       "hotel": "Puente Romano Marbella",
       "stars": 5,
       "area": "Golden Mile",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/puente-romano-marbella.html",
       "website": null,
       "pool": {
         "kind": [
@@ -40,7 +40,12 @@
         "https://puente-romano-marbella.marbella-hotels.com/en/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/374467286.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/19344897.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Iberostar Selection Marbella Coral Beach",

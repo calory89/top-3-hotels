@@ -44,13 +44,18 @@
         "https://www.warmbaderhof.com/en/spas-experiences/translate-to-englisch-kaerntentherme"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/327064131.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/158040832.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Thermenhotel Karawankenhof",
       "stars": 4,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/at/thermenhotel-karawankenhof.html",
       "website": null,
       "pool": {
         "kind": [
@@ -76,7 +81,12 @@
         "https://www.booking.com/fourstars/city/at/villach.en-gb.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/375098819.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/375095202.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Jugendhotel Egger",
@@ -104,7 +114,12 @@
         "https://www.travelmyth.co.uk/Villach/Hotels/pool-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_9db8892e_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_4bb88084_z.jpg",
+        "th": 1
+      }
     }
   }
 }

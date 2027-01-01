@@ -13,7 +13,7 @@
       "hotel": "Vienna House by Wyndham Thüringer Hof Eisenach",
       "stars": 4,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/viennahousethueringerhof.html",
       "website": null,
       "pool": {
         "kind": [
@@ -36,13 +36,18 @@
         "https://www.cleartrip.com/hotels/4-star-hotels-in-eisenach"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/238717225.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/512945873.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "pentahotel Eisenach",
       "stars": 4,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/penta-eisenach.html",
       "website": null,
       "pool": {
         "kind": [
@@ -65,7 +70,12 @@
         "https://4-sternehotels.com/eisenach/"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/78854728.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/216668508.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

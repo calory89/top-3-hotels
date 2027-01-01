@@ -13,7 +13,7 @@
       "hotel": "Atlantis Casino Resort Spa",
       "stars": 4,
       "area": "South Reno, Virginia Street",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/atlantis-casino-resort-spa.html",
       "website": null,
       "pool": {
         "kind": [
@@ -41,13 +41,17 @@
         "https://us.trip.com/hotels/reno-hotel-detail-2865114/atlantis-casino-resort-spa/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_b27b4f6c_z.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/ex_48f31223_z.jpg"
+      }
     },
     "standard": {
       "hotel": "Peppermill Resort Spa Casino",
       "stars": 4,
       "area": "South Virginia Street",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/po-peppermill-resort-spa-casino-reno.html",
       "website": null,
       "pool": {
         "kind": [
@@ -74,7 +78,11 @@
         "https://www.travelocity.com/es/Reno-Hoteles-Peppermill-Resort-Spa-Casino.h1915301.Opiniones-Hotel"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://www.peppermillreno.com/library/images/backgrounds/02-Exterior-Southwest-6.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/571026895.jpg"
+      }
     },
     "budget": {
       "hotel": "Hampton Inn & Suites - Reno West, NV",
@@ -99,7 +107,12 @@
         "https://www.travelmyth.co.uk/Reno/Hotels/pool-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/486054870.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/486055093.jpg",
+        "th": 1
+      }
     }
   }
 }

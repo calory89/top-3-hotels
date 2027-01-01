@@ -43,13 +43,18 @@
         "https://www.agoda.com/antay-hotel-spa/hotel/arica-cl.html"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/579289855.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/189557143.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Novotel Arica",
       "stars": 4,
       "area": "Chinchorro Beach",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/cl/novotel-arica.html",
       "website": null,
       "pool": {
         "kind": [
@@ -74,7 +79,12 @@
         "https://www.hotels.com/de1634888-th6/beach-hotels-arica-chile/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/335944291.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/340407730.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hotel Arica",
@@ -104,7 +114,12 @@
         "https://www.kayak.com/Arica-Hotels.12497.hotel.ksp"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/360991370.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/534991882.jpg",
+        "th": 1
+      }
     }
   }
 }

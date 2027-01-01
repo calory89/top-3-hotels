@@ -40,7 +40,12 @@
         "https://www.serenahotels.com/"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/348038009.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/568850243.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Hotel des Mille Collines",
@@ -73,7 +78,12 @@
         "https://www.tripexpert.com/kigali/hotels/hotel-des-mille-collines"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_38bb5184_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_00c71676_z.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Onomo Hotel Kigali",
@@ -106,7 +116,12 @@
         "https://www.booking.com/hotel/rw/onomo-kigali.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/173240720.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/173241338.jpg",
+        "th": 1
+      }
     }
   }
 }

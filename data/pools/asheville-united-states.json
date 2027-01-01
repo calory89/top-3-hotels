@@ -45,7 +45,11 @@
         "https://www.travelocity.com/es/Asheville-Hoteles-The-Omni-Grove-Park-Inn.h438107.Informacion-Hotel"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://www.omnihotels.com/-/media/images/hotels/gpirst/digex/carousel/gpirst-exterior-drive-sunny-2023.jpg?h=1600&iar=0&w=2880",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/522510153.jpg"
+      }
     },
     "standard": {
       "hotel": "DoubleTree by Hilton Asheville Downtown",
@@ -73,7 +77,12 @@
         "https://www.exploreasheville.com/asheville/listing/places-to-stay/doubletree-hilton-asheville-downtown"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/484916306.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/484916307.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Holiday Inn Asheville - Biltmore West by IHG",
@@ -104,7 +113,12 @@
         "https://www.momondo.com/hotels/asheville/Holiday-Inn-Asheville---Biltmore-West.mhd35306.ksp"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/568242185.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/275307207.jpg",
+        "th": 1
+      }
     }
   }
 }

@@ -13,7 +13,7 @@
       "hotel": "Four Seasons Hotel New Orleans",
       "stars": 5,
       "area": "Canal Street riverfront, French Quarter",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/four-seasons-new-orleans.html",
       "website": "https://www.fourseasons.com/neworleans/",
       "pool": {
         "kind": [
@@ -45,7 +45,11 @@
         "https://www.travelmyth.co.uk/New-Orleans/Hotels/pool-five_star"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/301149119.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/301149168.jpg"
+      }
     },
     "standard": {
       "hotel": "Hotel Monteleone",
@@ -76,7 +80,11 @@
         "https://www.travelmyth.co.uk/New-Orleans/Hotels/pool-four_star"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://www.hotelmonteleone.com/content/uploads/2026/02/27245871997b6be760b0620a15850ebb729e0486-1440x900.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_53ecfbb7_z.jpg"
+      }
     },
     "budget": {
       "hotel": "Hyatt House New Orleans Downtown",
@@ -101,7 +109,12 @@
         "https://www.travelmyth.co.uk/New-Orleans/Hotels/pool-three_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/486526934.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/609810715.jpg",
+        "th": 1
+      }
     }
   }
 }

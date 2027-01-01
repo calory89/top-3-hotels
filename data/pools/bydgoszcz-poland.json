@@ -13,7 +13,7 @@
       "hotel": "Bohema Boutique Hotel & Spa",
       "stars": 5,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/pl/hotelbohemabydgoszcz.html",
       "website": null,
       "pool": {
         "kind": [
@@ -39,7 +39,12 @@
         "https://www.bydgoszcz-hotel.com/en/theme/pool-hotels-34/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/53189681.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/505375059.jpg",
+        "th": 1
+      }
     },
     "standard": null,
     "budget": {

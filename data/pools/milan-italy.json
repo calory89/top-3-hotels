@@ -41,7 +41,11 @@
         "https://viu.hotels-milan.net/en/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/139529722.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/139529715.jpg"
+      }
     },
     "standard": {
       "hotel": "UNA Hotels Galles Milano",
@@ -71,7 +75,12 @@
         "https://www.travelmyth.co.uk/Milan/Hotels/UNA-Hotels-Galles-Milano_tmid245122"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/468587792.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/468587174.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

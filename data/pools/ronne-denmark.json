@@ -13,7 +13,7 @@
       "hotel": "Griffen Spahotel",
       "stars": 4,
       "area": "Nordre Kystvej, between the old town and the harbour promenade",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/dk/griffen.html",
       "website": null,
       "pool": {
         "kind": [
@@ -41,7 +41,12 @@
         "https://www.hotelscombined.com/Hotel/Griffen_Spa_Hotel.htm"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/508608712.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/575275954.jpg",
+        "th": 1
+      }
     },
     "standard": null,
     "budget": null

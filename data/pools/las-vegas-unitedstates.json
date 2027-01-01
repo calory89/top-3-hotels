@@ -41,7 +41,11 @@
         "https://www.booking.com/hotel/us/wynn-las-vegas-boulevard.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/21979407.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/57902191.jpg"
+      }
     },
     "standard": {
       "hotel": "Mandalay Bay",
@@ -102,7 +106,12 @@
         "https://www.travelmyth.co.uk/Las-Vegas/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/485513253.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/485513360.jpg",
+        "th": 1
+      }
     }
   }
 }

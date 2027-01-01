@@ -13,7 +13,7 @@
       "hotel": "Hotel Temple Ponferrada",
       "stars": 4,
       "area": "Ponferrada",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/templeponferrada.html",
       "website": null,
       "pool": {
         "kind": [
@@ -35,7 +35,12 @@
         "https://www.trivago.com/en-US/odr/hotels-ponferrada-spain?search=200-82240"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/107458511.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/44932038.jpg",
+        "th": 1
+      }
     },
     "standard": null,
     "budget": {

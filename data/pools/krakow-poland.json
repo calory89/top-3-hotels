@@ -38,13 +38,18 @@
         "https://www.krakowhotel.net/en/theme/pool-hotels-34/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/220645664.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/279964968.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "DoubleTree by Hilton Krakow Hotel & Convention Center",
       "stars": 4,
       "area": "Grzegórzki",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/pl/doubletree-by-hilton-krakow-convention-center.html",
       "website": null,
       "pool": {
         "kind": [
@@ -68,7 +73,11 @@
         "https://hotels-with-pool.com/krakow/"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/484093076.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/484093068.jpg"
+      }
     },
     "budget": {
       "hotel": "Aparthotel Pergamin",
@@ -94,7 +103,12 @@
         "https://ultratrail-worldtour.com/four-star-hotels-krakow/"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/468647422.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/468270933.jpg",
+        "th": 1
+      }
     }
   }
 }

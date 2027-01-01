@@ -40,7 +40,11 @@
         "https://www.travelmyth.co.uk/Portland/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cache.marriott.com/is/image/marriotts7prod/rz-pdxrz-exterior-masterpiece-19929:Wide-Hor?wid=1336&fit=constrain",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/506580151.jpg"
+      }
     },
     "standard": {
       "hotel": "Embassy Suites by Hilton Portland Downtown",
@@ -70,7 +74,12 @@
         "https://www.travelmyth.co.uk/Portland/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/484038259.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/484038337.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hampton Inn And Suites By Hilton Portland-Pearl District",
@@ -100,7 +109,12 @@
         "https://www.travelmyth.co.uk/Portland/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/484873849.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/484873877.jpg",
+        "th": 1
+      }
     }
   }
 }

@@ -41,7 +41,12 @@
         "https://www.travelmyth.co.uk/Chester/Hotels/pool-five_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/246332169.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/296608198.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Rowton Hall Hotel and Spa",
@@ -73,13 +78,18 @@
         "https://us.trip.com/hotels/star4/city/gb/chester.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_c01c6c67_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_622094f2_z.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "MILL Hotel & Spa",
       "stars": 3,
       "area": "City centre",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/mill-spa.html",
       "website": null,
       "pool": {
         "kind": [
@@ -103,7 +113,12 @@
         "https://www.travelmyth.co.uk/Chester/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_acb24056_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_9545a5fb_z.jpg",
+        "th": 1
+      }
     }
   }
 }

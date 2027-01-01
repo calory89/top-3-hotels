@@ -13,7 +13,7 @@
       "hotel": "DoubleTree by Hilton Bakersfield",
       "stars": 4,
       "area": "Camino Del Rio, near Highway 99",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/doubletree-bakersfield.html",
       "website": null,
       "pool": {
         "kind": [
@@ -42,7 +42,12 @@
         "https://www.trivago.com/en-US/oar/doubletree-by-hilton-hotel-bakersfield?search=100-60188"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/538627162.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/474346311.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Holiday Inn Express & Suites Bakersfield Airport by IHG",
@@ -70,7 +75,12 @@
         "https://hotelswithfourstars.com/bakersfield/"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/247227651.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/543026839.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Courtyard by Marriott Bakersfield",
@@ -102,7 +112,12 @@
         "https://www.bakersfieldcahotel.com/en/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/515669767.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/602264139.jpg",
+        "th": 1
+      }
     }
   }
 }

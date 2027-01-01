@@ -13,7 +13,7 @@
       "hotel": "Queenco Entertainment Resort",
       "stars": 5,
       "area": "Victory Beach",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/kh/queenco-amp-casino-tower.html",
       "website": null,
       "pool": {
         "kind": [
@@ -43,7 +43,12 @@
         "https://www.hotelscombined.com/Hotel/Queenco_Hotel_Casino.htm"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/232111040.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/357166385.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Independence Hotel Resort & Spa",
@@ -81,7 +86,12 @@
         "https://www.priceline.com/hotel-deals/en-us/P5000494946/H11624405/independence-hotel-resort-spa.ssp"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_a447817b_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_f64405ec_z.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Naiya Sea Resort",
@@ -115,7 +125,12 @@
         "https://naiyasea.beachresort.net/"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_7d06e352_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_54212926_z.jpg",
+        "th": 1
+      }
     }
   }
 }

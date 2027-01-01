@@ -13,7 +13,7 @@
       "hotel": "Taj Cape Town",
       "stars": 5,
       "area": "Cape Town CBD",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/za/taj-cape-town.html",
       "website": null,
       "pool": {
         "kind": [
@@ -70,7 +70,12 @@
         "https://www.travelmyth.co.uk/Cape-Town/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/92612682.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/527460808.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Antrim Villa by Totalstay",
@@ -95,7 +100,12 @@
         "https://www.travelmyth.co.uk/Cape-Town/Hotels/pool-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/220770126.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/164933927.jpg",
+        "th": 1
+      }
     }
   }
 }

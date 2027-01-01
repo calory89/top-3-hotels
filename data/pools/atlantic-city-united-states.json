@@ -43,13 +43,18 @@
         "https://www.orbitz.com/Atlantic-City-Hotels-The-Water-Club.h2001531.Hotel-Information"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_a898dde4_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_fde35c38_z.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Ocean Casino Resort",
       "stars": 4,
       "area": "Boardwalk, south end",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/ocean-resort-casino-atlantic-city.html",
       "website": null,
       "pool": {
         "kind": [
@@ -74,7 +79,12 @@
         "https://www.travelmyth.co.uk/Atlantic-City/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/312038153.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/134028153.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Boardwalk Resorts - Flagship",
@@ -101,7 +111,12 @@
         "https://www.travelmyth.co.uk/Atlantic-City/Hotels/pool-three_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/185120359.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/185123839.jpg",
+        "th": 1
+      }
     }
   }
 }

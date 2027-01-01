@@ -44,7 +44,7 @@
       "hotel": "Pousada da Costa",
       "stars": 4,
       "area": "Centro",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/br/pousada-da-costa.html",
       "website": null,
       "pool": {
         "kind": [
@@ -64,7 +64,12 @@
         "https://www.br-hotels.com/en/caraguatatuba-hotels-42122/hotels/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/150332975.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/150333525.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Ilha Morena Praia Hotel",
@@ -97,7 +102,12 @@
         "https://www.momondo.com/hotels/caraguatatuba/Ilha-Morena-Praia-Hotel.mhd663845.ksp"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/373016079.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/60550098.jpg",
+        "th": 1
+      }
     }
   }
 }

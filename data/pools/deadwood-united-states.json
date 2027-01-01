@@ -13,7 +13,7 @@
       "hotel": "The Lodge at Deadwood",
       "stars": 4,
       "area": "Outskirts, a few miles from downtown",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/deadwood100-pinecrest.html",
       "website": null,
       "pool": {
         "kind": [
@@ -38,13 +38,18 @@
         "https://deadwood.staywithpool.com/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/12182364.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/12182297.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "DoubleTree by Hilton Deadwood at Cadillac Jack's",
       "stars": 4,
       "area": "Downtown Deadwood",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/hotel-main-street-deadwood.html",
       "website": null,
       "pool": {
         "kind": [
@@ -68,7 +73,12 @@
         "https://www.hoteles.com/en/de1644843-am128/pool-hotels-deadwood-south-dakota/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/485705281.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/485705367.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Holiday Inn Resort Deadwood Mountain Grand by IHG",
@@ -99,7 +109,12 @@
         "https://www.ihg.com/holidayinnresorts/hotels/us/en/deadwood/ddwrt/hoteldetail"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/321588288.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/481457200.jpg",
+        "th": 1
+      }
     }
   }
 }

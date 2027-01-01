@@ -38,7 +38,11 @@
         "https://www.travelmyth.co.uk/Hurghada/Hotels/pool"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/307389685.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/187734689.jpg"
+      }
     },
     "standard": {
       "hotel": "Pharaoh Azur Resort",
@@ -69,7 +73,12 @@
         "https://www.travelmyth.co.uk/Hurghada/Hotels/pool-four_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/174215877.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/71759587.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Arabia Azur Resort",
@@ -101,7 +110,12 @@
         "https://resortarabiaazur.hurghadaehotel.com/en/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_5868fa6b_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_063ce04e_z.jpg",
+        "th": 1
+      }
     }
   }
 }

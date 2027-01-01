@@ -13,7 +13,7 @@
       "hotel": "Das James",
       "stars": 5,
       "area": "Flensburg-Sonwik harbour district (Fördepromenade 30)",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/das-james.html",
       "website": null,
       "pool": {
         "kind": [
@@ -47,7 +47,12 @@
         "https://www.hotelier.de/hotellerie/hotelnews/das-james-flensburg-five-senses-der-entspannung"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/268417240.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/246275272.jpg",
+        "th": 1
+      }
     },
     "standard": null,
     "budget": null

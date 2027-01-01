@@ -41,7 +41,12 @@
         "https://www.hotelscombined.com/Hotel/Marinas_de_Nerja_Beach_Spa.htm"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/44718077.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/44717854.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Perla Marina",
@@ -73,7 +78,12 @@
         "https://perla-marina.hotelsnerja.com/en/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/95432041.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/286512534.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Mena Plaza",
@@ -103,7 +113,12 @@
         "https://www.booking.com/hotel/es/mena-plaza.en-gb.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/220173135.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/14906850.jpg",
+        "th": 1
+      }
     }
   }
 }

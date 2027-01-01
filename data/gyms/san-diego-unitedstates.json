@@ -35,7 +35,11 @@
         "https://www.booking.com/hotel/us/intercontinental-hotels-san-diego.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://digital.ihg.com/is/image/ihg/intercontinental-san-diego-5750188348-3x2",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/286338379.jpg"
+      }
     },
     "standard": {
       "hotel": "The Westgate Hotel",
@@ -74,7 +78,11 @@
         "https://thesandiegosun.com/working-in-the-city-the-westgate-hotel/"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/367489215.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/163686941.jpg"
+      }
     },
     "budget": null
   }

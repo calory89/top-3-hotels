@@ -13,7 +13,7 @@
       "hotel": "H10 Imperial Tarraco 4 Sup",
       "stars": 4,
       "area": "Historic centre",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/h10-imperial-tarraco.html",
       "website": null,
       "pool": {
         "kind": [
@@ -40,13 +40,18 @@
         "https://www.google.com/travel/hotels/tarragona-hotels"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/482453337.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/482453357.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Astari",
       "stars": 4,
       "area": "Via Augusta",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/astari.html",
       "website": null,
       "pool": {
         "kind": [
@@ -69,13 +74,18 @@
         "https://www.top-hotels-tarragona.com/en/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/230947976.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/548727389.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hotel Lauria",
       "stars": 3,
       "area": "Rambla Nova",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/lauria.html",
       "website": null,
       "pool": {
         "kind": [
@@ -95,7 +105,12 @@
         "https://www.travelmyth.co.uk/Tarragona/Hotels/pool-three_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/508074178.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/508068207.jpg",
+        "th": 1
+      }
     }
   }
 }

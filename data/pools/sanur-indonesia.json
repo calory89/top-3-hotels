@@ -13,7 +13,7 @@
       "hotel": "Hyatt Regency Bali",
       "stars": 5,
       "area": "Sanur",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/id/hyatt-regency-bali.html",
       "website": null,
       "pool": {
         "kind": [
@@ -43,7 +43,12 @@
         "https://www.allsanurhotels.com/en/5-stars/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/214614757.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/214614758.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Segara Village Hotel",
@@ -76,7 +81,12 @@
         "https://www.allsanurhotels.com/en/4-stars/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/77666656.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/368740700.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Aquarius Beach Hotel",
@@ -105,7 +115,12 @@
         "https://www.booking.com/threestars/city/id/sanur.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/44249260.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/136986986.jpg",
+        "th": 1
+      }
     }
   }
 }

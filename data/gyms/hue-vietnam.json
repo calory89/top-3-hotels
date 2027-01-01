@@ -36,7 +36,12 @@
         "https://www.booking.com/hotel/vn/melia-vinpearl-hue-hotel.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/500991738.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/419135832.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Saigon Morin Hotel",
@@ -59,7 +64,12 @@
         "https://www.travelmyth.co.uk/Hue/Hotels/gym-four_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/25319442.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/25319771.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Duy Tan Hotel",
@@ -80,7 +90,12 @@
         "https://www.travelmyth.co.uk/Hue/Hotels/gym-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/11894805.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/11895787.jpg",
+        "th": 1
+      }
     }
   }
 }

@@ -43,7 +43,12 @@
         "https://inverness-palace-hotel-spa.h-rez.com/"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/589837553.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/260987887.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Kingsmills Hotel",
@@ -76,7 +81,12 @@
         "https://www.booking.com/reviews/gb/hotel/kingsmills-inverness.en-gb.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/325542093.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/94010517.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Belvilla Inverness Craigmonie Hotel",
@@ -106,7 +116,11 @@
         "https://www.belvilla.com/gb/100206196/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/35183164.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/203007520.jpg"
+      }
     }
   }
 }

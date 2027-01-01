@@ -13,7 +13,7 @@
       "hotel": "Victoria Jungfrau Grand Hotel & Spa",
       "stars": 5,
       "area": "Central Interlaken",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/ch/victoria-jungfrau-grand-spa.html",
       "website": null,
       "pool": {
         "kind": [
@@ -41,7 +41,12 @@
         "https://us.trip.com/hotels/star5/city/ch/interlaken.html"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/330876061.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/383258172.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Grand Hotel Beau Rivage Interlaken",
@@ -74,7 +79,12 @@
         "https://www.booking.com/pool/city/ch/interlaken.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/40724731.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/466627789.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Backpackers Villa Sonnenhof - Hostel Interlaken",
@@ -97,7 +107,12 @@
         "https://www.interlakenhotelsweb.com/en/"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/416892723.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/416891754.jpg",
+        "th": 1
+      }
     }
   }
 }

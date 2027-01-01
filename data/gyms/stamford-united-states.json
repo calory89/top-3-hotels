@@ -15,7 +15,7 @@
       "hotel": "Residence Inn by Marriott Stamford Downtown",
       "stars": 3,
       "area": "Downtown Stamford",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/residence-inn-by-marriott-stamford-downtown.html",
       "website": "https://www.marriott.com/en-us/hotels/stfrd-residence-inn-stamford-downtown/overview/",
       "gym": {
         "sizeM2": null,
@@ -40,7 +40,12 @@
         "https://www.reservationdesk.com/hotel/6256293/residence-inn-stamford-downtown"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/434757088.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/434757089.jpg",
+        "th": 1
+      }
     }
   }
 }

@@ -41,7 +41,11 @@
         "https://www.marriott.com/hotels/hotel-information/fitness-center/savlc-perry-lane-hotel-a-luxury-collection-hotel-savannah/"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://cache.marriott.com/content/dam/marriott-renditions/SAVLC/savlc-reception-area-2695-hor-wide.jpg?output-quality=70&interpolation=progressive-bilinear&downsize=1336px:*",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/468800701.jpg"
+      }
     },
     "standard": {
       "hotel": "The Westin Savannah Harbor Golf Resort & Spa",
@@ -74,7 +78,12 @@
         "https://www.booking.com/reviews/us/hotel/westin-savannah-harbor-golf-resort-spa.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/600201810.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/600201840.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hilton Garden Inn Savannah Historic District",
@@ -101,7 +110,12 @@
         "https://www.travelmyth.co.uk/Savannah/Hotels/pool-three_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/536823575.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/534107274.jpg",
+        "th": 1
+      }
     }
   }
 }

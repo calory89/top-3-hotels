@@ -13,7 +13,7 @@
       "hotel": "Delta Hotels by Marriott Colchester",
       "stars": 4,
       "area": "London Road",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/themarksteyhotel.html",
       "website": null,
       "pool": {
         "kind": [
@@ -41,7 +41,11 @@
         "https://www.kayak.co.uk/Colchester-Hotels.30424.hotel.ksp"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/37893228.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/370981998.jpg"
+      }
     },
     "standard": {
       "hotel": "Holiday Inn Colchester by IHG",
@@ -77,7 +81,12 @@
         "https://www.google.com/travel/hotels/entity/ChcIjYK8i7mUr7EcGgsvZy8xdGY1cGhwMxAB?ei=jzqKae6JHoOzrcUPo7eZmQg&sa=X&ei=k0-KaYLBLLWercUPzLyX8As&ei=e7uKaZvSBcmercUPqeTkuQo&ei=aMCKad2JJZCTrcUP0JGvoQg&ved=2ahUKEwjd3bDzls6SAxWQSasCHdDIK4QQ_NEIegUIBBCJAg"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/246642022.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/246325983.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "The Essex Golf & Country Club Hotel",
@@ -104,7 +113,12 @@
         "https://www.kayak.co.uk/Colchester-Hotels.30424.hotel.ksp"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_f5686d0e_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_1eed4f88_z.jpg",
+        "th": 1
+      }
     }
   }
 }

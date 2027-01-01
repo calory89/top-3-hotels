@@ -13,7 +13,7 @@
       "hotel": "Juniper Hotel Cupertino, Curio Collection by Hilton",
       "stars": 4,
       "area": "Business district",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/cypress-a-kimpton.html",
       "website": "https://www.hilton.com/en/hotels/sjcccqq-juniper-hotel-cupertino/hotel-info/",
       "pool": {
         "kind": [
@@ -39,7 +39,12 @@
         "http://juniper-hotel-cupertino-curio-collection-by-hilton.cupertino.thecaliforniahotels.com/en/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/484384916.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/484384882.jpg",
+        "th": 1
+      }
     },
     "standard": null,
     "budget": {
@@ -71,7 +76,12 @@
         "https://www.hotels.com/ho424450/aloft-cupertino-cupertino-united-states-of-america/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/480984903.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/470949671.jpg",
+        "th": 1
+      }
     }
   }
 }

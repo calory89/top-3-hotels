@@ -41,13 +41,18 @@
         "https://www.booking.com/hotel/vn/worldhotel-amiana-nha-trang.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/173068913.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/600271551.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Lucky Sun Hotel Nha Trang Beach",
       "stars": 4,
       "area": "Tran Phu Street",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/vn/lucky-sun.html",
       "website": null,
       "gym": {
         "sizeM2": null,
@@ -65,7 +70,12 @@
         "https://www.travelmyth.co.uk/Nha-Trang/Hotels/gym-four_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_fc2a927f_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_b90fba03_z.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Aaron Hotel",
@@ -88,7 +98,12 @@
         "https://www.travelmyth.co.uk/Nha-Trang/Hotels/gym-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/242858753.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/140321711.jpg",
+        "th": 1
+      }
     }
   }
 }

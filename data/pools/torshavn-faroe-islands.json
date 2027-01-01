@@ -13,7 +13,7 @@
       "hotel": "Hilton Garden Inn Faroe Islands",
       "stars": 4,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/fo/hilton-garden-inn-faroe-islands.html",
       "website": null,
       "pool": {
         "kind": [],
@@ -37,7 +37,12 @@
         "https://www.booking.com/city/fo/torshavn.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/506229340.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/484104240.jpg",
+        "th": 1
+      }
     },
     "standard": null,
     "budget": null

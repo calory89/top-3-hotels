@@ -37,13 +37,17 @@
         "https://www.kayak.com/Flagstaff-Hotels_Pool.Hpo.13812.hotel.ksp"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/311745131.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/311745053.jpg"
+      }
     },
     "standard": {
       "hotel": "DoubleTree by Hilton Hotel Flagstaff",
       "stars": 4,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/double-tree-by-hilton-hotel-flagstaff.html",
       "website": null,
       "pool": {
         "kind": [
@@ -66,7 +70,11 @@
         "https://www.travelmyth.co.uk/Flagstaff/Hotels/pool-three_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://www.hilton.com/im/en/FLGSSDT/27797806/front-exterior-gazebo-dji-0563.jpg?impolicy=crop&cw=5272&ch=3514&gravity=NorthWest&xposition=0&yposition=216",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/485491854.jpg"
+      }
     },
     "budget": {
       "hotel": "Hilton Garden Inn Flagstaff",
@@ -94,7 +102,12 @@
         "https://www.travelmyth.co.uk/Flagstaff/Hotels/pool-three_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/485491552.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/485491587.jpg",
+        "th": 1
+      }
     }
   }
 }

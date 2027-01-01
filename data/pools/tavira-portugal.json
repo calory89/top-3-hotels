@@ -37,7 +37,11 @@
         "https://www.makemytrip.com/hotels-international/en-us/portugal/tavira-hotels/five_star-hotels.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_6848cec9_z.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/ex_afd63d9b_z.jpg"
+      }
     },
     "standard": {
       "hotel": "AP Maria Nova Lounge - Adults Friendly",
@@ -74,7 +78,11 @@
         "https://www.priceline.com/hotel-deals/en-us/P5000087362/H6224703/ap-maria-nova-lounge.ssp"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/95767811.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/200635264.jpg"
+      }
     },
     "budget": {
       "hotel": "Quinta do Morgado - Apartamentos Turisticos Monte Da Eira",
@@ -107,7 +115,12 @@
         "https://www.tripadvisor.com/Hotel_Review-g285715-d650219-Reviews-Quinta_do_Morgado_Monte_da_Eira_Apartments-Tavira_Faro_District_Algarve.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/311260552.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/311263452.jpg",
+        "th": 1
+      }
     }
   }
 }

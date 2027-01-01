@@ -13,7 +13,7 @@
       "hotel": "Higuerón Hotel Málaga, Curio Collection by Hilton",
       "stars": 5,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/reserva-del-higueron.html",
       "website": null,
       "pool": {
         "kind": [
@@ -41,7 +41,12 @@
         "https://www.travelmyth.co.uk/Fuengirola/Hotels/Higueron-Hotel-Malaga-Curio-Collection-by-Hilton_tmid135286"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/580012688.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/498523700.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Hotel Angela - Adults Recommended",
@@ -73,13 +78,17 @@
         "https://www.travelmyth.co.uk/Fuengirola/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/588064797.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/15317149.jpg"
+      }
     },
     "budget": {
       "hotel": "Fuengirola Beach Apartamentos Turísticos",
       "stars": 3,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/fuengirola-beach-apartamentos-turisticos.html",
       "website": null,
       "pool": {
         "kind": [
@@ -103,7 +112,12 @@
         "https://www.hotelsinfuengirola.com/en/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/177853221.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/182002474.jpg",
+        "th": 1
+      }
     }
   }
 }

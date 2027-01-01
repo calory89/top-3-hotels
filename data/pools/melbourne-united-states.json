@@ -13,7 +13,7 @@
       "hotel": "Hilton Melbourne, FL",
       "stars": 4,
       "area": "Downtown Melbourne",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/hilton-melbourne-rialto-place.html",
       "website": null,
       "pool": {
         "kind": [
@@ -36,7 +36,12 @@
         "https://us.trip.com/hotels/star4/city/us/melbourne-1.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/484863252.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/484863423.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Hyatt Place Melbourne Airport",
@@ -61,7 +66,12 @@
         "https://www.exxatel.com/2024/08/4-star-hotels-in-melbourne-fl.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/576375008.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/576375090.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Crowne Plaza Melbourne-Oceanfront",
@@ -90,7 +100,12 @@
         "https://www.hotelscombined.com/Place/Melbourne-4-Star-Hotels.4sr.15415.ksp"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/394739324.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/394739350.jpg",
+        "th": 1
+      }
     }
   }
 }

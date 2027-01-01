@@ -41,7 +41,11 @@
         "https://www.hotels.com/ho312943/sun-gardens-dubrovnik-dubrovnik-croatia/"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/41414021.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/62723157.jpg"
+      }
     },
     "standard": {
       "hotel": "Royal Neptun Hotel",
@@ -75,7 +79,12 @@
         "https://www.booking.com/hotel/hr/neptun-dubrovnik.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/29395433.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/248466613.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Sunny Dubrovnik by Valamar - All Inclusive",
@@ -109,7 +118,12 @@
         "https://www.booking.com/hotel/hr/club-dubrovnik.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/544282132.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/478191968.jpg",
+        "th": 1
+      }
     }
   }
 }

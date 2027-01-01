@@ -13,7 +13,7 @@
       "hotel": "Grand Pacific Hotel",
       "stars": 5,
       "area": "Victoria Parade",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/fj/grand-pacific.html",
       "website": null,
       "pool": {
         "kind": [
@@ -39,7 +39,12 @@
         "https://www.hotelscombined.com/Place/Suva-5-Star-Hotels.5sr.26382.ksp"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/476844871.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/428574607.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Novotel Suva Lami Bay",
@@ -70,7 +75,12 @@
         "http://www.hotel-fiji.com/en/4-stars/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/583346165.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/582569673.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Suva Motor Inn",
@@ -100,7 +110,12 @@
         "https://www.hotelscombined.com/Place/Suva-5-Star-Hotels.5sr.26382.ksp"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/272992571.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/95410723.jpg",
+        "th": 1
+      }
     }
   }
 }

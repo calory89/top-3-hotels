@@ -43,7 +43,12 @@
         "https://www.top-hotels-sardinia.com/en/h/lunalughente.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_f87ecbc7_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_75a99663_z.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Felix Hotel Olbia",
@@ -75,7 +80,11 @@
         "https://nosincontournables.com/en/europe/italy/sardinia/olbia/4-star-hotels"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/560084207.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/337426398.jpg"
+      }
     },
     "budget": {
       "hotel": "Al Mare da Francesca",
@@ -102,7 +111,12 @@
         "https://www.travelmyth.co.uk/Olbia/Hotels/pool-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/483487569.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/483487336.jpg",
+        "th": 1
+      }
     }
   }
 }

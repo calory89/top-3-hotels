@@ -13,7 +13,7 @@
       "hotel": "Gran Hotel Rey Don Jaime",
       "stars": 4,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/granhotelreydonjaime.html",
       "website": null,
       "pool": {
         "kind": [
@@ -42,7 +42,12 @@
         "https://us.trip.com/hotels/castelldefels-hotel-detail-2535609/gran-hotel-rey-don-jaime/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/63791372.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/28069932.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Masd Mediterraneo Hotel Apartamentos Spa",
@@ -73,7 +78,12 @@
         "https://www.booking.com/fourstars/city/es/castelldefels.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/97688116.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/18226730.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Ciudad de Castelldefels",
@@ -102,7 +112,12 @@
         "https://www.tripadvisor.com/Hotel_Review-g652129-d578990-Reviews-Hotel_Ciudad_de_Castelldefels-Castelldefels_Catalonia.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/260854555.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/260848928.jpg",
+        "th": 1
+      }
     }
   }
 }

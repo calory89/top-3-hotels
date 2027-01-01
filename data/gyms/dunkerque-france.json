@@ -14,7 +14,7 @@
       "hotel": "Mercure Dunkerque Centre Gare",
       "stars": 4,
       "area": "Centre (Rue Florence Arthaud, by the station)",
-      "bookingUrl": "https://sp.booking.com/hotel/fr/mercure-dunkerque-centre-gare.html",
+      "bookingUrl": "https://www.booking.com/hotel/fr/mercure-dunkerque-centre-gare.html",
       "website": null,
       "gym": {
         "sizeM2": null,
@@ -32,8 +32,10 @@
       ],
       "confidence": "low",
       "photo": {
-        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/934250856.jpg?k=518eddd7eccc300a551a591485ffd861bf8ce88f4478c3d18163118187d12cd7&o=",
-        "gym": true
+        "url": "https://static.cupid.travel/hotels/ex_bb1513a5_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_a77e087d_z.jpg",
+        "th": 1
       }
     },
     "budget": null

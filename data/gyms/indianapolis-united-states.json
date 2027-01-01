@@ -13,7 +13,7 @@
       "hotel": "Conrad Indianapolis",
       "stars": 5,
       "area": "Downtown",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/conrad-indianapolis.html",
       "website": null,
       "gym": {
         "sizeM2": null,
@@ -35,7 +35,12 @@
         "https://www.booking.com/design/landmark/us/monument-circle.et.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/484127557.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/490813634.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Bottleworks Hotel",
@@ -60,7 +65,12 @@
         "https://www.booking.com/spa/region/us/indiana.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/283884640.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/306999576.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hyatt Place Indianapolis Downtown",
@@ -95,7 +105,12 @@
         "https://www.booking.com/placestostay/city/us/indianapolis.en-gb.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/571254754.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/264216641.jpg",
+        "th": 1
+      }
     }
   }
 }

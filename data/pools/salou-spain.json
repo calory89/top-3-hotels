@@ -38,7 +38,12 @@
         "https://www.booking.com/hotel/es/lucy-s-mansion.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/608490957.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/63452977.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Num Hotel",
@@ -72,7 +77,12 @@
         "https://us.trip.com/hotels/reus-hotel-detail-3153429/num-hotel/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/555983218.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/555982962.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "4R Salou Park Resort II",
@@ -104,7 +114,12 @@
         "https://4rparkresortii.atsalouhotels.com/en/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/81248123.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/59007656.jpg",
+        "th": 1
+      }
     }
   }
 }

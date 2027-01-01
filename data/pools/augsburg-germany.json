@@ -13,7 +13,7 @@
       "hotel": "Hotel Maximilian's",
       "stars": 5,
       "area": "Innenstadt",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/steigenberger-drei-mohren.html",
       "website": "https://www.hotelmaximilians.com/en",
       "pool": {
         "kind": [
@@ -42,7 +42,12 @@
         "https://www.booking.com/city/de/augsburg.de.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/506784550.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/186571065.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Ringhotel Alpenhof - Patchworkhotel",
@@ -75,7 +80,12 @@
         "https://www.augsburghotelspage.com/en/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/14162710.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/188601869.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Dom Hotel",
@@ -106,7 +116,12 @@
         "https://www.hotel.info/en/hotel/5417"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/72763724.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/220201920.jpg",
+        "th": 1
+      }
     }
   }
 }

@@ -13,7 +13,7 @@
       "hotel": "Sandman Signature London Gatwick Hotel",
       "stars": 4,
       "area": "Three Bridges",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/london-gatwick.html",
       "website": null,
       "pool": {
         "kind": [
@@ -42,7 +42,11 @@
         "https://sandman-signature-london-gatwick.westsussexhotel.com/en/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/413660134.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/413660145.jpg"
+      }
     },
     "standard": null,
     "budget": {
@@ -78,7 +82,12 @@
         "https://momondo.co.uk/hotels/crawley/Cottesmore-Golf-Country-Club.mhd183990.ksp"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/283706397.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/283702210.jpg",
+        "th": 1
+      }
     }
   }
 }

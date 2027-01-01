@@ -40,7 +40,12 @@
         "https://www.alzorahbeachresort.com/en/accommodations.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_4f2becb0_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_6dd0c095_z.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Ramada by Wyndham Beach Hotel Ajman",
@@ -66,13 +71,18 @@
         "https://www.booking.com/hotel/ae/ramada-beach-ajman.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_f0c6e81f_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_98150c33_z.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Ajman Beach Hotel",
       "stars": 3,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/ae/ajman-beach.html",
       "website": null,
       "pool": {
         "kind": [
@@ -93,7 +103,12 @@
         "https://www.travelmyth.co.uk/Ajman/Hotels/pool-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_bce9ca9f_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_91793856_z.jpg",
+        "th": 1
+      }
     }
   }
 }

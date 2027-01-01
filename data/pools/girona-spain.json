@@ -43,7 +43,12 @@
         "https://palaufugit.luxury-hotels.com/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/480277458.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/480277497.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Hotel Nord 1901",
@@ -76,13 +81,18 @@
         "https://www.tripadvisor.com/Hotel_Review-g187499-d1536245-Reviews-Nord_1901-Girona_Province_of_Girona_Catalonia.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/92784407.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/471420711.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hotel Costabella",
       "stars": 3,
       "area": "Outskirts of Girona",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/costabellasercotel.html",
       "website": null,
       "pool": {
         "kind": [
@@ -105,7 +115,12 @@
         "https://www.travelmyth.co.uk/Girona/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_6166d081_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_0afb5a8c_z.jpg",
+        "th": 1
+      }
     }
   }
 }

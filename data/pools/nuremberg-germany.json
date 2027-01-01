@@ -13,7 +13,7 @@
       "hotel": "Sheraton Carlton Nuernberg",
       "stars": 5,
       "area": "Central, within walking distance of the train station and old town",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/carltonnuernberg.html",
       "website": null,
       "pool": {
         "kind": [
@@ -36,7 +36,11 @@
         "https://www.travelmyth.co.uk/Nuremberg/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cache.marriott.com/content/dam/marriott-renditions/NUESI/nuesi-exterior-7648-hor-wide.jpg?output-quality=70&interpolation=progressive-bilinear&downsize=1336px:*",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_4282738f_z.jpg"
+      }
     },
     "standard": {
       "hotel": "Novotel Nürnberg Centre Ville",
@@ -67,7 +71,11 @@
         "https://www.travelmyth.co.uk/Nuremberg/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/605662666.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/620187821.jpg"
+      }
     },
     "budget": {
       "hotel": "Burghotel Nürnberg",
@@ -95,7 +103,12 @@
         "https://www.travelmyth.co.uk/Nuremberg/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/322579522.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/322576721.jpg",
+        "th": 1
+      }
     }
   }
 }

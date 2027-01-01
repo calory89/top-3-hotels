@@ -13,7 +13,7 @@
       "hotel": "Four Seasons Hotel Minneapolis",
       "stars": 5,
       "area": "Downtown, top of Nicollet Mall",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/four-seasons-minneapolis.html",
       "website": "https://www.fourseasons.com/minneapolis/",
       "gym": {
         "sizeM2": 184,
@@ -44,7 +44,12 @@
         "https://www.travelmyth.co.uk/Minneapolis/Hotels/gym-five_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/414837893.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/347696136.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Hyatt Regency Minneapolis",
@@ -88,7 +93,12 @@
         "https://www.travelmyth.co.uk/Minneapolis/Hotels/gym-four_star"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/196341082.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/163916373.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

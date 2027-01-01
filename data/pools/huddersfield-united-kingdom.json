@@ -13,7 +13,7 @@
       "hotel": "Cedar Court Huddersfield Hotel",
       "stars": 4,
       "area": "Ainley Top",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/cedarcourthuddersfield.html",
       "website": null,
       "pool": {
         "kind": [
@@ -41,7 +41,12 @@
         "https://www.expedia.co.uk/Huddersfield-Hotels-Hotels-With-Pool.0-0-d4663-tHotelswithPool.Travel-Guide-Filter-Hotels"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/518628770.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/522936731.jpg",
+        "th": 1
+      }
     },
     "standard": null,
     "budget": null

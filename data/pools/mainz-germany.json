@@ -13,7 +13,7 @@
       "hotel": "Hyatt Regency Mainz",
       "stars": 5,
       "area": "Altstadt",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/hyatt-regency-mainz.html",
       "website": null,
       "pool": {
         "kind": [
@@ -39,7 +39,11 @@
         "https://www.trip.com/hotels/mainz-hotels-list-7499/star5/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://assets.hyatt.com/content/dam/hyatt/hyattdam/images/2021/12/06/1127/MAINZ-P0501-Hotel-Main-Entrance.jpg/MAINZ-P0501-Hotel-Main-Entrance.16x9.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/610941826.jpg"
+      }
     },
     "standard": {
       "hotel": "FAVORITE Parkhotel",
@@ -72,7 +76,12 @@
         "https://www.mainz-hotels.com/en/4-stars/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/260856679.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/542654371.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

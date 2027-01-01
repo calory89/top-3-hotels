@@ -13,7 +13,7 @@
       "hotel": "Prezident Luxury Hotel Wellnes&Spa",
       "stars": 5,
       "area": "Futoška street, near the Novi Sad Fair",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/rs/prezident.html",
       "website": "https://www.prezidenthotel.com/en/about-hotel",
       "pool": {
         "kind": [
@@ -44,7 +44,12 @@
         "https://www.intenzafitness.com/installations/luxury_spa__wellness_hotel_prezident/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/87214242.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/400932250.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Garni Hotel Dash",
@@ -77,7 +82,12 @@
         "https://www.booking.com/hotel/rs/dash-star.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_8c195fbe_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_0111aa35_z.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

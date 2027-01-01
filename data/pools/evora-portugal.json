@@ -13,7 +13,7 @@
       "hotel": "Convento do Espinheiro, Historic Hotel & Spa",
       "stars": 5,
       "area": "Outskirts of Évora, about 2 km from the centre",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/pt/convento-do-espinheiro-heritage-spa.html",
       "website": "https://www.conventodoespinheiro.com/en/",
       "pool": {
         "kind": [
@@ -40,7 +40,12 @@
         "https://www.booking.com/fivestars/city/pt/evora.en-gb.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_a7dd83f7_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_7487fef0_z.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Evora Hotel",
@@ -72,7 +77,12 @@
         "https://www.booking.com/hotel/pt/evora.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/311425947.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/125086285.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

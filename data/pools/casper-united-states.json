@@ -15,7 +15,7 @@
       "hotel": "Hyatt Place Casper",
       "stars": 3,
       "area": "Near downtown Casper",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/hyatt-place-casper.html",
       "website": "https://www.hyatt.com/hyatt-place/en-US/cprzc-hyatt-place-casper",
       "pool": {
         "kind": [
@@ -40,7 +40,11 @@
         "https://id.hotels.com/en/ho3757492320/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://assets.hyatt.com/content/dam/hyatt/hyattdam/images/2026/02/02/1231/CPRZC-P0020-Pool.jpg/CPRZC-P0020-Pool.16x9.jpg",
+        "gym": true,
+        "alt": "https://assets.hyatt.com/content/dam/hyatt/hyattdam/images/2026/02/02/1231/CPRZC-P0015-Front-Desk.jpg/CPRZC-P0015-Front-Desk.16x9.jpg"
+      }
     }
   }
 }

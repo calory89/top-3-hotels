@@ -41,7 +41,11 @@
         "https://www.booking.com/marriott/city/us/savannah.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cache.marriott.com/is/image/marriotts7prod/jw-savjw-savjw-exterior-banner-18009:Wide-Hor?wid=1336&fit=constrain",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/485863671.jpg"
+      }
     },
     "standard": {
       "hotel": "Marriott Savannah Riverfront",
@@ -66,13 +70,18 @@
         "https://www.booking.com/hotel/us/savannah-marriott-riverfront.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/447025669.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/507139718.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "SpringHill Suites by Marriott Savannah Downtown Historic District",
       "stars": 3,
       "area": "Historic Savannah",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/springhill-suites-by-marriott-savannah-downtown-historic-district.html",
       "website": null,
       "gym": {
         "sizeM2": null,
@@ -90,7 +99,12 @@
         "https://www.booking.com/threestars/city/us/savannah.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/453280150.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/482956266.jpg",
+        "th": 1
+      }
     }
   }
 }

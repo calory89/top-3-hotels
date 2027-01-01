@@ -13,7 +13,7 @@
       "hotel": "Atenea Port Barcelona Mataró",
       "stars": 4,
       "area": "Puerto deportivo de Mataró",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/atenea-port-barcelona-matara3.html",
       "website": null,
       "pool": {
         "kind": [
@@ -40,7 +40,12 @@
         "https://us.trip.com/hotels/mataro-hotels-list-41426/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/304798180.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/246271844.jpg",
+        "th": 1
+      }
     },
     "standard": null,
     "budget": null

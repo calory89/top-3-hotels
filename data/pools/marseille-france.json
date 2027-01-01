@@ -33,7 +33,12 @@
         "https://www.travelmyth.co.uk/Marseille/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_54e59c89_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_fdd2f60e_z.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "nhow Marseille",
@@ -64,7 +69,11 @@
         "https://www.booking.com/hotel/fr/nhow-marseille.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/528235187.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/528235434.jpg"
+      }
     },
     "budget": {
       "hotel": "Hôtel 96",
@@ -93,7 +102,12 @@
         "https://www.google.com.jm/travel/hotels/entity/ChgIxsXrpszh4LsGGgwvZy8xMV9yNmowM3kQAQ"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_214e6ce9_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_4b962d3b_z.jpg",
+        "th": 1
+      }
     }
   }
 }

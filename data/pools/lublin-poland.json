@@ -13,7 +13,7 @@
       "hotel": "Hotel Alter - Adults Only",
       "stars": 5,
       "area": "Old Town (Stare Miasto)",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/pl/alter.html",
       "website": null,
       "pool": {
         "kind": [
@@ -38,7 +38,12 @@
         "https://www.travelmyth.co.uk/Lublin/Hotels/pool-five_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/37765963.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/219039736.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Hotel Korona Spa & Wellness",
@@ -71,7 +76,12 @@
         "https://www.booking.com/hotel/pl/korona-lublin.en-gb.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/609182043.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/596241637.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hotel Royal Botanic",
@@ -99,7 +109,12 @@
         "https://www.booking.com/hotel/pl/royal-botanic.en-gb.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/46847169.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/46728796.jpg",
+        "th": 1
+      }
     }
   }
 }

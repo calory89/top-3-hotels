@@ -13,7 +13,7 @@
       "hotel": "Borgobianco Resort & Spa Polignano - MGallery Collection",
       "stars": 5,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/borgobianco-resort-spa.html",
       "website": null,
       "pool": {
         "kind": [
@@ -38,7 +38,12 @@
         "https://www.booking.com/fivestars/city/it/polignano-a-mare.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_da9be1c8_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_bc07fbb0_z.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "San Lorenzo Boutique Hotel & SPA",
@@ -69,7 +74,12 @@
         "https://www.booking.com/fourstars/city/it/polignano-a-mare.es-ar.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/403725435.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/504193638.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Tuo Hotel",
@@ -97,7 +107,12 @@
         "https://www.booking.com/city/it/polignano-a-mare.ro.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/363412481.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/412846715.jpg",
+        "th": 1
+      }
     }
   }
 }

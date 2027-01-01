@@ -41,7 +41,11 @@
         "https://us.trip.com/hotels/sao-pedro-de-penaferrim-hotel-detail-3107316/penha-longa-resort/"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/482984775.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/605540450.jpg"
+      }
     },
     "standard": {
       "hotel": "Sintra Marmoris Palace",
@@ -73,7 +77,12 @@
         "https://www.tripadvisor.com/Hotel_Review-g189164-d7195451-Reviews-Sintra_Marmoris_Palace-Sintra_Sintra_Municipality_Lisbon_District_Central_Portugal.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/255192544.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/433836424.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Azen Cool House",
@@ -102,7 +111,12 @@
         "https://www.trip.com/hotels/sintra-hotel-detail-15319955/azen-cool-house/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/470919226.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/186089088.jpg",
+        "th": 1
+      }
     }
   }
 }

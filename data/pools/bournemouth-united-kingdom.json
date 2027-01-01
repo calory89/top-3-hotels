@@ -13,7 +13,7 @@
       "hotel": "THE NICI Bournemouth",
       "stars": 5,
       "area": "West Cliff",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/the-savoy-bournemouth.html",
       "website": null,
       "pool": {
         "kind": [
@@ -42,7 +42,12 @@
         "https://thenici.bournemouthehotel.com/en/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/542739438.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/507591348.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Bournemouth West Cliff Hotel & Spa",
@@ -76,7 +81,12 @@
         "https://www.booking.com/reviews/gb/hotel/hallmark-west-cliff.en-gb.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/561405701.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/561406119.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Suncliff Hotel - OCEANA COLLECTION",
@@ -107,7 +117,12 @@
         "https://www.booking.com/reviews/gb/hotel/suncliffhotel.en-gb.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/28230920.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/374531498.jpg",
+        "th": 1
+      }
     }
   }
 }

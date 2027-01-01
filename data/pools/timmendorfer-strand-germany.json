@@ -13,7 +13,7 @@
       "hotel": "Grand Hotel Seeschlösschen Sea Retreat & SPA",
       "stars": 5,
       "area": "Strandallee, beachfront",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/seeschlosschen.html",
       "website": "https://seeschloesschen.de/",
       "pool": {
         "kind": [
@@ -39,7 +39,12 @@
         "https://maps.apple.com/place?place-id=I8991F2FF275D2628"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/377730617.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/373934604.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Fuchsbau Romantik Hotel & SPA Restaurant & FOX Bar",
@@ -70,7 +75,12 @@
         "https://www.tripadvisor.com/Hotel_Review-g198650-d202417-Reviews-Fuchsbau_Romantik_Hotel-Timmendorfer_Strand_Schleswig_Holstein.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/71412111.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/269738209.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hotel Ancora Timmendorfer Strand, Pool inklusive",
@@ -99,7 +109,12 @@
         "https://hotel-ancora-timmendorfer-strand.hotel-mix.de/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/498342872.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/76388326.jpg",
+        "th": 1
+      }
     }
   }
 }

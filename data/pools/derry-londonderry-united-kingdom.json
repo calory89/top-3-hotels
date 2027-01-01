@@ -13,7 +13,7 @@
       "hotel": "City Hotel",
       "stars": 4,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/cityhotelderry.html",
       "website": "https://city-derry.hotelsinnorthernireland.com/en/",
       "pool": {
         "kind": [
@@ -42,7 +42,12 @@
         "https://www.hotelscombined.com/Place/Londonderry-5-Star-Hotels.5sr.45472.ksp"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_7329af77_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_534c7f12_z.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Best Western Plus White Horse Hotel",
@@ -72,7 +77,12 @@
         "https://www.travelmyth.com/Londonderry/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/298079286.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/223251933.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

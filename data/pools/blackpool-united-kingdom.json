@@ -13,7 +13,7 @@
       "hotel": "Village Hotel Blackpool",
       "stars": 4,
       "area": "East Park Drive",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/heronsreach.html",
       "website": "https://village.hotelblackpool.com/en/",
       "pool": {
         "kind": [
@@ -43,7 +43,12 @@
         "https://www.travelmyth.co.uk/Blackpool/Hotels/pool-five_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/324822831.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/109379441.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Grand Hotel Blackpool",
@@ -74,7 +79,12 @@
         "https://www.travelmyth.co.uk/Blackpool/Hotels/pool-four_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_e111eacb_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_b85c3bfe_z.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Doric Hotel",
@@ -109,7 +119,12 @@
         "https://the-doric.blackpoolhotelsbooking.co.uk/en/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/270014920.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/339272723.jpg",
+        "th": 1
+      }
     }
   }
 }

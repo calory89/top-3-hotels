@@ -13,7 +13,7 @@
       "hotel": "Mistral2 Hotel",
       "stars": 4,
       "area": "Centro",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/mistral-2.html",
       "website": null,
       "pool": {
         "kind": [
@@ -36,13 +36,18 @@
         "https://nosincontournables.com/en/europe/italy/sardinia/oristano/cheap-hotels"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_a2a462b0_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_3be1992e_z.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Hotel Lido Beach PHG",
       "stars": 4,
       "area": "Torregrande",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/lido-beach.html",
       "website": null,
       "pool": {
         "kind": [
@@ -65,7 +70,12 @@
         "https://www.hotels.com/de714538/hotels-oristano-italy/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/464353843.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/208249720.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Rodia Inn",
@@ -91,7 +101,12 @@
         "https://www.booking.com/beach/city/it/oristano.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/32414001.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/151458038.jpg",
+        "th": 1
+      }
     }
   }
 }

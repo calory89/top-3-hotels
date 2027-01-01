@@ -13,7 +13,7 @@
       "hotel": "Pazo Los Escudos Hotel Spa & Resort",
       "stars": 5,
       "area": "Do Carril",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/pazo-los-escudos.html",
       "website": "https://www.pazolosescudos.com/",
       "pool": {
         "kind": [
@@ -43,7 +43,12 @@
         "https://www.hotelscombined.com/Hotel/Hotel_Pazo_Los_Escudos_Spa_Beach.htm"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/13457590.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/286264117.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Attica21 Vigo 4 Superior",
@@ -76,7 +81,12 @@
         "https://en.planetofhotels.com/spain/vigo/attica21-vigo-4-superior"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/384338550.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/384333731.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

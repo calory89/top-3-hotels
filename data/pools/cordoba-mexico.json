@@ -41,7 +41,12 @@
         "https://www.google.com/travel/hotels/entity/CgsImN75rKqU1KnyARAB?ei=zTxraobNH6br5LcPibvTiQY&sa=X&ts=CAEaBAoCGgAqBAoAGgA&ap=ugEGcHJpY2Vz&ei=Z5FtavO9HqCp5LcP9uPOuAs&ei=U2hvar6BB6fq5LcPorPFyAY&ei=NTdxasLUCtKp5LcP-uOIoQc&ved=2ahUKEwiCw5zF4IWWAxXSFPkAHfoxInQQkP8FegUIBBDNAQ"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/388816948.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/395199218.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Hotel Layfer Del Centro, Cordoba, Ver",
@@ -71,13 +76,18 @@
         "https://layferdelvercordoba.mx-hotels.net/en/"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/209450839.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/200170905.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Comfort Inn Cordoba",
       "stars": 3,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/mx/comfort-inn-cordova.html",
       "website": null,
       "pool": {
         "kind": [
@@ -102,7 +112,12 @@
         "https://www.trivago.com/en-US/odr/hotels-cordoba-mexico?search=200-32272"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/373802339.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/373802419.jpg",
+        "th": 1
+      }
     }
   }
 }

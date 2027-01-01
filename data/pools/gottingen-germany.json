@@ -13,7 +13,7 @@
       "hotel": "Hotel FREIZEIT IN",
       "stars": 4,
       "area": "Gross Ellershausen",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/freizeit-in.html",
       "website": null,
       "pool": {
         "kind": [
@@ -38,7 +38,12 @@
         "https://www.travelocity.com/Goettingen-Hotels.d6337427.Travel-Guide-Hotels"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/598352939.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/569285402.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Eden-Hotel",
@@ -68,7 +73,12 @@
         "https://www.booking.com/city/de/gottingen.de.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/245286004.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/110240100.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hotel Rennschuh",
@@ -99,7 +109,12 @@
         "https://www.trivago.com/en-US/oar/hotel-rennschuh-goettingen?search=100-6124"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/86338046.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/16726477.jpg",
+        "th": 1
+      }
     }
   }
 }

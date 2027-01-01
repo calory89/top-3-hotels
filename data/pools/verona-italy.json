@@ -13,7 +13,7 @@
       "hotel": "VISTA Verona",
       "stars": 5,
       "area": "Città Antica",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/vista-palazzo.html",
       "website": null,
       "pool": {
         "kind": [
@@ -34,7 +34,11 @@
         "https://verona.fivestarhotels.guide/"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://q-xx.bstatic.com/xdata/images/hotel/max500/361553271.jpg?k=bc2ca5635b43d8af271c0386a541905dcc884c82bc4eff47fb69f09f182ceef2&o=&a=2002366",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/361553271.jpg"
+      }
     },
     "standard": {
       "hotel": "Relais Fra' Lorenzo",
@@ -67,7 +71,12 @@
         "https://www.jet2holidays.com/italy/verona/verona-city/relais-fra-lorenzo"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/291887477.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/252848792.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Park Hotel Elefante",
@@ -98,7 +107,12 @@
         "https://uk.hotels.com/ho399220/park-hotel-elefante-verona-italy/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/233592940.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/233596731.jpg",
+        "th": 1
+      }
     }
   }
 }

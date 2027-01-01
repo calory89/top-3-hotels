@@ -13,7 +13,7 @@
       "hotel": "Rockliffe Hall Hotel Golf & Spa",
       "stars": 5,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/rockliffe-hall.html",
       "website": null,
       "pool": {
         "kind": [
@@ -38,7 +38,12 @@
         "https://www.travelmyth.co.uk/Darlington/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_42366dd8_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_374bfb6e_z.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Redworth Hall Hotel- Part of the Cairn Collection",
@@ -67,13 +72,18 @@
         "https://www.travelmyth.co.uk/Darlington/Hotels/pool"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_ef48c4f1_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_35a95c06_z.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Blackwell Grange Hotel",
       "stars": 3,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/blackwell-grange.html",
       "website": null,
       "pool": {
         "kind": [
@@ -97,7 +107,12 @@
         "https://www.travelmyth.co.uk/Darlington/Hotels/pool"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/504909571.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/504899952.jpg",
+        "th": 1
+      }
     }
   }
 }

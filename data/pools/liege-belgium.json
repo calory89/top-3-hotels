@@ -13,7 +13,7 @@
       "hotel": "Van der Valk Sélys Liège Hotel & Spa",
       "stars": 4,
       "area": "Saint-Laurent",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/be/van-der-valk-selys-liege.html",
       "website": null,
       "pool": {
         "kind": [
@@ -40,13 +40,18 @@
         "https://www.travelmyth.com/Liege/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/260904191.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/531004281.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Van der Valk Hotel Liège Congrès",
       "stars": 4,
       "area": "Centre (Parc de la Boverie)",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/be/van-der-valk-congres-liege.html",
       "website": "https://vandercongres.hotelliege.net/en/",
       "pool": {
         "kind": [
@@ -74,7 +79,12 @@
         "https://www.spagrandprix.com/en/directory/company/details/9"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/540337900.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/540352503.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

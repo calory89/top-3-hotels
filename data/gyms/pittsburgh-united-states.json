@@ -37,7 +37,12 @@
         "https://www.booking.com/fivestars/region/us/pennsylvania.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/380262154.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/529800382.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Omni William Penn Hotel",
@@ -67,7 +72,12 @@
         "https://www.booking.com/fourstars/district/us/pittsburgh/downtown.ca.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/244728345.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/374718277.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Sheraton Pittsburgh Hotel at Station Square",
@@ -92,7 +102,12 @@
         "https://www.travelmyth.co.uk/Pittsburgh/Hotels/gym-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/463627380.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/592619857.jpg",
+        "th": 1
+      }
     }
   }
 }

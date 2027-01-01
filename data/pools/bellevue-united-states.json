@@ -43,13 +43,18 @@
         "https://www.hotels.com/ho109827/hyatt-regency-bellevue-bellevue-united-states-of-america/"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/353226290.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/353226299.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "The Westin Bellevue",
       "stars": 4,
       "area": "Downtown Bellevue",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/the-westin-bellevue.html",
       "website": null,
       "pool": {
         "kind": [
@@ -70,13 +75,18 @@
         "https://www.travelmyth.co.uk/Bellevue/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/327931799.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/523506053.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hyatt House Seattle Bellevue",
       "stars": 3,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/hyatt-house-seattle-bellevue.html",
       "website": null,
       "pool": {
         "kind": [
@@ -96,7 +106,12 @@
         "https://www.travelmyth.co.uk/Bellevue/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/535070602.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/535070605.jpg",
+        "th": 1
+      }
     }
   }
 }

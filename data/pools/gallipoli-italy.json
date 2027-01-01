@@ -42,13 +42,18 @@
         "https://www.hotel.com.au/gallipoli/5-star-gallipoli-hotels.htm"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/475502562.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/457168690.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Grand Hotel Costa Brada",
       "stars": 4,
       "area": "Baia Verde",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/grand-costa-brada.html",
       "website": null,
       "pool": {
         "kind": [
@@ -75,7 +80,12 @@
         "https://www.kayak.co.uk/Gallipoli-Hotels-Grand-Hotel-Costa-Brada.84691.ksp"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/21663149.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/21661865.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Ecoresort Le Sirene - Caroli Hotels",
@@ -104,7 +114,12 @@
         "https://www.travelmyth.co.uk/Gallipoli/Hotels/pool-three_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_cf588f01_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_1feb2692_z.jpg",
+        "th": 1
+      }
     }
   }
 }

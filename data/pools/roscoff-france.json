@@ -13,7 +13,7 @@
       "hotel": "Hôtel Valdys Thalasso & Spa - Beau rivage",
       "stars": 4,
       "area": "Rockroum beach",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/fr/thalasstonic-roscoff.html",
       "website": null,
       "pool": {
         "kind": [
@@ -44,7 +44,12 @@
         "https://www.travelocity.com/Lampaul-Guimiliau-Hotels-Hotel-Thalasstonic.h6137207.Hotel-Information"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/439407019.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/535844152.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Relais & Châteaux Le Brittany & Spa",
@@ -74,7 +79,12 @@
         "https://www.booking.com/fourstars/city/fr/roscoff.it.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/82370700.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/402655278.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Résidences Valdys Thalasso & Spa de Rockroum",
@@ -103,7 +113,12 @@
         "https://www.travelmyth.co.uk/Roscoff/Hotels/pool"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/535847177.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/22672175.jpg",
+        "th": 1
+      }
     }
   }
 }

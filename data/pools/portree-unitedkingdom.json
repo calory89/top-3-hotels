@@ -14,7 +14,7 @@
       "hotel": "The Bracken Hide",
       "stars": 4,
       "area": "Struan Road",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/bracken-hide-portree-isle-of-skye1.html",
       "website": "https://thebrackenhide.squarespace.com/",
       "pool": {
         "kind": [
@@ -40,7 +40,12 @@
         "https://www.travelmyth.co.uk/Portree/Hotels/Bracken-Hide-Hotel_tmid5776816"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/581174386.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/506281757.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

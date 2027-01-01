@@ -13,7 +13,7 @@
       "hotel": "Charisma De Luxe Hotel",
       "stars": 5,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/tr/charisma-de-luxe.html",
       "website": null,
       "pool": {
         "kind": [
@@ -38,7 +38,11 @@
         "https://nosincontournables.com/en/europe/turkey/aegean-region/kusadasi/5-star-hotels"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/80024957.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/88873581.jpg"
+      }
     },
     "standard": null,
     "budget": null

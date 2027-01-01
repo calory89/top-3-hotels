@@ -41,7 +41,11 @@
         "https://www.booking.com/hotel/ma/fairmont-tazi-palace-tangier.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://m.ahstatic.com/is/image/accorhotels/HCM_P_9406750:4by3?fmt=jpg&wid=1600&qlt=85",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/516179210.jpg"
+      }
     },
     "standard": {
       "hotel": "Aux 3 Portes",
@@ -70,7 +74,12 @@
         "https://www.thehotelguru.com/best-hotels-in/morocco/tangier"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/382829062.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/85772222.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Mnar Castle",
@@ -98,7 +107,12 @@
         "https://www.travelmyth.co.uk/Tangier/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/67707158.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/261294291.jpg",
+        "th": 1
+      }
     }
   }
 }

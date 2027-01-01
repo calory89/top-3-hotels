@@ -63,7 +63,12 @@
         "https://www.travelmyth.co.uk/Cancun/Hotels/gym-four_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_045146a4_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_cff2b2f9_z.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Residence Inn by Marriott Cancun Hotel Zone",
@@ -85,8 +90,10 @@
       ],
       "confidence": "low",
       "photo": {
-        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/628263173.jpg?k=788039221ca69d243defca69b12b83a15f86d2ae73b59c50d822cca2fbf76540&o=",
-        "gym": false
+        "url": "https://static.cupid.travel/hotels/446982499.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/446982494.jpg",
+        "th": 1
       }
     }
   }

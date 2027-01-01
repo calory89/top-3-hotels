@@ -42,13 +42,17 @@
         "https://us.trip.com/hotels/phoenix-hotel-detail-2229955/jw-marriott-phoenix-desert-ridge-resort-and-spa/"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://cache.marriott.com/is/image/marriotts7prod/jw-phxdr-wide-pool-aerial-view-13384:Wide-Hor?wid=1336&fit=constrain",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/427797236.jpg"
+      }
     },
     "standard": {
       "hotel": "Arizona Grand Resort",
       "stars": 4,
       "area": "South Mountain, Phoenix",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/arizona-grand-resort.html",
       "website": "https://www.arizonagrandresort.com/",
       "pool": {
         "kind": [
@@ -77,7 +81,11 @@
         "https://www.arizonagrandresort.com/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://q-xx.bstatic.com/xdata/images/hotel/max500/642978548.jpg?k=b15bbb821e37ab8444914c5fd7bfb299b1d93b174584d79ba4a4fc4f368d0a3b&o=&a=2002366",
+        "gym": true,
+        "alt": "https://q-xx.bstatic.com/xdata/images/hotel/max500/809478650.jpg?k=e78942e2c72bcdb92715bea05ee5295ee8bda50d355fb4e8cef1f0fc52df2065&o=&a=2002366"
+      }
     },
     "budget": {
       "hotel": "Embassy Suites by Hilton Phoenix Downtown North",
@@ -106,7 +114,12 @@
         "https://embassy-suites-by-hilton-downtown-north.hotels-arizona.com/en/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/484635989.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/539856148.jpg",
+        "th": 1
+      }
     }
   }
 }

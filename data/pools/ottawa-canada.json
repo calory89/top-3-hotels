@@ -13,7 +13,7 @@
       "hotel": "Fairmont Château Laurier",
       "stars": 5,
       "area": "Downtown",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/ca/fairmont-chateau-laurier.html",
       "website": "https://www.fairmont.com/en/hotels/ottawa/fairmont-chateau-laurier.html",
       "pool": {
         "kind": [
@@ -37,7 +37,11 @@
         "https://www.fairmont.com/en/hotels/ottawa/fairmont-chateau-laurier.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://m.ahstatic.com/is/image/accorhotels/aja_p_6371-54:4by3?fmt=jpg&wid=1600&qlt=85",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/583714874.jpg"
+      }
     },
     "standard": {
       "hotel": "Delta Hotels by Marriott Ottawa City Centre",
@@ -65,7 +69,12 @@
         "https://www.travelmyth.co.uk/Ottawa/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/459744970.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/605248482.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hilton Garden Inn Ottawa Airport",
@@ -91,7 +100,12 @@
         "https://www.greatottawahotels.com/en/3-stars/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/485739281.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/485739596.jpg",
+        "th": 1
+      }
     }
   }
 }

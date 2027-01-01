@@ -42,7 +42,11 @@
         "https://www.travelmyth.co.uk/Portland/Hotels/gym-five_star"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://cache.marriott.com/is/image/marriotts7prod/rz-pdxrz-exterior-masterpiece-19929:Wide-Hor?wid=1336&fit=constrain",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/506580151.jpg"
+      }
     },
     "standard": {
       "hotel": "The Heathman Hotel",
@@ -74,7 +78,12 @@
         "https://www.momondo.com/hotels/portland/The-Heathman-Hotel.mhd35626.ksp"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/438132161.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/130927938.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Aloft by Marriott Portland Airport at Cascade Station",
@@ -95,7 +104,11 @@
         "https://www.travelmyth.co.uk/Portland/Hotels/gym"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cache.marriott.com/is/image/marriotts7prod/al-pdxal-alfpdxalfc-229773:Wide-Hor?wid=1336&fit=constrain",
+        "gym": true,
+        "alt": "https://cache.marriott.com/content/dam/marriott-renditions/PDXAL/pdxal-recharge-9772-hor-wide.jpg?output-quality=70&interpolation=progressive-bilinear&downsize=1336px:*"
+      }
     }
   }
 }

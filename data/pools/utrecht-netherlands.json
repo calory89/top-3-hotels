@@ -42,7 +42,11 @@
         "https://www.momondo.com/hotels/utrecht/Grand-Hotel-Karel-V.mhd38924.ksp"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/503301214.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/503300988.jpg"
+      }
     },
     "standard": {
       "hotel": "Van der Valk Hotel Utrecht",
@@ -76,7 +80,12 @@
         "https://www.travelmyth.co.uk/Utrecht-Netherlands/Hotels/pool"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/89624259.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/103122823.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

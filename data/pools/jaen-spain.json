@@ -13,7 +13,7 @@
       "hotel": "Parador de Jaén",
       "stars": 4,
       "area": "Santa Catalina Hill",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/parador-de-turismo-de-jaen.html",
       "website": null,
       "pool": {
         "kind": [
@@ -37,7 +37,12 @@
         "https://www.cozycozy.com/us/jaen-hotels"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/253403252.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/253403327.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "HO Ciudad de Jaén By Olivencia",
@@ -67,7 +72,12 @@
         "https://www.cozycozy.com/en-ae/jaen-spain-hotels"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/574411699.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/518368984.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hotel Juleca",
@@ -95,7 +105,12 @@
         "https://ar.trivago.com/en-145/odr/hotels-jaen-spain?search=200-13576"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/9604083.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/576882520.jpg",
+        "th": 1
+      }
     }
   }
 }

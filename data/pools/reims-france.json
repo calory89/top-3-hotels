@@ -13,7 +13,7 @@
       "hotel": "La Caserne Chanzy Hotel & Spa, Autograph Collection",
       "stars": 5,
       "area": "Centre",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/fr/la-caserne-chanzy-spa-autograph-collection.html",
       "website": null,
       "pool": {
         "kind": [
@@ -36,7 +36,12 @@
         "https://www.hotel-in-reims.com/en/5-stars/"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_73c8c304_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_1702fd75_z.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Grand Hôtel des Templiers",
@@ -68,7 +73,12 @@
         "https://maps.apple.com/place?place-id=IA9E5B8EA843082AA"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/478857788.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/504827349.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Logis Hôtel Au Tambour",
@@ -93,7 +103,12 @@
         "https://www.travelmyth.co.uk/Reims/Hotels/pool-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_d4e7c2df_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_b8f64cdf_z.jpg",
+        "th": 1
+      }
     }
   }
 }

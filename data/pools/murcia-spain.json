@@ -13,7 +13,7 @@
       "hotel": "Palacio San Juan, a Royal Hideaway Hotel",
       "stars": 5,
       "area": "Centro histórico",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/arco-de-san-juan.html",
       "website": "https://www.barcelo.com/en-ww/palacio-de-san-juan-a-royal-hideaway-hotel/",
       "pool": {
         "kind": [
@@ -41,7 +41,12 @@
         "https://www.momondo.com/hotels/murcia/Hotel-Arco-de-San-Juan.mhd51613.ksp"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_d0b4dea1_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_d7406050_z.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Hotel Nelva",
@@ -76,7 +81,11 @@
         "https://www.google.com.bz/travel/hotels/entity/ChcIu73v2vGnpLZRGgsvZy8xdGd4a2Q2NBAB"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/17934743.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/487617184.jpg"
+      }
     },
     "budget": null
   }

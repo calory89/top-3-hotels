@@ -47,7 +47,7 @@
       "hotel": "Best Western Hotel Kaiserslautern",
       "stars": 3,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/kaiserslau.html",
       "website": null,
       "pool": {
         "kind": [
@@ -70,7 +70,12 @@
         "https://www.letsbookhotel.com/en/germany/kaiserslautern/hotel/novotel-kaiserslautern.aspx"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/167336632.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/313624474.jpg",
+        "th": 1
+      }
     }
   }
 }

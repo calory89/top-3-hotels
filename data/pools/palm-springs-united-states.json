@@ -38,7 +38,12 @@
         "https://www.travelmyth.co.uk/Palm-Springs/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/311175355.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/350182304.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Kimpton Rowan Palm Springs Hotel by IHG",
@@ -70,7 +75,12 @@
         "https://www.hotels.com/de1643020-st4/four-star-hotels-palm-springs-and-vicinity-california/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/366046809.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/235072532.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Palm Mountain Resort & Spa",
@@ -101,7 +111,11 @@
         "https://www.travelmyth.co.uk/Palm-Springs/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/458138506.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/458138004.jpg"
+      }
     }
   }
 }

@@ -42,13 +42,18 @@
         "https://voyza.com/blog/best-five-star-hotels-dallas-2026"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/202590159.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/142077119.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Omni Dallas Hotel",
       "stars": 4,
       "area": "Downtown Dallas",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/omni-dallas-convention-center.html",
       "website": null,
       "pool": {
         "kind": [
@@ -75,7 +80,11 @@
         "https://www.trip.com/hotels/star4/city/us/dallas.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://www.omnihotels.com/-/media/images/hotels/daldtn/pool/daldtn-omni-dallas-pool-dusk.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/374721483.jpg"
+      }
     },
     "budget": {
       "hotel": "Crowne Plaza Dallas Market Ctr - Love Field, an IHG Hotel",
@@ -102,7 +111,12 @@
         "https://www.travelmyth.co.uk/Dallas/Hotels/pool-three_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/234906359.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/234906339.jpg",
+        "th": 1
+      }
     }
   }
 }

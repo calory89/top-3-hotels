@@ -44,7 +44,12 @@
         "https://thechedi.topomanhotels.com/en/"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/196999280.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/196999468.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Crowne Plaza Muscat by IHG",
@@ -78,13 +83,18 @@
         "https://uk.hotels.com/ho273551/crowne-plaza-muscat-an-ihg-hotel-muscat-oman/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_2be7041f_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_b1d10166_z.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Haffa House Hotel - Experience the Local Hospitality",
       "stars": 3,
       "area": "Ruwi",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/om/haffa-house-ruwi.html",
       "website": null,
       "pool": {
         "kind": [
@@ -104,7 +114,12 @@
         "https://www.travelmyth.co.uk/Muscat/Hotels/pool-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/575299386.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/423949480.jpg",
+        "th": 1
+      }
     }
   }
 }

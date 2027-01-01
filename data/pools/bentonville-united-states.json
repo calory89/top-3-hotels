@@ -13,7 +13,7 @@
       "hotel": "DoubleTree Suites by Hilton Bentonville",
       "stars": 4,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/doubletree-guest-suites-bentonville-rogers.html",
       "website": null,
       "pool": {
         "kind": [
@@ -35,7 +35,12 @@
         "https://www.google.com/travel/hotels/landingpage/bentonville-hotels"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/485753949.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/485753993.jpg",
+        "th": 1
+      }
     },
     "standard": null,
     "budget": {
@@ -68,7 +73,12 @@
         "https://www.hotelplanner.com/Hotels/3347-Pool-Hotels-in-Bentonville-AR"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/338323807.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/338323810.jpg",
+        "th": 1
+      }
     }
   }
 }

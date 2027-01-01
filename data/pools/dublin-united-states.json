@@ -14,7 +14,7 @@
       "hotel": "Embassy Suites by Hilton Columbus Dublin",
       "stars": 4,
       "area": "Dublin, Ohio (Upper Metro Place)",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/embassy-suites-columbus-dublin.html",
       "website": "https://www.hilton.com/en/hotels/cmheses-embassy-suites-columbus-dublin/",
       "pool": {
         "kind": [
@@ -36,7 +36,12 @@
         "https://www.travelmyth.com/Dublin-Franklin/Hotels/indoor_pool-four_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/484317507.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/484317604.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Courtyard by Marriott Columbus Dublin",
@@ -64,7 +69,12 @@
         "https://www.kayak.com/Dublin-Hotels.2852.hotel.ksp"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/546769772.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/546067819.jpg",
+        "th": 1
+      }
     }
   }
 }

@@ -13,7 +13,7 @@
       "hotel": "Salthill Hotel",
       "stars": 4,
       "area": "Salthill",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/ie/salthill.html",
       "website": "https://www.salthillhotel.com/",
       "pool": {
         "kind": [
@@ -43,7 +43,12 @@
         "https://www.trivago.ie/en-IE/oar/salthill-hotel-galway?search=100-873336"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/560623927.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/560991167.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Galway Bay Hotel Conference & Leisure Centre",
@@ -76,7 +81,12 @@
         "https://www.booking.com/pool/city/ie/galway.en-gb.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_bf1bce9e_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_d34a67e3_z.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "The Connacht Hotel",
@@ -112,7 +122,12 @@
         "https://www.theconnacht.ie/en/family-break-galway/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/481271336.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/528193602.jpg",
+        "th": 1
+      }
     }
   }
 }

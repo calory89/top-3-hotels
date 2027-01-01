@@ -13,7 +13,7 @@
       "hotel": "Waldorf Palace Hotel",
       "stars": 4,
       "area": "Seafront, near the Cattolica Aquarium",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/waldorfpalacecattolica.html",
       "website": null,
       "pool": {
         "kind": [
@@ -39,7 +39,12 @@
         "https://www.travelmyth.co.uk/Cattolica/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/201967386.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/140221375.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Hotel Carducci 76",
@@ -69,7 +74,12 @@
         "https://www.booking.com/hotel/it/carducci-76.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/181514811.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/581604642.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Embassy Hotel & Spa",
@@ -103,7 +113,12 @@
         "https://www.booking.com/threestars/city/it/cattolica.en-gb.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/75870108.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/585840510.jpg",
+        "th": 1
+      }
     }
   }
 }

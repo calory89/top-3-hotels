@@ -13,7 +13,7 @@
       "hotel": "The Westin Birmingham",
       "stars": 4,
       "area": "Uptown",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/westin-birmingham.html",
       "website": null,
       "pool": {
         "kind": [
@@ -43,7 +43,12 @@
         "https://www.reservations.com/Hotels/birmingham-alabama/class/luxury"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/463619663.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/515661839.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Renaissance Birmingham Ross Bridge Golf Resort & Spa",
@@ -71,7 +76,12 @@
         "https://www.hotels.com/de1440841-am128/pool-hotels-birmingham-alabama/"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/576987661.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/576987682.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Drury Inn & Suites Birmingham Grandview",
@@ -102,7 +112,12 @@
         "https://www.orbitz.com/Birmingham-Hotels-Hotels-With-Indoor-Pools.0-0-d602981-tHotelswithIndoorPool.Travel-Guide-Filter-Hotels"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/269820630.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/505886280.jpg",
+        "th": 1
+      }
     }
   }
 }

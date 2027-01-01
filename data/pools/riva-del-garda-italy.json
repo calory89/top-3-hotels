@@ -13,7 +13,7 @@
       "hotel": "Lido Palace - The Leading Hotels of the World",
       "stars": 5,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/lido-palace.html",
       "website": null,
       "pool": {
         "kind": [
@@ -41,7 +41,11 @@
         "https://www.myboutiquehotel.com/en/boutique-hotels-riva-del-garda/"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/600296582.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/600296584.jpg"
+      }
     },
     "standard": {
       "hotel": "Du Lac Et Du Parc Grand Resort",
@@ -75,7 +79,11 @@
         "https://www.travelmyth.co.uk/Riva-del-Garda/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/56332024.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/98672053.jpg"
+      }
     },
     "budget": {
       "hotel": "Hotel Canarino",
@@ -104,7 +112,12 @@
         "https://www.travelmyth.co.uk/Riva-del-Garda/Hotels/pool-three_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/371476915.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/371472232.jpg",
+        "th": 1
+      }
     }
   }
 }

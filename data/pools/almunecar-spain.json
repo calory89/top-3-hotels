@@ -33,7 +33,12 @@
         "https://www.almunecarhotels.com/en/"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_2e1accf2_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_1f05e324_z.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Playacálida Spa Hotel",
@@ -66,13 +71,18 @@
         "https://www.almunecarhotels.com/en/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/240027585.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/72701704.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hotel Helios Costa Tropical",
       "stars": 3,
       "area": "Playa San Cristóbal",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/helios-costa-tropical.html",
       "website": null,
       "pool": {
         "kind": [
@@ -97,7 +107,12 @@
         "https://www.booking.com/city/es/almunecar.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/247362605.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/159213590.jpg",
+        "th": 1
+      }
     }
   }
 }

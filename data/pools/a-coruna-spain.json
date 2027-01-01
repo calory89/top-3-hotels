@@ -13,7 +13,7 @@
       "hotel": "NH Collection A Coruña Finisterre",
       "stars": 5,
       "area": "Centro",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/nh-collection-a-coruna-finisterre.html",
       "website": "https://www.nh-hotels.com/",
       "pool": {
         "kind": [
@@ -36,7 +36,12 @@
         "https://www.kayak.com/A-Coruna-Hotels-Eurostars-Atlantico.75007.ksp"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/499574579.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/483944427.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Hotel Plaza",
@@ -69,7 +74,12 @@
         "https://www.trivago.com/en-US/oar/hotel-plaza-coru%C3%B1a?search=100-40401"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/475544960.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/477330694.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

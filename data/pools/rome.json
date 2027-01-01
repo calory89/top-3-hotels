@@ -42,7 +42,12 @@
         "https://romecavalieri.com/contact-general-information/"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/484082798.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/484082768.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "A.Roma Lifestyle Hotel",
@@ -74,7 +79,11 @@
         "https://maps.apple.com/place?auid=13550802197254824192&lsp=9902"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/66477478.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/66477465.jpg"
+      }
     },
     "budget": {
       "hotel": "Palm Gallery Hotel",
@@ -105,7 +114,12 @@
         "https://www.tripadvisor.com/Hotel_Review-g187791-d1739663-Reviews-Palm_Gallery_Hotel-Rome_Lazio.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/161863540.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/161738451.jpg",
+        "th": 1
+      }
     }
   }
 }

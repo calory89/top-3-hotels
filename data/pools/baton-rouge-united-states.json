@@ -38,13 +38,17 @@
         "https://www.virtualtourist.com/baton-rouge-hotels-with-pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://www.hilton.com/im/en/BTRCSES/2307188/embassy-suites-baton-rouge-pool-978240.jpg?impolicy=crop&cw=4500&ch=3000&gravity=NorthWest&xposition=0&yposition=0",
+        "gym": true,
+        "alt": "https://www.hilton.com/im/en/BTRCSES/2302950/btrcses-embassy-suites-baton-rouge-exterior-day-978174.jpg?impolicy=crop&cw=4500&ch=3000&gravity=NorthWest&xposition=0&yposition=0"
+      }
     },
     "standard": {
       "hotel": "Renaissance Baton Rouge Hotel",
       "stars": 4,
       "area": "Bluebonnet Boulevard",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/renaissance-baton-rouge-baton-rouge.html",
       "website": null,
       "pool": {
         "kind": [
@@ -68,7 +72,12 @@
         "https://nosincontournables.com/en/north-america/united-states/louisiana/baton-rouge/4-star-hotels"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/453187248.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/446986482.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Courtyard Baton Rouge South",
@@ -97,7 +106,12 @@
         "https://www.travelmyth.co.uk/Baton-Rouge/Hotels/pool"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/601062685.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/520951945.jpg",
+        "th": 1
+      }
     }
   }
 }

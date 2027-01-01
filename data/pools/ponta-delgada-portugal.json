@@ -13,7 +13,7 @@
       "hotel": "Octant Ponta Delgada",
       "stars": 5,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/pt/octant-ponta-delgada.html",
       "website": null,
       "pool": {
         "kind": [
@@ -39,13 +39,17 @@
         "https://www.travelmyth.co.uk/Ponta-Delgada/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://q-xx.bstatic.com/xdata/images/hotel/max500/860713277.jpg?k=c4ce78418e37b7116e46daaa83f71af6ee98359038bebfbcc29e6b68937fcf82&o=&a=2002366",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/487336460.jpg"
+      }
     },
     "standard": {
       "hotel": "Azoris Royal Garden – Leisure & Conference Hotel",
       "stars": 4,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/pt/royal-garden.html",
       "website": null,
       "pool": {
         "kind": [
@@ -71,7 +75,12 @@
         "https://www.travelmyth.co.uk/Ponta-Delgada/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/191610984.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/285423228.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hotel Ponta Delgada",
@@ -101,7 +110,12 @@
         "https://www.travelmyth.co.uk/Ponta-Delgada/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/371981493.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/371991522.jpg",
+        "th": 1
+      }
     }
   }
 }

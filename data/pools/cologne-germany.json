@@ -13,7 +13,7 @@
       "hotel": "Hyatt Regency Köln",
       "stars": 5,
       "area": "Deutz",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/hyatt-regency-koln.html",
       "website": null,
       "pool": {
         "kind": [
@@ -35,7 +35,11 @@
         "https://www.travelmyth.co.uk/Cologne/Hotels/pool-five_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://assets.hyatt.com/content/dam/hyatt/hyattdam/images/2019/04/17/1111/Hyatt-Regency-Cologne-P454-Exterior.jpg/Hyatt-Regency-Cologne-P454-Exterior.16x9.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_f476f65c_z.jpg"
+      }
     },
     "standard": {
       "hotel": "Dorint An der Messe Köln",
@@ -68,13 +72,18 @@
         "https://www.booking.com/hotel/de/messe-koeln.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/472096448.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/472096500.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Adina Apartment Hotel Cologne",
       "stars": null,
       "area": "Deutz",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/adina-apartment-cologne.html",
       "website": null,
       "pool": {
         "kind": [],
@@ -91,7 +100,12 @@
         "https://www.travelmyth.co.uk/Cologne/Hotels/pool-four_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/406108190.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/450299028.jpg",
+        "th": 1
+      }
     }
   }
 }

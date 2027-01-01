@@ -13,7 +13,7 @@
       "hotel": "RIVA - Das Hotel am Bodensee",
       "stars": 5,
       "area": "Petershausen-Ost",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/riva.html",
       "website": null,
       "pool": {
         "kind": [
@@ -41,7 +41,12 @@
         "https://www.travelocity.com/Konstanz-Hotels-Hotel-With-Pool.0-0-d5436-tHotelwithPool.Travel-Guide-Filter-Hotels"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/267981923.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/95474197.jpg",
+        "th": 1
+      }
     },
     "standard": null,
     "budget": {
@@ -69,7 +74,12 @@
         "https://www.tripadvisor.com/Hotels-g198393-zfc5-Konstanz_Baden_Wurttemberg-Hotels.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/251938868.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/251938874.jpg",
+        "th": 1
+      }
     }
   }
 }

@@ -13,7 +13,7 @@
       "hotel": "Hotel Tarifa Lances, a member of Radisson Individuals",
       "stars": 4,
       "area": "Playa de Los Lances",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/tarifa-lances.html",
       "website": "https://www.radissonhotels.com/en-us/hotels/radisson-individuals-tarifa-lances-cadiz",
       "pool": {
         "kind": [
@@ -41,13 +41,18 @@
         "https://www.kayak.com/Tarifa-Hotels-Hotel-The-Tarifa-Lances.2892537.ksp"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/268094672.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/588046945.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "La Residencia Puerto Hotel & Spa",
       "stars": 4,
       "area": "Puerto de Tarifa",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/spa-la-residencia-puerto.html",
       "website": null,
       "pool": {
         "kind": [
@@ -71,7 +76,12 @@
         "https://www.travelmyth.co.uk/Tarifa/Hotels/pool-four_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/584421551.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/300748179.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hotel Punta Sur",
@@ -100,7 +110,12 @@
         "https://www.booking.com/threestars/city/es/tarifa.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_9c997227_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_f79df3dd_z.jpg",
+        "th": 1
+      }
     }
   }
 }

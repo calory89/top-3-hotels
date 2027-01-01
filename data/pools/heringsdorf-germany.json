@@ -13,7 +13,7 @@
       "hotel": "Steigenberger Grandhotel & Spa Heringsdorf",
       "stars": 5,
       "area": "Heringsdorf Beach",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/steigenberger-grandhotel-heringsdorf.html",
       "website": null,
       "pool": {
         "kind": [
@@ -41,7 +41,12 @@
         "https://heringsdorf.fivestarhotels.guide/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/61263228.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/73886179.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Strandhotel Heringsdorf",
@@ -66,7 +71,12 @@
         "https://www.heringsdorf-hotels.com/en/"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/197058735.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/581898103.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

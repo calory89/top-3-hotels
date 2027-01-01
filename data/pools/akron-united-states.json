@@ -15,7 +15,7 @@
       "hotel": "Hilton Garden Inn Akron",
       "stars": 3,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/hilton-garden-inn-akron.html",
       "website": null,
       "pool": {
         "kind": [
@@ -40,7 +40,12 @@
         "https://www.trivago.com/en-US/odr/hotels-akron-ohio?search=200-14778"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/473630707.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/473630736.jpg",
+        "th": 1
+      }
     }
   }
 }

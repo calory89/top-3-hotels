@@ -42,7 +42,11 @@
         "https://www.travelmyth.co.uk/Mexico-City/Hotels/pool-five_star"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://q-xx.bstatic.com/xdata/images/hotel/max500/841207701.jpg?k=888ecb0571cac789b1ee8d5106d8a086277fdabcbeca57a44c137c51f19ee043&o=&a=2002366",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/276530348.jpg"
+      }
     },
     "standard": {
       "hotel": "Sevilla Palace",
@@ -74,7 +78,12 @@
         "https://www.booking.com/city/mx/mexico.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/437930968.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/434858916.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Ramada by Wyndham CDMX Perinorte",
@@ -99,7 +108,12 @@
         "https://www.travelmyth.co.uk/Mexico-City/Hotels/pool-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/486400595.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/478228263.jpg",
+        "th": 1
+      }
     }
   }
 }

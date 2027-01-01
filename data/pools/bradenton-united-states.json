@@ -13,7 +13,7 @@
       "hotel": "Legacy Hotel at IMG Academy",
       "stars": 4,
       "area": "IMG Academy campus",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/legacy-at-img.html",
       "website": null,
       "pool": {
         "kind": [
@@ -39,13 +39,18 @@
         "https://www.lodging-world.com/us/florida/fl/bradenton/luxury-hotels"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/169124345.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/181175635.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Compass Hotel by Margaritaville Anna Maria Sound",
       "stars": 4,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/compass-by-margaritaville-anna-marie.html",
       "website": null,
       "pool": {
         "kind": [
@@ -69,13 +74,18 @@
         "https://www.lodging-world.com/us/florida/fl/bradenton/luxury-hotels"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/272445236.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/276798923.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "SpringHill Suites by Marriott Bradenton Downtown/Riverfront",
       "stars": 3,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/springhill-suites-by-marriott-bradenton-downtown-riverfront.html",
       "website": null,
       "pool": {
         "kind": [
@@ -98,7 +108,12 @@
         "https://www.trivago.com/en-US/odr/hotels-bradenton-florida?search=200-42398"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/439504194.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/439504204.jpg",
+        "th": 1
+      }
     }
   }
 }

@@ -13,7 +13,7 @@
       "hotel": "Grand Hotel River Park, a Luxury Collection Hotel, Bratislava",
       "stars": 5,
       "area": "Staré Mesto",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/sk/kempinski-river-park-bratislava.html",
       "website": "https://grandriverhotel.bratislavashotel.com/en/",
       "pool": {
         "kind": [
@@ -40,7 +40,12 @@
         "https://www.marriott.com/en-us/hotels/btslc-grand-hotel-river-park-a-luxury-collection-hotel-bratislava/experiences/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/467654156.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/479065592.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "NH Bratislava Gate One",
@@ -73,13 +78,18 @@
         "https://nh-bratislava-gate-one.hotel-rn.com/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/328137051.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/328137066.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "WX Hotel",
       "stars": 3,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/sk/w.html",
       "website": null,
       "pool": {
         "kind": [
@@ -102,7 +112,12 @@
         "https://www.travelmyth.co.uk/Bratislava/Hotels/pool-three_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/496403912.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/320430451.jpg",
+        "th": 1
+      }
     }
   }
 }

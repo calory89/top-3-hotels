@@ -13,7 +13,7 @@
       "hotel": "Aminess Laurel Khalani Hotel",
       "stars": 5,
       "area": "Makarska",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/hr/aminess-khalani-beach.html",
       "website": null,
       "pool": {
         "kind": [
@@ -39,7 +39,11 @@
         "https://www.travelmyth.co.uk/Makarska/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/378380177.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/378380214.jpg"
+      }
     },
     "standard": {
       "hotel": "Valamar Meteor Hotel",
@@ -76,7 +80,11 @@
         "https://hotelihrvatska.com/vodici/valamar-meteor-hotel-makarska-recenzija-cijene/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/298155417.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/505712552.jpg"
+      }
     },
     "budget": {
       "hotel": "Sunny Makarska by Valamar",
@@ -105,7 +113,12 @@
         "https://www.booking.com/hotel/hr/rivijera.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/577072058.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/578194560.jpg",
+        "th": 1
+      }
     }
   }
 }

@@ -39,13 +39,18 @@
         "https://www.trip.com/hotels/star5/city/us/sacramento.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/281586371.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/234776272.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Hyatt Regency Sacramento",
       "stars": 4,
       "area": "Downtown",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/hyatt-regency-sacramento.html",
       "website": null,
       "pool": {
         "kind": [
@@ -70,7 +75,11 @@
         "https://www.booking.com/fourstars/city/us/sacramento.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://assets.hyatt.com/content/dam/hyatt/hyattdam/images/2017/01/06/1301/Hyatt-Regency-Sacramento-P053b-Exterior.jpg/Hyatt-Regency-Sacramento-P053b-Exterior.16x9.jpg?imwidth=2560",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_397c2f22_z.jpg"
+      }
     },
     "budget": {
       "hotel": "Embassy Suites by Hilton Sacramento Riverfront Promenade",
@@ -104,7 +113,12 @@
         "https://www.tripadvisor.com/Hotel_Review-g32999-d235448-Reviews-Embassy_Suites_by_Hilton_Sacramento_Riverfront_Promenade-Sacramento_California.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/474347074.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/474347315.jpg",
+        "th": 1
+      }
     }
   }
 }

@@ -13,7 +13,7 @@
       "hotel": "The Reykjavík EDITION",
       "stars": 5,
       "area": "Old Harbour, downtown",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/is/the-reykjavik-edition.html",
       "website": null,
       "pool": {
         "kind": [
@@ -40,7 +40,11 @@
         "https://guidetoiceland.is/travel-info/the-best-5-star-hotels-in-iceland"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cache.marriott.com/is/image/marriotts7prod/eb-rekeb-lobby-39416:Wide-Hor?wid=1336&fit=constrain",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/434762475.jpg"
+      }
     },
     "standard": {
       "hotel": "Fosshotel Reykjavik",
@@ -69,7 +73,12 @@
         "https://www.expedia.com/Laugardalslaug-Geothermal-Pool-Laugardalur.d6205724.Vacation-Attraction"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/87199968.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/87204567.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

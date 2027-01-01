@@ -15,7 +15,7 @@
       "hotel": "Homewood Suites By Hilton Worcester",
       "stars": 3,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/homewood-suites-by-hilton-worcester.html",
       "website": null,
       "pool": {
         "kind": [
@@ -40,7 +40,12 @@
         "https://www.booking.com/pool/city/us/worcester.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/486042060.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/486042093.jpg",
+        "th": 1
+      }
     }
   }
 }

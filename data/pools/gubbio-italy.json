@@ -13,7 +13,7 @@
       "hotel": "Park Hotel Ai Cappuccini",
       "stars": 4,
       "area": "Historic district",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/parkhotelaicappuccini.html",
       "website": null,
       "pool": {
         "kind": [
@@ -44,7 +44,12 @@
         "https://ie.hotels.com/ho280834/park-hotel-ai-cappuccini-gubbio-italy"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/520514297.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/26733749.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Altra Meta b&b",
@@ -69,7 +74,12 @@
         "https://www.travelmyth.co.uk/Gubbio/Hotels/pool-four_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/414150091.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/422730910.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hotel Villa Montegranelli",
@@ -100,7 +110,12 @@
         "https://www.travelmyth.co.uk/Gubbio/Hotels/pool-three_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/109095826.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/551613320.jpg",
+        "th": 1
+      }
     }
   }
 }

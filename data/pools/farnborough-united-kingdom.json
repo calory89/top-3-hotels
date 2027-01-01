@@ -13,7 +13,7 @@
       "hotel": "Village Hotel Farnborough",
       "stars": 4,
       "area": "Farnborough Business Park",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/village-prem-farnborough.html",
       "website": null,
       "pool": {
         "kind": [
@@ -45,7 +45,12 @@
         "https://villagefarnborough.uk-hotel.info/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/325141725.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/265777434.jpg",
+        "th": 1
+      }
     },
     "standard": null,
     "budget": null

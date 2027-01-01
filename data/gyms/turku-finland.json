@@ -15,13 +15,23 @@
       "hotel": "Original Sokos Hotel Kupittaa",
       "stars": null,
       "area": "Kupittaa",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/fi/original-sokos-kupittaa.html",
       "website": "https://www.sokoshotels.fi/en/hotels/turku/original-sokos-hotel-kupittaa",
       "gym": {
         "sizeM2": null,
         "hours": "24/7 (M&M Kuntotalo Kupittaa)",
-        "equipment": ["Technogym equipment", "Free weight area", "Cardio loft", "Stretching room"],
-        "extras": ["Large indoor cycling hall", "Group exercise classes", "Saunas", "Bookable massages"],
+        "equipment": [
+          "Technogym equipment",
+          "Free weight area",
+          "Cardio loft",
+          "Stretching room"
+        ],
+        "extras": [
+          "Large indoor cycling hall",
+          "Group exercise classes",
+          "Saunas",
+          "Bookable massages"
+        ],
         "access": "Free for guests: 9th-floor hotel fitness room and M&M Kuntotalo Kupittaa, about 500 m away"
       },
       "summary_en": "The hotel has a fitness room on the 9th floor. Guests also get free access to M&M Kuntotalo Kupittaa, about 500 m away, open 24/7 with Technogym equipment, a free weight area and a large cycling hall.",
@@ -31,7 +41,12 @@
         "https://www.sokoshotels.fi/en/hotels/turku/original-sokos-hotel-kupittaa"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_7fa6050f_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_32cac67d_z.jpg",
+        "th": 1
+      }
     }
   }
 }

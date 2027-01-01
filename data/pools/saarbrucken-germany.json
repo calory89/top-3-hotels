@@ -13,7 +13,7 @@
       "hotel": "Best Western Victor's Residenz-Hotel Rodenhof",
       "stars": 4,
       "area": "Rodenhof",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/best-western-victor-s-residenz-rodenhof.html",
       "website": "https://www.victors-rodenhof-saarbruecken.de/en",
       "pool": {
         "kind": [
@@ -38,7 +38,12 @@
         "https://www.travelmyth.com/Saarland/Hotels/four_star-pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/305824628.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/495012562.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Hotel Am Triller - Hotel & Serviced Apartments - Pool & Relax Lounge",
@@ -67,7 +72,12 @@
         "https://www.de-saarland.com/en/saarbruecken-hotels-31068/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/409882092.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/409199516.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hotel Meran Hallenbad & Sauna",
@@ -97,7 +107,12 @@
         "https://tourismus.saarbruecken.de/uebernachten/unterkunfts_detail/accomodation-532b0cd63d58c"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/584034977.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/10690036.jpg",
+        "th": 1
+      }
     }
   }
 }

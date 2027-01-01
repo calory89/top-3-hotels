@@ -13,7 +13,7 @@
       "hotel": "DAIA Slow Beach Hotel Conil - Adults Only Recommended",
       "stars": 5,
       "area": "La Fontanilla",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/daia-conil-slow-beach-adults-only-recommended-conil-de-la-frontera.html",
       "website": "https://www.daiahotels.com/en/",
       "pool": {
         "kind": [
@@ -41,7 +41,12 @@
         "https://www.daiahotels.com/en/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/578272679.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/578272713.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Hipotels Flamenco Conil",
@@ -73,7 +78,12 @@
         "https://www.travelmyth.co.uk/Conil-de-la-Frontera/Hotels/pool-four_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/144280905.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/144280860.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hotel Pradillo Conil",
@@ -101,7 +111,12 @@
         "https://www.travelmyth.co.uk/Conil-de-la-Frontera/Hotels/pool-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/262608921.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/17949069.jpg",
+        "th": 1
+      }
     }
   }
 }

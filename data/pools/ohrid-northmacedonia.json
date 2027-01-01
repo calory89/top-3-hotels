@@ -38,13 +38,18 @@
         "https://www.booking.com/hotel/mk/inex-gorica.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/321656800.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/522925104.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Hotel & Spa Tino Sveti Stefan",
       "stars": 4,
       "area": "Sveti Stefan, Ohrid lakeshore",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/mk/tino-sveti-stefan.html",
       "website": null,
       "pool": {
         "kind": [
@@ -71,7 +76,12 @@
         "https://www.zenhotels.com/hotel/en-us/f.y.r.o._macedonia/ohrid/mid6791957/hotel_tino_sveti_stefan/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/339207891.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/267854055.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Oaza Inn",
@@ -102,7 +112,12 @@
         "https://uk.trip.com/hotels/ohrid-hotel-detail-9416420/oaza-inn/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/13615766.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/158271073.jpg",
+        "th": 1
+      }
     }
   }
 }

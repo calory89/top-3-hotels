@@ -39,7 +39,12 @@
         "https://www.tripadvisor.com/HotelsList-Melbourne-Hotels-With-Gym-zfp17101510.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/394739324.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/394739350.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Candlewood Suites Melbourne/Viera",
@@ -64,7 +69,11 @@
         "https://www.ihg.com/candlewood/hotels/us/en/melbourne/mlbwp/hoteldetail"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://digital.ihg.com/is/image/ihg/candlewood-suites-melbourne-7107426336-4x3?wid=733",
+        "gym": true,
+        "alt": "https://digital.ihg.com/is/image/ihg/candlewood-suites-melbourne-2532536958-4x3?wid=733"
+      }
     }
   }
 }

@@ -38,7 +38,11 @@
         "https://www.hoteleschihuahuaciudad.com/en/theme/luxury-hotels-14/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cache.marriott.com/content/dam/marriott-renditions/CUUSI/cuusi-exterior-6334-hor-wide.jpg?output-quality=70&interpolation=progressive-bilinear&downsize=1336px:*",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/467537899.jpg"
+      }
     },
     "standard": {
       "hotel": "Best Western Plus Chihuahua Juventud",
@@ -68,7 +72,12 @@
         "https://www.booking.com/fourstars/city/mx/chihuahua.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/558449050.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/277638680.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hilton Garden Inn Chihuahua",
@@ -98,7 +107,11 @@
         "https://all-hotels.com/hotels/mexico/chihuahua-18478"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://www.hilton.com/im/en/CUUCMGI/8986581/hilton-ext-0165.jpg?impolicy=crop&cw=4503&ch=3002&gravity=NorthWest&xposition=0&yposition=2",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/484117358.jpg"
+      }
     }
   }
 }

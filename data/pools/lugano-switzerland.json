@@ -40,7 +40,11 @@
         "https://www.hotels.com/de173238-st5/five-star-hotels-lugano-switzerland/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://d1vp8nomjxwyf1.cloudfront.net/wp-content/uploads/sites/456/2018/07/28151234/slideshow_homepage1-min.jpeg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/138179692.jpg"
+      }
     },
     "standard": {
       "hotel": "Hotel Lido Seegarten",
@@ -70,7 +74,12 @@
         "https://www.booking.com/pool/city/ch/lugano.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/214291548.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/313324717.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hotel Delfino Lugano",
@@ -99,7 +108,12 @@
         "https://www.travelmyth.co.uk/Lugano/Hotels/pool-three_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/589474203.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/589505207.jpg",
+        "th": 1
+      }
     }
   }
 }

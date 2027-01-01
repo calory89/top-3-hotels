@@ -44,7 +44,11 @@
         "https://us.trip.com/hotels/suwon-hotel-detail-100437539/four-points-by-sheraton-suwon/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cache.marriott.com/is/image/marriotts7prod/fp-selfo-fp-selfo-exterior-day-19765:Wide-Hor?wid=1336&fit=constrain",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/477804064.jpg"
+      }
     },
     "standard": null,
     "budget": {
@@ -79,7 +83,12 @@
         "https://www.trip.com/hotels/suwon-hotel-detail-7599243/hotel-gaden-by-onyu-stay/"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/86014675.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/117300271.jpg",
+        "th": 1
+      }
     }
   }
 }

@@ -13,7 +13,7 @@
       "hotel": "Fagus Hotel Conference & Spa",
       "stars": 4,
       "area": "Lővérek forest, near the old town",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/hu/fagus.html",
       "website": null,
       "pool": {
         "kind": [
@@ -37,7 +37,12 @@
         "https://www.booking.com/fourstars/city/hu/sopron.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/403358654.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/403366756.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Hotel Szieszta",
@@ -68,13 +73,18 @@
         "https://www.tripadvisor.com/Hotel_Review-g274909-d301622-Reviews-Hotel_Szieszta-Sopron_Gyor_Moson_Sopron_County_Central_Transdanubia.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_f2d28cb8_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_c521ee7d_z.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hotel Lövér Sopron",
       "stars": 3,
       "area": "Lövér nature reserve edge",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/hu/lover.html",
       "website": null,
       "pool": {
         "kind": [
@@ -99,7 +109,12 @@
         "https://en.planetofhotels.com/hungary/sopron/hotel-lover-sopron"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/13996636.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/550956681.jpg",
+        "th": 1
+      }
     }
   }
 }

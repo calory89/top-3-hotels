@@ -43,7 +43,12 @@
         "https://www.hotelgyms.com/hotels/us/raleigh/raleigh-marriott-city-center/h1477"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/538605273.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/430824400.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Raleigh Marriott Crabtree Valley",
@@ -67,13 +72,18 @@
         "https://www.orbitz.com/5Star-Raleigh-Hotels.s50-0-d178300.Travel-Guide-Filter-Hotels"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/577056591.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/514633930.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Embassy Suites by Hilton Raleigh Crabtree",
       "stars": 3,
       "area": "Crabtree",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/embassy-suites-raleigh-crabtree.html",
       "website": null,
       "gym": {
         "sizeM2": null,
@@ -91,7 +101,12 @@
         "https://hotels-with-gym.com/raleigh/"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/485707129.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/485707137.jpg",
+        "th": 1
+      }
     }
   }
 }

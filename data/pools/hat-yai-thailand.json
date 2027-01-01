@@ -13,7 +13,7 @@
       "hotel": "Centara Hotel Hat Yai",
       "stars": 4,
       "area": "Hat Yai Downtown",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/th/novotel-centara-hat-yai.html",
       "website": "https://www.centarahotelsresorts.com/centara/chy",
       "pool": {
         "kind": [
@@ -41,7 +41,12 @@
         "https://www.travelmyth.co.uk/Hat-Yai/Hotels/pool-five_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/271277843.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/271277910.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Crystal Hotel Hat Yai",
@@ -72,13 +77,18 @@
         "https://trip.com/hotels/hat-yai-hotels-list-1480/star4"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/53385741.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/52362135.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Lee Gardens Plaza Hotel - SHA Plus",
       "stars": 3,
       "area": "Downtown Hat Yai",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/th/lee-garden-plaza.html",
       "website": null,
       "pool": {
         "kind": [
@@ -98,7 +108,12 @@
         "https://www.booking.com/city/th/hat-yai.en-gb.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/143071492.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/143072309.jpg",
+        "th": 1
+      }
     }
   }
 }

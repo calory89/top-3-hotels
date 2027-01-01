@@ -13,7 +13,7 @@
       "hotel": "Raffaello Hotel & Mooka Restaurant",
       "stars": 4,
       "area": "Centro",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/duchidellarovereancona.html",
       "website": "https://www.raffaellohotelsenigallia.com/en/",
       "pool": {
         "kind": [
@@ -41,7 +41,12 @@
         "https://www.hotels.com/de1636656-st4/four-star-hotels-senigallia-italy/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/346128336.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/346128156.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Il Gallo Senone Resort e Spa",
@@ -73,7 +78,12 @@
         "https://luxuryhotel.guru/senigallia/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_8ae87dc9_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_edc5539d_z.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hotel Mareblu",
@@ -101,7 +111,12 @@
         "https://www.travelmyth.co.uk/Senigallia/Hotels/pool-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/196050540.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/29811066.jpg",
+        "th": 1
+      }
     }
   }
 }

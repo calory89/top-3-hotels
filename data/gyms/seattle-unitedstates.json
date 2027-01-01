@@ -41,7 +41,11 @@
         "https://www.booking.com/hotel/us/fairmont-olympic.html"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://m.ahstatic.com/is/image/accorhotels/HCM_P_7246719:3by2?fmt=webp&op_usm=1.75",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/526207182.jpg"
+      }
     },
     "standard": {
       "hotel": "Hyatt at Olive 8",
@@ -68,7 +72,11 @@
         "https://www.booking.com/hotel/us/hyatt-at-olive-8.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://assets.hyatt.com/content/dam/hyatt/hyattdam/images/2014/09/21/1641/SEAHS-P007-Front-Desk.jpg/SEAHS-P007-Front-Desk.16x9.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/516312419.jpg"
+      }
     },
     "budget": {
       "hotel": "Four Points by Sheraton Downtown Seattle Center",
@@ -89,7 +97,12 @@
         "https://www.travelmyth.co.uk/Seattle/Hotels/gym-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/461665467.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/502057465.jpg",
+        "th": 1
+      }
     }
   }
 }

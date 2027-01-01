@@ -13,7 +13,7 @@
       "hotel": "MH Peniche",
       "stars": 4,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/pt/mh-peniche.html",
       "website": null,
       "pool": {
         "kind": [
@@ -41,7 +41,12 @@
         "https://www.expedia.com/Peniche-Hotels-Hotel-With-Pool.0-0-d602838-tHotelwithPool.Travel-Guide-Filter-Hotels"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/54116793.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/54248457.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Surfers Lodge Peniche",
@@ -76,7 +81,12 @@
         "https://www.tripadvisor.co.uk/Hotel_Review-g608952-d6215774-Reviews-Surfers_Lodge_Peniche-Peniche_Leiria_District_Central_Portugal.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/22047081.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/22311568.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hotel Neptuno",
@@ -105,7 +115,12 @@
         "https://nosincontournables.com/en/europe/portugal/centro/peniche/3-star-hotels"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/234359038.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/457237213.jpg",
+        "th": 1
+      }
     }
   }
 }

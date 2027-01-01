@@ -42,13 +42,17 @@
         "https://www.tripadvisor.com/Hotel_Feature-g187234-d482672-zft6217-Boscolo_Nice_Hotel_Spa.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/566843132.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/423153077.jpg"
+      }
     },
     "standard": {
       "hotel": "Le Meridien Nice",
       "stars": 4,
       "area": "Promenade des Anglais, beachfront",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/fr/lemeridiennice.html",
       "website": null,
       "pool": {
         "kind": [
@@ -75,7 +79,12 @@
         "https://www.trip.com/hotels/nice-hotel-detail-2193958/le-meridien-nice/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/430860301.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/430860282.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Aparthotel Adagio Nice Centre",
@@ -105,7 +114,11 @@
         "https://www.adagio-city.com/gb/hotel-B2H8-apathotel-adagio-nice-centre/index.shtml"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://www.ahstatic.com/photos/b2h8_ho_00_p_1024x768.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/135355468.jpg"
+      }
     }
   }
 }

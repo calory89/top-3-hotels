@@ -38,13 +38,18 @@
         "https://www.aaa.com/tripcanvas/hotel/doubletree-by-hilton-raleigh%2Fcary-166154"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/497097960.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/482021437.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Embassy Suites by Hilton Raleigh Durham Research Triangle",
       "stars": 4,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/embassy-suites-raleigh-durham-research-triangle.html",
       "website": null,
       "pool": {
         "kind": [
@@ -64,7 +69,12 @@
         "https://www.booking.com/hilton/city/us/cary.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/504920531.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/490828210.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hilton Garden Inn Raleigh-Cary",
@@ -96,7 +106,12 @@
         "https://ie.hotels.com/ho393497/hilton-garden-inn-raleigh-cary-cary-united-states-of-america"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/485708390.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/485708555.jpg",
+        "th": 1
+      }
     }
   }
 }

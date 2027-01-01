@@ -45,7 +45,11 @@
         "https://www.facebook.com/LaReserveGeneve/"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/365835053.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/22141207.jpg"
+      }
     },
     "standard": {
       "hotel": "Hilton Geneva Hotel and Conference Centre",
@@ -74,7 +78,12 @@
         "https://www.travelmyth.co.uk/Geneva/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/490855280.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/490855275.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "9Hotel Paquis",
@@ -104,7 +113,12 @@
         "https://www.travelmyth.co.uk/Geneva/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/175129077.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/175129025.jpg",
+        "th": 1
+      }
     }
   }
 }

@@ -45,7 +45,12 @@
         "https://www.lastminute.com/hotels/spain/sant-joan-de-labritja/hacienda-na-xamena-ibiza_hid-672654"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/29826291.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/118645523.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "INNSiDE by Meliá Ibiza Beach",
@@ -79,7 +84,11 @@
         "https://www.booking.com/reviews/es/hotel/innside-by-melia-ibiza.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://q-xx.bstatic.com/xdata/images/hotel/max500/935831629.jpg?k=b65ec790be2c5bc66b59099f0a43202efdea88b161c89eabdd41b85442d70ac9&o=&a=2002366",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_45923e71_z.jpg"
+      }
     },
     "budget": {
       "hotel": "Hotel Puchet Ibiza",
@@ -112,7 +121,12 @@
         "https://www.booking.com/hotel/es/puchet.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/571754765.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/261840200.jpg",
+        "th": 1
+      }
     }
   }
 }

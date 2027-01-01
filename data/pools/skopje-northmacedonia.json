@@ -41,7 +41,12 @@
         "https://www.tripadvisor.com/Hotel_Review-g295110-d14199204-Reviews-Doubletree_by_Hilton_Skopje-Skopje_Skopje_Region.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/484113559.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/484113737.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Solun Hotel & SPA",
@@ -74,13 +79,18 @@
         "https://www.booking.com/hotel/mk/solun-hotel-spa.en-gb.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/118292513.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/209885506.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hotel Centar",
       "stars": 3,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/mk/centar.html",
       "website": null,
       "pool": {
         "kind": [
@@ -101,7 +111,12 @@
         "https://www.travelmyth.co.uk/Skopje/Hotels/pool"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_931009db_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_0888c422_z.jpg",
+        "th": 1
+      }
     }
   }
 }

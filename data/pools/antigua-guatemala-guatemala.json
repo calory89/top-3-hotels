@@ -13,7 +13,7 @@
       "hotel": "Porta Hotel Antigua",
       "stars": 5,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/gt/porta-antigua.html",
       "website": null,
       "pool": {
         "kind": [
@@ -40,7 +40,12 @@
         "https://www.booking.com/fivestars/city/gt/antigua-guatemala.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_fe3f87f9_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_18500f16_z.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Meson Panza Verde",
@@ -68,7 +73,12 @@
         "https://www.travelmyth.co.uk/Antigua-Guatemala/Hotels/pool"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/315622066.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/315606237.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Socialtel Antigua",
@@ -93,7 +103,12 @@
         "https://www.travelmyth.co.uk/Antigua-Guatemala/Hotels/pool-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_5195e517_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_e65bae19_z.jpg",
+        "th": 1
+      }
     }
   }
 }

@@ -13,7 +13,7 @@
       "hotel": "Catalonia Ronda",
       "stars": 4,
       "area": "Town centre, opposite the bullring",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/catalonia-ronda.html",
       "website": "https://www.cataloniahotels.com/en/hotel/catalonia-ronda",
       "pool": {
         "kind": [
@@ -45,13 +45,18 @@
         "https://www.booking.com/fourstars/city/es/ronda.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/111927602.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/589019853.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Catalonia Reina Victoria",
       "stars": 4,
       "area": "Centre, near Puente Nuevo and the old town",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/reinavictoria.html",
       "website": "https://www.cataloniahotels.com/en/hotel/catalonia-reina-victoria",
       "pool": {
         "kind": [
@@ -80,7 +85,12 @@
         "https://www.cataloniahotels.com/en/hotel/catalonia-reina-victoria"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/201075462.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/589002018.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Casa Alta",
@@ -108,7 +118,12 @@
         "https://www.travelmyth.co.uk/Ronda/Hotels/pool-three_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/324816835.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/324816853.jpg",
+        "th": 1
+      }
     }
   }
 }

@@ -35,7 +35,12 @@
         "https://www.booking.com/hotel/us/river-inn-of-harbor-town.en-gb.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/198589604.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/42899387.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Hilton Garden Inn Memphis Downtown Beale Street",
@@ -62,7 +67,12 @@
         "https://www.booking.com/hotel/us/hilton-garden-inn-memphis-downtown-tn.en-gb.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/484381360.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/484381550.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Holiday Inn & Suites Memphis - Wolfchase Galleria by IHG",
@@ -86,7 +96,12 @@
         "https://www.booking.com/city/us/memphis.en-gb.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/238987211.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/238987227.jpg",
+        "th": 1
+      }
     }
   }
 }

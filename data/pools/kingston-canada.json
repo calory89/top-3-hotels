@@ -13,7 +13,7 @@
       "hotel": "Delta Hotels by Marriott Kingston Waterfront",
       "stars": 4,
       "area": "Downtown Kingston",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/ca/radisson-kingston-harbourfront.html",
       "website": null,
       "pool": {
         "kind": [
@@ -40,13 +40,18 @@
         "https://trip101.com/article/hotels-with-pools-in-kingston-ontario"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/567283471.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/556461064.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Residence Inn by Marriott Kingston Water's Edge",
       "stars": 4,
       "area": "Waterfront",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/ca/residence-inn-kingston-water-s-edge.html",
       "website": null,
       "pool": {
         "kind": [
@@ -69,7 +74,12 @@
         "https://trip101.com/article/hotels-with-pools-in-kingston-ontario"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/567275546.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/442676092.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Candlewood Suites Kingston West by IHG",
@@ -96,7 +106,12 @@
         "https://www.booking.com/pool/city/ca/kingston.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/236651064.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/283763395.jpg",
+        "th": 1
+      }
     }
   }
 }

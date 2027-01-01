@@ -40,7 +40,11 @@
         "https://www.tripadvisor.com/Hotel_Review-g189852-d207781-Reviews-Grand_Hotel_Stockholm-Stockholm.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://q-xx.bstatic.com/xdata/images/hotel/max500/176021403.jpg?k=ab5d9e1915168d754eac774f3532781fad6855cc687b257aa5a280a16c56ee9f&o=&a=2002366",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/176021403.jpg"
+      }
     },
     "standard": {
       "hotel": "Clarion Hotel Sign",
@@ -79,7 +83,11 @@
         "https://clarionsign.hotellstockholm.net/en/"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/558654165.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/558654173.jpg"
+      }
     },
     "budget": null
   }

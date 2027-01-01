@@ -13,7 +13,7 @@
       "hotel": "Fairmont Le Chateau Frontenac",
       "stars": 5,
       "area": "Old Quebec",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/ca/fairmont-chateau-frontenac.html",
       "website": null,
       "pool": {
         "kind": [
@@ -37,7 +37,11 @@
         "https://www.travelmyth.co.uk/Quebec-City/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://m.ahstatic.com/is/image/accorhotels/aja_p_5764-11:4by3?fmt=jpg&wid=1600&qlt=85",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/589990250.jpg"
+      }
     },
     "standard": {
       "hotel": "Hilton Quebec",
@@ -71,7 +75,11 @@
         "https://www.travelmyth.co.uk/Quebec-City/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://www.hilton.com/im/en/YQBHIHH/17270415/hilton-quebec-hotel-location.jpg?impolicy=crop&cw=4467&ch=2978&gravity=NorthWest&xposition=266&yposition=0",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/612350216.jpg"
+      }
     },
     "budget": {
       "hotel": "Hotel et Motel Le Chateauguay",
@@ -100,7 +108,12 @@
         "https://www.travelmyth.co.uk/Quebec-City/Hotels/pool-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/172482898.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/359601958.jpg",
+        "th": 1
+      }
     }
   }
 }

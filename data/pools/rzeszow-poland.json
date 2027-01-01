@@ -13,7 +13,7 @@
       "hotel": "Hotel Blue Diamond Active SPA",
       "stars": 4,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/pl/blue-diamond.html",
       "website": "https://www.bluediamondhotel.pl/en",
       "pool": {
         "kind": [
@@ -40,7 +40,12 @@
         "https://www.tripadvisor.com/Hotels-g274785-zfa3-Rzeszow_Subcarpathian_Province_Southern_Poland-Hotels.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/112289018.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/69354765.jpg",
+        "th": 1
+      }
     },
     "standard": null,
     "budget": {

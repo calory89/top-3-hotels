@@ -13,7 +13,7 @@
       "hotel": "Principi di Piemonte | UNA Esperienze | Preferred Hotels and Resorts",
       "stars": 5,
       "area": "Centro",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/principi-di-piemonte.html",
       "website": null,
       "pool": {
         "kind": [
@@ -37,7 +37,11 @@
         "https://www.travelmyth.co.uk/Turin/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/222368733.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/222368776.jpg"
+      }
     },
     "standard": {
       "hotel": "Hotel Victoria & Iside Spa",
@@ -67,7 +71,12 @@
         "https://www.travelmyth.co.uk/Turin/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/74710568.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/74710517.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hotel Elite",
@@ -92,7 +101,12 @@
         "https://www.travelmyth.co.uk/Turin/Hotels/pool-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_bca6f8a3_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_cc71e0aa_z.jpg",
+        "th": 1
+      }
     }
   }
 }

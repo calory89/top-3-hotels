@@ -13,7 +13,7 @@
       "hotel": "The Grove",
       "stars": 5,
       "area": "Chandler's Cross",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/the-grove-hertfordshire.html",
       "website": "https://the-grove-watford.hotelshertfordshire.net/en/",
       "pool": {
         "kind": [
@@ -46,7 +46,12 @@
         "https://www.tripadvisor.com/Hotel_Review-g503861-d280722-Reviews-The_Grove_Hotel-Chandler_s_Cross_Hertfordshire_England.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_d1a29572_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_091e3ea4_z.jpg",
+        "th": 1
+      }
     },
     "standard": null,
     "budget": null

@@ -13,7 +13,7 @@
       "hotel": "Sina Brufani",
       "stars": 5,
       "area": "Historic centre",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/brufani-palace.html",
       "website": "https://www.sinahotels.com/en/h/sina-brufani-perugia/",
       "pool": {
         "kind": [
@@ -38,7 +38,12 @@
         "https://www.sinahotels.com/en/h/sina-brufani-perugia/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/145124630.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/478222189.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Sangallo Palace",
@@ -66,7 +71,12 @@
         "https://www.travelmyth.co.uk/Perugia/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_385eeabd_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_e42b5bee_z.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Chocohotel - Isola Dei Golosi",
@@ -91,7 +101,12 @@
         "https://www.travelmyth.co.uk/Perugia/Hotels/pool-three_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/78938849.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/489485875.jpg",
+        "th": 1
+      }
     }
   }
 }

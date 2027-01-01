@@ -37,7 +37,11 @@
         "https://www.booking.com/fourstars/city/na/klein-windhoek.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://www.hilton.com/im/en/WDHHIHI/3334366/wdhhihi-property-exterior3-2-.jpg?impolicy=crop&cw=5000&ch=3333&gravity=NorthWest&xposition=0&yposition=1",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/483760245.jpg"
+      }
     },
     "standard": {
       "hotel": "Windhoek Country Club Resort",
@@ -69,7 +73,12 @@
         "https://us.trip.com/hotels/star4/city/na/windhoek.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_02b16cbc_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_d36e6c7d_z.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Belvedere Boutiqe Hotel",
@@ -99,7 +108,12 @@
         "https://www.travelmyth.co.uk/Windhoek/Hotels/pool-three_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/161861110.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/537537101.jpg",
+        "th": 1
+      }
     }
   }
 }

@@ -13,7 +13,7 @@
       "hotel": "The Westin Cape Coral Resort at Marina Village",
       "stars": 4,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/resort-at-marina-village.html",
       "website": null,
       "pool": {
         "kind": [
@@ -38,7 +38,12 @@
         "https://www.kayak.com/Cape-Coral-Hotels_Resort.Tresort.7403.hotel.ksp"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/408149520.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/377114937.jpg",
+        "th": 1
+      }
     },
     "standard": null,
     "budget": {
@@ -70,7 +75,12 @@
         "https://dolphin-key-resort.south-west-florida.com/en/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/80611439.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/150669311.jpg",
+        "th": 1
+      }
     }
   }
 }

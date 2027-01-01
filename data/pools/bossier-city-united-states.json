@@ -39,7 +39,12 @@
         "https://www.travelocity.com/Shreveport-Hotels-Margaritaville-Resort-Casino.h6334931.Hotel-Information"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/235282203.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/235282233.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Comfort Suites Bossier City - Shreveport East",
@@ -69,13 +74,18 @@
         "https://www.trip.com/hotels/bossier-city-hotel-detail-3176709/comfort-suites-bossier-city-shreveport-east/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/169798332.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/169799109.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Homewood Suites by Hilton Shreveport Bossier City, LA",
       "stars": 3,
       "area": "Near Louisiana Boardwalk",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/bossier-suites.html",
       "website": null,
       "pool": {
         "kind": [
@@ -95,7 +105,12 @@
         "https://www.trivago.com/en-US/odr/hotels-bossier-city-louisiana?search=200-14498"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/484601344.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/612348879.jpg",
+        "th": 1
+      }
     }
   }
 }

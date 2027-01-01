@@ -41,7 +41,12 @@
         "https://www.oyster.com/paris/hotels/le-bristol-paris/"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_4a5d25f5_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_b51ecbcc_z.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Novotel Paris Gare De Lyon",
@@ -68,7 +73,12 @@
         "https://sg.hotels.com/ho143802/novotel-paris-gare-de-lyon-paris-france/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/566847549.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/618871994.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Maison Gaité",
@@ -100,7 +110,12 @@
         "https://www.trip.com/hotels/paris-hotel-detail-714589/htel-de-la-gat/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_439730d6_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_9bf36cf3_z.jpg",
+        "th": 1
+      }
     }
   }
 }

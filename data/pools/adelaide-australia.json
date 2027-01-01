@@ -37,7 +37,11 @@
         "https://www.travelmyth.co.uk/Adelaide/Hotels/pool-five_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/499603589.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/499603523.jpg"
+      }
     },
     "standard": {
       "hotel": "Adelaide Rockford",
@@ -70,7 +74,12 @@
         "https://make-more-adventures.com/adelaide-hotels-with-rooftop-pools/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/504568428.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/504565708.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Glenelg Motel",
@@ -95,7 +104,12 @@
         "https://www.travelmyth.co.uk/Adelaide/Hotels/pool-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/419116309.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/46448687.jpg",
+        "th": 1
+      }
     }
   }
 }

@@ -42,13 +42,18 @@
         "https://www.tripadvisor.com/Hotel_Feature-g297725-d1225872-zft6217-JW_Marriott_Hotel_Medan.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/446991499.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/446991576.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Four Points by Sheraton Medan",
       "stars": 4,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/id/four-points-by-sheraton-medan.html",
       "website": null,
       "pool": {
         "kind": [
@@ -69,7 +74,12 @@
         "https://www.travelmyth.co.uk/Medan/Hotels/pool-four_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/505804544.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/466108375.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Swiss-Belinn Gajah Mada Medan",
@@ -100,7 +110,12 @@
         "https://www.booking.com/hotel/id/saka-premiere.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/284499040.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/198015756.jpg",
+        "th": 1
+      }
     }
   }
 }

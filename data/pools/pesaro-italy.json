@@ -41,7 +41,12 @@
         "https://www.travelmyth.co.uk/Pesaro/Hotels/pool-five_star"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/39992928.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/88880683.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Hotel Alexander Museum Palace",
@@ -75,7 +80,12 @@
         "https://www.travelmyth.co.uk/Pesaro/Hotels/pool-four_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/195650961.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/43656136.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hotel Caravelle",
@@ -104,7 +114,12 @@
         "https://www.travelmyth.co.uk/Pesaro/Hotels/pool-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/285899147.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/285938773.jpg",
+        "th": 1
+      }
     }
   }
 }

@@ -40,13 +40,18 @@
         "https://www.booking.com/city/pl/szklarska-poreba.pl.html"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_a2addb2b_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_c9345bfc_z.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Radisson Hotel Szklarska Poręba",
       "stars": 4,
       "area": "Osiedle Podgórze",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/pl/radisson-szklarska-poreba.html",
       "website": "https://www.radissonhotels.com/en-us/hotels/radisson-resort-szklarska-poreba",
       "pool": {
         "kind": [
@@ -73,7 +78,12 @@
         "https://www.szklarskaporebahotels.com/en/type/hotels-12/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_706bb5bc_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_8b44cde9_z.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Blue Mountain Resort",
@@ -103,7 +113,12 @@
         "https://www.tripadvisor.com/Hotels-g274808-zfa3-Szklarska_Poreba_Lower_Silesia_Province_Southern_Poland-Hotels.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/162159890.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/164785939.jpg",
+        "th": 1
+      }
     }
   }
 }

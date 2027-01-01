@@ -13,7 +13,7 @@
       "hotel": "Schlossberghotel",
       "stars": 5,
       "area": "Innere Stadt",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/at/schlossberg.html",
       "website": null,
       "pool": {
         "kind": [
@@ -41,13 +41,18 @@
         "https://www.booking.com/pool/region/at/region-graz.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/22756230.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/528491948.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Parkhotel Graz - Traditional Luxury",
       "stars": 4,
       "area": "St. Leonhard",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/at/parkhotel-graz.html",
       "website": null,
       "pool": {
         "kind": [
@@ -73,7 +78,12 @@
         "https://www.booking.com/pool/city/at/graz.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/563250498.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/142788361.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

@@ -42,13 +42,18 @@
         "https://www.google.com/travel/hotels/entity/ChcIkv_SitKMoepWGgsvZy8xdGgwcDdodBAB"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/245900914.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/263366132.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Sercotel Guadiana",
       "stars": 4,
       "area": "Ciudad Real centre",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/guadiana-sercotel.html",
       "website": null,
       "pool": {
         "kind": [],
@@ -67,7 +72,12 @@
         "https://www.kayak.co.uk/Ciudad-Real-Hotels.42385.hotel.ksp"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/89374423.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/588989420.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Cumbria Spa Hotel 3* Sup",
@@ -99,7 +109,12 @@
         "https://hotelspain.org/guias/hotel-cumbria-ciudad-real/"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/89373761.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/27696846.jpg",
+        "th": 1
+      }
     }
   }
 }

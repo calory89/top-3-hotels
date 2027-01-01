@@ -40,13 +40,18 @@
         "https://mgallery.accor.com/en/hotels/9736.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/614515838.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/31317234.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Hôtel Arles Plaza",
       "stars": 4,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/fr/arlescamargue.html",
       "website": null,
       "pool": {
         "kind": [
@@ -74,7 +79,12 @@
         "https://us.trip.com/hotels/arles-hotels-list-3524/"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/205124095.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/205112219.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hôtel le Mas des Ponts d'Arles",
@@ -103,7 +113,12 @@
         "https://www.travelmyth.co.uk/Arles/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/346106546.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/184112087.jpg",
+        "th": 1
+      }
     }
   }
 }

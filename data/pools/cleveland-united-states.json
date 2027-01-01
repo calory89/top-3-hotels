@@ -39,7 +39,11 @@
         "https://www.orbitz.com/Cleveland-Hotels-Hilton-Cleveland-Downtown.h13304695.Hotel-Information"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/484391986.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/484391959.jpg"
+      }
     },
     "standard": {
       "hotel": "Drury Plaza Hotel Cleveland Downtown",
@@ -67,7 +71,12 @@
         "https://trip101.com/article/cleveland-hotels-with-pools"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/269826285.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/606721640.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Residence Inn by Marriott Cleveland University Circle/Medical Center",
@@ -99,7 +108,12 @@
         "https://residencebycenterinn.hotelcleveland.org/en/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/430835801.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/430835753.jpg",
+        "th": 1
+      }
     }
   }
 }

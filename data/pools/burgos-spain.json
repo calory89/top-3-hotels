@@ -13,7 +13,7 @@
       "hotel": "Landa",
       "stars": 5,
       "area": "Carretera Madrid-Irun (A-1), near Burgos",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/landa.html",
       "website": "https://landa.burgosehotel.com/en/",
       "pool": {
         "kind": [
@@ -43,7 +43,12 @@
         "https://www.momondo.com/hotels/burgos/Landa.mhd75099.ksp"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/51158397.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/68186449.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Abba Burgos",
@@ -77,7 +82,12 @@
         "https://uk.hotels.com/ho208135/abba-burgos-hotel-4-superior-burgos-spain/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/125709964.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/125129064.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Alojamientos Castellana Jardín 1 y 2 PARKING Y PISCINA GRATIS!!",
@@ -106,7 +116,12 @@
         "https://www.travelmyth.co.uk/Burgos/Hotels/pool"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/321229719.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/572267421.jpg",
+        "th": 1
+      }
     }
   }
 }

@@ -13,7 +13,7 @@
       "hotel": "Earl Of Doncaster Hotel",
       "stars": 4,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/earl-of-doncaster.html",
       "website": null,
       "pool": {
         "kind": [],
@@ -35,13 +35,18 @@
         "https://www.booking.com/fourstars/city/gb/doncaster.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_94e9c94b_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_b4bd6bff_z.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Hilton Garden Inn Doncaster Racecourse",
       "stars": 4,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/hilton-garden-inn-doncaster-racecourse.html",
       "website": null,
       "pool": {
         "kind": [],
@@ -62,7 +67,12 @@
         "https://www.booking.com/fourstars/city/gb/doncaster.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/483836253.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/483836316.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Holiday Inn Doncaster A1 M Jct 36 by IHG",
@@ -90,7 +100,12 @@
         "https://www.expedia.co.uk/Doncaster-Hotels-Hotels-With-Pool.0-0-d6822-tHotelswithPool.Travel-Guide-Filter-Hotels"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_89aebae6_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_340165da_z.jpg",
+        "th": 1
+      }
     }
   }
 }

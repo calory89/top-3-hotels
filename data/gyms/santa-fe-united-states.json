@@ -13,7 +13,7 @@
       "hotel": "The Inn of Five Graces",
       "stars": 5,
       "area": "Historic district (downtown Santa Fe)",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/the-inn-of-five-graces.html",
       "website": "https://fivegraces.com/the-inn/",
       "gym": {
         "sizeM2": null,
@@ -37,7 +37,11 @@
         "https://www.travelmyth.ie/Santa-Fe/Hotels/gym-five_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/91696207.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/604146786.jpg"
+      }
     },
     "standard": {
       "hotel": "Drury Plaza Hotel in Santa Fe",
@@ -62,7 +66,12 @@
         "https://www.booking.com/fourstars/city/us/santa-fe.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/454940599.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/581032564.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

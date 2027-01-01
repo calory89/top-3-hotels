@@ -13,7 +13,7 @@
       "hotel": "Hard Rock Hotel & Casino Biloxi",
       "stars": 5,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/hard-rock.html",
       "website": null,
       "pool": {
         "kind": [
@@ -38,7 +38,12 @@
         "https://www.biloximshotel.com/en/5-stars/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/130821030.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/28861492.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Beau Rivage Resort & Casino",
@@ -70,7 +75,12 @@
         "https://www.expedia.com/Biloxi-Hotels-Beau-Rivage.h199634.Hotel-Information"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/245000832.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/410026183.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "White House Hotel",
@@ -95,7 +105,12 @@
         "https://www.travelmyth.co.uk/Biloxi/Hotels/pool-three_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/169870947.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/323735019.jpg",
+        "th": 1
+      }
     }
   }
 }

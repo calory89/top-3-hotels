@@ -39,7 +39,11 @@
         "https://www.aghotelspa.com/en"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/554400805.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/554400808.jpg"
+      }
     },
     "standard": {
       "hotel": "Villa Atlantico - Planta alta",
@@ -70,7 +74,12 @@
         "https://homes-and-villas.marriott.com/en/properties/40326540-arrecife-planta-alta-villa-atlantico"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/426493550.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/426493602.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hotel Lancelot",
@@ -105,7 +114,11 @@
         "https://www.tripadvisor.com/Hotel_Review-g187478-d273097-Reviews-Hotel_Lancelot-Arrecife_Lanzarote_Canary_Islands.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/283399072.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/423041367.jpg"
+      }
     }
   }
 }

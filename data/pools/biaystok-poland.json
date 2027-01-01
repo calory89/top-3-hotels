@@ -13,7 +13,7 @@
       "hotel": "Hotel Royal & Spa",
       "stars": 5,
       "area": "Old Town",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/pl/royal-amp-spa.html",
       "website": null,
       "pool": {
         "kind": [
@@ -38,7 +38,12 @@
         "https://www.travelmyth.com/Bialystok/Hotels/five_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/87269723.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/485125786.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Hotel Traugutta3 Białystok",
@@ -61,13 +66,18 @@
         "https://www.pl-hotels.com/en/bialystok-hotels-33127/hotels/"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_6d802d45_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_52d4f78d_z.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hotel Gołębiewski Białystok",
       "stars": 3,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/pl/golebiewskibialystok.html",
       "website": null,
       "pool": {
         "kind": [
@@ -93,7 +103,12 @@
         "https://www.travelmyth.com/Bialystok/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/542239903.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/266955385.jpg",
+        "th": 1
+      }
     }
   }
 }

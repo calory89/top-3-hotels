@@ -13,7 +13,7 @@
       "hotel": "Hotel Terranova",
       "stars": 5,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/mx/terranova-coatzacoalcos.html",
       "website": null,
       "pool": {
         "kind": [
@@ -33,7 +33,12 @@
         "https://www.travelmyth.co.uk/Coatzacoalcos/Hotels/pool-five_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/77743211.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/76538682.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Los Andes Coatzacoalcos",
@@ -61,13 +66,18 @@
         "https://www.travelmyth.co.uk/Coatzacoalcos/Hotels/pool-four_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/20202358.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/32744595.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Extended Suites Coatzacoalcos Forum",
       "stars": null,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/mx/extended-suites-coatzacoalcos.html",
       "website": null,
       "pool": {
         "kind": [
@@ -87,7 +97,12 @@
         "https://www.travelmyth.co.uk/Coatzacoalcos/Hotels/pool-four_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/373814946.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/399866600.jpg",
+        "th": 1
+      }
     }
   }
 }

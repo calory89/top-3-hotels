@@ -43,7 +43,12 @@
         "https://www.hotelbotanico.com/en/spa.html"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/599577707.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/385679806.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Parque Vacacional Eden",
@@ -79,7 +84,12 @@
         "https://www.thomascook.com/holidays/spain/canary-islands/tenerife/puerto-de-la-cruz/parque-vacacional-eden-120662/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/254581697.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/254581683.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hotel Monopol",
@@ -114,7 +124,11 @@
         "https://www.hotelsinpuertodelacruz.com/en/property/monopol-puerto-de-la-cruz.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/37486685.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/37486963.jpg"
+      }
     }
   }
 }

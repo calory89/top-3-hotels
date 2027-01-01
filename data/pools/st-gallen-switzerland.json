@@ -41,13 +41,18 @@
         "https://www.google.com/travel/hotels/st-gallen-hotels"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_16cf3a04_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_f48a02e5_z.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Einstein St. Gallen",
       "stars": 4,
       "area": "City centre, St. Gallen",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/ch/einstein-st-gallen.html",
       "website": null,
       "pool": {
         "kind": [
@@ -74,7 +79,12 @@
         "https://us.trip.com/hotels/star4/city/ch/saint-gallen.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/319784975.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/221714452.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

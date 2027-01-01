@@ -9,7 +9,7 @@
 /** Last real content change (picks, templates, texts): <lastmod> of the main sitemaps. */
 export const CONTENT_DATE = "2026-11-14";
 /** "Site updated" date in the footer of every page and on /internal/status. Update it when the origin is published. */
-export const SITE_UPDATED = "2026-12-08";
+export const SITE_UPDATED = "2027-01-01";
 /** "Last updated" line of /llms.txt and /llms-full.txt. */
 export const LLMS_UPDATED = "2026-12-08";
 /** <lastmod> and "updated" of the T35 data pages (city prices and rankings). */

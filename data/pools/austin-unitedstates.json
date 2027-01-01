@@ -13,7 +13,7 @@
       "hotel": "Austin Proper Hotel, a Member of Design Hotels",
       "stars": 5,
       "area": "Downtown",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/austin-proper.html",
       "website": null,
       "pool": {
         "kind": [
@@ -34,13 +34,17 @@
         "https://www.booking.com/fivestars/city/us/austin.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://www.properhotel.com/wp-content/uploads/2025/02/AUP_16-9_Pool_6-1440x810.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/443018515.jpg"
+      }
     },
     "standard": {
       "hotel": "Fairmont Austin",
       "stars": 4,
       "area": "Downtown",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/fairmont-austin.html",
       "website": null,
       "pool": {
         "kind": [
@@ -63,7 +67,11 @@
         "https://www.travelmyth.co.uk/Austin/Hotels/pool-four_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://m.ahstatic.com/is/image/accorhotels/aja_p_5918-26:4by3?fmt=jpg&wid=1600&qlt=85",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/277640456.jpg"
+      }
     },
     "budget": {
       "hotel": "Hotel Indigo Austin Downtown - University by IHG",
@@ -90,7 +98,12 @@
         "https://www.travelmyth.co.uk/Austin/Hotels/pool-three_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_17489202_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_731ba7a1_z.jpg",
+        "th": 1
+      }
     }
   }
 }

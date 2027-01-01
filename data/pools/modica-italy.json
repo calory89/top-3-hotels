@@ -13,7 +13,7 @@
       "hotel": "Pietre Nere Resort & Spa",
       "stars": 4,
       "area": "Countryside between Modica and Ispica",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/pietre-nere-resort.html",
       "website": null,
       "pool": {
         "kind": [
@@ -37,7 +37,12 @@
         "https://www.travelmyth.co.uk/Modica/Hotels/Pietre-Nere-Resort-Spa_tmid190758"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/198033574.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/7419037.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Modica Palace Hotel",
@@ -68,7 +73,12 @@
         "https://www.booking.com/fourstars/city/it/modica.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/305859910.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/284162455.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "B&B Etico La Casa di Toti",
@@ -93,7 +103,12 @@
         "https://www.travelmyth.co.uk/Modica/Hotels/pool-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/298023099.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/380309950.jpg",
+        "th": 1
+      }
     }
   }
 }

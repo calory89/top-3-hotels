@@ -13,7 +13,7 @@
       "hotel": "The Grand Hotel",
       "stars": 5,
       "area": "King Edward's Parade, seafront",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/grandhotel.html",
       "website": "https://thegrand.eastbournehotel.com/en/",
       "pool": {
         "kind": [
@@ -46,7 +46,12 @@
         "https://www.britainsfinest.co.uk/spas/the-grand-hotel"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_c6c76c36_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_3721b5f0_z.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Hydro Hotel",
@@ -81,7 +86,12 @@
         "https://www.trivago.co.uk/en-GB/oar/hydro-hotel-eastbourne?search=100-19767"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/531780790.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/483824598.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Best Western York House Hotel",
@@ -114,7 +124,12 @@
         "https://www.trivago.com/en-US/oar/best-western-york-house-hotel-eastbourne?search=100-47375"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/355158286.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/518059030.jpg",
+        "th": 1
+      }
     }
   }
 }

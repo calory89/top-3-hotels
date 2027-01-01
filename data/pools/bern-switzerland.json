@@ -41,7 +41,11 @@
         "https://www.google.com/travel/hotels/entity/ChgIs9jfgtOy44bjARoLL2cvMXRnams1dmQQAQ/prices?ei=yBApasvYF8nj8LAPm53ZgAg&sa=X&ts=CAEaBAoCGgAqBAoAGgA&ved=2ahUKEwjbybmFvYaVAxWsBRwAHXkWHIsQrfoIegUIBBC8AQ&ap=ugEGcHJpY2Vz"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://digital.ihg.com/is/image/ihg/holiday-inn-bern-7799229265-4x3?wid=733",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/384385635.jpg"
+      }
     },
     "standard": {
       "hotel": "Hotel Ambassador",
@@ -72,7 +76,12 @@
         "https://uk.hotels.com/ho316007/hotel-ambassador-bern-switzerland/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/247561788.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/36864486.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Evi's Home Hotel & Apartments",
@@ -101,7 +110,12 @@
         "https://www.travelmyth.co.uk/Bern/Hotels/pool-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/387486814.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/372210597.jpg",
+        "th": 1
+      }
     }
   }
 }

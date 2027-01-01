@@ -13,7 +13,7 @@
       "hotel": "Champasak Grand Hotel",
       "stars": 4,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/la/champasak-grand.html",
       "website": null,
       "pool": {
         "kind": [
@@ -37,7 +37,12 @@
         "https://www.travelmyth.co.uk/Pakse/Hotels/pool-four_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/88683675.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/19753825.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Le Jardin Hotel",
@@ -69,7 +74,12 @@
         "https://www.lejardindepakse.com/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/92376760.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/92386279.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Intouch Riverside Hotel",
@@ -102,7 +112,12 @@
         "https://www.travelated.com/laos/pakse/intouch-riverside-hotel"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/167505519.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/157773473.jpg",
+        "th": 1
+      }
     }
   }
 }

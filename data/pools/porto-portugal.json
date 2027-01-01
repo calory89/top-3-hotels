@@ -44,7 +44,11 @@
         "https://www.trivago.com/en-US/oar/hotel-torel-avantgarde-porto?search=100-7741486"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/370640752.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/370640743.jpg"
+      }
     },
     "standard": {
       "hotel": "Vila Gale Porto - Centro",
@@ -74,7 +78,11 @@
         "https://www.travelmyth.co.uk/Porto/Hotels/pool-four_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_48220854_z.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/ex_c091763b_z.jpg"
+      }
     },
     "budget": {
       "hotel": "Hotel Boa - Vista",
@@ -107,7 +115,12 @@
         "https://www.trivago.com/en-US/oar/hotel-boa-vista-porto?search=100-34960"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/203067555.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/203067175.jpg",
+        "th": 1
+      }
     }
   }
 }

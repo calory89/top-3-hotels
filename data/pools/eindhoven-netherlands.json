@@ -13,7 +13,7 @@
       "hotel": "NH Collection Eindhoven Centre",
       "stars": 5,
       "area": "Eindhoven City Centre",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/nl/nh-collection-eindhoven.html",
       "website": null,
       "pool": {
         "kind": [
@@ -37,7 +37,12 @@
         "https://luxuryhotel.guru/eindhoven/"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/491987025.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/593299584.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Park Plaza Eindhoven",
@@ -70,7 +75,12 @@
         "https://ar.trivago.com/en-145/oar/hotel-park-plaza-eindhoven?search=100-42261"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/580000543.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/580000529.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

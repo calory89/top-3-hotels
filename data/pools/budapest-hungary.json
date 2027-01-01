@@ -39,7 +39,12 @@
         "https://www.travelocity.com/Budapest-Hotels-Four-Seasons-Gresham-Palace.h974901.Hotel-Information"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/29107450.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/14525628.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Aquaworld Resort Budapest",
@@ -79,7 +84,11 @@
         "https://www.tripadvisor.com/Hotel_Review-g274887-d1208160-Reviews-Aquaworld_Resort_Budapest-Budapest_Central_Hungary.html"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/368843053.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/42091112.jpg"
+      }
     },
     "budget": {
       "hotel": "Petneházy Aparthotel",
@@ -114,7 +123,12 @@
         "https://www.agoda.com/hu-hu/petnehazy-club-hotel-superior/hotel/budapest-hu.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/531919391.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/149252265.jpg",
+        "th": 1
+      }
     }
   }
 }

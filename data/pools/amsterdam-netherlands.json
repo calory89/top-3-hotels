@@ -41,7 +41,12 @@
         "https://guide.michelin.com/en/hotels-stays/amsterdam/hotel-okura-amsterdam-12478"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_9e6fa50c_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_5bdf99e2_z.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Hotel Jakarta Amsterdam",
@@ -68,7 +73,11 @@
         "https://nosincontournables.com/en/europe/netherlands/noord-holland/amsterdam/4-star-hotels"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/555178867.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/555181180.jpg"
+      }
     },
     "budget": null
   }

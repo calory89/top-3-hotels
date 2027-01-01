@@ -13,7 +13,7 @@
       "hotel": "Arakur Ushuaia Resort & Spa",
       "stars": 5,
       "area": "Cerro Alarkén",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/ar/arakur-ushuaia.html",
       "website": null,
       "pool": {
         "kind": [
@@ -45,7 +45,12 @@
         "https://www.travelocity.com/Ushuaia-Hotels-Arakur-Ushuaia-Resort-Spa.h8088417.Hotel-Reviews"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/50930346.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/36398640.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Cilene del Fuego Suites & Spa",
@@ -77,7 +82,12 @@
         "https://cilene-del-fuego.ushuaiahotelspage.com/en/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/389173535.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/389175417.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

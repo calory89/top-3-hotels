@@ -45,7 +45,12 @@
         "https://www.thehotelguru.com/hotel/villino-di-porporano-parma"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/29595554.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/29587955.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Best Western Plus Hotel Farnese",
@@ -80,13 +85,18 @@
         "https://www.trivago.com/en-US/oar/best-western-plus-hotel-farnese-parma?search=100-23594"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/590498738.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/143491193.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hotel Tre Ville",
       "stars": 3,
       "area": "Near the motorway exit, about 6 km from the Parma fair centre",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/albergo-tre-ville.html",
       "website": null,
       "pool": {
         "kind": [
@@ -108,7 +118,12 @@
         "https://www.travelmyth.co.uk/Parma/Hotels/pool"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_ecdde46d_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_545a6a9f_z.jpg",
+        "th": 1
+      }
     }
   }
 }

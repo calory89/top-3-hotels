@@ -13,7 +13,7 @@
       "hotel": "Relais d'Amboise - The Leading Hotels of the World",
       "stars": 5,
       "area": "Quai Charles Guinot, Amboise centre",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/fr/lemanoirlesminines.html",
       "website": "https://www.relaisdamboise.com/en/rooms-suites",
       "pool": {
         "kind": [
@@ -35,7 +35,10 @@
         "https://www.relaisdamboise.com/en/rooms-suites"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cdn.prod.website-files.com/6942b02272fccaccf61cf062/69faedd733cb1d0385b0656f_Design%20sans%20titre.webp",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Le Manoir Saint Thomas",
@@ -68,7 +71,12 @@
         "https://www.hotels.com/ho690339680/le-manoir-saint-thomas-amboise-france/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/504039920.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/534539168.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Le Clos de la Commanderie",
@@ -99,7 +107,12 @@
         "https://www.leclosdelacommanderie.com/home.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/195954831.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/336930517.jpg",
+        "th": 1
+      }
     }
   }
 }

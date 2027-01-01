@@ -13,7 +13,7 @@
       "hotel": "InterTower Hotel",
       "stars": 4,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/ar/holiday-inn-santa-fe.html",
       "website": null,
       "pool": {
         "kind": [
@@ -40,7 +40,12 @@
         "https://www.tripadvisor.com/Hotels-g312810-zfa3-Santa_Fe_Province_of_Santa_Fe_Litoral-Hotels.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/39913735.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/39914041.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Los Silos Hotel",
@@ -72,7 +77,12 @@
         "https://www.booking.com/city/ar/santa-fe.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/73350302.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/73350122.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Castelar Hotel Santa Fe",
@@ -103,7 +113,12 @@
         "https://www.booking.com/city/ar/santa-fe.it.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/447835600.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/544986727.jpg",
+        "th": 1
+      }
     }
   }
 }

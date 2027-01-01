@@ -42,13 +42,18 @@
         "https://www.marriott.com/en-us/hotels/dengr-gaylord-rockies-resort-and-convention-center/overview/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/573588070.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/426631150.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Hyatt Regency Denver Anschutz Medical Campus",
       "stars": 4,
       "area": "Anschutz Medical Campus",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/hyatt-regency-aurora-conference-ctr.html",
       "website": null,
       "pool": {
         "kind": [
@@ -68,7 +73,12 @@
         "https://www.travelmyth.co.uk/Aurora/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/111792184.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/524618116.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Residence Inn by Marriott Denver Aurora",
@@ -95,7 +105,12 @@
         "https://www.expedia.com/Denver-Hotels-Residence-Inn-By-Marriott-Denver-Aurora.h92505391.Hotel-Information"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/523981236.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/523981244.jpg",
+        "th": 1
+      }
     }
   }
 }

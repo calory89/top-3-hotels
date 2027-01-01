@@ -13,7 +13,7 @@
       "hotel": "Grand Hyatt Lanzarote Playa Dorada Resort",
       "stars": 5,
       "area": "Playa Dorada",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/grand-hyatt-lanzarote-playa-dorada.html",
       "website": null,
       "pool": {
         "kind": [
@@ -42,7 +42,12 @@
         "https://www.travelmyth.co.uk/Playa-Blanca/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_e9828562_z.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/ex_w3837h2560x0y0-1fb6fbb1_z.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Sandos Papagayo",
@@ -73,7 +78,12 @@
         "https://www.sandos.com/sandos-papagayo/beach-resort-all-inclusive"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/212050992.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/17565040.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Caybeach Sun",
@@ -105,7 +115,12 @@
         "https://caybeachsunplayablanca.hotelsplayablanca.com/en/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/466960426.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/466960421.jpg",
+        "th": 1
+      }
     }
   }
 }

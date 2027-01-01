@@ -13,7 +13,7 @@
       "hotel": "Villa do Vale Boutique Hotel",
       "stars": 5,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/br/villa-do-vale-boutique-bistro.html",
       "website": null,
       "pool": {
         "kind": [
@@ -36,7 +36,12 @@
         "https://www.trip.com/hotels/star5/city/br/blumenau.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/167719962.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/499585272.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Quality Hotel Blumenau",
@@ -66,7 +71,12 @@
         "https://www.tripadvisor.com/Hotels-g303572-zfa3-Blumenau_State_of_Santa_Catarina-Hotels.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/269964378.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/236625707.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hotel Kloppel",
@@ -92,7 +102,12 @@
         "https://www.tripadvisor.com/Hotels-g303572-zfa3-Blumenau_State_of_Santa_Catarina-Hotels.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/54756018.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/54753160.jpg",
+        "th": 1
+      }
     }
   }
 }

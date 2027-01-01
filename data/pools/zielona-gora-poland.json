@@ -13,7 +13,7 @@
       "hotel": "Ruben Hotel Zielona Góra",
       "stars": 4,
       "area": "Centrum",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/pl/hotelrubenzielonagora.html",
       "website": "https://www.rubenhotel.pl/en",
       "pool": {
         "kind": [
@@ -41,7 +41,12 @@
         "https://www.lubuskiepl.com/en/property/rubenzielona-gora.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/327906617.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/421128428.jpg",
+        "th": 1
+      }
     },
     "standard": null,
     "budget": {
@@ -70,7 +75,12 @@
         "https://www.booking.com/searchresults.html?city=-539726"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/390389932.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/470741657.jpg",
+        "th": 1
+      }
     }
   }
 }

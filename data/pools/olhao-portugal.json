@@ -41,7 +41,12 @@
         "https://real-marina-hotel-spa.h-rez.com/"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/92029783.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/92029776.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Quinta dos Poetas Nature Hotel & Apartments",
@@ -72,13 +77,18 @@
         "https://www.booking.com/city/pt/olhao.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/462824665.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/25516712.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Pure Formosa Concept Hotel",
       "stars": 3,
       "area": "Olhão centre",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/pt/pure-formosa-concept-olhao.html",
       "website": null,
       "pool": {
         "kind": [
@@ -103,7 +113,12 @@
         "https://classytravelguides.com/hotels-in-olhao-portugal-where-to-stay/"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/383241927.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/570239651.jpg",
+        "th": 1
+      }
     }
   }
 }

@@ -44,7 +44,11 @@
         "https://www.thomascook.com/holidays/cyprus/paphos/paphos/elysium-120775/"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/509204914.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/509204918.jpg"
+      }
     },
     "standard": {
       "hotel": "Constantinou Bros Athena Royal Beach Hotel",
@@ -76,7 +80,12 @@
         "https://www.athenaroyal-cbh.com/rooms-suites/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_d815a6be_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_b0071e24_z.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Kissos Hotel",
@@ -110,7 +119,11 @@
         "https://www.easyjet.com/en/holidays/cyprus/paphos/paphos/kissos-hotel"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/82857289.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/82857294.jpg"
+      }
     }
   }
 }

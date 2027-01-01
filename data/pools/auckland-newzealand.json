@@ -45,7 +45,11 @@
         "https://www.fivestaralliance.com/luxury-hotels/auckland/park-hyatt-auckland"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/305113341.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/305113139.jpg"
+      }
     },
     "standard": {
       "hotel": "Avani Metropolis Auckland Residences",
@@ -78,7 +82,12 @@
         "https://www.avanihotels.com/en/metropolis-auckland/rooms"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/232424831.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/116363341.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "New Haven Motel",
@@ -111,7 +120,12 @@
         "https://www.travelmyth.co.uk/Auckland/Hotels/pool-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/85212208.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/595898903.jpg",
+        "th": 1
+      }
     }
   }
 }

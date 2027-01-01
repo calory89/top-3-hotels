@@ -42,7 +42,12 @@
         "https://www.booking.com/fivestars/city/es/chiclana-de-la-frontera.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/557258981.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/76080110.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Hipotels Barrosa Park",
@@ -74,7 +79,12 @@
         "https://www.booking.com/fourstars/city/es/chiclana-de-la-frontera.es.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/209211442.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/201939276.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hotel Balneario de Chiclana",
@@ -105,7 +115,12 @@
         "https://www.viajeselcorteingles.es/ficha/hotel/hotel-balneario-de-chiclana-h10002286"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/43376592.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/43377672.jpg",
+        "th": 1
+      }
     }
   }
 }

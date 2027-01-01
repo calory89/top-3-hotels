@@ -13,7 +13,7 @@
       "hotel": "SH Villa Gadea",
       "stars": 5,
       "area": "La Olla beach",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/melia-villa-gadea.html",
       "website": null,
       "pool": {
         "kind": [
@@ -38,7 +38,12 @@
         "https://www.travelmyth.co.uk/Altea/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/7613540.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/457894498.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Hotel Cap Negret",
@@ -70,7 +75,12 @@
         "https://www.thomascook.com/holidays/spain/costa-blanca/altea/hotel-cap-negret-136270/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/303283485.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/252671186.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hotel Altea Paradise 1917 - Adults Only",
@@ -102,7 +112,12 @@
         "https://www.travelmyth.co.uk/Altea/Hotels/pool-four_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/418336447.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/288147671.jpg",
+        "th": 1
+      }
     }
   }
 }

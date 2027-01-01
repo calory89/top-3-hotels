@@ -40,7 +40,11 @@
         "https://www.booking.com/fourstars/city/us/oklahoma-city.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://www.omnihotels.com/-/media/images/hotels/okcdtn/photogallery/hotel/omni-oklahoma-city-lobby-2.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/586113753.jpg"
+      }
     },
     "budget": {
       "hotel": "Homewood Suites by Hilton Oklahoma City-Bricktown",
@@ -66,7 +70,12 @@
         "https://www.tripadvisor.com/Hotels-g51560-zfa3-Oklahoma_City_Oklahoma-Hotels.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/473587221.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/473587237.jpg",
+        "th": 1
+      }
     }
   }
 }

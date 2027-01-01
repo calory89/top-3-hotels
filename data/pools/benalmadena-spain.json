@@ -13,7 +13,7 @@
       "hotel": "Vincci Selección Aleysa",
       "stars": 5,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/aleysaplaya.html",
       "website": null,
       "pool": {
         "kind": [
@@ -37,7 +37,12 @@
         "https://benalmadena.boutiquhotels.com/5-star-hotels/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/6477356.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/31289009.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Mac Puerto Marina Benalmádena",
@@ -72,7 +77,12 @@
         "https://uk.trip.com/hotels/star4/city/es/benalmadena.html"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/190689079.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/621703268.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Royal Oasis Club at Pueblo Quinta",
@@ -103,7 +113,12 @@
         "https://in.trip.com/hotels/star3/city/es/benalmadena.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/348271272.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/494335230.jpg",
+        "th": 1
+      }
     }
   }
 }

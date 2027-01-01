@@ -13,7 +13,7 @@
       "hotel": "Daegu Marriott Hotel",
       "stars": 5,
       "area": "Dong-gu",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/kr/daegu-marriott.html",
       "website": "https://www.marriott.com/en-us/hotels/taemc-daegu-marriott-hotel/overview/",
       "pool": {
         "kind": [
@@ -41,7 +41,12 @@
         "https://www.travelmyth.co.uk/Daegu/Hotels/pool-five_star"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/612991167.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/538319528.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Hotel Susung Spa Resort",
@@ -71,7 +76,12 @@
         "https://www.travelmyth.co.uk/Daegu/Hotels/pool"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/256763220.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/427275674.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "대구 2월 호텔 동성로점",

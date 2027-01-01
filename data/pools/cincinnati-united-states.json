@@ -40,7 +40,11 @@
         "https://www.tripadvisor.com/Hotel_Feature-g60993-d95133-zft6217-Hyatt_Regency_Cincinnati.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://assets.hyatt.com/content/dam/hyatt/hyattdam/images/2017/09/14/1227/Hyatt-Regency-Cincinnati-P019-Stayfit-Gym.jpg/Hyatt-Regency-Cincinnati-P019-Stayfit-Gym.16x9.jpg?imwidth=2560",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/113422161.jpg"
+      }
     },
     "standard": {
       "hotel": "voco The Clair Cincinnati Downtown by IHG",
@@ -67,7 +71,11 @@
         "https://www.tripadvisor.com/Hotels-g60993-zfa3-Cincinnati_Ohio-Hotels.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://digital.ihg.com/is/image/ihg/holiday-inn-hotel-and-suites-cincinnati-10152920327-2x1?wid=1100",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/248120598.jpg"
+      }
     },
     "budget": {
       "hotel": "SpringHill Suites by Marriott Cincinnati Midtown",
@@ -93,7 +101,12 @@
         "https://www.tripadvisor.com/Hotels-g60993-zfa3-Cincinnati_Ohio-Hotels.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/430813858.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/430813847.jpg",
+        "th": 1
+      }
     }
   }
 }

@@ -40,13 +40,18 @@
         "https://www.hotels.com/ho194870144/dreamworld-resort-hotel-golf-course-karachi-pakistan/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/50185081.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/38184740.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Beach Luxury Hotel",
       "stars": 4,
       "area": "Keamari Town",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/pk/beach-luxury.html",
       "website": null,
       "pool": {
         "kind": [
@@ -67,7 +72,12 @@
         "https://pk.trip.com/hotels/star4/city/pk/karachi.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/145246938.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/219036461.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

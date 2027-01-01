@@ -13,7 +13,7 @@
       "hotel": "i-Suite Hotel",
       "stars": 5,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/i-suite.html",
       "website": null,
       "pool": {
         "kind": [
@@ -34,7 +34,12 @@
         "https://www.travelmyth.co.uk/Rimini/Hotels/pool-five_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/37741423.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/504699905.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Le Rose Spa Hotel",
@@ -70,7 +75,12 @@
         "https://www.travelmyth.co.uk/Rimini/Hotels/pool-four_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/264884124.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/595468218.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hotel Villa Augustea",
@@ -102,7 +112,12 @@
         "https://www.booking.com/hotel/it/augustea-rimini.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/325886309.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/104694465.jpg",
+        "th": 1
+      }
     }
   }
 }

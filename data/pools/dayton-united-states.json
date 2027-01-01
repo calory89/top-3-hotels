@@ -33,13 +33,18 @@
         "https://www.travelmyth.co.uk/Dayton/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/521202549.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/598059916.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Comfort Suites Dayton-Wright Patterson",
       "stars": 4,
       "area": "Wright-Patterson",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/comfort-suites-wright-patterson.html",
       "website": null,
       "pool": {
         "kind": [
@@ -59,7 +64,12 @@
         "https://www.travelmyth.co.uk/Dayton/Hotels/pool"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/228472205.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/228472144.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Drury Inn & Suites Dayton North",
@@ -90,7 +100,12 @@
         "https://www.tripadvisor.com/Hotel_Review-g20105019-d518284-Reviews-Drury_Inn_Suites_Dayton_North-Butler_Township_Ohio.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/269821244.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/606088335.jpg",
+        "th": 1
+      }
     }
   }
 }

@@ -13,7 +13,7 @@
       "hotel": "Garden & SPA Hotel Das Götzfried",
       "stars": 4,
       "area": "Wutzlhofen",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/kultur-seminar-spa-das-gotzfried.html",
       "website": "https://www.hotel-goetzfried.de/",
       "pool": {
         "kind": [
@@ -45,7 +45,12 @@
         "https://www.kayak.de/Regensburg-Hotels-Kultur-Spa-Hotel-Das-Goetzfried.183109.ksp"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/49278619.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/49278847.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Hotel & Gasthof Richard Held",
@@ -73,7 +78,12 @@
         "https://www.hotelregensburg.net/en/theme/pool-hotels-34/"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/246953510.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/570710593.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

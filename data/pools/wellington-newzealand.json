@@ -13,7 +13,7 @@
       "hotel": "InterContinental Wellington by IHG",
       "stars": 5,
       "area": "Central Wellington",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/nz/intercontinental-wellington.html",
       "website": null,
       "pool": {
         "kind": [
@@ -36,7 +36,12 @@
         "https://www.travelmyth.co.uk/Wellington/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/245645525.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/539586594.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "QT Wellington",
@@ -66,7 +71,12 @@
         "https://www.travelmyth.co.uk/Wellington/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/380261305.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/400531567.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Brentwood Hotel",
@@ -91,7 +101,12 @@
         "https://www.travelmyth.co.uk/Wellington/Hotels/pool-four_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/46417071.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/46587559.jpg",
+        "th": 1
+      }
     }
   }
 }

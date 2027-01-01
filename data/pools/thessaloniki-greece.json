@@ -38,7 +38,11 @@
         "https://www.travelmyth.co.uk/Thessaloniki/Hotels/The-Met-Hotel-Thessaloniki-a-Member-of-Design-Hotels_tmid229138"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/277385184.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/19714248.jpg"
+      }
     },
     "standard": {
       "hotel": "Capsis Hotel Thessaloniki",
@@ -71,7 +75,12 @@
         "https://www.booking.com/hotel/gr/capsis-thessaloniki.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_244edbb8_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_9c66fbf4_z.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Philippion",
@@ -101,7 +110,12 @@
         "https://philippion.book-hotel-thessaloniki.com/en/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/247880254.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/123597323.jpg",
+        "th": 1
+      }
     }
   }
 }

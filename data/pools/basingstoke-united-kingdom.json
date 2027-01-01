@@ -14,7 +14,7 @@
       "hotel": "Hampshire Court Hotel & Spa",
       "stars": 4,
       "area": "Chineham",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/hampshirecentrecourthotel.html",
       "website": null,
       "pool": {
         "kind": [
@@ -43,7 +43,12 @@
         "https://www.lastminute.com/hotels/united-kingdom/basingstoke/hampshire-court-hotel-spa_hid-40335"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/619777022.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/459639909.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

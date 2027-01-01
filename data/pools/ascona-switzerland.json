@@ -40,13 +40,17 @@
         "https://www.swissdeluxehotels.com/luxury-hotels/hotel-eden-roc/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://q-xx.bstatic.com/xdata/images/hotel/max500/817752043.jpg?k=42352832ab7f520e9d95dd6c3b101115b3a095eeb85907fb49fb0d46ccd0ce7d&o=&a=2002366",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/352145450.jpg"
+      }
     },
     "standard": {
       "hotel": "Parkhotel Delta, Wellbeing Resort",
       "stars": 4,
       "area": "Between Ascona and Locarno",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/ch/parkhoteldelta.html",
       "website": null,
       "pool": {
         "kind": [
@@ -71,7 +75,12 @@
         "https://www.travelmyth.co.uk/Ascona/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/256043745.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/184474082.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hotel Collinetta",
@@ -99,7 +108,12 @@
         "https://www.travelmyth.co.uk/Ascona/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/319084577.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/282654381.jpg",
+        "th": 1
+      }
     }
   }
 }

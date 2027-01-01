@@ -15,7 +15,7 @@
       "hotel": "Hampton Inn by Hilton Chilliwack",
       "stars": 3,
       "area": "Lickman Road, industrial area",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/ca/hampton-inn-by-hilton-chilliwack.html",
       "website": null,
       "pool": {
         "kind": [
@@ -40,7 +40,12 @@
         "https://www.kayak.com/Chilliwack-Hotels.13030.hotel.ksp"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/473616485.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/473616608.jpg",
+        "th": 1
+      }
     }
   }
 }

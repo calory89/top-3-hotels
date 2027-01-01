@@ -44,7 +44,12 @@
         "https://www.timeout.com/nashville/hotels/best-hotels-nashville"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/305861279.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/280244439.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "The Westin Nashville",
@@ -74,7 +79,11 @@
         "https://nosincontournables.com/en/north-america/united-states/tennessee/nashville/4-star-hotels"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cache.marriott.com/content/dam/marriott-renditions/BNAWI/bnawi-portico-5333-hor-wide.jpg?output-quality=70&interpolation=progressive-bilinear&downsize=1336px:*",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/500792165.jpg"
+      }
     },
     "budget": {
       "hotel": "Hampton Inn & Suites by Hilton Nashville North Skyline",
@@ -99,7 +108,12 @@
         "https://www.travelmyth.co.uk/Nashville/Hotels/pool-three_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/484920334.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/484920346.jpg",
+        "th": 1
+      }
     }
   }
 }

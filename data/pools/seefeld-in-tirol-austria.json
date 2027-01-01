@@ -13,7 +13,7 @@
       "hotel": "Alpin Resort Sacher",
       "stars": 5,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/at/alpin-resort-sacher.html",
       "website": "https://seefeld.sacher.com/en/",
       "pool": {
         "kind": [
@@ -39,7 +39,12 @@
         "https://www.booking.com/fivestars/city/at/seefeld-in-tirol.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/382429237.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/321467941.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Alpenpark Resort",
@@ -73,7 +78,12 @@
         "https://www.alpenpark-seefeld.com/en/the-hotel/"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/538794735.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/42203799.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Appartement- und Wellnesshotel Charlotte",
@@ -102,7 +112,12 @@
         "https://www.travelmyth.co.uk/Seefeld-in-Tirol/Hotels/pool-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/510105197.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/263351430.jpg",
+        "th": 1
+      }
     }
   }
 }

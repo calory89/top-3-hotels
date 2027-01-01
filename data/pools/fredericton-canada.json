@@ -13,7 +13,7 @@
       "hotel": "Delta Hotels by Marriott Fredericton",
       "stars": 4,
       "area": "Riverfront",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/ca/delta-fredericton.html",
       "website": null,
       "pool": {
         "kind": [
@@ -38,7 +38,12 @@
         "https://www.gonewbrunswick.com/en/fredericton-hotels-5001/type/hotels-12/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/465581762.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/465581753.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Chateau Fredericton, Trademark Collection by Wyndham",
@@ -72,7 +77,12 @@
         "https://www.booking.com/hotel/ca/hampton-inn-suites-by-hilton-fredericton.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/494368228.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/502042095.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Ramada by Wyndham Fredericton",
@@ -102,7 +112,12 @@
         "https://www.expedia.ca/Fredericton-Hotels.d3935.Travel-Guide-Hotels"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/328780145.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/328780219.jpg",
+        "th": 1
+      }
     }
   }
 }

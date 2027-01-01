@@ -13,7 +13,7 @@
       "hotel": "Alila Solo",
       "stars": 5,
       "area": "Slamet Riyadi Street",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/id/alila-solo.html",
       "website": null,
       "pool": {
         "kind": [
@@ -37,7 +37,12 @@
         "https://nosincontournables.com/en/asia/indonesia/central-java/solo/hotels"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/511888570.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/519393797.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Novotel Solo",
@@ -72,7 +77,12 @@
         "https://nosincontournables.com/en/asia/indonesia/solo/4-star-hotels"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/251627129.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/251627152.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

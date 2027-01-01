@@ -39,7 +39,11 @@
         "https://www.booking.com/fivestars/region/us/disneyorlando.en-gb.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cache.marriott.com/is/image/marriotts7prod/jw-mcojw-rcmco-jw-exterio12384-58420:Wide-Hor?wid=1336&fit=constrain",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/505620396.jpg"
+      }
     },
     "standard": {
       "hotel": "Orlando World Center Marriott",
@@ -71,7 +75,12 @@
         "https://www.hotels.com/de1404711-am128/pool-hotels-orlando-florida/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/577236021.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/596212880.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

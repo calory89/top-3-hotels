@@ -13,7 +13,7 @@
       "hotel": "Hotel Gran Odara",
       "stars": 5,
       "area": "Santa Rosa",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/br/gran-odara.html",
       "website": null,
       "pool": {
         "kind": [
@@ -38,7 +38,12 @@
         "https://www.travelmyth.co.uk/Cuiaba/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/61935040.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/608265495.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Amazon Plaza Hotel",
@@ -70,7 +75,12 @@
         "https://www.travelmyth.co.uk/Cuiaba/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/18204178.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/259449390.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hotel 365",
@@ -98,7 +108,12 @@
         "https://www.travelmyth.co.uk/Cuiaba/Hotels/pool"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/475047105.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/477603003.jpg",
+        "th": 1
+      }
     }
   }
 }

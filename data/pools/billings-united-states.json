@@ -13,7 +13,7 @@
       "hotel": "Quality Inn Homestead Park",
       "stars": 4,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/hotel-overland-ave-billings.html",
       "website": null,
       "pool": {
         "kind": [
@@ -65,7 +65,12 @@
         "https://www.tripadvisor.com/Hotels-g45086-zfc4-Billings_Montana-Hotels.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/521222555.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/72707328.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Billings Hotel & Convention Center",
@@ -96,7 +101,12 @@
         "https://www.hotelplanner.com/Hotels/12700/Reservations-Billings-Hotel-Convention-Center-Billings-1223-Mullowney-Lane-59101"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/143618119.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/109979131.jpg",
+        "th": 1
+      }
     }
   }
 }

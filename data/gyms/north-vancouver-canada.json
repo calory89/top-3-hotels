@@ -46,7 +46,7 @@
       "hotel": "Coast Lonsdale Quay Hotel",
       "stars": 4,
       "area": "Lonsdale Quay",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/ca/the-londsdale-quay.html",
       "website": "https://www.coasthotels.com/coast-lonsdale-quay-hotel/services",
       "gym": {
         "sizeM2": null,
@@ -66,7 +66,12 @@
         "https://za.hotels.com/ho133210/lonsdale-quay-hotel-north-vancouver-canada"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/306568378.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/302550352.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

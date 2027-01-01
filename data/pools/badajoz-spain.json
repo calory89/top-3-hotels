@@ -13,7 +13,7 @@
       "hotel": "Hotel Badajoz Center",
       "stars": 4,
       "area": "Barrio financiero",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/badajozcenter.html",
       "website": "https://www.hotelescenter.es/en/hotel-badajoz-center/terrace/",
       "pool": {
         "kind": [
@@ -43,7 +43,12 @@
         "https://www.viajeselcorteingles.es/ficha/hotel/badajoz-center-u8qjzntm"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/189286548.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/79116815.jpg",
+        "th": 1
+      }
     },
     "standard": null,
     "budget": {
@@ -80,7 +85,12 @@
         "https://hotelriobadajoz.com-hotel.com/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/426651758.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/426652915.jpg",
+        "th": 1
+      }
     }
   }
 }

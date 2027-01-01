@@ -39,7 +39,11 @@
         "https://davenport-hotel-spokane.h-rez.com/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cache.marriott.com/is/image/marriotts7prod/ak-gegak-davenport-exterior-29946:Wide-Hor?wid=1336&fit=constrain",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/448681948.jpg"
+      }
     },
     "standard": {
       "hotel": "The Davenport Tower, Autograph Collection",
@@ -69,7 +73,12 @@
         "https://travel.usnews.com/hotels/spokane_wa/n-downtown-spokane/"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/448662576.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/448662573.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Oxford Suites Spokane Downtown",
@@ -98,7 +107,12 @@
         "https://www.travelmyth.co.uk/Spokane/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/76938692.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/177473848.jpg",
+        "th": 1
+      }
     }
   }
 }

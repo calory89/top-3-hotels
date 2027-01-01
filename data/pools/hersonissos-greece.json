@@ -44,7 +44,11 @@
         "https://www.onthebeach.co.uk/hotels/greece/crete/hersonissos/lyttos-beach"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_254fa707_z.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/ex_632237e2_z.jpg"
+      }
     },
     "standard": {
       "hotel": "Arminda Hotel & Spa",
@@ -79,7 +83,12 @@
         "https://uk.hotels.com/ho512202"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_875fd2c6_z.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/ex_5a348d3e_z.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Agrabella Hotel - Adults Only",
@@ -111,7 +120,12 @@
         "https://www.hersonissoshotels.net/en/property/agrabella-hersonissos.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/501389705.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/501398252.jpg",
+        "th": 1
+      }
     }
   }
 }

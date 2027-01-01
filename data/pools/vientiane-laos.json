@@ -13,7 +13,7 @@
       "hotel": "Crowne Plaza Vientiane by IHG",
       "stars": 5,
       "area": "City centre, Samsenthai Road",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/la/vientiane-vientiane.html",
       "website": "https://vientiane.crowneplaza.com/our-hotel",
       "pool": {
         "kind": [
@@ -42,7 +42,12 @@
         "https://us.trip.com/hotels/vientiane-hotel-detail-8804985/crowne-plaza-vientiane-by-ihg/"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/246859927.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/243493004.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Lao Poet Hotel",
@@ -77,7 +82,12 @@
         "https://www.tripadvisor.com/Hotel_Review-g293950-d15120607-Reviews-Lao_Poet_Hotel-Vientiane_Vientiane_Prefecture.html"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/184603150.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/205723237.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Le Charme Vientiane Hotel",
@@ -108,7 +118,12 @@
         "https://www.hotelscombined.com/Hotel/Le_Charme_Vientiane_Hotel.htm"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/248047493.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/537657481.jpg",
+        "th": 1
+      }
     }
   }
 }

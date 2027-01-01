@@ -40,7 +40,12 @@
         "https://www.travelmyth.co.uk/Ouro-Preto/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/210298836.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/204228838.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Hotel Solar Das Lajes",
@@ -70,13 +75,18 @@
         "https://www.travelmyth.co.uk/Ouro-Preto/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/256096180.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/256235421.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hotel Solar do Rosário",
       "stars": 3,
       "area": "Centro",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/br/solar-do-rosario.html",
       "website": null,
       "pool": {
         "kind": [
@@ -107,7 +117,12 @@
         "https://www.tripadvisor.com/Hotel_Review-g303389-d507009-Reviews-Hotel_Solar_Do_Rosario-Ouro_Preto_State_of_Minas_Gerais.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/130895929.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/126112689.jpg",
+        "th": 1
+      }
     }
   }
 }

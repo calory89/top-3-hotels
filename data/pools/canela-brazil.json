@@ -13,7 +13,7 @@
       "hotel": "Jangal das Araucárias Swan Design Hotel Canela",
       "stars": 5,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/br/jangal-das-araucarias-swan-desing-canela.html",
       "website": null,
       "pool": {
         "kind": [
@@ -37,7 +37,12 @@
         "https://www.travelmyth.co.uk/Canela/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/363440131.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/363440031.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Laghetto Canela",
@@ -68,7 +73,12 @@
         "https://ae.hotels.com/de159561/hotels-canela-brazil"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_c16ce3d6_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_9b9703ce_z.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Grande Hotel Canela",
@@ -100,7 +110,12 @@
         "https://www.travelmyth.co.uk/Canela/Hotels/pool"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/272985458.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/594542043.jpg",
+        "th": 1
+      }
     }
   }
 }

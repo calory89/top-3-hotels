@@ -41,7 +41,12 @@
         "https://www.timeout.com/sydney/travel/park-hyatt"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/481509510.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/481509586.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Mercure Sydney",
@@ -66,7 +71,12 @@
         "https://www.travelmyth.co.uk/Sydney/Hotels/pool-four_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/524481551.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/268497923.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Accommodation Sydney Darling Harbour",
@@ -92,7 +102,12 @@
         "https://www.travelmyth.co.uk/Sydney/Hotels/pool-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/258395041.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/258010738.jpg",
+        "th": 1
+      }
     }
   }
 }

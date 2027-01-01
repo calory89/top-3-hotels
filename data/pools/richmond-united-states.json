@@ -33,13 +33,18 @@
         "https://www.hotelscombined.com/Place/Richmond-5-Star-Hotels.5sr.30756.ksp"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_ec2e8a6f_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_546ddc00_z.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Omni Richmond Hotel",
       "stars": 4,
       "area": "Downtown",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/omni-richmond.html",
       "website": null,
       "pool": {
         "kind": [
@@ -63,7 +68,11 @@
         "https://hotelswithfourstars.com/richmond/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://www.omnihotels.com/-/media/images/hotels/ricric/hotel/lobby/ricric-hotel-registration.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/374102130.jpg"
+      }
     },
     "budget": null
   }

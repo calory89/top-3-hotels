@@ -34,13 +34,18 @@
         "https://www.travelmyth.co.uk/Naxos-Chora/Hotels/Nissaki-Beach-Hotel_tmid100172"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_8a3a4e0e_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_517e402c_z.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Naxos Resort",
       "stars": 4,
       "area": "Agios Georgios Beach, Naxos Chora",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/gr/naxos-resort-beach.html",
       "website": null,
       "pool": {
         "kind": [
@@ -67,7 +72,12 @@
         "https://www.booking.com/fourstars/city/gr/naxos.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/129044480.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/513379501.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hotel Grotta",
@@ -101,7 +111,12 @@
         "https://www.hotelgrotta.gr/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/9950385.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/345019219.jpg",
+        "th": 1
+      }
     }
   }
 }

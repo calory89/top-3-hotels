@@ -13,7 +13,7 @@
       "hotel": "Hotel Aire de Bardenas",
       "stars": 4,
       "area": "Carretera de Ejea, Km 1",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/aire-de-bardenas.html",
       "website": null,
       "pool": {
         "kind": [
@@ -36,7 +36,12 @@
         "https://www.hotelscombined.com/Place/Tudela.htm"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/261913199.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/510459219.jpg",
+        "th": 1
+      }
     },
     "standard": null,
     "budget": null

@@ -13,7 +13,7 @@
       "hotel": "Comfort Suites St Augustine Historic District Area",
       "stars": 5,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/comfort-suites-saint-augustine.html",
       "website": null,
       "gym": {
         "sizeM2": null,
@@ -30,7 +30,12 @@
         "https://www.booking.com/fivestars/region/us/florida.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/588035025.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/588035135.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "DoubleTree by Hilton St. Augustine Historic District",
@@ -58,7 +63,12 @@
         "https://www.expedia.com/St-Augustine-Hotels-DoubleTree-By-Hilton-Hotel-St-Augustine-Historic-District.h14483.Hotel-Information"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/115123448.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/595685601.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

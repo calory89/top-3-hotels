@@ -13,7 +13,7 @@
       "hotel": "Hyatt Regency Kotor Bay Resort",
       "stars": 5,
       "area": "Donji Stoliv",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/me/blue-kotor-bay-premium-amp-gourmet-resort.html",
       "website": "https://www.hyatt.com/hyatt-regency/en-US/tivrk-hyatt-regency-kotor-bay-resort",
       "pool": {
         "kind": [
@@ -42,7 +42,12 @@
         "https://www.hyatt.com/hyatt-regency/en-US/tivrk-hyatt-regency-kotor-bay-resort"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/476892898.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/487835183.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Hotel Palazzo del Mare - Essenza",
@@ -75,7 +80,12 @@
         "https://hand-picked-hotels.com/kotor"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_1cabb1bc_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_ac4435dd_z.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hotel Splendido",
@@ -106,7 +116,12 @@
         "https://www.letsbookhotel.com/en/montenegro/kotor/hotel/hotel-splendido.aspx"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/321790191.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/178630087.jpg",
+        "th": 1
+      }
     }
   }
 }

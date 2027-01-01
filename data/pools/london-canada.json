@@ -43,7 +43,12 @@
         "https://hotel.hardrock.com/london-ontario/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_6647f534_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_7afc20c0_z.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Delta Hotels by Marriott London Armouries",
@@ -78,7 +83,11 @@
         "https://www.trivago.ca/en-CA/oar/delta-hotels-london-armouries?search=100-43552"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/461665487.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/505305828.jpg"
+      }
     },
     "budget": {
       "hotel": "Four Points by Sheraton London",
@@ -105,7 +114,12 @@
         "https://www.ontariocahotel.com/en/london-hotels-2008/4-stars/"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/463758509.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/463758530.jpg",
+        "th": 1
+      }
     }
   }
 }

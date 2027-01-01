@@ -13,7 +13,7 @@
       "hotel": "Hotel ESPERANTO Kongress- und Kulturzentrum Fulda",
       "stars": 4,
       "area": "City centre",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/esperanto-kongress-und-kulturzentrum-fulda.html",
       "website": null,
       "pool": {
         "kind": [
@@ -40,7 +40,12 @@
         "https://www.booking.com/fourstars/city/de/fulda.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_b1bb4d77_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_c5307941_z.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Maritim Hotel Am Schlossgarten",
@@ -69,7 +74,12 @@
         "https://www.booking.com/fourstars/city/de/fulda.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/75427314.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/75427315.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

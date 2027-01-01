@@ -38,13 +38,18 @@
         "https://www.expedia.com/Astorga-Hotels-Hotel-Spa-Ciudad-De-Astorga-By-Portblue-Boutique.h11957862.Hotel-Information"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/616111077.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/605080349.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Eurostars Vía de la Plata",
       "stars": 4,
       "area": "Centro",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/via-de-la-plata-spa.html",
       "website": "https://www.eurostarshotels.us/eurostars-via-de-la-plata.html",
       "pool": {
         "kind": [],
@@ -68,7 +73,12 @@
         "https://www.cozycozy.com/us/astorga-hotels"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/438583186.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/438583172.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

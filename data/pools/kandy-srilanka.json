@@ -40,13 +40,18 @@
         "https://www.travelmyth.co.uk/Kandy/Hotels/pool-five_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/189414555.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/86022208.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Radisson Hotel Kandy",
       "stars": 4,
       "area": "Near the city centre",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/lk/ozo-kandy.html",
       "website": null,
       "pool": {
         "kind": [
@@ -70,7 +75,12 @@
         "https://www.travelmyth.co.uk/Kandy/Hotels/pool-four_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/45591343.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/441998051.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Sky Lodge",
@@ -101,7 +111,12 @@
         "https://www.booking.com/threestars/city/lk/kandy.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/82093876.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/152843326.jpg",
+        "th": 1
+      }
     }
   }
 }

@@ -39,7 +39,11 @@
         "https://www.savoysignature.com/savoypalacehotel/en/"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/223771847.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/270052179.jpg"
+      }
     },
     "standard": {
       "hotel": "Three House Hotel",
@@ -70,13 +74,18 @@
         "https://in.hotels.com/ho1569768768/three-house-hotel-funchal-portugal/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/270079228.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/280704870.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Dorisol Mimosa Studio Hotel",
       "stars": 3,
       "area": "Sao Martinho, Funchal",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/pt/dorisolmimosa.html",
       "website": null,
       "pool": {
         "kind": [
@@ -102,7 +111,11 @@
         "https://www.hotel.com.au/funchal/dorisol-mimosa-studio-hotel.htm"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/305235876.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/488949203.jpg"
+      }
     }
   }
 }

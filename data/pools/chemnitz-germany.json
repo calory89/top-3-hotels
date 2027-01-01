@@ -13,7 +13,7 @@
       "hotel": "Co56 Hotel Chemnitz",
       "stars": 4,
       "area": "Zentrum",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/co56-hotel-chemnitz.html",
       "website": null,
       "pool": {
         "kind": [
@@ -40,7 +40,12 @@
         "https://www.google.com.jm/travel/hotels/entity/ChcItpO3wpnZkJ9fGgsvZy8xdHBfNWRzNRAB"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/315513574.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/315513960.jpg",
+        "th": 1
+      }
     },
     "standard": null,
     "budget": {
@@ -76,7 +81,12 @@
         "https://www.hotels.com/ho68518752"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/276423282.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/91579621.jpg",
+        "th": 1
+      }
     }
   }
 }

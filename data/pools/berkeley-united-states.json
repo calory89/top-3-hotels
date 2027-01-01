@@ -13,7 +13,7 @@
       "hotel": "Claremont Resort & Club",
       "stars": 5,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/the-claremont-resort-spa.html",
       "website": null,
       "pool": {
         "kind": [
@@ -37,7 +37,12 @@
         "https://www.travelmyth.co.uk/Berkeley/Hotels/pool-five_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/221358162.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/269577495.jpg",
+        "th": 1
+      }
     },
     "standard": null,
     "budget": {
@@ -69,7 +74,12 @@
         "https://www.momondo.com/hotels/berkeley/Berkeley-City-Club-Hotel.mhd96169.ksp"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/195239228.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/469499604.jpg",
+        "th": 1
+      }
     }
   }
 }

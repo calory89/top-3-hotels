@@ -40,7 +40,12 @@
         "https://www.booking.com/hotel/ch/the-dolder-grand.en-gb.html"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/295103799.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/334191049.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "B2 Hotel Zürich",
@@ -73,7 +78,12 @@
         "https://www.booking.com/hotel/ch/b2-boutique.en-gb.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/257987065.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/414798661.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "ibis Zurich City West",
@@ -100,7 +110,12 @@
         "https://www.travelmyth.co.uk/Zurich/Hotels/pool-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/239249678.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/239721614.jpg",
+        "th": 1
+      }
     }
   }
 }

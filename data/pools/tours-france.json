@@ -41,7 +41,12 @@
         "https://lestresorieres.com-hotel.com/"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_cbf48e41_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_52896668_z.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Château Belmont Tours by The Crest Collection",
@@ -76,13 +81,18 @@
         "https://www.momondo.com/hotels/tours/Chateau-Belmont-Tours-by-The-Crest-Collection.mhd8083.ksp"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/105551773.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/109400281.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Nemea Appart Hotel Quai Victor Tours Centre",
       "stars": null,
       "area": "Centre",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/fr/nemea-appart-39-residence-le-quai-victor.html",
       "website": null,
       "pool": {
         "kind": [
@@ -103,7 +113,12 @@
         "https://www.travelmyth.co.uk/Tours/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_a204a0dc_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_631c41c5_z.jpg",
+        "th": 1
+      }
     }
   }
 }

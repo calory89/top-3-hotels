@@ -39,7 +39,11 @@
         "https://estimarhotels.com/en/calpe/solymar-gran-hotel/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/438040866.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/588083810.jpg"
+      }
     },
     "standard": {
       "hotel": "ESTIMAR Calpe Suitopia",
@@ -72,7 +76,11 @@
         "https://estimarhotels.com/en/calpe/estimar-calpe-suitopia/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/102348851.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/100123875.jpg"
+      }
     },
     "budget": {
       "hotel": "Hotel Porto Calpe",
@@ -102,7 +110,12 @@
         "https://www.hotelscombined.com/Hotel/Hotel_Porto_Calpe.htm"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/137857250.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/30371613.jpg",
+        "th": 1
+      }
     }
   }
 }

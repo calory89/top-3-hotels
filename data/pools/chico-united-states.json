@@ -42,13 +42,18 @@
         "https://us-california.us/hotel/hotelkaterina"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_30295b3e_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_30ec7eef_z.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Doubletree By Hilton Chico, Ca",
       "stars": 4,
       "area": "Chico",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/ramada-plaza-by-wyndham.html",
       "website": null,
       "pool": {
         "kind": [
@@ -71,7 +76,12 @@
         "https://www.travelmyth.co.uk/Chico/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/474938447.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/474938483.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hampton Inn & Suites Chico, Ca",
@@ -102,7 +112,12 @@
         "https://hampton-inn-suites-chico.allhotelscalifornia.com/en/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_489f5ee9_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_e895bb76_z.jpg",
+        "th": 1
+      }
     }
   }
 }

@@ -42,7 +42,11 @@
         "https://sommerro.luxury-hotels.com/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/454711055.jpg",
+        "gym": true,
+        "alt": "https://www.sommerrohouse.com/wp-content/uploads/2023/03/Francisco-Nogueira-Suite26-1024x683.jpg"
+      }
     },
     "standard": {
       "hotel": "Soria Moria Hotell",
@@ -73,7 +77,12 @@
         "https://www.booking.com/hotel/no/soria-moria-hotell-og-konferansesenter.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/54418614.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/498577308.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

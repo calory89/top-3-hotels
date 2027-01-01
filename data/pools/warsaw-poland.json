@@ -36,7 +36,12 @@
         "https://www.travelmyth.co.uk/Warsaw/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/280215972.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/287711432.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Hilton Warsaw City Hotel",
@@ -70,7 +75,12 @@
         "https://id.hotels.com/ho236571"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/484074693.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/592355715.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "OSiR Polna",
@@ -105,7 +115,12 @@
         "https://osir-polna.hotel-warsaw.net/en/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/445141393.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/522268874.jpg",
+        "th": 1
+      }
     }
   }
 }

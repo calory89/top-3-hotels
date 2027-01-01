@@ -13,7 +13,7 @@
       "hotel": "DoubleTree by Hilton Binghamton",
       "stars": 4,
       "area": "Downtown",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/binghamton-225-water-street-new-york.html",
       "website": null,
       "pool": {
         "kind": [
@@ -43,7 +43,12 @@
         "https://www.orbitz.com/Binghamton-Hotels-Luxury-Hotel.0-0-d6034018-tLuxuryHotel.Travel-Guide-Filter-Hotels"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/484614051.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/484614077.jpg",
+        "th": 1
+      }
     },
     "standard": null,
     "budget": null

@@ -13,7 +13,7 @@
       "hotel": "Sleep Inn & Suites Ames near ISU Campus",
       "stars": 4,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/sleep-inn-amp-suites-ames.html",
       "website": null,
       "pool": {
         "kind": [
@@ -32,7 +32,12 @@
         "https://www.travelmyth.co.uk/Ames/Hotels/pool-four_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/273524446.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/273524477.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Comfort Inn & Suites Ames near ISU Campus",
@@ -57,7 +62,12 @@
         "https://www.travelmyth.co.uk/Ames/Hotels/pool-four_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/227598741.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/227632142.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Gateway Hotel and Conference Center",
@@ -83,7 +93,12 @@
         "https://www.booking.com/landmark/us/iowa-state-center.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_7ce3ccdf_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_6d12a1f4_z.jpg",
+        "th": 1
+      }
     }
   }
 }

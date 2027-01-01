@@ -13,7 +13,7 @@
       "hotel": "Cary Arms & Spa",
       "stars": 5,
       "area": "Babbacombe",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/cary-arms-babbacombe-torquay.html",
       "website": "https://caryarms.co.uk/",
       "pool": {
         "kind": [
@@ -43,7 +43,12 @@
         "https://www.rightmove.co.uk/properties/163789682"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/141117514.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/540308373.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Belgrave Sands Hotel & Spa",
@@ -77,13 +82,18 @@
         "https://www.travelmyth.co.uk/Torquay/Hotels/pool-four_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/85460654.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/87433905.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "TLH Victoria Hotel - TLH Leisure, Entertainment and Spa Resort",
       "stars": 3,
       "area": "Belgrave Road, town centre",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/victoria-torquay.html",
       "website": "https://www.tlh.co.uk/",
       "pool": {
         "kind": [
@@ -113,7 +123,12 @@
         "https://www.tripadvisor.com/Hotel_Review-g186259-d1216457-Reviews-TLH_Victoria_Hotel-Torquay_English_Riviera_Devon_England.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/96007127.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/96007132.jpg",
+        "th": 1
+      }
     }
   }
 }

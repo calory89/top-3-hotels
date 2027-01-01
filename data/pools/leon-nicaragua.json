@@ -13,7 +13,7 @@
       "hotel": "Hotel El Convento Leon Nicaragua",
       "stars": 4,
       "area": "Centro Histórico",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/ni/el-convento.html",
       "website": null,
       "pool": {
         "kind": [
@@ -39,7 +39,12 @@
         "https://www.dreambigtravelfarblog.com/where-to-stay/leon-nicaragua-hotels"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/349781368.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/236606015.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Hotel la Perla Leon",
@@ -70,7 +75,12 @@
         "https://www.trivago.com/en-US/odr/hotels-le%C3%B3n-nicaragua?search=200-66243"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/324590053.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/331022113.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hotel Cafe Azul",
@@ -99,7 +109,12 @@
         "https://es.hoteles.com/de10349303-am128/piscina-hoteles-leon-nicaragua/"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_ede964bd_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_634172f6_z.jpg",
+        "th": 1
+      }
     }
   }
 }

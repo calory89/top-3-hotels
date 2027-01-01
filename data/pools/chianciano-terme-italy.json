@@ -13,7 +13,7 @@
       "hotel": "Grand Hotel Terme & SPA - Chianciano",
       "stars": 4,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/termesiena.html",
       "website": null,
       "pool": {
         "kind": [
@@ -40,7 +40,12 @@
         "https://www.travelmyth.co.uk/Chianciano-Terme/Hotels/pool-four_star"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/19371265.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/524252689.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Grand Hotel Admiral Palace",
@@ -74,7 +79,12 @@
         "https://reserving.com/hotels/europe/italy/tuscany/siena/chianciano-terme/grand-hotel-admiral-palace"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/21467423.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/21498782.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hotel Del Buono Wellness & Medical Spa",
@@ -106,7 +116,12 @@
         "https://www.hoteldelbuono.it/en/spa-2/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/184156658.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/7785431.jpg",
+        "th": 1
+      }
     }
   }
 }

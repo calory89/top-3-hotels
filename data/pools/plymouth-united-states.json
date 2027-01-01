@@ -13,7 +13,7 @@
       "hotel": "Pilgrim Sands on Long Beach",
       "stars": 4,
       "area": "Long Beach",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/pilgrim-sands-on-long-beach-plymouth-ma.html",
       "website": null,
       "pool": {
         "kind": [
@@ -36,13 +36,18 @@
         "https://www.massachusetts-top-hotels.com/en/plymouth-hotels-3271/4-stars/"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/31798834.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/31798853.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Cambria Hotel & Suites Plymouth",
       "stars": 4,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/cambria-suites-plymouth.html",
       "website": null,
       "pool": {
         "kind": [
@@ -65,7 +70,12 @@
         "https://www.trip.com/hotels/rooftop-pools/city/us/plymouth-1.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_5fa81f64_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_98a696ef_z.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hotel 1620 Plymouth Harbor",
@@ -101,7 +111,12 @@
         "https://www.booking.com/city/us/plymouth-massachusetts.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/64558864.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/583538902.jpg",
+        "th": 1
+      }
     }
   }
 }

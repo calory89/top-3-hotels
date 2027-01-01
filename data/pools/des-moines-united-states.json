@@ -13,7 +13,7 @@
       "hotel": "Hilton Des Moines Downtown",
       "stars": 4,
       "area": "Downtown",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/hilton-des-moines-downtown.html",
       "website": null,
       "pool": {
         "kind": [
@@ -34,7 +34,12 @@
         "https://nosincontournables.com/en/north-america/united-states/iowa/des-moines/4-star-hotels"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/484126370.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/484126519.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Staybridge Suites Des Moines Downtown by IHG",
@@ -60,7 +65,12 @@
         "https://nosincontournables.com/en/north-america/united-states/iowa/des-moines/4-star-hotels"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/247995325.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/247995324.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Des Moines Marriott Downtown",
@@ -93,7 +103,12 @@
         "https://www.tripadvisor.com/Hotel_Review-g37835-d88353-Reviews-Des_Moines_Marriott_Downtown-Des_Moines_Iowa.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/556497409.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/490723845.jpg",
+        "th": 1
+      }
     }
   }
 }

@@ -33,13 +33,18 @@
         "https://www.booking.com/hotel/us/four-points-by-sheraton-ventura-harbor-resort.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/586805446.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/586805564.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Crowne Plaza Ventura Beach by IHG",
       "stars": 4,
       "area": "Beachfront, near downtown Ventura",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/crowne-plaza-ventura-beach.html",
       "website": null,
       "gym": {
         "sizeM2": null,
@@ -58,7 +63,12 @@
         "https://www.booking.com/romantic/city/us/ventura.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/251281573.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/550087202.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Ventura Beach Marriott",
@@ -83,7 +93,11 @@
         "https://www.booking.com/beach/city/us/ventura.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cache.marriott.com/is/image/marriotts7prod/mc-oxrvb-ventura-beach-main-view-33777:Wide-Hor?wid=1336&fit=constrain",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/444107172.jpg"
+      }
     }
   }
 }

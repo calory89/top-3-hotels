@@ -13,7 +13,7 @@
       "hotel": "Hotel Pax Guadalajara",
       "stars": 4,
       "area": "City Center",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/pax-chi.html",
       "website": null,
       "pool": {
         "kind": [
@@ -34,7 +34,12 @@
         "https://www.booking.com/fourstars/city/es/guadalajara.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/476362611.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/476349774.jpg",
+        "th": 1
+      }
     },
     "standard": null,
     "budget": null

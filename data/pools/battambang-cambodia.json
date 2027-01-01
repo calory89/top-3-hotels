@@ -13,7 +13,7 @@
       "hotel": "Maisons Wat Kor",
       "stars": 4,
       "area": "Wat Kor Village",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/kh/maisons-wat-kor.html",
       "website": null,
       "pool": {
         "kind": [
@@ -38,7 +38,12 @@
         "https://www.booking.com/pool/city/kh/batdambang.html"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/345009009.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/345012785.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Classy Hotel & Spa",
@@ -69,13 +74,18 @@
         "https://www.booking.com/pool/region/kh/battambang.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/24112304.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/525559890.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Muni Residence & Spa",
       "stars": 3,
       "area": "Borey Thmey Road",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/kh/muni-residence-amp-spa.html",
       "website": null,
       "pool": {
         "kind": [
@@ -101,7 +111,12 @@
         "https://www.booking.com/pool/city/kh/batdambang.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/577357904.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/589734856.jpg",
+        "th": 1
+      }
     }
   }
 }

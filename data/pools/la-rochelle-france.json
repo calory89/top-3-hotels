@@ -13,7 +13,7 @@
       "hotel": "Maison des Ambassadeurs, a Small Luxury Hotels",
       "stars": 5,
       "area": "Historic city centre",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/fr/la-residence-de-france-residence-hoteliere.html",
       "website": null,
       "pool": {
         "kind": [
@@ -37,7 +37,12 @@
         "https://www.travelmyth.co.uk/La-Rochelle/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/262385136.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/418984335.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Hôtel Le Yachtman, The Originals Collection",
@@ -66,7 +71,12 @@
         "https://www.travelmyth.co.uk/La-Rochelle/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/607422475.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/479706786.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Résidence Pierre & Vacances Centre",
@@ -92,7 +102,12 @@
         "https://www.travelmyth.co.uk/La-Rochelle/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/595620418.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/535585349.jpg",
+        "th": 1
+      }
     }
   }
 }

@@ -15,7 +15,7 @@
       "hotel": "Portrush Atlantic Hotel",
       "stars": 3,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/portrush-atlantic-hotel.html",
       "website": "https://atlantic.hotelsinnorthernireland.com/en/",
       "pool": {
         "kind": [
@@ -36,7 +36,12 @@
         "https://www.trip.com/hotels/portrush-hotel-detail-3033782/portrush-atlantic-hotel/"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/399538755.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/385493338.jpg",
+        "th": 1
+      }
     }
   }
 }

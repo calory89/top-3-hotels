@@ -41,7 +41,11 @@
         "https://www.businesstraveller.com/tried-tested/hotel-check-bayerischer-hof/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/277587885.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/324820631.jpg"
+      }
     },
     "standard": {
       "hotel": "Novotel München City",
@@ -66,7 +70,12 @@
         "https://www.travelmyth.co.uk/Munich/Hotels/pool-four_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/252169863.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/613354103.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

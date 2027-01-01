@@ -43,13 +43,18 @@
         "https://www.guestreservations.com/ms-collection-aveiro-palacete-valdemouro/booking"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/508184519.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/474660412.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Meliá Ria Hotel & Spa",
       "stars": 4,
       "area": "Gloria",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/pt/melia-ria.html",
       "website": "https://www.melia.com/en/hotels/portugal/aveiro/melia-ria",
       "pool": {
         "kind": [
@@ -78,7 +83,12 @@
         "https://www.melia.com/en/hotels/portugal/aveiro/melia-ria"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/122256965.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/128317245.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

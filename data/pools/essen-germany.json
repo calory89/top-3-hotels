@@ -13,7 +13,7 @@
       "hotel": "Hotel Bredeney",
       "stars": 4,
       "area": "Bredeney",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/scandichotelessen.html",
       "website": "https://hotel-bredeney.de/",
       "pool": {
         "kind": [
@@ -41,7 +41,12 @@
         "https://www.google.de/travel/hotels/entity/CgsIzo3vl8z_kJzHARAB"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/127730457.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/437169003.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Mintrops Land Hotel Burgaltendorf",
@@ -75,7 +80,12 @@
         "https://www.hrs.com/en/hotel/mintrops-land-hotel/a-20636"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/132316673.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/11265829.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

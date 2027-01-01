@@ -13,7 +13,7 @@
       "hotel": "Dña Monse Hotel Spa & Golf",
       "stars": 4,
       "area": "Los Balcones",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/doa-a-monse.html",
       "website": null,
       "pool": {
         "kind": [
@@ -41,7 +41,12 @@
         "https://www.tripadvisor.com/Hotel_Review-g187527-d3244446-Reviews-or60-Dna_Monse_Hotel_Spa_Golf-Torrevieja_Costa_Blanca_Province_of_Alicante_Valencian_C.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/410933577.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/110503230.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Hotel La Laguna Spa & Golf",
@@ -74,7 +79,12 @@
         "https://www.booking.com/hotel/es/lagunaspangolf.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/6366971.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/478530064.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hotel Madrid",
@@ -103,7 +113,12 @@
         "https://www.travelmyth.co.uk/Torrevieja/Hotels/pool"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/450211630.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/270190081.jpg",
+        "th": 1
+      }
     }
   }
 }

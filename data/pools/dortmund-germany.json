@@ -40,13 +40,18 @@
         "https://www.booking.com/fourstars/city/de/dortmund.html"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/232805902.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/49037686.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "l'Arrivée Hotel & Spa",
       "stars": 4,
       "area": "Wittbräucker Str. (outskirts, south of the city)",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/arriva-c-e.html",
       "website": null,
       "pool": {
         "kind": [
@@ -71,7 +76,12 @@
         "https://www.hotel.com.au/dortmund/4-star-dortmund-hotels-with-pool.htm"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/54246324.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/528135625.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Akzent Hotel Körner Hof",
@@ -102,7 +112,12 @@
         "https://www.booking.com/threestars/city/de/dortmund.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/279759996.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/253227663.jpg",
+        "th": 1
+      }
     }
   }
 }

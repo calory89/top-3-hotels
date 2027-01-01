@@ -13,7 +13,7 @@
       "hotel": "Áurea Palacio de Correos by Eurostars Hotel Company",
       "stars": 5,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/aureapalaciodecorreosbyeurostarshotelcompany.html",
       "website": null,
       "pool": {
         "kind": [
@@ -36,7 +36,12 @@
         "https://theluxuryeditor.com/location/europe/spain/la-rioja/logrono/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/334732953.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/334733300.jpg",
+        "th": 1
+      }
     },
     "standard": null,
     "budget": {
@@ -64,7 +69,12 @@
         "https://www.tripadvisor.com/HotelsList-Logrono-Hotels-With-Outdoor-Pool-zfp17108739.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/340335883.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/340333217.jpg",
+        "th": 1
+      }
     }
   }
 }

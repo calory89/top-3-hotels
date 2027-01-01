@@ -13,7 +13,7 @@
       "hotel": "Munduk Moding Plantation Nature Resort",
       "stars": 5,
       "area": "Munduk",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/id/munduk-moding-plantation-nature-resort.html",
       "website": null,
       "pool": {
         "kind": [
@@ -39,7 +39,11 @@
         "https://www.travelmyth.co.uk/Munduk/Hotels/Munduk-Moding-Plantation-Nature-Resort_tmid141717"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/556483181.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/593514992.jpg"
+      }
     },
     "standard": {
       "hotel": "Giriwood Hotel & Villa",
@@ -71,7 +75,12 @@
         "https://www.travelmyth.co.uk/Munduk/Hotels/pool-four_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/501309856.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/515432609.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Atres Sari Resort",
@@ -106,7 +115,12 @@
         "https://id.hotels.com/en/ho1160901568/atres-sari-resort-munduk-indonesia/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/198166323.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/248138575.jpg",
+        "th": 1
+      }
     }
   }
 }

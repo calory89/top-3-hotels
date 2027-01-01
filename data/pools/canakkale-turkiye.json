@@ -13,7 +13,7 @@
       "hotel": "Kolin Hotel Spa & Convention Center",
       "stars": 5,
       "area": "Merkez",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/tr/kolin.html",
       "website": null,
       "pool": {
         "kind": [
@@ -42,7 +42,12 @@
         "https://www.booking.com/luxury/city/tr/anakkale-canakkale-ili.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/267742382.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/84230840.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Iris Hotel & Spa",
@@ -78,7 +83,12 @@
         "https://www.momondo.co.uk/hotels/canakkale/Iris-Hotel.mhd127700.ksp"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/129894950.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/297277649.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Sunsan Hotel",
@@ -108,7 +118,12 @@
         "https://www.booking.com/city/tr/anakkale-canakkale-ili.de.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/551633097.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/551624338.jpg",
+        "th": 1
+      }
     }
   }
 }

@@ -13,7 +13,7 @@
       "hotel": "Maritim Hotel Ingolstadt",
       "stars": 4,
       "area": "Mitte",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/maritim-ingolstadt.html",
       "website": "https://maritim.hotelingolstadt.com/de/",
       "pool": {
         "kind": [
@@ -43,7 +43,12 @@
         "https://www.holidaycheck.de/hi/maritim-hotel-ingolstadt/b143ced2-f08c-49db-8f14-3ea6ced2ab16"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/462321377.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/462404761.jpg",
+        "th": 1
+      }
     },
     "standard": null,
     "budget": {
@@ -80,7 +85,12 @@
         "https://en.hotel.info/hotel/4122"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/216110190.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/216109800.jpg",
+        "th": 1
+      }
     }
   }
 }

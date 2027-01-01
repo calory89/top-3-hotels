@@ -41,13 +41,18 @@
         "https://ar.trivago.com/en-145/odr/hotels-blankenberge-belgium?search=200-25164"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/188464195.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/595681864.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Hotel Beach Palace by CW Hotel Collection",
       "stars": 4,
       "area": "Beachfront",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/be/beachpalace.html",
       "website": null,
       "pool": {
         "kind": [
@@ -72,7 +77,12 @@
         "https://in.trip.com/hotels/star4/city/be/blankenberge.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/552915581.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/538798405.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "ibis budget Blankenberge",
@@ -98,7 +108,12 @@
         "https://us.trip.com/hotels/blankenberge-hotels-list-37517/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/234928219.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/348413529.jpg",
+        "th": 1
+      }
     }
   }
 }

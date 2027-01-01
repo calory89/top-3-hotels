@@ -37,13 +37,18 @@
         "https://nimes.fivestarhotels.guide/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_224644d2_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_98d5597e_z.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Hôtel & Spa Vatel",
       "stars": 4,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/fr/vatel.html",
       "website": null,
       "pool": {
         "kind": [
@@ -64,13 +69,18 @@
         "https://www.trivago.co.uk/en-GB/odr/hotels-n%C3%AEmes-france?search=200-22408"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/147789632.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/271006610.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Campanile PRIME - Nîmes Centre",
       "stars": 3,
       "area": "Centre",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/fr/campanile-nimes-centre-mas-carbonnel.html",
       "website": null,
       "pool": {
         "kind": [
@@ -89,7 +99,12 @@
         "https://www.trivago.co.uk/en-GB/odr/hotels-n%C3%AEmes-france?search=200-22408"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/22774370.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/602303026.jpg",
+        "th": 1
+      }
     }
   }
 }

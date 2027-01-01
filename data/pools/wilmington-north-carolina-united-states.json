@@ -37,13 +37,18 @@
         "https://www.expedia.com/Wilmington-Hotels-Hotels-With-Outdoor-Pool.0-0-d1587-tHotelswithOutdoorPool.Travel-Guide-Filter-Hotels"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/474428256.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/474428464.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "DoubleTree by Hilton Wilmington, NC",
       "stars": 4,
       "area": "Market Street",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/wilmington-market-street.html",
       "website": null,
       "pool": {
         "kind": [
@@ -66,13 +71,18 @@
         "https://www.hotels-in-wilmington.com/en/theme/pool-hotels-34/"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_83c99d4f_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_65fb7e12_z.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Embassy Suites by Hilton Wilmington Riverfront",
       "stars": 3,
       "area": "Riverfront",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/embassy-suites-by-hilton-wilmington-riverfront.html",
       "website": "https://www.hilton.com/en/hotels/ilmcces-embassy-suites-wilmington-riverfront/",
       "pool": {
         "kind": [
@@ -97,7 +107,12 @@
         "https://www.hotelscombined.com/Hotel/Embassy_Suites_By_Hilton_Wilmington_Riverfront.htm"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/485983965.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/485983979.jpg",
+        "th": 1
+      }
     }
   }
 }

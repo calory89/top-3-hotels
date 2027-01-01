@@ -13,7 +13,7 @@
       "hotel": "Grand Hotel Miramare",
       "stars": 5,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/grand-miramare-santa-margherita-ligure.html",
       "website": null,
       "pool": {
         "kind": [
@@ -36,7 +36,12 @@
         "https://www.travelmyth.co.uk/Santa-Margherita-Ligure/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/508324011.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/468053840.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Hotel Metropole",
@@ -69,7 +74,12 @@
         "https://www.metropole.it/en/home"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/564546595.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/573510180.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hotel Villa Anita",
@@ -102,7 +112,12 @@
         "https://www.hotelvillaanita.com/en/home-hotel-villa-anita-eng/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_431db261_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_4810bc9f_z.jpg",
+        "th": 1
+      }
     }
   }
 }

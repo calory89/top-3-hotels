@@ -32,7 +32,12 @@
         "https://www.travelmyth.co.uk/Spokane/Hotels/gym-four_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/448662576.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/448662573.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Spokane Club Hotel",
@@ -65,7 +70,12 @@
         "https://www.booking.com/design/region/us/spokane.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/38031091.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/569481928.jpg",
+        "th": 1
+      }
     }
   }
 }

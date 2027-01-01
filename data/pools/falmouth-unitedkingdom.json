@@ -41,13 +41,18 @@
         "https://stmichaelsresort.com/stay/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/161869868.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/249702986.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "The Royal Duchy Hotel",
       "stars": 4,
       "area": "Falmouth",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/the-royal-duchy.html",
       "website": null,
       "pool": {
         "kind": [
@@ -72,7 +77,12 @@
         "https://www.travelmyth.co.uk/Falmouth/Hotels/pool-four_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/219699616.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/581279707.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Penmere Manor Hotel",
@@ -103,7 +113,12 @@
         "https://www.booking.com/hotel/gb/penmere-manor.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/37086119.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/37085730.jpg",
+        "th": 1
+      }
     }
   }
 }

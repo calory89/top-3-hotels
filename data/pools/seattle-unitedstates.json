@@ -44,7 +44,11 @@
         "https://fourseasons.seattlewhotel.com/en/"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://q-xx.bstatic.com/xdata/images/hotel/max500/226574551.jpg?k=b0093e27ba1e04c9ee14eee0f78c0eadfb0450b4f8f9248e8236edf629d7cae3&o=&a=2002366",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/226577772.jpg"
+      }
     },
     "standard": {
       "hotel": "Hyatt at Olive 8",
@@ -81,7 +85,11 @@
         "https://www.booking.com/hotel/us/hyatt-at-olive-8.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/516312465.jpg",
+        "gym": true,
+        "alt": "https://assets.hyatt.com/content/dam/hyatt/hyattdam/images/2014/09/21/1641/SEAHS-P007-Front-Desk.jpg/SEAHS-P007-Front-Desk.16x9.jpg"
+      }
     },
     "budget": {
       "hotel": "Residence Inn by Marriott Seattle Downtown/Lake Union",
@@ -112,7 +120,12 @@
         "https://www.priceline.com/hotel-deals/en-us/P3000023414/H50178/residence-inn-by-marriott-seattle-downtown-lake-union.ssp"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/573655052.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/608367659.jpg",
+        "th": 1
+      }
     }
   }
 }

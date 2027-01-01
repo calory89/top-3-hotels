@@ -41,7 +41,11 @@
         "https://www.hilton.com/en/hotels/luxhitw-hilton-luxor-resort-and-spa/"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/578063317.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/490819479.jpg"
+      }
     },
     "standard": {
       "hotel": "Pyramisa Hotel Luxor",
@@ -74,7 +78,12 @@
         "https://www.booking.com/hotel/eg/pyramisa-isis-suites-luxor.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/476581548.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/476581667.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Queens Valley Hotel",
@@ -104,7 +113,12 @@
         "https://www.travelmyth.co.uk/Luxor/Hotels/pool-three_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/479655055.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/492829602.jpg",
+        "th": 1
+      }
     }
   }
 }

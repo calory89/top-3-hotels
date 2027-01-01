@@ -13,7 +13,7 @@
       "hotel": "The Grove Hotel",
       "stars": 4,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/the-grove.html",
       "website": null,
       "pool": {
         "kind": [
@@ -38,7 +38,12 @@
         "https://www.travelmyth.co.uk/Boise/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/223826236.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/79545548.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Comfort Suites Airport",
@@ -65,7 +70,12 @@
         "https://www.travelmyth.co.uk/Boise/Hotels/pool-four_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/273524539.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/169844799.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "The Riverside Hotel, BW Premier Collection",
@@ -101,7 +111,12 @@
         "https://www.travelmyth.co.uk/Boise/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/134517723.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/399316146.jpg",
+        "th": 1
+      }
     }
   }
 }

@@ -15,7 +15,7 @@
       "hotel": "The Grand Burstin Hotel",
       "stars": 3,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/grandburstinfolkestone.html",
       "website": null,
       "gym": {
         "sizeM2": null,
@@ -34,7 +34,12 @@
         "https://booking.com/hotel/gb/grandburstinfolkestone.en-gb.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/107793418.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/107784668.jpg",
+        "th": 1
+      }
     }
   }
 }

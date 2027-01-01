@@ -34,7 +34,11 @@
         "https://www.travelmyth.co.uk/Miami/Hotels/Kimpton-EPIC-Hotel-by-IHG_tmid212964"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/234689771.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/447959689.jpg"
+      }
     },
     "standard": {
       "hotel": "The Grayson Hotel Miami Downtown",
@@ -66,7 +70,12 @@
         "https://thegabrielhilton.themiamihotels.com/en/"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/600837110.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/600837095.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Staybridge Suites - Miami International Airport by IHG",
@@ -96,7 +105,12 @@
         "https://staybridgesuitesihg.miamiflhotel.com/en/"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/251167161.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/273394583.jpg",
+        "th": 1
+      }
     }
   }
 }

@@ -40,7 +40,12 @@
         "https://taj-nadesar-palace.hotelsinuttarpradesh.com/en/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/582961658.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/582956527.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Arcadia Hotel",
@@ -65,13 +70,18 @@
         "https://www.travelmyth.co.uk/Varanasi/Hotels/pool-four_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_9adc3209_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_0092cc0f_z.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "PRIME LAND",
       "stars": 3,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/in/prime-land-varanasi.html",
       "website": null,
       "pool": {
         "kind": [
@@ -93,7 +103,12 @@
         "https://www.travelmyth.co.uk/Varanasi/Hotels/pool-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/488515201.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/354034675.jpg",
+        "th": 1
+      }
     }
   }
 }

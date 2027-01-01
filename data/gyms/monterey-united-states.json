@@ -33,7 +33,11 @@
         "https://www.booking.com/hotel/us/hyatt-regency-monterrey.en-gb.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/273276801.jpg",
+        "gym": true,
+        "alt": "https://assets.hyatt.com/content/dam/hyatt/hyattdam/images/2020/12/09/1601/Hyatt-Regency-Monterey-Hotel-and-Spa-P212-Front-Desk-Seating-Area.jpg/Hyatt-Regency-Monterey-Hotel-and-Spa-P212-Front-Desk-Seating-Area.16x9.jpg"
+      }
     },
     "standard": {
       "hotel": "InterContinental The Clement Monterey by IHG",
@@ -57,7 +61,11 @@
         "https://www.booking.com/fourstars/city/us/monterey.en-gb.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://digital.ihg.com/is/image/ihg/intercontinental-monterey-6504315586-4x3",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/258405834.jpg"
+      }
     },
     "budget": null
   }

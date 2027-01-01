@@ -42,7 +42,11 @@
         "https://www.booking.com/hotel/es/vistabella.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/16618659.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/255431387.jpg"
+      }
     },
     "standard": {
       "hotel": "Hotel & Spa Terraza 4 Sup",
@@ -77,7 +81,12 @@
         "https://hotelspaterraza.com-hotel.com/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/111695405.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/137201817.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hotel Marina",
@@ -114,7 +123,12 @@
         "https://marina-roses.hotels-in-catalonia.com/en/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/348887135.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/348887096.jpg",
+        "th": 1
+      }
     }
   }
 }

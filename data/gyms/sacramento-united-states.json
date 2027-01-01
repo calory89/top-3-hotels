@@ -13,7 +13,7 @@
       "hotel": "Hyatt Regency Sacramento",
       "stars": 4,
       "area": "Downtown Sacramento, across from the State Capitol",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/hyatt-regency-sacramento.html",
       "website": "https://sacramento.regency.hyatt.com/en/hotel/our-hotel/fitness-center.html",
       "gym": {
         "sizeM2": null,
@@ -41,7 +41,11 @@
         "https://www.travelmyth.co.uk/Sacramento/Hotels/gym-four_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://assets.hyatt.com/content/dam/hyatt/hyattdam/images/2017/01/06/1301/Hyatt-Regency-Sacramento-P053b-Exterior.jpg/Hyatt-Regency-Sacramento-P053b-Exterior.16x9.jpg?imwidth=2560",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_397c2f22_z.jpg"
+      }
     },
     "standard": {
       "hotel": "The Westin Sacramento Hotel & Marina",
@@ -67,7 +71,12 @@
         "https://www.travelmyth.co.uk/Sacramento/Hotels/gym-four_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/551176726.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/551176609.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Residence Inn by Marriott Sacramento Downtown at Capitol Park",
@@ -93,7 +102,12 @@
         "https://www.holidify.com/hotel-collections/luxury-hotels-in-sacramento"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/448681630.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/448681668.jpg",
+        "th": 1
+      }
     }
   }
 }

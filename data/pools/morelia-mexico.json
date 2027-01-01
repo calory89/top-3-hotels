@@ -40,7 +40,12 @@
         "https://www.booking.com/hotel/mx/mansion-solis-amp-spa-by-hotsson.html"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/333912435.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/278458486.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Hotel Casa en el Campo",
@@ -66,7 +71,12 @@
         "https://www.travelmyth.co.uk/Morelia/Hotels/pool"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/185318051.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/111274263.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Cabañas el Chalet",
@@ -91,7 +101,12 @@
         "https://www.travelmyth.co.uk/Morelia/Hotels/pool-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_7e5da693_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_52c40b81_z.jpg",
+        "th": 1
+      }
     }
   }
 }

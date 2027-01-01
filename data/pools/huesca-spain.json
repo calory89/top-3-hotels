@@ -13,7 +13,7 @@
       "hotel": "abba Huesca hotel",
       "stars": 4,
       "area": "Barrio de San Lorenzo",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/abba-huesca.html",
       "website": "https://www.abbahoteles.com/en/abba-huesca-hotel/hotel",
       "pool": {
         "kind": [
@@ -38,7 +38,12 @@
         "https://www.google.com/travel/hotels/huesca-hotels"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/498027411.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/498027397.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Hotel Pedro I de Aragón",
@@ -69,7 +74,12 @@
         "https://www.trivago.com/en-US/oar/hotel-pedro-i-de-aragon-4-estrellas-superior-huesca?search=100-40798"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_2050dcf0_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_61de4160_z.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

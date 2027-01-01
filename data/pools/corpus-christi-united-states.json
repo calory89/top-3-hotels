@@ -13,7 +13,7 @@
       "hotel": "Omni Corpus Christi Hotel",
       "stars": 4,
       "area": "Marina / Corpus Christi Bay",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/omni-corpus-christi.html",
       "website": null,
       "pool": {
         "kind": [
@@ -40,13 +40,18 @@
         "https://www.corpuschristi-hotels.com/en/4-stars/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/374714643.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/450134194.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "DoubleTree by Hilton Corpus Christi Beachfront",
       "stars": 4,
       "area": "Beachfront",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/doubletree-by-hilton-corpus-christi-beachfront.html",
       "website": null,
       "pool": {
         "kind": [
@@ -70,13 +75,18 @@
         "https://www.booking.com/fourstars/city/us/corpus-christi.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/540507821.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/540507835.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Embassy Suites Corpus Christi",
       "stars": 3,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/embassy-suites-corpus-christi.html",
       "website": null,
       "pool": {
         "kind": [
@@ -98,7 +108,12 @@
         "https://www.travelmyth.co.uk/Corpus-Christi/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/485822951.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/485823015.jpg",
+        "th": 1
+      }
     }
   }
 }

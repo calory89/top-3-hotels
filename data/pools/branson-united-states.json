@@ -33,13 +33,18 @@
         "https://www.expedia-aarp.com/5Star-Branson-Hotels.s50-0-d6058734.Travel-Guide-Filter-Hotels"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/249752587.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/279396599.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Chateau on the Lake Resort Spa and Convention Center",
       "stars": 4,
       "area": "Table Rock Lake",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/chateau-on-the-lake-resort.html",
       "website": null,
       "pool": {
         "kind": [
@@ -68,7 +73,12 @@
         "https://www.bransonmohotels.net/resort-chateau-on-the-lake-spa-and-convention-center.en.html"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/84794180.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/84790388.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Holiday Inn Club Vacations Holiday Hills Resort at Branson",
@@ -94,7 +104,12 @@
         "https://www.travelmyth.co.uk/Branson/Hotels/pool-three_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/293083016.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/261593200.jpg",
+        "th": 1
+      }
     }
   }
 }

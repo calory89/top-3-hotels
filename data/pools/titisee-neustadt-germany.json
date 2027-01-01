@@ -13,7 +13,7 @@
       "hotel": "Treschers Schwarzwald Hotel",
       "stars": 4,
       "area": "Titisee-Neustadt, beside Lake Titisee",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/treschers-schwarzwald.html",
       "website": null,
       "pool": {
         "kind": [
@@ -40,13 +40,18 @@
         "https://www.hotel.com.au/titisee-neustadt/titisee-neustadt-hotels-with-a-indoor-pool.htm"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/10554802.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/81163376.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "BRUGGER'S Hotelpark am See",
       "stars": 4,
       "area": "Titisee-Neustadt, on the shore of Lake Titisee",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/brugger-am-see-kg.html",
       "website": null,
       "pool": {
         "kind": [
@@ -72,7 +77,12 @@
         "https://www.booking.com/spa/city/de/titisee-neustadt.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/363183367.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/308764099.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hotel Sonne Post mit Schwimmbad",
@@ -101,7 +111,12 @@
         "https://www.booking.com/pool/city/de/titisee-neustadt.de.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/599763739.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/599777719.jpg",
+        "th": 1
+      }
     }
   }
 }

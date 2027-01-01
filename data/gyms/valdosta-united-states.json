@@ -13,7 +13,7 @@
       "hotel": "Comfort Suites Valdosta Mall Area",
       "stars": 5,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/comfort-suites-valdosta.html",
       "website": null,
       "gym": {
         "sizeM2": null,
@@ -31,7 +31,12 @@
         "https://www.booking.com/city/us/valdosta.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/596873320.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/618235419.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Country Inn & Suites by Radisson, Valdosta, GA",
@@ -55,13 +60,18 @@
         "https://www.booking.com/budget/city/us/valdosta.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/521214247.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/521214263.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Drury Plaza Hotel Valdosta",
       "stars": 3,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/inn-amp-suites-valdosta.html",
       "website": null,
       "gym": {
         "sizeM2": null,
@@ -85,7 +95,12 @@
         "https://www.booking.com/city/us/valdosta.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/269822510.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/529576563.jpg",
+        "th": 1
+      }
     }
   }
 }

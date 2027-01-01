@@ -13,7 +13,7 @@
       "hotel": "Hotel Petit Luxe",
       "stars": 4,
       "area": "Centre",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/petit-luxe.html",
       "website": null,
       "pool": {
         "kind": null,
@@ -31,7 +31,12 @@
         "https://www.airpaz.com/en/hotel/city/terrassa-es/4-star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/421375611.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/421375560.jpg",
+        "th": 1
+      }
     },
     "standard": null,
     "budget": null

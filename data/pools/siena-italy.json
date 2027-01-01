@@ -13,7 +13,7 @@
       "hotel": "Hotel Certosa Di Maggiano",
       "stars": 4,
       "area": "Siena",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/certosa-di-maggiano.html",
       "website": null,
       "pool": {
         "kind": [
@@ -37,13 +37,18 @@
         "https://www.tripadvisor.com/Hotels-g187902-zfc4-Siena_Tuscany-Hotels.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/580675750.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/576832873.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Four Points by Sheraton Siena",
       "stars": 4,
       "area": "Siena",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/fourpointsbysheratonsiena.html",
       "website": null,
       "pool": {
         "kind": [
@@ -66,7 +71,12 @@
         "https://in.trip.com/hotels/star4/city/it/siena.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/467540776.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/473858976.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Borgo Grondaie",
@@ -94,7 +104,12 @@
         "https://www.travelmyth.co.uk/Siena/Hotels/pool"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/355195848.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/111693299.jpg",
+        "th": 1
+      }
     }
   }
 }

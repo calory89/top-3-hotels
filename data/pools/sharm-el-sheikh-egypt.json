@@ -37,7 +37,12 @@
         "https://www.travelmyth.co.uk/Sharm-El-Sheikh/Hotels/pool-five_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_1953ca3c_z.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/ex_9b3d7a8e_z.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Pickalbatros Aqua Blu Sharm El Sheikh",
@@ -68,7 +73,11 @@
         "https://www.pickalbatros.com/aqua-blu-resort-sharm-el-sheikh"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/349233371.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/61079962.jpg"
+      }
     },
     "budget": {
       "hotel": "Naama Blue Hotel",
@@ -99,7 +108,12 @@
         "https://www.hotels.com/ho653039328/naama-blue-hotel-sharm-el-sheikh-egypt/?siteid=310000033&posredirect=true"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_209baa40_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_03b4fc0a_z.jpg",
+        "th": 1
+      }
     }
   }
 }

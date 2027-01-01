@@ -13,7 +13,7 @@
       "hotel": "Hôtel du Palais Biarritz, in The Unbound Collection by Hyatt",
       "stars": 5,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/fr/hoteldupalaisbiarritz.html",
       "website": null,
       "pool": {
         "kind": [
@@ -37,7 +37,11 @@
         "https://www.travelmyth.co.uk/Biarritz/Hotels/pool-five_star"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://assets.hyatt.com/content/dam/hyatt/hyattdam/images/2021/08/19/0329/BIQUB-P0360-Exterior.jpg/BIQUB-P0360-Exterior.16x9.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/547978692.jpg"
+      }
     },
     "standard": {
       "hotel": "Le Talaia Hôtel & Spa Biarritz - MGallery Collection",
@@ -68,7 +72,12 @@
         "https://www.expedia.com/Biarritz-Hotels-Le-Talaia-Hotel-Spa-Biarritz-MGallery-Collection.h798643.Hotel-Information"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_ea84fc72_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_c8aa110f_z.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Résidence Vacances Bleues Le Grand Large",
@@ -95,7 +104,12 @@
         "https://www.travelmyth.co.uk/Biarritz/Hotels/pool-three_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/177552651.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/298545575.jpg",
+        "th": 1
+      }
     }
   }
 }

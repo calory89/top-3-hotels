@@ -14,7 +14,7 @@
       "hotel": "AC Hotel by Marriott Worcester",
       "stars": 4,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/ac-by-marriott-worcester.html",
       "website": null,
       "gym": {
         "sizeM2": null,
@@ -35,7 +35,12 @@
         "https://yelp.com/search?amp=&find_desc=Hotel+Gym&find_loc=Old+Town%2C+Chicago%2C+IL+60610"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/437365187.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/437365267.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hilton Garden Inn Worcester",
@@ -62,7 +67,11 @@
         "https://www.booking.com/landmark/us/worcester-ma-station.en-gb.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://www.hilton.com/im/en/BEDWOGI/1734215/hilton-garden-inn-worcester-fitness-center-1156586.jpg?impolicy=crop&cw=4500&ch=3000&gravity=NorthWest&xposition=0&yposition=0",
+        "gym": true,
+        "alt": "https://www.hilton.com/im/en/BEDWOGI/1733759/hilton-garden-inn-worcester-exterior-1156585.jpg?impolicy=crop&cw=4500&ch=3000&gravity=NorthWest&xposition=0&yposition=0"
+      }
     }
   }
 }

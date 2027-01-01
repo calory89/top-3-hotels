@@ -13,7 +13,7 @@
       "hotel": "Grand Hotel Da Vinci",
       "stars": 5,
       "area": "Centro, Porto Canale",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/grand-leonardo-da-vinci.html",
       "website": "https://www.grandhoteldavinci.com/en-GB",
       "pool": {
         "kind": [
@@ -40,13 +40,18 @@
         "https://www.grandhoteldavinci.com/en-GB"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/29788560.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/68218548.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Hotel Lungomare",
       "stars": 4,
       "area": "Lungomare, beachfront",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/lungomare.html",
       "website": null,
       "pool": {
         "kind": [
@@ -71,7 +76,12 @@
         "https://www.kayak.com/Cesenatico-Hotels.42188.hotel.ksp"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/5703542.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/16360519.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hotel Beau Soleil",
@@ -103,7 +113,12 @@
         "https://www.hotels-in-it.com/en/h/beausoleil.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/29053517.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/68142827.jpg",
+        "th": 1
+      }
     }
   }
 }

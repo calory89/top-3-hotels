@@ -13,7 +13,7 @@
       "hotel": "Mercure Cayenne Royal Amazonia",
       "stars": 4,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/gf/royal-amazonia.html",
       "website": "https://all.accor.com/hotel/B095/index.en.shtml",
       "pool": {
         "kind": [
@@ -45,13 +45,18 @@
         "https://www.petitfute.co.uk/v36609-cayenne-97300/c1166-hebergement/c158-hotel/1503888-mercure-cayenne-royal-amazonia.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/268147699.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/246359369.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Hotel Ker Alberte",
       "stars": 4,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/gf/ker-alberte-cayenne.html",
       "website": null,
       "pool": {
         "kind": [
@@ -74,13 +79,18 @@
         "https://www.travelmyth.co.uk/Cayenne/Hotels/pool-four_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/63621611.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/63621601.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "ibis Styles Cayenne Centre Amazonia",
       "stars": 3,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/gf/best-westerm-amazonia.html",
       "website": null,
       "pool": {
         "kind": [
@@ -101,7 +111,12 @@
         "https://www.booking.com/threestars/city/gf/cayenne.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/569670801.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/402635751.jpg",
+        "th": 1
+      }
     }
   }
 }

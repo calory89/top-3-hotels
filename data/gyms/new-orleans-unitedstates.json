@@ -43,7 +43,11 @@
         "https://www.booking.com/hotel/us/nine-twenty-one-canal-street-new-orleans.html"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://cache.marriott.com/content/dam/marriott-renditions/MSYRZ/msyrz-exterior-0019-hor-wide.jpg?output-quality=70&interpolation=progressive-bilinear&downsize=1336px:*",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/452953518.jpg"
+      }
     },
     "standard": {
       "hotel": "Hilton New Orleans Riverside",
@@ -69,7 +73,12 @@
         "https://www.booking.com/hotel/us/hilton-new-orleans-riverside.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/622552331.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/491880942.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hilton Garden Inn New Orleans French Quarter/CBD",
@@ -93,7 +102,12 @@
         "https://www.travelmyth.co.uk/New-Orleans/Hotels/Hilton-Garden-Inn-New-Orleans-French-Quarter-CBD_tmid43046"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/494365645.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/494365504.jpg",
+        "th": 1
+      }
     }
   }
 }

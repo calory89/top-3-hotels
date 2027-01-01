@@ -13,7 +13,7 @@
       "hotel": "Auberge du Jeu de Paume",
       "stars": 5,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/fr/auberge-du-jeu-de-paume-chantilly.html",
       "website": null,
       "pool": {
         "kind": [
@@ -37,7 +37,12 @@
         "https://www.booking.com/accommodation/city/fr/chantilly.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_0b7fe4c9_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_33ab3f52_z.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Mercure Chantilly Resort & Conventions",
@@ -71,7 +76,12 @@
         "https://www.hotels.com/ho126734/mercure-chantilly-resort-conventions-vineuil-saint-firmin-france/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/558619098.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/455395096.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Manoir des Cavaliers - BnB",
@@ -99,7 +109,12 @@
         "https://manoir-des-cavaliers-bnb.allpicardyhotels.com/en/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_881a09f8_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_1cc3d5ae_z.jpg",
+        "th": 1
+      }
     }
   }
 }

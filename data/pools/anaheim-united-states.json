@@ -36,7 +36,11 @@
         "https://www.booking.com/marriott/city/us/anaheim.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cache.marriott.com/content/dam/marriott-renditions/SNAJW/snajw-exterior-2836-hor-wide.jpg?output-quality=70&interpolation=progressive-bilinear&downsize=1336px:*",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/426599069.jpg"
+      }
     },
     "standard": {
       "hotel": "Hilton Anaheim",
@@ -70,7 +74,11 @@
         "https://bookonline.com/hotel/hilton-anaheim"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://assets.hiltonstatic.com/hilton-asset-cache/image/upload/c_fill,w_1920,h_1080,q_70,f_auto,g_auto/Imagery/Property%20Photography/Hilton%20Franchise/S/SNAAHHH/Pool___Hot_Tub__Pool__and_Hotel.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/484390469.jpg"
+      }
     },
     "budget": {
       "hotel": "Embassy Suites by Hilton Anaheim North",
@@ -97,7 +105,12 @@
         "https://www.booking.com/hotel/us/embassy-suites-anaheim-north.en-gb.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/484617201.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/484617260.jpg",
+        "th": 1
+      }
     }
   }
 }

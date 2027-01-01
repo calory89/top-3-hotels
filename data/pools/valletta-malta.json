@@ -41,7 +41,12 @@
         "https://phoeniciamalta.com/"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/543431902.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/543428120.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "The Embassy Valletta Hotel",
@@ -75,7 +80,12 @@
         "https://embassyvallettahotel.com/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/288095202.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/288544719.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Osborne Hotel",
@@ -108,7 +118,12 @@
         "https://osborne-hotel.maltahotel24.com/en/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/265767873.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/265774514.jpg",
+        "th": 1
+      }
     }
   }
 }

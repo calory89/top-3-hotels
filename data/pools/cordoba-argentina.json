@@ -13,7 +13,7 @@
       "hotel": "Quinto Centenario Hotel",
       "stars": 5,
       "area": "Centro",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/ar/sheraton-cordoba.html",
       "website": null,
       "pool": {
         "kind": [
@@ -37,7 +37,12 @@
         "https://www.cordoba-hotels-ar.com/en/5-stars/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/422270748.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/516135049.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Windsor Hotel & Tower",
@@ -65,7 +70,12 @@
         "https://www.trip.com/hotels/cordoba-hotels-list-3854/star5/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/320475551.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/320475512.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

@@ -13,7 +13,7 @@
       "hotel": "Four Seasons Hotel Houston",
       "stars": 5,
       "area": "Downtown",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/four-seasons-houston.html",
       "website": null,
       "pool": {
         "kind": [
@@ -38,7 +38,11 @@
         "https://www.top-hotelshouston-now.com/en/property/four-seasons-hotel-houston.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://q-xx.bstatic.com/xdata/images/hotel/max500/95695380.jpg?k=bd65960ac7b534b43b5fdd583a50f3a771dd1347b51e731702c2034de190f562&o=&a=2002366",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/424734227.jpg"
+      }
     },
     "standard": {
       "hotel": "Marriott Marquis Houston",
@@ -75,7 +79,11 @@
         "https://www.kayak.com/Houston-Hotels-Marriott-Marquis-Houston.2334011.ksp"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cache.marriott.com/content/dam/marriott-renditions/HOUMQ/houmq-greatroom-0032-hor-feat.jpg?output-quality=70&interpolation=progressive-bilinear&downsize=1920px:*",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/437686714.jpg"
+      }
     },
     "budget": {
       "hotel": "Holiday Inn Express - Houston - Galleria Area by IHG",
@@ -106,7 +114,12 @@
         "https://travelocity.com/es/Houston-Hoteles-Holiday-Inn-Express-Houston-Galleria-Area.h58322229.Informacion-Hotel"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/408124923.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/310679959.jpg",
+        "th": 1
+      }
     }
   }
 }

@@ -13,7 +13,7 @@
       "hotel": "Village Hotel Coventry",
       "stars": 4,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/villagehotelcoventry.html",
       "website": null,
       "pool": {
         "kind": [
@@ -42,7 +42,12 @@
         "https://www.booking.com/pool/city/gb/coventry.en-gb.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/324815563.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/366888320.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "DoubleTree by Hilton Coventry",
@@ -75,13 +80,18 @@
         "https://www.hotels.com/de547050-qu4/luxury-hotels-coventry-united-kingdom/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/483835774.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/483835805.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Royal Court Hotel",
       "stars": 3,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/britannia-royalcourt.html",
       "website": null,
       "pool": {
         "kind": [
@@ -104,7 +114,12 @@
         "https://www.travelmyth.com/Coventry/Hotels/pool-three_star?adults=2&date_format=dd/mm/yy&cur=USD&visitor_country_code=us&sid=210e645a94a57c7bd43fa9f4ce42a7ca"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_a5b051e5_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_894b6739_z.jpg",
+        "th": 1
+      }
     }
   }
 }

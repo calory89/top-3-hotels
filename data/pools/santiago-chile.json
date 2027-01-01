@@ -13,7 +13,7 @@
       "hotel": "The Ritz-Carlton, Santiago",
       "stars": 5,
       "area": "El Golf",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/cl/ritz-carlton-santiago.html",
       "website": null,
       "pool": {
         "kind": [
@@ -38,7 +38,11 @@
         "https://www.travelmyth.co.uk/Santiago/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/489000518.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/488999481.jpg"
+      }
     },
     "standard": {
       "hotel": "Holiday Inn Santiago - Airport Terminal by IHG",
@@ -69,7 +73,12 @@
         "https://www.travelmyth.co.uk/Santiago/Hotels/Holiday-Inn-Santiago-Airport-Terminal-by-IHG_tmid116408"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/557689979.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/557690036.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hilton Garden Inn Santiago Airport",
@@ -98,7 +107,12 @@
         "https://www.travelmyth.co.uk/Santiago/Hotels/Hilton-Garden-Inn-Santiago-Airport_tmid127016"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/539412726.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/487789915.jpg",
+        "th": 1
+      }
     }
   }
 }

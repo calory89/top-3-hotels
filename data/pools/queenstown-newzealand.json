@@ -42,7 +42,12 @@
         "https://www.hilton.com/en/hotels/zqnhqhi-hilton-queenstown-resort-and-spa/"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/483824719.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/492380980.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Mövenpick Queenstown",
@@ -75,7 +80,10 @@
         "https://www.hotels-queenstown.com/en/"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://m.ahstatic.com/is/image/accorhotels/1994-1:4by3?$1024_768$",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "Rydges Lakeland Resort Queenstown",
@@ -108,7 +116,12 @@
         "https://www.hotels-queenstown.com/en/3-stars/"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/329112951.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/313205158.jpg",
+        "th": 1
+      }
     }
   }
 }

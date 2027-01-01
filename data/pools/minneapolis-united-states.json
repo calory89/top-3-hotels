@@ -13,7 +13,7 @@
       "hotel": "Four Seasons Hotel Minneapolis",
       "stars": 5,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/four-seasons-minneapolis.html",
       "website": null,
       "pool": {
         "kind": [
@@ -37,7 +37,12 @@
         "https://www.travelmyth.co.uk/Minneapolis/Hotels/Four-Seasons-Hotel-Minneapolis_tmid4818782"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/414837893.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/347696136.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Hilton Minneapolis",
@@ -66,7 +71,12 @@
         "https://www.travelmyth.co.uk/Minneapolis/Hotels/pool-four_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/484129141.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/484129303.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Best Western Plus The Normandy Inn & Suites",
@@ -96,7 +106,12 @@
         "https://www.travelmyth.co.uk/Minneapolis/Hotels/pool-three_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/93451805.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/93451887.jpg",
+        "th": 1
+      }
     }
   }
 }

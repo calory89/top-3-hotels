@@ -41,7 +41,11 @@
         "https://www.travelmyth.co.uk/Lisbon/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/77345949.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/398617016.jpg"
+      }
     },
     "standard": {
       "hotel": "Jupiter Lisboa Hotel - Rooftop & Spa",
@@ -77,7 +81,12 @@
         "https://www.travelmyth.co.uk/Lisbon/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/573828384.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/573828460.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "JAM Lisbon",
@@ -101,7 +110,12 @@
         "https://www.bestlisbonhotels.com/en/3-stars/"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/464708687.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/478857433.jpg",
+        "th": 1
+      }
     }
   }
 }

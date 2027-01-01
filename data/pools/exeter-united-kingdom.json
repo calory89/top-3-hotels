@@ -13,7 +13,7 @@
       "hotel": "Mercure Exeter Southgate Hotel",
       "stars": 4,
       "area": "City centre",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/southgatehotel.html",
       "website": "https://all.accor.com/hotel/6624/index.en.shtml",
       "pool": {
         "kind": [
@@ -38,7 +38,12 @@
         "https://www.cozycozy.com/gb/exeter-hotels"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/148366288.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/252003610.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Hotel du Vin Exeter",
@@ -67,7 +72,12 @@
         "https://www.cozycozy.com/gb/exeter-hotels"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/21686048.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/371911931.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

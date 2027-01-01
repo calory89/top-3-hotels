@@ -41,7 +41,11 @@
         "https://www.travelmyth.co.uk/Santa-Barbara/Hotels/gym-five_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cache.marriott.com/content/dam/marriott-renditions/SBARZ/sbarz-aerial-view-7453-hor-wide.jpg?output-quality=70&interpolation=progressive-bilinear&downsize=1336px:*",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/462258922.jpg"
+      }
     },
     "standard": {
       "hotel": "Hilton Santa Barbara Beachfront Resort",
@@ -68,7 +72,12 @@
         "https://www.travelmyth.co.uk/Santa-Barbara/Hotels/gym"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/495690973.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/552296173.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Courtyard by Marriott Santa Barbara Goleta",
@@ -94,7 +103,12 @@
         "https://www.booking.com/city/us/naples-santa-barbara-and-vicinity.tr.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/604772107.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/604772102.jpg",
+        "th": 1
+      }
     }
   }
 }

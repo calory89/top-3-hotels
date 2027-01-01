@@ -40,7 +40,12 @@
         "https://www.hotelxtoronto.com/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/552764035.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/138117527.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "InterContinental Toronto Centre by IHG",
@@ -71,7 +76,11 @@
         "https://www.booking.com/hotel/ca/inter-continental-toronto-centre.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://digital.ihg.com/is/image/ihg/intercontinental-toronto-4084375988-2x1?wid=1100",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/517442653.jpg"
+      }
     },
     "budget": {
       "hotel": "Holiday Inn Toronto Downtown Centre by IHG",
@@ -98,7 +107,11 @@
         "https://holiday-inn-toronto-downtown-centre.hotelstorontoontario.com/en/"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://digital.ihg.com/is/image/ihg/holiday-inn-toronto-7882268398-4x3?wid=733",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/405157104.jpg"
+      }
     }
   }
 }

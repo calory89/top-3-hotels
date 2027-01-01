@@ -13,7 +13,7 @@
       "hotel": "Boulder Marriott",
       "stars": 4,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/boulder-marriott.html",
       "website": null,
       "pool": {
         "kind": [
@@ -34,7 +34,12 @@
         "https://www.travelmyth.co.uk/Boulder/Hotels/pool-five_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/531403566.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/444098658.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Embassy Suites By Hilton Boulder",
@@ -61,7 +66,12 @@
         "https://www.booking.com/fourstars/city/us/boulder.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/484881760.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/484881771.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Residence Inn by Marriott Boulder Canyon Boulevard",
@@ -93,7 +103,12 @@
         "https://us.trip.com/hotels/boulder-hotel-detail-10038597/residence-inn-by-marriott-boulder-canyon-boulevard/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/520915085.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/442666155.jpg",
+        "th": 1
+      }
     }
   }
 }

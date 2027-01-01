@@ -42,7 +42,11 @@
         "https://www.booking.com/hotel/jp/the-peninsula-tokyo.html"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://q-xx.bstatic.com/xdata/images/hotel/max500/660214695.jpg?k=612b78edf39294f799d18f23ed1618ced07aa3600beaa78aecb985b4234fdb88&o=&a=2002366",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_b51d3c88_z.jpg"
+      }
     },
     "standard": {
       "hotel": "Hotel East 21 Tokyo",
@@ -76,7 +80,12 @@
         "https://www.google.com/travel/hotels/entity/CgoIsYTH4KmG-Z04EAE"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/152040864.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/527814516.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "APA Hotel & Resort Ryogoku Ekimae Tower",
@@ -107,7 +116,12 @@
         "https://www.tripadvisor.com/Hotel_Review-g1066459-d17740523-Reviews-APA_Hotel_Resort_Ryogoku_Ekimae_Tower-Sumida_Tokyo_Tokyo_Prefecture_Kanto.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/294505779.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/294508320.jpg",
+        "th": 1
+      }
     }
   }
 }

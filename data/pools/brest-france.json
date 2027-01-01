@@ -13,7 +13,7 @@
       "hotel": "Oceania Le Conti Brest",
       "stars": 4,
       "area": "Brest city centre",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/fr/hotel-le-continental.html",
       "website": "https://www.oceaniahotels.com/en/oceania-le-conti-brest",
       "pool": {
         "kind": [
@@ -41,7 +41,12 @@
         "https://www.travelmyth.fr/brest-finistere/hotels/4_etoiles-piscine_interieure-piscine"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_112e3ac5_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_95e331a0_z.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Le Barracuda & SPA",
@@ -72,7 +77,12 @@
         "https://www.hotelsbrest.net/fr/theme/pool-hotels-34/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_d5aa4f7a_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_e092ec74_z.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

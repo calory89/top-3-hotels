@@ -33,13 +33,18 @@
         "https://sg.trip.com/hotels/star5/city/vn/qui-nhon.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_d02140ab_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_9dd82ec3_z.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Fleur de Lys Hotel Quy Nhon",
       "stars": 4,
       "area": "Le Loi ward",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/vn/fleur-de-lys-quy-nhon.html",
       "website": null,
       "gym": {
         "sizeM2": null,
@@ -64,7 +69,12 @@
         "https://www.travelmyth.co.uk/Quy-Nhon/Hotels/gym"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/368702488.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/368702555.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

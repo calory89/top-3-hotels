@@ -39,7 +39,12 @@
         "https://www.booking.com/hotel/lt/stikliai.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/495076312.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/495066141.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Mabre Residence",
@@ -65,7 +70,12 @@
         "https://www.trip.com/hotels/star4/city/lt/vilnius.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/598113106.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/597527130.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

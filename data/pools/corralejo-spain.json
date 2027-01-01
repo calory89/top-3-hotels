@@ -13,7 +13,7 @@
       "hotel": "Secrets Bahía Real Resort & Spa - Adults only - Hyatt Inclusive Collection",
       "stars": 5,
       "area": "Beachfront, Corralejo",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/secrets-bahia-real.html",
       "website": null,
       "pool": {
         "kind": [
@@ -38,7 +38,11 @@
         "https://www.travelmyth.co.uk/Corralejo/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_aca505b1_z.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/ex_acf7e870_z.jpg"
+      }
     },
     "standard": {
       "hotel": "Barceló Corralejo Bay - Adults Only",
@@ -70,7 +74,12 @@
         "https://www.booking.com/hotel/es/atlantispalace.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/550225968.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/589794603.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hotel Riu Oliva Beach Resort",
@@ -98,7 +107,12 @@
         "https://www.travelmyth.co.uk/Corralejo/Hotels/pool-three_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/261877672.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/261877619.jpg",
+        "th": 1
+      }
     }
   }
 }

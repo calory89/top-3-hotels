@@ -13,7 +13,7 @@
       "hotel": "Palazzo San Gottardo Lake Como, A Radisson Collection Hotel",
       "stars": 5,
       "area": "City centre",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/palazzo-san-gottardo-lake-como-a-radisson-collection.html",
       "website": "https://palazzosangottardo.com/en/",
       "pool": {
         "kind": [
@@ -40,13 +40,18 @@
         "https://www.trip.com/hotels/como-hotel-detail-132976685/palazzo-san-gottardo-lake-como-a-radisson-collection/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_w2712h3840x0y0-67927896_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_505bde8c_z.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Hilton Lake Como",
       "stars": 4,
       "area": "Western lakefront, Como",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/hilton-lake-como.html",
       "website": null,
       "pool": {
         "kind": [
@@ -73,7 +78,12 @@
         "https://www.expedia.com/cn/Como-Hotels-Hotel-With-Pool.0-0-d4937-tHotelwithPool.Travel-Guide-Filter-Hotels"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/484077241.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/585907625.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hotel Paradiso Como",
@@ -101,7 +111,12 @@
         "https://www.booking.com/threestars/city/it/como.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/50412314.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/434130208.jpg",
+        "th": 1
+      }
     }
   }
 }

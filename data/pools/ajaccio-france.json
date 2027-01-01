@@ -13,7 +13,7 @@
       "hotel": "Sofitel Golfe d'Ajaccio Thalassa Sea & Spa",
       "stars": 5,
       "area": "Ajaccio bay",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/fr/thalassa-porticcio.html",
       "website": null,
       "pool": {
         "kind": [
@@ -39,7 +39,12 @@
         "https://www.booking.com/fivestars/region/fr/golfe-d-ajaccio.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_859ae063_z.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/ex_a2ade80f_z.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Best Western Plus Ajaccio Amirauté",
@@ -74,7 +79,12 @@
         "https://www.booking.com/fourstars/city/fr/porticcio.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/569508563.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/565584691.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hôtel Fesch & Spa",
@@ -106,7 +116,11 @@
         "https://www.booking.com/threestars/city/fr/ajaccio.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/277979113.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/277979105.jpg"
+      }
     }
   }
 }

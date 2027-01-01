@@ -13,7 +13,7 @@
       "hotel": "Leonardo Oranje Hotel Leeuwarden",
       "stars": 4,
       "area": "Historic centre, opposite Leeuwarden station",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/nl/oranje-hotel-leeuwarden.html",
       "website": null,
       "pool": {
         "kind": [],
@@ -36,7 +36,12 @@
         "https://in.trip.com/hotels/star4/city/nl/leeuwarden.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/421572651.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/535837539.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Post-Plaza Hotel & Grand Café",
@@ -67,7 +72,12 @@
         "https://www.hotelleeuwarden.com/en/4-stars/"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/449888492.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/101281334.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

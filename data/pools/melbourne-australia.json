@@ -40,7 +40,12 @@
         "https://www.hyatt.com/park-hyatt/en-US/melph-park-hyatt-melbourne"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/493761918.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/507219229.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Quincy Hotel Melbourne",
@@ -65,7 +70,12 @@
         "https://www.travelmyth.co.uk/Melbourne/Hotels/pool-four_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/405475190.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/405475207.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Together Co-Living Melbourne",
@@ -90,7 +100,12 @@
         "https://www.travelmyth.co.uk/Melbourne/Hotels/pool-three_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/286489100.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/518461329.jpg",
+        "th": 1
+      }
     }
   }
 }

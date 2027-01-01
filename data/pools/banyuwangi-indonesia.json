@@ -42,7 +42,12 @@
         "https://www.tiket.com/en-us/hotel/indonesia/dialoog-banyuwangi-108001534520401912"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/161865850.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/161866336.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Ketapang Indah Hotel",
@@ -75,13 +80,18 @@
         "https://www.indonesia.travel/us/en/travel-ideas/adventure/5-lovesome-resorts-in-banyuwangi"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/506487956.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/208404501.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hotel Blambangan",
       "stars": 3,
       "area": "City centre",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/id/blambangan-banyuwangi.html",
       "website": "http://www.hotelblambangan.com/",
       "pool": {
         "kind": [
@@ -102,7 +112,12 @@
         "https://www.indonesia.travel/us/en/travel-ideas/adventure/5-lovesome-resorts-in-banyuwangi"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/250964963.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/568302819.jpg",
+        "th": 1
+      }
     }
   }
 }

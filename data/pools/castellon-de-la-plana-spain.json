@@ -46,7 +46,11 @@
         "https://es.trip.com/hotels/star5/city/es/castellon-de-la-plana.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/470037591.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/487082247.jpg"
+      }
     },
     "standard": {
       "hotel": "Intelier Rosa",
@@ -77,7 +81,12 @@
         "https://www.cozycozy.com/en-ae/castellon-de-la-plana-hotels"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/120037725.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/120037795.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

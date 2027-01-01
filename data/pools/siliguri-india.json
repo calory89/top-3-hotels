@@ -39,7 +39,12 @@
         "https://www.travelmyth.co.uk/Siliguri/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/379106489.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/379114958.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Royal Sarovar Portico Siliguri",
@@ -71,13 +76,18 @@
         "https://www.travelmyth.co.uk/Siliguri/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/120693838.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/120693745.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Sinclairs Siliguri",
       "stars": 3,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/in/sinclairs-siliguri.html",
       "website": null,
       "pool": {
         "kind": [
@@ -101,7 +111,12 @@
         "https://www.hotel.com.au/siliguri/siliguri-hotels-with-a-swimming-pool.htm"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_f3166931_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_3d850ff7_z.jpg",
+        "th": 1
+      }
     }
   }
 }

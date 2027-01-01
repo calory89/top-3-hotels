@@ -39,7 +39,11 @@
         "https://www.booking.com/beach/city/us/tampa.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cache.marriott.com/is/image/marriotts7prod/eb-tpaeb-lobby-bar-pool-table-7531-10606:Feature-Hor?wid=1920&fit=constrain",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/590246564.jpg"
+      }
     },
     "standard": {
       "hotel": "The CURRENT Hotel, Autograph Collection",
@@ -65,7 +69,12 @@
         "https://www.booking.com/beach/city/us/tampa.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/538333696.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/607421169.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

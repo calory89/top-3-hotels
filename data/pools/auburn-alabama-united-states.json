@@ -15,7 +15,7 @@
       "hotel": "The Hotel at Auburn University",
       "stars": 3,
       "area": "Campus de la Universidad de Auburn",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/auburn-241-south-college-street-the-hotel-at-auburn-university.html",
       "website": "http://www.auhcc.com/",
       "pool": {
         "kind": [
@@ -40,7 +40,12 @@
         "https://www.momondo.com/hotels/auburn-alabama/The-Hotel-at-Auburn-University.mhd14657.ksp"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/234080986.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/145388878.jpg",
+        "th": 1
+      }
     }
   }
 }

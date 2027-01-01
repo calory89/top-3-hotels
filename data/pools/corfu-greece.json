@@ -45,7 +45,12 @@
         "https://www.priceline.com/hotel-deals/en-us/P5000497091/H2066603/kontokali-bay-resort-spa.ssp"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/52541285.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/497527059.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Aeolos Beach Resort",
@@ -78,7 +83,12 @@
         "https://aeolosbeach.resorthotel.me/us/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_892b0d39_z.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/ex_f3713815_z.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Erofili Hotel",
@@ -106,7 +116,12 @@
         "https://www.travelmyth.co.uk/Corfu/Hotels/pool-three_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_7613a724_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_239248f9_z.jpg",
+        "th": 1
+      }
     }
   }
 }

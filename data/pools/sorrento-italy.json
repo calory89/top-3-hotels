@@ -13,7 +13,7 @@
       "hotel": "Grand Hotel Excelsior Vittoria",
       "stars": 5,
       "area": "Centro, Piazza Tasso",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/grande-albergo-excelsior-vittoria.html",
       "website": "https://excelsiorvittoria.com/",
       "pool": {
         "kind": [
@@ -41,13 +41,18 @@
         "https://excelsiorvittoria.com/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/116123426.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/70801945.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Hotel Central Wellness",
       "stars": 4,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/central.html",
       "website": null,
       "pool": {
         "kind": [
@@ -69,7 +74,12 @@
         "https://www.travelmyth.co.uk/Sorrento/Hotels/pool-four_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/27977014.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/568460914.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

@@ -13,7 +13,7 @@
       "hotel": "Caesars Windsor Hotel & Casino - A Caesars Rewards Destination",
       "stars": 4,
       "area": "Downtown Windsor",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/ca/caesars-windsor-and-casino.html",
       "website": null,
       "pool": {
         "kind": [
@@ -38,7 +38,12 @@
         "https://www.tripadvisor.ca/Hotel_Feature-g155021-d272598-zft6217-Caesars_Windsor.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/66148232.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/66148233.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "DoubleTree by Hilton Windsor Hotel & Suites",
@@ -65,7 +70,12 @@
         "https://www.priceline.com/hotel-deals/en-us/P3000033518/H14661505/caesars-windsor-hotel-and-casino.ssp"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/474929799.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/474929891.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hyatt Place Windsor",
@@ -93,7 +103,12 @@
         "https://www.priceline.com/hotel-deals/en-us/P3000033518/H14661505/caesars-windsor-hotel-and-casino.ssp"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/614368337.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/614368334.jpg",
+        "th": 1
+      }
     }
   }
 }

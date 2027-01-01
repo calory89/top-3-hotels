@@ -33,13 +33,17 @@
         "https://www.hotelbelavista.net/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/464405530.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/464406347.jpg"
+      }
     },
     "standard": {
       "hotel": "Jupiter Marina Hotel - Couples & Spa",
       "stars": 4,
       "area": "Portimão riverside",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/pt/jupiter-marina.html",
       "website": null,
       "pool": {
         "kind": [
@@ -66,7 +70,12 @@
         "https://www.portimao-hotels.com/en/4-stars/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/613395812.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/613395829.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

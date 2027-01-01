@@ -13,7 +13,7 @@
       "hotel": "JW Marriott Tucson Starr Pass Resort",
       "stars": 5,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/rjw-marriott-tucson-star-pass-resort.html",
       "website": null,
       "pool": {
         "kind": [
@@ -41,7 +41,12 @@
         "https://www.hotelscombined.com/Place/Tucson-5-Star-Hotels.5sr.29704.ksp"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_89828407_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_22eebde4_z.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "The Westin La Paloma Resort & Spa",
@@ -78,7 +83,12 @@
         "https://www.travelmyth.co.uk/Tucson/Hotels/pool-four_star"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/426588447.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/481017926.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hacienda del Sol Guest Ranch Resort",
@@ -110,7 +120,12 @@
         "https://www.hotelscombined.com/Place/Tucson-5-Star-Hotels.5sr.29704.ksp"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/264127553.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/496957699.jpg",
+        "th": 1
+      }
     }
   }
 }

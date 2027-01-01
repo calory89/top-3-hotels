@@ -45,7 +45,12 @@
         "https://www.radissonhotels.com/en-us/hotels/radisson-blu-kayseri/fitness-wellness"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/248544706.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/374840104.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "City One Hotel",
@@ -76,7 +81,12 @@
         "https://www.kayak.com/Kayseri-Hotels_Kayseri-Kalesi.L63340.44653.hotel.ksp"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/2078625.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/2078586.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

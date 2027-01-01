@@ -13,7 +13,7 @@
       "hotel": "The Westin Chattanooga",
       "stars": 4,
       "area": "Downtown",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/the-westin-chattanooga.html",
       "website": null,
       "pool": {
         "kind": [
@@ -35,7 +35,12 @@
         "https://trip101.com/article/chattanooga-hotels-with-pools"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/327239160.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/589304422.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "DoubleTree by Hilton Hotel Chattanooga Downtown",
@@ -68,7 +73,12 @@
         "https://www.visitchattanooga.com/blog/post/featured-blog-doubletree-hotel/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/484633954.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/484634004.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Staybridge Suites Chattanooga Downtown - Convention Center",
@@ -97,7 +107,12 @@
         "https://www.chattanoogathotel.com/3-stars/"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/234946223.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/223469782.jpg",
+        "th": 1
+      }
     }
   }
 }

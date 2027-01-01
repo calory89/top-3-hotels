@@ -13,7 +13,7 @@
       "hotel": "Grand Hyatt Nashville",
       "stars": 5,
       "area": "Downtown (Nashville Yards)",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/grand-hyatt-nashville.html",
       "website": "https://www.hyatt.com/grand-hyatt/en-US/bnarn-grand-hyatt-nashville/faqs",
       "gym": {
         "sizeM2": null,
@@ -43,7 +43,12 @@
         "https://www.visitmusiccity.com/nashville-businesses/grand-hyatt-nashville-nashville-yards/6646"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/305861279.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/280244439.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Loews Nashville Hotel at Vanderbilt Plaza",
@@ -68,7 +73,11 @@
         "https://www.loewshotels.com/blog/top-hotel-gyms"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/526496212.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/548147301.jpg"
+      }
     },
     "budget": {
       "hotel": "Hyatt House Nashville Airport",
@@ -93,7 +102,12 @@
         "https://www.travelmyth.co.uk/Nashville/Hotels/gym-three_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/307050810.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/307051262.jpg",
+        "th": 1
+      }
     }
   }
 }

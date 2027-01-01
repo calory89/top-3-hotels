@@ -13,7 +13,7 @@
       "hotel": "NH Luz Huelva",
       "stars": 4,
       "area": "Centro",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/ngluzhuelva.html",
       "website": "https://www.nh-hotels.com/en/hotel/nh-luz-huelva",
       "pool": {
         "kind": [
@@ -36,13 +36,18 @@
         "https://en.planetofhotels.com/spain/huelva/nh-luz-huelva"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/585628540.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/585628581.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Growers Boutique Huelva",
       "stars": 4,
       "area": "Huelva centre",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/growersgo-boutique-hostel-huelva.html",
       "website": null,
       "pool": {
         "kind": [
@@ -64,7 +69,12 @@
         "https://www.booking.com/city/es/huelva.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/597766788.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/612664939.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

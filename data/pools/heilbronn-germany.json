@@ -13,7 +13,7 @@
       "hotel": "Insel-Hotel Heilbronn",
       "stars": 4,
       "area": "Neckar island (Willy-Mayer-Brücke)",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/insel-heilbronn.html",
       "website": "https://insel-hotel.de/en/our-house/",
       "pool": {
         "kind": [
@@ -44,7 +44,12 @@
         "https://www.expedia.com/Heilbronn-Hotels-Insel-Hotel-Heilbronn.h27224463.Hotel-Information"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/10220725.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/49206517.jpg",
+        "th": 1
+      }
     },
     "standard": null,
     "budget": null

@@ -13,7 +13,7 @@
       "hotel": "NH Collection Santiago de Compostela",
       "stars": 5,
       "area": "Avenida Burgo das Nacións",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/nh-collection-santiago.html",
       "website": null,
       "pool": {
         "kind": [
@@ -38,7 +38,12 @@
         "https://www.santiagodecompostelahotels.net/en/5-stars/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/593864606.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/253745880.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "San Francisco Hotel Monumento",
@@ -69,7 +74,12 @@
         "https://www.galiciatophotels.com/en/santiago-de-compostela-hotels-813/4-stars/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/13667039.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/274480677.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hospedaje Jose Rey",
@@ -100,7 +110,12 @@
         "https://www.hotel.com.au/santiago-de-compostela/hospedaje-joserey.htm"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/196306989.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/519251516.jpg",
+        "th": 1
+      }
     }
   }
 }

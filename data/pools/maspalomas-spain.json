@@ -13,7 +13,7 @@
       "hotel": "Hotel Riu Palace Oasis",
       "stars": 5,
       "area": "Maspalomas Beach",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/riu-palace-oasis.html",
       "website": null,
       "pool": {
         "kind": [
@@ -38,7 +38,12 @@
         "https://www.travelmyth.co.uk/Maspalomas/Hotels/pool-five_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/199656081.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/199656032.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Seven Hotel & Wellness - Gay Men Only",
@@ -71,7 +76,12 @@
         "https://10-best.nosincontournables.com/en/europe/spain/gran-canaria/maspalomas/4-star-hotels"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_b270c975_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_07483511_z.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

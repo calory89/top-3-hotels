@@ -13,7 +13,7 @@
       "hotel": "Four Seasons Baltimore",
       "stars": 5,
       "area": "Harbor East",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/four-seasons-baltimore.html",
       "website": null,
       "pool": {
         "kind": [
@@ -40,7 +40,12 @@
         "https://www.hotels.com/de1424150-am128/pool-hotels-baltimore-maryland/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/296127457.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/147867873.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "The Royal Sonesta Harbor Court Baltimore",
@@ -73,7 +78,11 @@
         "https://www.momondo.com/hotels/baltimore/The-Royal-Sonesta-Harbor-Court-Baltimore.mhd34203.ksp"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://q-xx.bstatic.com/xdata/images/hotel/max500/340607374.jpg?k=31cb1b7e7a5e6cdf70b31b8b435707751043fe929447dded6c01b8d7f1bf6a6a&o=&a=2002366",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/340607374.jpg"
+      }
     },
     "budget": null
   }

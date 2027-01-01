@@ -44,7 +44,12 @@
         "https://www.travelmyth.co.uk/Istanbul/Hotels/pool"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/616592130.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/616592105.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Occidental Taksim",
@@ -75,7 +80,12 @@
         "https://www.travelmyth.co.uk/Istanbul/Hotels/pool-four_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/315901463.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/315905563.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

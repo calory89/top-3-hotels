@@ -43,7 +43,11 @@
         "https://www.travelmyth.co.uk/Basel/Hotels/pool"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/328047203.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/328047206.jpg"
+      }
     },
     "standard": null,
     "budget": {
@@ -69,7 +73,12 @@
         "https://www.travelmyth.co.uk/Basel/Hotels/pool-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/404674365.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/317112172.jpg",
+        "th": 1
+      }
     }
   }
 }

@@ -38,7 +38,12 @@
         "https://us.trip.com/hotels/star5/city/es/almeria.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/376404825.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/376404778.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Hotel Catedral Almería",
@@ -64,7 +69,12 @@
         "https://www.kayak.com/Almeria-Hotels.4357.hotel.ksp"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/306285130.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/383219714.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

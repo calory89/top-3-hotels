@@ -13,7 +13,7 @@
       "hotel": "Curtiss Hotel, an Ascend Collection Hotel",
       "stars": 5,
       "area": "Downtown Buffalo",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/curtiss-an-ascend-collection-member.html",
       "website": "https://curtisshotel.com/",
       "pool": {
         "kind": [
@@ -43,7 +43,12 @@
         "https://savesliveswilltravel.com/2023/02/01/the-curtiss-hotel-buffalo-ny/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_bde93c89_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_8c1a47e9_z.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Comfort Inn & Suites Buffalo Airport",
@@ -70,13 +75,18 @@
         "https://www.booking.com/fourstars/city/us/buffalo.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/395914899.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/407228654.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hampton Inn & Suites Buffalo/Downtown",
       "stars": 3,
       "area": "Downtown Buffalo",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/hampton-inn-suites-buffalo-downtown.html",
       "website": null,
       "pool": {
         "kind": [
@@ -99,7 +109,12 @@
         "https://www.booking.com/fourstars/region/us/buffalo-niagara.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/484363832.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/484363884.jpg",
+        "th": 1
+      }
     }
   }
 }

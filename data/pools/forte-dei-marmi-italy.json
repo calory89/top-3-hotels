@@ -13,7 +13,7 @@
       "hotel": "Principe Forte Dei Marmi - Resort & Spa",
       "stars": 5,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/principe-forte-dei-marmi.html",
       "website": null,
       "pool": {
         "kind": [
@@ -40,7 +40,11 @@
         "https://www.travelmyth.co.uk/Forte-dei-Marmi/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_188d5902_z.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/ex_cbbc85ad_z.jpg"
+      }
     },
     "standard": {
       "hotel": "California Park Hotel",
@@ -66,7 +70,12 @@
         "https://www.travelmyth.co.uk/Forte-dei-Marmi/Hotels/pool-four_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/526583486.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/51438919.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hotel Tarabella",
@@ -91,7 +100,12 @@
         "https://www.travelmyth.co.uk/Forte-dei-Marmi/Hotels/pool-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/354201170.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/354199564.jpg",
+        "th": 1
+      }
     }
   }
 }

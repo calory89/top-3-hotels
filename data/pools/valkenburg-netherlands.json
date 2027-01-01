@@ -13,7 +13,7 @@
       "hotel": "Wellnesshotel Thermae 2000",
       "stars": 4,
       "area": "Cauberg",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/nl/thermaetel.html",
       "website": null,
       "pool": {
         "kind": [
@@ -37,7 +37,12 @@
         "https://beach-front-hotels.com/valkenburg/luxury_pool/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/579142477.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/579144060.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Château St Gerlach - Oostwegel Collection, member of Relais and Châteaux",
@@ -97,7 +102,12 @@
         "https://www.hotelvalkenburg.net/en/3-stars/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/9832772.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/479441082.jpg",
+        "th": 1
+      }
     }
   }
 }

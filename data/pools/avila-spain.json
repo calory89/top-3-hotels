@@ -13,7 +13,7 @@
       "hotel": "La Casa del Presidente Small Luxury Hotels",
       "stars": 5,
       "area": "Casco histórico de Ávila, junto a la muralla",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/la-casa-del-presidente.html",
       "website": null,
       "pool": {
         "kind": [
@@ -40,7 +40,12 @@
         "https://www.atrapalo.com/hoteles/5estrellas/europa/espana/avila/avila/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/408985995.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/210209078.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Hotel Sonsoles Ávila",
@@ -70,7 +75,12 @@
         "https://www.kayak.com/Avila-Hotels.24724.hotel.ksp"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/611048989.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/382448173.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hotel Ciudad de Ávila",
@@ -97,7 +107,12 @@
         "https://www.trivago.com/en-US/odr/hotels-%C3%A1vila-spain?search=200-13429"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/332822010.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/332822037.jpg",
+        "th": 1
+      }
     }
   }
 }

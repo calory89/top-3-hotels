@@ -44,13 +44,18 @@
         "https://ie.hotels.com/ho332377/hotel-flora-olomouc-czech-republic/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/591234473.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/267266086.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "NH Collection Olomouc Congress",
       "stars": 4,
       "area": "Historic centre",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/cz/olomouc-congress.html",
       "website": "https://www.minorhotels.com/en/destinations/czech-republic/olomouc/nh-collection-olomouc-congress",
       "pool": {
         "kind": [
@@ -76,7 +81,12 @@
         "https://www.google.com/travel/hotels/olomouc-hotels"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/500054270.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/353020091.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

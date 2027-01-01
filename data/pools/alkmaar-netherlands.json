@@ -13,7 +13,7 @@
       "hotel": "Amrâth Hotel Alkmaar",
       "stars": 4,
       "area": "City centre",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/nl/amrathhotelalkmaar.html",
       "website": null,
       "pool": {
         "kind": [
@@ -37,7 +37,12 @@
         "https://www.hotel.com.au/alkmaar/4-star-alkmaar-hotels.htm"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/11973547.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/453066716.jpg",
+        "th": 1
+      }
     },
     "standard": null,
     "budget": null

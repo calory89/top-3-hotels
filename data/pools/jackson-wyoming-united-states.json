@@ -13,7 +13,7 @@
       "hotel": "Hotel Yellowstone at Jackson Hole",
       "stars": 4,
       "area": "West of Jackson",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/yellowstone-at-jackson-hole.html",
       "website": null,
       "pool": {
         "kind": [
@@ -33,13 +33,18 @@
         "https://www.hotels.com/de1642690-qu4/luxury-hotels-jackson-hole-and-vicinity-wyoming/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/589350677.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/589350684.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "The Lodge at Jackson Hole",
       "stars": 4,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/the-lodge-at-jackson-hole.html",
       "website": null,
       "pool": {
         "kind": [
@@ -62,7 +67,12 @@
         "https://www.forbes.com/sites/forbes-personal-shopper/article/best-hotels-in-jackson-hole/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/315541057.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/583503430.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

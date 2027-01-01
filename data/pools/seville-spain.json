@@ -42,7 +42,11 @@
         "https://us.trip.com/hotels/sevilla-hotel-detail-2159279/hotel-alfonso-xiii-a-luxury-collection-hotel/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/598530882.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/598530938.jpg"
+      }
     },
     "standard": {
       "hotel": "Hospes Las Casas del Rey de Baeza, a Member of Design Hotels",
@@ -78,7 +82,11 @@
         "https://www.booking.com/hotel/es/las-casas-del-rey-de-baeza.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/66138392.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/47995149.jpg"
+      }
     },
     "budget": {
       "hotel": "ibis Styles Sevilla City Santa Justa",
@@ -111,7 +119,12 @@
         "https://www.booking.com/hotel/es/ibis-styles-sevilla-santa-justa.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/567241432.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/495052045.jpg",
+        "th": 1
+      }
     }
   }
 }

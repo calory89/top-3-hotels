@@ -33,13 +33,18 @@
         "https://www.hotels-gent.net/en/"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/10277881.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/150931467.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Pillows Grand Boutique Hotel Reylof Ghent",
       "stars": 4,
       "area": "Elisabethbegijnhof-Papegaai",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/be/pillows-grand-hotel-reylof.html",
       "website": null,
       "pool": {
         "kind": [
@@ -64,7 +69,12 @@
         "https://www.hotels-gent.net/en/4-stars/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/165190534.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/166910599.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hotel Orion",
@@ -92,7 +102,12 @@
         "https://www.travelmyth.co.uk/Ghent/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/19998072.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/15256185.jpg",
+        "th": 1
+      }
     }
   }
 }

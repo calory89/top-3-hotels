@@ -43,7 +43,11 @@
         "https://www.tiket.com/en-us/hotel/indonesia/pullman-ciawi-vimala-hills-resort-spa-convention-605001683105968231"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://www.ahstatic.com/photos/9061_ho_00_p_1024x768.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/270534050.jpg"
+      }
     },
     "standard": {
       "hotel": "R Hotel Rancamaya",
@@ -77,7 +81,12 @@
         "https://www.rhotelrancamaya.com/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/207312006.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/482144352.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Papyrus Tropical Hotel",
@@ -108,7 +117,12 @@
         "https://www.tiket.com/en-us/hotel/indonesia/papyrus-tropical-hotel-108001534518158542"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/576724394.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/576724449.jpg",
+        "th": 1
+      }
     }
   }
 }

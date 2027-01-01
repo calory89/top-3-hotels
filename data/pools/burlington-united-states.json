@@ -13,7 +13,7 @@
       "hotel": "DoubleTree by Hilton Burlington Vermont",
       "stars": 4,
       "area": "South Burlington (midtown)",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/hotel-burlington-and-conference-center.html",
       "website": "https://www.hilton.com/en/hotels/btvbsdt-doubletree-burlington-vermont/",
       "pool": {
         "kind": [
@@ -35,7 +35,12 @@
         "https://www.kayak.com/Burlington-Hotels_Pool.Hpo.14027.hotel.ksp"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/539417896.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/539856422.jpg",
+        "th": 1
+      }
     },
     "standard": null,
     "budget": {
@@ -62,7 +67,12 @@
         "https://www.kayak.com/Burlington-Hotels_Pool.Hpo.14027.hotel.ksp"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/433322223.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/471147137.jpg",
+        "th": 1
+      }
     }
   }
 }

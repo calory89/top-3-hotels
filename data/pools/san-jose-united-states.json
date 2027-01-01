@@ -39,7 +39,11 @@
         "https://www.hotels.com/de1416752-am128/pool-hotels-san-jose-california/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cache.marriott.com/content/dam/marriott-renditions/SJCSJ/sjcsj-exterior-8415-hor-wide.jpg?output-quality=70&interpolation=progressive-bilinear&downsize=1336px:*",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/455264943.jpg"
+      }
     },
     "standard": {
       "hotel": "Hotel Valencia Santana Row",
@@ -69,7 +73,12 @@
         "https://nosincontournables.com/en/europe/united-states/california/san-jose/4-star-hotels"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/227319547.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/227319426.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Holiday Inn San Jose - Silicon Valley by IHG",
@@ -96,7 +105,11 @@
         "https://www.hotels.com/de1416752-am128/pool-hotels-san-jose-california/"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://digital.ihg.com/is/image/ihg/holiday-inn-san-jose-7682484126-4x3?wid=733",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/394894613.jpg"
+      }
     }
   }
 }

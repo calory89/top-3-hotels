@@ -13,7 +13,7 @@
       "hotel": "ROMEO Napoli",
       "stars": 5,
       "area": "Port of Naples district",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/romeo.html",
       "website": "https://theromeocollection.com/en/romeo-napoli/",
       "pool": {
         "kind": [
@@ -42,7 +42,12 @@
         "https://nosincontournables.com/en/europe/italy/campania/naples/5-star-hotels"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/433253019.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/601012998.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Hotel San Francesco Al Monte",
@@ -72,7 +77,12 @@
         "https://www.tripadvisor.co.uk/Hotels-g187785-zfa3-Naples_Province_of_Naples_Campania-Hotels.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/581963662.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/574336010.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

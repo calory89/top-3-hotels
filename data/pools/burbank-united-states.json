@@ -37,13 +37,17 @@
         "https://ca.hotels.com/ho201084/hotel-amarano-burbank-hollywood-burbank-united-states-of-america/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/15825293-491aad39.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/15825293-8c5f8255.jpg"
+      }
     },
     "standard": {
       "hotel": "Los Angeles Marriott Burbank Airport",
       "stars": 4,
       "area": "Airport area",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/los-angeles-marriott-burbank-airport.html",
       "website": null,
       "pool": {
         "kind": [
@@ -65,7 +69,11 @@
         "https://www.travelmyth.co.uk/Burbank/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cache.marriott.com/content/dam/marriott-renditions/BURAP/burap-entrance-0018-hor-wide.jpg?output-quality=70&interpolation=progressive-bilinear&downsize=1336px:*",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/461645198.jpg"
+      }
     },
     "budget": {
       "hotel": "Hampton Inn & Suites Los Angeles Burbank Airport",
@@ -93,7 +101,12 @@
         "https://www.hotels.com/ho327541/hampton-inn-suites-los-angeles-burbank-airport-burbank-united-states-of-america/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/485515839.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/485515907.jpg",
+        "th": 1
+      }
     }
   }
 }

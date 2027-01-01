@@ -10,7 +10,7 @@ const I = IX.ids;
 let G: Record<string, GymCity> = {};
 let loaded: Promise<void> | null = null;
 const load = () => (loaded ??= fetch(`${SITE}${IX.file}`).then((r) => { if (!r.ok) throw new Error(`data ${r.status}`); return r.json(); }).then((j) => { G = j as Record<string, GymCity>; }).catch((e) => { loaded = null; throw e; }));
-import { CJ_BOOKING, cityData, data, esc, money, moneyL, P, page, SITE, bkPath, bsSet, fbAttr, hotelPhotos, isDeadImg } from "./site";
+import { CJ_BOOKING, cityData, data, esc, money, moneyL, P, page, SITE, bkPath, bsSet, fbAttr, noPhotoBox, photoCredit, hotelPhotos, isDeadImg } from "./site";
 import { Y } from "./plus";
 import { bkx } from "./bk";
 import { CARD_CLICK } from "./gyms";
@@ -34,7 +34,7 @@ type GymPick = {
   summary_es: string;
   sources: string[];
   confidence: "high" | "medium" | "low";
-  photo?: { url: string; gym?: boolean } | null;
+  photo?: { url: string; gym?: boolean; alt?: string; th?: 1 } | null;
 };
 type GymCity = {
   city: string;
@@ -136,7 +136,7 @@ const CSS_GYM = `.t3box{display:block;margin:10px 0 14px;padding:12px 14px;borde
 .gcard{position:relative;display:flex;flex-direction:column;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--card);box-shadow:var(--shadow)}
 .gcard:before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:var(--c);z-index:2}.gcard.luxury{--c:#b8860b}.gcard.standard{--c:#d83b51}.gcard.budget{--c:#1f7a5a}
 .gcard .ph{position:relative;aspect-ratio:4/3;background:#dfe8f2;overflow:hidden}.gcard .ph img{width:100%;height:100%;object-fit:cover;display:block}
-.gcard .ph small{position:absolute;right:8px;bottom:8px;font-size:10px;background:#000a;color:#fff;border-radius:6px;padding:3px 6px}
+.gcard .ph .nophoto{position:absolute;inset:0;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px}.gcard .ph .nophoto small{position:static;padding:0;background:none;color:inherit;font-size:14px}.gcard .ph>small{position:absolute;left:8px;bottom:8px;font-size:10px;background:#000a;color:#fff;border-radius:6px;padding:3px 6px}
 .gcard .gchips{position:absolute;left:12px;top:14px;display:flex;gap:6px;flex-wrap:wrap;z-index:2}.gcard .gchips span{margin:0!important;display:inline-flex;align-items:center;white-space:nowrap;line-height:1.2;width:auto;height:auto;font-size:12px;font-weight:700;letter-spacing:.03em;text-transform:uppercase;padding:5px 10px;border-radius:99px;background:#fff;color:#10213a}
 .gcard .gchips .top{background:#10213a;color:#fff}
 .gcard .gprice{position:absolute;right:12px;bottom:12px;z-index:2;pointer-events:none}
@@ -210,7 +210,7 @@ const srcLink = (s: string) => {
   if (OTA_NOAFF.test(h)) return `<span class="nolink">${esc(host(s))}</span>`;
   return `<a href="${esc(s)}" rel="nofollow noopener" target="_blank">${esc(host(s))}</a>`;
 };
-function card(t: Tier, p: GymPick | null, city: GymCity, L: Lang, cityImg: string | undefined, slug: string, price?: Price) {
+function card(t: Tier, p: GymPick | null, city: GymCity, L: Lang, slug: string, price?: Price) {
   const x = TXA[L];
   const top3 = (p as (GymPick & { _top?: string }) | null)?._top;
   const chips = `<div class="gchips"><span>${esc(x.tier[t])}</span>${city.best === t ? `<span class="top">${esc(x.best)}</span>` : ""}${top3 ? `<span class="top3b">${esc(bkx(L).alsoTop(top3))}</span>` : ""}</div>`;
@@ -219,11 +219,11 @@ function card(t: Tier, p: GymPick | null, city: GymCity, L: Lang, cityImg: strin
   const px = p as GymPick & { _gk?: string; _cat?: string[] };
   const own = p.photo?.url && !isDeadImg(p.photo.url) ? p.photo.url : null;
   const gx: [string, string][] = [];
-  const phs = hotelPhotos(p.bookingUrl, [own, ...(px._cat ?? [])]);
+  const phs = hotelPhotos(p.bookingUrl, [own, p.photo?.alt, ...(px._cat ?? [])]);
   for (const [u] of gx) if (!phs.includes(u)) phs.push(u);
-  const img = phs[0] ?? cityImg;
+  const img = phs[0]; // 1-Jan-2027: never the city photo here; the 3 cards looked like the same hotel
   const src0 = gx.find(([u]) => u === phs[0]);
-  const credit = !phs[0] ? x.photoCity : phs[0] === own ? (p.photo?.gym ? x.photoGym : x.photoHotel) : src0 ? (src0[1] === "hotelgyms.com" ? x.photoGym : x.photoHotel).replace("Booking.com", src0[1]) : x.photoHotel;
+  const credit = photoCredit(phs[0] === own ? (p.photo?.gym ? x.photoGym : x.photoHotel) : src0 ? (src0[1] === "hotelgyms.com" ? x.photoGym : x.photoHotel).replace("Booking.com", src0[1]) : x.photoHotel, phs[0]);
   const rows: string[] = []; // T37.9: values that come in English from the source data (hours, extras, access) carry lang="en" on translated pages
   const kinds = (g.kind ?? []).map((k) => x.kinds[k] ?? k);
   if (kinds.length) rows.push(`<dt>${esc(x.type)}</dt><dd>${esc(kinds.join(" · "))}</dd>`);
@@ -237,7 +237,7 @@ function card(t: Tier, p: GymPick | null, city: GymCity, L: Lang, cityImg: strin
   const tag = price
     ? `<span class="pricetag gprice" data-eur="${price.nightly}" title="${esc(Y[L].priceRef(isoOf(price.checked) || "2026"))}"><span class="v">${moneyL(price.nightly, L)}</span><small> ${esc(x.perNight)}</small></span>`
     : "";
-  return `<article class="gcard ${t}" id="${t}"><div class="ph">${chips}${tag}${img ? `<img src="${ESC_URL(img)}"${bsSet(img)} alt="${esc(`${p.hotel}, ${(city as GymCity & { _cn?: string })._cn ?? city.city}`)}" width="640" height="480" loading="lazy" referrerpolicy="no-referrer"${fbAttr([...phs.slice(1), cityImg])}><small>${esc(credit)}</small>` : ""}</div>
+  return `<article class="gcard ${t}" id="${t}"><div class="ph">${chips}${tag}${img ? `<img src="${ESC_URL(img)}"${img === own && p.photo?.th ? ` srcset="${esc(img.replace("/hotels/", "/hotels/thumbnail/"))} 400w, ${esc(img)} 1000w" sizes="(max-width: 700px) 92vw, 400px"` : bsSet(img)} alt="${esc(`${p.hotel}, ${(city as GymCity & { _cn?: string })._cn ?? city.city}`)}" width="640" height="480" loading="lazy" referrerpolicy="no-referrer"${fbAttr(phs.slice(1))}><small>${esc(credit)}</small>` : noPhotoBox(p.hotel, L)}</div>
 <div class="bd"><h2>${esc(p.hotel)}</h2><div class="meta">${stars}${esc(p.area ?? city.city)}</div>${((q) => `${q._also ? `<p class="also"><a href="${esc(q._alsoHref ?? "")}">${esc(q._also)}</a></p>` : ""}${q._spaToo ? `<p class="also">${esc(SPATOO[L])}</p>` : ""}`)(p as GymPick & { _also?: string; _alsoHref?: string; _spaToo?: boolean })}${price ? `<div class="meta pdate">${esc(Y[L].priceRef(isoOf(price.checked) || "2026"))}</div>` : ""}<p>${esc(L === "es" ? p.summary_es : p.summary_en)}</p>${rows.length ? `<dl>${rows.join("")}</dl>` : ""}${p.confidence === "low" ? `<p class="warn">${esc(x.low)}</p>` : ""}
 ${ctasFor(p, x, slug, t)}
 <div class="src">${esc(x.sources)}: ${[...new Map(p.sources.map((s) => [host(s), s] as [string, string])).values()].map((s) => srcLink(s)).join("")}</div></div></article>`;
@@ -300,7 +300,7 @@ export async function poolCityPage(urlSlug: string, Lx: Lang) {
 <h1>${esc(x.h1(cnU))}<em>.</em></h1><p class="lead">${esc(x.lead)}</p>${city.checked ? `<p class="upd">${esc(x.checked)}: ${esc(((d) => (Number.isNaN(d.getTime()) ? city.checked! : new Intl.DateTimeFormat(LOC[L], { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }).format(d)))(new Date(`${city.checked}T12:00:00Z`)))}</p>` : ""}
 ${top3Box}
 ${bestPick && bestReason ? `<p class="best"><b>${esc(x.best)}:</b> ${esc(bestPick.hotel)}. ${esc(bestReason)}</p>` : ""}
-<div class="gcards">${picks.map(([t, p]) => card(t, p, city, L, cityImg, slug, p ? priceFor(prices, p) : undefined)).join("")}</div>
+<div class="gcards">${picks.map(([t, p]) => card(t, p, city, L, slug, p ? priceFor(prices, p) : undefined)).join("")}</div>
 ${fx.html}
 <div class="method"><b>${esc(x.how)}.</b> ${esc(x.howBody)} <a href="/how-we-choose#filters">${esc(HOWF[L])} →</a></div>
 ${gymLink(id, slug, L, cn)}${spaLink(slug, L, cn)}

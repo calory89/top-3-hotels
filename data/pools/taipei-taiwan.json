@@ -36,13 +36,18 @@
         "https://www.booking.com/hotel/tw/w-taipei.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/467713600.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/554694689.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "ILLUME Taipei",
       "stars": 4,
       "area": "Near Taipei Arena",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/tw/sunworld-dynasty-taipei.html",
       "website": null,
       "pool": {
         "kind": [
@@ -61,7 +66,12 @@
         "https://www.travelmyth.co.uk/Taipei/Hotels/pool-four_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_1a0bbe53_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_e6d36f07_z.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Bon Hotel Taipei",
@@ -86,7 +96,12 @@
         "https://www.gettaipeihotels.com/en/3-stars/"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/81081972.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/81082123.jpg",
+        "th": 1
+      }
     }
   }
 }

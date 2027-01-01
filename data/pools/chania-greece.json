@@ -41,7 +41,11 @@
         "https://www.google.com/travel/hotels/entity/CgoIhr_p9aWro-pgEAE"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/469224276.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/469224284.jpg"
+      }
     },
     "standard": {
       "hotel": "Thalassa Beach Resort & Spa (Adults Only)",
@@ -75,7 +79,12 @@
         "https://www.greeka.com/crete/chania/hotels/location-agia-marina/thalassa-beach-resort/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/34793833.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/150579230.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Indigo Mare",
@@ -106,7 +115,12 @@
         "https://www.greeka.com/crete/chania/hotels/location-platanias/indigo-mare/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/12232492.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/228312749.jpg",
+        "th": 1
+      }
     }
   }
 }

@@ -13,7 +13,7 @@
       "hotel": "The Broadmoor",
       "stars": 5,
       "area": "Southwest Colorado Springs",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/colorado-springs-1-lake-avenue.html",
       "website": "https://www.broadmoor.com/",
       "pool": {
         "kind": [
@@ -45,7 +45,12 @@
         "https://www.travelmyth.com/Colorado-Springs/Hotels/The-Broadmoor_tmid97425"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/39631396.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/511609619.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Garden of the Gods Resort & Club",
@@ -77,7 +82,11 @@
         "https://www.travelmyth.co.uk/Colorado-Springs/Hotels/pool-four_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/53277969.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/274523839.jpg"
+      }
     },
     "budget": {
       "hotel": "Buffalo Lodge Bicycle Resort",
@@ -109,7 +118,12 @@
         "https://www.orbitz.com/Colorado-Springs-Hotels-Buffalo-Lodge-Bicycle-Resort.h9270711.Hotel-Information"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/81817416.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/445855811.jpg",
+        "th": 1
+      }
     }
   }
 }

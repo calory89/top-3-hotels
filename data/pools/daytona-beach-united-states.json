@@ -42,13 +42,17 @@
         "https://www.booking.com/hotel/us/daytona-grande.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/477444324.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/477444317.jpg"
+      }
     },
     "standard": {
       "hotel": "Hard Rock Hotel Daytona Beach",
       "stars": 4,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/hard-rock-daytona-beach.html",
       "website": null,
       "pool": {
         "kind": [
@@ -72,7 +76,11 @@
         "https://www.travelmyth.co.uk/Daytona-Beach/Hotels/pool-four_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_585edc86_z.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/ex_66f121ac_z.jpg"
+      }
     },
     "budget": {
       "hotel": "Ocean Walk Resort",
@@ -103,7 +111,12 @@
         "https://www.travelmyth.co.uk/Daytona-Beach/Hotels/pool-three_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/122373105.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/122373079.jpg",
+        "th": 1
+      }
     }
   }
 }

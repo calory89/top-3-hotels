@@ -13,7 +13,7 @@
       "hotel": "Boringdon Hall Hotel and Spa",
       "stars": 5,
       "area": "Colebrook, Plympton",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/boringdon-hall-hotel-and-spa.html",
       "website": null,
       "pool": {
         "kind": [
@@ -42,7 +42,12 @@
         "https://www.google.com.jm/travel/hotels/entity/CgsI243Dv-jlhJyWARAB"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_cb37b1fc_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_b3d0fd72_z.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Crowne Plaza Plymouth by IHG",
@@ -75,7 +80,12 @@
         "https://www.booking.com/hotel/gb/plymouthmoathouse.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/243588636.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/384306321.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Elfordleigh Hotel",
@@ -111,7 +121,12 @@
         "https://www.elfordleigh.co.uk/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/177584555.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/163499033.jpg",
+        "th": 1
+      }
     }
   }
 }

@@ -40,7 +40,12 @@
         "https://www.trip.com/hotels/balneario-camboriu-hotel-detail-3122625/felissimo-exclusive-hotel/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/520663506.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/570990036.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Mercure Camboriu",
@@ -70,13 +75,18 @@
         "https://www.travelmyth.co.uk/Balneario-Camboriu/Hotels/pool-four_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/369206713.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/313337002.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Ibis Budget Balneario Camboriu",
       "stars": 3,
       "area": "Centro",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/br/ibis-budget-camboriu.html",
       "website": null,
       "pool": {
         "kind": [
@@ -97,7 +107,12 @@
         "https://www.travelmyth.co.uk/Balneario-Camboriu/Hotels/pool-three_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/365059932.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/365044459.jpg",
+        "th": 1
+      }
     }
   }
 }

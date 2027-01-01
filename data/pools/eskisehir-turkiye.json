@@ -13,7 +13,7 @@
       "hotel": "Tasigo Eskisehir",
       "stars": 5,
       "area": "Odunpazarı",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/tr/tasigo-hotels-eskisehir-bademlik-termal.html",
       "website": null,
       "pool": {
         "kind": [
@@ -42,13 +42,18 @@
         "https://in.hotels.com/de1335913/hotels-in-eskisehir-turkey/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/35192221.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/35192441.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Grande Arte Hotel",
       "stars": 4,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/tr/grande-arte.html",
       "website": null,
       "pool": {
         "kind": [
@@ -73,7 +78,12 @@
         "https://www.hotels.com/ho642068672/the-best-residence-eskisehir-turkey/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/326447682.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/325772090.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

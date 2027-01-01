@@ -32,7 +32,11 @@
         "https://www.travelmyth.co.uk/Phuket/Hotels/pool-five_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://www.ahstatic.com/photos/b2e1_ho_00_p_1024x768.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/581901330.jpg"
+      }
     },
     "standard": {
       "hotel": "Courtyard by Marriott Phuket, Patong Beach Resort",
@@ -67,7 +71,12 @@
         "https://www.cleartrip.com/hotels/details/courtyard-by-marriott-phuket-patong-beach-resort-285457"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/545840458.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/526577744.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Club Bamboo Boutique Patong Beach Resort",
@@ -94,7 +103,12 @@
         "https://www.travelmyth.co.uk/Phuket/Hotels/pool-three_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_ed87ba8d_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_4af03ef6_z.jpg",
+        "th": 1
+      }
     }
   }
 }

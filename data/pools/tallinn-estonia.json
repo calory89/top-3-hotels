@@ -41,7 +41,11 @@
         "https://www.swissotel.com/hotels/tallinn/"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://www.ahstatic.com/photos/a5d1_ho_00_p_1024x768.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/603516661.jpg"
+      }
     },
     "standard": {
       "hotel": "Radisson Blu Hotel Olümpia",
@@ -74,7 +78,11 @@
         "https://radisson-blu-olumpia.hotelltallinn.com/en/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/232798711.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/80290655.jpg"
+      }
     },
     "budget": {
       "hotel": "Braavo Spa Hotel",
@@ -111,7 +119,12 @@
         "https://braavospa.tallinnehotel.com/en/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/381761789.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/381752513.jpg",
+        "th": 1
+      }
     }
   }
 }

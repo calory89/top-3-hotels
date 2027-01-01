@@ -33,14 +33,19 @@
         "https://www.travelmyth.co.uk/Valdosta/Hotels/pool"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/471044177.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/297590910.jpg",
+        "th": 1
+      }
     },
     "standard": null,
     "budget": {
       "hotel": "Drury Plaza Hotel Valdosta",
       "stars": 3,
       "area": "Adjacent to Valdosta Mall",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/inn-amp-suites-valdosta.html",
       "website": null,
       "pool": {
         "kind": [
@@ -65,7 +70,12 @@
         "https://www.booking.com/city/us/valdosta.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/269822510.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/529576563.jpg",
+        "th": 1
+      }
     }
   }
 }

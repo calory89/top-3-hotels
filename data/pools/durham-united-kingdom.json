@@ -13,7 +13,7 @@
       "hotel": "Ramside Hall Hotel, Golf & Spa",
       "stars": 4,
       "area": "Belmont, on the edge of Durham",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/ramsidehall.html",
       "website": null,
       "pool": {
         "kind": [
@@ -45,13 +45,18 @@
         "https://us.trip.com/hotels/durham-1-hotels-list-9563/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_73d6345e_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_b0d50483_z.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Radisson Blu Hotel, Durham",
       "stars": 4,
       "area": "City centre, by the River Wear",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/radisson-sas-durham.html",
       "website": null,
       "pool": {
         "kind": [
@@ -78,7 +83,12 @@
         "https://www.tripadvisor.com/Hotel_Feature-g190832-d1176110-zft6217-Radisson_Blu_Hotel_Durham.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/232801881.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/591375777.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Bannatyne Hotel Durham",
@@ -110,7 +120,12 @@
         "https://spahotelbreak.com/durham/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/68099966.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/79284248.jpg",
+        "th": 1
+      }
     }
   }
 }

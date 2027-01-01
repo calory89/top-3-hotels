@@ -13,7 +13,7 @@
       "hotel": "Four Seasons Hotel Bahrain Bay",
       "stars": 5,
       "area": "Bahrain Bay",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/bh/four-seasons-bahrain.html",
       "website": null,
       "pool": {
         "kind": [
@@ -40,7 +40,12 @@
         "https://www.booking.com/fivestars/city/bh/manama.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/275520108.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/43064919.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Elite Seef Residence And Hotel",
@@ -69,7 +74,12 @@
         "https://www.travelmyth.co.uk/Manama/Hotels/Elite-Seef-Residence-And-Hotel_tmid233895"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/267293361.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/284628820.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "AAA Suites By AAA Homes",
@@ -97,7 +107,12 @@
         "https://www.travelmyth.co.uk/Manama/Hotels/AAA-Suites-By-AAA-Homes_tmid4471458"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_2110c893_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_9c0eaa51_z.jpg",
+        "th": 1
+      }
     }
   }
 }

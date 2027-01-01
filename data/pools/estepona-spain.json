@@ -39,13 +39,18 @@
         "https://www.hotels.com/ho476472/hotel-las-dunas-estepona-spain/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/319727270.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/595463857.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "H10 Estepona Palace",
       "stars": 4,
       "area": "Playa Guadalobón, Avenida del Carmen",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/h10esteponapalace.html",
       "website": "https://www.h10hotels.com/en/costa-del-sol-hotels/h10-estepona-palace",
       "pool": {
         "kind": [
@@ -72,7 +77,11 @@
         "https://www.h10hotels.com/en/costa-del-sol-hotels/h10-estepona-palace"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/60474500.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/17705174.jpg"
+      }
     },
     "budget": {
       "hotel": "Hotel Estepona Plaza",
@@ -106,7 +115,12 @@
         "https://estepona.life/inspiration/hotels-in-estepona-with-swimming-pools/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/341941605.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/502078313.jpg",
+        "th": 1
+      }
     }
   }
 }

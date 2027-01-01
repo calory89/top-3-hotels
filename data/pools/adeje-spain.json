@@ -39,7 +39,12 @@
         "https://www.booking.com/fivestars/city/es/adeje.en-gb.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/449312241.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/502670399.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Bahia Principe Explore Costa Adeje - Hyatt Inclusive Collection",
@@ -70,7 +75,12 @@
         "https://www.hotels-costa-adeje.com/en/4-stars/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/585015360.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/212916856.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "HOVIMA Jardin Caleta",
@@ -100,7 +110,12 @@
         "https://www.travelmyth.co.uk/Adeje/Hotels/pool-three_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/580898340.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/580897879.jpg",
+        "th": 1
+      }
     }
   }
 }

@@ -13,7 +13,7 @@
       "hotel": "Belfry & Spa by Ligne St Barth",
       "stars": 5,
       "area": "Centre, facing the Sanctuary",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/fr/hoteldelagrotte.html",
       "website": "https://belfry.fr/en/",
       "pool": {
         "kind": [
@@ -40,7 +40,12 @@
         "https://www.priceline.com/hotel-deals/en-us/P3000035927/hotels-in-lourdes.ssp"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/388422949.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/405513057.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Hôtel La Solitude",
@@ -71,7 +76,12 @@
         "https://www.priceline.com/hotel-deals/en-us/P3000035927/hotels-in-lourdes.ssp"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/480130489.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/561366028.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Best Western Beauséjour",
@@ -103,7 +113,12 @@
         "https://www.priceline.com/hotel-deals/en-us/P3000035927/hotels-in-lourdes.ssp"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/174771808.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/167897107.jpg",
+        "th": 1
+      }
     }
   }
 }

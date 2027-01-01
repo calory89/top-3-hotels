@@ -37,13 +37,18 @@
         "https://www.thehotelguru.com/en-us/hotel/pousada-de-braganca-braganca"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/109436636.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/109436566.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Hotel Estalagem Turismo",
       "stars": 4,
       "area": "Outskirts of Bragança",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/pt/estalagem-turismo.html",
       "website": null,
       "pool": {
         "kind": [
@@ -68,7 +73,12 @@
         "https://www.hotels.com/de1067300-am128/pool-hotels-braganca-portugal/?locale=en_US&pos=HCOM_US&siteid=300000001"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/35258885.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/183965647.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "O Abel Hotel rural",
@@ -97,7 +107,12 @@
         "https://www.trivago.com/en-US/odr/hotels-bragan%C3%A7a-portugal?search=200-31833"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/163848278.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/164843106.jpg",
+        "th": 1
+      }
     }
   }
 }

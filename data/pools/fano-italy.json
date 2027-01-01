@@ -13,7 +13,7 @@
       "hotel": "Castello Montegiove",
       "stars": 4,
       "area": "Montegiove hills, above Fano",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/castello-montegiove.html",
       "website": null,
       "pool": {
         "kind": [
@@ -41,7 +41,12 @@
         "https://www.travelocity.com/Fano-Hotels-Castello-Montegiove.h2961765.Hotel-Information"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/8478453.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/17589862.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Villa Rinalducci",
@@ -70,7 +75,12 @@
         "https://www.trip.com/hotels/fano-hotels-list-32191/"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_638e8b2a_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_df641d3c_z.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hotel Corallo",
@@ -102,7 +112,12 @@
         "https://www.trivago.co.uk/en-GB/odr/hotels-fano-italy?search=200-26385"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/78992363.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/300686278.jpg",
+        "th": 1
+      }
     }
   }
 }

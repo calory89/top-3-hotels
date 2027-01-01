@@ -15,7 +15,7 @@
       "hotel": "Kur and Hotel Suruga",
       "stars": 3,
       "area": "Shimizu Ward (Okitsuazumacho)",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/jp/kur-and-suruga.html",
       "website": null,
       "pool": {
         "kind": [
@@ -45,7 +45,12 @@
         "https://www.kayak.ie/Shizuoka-Hotels-Kur-and-Hotel-Suruga.2336914.ksp"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/152257916.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/154228866.jpg",
+        "th": 1
+      }
     }
   }
 }

@@ -37,7 +37,11 @@
         "https://www.travelmyth.co.uk/Aix-en-Provence/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cache.marriott.com/content/dam/marriott-renditions/MRSBR/mrsbr-lobby-0008-hor-wide.jpg?output-quality=70&interpolation=progressive-bilinear&downsize=1336px:*",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/622769586.jpg"
+      }
     },
     "standard": {
       "hotel": "Aquabella Hôtel & Spa",
@@ -70,7 +74,12 @@
         "https://www.tripadvisor.com/Hotel_Review-g187209-d236911-Reviews-Aquabella_Hotel_Spa-Aix_en_Provence_Bouches_du_Rhone_Provence_Alpes_Cote_d_Azur.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/521065174.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/98848043.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

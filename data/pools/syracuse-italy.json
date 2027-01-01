@@ -13,7 +13,7 @@
       "hotel": "Wellness Spa Hotel Principe Fitalia",
       "stars": 5,
       "area": "Fanusa",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/wellness-principe.html",
       "website": null,
       "pool": {
         "kind": [
@@ -40,7 +40,12 @@
         "https://www.booking.com/city/it/siracusa.en-gb.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/204630684.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/553388744.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Hotel Borgo Pantano",
@@ -74,7 +79,12 @@
         "https://nosincontournables.com/en/europe/italy/sicily/siracusa/4-star-hotels"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_cf12d5c3_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_d2204b9b_z.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Oasi Del Gabbiano",
@@ -102,7 +112,12 @@
         "https://www.booking.com/pool/city/it/siracusa.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/465583657.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/20592478.jpg",
+        "th": 1
+      }
     }
   }
 }

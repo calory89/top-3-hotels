@@ -34,7 +34,11 @@
         "https://hotelgymguide.com/tampa/"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cache.marriott.com/is/image/marriotts7prod/eb-tpaeb-lobby-bar-pool-table-7531-10606:Feature-Hor?wid=1920&fit=constrain",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/590246564.jpg"
+      }
     },
     "standard": {
       "hotel": "Grand Hyatt Tampa Bay",
@@ -65,7 +69,11 @@
         "https://www.travelocity.com/4Star-Tampa-Hotels.s40-0-d602996.Travel-Guide-Filter-Hotels"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://assets.hyatt.com/content/dam/hyatt/hyattdam/images/2024/02/12/1302/TPARW-P0329-Oyster-Catchers-Pool-Night.jpg/TPARW-P0329-Oyster-Catchers-Pool-Night.16x9.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/448057958.jpg"
+      }
     },
     "budget": {
       "hotel": "Hampton Inn & Suites Tampa-North",
@@ -88,7 +96,12 @@
         "https://hotelgymguide.com/tampa/"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/473610808.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/473610912.jpg",
+        "th": 1
+      }
     }
   }
 }

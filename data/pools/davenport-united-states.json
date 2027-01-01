@@ -15,7 +15,7 @@
       "hotel": "Hampton Inn Orlando-Maingate South",
       "stars": 3,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/hampton-inn-south-of-walt-disney-world.html",
       "website": null,
       "pool": {
         "kind": [
@@ -39,7 +39,12 @@
         "https://www.davenport-hotels.com/en/"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/612340016.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/612340079.jpg",
+        "th": 1
+      }
     }
   }
 }

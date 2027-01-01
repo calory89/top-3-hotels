@@ -13,7 +13,7 @@
       "hotel": "Comfort Inn Blacksburg University Area",
       "stars": 4,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/hotel-s-main-st-blacksburg.html",
       "website": null,
       "pool": {
         "kind": [
@@ -33,7 +33,12 @@
         "https://www.travelmyth.co.uk/Blacksburg/Hotels/pool"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/406925064.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/406925082.jpg",
+        "th": 1
+      }
     },
     "standard": null,
     "budget": {
@@ -62,7 +67,12 @@
         "https://www.orbitz.com/Blacksburg-Hotels-Hyatt-Place-Blacksburg-University.h17325254.Hotel-Information"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/535390417.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/565987603.jpg",
+        "th": 1
+      }
     }
   }
 }

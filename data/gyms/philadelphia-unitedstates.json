@@ -46,7 +46,12 @@
         "https://www.travelmyth.co.uk/Philadelphia/Hotels/gym-five_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/246567249.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/246561741.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Loews Philadelphia Hotel",
@@ -83,7 +88,11 @@
         "https://www.travelmyth.co.uk/Philadelphia/Hotels/gym-four_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cdn.loewshotels.com/loewshotels.com-2466770763/cms/cache/v2/68f14b897756a.jpg/1920x1080/fit;c:0,558,3000,2246/80/2733b1566f1e1324d749e1517c3f99fe.webp",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/433893733.jpg"
+      }
     },
     "budget": null
   }

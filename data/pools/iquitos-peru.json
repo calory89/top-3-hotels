@@ -13,7 +13,7 @@
       "hotel": "Doubletree By Hilton Iquitos",
       "stars": 5,
       "area": "Centro, Plaza de Armas",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/pe/dorado-iquitos.html",
       "website": "https://www.hilton.com/en/hotels/iqtipdt-doubletree-iquitos/",
       "pool": {
         "kind": [
@@ -41,7 +41,12 @@
         "https://www.tripadvisor.com/Hotel_Review-g294315-d13278218-Reviews-Doubletree_By_Hilton_Hotel_Iquitos-Iquitos_Loreto_Region.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/528743335.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/528743401.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Hotel de Turistas Iquitos",
@@ -77,7 +82,12 @@
         "https://www.kayak.com/Iquitos-Hotels-Hotel-de-Turistas-Iquitos.1070896233.ksp"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/515760068.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/568534272.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hotel Europa",
@@ -106,7 +116,12 @@
         "https://www.trivago.com/en-US/otr/hotels-with-pools-iquitos-peru?search=101-2%3B200-66642%3B300-658"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_15b8327a_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_a68a7fff_z.jpg",
+        "th": 1
+      }
     }
   }
 }

@@ -40,7 +40,12 @@
         "https://www.booking.com/beach/city/es/puerto-del-carmen.en-gb.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/251079169.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/251079253.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "SENTIDO Aequora Lanzarote Suites",
@@ -74,7 +79,12 @@
         "https://uk.hotels.com/ho476432/aequora-lanzarote-suites-tias-spain/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/367690412.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/153069309.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Casas Heddy, Well-being Resort",
@@ -104,7 +114,12 @@
         "https://casasheddy.com/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/373536494.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/350893132.jpg",
+        "th": 1
+      }
     }
   }
 }

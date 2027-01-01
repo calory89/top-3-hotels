@@ -13,7 +13,7 @@
       "hotel": "Aston Cirebon Hotel and Convention Center",
       "stars": 4,
       "area": "West Cirebon",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/id/aston-cirebon-and-convention-center.html",
       "website": null,
       "pool": {
         "kind": [
@@ -43,7 +43,12 @@
         "https://www.trivago.com/en-US/oar/aston-cirebon-hotel-and-convention-center?search=100-2583984"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/483913742.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/483913816.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Desa Alamanis Resort Villa",
@@ -73,7 +78,12 @@
         "https://www.booking.com/pool/city/id/cirebon.id.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/91713898.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/180463557.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hotel Santika Cirebon",
@@ -106,7 +116,12 @@
         "https://www.booking.com/pool/city/id/cirebon.id.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/91530517.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/110337235.jpg",
+        "th": 1
+      }
     }
   }
 }

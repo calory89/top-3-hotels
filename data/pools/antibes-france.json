@@ -39,7 +39,10 @@
         "https://www.hotelierschoice.com/guides/antibes/luxury/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://liteapi-travel-static-data.s3.amazonaws.com/images/hotels/main/1638821.jpg",
+        "gym": false
+      }
     },
     "standard": null,
     "budget": {
@@ -69,7 +72,11 @@
         "https://www.booking.com/pool/city/fr/antibes.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_033fa798_z.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/ex_f460254c_z.jpg"
+      }
     }
   }
 }

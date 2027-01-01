@@ -13,7 +13,7 @@
       "hotel": "VISTA Ostuni",
       "stars": 5,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/vista-ostuni-leading-hotels-of-the-world.html",
       "website": null,
       "pool": {
         "kind": [
@@ -34,7 +34,12 @@
         "https://www.travelmyth.co.uk/Ostuni/Hotels/pool"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_a0292a14_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_9953e292_z.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Masseria Cervarolo",
@@ -64,7 +69,12 @@
         "https://www.travelmyth.co.uk/Ostuni/Hotels/pool-four_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/37901436.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/188464583.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Suite Le Mele",
@@ -92,7 +102,12 @@
         "https://www.travelmyth.co.uk/Ostuni/Hotels/pool"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/533085763.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/481963497.jpg",
+        "th": 1
+      }
     }
   }
 }

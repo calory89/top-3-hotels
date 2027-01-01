@@ -13,7 +13,7 @@
       "hotel": "AC Hotel Palacio de Santa Ana by Marriott",
       "stars": 5,
       "area": "Arroyo de la Encomienda",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/palaciodesantaana.html",
       "website": null,
       "pool": {
         "kind": [
@@ -39,7 +39,12 @@
         "https://www.hotelescontoboganes.org/hoteles-con-piscina-en-valladolid/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/430872934.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/430873007.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Vincci Frontaura",
@@ -68,7 +73,12 @@
         "https://destinia.com/en/hotels/europe/spain/valladolid/valladolid/ht-31795/swimming-pool"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/12806564.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/12806633.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

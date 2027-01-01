@@ -13,7 +13,7 @@
       "hotel": "Pinnacle Hotel at the Pier",
       "stars": 4,
       "area": "Lower Lonsdale",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/ca/pinnacle-at-the-pier.html",
       "website": null,
       "pool": {
         "kind": [
@@ -41,7 +41,12 @@
         "https://bookonline.com/hotel/pinnacle-hotel-at-the-pier-north-vancouver-bc"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/120902724.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/216750815.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "DoubleTree by Hilton North Vancouver",
@@ -71,7 +76,12 @@
         "https://www.trip.com/hotels/north-vancouver-hotel-detail-133079688/doubletree-by-hilton-north-vancouver/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/248036293.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/546453586.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Grouse Cheerful large private bedroom, bath, shared deck, pool, hot tub",
@@ -100,7 +110,12 @@
         "https://www.travelmyth.co.uk/North-Vancouver/Hotels/Grouse-Cheerful-large-private-bedroom-bath-shared-deck-pool-hot-tub_tmid5567390"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/446794530.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/551272770.jpg",
+        "th": 1
+      }
     }
   }
 }

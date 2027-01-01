@@ -13,7 +13,7 @@
       "hotel": "Waldorf Astoria Los Cabos Pedregal",
       "stars": 5,
       "area": "Pedregal",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/mx/capella-pedregal.html",
       "website": null,
       "pool": {
         "kind": [
@@ -46,7 +46,12 @@
         "https://www.bestofcabo.com/resorts/waldorf-astoria-pedregal/"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/484123485.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/484123532.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Hotel Tesoro Los Cabos",
@@ -78,7 +83,12 @@
         "https://www.tripadvisor.com/Hotel_Review-g152515-d153087-Reviews-Tesoro_Los_Cabos-Cabo_San_Lucas_Los_Cabos_Baja_California.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/49166459.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/143262877.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

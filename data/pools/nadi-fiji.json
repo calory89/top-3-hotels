@@ -13,7 +13,7 @@
       "hotel": "Crowne Plaza Fiji Nadi Bay Resort & Spa by IHG",
       "stars": 5,
       "area": "Wailoaloa Beach",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/fj/crowne-plaza-fiji-nadi-bay-resort-spa.html",
       "website": null,
       "pool": {
         "kind": [
@@ -39,7 +39,12 @@
         "https://www.travelmyth.com/Nadi/Hotels/five_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/537304137.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/528320180.jpg",
+        "th": 1
+      }
     },
     "standard": null,
     "budget": {
@@ -69,7 +74,12 @@
         "https://www.travelmyth.co.uk/Nadi/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/594244553.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/172883887.jpg",
+        "th": 1
+      }
     }
   }
 }

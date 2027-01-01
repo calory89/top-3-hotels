@@ -13,7 +13,7 @@
       "hotel": "Hotel Gastronomique de Echoput",
       "stars": 5,
       "area": "Royal forest of Paleis Het Loo",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/nl/gastronomique-de-echoput.html",
       "website": null,
       "pool": {
         "kind": [
@@ -37,7 +37,12 @@
         "https://nosincontournables.com/en/europe/netherlands/gelderland/apeldoorn/5-star-hotels"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/525351229.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/525359900.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Bilderberg Hotel De Keizerskroon",
@@ -69,7 +74,12 @@
         "https://www.trivago.ie/en-IE/oar/bilderberg-hotel-de-keizerskroon-apeldoorn?search=100-42299"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/450826939.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/67903690.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

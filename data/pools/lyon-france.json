@@ -13,7 +13,7 @@
       "hotel": "Villa Florentine, A Beauvallon Hotel & Spa",
       "stars": 5,
       "area": "Above Vieux Lyon",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/fr/villaflorentine.html",
       "website": null,
       "pool": {
         "kind": [
@@ -38,7 +38,12 @@
         "https://www.travelmyth.co.uk/Lyon/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/268116372.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/605141215.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Hôtel Lyon Métropole & Spa",
@@ -71,7 +76,12 @@
         "https://www.travelmyth.co.uk/Lyon/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/584333172.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/584318117.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Nemea Appart Hotel So Cloud Lyon Gare Part-Dieu",
@@ -99,7 +109,12 @@
         "https://lyon.hotelswithindoorpool.com/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_6507a03d_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_fd7d1314_z.jpg",
+        "th": 1
+      }
     }
   }
 }

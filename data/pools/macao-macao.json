@@ -34,13 +34,18 @@
         "https://www.travelmyth.co.uk/Macau/Hotels/Londoner-Grand-a-Luxury-Collection-Hotel-Macau_tmid110542"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/649464820.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/649464863.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Casa Real Hotel",
       "stars": 4,
       "area": "Near Macau Ferry Terminal",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/mo/casa-real-macau.html",
       "website": null,
       "pool": {
         "kind": [
@@ -60,7 +65,12 @@
         "https://www.travelmyth.co.uk/Macau/Hotels/Casa-Real-Hotel_tmid529460"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_ebd72fb2_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_6a475116_z.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Inn Hotel Macau",
@@ -86,7 +96,12 @@
         "https://www.travelmyth.co.uk/Macau/Hotels/Inn-Hotel-Macau_tmid480302"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/93604256.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/52988579.jpg",
+        "th": 1
+      }
     }
   }
 }

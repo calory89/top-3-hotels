@@ -40,7 +40,11 @@
         "https://www.britishairways.com/en-us/destinations/hotel-information/Alicante/Hospes-Amerigo-Alicante/ES-ALC-5146570"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/373776214.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/137748898.jpg"
+      }
     },
     "standard": {
       "hotel": "Port Alicante City & Beach",
@@ -70,7 +74,12 @@
         "https://www.travelmyth.co.uk/Alicante/Hotels/pool-four_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/502605750.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/501341180.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hotel Albahia Alicante",
@@ -101,7 +110,12 @@
         "https://www.hotelscombined.com/Hotel/Hotel_Albahia_Alicante.htm"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/76391945.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/76388850.jpg",
+        "th": 1
+      }
     }
   }
 }

@@ -40,7 +40,11 @@
         "https://www.ca.kayak.com/Split-Hotels-Radisson-Blu-Resort-Spa-Split.75605.ksp"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/325550784.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/609330004.jpg"
+      }
     },
     "standard": {
       "hotel": "Marvie Hotel & Health",
@@ -76,7 +80,11 @@
         "https://www.timeout.com/croatia/hotels/marvie-hotel-health"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/322456347.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/322456349.jpg"
+      }
     },
     "budget": {
       "hotel": "Annex building of Art Hotel",
@@ -112,7 +120,12 @@
         "https://uk.hotels.com/ho461633/annex-building-art-hotel-split-croatia/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_a35eb284_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_236ef94e_z.jpg",
+        "th": 1
+      }
     }
   }
 }

@@ -13,7 +13,7 @@
       "hotel": "Hotel Brown Beach House & Spa",
       "stars": 4,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/hr/brown-beach-house.html",
       "website": null,
       "pool": {
         "kind": [
@@ -37,7 +37,11 @@
         "https://www.travelmyth.co.uk/Trogir/Hotels/pool-five_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/76222836.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/118169003.jpg"
+      }
     },
     "standard": null,
     "budget": {
@@ -66,7 +70,12 @@
         "https://www.travelmyth.co.uk/Trogir/Hotels/pool-three_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/204553204.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/201107458.jpg",
+        "th": 1
+      }
     }
   }
 }

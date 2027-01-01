@@ -13,7 +13,7 @@
       "hotel": "Le Méridien Stuttgart",
       "stars": 5,
       "area": "Stuttgart-Mitte",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/le-meridien-stuttgart.html",
       "website": "https://www.marriott.com/en-us/hotels/strmd-le-meridien-stuttgart/overview/",
       "pool": {
         "kind": [
@@ -43,7 +43,11 @@
         "https://le-meridien-stuttgart-hotel.hotel-ds.com/en/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/606143578.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/463644300.jpg"
+      }
     },
     "standard": {
       "hotel": "Hotel Azenberg",
@@ -75,7 +79,12 @@
         "https://www.booking.com/city/de/stuttgart.en-gb.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/157415295.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/122105641.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

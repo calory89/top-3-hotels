@@ -13,7 +13,7 @@
       "hotel": "Vincci Selección Posada del Patio",
       "stars": 5,
       "area": "Malaga Centro",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/vincci-seleccion-posada-del-patio-malaga.html",
       "website": null,
       "pool": {
         "kind": [
@@ -40,7 +40,11 @@
         "https://www.hotels.com/nh1907092-am128/pool-hotels-in-malaga-centro-malaga-spain/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/13745894.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/256174181.jpg"
+      }
     },
     "standard": {
       "hotel": "AC Hotel Málaga Palacio by Marriott",
@@ -72,7 +76,11 @@
         "https://nosincontournables.com/en/europe/spain/andalucia/malaga/4-star-hotels"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/426563774.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/426563728.jpg"
+      }
     },
     "budget": {
       "hotel": "Blue Castle Guesthouse",
@@ -95,7 +103,12 @@
         "https://www.hotels.com/nh1907092-am128/pool-hotels-in-malaga-centro-malaga-spain/"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/257965043.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/257962067.jpg",
+        "th": 1
+      }
     }
   }
 }

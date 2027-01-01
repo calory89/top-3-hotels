@@ -40,7 +40,11 @@
         "https://www.tripadvisor.com/Hotel_Review-g60956-d6884400-Reviews-Hotel_Emma-San_Antonio_Texas.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://thehotelemma.com/wp-content/uploads/2022/12/gallery-horizontal-exterior2.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/73120580.jpg"
+      }
     },
     "standard": {
       "hotel": "Signia by Hilton La Cantera Resort & Spa",
@@ -80,7 +84,12 @@
         "https://resortlacanteraspa.sanantoniothotel.com/en/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/100719611.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/318276570.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Best Western Sea World/Lackland AFB NW Hotel & Suites",
@@ -113,7 +122,12 @@
         "https://www.booking.com/reviews/us/hotel/sleep-inn-and-suites-san-antonio.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/440833174.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/440833181.jpg",
+        "th": 1
+      }
     }
   }
 }

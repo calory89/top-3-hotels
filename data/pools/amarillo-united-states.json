@@ -13,7 +13,7 @@
       "hotel": "Embassy Suites Amarillo Downtown",
       "stars": 4,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/embassy-suites-amarillo-downtown.html",
       "website": null,
       "pool": {
         "kind": [
@@ -34,7 +34,12 @@
         "https://www.booking.com/fourstars/city/us/amarillo.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/484313219.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/484313393.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Comfort Inn & Suites Amarillo East",
@@ -63,13 +68,18 @@
         "https://www.travelmyth.co.uk/Amarillo/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_526198d1_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_52710e10_z.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Country Inn & Suites by Radisson, Amarillo Central",
       "stars": 3,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/country-inn-suites-by-radisson-amarillo-central.html",
       "website": null,
       "pool": {
         "kind": [
@@ -92,7 +102,12 @@
         "https://www.booking.com/reviews/us/hotel/country-inn-suites-by-radisson-amarillo-central.html?label=gen173nr-10CA0o7AFCL2NvdW50cnktaW5uLXN1aXRlcy1ieS1yYWRpc3Nvbi1hbWFyaWxsby1jZW50cmFsSAlYBGiqAogBAZgBM7gBF8gBDNgBA-gBAfgBAYgCAagCAbgCwcvozwbAAgHSAiRkNjQ5OTRjMy1kNTgyLTQ3MDQtYmY5NS1jZjg4M2MxZWI3YzbYAgHgAgE&sid=9c885033471a88e2e2dcc96714381a8d&customer_type=total&hp_nav=0&keep_landing=1&order=featuredreviews&page=1&r_lang=en&rows=75"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/773678350.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/764045132.jpg",
+        "th": 1
+      }
     }
   }
 }

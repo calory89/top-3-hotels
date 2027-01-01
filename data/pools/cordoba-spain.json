@@ -13,7 +13,7 @@
       "hotel": "Eurostars Palace",
       "stars": 5,
       "area": "Paseo de la Victoria, city centre",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/eurostars-palace.html",
       "website": null,
       "pool": {
         "kind": [
@@ -40,7 +40,12 @@
         "https://luxuryhotel.guru/cordoba-spain/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/31721829.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/369865810.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Hotel Cordoba Center",
@@ -73,7 +78,12 @@
         "https://luxuryhotel.guru/cordoba-spain/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/402088550.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/40237676.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Sercotel Córdoba Medina Azahara",
@@ -101,7 +111,12 @@
         "https://www.expedia.com/Destinations-In-Cordoba.d6046810.Hotel-Destinations"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/568790119.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/322409400.jpg",
+        "th": 1
+      }
     }
   }
 }

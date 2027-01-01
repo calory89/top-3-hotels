@@ -44,7 +44,12 @@
         "https://www.trivago.com/en-US/oar/hotel-sungarden-golf-spa-resort-cluj-napoca?search=100-1562697"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/416541698.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/102283440.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "DoubleTree by Hilton Hotel Cluj - City Plaza",
@@ -76,13 +81,18 @@
         "https://city-plaza-cluj-napoca.clujnapoca-hotels.com/en/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/484089570.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/484089618.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hotel Belvedere",
       "stars": 3,
       "area": "Cetățuia Park, hill above the city",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/ro/belvedere-cluj-napoca.html",
       "website": null,
       "pool": {
         "kind": [
@@ -107,7 +117,12 @@
         "https://www.travelmyth.co.uk/Cluj-Napoca/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/20886931.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/521596215.jpg",
+        "th": 1
+      }
     }
   }
 }

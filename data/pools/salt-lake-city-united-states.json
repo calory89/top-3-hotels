@@ -41,13 +41,18 @@
         "https://www.travelmyth.co.uk/Salt-Lake-City/Hotels/pool-five_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/321576344.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/371199569.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Little America Hotel Salt Lake City",
       "stars": 4,
       "area": "Downtown",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/little-america.html",
       "website": "https://saltlake.littleamerica.com/",
       "pool": {
         "kind": [
@@ -76,7 +81,11 @@
         "https://www.bookonline.com/hotel/little-america-hotel---salt-lake-city"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://q-xx.bstatic.com/xdata/images/hotel/max500/371163984.jpg?k=a061617e369ec69a465bcd0b0dce894b3e31b92b0b0ee2d779cfcf2a0373b633&o=&a=2002366",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_44d60a90_z.jpg"
+      }
     },
     "budget": {
       "hotel": "Hilton Garden Inn Salt Lake City Downtown",
@@ -109,7 +118,12 @@
         "https://hiltongarden-saltlake.h-rez.com/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/474352646.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/474352811.jpg",
+        "th": 1
+      }
     }
   }
 }

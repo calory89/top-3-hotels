@@ -13,7 +13,7 @@
       "hotel": "Muthu Belstead Brook Hotel",
       "stars": 4,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/belstead-brook-muthu-hotel.html",
       "website": null,
       "pool": {
         "kind": [
@@ -36,13 +36,18 @@
         "https://www.travelmyth.co.uk/Ipswich/Hotels/pool-four_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/479250261.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/479244895.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Holiday Inn Ipswich by IHG",
       "stars": 4,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/holiday-inn-ipswich.html",
       "website": null,
       "pool": {
         "kind": [
@@ -67,7 +72,12 @@
         "https://www.travelmyth.co.uk/Ipswich/Hotels/pool-four_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/244761068.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/244755496.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

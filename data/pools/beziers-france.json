@@ -13,7 +13,7 @@
       "hotel": "Hôtel In Situ",
       "stars": 4,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/fr/l-39-in-situ.html",
       "website": null,
       "pool": {
         "kind": [
@@ -39,7 +39,12 @@
         "https://www.tripadvisor.de/Hotels-g196600-zfc4-Beziers_Herault_Occitanie-Hotels.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_5e221311_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_35866286_z.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "L'Hôtel Particulier Beziers",
@@ -70,7 +75,12 @@
         "https://www.booking.com/fourstars/city/fr/beziers.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_f28b458f_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_7cd8d518_z.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Sure Hotel by Best Western Beziers Le Monestie",
@@ -99,7 +109,12 @@
         "https://www.booking.com/pool/city/fr/beziers.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/322437925.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/245553773.jpg",
+        "th": 1
+      }
     }
   }
 }

@@ -13,7 +13,7 @@
       "hotel": "Radisson Blu Resort Swinoujscie",
       "stars": 5,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/pl/radisson-blu-resort.html",
       "website": null,
       "pool": {
         "kind": null,
@@ -37,13 +37,18 @@
         "https://www.sanatoriums.com/en/swinoujscie/search/5-star-hotels"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/605096434.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/571768338.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Hotel Interferie Medical SPA",
       "stars": 4,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/pl/interferie-medical-spa.html",
       "website": null,
       "pool": {
         "kind": [
@@ -68,7 +73,12 @@
         "https://booking.com/fourstars/city/pl/swinoujscie.pl.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/28213280.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/28214863.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hotel Polaris",
@@ -98,7 +108,12 @@
         "https://www.travelmyth.com/Swinoujscie/Hotels/spa"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/105153289.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/45140738.jpg",
+        "th": 1
+      }
     }
   }
 }

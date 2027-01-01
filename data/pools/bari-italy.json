@@ -41,7 +41,12 @@
         "https://www.booking.com/hotel/it/albergo-delle-nazioni.html"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/10075093.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/212342770.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Mercure Villa Romanazzi Carducci Bari",
@@ -73,7 +78,12 @@
         "https://www.travelmyth.co.uk/Bari/Hotels/pool-four_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_b5486f52_z.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/ex_11de3efa_z.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "B&B Villa Grace",
@@ -105,7 +115,12 @@
         "https://www.hotels-apulia.com/en/h/villabbgrace.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/326774755.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/326772755.jpg",
+        "th": 1
+      }
     }
   }
 }

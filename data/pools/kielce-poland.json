@@ -13,7 +13,7 @@
       "hotel": "Odyssey Hotel Wellness & SPA Adults Only",
       "stars": 5,
       "area": "Kielce",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/pl/odyssey-clubhotel-wellness.html",
       "website": null,
       "pool": {
         "kind": [
@@ -40,14 +40,19 @@
         "https://www.travelmyth.co.uk/Kielce/Hotels/pool-five_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/592294180.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/389336263.jpg",
+        "th": 1
+      }
     },
     "standard": null,
     "budget": {
       "hotel": "Hotel La Mar",
       "stars": 3,
       "area": "Kielce outskirts",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/pl/la-mar.html",
       "website": null,
       "pool": {
         "kind": [
@@ -71,7 +76,12 @@
         "https://www.travelmyth.co.uk/Kielce/Hotels/pool-three_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/213796403.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/332897120.jpg",
+        "th": 1
+      }
     }
   }
 }

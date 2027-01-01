@@ -45,7 +45,7 @@
       "hotel": "The Lead Hotel",
       "stars": 4,
       "area": "Lumley Beach",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/sl/the-lead.html",
       "website": null,
       "pool": {
         "kind": [
@@ -69,7 +69,12 @@
         "https://tw.hotels.com/en/de1644222-st4/four-star-hotels-freetown-sierra-leone/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/605957594.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/408691268.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Pearl Hotel & Residence",
@@ -95,7 +100,12 @@
         "https://www.travelmyth.co.uk/Freetown/Hotels/pool"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_1193ae4c_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_b1b715f3_z.jpg",
+        "th": 1
+      }
     }
   }
 }

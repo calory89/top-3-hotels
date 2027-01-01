@@ -38,13 +38,18 @@
         "https://uk.trip.com/hotels/swimming-pool/city/pl/szczecin.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/458332077.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/331970988.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Radisson Blu Szczecin",
       "stars": 4,
       "area": "City centre",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/pl/radissonsasszczecin.html",
       "website": null,
       "pool": {
         "kind": [
@@ -70,7 +75,12 @@
         "https://uk.trip.com/hotels/swimming-pool/city/pl/szczecin.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/531203380.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/516509167.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Silver Hotel & Gokart Center",
@@ -101,7 +111,12 @@
         "https://www.tripadvisor.co.uk/Hotels-g274736-zfa3-Szczecin_Western_Pomerania_Province_Western_Poland-Hotels.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/20086899.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/66256687.jpg",
+        "th": 1
+      }
     }
   }
 }

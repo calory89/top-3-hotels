@@ -40,7 +40,12 @@
         "https://hotel.com.pl/en/hotel/hotel-monopol-katowice"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/585045843.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/390165128.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Novotel Katowice Centrum",
@@ -72,7 +77,11 @@
         "https://maps.apple.com/place?place-id=IB216226F2A9FABAE"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://www.ahstatic.com/photos/3377_ho_01_p_1024x768.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/576750926.jpg"
+      }
     },
     "budget": {
       "hotel": "Hotel Bażantowo Sport",

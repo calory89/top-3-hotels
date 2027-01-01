@@ -13,7 +13,7 @@
       "hotel": "The Lodge Billund",
       "stars": 4,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/dk/the-lodge-billund.html",
       "website": null,
       "pool": {
         "kind": [
@@ -35,7 +35,12 @@
         "https://www.travelmyth.co.uk/Billund/Hotels/pool"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/367127206.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/367133335.jpg",
+        "th": 1
+      }
     },
     "standard": null,
     "budget": {
@@ -71,7 +76,12 @@
         "https://www.lalandia.dk/en"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/419573597.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/419571057.jpg",
+        "th": 1
+      }
     }
   }
 }

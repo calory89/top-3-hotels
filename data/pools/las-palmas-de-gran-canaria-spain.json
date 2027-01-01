@@ -13,7 +13,7 @@
       "hotel": "Santa Catalina, a Royal Hideaway Hotel - Gran Lujo",
       "stars": 5,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/santa-catalina.html",
       "website": null,
       "pool": {
         "kind": [
@@ -39,13 +39,18 @@
         "https://www.travelmyth.co.uk/Las-Palmas-de-Gran-Canaria/Hotels/pool-five_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/226834736.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/255139334.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Bull Reina Isabel & Spa",
       "stars": 4,
       "area": "Las Canteras beachfront",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/reina-isabel-las-palmas-de-gran-canaria.html",
       "website": null,
       "pool": {
         "kind": [
@@ -71,7 +76,11 @@
         "https://www.travelmyth.co.uk/Las-Palmas-de-Gran-Canaria/Hotels/pool-four_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/195284657.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/195284809.jpg"
+      }
     },
     "budget": {
       "hotel": "Hotel Puerto de la Luz by Pierre & Vacances",
@@ -98,7 +107,12 @@
         "https://www.travelmyth.co.uk/Las-Palmas-de-Gran-Canaria/Hotels/pool-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/609186782.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/601533044.jpg",
+        "th": 1
+      }
     }
   }
 }

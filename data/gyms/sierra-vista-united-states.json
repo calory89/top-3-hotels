@@ -13,7 +13,7 @@
       "hotel": "Clarion Inn Sierra Vista near Ft Huachuca",
       "stars": 4,
       "area": "East Fry Blvd",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/sierra-suites.html",
       "website": "https://www.choicehotels.com/arizona/sierra-vista/clarion-hotels/az029",
       "gym": {
         "sizeM2": null,
@@ -37,13 +37,18 @@
         "https://www.choicehotels.com/arizona/sierra-vista/clarion-hotels/az029"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/279559126.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/282239237.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Comfort Inn & Suites Sierra Vista near Ft Huachuca",
       "stars": 4,
       "area": "Near The Commons shopping area",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/hotel-e-fry-blvd-sierra-vista.html",
       "website": null,
       "gym": {
         "sizeM2": null,
@@ -62,7 +67,12 @@
         "https://www.booking.com/city/us/sierra-vista.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/469516145.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/469516320.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Gateway Studio Suites",
@@ -95,7 +105,12 @@
         "https://www.booking.com/pool/city/us/sierra-vista.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/28496434.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/13263716.jpg",
+        "th": 1
+      }
     }
   }
 }

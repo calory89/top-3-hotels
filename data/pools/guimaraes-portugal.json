@@ -43,13 +43,18 @@
         "https://uk.trip.com/hotels/swimming-pool/city/pt/guimaraes.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/10486502.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/597856129.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Open Village Sports Hotel & Spa Club",
       "stars": 4,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/pt/open-village-sports.html",
       "website": null,
       "pool": {
         "kind": [],
@@ -70,7 +75,12 @@
         "https://www.frommers.com/destinations/guimaraes/hotels/"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/5743922.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/5771937.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

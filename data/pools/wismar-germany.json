@@ -13,7 +13,7 @@
       "hotel": "WONNEMAR Resort-Hotel Wismar",
       "stars": 4,
       "area": "Wismar, near the old town",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/wonnemar-resort.html",
       "website": "https://www.wonnemar-resorts.de/wismar/",
       "pool": {
         "kind": [
@@ -50,7 +50,12 @@
         "https://www.wonnemar-resorts.de/wismar/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/74084101.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/75806540.jpg",
+        "th": 1
+      }
     },
     "standard": null,
     "budget": null

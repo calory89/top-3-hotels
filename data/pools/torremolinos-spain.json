@@ -42,13 +42,18 @@
         "https://www.andalucia.com/torremolinos/luxury/hotels.htm"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/22814844.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/603532394.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Essence Hotel Boutique",
       "stars": 4,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/don-paquito.html",
       "website": null,
       "pool": {
         "kind": [
@@ -71,7 +76,12 @@
         "https://www.booking.com/city/es/torremolinos.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/600126902.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/323077535.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Ritual Torremolinos - Adults Only",
@@ -106,7 +116,11 @@
         "https://www.hotels.com/de1634280-qu4/luxury-hotels-torremolinos-spain/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/103760697.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/100118332.jpg"
+      }
     }
   }
 }

@@ -34,7 +34,12 @@
         "https://www.booking.com/city/us/rochester.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/485711479.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/499762911.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Hyatt Regency Rochester",
@@ -62,7 +67,12 @@
         "https://www.booking.com/landmark/us/edgerton-park-2.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/259448817.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/259448782.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Courtyard Rochester Brighton",
@@ -87,7 +97,12 @@
         "https://www.booking.com/hotel/us/courtyard-rochester-brighton.en-gb.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/602693838.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/602693894.jpg",
+        "th": 1
+      }
     }
   }
 }

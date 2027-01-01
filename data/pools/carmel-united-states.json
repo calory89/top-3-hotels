@@ -39,13 +39,18 @@
         "https://www.hyatt.com/hyatt-hotels/en-US/higph-hyatt-carmel-highlands"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/514701519.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/135496550.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "La Playa Hotel",
       "stars": 4,
       "area": "Carmel",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/la-playa-carmel.html",
       "website": null,
       "pool": {
         "kind": [
@@ -64,7 +69,12 @@
         "https://www.travelmyth.co.uk/Carmel/Hotels/pool-four_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/194613428.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/500058840.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Carmel Mission Inn",
@@ -94,7 +104,11 @@
         "https://www.booking.com/threestars/city/us/carmel-by-the-sea.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/319628200.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/319628182.jpg"
+      }
     }
   }
 }

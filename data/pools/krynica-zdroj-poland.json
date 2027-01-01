@@ -13,7 +13,7 @@
       "hotel": "Hotel Czarny Potok Resort SPA & Conference",
       "stars": 5,
       "area": "Czarny Potok",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/pl/czarny-potok-resort-and-spa.html",
       "website": null,
       "pool": {
         "kind": [
@@ -38,7 +38,12 @@
         "https://www.kayak.com/Krynica-Zdroj-Hotels-Hotel-Czarny-Potok-Resort-Spa-Conference.681108.ksp"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/409905054.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/184005277.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Hotel Pegaz",
@@ -66,7 +71,12 @@
         "https://www.tripadvisor.com/Hotels-g652070-zfa3-Krynica_Zdroj_Lesser_Poland_Province_Southern_Poland-Hotels.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/83431854.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/586157499.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Geovita Krynica-Zdroj",
@@ -93,7 +103,12 @@
         "https://www.trivago.com/en-US/odr/hotels-krynica-zdr%C3%B3j-poland?search=200-91282"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/57243739.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/59446391.jpg",
+        "th": 1
+      }
     }
   }
 }

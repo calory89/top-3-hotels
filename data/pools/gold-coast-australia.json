@@ -13,7 +13,7 @@
       "hotel": "The Langham, Gold Coast and Jewel Residences",
       "stars": 5,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/au/the-langham-gold-coast-and-jewel-residences-surfers-paradise.html",
       "website": null,
       "pool": {
         "kind": [
@@ -38,7 +38,11 @@
         "https://www.travelmyth.co.uk/Gold-Coast/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://q-xx.bstatic.com/xdata/images/hotel/max500/405237750.jpg?k=175779793d0cedd3bea670c82c32a48d4d7c3b931f07e3bb77e5a33f246e88d8&o=&a=2002366",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/405237819.jpg"
+      }
     },
     "standard": {
       "hotel": "Q1 Resort & Spa - Official",
@@ -73,7 +77,12 @@
         "https://www.hotels.com/ho263829/q1-resort-spa-gold-coast-australia/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/34052667.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/37459472.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Crystal Beachfront Apartments",
@@ -105,7 +114,12 @@
         "https://www.google.com.jm/travel/hotels/entity/CgsIwIe8ioe9kdnvARAB"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/75681713.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/616230849.jpg",
+        "th": 1
+      }
     }
   }
 }

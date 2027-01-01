@@ -43,7 +43,11 @@
         "https://www.hotelgyms.com/hotels/us/oklahoma-city/omni-oklahoma-city-hotel/h60243"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://www.omnihotels.com/-/media/images/hotels/okcdtn/photogallery/hotel/omni-oklahoma-city-lobby-2.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/586113753.jpg"
+      }
     },
     "standard": {
       "hotel": "Fordson Hotel, in the Unbound Collection by Hyatt",
@@ -72,7 +76,12 @@
         "https://www.booking.com/accommodation/city/us/oklahoma-city.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/582578247.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/582578293.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

@@ -13,7 +13,7 @@
       "hotel": "Grand Hotel Principe di Piemonte",
       "stars": 5,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/grand-principe-di-piemonte.html",
       "website": null,
       "pool": {
         "kind": [
@@ -43,7 +43,12 @@
         "https://us.trip.com/hotels/viareggio-hotel-detail-2492017/grand-hotel-principe-di-piemonte"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/264358583.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/443192297.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Grand Hotel Royal",
@@ -76,7 +81,12 @@
         "https://www.hotelscombined.com/Hotel/Grand_Hotel_Royal_Viareggio.htm"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/152993397.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/118064858.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

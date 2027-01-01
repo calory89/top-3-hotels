@@ -39,13 +39,17 @@
         "https://www.trip.com/hotels/star5/city/de/frankfurt.html"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://m.ahstatic.com/is/image/accorhotels/aja_p_5140-76-1:16by9?fmt=webp&op_usm=1.75",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/602478597.jpg"
+      }
     },
     "standard": {
       "hotel": "Radisson Blu Hotel Frankfurt",
       "stars": 4,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/radisson-sas-frankfurt.html",
       "website": null,
       "pool": {
         "kind": [
@@ -72,7 +76,12 @@
         "https://www.momondo.com/hotels/frankfurt/Radisson-Blu-Hotel-Frankfurt-am-Main.mhd315922.ksp"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/326824289.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/550270666.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

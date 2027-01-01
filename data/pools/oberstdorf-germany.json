@@ -13,7 +13,7 @@
       "hotel": "Hotel Franks",
       "stars": 5,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/parkhotel-frank-oberstdorf.html",
       "website": null,
       "pool": {
         "kind": [
@@ -39,13 +39,18 @@
         "https://www.thehotelguru.com/en-us/best-hotels-in/germany/oberstdorf"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/496837678.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/462429605.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "SCHÜLE'S Gesundheitsresort & SPA",
       "stars": 4,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/schule-s-gesundheitsresort-spa.html",
       "website": null,
       "pool": {
         "kind": [
@@ -70,7 +75,12 @@
         "https://www.travelmyth.com/Oberstdorf/Hotels/four_star-pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_9f3283ea_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_d257be3f_z.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hotel Menning ***S",
@@ -103,7 +113,12 @@
         "https://en.planetofhotels.com/germany/oberstdorf/hotel-menning"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/126761522.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/60402521.jpg",
+        "th": 1
+      }
     }
   }
 }

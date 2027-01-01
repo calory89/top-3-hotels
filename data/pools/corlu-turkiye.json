@@ -50,7 +50,7 @@
       "hotel": "Divan Corlu",
       "stars": 3,
       "area": "Corlu city centre",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/tr/divan-corlu.html",
       "website": null,
       "pool": {
         "kind": [],
@@ -73,7 +73,12 @@
         "https://www.google.com/travel/hotels/%C3%A7orlu-hotels"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/311907565.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/311907557.jpg",
+        "th": 1
+      }
     }
   }
 }

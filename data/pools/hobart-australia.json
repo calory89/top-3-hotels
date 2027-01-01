@@ -35,13 +35,18 @@
         "https://www.travelmyth.co.uk/Hobart/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_1701dde3_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_916d0357_z.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "ibis Styles Hobart",
       "stars": 4,
       "area": "Hobart CBD, Macquarie Street",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/au/ibis-styles-hobart.html",
       "website": "https://all.accor.com/hotel/B040/index.en.shtml",
       "pool": {
         "kind": [
@@ -70,7 +75,12 @@
         "https://www.booking.com/fourstars/city/au/hobart.html"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/584051708.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/583711832.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Salamanca Inn",
@@ -100,7 +110,12 @@
         "https://www.travelmyth.co.uk/Hobart/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/138647999.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/269773862.jpg",
+        "th": 1
+      }
     }
   }
 }

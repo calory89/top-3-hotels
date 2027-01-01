@@ -13,7 +13,7 @@
       "hotel": "Splendid Conference & Spa Resort",
       "stars": 5,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/me/splendid-confetence-spa-resort.html",
       "website": null,
       "pool": {
         "kind": [
@@ -37,7 +37,12 @@
         "https://www.travelmyth.co.uk/Budva/Hotels/pool-five_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_e349819a_z.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/ex_a09b641c_z.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Avala Resort & Villas",
@@ -70,7 +75,12 @@
         "https://www.avalaresort.com/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/260344627.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/214780491.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

@@ -43,7 +43,12 @@
         "https://www.tripadvisor.co.uk/Hotel_Review-g187441-d589910-Reviews-Barcelo_Granada_Congress-Granada_Province_of_Granada_Andalucia.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/263266069.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/597523312.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Barceló Carmen Granada",
@@ -73,13 +78,17 @@
         "https://www.exploregranada.org/hotel/barcelo-carmen-granada"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/492729029.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/492729020.jpg"
+      }
     },
     "budget": {
       "hotel": "Hotel Maciá Granada Five Senses Rooms & Suites",
       "stars": 3,
       "area": "Centro",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/maciagranvia.html",
       "website": null,
       "pool": {
         "kind": [
@@ -101,7 +110,12 @@
         "https://www.travelmyth.co.uk/Granada/Hotels/pool-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/443908644.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/443908609.jpg",
+        "th": 1
+      }
     }
   }
 }

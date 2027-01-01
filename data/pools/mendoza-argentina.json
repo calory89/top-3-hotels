@@ -13,7 +13,7 @@
       "hotel": "Park Hyatt Mendoza Hotel, Casino & Spa",
       "stars": 5,
       "area": "Centro",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/ar/park-hyatt-mendoza-casino-spa.html",
       "website": null,
       "pool": {
         "kind": [
@@ -37,7 +37,12 @@
         "https://www.welcomeargentina.com/mendoza/4-5-stars-hotels.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/131386231.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/555301318.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Esplendor by Wyndham Mendoza",
@@ -68,7 +73,12 @@
         "https://www.travelmyth.co.uk/Mendoza/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/490466815.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/489083034.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hotel Mendoza",
@@ -100,7 +110,12 @@
         "https://www.hotelsmendoza.com/en/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/605713224.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/605740208.jpg",
+        "th": 1
+      }
     }
   }
 }

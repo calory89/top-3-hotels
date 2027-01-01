@@ -41,7 +41,12 @@
         "https://www.hbnuevavalladolid.com/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/621362295.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/621355082.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Hotel El Campanario",
@@ -70,13 +75,18 @@
         "https://www.booking.com/pool/city/hn/comayagua.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/597164241.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/587957314.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hotel Antigua Comayagua",
       "stars": 3,
       "area": "Centro",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/hn/antigua-comayagua.html",
       "website": null,
       "pool": {
         "kind": [
@@ -101,7 +111,12 @@
         "https://www.skyscanner.com/hotels/honduras/comayagua-hotels/ci-27536319"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_ade40acc_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_ca5e6a7b_z.jpg",
+        "th": 1
+      }
     }
   }
 }

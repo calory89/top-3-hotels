@@ -13,7 +13,7 @@
       "hotel": "The Royal Sonesta Boston",
       "stars": 4,
       "area": "East Cambridge",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/royal-sonesta-boston.html",
       "website": "https://www.sonesta.com/royal-sonesta/ma/cambridge/royal-sonesta-boston",
       "pool": {
         "kind": [
@@ -40,7 +40,11 @@
         "https://www.trip.com/hotels/cambridge-hotel-detail-2646591/royal-sonesta-boston/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/354954686.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/354954610.jpg"
+      }
     },
     "standard": {
       "hotel": "Hyatt Regency Boston/Cambridge",
@@ -67,7 +71,11 @@
         "https://www.yelp.com/search?find_desc=Hotel+Swimming+Pool&find_loc=Cambridge,+MA"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://assets.hyatt.com/content/dam/hyatt/hyattdam/images/2022/08/09/1026/BOSRC-P0285-Fitness-Center-Treadmills.jpg/BOSRC-P0285-Fitness-Center-Treadmills.16x9.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/486526492.jpg"
+      }
     },
     "budget": null
   }

@@ -41,13 +41,17 @@
         "https://uk.hotels.com/ho2385677664/nautilux-by-mage-hotels-rethymno-greece/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/375307782.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/375307740.jpg"
+      }
     },
     "standard": {
       "hotel": "Theartemis Palace",
       "stars": 4,
       "area": "Rethymno Town",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/gr/theartemis-palace.html",
       "website": null,
       "pool": {
         "kind": [
@@ -69,7 +73,12 @@
         "https://www.travelmyth.co.uk/Rethymno/Hotels/pool-four_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/470031399.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/470031718.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hotel Ideon",
@@ -94,7 +103,12 @@
         "https://www.travelmyth.co.uk/Rethymno/Hotels/pool-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/507346360.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/468358438.jpg",
+        "th": 1
+      }
     }
   }
 }

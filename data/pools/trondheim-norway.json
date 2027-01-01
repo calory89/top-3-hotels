@@ -13,7 +13,7 @@
       "hotel": "Britannia Hotel",
       "stars": 5,
       "area": "City centre, Dronningens gate",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/no/britannia.html",
       "website": null,
       "pool": {
         "kind": [
@@ -47,7 +47,12 @@
         "https://www.hrs.com/en/hotel/9260"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/221935784.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/219920538.jpg",
+        "th": 1
+      }
     },
     "standard": null,
     "budget": null

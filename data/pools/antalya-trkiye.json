@@ -13,7 +13,7 @@
       "hotel": "Akra Antalya",
       "stars": 5,
       "area": "Şirinyalı",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/tr/akra-hotel.html",
       "website": null,
       "pool": {
         "kind": [
@@ -44,7 +44,11 @@
         "https://www.antalyaturkeyhotels.com/en/property/akra-hotel.html"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_dbaa00bc_z.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/ex_7f63e765_z.jpg"
+      }
     },
     "standard": {
       "hotel": "IC Hotels Airport",
@@ -77,7 +81,12 @@
         "https://uk.hotels.com/ho239651/ic-hotels-airport-antalya-turkiye"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/56940792.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/56940758.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Citrus Luna Apart Hotel",
@@ -105,7 +114,12 @@
         "https://www.travelmyth.co.uk/Antalya/Hotels/pool-three_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_6111f427_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_f8b69496_z.jpg",
+        "th": 1
+      }
     }
   }
 }

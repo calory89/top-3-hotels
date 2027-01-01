@@ -13,7 +13,7 @@
       "hotel": "Hotel Fuente del Sol",
       "stars": 4,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/la-fuente-del-sol.html",
       "website": null,
       "pool": {
         "kind": [
@@ -37,13 +37,18 @@
         "https://www.booking.com/fourstars/city/es/antequera-ma.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/244795581.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/65271811.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Parador de Antequera",
       "stars": 4,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/parador-de-turismo-de-antequera.html",
       "website": null,
       "pool": {
         "kind": [
@@ -67,13 +72,18 @@
         "https://www.spainonfoot.com/where-to-stay-antequera/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/14743655.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/14745948.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hotel Infante Antequera",
       "stars": 3,
       "area": "Town centre",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/infante-antequera.html",
       "website": null,
       "pool": {
         "kind": [
@@ -95,7 +105,12 @@
         "https://www.booking.com/threestars/city/es/antequera-ma.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/148039943.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/148041130.jpg",
+        "th": 1
+      }
     }
   }
 }

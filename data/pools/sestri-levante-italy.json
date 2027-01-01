@@ -43,13 +43,18 @@
         "https://www.tripadvisor.com/Hotel_Feature-g194917-d610182-zft6217-Hotel_Helvetia.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/277985103.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/95785359.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Hotel Due Mari",
       "stars": 4,
       "area": "Baia del Silenzio",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/due-mari.html",
       "website": null,
       "pool": {
         "kind": [
@@ -76,7 +81,12 @@
         "https://www.hotelscombined.com/Place/Sestri_Levante.htm"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/501780725.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/29299171.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Villa Agnese",
@@ -109,7 +119,12 @@
         "https://www.skyscanner.net/hotels/italy/sestri-levante-hotels/villa-agnese/ht-47103766"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/221225415.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/218815090.jpg",
+        "th": 1
+      }
     }
   }
 }

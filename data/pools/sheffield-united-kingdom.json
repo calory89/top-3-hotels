@@ -13,7 +13,7 @@
       "hotel": "Sandman Signature Sheffield Quays Hotel",
       "stars": 4,
       "area": "Victoria Quays, riverside",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/quays-hotel-sheffield.html",
       "website": null,
       "pool": {
         "kind": [
@@ -43,7 +43,12 @@
         "https://www.expedia.co.uk/Sheffield-Hotels-The-Quays-Hotel-Sheffield.h46197620.Hotel-Information"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/403967384.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/403973438.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "voco Sheffield by IHG",
@@ -76,7 +81,12 @@
         "https://ca.trip.com/hotels/star4/city/gb/sheffield.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/14377540.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/62199890.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

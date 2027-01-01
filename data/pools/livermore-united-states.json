@@ -13,7 +13,7 @@
       "hotel": "DoubleTree by Hilton Livermore, CA",
       "stars": 4,
       "area": "Las Flores Road, Livermore",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/ghmg-hotel-livermore.html",
       "website": null,
       "pool": {
         "kind": [
@@ -35,7 +35,12 @@
         "https://us.trip.com/hotels/livermore-hotel-detail-100371555/doubletree-by-hilton-livermore/"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/502042069.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/540507941.jpg",
+        "th": 1
+      }
     },
     "standard": null,
     "budget": {
@@ -70,7 +75,12 @@
         "https://www.travelmyth.co.uk/Livermore/Hotels/Hilton-Garden-Inn-Livermore_tmid109702"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/486004025.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/486004180.jpg",
+        "th": 1
+      }
     }
   }
 }

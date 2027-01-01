@@ -13,7 +13,7 @@
       "hotel": "Côte Ouest Thalasso & Spa Les Sables d'Olonne - MGallery Collection",
       "stars": 4,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/fr/thalassa-les-sables-d-olonne.html",
       "website": null,
       "pool": {
         "kind": [
@@ -41,7 +41,12 @@
         "https://uk.hotels.com/de687962201836273664-th6/beach-hotels-les-sables-d-olonne-france/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/620531035.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/612267350.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Atlantic Hotel & Spa",
@@ -74,7 +79,12 @@
         "https://uk.hotels.com/de687962201836273664-th6/beach-hotels-les-sables-d-olonne-france/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/445735730.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/94318211.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Calme des Pins Hôtel Piscine & Spa",
@@ -106,7 +116,12 @@
         "https://www.booking.com/pool/city/fr/les-sables-d-olonne.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/78268175.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/188605411.jpg",
+        "th": 1
+      }
     }
   }
 }

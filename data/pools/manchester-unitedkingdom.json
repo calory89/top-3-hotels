@@ -41,7 +41,11 @@
         "https://www.hrs.com/en/hotel/164304"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/485557789.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/332361372.jpg"
+      }
     },
     "standard": {
       "hotel": "Radisson Hotel Manchester City Centre, A Verified Net Zero Hotel",
@@ -66,7 +70,12 @@
         "https://www.travelmyth.co.uk/Manchester/Hotels/pool-four_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/250989800.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/298819997.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "CitySuites 2 Aparthotel",
@@ -98,7 +107,12 @@
         "https://www.tripadvisor.com/Hotel_Review-g187069-d23492750-Reviews-CitySuites_II-Manchester_Greater_Manchester_England.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_9a22a96d_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_663e8ac2_z.jpg",
+        "th": 1
+      }
     }
   }
 }

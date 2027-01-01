@@ -14,7 +14,7 @@
       "hotel": "Best Western Premier Park Hotel",
       "stars": 4,
       "area": "Capitol Square, downtown",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/best-western-plus-inn-on-the-park.html",
       "website": "https://www.parkhotelmadison.com/",
       "gym": {
         "sizeM2": null,
@@ -36,7 +36,12 @@
         "https://www.parkhotelmadison.com/the-hotel"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/500311616.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/108251628.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

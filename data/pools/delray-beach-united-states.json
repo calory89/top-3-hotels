@@ -13,7 +13,7 @@
       "hotel": "The Seagate Hotel, Golf & Beach Club, Autograph Collection",
       "stars": 5,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/the-seagate-hotel-golf-and-beach-autograph-collection.html",
       "website": null,
       "pool": {
         "kind": [
@@ -35,13 +35,17 @@
         "https://www.travelmyth.co.uk/Delray-Beach/Hotels/pool"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cache.marriott.com/is/image/marriotts7prod/ak-pbidb-pool-drone-41230-31801:Wide-Hor?wid=1336&fit=constrain",
+        "gym": true,
+        "alt": "https://cache.marriott.com/is/image/marriotts7prod/ak-pbidb-pool-at-the-beach-club-38582:Wide-Hor?wid=1336&fit=constrain"
+      }
     },
     "standard": {
       "hotel": "Hyatt Place Delray Beach",
       "stars": 4,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/delray-beach.html",
       "website": null,
       "pool": {
         "kind": [
@@ -64,7 +68,12 @@
         "https://www.travelmyth.co.uk/Delray-Beach/Hotels/pool"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/535387778.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/535387788.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Crane's Beach House Boutique Hotel & Luxury Villas",
@@ -96,7 +105,12 @@
         "https://www.travelmyth.co.uk/Delray-Beach/Hotels/pool-four_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/64061823.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/467394099.jpg",
+        "th": 1
+      }
     }
   }
 }

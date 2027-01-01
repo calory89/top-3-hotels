@@ -41,7 +41,11 @@
         "https://www.hotelscombined.com/Hotel/Belmond_Palacio_Nazarenas.htm"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://img.belmond.com/f_auto/t_3840_ar_4_5/photos/naz/naz-ext20.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/13935717.jpg"
+      }
     },
     "standard": null,
     "budget": {
@@ -70,7 +74,12 @@
         "https://www.travelmyth.co.uk/Cusco/Hotels/pool-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/575423773.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/244523408.jpg",
+        "th": 1
+      }
     }
   }
 }

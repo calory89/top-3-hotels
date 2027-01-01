@@ -13,7 +13,7 @@
       "hotel": "MerPerle Dalat Hotel",
       "stars": 5,
       "area": "Xuan Huong",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/vn/merperle-dalat-thanh-pho-da-lat.html",
       "website": null,
       "pool": {
         "kind": [
@@ -38,13 +38,18 @@
         "https://www.booking.com/pool/city/vn/dalat.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/590837115.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/520714107.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Saigon Dalat Hotel",
       "stars": 4,
       "area": "Xuan Huong",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/vn/saigon-dalat.html",
       "website": null,
       "pool": {
         "kind": [
@@ -70,7 +75,12 @@
         "https://in.trip.com/hotels/star4/city/vn/dalat.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/470011863.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/516282746.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

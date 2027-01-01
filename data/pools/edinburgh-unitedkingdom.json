@@ -37,13 +37,17 @@
         "https://everythingedinburgh.com/edinburgh-hotels-with-pools/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://q-xx.bstatic.com/xdata/images/hotel/max500/186230459.jpg?k=ba798ec15aff7a8d3c15b1bbb1d327c61dcd27b48582e63b8a8a214f43aa5699&o=&a=2002366",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/186230459.jpg"
+      }
     },
     "standard": {
       "hotel": "Village Hotel Edinburgh",
       "stars": 4,
       "area": "Crewe Toll",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/village-urban-resort-edinburgh-edinburgh7.html",
       "website": null,
       "pool": {
         "kind": [
@@ -69,13 +73,17 @@
         "https://www.travelmyth.co.uk/Edinburgh/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/382673282.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/487650481.jpg"
+      }
     },
     "budget": {
       "hotel": "Best Western Kings Manor",
       "stars": 3,
       "area": "Portobello",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/best-western-kings-manor.html",
       "website": null,
       "pool": {
         "kind": [
@@ -100,7 +108,12 @@
         "https://www.getaroom.co.uk/edinburgh-gb/edinburgh-gb-hotels-with-a-swimming-pool.htm"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/267738613.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/177765027.jpg",
+        "th": 1
+      }
     }
   }
 }

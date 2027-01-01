@@ -40,7 +40,12 @@
         "https://www.booking.com/hotel/gb/the-municipal-liverpool-mgallery.en-gb.html"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/574994259.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/459986277.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Crowne Plaza Liverpool City Centre by IHG",
@@ -74,7 +79,11 @@
         "https://www.booking.com/hotel/gb/liverpool-city-centre.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/403744454.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/243143116.jpg"
+      }
     },
     "budget": null
   }

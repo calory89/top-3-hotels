@@ -14,7 +14,7 @@
       "hotel": "Commodore Airport Hotel Christchurch",
       "stars": 4,
       "area": "Burnside",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/nz/commodore-christchurch-airport.html",
       "website": "https://www.commodorehotel.co.nz/",
       "pool": {
         "kind": [
@@ -42,7 +42,12 @@
         "https://www.travelmyth.co.uk/Christchurch/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/223631184.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/127207577.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

@@ -46,7 +46,11 @@
         "https://www.hilton.com/en/hotels/abzechi-hilton-aberdeen-teca/hotel-info/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/483832941.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/483832937.jpg"
+      }
     },
     "standard": {
       "hotel": "Ardoe House Hotel & Spa",
@@ -83,7 +87,12 @@
         "https://www.google.com.jm/travel/hotels/entity/CgoIqKH88tbs8bYQEAE"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/152448274.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/11632350.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

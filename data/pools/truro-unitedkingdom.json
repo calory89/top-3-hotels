@@ -13,7 +13,7 @@
       "hotel": "The Alverton",
       "stars": 4,
       "area": "City centre",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/alverton-manor.html",
       "website": "https://thealverton.co.uk/",
       "pool": {
         "kind": [
@@ -35,7 +35,12 @@
         "https://www.hotelsincornwall.net/en/truro-hotels-17548/4-stars/"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/473123993.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/168262374.jpg",
+        "th": 1
+      }
     },
     "standard": null,
     "budget": null

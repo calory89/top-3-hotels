@@ -13,7 +13,7 @@
       "hotel": "Lapland Hotels Oulu",
       "stars": 4,
       "area": "Centre, beside Ainola Park and Oulu Cathedral",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/fi/lapland-oulu.html",
       "website": null,
       "pool": {
         "kind": [
@@ -37,7 +37,12 @@
         "https://www.travelmyth.co.uk/Oulu/Hotels/pool-five_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/52298807.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/61063369.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Scandic Oulu Station",
@@ -69,7 +74,12 @@
         "https://us.trip.com/hotels/oulu-/hotels-c1793b1443/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/292231555.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/292231529.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

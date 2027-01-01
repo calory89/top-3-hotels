@@ -43,13 +43,18 @@
         "https://lasvegas.booktrump.com/properties/trump-national-doral-miami/propertycontent/spa/fitness"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_95f5dbda_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_7a48a5c1_z.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "The Grayson Hotel Miami Downtown",
       "stars": 4,
       "area": "Downtown Miami",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/me-miami.html",
       "website": null,
       "gym": {
         "sizeM2": null,
@@ -75,7 +80,11 @@
         "https://www.expedia.com.my/ms/Miami-Hotels-The-Grayson-Miami-Downtown.h6535.Ulasan-Hotel"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/600837090.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/600837110.jpg"
+      }
     },
     "budget": null
   }

@@ -41,7 +41,12 @@
         "https://www.cozycozy.com/us/benicassim-hotels"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/608614014.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/608613980.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Intelier Orange",
@@ -72,13 +77,18 @@
         "https://www.hotel.com.au/benicassim/4-star-benicassim-hotels.htm"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/100102518.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/443159166.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hotel Bulevard",
       "stars": 3,
       "area": "Centre, quiet area about 10 minutes from the beach",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/es/bulevard.html",
       "website": null,
       "pool": {
         "kind": [
@@ -102,7 +112,12 @@
         "https://www.cozycozy.com/en-ae/benicassim-hotels"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/4163191.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/302408172.jpg",
+        "th": 1
+      }
     }
   }
 }

@@ -44,7 +44,11 @@
         "https://www.travelocity.com/Loule-Hotels-The-Lake-Resort.h1339878.Hotel-Information"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/474985748.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/474968970.jpg"
+      }
     },
     "standard": {
       "hotel": "Vila Gale Marina",
@@ -80,7 +84,12 @@
         "https://www.travelmyth.co.uk/Vilamoura/Hotels/four_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/32506935.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/61606336.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hotel Apartamento Do Golfe",
@@ -108,7 +117,11 @@
         "https://www.travelmyth.co.uk/Vilamoura/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_15d1d8bc_z.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/ex_a8827630_z.jpg"
+      }
     }
   }
 }

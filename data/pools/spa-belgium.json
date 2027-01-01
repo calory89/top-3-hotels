@@ -39,13 +39,18 @@
         "https://www.momondo.com/hotels/spa/Manoir-de-Lebioles.mhd356869.ksp"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/36807799.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/10552971.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Radisson BLU Balmoral",
       "stars": 4,
       "area": "Spa",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/be/radissonsasbalmoral.html",
       "website": null,
       "pool": {
         "kind": [
@@ -70,7 +75,12 @@
         "https://www.booking.com/fourstars/city/be/spa.en-gb.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/329066486.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/329066537.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Au Temps de Spa - La Tour du Tonnelet",
@@ -98,7 +108,12 @@
         "https://www.travelmyth.co.uk/Spa/Hotels/pool"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/477365634.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/477365854.jpg",
+        "th": 1
+      }
     }
   }
 }

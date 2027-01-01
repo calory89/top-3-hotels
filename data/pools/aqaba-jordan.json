@@ -40,7 +40,12 @@
         "https://movenpick.accor.com/en/middle-east/jordan/aqaba/resort-aqaba-tala-bay.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/275709866.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/56389956.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Marina Plaza Hotel, Tala Bay",
@@ -68,7 +73,12 @@
         "https://www.travelmyth.co.uk/Aqaba/Hotels/pool-four_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_f9c2aa08_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_57417417_z.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Bait al Aqaba Dive Center & Resort",
@@ -96,7 +106,12 @@
         "https://www.travelmyth.co.uk/Aqaba/Hotels/pool-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_w576h855x0y0-90a63653_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_27a2cf3e_z.jpg",
+        "th": 1
+      }
     }
   }
 }

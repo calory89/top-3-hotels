@@ -43,7 +43,11 @@
         "https://us.trip.com/hotels/madrid-hotel-detail-53260591/four-seasons-hotel-madrid/"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://q-xx.bstatic.com/xdata/images/hotel/max500/277578371.jpg?k=568c86e0b7ce74d32fcaf459c12b313a77b7a25a70165755e234d43571c5a3fb&o=&a=2002366",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/615106527.jpg"
+      }
     },
     "standard": {
       "hotel": "Pestana Collection Plaza Mayor",
@@ -76,7 +80,11 @@
         "https://uk.hotels.com/ho259212"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/270410417.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/587446746.jpg"
+      }
     },
     "budget": {
       "hotel": "Room Mate Oscar, Madrid",
@@ -108,7 +116,12 @@
         "https://room-matehotels.com/gb/hotel-oscar-madrid/"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/76289178.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/144577549.jpg",
+        "th": 1
+      }
     }
   }
 }

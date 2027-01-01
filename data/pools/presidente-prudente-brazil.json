@@ -36,7 +36,12 @@
         "https://www.travelmyth.co.uk/Presidente-Prudente/Hotels/pool-four_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/350658326.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/243977552.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Aruá Hotel, Restaurante e Convenções",
@@ -64,13 +69,18 @@
         "https://www.facebook.com/aruahotel/"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/415979869.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/133807016.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "ibis Styles Presidente Prudente Portal D'Oeste",
       "stars": 3,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/br/portal-doeste.html",
       "website": "https://all.accor.com/hotel/C0S2/index.en.shtml",
       "pool": {
         "kind": [
@@ -94,7 +104,11 @@
         "https://www.google.com/travel/hotels/entity/CgsIiKiXrumu-6_SARAB"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://www.ahstatic.com/photos/c0s2_ho_01_p_1024x768.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/581257524.jpg"
+      }
     }
   }
 }

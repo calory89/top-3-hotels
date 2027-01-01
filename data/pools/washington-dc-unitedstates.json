@@ -39,7 +39,11 @@
         "https://travel.usnews.com/hotels/pools-washington_dc/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/383991352.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/383797045.jpg"
+      }
     },
     "standard": {
       "hotel": "YOTEL Washington DC",
@@ -73,7 +77,12 @@
         "https://washington.org/places-to-stay/hotels-pools-washington-dc"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/346476800.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/346476875.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

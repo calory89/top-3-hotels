@@ -13,7 +13,7 @@
       "hotel": "Tetherow Hotel",
       "stars": 4,
       "area": "South Bend",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/tetherow-bend.html",
       "website": "https://tetherow.com/",
       "pool": {
         "kind": [
@@ -42,7 +42,12 @@
         "https://us.trip.com/hotels/bend-hotel-detail-4233593/tetherow/"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_3ee4c88e_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_a93e14a2_z.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "The Newberry Hotel Bend, Tapestry Collection by Hilton",
@@ -67,7 +72,12 @@
         "https://www.travelmyth.co.uk/Bend/Hotels/pool-four_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/485706353.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/485706414.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Campfire Hotel",
@@ -95,7 +105,12 @@
         "https://www.travelmyth.co.uk/Bend/Hotels/pool-three_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/271063587.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/521169622.jpg",
+        "th": 1
+      }
     }
   }
 }

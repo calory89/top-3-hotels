@@ -13,7 +13,7 @@
       "hotel": "Fairmont Banff Springs",
       "stars": 5,
       "area": "Banff Springs District",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/ca/fairmont-banff-srpings.html",
       "website": "https://www.fairmont.com/en/hotels/banff/fairmont-banff-springs.html",
       "pool": {
         "kind": [
@@ -43,7 +43,11 @@
         "https://www.tripadvisor.com/Hotel_Feature-g154911-d184171-zft6217-Fairmont_Banff_Springs.html"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://m.ahstatic.com/is/image/accorhotels/4829-05:4by3?fmt=jpg&wid=1600&qlt=85",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_22613f2f_z.jpg"
+      }
     },
     "standard": {
       "hotel": "Moose Hotel and Suites",
@@ -76,7 +80,12 @@
         "https://www.tripadvisor.co.uk/Hotel_Feature-g154911-d10155680-zft6217-Moose_Hotel_and_Suites.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/126740279.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/162606597.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Banff Caribou Lodge and Spa",
@@ -103,7 +112,12 @@
         "https://www.travelmyth.co.uk/Banff/Hotels/pool-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/197393610.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/197396575.jpg",
+        "th": 1
+      }
     }
   }
 }

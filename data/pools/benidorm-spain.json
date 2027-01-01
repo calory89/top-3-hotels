@@ -40,7 +40,11 @@
         "https://www.booking.com/hotel/es/melia-villaitana.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/330722932.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/153917942.jpg"
+      }
     },
     "standard": {
       "hotel": "H10 Porto Poniente 4 Sup",
@@ -74,7 +78,12 @@
         "https://puertoponiente.luxury-hotels.com/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_e81b1ce5_z.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/ex_6240054c_z.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hotel Servigroup Venus",
@@ -109,7 +118,12 @@
         "https://www.booking.com/reviews/es/hotel/servivenus.en-gb.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/441727252.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/441727253.jpg",
+        "th": 1
+      }
     }
   }
 }

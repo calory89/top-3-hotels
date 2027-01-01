@@ -13,7 +13,7 @@
       "hotel": "Le Royal Hotels & Resorts Luxembourg",
       "stars": 5,
       "area": "Ville Haute",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/lu/royal.html",
       "website": null,
       "pool": {
         "kind": [
@@ -76,7 +76,11 @@
         "https://doubletree-by-hilton.hotels-in-luxembourg.com/en/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/535919581.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/543815942.jpg"
+      }
     },
     "budget": null
   }

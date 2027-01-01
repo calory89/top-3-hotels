@@ -13,7 +13,7 @@
       "hotel": "Lord Camden Inn",
       "stars": 4,
       "area": "Main Street",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/lord-camden-inn.html",
       "website": null,
       "gym": {
         "sizeM2": null,
@@ -30,7 +30,12 @@
         "https://www.priceline.com/hotel-deals/en-us/P3000009387/H2205603/lord-camden-inn.ssp"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/33628055.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/27101459.jpg",
+        "th": 1
+      }
     },
     "standard": null,
     "budget": null

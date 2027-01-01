@@ -43,13 +43,18 @@
         "https://www.hotelgranduca.com/en/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_57140f1f_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_f284d5e5_z.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Hotel Airone",
       "stars": 4,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/airone-grosseto.html",
       "website": null,
       "pool": {
         "kind": [
@@ -71,7 +76,12 @@
         "https://www.travelmyth.co.uk/Grosseto/Hotels/pool"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/51950376.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/538887552.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Residence Il Boschetto - Villa Con Piscina",
@@ -102,7 +112,12 @@
         "https://villa-residence-il-boschetto-con-piscina.hotels-tuscany.info/en/"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_013a5136_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_b7864e84_z.jpg",
+        "th": 1
+      }
     }
   }
 }

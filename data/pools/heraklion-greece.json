@@ -13,7 +13,7 @@
       "hotel": "Ethereal White Resort Hotel & Spa - Adults Only",
       "stars": 5,
       "area": "Heraklion city centre",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/gr/ethereal-white-resort.html",
       "website": null,
       "pool": {
         "kind": [
@@ -43,7 +43,12 @@
         "https://us.trip.com/hotels/star4/city/gr/heraklion-prefecture.html"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_f17e6471_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_ed1ec833_z.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Ammos Eco Residence",
@@ -69,7 +74,12 @@
         "https://www.travelmyth.co.uk/Heraklion/Hotels/pool-four_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/566750429.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/566750721.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Nancy - Chara Apartments",
@@ -96,7 +106,12 @@
         "https://www.travelmyth.co.uk/Heraklion/Hotels/pool-three_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_8c6de2f2_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_29e727e8_z.jpg",
+        "th": 1
+      }
     }
   }
 }

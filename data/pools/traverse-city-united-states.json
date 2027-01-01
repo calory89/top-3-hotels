@@ -42,13 +42,18 @@
         "https://www.booking.com/fourstars/city/us/traverse-city.html?keep_landing=1&label=gen173nr-1BCAMYyQEo7AFCDXRyYXZlcnNlLWNpdHlIFVgEaLICiAEBmAExuAEXyAEM2AEB6AEBiAIBqAIDuAKf1IK9BsACAdICJDU1ZDVmODc0LTc3MjMtNGY1YS05N2YzLTljYjUxZjY2NDlhN9gCBeACAQ&sid=49f39f3cfb97484b904e37319884e088"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/274064626.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/554821321.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Grand Traverse Resort and Spa",
       "stars": 4,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/grand-traverse-resort-and-spa.html",
       "website": null,
       "pool": {
         "kind": [
@@ -73,13 +78,18 @@
         "https://www.booking.com/fourstars/city/us/traverse-city.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/471412310.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/473617419.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Bayshore Resort",
       "stars": 3,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/bayshore-resort.html",
       "website": null,
       "pool": {
         "kind": [
@@ -102,7 +112,12 @@
         "https://www.travelmyth.co.uk/Traverse-City/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/71913588.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/28963136.jpg",
+        "th": 1
+      }
     }
   }
 }

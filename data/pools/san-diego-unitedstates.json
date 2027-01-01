@@ -43,7 +43,11 @@
         "https://www.opentable.com/r/the-pool-house-at-pendry-san-diego"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/287035966.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/84456182.jpg"
+      }
     },
     "standard": {
       "hotel": "Coronado Island Marriott Resort & Spa",
@@ -74,7 +78,12 @@
         "https://www.travelmyth.co.uk/San-Diego/Hotels/Coronado-Island-Marriott-Resort-Spa_tmid208831"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/526267955.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/516799977.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

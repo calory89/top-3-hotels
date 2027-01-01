@@ -44,7 +44,12 @@
         "https://guide.michelin.com/us/en/best-of/the-best-michelin-guide-hotels-with-gyms-in-new-york-city-"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/348980900.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/388941464.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Virgin Hotels New York City",
@@ -78,7 +83,11 @@
         "https://virginhotels.com/new-york/the-hotel/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://virginhotels.com/media/l4skzu3l/poolclubterrace-079.jpg?width=640&height=460&quality=60&v=1db248e9f18f310",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/478666877.jpg"
+      }
     },
     "budget": {
       "hotel": "Hilton Garden Inn New York Central Park South-Midtown West",
@@ -100,7 +109,12 @@
         "https://www.travelmyth.co.uk/New-York/Hotels/Hilton-Garden-Inn-New-York-Central-Park-South-Midtown-West_tmid385290"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/484619673.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/484619707.jpg",
+        "th": 1
+      }
     }
   }
 }

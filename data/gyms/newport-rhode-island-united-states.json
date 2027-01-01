@@ -38,7 +38,12 @@
         "https://www.booking.com/hotel/us/vanderbilt-hall.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/220556180.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/314446791.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Newport Marriott Hotel & Spa",
@@ -66,7 +71,11 @@
         "https://www.yelp.com/search?find_desc=Hotel+Gym&find_loc=Newport%2C+RI"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://cache.marriott.com/content/dam/marriott-renditions/PVDLW/pvdlw-exterior-0142-hor-wide.jpg?output-quality=70&interpolation=progressive-bilinear&downsize=1336px:*",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/426585219.jpg"
+      }
     },
     "budget": null
   }

@@ -40,7 +40,11 @@
         "https://www.hotelgyms.com/hotels/us/houston/the-post-oak-hotel/3328027"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://q-xx.bstatic.com/xdata/images/hotel/max500/166663010.jpg?k=97af10c0ce22c878f9b3dc2044bba605c971c5f7d46bc34964fb15d59b1bfc2f&o=&a=2002366",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_e8153be9_z.jpg"
+      }
     },
     "standard": {
       "hotel": "The Houstonian Hotel, Club & Spa",
@@ -78,7 +82,12 @@
         "https://www.top-hotelshouston-now.com/en/property/houstonian-hotel-club-spa.html"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_6c751cf0_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_6e398f4a_z.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hilton Houston Post Oak by the Galleria",
@@ -107,7 +116,12 @@
         "https://www.tripadvisor.com/Hotel_Feature-g56003-d98944-zft9188-Hilton_Houston_Post_Oak_By_The_Galleria.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/474319348.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/474319527.jpg",
+        "th": 1
+      }
     }
   }
 }

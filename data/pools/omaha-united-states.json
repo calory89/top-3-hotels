@@ -39,7 +39,12 @@
         "https://www.priceline.com/hotel-deals/en-us/P3000014119/H49352906/omaha-marriott-downtown-at-the-capitol-district.ssp"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/505618798.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/523502542.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Doubletree By Hilton Omaha Southwest, Ne",
@@ -64,13 +69,18 @@
         "https://www.travelmyth.co.uk/Omaha/Hotels/pool-four_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/474919811.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/474919828.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Holiday Inn Omaha Downtown - Waterpark by IHG",
       "stars": 3,
       "area": "Downtown",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/holiday-inn-omaha-downtown-airport.html",
       "website": null,
       "pool": {
         "kind": [
@@ -94,7 +104,12 @@
         "https://www.travelmyth.co.uk/Omaha/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/487038376.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/430950200.jpg",
+        "th": 1
+      }
     }
   }
 }

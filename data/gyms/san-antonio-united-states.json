@@ -43,7 +43,11 @@
         "https://www.booking.com/hotel/us/emma.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://thehotelemma.com/wp-content/uploads/2022/12/gallery-horizontal-exterior2.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/73120580.jpg"
+      }
     },
     "standard": {
       "hotel": "Hyatt Regency Hill Country Resort and Spa",
@@ -72,7 +76,11 @@
         "https://booking.com/resorts/city/us/san-antonio.es-mx.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://assets.hyatt.com/content/dam/hyatt/hyattdam/images/2014/09/21/1455/SANHC-P320-Aerial-Edge-Falls.jpg/SANHC-P320-Aerial-Edge-Falls.16x9.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/449593858.jpg"
+      }
     },
     "budget": {
       "hotel": "Best Western Plus Lackland Hotel and Suites.",
@@ -95,7 +103,12 @@
         "https://www.travelmyth.co.uk/San-Antonio/Hotels/gym-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/599383912.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/599383975.jpg",
+        "th": 1
+      }
     }
   }
 }

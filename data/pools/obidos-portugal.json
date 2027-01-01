@@ -40,7 +40,10 @@
         "https://www.trivago.com/en-US/oar/hotel-royal-%C3%B3bidos-scenic-resort-obidos?search=100-3164836"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://webbox.imgix.net/images/yvdjeieqigonsxne/fae5aa70-6fb5-4794-9243-334a6d33a9b3.jpg",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Hotel Vila D'Óbidos",
@@ -70,13 +73,18 @@
         "https://www.booking.com/pool/city/pt/obidos.en-gb.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/14550122.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/321977158.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hotel Louro",
       "stars": 3,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/pt/hospedaria-louro-de-louro-e-marques-lda.html",
       "website": null,
       "pool": {
         "kind": [
@@ -96,7 +104,12 @@
         "https://www.booking.com/searchresults.en-us.html?aid=347381&sid=e50f37d753c9943cd728ff9a92fe40a3&city=-2170835&class_interval=1&dest_id=-2170835&dest_type=city&dtdisc=0&group_adults=2&inac=0&index_postcard=0&keep_landing=1&label_click=undef&no_rooms=1&offset=0&postcard=0&room1=A,A&sb_price_type=total&shw_aparth=1&slp_r_match=0&ss_all=0&ssb=empty&sshis=0&top_ufis=1&sig=v1xeEAButk"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/241151285.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/446134668.jpg",
+        "th": 1
+      }
     }
   }
 }

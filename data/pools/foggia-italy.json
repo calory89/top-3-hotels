@@ -15,7 +15,7 @@
       "hotel": "Hotel Bella Napoli ristorante & spa",
       "stars": 3,
       "area": "Centre of Foggia",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/bella-napoli-foggia.html",
       "website": null,
       "pool": {
         "kind": [
@@ -45,7 +45,12 @@
         "https://www.hotels.com/ho719965824/bed-breakfast-bella-napoli-foggia-italy/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/311076924.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/311077352.jpg",
+        "th": 1
+      }
     }
   }
 }

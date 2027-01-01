@@ -34,13 +34,18 @@
         "https://charlottesville.fivestarhotels.guide/"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/593062219.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/593064466.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Omni Charlottesville Hotel",
       "stars": 4,
       "area": "North Downtown",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/omni-charlottesville.html",
       "website": "https://www.omnihotels.com/hotels/charlottesville",
       "pool": {
         "kind": [
@@ -69,7 +74,12 @@
         "https://omni.virginiabesthotels.com/en/"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/509111899.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/520961421.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hyatt Place Charlottesville",
@@ -97,7 +107,12 @@
         "https://www.travelmyth.co.uk/Charlottesville/Hotels/pool-three_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/535070126.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/535070140.jpg",
+        "th": 1
+      }
     }
   }
 }

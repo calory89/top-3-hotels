@@ -13,7 +13,7 @@
       "hotel": "Hôtel de Bourgtheroulde, Autograph Collection",
       "stars": 5,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/fr/de-bourgtheroulde.html",
       "website": null,
       "pool": {
         "kind": [
@@ -38,7 +38,12 @@
         "https://www.expedia.com/Rouen-Hotels-Hotel-With-Pool.0-0-d3650-tHotelwithPool.Travel-Guide-Filter-Hotels"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/553261020.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/553261270.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Hyatt Place Rouen",
@@ -68,7 +73,12 @@
         "https://www.rouentophotels.com/en/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_921cbf74_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_3fcbc720_z.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

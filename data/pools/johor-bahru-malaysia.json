@@ -13,7 +13,7 @@
       "hotel": "Renaissance Johor Bahru Hotel",
       "stars": 5,
       "area": "Permas Jaya",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/my/renaissance-johor-bahru.html",
       "website": null,
       "pool": {
         "kind": [
@@ -35,7 +35,12 @@
         "https://www.booking.com/fivestars/city/my/johor-bahru.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/531215721.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/525550975.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Holiday Villa Johor Bahru City Centre",
@@ -67,13 +72,18 @@
         "https://www.kayak.sg/Johor-Bahru-Hotels-Holiday-Villa-Johor-Bahru-City-Centre.2605124.ksp"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/158164050.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/64742157.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hyatt Place Johor Bahru Paradigm Mall",
       "stars": 3,
       "area": "Bukit Mewah",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/my/hyatt-place-johor-bahru-paradigm-mall.html",
       "website": null,
       "pool": {
         "kind": [
@@ -93,7 +103,12 @@
         "https://www.hotelsjohorbahru.com/en/3-stars/"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/502572773.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/502534266.jpg",
+        "th": 1
+      }
     }
   }
 }

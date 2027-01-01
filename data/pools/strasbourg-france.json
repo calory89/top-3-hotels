@@ -42,7 +42,11 @@
         "https://www.visit.alsace/en/223009122-hotel-les-haras/"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_16a0b7e8_z.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/ex_0b4b88c8_z.jpg"
+      }
     },
     "standard": {
       "hotel": "Hôtel Villa La Florangerie - SPA & Piscine",
@@ -80,7 +84,11 @@
         "https://www.strasbourg-hotels.com/hotel-garrigae-villa-la-florangerie-53806-fr"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/599490783.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/596549024.jpg"
+      }
     },
     "budget": {
       "hotel": "Logis Hôtel Restaurant Au Cerf d'Or",
@@ -112,7 +120,12 @@
         "https://www.cerf-dor-strasbourg.fr/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_7314c939_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_396007a8_z.jpg",
+        "th": 1
+      }
     }
   }
 }

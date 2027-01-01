@@ -45,7 +45,11 @@
         "https://www.hotels.com/ho229448/hotel-las-arenas-balneario-resort-valencia-spain/"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/216809368.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/216813199.jpg"
+      }
     },
     "standard": {
       "hotel": "Primus Valencia",
@@ -82,7 +86,12 @@
         "https://primus.hotelvalencia.net/en/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/560437912.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/560437921.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Blanq Carmen Hotel",
@@ -111,7 +120,12 @@
         "https://www.travelmyth.co.uk/Valencia/Hotels/pool-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/183673711.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/187734738.jpg",
+        "th": 1
+      }
     }
   }
 }

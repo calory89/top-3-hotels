@@ -13,7 +13,7 @@
       "hotel": "Harbour Hotel & Spa Southampton",
       "stars": 5,
       "area": "Ocean Village",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/southampton-harbour-amp-spa.html",
       "website": "http://www.harbourhotels.co.uk/southampton",
       "pool": {
         "kind": [
@@ -41,13 +41,18 @@
         "https://www.expedia.co.uk/Southampton-Hotels-Southampton-Harbour-Hotel.h19504324.Hotel-Information"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/398612398.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/533817536.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Leonardo Royal Southampton Grand Harbour",
       "stars": 4,
       "area": "Waterfront",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/leonardo-royal-hotel-southampton-grand-harbour.html",
       "website": null,
       "pool": {
         "kind": [
@@ -71,7 +76,12 @@
         "https://nosincontournables.com/en/europe/united-kingdom/hampshire/southampton/hotels-with-swimming-pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/131599379.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/267624304.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Best Western Chilworth Manor Hotel",
@@ -102,7 +112,12 @@
         "https://www.travelmyth.co.uk/Southampton/Hotels/pool-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_85456c6a_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_66a53d80_z.jpg",
+        "th": 1
+      }
     }
   }
 }

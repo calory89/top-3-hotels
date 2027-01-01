@@ -39,7 +39,11 @@
         "https://www.booking.com/hotel/eg/grand-nile-tower.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_f37fd667_z.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/ex_4f85eb2a_z.jpg"
+      }
     },
     "standard": {
       "hotel": "Barceló Cairo Pyramids",
@@ -71,7 +75,12 @@
         "https://www.booking.com/hotel/eg/barcelo-pyramids-cairo.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_5e8afd3f_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_0735bc5e_z.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hotel Royal Marshal",
@@ -99,7 +108,12 @@
         "https://za.hotels.com/ho625666592/royal-marshal-hotel-cairo-egypt/"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/287894115.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/104508173.jpg",
+        "th": 1
+      }
     }
   }
 }

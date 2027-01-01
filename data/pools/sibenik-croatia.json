@@ -45,7 +45,11 @@
         "https://slh.com/hotels/d-resort-sibenik"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/384284873.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/384284752.jpg"
+      }
     },
     "standard": {
       "hotel": "Amadria Park Beach Hotel Jure",
@@ -76,7 +80,11 @@
         "https://www.sibenik-knin-hotels.com/en/sibenik-hotels-39936/theme/pool-hotels-34/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/150364121.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/179479560.jpg"
+      }
     },
     "budget": {
       "hotel": "Amadria Park Beach Hotel Niko",
@@ -108,7 +116,12 @@
         "https://sibenikkninhotels.com/hotels-with-pool-sibenik/"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/179484336.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/62781601.jpg",
+        "th": 1
+      }
     }
   }
 }

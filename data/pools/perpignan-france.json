@@ -13,7 +13,7 @@
       "hotel": "Villa Duflot Hôtel & Spa Perpignan",
       "stars": 4,
       "area": "Rond Point Albert Donnezan",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/fr/villaduflot.html",
       "website": null,
       "pool": {
         "kind": [
@@ -40,7 +40,12 @@
         "https://perpignanhotels24.com/en/theme/luxury-hotels-14/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/202948371.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/145689185.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Holiday Inn Perpignan by IHG",
@@ -72,7 +77,12 @@
         "https://perpignanhotels24.com/en/theme/luxury-hotels-14/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/473107290.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/454916542.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "The Originals City, Hôtel Les Dômes, Perpignan Sud Saleilles",
@@ -98,7 +108,12 @@
         "https://www.travelmyth.co.uk/Perpignan/Hotels/pool-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/368243793.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/368320716.jpg",
+        "th": 1
+      }
     }
   }
 }

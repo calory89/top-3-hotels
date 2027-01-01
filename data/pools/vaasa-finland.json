@@ -13,7 +13,7 @@
       "hotel": "Original Sokos Hotel Royal",
       "stars": 4,
       "area": "City centre",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/fi/radisson-sas-royal.html",
       "website": null,
       "pool": {
         "kind": [
@@ -43,7 +43,12 @@
         "https://original-sokos-royal.hotelsinfinland.net/en/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/533484240.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/533484157.jpg",
+        "th": 1
+      }
     },
     "standard": null,
     "budget": null

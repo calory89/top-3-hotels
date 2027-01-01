@@ -13,7 +13,7 @@
       "hotel": "The Stella Hotel, Autograph Collection",
       "stars": 4,
       "area": "Lake Walk, near Lake Atlas",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/the-stella.html",
       "website": "https://www.thestellahotel.com/",
       "pool": {
         "kind": [
@@ -42,7 +42,12 @@
         "https://www.thestellahotel.com/llm-info/"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/430842469.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/573446576.jpg",
+        "th": 1
+      }
     },
     "standard": null,
     "budget": {
@@ -69,7 +74,12 @@
         "https://www.expedia.com/Bryan-Hotels-Hotels-With-Outdoor-Pool.0-0-d10321-tHotelswithOutdoorPool.Travel-Guide-Filter-Hotels"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/379379141.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/379379123.jpg",
+        "th": 1
+      }
     }
   }
 }

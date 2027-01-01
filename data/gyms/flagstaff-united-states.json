@@ -13,7 +13,7 @@
       "hotel": "Country Inn & Suites by Radisson, Flagstaff Downtown, AZ",
       "stars": 5,
       "area": "Downtown Flagstaff",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/country-inn-suites-by-radisson-flagstaff-downtown-az.html",
       "website": null,
       "gym": {
         "sizeM2": null,
@@ -32,7 +32,12 @@
         "https://www.booking.com/fivestars/region/us/arizona.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/521205094.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/225073864.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "DoubleTree by Hilton Hotel Flagstaff",
@@ -64,7 +69,11 @@
         "https://www.booking.com/hotel/us/double-tree-by-hilton-hotel-flagstaff.en-gb.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://www.hilton.com/im/en/FLGSSDT/27797806/front-exterior-gazebo-dji-0563.jpg?impolicy=crop&cw=5272&ch=3514&gravity=NorthWest&xposition=0&yposition=216",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/485491854.jpg"
+      }
     },
     "budget": {
       "hotel": "Comfort Inn Flagstaff South I-17",
@@ -86,7 +95,12 @@
         "https://travel.usnews.com/hotels/fitness-flagstaff_az/"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_b393742f_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_30ea6624_z.jpg",
+        "th": 1
+      }
     }
   }
 }

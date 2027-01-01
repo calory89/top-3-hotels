@@ -36,7 +36,12 @@
         "https://www.staycation.co/fr/hotel-piscine-france/aix-les-bains"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_53aa2ac9_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_5d5c0a12_z.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Le Riviera - Hôtel Restaurant & Spa",
@@ -70,7 +75,11 @@
         "https://www.kayak.com/Aix-les-Bains-Hotels.40495.hotel.ksp"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/389636693.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/416979016.jpg"
+      }
     },
     "budget": {
       "hotel": "Urban Hotel & Spa Aix-les-Bains - BW Signature Collection",
@@ -98,7 +107,12 @@
         "https://voyage-prive.com/offres/meilleurs-hotels-5-etoiles-aix-les-bains"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/530623959.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/480528934.jpg",
+        "th": 1
+      }
     }
   }
 }

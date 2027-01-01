@@ -13,7 +13,7 @@
       "hotel": "Radisson Blu Senator Hotel, Lübeck",
       "stars": 5,
       "area": "Innenstadt",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/de/senator-lubeck.html",
       "website": null,
       "pool": {
         "kind": [
@@ -36,7 +36,12 @@
         "https://nosincontournables.com/en/europe/germany/schleswig-holstein/lubeck/hotels-with-parking"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/542925415.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/614278602.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Hotel Hanseatischer Hof",
@@ -67,7 +72,12 @@
         "https://www.hotels.com/ho406244/hotel-hanseatischer-hof-luebeck-germany/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_55767480_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_44c68cda_z.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

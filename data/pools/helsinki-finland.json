@@ -40,7 +40,12 @@
         "https://www.tripexpert.com/helsinki/hotels/hilton-helsinki-strand"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/484103131.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/490812014.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "VALO Hotel & Work Helsinki",
@@ -74,7 +79,12 @@
         "https://www.booking.com/fourstars/city/fi/helsinki.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/295765036.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/295763292.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Finlandia Park Hotel Helsinki",
@@ -102,7 +112,12 @@
         "https://www.booking.com/threestars/city/fi/helsinki.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/45595832.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/456742929.jpg",
+        "th": 1
+      }
     }
   }
 }

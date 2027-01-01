@@ -42,7 +42,11 @@
         "https://www.tripadvisor.com/Hotel_Feature-g154976-d23610475-zft6217-Muir_A_Luxury_Collection_Hotel_Halifax.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://cache.marriott.com/is/image/marriotts7prod/ak-yhzak-sign-10279:Wide-Hor?wid=1336&fit=constrain",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/426597062.jpg"
+      }
     },
     "standard": {
       "hotel": "Halifax Marriott Harbourfront Hotel",
@@ -75,7 +79,12 @@
         "https://marriotthalifax.hoteldowntown.net/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/591659191.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/451126546.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Best Western Plus Chocolate Lake Hotel - Halifax",
@@ -102,7 +111,12 @@
         "https://www.travelmyth.co.uk/Halifax/Hotels/pool-three_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/422358839.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/422358857.jpg",
+        "th": 1
+      }
     }
   }
 }

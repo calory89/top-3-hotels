@@ -13,7 +13,7 @@
       "hotel": "Grand Hôtel Spa & Thalasso",
       "stars": 5,
       "area": "Beachfront, Boulevard Thiers",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/fr/grand-hotel-saint-jean-de-luz.html",
       "website": "https://luzgrandhotel.fr/en/",
       "pool": {
         "kind": [
@@ -42,7 +42,12 @@
         "https://www.saint-jean-de-luz.com/en/sit/grand-hotel-spa-et-thalasso/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/303854321.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/50946760.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "MADISON Saint Jean de Luz - Handwritten Collection",
@@ -73,7 +78,12 @@
         "https://uk.hotels.com/ho890746496/madison-saint-jean-de-luz-saint-jean-de-luz-france/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_c9882178_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_e4afde47_z.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hôtel Erromardie Plage by Odalys",
@@ -102,7 +112,12 @@
         "https://www.travelmyth.co.uk/Saint-Jean-de-Luz/Hotels/pool-three_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/531077179.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/67912342.jpg",
+        "th": 1
+      }
     }
   }
 }

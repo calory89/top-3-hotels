@@ -39,7 +39,12 @@
         "https://www.hotelsofiaplaza.com/h/crowne-plaza-by-ihg.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/613510741.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/613507602.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Tsarsko Selo Spa Hotel",
@@ -68,7 +73,12 @@
         "https://www.travelmyth.co.uk/Sofia/Hotels/pool-four_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/241139543.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/76282282.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hotel Galant",
@@ -93,7 +103,12 @@
         "https://www.travelmyth.co.uk/Sofia/Hotels/pool-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/112783354.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/194042665.jpg",
+        "th": 1
+      }
     }
   }
 }

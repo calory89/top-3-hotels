@@ -13,7 +13,7 @@
       "hotel": "Gran Hotel Hacienda de la Noria",
       "stars": 5,
       "area": "La Salud",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/mx/gran-antigua-hacienda-de-la-noria.html",
       "website": null,
       "pool": {
         "kind": [
@@ -41,7 +41,12 @@
         "https://www.trivago.com/en-US/oar/gran-hotel-hacienda-de-la-noria-aguascalientes?search=100-42595"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/27449113.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/320481273.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Aguascalientes Marriott Hotel",
@@ -67,13 +72,18 @@
         "https://www.booking.com/fourstars/city/mx/aguascalientes.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/444109378.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/444109477.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Hilton Garden Inn Aguascalientes",
       "stars": 3,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/mx/hilton-garden-inn-aguascalientes.html",
       "website": null,
       "pool": {
         "kind": [
@@ -92,7 +102,12 @@
         "https://www.travelmyth.co.uk/Aguascalientes/Hotels/pool-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/486106202.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/491882639.jpg",
+        "th": 1
+      }
     }
   }
 }

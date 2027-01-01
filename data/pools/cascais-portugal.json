@@ -13,7 +13,7 @@
       "hotel": "Hotel Cascais Miragem Health & Spa",
       "stars": 5,
       "area": "Marginal, Cascais",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/pt/cascais-miragem-health-spa.html",
       "website": "https://www.cascaismirage.com/",
       "pool": {
         "kind": [
@@ -43,7 +43,11 @@
         "https://miragem.cascais-hotels.com/en/"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/329122550.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/329122500.jpg"
+      }
     },
     "standard": {
       "hotel": "Hotel Baia",
@@ -76,7 +80,12 @@
         "https://www.hotels.com/ho241921/hotel-baia-cascais-portugal/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/449293794.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/545556862.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Santo António's Guesthouse",
@@ -107,7 +116,12 @@
         "https://cascais-pt.com/en/p/santoantoniosguesthouse.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/287566954.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/442124062.jpg",
+        "th": 1
+      }
     }
   }
 }

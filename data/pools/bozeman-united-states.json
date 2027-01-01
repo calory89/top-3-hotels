@@ -43,7 +43,12 @@
         "https://kimptonarmory.hoteldowntown.net/"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/271175917.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/253865660.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Lewis & Clark Motel - Bozeman",
@@ -72,13 +77,18 @@
         "https://www.travelmyth.co.uk/Bozeman/Hotels/pool-four_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_977588e6_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_6c595493_z.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Best Western Plus GranTree Inn",
       "stars": 2.5,
       "area": "North 7th Avenue",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/best-western-plus-grantree-inn.html",
       "website": "https://bwpbozeman.com/amenities",
       "pool": {
         "kind": [
@@ -103,7 +113,12 @@
         "https://www.travelmyth.co.uk/Bozeman/Hotels/pool-four_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/589504563.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/589504607.jpg",
+        "th": 1
+      }
     }
   }
 }

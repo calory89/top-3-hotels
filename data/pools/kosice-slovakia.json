@@ -43,7 +43,12 @@
         "https://www.booking.com/hotel/sk/bankov-kosice.html"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/13936788.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/529640258.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Boutique Hotel Bristol",
@@ -74,7 +79,12 @@
         "https://www.travelmyth.co.uk/Kosice/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/100391836.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/80978421.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Penzión Hradbová Old Town Residence & SPA",
@@ -107,7 +117,12 @@
         "https://www.booking.com/hotel/sk/penzion-hradbova.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/119836610.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/354918700.jpg",
+        "th": 1
+      }
     }
   }
 }

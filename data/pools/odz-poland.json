@@ -13,7 +13,7 @@
       "hotel": "Grand Hotel",
       "stars": 5,
       "area": "Śródmieście",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/pl/grand-lodz.html",
       "website": "https://grand.hotel.com.pl/",
       "pool": {
         "kind": [
@@ -38,7 +38,12 @@
         "https://www.lodzcenterhotels.com/en/5-stars/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/586886849.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/524335086.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "DoubleTree by Hilton Lodz",
@@ -70,7 +75,12 @@
         "https://nosincontournables.com/en/europe/poland/lodz/lodz/4-star-hotels"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/484109136.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/484109156.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "mHotel",
@@ -100,7 +110,12 @@
         "https://www.hotels.com/ho384771/mhotel-lodz-poland/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_fb1f1937_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_e8382ade_z.jpg",
+        "th": 1
+      }
     }
   }
 }

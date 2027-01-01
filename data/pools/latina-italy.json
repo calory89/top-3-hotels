@@ -39,7 +39,12 @@
         "https://www.hotelscombined.com/Hotel/Hotel_Europa_Latina.htm"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/23377808.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/107084830.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Villa Primavera",
@@ -70,13 +75,18 @@
         "https://www.hotels-in-it.com/en/h/villaprimavera04100.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/176601860.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/64013645.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Park Hotel",
       "stars": 3,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/it/park-latina.html",
       "website": null,
       "pool": {
         "kind": [
@@ -99,7 +109,12 @@
         "https://www.trip.com/hotels/latina-hotels-list-32675/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/102220984.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/81891140.jpg",
+        "th": 1
+      }
     }
   }
 }

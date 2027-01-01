@@ -13,7 +13,7 @@
       "hotel": "Grand Mercure Malang Mirama",
       "stars": 5,
       "area": null,
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/id/grand-mercure-malang.html",
       "website": null,
       "pool": {
         "kind": [
@@ -35,7 +35,11 @@
         "https://www.travelmyth.co.uk/Malang/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://www.ahstatic.com/photos/9824_ho_00_p_1024x768.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/353646137.jpg"
+      }
     },
     "standard": {
       "hotel": "Hotel Santika Premiere Malang",
@@ -62,7 +66,12 @@
         "https://www.travelmyth.co.uk/Malang/Hotels/pool-four_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/100842596.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/100842593.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

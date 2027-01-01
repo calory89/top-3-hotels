@@ -28,13 +28,18 @@
         "https://www.travelmyth.co.uk/Sanford/Hotels/gym-five_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/769967979.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/782841132.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Holiday Inn Express & Suites Sanford - Lake Mary by IHG",
       "stars": 4,
       "area": "Sanford",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/us/holiday-inn-express-suites-sanford-sanford.html",
       "website": null,
       "gym": {
         "sizeM2": null,
@@ -50,7 +55,12 @@
         "https://www.booking.com/city/us/sanford-florida.html"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/356540446.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/356540398.jpg",
+        "th": 1
+      }
     },
     "budget": null
   }

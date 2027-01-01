@@ -13,7 +13,7 @@
       "hotel": "Aqua Natura Bay",
       "stars": 4,
       "area": "Vila do Porto Moniz, beachfront",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/pt/aquanaturabay.html",
       "website": "https://www.aquanaturahotels.com/en/Aqua-Natura-Bay",
       "pool": {
         "kind": [
@@ -45,13 +45,17 @@
         "https://www.lastminute.com/hotels/portugal/porto-moniz/aqua-natura-bay_hid-30855"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/315688264.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/315688225.jpg"
+      }
     },
     "standard": {
       "hotel": "Aqua Natura Madeira",
       "stars": 4,
       "area": "Porto Moniz",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/pt/aqua-natura-madeira.html",
       "website": null,
       "pool": {
         "kind": [],
@@ -73,13 +77,17 @@
         "https://www.expedia.com/Porto-Moniz-Hotels.d6055457.Travel-Guide-Hotels"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/253594556.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/172123695.jpg"
+      }
     },
     "budget": {
       "hotel": "Hotel Euro Moniz",
       "stars": 3,
       "area": "Porto Moniz centre",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/pt/euromoniz.html",
       "website": null,
       "pool": {
         "kind": [
@@ -102,7 +110,11 @@
         "https://travelocity.com/Porto-Moniz-Hotels-Hotel-Euro-Moniz.h1590622.Hotel-Information"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/525597648.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/147645023.jpg"
+      }
     }
   }
 }

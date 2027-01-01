@@ -13,7 +13,7 @@
       "hotel": "Cures Marines Hotel Thalasso & Spa Trouville - MGallery Collection",
       "stars": 5,
       "area": "Beachfront, Trouville centre",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/fr/cures-marines-trouville.html",
       "website": null,
       "pool": {
         "kind": [
@@ -38,7 +38,12 @@
         "https://www.travelmyth.co.uk/Trouville-sur-Mer/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_c12f0d33_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_31d6e847_z.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "SOWELL HOTELS Le Beach",
@@ -69,7 +74,12 @@
         "https://www.travelmyth.co.uk/Trouville-sur-Mer/Hotels/pool-four_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/21698844.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/457091812.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "SOWELL RESIDENCES Le Port",
@@ -97,7 +107,12 @@
         "https://www.travelmyth.co.uk/Trouville-sur-Mer/Hotels/pool-three_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_edb9797c_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_1d7a4407_z.jpg",
+        "th": 1
+      }
     }
   }
 }

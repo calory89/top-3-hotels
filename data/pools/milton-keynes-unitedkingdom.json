@@ -37,13 +37,18 @@
         "https://www.booking.com/fourstars/city/gb/milton-keynes.en-gb.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_6b988e61_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_909d6673_z.jpg",
+        "th": 1
+      }
     },
     "standard": {
       "hotel": "Holiday Inn Milton Keynes Central by IHG",
       "stars": 4,
       "area": "Central Milton Keynes",
-      "bookingUrl": null,
+      "bookingUrl": "https://www.booking.com/hotel/gb/holiday-inn-milton-keynes.html",
       "website": null,
       "pool": {
         "kind": [
@@ -68,7 +73,12 @@
         "https://www.expedia.com/Milton-Keynes-Hotels-Hotels-With-Indoor-Pool.0-0-d8370-tHotelswithIndoorPool.Travel-Guide-Filter-Hotels"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/246994372.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/494991816.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Novotel Milton Keynes",
@@ -100,7 +110,11 @@
         "https://www.travelmyth.co.uk/Milton-Keynes/Hotels/pool"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://www.ahstatic.com/photos/3272_ho_00_p_2048x1536.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/557344206.jpg"
+      }
     }
   }
 }

@@ -41,7 +41,11 @@
         "https://www.booking.com/hotel/ma/sofitel-rabat-jardin-des-roses.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/558614961.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/326890923.jpg"
+      }
     },
     "standard": {
       "hotel": "Dar Shâan",
@@ -72,7 +76,12 @@
         "https://www.tripmasters.com/europe/morocco/rabat/dar_shaan/hotel-406330"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/257319907.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/257319919.jpg",
+        "th": 1
+      }
     },
     "budget": {
       "hotel": "Riad Golden",
