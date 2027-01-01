@@ -117,5 +117,5 @@ for t in R:
         if k in P: NAMES[k]=[P[k][0],P[k][1],P[k][2],P[k][5] or '']
         elif k in PAR: NAMES[k]=list(PAR[k])+['']
         elif t!='view': a=nm('c:'+k);NAMES[k]=[a[0],a[1],(by.get(k) or {}).get('cc','') ,'']
-json.dump({'d':Z,'n':NAMES},open('/home/claude/top-3-hotels/src/generated/niche2.json','w'),ensure_ascii=False,separators=(',',':'))
-import os;print(os.path.getsize('/home/claude/top-3-hotels/src/generated/niche2.json')//1024,'KB')
+json.dump({'d':Z,'n':NAMES},open('/home/claude/top-3-hotels/data/niche2.json','w'),ensure_ascii=False,separators=(',',':'))
+import os;print(os.path.getsize('/home/claude/top-3-hotels/data/niche2.json')//1024,'KB')

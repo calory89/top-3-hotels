@@ -350,7 +350,15 @@ export async function guidePage(slug: string, L: Lang = "en") {
     ? `<section class="gmore"><h2 style="margin-top:0">${esc(gx.more(cName))}</h2><ul><li><a href="${P(L, "/" + city.slug)}">${esc(gx.city(cName))}</a></li>${gHp.map(([n, h]) => `<li><a href="${h}">${esc(n)}</a></li>`).join("")}<li><a href="${P(L, "/country/" + city.cslug)}">${esc(gx.country(regionName(city.cc, L, city.country)))}</a></li>${nl.map((n) => `<li><a href="${P(L, `/near/${city.slug}/${n.slug}`)}">${esc(gx.near)} ${esc(n.name)}</a></li>`).join("")}</ul></section>`
     : "";
   const gjs = `<script>document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.gcopy');if(!b)return;var u=location.href.split('#')[0]+'#'+b.dataset.h;try{navigator.clipboard.writeText(u);b.textContent='✓';b.setAttribute('aria-label',${json(gx.copied)});setTimeout(function(){b.textContent='#'},1500)}catch(_){location.hash=b.dataset.h}})</script>`;
-  const others = list.filter((x) => x.slug !== slug).slice(0, 4);
+  // Same topic first (shared tags), newest first on a tie; "Data"/"Tips" alone say little about the topic, so they count less
+  const weak = new Set(["Data", "Datos", "Tips", "Consejos"]);
+  const near = (x: Post) => (x.tags ?? []).reduce((n, t) => n + ((p.tags ?? []).includes(t) ? (weak.has(t) ? 1 : 3) : 0), 0);
+  const others = list
+    .filter((x) => x.slug !== slug)
+    .map((x, i) => ({ x, i, n: near(x) }))
+    .sort((a, b) => b.n - a.n || b.x.updated.localeCompare(a.x.updated) || a.i - b.i)
+    .slice(0, 6)
+    .map((o) => o.x);
   const path = `/guides/${p.slug}`;
   // T7.9: hreflang to every language version of the same guide (grouped by the English slug)
   const key = postKey(p);

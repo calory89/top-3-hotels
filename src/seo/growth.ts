@@ -312,7 +312,7 @@ async function filterWinnersTxt() {
     out.push(`\n# Picks that list family rooms (${fam.length} cities)\n\n> ${note}\n\n${fam.join("\n")}`);
     out.push(`\n# Picks that allow pets (${pet.length} cities)\n\n> ${note}\n\n${pet.join("\n")}`);
   }
-  out.push(`\n# Hotels with a sauna, hot tub, rooftop or indoor pool, yoga, hot springs or adults only\n\n> Three hotels per city, checked against recent guest reviews.\n\n${[...nicheLlms(SITE), ...niche2Llms(SITE)].join("\n")}`);
+  out.push(`\n# Hotels with a sauna, hot tub, rooftop or indoor pool, yoga, hot springs or adults only\n\n> Three hotels per city, checked against recent guest reviews.\n\n${[...nicheLlms(SITE), ...(await niche2Llms(SITE))].join("\n")}`);
   // T11.37: events with the next official dates (or the usual season when none are published)
   {
     const ev = EVENTS.map((e) => { const x = nextEd(e); return `- ${e.name} (${SITE}/lists/${e.slug}): ${x ? `${x.start} to ${x.end}, ${x.place}. Official source: ${x.src}` : `usually ${e.when}; official dates not published yet`}`; });

@@ -1,10 +1,10 @@
 /**
  * Niche pages, second batch (1-Jan-2027), English and Spanish: tattoo-friendly onsen, private onsen, swim-up rooms, private pools, water slides,
  * heated pools, lazy rivers, rooms with a balcony, a kitchen, for 5 people, and rooms with a view of a landmark.
- * Data: src/generated/niche2.json (tools/niche2). Every hotel is there because of a named room type, a listed facility, the house rules or
+ * Data: src/generated/niche2-index.json (tools/niche2). Every hotel is there because of a named room type, a listed facility, the house rules or
  * the number of recent guests who mention it. A place with fewer than three confirmed hotels has no page.
  */
-import N2 from "../generated/niche2.json";
+import N2 from "../generated/niche2-index.json";
 import BKD from "../generated/booking-dest.json";
 import { BK_NEAR_TX, CJ_BOOKING, data, esc, fbAttr, noPhotoBox, P, page, SITE } from "./site";
 import { bkCityUrl } from "./bk";
@@ -23,6 +23,21 @@ type Th = "tattoo" | "onsen" | "swimup" | "privpool" | "slides" | "heated" | "la
 const D = (N2 as unknown as { d: Record<Th, Record<string, Pg>> }).d;
 const NM = (N2 as unknown as { n: Record<string, [string, string, string, string]> }).n;
 const CHECKED = "2027-01-01";
+/** The index above is in the bundle; the hotels of every page are one static file, fetched on first use (tools/niche2/split.py). */
+let loaded: Promise<void> | null = null;
+const load = () =>
+  (loaded ??= fetch(`${SITE}${(N2 as unknown as { file: string }).file}`)
+    .then((r) => {
+      if (!r.ok) throw new Error(`niche2 ${r.status}`);
+      return r.json() as Promise<Record<Th, Record<string, Pick<Pg, "p" | "x">>>>;
+    })
+    .then((j) => {
+      for (const t of Object.keys(j) as Th[]) for (const k of Object.keys(j[t])) if (D[t]?.[k]) Object.assign(D[t][k]!, j[t][k]);
+    })
+    .catch((e) => {
+      loaded = null;
+      throw e;
+    }));
 const IMG = "https://static.cupid.travel/hotels/";
 const COUNTRY = new Set(["spain", "canary-islands", "greece", "turkey", "egypt", "cyprus", "mexico", "thailand", "japan"]);
 
@@ -326,6 +341,7 @@ export async function handleNiche2(p: string): Promise<string | Response | null>
   if (m[3] === "japan" && (t === "tattoo" || t === "onsen")) return Response.redirect(`${SITE}${m[1] === "es" ? "/es" : ""}/${m[2]}`, 301);
   if (m[1] && m[1] !== "es") return Response.redirect(`${SITE}/${m[2]}${m[3] ? `/${m[3]}` : ""}`, 301);
   const L: LL = m[1] === "es" ? "es" : "en";
+  if (!m[3] || D[t][m[3]]) await load();
   if (!m[3]) return niche2Index(t, L);
   const out = await niche2Page(t, m[3], L);
   if (out) return out;
@@ -338,4 +354,4 @@ export const niche2Links = (slug: string, Lx: Lang) => {
 };
 export const niche2Hubs = (L: LL) => `<ul class="grid">${KEYS.map((t) => `<li><a href="${P(L, `/${TH[t].slug}`)}">${esc(TH[t][L].hub)}</a></li>`).join("")}</ul>`;
 export const niche2Paths = () => KEYS.flatMap((t) => [`/${TH[t].slug}`, ...Object.keys(D[t]).map((s) => `/${TH[t].slug}/${s}`)]);
-export const niche2Llms = (site: string) => KEYS.flatMap((t) => Object.entries(D[t]).map(([s, d]) => `- ${TH[t].en.short}, ${t === "view" ? d.en : NM[s]?.[0] ?? s} (${site}/${TH[t].slug}/${s}): ${d.p.map((x) => `${x.n} (${x.r}/10)`).join(" · ")}`));
+export const niche2Llms = async (site: string) => { await load().catch(() => {}); return KEYS.flatMap((t) => Object.entries(D[t]).map(([s, d]) => `- ${TH[t].en.short}, ${t === "view" ? d.en : NM[s]?.[0] ?? s} (${site}/${TH[t].slug}/${s}): ${(d.p ?? []).map((x) => `${x.n} (${x.r}/10)`).join(" · ")}`)); };

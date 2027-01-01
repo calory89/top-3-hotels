@@ -1,5 +1,5 @@
 import json,re,html
-S=json.load(open('/tmp/n2/stats.json'));N1=json.load(open('/home/claude/top-3-hotels/src/generated/niche.json'));N2=json.load(open('/home/claude/top-3-hotels/src/generated/niche2.json'))
+S=json.load(open('/tmp/n2/stats.json'));N1=json.load(open('/home/claude/top-3-hotels/src/generated/niche.json'));N2=json.load(open('/home/claude/top-3-hotels/data/niche2.json'))
 D='2027-01-01';G=[]
 e=html.escape
 def tb(h,rows): return '<div class="tablewrap"><table><thead><tr>'+''.join(f'<th>{x}</th>' for x in h)+'</tr></thead><tbody>'+''.join('<tr>'+''.join(f'<td>{x}</td>' for x in r)+'</tr>' for r in rows)+'</tbody></table></div>'
