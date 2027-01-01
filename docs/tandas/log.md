@@ -328,3 +328,8 @@ Publicado por `claude-ops` (`data/g100/worker.js` + `jobs/t3g_deploy.py`, commit
 - 1.180 fotos de Booking que ya daban 404 quedan descartadas; 229 cambiadas en KV g/data (copia en g/data_bak_20270101).
 - 579 enlaces de Booking recuperados en piscinas y gimnasios. Siguen sin botón unas 1.100 fichas de piscinas.
 - Worker v27w3: /api/hphoto por id y coordenadas, sin guardar errores. Scripts en tools/photos.
+
+## 1-ene-2027 (tarde): 19 eventos de 2027
+- src/seo/events.ts: Sapporo, ISE, Viareggio, Niza, Nueva Orleans, Basilea, Cheltenham, Grand National, Jerez, Kings Day, Patios de Cordoba, maraton de Copenhague, Roland-Garros, Primavera Sound, Le Mans, Verona, Hogueras, Wimbledon y Montreux, con fuente oficial.
+- El boton con las fechas del evento va arriba. Fecha de revision por evento. Fuera la edicion 2026 de la maraton de Valencia (fallaba events_check).
+- OJO: generar las imagenes (tools/t11/event-og.mjs) ANTES del build final: el Worker lleva la lista de archivos publicos.
