@@ -2,46 +2,48 @@
   "slug": "ceske-budejovice-czechia",
   "city": "Ceske Budejovice",
   "country": "Czechia",
-  "checked": "2026-11-04",
+  "checked": "2027-01-01",
   "status": "ok",
   "best": "luxury",
-  "bestReason_en": "Heated 25 m outdoor pool in a park near the old town, open seasonally.",
-  "bestReason_es": "Piscina exterior climatizada de 25 m en un parque cerca del casco antiguo, de temporada.",
+  "bestReason_en": "Outdoor pool, open in season, with sauna and spa. Guests rate the hotel 9.4 out of 10 across 968 reviews.",
+  "bestReason_es": "Piscina exterior, abierta en temporada, con sauna y spa. Los huéspedes dan al hotel un 9,4 sobre 10 en 968 opiniones.",
   "luxuryNote": "No 5-star hotel with a pool in the city",
   "tiers": {
     "luxury": {
-      "hotel": "Villa Resort Dlouhá louka",
+      "hotel": "Resort Stromovka",
       "stars": 4,
-      "area": "Litvínovická, near the historic centre",
+      "area": null,
       "bookingUrl": null,
       "website": null,
       "pool": {
         "kind": [
           "outdoor"
         ],
-        "lengthM": 25,
-        "heated": true,
+        "lengthM": null,
+        "heated": null,
         "hours": null,
-        "seasonal": "1 May to 15 October",
+        "seasonal": "Seasonal",
         "extras": [
-          "Sun loungers",
-          "Parasols",
-          "Children's paddling pool",
-          "Sauna"
+          "Sauna",
+          "Spa"
         ],
         "access": null
       },
-      "summary_en": "A 25 m heated outdoor pool in a 3-hectare park about 600 m from the historic centre. Sun loungers, parasols and a sauna are listed at the resort.",
-      "summary_es": "Piscina exterior climatizada de 25 m en un parque de 3 hectáreas, a unos 600 m del centro histórico. El complejo ofrece tumbonas, sombrillas y sauna.",
+      "summary_en": "Outdoor pool, open in season, with sauna and spa. Guests rate the hotel 9.4 out of 10 across 968 reviews.",
+      "summary_es": "Piscina exterior, abierta en temporada, con sauna y spa. Los huéspedes dan al hotel un 9,4 sobre 10 en 968 opiniones.",
       "sources": [
-        "https://budejce.cz/en/accommodations/92-villa-resort-dlouha-louka",
-        "https://www.inczech.com/cz/ceske-budejovice/hotel-dlouha-louka/",
-        "https://villa-resort-dlouha-louka-ceske-budejovice.booked.cz/",
-        "https://www.zenhotels.com/hotel/cs-cz/czech_republic/ceske_budejovice/mid8314014/villa_resort_dlouha_louka_/",
-        "https://www.czechcamping.com/south-bohemia/ceske-budejovice/310-villa-resort-dlouha-louka-ceske-budejovice"
+        "https://www.liteapi.travel/"
       ],
-      "confidence": "medium",
-      "photo": null
+      "confidence": "low",
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/549124611.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/400873835.jpg"
+      },
+      "geo": [
+        48.96719,
+        14.46226
+      ]
     },
     "standard": null,
     "budget": {
@@ -73,7 +75,11 @@
         "gym": false,
         "alt": "https://static.cupid.travel/hotels/534547981.jpg",
         "th": 1
-      }
+      },
+      "geo": [
+        49.00301,
+        14.40356
+      ]
     }
   }
 }

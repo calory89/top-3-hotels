@@ -2,7 +2,7 @@
   "slug": "tunis-tunisia",
   "city": "Tunis",
   "country": "Tunisia",
-  "checked": "2026-11-04",
+  "checked": "2027-01-01",
   "status": "ok",
   "best": "luxury",
   "bestReason_en": "Year-round indoor heated pool inside the spa area of a 5-star aparthotel by Lac 2.",
@@ -82,34 +82,48 @@
         "gym": false,
         "alt": "https://static.cupid.travel/hotels/ex_e04b8a9e_z.jpg",
         "th": 1
-      }
+      },
+      "geo": [
+        36.84519,
+        10.2808
+      ]
     },
     "budget": {
-      "hotel": "Business & View & jacuzzi",
+      "hotel": "Campanile El Mechtel Tunis",
       "stars": 3,
       "area": null,
       "bookingUrl": null,
       "website": null,
       "pool": {
         "kind": [
-          "indoor"
+          "outdoor"
         ],
         "lengthM": null,
         "heated": null,
         "hours": null,
-        "seasonal": null,
+        "seasonal": "Seasonal",
         "extras": [
+          "Pool bar",
+          "Sauna",
           "Spa"
         ],
         "access": null
       },
-      "summary_en": "Indoor pool listed at this 3-star property in Tunis, with spa facilities also listed.",
-      "summary_es": "Piscina cubierta en este establecimiento de 3 estrellas en Túnez, que también dispone de spa.",
+      "summary_en": "Outdoor pool, open in season, with pool bar, sauna and spa. Guests rate the hotel 8 out of 10 across 3,095 reviews.",
+      "summary_es": "Piscina exterior, abierta en temporada, con bar en la piscina, sauna y spa. Los huéspedes dan al hotel un 8 sobre 10 en 3095 opiniones.",
       "sources": [
-        "https://www.travelmyth.co.uk/Tunis/Hotels/pool-three_star"
+        "https://www.liteapi.travel/"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/375162817.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/389981608.jpg"
+      },
+      "geo": [
+        36.81351,
+        10.17374
+      ]
     }
   }
 }

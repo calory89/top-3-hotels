@@ -2,7 +2,7 @@
   "slug": "bacolod-philippines",
   "city": "Bacolod",
   "country": "Philippines",
-  "checked": "2026-11-04",
+  "checked": "2027-01-01",
   "status": "ok",
   "best": "luxury",
   "bestReason_en": "Rooftop pool with city views and a swim-up bar.",
@@ -86,38 +86,38 @@
       }
     },
     "budget": {
-      "hotel": "MO2 Westown Hotel San Juan",
+      "hotel": "Circle Inn Hotel and Suites Bacolod",
       "stars": 3,
-      "area": "Downtown, Corner Luzuriaga and San Juan Street",
-      "bookingUrl": "https://www.booking.com/hotel/ph/po-mo2-westown-hotel-san-juan-bacolod.html",
-      "website": "https://mo2-westown-san-juan.allvisayashotels.com/en/",
+      "area": null,
+      "bookingUrl": null,
+      "website": null,
       "pool": {
         "kind": [
-          "indoor",
-          "outdoor"
+          "outdoor",
+          "plunge"
         ],
         "lengthM": null,
         "heated": null,
         "hours": null,
         "seasonal": null,
-        "extras": [
-          "Children's pool",
-          "Massage services"
-        ],
-        "access": "Free for guests (per guest reviews)"
+        "extras": [],
+        "access": null
       },
-      "summary_en": "Indoor and outdoor pools plus a children's pool, in downtown Bacolod near SM City. Guests mention the pools are clean and refreshing.",
-      "summary_es": "Piscinas cubierta y exterior, además de una piscina infantil, en el centro de Bacolod cerca de SM City. Los huéspedes destacan que las piscinas están limpias y son refrescantes.",
+      "summary_en": "Outdoor pool. Guests rate the hotel 7.8 out of 10 across 314 reviews.",
+      "summary_es": "Piscina exterior. Los huéspedes dan al hotel un 7,8 sobre 10 en 314 opiniones.",
       "sources": [
-        "https://www.travelmyth.co.uk/Bacolod/Hotels/pool-three_star",
-        "https://mo2-westown-san-juan.allvisayashotels.com/en/",
-        "https://www.booking.com/hotel/ph/po-mo2-westown-hotel-san-juan-bacolod.html",
-        "https://www.agoda.com/en-gb/mo2-westown-hotel-san-juan/hotel/bacolod-negros-occidental-ph.html",
-        "https://www.lodging-world.com/rp/hotels/mo2-westown-hotel-san-juan-in-bacolod-90505724",
-        "https://www.momondo.com/hotels/bacolod-city/Mo2-Westown-Hotel-Bacolod---Downtown.mhd438635.ksp"
+        "https://www.liteapi.travel/"
       ],
-      "confidence": "medium",
-      "photo": null
+      "confidence": "low",
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/586437286.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/116557471.jpg"
+      },
+      "geo": [
+        10.67128,
+        122.95938
+      ]
     }
   }
 }

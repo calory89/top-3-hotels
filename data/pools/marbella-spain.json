@@ -2,7 +2,7 @@
   "slug": "marbella-spain",
   "city": "Marbella",
   "country": "Spain",
-  "checked": "2026-11-04",
+  "checked": "2027-01-01",
   "status": "ok",
   "best": "luxury",
   "bestReason_en": "Five outdoor pools, including a heated one, at a beachfront 5-star resort with a pool bar.",
@@ -73,35 +73,47 @@
         "https://www.travelmyth.co.uk/Marbella/Hotels/pool-four_star"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://q-xx.bstatic.com/xdata/images/hotel/max500/470674266.jpg?k=5f986a61d4f94839e0cd59f7e94ce2a892627f847bd869b811012a9ae4efbae4&o=&a=8132308",
+        "gym": false
+      },
+      "geo": [
+        36.49771,
+        -4.94248
+      ]
     },
     "budget": {
-      "hotel": "Samara 4 - Modern 2BR in Samara Resort Marbella, Indoor and Outdoor Pools, SPA",
+      "hotel": "Hotel Monarque El Rodeo",
       "stars": 3,
-      "area": "Samara Resort",
+      "area": null,
       "bookingUrl": null,
       "website": null,
       "pool": {
         "kind": [
-          "indoor",
-          "outdoor"
+          "indoor"
         ],
         "lengthM": null,
         "heated": null,
         "hours": null,
         "seasonal": null,
-        "extras": [
-          "Spa"
-        ],
+        "extras": [],
         "access": null
       },
-      "summary_en": "Apartment in the Samara Resort with an indoor pool, an outdoor pool and a spa, listed as 3-star.",
-      "summary_es": "Apartamento en el Samara Resort con piscina cubierta, piscina exterior y spa, con categoría de 3 estrellas.",
+      "summary_en": "Indoor pool. Guests rate the hotel 8.4 out of 10 across 2,537 reviews.",
+      "summary_es": "Piscina cubierta. Los huéspedes dan al hotel un 8,4 sobre 10 en 2537 opiniones.",
       "sources": [
-        "https://www.travelmyth.co.uk/Marbella/Hotels/pool-three_star"
+        "https://www.liteapi.travel/"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/141991434.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/264748720.jpg"
+      },
+      "geo": [
+        36.50919,
+        -4.88729
+      ]
     }
   }
 }

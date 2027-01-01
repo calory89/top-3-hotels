@@ -46,7 +46,11 @@
         "gym": false,
         "alt": "https://static.cupid.travel/hotels/ex_59926336_z.jpg",
         "th": 1
-      }
+      },
+      "geo": [
+        -8.49358,
+        115.27631
+      ]
     },
     "standard": {
       "hotel": "Puri Dajuma Beach Eco-Resort & Spa",
@@ -81,7 +85,10 @@
         "https://www.booking.com/hotel/id/puri-dajuma-beach-eco-resort-spa.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://q-xx.bstatic.com/xdata/images/hotel/max500/801350978.jpg?k=821b341f72c6f5f47e70575471b09e90ae48b762542e8ede992bf7a78e9bdfd2&o=&a=8132308",
+        "gym": false
+      }
     },
     "budget": {
       "hotel": "MaxOneHotels at Ubud - CHSE Certified",
@@ -116,7 +123,11 @@
         "gym": false,
         "alt": "https://static.cupid.travel/hotels/343207292.jpg",
         "th": 1
-      }
+      },
+      "geo": [
+        -8.52265,
+        115.26287
+      ]
     }
   }
 }

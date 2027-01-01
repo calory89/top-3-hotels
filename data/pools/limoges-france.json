@@ -2,7 +2,7 @@
   "slug": "limoges-france",
   "city": "Limoges",
   "country": "France",
-  "checked": "2026-11-04",
+  "checked": "2027-01-01",
   "status": "ok",
   "best": "luxury",
   "bestReason_en": "Indoor heated pool with sauna and hammam, in a hotel next to the Limoges-Bénédictins station.",
@@ -45,7 +45,11 @@
         "gym": false,
         "alt": "https://static.cupid.travel/hotels/597483774.jpg",
         "th": 1
-      }
+      },
+      "geo": [
+        45.83407,
+        1.26554
+      ]
     },
     "standard": {
       "hotel": "Maison Durieux",
@@ -83,11 +87,15 @@
         "gym": false,
         "alt": "https://static.cupid.travel/hotels/319677472.jpg",
         "th": 1
-      }
+      },
+      "geo": [
+        45.84307,
+        1.19293
+      ]
     },
     "budget": {
-      "hotel": "Les carpes à limoges",
-      "stars": 3,
+      "hotel": "Cit'Hotel Les Alizés",
+      "stars": 2,
       "area": null,
       "bookingUrl": null,
       "website": null,
@@ -98,17 +106,25 @@
         "lengthM": null,
         "heated": null,
         "hours": null,
-        "seasonal": null,
+        "seasonal": "Seasonal",
         "extras": [],
         "access": null
       },
-      "summary_en": "Bed and breakfast in Limoges listed with an outdoor pool and a 3-star category.",
-      "summary_es": "Bed and breakfast en Limoges, listado con piscina exterior y categoría de 3 estrellas.",
+      "summary_en": "Outdoor pool, open in season. Guests rate the hotel 7.3 out of 10 across 1,016 reviews.",
+      "summary_es": "Piscina exterior, abierta en temporada. Los huéspedes dan al hotel un 7,3 sobre 10 en 1016 opiniones.",
       "sources": [
-        "https://www.travelmyth.co.uk/Limoges/Hotels/pool-three_star"
+        "https://www.liteapi.travel/"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/92085629.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/20773836.jpg"
+      },
+      "geo": [
+        45.86154,
+        1.1742
+      ]
     }
   }
 }

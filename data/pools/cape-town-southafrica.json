@@ -34,7 +34,10 @@
         "https://ie.hotels.com/de1613001-st5/booking-five-star-hotels-cape-town-south-africa-hotel-rooms/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://q-xx.bstatic.com/xdata/images/hotel/max500/731112689.jpg?k=69126e35c870813e822887fc6ca33e02ee1778ada18233258d34441c06fffcbd&o=&a=8132308",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Sea Star Rocks Boutique Hotel",
@@ -105,7 +108,11 @@
         "gym": false,
         "alt": "https://static.cupid.travel/hotels/164933927.jpg",
         "th": 1
-      }
+      },
+      "geo": [
+        -33.90898,
+        18.40151
+      ]
     }
   }
 }

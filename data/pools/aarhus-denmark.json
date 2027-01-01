@@ -44,7 +44,11 @@
         "gym": false,
         "alt": "https://static.cupid.travel/hotels/112370629.jpg",
         "th": 1
-      }
+      },
+      "geo": [
+        56.12672,
+        10.21453
+      ]
     },
     "standard": {
       "hotel": "Belle Guldsmeden",
@@ -72,7 +76,14 @@
         "https://za.hotels.com/ho4076233248/"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://q-xx.bstatic.com/xdata/images/hotel/max500/913178363.jpg?k=2a01f1a7de0bbf899684d296ad15d35feafa414ab71981deb1e42baefc72caf4&o=&a=8132308",
+        "gym": false
+      },
+      "geo": [
+        56.1494,
+        10.21159
+      ]
     },
     "budget": null
   }

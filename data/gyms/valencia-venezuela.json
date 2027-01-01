@@ -2,7 +2,7 @@
   "slug": "valencia-venezuela",
   "city": "Valencia",
   "country": "Venezuela",
-  "checked": "2026-11-04",
+  "checked": "2027-01-01",
   "status": "ok",
   "best": "luxury",
   "bestReason_en": "Its official site describes a fully equipped fitness centre alongside a spa and swimming pool.",
@@ -38,7 +38,11 @@
         "gym": false,
         "alt": "https://static.cupid.travel/hotels/262034825.jpg",
         "th": 1
-      }
+      },
+      "geo": [
+        10.23411,
+        -68.0054
+      ]
     },
     "standard": {
       "hotel": "GH Guaparo Suites",
@@ -68,32 +72,12 @@
         "gym": false,
         "alt": "https://static.cupid.travel/hotels/558729861.jpg",
         "th": 1
-      }
-    },
-    "budget": {
-      "hotel": "Hotel & Casino Internacional Valencia",
-      "stars": 3,
-      "area": null,
-      "bookingUrl": null,
-      "website": null,
-      "gym": {
-        "sizeM2": null,
-        "hours": null,
-        "equipment": null,
-        "extras": [
-          "Outdoor swimming pool",
-          "Restaurant",
-          "Bar"
-        ],
-        "access": null
       },
-      "summary_en": "A 3-star hotel whose listed amenities include a gym, alongside an outdoor pool and restaurant.",
-      "summary_es": "Hotel de 3 estrellas cuyas instalaciones incluyen un gimnasio, junto a una piscina exterior y restaurante.",
-      "sources": [
-        "https://www.google.co.ve/travel/hotels/urbanizaci%C3%B3n-carabobo-hotels"
-      ],
-      "confidence": "low",
-      "photo": null
-    }
+      "geo": [
+        10.22788,
+        -68.00743
+      ]
+    },
+    "budget": null
   }
 }

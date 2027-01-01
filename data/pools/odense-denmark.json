@@ -2,7 +2,7 @@
   "slug": "odense-denmark",
   "city": "Odense",
   "country": "Denmark",
-  "checked": "2026-11-04",
+  "checked": "2027-01-01",
   "status": "ok",
   "best": "luxury",
   "bestReason_en": "Indoor pool and sauna at Frederik VI's Hotel, the only 4-star hotel with a confirmed pool found in Odense.",
@@ -40,35 +40,13 @@
         "gym": false,
         "alt": "https://static.cupid.travel/hotels/12132502.jpg",
         "th": 1
-      }
+      },
+      "geo": [
+        55.42179,
+        10.25741
+      ]
     },
     "standard": null,
-    "budget": {
-      "hotel": "DCU-Camping Odense",
-      "stars": null,
-      "area": "Odensevej, about 1.5 km from the city centre",
-      "bookingUrl": null,
-      "website": null,
-      "pool": {
-        "kind": [
-          "outdoor"
-        ],
-        "lengthM": null,
-        "heated": null,
-        "hours": null,
-        "seasonal": null,
-        "extras": [],
-        "access": null
-      },
-      "summary_en": "Outdoor pool listed at this campground-style hotel.",
-      "summary_es": "Piscina exterior en este alojamiento tipo camping. Un agregador también menciona una piscina cubierta climatizada en la propiedad de Odensevej, que no se ha podido confirmar.",
-      "sources": [
-        "https://www.travelmyth.co.uk/Odense/Hotels/pool",
-        "https://www.google.com/travel/hotels/landingpage/odense-hotels",
-        "https://www.hotelodense.org/en/"
-      ],
-      "confidence": "low",
-      "photo": null
-    }
+    "budget": null
   }
 }

@@ -40,7 +40,14 @@
         "https://kolohotel.com/en/hotel/"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://q-xx.bstatic.com/xdata/images/hotel/max500/845720385.jpg?k=9d96cb5e6d833a04ac0586107d2c510a4b5951e5df834d87c0671ff9755b1efd&o=&a=8132308",
+        "gym": false
+      },
+      "geo": [
+        3.87802,
+        11.52588
+      ]
     },
     "standard": {
       "hotel": "Hotel La Falaise Yaounde",
@@ -120,7 +127,11 @@
         "gym": false,
         "alt": "https://static.cupid.travel/hotels/147878598.jpg",
         "th": 1
-      }
+      },
+      "geo": [
+        3.80761,
+        11.52929
+      ]
     }
   }
 }

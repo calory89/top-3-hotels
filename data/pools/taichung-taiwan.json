@@ -2,7 +2,7 @@
   "slug": "taichung-taiwan",
   "city": "Taichung",
   "country": "Taiwan",
-  "checked": "2026-11-04",
+  "checked": "2027-01-01",
   "status": "ok",
   "best": "luxury",
   "bestReason_en": "Indoor heated pool with a 25-metre lane, open all season within the ALFA Club facilities.",
@@ -49,33 +49,40 @@
       }
     },
     "standard": {
-      "hotel": "HUAN Serviced Residence",
+      "hotel": "Golden Tulip Zhong Xin Hotel Taichung",
       "stars": 4,
       "area": null,
       "bookingUrl": null,
       "website": null,
       "pool": {
         "kind": [
-          "rooftop",
-          "infinity"
+          "outdoor"
         ],
         "lengthM": null,
         "heated": null,
         "hours": null,
-        "seasonal": null,
+        "seasonal": "Seasonal",
         "extras": [
-          "Views from the 21st floor"
+          "Sauna",
+          "Spa"
         ],
         "access": null
       },
-      "summary_en": "Rooftop infinity pool on the 21st floor with city views and soft music. Guest reviews are mixed on the water temperature.",
-      "summary_es": "Piscina infinita en la azotea, en la planta 21, con vistas a la ciudad y música suave. Las opiniones de los huéspedes son dispares sobre la temperatura del agua.",
+      "summary_en": "Outdoor pool, open in season, with sauna and spa. Guests rate the hotel 8 out of 10 across 2,351 reviews.",
+      "summary_es": "Piscina exterior, abierta en temporada, con sauna y spa. Los huéspedes dan al hotel un 8 sobre 10 en 2351 opiniones.",
       "sources": [
-        "https://www.travelmyth.co.uk/Taichung/Hotels/pool-four_star",
-        "https://www.travelmyth.co.uk/Taichung/Hotels/HUAN-Serviced-Residence_tmid2189867"
+        "https://www.liteapi.travel/"
       ],
-      "confidence": "medium",
-      "photo": null
+      "confidence": "low",
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/552948144.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/237223685.jpg"
+      },
+      "geo": [
+        24.19114,
+        120.66719
+      ]
     },
     "budget": {
       "hotel": "Goya Spring Resort",
@@ -105,7 +112,11 @@
         "gym": false,
         "alt": "https://static.cupid.travel/hotels/ex_c21add96_z.jpg",
         "th": 1
-      }
+      },
+      "geo": [
+        24.16137,
+        120.95751
+      ]
     }
   }
 }

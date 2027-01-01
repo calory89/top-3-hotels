@@ -303,7 +303,7 @@ export async function cityData(id: string) {
     extras?: CityExtra;
     slug?: string;
   };
-  const ov = (OVR as Record<string, Record<string, { id: number; name: string; area: string; address: string; lat: number; lng: number; url: string; score: number; count: number; stars: number; total: number; reason: string; checked?: string }>>)[id];
+  const ov = (OVR as Record<string, Record<string, { id: number; name: string; area: string; address: string; lat: number; lng: number; url: string; score: number; count: number; stars: number; total: number; reason: string; checked?: string; ci?: string; co?: string }>>)[id];
   if (ov)
     city.hotels = city.hotels.map((h) => {
       const o = ov[h.category];
@@ -312,7 +312,7 @@ export async function cityData(id: string) {
         id: o.id, name: o.name, category: h.category, area: o.area, address: o.address, url: null,
         coordinates: { latitude: o.lat, longitude: o.lng }, gallery: [],
         booking: { score: o.score, count: o.count, stars: o.stars, url: o.url, checked: o.checked ?? "14 Oct 2026" },
-        offer: { total: o.total, nightly: Math.round((o.total / 2) * 100) / 100, currency: "EUR", checkin: "2026-11-10", checkout: "2026-11-12", adults: 2 },
+        offer: { total: o.total, nightly: Math.round((o.total / 2) * 100) / 100, currency: "EUR", checkin: o.ci ?? "2026-11-10", checkout: o.co ?? "2026-11-12", adults: 2 },
         reason: o.reason, live: true, attributes: [], candidateCount: h.candidateCount,
         evidence: {
           shortReason: o.reason,
@@ -424,6 +424,20 @@ export const CJ_BOOKING = (u: string, sid = "t3") => {
   }
 };
 
+
+/** 1-Jan-2027: picks without a known Booking.com page but with verified coordinates get a search at the hotel's exact spot
+ *  (hotels only, nearest first), so the hotel itself is the first result when it has rooms. Never a free-text search. */
+export const bkNear = (g: [number, number], sid: string) =>
+  CJ_BOOKING(`https://www.booking.com/searchresults.html?dest_type=latlong&latitude=${g[0]}&longitude=${g[1]}&radius=1&order=distance_from_search&nflt=ht_id%3D204&group_adults=2&no_rooms=1&group_children=0&selected_currency=EUR`, sid);
+export const BK_NEAR_TX: Record<string, [string, string]> = {
+  en: ["Find it on Booking.com", "Opens Booking.com at this hotel's location, nearest first. If it is not at the top, it may have no rooms for those dates or not be listed there."],
+  es: ["Buscarlo en Booking.com", "Abre Booking.com en la ubicación de este hotel, lo más cercano primero. Si no sale el primero, puede que no tenga habitaciones en esas fechas o que no esté en Booking.com."],
+  de: ["Auf Booking.com suchen", "Öffnet Booking.com am Standort dieses Hotels, das nächste zuerst. Steht es nicht oben, hat es für diese Daten vielleicht keine Zimmer oder ist dort nicht gelistet."],
+  fr: ["Le chercher sur Booking.com", "Ouvre Booking.com à l'emplacement de cet hôtel, le plus proche d'abord. S'il n'est pas en tête, il n'a peut-être pas de chambre à ces dates ou n'y figure pas."],
+  it: ["Cercalo su Booking.com", "Apre Booking.com nella posizione di questo hotel, il più vicino per primo. Se non è in cima, potrebbe non avere camere per quelle date o non essere presente."],
+  pt: ["Procurar no Booking.com", "Abre o Booking.com na localização deste hotel, o mais próximo primeiro. Se não estiver no topo, pode não ter quartos nessas datas ou não estar listado."],
+  da: ["Find det på Booking.com", "Åbner Booking.com ved dette hotels placering, nærmeste først. Står det ikke øverst, har det måske ingen ledige værelser på de datoer eller er ikke på Booking.com."],
+};
 
 /* ───────────────────────── map, press, PWA ───────────────────────── */
 async function mapJson() {
@@ -3244,6 +3258,8 @@ export async function handleSeo(request: Request, env?: Env): Promise<Response |
   }
   const hp = p.match(/^\/hotel\/([a-z0-9-]+)\/?$/);
   if (hp) {
+    // 1-Jan-2027: no longer on Booking.com; replaced in the city's top 3
+    if (/^the-hotel-atlantes-suites-of-signature-stayz/.test(hp[1]!)) return Response.redirect(`${SITE}${P(L, "/varanasi")}`, 301);
     if (!HP_LANGS.includes(L)) return Response.redirect(`${SITE}/hotel/${hp[1]}`, 301);
     const out = await hotelPage(hp[1]!, L);
     if (!out && L !== "en" && (await hotelPagesList()).some((x) => x.slug === hp[1])) return Response.redirect(`${SITE}/hotel/${hp[1]}`, 301);

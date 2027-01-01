@@ -2,7 +2,7 @@
   "slug": "tirana-albania",
   "city": "Tirana",
   "country": "Albania",
-  "checked": "2026-11-04",
+  "checked": "2027-01-01",
   "status": "ok",
   "best": "luxury",
   "bestReason_en": "Indoor heated pool with sauna, steam room and whirlpool, praised by guests and usable all year.",
@@ -88,35 +88,40 @@
       }
     },
     "budget": {
-      "hotel": "Ferrari Hotel",
+      "hotel": "Hotel Arandi AG",
       "stars": 3,
-      "area": "Near Skanderbeg Square",
+      "area": null,
       "bookingUrl": null,
       "website": null,
       "pool": {
         "kind": [
-          "indoor",
+          "rooftop",
           "outdoor"
         ],
         "lengthM": null,
         "heated": null,
         "hours": null,
-        "seasonal": null,
+        "seasonal": "Seasonal",
         "extras": [
-          "Sauna"
+          "Pool bar"
         ],
         "access": null
       },
-      "summary_en": "Indoor and outdoor pools listed for this 3-star hotel, along with a sauna.",
-      "summary_es": "Piscinas cubierta y exterior en este hotel de 3 estrellas, además de sauna.",
+      "summary_en": "Rooftop pool, open in season, with pool bar. Guests rate the hotel 8.9 out of 10 across 33 reviews.",
+      "summary_es": "Piscina en la azotea, abierta en temporada, con bar en la piscina. Los huéspedes dan al hotel un 8,9 sobre 10 en 33 opiniones.",
       "sources": [
-        "https://www.travelmyth.co.uk/Tirana/Hotels/pool-three_star",
-        "https://www.hotels.com/ho695394688/hotel-ferrari-tirana-albania/",
-        "https://www.travelocity.com/Tirana-Hotels-Ferrari-Hotel.h6042340.Hotel-Information",
-        "https://ferrari.hotels-albania.net/en/"
+        "https://www.liteapi.travel/"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/355601411.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/358099182.jpg"
+      },
+      "geo": [
+        41.29518,
+        19.85252
+      ]
     }
   }
 }

@@ -2,7 +2,7 @@
   "slug": "lille-france",
   "city": "Lille",
   "country": "France",
-  "checked": "2026-11-04",
+  "checked": "2027-01-01",
   "status": "ok",
   "best": "luxury",
   "bestReason_en": "Heated indoor pool inside a 15th-century building, with a hammam and spa, reserved for hotel and spa customers.",
@@ -45,7 +45,11 @@
         "gym": false,
         "alt": "https://static.cupid.travel/hotels/439494086.jpg",
         "th": 1
-      }
+      },
+      "geo": [
+        50.63118,
+        3.06832
+      ]
     },
     "standard": {
       "hotel": "Hotel & Spa Oceania Lille Les Augustins",
@@ -82,35 +86,12 @@
         "gym": false,
         "alt": "https://static.cupid.travel/hotels/ex_5e08888a_z.jpg",
         "th": 1
-      }
-    },
-    "budget": {
-      "hotel": "Domitys L'Agapanthe",
-      "stars": null,
-      "area": null,
-      "bookingUrl": null,
-      "website": null,
-      "pool": {
-        "kind": [
-          "indoor"
-        ],
-        "lengthM": null,
-        "heated": true,
-        "hours": null,
-        "seasonal": null,
-        "extras": [
-          "Sauna",
-          "Spa"
-        ],
-        "access": null
       },
-      "summary_en": "Heated indoor pool with sauna and spa, in an aparthotel a short walk from a metro station.",
-      "summary_es": "Piscina cubierta climatizada con sauna y spa, en un aparthotel a poca distancia a pie de una estación de metro.",
-      "sources": [
-        "https://www.travelmyth.co.uk/Lille/Hotels/pool-four_star"
-      ],
-      "confidence": "medium",
-      "photo": null
-    }
+      "geo": [
+        50.63479,
+        3.0692
+      ]
+    },
+    "budget": null
   }
 }

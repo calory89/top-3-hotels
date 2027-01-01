@@ -2,7 +2,7 @@
   "slug": "gyeongju-south-korea",
   "city": "Gyeongju",
   "country": "South Korea",
-  "checked": "2026-11-04",
+  "checked": "2027-01-01",
   "status": "ok",
   "best": "luxury",
   "bestReason_en": "Indoor and seasonal outdoor pools on Lake Bomun, with a children's pool and water slide. An extra charge applies to use the pools.",
@@ -84,30 +84,38 @@
       }
     },
     "budget": {
-      "hotel": "Daramdo Pension",
+      "hotel": "Benikea Swiss Rosen Hotel",
       "stars": 3,
       "area": null,
       "bookingUrl": null,
       "website": null,
       "pool": {
         "kind": [
-          "indoor",
-          "outdoor"
+          "outdoor",
+          "plunge"
         ],
         "lengthM": null,
         "heated": null,
         "hours": null,
-        "seasonal": null,
+        "seasonal": "Seasonal",
         "extras": [],
         "access": null
       },
-      "summary_en": "Indoor and outdoor pools at this 3-star pension.",
-      "summary_es": "Piscinas cubierta y exterior en esta pensión de 3 estrellas.",
+      "summary_en": "Outdoor pool, open in season. Guests rate the hotel 7.8 out of 10 across 100 reviews.",
+      "summary_es": "Piscina exterior, abierta en temporada. Los huéspedes dan al hotel un 7,8 sobre 10 en 100 opiniones.",
       "sources": [
-        "https://www.travelmyth.co.uk/Gyeongju/Hotels/pool-three_star"
+        "https://www.liteapi.travel/"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/290345101.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/132117430.jpg"
+      },
+      "geo": [
+        35.84036,
+        129.29259
+      ]
     }
   }
 }

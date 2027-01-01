@@ -2,11 +2,11 @@
   "slug": "dunkerque-france",
   "city": "Dunkerque",
   "country": "France",
-  "checked": "2026-11-04",
+  "checked": "2027-01-01",
   "status": "ok",
-  "best": "standard",
-  "bestReason_en": "Indoor heated pool at a beachfront aparthotel, with sauna, hot tub and kids' pool, free for guests.",
-  "bestReason_es": "Piscina cubierta climatizada en un aparthotel frente a la playa, con sauna, jacuzzi y piscina infantil, gratuita para huéspedes.",
+  "best": null,
+  "bestReason_en": null,
+  "bestReason_es": null,
   "luxuryNote": "No 5-star hotel with a pool in the city",
   "tiers": {
     "luxury": {
@@ -43,42 +43,13 @@
         "gym": false,
         "alt": "https://static.cupid.travel/hotels/ex_4cfd299a_z.jpg",
         "th": 1
-      }
-    },
-    "standard": {
-      "hotel": "Résidence Services DOMITYS La Cantate",
-      "stars": 4,
-      "area": "Beachfront, Dunkerque",
-      "bookingUrl": "https://www.booking.com/hotel/fr/residence-domitys-la-cantate.html",
-      "website": null,
-      "pool": {
-        "kind": [
-          "indoor"
-        ],
-        "lengthM": null,
-        "heated": true,
-        "hours": null,
-        "seasonal": "Indoor pool open all year",
-        "extras": [
-          "Sauna",
-          "Hot tub/jacuzzi",
-          "Kids' pool",
-          "Spa facilities"
-        ],
-        "access": "Free for guests"
       },
-      "summary_en": "Indoor heated pool open all year at a beachfront aparthotel, with sauna, hot tub and kids' pool. Listed as free for guests.",
-      "summary_es": "Piscina cubierta climatizada abierta todo el año en un aparthotel frente a la playa, con sauna, jacuzzi y piscina infantil. Figura como gratuita para huéspedes.",
-      "sources": [
-        "https://www.travelmyth.co.uk/Dunkerque/Hotels/pool",
-        "https://www.booking.com/hotel/fr/residence-domitys-la-cantate.html",
-        "https://au.trip.com/hotels/dunkerque-hotel-detail-106685617/domitys-la-cantate/",
-        "https://en.planetofhotels.com/france/dunkerque/residence-services-seniors-domitys-la-cantate",
-        "https://www.france-voyage.com/hotels-guide/hotel-dunkerque-6848128.htm"
-      ],
-      "confidence": "high",
-      "photo": null
+      "geo": [
+        51.04832,
+        2.38112
+      ]
     },
+    "standard": null,
     "budget": null
   }
 }

@@ -2,7 +2,7 @@
   "slug": "plasencia-spain",
   "city": "Plasencia",
   "country": "Spain",
-  "checked": "2026-11-04",
+  "checked": "2027-01-01",
   "status": "ok",
   "best": "luxury",
   "bestReason_en": "Heated outdoor pool with a jacuzzi and cathedral views, plus a small indoor courtyard pool.",
@@ -47,7 +47,11 @@
         "gym": false,
         "alt": "https://static.cupid.travel/hotels/70609840.jpg",
         "th": 1
-      }
+      },
+      "geo": [
+        40.02904,
+        -6.09154
+      ]
     },
     "standard": {
       "hotel": "Parador de Plasencia",
@@ -91,30 +95,40 @@
       }
     },
     "budget": {
-      "hotel": "B&B HOTEL Plasencia",
+      "hotel": "Hotel Ciudad de Plasencia",
       "stars": 3,
-      "area": "Polígono industrial, outskirts",
+      "area": null,
       "bookingUrl": null,
       "website": null,
       "pool": {
         "kind": [
-          "outdoor"
+          "outdoor",
+          "plunge"
         ],
         "lengthM": null,
         "heated": null,
         "hours": null,
-        "seasonal": null,
-        "extras": [],
+        "seasonal": "Seasonal",
+        "extras": [
+          "Salt-water pool"
+        ],
         "access": null
       },
-      "summary_en": "Outdoor pool at a 3-star hotel on the edge of the city, near the highway. Some guests note that the pool needs more regular cleaning.",
-      "summary_es": "Piscina exterior en un hotel de 3 estrellas a las afueras de la ciudad, junto a la autovía. Algunos huéspedes señalan que la piscina necesita una limpieza más frecuente.",
+      "summary_en": "Outdoor pool, open in season. Guests rate the hotel 8 out of 10 across 1,773 reviews.",
+      "summary_es": "Piscina exterior, abierta en temporada. Los huéspedes dan al hotel un 8 sobre 10 en 1773 opiniones.",
       "sources": [
-        "https://www.travelmyth.co.uk/Plasencia/Hotels/pool-three_star",
-        "https://www.travelmyth.co.uk/Plasencia/Hotels/pool"
+        "https://www.liteapi.travel/"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/509522127.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/131303596.jpg"
+      },
+      "geo": [
+        40.00415,
+        -6.1185
+      ]
     }
   }
 }

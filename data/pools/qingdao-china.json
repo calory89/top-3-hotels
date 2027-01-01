@@ -2,7 +2,7 @@
   "slug": "qingdao-china",
   "city": "Qingdao",
   "country": "China",
-  "checked": "2026-11-04",
+  "checked": "2027-01-01",
   "status": "ok",
   "best": "luxury",
   "bestReason_en": "Indoor 25-metre pool with a children's pool, sauna and steam room, listed as open from 06:00 to 23:00.",
@@ -79,32 +79,15 @@
         "https://www.booking.com/district/cn/qingdao/laoshandistrict.html"
       ],
       "confidence": "medium",
-      "photo": null
-    },
-    "budget": {
-      "hotel": "Pusu Will Love Sea Home Qingdao",
-      "stars": 3,
-      "area": "Laoshan District",
-      "bookingUrl": null,
-      "website": null,
-      "pool": {
-        "kind": [
-          "infinity"
-        ],
-        "lengthM": null,
-        "heated": null,
-        "hours": null,
-        "seasonal": null,
-        "extras": [],
-        "access": null
+      "photo": {
+        "url": "https://q-xx.bstatic.com/xdata/images/hotel/max500/733508278.jpg?k=60960c22cc974ed19c95fe3f3894be041f16d29d9cda9181897a6a9cc49f0b77&o=&a=8132308",
+        "gym": false
       },
-      "summary_en": "3-star hotel in Laoshan district with an infinity pool, about a 7-minute walk from Shizifeng.",
-      "summary_es": "Hotel de 3 estrellas en el distrito de Laoshan con piscina infinity, a unos 7 minutos a pie de Shizifeng.",
-      "sources": [
-        "https://www.qingdaohotels.org/en/3-stars/"
-      ],
-      "confidence": "low",
-      "photo": null
-    }
+      "geo": [
+        36.12828,
+        120.62359
+      ]
+    },
+    "budget": null
   }
 }

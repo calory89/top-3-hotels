@@ -2,7 +2,7 @@
   "slug": "shimla-india",
   "city": "Shimla",
   "country": "India",
-  "checked": "2026-11-04",
+  "checked": "2027-01-01",
   "status": "ok",
   "best": "luxury",
   "bestReason_en": "Heated indoor pool and infinity pool with mountain views at a 5-star resort.",
@@ -43,7 +43,10 @@
         "https://www.hotelscombined.com/Hotel/Wildflower_Hall_Shimla.htm"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://q-xx.bstatic.com/xdata/images/hotel/max500/49282847.jpg?k=fc23591b72c0de580800534c1f3dcb032d6485ab04d1a6c5680622f2fc6cfb2f&o=&a=8132308",
+        "gym": false
+      }
     },
     "standard": {
       "hotel": "Marigold Sarovar Portico Shimla",
@@ -79,32 +82,12 @@
         "gym": false,
         "alt": "https://static.cupid.travel/hotels/444522253.jpg",
         "th": 1
-      }
-    },
-    "budget": {
-      "hotel": "OYO 3372 Hotel Good Luck",
-      "stars": 3,
-      "area": null,
-      "bookingUrl": null,
-      "website": null,
-      "pool": {
-        "kind": [
-          "outdoor"
-        ],
-        "lengthM": null,
-        "heated": null,
-        "hours": null,
-        "seasonal": null,
-        "extras": [],
-        "access": null
       },
-      "summary_en": "Outdoor pool listed for this 3-star hotel.",
-      "summary_es": "Piscina exterior en este hotel de 3 estrellas.",
-      "sources": [
-        "https://www.travelmyth.co.uk/Shimla/Hotels/pool-three_star"
-      ],
-      "confidence": "low",
-      "photo": null
-    }
+      "geo": [
+        31.16048,
+        77.20389
+      ]
+    },
+    "budget": null
   }
 }

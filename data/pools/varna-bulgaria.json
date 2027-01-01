@@ -2,7 +2,7 @@
   "slug": "varna-bulgaria",
   "city": "Varna",
   "country": "Bulgaria",
-  "checked": "2026-11-04",
+  "checked": "2027-01-01",
   "status": "ok",
   "best": "luxury",
   "bestReason_en": "Six indoor pools and a seasonal outdoor pool, with mineral water and a children's pool with a slide.",
@@ -46,39 +46,49 @@
         "gym": false,
         "alt": "https://static.cupid.travel/hotels/ex_e214fe43_z.jpg",
         "th": 1
-      }
+      },
+      "geo": [
+        43.22926,
+        28.0127
+      ]
     },
     "standard": {
-      "hotel": "Dolce Vita Sunshine Resort",
+      "hotel": "Hotel Continental",
       "stars": 4,
       "area": "Golden Sands",
       "bookingUrl": null,
       "website": null,
       "pool": {
         "kind": [
-          "indoor",
-          "outdoor",
-          "lap"
+          "outdoor"
         ],
         "lengthM": null,
         "heated": null,
         "hours": null,
-        "seasonal": null,
+        "seasonal": "Seasonal",
         "extras": [
-          "Water park",
-          "Children's pool",
-          "Water slide",
-          "Lap lanes"
+          "Pool bar",
+          "Sauna",
+          "Spa",
+          "Salt-water pool"
         ],
         "access": null
       },
-      "summary_en": "Family resort in Golden Sands with a water park, a children's pool and lap lanes. Both indoor and outdoor pools are on site.",
-      "summary_es": "Complejo familiar en Golden Sands con parque acuático, piscina infantil y calles para nadar. Cuenta con piscinas cubiertas y exteriores.",
+      "summary_en": "Outdoor pool, open in season, with pool bar, sauna and spa. Guests rate the hotel 9.3 out of 10 across 3,606 reviews.",
+      "summary_es": "Piscina exterior, abierta en temporada, con bar en la piscina, sauna y spa. Los huéspedes dan al hotel un 9,3 sobre 10 en 3606 opiniones.",
       "sources": [
-        "https://www.travelmyth.co.uk/Varna/Hotels/pool-four_star"
+        "https://www.liteapi.travel/"
       ],
-      "confidence": "medium",
-      "photo": null
+      "confidence": "low",
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/530737776.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/530739087.jpg"
+      },
+      "geo": [
+        43.28757,
+        28.04042
+      ]
     },
     "budget": {
       "hotel": "Motel Hanat",
@@ -113,7 +123,11 @@
         "gym": false,
         "alt": "https://static.cupid.travel/hotels/4248299.jpg",
         "th": 1
-      }
+      },
+      "geo": [
+        43.23407,
+        28.00854
+      ]
     }
   }
 }

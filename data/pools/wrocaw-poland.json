@@ -84,7 +84,11 @@
         "gym": false,
         "alt": "https://static.cupid.travel/hotels/32725268.jpg",
         "th": 1
-      }
+      },
+      "geo": [
+        51.10925,
+        17.03476
+      ]
     },
     "budget": {
       "hotel": "Hotel Gem",
@@ -116,7 +120,10 @@
         "https://nosincontournables.com/en/europe/poland/lower-silesia/wroclaw/hotels-with-swimming-pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://q-xx.bstatic.com/xdata/images/hotel/max500/51451167.jpg?k=83319c9396c641b46cdb5be69b5427f52575f460b2e219c12b2f6f9e71ec2f3c&o=&a=8132308",
+        "gym": false
+      }
     }
   }
 }

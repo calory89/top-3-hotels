@@ -2,44 +2,14 @@
   "slug": "caraguatatuba-brazil",
   "city": "Caraguatatuba",
   "country": "Brazil",
-  "checked": "2026-11-04",
+  "checked": "2027-01-01",
   "status": "ok",
   "best": "budget",
   "bestReason_en": "Five outdoor pools and a free water park with slides.",
   "bestReason_es": "Cinco piscinas al aire libre y un parque acuático gratuito con toboganes.",
   "luxuryNote": null,
   "tiers": {
-    "luxury": {
-      "hotel": "Pousada TURI",
-      "stars": 5,
-      "area": null,
-      "bookingUrl": null,
-      "website": null,
-      "pool": {
-        "kind": [
-          "outdoor",
-          "plunge"
-        ],
-        "lengthM": null,
-        "heated": null,
-        "hours": null,
-        "seasonal": null,
-        "extras": [
-          "Hot tub",
-          "Spa"
-        ],
-        "access": null
-      },
-      "summary_en": "Outdoor plunge pool, with a hot tub and spa on site. guest lists it among the 5-star hotels with a pool in Caraguatatuba.",
-      "summary_es": "Piscina exterior de tipo plunge, con jacuzzi y spa en el hotel. guest la incluye entre los hoteles de 5 estrellas con piscina en Caraguatatuba.",
-      "sources": [
-        "https://www.travelmyth.co.uk/Caraguatatuba/Hotels/pool-five_star",
-        "https://pousada-turi-1.br-sudestedobrasil.com/en/",
-        "https://www.cozycozy.com/nz/caraguatatuba-hotels"
-      ],
-      "confidence": "low",
-      "photo": null
-    },
+    "luxury": null,
     "standard": {
       "hotel": "Pousada da Costa",
       "stars": 4,
@@ -107,7 +77,11 @@
         "gym": false,
         "alt": "https://static.cupid.travel/hotels/60550098.jpg",
         "th": 1
-      }
+      },
+      "geo": [
+        -23.67682,
+        -45.44421
+      ]
     }
   }
 }

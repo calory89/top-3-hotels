@@ -44,7 +44,11 @@
         "gym": false,
         "alt": "https://static.cupid.travel/hotels/597785367.jpg",
         "th": 1
-      }
+      },
+      "geo": [
+        48.20453,
+        16.35657
+      ]
     },
     "standard": {
       "hotel": "Imperial Riding School, Autograph Collection",
@@ -109,7 +113,14 @@
         "https://www.travelmyth.co.uk/Vienna/Hotels/Premium-Suites-Vienna-Schonbrunn_tmid11603200"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://q-xx.bstatic.com/xdata/images/hotel/max500/896476668.jpg?k=1c625c68d9cf21274068024b6f0c27dcbe74347d6de2b8ae9f4097f0a37e180f&o=&a=8132308",
+        "gym": false
+      },
+      "geo": [
+        48.19305,
+        16.3101
+      ]
     }
   }
 }

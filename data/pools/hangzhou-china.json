@@ -46,7 +46,11 @@
         "gym": false,
         "alt": "https://static.cupid.travel/hotels/ex_1e851e54_z.jpg",
         "th": 1
-      }
+      },
+      "geo": [
+        30.25996,
+        120.16145
+      ]
     },
     "standard": {
       "hotel": "Dc Hotel Hangzhou CBD, Part of JDV by Hyatt",
@@ -69,7 +73,14 @@
         "https://www.hangzhouhotel.net/en/theme/pool-hotels-34/"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://q-xx.bstatic.com/xdata/images/hotel/max500/932488184.jpg?k=16eb3b241b20b29dc49daf56a523c7465eabf4d7457684d0c884fbbacac6936a&o=&a=8132308",
+        "gym": false
+      },
+      "geo": [
+        30.27415,
+        120.15515
+      ]
     },
     "budget": {
       "hotel": "East King Business Hotel Hangzhou",
@@ -97,7 +108,11 @@
         "gym": false,
         "alt": "https://static.cupid.travel/hotels/246029766.jpg",
         "th": 1
-      }
+      },
+      "geo": [
+        30.2529,
+        120.16944
+      ]
     }
   }
 }

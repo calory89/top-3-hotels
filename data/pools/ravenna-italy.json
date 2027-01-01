@@ -42,7 +42,11 @@
         "gym": false,
         "alt": "https://static.cupid.travel/hotels/324381990.jpg",
         "th": 1
-      }
+      },
+      "geo": [
+        44.41133,
+        12.12373
+      ]
     },
     "standard": {
       "hotel": "Tenuta La Rotta - Rooms & Pool",
@@ -68,7 +72,14 @@
         "https://www.travelmyth.co.uk/Ravenna/Hotels/pool-four_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://q-xx.bstatic.com/xdata/images/hotel/max500/711794904.jpg?k=5351cd565d00f548e612346df68918aa73263cf1f99b1cf0fe18ee11cdf3809d&o=&a=8132308",
+        "gym": false
+      },
+      "geo": [
+        44.36209,
+        12.12837
+      ]
     },
     "budget": null
   }

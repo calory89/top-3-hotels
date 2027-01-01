@@ -2,7 +2,7 @@
   "slug": "amiens-france",
   "city": "Amiens",
   "country": "France",
-  "checked": "2026-11-04",
+  "checked": "2027-01-01",
   "status": "ok",
   "best": "luxury",
   "bestReason_en": "Heated indoor pool in a vaulted cellar, with a spa and Turkish steam bath in the city centre.",
@@ -47,39 +47,13 @@
         "gym": false,
         "alt": "https://static.cupid.travel/hotels/114840598.jpg",
         "th": 1
-      }
+      },
+      "geo": [
+        49.8897,
+        2.29844
+      ]
     },
     "standard": null,
-    "budget": {
-      "hotel": "DOMITYS - L'Edito",
-      "stars": null,
-      "area": "Quartier de la Hotoie",
-      "bookingUrl": null,
-      "website": "https://www.domitys.fr/residence-services-senior/hauts-de-france/somme-80/amiens-ledito-80",
-      "pool": {
-        "kind": [
-          "indoor"
-        ],
-        "lengthM": null,
-        "heated": null,
-        "hours": null,
-        "seasonal": null,
-        "extras": [
-          "Sauna",
-          "Fitness room"
-        ],
-        "access": "Free access for residents"
-      },
-      "summary_en": "Indoor pool in an aparthotel-style senior residence near the Hotoie park. The operator states that the pool is freely accessible.",
-      "summary_es": "Piscina cubierta en una residencia con estilo de aparthotel para personas mayores, cerca del parque de la Hotoie. El operador indica que la piscina es de acceso libre.",
-      "sources": [
-        "https://www.travelmyth.co.uk/Amiens/Hotels/pool-indoor_pool",
-        "https://www.domitys.fr/residence-services-senior/hauts-de-france/somme-80/amiens-ledito-80",
-        "https://www.guestreservations.com/domitys-ledito/booking",
-        "https://www.leguidedupatrimoine.com/residence-seniors/domitys-edito"
-      ],
-      "confidence": "medium",
-      "photo": null
-    }
+    "budget": null
   }
 }

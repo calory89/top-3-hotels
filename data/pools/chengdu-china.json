@@ -2,7 +2,7 @@
   "slug": "chengdu-china",
   "city": "Chengdu",
   "country": "China",
-  "checked": "2026-11-04",
+  "checked": "2027-01-01",
   "status": "ok",
   "best": "luxury",
   "bestReason_en": "Indoor heated pool plus a seasonal outdoor pool, with a sauna and a children's splash pool.",
@@ -50,34 +50,8 @@
       }
     },
     "standard": {
-      "hotel": "Sichuan Hotel Chengdu",
+      "hotel": "Somerset Riverview Chengdu",
       "stars": 4,
-      "area": "Zongfu Street, city centre",
-      "bookingUrl": null,
-      "website": null,
-      "pool": {
-        "kind": [
-          "indoor"
-        ],
-        "lengthM": null,
-        "heated": null,
-        "hours": null,
-        "seasonal": null,
-        "extras": [],
-        "access": null
-      },
-      "summary_en": "Indoor pool listed for this 4-star hotel by two hotel booking sites.",
-      "summary_es": "Piscina cubierta según dos sitios de reservas en este hotel de 4 estrellas.",
-      "sources": [
-        "https://www.atchengduhotels.com/en/4-stars/",
-        "https://www.chengduhotels.net/en/4-stars/"
-      ],
-      "confidence": "low",
-      "photo": null
-    },
-    "budget": {
-      "hotel": "Chengdu Chengfei Grand Hotel",
-      "stars": 3,
       "area": null,
       "bookingUrl": null,
       "website": null,
@@ -86,19 +60,28 @@
           "indoor"
         ],
         "lengthM": null,
-        "heated": null,
+        "heated": true,
         "hours": null,
         "seasonal": null,
         "extras": [],
         "access": null
       },
-      "summary_en": "Indoor pool listed for this 3-star hotel.",
-      "summary_es": "Piscina interior en este hotel de 3 estrellas.",
+      "summary_en": "Indoor pool, heated. Guests rate the hotel 9.2 out of 10 across 963 reviews.",
+      "summary_es": "Piscina cubierta, climatizada. Los huéspedes dan al hotel un 9,2 sobre 10 en 963 opiniones.",
       "sources": [
-        "https://www.travelmyth.co.uk/Chengdu/Hotels/pool-three_star"
+        "https://www.liteapi.travel/"
       ],
       "confidence": "low",
-      "photo": null
-    }
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/15759562.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/279705792.jpg"
+      },
+      "geo": [
+        30.64594,
+        104.06697
+      ]
+    },
+    "budget": null
   }
 }

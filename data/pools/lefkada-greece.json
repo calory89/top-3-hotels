@@ -2,7 +2,7 @@
   "slug": "lefkada-greece",
   "city": "Lefkada",
   "country": "Greece",
-  "checked": "2026-11-04",
+  "checked": "2027-01-01",
   "status": "ok",
   "best": "luxury",
   "bestReason_en": "Indoor and outdoor pools at a beachfront resort with a pool bar and spa pools.",
@@ -50,7 +50,11 @@
         "gym": false,
         "alt": "https://static.cupid.travel/hotels/613791171.jpg",
         "th": 1
-      }
+      },
+      "geo": [
+        38.73626,
+        20.73123
+      ]
     },
     "standard": {
       "hotel": "San Nicolas Resort Hotel",
@@ -88,30 +92,46 @@
         "gym": false,
         "alt": "https://static.cupid.travel/hotels/ex_b2cbdfaf_z.jpg",
         "th": 1
-      }
+      },
+      "geo": [
+        38.63532,
+        20.70219
+      ]
     },
     "budget": {
-      "hotel": "Cosmopol Studios Lefkada Island",
-      "stars": 3,
-      "area": "Nidri",
+      "hotel": "Hotel Avra",
+      "stars": 2,
+      "area": "Lygia",
       "bookingUrl": null,
       "website": null,
       "pool": {
-        "kind": [],
+        "kind": [
+          "outdoor"
+        ],
         "lengthM": null,
         "heated": null,
         "hours": null,
-        "seasonal": null,
-        "extras": [],
+        "seasonal": "Seasonal",
+        "extras": [
+          "Pool bar"
+        ],
         "access": null
       },
-      "summary_en": "Listed as a 3-star hotel in Nidri with a swimming pool.",
-      "summary_es": "Hotel de 3 estrellas en Nidri con piscina.",
+      "summary_en": "Outdoor pool, open in season, with pool bar. Guests rate the hotel 9.3 out of 10 across 394 reviews.",
+      "summary_es": "Piscina exterior, abierta en temporada, con bar en la piscina. Los huéspedes dan al hotel un 9,3 sobre 10 en 394 opiniones.",
       "sources": [
-        "https://www.hotels-lefkada-island.com/en/"
+        "https://www.liteapi.travel/"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/3905282.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/3905286.jpg"
+      },
+      "geo": [
+        38.79438,
+        20.71899
+      ]
     }
   }
 }

@@ -45,7 +45,11 @@
         "gym": false,
         "alt": "https://static.cupid.travel/hotels/85278625.jpg",
         "th": 1
-      }
+      },
+      "geo": [
+        9.98537,
+        118.966
+      ]
     },
     "standard": {
       "hotel": "Princesa Garden Island Resort and Spa",
@@ -114,7 +118,14 @@
         "https://panja-resort-palawan.hotelspuertoprincesa.com/en/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://q-xx.bstatic.com/xdata/images/hotel/max500/931779782.jpg?k=9ccad27a7d838c6c27d3399617711b6311c296ee5075f61d3bc7672d3da33d83&o=&a=8132308",
+        "gym": false
+      },
+      "geo": [
+        9.81414,
+        118.73567
+      ]
     }
   }
 }

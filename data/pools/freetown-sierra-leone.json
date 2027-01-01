@@ -2,22 +2,21 @@
   "slug": "freetown-sierra-leone",
   "city": "Freetown",
   "country": "Sierra Leone",
-  "checked": "2026-11-04",
+  "checked": "2027-01-01",
   "status": "ok",
   "best": "luxury",
-  "bestReason_en": "Rooftop pool at a five-star hotel on Lumley Beach Road.",
-  "bestReason_es": "Piscina en la azotea de un hotel de cinco estrellas en Lumley Beach Road.",
-  "luxuryNote": null,
+  "bestReason_en": "Outdoor pool, with pool bar. Guests rate the hotel 9.4 out of 10 across 213 reviews.",
+  "bestReason_es": "Piscina exterior, con bar en la piscina. Los huéspedes dan al hotel un 9,4 sobre 10 en 213 opiniones.",
+  "luxuryNote": "No 5-star hotel with a pool in the city",
   "tiers": {
     "luxury": {
-      "hotel": "TJ Tower",
-      "stars": 5,
-      "area": "Lumley Beach",
+      "hotel": "Home Suites Boutique Hotel Freetown",
+      "stars": 4,
+      "area": null,
       "bookingUrl": null,
-      "website": "https://tjtowerr.com/",
+      "website": null,
       "pool": {
         "kind": [
-          "rooftop",
           "outdoor"
         ],
         "lengthM": null,
@@ -25,21 +24,25 @@
         "hours": null,
         "seasonal": null,
         "extras": [
-          "Hot tub",
-          "Fitness center"
+          "Pool bar"
         ],
         "access": null
       },
-      "summary_en": "Rooftop swimming pool at a five-star hotel on Lumley Beach Road. The hotel also lists a hot tub and a fitness center.",
-      "summary_es": "Piscina en la azotea de un hotel de cinco estrellas en Lumley Beach Road. El hotel también ofrece jacuzzi y gimnasio.",
+      "summary_en": "Outdoor pool, with pool bar. Guests rate the hotel 9.4 out of 10 across 213 reviews.",
+      "summary_es": "Piscina exterior, con bar en la piscina. Los huéspedes dan al hotel un 9,4 sobre 10 en 213 opiniones.",
       "sources": [
-        "https://www.travelmyth.co.uk/Freetown/Hotels/pool-five_star",
-        "https://tjtowerr.com/",
-        "https://tjtowerr.com/about",
-        "https://www.cozycozy.com/us/sierra-leone-hotels"
+        "https://www.liteapi.travel/"
       ],
-      "confidence": "medium",
-      "photo": null
+      "confidence": "low",
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/572154328.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/459745611.jpg"
+      },
+      "geo": [
+        8.49466,
+        -13.28724
+      ]
     },
     "standard": {
       "hotel": "The Lead Hotel",
@@ -105,7 +108,11 @@
         "gym": false,
         "alt": "https://static.cupid.travel/hotels/ex_b1b715f3_z.jpg",
         "th": 1
-      }
+      },
+      "geo": [
+        8.47573,
+        -13.28374
+      ]
     }
   }
 }

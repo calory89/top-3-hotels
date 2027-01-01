@@ -44,7 +44,11 @@
         "gym": false,
         "alt": "https://static.cupid.travel/hotels/ex_1b8de11a_z.jpg",
         "th": 1
-      }
+      },
+      "geo": [
+        40.9971,
+        39.73048
+      ]
     },
     "standard": {
       "hotel": "Anemon Kent Trabzon Otel",
@@ -78,7 +82,11 @@
         "gym": false,
         "alt": "https://static.cupid.travel/hotels/ex_58005b2d_z.jpg",
         "th": 1
-      }
+      },
+      "geo": [
+        40.99104,
+        39.79148
+      ]
     },
     "budget": {
       "hotel": "Vela Blu Hotel",
@@ -108,7 +116,14 @@
         "https://www.viamichelin.com/maps/hotels/poi/degirmen-61040-282d63ac"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://q-xx.bstatic.com/xdata/images/hotel/max500/939117878.jpg?k=2be2316d4f5ee51805a2123c0fcc8edde64d4c6b5c4f5061d22c23dabc766bba&o=&a=8132308",
+        "gym": false
+      },
+      "geo": [
+        40.98845,
+        39.75405
+      ]
     }
   }
 }

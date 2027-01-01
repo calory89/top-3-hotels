@@ -2,7 +2,7 @@
   "slug": "constanta-romania",
   "city": "Constanta",
   "country": "Romania",
-  "checked": "2026-11-04",
+  "checked": "2027-01-01",
   "status": "ok",
   "best": "luxury",
   "bestReason_en": "Indoor heated pool open all year at a five-star resort in Mamaia Nord, plus an outdoor infinity pool.",
@@ -45,43 +45,46 @@
         "https://www.tripoffice.com/romania/mamaia-ro/arena-regia-hotel-spa-marina-regia-residence"
       ],
       "confidence": "high",
-      "photo": null
+      "photo": {
+        "url": "https://q-xx.bstatic.com/xdata/images/hotel/max500/4985727.jpg?k=f3b84e4825ad5ae26e54b3c567bf3690f9dd265724269ee92d8fce1cbf8246f0&o=&a=8132308",
+        "gym": false
+      }
     },
     "standard": {
-      "hotel": "Mera Onix",
+      "hotel": "Splendid Conference & Spa Hotel – Adults Only",
       "stars": 4,
-      "area": "Jupiter (Cap Aurora), Constanța County",
-      "bookingUrl": "https://www.booking.com/hotel/ro/mera-onix.html",
+      "area": "Mamaia",
+      "bookingUrl": null,
       "website": null,
       "pool": {
         "kind": [
-          "infinity",
-          "outdoor"
+          "indoor"
         ],
         "lengthM": null,
-        "heated": true,
-        "hours": "08:00-19:00",
-        "seasonal": "1 June to 25 September",
+        "heated": null,
+        "hours": null,
+        "seasonal": null,
         "extras": [
-          "Pool bar",
-          "Water slide",
-          "Children's pool",
-          "Sun loungers",
-          "Umbrellas"
+          "Sauna",
+          "Spa"
         ],
         "access": null
       },
-      "summary_en": "Heated outdoor infinity pool of about 800 m2 with sea views, open from June to late September. It also has a children's pool and a water slide.",
-      "summary_es": "Piscina infinity exterior climatizada de unos 800 m2, con vistas al mar, abierta de junio a finales de septiembre. Cuenta también con piscina infantil y tobogán acuático.",
+      "summary_en": "Indoor pool, with sauna and spa. Guests rate the hotel 9.4 out of 10 across 3,426 reviews.",
+      "summary_es": "Piscina cubierta, con sauna y spa. Los huéspedes dan al hotel un 9,4 sobre 10 en 3426 opiniones.",
       "sources": [
-        "https://www.travelmyth.co.uk/Constanta/Hotels/pool",
-        "https://www.travelmyth.co.uk/Constanta/Hotels/pool-four_star",
-        "https://www.booking.com/hotel/ro/mera-onix.html",
-        "https://www.booking.com/reviews/ro/hotel/mera-onix.html",
-        "https://www.hotels-ro.net/en/h/meraonix.html"
+        "https://www.liteapi.travel/"
       ],
-      "confidence": "medium",
-      "photo": null
+      "confidence": "low",
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/73159627.jpg",
+        "gym": true,
+        "alt": "https://static.cupid.travel/hotels/73159625.jpg"
+      },
+      "geo": [
+        44.25375,
+        28.61884
+      ]
     },
     "budget": {
       "hotel": "Vila Sangria",
@@ -113,7 +116,11 @@
         "gym": false,
         "alt": "https://static.cupid.travel/hotels/303435698.jpg",
         "th": 1
-      }
+      },
+      "geo": [
+        44.30177,
+        28.62209
+      ]
     }
   }
 }

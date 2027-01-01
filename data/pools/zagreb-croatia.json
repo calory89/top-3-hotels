@@ -2,7 +2,7 @@
   "slug": "zagreb-croatia",
   "city": "Zagreb",
   "country": "Croatia",
-  "checked": "2026-11-04",
+  "checked": "2027-01-01",
   "status": "ok",
   "best": "standard",
   "bestReason_en": "Indoor rooftop pool with panoramic city views, heated and free for hotel guests through the spa.",
@@ -88,35 +88,39 @@
       }
     },
     "budget": {
-      "hotel": "Apartments City Wellness Center",
-      "stars": null,
-      "area": "Donji Grad",
-      "bookingUrl": "https://www.booking.com/hotel/hr/apartment-city-wellness-center.html",
+      "hotel": "Hotel Tomislavov Dom",
+      "stars": 3,
+      "area": null,
+      "bookingUrl": null,
       "website": null,
       "pool": {
         "kind": [
           "indoor"
         ],
         "lengthM": null,
-        "heated": true,
+        "heated": null,
         "hours": null,
-        "seasonal": "Open all year",
+        "seasonal": null,
         "extras": [
-          "Dry sauna",
-          "Steam room",
-          "Wellness centre"
+          "Sauna"
         ],
-        "access": "Fee applies, booked in 2-hour sessions"
+        "access": null
       },
-      "summary_en": "Large indoor heated pool at a wellness centre next to the apartments, open all year. Use is booked in 2-hour sessions for a fee.",
-      "summary_es": "Gran piscina cubierta climatizada en un centro de bienestar junto a los apartamentos, abierta todo el año. Se reserva en sesiones de 2 horas y tiene coste.",
+      "summary_en": "Indoor pool, with sauna. Guests rate the hotel 8.4 out of 10 across 1,602 reviews.",
+      "summary_es": "Piscina cubierta, con sauna. Los huéspedes dan al hotel un 8,4 sobre 10 en 1602 opiniones.",
       "sources": [
-        "https://www.booking.com/hotel/hr/apartment-city-wellness-center.html",
-        "https://www.booking.com/hotel/hr/apartment-city-wellness-center.en-gb.html",
-        "https://www.travelmyth.co.uk/Zagreb/Hotels/pool"
+        "https://www.liteapi.travel/"
       ],
-      "confidence": "medium",
-      "photo": null
+      "confidence": "low",
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/47537887.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/13712646.jpg"
+      },
+      "geo": [
+        45.89829,
+        15.94544
+      ]
     }
   }
 }

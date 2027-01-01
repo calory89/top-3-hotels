@@ -2,7 +2,7 @@
   "slug": "quito-ecuador",
   "city": "Quito",
   "country": "Ecuador",
-  "checked": "2026-11-04",
+  "checked": "2027-01-01",
   "status": "ok",
   "best": "luxury",
   "bestReason_en": "Heated rooftop pool with city views, plus an indoor pool, sauna and jacuzzi.",
@@ -42,7 +42,11 @@
         "gym": false,
         "alt": "https://static.cupid.travel/hotels/619953195.jpg",
         "th": 1
-      }
+      },
+      "geo": [
+        -0.2047,
+        -78.49515
+      ]
     },
     "standard": {
       "hotel": "Hotel Quito",
@@ -80,33 +84,12 @@
         "gym": false,
         "alt": "https://static.cupid.travel/hotels/42651226.jpg",
         "th": 1
-      }
-    },
-    "budget": {
-      "hotel": "Adagio Quito Coliving Ecuador Residences",
-      "stars": 3,
-      "area": null,
-      "bookingUrl": null,
-      "website": null,
-      "pool": {
-        "kind": [
-          "indoor"
-        ],
-        "lengthM": null,
-        "heated": null,
-        "hours": null,
-        "seasonal": null,
-        "extras": [],
-        "access": null
       },
-      "summary_en": "Indoor pool at this aparthotel in Quito.",
-      "summary_es": "Piscina cubierta en este aparthotel de Quito.",
-      "sources": [
-        "https://www.travelmyth.co.uk/Quito/Hotels/pool-three_star",
-        "https://www.travelmyth.co.uk/Quito/Hotels/pool"
-      ],
-      "confidence": "low",
-      "photo": null
-    }
+      "geo": [
+        -0.20173,
+        -78.48011
+      ]
+    },
+    "budget": null
   }
 }

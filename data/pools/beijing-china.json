@@ -2,7 +2,7 @@
   "slug": "beijing-china",
   "city": "Beijing",
   "country": "China",
-  "checked": "2026-11-04",
+  "checked": "2027-01-01",
   "status": "ok",
   "best": "luxury",
   "bestReason_en": "25-metre indoor infinity pool on the 78th floor with city views, free for hotel guests.",
@@ -79,39 +79,12 @@
         "gym": false,
         "alt": "https://static.cupid.travel/hotels/492411385.jpg",
         "th": 1
-      }
-    },
-    "budget": {
-      "hotel": "Beijing Summer Palace Hotel",
-      "stars": 3,
-      "area": "Haidian",
-      "bookingUrl": null,
-      "website": null,
-      "pool": {
-        "kind": [
-          "indoor"
-        ],
-        "lengthM": 25,
-        "heated": true,
-        "hours": null,
-        "seasonal": null,
-        "extras": [
-          "Hot tub",
-          "Sauna",
-          "Spa and wellness centre"
-        ],
-        "access": null
       },
-      "summary_en": "Indoor heated pool with a hot tub and sauna, in a historic area near the Summer Palace.",
-      "summary_es": "Piscina cubierta climatizada con jacuzzi y sauna, en una zona histórica cerca del Palacio de Verano.",
-      "sources": [
-        "https://www.travelmyth.co.uk/Beijing/Hotels/pool-three_star",
-        "https://www.tripadvisor.com/Hotel_Review-g294212-d1846201-Reviews-Aman_Summer_Palace-Beijing.html",
-        "https://www.audleytravel.com/us/china/accommodation/the-aman-at-summer-palace",
-        "https://aman-at-summer-palace-beijing.hotels-beijing-ch.com/en/"
-      ],
-      "confidence": "low",
-      "photo": null
-    }
+      "geo": [
+        39.97767,
+        116.47958
+      ]
+    },
+    "budget": null
   }
 }

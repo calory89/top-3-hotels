@@ -10,7 +10,7 @@ const I = IX.ids;
 let G: Record<string, GymCity> = {};
 let loaded: Promise<void> | null = null;
 const load = () => (loaded ??= fetch(`${SITE}${IX.file}`).then((r) => { if (!r.ok) throw new Error(`data ${r.status}`); return r.json(); }).then((j) => { G = j as Record<string, GymCity>; }).catch((e) => { loaded = null; throw e; }));
-import { CJ_BOOKING, cityData, data, esc, money, moneyL, P, page, SITE, bkPath, bsSet, fbAttr, noPhotoBox, photoCredit, hotelPhotos, isDeadImg } from "./site";
+import { CJ_BOOKING, bkNear, BK_NEAR_TX, cityData, data, esc, money, moneyL, P, page, SITE, bkPath, bsSet, fbAttr, noPhotoBox, photoCredit, hotelPhotos, isDeadImg } from "./site";
 import { Y } from "./plus";
 import { bkx } from "./bk";
 import { CARD_CLICK } from "./gyms";
@@ -28,6 +28,7 @@ type GymPick = {
   stars?: number | null;
   area?: string | null;
   bookingUrl?: string | null;
+  geo?: [number, number];
   website?: string | null;
   pool: { kind?: string[]; lengthM?: number | null; heated?: boolean | null; hours?: string | null; seasonal?: string | null; extras?: string[]; access?: string | null };
   summary_en: string;
@@ -144,7 +145,7 @@ const CSS_GYM = `.t3box{display:block;margin:10px 0 14px;padding:12px 14px;borde
 .gcard p{margin:0;font-size:15px;line-height:1.55}.gcard dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:14px}.gcard dt{font-weight:600;color:var(--muted)}.gcard dd{margin:0}
 .gcard .warn{font-size:13px;color:#8a5a00;background:rgba(184,134,11,.1);border-radius:8px;padding:8px 10px}
 .gcard .ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:6px}.gcard .btn{min-height:44px}.gcard .lnk{align-self:center;font-size:14px}
-.gcard .src{font-size:12px;opacity:.7}.gcard .src a,.gcard .src .nolink{color:inherit;margin-right:8px}
+.gcard .src{font-size:12px;opacity:.7;overflow-wrap:anywhere}.gcard .src a,.gcard .src .nolink{color:inherit;margin-right:8px}
 .gcard.empty .bd{justify-content:center;text-align:center;color:var(--muted);min-height:180px}
 .gym .best{border-left:3px solid #10213a;background:rgba(127,127,127,.07);padding:12px 16px;border-radius:8px;margin:0 0 16px;font-size:15px}
 .gym .method{border-left:3px solid #d83b51;background:rgba(216,59,81,.06);padding:12px 16px;border-radius:8px;font-size:14px;line-height:1.55;margin:20px 0}
@@ -161,13 +162,17 @@ const host = (u: string) => {
 };
 /** Booking.com no longer resolves free-text searches (searchresults.html?ss=... bounces to the home page),
  *  so only a real hotel page gets a Booking button. Without one we fall back to the hotel's own website,
- *  or show no button at all; never a search link. */
+ *  to a search at the hotel's coordinates (bkNear), or show no button at all; never a free-text search. */
 const BK_HOTEL = /^https:\/\/www\.booking\.com\/hotel\/[a-z]{2}\/[^/?#]+\.html/;
 const bookingFor = (p: GymPick) => (p.bookingUrl && BK_HOTEL.test(p.bookingUrl) ? CJ_BOOKING(p.bookingUrl.split("?")[0], "t3pool") : null);
-function ctasFor(p: GymPick, x: (typeof TX)["en"], slug: string, t: Tier) {
+function ctasFor(p: GymPick, x: (typeof TX)["en"], slug: string, t: Tier, L: Lang) {
   const bk = bookingFor(p);
   if (bk)
     return `<div class="ctas"><a class="btn" href="${esc(bk)}" rel="sponsored nofollow noopener" target="_blank" data-t="pool_booking" data-city="${esc(slug)}" data-cat="${t}" data-p="booking" aria-label="${esc(`${x.book}: ${p.hotel}`)}">${esc(x.book)}</a>${p.website ? `<a class="lnk" href="${esc(p.website)}" rel="nofollow noopener" target="_blank">${esc(x.site)} →</a>` : ""}</div>`;
+  if (p.geo) {
+    const [lb, nt] = BK_NEAR_TX[L] ?? BK_NEAR_TX.en!;
+    return `<div class="ctas"><a class="btn" href="${esc(bkNear(p.geo, "t3pool"))}" rel="sponsored nofollow noopener" target="_blank" data-t="pool_near" data-city="${esc(slug)}" data-cat="${t}" data-p="booking" aria-label="${esc(`${lb}: ${p.hotel}`)}">${esc(lb)}</a>${p.website ? `<a class="lnk" href="${esc(p.website)}" rel="nofollow noopener" target="_blank">${esc(x.site)} →</a>` : ""}</div><p class="note" style="margin:6px 0 0">${esc(nt)}</p>`;
+  }
   if (p.website)
     return `<div class="ctas"><a class="btn" href="${esc(p.website)}" rel="nofollow noopener" target="_blank" data-t="pool_site" data-city="${esc(slug)}" data-cat="${t}" data-p="website" aria-label="${esc(`${x.site}: ${p.hotel}`)}">${esc(x.site)} →</a></div>`;
   return "";
@@ -239,7 +244,7 @@ function card(t: Tier, p: GymPick | null, city: GymCity, L: Lang, slug: string, 
     : "";
   return `<article class="gcard ${t}" id="${t}"><div class="ph">${chips}${tag}${img ? `<img src="${ESC_URL(img)}"${img === own && p.photo?.th ? ` srcset="${esc(img.replace("/hotels/", "/hotels/thumbnail/"))} 400w, ${esc(img)} 1000w" sizes="(max-width: 700px) 92vw, 400px"` : bsSet(img)} alt="${esc(`${p.hotel}, ${(city as GymCity & { _cn?: string })._cn ?? city.city}`)}" width="640" height="480" loading="lazy" referrerpolicy="no-referrer"${fbAttr(phs.slice(1))}><small>${esc(credit)}</small>` : noPhotoBox(p.hotel, L)}</div>
 <div class="bd"><h2>${esc(p.hotel)}</h2><div class="meta">${stars}${esc(p.area ?? city.city)}</div>${((q) => `${q._also ? `<p class="also"><a href="${esc(q._alsoHref ?? "")}">${esc(q._also)}</a></p>` : ""}${q._spaToo ? `<p class="also">${esc(SPATOO[L])}</p>` : ""}`)(p as GymPick & { _also?: string; _alsoHref?: string; _spaToo?: boolean })}${price ? `<div class="meta pdate">${esc(Y[L].priceRef(isoOf(price.checked) || "2026"))}</div>` : ""}<p>${esc(L === "es" ? p.summary_es : p.summary_en)}</p>${rows.length ? `<dl>${rows.join("")}</dl>` : ""}${p.confidence === "low" ? `<p class="warn">${esc(x.low)}</p>` : ""}
-${ctasFor(p, x, slug, t)}
+${ctasFor(p, x, slug, t, L)}
 <div class="src">${esc(x.sources)}: ${[...new Map(p.sources.map((s) => [host(s), s] as [string, string])).values()].map((s) => srcLink(s)).join("")}</div></div></article>`;
 }
 
@@ -249,6 +254,8 @@ export async function poolCityPage(urlSlug: string, Lx: Lang) {
   const { pub, toId, byId } = await slugs();
   const id = toId(urlSlug);
   const city0 = id ? G[id] : undefined;
+  // 1-Jan-2027: a known city whose last pool pick was removed goes to its city page
+  if (id && !city0 && byId.get(id)) return Response.redirect(`${SITE}${P(Lx, `/${pub(id)}`)}`, 301);
   if (!id || !city0) return null;
   const slug = pub(id);
   // T7.2/T7.3: de, fr, it, pt and da only for the translated cities; the rest keep the 301 to English

@@ -2,7 +2,7 @@
   "slug": "caen-france",
   "city": "Caen",
   "country": "France",
-  "checked": "2026-11-04",
+  "checked": "2027-01-01",
   "status": "ok",
   "best": "luxury",
   "bestReason_en": "Heated outdoor pool beside a terrace and garden, seasonal from April to October.",
@@ -45,34 +45,45 @@
         "gym": false,
         "alt": "https://static.cupid.travel/hotels/163916979.jpg",
         "th": 1
-      }
+      },
+      "geo": [
+        49.2015,
+        -0.35911
+      ]
     },
     "standard": null,
     "budget": {
-      "hotel": "Domitys - Les Robes d'Airain",
-      "stars": null,
+      "hotel": "Sure Hotel by Best Western Caen Memorial",
+      "stars": 3,
       "area": null,
       "bookingUrl": null,
       "website": null,
       "pool": {
         "kind": [
-          "indoor"
+          "outdoor"
         ],
         "lengthM": null,
-        "heated": null,
+        "heated": true,
         "hours": null,
-        "seasonal": null,
+        "seasonal": "Seasonal",
         "extras": [],
         "access": null
       },
-      "summary_en": "An aparthotel in Caen listed with an indoor pool, which can be used year-round. guest gives no pool details beyond this.",
-      "summary_es": "Aparthotel en Caen que figura con piscina cubierta, utilizable todo el año. guest no ofrece más detalles sobre la piscina.",
+      "summary_en": "Outdoor pool, heated, open in season. Guests rate the hotel 8.4 out of 10 across 1,646 reviews.",
+      "summary_es": "Piscina exterior, climatizada, abierta en temporada. Los huéspedes dan al hotel un 8,4 sobre 10 en 1646 opiniones.",
       "sources": [
-        "https://www.travelmyth.co.uk/Caen/Hotels/pool",
-        "https://www.travelmyth.co.uk/Caen/Hotels/pool-four_star"
+        "https://www.liteapi.travel/"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/536659289.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/536659338.jpg"
+      },
+      "geo": [
+        49.20092,
+        -0.38925
+      ]
     }
   }
 }

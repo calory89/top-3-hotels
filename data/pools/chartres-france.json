@@ -2,45 +2,14 @@
   "slug": "chartres-france",
   "city": "Chartres",
   "country": "France",
-  "checked": "2026-11-04",
+  "checked": "2027-01-01",
   "status": "ok",
-  "best": "luxury",
-  "bestReason_en": "Indoor heated pool in a city-centre aparthotel, usable all year, with a hot tub and fitness room.",
-  "bestReason_es": "Piscina cubierta y climatizada en un aparthotel del centro, utilizable todo el año, con jacuzzi y gimnasio.",
-  "luxuryNote": "No 5-star hotel with a pool in the city",
+  "best": null,
+  "bestReason_en": null,
+  "bestReason_es": null,
+  "luxuryNote": null,
   "tiers": {
-    "luxury": {
-      "hotel": "Résidence Services Séniors MONTANA CHARTRES",
-      "stars": 4,
-      "area": "Centre",
-      "bookingUrl": "https://www.booking.com/hotel/fr/residence-services-seniors-montana-chartres.html",
-      "website": "https://www.residences-montana.com/fr",
-      "pool": {
-        "kind": [
-          "indoor"
-        ],
-        "lengthM": null,
-        "heated": true,
-        "hours": null,
-        "seasonal": null,
-        "extras": [
-          "Hot tub",
-          "Fitness room"
-        ],
-        "access": null
-      },
-      "summary_en": "Heated indoor pool at this 4-star aparthotel in Chartres, with a hot tub and fitness room. Listed as usable all year.",
-      "summary_es": "Piscina cubierta y climatizada en este aparthotel de 4 estrellas en Chartres, con jacuzzi y gimnasio. Figura como disponible todo el año.",
-      "sources": [
-        "https://www.travelmyth.co.uk/Chartres/Hotels/pool-four_star",
-        "https://www.chartres-hotels.com/en/property/residence-services-seniors-montana.html",
-        "https://www.servicedapartment.com/france/chartres/9386845-r%C3%A9sidence-services-s%C3%A9niors-montana-chartres.html",
-        "https://www.facebook.com/p/Montana-Chartres-100078804580323/",
-        "https://www.booking.com/hotel/fr/residence-services-seniors-montana-chartres.html"
-      ],
-      "confidence": "medium",
-      "photo": null
-    },
+    "luxury": null,
     "standard": {
       "hotel": "Novotel Chartres",
       "stars": 4,

@@ -77,7 +77,14 @@
         "https://www.travelmyth.co.uk/Las-Vegas/Hotels/pool"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://q-xx.bstatic.com/xdata/images/hotel/max500/598218130.jpg?k=549880b69c7f18c4028c98f599afd6594d7e0edcb29f30e4bc8806b54e64c3d6&o=&a=8132308",
+        "gym": false
+      },
+      "geo": [
+        36.0921,
+        -115.17453
+      ]
     },
     "budget": {
       "hotel": "Hilton Vacation Club Cancun Resort Las Vegas",
@@ -111,7 +118,11 @@
         "gym": false,
         "alt": "https://static.cupid.travel/hotels/485513360.jpg",
         "th": 1
-      }
+      },
+      "geo": [
+        36.03795,
+        -115.17329
+      ]
     }
   }
 }

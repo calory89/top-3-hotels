@@ -2,7 +2,7 @@
   "slug": "tainan-taiwan",
   "city": "Tainan",
   "country": "Taiwan",
-  "checked": "2026-11-04",
+  "checked": "2027-01-01",
   "status": "ok",
   "best": "luxury",
   "bestReason_en": "Heated outdoor pool on the fourth floor, usable in winter, with guests praising its cleanliness.",
@@ -40,7 +40,11 @@
         "gym": false,
         "alt": "https://static.cupid.travel/hotels/ex_ef683edf_z.jpg",
         "th": 1
-      }
+      },
+      "geo": [
+        22.9876,
+        120.19898
+      ]
     },
     "standard": {
       "hotel": "Lakeshore Hotel Tainan",
@@ -79,35 +83,6 @@
         "th": 1
       }
     },
-    "budget": {
-      "hotel": "Yifeng Business Motel",
-      "stars": 3,
-      "area": "Yongkang District",
-      "bookingUrl": null,
-      "website": null,
-      "pool": {
-        "kind": [
-          "indoor",
-          "outdoor"
-        ],
-        "lengthM": null,
-        "heated": null,
-        "hours": null,
-        "seasonal": null,
-        "extras": [
-          "Pool umbrellas",
-          "Pool loungers"
-        ],
-        "access": null
-      },
-      "summary_en": "Indoor and outdoor pools with pool umbrellas and loungers at a 3-star business motel in Yongkang District.",
-      "summary_es": "Piscinas cubierta y al aire libre, con sombrillas y tumbonas, en un motel de negocios de 3 estrellas en el distrito de Yongkang.",
-      "sources": [
-        "https://www.travelmyth.co.uk/Tainan/Hotels/pool-three_star",
-        "https://www.hotels.com/ho683746816/yifeng-business-motel-tainan-taiwan/"
-      ],
-      "confidence": "low",
-      "photo": null
-    }
+    "budget": null
   }
 }

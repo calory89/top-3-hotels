@@ -2,7 +2,7 @@
   "slug": "baeza-spain",
   "city": "Baeza",
   "country": "Spain",
-  "checked": "2026-11-04",
+  "checked": "2027-01-01",
   "status": "ok",
   "best": "luxury",
   "bestReason_en": "Rooftop pool with views of the valley and mountains, used mainly in summer.",
@@ -42,7 +42,11 @@
         "gym": false,
         "alt": "https://static.cupid.travel/hotels/318317569.jpg",
         "th": 1
-      }
+      },
+      "geo": [
+        37.99166,
+        -3.47636
+      ]
     },
     "standard": {
       "hotel": "Hotel Puerta de la Luna",
@@ -80,33 +84,39 @@
       }
     },
     "budget": {
-      "hotel": "Las 6 llaves",
-      "stars": 3,
+      "hotel": "Hostal Aznaitin",
+      "stars": 2,
       "area": null,
       "bookingUrl": null,
       "website": null,
       "pool": {
         "kind": [
-          "outdoor"
+          "lap"
         ],
         "lengthM": null,
         "heated": null,
         "hours": null,
-        "seasonal": "Seasonal",
+        "seasonal": null,
         "extras": [
-          "Garden"
+          "Sun loungers"
         ],
         "access": null
       },
-      "summary_en": "Guest house in central Baeza with a seasonal outdoor pool and a garden.",
-      "summary_es": "Casa de huéspedes en el centro de Baeza con piscina exterior de temporada y jardín.",
+      "summary_en": "Swimming pool, with sun loungers. Guests rate the hotel 9.2 out of 10 across 36 reviews.",
+      "summary_es": "Piscina, con tumbonas. Los huéspedes dan al hotel un 9,2 sobre 10 en 36 opiniones.",
       "sources": [
-        "https://www.google.es/travel/hotels/entity/CgsI9f-67Ljm_rmHARAB",
-        "https://www.travelmyth.co.uk/Baeza/Hotels/pool-three_star",
-        "https://en.planetofhotels.com/spain/baeza/las-6-llaves"
+        "https://www.liteapi.travel/"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/607381774.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/226831987.jpg"
+      },
+      "geo": [
+        37.98922,
+        -3.47006
+      ]
     }
   }
 }

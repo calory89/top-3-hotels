@@ -2,7 +2,7 @@
   "slug": "atlixco-mexico",
   "city": "Atlixco",
   "country": "Mexico",
-  "checked": "2026-11-04",
+  "checked": "2027-01-01",
   "status": "ok",
   "best": "luxury",
   "bestReason_en": "Heated and outdoor pools with hot tubs and a sauna, set in a garden.",
@@ -84,40 +84,44 @@
         "gym": false,
         "alt": "https://static.cupid.travel/hotels/118120960.jpg",
         "th": 1
-      }
+      },
+      "geo": [
+        18.9299,
+        -98.41338
+      ]
     },
     "budget": {
-      "hotel": "Hotel Casa del Rio",
+      "hotel": "Hotel Rio Atlixco",
       "stars": 3,
       "area": null,
       "bookingUrl": null,
-      "website": "https://www.hotelcasadelrio.com.mx",
+      "website": null,
       "pool": {
-        "kind": [
-          "indoor",
-          "outdoor"
-        ],
+        "kind": [],
         "lengthM": null,
         "heated": null,
         "hours": null,
         "seasonal": null,
         "extras": [
-          "Jacuzzi",
-          "Children's pool",
-          "Spa",
-          "Sky bar"
+          "Sun loungers"
         ],
         "access": null
       },
-      "summary_en": "Has several pools, including outdoor pools and a partly covered one, plus a jacuzzi. A spa is also on site.",
-      "summary_es": "Cuenta con varias albercas, entre ellas al aire libre y una parcialmente techada, además de jacuzzi y spa.",
+      "summary_en": "Swimming pool, with sun loungers. Guests rate the hotel 7.4 out of 10 across 25 reviews.",
+      "summary_es": "Piscina, con tumbonas. Los huéspedes dan al hotel un 7,4 sobre 10 en 25 opiniones.",
       "sources": [
-        "https://www.travelmyth.co.uk/Atlixco/Hotels/pool-three_star",
-        "https://www.mexicodestinos.com/puebla/hoteles/casa-del-rio-hotel-spa.html",
-        "http://www.hotelesdepuebla.com/casadelriohotelspaatlixco.html"
+        "https://www.liteapi.travel/"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/402345814.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/375235411.jpg"
+      },
+      "geo": [
+        18.95648,
+        -98.37852
+      ]
     }
   }
 }

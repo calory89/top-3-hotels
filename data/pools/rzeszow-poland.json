@@ -2,7 +2,7 @@
   "slug": "rzeszow-poland",
   "city": "Rzeszów",
   "country": "Poland",
-  "checked": "2026-11-04",
+  "checked": "2027-01-01",
   "status": "ok",
   "best": "luxury",
   "bestReason_en": "Year-round heated outdoor pool with water attractions and a poolside cocktail bar.",
@@ -49,8 +49,8 @@
     },
     "standard": null,
     "budget": {
-      "hotel": "Apartament CZARNA PERŁA SPA",
-      "stars": null,
+      "hotel": "Hotel Wellness & Spa Nowy Dwór",
+      "stars": 3,
       "area": null,
       "bookingUrl": null,
       "website": null,
@@ -64,22 +64,27 @@
         "hours": null,
         "seasonal": null,
         "extras": [
+          "Pool bar",
           "Sauna",
-          "Hot tub",
-          "Kids pool",
-          "Terrace",
-          "Garden"
+          "Spa"
         ],
         "access": null
       },
-      "summary_en": "One-bedroom apartment with an indoor swimming pool, a hot tub and a sauna. A children's pool and a plunge pool are also listed.",
-      "summary_es": "Apartamento de un dormitorio con piscina cubierta, jacuzzi y sauna. También figuran una piscina infantil y una piscina de inmersión.",
+      "summary_en": "Indoor pool, with pool bar, sauna and spa. Guests rate the hotel 8.8 out of 10 across 1,278 reviews.",
+      "summary_es": "Piscina cubierta, con bar en la piscina, sauna y spa. Los huéspedes dan al hotel un 8,8 sobre 10 en 1278 opiniones.",
       "sources": [
-        "https://www.booking.com/spa/city/pl/rzeszow.pl.html",
-        "https://www.booking.com/pool/city/pl/rzeszow.html"
+        "https://www.liteapi.travel/"
       ],
-      "confidence": "medium",
-      "photo": null
+      "confidence": "low",
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/103306284.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/258472594.jpg"
+      },
+      "geo": [
+        50.06706,
+        21.92208
+      ]
     }
   }
 }

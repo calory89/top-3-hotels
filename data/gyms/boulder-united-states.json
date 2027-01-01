@@ -2,16 +2,16 @@
   "slug": "boulder-united-states",
   "city": "Boulder",
   "country": "United States",
-  "checked": "2026-11-02",
+  "checked": "2027-01-01",
   "status": "ok",
   "best": "luxury",
-  "bestReason_en": "Fitness centre plus indoor and outdoor pools and a 12-room spa with sauna and steam room.",
-  "bestReason_es": "Gimnasio con piscinas cubierta y exterior y un spa de 12 cabinas con sauna y baño de vapor.",
-  "luxuryNote": null,
+  "bestReason_en": "Fitness centre in the hotel, plus pool. Guests rate the hotel 9 out of 10 across 538 reviews.",
+  "bestReason_es": "Gimnasio en el hotel, más piscina. Los huéspedes dan al hotel un 9 sobre 10 en 538 opiniones.",
+  "luxuryNote": "No 5-star hotel with a gym in the city",
   "tiers": {
     "luxury": {
-      "hotel": "St Julien Hotel & Spa",
-      "stars": 5,
+      "hotel": "Embassy Suites By Hilton Boulder",
+      "stars": 4,
       "area": null,
       "bookingUrl": null,
       "website": null,
@@ -20,23 +20,25 @@
         "hours": null,
         "equipment": [],
         "extras": [
-          "Indoor pool",
-          "Outdoor pool",
-          "Spa with 12 treatment rooms",
-          "Sauna",
-          "Steam room",
-          "Hot tub"
+          "Pool"
         ],
         "access": null
       },
-      "summary_en": "Fitness centre backed by indoor and outdoor pools and a spa with 12 treatment rooms, sauna, steam room and hot tub.",
-      "summary_es": "Gimnasio complementado con piscinas cubierta y exterior y un spa de 12 cabinas con sauna, baño de vapor y jacuzzi.",
+      "summary_en": "Fitness centre in the hotel, plus pool. Guests rate the hotel 9 out of 10 across 538 reviews.",
+      "summary_es": "Gimnasio en el hotel, más piscina. Los huéspedes dan al hotel un 9 sobre 10 en 538 opiniones.",
       "sources": [
-        "https://www.hotels.com/ho38107936/",
-        "https://www.expedia.com/Boulder-Hotels-St-Julien-Hotel-And-Spa.h1159623.Hotel-Information"
+        "https://www.liteapi.travel/"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/484881760.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/484881771.jpg"
+      },
+      "geo": [
+        40.018,
+        -105.26021
+      ]
     },
     "standard": {
       "hotel": "Boulder Marriott",

@@ -2,7 +2,7 @@
   "slug": "munster-germany",
   "city": "Münster",
   "country": "Germany",
-  "checked": "2026-11-04",
+  "checked": "2027-01-01",
   "status": "ok",
   "best": "luxury",
   "bestReason_en": "Indoor heated pool open all year, with a sauna and whirlpool in the spa area.",
@@ -81,35 +81,12 @@
         "gym": false,
         "alt": "https://static.cupid.travel/hotels/499416180.jpg",
         "th": 1
-      }
-    },
-    "budget": {
-      "hotel": "Weberhof-Münster 2",
-      "stars": null,
-      "area": null,
-      "bookingUrl": null,
-      "website": null,
-      "pool": {
-        "kind": [
-          "outdoor"
-        ],
-        "lengthM": null,
-        "heated": null,
-        "hours": null,
-        "seasonal": null,
-        "extras": [
-          "Garden",
-          "Terrace"
-        ],
-        "access": null
       },
-      "summary_en": "Recently renovated apartment in Münster with a seasonal outdoor swimming pool and a garden.",
-      "summary_es": "Apartamento reformado recientemente en Münster, con piscina exterior de temporada y jardín.",
-      "sources": [
-        "https://www.booking.com/pool/city/de/munster.de.html"
-      ],
-      "confidence": "low",
-      "photo": null
-    }
+      "geo": [
+        52.01661,
+        7.69031
+      ]
+    },
+    "budget": null
   }
 }

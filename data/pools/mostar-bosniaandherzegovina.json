@@ -2,7 +2,7 @@
   "slug": "mostar-bosniaandherzegovina",
   "city": "Mostar",
   "country": "Bosnia and Herzegovina",
-  "checked": "2026-11-04",
+  "checked": "2027-01-01",
   "status": "ok",
   "best": "luxury",
   "bestReason_en": "Indoor heated pool inside the spa area, free for guests, with reviews that praise the pool.",
@@ -90,10 +90,10 @@
       }
     },
     "budget": {
-      "hotel": "City Apartments One",
+      "hotel": "Apple Line Appartments",
       "stars": 3,
-      "area": "Edge of the old town",
-      "bookingUrl": "https://www.booking.com/hotel/ba/city-apartment-one.html",
+      "area": null,
+      "bookingUrl": null,
       "website": null,
       "pool": {
         "kind": [
@@ -102,24 +102,25 @@
         "lengthM": null,
         "heated": null,
         "hours": null,
-        "seasonal": "Seasonal outdoor pool, winter closure listed for 2025-2026",
-        "extras": [
-          "Garden",
-          "Sun loungers",
-          "Sun umbrellas"
-        ],
-        "access": "Free for guests"
+        "seasonal": "Seasonal",
+        "extras": [],
+        "access": null
       },
-      "summary_en": "Small outdoor pool in a garden courtyard, free to use. The listing shows a winter closure for 2025-2026, so check current opening before booking.",
-      "summary_es": "Pequeña piscina exterior en un patio ajardinado, de uso gratuito. El anuncio indica un cierre invernal en 2025-2026, así que conviene confirmar si está abierta antes de reservar.",
+      "summary_en": "Outdoor pool, open in season. Guests rate the hotel 8.8 out of 10 across 821 reviews.",
+      "summary_es": "Piscina exterior, abierta en temporada. Los huéspedes dan al hotel un 8,8 sobre 10 en 821 opiniones.",
       "sources": [
-        "https://www.travelmyth.co.uk/Mostar/Hotels/pool-three_star",
-        "https://www.booking.com/hotel/ba/city-apartment-one.html",
-        "https://www.bedandbreakfast.eu/en/a/jaMEHSQlTBQf/city-apartment-one",
-        "https://www.hotel.com.au/mostar/city-apartment-one.htm"
+        "https://www.liteapi.travel/"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/496305121.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/496295476.jpg"
+      },
+      "geo": [
+        43.32805,
+        17.81696
+      ]
     }
   }
 }

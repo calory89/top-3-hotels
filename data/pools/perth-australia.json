@@ -2,7 +2,7 @@
   "slug": "perth-australia",
   "city": "Perth",
   "country": "Australia",
-  "checked": "2026-11-04",
+  "checked": "2027-01-01",
   "status": "ok",
   "best": "luxury",
   "bestReason_en": "Several pools, including heated lagoon-style pools with poolside dining and city views.",
@@ -45,7 +45,11 @@
         "gym": false,
         "alt": "https://static.cupid.travel/hotels/99652168.jpg",
         "th": 1
-      }
+      },
+      "geo": [
+        -31.95906,
+        115.89404
+      ]
     },
     "standard": {
       "hotel": "Doubletree By Hilton Perth Northbridge",
@@ -79,10 +83,14 @@
         "gym": false,
         "alt": "https://static.cupid.travel/hotels/483822659.jpg",
         "th": 1
-      }
+      },
+      "geo": [
+        -31.94828,
+        115.85839
+      ]
     },
     "budget": {
-      "hotel": "Falls Retreat Bed & Breakfast",
+      "hotel": "Sanno Marracoonda Perth Airport Hotel",
       "stars": 3,
       "area": null,
       "bookingUrl": null,
@@ -92,19 +100,27 @@
           "outdoor"
         ],
         "lengthM": null,
-        "heated": true,
+        "heated": null,
         "hours": null,
         "seasonal": null,
         "extras": [],
         "access": null
       },
-      "summary_en": "Listed as a three-star bed and breakfast with a heated outdoor pool. No further pool details were confirmed.",
-      "summary_es": "Figura como un bed and breakfast de tres estrellas con piscina exterior climatizada.",
+      "summary_en": "Outdoor pool. Guests rate the hotel 7.8 out of 10 across 7,561 reviews.",
+      "summary_es": "Piscina exterior. Los huéspedes dan al hotel un 7,8 sobre 10 en 7561 opiniones.",
       "sources": [
-        "https://www.travelmyth.co.uk/Perth/Hotels/pool-three_star"
+        "https://www.liteapi.travel/"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/54350434.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/120815420.jpg"
+      },
+      "geo": [
+        -31.93336,
+        115.94341
+      ]
     }
   }
 }

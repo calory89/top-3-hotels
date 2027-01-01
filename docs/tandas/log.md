@@ -333,3 +333,12 @@ Publicado por `claude-ops` (`data/g100/worker.js` + `jobs/t3g_deploy.py`, commit
 - src/seo/events.ts: Sapporo, ISE, Viareggio, Niza, Nueva Orleans, Basilea, Cheltenham, Grand National, Jerez, Kings Day, Patios de Cordoba, maraton de Copenhague, Roland-Garros, Primavera Sound, Le Mans, Verona, Hogueras, Wimbledon y Montreux, con fuente oficial.
 - El boton con las fechas del evento va arriba. Fecha de revision por evento. Fuera la edicion 2026 de la maraton de Valencia (fallaba events_check).
 - OJO: generar las imagenes (tools/t11/event-og.mjs) ANTES del build final: el Worker lleva la lista de archivos publicos.
+
+## 1-ene-2027 · todos los hoteles con foto y botón de Booking en piscinas y gimnasios
+
+- Los 130 hoteles sin foto: 40 con la suya (Booking.com y LiteAPI), 43 picks cambiadas por un hotel real de la misma ciudad y categoría (piscina o gimnasio comprobado en la ficha de LiteAPI, nota y opiniones), 47 retiradas porque no había ninguno comprobable (eran residencias de mayores, apartamentos sueltos, campings u hoteles de otro pueblo). /gyms/san-jose-united-states tenía 3 hoteles de Costa Rica.
+- /varanasi: el hotel económico ya no está en Booking.com; ahora Hotel Ananya Inn (`overrides.json`, con sus fechas de referencia `ci`/`co`).
+- 1.300 picks sin botón de Booking ahora lo tienen, por coordenadas (`bkNear`, ver docs/booking-links.md).
+- /pools/cremona y /pools/liepaja se quedan sin picks: 301 a la ciudad. `q-xx.bstatic.com/...&a=` son fotos del conector de Booking: no tocar la URL.
+- Worker v27w8: /journal/sitemap.xml en el índice de sitemaps (Google no conocía el artículo del blog), uploadDate de los vídeos con zona horaria, `/api/hphoto` con coordenadas, servicios y `near=1`.
+- Auditoría local: 3.783 páginas de piscinas, gimnasios y ciudades y 3.380 fichas: 0 sin foto, 0 repetidas.

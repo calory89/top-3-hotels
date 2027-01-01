@@ -2,7 +2,7 @@
   "slug": "nottingham-united-kingdom",
   "city": "Nottingham",
   "country": "United Kingdom",
-  "checked": "2026-11-04",
+  "checked": "2027-01-01",
   "status": "ok",
   "best": "luxury",
   "bestReason_en": "Heated indoor pool in the city centre with lap lanes, a spa pool and steam room, free for guests.",
@@ -44,7 +44,11 @@
         "gym": false,
         "alt": "https://static.cupid.travel/hotels/273379895.jpg",
         "th": 1
-      }
+      },
+      "geo": [
+        52.9553,
+        -1.15378
+      ]
     },
     "standard": {
       "hotel": "Nottingham Belfry Hotel & Spa",
@@ -79,32 +83,12 @@
         "gym": false,
         "alt": "https://static.cupid.travel/hotels/597000738.jpg",
         "th": 1
-      }
-    },
-    "budget": {
-      "hotel": "Bonnie's Shepherd's Hut - Wellness & Hot Tub",
-      "stars": 3,
-      "area": null,
-      "bookingUrl": null,
-      "website": null,
-      "pool": {
-        "kind": [],
-        "lengthM": null,
-        "heated": null,
-        "hours": null,
-        "seasonal": null,
-        "extras": [
-          "Hot tub"
-        ],
-        "access": null
       },
-      "summary_en": "Vacation home listed as 3-star with a swimming pool and a hot tub.",
-      "summary_es": "Casa vacacional de 3 estrellas con piscina y jacuzzi según el listado.",
-      "sources": [
-        "https://www.travelmyth.co.uk/Nottingham/Hotels/pool"
-      ],
-      "confidence": "low",
-      "photo": null
-    }
+      "geo": [
+        52.98134,
+        -1.23611
+      ]
+    },
+    "budget": null
   }
 }

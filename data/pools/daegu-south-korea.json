@@ -2,7 +2,7 @@
   "slug": "daegu-south-korea",
   "city": "Daegu",
   "country": "South Korea",
-  "checked": "2026-11-04",
+  "checked": "2027-01-01",
   "status": "ok",
   "best": "luxury",
   "bestReason_en": "Rooftop infinity pool on the 24th floor, 25 metres long, plus an indoor pool; the rooftop pool runs in summer only.",
@@ -81,32 +81,12 @@
         "gym": false,
         "alt": "https://static.cupid.travel/hotels/427275674.jpg",
         "th": 1
-      }
-    },
-    "budget": {
-      "hotel": "대구 2월 호텔 동성로점",
-      "stars": 3,
-      "area": null,
-      "bookingUrl": null,
-      "website": null,
-      "pool": {
-        "kind": [
-          "outdoor"
-        ],
-        "lengthM": null,
-        "heated": null,
-        "hours": null,
-        "seasonal": null,
-        "extras": [],
-        "access": null
       },
-      "summary_en": "An outdoor pool is listed at this 3-star hotel.",
-      "summary_es": "Este hotel de 3 estrellas tiene una piscina exterior. No se han confirmado horarios, temporada ni acceso.",
-      "sources": [
-        "https://www.travelmyth.co.uk/Daegu/Hotels/pool-three_star"
-      ],
-      "confidence": "low",
-      "photo": null
-    }
+      "geo": [
+        35.82447,
+        128.61978
+      ]
+    },
+    "budget": null
   }
 }

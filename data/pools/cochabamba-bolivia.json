@@ -2,7 +2,7 @@
   "slug": "cochabamba-bolivia",
   "city": "Cochabamba",
   "country": "Bolivia",
-  "checked": "2026-11-04",
+  "checked": "2027-01-01",
   "status": "ok",
   "best": "luxury",
   "bestReason_en": "Heated pool with a water slide, set beside the garden of a heritage hotel in La Recoleta.",
@@ -74,35 +74,12 @@
         "gym": false,
         "alt": "https://static.cupid.travel/hotels/604177494.jpg",
         "th": 1
-      }
-    },
-    "budget": {
-      "hotel": "Apartasuites By Gran Hotel Cochabamba",
-      "stars": 3,
-      "area": null,
-      "bookingUrl": null,
-      "website": null,
-      "pool": {
-        "kind": [
-          "outdoor"
-        ],
-        "lengthM": null,
-        "heated": null,
-        "hours": null,
-        "seasonal": null,
-        "extras": [
-          "Children's pool"
-        ],
-        "access": null
       },
-      "summary_en": "Has an outdoor pool and a separate children's pool at this aparthotel. guest lists it under its 3-star category.",
-      "summary_es": "Cuenta con una piscina al aire libre y otra para niños en este aparthotel. guest lo incluye en su categoría de 3 estrellas.",
-      "sources": [
-        "https://www.travelmyth.co.uk/Cochabamba/Hotels/pool-three_star",
-        "https://www.lodging-world.com/bl/hotels/apartasuites-by-gran-hotel-cochabamba-in-cochabamba-93966954"
-      ],
-      "confidence": "low",
-      "photo": null
-    }
+      "geo": [
+        -17.34628,
+        -66.23125
+      ]
+    },
+    "budget": null
   }
 }

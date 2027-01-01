@@ -74,7 +74,11 @@
         "gym": false,
         "alt": "https://static.cupid.travel/hotels/ex_fc554ef5_z.jpg",
         "th": 1
-      }
+      },
+      "geo": [
+        26.84329,
+        75.79442
+      ]
     },
     "budget": {
       "hotel": "Ikaki Niwas - A Heritage Boutique Hotel",
@@ -99,7 +103,14 @@
         "https://www.travelmyth.co.uk/Jaipur/Hotels/pool-three_star"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://q-xx.bstatic.com/xdata/images/hotel/max500/157058426.jpg?k=22a929a81ae8196fe46b9d2c38650988a626042e2586fb2dfcee01770bbe667e&o=&a=8132308",
+        "gym": false
+      },
+      "geo": [
+        26.88593,
+        75.8293
+      ]
     }
   }
 }

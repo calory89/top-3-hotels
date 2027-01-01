@@ -2,7 +2,7 @@
   "slug": "new-delhi-india",
   "city": "New Delhi",
   "country": "India",
-  "checked": "2026-11-04",
+  "checked": "2027-01-01",
   "status": "ok",
   "best": "luxury",
   "bestReason_en": "Rooftop and infinity pools with city views, and a heated pool among its options.",
@@ -73,32 +73,46 @@
         "gym": false,
         "alt": "https://static.cupid.travel/hotels/491981655.jpg",
         "th": 1
-      }
+      },
+      "geo": [
+        28.52806,
+        77.21822
+      ]
     },
     "budget": {
-      "hotel": "Green Lotus Airport Hotel",
+      "hotel": "Four Points by Sheraton New Delhi, Airport Highway",
       "stars": 3,
       "area": null,
       "bookingUrl": null,
       "website": null,
       "pool": {
         "kind": [
-          "indoor"
+          "outdoor"
         ],
         "lengthM": null,
         "heated": null,
         "hours": null,
         "seasonal": null,
-        "extras": [],
+        "extras": [
+          "Kids' pool"
+        ],
         "access": null
       },
-      "summary_en": "Indoor pool listed for this 3-star hotel.",
-      "summary_es": "Piscina cubierta de este hotel de 3 estrellas.",
+      "summary_en": "Outdoor pool, with kids' pool. Guests rate the hotel 8.7 out of 10 across 525 reviews.",
+      "summary_es": "Piscina exterior, con piscina infantil. Los huéspedes dan al hotel un 8,7 sobre 10 en 525 opiniones.",
       "sources": [
-        "https://www.travelmyth.co.uk/New-Delhi/Hotels/pool-three_star"
+        "https://www.liteapi.travel/"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/490224293.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/468133588.jpg"
+      },
+      "geo": [
+        28.52846,
+        77.10019
+      ]
     }
   }
 }

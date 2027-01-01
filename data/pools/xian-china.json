@@ -2,7 +2,7 @@
   "slug": "xian-china",
   "city": "Xi’an",
   "country": "China",
-  "checked": "2026-11-04",
+  "checked": "2027-01-01",
   "status": "ok",
   "best": "luxury",
   "bestReason_en": "Heated indoor infinity pool with city views, free for guests.",
@@ -42,7 +42,11 @@
         "gym": false,
         "alt": "https://static.cupid.travel/hotels/495552112.jpg",
         "th": 1
-      }
+      },
+      "geo": [
+        34.33831,
+        108.93631
+      ]
     },
     "standard": {
       "hotel": "Chateau Star River Xian",
@@ -78,32 +82,12 @@
         "gym": false,
         "alt": "https://static.cupid.travel/hotels/204835927.jpg",
         "th": 1
-      }
-    },
-    "budget": {
-      "hotel": "Grand Goodworld Hotel",
-      "stars": 3,
-      "area": null,
-      "bookingUrl": null,
-      "website": null,
-      "pool": {
-        "kind": [
-          "indoor"
-        ],
-        "lengthM": null,
-        "heated": null,
-        "hours": null,
-        "seasonal": null,
-        "extras": [],
-        "access": null
       },
-      "summary_en": "Indoor swimming pool at a 3-star hotel in Xi'an.",
-      "summary_es": "Piscina cubierta en un hotel de 3 estrellas en Xi'an.",
-      "sources": [
-        "https://www.travelmyth.com/Xi-an/Hotels/three_star"
-      ],
-      "confidence": "low",
-      "photo": null
-    }
+      "geo": [
+        34.38708,
+        108.83728
+      ]
+    },
+    "budget": null
   }
 }

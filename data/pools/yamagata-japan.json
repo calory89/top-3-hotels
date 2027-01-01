@@ -2,7 +2,7 @@
   "slug": "yamagata-japan",
   "city": "Yamagata",
   "country": "Japan",
-  "checked": "2026-11-04",
+  "checked": "2027-01-01",
   "status": "ok",
   "best": "luxury",
   "bestReason_en": "Seasonal indoor pool at a Zao Onsen hotel with on-site hot spring baths, the only pool hotel with a 4-star rating I could confirm in the city.",
@@ -41,36 +41,13 @@
         "gym": false,
         "alt": "https://static.cupid.travel/hotels/133031904.jpg",
         "th": 1
-      }
+      },
+      "geo": [
+        38.16125,
+        140.39396
+      ]
     },
     "standard": null,
-    "budget": {
-      "hotel": "Sakaiya Mori No Hotel Wald Berg",
-      "stars": 2.5,
-      "area": null,
-      "bookingUrl": null,
-      "website": null,
-      "pool": {
-        "kind": [],
-        "lengthM": null,
-        "heated": null,
-        "hours": null,
-        "seasonal": null,
-        "extras": [
-          "Jacuzzi",
-          "Sauna",
-          "Bar"
-        ],
-        "access": null
-      },
-      "summary_en": "Lodge with a swimming pool, jacuzzi and sauna.",
-      "summary_es": "Alojamiento con piscina, jacuzzi y sauna.",
-      "sources": [
-        "https://www.cozycozy.com/gb/yamagata-hotels",
-        "https://www.cozycozy.com/us/yamagata-hotels"
-      ],
-      "confidence": "low",
-      "photo": null
-    }
+    "budget": null
   }
 }

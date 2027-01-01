@@ -48,7 +48,11 @@
         "gym": true,
         "alt": "https://static.cupid.travel/hotels/417055576.jpg",
         "th": 1
-      }
+      },
+      "geo": [
+        37.08983,
+        -8.16742
+      ]
     },
     "standard": {
       "hotel": "Vila Gale Cerro Alagoa",
@@ -80,7 +84,14 @@
         "https://www.albufeira-hotels365.com/en/4-stars/"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://q-xx.bstatic.com/xdata/images/hotel/max500/308183933.jpg?k=9bf6ee5d0384286c5de7af1361ffeab9a3cfc45fad16f1679c8c2aa19d1c91f4&o=&a=8132308",
+        "gym": false
+      },
+      "geo": [
+        37.09038,
+        -8.2439
+      ]
     },
     "budget": {
       "hotel": "Cerro Da Marina Hotel - Adults Only",
@@ -113,7 +124,11 @@
         "gym": false,
         "alt": "https://static.cupid.travel/hotels/283885672.jpg",
         "th": 1
-      }
+      },
+      "geo": [
+        37.08739,
+        -8.261
+      ]
     }
   }
 }

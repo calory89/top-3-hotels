@@ -2,7 +2,7 @@
   "slug": "koobrzeg-poland",
   "city": "Kołobrzeg",
   "country": "Poland",
-  "checked": "2026-11-04",
+  "checked": "2027-01-01",
   "status": "ok",
   "best": "luxury",
   "bestReason_en": "Indoor pool with lap lanes, plus saunas and steam baths in the pool complex.",
@@ -83,17 +83,22 @@
         "gym": false,
         "alt": "https://static.cupid.travel/hotels/256187463.jpg",
         "th": 1
-      }
+      },
+      "geo": [
+        54.18634,
+        15.5889
+      ]
     },
     "budget": {
-      "hotel": "Apartament Royal Solny Resort",
+      "hotel": "SeaPark Hotel Wellness & Spa",
       "stars": 3,
       "area": null,
       "bookingUrl": null,
       "website": null,
       "pool": {
         "kind": [
-          "indoor"
+          "indoor",
+          "plunge"
         ],
         "lengthM": null,
         "heated": true,
@@ -101,17 +106,25 @@
         "seasonal": null,
         "extras": [
           "Sauna",
-          "SPA"
+          "Spa"
         ],
         "access": null
       },
-      "summary_en": "Heated indoor pool in an aparthotel unit at Solny Resort, with a sauna and SPA.",
-      "summary_es": "Piscina cubierta climatizada en un apartamento del Solny Resort, con sauna y spa.",
+      "summary_en": "Indoor pool, heated, with sauna and spa. Guests rate the hotel 8.7 out of 10 across 1,426 reviews.",
+      "summary_es": "Piscina cubierta, climatizada, con sauna y spa. Los huéspedes dan al hotel un 8,7 sobre 10 en 1426 opiniones.",
       "sources": [
-        "https://www.travelmyth.co.uk/Kołobrzeg/Hotels/pool-three_star"
+        "https://www.liteapi.travel/"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/492679769.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/305586063.jpg"
+      },
+      "geo": [
+        54.18381,
+        15.5755
+      ]
     }
   }
 }

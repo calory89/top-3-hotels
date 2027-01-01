@@ -80,7 +80,11 @@
         "gym": false,
         "alt": "https://static.cupid.travel/hotels/ex_c9c081dc_z.jpg",
         "th": 1
-      }
+      },
+      "geo": [
+        43.12789,
+        3.0559
+      ]
     },
     "budget": {
       "hotel": "Château Catherine de Montgolfier",
@@ -108,7 +112,14 @@
         "https://www.travelmyth.co.uk/Narbonne/Hotels/Chateau-Catherine-de-Montgolfier-BB-et-Gites-Piscine-Domaine-viticole-bio-avec-degustation_tmid286123"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://q-xx.bstatic.com/xdata/images/hotel/max500/472072501.jpg?k=cf020817d727f0721690c645a7d4eed5231e351cf7c5af0bbf3a7ccc17aa8124&o=&a=8132308",
+        "gym": false
+      },
+      "geo": [
+        43.17586,
+        3.11235
+      ]
     }
   }
 }

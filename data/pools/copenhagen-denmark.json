@@ -34,7 +34,14 @@
         "https://www.booking.com/fivestars/city/dk/copenhagen.html"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://q-xx.bstatic.com/xdata/images/hotel/max500/902029379.jpg?k=20a3cb746fe901b4732c23d3260cb64800b38c7457771c83700a847b3791b8da&o=&a=8132308",
+        "gym": false
+      },
+      "geo": [
+        55.6804,
+        12.56123
+      ]
     },
     "standard": {
       "hotel": "Bryggen Guldsmeden",
@@ -64,7 +71,11 @@
         "gym": false,
         "alt": "https://static.cupid.travel/hotels/619983716.jpg",
         "th": 1
-      }
+      },
+      "geo": [
+        55.66255,
+        12.57894
+      ]
     },
     "budget": {
       "hotel": "CPH Hotel",
@@ -96,7 +107,11 @@
         "gym": false,
         "alt": "https://static.cupid.travel/hotels/264812673.jpg",
         "th": 1
-      }
+      },
+      "geo": [
+        55.66872,
+        12.56475
+      ]
     }
   }
 }

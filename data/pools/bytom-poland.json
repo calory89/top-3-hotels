@@ -41,7 +41,11 @@
         "https://www.hotelscombined.com/Hotel/Hotel_Lantier.htm"
       ],
       "confidence": "medium",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_a4e5c1c2_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_e35b14c1_z.jpg"
+      }
     },
     "standard": null,
     "budget": {
@@ -72,7 +76,11 @@
         "gym": false,
         "alt": "https://static.cupid.travel/hotels/385732164.jpg",
         "th": 1
-      }
+      },
+      "geo": [
+        50.32858,
+        18.93153
+      ]
     }
   }
 }

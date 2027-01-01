@@ -2,7 +2,7 @@
   "slug": "riyadh-saudiarabia",
   "city": "Riyadh",
   "country": "Saudi Arabia",
-  "checked": "2026-11-04",
+  "checked": "2027-01-01",
   "status": "ok",
   "best": "luxury",
   "bestReason_en": "Indoor heated pool under a domed ceiling with garden views, open all year.",
@@ -78,10 +78,14 @@
         "gym": false,
         "alt": "https://static.cupid.travel/hotels/186184356.jpg",
         "th": 1
-      }
+      },
+      "geo": [
+        24.68442,
+        46.62537
+      ]
     },
     "budget": {
-      "hotel": "Qaser Alhamra Hotel Riyadh",
+      "hotel": "Aber Al Takhassusi",
       "stars": 3,
       "area": null,
       "bookingUrl": null,
@@ -91,21 +95,30 @@
           "indoor"
         ],
         "lengthM": null,
-        "heated": true,
+        "heated": null,
         "hours": null,
         "seasonal": null,
         "extras": [
-          "Family-friendly setting"
+          "Sauna",
+          "Spa"
         ],
         "access": null
       },
-      "summary_en": "Indoor heated pool that reviewers call large and clean, though it can get crowded during children's swimming lessons.",
-      "summary_es": "Piscina cubierta y climatizada, descrita como grande y limpia, aunque puede llenarse durante las clases de natación infantiles.",
+      "summary_en": "Indoor pool, with sauna and spa. Guests rate the hotel 8.9 out of 10 across 2,514 reviews.",
+      "summary_es": "Piscina cubierta, con sauna y spa. Los huéspedes dan al hotel un 8,9 sobre 10 en 2514 opiniones.",
       "sources": [
-        "https://www.travelmyth.co.uk/Riyadh/Hotels/pool-three_star"
+        "https://www.liteapi.travel/"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/296540878.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/296541011.jpg"
+      },
+      "geo": [
+        24.66656,
+        46.68342
+      ]
     }
   }
 }

@@ -12,6 +12,9 @@ Todos los enlaces salen por el deep link de CJ (programa Booking.com North Ameri
 - Ciudades nuevas y páginas del Worker `top3-live`: las construye `gcj()` del Worker con la ruta de Booking guardada en KV; sids `t3nc`, `t3vs`, `t3sticky`, `t3home`, etc. (fuente en claude-ops `data/g100/worker.js`).
 - Se quitan siempre `aid` y `label` de la URL original.
 
+## Hoteles sin ficha conocida en Booking (1-ene-2027)
+Las picks de /pools y /gyms sin URL de Booking pero con coordenadas comprobadas (`geo: [lat, lng]` en data/pools y data/gyms) llevan `bkNear()`: búsqueda `dest_type=latlong`, radio 1, solo hoteles, el más cercano primero. El hotel sale el primero si tiene habitaciones en esas fechas, y la tarjeta lo explica. Nunca `ss=` (rebota a la portada). Sin coordenadas: web del hotel o ningún botón.
+
 ## sid por plantilla y posición (origen)
 | sid | Dónde |
 |---|---|

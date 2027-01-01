@@ -2,7 +2,7 @@
   "slug": "shenzhen-china",
   "city": "Shenzhen",
   "country": "China",
-  "checked": "2026-11-04",
+  "checked": "2027-01-01",
   "status": "ok",
   "best": "luxury",
   "bestReason_en": "Five pools on a beachfront site, including an ocean-facing infinity pool and a children's pool with slides.",
@@ -45,7 +45,11 @@
         "gym": false,
         "alt": "https://static.cupid.travel/hotels/323344025.jpg",
         "th": 1
-      }
+      },
+      "geo": [
+        22.59779,
+        114.31466
+      ]
     },
     "standard": {
       "hotel": "Holiday Inn Shenzhen Donghua by IHG",
@@ -77,32 +81,12 @@
         "gym": false,
         "alt": "https://static.cupid.travel/hotels/531513042.jpg",
         "th": 1
-      }
-    },
-    "budget": {
-      "hotel": "Bossfield",
-      "stars": 3,
-      "area": null,
-      "bookingUrl": null,
-      "website": null,
-      "pool": {
-        "kind": [
-          "indoor"
-        ],
-        "lengthM": null,
-        "heated": null,
-        "hours": null,
-        "seasonal": null,
-        "extras": [],
-        "access": null
       },
-      "summary_en": "Indoor pool at this 3-star hotel.",
-      "summary_es": "Piscina cubierta en este hotel de 3 estrellas.",
-      "sources": [
-        "https://www.travelmyth.co.uk/Shenzhen/Hotels/pool-three_star"
-      ],
-      "confidence": "low",
-      "photo": null
-    }
+      "geo": [
+        22.52135,
+        113.92836
+      ]
+    },
+    "budget": null
   }
 }

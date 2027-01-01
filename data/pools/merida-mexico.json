@@ -2,7 +2,7 @@
   "slug": "merida-mexico",
   "city": "Mérida",
   "country": "Mexico",
-  "checked": "2026-11-04",
+  "checked": "2027-01-01",
   "status": "ok",
   "best": "luxury",
   "bestReason_en": "Rooftop pool at a 5-star hotel in Mérida.",
@@ -37,7 +37,11 @@
         "gym": false,
         "alt": "https://static.cupid.travel/hotels/259147312.jpg",
         "th": 1
-      }
+      },
+      "geo": [
+        20.98682,
+        -89.62532
+      ]
     },
     "standard": {
       "hotel": "Mérida Santiago Hotel Boutique",
@@ -70,16 +74,21 @@
         "gym": false,
         "alt": "https://static.cupid.travel/hotels/ex_a1728263_z.jpg",
         "th": 1
-      }
+      },
+      "geo": [
+        20.97094,
+        -89.6324
+      ]
     },
     "budget": {
-      "hotel": "Hacienda Maria Elena Yucatán",
+      "hotel": "Courtyard by Marriott Merida Downtown",
       "stars": 3,
       "area": null,
       "bookingUrl": null,
       "website": null,
       "pool": {
         "kind": [
+          "rooftop",
           "outdoor"
         ],
         "lengthM": null,
@@ -87,18 +96,25 @@
         "hours": null,
         "seasonal": null,
         "extras": [
-          "Swim-up bar",
-          "Free pool cabanas"
+          "Pool bar"
         ],
-        "access": "Free pool cabanas for guests"
+        "access": null
       },
-      "summary_en": "Outdoor pool with a swim-up bar and complimentary pool cabanas, listed as a 3-star hotel.",
-      "summary_es": "Piscina exterior con bar de acceso desde el agua y cabañas de piscina gratuitas, en un hotel de 3 estrellas.",
+      "summary_en": "Rooftop pool, with pool bar. Guests rate the hotel 9.1 out of 10 across 704 reviews.",
+      "summary_es": "Piscina en la azotea, con bar en la piscina. Los huéspedes dan al hotel un 9,1 sobre 10 en 704 opiniones.",
       "sources": [
-        "https://www.expedia.co.uk/Merida-Hotels-Hotels-With-Pool.0-0-d6023536-tHotelswithPool.Travel-Guide-Filter-Hotels"
+        "https://www.liteapi.travel/"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/461647621.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/461647623.jpg"
+      },
+      "geo": [
+        20.98635,
+        -89.62166
+      ]
     }
   }
 }

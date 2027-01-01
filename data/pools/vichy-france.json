@@ -2,7 +2,7 @@
   "slug": "vichy-france",
   "city": "Vichy",
   "country": "France",
-  "checked": "2026-11-04",
+  "checked": "2027-01-01",
   "status": "ok",
   "best": "luxury",
   "bestReason_en": "Indoor and outdoor pools plus a rooftop pool with park views, though reviews say the pool area needs renovation.",
@@ -80,33 +80,44 @@
         "gym": false,
         "alt": "https://static.cupid.travel/hotels/38144089.jpg",
         "th": 1
-      }
+      },
+      "geo": [
+        46.12356,
+        3.41876
+      ]
     },
     "budget": {
-      "hotel": "Domitys La Fontaine du Roy",
-      "stars": null,
+      "hotel": "Le Pavillon d'Enghien, Vichy Centre",
+      "stars": 3,
       "area": null,
       "bookingUrl": null,
       "website": null,
       "pool": {
         "kind": [
-          "indoor"
+          "outdoor"
         ],
         "lengthM": null,
-        "heated": true,
+        "heated": null,
         "hours": null,
-        "seasonal": null,
+        "seasonal": "Seasonal",
         "extras": [],
         "access": null
       },
-      "summary_en": "An aparthotel in Vichy with a heated indoor pool. guest lists the pool, but no further pool details are published.",
-      "summary_es": "Aparthotel en Vichy con piscina interior climatizada. guest incluye la piscina, pero no publica más detalles sobre ella.",
+      "summary_en": "Outdoor pool, open in season. Guests rate the hotel 9.1 out of 10 across 61 reviews.",
+      "summary_es": "Piscina exterior, abierta en temporada. Los huéspedes dan al hotel un 9,1 sobre 10 en 61 opiniones.",
       "sources": [
-        "https://www.travelmyth.co.uk/Vichy/Hotels/pool",
-        "https://www.travelmyth.co.uk/Vichy/Hotels/pool-four_star"
+        "https://www.liteapi.travel/"
       ],
       "confidence": "low",
-      "photo": null
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/578484660.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/607186866.jpg"
+      },
+      "geo": [
+        46.12799,
+        3.41805
+      ]
     }
   }
 }

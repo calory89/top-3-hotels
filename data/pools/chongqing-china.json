@@ -2,11 +2,11 @@
   "slug": "chongqing-china",
   "city": "Chongqing",
   "country": "China",
-  "checked": "2026-11-04",
+  "checked": "2027-01-01",
   "status": "ok",
-  "best": "budget",
-  "bestReason_en": "Heated indoor infinity pool with Yangtze River views, plus a children's pool and jacuzzi, at an aparthotel.",
-  "bestReason_es": "Piscina cubierta climatizada tipo infinity con vistas al río Yangtsé, además de piscina infantil y jacuzzi, en un aparthotel.",
+  "best": null,
+  "bestReason_en": null,
+  "bestReason_es": null,
   "luxuryNote": null,
   "tiers": {
     "luxury": {
@@ -44,7 +44,11 @@
         "gym": false,
         "alt": "https://static.cupid.travel/hotels/ex_190a3a76_z.jpg",
         "th": 1
-      }
+      },
+      "geo": [
+        29.57158,
+        106.57069
+      ]
     },
     "standard": {
       "hotel": "Holiday Inn Chongqing High-Tech Zone by IHG",
@@ -79,40 +83,12 @@
         "gym": false,
         "alt": "https://static.cupid.travel/hotels/572000710.jpg",
         "th": 1
-      }
-    },
-    "budget": {
-      "hotel": "Ascott Nanbin Chongqing",
-      "stars": 3,
-      "area": "Nanbin Road, Nan'an",
-      "bookingUrl": "https://www.booking.com/hotel/cn/zhong-qing-ya-shi-ge-nan-bin-fu-wu-gong-yu.html",
-      "website": null,
-      "pool": {
-        "kind": [
-          "indoor",
-          "infinity"
-        ],
-        "lengthM": null,
-        "heated": true,
-        "hours": null,
-        "seasonal": null,
-        "extras": [
-          "Jacuzzi",
-          "Kids pool",
-          "Spa"
-        ],
-        "access": null
       },
-      "summary_en": "Heated indoor infinity pool with Yangtze River views, plus a children's pool and jacuzzi, in a serviced apartment building.",
-      "summary_es": "Piscina cubierta climatizada tipo infinity con vistas al río Yangtsé, además de piscina infantil y jacuzzi, en un edificio de apartamentos con servicio.",
-      "sources": [
-        "https://www.travelmyth.co.uk/Chongqing/Hotels/pool-three_star",
-        "https://www.booking.com/hotel/cn/zhong-qing-ya-shi-ge-nan-bin-fu-wu-gong-yu.html",
-        "https://www.ichongqing.info/hotel/ascott-nanbin-chongqing/",
-        "https://www.tripadvisor.com/Hotel_Review-g294213-d15647393-Reviews-Ascott_Nanbin_Chongqing-Chongqing.html"
-      ],
-      "confidence": "medium",
-      "photo": null
-    }
+      "geo": [
+        29.60063,
+        106.30377
+      ]
+    },
+    "budget": null
   }
 }

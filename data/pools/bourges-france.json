@@ -2,11 +2,11 @@
   "slug": "bourges-france",
   "city": "Bourges",
   "country": "France",
-  "checked": "2026-11-04",
+  "checked": "2027-01-01",
   "status": "ok",
   "best": "budget",
-  "bestReason_en": "Heated outdoor pool with a beach-style lounging area, open April to October, at a 3-star guest room.",
-  "bestReason_es": "Piscina exterior calefactada con zona de playa, abierta de abril a octubre, en una habitación de 3 estrellas.",
+  "bestReason_en": "Outdoor pool, open in season, with sun loungers. Guests rate the hotel 8.8 out of 10 across 108 reviews.",
+  "bestReason_es": "Piscina exterior, abierta en temporada, con tumbonas. Los huéspedes dan al hotel un 8,8 sobre 10 en 108 opiniones.",
   "luxuryNote": "No 5-star hotel with a pool in the city",
   "tiers": {
     "luxury": {
@@ -79,12 +79,16 @@
         "gym": false,
         "alt": "https://static.cupid.travel/hotels/452780771.jpg",
         "th": 1
-      }
+      },
+      "geo": [
+        47.07837,
+        2.39346
+      ]
     },
     "budget": {
-      "hotel": "Chambre bleue avec accès plage",
+      "hotel": "ibis Styles Bourges",
       "stars": 3,
-      "area": "Avenue Lamartine",
+      "area": null,
       "bookingUrl": null,
       "website": null,
       "pool": {
@@ -92,25 +96,29 @@
           "outdoor"
         ],
         "lengthM": null,
-        "heated": true,
+        "heated": null,
         "hours": null,
-        "seasonal": "April to October",
+        "seasonal": "Seasonal",
         "extras": [
-          "Patio and summer kitchen",
-          "Beach area around the pool",
-          "Garden"
+          "Sun loungers"
         ],
-        "access": "Included in the stay"
+        "access": null
       },
-      "summary_en": "Heated outdoor pool with a beach area, open from April to October. Located about 15 minutes on foot from the city centre.",
-      "summary_es": "Piscina exterior calefactada con zona de playa, abierta de abril a octubre. Se encuentra a unos 15 minutos a pie del centro de la ciudad.",
+      "summary_en": "Outdoor pool, open in season, with sun loungers. Guests rate the hotel 8.8 out of 10 across 108 reviews.",
+      "summary_es": "Piscina exterior, abierta en temporada, con tumbonas. Los huéspedes dan al hotel un 8,8 sobre 10 en 108 opiniones.",
       "sources": [
-        "https://www.travelmyth.co.uk/Bourges/Hotels/pool-three_star",
-        "https://www.gites-de-france.com/fr/centre-val-de-loire/cher/chambre-bleue-avec-acces-plage-h18h032126",
-        "https://www.bourgeshotels.com/fr/property/chambre-bleue-avec-acces-plage.html"
+        "https://www.liteapi.travel/"
       ],
-      "confidence": "medium",
-      "photo": null
+      "confidence": "low",
+      "photo": {
+        "url": "https://static.cupid.travel/hotels/ex_ddc7145d_z.jpg",
+        "gym": false,
+        "alt": "https://static.cupid.travel/hotels/ex_97ffb506_z.jpg"
+      },
+      "geo": [
+        47.04524,
+        2.35062
+      ]
     }
   }
 }
