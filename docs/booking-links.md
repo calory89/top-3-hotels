@@ -78,3 +78,6 @@ Documento de la T30.31 (ronda 2, 8-dic-2026). Comprobación automática: `python
 - En diciembre CJ contó 23.665 clics de esta web y el contador del navegador (`/api/t38.json`) menos de 200: eran bots que solo leen el HTML.
 - `afLinks` (al final de `h4Final`) cambia `href="https://www.anrdoezrs.net/click-X"` por `href="#booking" data-aff="X"`; un script del `<head>` repone el `href` antes de que corran los demás scripts. Mismo HTML para todos. Deshacer: que `afLinks` devuelva `t`.
 - Para medir: comparar los clics de CJ con `/api/t38.json?d=30`.
+
+## Tocar la tarjeta (top3-live v27w4, 1-ene-2027)
+Tocar nombre, foto o texto de una tarjeta (`article.card`, `article.gcard`) pulsa su botón de precio **una sola vez**. Lo hace `TAPJS` en el Worker (fase de captura, `preventDefault`). Antes, en /rome abría Booking dos veces (dos manejadores viejos, que siguen ahí pero respetan `defaultPrevented`) y en las páginas de spa no hacía nada. En la ficha, tocar la foto de arriba pulsa "Fotos" y la foto grande pasa a la siguiente; una línea con dirección abre su enlace de Google Maps. Deshacer: que `tapFix` devuelva `t`.
