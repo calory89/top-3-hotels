@@ -73,3 +73,8 @@ Documento de la T30.31 (ronda 2, 8-dic-2026). Comprobación automática: `python
 - Botones sin nombre: eran de plantillas del Worker (barra fija, vs, guías, gimnasios, piscinas, familia, mascotas, accesibles, spa, aeropuerto, estación, ficha y tarjetas de ciudades nuevas). El nombre solo se ponía con JavaScript al cargar, o no se ponía. Ahora va en el HTML (v26w25 y v26w26).
 - El enlace "sin `sponsored`" era de otra web (`ebooking.com`, fuente de una piscina): la auditoría confundía ese dominio con Booking. Corregido en la auditoría.
 - `/how-we-earn-money` no existe (404): la auditoría mira ahora `/affiliate-disclosure`.
+
+### Enlaces fuera del HTML plano (Worker v27w2, 1-ene-2027)
+- En diciembre CJ contó 23.665 clics de esta web y el contador del navegador (`/api/t38.json`) menos de 200: eran bots que solo leen el HTML.
+- `afLinks` (al final de `h4Final`) cambia `href="https://www.anrdoezrs.net/click-X"` por `href="#booking" data-aff="X"`; un script del `<head>` repone el `href` antes de que corran los demás scripts. Mismo HTML para todos. Deshacer: que `afLinks` devuelva `t`.
+- Para medir: comparar los clics de CJ con `/api/t38.json?d=30`.

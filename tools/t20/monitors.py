@@ -144,7 +144,7 @@ def c_cj():
     sample = rnd.sample(cities(400), 10)
     for slug, *_ in sample:
         st, h, b, _ = get("/" + slug)
-        links += [(slug, H.unescape(u)) for u in re.findall(r'href="(https://www\.anrdoezrs\.net/[^"]+)"', text(b))]
+        links += [(slug, H.unescape(u)) for u in re.findall(r'href="(https://www\.anrdoezrs\.net/[^"]+)"', text(b).replace('href="#booking" data-aff="', 'href="https://www.anrdoezrs.net/click-'))]  # v27w2: address in data-aff
     links = rnd.sample(links, min(50, len(links)))
     bad = 0
     for slug, u in links:

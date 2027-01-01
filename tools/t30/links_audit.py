@@ -52,6 +52,8 @@ for p in urls:
     if re.search(BAD_PRICE, vis, re.I): bad["best_price"].append(p)
     m = re.search(SCARCITY, vis, re.I)
     if m: bad["scarcity"].append(f"{p}: {m.group(0)}")
+    # v27w2 (1 Jan 2027): top3-live serves the affiliate address in data-aff; the browser puts it back in href
+    h = h.replace('href="#booking" data-aff="', 'href="https://www.anrdoezrs.net/click-')
     for a in re.findall(r"<a\b[^>]*>", h):
         href = H.unescape((re.search(r'href="([^"]*)"', a) or [None, ""])[1])
         if not is_booking(href): continue
