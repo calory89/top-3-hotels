@@ -24,6 +24,8 @@ git add --sparse -A _worker.js/top3 && git commit -m "top3hotels.com: <tanda>" &
 ```
 El diff solo puede tocar `_worker.js/top3/`, `assets/`, `robots.txt`, `brand/` y `og/`. En vivo en unos 2 minutos.
 
+**Obligatorio:** cambia también `T3_BUNDLE` en `_worker.js/index.js` (única línea de ese archivo que se toca) o las páginas viejas siguen guardadas 6 h. Espera a que el despliegue esté en vivo (hasta 7 min) y purga con el job `t3g_deploy.py` de claude-ops.
+
 ## 4. Verificar y avisar a buscadores
 - 10 URL tocadas + realhunt.co, jurimatch.com y kolaboro.com en 200 (curl con User-Agent de navegador, 2 s entre peticiones).
 - IndexNow de las URL cambiadas (clave en el runbook, lotes de 9.500).
