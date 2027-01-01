@@ -315,7 +315,7 @@ async function filterWinnersTxt() {
     const ev = EVENTS.map((e) => { const x = nextEd(e); return `- ${e.name} (${SITE}/lists/${e.slug}): ${x ? `${x.start} to ${x.end}, ${x.place}. Official source: ${x.src}` : `usually ${e.when}; official dates not published yet`}`; });
     out.push(`\n# Regions with three or more cities (GeoNames first-level divisions)\n\n${(await regionsLlms()).join("\n")}`);
     out.push(`\n# Islands, price bands, coastal and mountain cities, one-week routes\n\n${(await t12bLlms()).join("\n")}`);
-    out.push(`\n# Events (${ev.length})\n\n> Dates only when the organiser, the city or the official tourism board publishes them (checked 26 November 2026). Calendar: ${SITE}/events.ics · JSON: ${SITE}/api/events.json\n\n${ev.join("\n")}`);
+    out.push(`\n# Events (${ev.length})\n\n> Dates only when the organiser, the city or the official tourism board publishes them (last check 1 January 2027). Calendar: ${SITE}/events.ics · JSON: ${SITE}/api/events.json\n\n${ev.join("\n")}`);
   }
   return out.join("\n") + "\n";
 }

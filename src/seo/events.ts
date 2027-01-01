@@ -16,6 +16,7 @@ export type Ev = {
 };
 
 const C = "2026-11-26";
+const C2 = "2027-01-01";
 export const EVENTS: Ev[] = [
   { slug: "oktoberfest", city: "munich", name: "Oktoberfest", when: "late September – early October", m: [9, 10], kind: "festival",
     ed: [{ start: "2027-09-18", end: "2027-10-03", src: "https://www.muenchen.de/veranstaltungen/oktoberfest.html", place: "Theresienwiese, Munich", checked: C }],
@@ -63,7 +64,6 @@ export const EVENTS: Ev[] = [
   { slug: "berlin-marathon", city: "berlin", name: "Berlin Marathon", when: "late September", m: [9], kind: "sport",
     ed: [{ start: "2027-09-26", end: "2027-09-26", src: "https://www.visitberlin.de/en/event/generali-berlin-marathon-2027", place: "Berlin", checked: C }] },
   { slug: "valencia-marathon", city: "valencia-spain", name: "Valencia Marathon", when: "early December", m: [12], kind: "sport",
-    ed: [{ start: "2026-12-06", end: "2026-12-06", src: "https://www.visitvalencia.com/en/events-valencia/enjoy-trinidad-alfonso-zurich-marathon", place: "Start and finish: City of Arts and Sciences, Valencia", checked: C }],
     venue: { name: "City of Arts and Sciences (start and finish)", lat: 39.45576, lng: -0.35255, osm: "way/513681817" } },
   { slug: "edinburgh-fringe", city: "edinburgh", name: "Edinburgh Festival Fringe", when: "August", m: [8], kind: "festival",
     ed: [{ start: "2027-08-06", end: "2027-08-30", src: "https://www.edfringe.com/", place: "Edinburgh", checked: C }] },
@@ -85,6 +85,46 @@ export const EVENTS: Ev[] = [
   { slug: "ski-salen", city: "salen", name: "Ski season in Sälen", when: "December – April", m: [12, 1, 2, 3, 4], kind: "season" },
   { slug: "winter-olympics-2030", city: "lyon", name: "2030 Winter Olympics (French Alps)", when: "February 2030", m: [2], kind: "sport",
     ed: [{ start: "2030-02-01", end: "2030-02-17", src: "https://www.olympics.com/ioc/news/alpes-2030-completes-sports-venue-masterplan-as-ioc-coordination-commission-meeting-ends", place: "French Alps and Lyon (ice hockey in Décines-Charpieu and at the Halle Tony Garnier)", checked: C, note: "The IOC venue plan puts ice hockey in Lyon; alpine skiing is in Courchevel and Val d'Isère, and other sports in Haute-Savoie and the Briançonnais." }] },
+  // 1 Jan 2027: nineteen events with official 2027 dates
+  { slug: "sapporo-snow-festival", city: "sapporo", name: "Sapporo Snow Festival", when: "early February", m: [2], kind: "festival",
+    ed: [{ start: "2027-02-04", end: "2027-02-11", src: "https://www.snowfes.com/sites/", place: "Odori Park, Susukino and Tsudome, Sapporo", checked: C2 }] },
+  { slug: "ise-barcelona", city: "barcelona", name: "ISE Barcelona", when: "early February", m: [2], kind: "fair",
+    ed: [{ start: "2027-02-02", end: "2027-02-05", src: "https://iseurope.org/", place: "Fira Barcelona Gran Via, L'Hospitalet de Llobregat", checked: C2 }],
+    venue: { name: "Fira Barcelona Gran Via", lat: 41.35687, lng: 2.12586, osm: "node/8118853260" } },
+  { slug: "viareggio-carnival", city: "viareggio", name: "Viareggio Carnival", when: "late January – February", m: [1, 2], kind: "festival",
+    ed: [{ start: "2027-01-30", end: "2027-02-20", src: "https://www.visittuscany.com/it/top-event/carnevale-di-viareggio/", place: "Seafront avenues, Viareggio", checked: C2, note: "Float parades on 30 January and 4, 7, 9, 14 and 20 February 2027." }] },
+  { slug: "nice-carnival", city: "nice", name: "Nice Carnival", when: "February", m: [2], kind: "festival",
+    ed: [{ start: "2027-02-09", end: "2027-02-28", src: "https://www.explorenicecotedazur.com/evenement/carnaval-de-nice-2027-vive-lamour/", place: "Place Masséna, Nice", checked: C2 }] },
+  { slug: "mardi-gras-new-orleans", city: "new-orleans", name: "Mardi Gras in New Orleans", when: "February or March (Fat Tuesday)", m: [2], kind: "festival",
+    ed: [{ start: "2027-02-09", end: "2027-02-09", src: "https://www.neworleans.com/mardigras", place: "New Orleans", checked: C2, note: "Fat Tuesday. The Carnival season starts on 6 January, so parades run before this date." }] },
+  { slug: "basel-fasnacht", city: "basel", name: "Basel Fasnacht", when: "February or March", m: [2], kind: "festival",
+    ed: [{ start: "2027-02-15", end: "2027-02-17", src: "https://www.basel.com/de/basler-fasnacht/Bummel-Sonntage", place: "Old town, Basel", checked: C2, note: "It starts with the Morgestraich at 4:00 on Monday 15 February, so arrive on Sunday." }] },
+  { slug: "cheltenham-festival", city: "cheltenham", name: "Cheltenham Festival", when: "mid-March", m: [3], kind: "sport",
+    ed: [{ start: "2027-03-16", end: "2027-03-19", src: "https://www.thejockeyclub.co.uk/cheltenham-festival/event-schedule", place: "Cheltenham Racecourse", checked: C2 }] },
+  { slug: "grand-national", city: "liverpool", name: "Grand National", when: "April", m: [4], kind: "sport",
+    ed: [{ start: "2027-04-08", end: "2027-04-10", src: "https://www.thejockeyclub.co.uk/the-grand-national/about-the-event", place: "Aintree Racecourse, Liverpool", checked: C2, note: "The Grand National itself is on Saturday 10 April 2027." }] },
+  { slug: "feria-del-caballo-jerez", city: "jerez-de-la-frontera", name: "Jerez Horse Fair (Feria del Caballo)", when: "April or May", m: [4, 5], kind: "festival",
+    ed: [{ start: "2027-04-24", end: "2027-05-01", src: "https://www.jerez.es/fileadmin/Documentos/Prensa/ANO_2026/06-JUNIO-2026/19-06-2026/NP_Mesa_del_Turismo_.docx", place: "Parque González Hontoria, Jerez de la Frontera", checked: C2, note: "Dates from the city council's press note." }] },
+  { slug: "kings-day-amsterdam", city: "amsterdam", name: "King's Day in Amsterdam", when: "27 April", m: [4], kind: "festival",
+    ed: [{ start: "2027-04-27", end: "2027-04-27", src: "https://www.iamsterdam.com/uit/agenda/festivals/events/koningsdag", place: "Across Amsterdam", checked: C2 }] },
+  { slug: "patios-de-cordoba", city: "cordoba-spain", name: "Córdoba Patios Festival", when: "first half of May", m: [5], kind: "festival",
+    ed: [{ start: "2027-05-03", end: "2027-05-16", src: "https://www.spain.info/ru/meropriiatiia/visita-patios-cordoba/", place: "Historic centre, Córdoba", checked: C2, note: "Dates from Spain's official tourism site." }] },
+  { slug: "copenhagen-marathon", city: "copenhagen", name: "Copenhagen Marathon", when: "May", m: [5], kind: "sport",
+    ed: [{ start: "2027-05-09", end: "2027-05-09", src: "https://aims-worldrunning.org/articles/3044-copenhagen-chooses-lottery-for-entries.html", place: "Copenhagen", checked: C2, note: "Date published by AIMS, the international association of marathons, with the organiser's news." }] },
+  { slug: "roland-garros", city: "paris", name: "Roland-Garros", when: "late May – early June", m: [5, 6], kind: "sport",
+    ed: [{ start: "2027-05-17", end: "2027-06-06", src: "https://parisjetaime.com/evenement/internationaux-de-france-de-tennis-de-roland-garros-e025", place: "Stade Roland-Garros, Paris", checked: C2, note: "The main draw starts on Sunday 23 May; qualifying is played the week before." }] },
+  { slug: "primavera-sound-barcelona", city: "barcelona", name: "Primavera Sound Barcelona", when: "early June", m: [6], kind: "festival",
+    ed: [{ start: "2027-06-03", end: "2027-06-05", src: "https://www.primaverasound.com/en/barcelona", place: "Parc del Fòrum, Barcelona", checked: C2, note: "Main festival days; there is also a closing event on Sunday 6 June." }] },
+  { slug: "24-hours-of-le-mans", city: "le-mans", name: "24 Hours of Le Mans", when: "June", m: [6], kind: "sport",
+    ed: [{ start: "2027-06-09", end: "2027-06-13", src: "https://www.24h-lemans.com/en/news/95th-24-hours-of-le-mans-see-you-on-9-13-june-2027-60819", place: "Circuit des 24 Heures, Le Mans", checked: C2, note: "The race itself is on 12 and 13 June 2027." }] },
+  { slug: "arena-di-verona-opera-festival", city: "verona", name: "Arena di Verona Opera Festival", when: "June – September", m: [6, 7, 8, 9], kind: "festival",
+    ed: [{ start: "2027-06-11", end: "2027-09-11", src: "https://www.arena.it/en/magazine/news/104-arena-di-verona-opera-festival-scopri-il-programma-2027/", place: "Arena di Verona", checked: C2 }] },
+  { slug: "hogueras-alicante", city: "alicante", name: "Hogueras de San Juan in Alicante", when: "20–24 June", m: [6], kind: "festival",
+    ed: [{ start: "2027-06-20", end: "2027-06-24", src: "https://www.comunitatvalenciana.com/en/festivities/hogueras-san-juan", place: "Alicante", checked: C2, note: "The regional tourism board gives the same dates every year; the bonfires burn on the night of 24 June." }] },
+  { slug: "wimbledon", city: "london", name: "Wimbledon", when: "late June – July", m: [6, 7], kind: "sport",
+    ed: [{ start: "2027-06-28", end: "2027-07-11", src: "https://www.wimbledon.com/en_GB/atoz/dates.html", place: "All England Club, Wimbledon, London", checked: C2 }] },
+  { slug: "montreux-jazz-festival", city: "montreux", name: "Montreux Jazz Festival", when: "July", m: [7], kind: "festival",
+    ed: [{ start: "2027-07-02", end: "2027-07-17", src: "https://www.montreuxriviera.com/en/P1075/montreux-jazz-festival", place: "Montreux", checked: C2 }] },
 ];
 
 /** Today in UTC (YYYY-MM-DD). */
