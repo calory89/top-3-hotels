@@ -131,7 +131,7 @@ const TX = {
 /** T7.2-T7.5: same strings in de, fr, it, pt and da (src/seo/filter-i18n.ts). */
 const TXA = { ...TX, ...POOL5 } as unknown as Record<Lang, (typeof TX)["en"]>;
 
-const CSS_GYM = `.t3box{display:block;margin:10px 0 14px;padding:12px 14px;border:1px solid var(--line,#ddd);border-radius:12px;background:var(--pale,#f4f6fa);font-size:15px;line-height:1.5}.gym{max-width:1100px;margin:0 auto}.gym .crumbs{font-size:13px;color:var(--muted);margin:8px 0 14px}.gym .crumbs a{color:inherit}
+export const CSS_GYM = `.t3box{display:block;margin:10px 0 14px;padding:12px 14px;border:1px solid var(--line,#ddd);border-radius:12px;background:var(--pale,#f4f6fa);font-size:15px;line-height:1.5}.gym{max-width:1100px;margin:0 auto}.gym .crumbs{font-size:13px;color:var(--muted);margin:8px 0 14px}.gym .crumbs a{color:inherit}
 .gym h1{font-size:clamp(30px,5vw,46px);line-height:1.08;margin:0 0 10px}.gym .lead{font-size:18px;line-height:1.5;color:var(--muted);margin:0 0 6px;max-width:760px}.gym .upd{font-size:13px;color:var(--muted);margin:0 0 22px}
 .gcards{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));margin:10px 0 26px}
 .gcard{position:relative;display:flex;flex-direction:column;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--card);box-shadow:var(--shadow)}

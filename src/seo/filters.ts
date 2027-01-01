@@ -33,7 +33,7 @@ export const icon = (k: IconKind) => `<svg class="t3i" width="18" height="18" ar
 export const CHIP_CSS = `.t3fchips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 4px;padding:0;list-style:none}.t3fchips a{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:6px 14px;border:1px solid var(--line,#d6dbe3);border-radius:99px;background:var(--card,#fff);color:inherit;text-decoration:none;font-size:15px;font-weight:600}.t3fchips a:hover,.t3fchips a:focus-visible{border-color:currentColor}.t3i{flex:none;vertical-align:-3px}.t3fh{font-size:15px;margin:16px 0 0;color:var(--muted)}`;
 
 /** T6.12: chips on the city page, only for filter pages that exist. Gym and pool pages are in EN and ES. */
-export function filterChips(o: { slug: string; L: Lang; gym: boolean; pool: boolean; id?: string }) {
+export function filterChips(o: { slug: string; L: Lang; gym: boolean; pool: boolean; id?: string; extra?: string }) {
   const { slug, L } = o;
   const f = FL[L];
   const gp = L === "es" ? "es" : "en";
@@ -44,6 +44,7 @@ export function filterChips(o: { slug: string; L: Lang; gym: boolean; pool: bool
   const gg = isL5(L) && o.id && TR_GYMS.has(o.id) ? L : gp;
   if (o.pool) items.push(`<li><a href="${P(pp, `/pools/${slug}`)}" data-t="filter_chip" data-p="pool"${pp !== L ? ` hreflang="${pp}"` : ""}>${icon("pool")}${esc(f.pool)}</a></li>`);
   if (o.gym) items.push(`<li><a href="${P(gg, `/gyms/${slug}`)}" data-t="filter_chip" data-p="gym"${gg !== L ? ` hreflang="${gg}"` : ""}>${icon("gym")}${esc(f.gym)}</a></li>`);
+  if (o.extra) items.push(o.extra); // niche pages (src/seo/niche.ts)
   if (!items.length) return "";
   return `<style>${CHIP_CSS}</style>${ICON_SPRITE}<p class="t3fh" id="filters">${esc(f.h)}</p><ul class="t3fchips">${items.join("")}</ul>`;
 }
