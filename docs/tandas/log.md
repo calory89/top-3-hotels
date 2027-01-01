@@ -342,3 +342,9 @@ Publicado por `claude-ops` (`data/g100/worker.js` + `jobs/t3g_deploy.py`, commit
 - /pools/cremona y /pools/liepaja se quedan sin picks: 301 a la ciudad. `q-xx.bstatic.com/...&a=` son fotos del conector de Booking: no tocar la URL.
 - Worker v27w8: /journal/sitemap.xml en el índice de sitemaps (Google no conocía el artículo del blog), uploadDate de los vídeos con zona horaria, `/api/hphoto` con coordenadas, servicios y `near=1`.
 - Auditoría local: 3.783 páginas de piscinas, gimnasios y ciudades y 3.380 fichas: 0 sin foto, 0 repetidas.
+
+## 1-ene-2027 · Páginas por nicho
+- 144 ciudades + 7 índices, EN y ES (302 URL): /sauna-hotels, /hot-tub-hotels, /rooftop-pool-hotels, /indoor-pool-hotels, /yoga-hotels, /adults-only-hotels, /hot-spring-hotels. Código `src/seo/niche.ts`, datos `src/generated/niche.json`, cómo rehacerlos `tools/niche/README.md`.
+- El índice /adults-only-hotels (7 idiomas) lo sirve el Worker (gdPage), no el origen: desde v27w7 enlaza las 7 ciudades.
+- Nota = media de las últimas reseñas (`av`), no la nota de hotel de LiteAPI, que viene redondeada.
+- Publicado: pub/_lovable 78868096 (rollback 8d0956f9); Worker claude-ops 58731b1b. SID de CJ: `t3ni-<tema>-<s|l|b|all>`. Medir hacia el 29-ene.
