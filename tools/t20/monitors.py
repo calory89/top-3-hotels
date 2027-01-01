@@ -241,11 +241,12 @@ def c_sitemaps():
     say(f"## Sitemaps, {n} URLs per language + hotels (T20.9)")
     rnd = random.Random(int(time.strftime("%G%V"))); bad = 0; total = 0
     st, h, b, _ = get("/sitemap.xml"); kids = re.findall(r"<loc>([^<]+)</loc>", text(b))
-    ok("sitemap index lists 7 languages", all(any(f"sitemap-{L}.xml" in k for k in kids) for L in LANGS), f"{len(kids)} children")
+    # v27w3 (1 Jan 2027): the index lists only sitemap-core.xml (about 3,500 pages); the old child sitemaps still answer but are not listed
+    ok("sitemap index lists sitemap-core.xml", any("sitemap-core.xml" in k for k in kids), f"{len(kids)} children")
     for k in kids:
         st, h, b, _ = get(k); urls = re.findall(r"<loc>([^<]+)</loc>", text(b))
         if st != 200 or not urls: ok(f"{k}", False, f"{st}, {len(urls)} URLs"); bad += 1; continue
-        for u in rnd.sample(urls, min(n, len(urls))):
+        for u in rnd.sample(urls, min(n * 8 if "sitemap-core" in k else n, len(urls))):
             total += 1
             s2, h2, b2, _ = get(u, redirect=False); t = text(b2)
             rb = re.search(r'name="robots" content="([^"]*)"', t); can = re.search(r'rel="canonical" href="([^"]+)"', t)

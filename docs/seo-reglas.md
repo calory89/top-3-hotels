@@ -51,3 +51,10 @@ marca `/stats`, `/rankings` y `/day-trips` como "Discovered - currently not inde
 - Sin sitemap de noticias (T21.31): Top3Hotels no es un medio de noticias; Google News exige artículos de actualidad
   con autor y fecha de publicación, y nuestras páginas son fichas de datos que se actualizan. Un sitemap de noticias
   con fichas sería spam para Google News.
+
+## Sitemap corto (1-ene-2027, Worker v27w3)
+El índice `/sitemap.xml` solo lista `sitemap-core.xml` (3.495 páginas; antes unas 98.000 en 42 sitemaps). Motivo: muestra de Search Console del 1-ene, 0 de 88 páginas indexadas fuera de las ciudades principales (20 de 32 en estas).
+- Entran: páginas con impresiones en Google (90 días), ciudades del sitemap EN, las 200 con más demanda en 7 idiomas, sus /spa-hotels, listas y eventos, países, rankings y datos, y lo que visita ChatGPT.
+- Nada se borra ni pasa a noindex; los sitemaps viejos siguen respondiendo.
+- Regenerar: `claude-ops/scripts/t3_sitemap_core.py` y `jobs/t3g_deploy.py`. Deshacer: borrar la clave KV `sm/core`.
+- Ampliar por tandas solo cuando Google haya indexado la mayoría de estas.
