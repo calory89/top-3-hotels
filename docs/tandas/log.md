@@ -322,3 +322,9 @@ Publicado por `claude-ops` (`data/g100/worker.js` + `jobs/t3g_deploy.py`, commit
 - Error corregido (u7Cards): todos los hoteles de Lujo del catálogo principal decían «ningún 5 estrellas cumple nuestras reglas», aunque el elegido tuviera 5 estrellas.
 - Menú de escritorio sin etiquetas pisadas, una sola fila de puntos, 404 sin desbordar en móvil, /xx/null -> 301 a la página padre.
 - Código: claude-ops data/g100/worker.js (+ entry.js); se publica con jobs/t3g_deploy.py. Deshacer: hacer que u50() devuelva t.
+
+## 1-ene-2027: cada hotel con su foto (petición de Carlos)
+- Las 3.179 fichas de /pools no tenían foto guardada y las 3 tarjetas enseñaban la foto de la ciudad. Ahora 3.060 tienen la suya (LiteAPI, catálogo o web oficial) y 116 un recuadro con la inicial. Gimnasios: 10 sin foto; ciudades: 4. Auditoría: 0 fotos repetidas y 0 fotos de ciudad en 3.785 páginas.
+- 1.180 fotos de Booking que ya daban 404 quedan descartadas; 229 cambiadas en KV g/data (copia en g/data_bak_20270101).
+- 579 enlaces de Booking recuperados en piscinas y gimnasios. Siguen sin botón unas 1.100 fichas de piscinas.
+- Worker v27w3: /api/hphoto por id y coordenadas, sin guardar errores. Scripts en tools/photos.
