@@ -58,11 +58,11 @@ export function heroQuery22(slug: string, L: Lang, cityNames: string[], homonym:
 }
 
 const TT: Record<string, { t: (ph: string, pr: string) => string; t0: (ph: string) => string }> = {
-  en: { t: (ph, pr) => `${ph}: Top 3 Picks for 2026 (from ${pr})`, t0: (ph) => `${ph}: Top 3 Picks for 2026 (Budget to Luxury)` },
-  es: { t: (ph, pr) => `${ph}: los 3 mejores de 2026 (desde ${pr})`, t0: (ph) => `${ph}: los 3 mejores de 2026 (económico a lujo)` },
-  fr: { t: (ph, pr) => `${ph} : les 3 meilleurs en 2026 (dès ${pr})`, t0: (ph) => `${ph} : les 3 meilleurs en 2026` },
-  de: { t: (ph, pr) => `${ph}: die 3 besten 2026 (ab ${pr})`, t0: (ph) => `${ph}: die 3 besten 2026` },
-  da: { t: (ph, pr) => `${ph}: de 3 bedste hoteller i 2026 (fra ${pr})`, t0: (ph) => `${ph}: de 3 bedste hoteller i 2026` },
+  en: { t: (ph, pr) => `${ph}: Top 3 Picks (from ${pr})`, t0: (ph) => `${ph}: Top 3 Picks (Budget to Luxury)` },
+  es: { t: (ph, pr) => `${ph}: los 3 mejores (desde ${pr})`, t0: (ph) => `${ph}: los 3 mejores (económico a lujo)` },
+  fr: { t: (ph, pr) => `${ph} : les 3 meilleurs (dès ${pr})`, t0: (ph) => `${ph} : les 3 meilleurs` },
+  de: { t: (ph, pr) => `${ph}: die 3 besten (ab ${pr})`, t0: (ph) => `${ph}: die 3 besten` },
+  da: { t: (ph, pr) => `${ph}: de 3 bedste hoteller (fra ${pr})`, t0: (ph) => `${ph}: de 3 bedste hoteller` },
 };
 /** T22.2: title in the searcher's words; the price is only added when it is a real hook (same rule as the description). */
 export function heroTitle22(ph: string, L: Lang, fromPrice: string) {

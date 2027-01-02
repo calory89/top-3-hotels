@@ -861,7 +861,7 @@ ${socialPill(o.L)}<main id="main" tabindex="-1">${a11y18(body17(o.body, o.path),
 <div><h2 class="fh">${FT16[o.L][2]}</h2><ul><li><a href="${P(GROWTH_LANGS.includes(o.L) ? o.L : "en", "/hotel-price-index")}">${({ en: "Hotel Price Index", es: "Índice de precios", de: "Hotelpreisindex", fr: "Indice des prix des hôtels", it: "Indice dei prezzi degli hotel", pt: "Índice de preços de hotel", da: "Hotelprisindeks" } as Record<string, string>)[o.L]}</a></li><li><a href="${P(GROWTH_LANGS.includes(o.L) ? o.L : "en", "/open-data")}">${({ en: "Open data", es: "Datos abiertos", de: "Offene Daten", fr: "Données ouvertes", it: "Dati aperti", pt: "Dados abertos", da: "Åbne data" } as Record<string, string>)[o.L]}</a></li><li><a href="${P(o.L, "/press")}">${esc(INFO[o.L].press.title)}</a></li><li><a href="/glossary"${o.L === "en" ? "" : ' hreflang="en"'}>${({ en: "Glossary", es: "Glosario", de: "Glossar", fr: "Glossaire", it: "Glossario", pt: "Glossário", da: "Ordliste" } as Record<string, string>)[o.L]}</a></li><li><a href="/status">Status</a></li></ul></div>
 <div><h2 class="fh">${X[o.L].company}</h2><ul><li><a href="/about">${X[o.L].about}</a></li><li><a href="${P(o.L, "/how-we-choose")}">${t.how}</a></li><li><a href="/partners">${X[o.L].forHotels}</a></li><li><a href="${P(o.L, "/contact")}">${X[o.L].contact}</a></li>${footMore15(o.L)}</ul></div>
 <div><h2 class="fh">${X[o.L].legal}</h2><ul><li><a href="/privacy">${X[o.L].privacy}</a></li><li><a href="/cookies">${X[o.L].cookies}</a></li><li><a href="/terms">${X[o.L].terms}</a></li><li><a href="${P(o.L, "/imprint")}">${X[o.L].imprint}</a></li><li><a href="${P(o.L, "/affiliate-disclosure")}">${({ en: "Affiliate disclosure", es: "Aviso de afiliados", de: "Hinweis zu Partnerlinks", fr: "Liens d'affiliation", it: "Link di affiliazione", pt: "Aviso de afiliados", da: "Om affiliate-links" } as Record<string, string>)[o.L]}</a></li><li><a href="/sitemap.xml">Sitemap</a></li></ul></div></div>
-<div class="fine"><span>© 2026 Top3Hotels · ${BRAND.entity} (${BRAND.place})</span><span>${t.disclaimer}</span></div>${footLine15(o.L, o.path)}</footer>
+<div class="fine"><span>© 2027 Top3Hotels · ${BRAND.entity} (${BRAND.place})</span><span>${t.disclaimer}</span></div>${footLine15(o.L, o.path)}</footer>
 </div>${o.scripts ?? ""}<script>window.T3L=${json(o.L)};window.T3S=${json(Y[o.L].js)};window.T3V=${json(M[o.L].voice)}</script>${JS17().map((x, i) => `<script src="/_t3/js17/${"abc"[i]}.${x.h}.js"></script>`).join("")}${o.noindex ? "" : SPEC17}</body></html>`))));
 }
 
@@ -1730,7 +1730,7 @@ async function themePage(theme: Theme, L: Lang) {
   const img = rows[0]?.h.gallery?.[0]?.src;
   return page({
     L,
-    title: `${th.title} (2026) | Top3Hotels`,
+    title: `${th.title} | Top3Hotels`,
     description: `${th.lead.replace(/\.?$/, ".")} ${rows.slice(0, 3).map(({ c, h }) => `${h.name} (${c.city})`).join(", ")}…`,
     path: `/lists/${theme}`,
     body,
@@ -2344,7 +2344,7 @@ ${rows.map(({ c, b, v }, i) => `<tr data-price="${b.offer!.nightly}"><td>${i + 1
       })),
     },
   ];
-  return page({ L, title: `${y.cheapTitle} (2026) | Top3Hotels`, description: y.cheapLead(rows.length), path: "/cheap-cities", body, ld, langs: true });
+  return page({ L, title: `${y.cheapTitle} | Top3Hotels`, description: y.cheapLead(rows.length), path: "/cheap-cities", body, ld, langs: true });
 }
 
 async function comparePage(a: string, b: string, L: Lang) {

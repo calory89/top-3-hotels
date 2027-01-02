@@ -40,27 +40,27 @@ export async function countryLocal(cslug: string, L: Lang, fallback: string) {
 export const HOME_SEO: Record<Lang, { title: string; description: string }> = {
   en: { title: "Top 3 Hotels in Every City: Budget, Value & Luxury", description: "" },
   es: {
-    title: "Los 3 mejores hoteles de cada ciudad (2026) | Top3Hotels",
+    title: "Los 3 mejores hoteles de cada ciudad (2027) | Top3Hotels",
     description: "Los 3 mejores hoteles en 1.295 ciudades: uno económico, uno calidad-precio y uno de lujo. Notas reales de huéspedes, sin rankings pagados. Elige en 10 segundos.",
   },
   de: {
-    title: "Die 3 besten Hotels in jeder Stadt (2026) | Top3Hotels",
+    title: "Die 3 besten Hotels in jeder Stadt (2027) | Top3Hotels",
     description: "Die 3 besten Hotels in 1.295 Städten: günstig, bestes Preis-Leistungs-Verhältnis und Luxus. Echte Gästebewertungen, keine gekauften Rankings.",
   },
   fr: {
-    title: "Les 3 meilleurs hôtels de chaque ville (2026) | Top3Hotels",
+    title: "Les 3 meilleurs hôtels de chaque ville (2027) | Top3Hotels",
     description: "Les 3 meilleurs hôtels dans 1 295 villes : petit budget, meilleur rapport qualité-prix et luxe. Vraies notes clients, aucun classement payé.",
   },
   it: {
-    title: "I 3 migliori hotel di ogni città (2026) | Top3Hotels",
+    title: "I 3 migliori hotel di ogni città (2027) | Top3Hotels",
     description: "I 3 migliori hotel in 1.295 città: economico, miglior rapporto qualità-prezzo e lusso. Voti reali degli ospiti, nessuna classifica a pagamento.",
   },
   pt: {
-    title: "Os 3 melhores hotéis de cada cidade (2026) | Top3Hotels",
+    title: "Os 3 melhores hotéis de cada cidade (2027) | Top3Hotels",
     description: "Os 3 melhores hotéis em 1295 cidades: económico, melhor qualidade-preço e luxo. Notas reais de hóspedes, sem rankings pagos.",
   },
   da: {
-    title: "De 3 bedste hoteller i hver by (2026) | Top3Hotels",
+    title: "De 3 bedste hoteller i hver by (2027) | Top3Hotels",
     description: "De 3 bedste hoteller i 1.295 byer: billigt, mest for pengene og luksus. Ægte gæstekarakterer, ingen betalte placeringer.",
   },
 };
