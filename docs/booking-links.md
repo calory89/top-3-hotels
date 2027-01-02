@@ -84,3 +84,6 @@ Documento de la T30.31 (ronda 2, 8-dic-2026). Comprobación automática: `python
 
 ## Tocar la tarjeta (top3-live v27w4, 1-ene-2027)
 Tocar nombre, foto o texto de una tarjeta (`article.card`, `article.gcard`) pulsa su botón de precio **una sola vez**. Lo hace `TAPJS` en el Worker (fase de captura, `preventDefault`). Antes, en /rome abría Booking dos veces (dos manejadores viejos, que siguen ahí pero respetan `defaultPrevented`) y en las páginas de spa no hacía nada. En la ficha, tocar la foto de arriba pulsa "Fotos" y la foto grande pasa a la siguiente; una línea con dirección abre su enlace de Google Maps. Deshacer: que `tapFix` devuelva `t`.
+
+## Por nombre y ciudad (2-ene-2027)
+`searchresults.html?ss=<hotel>, <ciudad>` vuelve a funcionar en Booking. Probado con 45 hoteles nuestros: 42 salen los primeros (por coordenadas, 26 de 37). Los hoteles sin ficha conocida usan `bkName(nombre, ciudad, sid)` de `site.ts` en piscinas, gimnasios y nichos 1, 2 y 3, y `bookingSearch`/`ncLink` en el Worker (v29). No mezclar `ss` con `dest_id`, `latitude` ni `longitude`: Booking ignora el nombre. Si vuelve a mandar a la portada, cambiar esas tres funciones a `dest_type=latlong`.

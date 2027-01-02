@@ -67,7 +67,7 @@ import { tx5, facilitiesBlock, kpaBlock, kpaH, mapBlock, thumbsBlock, nearestSta
 import { gymWinners } from "./gyms";
 import { poolWinners } from "./pools";
 import { handleNiche2, NICHE2_RE, niche2Hubs, niche2Links, niche2Paths } from "./niche2";
-import { handleNiche3, NICHE3_RE, niche3Links, niche3Paths, niche3Tiles } from "./niche3";
+import { niche3Country, handleNiche3, NICHE3_RE, niche3Links, niche3Paths, niche3Tiles } from "./niche3";
 import { handleNiche, NICHE_RE, nicheHubs, nicheLinks, nichePaths } from "./niche";
 import { EVENTS, nextEd, evState, evYear, kmLine, addDays } from "./events";
 import { handleT11, t11Paths, evRange, EVS } from "./t11";
@@ -428,18 +428,18 @@ export const CJ_BOOKING = (u: string, sid = "t3") => {
 };
 
 
-/** 1-Jan-2027: picks without a known Booking.com page but with verified coordinates get a search at the hotel's exact spot
- *  (hotels only, nearest first), so the hotel itself is the first result when it has rooms. Never a free-text search. */
-export const bkNear = (g: [number, number], sid: string) =>
-  CJ_BOOKING(`https://www.booking.com/searchresults.html?dest_type=latlong&latitude=${g[0]}&longitude=${g[1]}&radius=1&order=distance_from_search&nflt=ht_id%3D204&group_adults=2&no_rooms=1&group_children=0&selected_currency=EUR`, sid);
+/** 2-Jan-2027: hotels without a known Booking.com page get a search by name and city. Tested with 45 hotels of ours: the right one came first in 42,
+ *  against 26 of 37 when searching by coordinates. If Booking stops resolving "ss=" again, go back to dest_type=latlong here (docs/booking-links.md). */
+export const bkName = (name: string, city: string, sid: string) =>
+  CJ_BOOKING(`https://www.booking.com/searchresults.html?ss=${encodeURIComponent(city ? `${name}, ${city}` : name)}&group_adults=2&no_rooms=1&group_children=0&selected_currency=EUR`, sid);
 export const BK_NEAR_TX: Record<string, [string, string]> = {
-  en: ["Find it on Booking.com", "Opens Booking.com at this hotel's location, nearest first. If it is not at the top, it may have no rooms for those dates or not be listed there."],
-  es: ["Buscarlo en Booking.com", "Abre Booking.com en la ubicación de este hotel, lo más cercano primero. Si no sale el primero, puede que no tenga habitaciones en esas fechas o que no esté en Booking.com."],
-  de: ["Auf Booking.com suchen", "Öffnet Booking.com am Standort dieses Hotels, das nächste zuerst. Steht es nicht oben, hat es für diese Daten vielleicht keine Zimmer oder ist dort nicht gelistet."],
-  fr: ["Le chercher sur Booking.com", "Ouvre Booking.com à l'emplacement de cet hôtel, le plus proche d'abord. S'il n'est pas en tête, il n'a peut-être pas de chambre à ces dates ou n'y figure pas."],
-  it: ["Cercalo su Booking.com", "Apre Booking.com nella posizione di questo hotel, il più vicino per primo. Se non è in cima, potrebbe non avere camere per quelle date o non essere presente."],
-  pt: ["Procurar no Booking.com", "Abre o Booking.com na localização deste hotel, o mais próximo primeiro. Se não estiver no topo, pode não ter quartos nessas datas ou não estar listado."],
-  da: ["Find det på Booking.com", "Åbner Booking.com ved dette hotels placering, nærmeste først. Står det ikke øverst, har det måske ingen ledige værelser på de datoer eller er ikke på Booking.com."],
+  en: ["Find it on Booking.com", "Searches Booking.com for this hotel. If it is not the first result, it may be closed on those dates or not listed there."],
+  es: ["Buscarlo en Booking.com", "Busca este hotel en Booking.com. Si no sale el primero, puede que cierre en esas fechas o que no esté en Booking.com."],
+  de: ["Auf Booking.com suchen", "Sucht dieses Hotel auf Booking.com. Steht es nicht an erster Stelle, ist es an diesen Daten vielleicht geschlossen oder dort nicht gelistet."],
+  fr: ["Le chercher sur Booking.com", "Cherche cet hôtel sur Booking.com. S'il n'est pas en premier, il est peut-être fermé à ces dates ou n'y figure pas."],
+  it: ["Cercalo su Booking.com", "Cerca questo hotel su Booking.com. Se non è il primo risultato, potrebbe essere chiuso in quelle date o non essere presente."],
+  pt: ["Procurar no Booking.com", "Procura este hotel no Booking.com. Se não for o primeiro resultado, pode estar fechado nessas datas ou não estar listado."],
+  da: ["Find det på Booking.com", "Søger efter hotellet på Booking.com. Er det ikke det første resultat, har det måske lukket på de datoer eller er ikke på Booking.com."],
 };
 
 /* ───────────────────────── map, press, PWA ───────────────────────── */
@@ -1595,7 +1595,7 @@ async function countryPage(cslug: string, L: Lang) {
   const body = `<p class="crumbs"><a href="${P(L, "/")}">${esc(t.home)}</a> › <a href="${P(L, "/destinations")}">${esc(t.allDest)}</a> › ${esc(cname)}</p>
 <h1>${esc(t.countryH1(cname))}<em>.</em></h1><p class="lead">${esc(t.countryLead(list.length))}</p>${countryShort14(L, cname, rows.filter((r) => r.d).map(({ c, d }) => { const v = (d!.hotels as Hotel[]).find((h) => h.category === "Best Value"); const lx = (d!.hotels as Hotel[]).find((h) => h.category === "Luxury"); return { city: c.city, ...(v ? { value: { name: v.name, ...(v.offer?.nightly ? { nightly: v.offer.nightly } : {}) } } : {}), ...(lx?.booking?.stars ? { luxStars: lx.booking.stars } : {}) }; }))}${countryIntro(rows, cname, L)}
 ${countryMap16(rows.filter((r) => r.d).map(({ c, d }) => ({ slug: c.slug, name: c.city, lat: c.lat, lng: c.lng, href: P(L, "/" + c.slug), w: Math.max(0, ...(d!.hotels as Hotel[]).map((h) => h.candidateCount ?? 0)) })), cname, L)}
-<div class="tiles">${tiles.join("")}</div>${countryHeroes22(list.map((c) => ({ slug: c.slug, name: cityName(c, L), href: P(L, "/" + c.slug) })), cname, L as never)}
+<div class="tiles">${tiles.join("")}</div>${niche3Country(cslug, L)}${countryHeroes22(list.map((c) => ({ slug: c.slug, name: cityName(c, L), href: P(L, "/" + c.slug) })), cname, L as never)}
 <section><div class="tablewrap"><table data-t27c="${labels27(L)}"><thead><tr><th>${esc(t.allDest)}</th><th>${esc(t.cat.Budget)}</th><th>${esc(t.cat["Best Value"])}</th><th>${esc(t.cat.Luxury)}</th></tr></thead><tbody>
 ${rows
   .filter((r) => r.d)

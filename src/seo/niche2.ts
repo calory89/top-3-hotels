@@ -6,12 +6,12 @@
  */
 import N2 from "../generated/niche2-index.json";
 import BKD from "../generated/booking-dest.json";
-import { BK_NEAR_TX, CJ_BOOKING, data, esc, fbAttr, noPhotoBox, P, page, SITE } from "./site";
+import { bkName, BK_NEAR_TX, CJ_BOOKING, data, esc, fbAttr, noPhotoBox, P, page, SITE } from "./site";
 import { bkCityUrl } from "./bk";
 import { cityName } from "./organic";
 import { CSS_GYM } from "./pools";
 import { hasSpaPage, spaHref } from "./filters";
-import { bkAt, CSS, dec, nicheLinks, num, stars } from "./niche";
+import { CSS, dec, nicheLinks, num, stars } from "./niche";
 import type { Lang } from "./i18n";
 
 type LL = "en" | "es";
@@ -136,12 +136,12 @@ const pkVal = (x: Pk, t: Th, L: LL) => (t === "kitchen" ? `${x.rn} ${L === "en" 
 const img = (f: string) => IMG + f;
 const thumb = (f: string) => `${IMG}thumbnail/${f}`;
 
-function cta(x: Pk, t: Th, key: string, all: string, L: LL) {
+function cta(x: Pk, t: Th, key: string, city: string, L: LL) {
   const at = `rel="sponsored nofollow noopener" target="_blank" data-city="${esc(key)}" data-cat="${x.t}" data-p="booking" data-t="check_availability"`;
   const sid = `t3n2-${t}-${x.t[0]}`;
   if (x.b) { const l = L === "en" ? "Check price & availability" : "Ver precio y disponibilidad"; return `<div class="ctas"><a class="btn" href="${esc(CJ_BOOKING(x.b, sid))}" ${at} aria-label="${esc(`${l}: ${x.n}`)}">${esc(l)} ↗</a></div>`; }
   const [l, nt] = BK_NEAR_TX[L]!;
-  return `<div class="ctas"><a class="btn" href="${esc(x.g ? bkAt(x.g, sid) : all)}" ${at} aria-label="${esc(`${l}: ${x.n}`)}">${esc(l)} ↗</a></div>${x.g ? `<p class="note" style="margin:0;font-size:12.5px">${esc(nt)}</p>` : ""}`;
+  return `<div class="ctas"><a class="btn" href="${esc(bkName(x.n, x.cy || city, sid))}" ${at} aria-label="${esc(`${l}: ${x.n}`)}">${esc(l)} ↗</a></div><p class="note" style="margin:0;font-size:12.5px">${esc(nt)}</p>`;
 }
 const titleOf = (t: Th, where: string, L: LL) => { const h = TH[t][L].h.replace("{p}", where); return h.length > 62 ? h : `${h} (2027)`; };
 
@@ -174,7 +174,7 @@ export async function niche2Page(t: Th, key: string, L: LL) {
     return `<article class="gcard ${x.t}" id="${i === 0 ? "a" : i === 1 ? "b" : "c"}"><div class="ph"><div class="gchips"><span>${esc(lab)}</span>${x === top ? `<span class="top">${en ? "Our pick" : "Nuestro elegido"}</span>` : ""}</div>${x.p[0] ? `<img src="${esc(img(x.p[0]))}" srcset="${esc(thumb(x.p[0]))} 400w, ${esc(img(x.p[0]))} 1000w" sizes="(max-width: 700px) 92vw, 400px" alt="${esc(`${x.n}, ${x.cy || nm}`)}" width="640" height="480" loading="${i ? "lazy" : "eager"}"${i ? "" : ' fetchpriority="high"'} decoding="async" referrerpolicy="no-referrer"${fbAttr(x.p.slice(1).map(img))}>` : noPhotoBox(x.n, L)}<small>${en ? "Hotel photo via LiteAPI" : "Foto del hotel vía LiteAPI"}</small></div>
 <div class="bd"><h2>${esc(x.n)}</h2><div class="meta">${stars(x.s)} · <b>${dec(x.r, L)}/10</b> (${num(x.c, L)} ${en ? "reviews" : "reseñas"})${island && x.cy ? ` · ${esc(x.cy)}` : x.k != null && t !== "view" ? ` · ${dec(x.k, L)} km ${en ? "from the centre" : "del centro"}` : ""}</div>
 <p class="say">${esc(say(x, t, L))}</p>${(x.rm?.length ?? 0) > 1 ? `<div class="meta"><b>${en ? "Room types to look for:" : "Habitaciones que debes buscar:"}</b></div><ul class="tg">${x.rm!.map((r) => `<li>${esc(r)}</li>`).join("")}</ul>` : ""}
-${x.a ? `<div class="meta">${esc(x.a)}</div>` : ""}${cta(x, t, key, all, L)}</div></article>`;
+${x.a ? `<div class="meta">${esc(x.a)}</div>` : ""}${cta(x, t, key, c?.city ?? NM[t === "view" ? pg.city! : key]?.[0] ?? "", L)}</div></article>`;
   };
   const rowH = (n: string, s: number, r: number, cc: number, v: string, cy?: string) => `<tr><th scope="row">${esc(n)}${island && cy ? `<br><small>${esc(cy)}</small>` : ""}</th><td>${stars(s)}</td><td>${dec(r, L)}/10 <small>(${num(cc, L)})</small></td><td>${esc(v)}</td></tr>`;
   const table = `<h2 class="s">${en ? "Side by side" : "Comparados"}</h2><div class="tw" tabindex="0" role="region" aria-label="${en ? "Comparison" : "Comparación"}"><table><thead><tr><th>Hotel</th><th>${en ? "Stars" : "Estrellas"}</th><th>${en ? "Guest rating" : "Nota"}</th><th>${esc(X.col)}</th></tr></thead><tbody>${ps.map((x) => rowH(x.n, x.s, x.r, x.c, pkVal(x, t, L), x.cy)).join("")}${pg.x.map((r) => rowH(r[0], r[1], r[2], r[3], rowVal(r, t, L), r[7])).join("")}</tbody></table></div>${pg.n > 3 ? `<p class="note">${en ? `We confirmed ${num(pg.n, L)} hotels ${esc(t === "view" ? "with this view" : where)}. These are the best rated.` : `Confirmamos ${num(pg.n, L)} hoteles ${esc(t === "view" ? "con estas vistas" : where)}. Estos son los mejor valorados.`}</p>` : ""}`;

@@ -4,7 +4,7 @@
  * The bundle only holds the list of pages; the hotels are one static file, fetched on first use.
  */
 import N3 from "../generated/niche3-index.json";
-import { BK_NEAR_TX, CJ_BOOKING, data, esc, fbAttr, P, page, SITE } from "./site";
+import { bkName, BK_NEAR_TX, CJ_BOOKING, data, esc, fbAttr, P, page, SITE } from "./site";
 import { cityName } from "./organic";
 import { CSS_GYM } from "./pools";
 import { CSS, dec, num, stars } from "./niche";
@@ -80,9 +80,6 @@ export const NICHE3_RE = new RegExp(`^(?:/(es|de|fr|it|pt|da))?/(${KEYS.map((k) 
 const nm = (k: string, L: LL) => IX.n[k]?.[L === "en" ? 0 : 1] ?? k;
 const where = (t: Th, k: string, L: LL) => (L === "en" ? `in ${nm(k, L)}` : `${t === "port" ? "de" : "en"} ${nm(k, L)}`);
 const clip = (s: string) => (s.length <= 158 ? s : `${s.slice(0, 155).replace(/\s+\S*$/, "")}...`);
-/** Booking.com by name and town: tested on 2 Jan 2027 with 12 hotels, it put the right one first in 11, against 8 when searching by coordinates. */
-const bkName = (x: Pk, sid: string) => CJ_BOOKING(`https://www.booking.com/searchresults.html?ss=${encodeURIComponent(`${x.q ?? x.n}, ${x.cy}`)}&group_adults=2&no_rooms=1&group_children=0&selected_currency=EUR`, sid);
-const NOTE: Record<LL, string> = { en: "Searches Booking.com for this hotel. If it is not the first result, it may be closed on those dates or not listed there.", es: "Busca este hotel en Booking.com. Si no sale el primero, puede que cierre en esas fechas o que no esté en Booking.com." };
 const cap = (x: string) => x.replace(/^(the|la|el) /, (m) => m[0]!.toUpperCase() + m.slice(1));
 const img = (f: string) => IMG + f;
 const thumb = (f: string) => `${IMG}thumbnail/${f}`;
@@ -109,12 +106,12 @@ const val = (x: Pk, t: Th, L: LL) => (t === "port" ? `${dec(x.k!, L)} km` : t ==
 
 function card(x: Pk, i: number, t: Th, key: string, L: LL, chip: string) {
   const en = L === "en", sid = `t3n3-${t}-${i + 1}`;
-  const [l] = BK_NEAR_TX[L]!, nt = NOTE[L];
+  const [l, nt] = BK_NEAR_TX[L]!;
   const ps = x.p ?? [];
   return `<article class="gcard standard"${i < 3 ? ` id="${"abc"[i]}"` : ""}><div class="ph"><div class="gchips"><span>${esc(chip)}</span>${i === 0 ? `<span class="top">${en ? "Our pick" : "Nuestro elegido"}</span>` : ""}</div><img src="${esc(img(ps[0]!))}" ${x.t ? "" : `srcset="${esc(thumb(ps[0]!))} 400w, ${esc(img(ps[0]!))} 1000w" sizes="(max-width: 700px) 92vw, 400px"`} alt="${esc(`${x.n}, ${x.cy}`)}" width="640" height="480" loading="${i ? "lazy" : "eager"}"${i ? "" : ' fetchpriority="high"'} decoding="async" referrerpolicy="no-referrer"${fbAttr(ps.slice(1).map(img))}><small>${en ? "Hotel photo via LiteAPI" : "Foto del hotel vía LiteAPI"}</small></div>
 <div class="bd"><h2>${esc(x.n)}</h2><div class="meta">${x.s ? `${stars(x.s)} · ` : ""}<b>${dec(x.r, L)}/10</b> (${num(x.c, L)} ${en ? "reviews" : "reseñas"}) · ${esc(x.cy)}</div>
 <p class="say">${esc(say(x, t, L))}</p>${x.a ? `<div class="meta">${esc(x.a)}</div>` : ""}
-<div class="ctas"><a class="btn" href="${esc(bkName(x, sid))}" rel="sponsored nofollow noopener" target="_blank" data-city="${esc(key)}" data-cat="standard" data-p="booking" data-t="check_availability" aria-label="${esc(`${l}: ${x.n}`)}">${esc(l)} ↗</a></div><p class="note" style="margin:0;font-size:12.5px">${esc(nt)}</p></div></article>`;
+<div class="ctas"><a class="btn" href="${esc(bkName(x.q ?? x.n, x.cy, sid))}" rel="sponsored nofollow noopener" target="_blank" data-city="${esc(key)}" data-cat="standard" data-p="booking" data-t="check_availability" aria-label="${esc(`${l}: ${x.n}`)}">${esc(l)} ↗</a></div><p class="note" style="margin:0;font-size:12.5px">${esc(nt)}</p></div></article>`;
 }
 const TILE = `.n3t{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px;list-style:none;padding:0;margin:12px 0 26px}.n3t a{display:block;text-decoration:none;color:inherit;border:1px solid var(--line);border-radius:14px;overflow:hidden;height:100%}.n3t img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;display:block}.n3t b{display:block;padding:10px 12px 2px;font-size:16px}.n3t span{display:block;padding:0 12px 11px;font-size:13.5px;opacity:.8}@media(max-width:520px){.n3t{grid-template-columns:1fr 1fr;gap:10px}.n3t b{font-size:14.5px;padding:8px 10px 2px}.n3t span{padding:0 10px 9px;font-size:12.5px}}`;
 const tile = (href: string, f: string, t1: string, t2: string) => `<li><a href="${href}"><img src="${esc(f.startsWith("!") ? img(f.slice(1)) : thumb(f))}" alt="" width="300" height="200" loading="lazy" decoding="async" referrerpolicy="no-referrer"><b>${esc(t1)}</b><span>${esc(t2)}</span></a></li>`;
@@ -187,3 +184,17 @@ export const niche3Links = (slug: string, Lx: Lang) => {
 export const niche3Tiles = (L: LL) => `<style>${TILE}</style><ul class="n3t">${KEYS.map((k) => tile(P(L, `/${TH[k].slug}`), IX.h[k], TH[k][L].short, `${IX.d[k].length} ${L === "en" ? "destinations" : "destinos"}`)).join("")}</ul>`;
 export const niche3Paths = () => KEYS.flatMap((t) => [`/${TH[t].slug}`, ...IX.d[t].map((s) => `/${TH[t].slug}/${s}`)]);
 export const niche3Llms = async (site: string) => { await load().catch(() => {}); return D ? KEYS.flatMap((t) => IX.d[t].map((s) => `- ${TH[t].en.short}, ${nm(s, "en")} (${site}/${TH[t].slug}/${s}): ${D![t][s]!.p.map((x) => `${x.n} (${x.r}/10)`).join(" · ")}`)) : []; };
+
+/** Country page: the special stays of that country (pages that are not named after the country itself included). */
+const BY_COUNTRY: Record<string, string[]> = {
+  spain: ["spain", "andalusia", "costa-del-sol", "tenerife", "barcelona", "palma", "malaga"], italy: ["italy", "matera", "civitavecchia", "genoa"], "united-kingdom": ["scotland", "england-wales", "uk", "southampton"],
+  "united-states": ["usa", "new-york", "miami", "fort-lauderdale", "port-canaveral", "galveston", "seattle", "new-orleans", "tampa", "boston", "los-angeles", "florida"], portugal: ["algarve", "lisbon"], greece: ["santorini", "piraeus"],
+  japan: ["japan", "tokyo", "osaka", "hiroshima"], turkiye: ["cappadocia"], finland: ["rovaniemi", "saariselka", "finland"], norway: ["norway-sweden"], sweden: ["norway-sweden"], jordan: ["wadi-rum"], canada: ["vancouver"], "puerto-rico": ["san-juan"], australia: ["sydney"], "french-polynesia": ["bora-bora", "tahiti-moorea"],
+  germany: ["germany", "hamburg"],
+};
+export const niche3Country = (cs: string, Lx: Lang) => {
+  if (Lx !== "en" && Lx !== "es") return "";
+  const L: LL = Lx, ks = BY_COUNTRY[cs] ?? [cs];
+  const li = KEYS.flatMap((t) => IX.d[t].filter((k) => ks.includes(k)).map((k) => tile(P(L, `/${TH[t].slug}/${k}`), IX.h[t], TH[t][L].short, cap(nm(k, L))))).slice(0, 12);
+  return li.length ? `<section><style>${TILE}</style><h2>${L === "en" ? "Unusual places to sleep" : "Sitios especiales para dormir"}</h2><ul class="n3t">${li.join("")}</ul></section>` : "";
+};

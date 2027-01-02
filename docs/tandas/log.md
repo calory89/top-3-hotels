@@ -365,3 +365,7 @@ Publicado por `claude-ops` (`data/g100/worker.js` + `jobs/t3g_deploy.py`, commit
 - Portada EN/ES y /lists: bloque con fotos "Sitios especiales para dormir". Sitemap core 4.683 URL.
 - Blog: `claude-ops/data/journal/temas/top3hotels.com.txt`, 28 temas; `publish.py due 5` lo enseña primero.
 - Worker: `/api/hphoto?hn=` (hoteles por nombre y país) y `sp=` (pruebas por nicho). Medir hacia el 30-ene.
+
+## 2-ene-2027 (tarde) · Booking por nombre en toda la web
+- Piscinas, gimnasios, nichos 1-3 y páginas del Worker: búsqueda por nombre y ciudad. 133 picks sin botón ahora lo tienen. 0 enlaces por coordenadas en origen.
+- Páginas de país EN/ES: bloque con fotos de sus nichos 3 (`niche3Country`).
