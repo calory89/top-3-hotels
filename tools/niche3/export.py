@@ -106,6 +106,12 @@ s=json.dumps(dx,ensure_ascii=False,separators=(',',':'));h=hashlib.md5(s.encode(
 for f in glob.glob(f'{R}/public/data/t3d/niche3.*.json'): os.remove(f)
 open(f'{R}/public/data/t3d/niche3.{h}.json','w').write(s)
 use={k for m in dx.values() for k in m}
-ix={'file':f'/data/t3d/niche3.{h}.json','d':{t:list(m) for t,m in dx.items()},'h':H,'n':{k:N[k] for k in N if k in use}}
+def tiles(m):
+  # una foto distinta por destino, aunque el mismo hotel sea el primero en dos páginas
+  used=set();o=[]
+  for g in m.values():
+    f=next((x for x in g['p'] if x['p'][0] not in used),g['p'][0]);used.add(f['p'][0]);o.append(('!' if f.get('t') else '')+f['p'][0])
+  return o
+ix={'file':f'/data/t3d/niche3.{h}.json','d':{t:list(m) for t,m in dx.items()},'h':H,'c':{t:tiles(m) for t,m in dx.items()},'n':{k:N[k] for k in N if k in use}}
 open(f'{R}/src/generated/niche3-index.json','w').write(json.dumps(ix,ensure_ascii=False,separators=(',',':')))
 print(h,len(s),sum(len(m) for m in dx.values()),'destinos',len({x['n'] for m in dx.values() for g in m.values() for x in g['p']+g['x']}),'hoteles')

@@ -14,7 +14,7 @@ type LL = "en" | "es";
 type Th = "castle" | "cave" | "tree" | "igloo" | "bubble" | "capsule" | "water" | "port" | "golf";
 type Pk = { n: string; s: number; r: number; c: number; o: number; m: number; cy: string; cc: string; g?: [number, number]; y?: number; k?: number; p?: string[]; t?: 1; q?: string; rm?: string[]; a?: string; e?: [string, string] };
 type Pg = { p: Pk[]; x: Pk[] };
-const IX = N3 as unknown as { file: string; d: Record<Th, string[]>; h: Record<Th, string>; n: Record<string, [string, string, string]> };
+const IX = N3 as unknown as { file: string; d: Record<Th, string[]>; h: Record<Th, string>; c: Record<Th, string[]>; n: Record<string, [string, string, string]> };
 const IMG = "https://static.cupid.travel/hotels/";
 const CHECKED = "2027-01-02";
 
@@ -158,7 +158,7 @@ function niche3Index(t: Th, L: LL) {
   // the pick of every destination first, then the next ones, up to 12
   for (let i = 0; i < 6 && best.length < 12; i++) for (const k of IX.d[t]) { const x = D![t][k]!.p[i]; if (x && !seen.has(x.n) && best.length < 12) { seen.add(x.n); best.push({ k, x }); } }
   const body = `<style>${CSS_GYM}${CSS}${TILE}</style><div class="gym ni"><nav class="crumbs"><a href="${P(L, "/")}">Top3Hotels</a> › ${esc(X.short)}</nav><h1>${esc(X.hub)}<em>.</em></h1><p class="lead">${esc(X.lead)}</p>${upd(L)}
-<h2 class="s">${en ? "Choose a destination" : "Elige destino"}</h2><ul class="n3t">${IX.d[t].map((k) => { const g = D![t][k]!; return tile(P(L, `/${T.slug}/${k}`), (g.p[0]!.t ? "!" : "") + g.p[0]!.p![0]!, cap(nm(k, L)), `${g.p.length + g.x.length} ${en ? "hotels checked" : "hoteles comprobados"}`); }).join("")}</ul>
+<h2 class="s">${en ? "Choose a destination" : "Elige destino"}</h2><ul class="n3t">${IX.d[t].map((k) => { const g = D![t][k]!; return tile(P(L, `/${T.slug}/${k}`), IX.c[t][IX.d[t].indexOf(k)]!, cap(nm(k, L)), `${g.p.length + g.x.length} ${en ? "hotels checked" : "hoteles comprobados"}`); }).join("")}</ul>
 <h2 class="s">${en ? "Our picks" : "Nuestros elegidos"}</h2><div class="gcards">${best.map(({ k, x }, i) => card(x, i, t, k, L, cap(nm(k, L)))).join("")}</div>
 <h2 class="s">${en ? "Questions" : "Preguntas"}</h2>${faqH(X.faq)}
 ${method(X, L)}${others(t, L)}</div>`;
@@ -195,6 +195,6 @@ const BY_COUNTRY: Record<string, string[]> = {
 export const niche3Country = (cs: string, Lx: Lang) => {
   if (Lx !== "en" && Lx !== "es") return "";
   const L: LL = Lx, ks = BY_COUNTRY[cs] ?? [cs];
-  const li = KEYS.flatMap((t) => IX.d[t].filter((k) => ks.includes(k)).map((k) => tile(P(L, `/${TH[t].slug}/${k}`), IX.h[t], TH[t][L].short, cap(nm(k, L))))).slice(0, 12);
+  const li = KEYS.flatMap((t) => IX.d[t].filter((k) => ks.includes(k)).map((k) => tile(P(L, `/${TH[t].slug}/${k}`), IX.c[t][IX.d[t].indexOf(k)]!, TH[t][L].short, cap(nm(k, L))))).slice(0, 12);
   return li.length ? `<section><style>${TILE}</style><h2>${L === "en" ? "Unusual places to sleep" : "Sitios especiales para dormir"}</h2><ul class="n3t">${li.join("")}</ul></section>` : "";
 };
