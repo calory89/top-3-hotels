@@ -67,6 +67,7 @@ import { tx5, facilitiesBlock, kpaBlock, kpaH, mapBlock, thumbsBlock, nearestSta
 import { gymWinners } from "./gyms";
 import { poolWinners } from "./pools";
 import { handleNiche2, NICHE2_RE, niche2Hubs, niche2Links, niche2Paths } from "./niche2";
+import { handleNiche3, NICHE3_RE, niche3Links, niche3Paths, niche3Tiles } from "./niche3";
 import { handleNiche, NICHE_RE, nicheHubs, nicheLinks, nichePaths } from "./niche";
 import { EVENTS, nextEd, evState, evYear, kmLine, addDays } from "./events";
 import { handleT11, t11Paths, evRange, EVS } from "./t11";
@@ -1438,7 +1439,7 @@ ${hero22 ? in1.replace(`<p class="in1h">${esc(y.in1)}</p>`, `<p class="in1h qa22
 <div class="cards" id="hotels" data-t25t="${esc(tableAria25(L))}">${hs.map((h, i) => card(h, city, i, L, sights, hpLive.has(hotelSlug(h.name, city.slug)) ? P(hpL.get(hotelSlug(h.name, city.slug))?.includes(L) ? L : "en", `/hotel/${hotelSlug(h.name, city.slug)}`) : undefined, h === lux ? payMore : h === budget ? budgetLose15(L, budget, value) : "", x4[i])).join("")}</div>
 <p class="c4row c4cmp"><a href="#cmp">⇄ ${esc(c4.cmp3)}</a></p>
 <section class="c4ref" aria-labelledby="c4ref"><h2 id="c4ref">${esc(c4.refineH)}</h2><p class="more-links" style="margin:14px 0 4px;font-size:15px"><a href="#cmp">${({ es: "Comparar los tres hoteles", de: "Die drei Hotels im Vergleich", fr: "Comparer les trois hôtels", it: "Confronta i tre hotel", pt: "Comparar os três hotéis", da: "Sammenlign de tre hoteller" } as Record<string, string>)[L] ?? "Compare the three hotels side by side"}</a>${(sights ?? []).length ? ` · ${({ es: "Hoteles cerca de", de: "Hotels in der Nähe von", fr: "Hôtels près de", it: "Hotel vicino a", pt: "Hotéis perto de", da: "Hoteller nær" } as Record<string, string>)[L] ?? "Hotels near"}:${(sights ?? []).slice(0, 6).map((x: { name: string }) => `<a href="${P(GROWTH_LANGS.includes(L) ? L : "en", `/near/${city.slug}/${x.name.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/&/g, " and ").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")}`)}">${esc(x.name)}</a>`).join(", ")}` : ""}</p>${GROWTH_LANGS.includes(L) ? voteWidget(L, city.slug) : ""}
-${filterChips({ slug: city.slug, id: city.id, L, gym: Boolean(gymLink(city.id, city.slug, L)), pool: Boolean(poolLink(city.id, city.slug, L)), extra: nicheLinks(city.slug, L) + niche2Links(city.slug, L) })}</section><aside class="curator"><span class="av" aria-hidden="true">CO</span><div><h3>${esc(M[L].curatorT)}</h3><p>${esc(M[L].curatorB)}</p><p style="margin-top:6px"><a href="/how-we-choose">${esc(M[L].how)} →</a><a href="${P(L, "/affiliate-disclosure")}">${esc(M[L].money)} →</a></p></div></aside>${guideFor(city.slug, L) ? `<p class="note" style="margin:14px 0"><a href="${P(L, `/guides/${guideFor(city.slug, L)!.slug}`)}">📖 ${esc(guideFor(city.slug, L)!.h1)}: ${esc(GX[L].cityLink)} →</a></p>` : ""}
+${filterChips({ slug: city.slug, id: city.id, L, gym: Boolean(gymLink(city.id, city.slug, L)), pool: Boolean(poolLink(city.id, city.slug, L)), extra: niche3Links(city.slug, L) + nicheLinks(city.slug, L) + niche2Links(city.slug, L) })}</section><aside class="curator"><span class="av" aria-hidden="true">CO</span><div><h3>${esc(M[L].curatorT)}</h3><p>${esc(M[L].curatorB)}</p><p style="margin-top:6px"><a href="/how-we-choose">${esc(M[L].how)} →</a><a href="${P(L, "/affiliate-disclosure")}">${esc(M[L].money)} →</a></p></div></aside>${guideFor(city.slug, L) ? `<p class="note" style="margin:14px 0"><a href="${P(L, `/guides/${guideFor(city.slug, L)!.slug}`)}">📖 ${esc(guideFor(city.slug, L)!.h1)}: ${esc(GX[L].cityLink)} →</a></p>` : ""}
 <p class="note">${esc(t.refRate)}: ${esc(dates)}, ${esc(({ es: "2 adultos, 1 habitación", de: "2 Erwachsene, 1 Zimmer", fr: "2 adultes, 1 chambre", it: "2 adulti, 1 camera", pt: "2 adultos, 1 quarto", da: "2 voksne, 1 værelse" })[L] || "2 adults, 1 room")} · ${esc(checkedText)}.${esc(cur4)}</p>
 <div class="sharebar"><span>${esc(xt.share)}:</span>${copy4}<button type="button" data-shareimg="${esc(JSON.stringify({ slug: city.slug, city: city.city, t1: share31(L), url: `top3hotels.com${P(L, "/" + city.slug)}`, h: hs.map((h) => ({ k: catKey(h), l: label(h, L), n: h.name, s: `${h.booking?.score ? scoreL(h.booking.score, L) + "/10 · " : ""}${moneyL(h.offer?.nightly, L)} ${t.perNight}` })) }))}">📸 ${esc(M[L].shareImg)}</button><a href="https://wa.me/?text=${encodeURIComponent(t.h1(city.city) + " " + SITE + P(L, path))}" target="_blank" rel="noopener" data-t="share" data-p="whatsapp">WhatsApp</a><a href="https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(SITE + P(L, path))}" target="_blank" rel="noopener" data-t="share" data-p="facebook">Facebook</a><a href="https://x.com/intent/post?url=${encodeURIComponent(SITE + P(L, path))}&amp;text=${encodeURIComponent(t.h1(city.city))}" target="_blank" rel="noopener" data-t="share" data-p="x">X</a><button type="button" data-copy="${esc(SITE + P(L, path))}" data-done="${esc(xt.copied)}">${esc(xt.copyLink)}</button><a href="mailto:?subject=${encodeURIComponent(t.h1(city.city))}&amp;body=${encodeURIComponent(hs.map((h) => `${label(h, L)}: ${h.name} (${scoreL(h.booking?.score, L)}/10, ${moneyL(h.offer?.nightly, L)} ${t.perNight})`).join("\n") + "\n\n" + SITE + P(L, path))}" data-t="share" data-p="email">✉ ${esc(xt.emailMe)}</a></div>
 ${filmingBlock(city, L)}
@@ -1680,6 +1681,7 @@ async function listsIndex(L: Lang) {
   const t = T[L];
   const body = `<p class="crumbs"><a href="${P(L, "/")}">${esc(t.home)}</a> › ${esc(t.lists)}</p><h1>${esc(t.listsTitle)}<em>.</em></h1><p class="lead">${esc(t.listsLead)}</p>
 <section><ul class="grid">${THEMES.map((th) => `<li><a href="${P(L, `/lists/${th}`)}">${esc(t.themes[th]!.title)}</a></li>`).join("")}</ul></section>
+<section><h2>${L === "es" ? "Sitios especiales para dormir" : "Unusual places to sleep"}</h2>${niche3Tiles(L === "es" ? "es" : "en")}</section>
 <section><h2>${L === "es" ? "Con sauna, jacuzzi, piscina o yoga" : "With a sauna, hot tub, pool or yoga"}</h2>${nicheHubs(L === "es" ? "es" : "en")}${niche2Hubs(L === "es" ? "es" : "en")}</section>
 ${rankLinks21(L)}
 ${await filterCounts(L).catch(() => "")}
@@ -2204,6 +2206,7 @@ async function landingPage(L: Lang) {
   const body = `<h1 style="margin-top:28px">${esc(t.homeH1)}<em>.</em></h1><p class="lead">${esc(t.lead())}</p>
 <form class="find" action="/" method="get" role="search"><label><span>${esc(t.search)}</span><input name="city" required autocomplete="off" placeholder="London, Paris, Tokyo…"></label><button class="btn" type="submit">${esc(t.seeDates)}</button></form>
 <section><h2>${esc(t.popular)}</h2><div class="tiles">${tiles.join("")}</div></section>
+${L === "en" || L === "es" ? `<section><h2>${L === "es" ? "Sitios especiales para dormir" : "Unusual places to sleep"}</h2>${niche3Tiles(L)}</section>` : ""}
 <section><h2>${esc(t.fromNav)}</h2><ul class="grid">${aps.map(([k, a]) => `<li><a href="${P(L, `/from/${k}`)}">${esc(t.fromH1(a.name))} <span>${esc(a.iata)}</span></a></li>`).join("")}</ul></section>
 <section><h2>${esc(t.lists)}</h2><ul class="grid">${THEMES.map((th) => `<li><a href="${P(L, `/lists/${th}`)}">${esc(t.themes[th]!.title)}</a></li>`).join("")}</ul><p class="note"><a href="${P(L, "/destinations")}">${esc(t.destH1(byCountry.size))} →</a></p></section>${extra}`;
   const hx = HOME_EXTRA[L];
@@ -2824,7 +2827,7 @@ async function sitemapFor(L: Lang) {
   const safe = <T,>(f: () => Promise<T[]>): Promise<T[]> => f().catch(() => [] as T[]);
   const trSet = new Set([...(await safe(gymPathsTr)), ...(await safe(poolPathsTr))]);
   const fAlts = (x: string): readonly Lang[] => (trSet.has(x) ? LANGS : ["en", "es"]);
-  const enes = (L === "en" || L === "es" ? [...(await safe(gymPaths)), ...(await safe(poolPaths)), ...(await safe(filterExtraPaths)), ...nichePaths(), ...niche2Paths()] : [...trSet])
+  const enes = (L === "en" || L === "es" ? [...(await safe(gymPaths)), ...(await safe(poolPaths)), ...(await safe(filterExtraPaths)), ...nichePaths(), ...niche2Paths(), ...niche3Paths()] : [...trSet])
     .map((x) => `<url><loc>${SITE}${P(L, x)}</loc><lastmod>${CONTENT_DATE}</lastmod>${fAlts(x).map((l) => `<xhtml:link rel="alternate" hreflang="${l}" href="${SITE}${P(l, x)}"/>`).join("")}<xhtml:link rel="alternate" hreflang="x-default" href="${SITE}${x}"/></url>`)
     .join("\n") + "\n";
   const growth = GROWTH_LANGS.includes(L)
@@ -3127,6 +3130,7 @@ export async function handleSeo(request: Request, env?: Env): Promise<Response |
   }
 
   // 1-Jan-2027: sauna, hot tub, rooftop pool, indoor pool, yoga, adults only and hot springs (src/seo/niche.ts)
+  if (NICHE3_RE.test(p)) { const r = await handleNiche3(p); return r instanceof Response ? r : r ? html(r) : html(notFoundPage(p, "en"), 404, "no-store"); }
   if (NICHE2_RE.test(p)) { const r = await handleNiche2(p); return r instanceof Response ? r : r ? html(r) : html(notFoundPage(p, "en"), 404, "no-store"); }
   if (NICHE_RE.test(p)) { const r = await handleNiche(p); return r instanceof Response ? r : r ? html(r) : html(notFoundPage(p, "en"), 404, "no-store"); }
   if (p === "/gyms") return html(await gymIndexPage("en"));
