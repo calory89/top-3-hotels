@@ -40,7 +40,7 @@ def rec(t,i,card):
   if j['la']: o['g']=[round(j['la'],5),round(j['lo'],5)]
   if t=='castle' and century(j): o['y']=century(j)
   if t=='port': o['k']=round(P[cur][0],1)
-  if card: o['p']=ph[:4];o['rm']=rm[:3];o['a']=re.sub(r'\s+',' ',j['ad']).strip(' ,')[:80]
+  if card: o['q']=re.sub(r'\s+',' ',j['name'].replace('&amp;','&')).strip();o['p']=ph[:4];o['rm']=rm[:3];o['a']=re.sub(r'\s+',' ',j['ad']).strip(' ,')[:80]
   return o
 ports=json.load(open('ports.json'));from sel_km import km
 OUT={}

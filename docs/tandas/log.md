@@ -357,3 +357,11 @@ Publicado por `claude-ops` (`data/g100/worker.js` + `jobs/t3g_deploy.py`, commit
 - OJO TAMAÑO: el bundle queda en 25.249 KiB de 25.600. El siguiente lote debe cargar sus datos como archivo estático (como `public/data/t3d/*`), no dentro del bundle.
 - Medir por SID y Search Console hacia el 29-ene.
 - 23:35: hoteles de nichos 2 fuera del bundle (`public/data/t3d/niche2.<hash>.json`, índice `niche2-index.json`); bundle 24.782 KiB. Guías relacionadas por tema (6). Botón "Todos los hoteles": regiones y países con código o página exacta de Booking (`BK_PLACE`); "Mallorca" abría solo Palma. Nota: `ss=` vuelve a resolver bien en Booking (comprobado con Tenerife, Okinawa, Fujikawaguchiko).
+
+## 2-ene-2027 · Nichos 3 y calendario del blog
+- 9 temas nuevos EN/ES, 77 destinos + 9 portadas = 172 páginas (`src/seo/niche3.ts`, `tools/niche3/`): castillos, cuevas, casas del árbol, iglús de cristal, burbujas, cápsulas, villas sobre el agua, puertos de crucero y golf. 598 hoteles, 408 fichas con foto. Datos fuera del bundle. SID CJ `t3n3-<tema>-<puesto|all>`.
+- Fotos miradas a mano en los nichos visuales: fuera los que no eran lo que dice el nombre. Muchas fotos de cupid.travel no tienen `thumbnail/`: marca `t:1` y se usa la grande.
+- Botón de Booking por nombre + ciudad: acierta 11 de 12 (por coordenadas 8 de 12). Probar lo mismo en nichos 1 y 2, piscinas y gimnasios. Dromoland Castle no sale en Booking.
+- Portada EN/ES y /lists: bloque con fotos "Sitios especiales para dormir". Sitemap core 4.683 URL.
+- Blog: `claude-ops/data/journal/temas/top3hotels.com.txt`, 28 temas; `publish.py due 5` lo enseña primero.
+- Worker: `/api/hphoto?hn=` (hoteles por nombre y país) y `sp=` (pruebas por nicho). Medir hacia el 30-ene.

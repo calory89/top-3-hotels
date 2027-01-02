@@ -67,6 +67,7 @@ for t,m in d.items():
         if h: x['e']=h[-1] if 'Stargazer' in x['n'] else h[0]
         else: miss.append((t,k,x['n']))
       x['n']=NM.get(x['n'],x['n']);x['cy']=CY.get(x['cy'],x['cy']);x.pop('i',None)
+      if x.get('q')==x['n']: x.pop('q')
       if not x.get('rm'): x.pop('rm',None)
       a=x.get('a') or ''
       if len(a)<7 or a.lower()==x['cy'].lower() or a.lower()==x['n'].lower(): x.pop('a',None)
